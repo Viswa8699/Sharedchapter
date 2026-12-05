@@ -90,7 +90,7 @@ def load(name):
     m = AutoModelForSeq2SeqLM.from_pretrained(name, trust_remote_code=True).eval()
     return t, m
 
-def run(tm, sents, src, tgt, nret=1, bs=8):
+def run(tm, sents, src, tgt, nret=1, bs=8, beams=None):
     """Translate sentences; returns nret candidates per sentence (best first)."""
     t, m = tm
     out = []
@@ -98,7 +98,7 @@ def run(tm, sents, src, tgt, nret=1, bs=8):
         chunk = sents[i:i + bs]
         batch = ip.preprocess_batch(chunk, src_lang=src, tgt_lang=tgt)
         enc = t(batch, truncation=True, padding="longest", return_tensors="pt", return_attention_mask=True)
-        kw = dict(min_length=0, max_length=256, num_beams=max(4, nret + 1), num_return_sequences=nret)
+        kw = dict(min_length=0, max_length=256, num_beams=beams or max(4, nret + 1), num_return_sequences=nret)
         with torch.no_grad():
             try:
                 gen = m.generate(**enc, use_cache=True, **kw)
@@ -116,33 +116,58 @@ if a.back and a.nbest > 1:
         back = load(a.back); print("round-trip checker loaded:", a.back, flush=True)
     except Exception as e:
         print("ROUND-TRIP CHECK OFF (accept the model terms on Hugging Face?):", type(e).__name__, str(e)[:200], flush=True)
-print(f"models loaded in {time.time()-t0:.0f}s", flush=True)
+import resource
+print(f"models loaded in {time.time()-t0:.0f}s, memory used {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1e6:.1f} GB", flush=True)
 
 def translate_checked(sents):
-    """Best Tamil per sentence: translate nbest ways, translate each back to English,
-    keep the one whose back-translation is closest to the (pre-edited) English."""
+    """Translate once (as before), translate back to English with a quick greedy pass and score it.
+    Only sentences whose back-translation drifts get the expensive treatment: nbest candidates,
+    each checked the same way, best one kept."""
     src = [pre_edit(x) for x in sents]
+    first = [c[0] for c in run(fwd, src, "eng_Latn", "tam_Taml")]
     if not back:
-        return [{"en": e, "ta": c[0]} for e, c in zip(sents, run(fwd, src, "eng_Latn", "tam_Taml"))]
-    cands = run(fwd, src, "eng_Latn", "tam_Taml", nret=a.nbest)
-    backs = [b[0] for b in run(back, [c for cs in cands for c in cs], "tam_Taml", "eng_Latn")]
-    res = []
-    for k, e in enumerate(sents):
-        best = max(((chrf.sentence_score(backs[k * a.nbest + j], [src[k]]).score, c, backs[k * a.nbest + j])
-                    for j, c in enumerate(cands[k])), key=lambda x: x[0])
-        res.append({"en": e, "ta": best[1], "back": best[2], "score": round(best[0], 1)})
+        return [{"en": e, "ta": t} for e, t in zip(sents, first)]
+    bt = [b[0] for b in run(back, first, "tam_Taml", "eng_Latn", beams=1)]
+    res = [{"en": e, "ta": t, "back": b, "score": round(chrf.sentence_score(b, [s_]).score, 1)}
+           for e, t, b, s_ in zip(sents, first, bt, src)]
+    weak = [k for k, r in enumerate(res) if r["score"] < RETRY_BELOW]
+    if weak and a.nbest > 1:
+        cands = run(fwd, [src[k] for k in weak], "eng_Latn", "tam_Taml", nret=a.nbest)
+        backs = [b[0] for b in run(back, [c for cs in cands for c in cs], "tam_Taml", "eng_Latn", beams=1)]
+        for w, k in enumerate(weak):
+            for j, c in enumerate(cands[w]):
+                b = backs[w * a.nbest + j]
+                sc = round(chrf.sentence_score(b, [src[k]]).score, 1)
+                if sc > res[k]["score"]:
+                    res[k].update(ta=c, back=b, score=sc, retried=True)
     return res
 
-work = {"title_en": title, "title_ta": translate_checked([title])[0]["ta"], "model": a.model,
-        "back": a.back if back else "", "test": a.test, "paras": []}
-for k, p in enumerate(paras, 1):
-    work["paras"].append(translate_checked(sentences(p)))
-    if k % 10 == 0 or k == len(paras):
-        print(f"  {k}/{len(paras)} paragraphs, {(time.time()-t0)/60:.1f} min", flush=True)
-
+RETRY_BELOW = 45
+out_path = f"books/{a.slug}/work/chapter-{a.chapter:02d}.json"
 os.makedirs(f"books/{a.slug}/work", exist_ok=True)
-with open(f"books/{a.slug}/work/chapter-{a.chapter:02d}.json", "w", encoding="utf-8") as f:
-    json.dump(work, f, ensure_ascii=False, indent=0)
+work = None
+if os.path.exists(out_path):  # resume a run that was cut off
+    old = json.load(open(out_path, encoding="utf-8"))
+    if not old.get("complete", True) and old.get("title_en") == title and old.get("back") == (a.back if back else ""):
+        work = old; print(f"resuming after {len(work['paras'])} paragraphs", flush=True)
+if work is None:
+    work = {"title_en": title, "title_ta": translate_checked([title])[0]["ta"], "model": a.model,
+            "back": a.back if back else "", "test": a.test, "complete": False, "paras": []}
+
+def save():
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(work, f, ensure_ascii=False, indent=0)
+
+for k, p in enumerate(paras, 1):
+    if k <= len(work["paras"]):
+        continue
+    work["paras"].append(translate_checked(sentences(p)))
+    save()
+    if k % 10 == 0 or k == len(paras):
+        print(f"  {k}/{len(paras)} paragraphs, {(time.time()-t0)/60:.1f} min, "
+              f"{sum(1 for pp in work['paras'] for x in pp if x.get('retried'))} sentences retried", flush=True)
+work["complete"] = True
+save()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import assemble
 review = []

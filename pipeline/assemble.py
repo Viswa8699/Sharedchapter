@@ -48,8 +48,8 @@ def flags_for(s):
 
 def build(slug, n, review):
     work = load_json(f"books/{slug}/work/chapter-{n:02d}.json", None)
-    if work is None:
-        return False
+    if work is None or not work.get("complete", True):
+        return False   # unfinished run: keep the chapter file we already have
     titles = load_json(f"books/{slug}/titles.json", {})
     fixes = load_json(f"books/{slug}/fixes.json", {}).get(str(n), {})
     rep = load_replace(f"books/{slug}/replace.txt")

@@ -45,6 +45,7 @@ jobs:
           pip install -q "transformers==4.46.3" sentencepiece sacremoses sacrebleu
           pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
       - name: Translate chapter ${{ matrix.chapter }}
+        timeout-minutes: 300   # stop early enough that the partial work is still saved and resumed next run
         shell: bash
         run: |
           set -o pipefail
@@ -52,7 +53,8 @@ jobs:
           TEST=$(jq -r 'if .test then "--test" else "" end' $Q)
           NB=$(jq -r '.nbest // 4' $Q)
           mkdir -p logs
-          echo "HF_TOKEN set: $([ -n "$HF_TOKEN" ] && echo yes || echo no)" | tee logs/ch${{ matrix.chapter }}.log
+          free -m | tee logs/ch${{ matrix.chapter }}.log; nproc | tee -a logs/ch${{ matrix.chapter }}.log
+          echo "HF_TOKEN set: $([ -n "$HF_TOKEN" ] && echo yes || echo no)" | tee -a logs/ch${{ matrix.chapter }}.log
           python pipeline/translate.py --repo "$(jq -r .repo $Q)" --slug "$(jq -r .slug $Q)" \
             --model "$(jq -r .model $Q)" --chapter ${{ matrix.chapter }} --nbest "$NB" $TEST 2>&1 \
             | tee -a logs/ch${{ matrix.chapter }}.log
