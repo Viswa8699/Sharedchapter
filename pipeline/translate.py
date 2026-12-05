@@ -23,6 +23,8 @@ m = re.search(r'<p epub:type="title"[^>]*>(.*?)</p>', sec, re.S)
 title = clean(m.group(1)) if m else f"Chapter {a.chapter}"
 body = re.sub(r"<header.*?</header>", "", sec, flags=re.S)
 paras = [p for p in (clean(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)) if p]
+if paras and paras[0].strip(" .").lower() == title.strip(" .").lower():
+    paras = paras[1:]   # chapter title repeated as first paragraph
 if a.test:
     paras = paras[:3]
 print(f"chapter {a.chapter}: {title!r}, {len(paras)} paragraphs, {sum(len(p.split()) for p in paras)} words", flush=True)
