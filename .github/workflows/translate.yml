@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   plan:
@@ -90,3 +91,6 @@ jobs:
           git add books status
           git commit -m "Translation run: $(jq -r .slug queue/current.json) chapters $(jq -c .chapters queue/current.json)" || exit 0
           git pull --rebase && git push
+      - name: Rebuild website
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: gh workflow run deploy.yml --repo ${{ github.repository }} || true
