@@ -49,6 +49,16 @@ if a.glossary and os.path.exists(a.glossary):
         if "=" in line and not line.startswith("#"):
             k, v = line.rstrip("\n").split("=", 1); gloss[k.strip()] = v.strip()
 
+try:
+    from huggingface_hub import whoami, model_info
+    w = whoami(); print("HF login OK as:", w.get("name"), "| token type:", w.get("auth", {}).get("accessToken", {}).get("role"), flush=True)
+    try:
+        model_info(a.model); print("model access OK", flush=True)
+    except Exception as e:
+        print("MODEL ACCESS PROBLEM:", type(e).__name__, str(e)[:200], flush=True)
+except Exception as e:
+    print("HF LOGIN FAILED (token wrong/expired):", type(e).__name__, str(e)[:200], flush=True)
+
 import torch
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 try:
