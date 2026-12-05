@@ -14,10 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       chapters: ${{ steps.q.outputs.chapters }}
+      step_timeout: ${{ steps.q.outputs.step_timeout }}
     steps:
       - uses: actions/checkout@v4
       - id: q
-        run: echo "chapters=$(jq -c .chapters queue/current.json)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "chapters=$(jq -c .chapters queue/current.json)" >> "$GITHUB_OUTPUT"
+          echo "step_timeout=$(jq -r '.step_timeout // 300' queue/current.json)" >> "$GITHUB_OUTPUT"
 
   translate:
     needs: plan
@@ -30,6 +33,8 @@ jobs:
         chapter: ${{ fromJson(needs.plan.outputs.chapters) }}
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      DEBUG_TIMING: ${{ vars.DEBUG_TIMING }}
+      STACK_DUMP_EVERY: "600"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,12 +50,13 @@ jobs:
           pip install -q "transformers==4.46.3" sentencepiece sacremoses sacrebleu
           pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
       - name: Translate chapter ${{ matrix.chapter }}
-        timeout-minutes: 300   # stop early enough that the partial work is still saved and resumed next run
+        timeout-minutes: ${{ fromJson(needs.plan.outputs.step_timeout) }}   # stop early enough that the partial work is still saved and resumed next run
         shell: bash
         run: |
           set -o pipefail
           Q=queue/current.json
           TEST=$(jq -r 'if .test then "--test" else "" end' $Q)
+          [ "$(jq -r '.debug // false' $Q)" = true ] && export DEBUG_TIMING=1
           NB=$(jq -r '.nbest // 4' $Q)
           mkdir -p logs
           free -m | tee logs/ch${{ matrix.chapter }}.log; nproc | tee -a logs/ch${{ matrix.chapter }}.log

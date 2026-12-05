@@ -73,6 +73,8 @@ try:
 except Exception as e:
     print("HF LOGIN FAILED (token wrong/expired):", type(e).__name__, str(e)[:200], flush=True)
 
+import faulthandler
+faulthandler.dump_traceback_later(int(os.environ.get("STACK_DUMP_EVERY", "900")), repeat=True)  # shows where a slow run is stuck
 import torch
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 try:
@@ -97,6 +99,7 @@ def run(tm, sents, src, tgt, nret=1, bs=8, beams=None):
     for i in range(0, len(sents), bs):
         chunk = sents[i:i + bs]
         batch = ip.preprocess_batch(chunk, src_lang=src, tgt_lang=tgt)
+        tb = time.time()
         enc = t(batch, truncation=True, padding="longest", return_tensors="pt", return_attention_mask=True)
         kw = dict(min_length=0, max_length=256, num_beams=beams or max(4, nret + 1), num_return_sequences=nret)
         with torch.no_grad():
@@ -105,6 +108,8 @@ def run(tm, sents, src, tgt, nret=1, bs=8, beams=None):
             except Exception as e:
                 print("retry without cache:", type(e).__name__, e, flush=True)
                 gen = m.generate(**enc, use_cache=False, **kw)
+        if os.environ.get("DEBUG_TIMING"):
+            print(f"    {src}->{tgt} batch {i//bs+1}: {len(chunk)} sents x{nret}, {time.time()-tb:.1f}s, out len {gen.shape[1]}", flush=True)
         dec = ip.postprocess_batch(t.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True), lang=tgt)
         out += [dec[k * nret:(k + 1) * nret] for k in range(len(chunk))]
     return out
