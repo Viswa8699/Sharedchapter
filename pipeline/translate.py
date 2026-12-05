@@ -110,8 +110,16 @@ def run(tm, sents, src, tgt, nret=1, bs=8, beams=None):
                 gen = m.generate(**enc, use_cache=False, **kw)
         if os.environ.get("DEBUG_TIMING"):
             print(f"    {src}->{tgt} batch {i//bs+1}: {len(chunk)} sents x{nret}, {time.time()-tb:.1f}s, out len {gen.shape[1]}", flush=True)
-        dec = ip.postprocess_batch(t.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True), lang=tgt)
-        out += [dec[k * nret:(k + 1) * nret] for k in range(len(chunk))]
+        raw = t.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True)
+        # IndicProcessor keeps one queue entry per preprocessed sentence and postprocess_batch takes them
+        # back in order, so with several candidates per sentence postprocess one candidate rank at a time,
+        # refilling the queue each time (handing it nret x as many lines blocks forever on queue.get).
+        ranks = []
+        for r in range(nret):
+            if r:
+                ip.preprocess_batch(chunk, src_lang=src, tgt_lang=tgt)
+            ranks.append(ip.postprocess_batch([raw[k * nret + r] for k in range(len(chunk))], lang=tgt))
+        out += [[ranks[r][k] for r in range(nret)] for k in range(len(chunk))]
     return out
 
 fwd = load(a.model)
