@@ -37,6 +37,8 @@ def load_books():
     return books
 
 def cover_svg(b, k=0):
+    if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.svg")):
+        return f'<img src="{BASE}/books/{b["slug"]}/cover.svg" alt="{e(b["title_ta"])} அட்டைப்படம்" loading="lazy">'
     a, c = b.get("colors", ["#1c2638", "#4c8dff"])
     m = b.get("motif", "moon"); seed = [k * 977 + 13]
     def r():
@@ -92,7 +94,7 @@ def shell(main, active="home"):
 
 def book_card(b, k):
     url = f"{BASE}/books/{b['slug']}/"
-    return f"""<a class="sq" href="{url}"><span class="cv">{cover_svg(b,k)}<em>{e(b['title_ta'])}</em></span>
+    return f"""<a class="sq" href="{url}"><span class="cv">{cover_svg(b,k)}{"" if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.svg")) else "<em>" + e(b['title_ta']) + "</em>"}</span>
 <b>{e(b['title_ta'])}</b><span>{e(b['author_ta'])}</span></a>"""
 
 def build():
@@ -130,6 +132,12 @@ def build():
 
     for i, b in enumerate(books):
         bdir = os.path.join(OUT, "books", b["slug"]); os.makedirs(bdir, exist_ok=True)
+        og = ""
+        if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.png")):
+            og = f'<meta property="og:image" content="{SITE_URL}/books/{b["slug"]}/cover.png"><meta name="twitter:card" content="summary_large_image">'
+        for f in ("cover.svg", "cover.png"):
+            src = os.path.join(ROOT, "books", b["slug"], f)
+            if os.path.exists(src): shutil.copy(src, bdir)
         bpath = f"/books/{b['slug']}/"
         chl = "".join(f'<li><a href="{BASE}{bpath}{c["n"]}/" data-ch="{b["slug"]}/{c["n"]}"><span class="no">{c["n"]}</span><span class="ct">{e(c["title"])}<small>{e(c["title_en"])}</small></span><span class="mins">{max(1, round(c["words"]/120))} நிமி.</span></a></li>' for c in b["chapters"])
         yt = f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} ஒலிப்புத்தகமாகக் கேளுங்கள்</a>' if b.get("youtube") else ""
@@ -137,6 +145,7 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "Book", "name": b["title_ta"], "alternateName": b["title_en"], "inLanguage": "ta",
               "author": {"@type": "Person", "name": b["author_en"]}, "translationOfWork": {"@type": "Book", "name": b["title_en"], "inLanguage": "en"},
               "isAccessibleForFree": True, "url": SITE_URL + bpath, "numberOfPages": len(b["chapters"])}
+        if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/cover.png'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))} · {b.get('year','')}</p>
 <h1>{e(b['title_ta'])}</h1><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
@@ -146,7 +155,7 @@ def build():
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
             f"{b['title_ta']} ({b['title_en']}) தமிழில் – {b['author_ta']} | Shared Chapter",
             f"{b['title_en']} – {b['author_en']} எழுதிய நாவல் தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாக. " + b.get("about", "")[:110],
-            bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'))
+            bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' + og))
         urls.append(bpath)
 
         for j, c in enumerate(b["chapters"]):
@@ -171,7 +180,7 @@ def build():
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
                 f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
                 f"{b['title_ta']} ({b['title_en']}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
-                cpath, body, body_class="reader paper"))
+                cpath, body, og, body_class="reader paper"))
             urls.append(cpath)
 
     # 404, sitemap, robots
