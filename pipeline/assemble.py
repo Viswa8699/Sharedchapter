@@ -87,8 +87,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slug", default="")
     a = ap.parse_args()
-    slugs = [a.slug] if a.slug else sorted(os.path.basename(os.path.dirname(os.path.dirname(p)))
-                                           for p in glob.glob("books/*/work/chapter-01.json"))
+    slugs = [a.slug] if a.slug else sorted({p.split(os.sep)[1] for p in glob.glob("books/*/work/chapter-*.json")})
     os.makedirs("status", exist_ok=True)
     for slug in slugs:
         review, done = [], 0
