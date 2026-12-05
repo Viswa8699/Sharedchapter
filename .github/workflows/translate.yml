@@ -42,7 +42,7 @@ jobs:
       - name: Install
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "transformers==4.46.3" sentencepiece sacremoses
+          pip install -q "transformers==4.46.3" sentencepiece sacremoses sacrebleu
           pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
       - name: Translate chapter ${{ matrix.chapter }}
         shell: bash
@@ -50,11 +50,11 @@ jobs:
           set -o pipefail
           Q=queue/current.json
           TEST=$(jq -r 'if .test then "--test" else "" end' $Q)
-          GL=$(jq -r '.glossary // ""' $Q)
+          NB=$(jq -r '.nbest // 4' $Q)
           mkdir -p logs
           echo "HF_TOKEN set: $([ -n "$HF_TOKEN" ] && echo yes || echo no)" | tee logs/ch${{ matrix.chapter }}.log
           python pipeline/translate.py --repo "$(jq -r .repo $Q)" --slug "$(jq -r .slug $Q)" \
-            --model "$(jq -r .model $Q)" --chapter ${{ matrix.chapter }} $TEST ${GL:+--glossary "$GL"} 2>&1 \
+            --model "$(jq -r .model $Q)" --chapter ${{ matrix.chapter }} --nbest "$NB" $TEST 2>&1 \
             | tee -a logs/ch${{ matrix.chapter }}.log
       - if: always()
         uses: actions/upload-artifact@v4

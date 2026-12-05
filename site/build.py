@@ -26,11 +26,13 @@ def load_books():
     for bj in sorted(glob.glob(os.path.join(ROOT, "books", "*", "book.json"))):
         b = json.load(open(bj, encoding="utf-8"))
         chs = []
+        tp = os.path.join(os.path.dirname(bj), "titles.json")
+        titles = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else {}
         for p in sorted(glob.glob(os.path.join(os.path.dirname(bj), "ta", "chapter-*.md"))):
             meta, paras = read_chapter(p)
             if meta.get("test"):
                 continue
-            chs.append({"n": int(meta.get("chapter", 0)), "title": meta.get("title_ta", ""), "title_en": meta.get("title_en", ""),
+            chs.append({"n": int(meta.get("chapter", 0)), "title": titles.get(str(meta.get("chapter", 0))) or meta.get("title_ta", ""), "title_en": meta.get("title_en", ""),
                         "paras": paras, "words": sum(len(x.split()) for x in paras)})
         b["chapters"] = sorted(chs, key=lambda c: c["n"])
         books.append(b)

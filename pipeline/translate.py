@@ -11,7 +11,9 @@ ap.add_argument("--slug", required=True)
 ap.add_argument("--chapter", type=int, required=True)
 ap.add_argument("--model", default="ai4bharat/indictrans2-en-indic-1B")
 ap.add_argument("--test", action="store_true", help="only the first 3 paragraphs")
-ap.add_argument("--glossary", default="")
+ap.add_argument("--glossary", default="")  # kept for old queue files; use books/<slug>/replace.txt
+ap.add_argument("--back", default="ai4bharat/indictrans2-indic-en-1B", help="Tamil->English model for the round-trip check (empty = skip)")
+ap.add_argument("--nbest", type=int, default=4, help="candidates per sentence; the one whose back-translation best matches the English wins")
 a = ap.parse_args()
 
 BASE = f"https://raw.githubusercontent.com/standardebooks/{a.repo}/master/src/epub/text"
@@ -44,20 +46,30 @@ def sentences(p):
     out.append(p[start:].strip())
     return [x for x in out if x]
 
-# glossary: "English=தமிழ்" lines; names are swapped to placeholders the model copies through
-gloss = {}
-if a.glossary and os.path.exists(a.glossary):
-    for line in open(a.glossary, encoding="utf-8"):
-        if "=" in line and not line.startswith("#"):
-            k, v = line.rstrip("\n").split("=", 1); gloss[k.strip()] = v.strip()
+# idioms.txt: "English phrase=plain English" lines, applied to the English before translation,
+# because the model translates idioms word for word ("got my pile" -> "என் குவியலைப் பெற்றேன்").
+idioms = []
+for path in ("pipeline/idioms.txt", f"books/{a.slug}/idioms.txt"):
+    if os.path.exists(path):
+        for line in open(path, encoding="utf-8"):
+            line = line.rstrip("\n")
+            if "=" in line and not line.startswith("#"):
+                k, v = line.split("=", 1); idioms.append((k, v))
+idioms.sort(key=lambda kv: -len(kv[0]))
+
+def pre_edit(t):
+    for k, v in idioms:
+        t = re.sub(r"\b" + re.escape(k) + r"\b", v, t, flags=re.I)
+    return t
 
 try:
     from huggingface_hub import whoami, model_info
-    w = whoami(); print("HF login OK as:", w.get("name"), "| token type:", w.get("auth", {}).get("accessToken", {}).get("role"), flush=True)
-    try:
-        model_info(a.model); print("model access OK", flush=True)
-    except Exception as e:
-        print("MODEL ACCESS PROBLEM:", type(e).__name__, str(e)[:200], flush=True)
+    w = whoami(); print("HF login OK as:", w.get("name"), flush=True)
+    for name in filter(None, [a.model, a.back]):
+        try:
+            model_info(name); print("model access OK:", name, flush=True)
+        except Exception as e:
+            print("MODEL ACCESS PROBLEM:", name, type(e).__name__, str(e)[:200], flush=True)
 except Exception as e:
     print("HF LOGIN FAILED (token wrong/expired):", type(e).__name__, str(e)[:200], flush=True)
 
@@ -67,44 +79,72 @@ try:
     from IndicTransToolkit.processor import IndicProcessor
 except ImportError:
     from IndicTransToolkit import IndicProcessor
+from sacrebleu.metrics import CHRF
 torch.set_num_threads(os.cpu_count() or 4)
 t0 = time.time()
-tok = AutoTokenizer.from_pretrained(a.model, trust_remote_code=True)
-model = AutoModelForSeq2SeqLM.from_pretrained(a.model, trust_remote_code=True).eval()
 ip = IndicProcessor(inference=True)
-print(f"model loaded in {time.time()-t0:.0f}s", flush=True)
+chrf = CHRF()
 
-def translate(sents, bs=8):
+def load(name):
+    t = AutoTokenizer.from_pretrained(name, trust_remote_code=True)
+    m = AutoModelForSeq2SeqLM.from_pretrained(name, trust_remote_code=True).eval()
+    return t, m
+
+def run(tm, sents, src, tgt, nret=1, bs=8):
+    """Translate sentences; returns nret candidates per sentence (best first)."""
+    t, m = tm
     out = []
     for i in range(0, len(sents), bs):
         chunk = sents[i:i + bs]
-        batch = ip.preprocess_batch(chunk, src_lang="eng_Latn", tgt_lang="tam_Taml")
-        enc = tok(batch, truncation=True, padding="longest", return_tensors="pt", return_attention_mask=True)
+        batch = ip.preprocess_batch(chunk, src_lang=src, tgt_lang=tgt)
+        enc = t(batch, truncation=True, padding="longest", return_tensors="pt", return_attention_mask=True)
+        kw = dict(min_length=0, max_length=256, num_beams=max(4, nret + 1), num_return_sequences=nret)
         with torch.no_grad():
             try:
-                gen = model.generate(**enc, use_cache=True, min_length=0, max_length=256, num_beams=4)
+                gen = m.generate(**enc, use_cache=True, **kw)
             except Exception as e:
                 print("retry without cache:", type(e).__name__, e, flush=True)
-                gen = model.generate(**enc, use_cache=False, min_length=0, max_length=256, num_beams=4)
-        dec = tok.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True)
-        out += ip.postprocess_batch(dec, lang="tam_Taml")
+                gen = m.generate(**enc, use_cache=False, **kw)
+        dec = ip.postprocess_batch(t.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True), lang=tgt)
+        out += [dec[k * nret:(k + 1) * nret] for k in range(len(chunk))]
     return out
 
-def fix_names(t):
-    for k, v in gloss.items():
-        t = t.replace(k, v)
-    return t
+fwd = load(a.model)
+back = None
+if a.back and a.nbest > 1:
+    try:
+        back = load(a.back); print("round-trip checker loaded:", a.back, flush=True)
+    except Exception as e:
+        print("ROUND-TRIP CHECK OFF (accept the model terms on Hugging Face?):", type(e).__name__, str(e)[:200], flush=True)
+print(f"models loaded in {time.time()-t0:.0f}s", flush=True)
 
-ta_title = fix_names(translate([title])[0])
-ta = []
+def translate_checked(sents):
+    """Best Tamil per sentence: translate nbest ways, translate each back to English,
+    keep the one whose back-translation is closest to the (pre-edited) English."""
+    src = [pre_edit(x) for x in sents]
+    if not back:
+        return [{"en": e, "ta": c[0]} for e, c in zip(sents, run(fwd, src, "eng_Latn", "tam_Taml"))]
+    cands = run(fwd, src, "eng_Latn", "tam_Taml", nret=a.nbest)
+    backs = [b[0] for b in run(back, [c for cs in cands for c in cs], "tam_Taml", "eng_Latn")]
+    res = []
+    for k, e in enumerate(sents):
+        best = max(((chrf.sentence_score(backs[k * a.nbest + j], [src[k]]).score, c, backs[k * a.nbest + j])
+                    for j, c in enumerate(cands[k])), key=lambda x: x[0])
+        res.append({"en": e, "ta": best[1], "back": best[2], "score": round(best[0], 1)})
+    return res
+
+work = {"title_en": title, "title_ta": translate_checked([title])[0]["ta"], "model": a.model,
+        "back": a.back if back else "", "test": a.test, "paras": []}
 for k, p in enumerate(paras, 1):
-    ta.append(fix_names(" ".join(translate(sentences(p)))))
+    work["paras"].append(translate_checked(sentences(p)))
     if k % 10 == 0 or k == len(paras):
         print(f"  {k}/{len(paras)} paragraphs, {(time.time()-t0)/60:.1f} min", flush=True)
 
-meta = {"book": a.slug, "chapter": a.chapter, "title_en": title, "title_ta": ta_title,
-        "model": a.model, "test": a.test}
-with open(f"books/{a.slug}/ta/chapter-{a.chapter:02d}.md", "w", encoding="utf-8") as f:
-    f.write("---\n" + "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items()) + "\n---\n\n")
-    f.write(f"# {ta_title}\n\n" + "\n\n".join(ta) + "\n")
-print(f"done chapter {a.chapter} in {(time.time()-t0)/60:.1f} min", flush=True)
+os.makedirs(f"books/{a.slug}/work", exist_ok=True)
+with open(f"books/{a.slug}/work/chapter-{a.chapter:02d}.json", "w", encoding="utf-8") as f:
+    json.dump(work, f, ensure_ascii=False, indent=0)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import assemble
+review = []
+assemble.build(a.slug, a.chapter, review)
+print(f"done chapter {a.chapter} in {(time.time()-t0)/60:.1f} min, {len(review)} sentences flagged for review", flush=True)
