@@ -1,23 +1,12 @@
-# Translate run 2026-12-05 11:18 UTC — 39-steps
+# Translate run 2026-12-05 11:26 UTC — 39-steps
 result: failure
 
 ## ch1.log
 ```
-    r = _request_wrapper(
-        ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 283, in _request_wrapper
-    response = _request_wrapper(
-               ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 307, in _request_wrapper
-    hf_raise_for_status(response)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/huggingface_hub/utils/_http.py", line 420, in hf_raise_for_status
-    raise _format(GatedRepoError, message, response) from e
-huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-6b13f302-185e793b1c8186765fb944a1;76140576-0db4-46b4-a525-4576b5adfab9)
-
-Cannot access gated repo for url https://huggingface.co/ai4bharat/indictrans2-en-indic-1B/resolve/main/config.json.
-Access to model ai4bharat/indictrans2-en-indic-1B is restricted. You must have access to it and be authenticated to access it. Please log in.
-
-The above exception was the direct cause of the following exception:
+HF_TOKEN set: yes
+chapter 1: 'The Man Who Died', 3 paragraphs, 210 words
+Traceback (most recent call last):
+...
 
 Traceback (most recent call last):
   File "/home/runner/work/Sharedchapter/Sharedchapter/pipeline/translate.py", line 60, in <module>
@@ -39,7 +28,7 @@ Traceback (most recent call last):
     raise EnvironmentError(
 OSError: You are trying to access a gated repo.
 Make sure to have access to it at https://huggingface.co/ai4bharat/indictrans2-en-indic-1B.
-401 Client Error. (Request ID: Root=1-6b13f302-185e793b1c8186765fb944a1;76140576-0db4-46b4-a525-4576b5adfab9)
+401 Client Error. (Request ID: Root=1-6b13f4eb-764e5db82d387bf523298b81;42f30762-68ce-4d7d-b398-4a0d4bb4d241)
 
 Cannot access gated repo for url https://huggingface.co/ai4bharat/indictrans2-en-indic-1B/resolve/main/config.json.
 Access to model ai4bharat/indictrans2-en-indic-1B is restricted. You must have access to it and be authenticated to access it. Please log in.
