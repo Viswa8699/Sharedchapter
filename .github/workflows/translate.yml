@@ -81,7 +81,7 @@ jobs:
           {
             echo "# Translate run $(date -u +%F' '%H:%M) UTC — $SLUG"
             echo "result: ${{ needs.translate.result }}"
-            for f in art/ch-*/logs/*.log; do echo; echo "## $(basename $f)"; echo '```'; tail -n 40 "$f"; echo '```'; done
+            for f in art/ch-*/logs/*.log; do echo; echo "## $(basename $f)"; echo '```'; head -n 3 "$f"; echo '...'; tail -n 25 "$f"; echo '```'; done
           } > status/last-run.md
       - name: Commit
         run: |
