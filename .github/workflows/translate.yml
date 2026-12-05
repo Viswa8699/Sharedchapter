@@ -1,0 +1,92 @@
+name: Translate (IndicTrans2, free)
+# Push a change to queue/current.json (or run by hand) to translate the listed chapters.
+on:
+  push:
+    paths: ["queue/current.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      chapters: ${{ steps.q.outputs.chapters }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: q
+        run: echo "chapters=$(jq -c .chapters queue/current.json)" >> "$GITHUB_OUTPUT"
+
+  translate:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        chapter: ${{ fromJson(needs.plan.outputs.chapters) }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ hashFiles('queue/current.json') }}
+          restore-keys: hf-
+      - name: Install
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers==4.46.3" sentencepiece sacremoses
+          pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
+      - name: Translate chapter ${{ matrix.chapter }}
+        shell: bash
+        run: |
+          set -o pipefail
+          Q=queue/current.json
+          TEST=$(jq -r 'if .test then "--test" else "" end' $Q)
+          GL=$(jq -r '.glossary // ""' $Q)
+          mkdir -p logs
+          echo "HF_TOKEN set: $([ -n "$HF_TOKEN" ] && echo yes || echo no)" | tee logs/ch${{ matrix.chapter }}.log
+          python pipeline/translate.py --repo "$(jq -r .repo $Q)" --slug "$(jq -r .slug $Q)" \
+            --model "$(jq -r .model $Q)" --chapter ${{ matrix.chapter }} $TEST ${GL:+--glossary "$GL"} 2>&1 \
+            | tee -a logs/ch${{ matrix.chapter }}.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ch-${{ matrix.chapter }}
+          path: |
+            books/
+            logs/
+
+  commit:
+    needs: [plan, translate]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: art }
+      - name: Collect results and status
+        run: |
+          SLUG=$(jq -r .slug queue/current.json)
+          mkdir -p status
+          for d in art/ch-*; do
+            [ -d "$d/books" ] && cp -r "$d/books" .
+          done
+          {
+            echo "# Translate run $(date -u +%F' '%H:%M) UTC — $SLUG"
+            echo "result: ${{ needs.translate.result }}"
+            for f in art/ch-*/logs/*.log; do echo; echo "## $(basename $f)"; echo '```'; tail -n 40 "$f"; echo '```'; done
+          } > status/last-run.md
+      - name: Commit
+        run: |
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books status
+          git commit -m "Translation run: $(jq -r .slug queue/current.json) chapters $(jq -c .chapters queue/current.json)" || exit 0
+          git pull --rebase && git push
