@@ -1,50 +1,76 @@
 model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
 llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
-chapter 1: 78 paragraphs, 78 already done
+chapter 1: 74 paragraphs, 74 already done
     broken letters, retrying
     broken letters, retrying
-  para 1/78: 128 words -> 667 tokens in 108s (6.2 tok/s), total 1.8 min
+  para 4/74: 164 words -> 740 tokens in 126s (5.9 tok/s), total 2.1 min
     broken letters, retrying
     broken letters, retrying
     still wrong, going sentence by sentence
-  para 53: wrong-script letters still in output: 'காலப் பயணி தனது கையில் வைத்திருந்த பொருள் ஒரு சிறிய கடிகாரத்தை விட சற்று பெரியதும் மிகவும் நுட்பமாகதும் பளபளக்கும் உலோக '
-  para 53/78: 238 words -> 1585 tokens in 271s (5.9 tok/s), total 6.3 min
-done chapter 1: 78 paragraphs, complete=True, 6.3 min
+  para 52/74: 103 words -> 607 tokens in 109s (5.6 tok/s), total 3.9 min
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 64: wrong-script letters still in output: 'முதல் இரண்டு நாட்கள் அவர் அந்த பின் அறையில் என்னுடன் இருந்தபோது மிகவும் அமைதியாக இருந்தார். அவர் கொஞ்சம் படித்தார், புகை'
+  para 64/74: 130 words -> 777 tokens in 137s (5.7 tok/s), total 6.2 min
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 65: wrong-script letters still in output: 'அப்போது அவர் மீண்டும் பதற்றமடையத் தொடங்கியதை என்னால் பார்க்க முடிந்தது. அவர் சிறிய சத்தங்களைக் கேட்டுக்ார், மேலும் பேடாக'
+  para 65/74: 54 words -> 382 tokens in 68s (5.6 tok/s), total 7.3 min
+done chapter 1: 74 paragraphs, complete=True, 7.3 min
 model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
 llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
-chapter 11: 12 paragraphs, 12 already done
+chapter 10: 93 paragraphs, 93 already done
     broken letters, retrying
     broken letters, retrying
-    still wrong, going sentence by sentence
-  para 2: wrong-script letters still in output: '"நான் வண்டியை ஓட்டிச் சென்றபோது, பொருட்களின் தோற்றத்தில் ஒரு விசித்திரமான மாற்றம் ஏற்பட்டது. துடிக்கும் சாம்பல் நிறம் மே'
-  para 2/12: 316 words -> 1953 tokens in 343s (5.7 tok/s), total 5.7 min
-done chapter 11: 12 paragraphs, complete=True, 5.7 min
+  para 68/93: 34 words -> 141 tokens in 25s (5.6 tok/s), total 0.4 min
+done chapter 10: 93 paragraphs, complete=True, 0.4 min
 model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
 llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
-chapter 2: 23 paragraphs, 23 already done
+chapter 3: 80 paragraphs, 80 already done
     broken letters, retrying
     broken letters, retrying
-  para 12/23: 238 words -> 1134 tokens in 221s (5.1 tok/s), total 3.7 min
-done chapter 2: 23 paragraphs, complete=True, 3.7 min
+    still wrong, going sentence by sentence
+  para 6: wrong-script letters still in output: 'சுமார் ஐந்து மணியளவில் வண்டி காலியானது, நான் எதிர்பார்த்தது போலவே நான் தனியாக விடப்பட்டேன். நான் அடுத்த ஸ்டேஷனில் இறங்கி'
+  para 6/80: 102 words -> 662 tokens in 116s (5.7 tok/s), total 2.0 min
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 9: wrong-script letters still in output: 'இருள் சூழ்ந்த நேரத்தில், மலைகளிலிருந்து அவரது கணவர் வந்தார், அவர் ஒரு மெலிந்த ராட்சசன், அவர் ஒரே அடியில் சாதாரண மனிதர்கள'
+  para 9/80: 135 words -> 897 tokens in 154s (5.8 tok/s), total 4.5 min
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 13: wrong-script letters still in output: 'அந்த வண்டியில் ஒரு வயதான மேய்ப்பரும், நான் சந்தேகப்பட்ட ஒரு முரட்டு நாயும் மட்டுமே இருந்தன. அந்த நபர் தூங்கிக்ார், அவருக'
+  para 13/80: 45 words -> 335 tokens in 58s (5.8 tok/s), total 5.5 min
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 64/80: 62 words -> 462 tokens in 81s (5.7 tok/s), total 6.8 min
+done chapter 3: 80 paragraphs, complete=True, 6.8 min
 model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
 llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
-chapter 4: 32 paragraphs, 32 already done
+chapter 4: 58 paragraphs, 58 already done
     broken letters, retrying
     broken letters, retrying
     still wrong, going sentence by sentence
-  para 11: wrong-script letters still in output: '"ஒருவேளை என்னை மிகவும் கவர்ந்த விஷயம் அதன் சிதிலமடைந்த தோற்றம் தான்." ஒரு வடிவியல் வடிவத்தை மட்டுமே வெளிக்காட்டிய வண்ணக்'
-  para 11/32: 116 words -> 764 tokens in 147s (5.2 tok/s), total 2.5 min
-    broken letters, retrying
-    broken letters, retrying
-    still wrong, going sentence by sentence
-  para 26: wrong-script letters still in output: '"இந்தச் சரிசெய்தல்ிருக்க வேண்டும், அதுவும் சிறப்பாகச்ிருக்க வேண்டும்; உண்மையில் எல்லா காலத்திற்கும்ிருக்க வேண்டும், எனது'
-  para 26/32: 100 words -> 681 tokens in 130s (5.2 tok/s), total 4.6 min
-done chapter 4: 32 paragraphs, complete=True, 4.6 min
+  para 31/58: 187 words -> 1308 tokens in 239s (5.5 tok/s), total 4.0 min
+done chapter 4: 58 paragraphs, complete=True, 4.0 min
 model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
 llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
-chapter 8: 14 paragraphs, 14 already done
+chapter 5: 70 paragraphs, 70 already done
+    broken letters, retrying
+    broken letters, retrying
+  para 43: wrong-script letters still in output: 'அந்தக் கூரிய பார்வை கொண்ட நபர் டர்ன்புல்லின் மூட்டைக்கு அருகில் கிடக்கும் செய்தித்தாளைப் பார்த்துக்ார்.'
+  para 43/70: 12 words -> 92 tokens in 15s (6.1 tok/s), total 0.3 min
+done chapter 5: 70 paragraphs, complete=True, 0.3 min
+model mradermacher/sarvam-translate-GGUF/sarvam-translate.Q8_0.gguf ready in 0s
+llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org/llama.cpp/pull/13194#issuecomment-2868343055)
+chapter 7: 77 paragraphs, 77 already done
     broken letters, retrying
     broken letters, retrying
     still wrong, going sentence by sentence
-  para 12/14: 170 words -> 1232 tokens in 231s (5.3 tok/s), total 3.9 min
-done chapter 8: 14 paragraphs, complete=True, 3.9 min
+  para 69: wrong-script letters still in output: '"ஒன்றுமில்லை. அவர் ஆபத்தில் இருந்ததாகவும், ஆனால் ஒரு நல்ல நண்பரிடம் தஞ்சம் அடைந்ததாகவும், ஜூன் 15ஆம் தேதிக்கு முன்பு நான'
+  para 69/77: 155 words -> 1031 tokens in 207s (5.0 tok/s), total 3.5 min
+done chapter 7: 77 paragraphs, complete=True, 3.5 min
