@@ -1,0 +1,2407 @@
+{
+"title_en": "The Adventure of the Bald Archaeologist",
+"title_ta": "வழுக்கை தொல்லியலாளரின் சாகசம்",
+"model": "ai4bharat/indictrans2-en-indic-1B",
+"back": "ai4bharat/indictrans2-indic-en-1B",
+"test": false,
+"complete": true,
+"paras": [
+[
+{
+"en": "I spent the night on a shelf of the hillside, in the lee of a boulder where the heather grew long and soft.",
+"ta": "நான் அந்த இரவை மலையின் ஒரு அலமாரியில் கழித்தேன், ஒரு பாறையின் லீயில், அங்கு ஹீதர் நீளமாகவும் மென்மையாகவும் வளர்ந்தது.",
+"back": "I spent the night on a shelf in the mountain, in the lee of a rock, where the heather grew long and soft.",
+"score": 72.5
+},
+{
+"en": "It was a cold business, for I had neither coat nor waistcoat.",
+"ta": "இது ஒரு குளிர் வணிகமாக இருந்தது, ஏனென்றால் என்னிடம் கோட் அல்லது இடுப்பு கோட் இல்லை.",
+"back": "It was a cold business, because I didn't have a coat or waistcoat.",
+"score": 61.0
+},
+{
+"en": "These were in Mr. Turnbull’s keeping, as was Scudder’s little book, my watch and⁠—worst of all⁠—my pipe and tobacco pouch.",
+"ta": "இவை திரு டர்ன்பல்லின் சேமிப்பில் இருந்தன, ஸ்கட்டரின் சிறிய புத்தகம், என் கடிகாரம் மற்றும் என் குழாய் மற்றும் புகையிலைப் பையில் மிகவும் மோசமாக இருந்தது.",
+"back": "These were in Mr Turnbull's savings, Scutter's little book, my watch and my pipe and tobacco bag, very badly.",
+"score": 54.7
+},
+{
+"en": "Only my money accompanied me in my belt, and about half a pound of ginger biscuits in my trousers pocket.",
+"ta": "என் பெல்ட்டில் என் பணம் மட்டுமே என்னுடன் இருந்தது, என் கால்சட்டை பாக்கெட்டில் சுமார் அரை பவுண்ட் இஞ்சி பிஸ்கட்டுகள் இருந்தன.",
+"back": "I only had my money in my belt with me, and about a half pound of ginger biscuits in my trouser pocket.",
+"score": 66.0
+}
+],
+[
+{
+"en": "I supped off half those biscuits, and by worming myself deep into the heather got some kind of warmth.",
+"ta": "நான் அந்த பிஸ்கட்டுகளில் பாதியை ஊறவைத்தேன், மேலும் ஹீத்தருக்குள் ஆழமாக என்னை நானே புழுங்கச் செய்வதன் மூலம் ஒருவிதமான வெப்பம் கிடைத்தது.",
+"back": "I soaked half of those biscuits and got some kind of heat by making myself burp deep into the heather.",
+"score": 61.4
+},
+{
+"en": "My spirits had risen, and I was beginning to enjoy this crazy game of hide-and-seek.",
+"ta": "என் ஆவிகள் உயர்ந்தன, மறைத்துத் தேடும் இந்த பைத்தியக்காரத்தனமான விளையாட்டை நான் அனுபவிக்கத் தொடங்கினேன்.",
+"back": "My spirits were lifted and I began to enjoy this crazy game of hide and seek.",
+"score": 56.3
+},
+{
+"en": "So far I had been miraculously lucky.",
+"ta": "இதுவரை நான் அதிர்ஷ்டசாலி.",
+"back": "So far I've been lucky.",
+"score": 32.1
+},
+{
+"en": "The milkman, the literary innkeeper, Sir Harry, the roadman, and the idiotic Marmie, were all pieces of undeserved good fortune.",
+"ta": "பால்காரர், இலக்கிய விடுதி பராமரிப்பாளர், சர் ஹாரி, ரோட்மேன் மற்றும் முட்டாள் மார்மி, அனைவரும் தகுதியற்ற நல்ல அதிர்ஷ்டத்தின் துண்டுகள்.",
+"back": "The milkman, the literary innkeeper, Sir Harry, the rottman, and the stupid marmy, are all pieces of undeserved good fortune.",
+"score": 81.1
+},
+{
+"en": "Somehow the first success gave me a feeling that I was going to pull the thing through.",
+"ta": "எப்படியோ முதல் வெற்றி எனக்கு விஷயத்தை இழுக்கப் போகிறேன் என்ற உணர்வைத் தந்தது.",
+"back": "Somehow, the first win gave me a feeling that I was going to pull the thing off.",
+"score": 72.6
+}
+],
+[
+{
+"en": "My chief trouble was that I was desperately hungry.",
+"ta": "என் முக்கிய பிரச்சனை என்னவென்றால், நான் மிகவும் பசியுடன் இருந்தேன்.",
+"back": "My main problem was that I was very hungry.",
+"score": 43.0
+},
+{
+"en": "When a Jew shoots himself in the city and there is an inquest, the newspapers usually report that the deceased was “well-nourished.”",
+"ta": "ஒரு யூதர் நகரத்தில் தன்னைத்தானே சுட்டுக் கொண்டு விசாரணை நடத்தும்போது, இறந்தவர் \"நன்கு ஊட்டச்சத்து பெற்றவர்\" என்று செய்தித்தாள்கள் வழக்கமாக தெரிவிக்கின்றன.",
+"back": "When a Jew shot himself in the city and was interrogated, newspapers usually reported that the deceased was \"well fed.\"",
+"score": 62.8
+},
+{
+"en": "I remember thinking that they would not call me well-nourished if I broke my neck in a bog-hole.",
+"ta": "நான் ஒரு பள்ளத்தில் என் கழுத்தை உடைத்தால் அவர்கள் என்னை நன்கு ஊட்டச்சத்து நிறைந்தவர் என்று அழைக்க மாட்டார்கள் என்று நினைத்தேன்.",
+"back": "I thought they wouldn't call me well-nourished if I broke my neck in a ditch.",
+"score": 62.6,
+"retried": true
+},
+{
+"en": "I lay and tortured myself⁠—for the ginger biscuits merely emphasized the aching void⁠—with the memory of all the good food I had thought so little of in London.",
+"ta": "லண்டனில் நான் மிகக் குறைவாகவே நினைத்த அனைத்து நல்ல உணவுகளின் நினைவுகளுடன்-இஞ்சி பிஸ்கட்டுகள் வெறுமனே வலி வெற்றிடத்தை வலியுறுத்தியதால்-நான் படுத்துக்கொண்டு சித்திரவதை செய்தேன்.",
+"back": "I lay and tortured myself with memories of all the good food I had thought so little of in London - ginger biscuits simply accentuating the pain void.",
+"score": 64.7
+},
+{
+"en": "There were Paddock’s crisp sausages and fragrant shavings of bacon, and shapely poached eggs⁠—how often I had turned up my nose at them!",
+"ta": "அங்கு பேடக்கின் மிருதுவான தொத்திறைச்சிகளும், நறுமணமுள்ள பன்றி இறைச்சியும் இருந்தன, மேலும் ஒழுங்காக வேட்டையாடப்பட்ட முட்டைகளும் இருந்தன-எவ்வளவு அடிக்கடி நான் அவற்றைப் பார்த்து என் மூக்கை உயர்த்திக் கொண்டிருந்தேன்!",
+"back": "There were crispy sausages of batak, fragrant pork, and properly poached eggs - how often I looked at them and held my nose high!",
+"score": 47.5
+},
+{
+"en": "There were the cutlets they did at the club, and a particular ham that stood on the cold table, for which my soul lusted.",
+"ta": "கிளப்பில் அவர்கள் செய்த கட்லெட்டுகளும், குளிர்ந்த மேஜையில் நின்ற ஒரு குறிப்பிட்ட ஹாம் இருந்தது, அதற்காக என் ஆன்மா காமித்தது.",
+"back": "There were cutlets they made at the club, and a certain ham that stood on the cold table, and my soul longed for it.",
+"score": 63.3
+},
+{
+"en": "My thoughts hovered over all varieties of mortal edible, and finally settled on a porterhouse steak and a quart of bitter with a Welsh rabbit to follow.",
+"ta": "என் எண்ணங்கள் அனைத்து வகையான மரண உண்ணக்கூடிய உணவுகளையும் சுற்றி வந்தன, இறுதியாக ஒரு போர்ட்டர்ஹவுஸ் ஸ்டீக் மற்றும் ஒரு வெல்ஷ் முயலுடன் ஒரு கால் கசப்பு மீது குடியேறின.",
+"back": "My thoughts went around all sorts of death-defying foods, finally settling on a pint of pudding with a porterhouse steak and a Welsh rabbit.",
+"score": 47.2
+},
+{
+"en": "In longing hopelessly for these dainties I fell asleep.",
+"ta": "இந்த உணவுகளுக்காக நம்பிக்கையின்றி ஏங்கி நான் தூங்கிவிட்டேன்.",
+"back": "I fell asleep, hopelessly craving these foods.",
+"score": 48.0
+}
+],
+[
+{
+"en": "I woke very cold and stiff about an hour after dawn.",
+"ta": "விடியற்காலைக்கு ஒரு மணி நேரத்திற்குப் பிறகு நான் மிகவும் குளிராகவும் விறைப்பாகவும் எழுந்தேன்.",
+"back": "An hour after dawn I woke up very cold and stiff.",
+"score": 71.1
+},
+{
+"en": "It took me a little while to remember where I was, for I had been very weary and had slept heavily.",
+"ta": "நான் மிகவும் சோர்வாக இருந்தேன், கனமாக தூங்கிவிட்டேன் என்பதால், நான் எங்கே இருந்தேன் என்பதை நினைவில் கொள்ள எனக்கு சிறிது நேரம் பிடித்தது.",
+"back": "It took me a while to remember where I was, as I was very tired and had slept heavily.",
+"score": 65.3
+},
+{
+"en": "I saw first the pale blue sky through a net of heather, then a big shoulder of hill, and then my own boots placed neatly in a blaeberry bush.",
+"ta": "நான் முதலில் நீல வானத்தை ஒரு ஹீதர் வலையின் வழியாகப் பார்த்தேன், பின்னர் ஒரு பெரிய மலையின் தோள்பட்டை, பின்னர் எனது சொந்த பூட்ஸ் ஒரு பிளேபெர்ரி புதரில் நேர்த்தியாக வைக்கப்பட்டது.",
+"back": "I first saw the blue sky through a net of heather, then the shoulder of a large mountain, then my own boots neatly placed on a blabbering bush.",
+"score": 62.6
+},
+{
+"en": "I raised myself on my arms and looked down into the valley, and that one look set me lacing up my boots in mad haste.",
+"ta": "நான் என் கைகளை உயர்த்தி, பள்ளத்தாக்கிற்குள் கீழே பார்த்தேன், அந்த ஒரு பார்வை என்னை பைத்தியக்காரத்தனமான அவசரத்தில் என் பூட்ஸை அமைக்க வைத்தது.",
+"back": "I raised my hands and looked down into the valley, and that one look made me set my boots in a mad rush.",
+"score": 64.9
+}
+],
+[
+{
+"en": "For there were men below, not more than a quarter of a mile off, spaced out on the hillside like a fan, and beating the heather.",
+"ta": "ஏனென்றால், கீழே கால் மைல் தூரத்திற்கு மிகாமல் ஆண்கள் இருந்தனர், ஒரு விசிறி போல மலைப்பகுதியில் இடைவெளி விட்டு, ஹீதரை அடித்தனர்.",
+"back": "For there were men not more than a quarter of a mile below, spaced out on the hillside like a fan, beating Heather.",
+"score": 78.9
+},
+{
+"en": "Marmie had not been slow in looking for his revenge.",
+"ta": "அவரது பழிவாங்கும் நடவடிக்கையைத் தேடுவதில் மர்மி மெதுவாக இருக்கவில்லை.",
+"back": "Marmi was not slow in seeking his revenge.",
+"score": 45.4
+}
+],
+[
+{
+"en": "I crawled out of my shelf into the cover of a boulder, and from it gained a shallow trench which slanted up the mountain face.",
+"ta": "நான் என் அலமாரியில் இருந்து ஒரு பாறையின் மறைவுக்குள் ஊர்ந்து சென்றேன், அதிலிருந்து ஒரு ஆழமற்ற அகழியைப் பெற்றேன், அது மலையின் முகத்தை சாய்த்தது.",
+"back": "I crawled out of my cupboard into the cover of a rock, and from it I obtained a shallow trench, which sloped down the face of the mountain.",
+"score": 65.8
+},
+{
+"en": "This led me presently into the narrow gully of a burn, by way of which I scrambled to the top of the ridge.",
+"ta": "இது என்னை தற்போது ஒரு தீப்பிடித்த குறுகிய பள்ளத்தாக்கிற்குள் அழைத்துச் சென்றது, அதன் வழியாக நான் மலைத்தொடரின் உச்சிக்கு விரைந்தேன்.",
+"back": "This led me into a narrow valley that was now on fire, through which I rushed to the top of the ridge.",
+"score": 47.4
+},
+{
+"en": "From there I looked back, and saw that I was still undiscovered.",
+"ta": "அங்கிருந்து நான் திரும்பிப் பார்த்தேன், நான் இன்னும் கண்டுபிடிக்கப்படவில்லை என்பதைக் கண்டேன்.",
+"back": "From there I looked back and saw that I had not yet been found.",
+"score": 56.4
+},
+{
+"en": "My pursuers were patiently quartering the hillside and moving upwards.",
+"ta": "என்னைப் பின்தொடர்ந்தவர்கள் பொறுமையுடன் மலைப்பகுதியைத் தாண்டி மேல்நோக்கி நகர்ந்து கொண்டிருந்தனர்.",
+"back": "Those who followed me were patiently moving up the hillside.",
+"score": 45.1,
+"retried": true
+}
+],
+[
+{
+"en": "Keeping behind the skyline I ran for maybe half a mile, till I judged I was above the uppermost end of the glen.",
+"ta": "வானலைக்குப் பின்னால் நான் அரை மைல் தூரம் ஓடினேன், நான் க்ளெனின் மிக உயர்ந்த முனைக்கு மேலே இருக்கிறேன் என்று தீர்மானிக்கும் வரை.",
+"back": "I ran a half-mile behind the skyline until I decided I was above the highest point of the glen.",
+"score": 48.9
+},
+{
+"en": "Then I showed myself, and was instantly noted by one of the flankers, who passed the word to the others.",
+"ta": "பின்னர் நான் என்னைக் காட்டிக் கொண்டேன், உடனடியாக பக்கவாட்டில் இருந்த ஒருவரால் கவனிக்கப்பட்டேன், அவர் மற்றவர்களுக்கு வார்த்தையை அனுப்பினார்.",
+"back": "Then I showed myself and was immediately noticed by someone on the sidelines who passed on the word to others.",
+"score": 54.2
+},
+{
+"en": "I heard cries coming up from below, and saw that the line of search had changed its direction.",
+"ta": "கீழே இருந்து அலறல்கள் வருவதைக் கேட்டேன், தேடுதல் வரிசை அதன் திசையை மாற்றியிருப்பதைக் கண்டேன்.",
+"back": "I heard screams coming from below and saw that the search line had changed its direction.",
+"score": 69.3
+},
+{
+"en": "I pretended to retreat over the skyline, but instead went back the way I had come, and in twenty minutes was behind the ridge overlooking my sleeping place.",
+"ta": "நான் வானலைக்கு மேலே பின்வாங்குவது போல் நடித்தேன், ஆனால் அதற்கு பதிலாக நான் வந்த வழியே திரும்பிச் சென்றேன், இருபது நிமிடங்களில் நான் தூங்கும் இடத்தைக் கண்டபடி மலைத்தொடருக்குப் பின்னால் இருந்தேன்.",
+"back": "I pretended to retreat above the skyline, but instead I went back the way I came, and in twenty minutes I was behind the ridge, where I found myself sleeping.",
+"score": 71.0
+},
+{
+"en": "From that viewpoint I had the satisfaction of seeing the pursuit streaming up the hill at the top of the glen on a hopelessly false scent.",
+"ta": "அந்த கண்ணோட்டத்தில், நம்பிக்கையற்ற பொய்யான வாசனையில் க்ளெனின் உச்சியில் உள்ள மலையின் மீது ஓடுவதைப் பார்க்கும் திருப்தி எனக்கு இருந்தது.",
+"back": "From that point of view, I had the satisfaction of watching the hopelessly false scent run over the hill at the top of the glen.",
+"score": 66.5
+}
+],
+[
+{
+"en": "I had before me a choice of routes, and I chose a ridge which made an angle with the one I was on, and so would soon put a deep glen between me and my enemies.",
+"ta": "எனக்கு முன்னால் சில வழிகள் இருந்தன, நான் ஒரு மலைத்தொடரைத் தேர்ந்தெடுத்தேன், அது நான் இருந்த பாதையுடன் ஒரு கோணத்தை உருவாக்கியது, எனவே விரைவில் எனக்கும் என் எதிரிகளுக்கும் இடையில் ஒரு ஆழமான பார்வையை ஏற்படுத்தும்.",
+"back": "I had some way ahead of me, and I chose a ridge that formed an angle with the path I was on, and so would soon cause a deep lookout between me and my opponents.",
+"score": 55.6
+},
+{
+"en": "The exercise had warmed my blood, and I was beginning to enjoy myself amazingly.",
+"ta": "உடற்பயிற்சி என் இரத்தத்தை சூடேற்றியது, நான் வியக்கத்தக்க வகையில் ரசிக்க ஆரம்பித்தேன்.",
+"back": "The exercise warmed my blood and I began to enjoy myself amazingly.",
+"score": 67.9,
+"retried": true
+},
+{
+"en": "As I went I breakfasted on the dusty remnants of the ginger biscuits.",
+"ta": "நான் சென்றபோது இஞ்சி பிஸ்கட்டுகளின் தூசி நிறைந்த எச்சங்களில் காலை உணவு சாப்பிட்டேன்.",
+"back": "When I left, I had breakfast on the dusty remains of ginger biscuits.",
+"score": 59.5
+}
+],
+[
+{
+"en": "I knew very little about the country, and I hadn’t a notion what I was going to do.",
+"ta": "அந்த நாட்டைப் பற்றி எனக்கு மிகக் குறைவாகவே தெரியும், நான் என்ன செய்யப் போகிறேன் என்று எனக்குத் தெரியவில்லை.",
+"back": "I knew very little about the country and I didn't know what I was going to do.",
+"score": 73.1
+},
+{
+"en": "I trusted to the strength of my legs, but I was well aware that those behind me would be familiar with the lie of the land, and that my ignorance would be a heavy handicap.",
+"ta": "நான் என் கால்களின் வலிமையை நம்பினேன், ஆனால் எனக்குப் பின்னால் இருப்பவர்கள் நிலத்தின் பொய்யை நன்கு அறிந்திருப்பார்கள் என்பதையும், எனது அறியாமை ஒரு கடுமையான ஊனமுற்றதாக இருக்கும் என்பதையும் நான் நன்கு அறிந்தேன்.",
+"back": "I believed in the strength of my legs, but I was well aware that those behind me would be familiar with the lie of the land, and that my ignorance would be a serious handicap.",
+"score": 88.0
+},
+{
+"en": "I saw in front of me a sea of hills, rising very high towards the south, but northwards breaking down into broad ridges which separated wide and shallow dales.",
+"ta": "தெற்கே மிக உயரமாக உயர்ந்து, ஆனால் வடக்கு நோக்கி அகலமான மற்றும் ஆழமற்ற பள்ளத்தாக்குகளை பிரிக்கும் பரந்த முகடுகளாக உடைந்து செல்லும் மலைகளின் கடலை எனக்கு முன்னால் பார்த்தேன்.",
+"back": "I saw before me a sea of mountains, rising very high to the south, but breaking up to the north into broad ridges separating wide and shallow valleys.",
+"score": 57.8
+},
+{
+"en": "The ridge I had chosen seemed to sink after a mile or two to a moor which lay like a pocket in the uplands.",
+"ta": "நான் தேர்ந்தெடுத்த ரிட்ஜ் ஒரு மைல் அல்லது இரண்டு மைலுக்குப் பிறகு ஒரு மூருக்கு மூழ்கியதாகத் தோன்றியது, இது மேட்டுநிலங்களில் ஒரு பாக்கெட் போல கிடந்தது.",
+"back": "The ridge I had chosen seemed to sink to a moor after a mile or two, lying like a pocket on the uplands.",
+"score": 77.7
+},
+{
+"en": "That seemed as good a direction to take as any other.",
+"ta": "வேறு எந்த திசையையும் போலவே இது ஒரு நல்ல திசையாகத் தோன்றியது.",
+"back": "It seemed like a good direction, just like any other direction.",
+"score": 46.3
+}
+],
+[
+{
+"en": "My stratagem had given me a fair start⁠—call it twenty minutes⁠—and I had the width of a glen behind me before I saw the first heads of the pursuers.",
+"ta": "எனது தந்திரம் எனக்கு ஒரு நியாயமான தொடக்கத்தைக் கொடுத்தது-அதை இருபது நிமிடங்கள் என்று அழைக்கவும்-பின்தொடர்பவர்களின் முதல் தலைகளைப் பார்ப்பதற்கு முன்பு எனக்கு பின்னால் ஒரு க்ளெனின் அகலம் இருந்தது.",
+"back": "My trick gave me a fair start - call it twenty minutes - and I had a glen's breadth behind me before I saw the first heads of the pursuers.",
+"score": 68.3
+},
+{
+"en": "The police had evidently called in local talent to their aid, and the men I could see had the appearance of herds or gamekeepers.",
+"ta": "காவல்துறை உள்ளூர் திறமைகளை தங்கள் உதவிக்கு அழைத்திருந்தது, நான் பார்க்கக்கூடிய ஆண்கள் மந்தைகள் அல்லது விளையாட்டு வீரர்களின் தோற்றத்தைக் கொண்டிருந்தனர்.",
+"back": "The police had called in local talent to their aid, and the men I could see had the appearance of herdsmen or sportsmen.",
+"score": 78.9
+},
+{
+"en": "They hallooed at the sight of me, and I waved my hand.",
+"ta": "என்னைக் கண்டதும் அவர்கள் மயங்கினர், நான் கையை அசைத்தேன்.",
+"back": "They fainted when they saw me, and I waved my hand.",
+"score": 51.4,
+"retried": true
+},
+{
+"en": "Two dived into the glen and began to climb my ridge, while the others kept their own side of the hill.",
+"ta": "இரண்டு பேர் கிளனில் மூழ்கி என் மலைத்தொடரின் உச்சியில் ஏறத் தொடங்கினர், மற்றவர்கள் மலையின் தங்கள் பக்கத்தை வைத்திருந்தனர்.",
+"back": "Two men dived into the glen and began to climb to the top of my ridge, while the others kept their side of the mountain.",
+"score": 79.2
+},
+{
+"en": "I felt as if I were taking part in a schoolboy game of hare and hounds.",
+"ta": "நான் முயல் மற்றும் ஹவுண்ட்ஸ் என்ற பள்ளி மாணவர் விளையாட்டில் பங்கேற்பது போல் உணர்ந்தேன்.",
+"back": "I felt like I was participating in a schoolboy game called Rabbit and Hounds.",
+"score": 47.2
+}
+],
+[
+{
+"en": "But very soon it began to seem less of a game.",
+"ta": "ஆனால் மிக விரைவில் இது ஒரு விளையாட்டு குறைவாகத் தோன்றத் தொடங்கியது.",
+"back": "But very soon it started to look less of a game.",
+"score": 61.4
+},
+{
+"en": "Those fellows behind were hefty men on their native heath.",
+"ta": "பின்னால் இருந்த அந்த கூட்டாளிகள் தங்கள் சொந்த வீட்டில் கனமான மனிதர்களாக இருந்தனர்.",
+"back": "Those fellows behind were heavy men in their own house.",
+"score": 61.6,
+"retried": true
+},
+{
+"en": "Looking back I saw that only three were following direct, and I guessed that the others had fetched a circuit to cut me off.",
+"ta": "திரும்பிப் பார்த்தபோது, மூன்று பேர் மட்டுமே நேரடியாகப் பின்தொடர்வதைக் கண்டேன், மற்றவர்கள் என்னைத் துண்டிக்க ஒரு சுற்றுவட்டத்தைப் பெற்றதாக நான் யூகித்தேன்.",
+"back": "Looking back, I saw only three people following directly, and I guessed the others had gotten a circuit to cut me off.",
+"score": 69.4
+},
+{
+"en": "My lack of local knowledge might very well be my undoing, and I resolved to get out of this tangle of glens to the pocket of moor I had seen from the tops.",
+"ta": "எனது உள்ளூர் அறிவு இல்லாதது எனது செயல்திறனைத் திரும்பப் பெறுவதாக இருக்கலாம், மேலும் இந்த சிக்கலான சிக்கலில் இருந்து நான் மேலே இருந்து பார்த்த மூரின் பாக்கெட்டுக்குச் செல்ல தீர்மானித்தேன்.",
+"back": "My lack of local knowledge may have been holding my performance back, and I resolved to move from this complex problem to Moore's pocket, which I saw from above.",
+"score": 43.1,
+"retried": true
+},
+{
+"en": "I must so increase my distance as to get clear away from them, and I believed I could do this if I could find the right ground for it.",
+"ta": "அவர்களிடமிருந்து விலகிச் செல்வதற்கு நான் என் தூரத்தை அதிகரிக்க வேண்டும், அதற்கு சரியான காரணத்தைக் கண்டுபிடிக்க முடிந்தால் இதைச் செய்ய முடியும் என்று நான் நம்பினேன்.",
+"back": "I needed to increase my distance to get away from them, and I believed that I could do this if I could find the right reason.",
+"score": 71.9
+},
+{
+"en": "If there had been cover I would have tried a bit of stalking, but on these bare slopes you could see a fly a mile off.",
+"ta": "மறைப்பு இருந்திருந்தால் நான் கொஞ்சம் பின்தொடர முயற்சித்திருப்பேன், ஆனால் இந்த வெற்று சரிவுகளில் ஒரு மைல் தொலைவில் ஒரு பறக்கையை நீங்கள் காணலாம்.",
+"back": "If there was cover I would have tried to follow a little, but you can see a fly a mile away on these bare slopes.",
+"score": 58.6
+},
+{
+"en": "My hope must be in the length of my legs and the soundness of my wind, but I needed easier ground for that, for I was not bred a mountaineer.",
+"ta": "என் நம்பிக்கை என் கால்களின் நீளம் மற்றும் என் காற்றின் ஆரோக்கியத்தில் இருக்க வேண்டும், ஆனால் அதற்கு எனக்கு எளிதான நிலம் தேவைப்பட்டது, ஏனென்றால் நான் ஒரு மலையேறுபவராக வளர்க்கப்படவில்லை.",
+"back": "My hope was to be in the length of my legs and the health of my wind, but for that I needed easy land, because I had not been brought up as a mountaineer.",
+"score": 61.0
+},
+{
+"en": "How I longed for a good Afrikander pony!",
+"ta": "ஒரு நல்ல ஆப்பிரிக்காண்டர் குதிரைக்காக நான் எவ்வளவு ஏங்கினேன்!",
+"back": "How I longed for a good Afrikander horse!",
+"score": 84.0
+}
+],
+[
+{
+"en": "I put on a great spurt and got off my ridge and down into the moor before any figures appeared on the skyline behind me.",
+"ta": "நான் ஒரு பெரிய வேகத்தை செலுத்தி, என் ரிட்ஜில் இருந்து இறங்கி, எனக்கு பின்னால் வானத்தில் எந்த உருவங்களும் தோன்றுவதற்கு முன்பு மூருக்குள் இறங்கினேன்.",
+"back": "I made a great speed, descended from my ridge, and descended into the moor before any figures could appear in the sky behind me.",
+"score": 56.2
+},
+{
+"en": "I crossed a burn, and came out on a high road which made a pass between two glens.",
+"ta": "நான் ஒரு தீப்பிழம்பைக் கடந்து, ஒரு உயரமான சாலையில் வெளியே வந்தேன், அது இரண்டு கிளன்ஸ்களுக்கு இடையில் ஒரு பாதையை உருவாக்கியது.",
+"back": "I passed a flame and came out on a high road that formed a path between two glens.",
+"score": 60.2
+},
+{
+"en": "All in front of me was a big field of heather sloping up to a crest which was crowned with an odd feather of trees.",
+"ta": "எனக்கு முன்னால் ஒரு சிகரம் வரை சாய்வான ஒரு பெரிய புல்வெளி இருந்தது, அது மரங்களின் ஒற்றைப்படை இறகுகளால் முடிசூட்டப்பட்டது.",
+"back": "In front of me was a large meadow sloping up to a peak, crowned by odd feathers of trees.",
+"score": 49.4
+},
+{
+"en": "In the dyke by the roadside was a gate, from which a grass-grown track led over the first wave of the moor.",
+"ta": "சாலையோரத்தில் உள்ள டைக்கில் ஒரு வாயில் இருந்தது, அதில் இருந்து ஒரு புல் வளர்ந்த பாதை மூரின் முதல் அலைகளை வழிநடத்தியது.",
+"back": "The dyke along the road had a gate from which a grass-grown track led the first waves of the moor.",
+"score": 66.5
+}
+],
+[
+{
+"en": "I jumped the dyke and followed it, and after a few hundred yards⁠—as soon as it was out of sight of the highway⁠—the grass stopped and it became a very respectable road, which was evidently kept with some care.",
+"ta": "நான் டைக்கைத் தாண்டி அதைப் பின்தொடர்ந்தேன், சில நூறு கெஜம் கழித்து-அது நெடுஞ்சாலையின் பார்வைக்கு வெளியே வந்தவுடன்-புல் நிறுத்தப்பட்டது, அது மிகவும் மரியாதைக்குரிய சாலையாக மாறியது, இது வெளிப்படையாக சில கவனத்துடன் பராமரிக்கப்பட்டது.",
+"back": "I crossed the dyke and followed it, and after a few hundred yards - once it was out of sight of the highway - the grass stopped, and it became a very respectable road, which was apparently maintained with some care.",
+"score": 79.4
+},
+{
+"en": "Clearly it ran to a house, and I began to think of doing the same.",
+"ta": "தெளிவாக அது ஒரு வீட்டிற்கு ஓடியது, நானும் அதையே செய்ய நினைத்தேன்.",
+"back": "Clearly it ran into a house, and I thought I'd do the same.",
+"score": 58.6
+},
+{
+"en": "Hitherto my luck had held, and it might be that my best chance would be found in this remote dwelling.",
+"ta": "இதுவரை என் அதிர்ஷ்டம் நிலைத்திருந்தது, இந்த தொலைதூர குடியிருப்பில் எனக்கு சிறந்த வாய்ப்பு கிடைக்கும்.",
+"back": "So far my luck had held out, and I would have a better chance in this remote settlement.",
+"score": 41.6,
+"retried": true
+},
+{
+"en": "Anyhow there were trees there, and that meant cover.",
+"ta": "எப்படியோ அங்கு மரங்கள் இருந்தன, அதாவது மறைப்பு.",
+"back": "Somehow there were trees, that is, the hide.",
+"score": 45.6
+}
+],
+[
+{
+"en": "I did not follow the road, but the burnside which flanked it on the right, where the bracken grew deep and the high banks made a tolerable screen.",
+"ta": "நான் சாலையைப் பின்பற்றவில்லை, ஆனால் வலதுபுறத்தில் அதைச் சுற்றியுள்ள எரியும் பக்கம், அங்கு அடைப்புக்குறி ஆழமாக வளர்ந்தது மற்றும் உயர் கரைகள் சகித்துக்கொள்ளக்கூடிய திரையை உருவாக்கியது.",
+"back": "I did not follow the road, but the burning side that surrounded it on the right, where the bracket grew deeper and formed a screen that could withstand high banks.",
+"score": 65.4
+},
+{
+"en": "It was well I did so, for no sooner had I gained the hollow than, looking back, I saw the pursuit topping the ridge from which I had descended.",
+"ta": "நான் அவ்வாறு செய்தது நன்றாக இருந்தது, ஏனென்றால் விரைவிலேயே நான் வெற்றிடத்தைப் பெற்றேன், திரும்பிப் பார்த்தபோது, நான் இறங்கிய மலைத்தொடரின் மேல் துரத்துவதைக் கண்டேன்.",
+"back": "It was well that I did, for I soon gained the vacuum, and, looking back, I found myself chasing on the ridge from which I had descended.",
+"score": 56.4
+}
+],
+[
+{
+"en": "After that I did not look back; I had no time.",
+"ta": "அதன் பிறகு நான் திரும்பிப் பார்க்கவில்லை, எனக்கு நேரம் இல்லை.",
+"back": "After that I never looked back and I had no time.",
+"score": 57.3,
+"retried": true
+},
+{
+"en": "I ran up the burnside, crawling over the open places, and for a large part wading in the shallow stream.",
+"ta": "நான் எரியும் பக்கத்தில் ஓடி, திறந்தவெளிகளில் ஊர்ந்து சென்றேன், மேலும் ஒரு பெரிய பகுதி ஆழமற்ற நீரோட்டத்தில் நடந்து சென்றேன்.",
+"back": "I ran on the burning side, crawled in the open spaces, and walked in a large area of shallow water.",
+"score": 47.8
+},
+{
+"en": "I found a deserted cottage with a row of phantom peat-stacks and an overgrown garden.",
+"ta": "பேண்டம் கரி அடுக்குகள் மற்றும் ஒரு வளர்ந்த தோட்டத்துடன் ஒரு வெறிச்சோடிய குடிசையைக் கண்டேன்.",
+"back": "I found a deserted hut with layers of phantom peat and a developed garden.",
+"score": 48.8
+},
+{
+"en": "Then I was among young hay, and very soon had come to the edge of a plantation of windblown firs.",
+"ta": "பின்னர் நான் இளம் வைக்கோலில் இருந்தேன், மிக விரைவில் காற்று வீசும் ஃபிர் தோட்டத்தின் விளிம்பிற்கு வந்தேன்.",
+"back": "Then I was in the young haystack, and very soon I came to the edge of the windswept fir plantation.",
+"score": 55.9
+},
+{
+"en": "From there I saw the chimneys of the house smoking a few hundred yards to my left.",
+"ta": "அங்கிருந்து என் இடதுபுறத்தில் சில நூறு கெஜம் தொலைவில் வீட்டின் புகைபோக்கிகள் புகைபிடிப்பதைக் கண்டேன்.",
+"back": "A few hundred yards to my left from there I saw the chimneys of the house smoking.",
+"score": 91.5
+},
+{
+"en": "I forsook the burnside, crossed another dyke, and almost before I knew was on a rough lawn.",
+"ta": "நான் எரிந்த பக்கத்தைக் கைவிட்டேன், மற்றொரு டைக்கைக் கடந்தேன், எனக்குத் தெரிவதற்கு முன்பே ஒரு கரடுமுரடான புல்வெளியில் இருந்தேன்.",
+"back": "I had abandoned the burnt side, crossed another dyke, and was in a rough meadow before I knew it.",
+"score": 61.1
+},
+{
+"en": "A glance back told me that I was well out of sight of the pursuit, which had not yet passed the first lift of the moor.",
+"ta": "ஒரு பார்வை திரும்பிப் பார்த்தபோது, நான் துரத்தலின் பார்வைக்கு வெளியே இருந்தேன், அது இன்னும் மூரின் முதல் லிப்ட்டைக் கடக்கவில்லை.",
+"back": "With a glance back, I was out of sight of the chase, which had not yet passed Moore's first lift.",
+"score": 56.2
+}
+],
+[
+{
+"en": "The lawn was a very rough place, cut with a scythe instead of a mower, and planted with beds of scrubby rhododendrons.",
+"ta": "புல்வெளி மிகவும் கரடுமுரடான இடமாக இருந்தது, ஒரு வெட்டுபவருக்கு பதிலாக ஒரு கத்தரிக்கோலால் வெட்டப்பட்டு, ஸ்க்ரப்பி ரோடோடென்ட்ரான்களின் படுக்கைகளால் நடப்பட்டது.",
+"back": "The lawn was a very rough place, cut with a scissor instead of a mower, and planted with beds of scrubby rhododendrons.",
+"score": 92.9
+},
+{
+"en": "A brace of black-game, which are not usually garden birds, rose at my approach.",
+"ta": "பொதுவாக தோட்டப் பறவைகள் அல்லாத கருப்பு-விளையாட்டின் ஒரு பிரேஸ், என் அணுகுமுறையில் உயர்ந்தது.",
+"back": "A brace of black-game, which are not usually garden birds, stood out in my approach.",
+"score": 86.2
+},
+{
+"en": "The house before me was the ordinary moorland farm, with a more pretentious whitewashed wing added.",
+"ta": "எனக்கு முன்னால் இருந்த வீடு சாதாரண மூர்லாந்து பண்ணையாக இருந்தது, மேலும் ஒரு பாசாங்கு ஒயிட் வாஷ் செய்யப்பட்ட இறக்கையுடன் சேர்க்கப்பட்டது.",
+"back": "The house in front of me was the usual moorland farm and a pretentious whitewashed wing was added.",
+"score": 60.9
+},
+{
+"en": "Attached to this wing was a glass veranda, and through the glass I saw the face of an elderly gentleman meekly watching me.",
+"ta": "இந்த இறக்கையுடன் ஒரு கண்ணாடி வராண்டா இணைக்கப்பட்டிருந்தது, கண்ணாடியின் வழியாக ஒரு வயதான மனிதனின் முகம் என்னை சாந்தமாகப் பார்ப்பதைக் கண்டேன்.",
+"back": "A glass verandah was attached to this wing and through the glass I saw an old man's face looking at me calmly.",
+"score": 55.0
+}
+],
+[
+{
+"en": "I stalked over the border of coarse hill gravel and entered the open veranda door.",
+"ta": "நான் கரடுமுரடான மலை சரளை எல்லையைத் தாண்டி திறந்த வராண்டா கதவுக்குள் நுழைந்தேன்.",
+"back": "I crossed the rugged mountain gravel and entered the open verandah door.",
+"score": 53.5
+},
+{
+"en": "Within was a pleasant room, glass on one side, and on the other a mass of books.",
+"ta": "உள்ளே ஒரு அழகான அறை இருந்தது, ஒரு பக்கத்தில் கண்ணாடி, மறுபுறம் புத்தகங்களின் கூட்டம்.",
+"back": "Inside was a beautiful room, glass on one side, a stack of books on the other.",
+"score": 56.4
+},
+{
+"en": "More books showed in an inner room.",
+"ta": "ஒரு உள் அறையில் மேலும் பல புத்தகங்கள் காட்சிக்கு வைக்கப்பட்டன.",
+"back": "More books were displayed in an inner room.",
+"score": 72.9
+},
+{
+"en": "On the floor, instead of tables, stood cases such as you see in a museum, filled with coins and queer stone implements.",
+"ta": "தரையில், மேசைகளுக்கு பதிலாக, நாணயங்கள் மற்றும் விசித்திரமான கல் கருவிகளால் நிரப்பப்பட்ட ஒரு அருங்காட்சியகத்தில் நீங்கள் பார்ப்பது போன்ற வழக்குகள் இருந்தன.",
+"back": "On the floor, instead of tables, were cases like you'd see in a museum filled with coins and strange stone tools.",
+"score": 69.9
+}
+],
+[
+{
+"en": "There was a knee-hole desk in the middle, and seated at it, with some papers and open volumes before him, was the benevolent old gentleman.",
+"ta": "நடுவில் ஒரு முழங்கால் துளை மேசை இருந்தது, அதில் அமர்ந்திருந்தார், அவருக்கு முன்னால் சில காகிதங்கள் மற்றும் திறந்த தொகுதிகளுடன், இரக்கமுள்ள வயதான மனிதர்.",
+"back": "In the middle was a knee-hole desk, on which sat, in front of him with some papers and open blocks, a kind old man.",
+"score": 47.0
+},
+{
+"en": "His face was round and shiny, like Mr. Pickwick’s, big glasses were stuck on the end of his nose, and the top of his head was as bright and bare as a glass bottle.",
+"ta": "அவரது முகம் வட்டமாகவும் பளபளப்பாகவும் இருந்தது, திரு பிக்விக் போலவே, பெரிய கண்ணாடிகள் அவரது மூக்கின் முனையில் சிக்கியிருந்தன, மேலும் அவரது தலையின் மேற்பகுதி ஒரு கண்ணாடி பாட்டிலைப் போல பிரகாசமாகவும் வெற்று நிறமாகவும் இருந்தது.",
+"back": "His face was round and shiny, like Mr Pickwick's, with large glasses stuck to the tip of his nose, and the top of his head was bright and hollow like a glass bottle.",
+"score": 70.2
+},
+{
+"en": "He never moved when I entered, but raised his placid eyebrows and waited on me to speak.",
+"ta": "நான் உள்ளே நுழைந்தபோது அவர் ஒருபோதும் அசையவில்லை, ஆனால் தனது அமைதியான புருவங்களை உயர்த்தி, நான் பேசுவதற்காகக் காத்திருந்தார்.",
+"back": "He never moved when I walked in, but raised his calm eyebrows, waiting for me to speak.",
+"score": 59.8
+}
+],
+[
+{
+"en": "It was not an easy job, with about five minutes to spare, to tell a stranger who I was and what I wanted, and to win his aid.",
+"ta": "நான் யார், எனக்கு என்ன வேண்டும் என்று ஒரு அந்நியரிடம் சொல்வதற்கும், அவரது உதவியைப் பெறுவதற்கும் சுமார் ஐந்து நிமிடங்கள் மீதமுள்ள ஒரு எளிதான வேலை அல்ல.",
+"back": "Telling a stranger who I am and what I want and getting his help is not an easy task with about five minutes left.",
+"score": 53.6
+},
+{
+"en": "I did not attempt it.",
+"ta": "அதை நான் முயற்சிக்கவில்லை.",
+"back": "I didn't try that.",
+"score": 25.7,
+"retried": true
+},
+{
+"en": "There was something about the eye of the man before me, something so keen and knowledgeable, that I could not find a word.",
+"ta": "எனக்கு முன்னால் இருந்த மனிதனின் கண்ணில் ஏதோ ஒன்று இருந்தது, மிகவும் ஆர்வமாகவும் அறிவார்ந்ததாகவும் இருந்தது, என்னால் ஒரு வார்த்தையும் கண்டுபிடிக்க முடியவில்லை.",
+"back": "There was something in the eye of the man in front of me, so curious and intellectual that I could not find a word.",
+"score": 55.6
+},
+{
+"en": "I simply stared at him and stuttered.",
+"ta": "நான் வெறுமனே அவரைப் பார்த்தேன், தடுமாறினேன்.",
+"back": "I just stared at him and stumbled.",
+"score": 57.9
+}
+],
+[
+{
+"en": "“You seem in a hurry, my friend,” he said slowly.",
+"ta": "\"என் நண்பரே, நீங்கள் அவசரப்படுகிறீர்கள் என்று தோன்றுகிறது\", என்று அவர் மெதுவாக கூறினார்.",
+"back": "\"My friend, you seem to be in a hurry,\" he said slowly.",
+"score": 67.2
+}
+],
+[
+{
+"en": "I nodded towards the window.",
+"ta": "நான் ஜன்னலை நோக்கி தலையசைத்தேன்.",
+"back": "I turned my head towards the window.",
+"score": 71.4
+},
+{
+"en": "It gave a prospect across the moor through a gap in the plantation, and revealed certain figures half a mile off straggling through the heather.",
+"ta": "இது தோட்டத்தில் ஒரு இடைவெளி வழியாக மூரின் குறுக்கே ஒரு வாய்ப்பைக் கொடுத்தது, மேலும் ஹீதர் வழியாக அரை மைல் தொலைவில் உள்ள சில புள்ளிவிவரங்களை வெளிப்படுத்தியது.",
+"back": "This gave an opportunity to cross the moor through a gap in the garden, and revealed some figures half a mile away along the heather.",
+"score": 57.6
+}
+],
+[
+{
+"en": "“Ah, I see,” he said, and took up a pair of field-glasses through which he patiently scrutinized the figures.",
+"ta": "\"ஆ, நான் பார்க்கிறேன்\", என்று அவர் கூறினார், மேலும் ஒரு ஜோடி களக் கண்ணாடிகளை எடுத்தார், அதன் மூலம் அவர் பொறுமையாக புள்ளிவிவரங்களை ஆராய்ந்தார்.",
+"back": "\"Ah, I see,\" he said, and picked up a pair of field glasses, with which he patiently sifted through the figures.",
+"score": 66.8
+}
+],
+[
+{
+"en": "“A fugitive from justice, eh?",
+"ta": "\"நீதியின் பிடியில் இருந்து தப்பியோடியவர், இல்லையா?",
+"back": "\"He is a fugitive from justice, isn't he?",
+"score": 73.7
+},
+{
+"en": "Well, we’ll go into the matter at our leisure.",
+"ta": "சரி, நாங்கள் எங்கள் ஓய்வு நேரத்தில் இந்த விஷயத்தில் செல்வோம்.",
+"back": "Well, we will go into this matter in our spare time.",
+"score": 49.5,
+"retried": true
+},
+{
+"en": "Meantime I object to my privacy being broken in upon by the clumsy rural policeman.",
+"ta": "இதற்கிடையில், விகாரமான கிராமப்புற போலீஸ்காரரால் எனது தனியுரிமை மீறப்படுவதை நான் எதிர்க்கிறேன்.",
+"back": "Meanwhile, I protest against the violation of my privacy by the clumsy rural policeman.",
+"score": 53.7
+},
+{
+"en": "Go into my study, and you will see two doors facing you.",
+"ta": "என் படிப்புக்குச் செல்லுங்கள், உங்களுக்கு முன்னால் இரண்டு கதவுகள் இருப்பதை நீங்கள் காண்பீர்கள்.",
+"back": "Go to my study and you will find that there are two doors in front of you.",
+"score": 53.6
+},
+{
+"en": "Take the one on the left and close it behind you.",
+"ta": "இடதுபுறத்தில் உள்ள ஒன்றை எடுத்து அதை உங்கள் பின்னால் மூடுங்கள்.",
+"back": "Take the one on the left and wrap it behind you.",
+"score": 79.6
+},
+{
+"en": "You will be perfectly safe.”",
+"ta": "நீங்கள் முற்றிலும் பாதுகாப்பாக இருப்பீர்கள் \"என்று பதிவிட்டுள்ளார்.",
+"back": "You will be completely safe. \"",
+"score": 53.9
+}
+],
+[
+{
+"en": "And this extraordinary man took up his pen again.",
+"ta": "இந்த அசாதாரண மனிதர் மீண்டும் தனது பேனாவை எடுத்தார்.",
+"back": "This extraordinary man picked up his pen again.",
+"score": 73.7
+}
+],
+[
+{
+"en": "I did as I was bid, and found myself in a little dark chamber which smelt of chemicals, and was lit only by a tiny window high up in the wall.",
+"ta": "நான் ஏலம் எடுத்தபடி செய்தேன், ரசாயனங்களின் வாசனை வீசும் ஒரு சிறிய இருண்ட அறையில் என்னைக் கண்டேன், சுவரில் உயரமான ஒரு சிறிய ஜன்னலால் மட்டுமே ஒளிரும்.",
+"back": "I did my bidding and found myself in a small dark room that smelled of chemicals and was lit only by a small window high up on the wall.",
+"score": 57.4
+},
+{
+"en": "The door had swung behind me with a click like the door of a safe.",
+"ta": "ஒரு பாதுகாப்புப் பெட்டியின் கதவைப் போல ஒரு கிளிக்கில் கதவு எனக்கு பின்னால் சுழன்றது.",
+"back": "The door swung behind me in a click, like the door of a safe.",
+"score": 71.8
+},
+{
+"en": "Once again I had found an unexpected sanctuary.",
+"ta": "மீண்டும் ஒரு முறை நான் எதிர்பாராத ஒரு சரணாலயத்தைக் கண்டுபிடித்தேன்.",
+"back": "Once again I found an unexpected sanctuary.",
+"score": 86.5
+}
+],
+[
+{
+"en": "All the same I was not comfortable.",
+"ta": "இருப்பினும் எனக்கு வசதியாக இல்லை.",
+"back": "But I'm not comfortable with it.",
+"score": 47.9
+},
+{
+"en": "There was something about the old gentleman which puzzled and rather terrified me.",
+"ta": "அந்த முதிய மனிதரைப் பற்றி ஏதோ இருந்தது, அது என்னை குழப்பமடையச் செய்தது, மாறாக பயமுறுத்தியது.",
+"back": "There was something about the old man that confused me, rather frightened me.",
+"score": 54.0
+},
+{
+"en": "He had been too easy and ready, almost as if he had expected me.",
+"ta": "அவர் என்னை எதிர்பார்த்தது போல், மிகவும் எளிமையாகவும் தயாராகவும் இருந்தார்.",
+"back": "He was very simple and prepared, as I expected.",
+"score": 23.2,
+"retried": true
+},
+{
+"en": "And his eyes had been horribly intelligent.",
+"ta": "மேலும் அவரது கண்கள் மிகவும் புத்திசாலித்தனமாக இருந்தன.",
+"back": "And his eyes were very intelligent.",
+"score": 55.9
+}
+],
+[
+{
+"en": "No sound came to me in that dark place.",
+"ta": "அந்த இருண்ட இடத்தில் எனக்கு எந்த சத்தமும் வரவில்லை.",
+"back": "I heard no sound in that dark place.",
+"score": 61.1
+},
+{
+"en": "For all I knew the police might be searching the house, and if they did they would want to know what was behind this door.",
+"ta": "காவல்துறை வீட்டைத் தேடக்கூடும் என்று எனக்குத் தெரியும், அவர்கள் அவ்வாறு செய்தால், இந்த கதவுக்குப் பின்னால் என்ன இருக்கிறது என்பதை அவர்கள் தெரிந்து கொள்ள விரும்புவார்கள்.",
+"back": "I know the police may search the house, and if they do, they will want to know what is behind this door.",
+"score": 63.0
+},
+{
+"en": "I tried to possess my soul in patience, and to forget how hungry I was.",
+"ta": "நான் என் ஆன்மாவை பொறுமையுடன் வைத்திருக்க முயற்சித்தேன், நான் எவ்வளவு பசியுடன் இருந்தேன் என்பதை மறந்துவிட்டேன்.",
+"back": "I tried to keep my soul patient and forgot how hungry I was.",
+"score": 53.5
+}
+],
+[
+{
+"en": "Then I took a more cheerful view.",
+"ta": "பின்னர் நான் இன்னும் மகிழ்ச்சியான பார்வையை எடுத்தேன்.",
+"back": "Then I took a more cheerful look.",
+"score": 80.1
+},
+{
+"en": "The old gentleman could scarcely refuse me a meal, and I fell to reconstructing my breakfast.",
+"ta": "அந்த முதிய மனிதர் எனக்கு உணவு கொடுக்க மறுத்ததால், நான் என் காலை உணவை மறுசீரமைக்க விழுந்தேன்.",
+"back": "The old man refused to give me food, so I fell to rearranging my breakfast.",
+"score": 42.1,
+"retried": true
+},
+{
+"en": "Bacon and eggs would content me, but I wanted the better part of a flitch of bacon and half a hundred eggs.",
+"ta": "பன்றி இறைச்சியும் முட்டைகளும் என்னை திருப்திப்படுத்தும், ஆனால் பன்றி இறைச்சியின் ஒரு ஃபிளிட்ச் மற்றும் அரை நூறு முட்டைகளின் சிறந்த பகுதியை நான் விரும்பினேன்.",
+"back": "Pork and eggs would satisfy me, but I wanted a flitch of pork and a better portion of half a hundred eggs.",
+"score": 58.3
+},
+{
+"en": "And then, while my mouth was watering in anticipation, there was a click and the door stood open.",
+"ta": "பின்னர், என் வாய் எதிர்பார்ப்பில் தண்ணீர் வடித்துக்கொண்டிருந்தபோது, ஒரு கிளிக்கில் கதவு திறந்து நின்றது.",
+"back": "Then, as my mouth was watering in anticipation, the door opened with a click.",
+"score": 61.2,
+"retried": true
+}
+],
+[
+{
+"en": "I emerged into the sunlight to find the master of the house sitting in a deep armchair in the room he called his study, and regarding me with curious eyes.",
+"ta": "நான் சூரிய ஒளியில் வெளியே வந்தபோது, வீட்டின் எஜமானர் ஒரு ஆழமான கை நாற்காலியில் அமர்ந்திருப்பதைக் கண்டேன், அவர் தனது படிப்பை அழைத்தார், மேலும் ஆர்வமுள்ள கண்களால் என்னைப் பற்றிக் கொண்டார்.",
+"back": "When I came out into the sunlight, I saw the master of the house sitting on a deep armchair, he called out to his study, and he looked at me with curious eyes.",
+"score": 66.0
+}
+],
+[
+{
+"en": "“Have they gone?”",
+"ta": "\"அவர்கள் போய்விட்டார்களா?",
+"back": "\"Are they gone?",
+"score": 61.2
+},
+{
+"en": "I asked.",
+"ta": "நான் கேட்டேன்.",
+"back": " I asked.",
+"score": 95.2
+}
+],
+[
+{
+"en": "“They have gone.",
+"ta": "\"அவர்கள் போய்விட்டார்கள்.",
+"back": "\"They're gone.",
+"score": 42.4
+},
+{
+"en": "I convinced them that you had crossed the hill.",
+"ta": "நீங்கள் மலையைக் கடந்துவிட்டீர்கள் என்று நான் அவர்களுக்கு உறுதியளித்தேன்.",
+"back": "I assured them that you had crossed the mountain.",
+"score": 66.6
+},
+{
+"en": "I do not choose that the police should come between me and one whom I am delighted to honour.",
+"ta": "எனக்கும் நான் கவுரவிப்பதில் மகிழ்ச்சியடைகிறவருக்கும் இடையில் போலீஸ் வர வேண்டும் என்று நான் தேர்வு செய்யவில்லை.",
+"back": "I did not choose to have the police come between me and the man I was happy to honor.",
+"score": 49.7
+},
+{
+"en": "This is a lucky morning for you, Mr. Richard Hannay.”",
+"ta": "இது உங்களுக்கு ஒரு அதிர்ஷ்டமான காலை, திரு ரிச்சர்ட் ஹன்னே.",
+"back": "It's a lucky morning for you, Mr. Richard Hannay.",
+"score": 86.8
+}
+],
+[
+{
+"en": "As he spoke his eyelids seemed to tremble and to fall a little over his keen grey eyes.",
+"ta": "அவர் பேசும்போது அவரது கண் இமைகள் நடுங்குவது போல் தோன்றியது, மேலும் அவரது கூர்மையான சாம்பல் நிற கண்களுக்கு மேல் சிறிது விழுந்தன.",
+"back": "His eyelids seemed to tremble as he spoke, and a little fell over his sharp grey eyes.",
+"score": 67.0
+},
+{
+"en": "In a flash the phrase of Scudder’s came back to me, when he had described the man he most dreaded in the world.",
+"ta": "ஒரு நொடியில் ஸ்கட்டரின் சொற்றொடர் என்னிடம் திரும்பி வந்தது, அவர் உலகிலேயே மிகவும் அஞ்சிய மனிதரை விவரித்தபோது.",
+"back": "Scudder's phrase came back to me in a second, when he described the most feared man in the world.",
+"score": 55.9
+},
+{
+"en": "He had said that he “could hood his eyes like a hawk.”",
+"ta": "அவர் \"ஒரு பருந்து போல தனது கண்களை மூட முடியும்\" என்று கூறினார்.",
+"back": "He said he could \"close his eyes like a hawk.\"",
+"score": 50.7
+},
+{
+"en": "Then I saw that I had walked straight into the enemy’s headquarters.",
+"ta": "பின்னர் நான் எதிரியின் தலைமையகத்திற்குள் நேராக நுழைந்திருப்பதைக் கண்டேன்.",
+"back": "Then I found myself straight into the enemy's headquarters.",
+"score": 60.0
+}
+],
+[
+{
+"en": "My first impulse was to throttle the old ruffian and make for the open air.",
+"ta": "எனது முதல் உந்துதல் பழைய ரஃபியனை நொறுக்கி, திறந்த காற்றை உருவாக்குவதாகும்.",
+"back": "My first impulse was to smash the old ruffian and create open air.",
+"score": 65.7
+},
+{
+"en": "He seemed to anticipate my intention, for he smiled gently, and nodded to the door behind me.",
+"ta": "அவர் என் நோக்கத்தை எதிர்பார்த்தது போல் தோன்றியது, ஏனென்றால் அவர் மெதுவாக புன்னகைத்து, எனக்கு பின்னால் கதவை நோக்கி தலையசைத்தார்.",
+"back": "He seemed to anticipate my intent, as he slowly smiled and nodded towards the door behind me.",
+"score": 70.9
+}
+],
+[
+{
+"en": "I turned, and saw two menservants who had me covered with pistols.",
+"ta": "நான் திரும்பிப் பார்த்தேன், என்னை கைத்துப்பாக்கிகளால் மூடியிருந்த இரண்டு படைவீரர்களைப் பார்த்தேன்.",
+"back": "I turned around and saw two soldiers who had covered me with handguns.",
+"score": 46.7,
+"retried": true
+}
+],
+[
+{
+"en": "He knew my name, but he had never seen me before.",
+"ta": "அவருக்கு என் பெயர் தெரியும், ஆனால் அவர் என்னை இதற்கு முன்பு பார்த்ததில்லை.",
+"back": "He knows my name, but he has never seen me before.",
+"score": 78.1
+},
+{
+"en": "And as the reflection darted across my mind I saw a slender chance.",
+"ta": "பிரதிபலிப்பு என் மனதில் மிதந்தபோது, நான் ஒரு மெல்லிய வாய்ப்பைக் கண்டேன்.",
+"back": "As the reflection floated through my mind, I saw a slim chance.",
+"score": 49.3
+}
+],
+[
+{
+"en": "“I don’t know what you mean,” I said roughly.",
+"ta": "\"நீங்கள் என்ன சொல்கிறீர்கள் என்று எனக்குத் தெரியவில்லை\", என்று நான் மெதுவாகச் சொன்னேன்.",
+"back": "\"I don't know what you mean,\" I said slowly.",
+"score": 57.1
+},
+{
+"en": "“And who are you calling Richard Hannay?",
+"ta": "\"நீங்கள் யாரை ரிச்சர்ட் ஹன்னே என்று அழைக்கிறீர்கள்?",
+"back": "\"Who do you call Richard Hannay?",
+"score": 54.7
+},
+{
+"en": "My name’s Ainslie.”",
+"ta": "என் பெயர் ஐன்ஸ்லி \"என்று கூறினார்.",
+"back": "My name is Ainsley. \"",
+"score": 49.1
+}
+],
+[
+{
+"en": "“So?” he said, still smiling.",
+"ta": "\"அப்படியா?\" என்று சிரித்தபடி சொன்னான்.",
+"back": "\"Is that so?\" he asked.",
+"score": 9.9
+},
+{
+"en": "“But of course you have others.",
+"ta": "\"ஆனால் நிச்சயமாக உங்களுக்கு மற்றவர்கள் உள்ளனர்.",
+"back": "\"But of course you have others.",
+"score": 95.7
+},
+{
+"en": "We won’t quarrel about a name.”",
+"ta": "ஒரு பெயரைப் பற்றி நாங்கள் சண்டையிட மாட்டோம் \"என்று கூறினார்.",
+"back": "We will not fight over a name. \"",
+"score": 23.7
+}
+],
+[
+{
+"en": "I was pulling myself together now, and I reflected that my garb, lacking coat and waistcoat and collar, would at any rate not betray me.",
+"ta": "நான் இப்போது என்னை ஒன்றாக இழுத்துக் கொண்டிருந்தேன், கோட் மற்றும் இடுப்பு கோட் மற்றும் காலர் இல்லாத என் ஆடை எப்படியும் என்னை காட்டிக்கொடுக்காது என்று நான் பிரதிபலித்தேன்.",
+"back": "I was pulling myself together now, and I reflected that my dress, without the coat and waistcoat and collar, would not betray me anyway.",
+"score": 77.2
+},
+{
+"en": "I put on my surliest face and shrugged my shoulders.",
+"ta": "நான் என் சுறுசுறுப்பான முகத்தை அணிந்து, என் தோள்களைத் தாழ்த்திக் கொண்டேன்.",
+"back": "I put on my active face and shrugged my shoulders.",
+"score": 75.8
+}
+],
+[
+{
+"en": "“I suppose you’re going to give me up after all, and I call it a damned dirty trick.",
+"ta": "\"எல்லாவற்றிற்கும் மேலாக நீங்கள் என்னை விட்டுவிடப் போகிறீர்கள் என்று நினைக்கிறேன், நான் அதை ஒரு மோசமான அழுக்கு தந்திரம் என்று அழைக்கிறேன்.",
+"back": "\"I think you're going to leave me after all, and I call it a dirty dirty trick.",
+"score": 57.8
+},
+{
+"en": "My God, I wish I had never seen that cursed motorcar!",
+"ta": "என் கடவுளே, அந்த சபிக்கப்பட்ட மோட்டார் காரை நான் பார்த்திருக்கக் கூடாது என்று விரும்புகிறேன்!",
+"back": "My God, I wish I hadn't seen that damned motor car!",
+"score": 68.6
+},
+{
+"en": "Here’s the money and be damned to you,” and I flung four sovereigns on the table.",
+"ta": "இதோ அந்தப் பணம் உங்களுக்குக் கேடு விளைவிக்கும் \", நான் நான்கு இறையாண்மைகளை மேசையின் மீது எறிந்தேன்.",
+"back": "Look, the money is going to hurt you, \"I threw the four sovereigns on the table.",
+"score": 50.0
+}
+],
+[
+{
+"en": "He opened his eyes a little.",
+"ta": "சிறிது நேரம் கண்களைத் திறந்தார்.",
+"back": "He opened his eyes for a moment.",
+"score": 61.8
+},
+{
+"en": "“Oh no, I shall not give you up.",
+"ta": "\"ஏய், வேண்டாம், நான் உன்னை விட்டுவிட மாட்டேன்.",
+"back": "\"Oh, no, I will not leave you.",
+"score": 32.4,
+"retried": true
+},
+{
+"en": "My friends and I will have a little private settlement with you, that is all.",
+"ta": "நானும் என் நண்பர்களும் உங்களுடன் ஒரு சிறிய தனிப்பட்ட சமரசம் செய்வோம், அவ்வளவுதான்.",
+"back": "My friends and I will make a small personal compromise with you, that's all.",
+"score": 48.9
+},
+{
+"en": "You know a little too much, Mr. Hannay.",
+"ta": "உங்களுக்கு கொஞ்சம் அதிகமாகத் தெரியும், திரு. ஹன்னே.",
+"back": "You know a little too much, Mr. Hannay.",
+"score": 100.0
+},
+{
+"en": "You are a clever actor, but not quite clever enough.”",
+"ta": "நீங்கள் ஒரு புத்திசாலித்தனமான நடிகர், ஆனால் போதுமான புத்திசாலி அல்ல \".",
+"back": "You are a brilliant actor, but not smart enough.",
+"score": 47.7
+}
+],
+[
+{
+"en": "He spoke with assurance, but I could see the dawning of a doubt in his mind.",
+"ta": "அவர் உறுதியுடன் பேசினார், ஆனால் அவரது மனதில் ஒரு சந்தேகத்தின் தொடக்கத்தை என்னால் காண முடிந்தது.",
+"back": "He spoke with conviction, but I could see the beginning of a doubt in his mind.",
+"score": 70.8
+}
+],
+[
+{
+"en": "“Oh, for God’s sake stop jawing,” I cried.",
+"ta": "\"ஓ, கடவுளின் பொருட்டு தாடை போடுவதை நிறுத்துங்கள்\", என்று நான் அழுதேன்.",
+"back": "\"Oh, stop jawing for God's sake,\" I cried.",
+"score": 57.8
+},
+{
+"en": "“Everything’s against me.",
+"ta": "\"எல்லாம் எனக்கு எதிரானது.",
+"back": "\"Everything is against me.",
+"score": 77.2
+},
+{
+"en": "I haven’t had a bit of luck since I came on shore at Leith.",
+"ta": "நான் லெய்த் கடற்கரையில் வந்ததிலிருந்து எனக்கு ஒரு சிறிய அதிர்ஷ்டம் இல்லை.",
+"back": "I haven't had a bit of luck since I arrived at Leith Beach.",
+"score": 61.2
+},
+{
+"en": "What’s the harm in a poor devil with an empty stomach picking up some money he finds in a bust-up motorcar?",
+"ta": "ஒரு ஏழை பிசாசு வெறும் வயிற்றில் ஒரு சிதைந்த மோட்டார் காரில் காணும் சில பணத்தை எடுத்துக்கொள்வதில் என்ன தீங்கு?",
+"back": "What's the harm in taking some money that a poor devil finds in a wrecked motor car on an empty stomach?",
+"score": 58.4
+},
+{
+"en": "That’s all I done, and for that I’ve been chivvied for two days by those blasted bobbies over those blasted hills.",
+"ta": "அவ்வளவுதான் நான் செய்தேன், அதற்காக அந்த குண்டுவெடிப்பு மலைகளின் மீது குண்டுவெடிப்பு செய்யப்பட்ட பாபிகளால் இரண்டு நாட்களாக நான் உற்சாகமாக இருக்கிறேன்.",
+"back": "That's all I did, and for that I've been cheered on for two days by the bombed-out bobbies on those blast hills.",
+"score": 56.7
+},
+{
+"en": "I tell you I’m fair sick of it.",
+"ta": "நான் அதை நியாயமாக நோய்வாய்ப்பட்டிருக்கிறேன் என்று நான் உங்களுக்குச் சொல்கிறேன்.",
+"back": "I'll tell you that I'm justifiably sick of it.",
+"score": 48.2,
+"retried": true
+},
+{
+"en": "You can do what you like, old boy!",
+"ta": "நீங்கள் விரும்பியதைச் செய்யலாம், முதியவரே!",
+"back": "You can do whatever you want, old man!",
+"score": 48.4
+},
+{
+"en": "Ned Ainslie’s got no fight left in him.”",
+"ta": "நெட் ஐன்ஸ்லி-க்குள் எந்த சண்டையும் எஞ்சியிருக்கவில்லை \".",
+"back": "There is no fight left in Ned Ainslie.",
+"score": 61.4
+}
+],
+[
+{
+"en": "I could see that the doubt was gaining.",
+"ta": "சந்தேகம் அதிகரித்து வருவதை என்னால் பார்க்க முடிந்தது.",
+"back": "I could see the suspicion growing.",
+"score": 40.0
+}
+],
+[
+{
+"en": "“Will you oblige me with the story of your recent doings?” he asked.",
+"ta": "\"உங்கள் சமீபத்திய செயல்களின் கதையை எனக்குக் கூறுவீர்களா?\" என்று அவர் கேட்டார்.",
+"back": "\"Will you tell me the story of your recent actions?\" he asked.",
+"score": 55.8
+}
+],
+[
+{
+"en": "“I can’t, guv’nor,” I said in a real beggar’s whine.",
+"ta": "\"என்னால் முடியாது, கடவுளே\", நான் ஒரு உண்மையான பிச்சைக்காரனின் குரலில் சொன்னேன்.",
+"back": "\"I can't, God,\" I said in the voice of a true beggar.",
+"score": 29.0
+},
+{
+"en": "“I’ve not had a bite to eat for two days.",
+"ta": "\"இரண்டு நாட்களாக நான் சாப்பிடவே இல்லை.",
+"back": "\"I haven't eaten for a couple of days.",
+"score": 23.1
+},
+{
+"en": "Give me a mouthful of food, and then you’ll hear God’s truth.”",
+"ta": "எனக்கு ஒரு வாய் நிரம்பிய உணவைக் கொடுங்கள், பின்னர் நீங்கள் கடவுளின் உண்மையைக் கேட்பீர்கள் \"என்று கூறினார்.",
+"back": "Give me a mouthful of food, and then you will hear the truth of God. \"",
+"score": 74.0
+}
+],
+[
+{
+"en": "I must have showed my hunger in my face, for he signalled to one of the men in the doorway.",
+"ta": "நான் என் முகத்தில் என் பசியைக் காட்டியிருக்க வேண்டும், ஏனென்றால் அவர் வாசலில் இருந்த ஒருவரிடம் சமிக்ஞை செய்தார்.",
+"back": "I should have shown my hunger on my face, because he signaled to someone at the door.",
+"score": 47.4
+},
+{
+"en": "A bit of cold pie was brought and a glass of beer, and I wolfed them down like a pig⁠—or rather, like Ned Ainslie, for I was keeping up my character.",
+"ta": "ஒரு சிறிய குளிர் பை மற்றும் ஒரு கிளாஸ் பீர் கொண்டு வரப்பட்டது, நான் அவற்றை ஒரு பன்றியைப் போல அல்லது நெட் ஐன்ஸ்லி போல கீழே தள்ளினேன், ஏனென்றால் நான் என் கதாபாத்திரத்தை தக்க வைத்துக் கொண்டேன்.",
+"back": "A little cold bag and a glass of beer were brought, and I put them down like a pig or Ned Ainslie, because I kept my character.",
+"score": 51.1
+},
+{
+"en": "In the middle of my meal he spoke suddenly to me in German, but I turned on him a face as blank as a stone wall.",
+"ta": "என் உணவின் நடுவே அவர் திடீரென்று என்னுடன் ஜெர்மன் மொழியில் பேசினார், ஆனால் நான் ஒரு கல் சுவரைப் போல வெற்று முகத்தை அவர் மீது திருப்பினேன்.",
+"back": "He suddenly spoke to me in German in the middle of my meal, but I turned a blank face on him like a stone wall.",
+"score": 68.5
+}
+],
+[
+{
+"en": "Then I told him my story⁠—how I had come off an Archangel ship at Leith a week ago, and was making my way overland to my brother at Wigtown.",
+"ta": "பின்னர் நான் அவரிடம் என் கதையைச் சொன்னேன்-ஒரு வாரத்திற்கு முன்பு லெய்த்தில் ஒரு பிரதான தேவதூதர் கப்பலில் இருந்து எப்படி வந்தேன், விக்டவுனில் உள்ள என் சகோதரரிடம் தரை வழியாகச் சென்று கொண்டிருந்தேன்.",
+"back": "Then I told him my story - how I had arrived in Leith a week earlier from a prime angelic ship, and was going overland to my brother in Wigtown.",
+"score": 57.0
+},
+{
+"en": "I had run short of cash⁠—I hinted vaguely at a spree⁠—and I was pretty well on my uppers when I had come on a hole in a hedge, and, looking through, had seen a big motorcar lying in the burn.",
+"ta": "எனக்கு பணப் பற்றாக்குறை இருந்தது-நான் ஒரு வேகத்தில் தெளிவற்ற முறையில் சுட்டிக்காட்டினேன்-நான் ஒரு ஹெட்ஜில் ஒரு துளை மீது வந்தபோது என் மேல் பகுதியில் நன்றாக இருந்தேன், மேலும், ஒரு பெரிய மோட்டார் கார் எரிந்து கிடப்பதைக் கண்டேன்.",
+"back": "I was short of money - I pointed vaguely at a speed - and was well on my way uphill when I came upon a hole in a hedge and, apparently, saw a large motor car burning.",
+"score": 41.9,
+"retried": true
+},
+{
+"en": "I had poked about to see what had happened, and had found three sovereigns lying on the seat and one on the floor.",
+"ta": "என்ன நடந்தது என்பதைப் பார்க்க நான் சுற்றித் திரிந்தேன், மூன்று அரசர்கள் இருக்கையில் கிடப்பதையும், ஒருவர் தரையில் கிடப்பதையும் கண்டேன்.",
+"back": "I turned around to see what had happened, and saw three kings lying on the seat, and one on the floor.",
+"score": 63.8
+},
+{
+"en": "There was nobody there or any sign of an owner, so I had pocketed the cash.",
+"ta": "அங்கு யாரும் இல்லை அல்லது உரிமையாளரின் எந்த அடையாளமும் இல்லை, எனவே நான் பணத்தை பாக்கெட்டில் வைத்திருந்தேன்.",
+"back": "There was no one there or any sign of the owner, so I pocketed the money.",
+"score": 64.1
+},
+{
+"en": "But somehow the law had got after me.",
+"ta": "ஆனால் எப்படியோ சட்டம் என்னைப் பின்தொடர்ந்தது.",
+"back": "But somehow the law followed me.",
+"score": 55.7
+},
+{
+"en": "When I had tried to change a sovereign in a baker’s shop, the woman had cried on the police, and a little later, when I was washing my face in a burn, I had been nearly gripped, and had only got away by leaving my coat and waistcoat behind me.",
+"ta": "நான் ஒரு பேக்கர் கடையில் ஒரு இறையாண்மையை மாற்ற முயன்றபோது, அந்தப் பெண் காவல்துறையினரை நோக்கி அழுதார், சிறிது நேரம் கழித்து, நான் எரிந்த நிலையில் என் முகத்தைக் கழுவிக்கொண்டிருந்தபோது, நான் கிட்டத்தட்ட பிடிபட்டேன், என் கோட் மற்றும் இடுப்பு கோட்டையும் எனக்கு பின்னால் விட்டுவிட்டு மட்டுமே தப்பித்தேன்.",
+"back": "When I tried to change a sovereign in a baker's shop, the woman cried out to the police, and after a while, while I was washing my face with a burn, I was almost caught, only escaping by leaving my coat and waistcoat behind me.",
+"score": 63.1
+}
+],
+[
+{
+"en": "“They can have the money back,” I cried, “for a fat lot of good it’s done me.",
+"ta": "\"அவர்கள் பணத்தை திரும்பப் பெறலாம்\", நான் அழுதேன், \"ஏனென்றால் அது எனக்கு நிறைய நன்மைகளைச் செய்துள்ளது.",
+"back": "\"They can take the money back,\" I cried, \"because it has done me a lot of good.",
+"score": 55.8
+},
+{
+"en": "Those perishers are all down on a poor man.",
+"ta": "அந்த பேரழிவுகள் அனைத்தும் ஒரு ஏழை மனிதனின் மீது உள்ளன.",
+"back": "All those disasters are on a poor man.",
+"score": 46.3,
+"retried": true
+},
+{
+"en": "Now, if it had been you, guv’nor, that had found the quids, nobody would have troubled you.”",
+"ta": "இப்போது, நீங்கள் தான் இருந்திருந்தால், கவர்னர், குயிட்ஸ் கண்டுபிடித்திருந்தால், யாரும் உங்களை தொந்தரவு செய்திருக்க மாட்டார்கள் \".",
+"back": "Now, if it had been you, Governor, and Quitz had found out, no one would have bothered you.",
+"score": 51.8
+}
+],
+[
+{
+"en": "“You’re a good liar, Hannay,” he said.",
+"ta": "\"நீங்கள் ஒரு நல்ல பொய்யர், ஹன்னே\", என்று அவர் கூறினார்.",
+"back": "\"You're a good liar, Hanne,\" he said.",
+"score": 64.7
+}
+],
+[
+{
+"en": "I flew into a rage.",
+"ta": "நான் கோபத்தில் பறந்தேன்.",
+"back": "I flew into a rage.",
+"score": 100.0
+},
+{
+"en": "“Stop fooling, damn you!",
+"ta": "\"முட்டாளாக்குவதை நிறுத்து, அடடா!",
+"back": "\"Stop fooling around, you idiot!",
+"score": 50.6,
+"retried": true
+},
+{
+"en": "I tell you my name’s Ainslie, and I never heard of anyone called Hannay in my born days.",
+"ta": "என் பெயர் ஐன்ஸ்லி என்று நான் உங்களுக்குச் சொல்கிறேன், நான் பிறந்த நாட்களில் ஹன்னே என்று யாரையும் நான் கேள்விப்பட்டதில்லை.",
+"back": "Let me tell you that my name is Ainsley, and I have never heard anyone say Hanne in the days since I was born.",
+"score": 45.2
+},
+{
+"en": "I’d sooner have the police than you with your Hannays and your monkey-faced pistol tricks⁠ ⁠… No, guv’nor, I beg pardon, I don’t mean that.",
+"ta": "உங்கள் ஹன்னேஸ் மற்றும் உங்கள் குரங்கு முகம் கொண்ட கைத்துப்பாக்கி தந்திரங்களுடன் உங்களை விட நான் விரைவில் காவல்துறையைப் பெறுவேன்... இல்லை, ஆளுநர், நான் மன்னிக்கிறேன், நான் அதைச் சொல்லவில்லை.",
+"back": "I'll get the police over your hands sooner than you with your hannies and your monkey-faced pistol tricks... No, Governor, I'm sorry, I didn't say that.",
+"score": 56.2
+},
+{
+"en": "I’m much obliged to you for the grub, and I’ll thank you to let me go now the coast’s clear.”",
+"ta": "இந்தக் கசப்புக்காக நான் உங்களுக்கு மிகவும் கடமைப்பட்டிருக்கிறேன், இப்போது கடற்கரை தெளிவாக இருப்பதால் என்னை செல்ல அனுமதித்ததற்கு நான் உங்களுக்கு நன்றி கூறுகிறேன் \".",
+"back": "I am very much obliged to you for this bitterness, and I thank you for allowing me to go now that the coast is clear.",
+"score": 57.4
+}
+],
+[
+{
+"en": "It was obvious that he was badly puzzled.",
+"ta": "அவர் மோசமாக குழப்பமடைந்தார் என்பது தெளிவாக இருந்தது.",
+"back": "It was clear that he was badly confused.",
+"score": 50.3
+},
+{
+"en": "You see he had never seen me, and my appearance must have altered considerably from my photographs, if he had got one of them.",
+"ta": "அவர் என்னை ஒருபோதும் பார்த்ததில்லை என்பதை நீங்கள் காண்கிறீர்கள், அவற்றில் ஒன்றை அவர் பெற்றிருந்தால், எனது தோற்றம் எனது புகைப்படங்களிலிருந்து கணிசமாக மாறியிருக்க வேண்டும்.",
+"back": "You see he has never seen me, and if he had one of these, my appearance must have changed considerably from my photographs.",
+"score": 76.6
+},
+{
+"en": "I was pretty smart and well dressed in London, and now I was a regular tramp.",
+"ta": "நான் லண்டனில் மிகவும் புத்திசாலியாகவும், நன்கு ஆடை அணிந்தவனாகவும் இருந்தேன், இப்போது நான் ஒரு வழக்கமான டிராம்பாக இருந்தேன்.",
+"back": "I was very smart and well-dressed in London, and now I was a regular tramp.",
+"score": 84.1
+}
+],
+[
+{
+"en": "“I do not propose to let you go.",
+"ta": "\"நான் உன்னை விட்டுவிட விரும்பவில்லை.",
+"back": "\"And I don't want to leave you.",
+"score": 20.7,
+"retried": true
+},
+{
+"en": "If you are what you say you are, you will soon have a chance of clearing yourself.",
+"ta": "நீங்கள் என்ன சொல்கிறீர்களோ அதுவாக நீங்கள் இருந்தால், விரைவில் உங்களை நீங்களே தெளிவுபடுத்திக் கொள்ள உங்களுக்கு ஒரு வாய்ப்பு கிடைக்கும்.",
+"back": "If you are what you say you are, you will soon have a chance to clear yourself.",
+"score": 85.2
+},
+{
+"en": "If you are what I believe you are, I do not think you will see the light much longer.”",
+"ta": "நீங்கள் தான் நீங்கள் என்று நான் நம்பினால், நீங்கள் ஒளியை அதிக நேரம் பார்ப்பீர்கள் என்று நான் நினைக்கவில்லை \"என்று கூறினார்.",
+"back": "If I believe you are you, I don't think you will see the light for long. \"",
+"score": 61.3
+}
+],
+[
+{
+"en": "He rang a bell, and a third servant appeared from the veranda.",
+"ta": "அவர் ஒரு மணியை அடித்தார், மூன்றாவது வேலைக்காரன் வராண்டாவிலிருந்து தோன்றினார்.",
+"back": "He rang a bell and a third servant appeared from the verandah.",
+"score": 90.9
+}
+],
+[
+{
+"en": "“I want the Lanchester in five minutes,” he said.",
+"ta": "\"எனக்கு ஐந்து நிமிடங்களில் லான்செஸ்டர் வேண்டும்\", என்று அவர் கூறினார்.",
+"back": "\"I want the Lanchester in five minutes,\" he said.",
+"score": 88.1
+},
+{
+"en": "“There will be three to luncheon.”",
+"ta": "\"மதிய உணவுக்கு மூன்று பேர் இருப்பார்கள்\".",
+"back": "There will be three people at lunch.",
+"score": 62.2
+}
+],
+[
+{
+"en": "Then he looked steadily at me, and that was the hardest ordeal of all.",
+"ta": "பின்னர் அவர் என்னை சீராகப் பார்த்தார், அது அனைத்திலும் கடினமான சோதனையாக இருந்தது.",
+"back": "Then he looked at me steadily, and it was the hardest test of all.",
+"score": 63.1
+}
+],
+[
+{
+"en": "There was something weird and devilish in those eyes, cold, malignant, unearthly, and most hellishly clever.",
+"ta": "அந்த கண்களில் விசித்திரமான மற்றும் பிசாசு ஏதோ இருந்தது, குளிர், வீரியம் மிக்க, பூமிக்குரிய மற்றும் மிகவும் நரகமான புத்திசாலி.",
+"back": "There was something strange and devilish in those eyes, cold, malignant, earthy and very hellishly intelligent.",
+"score": 68.9
+},
+{
+"en": "They fascinated me like the bright eyes of a snake.",
+"ta": "அவை பாம்பின் பிரகாசமான கண்களைப் போல என்னை கவர்ந்தன.",
+"back": "They fascinated me like the bright eyes of a snake.",
+"score": 100.0
+},
+{
+"en": "I had a strong impulse to throw myself on his mercy and offer to join his side, and if you consider the way I felt about the whole thing you will see that that impulse must have been purely physical, the weakness of a brain mesmerized and mastered by a stronger spirit.",
+"ta": "அவரது கருணையில் என்னை ஈடுபடுத்தி, அவரது பக்கத்தில் சேர எனக்கு ஒரு வலுவான உந்துதல் இருந்தது, மேலும் முழு விஷயத்தையும் பற்றி நான் உணர்ந்த விதத்தை நீங்கள் கருத்தில் கொண்டால், அந்த உந்துதல் முற்றிலும் உடல் ரீதியாக இருந்திருக்க வேண்டும், மூளையின் பலவீனம் மயக்கமடைந்து ஒரு வலுவான ஆவியால் தேர்ச்சி பெற்றிருக்க வேண்டும் என்பதை நீங்கள் காண்பீர்கள்.",
+"back": "I had a strong urge to join his side, putting myself at his mercy, and if you consider the way I felt about the whole thing, you will see that the urge must have been purely physical, the weakness of the brain must have been unconscious and mastered by a strong spirit.",
+"score": 72.3
+},
+{
+"en": "But I managed to stick it out and even to grin.",
+"ta": "ஆனால் நான் அதைக் கட்டுப்படுத்தவும், சிரிக்கவும் கூட முடிந்தது.",
+"back": "But I could control it and even laugh.",
+"score": 28.6,
+"retried": true
+}
+],
+[
+{
+"en": "“You’ll know me next time, guv’nor,” I said.",
+"ta": "\"அடுத்த முறை நீங்கள் என்னைத் தெரிந்துகொள்வீர்கள், கவர்னர்\", என்று நான் சொன்னேன்.",
+"back": "\"Next time you'll know me, Governor,\" I said.",
+"score": 46.1
+}
+],
+[
+{
+"en": "“Karl,” he spoke in German to one of the men in the doorway, “you will put this fellow in the storeroom till I return, and you will be answerable to me for his keeping.”",
+"ta": "\"கார்ல்\", அவர் வாசலில் இருந்த ஒருவரிடம் ஜெர்மன் மொழியில் பேசினார், \"நான் திரும்பி வரும் வரை நீங்கள் இந்த நபரை ஸ்டோர் ரூமில் வைப்பீர்கள், மேலும் அவர் வைத்திருப்பதற்காக நீங்கள் எனக்கு பதிலளிப்பீர்கள்\".",
+"back": "\"Karl,\" he spoke in German to the man at the door, \"you will keep this man in the storeroom until I come back, and you will answer me for his retention.\"",
+"score": 51.3
+}
+],
+[
+{
+"en": "I was marched out of the room with a pistol at each ear.",
+"ta": "ஒவ்வொரு காதிலும் ஒரு கைத்துப்பாக்கியுடன் நான் அறையை விட்டு வெளியேற்றப்பட்டேன்.",
+"back": "I was escorted out of the room with a handgun in each ear.",
+"score": 59.5
+}
+],
+[
+{
+"en": "The storeroom was a damp chamber in what had been the old farmhouse.",
+"ta": "பழைய பண்ணை வீட்டில் இருந்த சேமிப்பு அறை ஒரு ஈரமான அறையாக இருந்தது.",
+"back": "The storeroom in the old farmhouse was a wet room.",
+"score": 51.1
+},
+{
+"en": "There was no carpet on the uneven floor, and nothing to sit down on but a school form.",
+"ta": "சீரற்ற தரையில் தரைவிரிப்பு இல்லை, ஒரு பள்ளி வடிவத்தைத் தவிர உட்கார எதுவும் இல்லை.",
+"back": "There is no carpet on the uneven floor, and there is nothing to sit on except a school form.",
+"score": 73.1
+},
+{
+"en": "It was black as pitch, for the windows were heavily shuttered.",
+"ta": "ஜன்னல்கள் பெரிதும் மூடப்பட்டிருந்ததால் அது சுருதி போல கருப்பு நிறத்தில் இருந்தது.",
+"back": "The windows were heavily covered and it was pitch black.",
+"score": 56.9
+},
+{
+"en": "I made out by groping that the walls were lined with boxes and barrels and sacks of some heavy stuff.",
+"ta": "சுவர்களில் பெட்டிகள், பீப்பாய்கள் மற்றும் சில கனமான பொருட்களின் சாக்குகள் வரிசையாக இருந்தன என்பதை நான் தொட்டுப் பார்த்தேன்.",
+"back": "I touched the walls and saw that they were lined with boxes, barrels, and some heavy sacks of goods.",
+"score": 59.8,
+"retried": true
+},
+{
+"en": "The whole place smelt of mould and disuse.",
+"ta": "அந்த இடம் முழுவதுமே அச்சு மற்றும் பயன்படுத்தப்படாத துர்நாற்றம் வீசியது.",
+"back": "The whole place was stinking of mould and unused.",
+"score": 58.6
+},
+{
+"en": "My gaolers turned the key in the door, and I could hear them shifting their feet as they stood on guard outside.",
+"ta": "என் காவலர்கள் கதவின் சாவியைத் திருப்பினர், அவர்கள் வெளியே காவலில் நிற்கும்போது அவர்கள் கால்களை நகர்த்துவதை என்னால் கேட்க முடிந்தது.",
+"back": "My guards turned the key to the door and I could hear them moving their feet as they stood guard outside.",
+"score": 71.2
+}
+],
+[
+{
+"en": "I sat down in that chilly darkness in a very miserable frame of mind.",
+"ta": "நான் அந்த குளிர்ந்த இருளில் மிகவும் துயரமான மனநிலையில் அமர்ந்தேன்.",
+"back": "I sat in that cold darkness in a very sad mood.",
+"score": 40.5,
+"retried": true
+},
+{
+"en": "The old boy had gone off in a motor to collect the two ruffians who had interviewed me yesterday.",
+"ta": "நேற்று என்னை நேர்காணல் செய்த இரண்டு ரஃபியன்களை சேகரிக்க அந்த முதியவர் ஒரு மோட்டாரில் புறப்பட்டார்.",
+"back": "The old man set out in a motorcade to collect the two ruffians who had interviewed me yesterday.",
+"score": 77.6
+},
+{
+"en": "Now, they had seen me as the roadman, and they would remember me, for I was in the same rig.",
+"ta": "இப்போது, அவர்கள் என்னை ரோட்மேனாகப் பார்த்தார்கள், நான் அதே ரிக்கில் இருந்ததால் அவர்கள் என்னை நினைவில் வைத்திருப்பார்கள்.",
+"back": "Now, they saw me as Rodman and they will remember me because I was on the same rig.",
+"score": 49.9
+},
+{
+"en": "What was a roadman doing twenty miles from his beat, pursued by the police?",
+"ta": "காவல்துறையினரால் பின்தொடரப்பட்ட ஒரு ரோட்மேன் தனது துடிப்பிலிருந்து இருபது மைல் தொலைவில் என்ன செய்து கொண்டிருந்தார்?",
+"back": "What was a Rodman doing twenty miles away from his beat, being pursued by the police?",
+"score": 80.5
+},
+{
+"en": "A question or two would put them on the track.",
+"ta": "ஒன்று அல்லது இரண்டு கேள்விகள் அவர்களை பாதையில் நிறுத்தும்.",
+"back": "One or two questions will set them on their way.",
+"score": 46.5
+},
+{
+"en": "Probably they had seen Mr. Turnbull, probably Marmie too; most likely they could link me up with Sir Harry, and then the whole thing would be crystal clear.",
+"ta": "அநேகமாக அவர்கள் திரு. டர்ன்புலைப் பார்த்திருக்கலாம், அநேகமாக மர்மியையும் பார்த்திருக்கலாம்; அநேகமாக அவர்கள் என்னை சர் ஹாரியுடன் இணைத்திருக்கலாம், பின்னர் முழு விஷயமும் தெளிவானதாக இருக்கும்.",
+"back": "Probably they have seen Mr. Turnbull, probably Marmi; probably they have connected me with Sir Harry, and then the whole thing will be clear.",
+"score": 64.8
+},
+{
+"en": "What chance had I in this moorland house with three desperadoes and their armed servants?",
+"ta": "மூன்று விரக்தியான வீரர்களும் அவர்களது ஆயுதமேந்திய ஊழியர்களும் இருந்த இந்த சதுப்பு நில வீட்டில் எனக்கு என்ன வாய்ப்பு இருந்தது?",
+"back": "What chance did I have in this swampy house of three desperate soldiers and their armed servants?",
+"score": 63.0
+}
+],
+[
+{
+"en": "I began to think wistfully of the police, now plodding over the hills after my wraith.",
+"ta": "நான் காவல்துறையைப் பற்றி புத்திசாலித்தனமாக சிந்திக்க ஆரம்பித்தேன், இப்போது நான் மூடப்பட்ட பிறகு மலைகளின் மீது மிதக்கிறேன்.",
+"back": "I started thinking about the police in a smart way and now I am floating on the hills after being shut down.",
+"score": 39.0
+},
+{
+"en": "They at any rate were fellow-countrymen and honest men, and their tender mercies would be kinder than these ghoulish aliens.",
+"ta": "அவர்கள் எப்படியிருந்தாலும் சக நாட்டு மக்களாகவும் நேர்மையான மனிதர்களாகவும் இருந்தனர், மேலும் அவர்களின் மென்மையான இரக்கம் இந்த கொடூரமான வேற்றுகிரகவாசிகளை விட கனிவானதாக இருக்கும்.",
+"back": "They were anyway fellow countrymen and honest men, and their gentle kindness would be kinder than that of these cruel aliens.",
+"score": 62.7
+},
+{
+"en": "But they wouldn’t have listened to me.",
+"ta": "ஆனால் அவர்கள் என் பேச்சைக் கேட்கவில்லை.",
+"back": "But they didn't listen to me.",
+"score": 39.4
+},
+{
+"en": "That old devil with the eyelids had not taken long to get rid of them.",
+"ta": "கண் இமைகளைக் கொண்ட அந்த வயதான பிசாசு அவற்றிலிருந்து விடுபட அதிக நேரம் எடுக்கவில்லை.",
+"back": "It didn't take long for the old devil with the eyelids to get rid of them.",
+"score": 68.3
+},
+{
+"en": "I thought he probably had some kind of graft with the constabulary.",
+"ta": "அவர் கான்ஸ்டபிளரியுடன் ஏதோ ஒரு கிராஃப்ட் வைத்திருக்கலாம் என்று நினைத்தேன்.",
+"back": "I thought he might have some graft with the constabulary.",
+"score": 62.0
+},
+{
+"en": "Most likely he had letters from Cabinet ministers saying he was to be given every facility for plotting against Britain.",
+"ta": "பிரிட்டனுக்கு எதிராக சதித்திட்டம் தீட்டுவதற்கான அனைத்து வசதிகளும் அவருக்கு வழங்கப்பட வேண்டும் என்று அமைச்சரவை அமைச்சர்களிடமிருந்து கடிதங்கள் அவரிடம் இருந்திருக்கலாம்.",
+"back": "He may have had letters from cabinet ministers telling him that he should be given all the facilities to plot against Britain.",
+"score": 55.3
+},
+{
+"en": "That’s the sort of owlish way we run our politics in the Old Country.",
+"ta": "பழைய நாட்டில் நமது அரசியலை நாம் நடத்தும் மோசமான வழி இதுதான்.",
+"back": "This is the worst way we conduct our politics in the old country.",
+"score": 47.9,
+"retried": true
+}
+],
+[
+{
+"en": "The three would be back for lunch, so I hadn’t more than a couple of hours to wait.",
+"ta": "மூவரும் மதிய உணவிற்கு திரும்பி வருவார்கள், எனவே நான் காத்திருக்க இரண்டு மணி நேரத்திற்கு மேல் இல்லை.",
+"back": "The three of them would come back for lunch, so I had no more than two hours to wait.",
+"score": 67.4
+},
+{
+"en": "It was simply waiting on destruction, for I could see no way out of this mess.",
+"ta": "அது வெறுமனே அழிவுக்காகக் காத்திருந்தது, ஏனென்றால் இந்த குழப்பத்திலிருந்து வெளியேற எந்த வழியும் எனக்கு தெரியவில்லை.",
+"back": "It was simply waiting for destruction, for I knew of no way out of this mess.",
+"score": 76.3
+},
+{
+"en": "I wished that I had Scudder’s courage, for I am free to confess I didn’t feel any great fortitude.",
+"ta": "ஸ்கட்டரின் தைரியம் எனக்கு இருந்திருக்க வேண்டும் என்று நான் விரும்பினேன், ஏனென்றால் நான் எந்த பெரிய தைரியத்தையும் உணரவில்லை என்பதை ஒப்புக்கொள்ள நான் சுதந்திரமாக இருக்கிறேன்.",
+"back": "I wished I had the guts of Scudder, because I'm free to admit that I didn't feel any great courage.",
+"score": 49.0,
+"retried": true
+},
+{
+"en": "The only thing that kept me going was that I was pretty furious.",
+"ta": "என்னைத் தொடர்ந்து இயங்க வைத்த ஒரே விஷயம் என்னவென்றால், நான் மிகவும் கோபமாக இருந்தேன்.",
+"back": "The only thing that kept me going was that I was so angry.",
+"score": 75.1
+},
+{
+"en": "It made me boil with rage to think of those three spies getting the pull on me like this.",
+"ta": "அந்த மூன்று உளவாளிகளும் என்னை இப்படி இழுத்துச் செல்வதை நினைத்தால் எனக்கு கோபம் வந்தது.",
+"back": "I was angry at the thought of the three spies dragging me down like this.",
+"score": 35.6
+},
+{
+"en": "I hoped that at any rate I might be able to twist one of their necks before they downed me.",
+"ta": "அவர்கள் என்னை வீழ்த்துவதற்கு முன்பு அவர்களின் கழுத்தில் ஒன்றை எப்படியும் திருப்ப முடியும் என்று நான் நம்பினேன்.",
+"back": "I was hoping I could somehow twist one of their necks before they let me down.",
+"score": 49.7
+}
+],
+[
+{
+"en": "The more I thought of it the angrier I grew, and I had to get up and move about the room.",
+"ta": "நான் அதைப் பற்றி மேலும் யோசித்தபோது எனக்கு கோபம் அதிகரித்தது, நான் எழுந்து அறையைச் சுற்றிச் செல்ல வேண்டியிருந்தது.",
+"back": "As I thought more about it I got angry and had to get up and walk around the room.",
+"score": 46.8
+},
+{
+"en": "I tried the shutters, but they were the kind that lock with a key, and I couldn’t move them.",
+"ta": "நான் ஷட்டர்களை முயற்சித்தேன், ஆனால் அவை ஒரு சாவியால் பூட்டப்பட்டவை, என்னால் அவற்றை நகர்த்த முடியவில்லை.",
+"back": "I tried the shutters, but they were locked with a key and I couldn't move them.",
+"score": 70.2
+},
+{
+"en": "From the outside came the faint clucking of hens in the warm sun.",
+"ta": "வெளியில் இருந்து சூடான வெயிலில் கோழிகளின் மங்கலான பிடிப்பு வந்தது.",
+"back": "From outside came the dim capture of the chickens in the hot sun.",
+"score": 46.8
+},
+{
+"en": "Then I groped among the sacks and boxes.",
+"ta": "பின்னர் நான் சாக்குகள் மற்றும் பெட்டிகளுக்கு இடையில் தொட்டேன்.",
+"back": "Then I tapped between the sacks and boxes.",
+"score": 58.6
+},
+{
+"en": "I couldn’t open the latter, and the sacks seemed to be full of things like dog-biscuits that smelt of cinnamon.",
+"ta": "என்னால் பிந்தையதைத் திறக்க முடியவில்லை, மேலும் சாக்குகளில் இலவங்கப்பட்டை வாசனை கொண்ட நாய்-பிஸ்கட்டுகள் போன்ற பொருட்கள் நிரம்பியதாகத் தோன்றியது.",
+"back": "I couldn't open the latter, and the sacks seemed to be full of stuff like dog-biscuits with a cinnamon scent.",
+"score": 73.5
+},
+{
+"en": "But, as I circumnavigated the room, I found a handle in the wall which seemed worth investigating.",
+"ta": "ஆனால், நான் அறையைச் சுற்றி வந்தபோது, சுவரில் ஒரு கைப்பிடியைக் கண்டேன், அது ஆராய்வதற்கு மதிப்புள்ளதாகத் தோன்றியது.",
+"back": "But, as I walked around the room, I saw a handle on the wall that seemed worth exploring.",
+"score": 46.3,
+"retried": true
+}
+],
+[
+{
+"en": "It was the door of a wall cupboard⁠—what they call a “press” in Scotland⁠—and it was locked.",
+"ta": "அது ஒரு சுவர் அலமாரியின் கதவாக இருந்தது-ஸ்காட்லாந்தில் அவர்கள் \"பத்திரிகை\" என்று அழைக்கிறார்கள்-அது பூட்டப்பட்டது.",
+"back": "It was a wall shelf door - what they call a \"press\" in Scotland - that was locked.",
+"score": 51.2
+},
+{
+"en": "I shook it, and it seemed rather flimsy.",
+"ta": "நான் அதை அசைத்தேன், அது மிகவும் பலவீனமாகத் தோன்றியது.",
+"back": "I shook it, and it seemed very weak.",
+"score": 61.9
+},
+{
+"en": "For want of something better to do I put out my strength on that door, getting some purchase on the handle by looping my braces round it.",
+"ta": "ஏதாவது சிறப்பாக செய்ய வேண்டும் என்ற விருப்பத்திற்காக, நான் அந்த கதவின் மீது என் பலத்தை செலுத்தி, கைப்பிடியை சுற்றி என் பிரேஸ்களை சுழற்றுவதன் மூலம் சில வாங்குதல்களைப் பெறுகிறேன்.",
+"back": "For the desire to do something better, I put my strength on that door and get some buys by spinning my braces around the handle.",
+"score": 56.1
+},
+{
+"en": "Presently the thing gave with a crash which I thought would bring in my warders to inquire.",
+"ta": "தற்போது அந்த விஷயம் ஒரு விபத்துடன் கொடுக்கப்பட்டது, இது எனது காவலர்களை விசாரிக்க கொண்டு வரும் என்று நினைத்தேன்.",
+"back": "Presently the matter was given with an accident, which I thought would bring my guards to investigate.",
+"score": 54.9
+},
+{
+"en": "I waited for a bit, and then started to explore the cupboard shelves.",
+"ta": "நான் சிறிது நேரம் காத்திருந்து, பின்னர் அலமாரி அலமாரிகளை ஆராய ஆரம்பித்தேன்.",
+"back": "I waited for a while and then started exploring the wardrobe shelves.",
+"score": 57.4
+}
+],
+[
+{
+"en": "There was a multitude of queer things there.",
+"ta": "அங்கு ஏராளமான விசித்திரமான விஷயங்கள் இருந்தன.",
+"back": "There were a lot of strange things.",
+"score": 50.6
+},
+{
+"en": "I found an odd vesta or two in my trouser pockets and struck a light.",
+"ta": "நான் என் ட்ரவுசர் பாக்கெட்டில் ஒரு ஒற்றைப்படை வெஸ்டா அல்லது இரண்டைக் கண்டுபிடித்து ஒரு ஒளியைத் தட்டினேன்.",
+"back": "I found an odd Vesta or two in my trouser pocket and knocked out a light.",
+"score": 71.8
+},
+{
+"en": "It was out in a second, but it showed me one thing.",
+"ta": "இது ஒரு நொடியில் வெளிவந்தது, ஆனால் அது எனக்கு ஒரு விஷயத்தைக் காட்டியது.",
+"back": "It came out in a second, but it showed me one thing.",
+"score": 87.8
+},
+{
+"en": "There was a little stock of electric torches on one shelf.",
+"ta": "ஒரு அலமாரியில் மின்சார டார்ச்ச்களின் சிறிய இருப்பு இருந்தது.",
+"back": "There was a small stock of electric torches in a cupboard.",
+"score": 59.7,
+"retried": true
+},
+{
+"en": "I picked up one, and found it was in working order.",
+"ta": "நான் ஒன்றை எடுத்தேன், அது வேலை செய்யும் வரிசையில் இருப்பதைக் கண்டேன்.",
+"back": "I picked one up and found it to be in working order.",
+"score": 66.9
+}
+],
+[
+{
+"en": "With the torch to help me I investigated further.",
+"ta": "எனக்கு உதவ தீபத்துடன் நான் மேலும் ஆராய்ந்தேன்.",
+"back": "I explored further with the torch to help me.",
+"score": 62.0
+},
+{
+"en": "There were bottles and cases of queer-smelling stuffs, chemicals no doubt for experiments, and there were coils of fine copper wire and yanks and yanks of thin oiled silk.",
+"ta": "அங்கு பாட்டில்கள் மற்றும் விசித்திரமான வாசனை பொருட்கள் இருந்தன, சோதனைகளுக்கு இரசாயனங்கள் சந்தேகத்திற்கு இடமின்றி இருந்தன, மேலும் சிறந்த செம்பு கம்பியின் சுருள்கள் மற்றும் மெல்லிய எண்ணெய் பட்டு யாங்க்ஸ் மற்றும் யாங்க்ஸ் இருந்தன.",
+"back": "There were bottles and strange perfumes, chemicals for experiments no doubt, and coils of fine copper wire and thin oil silk yanks and yanks.",
+"score": 65.1
+},
+{
+"en": "There was a box of detonators, and a lot of cord for fuses.",
+"ta": "அங்கு டெட்டனேட்டர்களின் ஒரு பெட்டி இருந்தது, மேலும் உருகிகளுக்கான தண்டு நிறைய இருந்தது.",
+"back": "There was a box of detonators, and a lot of cord for fuses.",
+"score": 100.0
+},
+{
+"en": "Then away at the back of the shelf I found a stout brown cardboard box, and inside it a wooden case.",
+"ta": "பின்னர் அலமாரியின் பின்புறத்தில் ஒரு தடிமனான பழுப்பு நிற அட்டைப் பெட்டியைக் கண்டேன், அதற்குள் ஒரு மரப் பெட்டி இருந்தது.",
+"back": "Then I saw a thick brown cardboard box at the back of the cupboard, with a wooden box inside.",
+"score": 51.1
+},
+{
+"en": "I managed to wrench it open, and within lay half a dozen little grey bricks, each a couple of inches square.",
+"ta": "நான் அதைத் திறந்து இழுக்க முடிந்தது, உள்ளே அரை டஜன் சிறிய சாம்பல் நிற செங்கற்கள் இருந்தன, ஒவ்வொன்றும் இரண்டு அங்குல சதுரம்.",
+"back": "I managed to pull it open and inside were half a dozen small grey bricks, each about two inches square.",
+"score": 56.1
+}
+],
+[
+{
+"en": "I took up one, and found that it crumbled easily in my hand.",
+"ta": "நான் ஒன்றை எடுத்தேன், அது என் கையில் எளிதில் நொறுங்குவதைக் கண்டேன்.",
+"back": "I picked one up and found it crumbling easily in my hand.",
+"score": 56.7
+},
+{
+"en": "Then I smelt it and put my tongue to it.",
+"ta": "பின்னர் நான் அதை வாசனை செய்து என் நாக்கை அதில் வைத்தேன்.",
+"back": "Then I smelled it and put my tongue in it.",
+"score": 72.0
+},
+{
+"en": "After that I sat down to think.",
+"ta": "அதன் பிறகு நான் சிந்திக்க அமர்ந்தேன்.",
+"back": "And then I sat down to think.",
+"score": 64.3,
+"retried": true
+},
+{
+"en": "I hadn’t been a mining engineer for nothing, and I knew lentonite when I saw it.",
+"ta": "நான் எதற்கும் சுரங்கப் பொறியாளராக இருக்கவில்லை, நான் அதைப் பார்த்தபோது லென்டோனைட்டை அறிந்தேன்.",
+"back": "I wasn't a miner for anything, and I knew Lentonite when I saw it.",
+"score": 55.1
+}
+],
+[
+{
+"en": "With one of these bricks I could blow the house to smithereens.",
+"ta": "இந்த செங்கற்களில் ஒன்றைக் கொண்டு நான் வீட்டை அடித்து நொறுக்க முடியும்.",
+"back": "I could smash the house with one of these bricks.",
+"score": 56.5
+},
+{
+"en": "I had used the stuff in Rhodesia and knew its power.",
+"ta": "நான் ரொடீசியாவில் பொருட்களைப் பயன்படுத்தினேன், அதன் சக்தியை அறிந்தேன்.",
+"back": "I used the stuff in Rhodesia and knew its power.",
+"score": 91.6
+},
+{
+"en": "But the trouble was that my knowledge wasn’t exact.",
+"ta": "ஆனால் சிக்கல் என்னவென்றால், எனது அறிவு துல்லியமாக இல்லை.",
+"back": "But the problem is that my knowledge is not accurate.",
+"score": 50.1
+},
+{
+"en": "I had forgotten the proper charge and the right way of preparing it, and I wasn’t sure about the timing.",
+"ta": "சரியான கட்டணம் மற்றும் அதை தயாரிப்பதற்கான சரியான வழியை நான் மறந்துவிட்டேன், நேரம் பற்றி எனக்கு உறுதியாக தெரியவில்லை.",
+"back": "I forgot the exact payment and the exact way to prepare it, and I'm not sure about the timing.",
+"score": 48.0
+},
+{
+"en": "I had only a vague notion, too, as to its power, for though I had used it I had not handled it with my own fingers.",
+"ta": "அதன் சக்தியைப் பற்றி எனக்கு ஒரு தெளிவற்ற கருத்து மட்டுமே இருந்தது, ஏனென்றால் நான் அதைப் பயன்படுத்தியிருந்தாலும் அதை என் சொந்த விரல்களால் கையாளவில்லை.",
+"back": "I had only a vague conception of its power, for though I used it, I did not handle it with my own fingers.",
+"score": 67.5
+}
+],
+[
+{
+"en": "But it was a chance, the only possible chance.",
+"ta": "ஆனால் அது ஒரு வாய்ப்பாக இருந்தது, ஒரே சாத்தியமான வாய்ப்பு.",
+"back": "But it was an opportunity, the only possible opportunity.",
+"score": 54.4,
+"retried": true
+},
+{
+"en": "It was a mighty risk, but against it was an absolute black certainty.",
+"ta": "இது ஒரு பெரிய ஆபத்தாக இருந்தது, ஆனால் அதற்கு எதிராக ஒரு முழுமையான கருப்பு உறுதி இருந்தது.",
+"back": "It was a great danger, but there was an absolute black determination against it.",
+"score": 52.6
+},
+{
+"en": "If I used it the odds were, as I reckoned, about five to one in favour of my blowing myself into the treetops; but if I didn’t I should very likely be occupying a six-foot hole in the garden by the evening.",
+"ta": "நான் அதைப் பயன்படுத்தினால், முரண்பாடுகள், நான் கணக்கிடுவது போல், மரங்களின் உச்சிகளில் என்னை வீசுவதற்கு ஆதரவாக ஐந்து முதல் ஒன்று வரை இருந்தன; ஆனால் நான் அவ்வாறு செய்யாவிட்டால், மாலைக்குள் தோட்டத்தில் ஆறு அடி துளை ஒன்றை நான் ஆக்கிரமித்திருக்க வேண்டும்.",
+"back": "If I used it, the odds, as I reckon, were five to one in favour of throwing me over the tops of the trees; but if I did not, I should have occupied a six-foot hole in the garden by evening.",
+"score": 61.1
+},
+{
+"en": "That was the way I had to look at it.",
+"ta": "அப்படித்தான் நான் அதைப் பார்க்க வேண்டியிருந்தது.",
+"back": "That's how I had to see it.",
+"score": 27.6
+},
+{
+"en": "The prospect was pretty dark either way, but anyhow there was a chance, both for myself and for my country.",
+"ta": "எதிர்பார்ப்பு எந்த வகையிலும் மிகவும் இருண்டதாக இருந்தது, ஆனால் எப்படியிருந்தாலும் எனக்கும் எனது நாட்டிற்கும் ஒரு வாய்ப்பு இருந்தது.",
+"back": "The prospect was very bleak either way, but there was a chance for me and my country anyway.",
+"score": 57.2
+}
+],
+[
+{
+"en": "The remembrance of little Scudder decided me.",
+"ta": "சிறிய ஸ்கட்டரின் நினைவாற்றல் என்னை முடிவு செய்தது.",
+"back": "The memory of the little squatter decided me.",
+"score": 45.1,
+"retried": true
+},
+{
+"en": "It was about the beastliest moment of my life, for I’m no good at these cold-blooded resolutions.",
+"ta": "இது என் வாழ்க்கையின் மிருகத்தனமான தருணத்தைப் பற்றியது, ஏனென்றால் இந்த இரத்தம் தோய்ந்த தீர்மானங்களில் நான் நல்லவன் அல்ல.",
+"back": "It's about the brutal moment in my life because I wasn't good at these bloody resolutions.",
+"score": 50.0
+},
+{
+"en": "Still I managed to rake up the pluck to set my teeth and choke back the horrid doubts that flooded in on me.",
+"ta": "இருப்பினும், என் பற்களை அமைக்கவும், என் மீது வெள்ளம் புகுந்த பயங்கரமான சந்தேகங்களைத் தடுக்கவும் என்னால் பிளவுபடுத்த முடிந்தது.",
+"back": "However, I was able to split to set my teeth and prevent the terrible doubts that flooded over me.",
+"score": 41.2
+},
+{
+"en": "I simply shut off my mind and pretended I was doing an experiment as simple as Guy Fawkes fireworks.",
+"ta": "நான் வெறுமனே என் மனதை மூடிவிட்டு, கை ஃபாக்ஸ் பட்டாசுகளைப் போல எளிமையான ஒரு பரிசோதனையைச் செய்கிறேன் என்று பாசாங்கு செய்தேன்.",
+"back": "I simply closed my mind and pretended to be doing an experiment as simple as Guy Fawkes fireworks.",
+"score": 80.8
+}
+],
+[
+{
+"en": "I got a detonator, and fixed it to a couple of feet of fuse.",
+"ta": "நான் ஒரு டெட்டனேட்டரைப் பெற்று, அதை ஓரிரு அடி உருகியில் சரி செய்தேன்.",
+"back": "I got a detonator and fixed it to a couple feet of the fuse.",
+"score": 75.9
+},
+{
+"en": "Then I took a quarter of a lentonite brick, and buried it near the door below one of the sacks in a crack of the floor, fixing the detonator in it.",
+"ta": "பின்னர் நான் ஒரு லென்டோனைட் செங்கலில் கால் பகுதியை எடுத்து, சாக்குகளில் ஒன்றுக்குக் கீழே உள்ள கதவின் அருகே தரையில் ஒரு விரிசலில் புதைத்தேன், அதில் டெட்டனேட்டரை சரிசெய்தேன்.",
+"back": "Then I took a quarter of a Lentonite brick and buried it in a crack in the ground near the door below one of the sacks, in which I fixed the detonator.",
+"score": 71.1
+},
+{
+"en": "For all I knew half those boxes might be dynamite.",
+"ta": "அந்த பெட்டிகளில் பாதி டைனமைட்டாக இருக்கலாம் என்று எனக்குத் தெரியும்.",
+"back": "I know that half of those boxes could be dynamite.",
+"score": 52.5
+},
+{
+"en": "If the cupboard held such deadly explosives, why not the boxes?",
+"ta": "அத்தகைய கொடிய வெடிபொருட்களை அலமாரியில் வைத்திருந்தால், பெட்டிகள் ஏன் இருக்கக் கூடாது?",
+"back": "If such deadly explosives are kept in the cupboard, why not the boxes?",
+"score": 77.7
+},
+{
+"en": "In that case there would be a glorious skyward journey for me and the German servants and about an acre of surrounding country.",
+"ta": "அப்படியானால், எனக்கும் ஜெர்மன் ஊழியர்களுக்கும், அதைச் சுற்றியுள்ள சுமார் ஒரு ஏக்கர் நாட்டிற்கும் ஒரு புகழ்பெற்ற வான்வழி பயணம் இருக்கும்.",
+"back": "If so, it would be a glorious air trip for me and the German staff, and for about an acre of country around it.",
+"score": 51.6
+},
+{
+"en": "There was also the risk that the detonation might set off the other bricks in the cupboard, for I had forgotten most that I knew about lentonite.",
+"ta": "வெடிப்பு அலமாரியில் உள்ள மற்ற செங்கற்களைத் தூண்டும் அபாயமும் இருந்தது, ஏனென்றால் லென்டோனைட்டைப் பற்றி எனக்குத் தெரிந்த பெரும்பாலானவற்றை நான் மறந்துவிட்டேன்.",
+"back": "There was also the danger of the explosion igniting other bricks in the cupboard, because I had forgotten most of what I knew about Lentonite.",
+"score": 63.4
+},
+{
+"en": "But it didn’t do to begin thinking about the possibilities.",
+"ta": "ஆனால் அது சாத்தியங்களைப் பற்றி சிந்திக்கத் தொடங்கவில்லை.",
+"back": "But it didn't start with thinking about the possibilities.",
+"score": 72.4
+},
+{
+"en": "The odds were horrible, but I had to take them.",
+"ta": "முரண்பாடுகள் பயங்கரமாக இருந்தன, ஆனால் நான் அவற்றை எடுக்க வேண்டியிருந்தது.",
+"back": "The odds were terrible, but I had to take them.",
+"score": 87.1
+}
+],
+[
+{
+"en": "I ensconced myself just below the sill of the window, and lit the fuse.",
+"ta": "நான் ஜன்னலின் சன்னலுக்குக் கீழே என்னை நானே இணைத்துக் கொண்டேன், மேலும் உருகியை ஏற்றினேன்.",
+"back": "I attached myself to the bottom of the window sill and lit the fuse.",
+"score": 52.7
+},
+{
+"en": "Then I waited for a moment or two.",
+"ta": "பின்னர் ஒன்று அல்லது இரண்டு நிமிடங்கள் காத்திருந்தேன்.",
+"back": "Then I waited a minute or two.",
+"score": 53.3,
+"retried": true
+},
+{
+"en": "There was dead silence⁠—only a shuffle of heavy boots in the passage, and the peaceful cluck of hens from the warm out-of-doors.",
+"ta": "பாதையில் கனமான பூட்ஸ்களின் கலவை மட்டுமே இருந்தது, மற்றும் சூடான வெளிப்புற கதவுகளிலிருந்து கோழிகளின் அமைதியான பிடி.",
+"back": "There was only a mix of heavy boots on the track, and the silent grasping of chickens from the hot exterior doors.",
+"score": 40.5,
+"retried": true
+},
+{
+"en": "I commended my soul to my Maker, and wondered where I would be in five seconds⁠ ⁠…",
+"ta": "நான் என் ஆன்மாவை என் படைப்பாளரிடம் பாராட்டினேன், ஐந்து வினாடிகளில் நான் எங்கே இருப்பேன் என்று யோசித்தேன்...",
+"back": "I commended my soul to my Creator, and in five seconds I wondered where I would be...",
+"score": 76.7
+}
+],
+[
+{
+"en": "A great wave of heat seemed to surge upwards from the floor, and hang for a blistering instant in the air.",
+"ta": "ஒரு பெரிய வெப்ப அலை தரையில் இருந்து மேல்நோக்கி எழுவது போல் தோன்றியது, மேலும் காற்றில் ஒரு கொப்புளத்திற்காக தொங்கிக்கொண்டிருந்தது.",
+"back": "A huge heat wave seemed to be rising upwards from the ground and was hanging in the air for a blistering time.",
+"score": 54.7
+},
+{
+"en": "Then the wall opposite me flashed into a golden yellow and dissolved with a rending thunder that hammered my brain into a pulp.",
+"ta": "பின்னர் எனக்கு எதிரே இருந்த சுவர் ஒரு தங்க மஞ்சள் நிறத்தில் பிரகாசித்தது மற்றும் ஒரு சுழலும் இடிமுழக்கத்துடன் கரைந்தது, அது என் மூளையை ஒரு கூழ் போல் தாக்கியது.",
+"back": "Then the wall in front of me shone a golden yellow and dissolved with a whirling thunderclap that struck my brain like a pulp.",
+"score": 57.0
+},
+{
+"en": "Something dropped on me, catching the point of my left shoulder.",
+"ta": "ஏதோ ஒன்று என் மீது விழுந்தது, என் இடது தோளின் புள்ளியைப் பிடித்தது.",
+"back": "Something fell on me, grabbing the point of my left shoulder.",
+"score": 68.5
+}
+],
+[
+{
+"en": "And then I think I became unconscious.",
+"ta": "பின்னர் நான் மயக்கமடைந்துவிட்டேன் என்று நினைக்கிறேன்.",
+"back": "And then I think I'm lost.",
+"score": 44.1
+}
+],
+[
+{
+"en": "My stupor can scarcely have lasted beyond a few seconds.",
+"ta": "என் மயக்கம் சில விநாடிகளுக்கு அப்பால் நீடித்திருக்க முடியாது.",
+"back": "My drowsiness could not have lasted beyond a few seconds.",
+"score": 61.9
+},
+{
+"en": "I felt myself being choked by thick yellow fumes, and struggled out of the debris to my feet.",
+"ta": "அடர்த்தியான மஞ்சள் புகைகளால் நான் மூச்சுத்திணறுவதை உணர்ந்தேன், இடிபாடுகளிலிருந்து என் கால்கள் வரை போராடுகிறேன்.",
+"back": "I felt suffocated by the thick yellow fumes, struggling from the rubble to my feet.",
+"score": 49.5,
+"retried": true
+},
+{
+"en": "Somewhere behind me I felt fresh air.",
+"ta": "எனக்கு பின்னால் எங்கோ நான் புதிய காற்றை உணர்ந்தேன்.",
+"back": "Somewhere behind me, I felt a breath of fresh air.",
+"score": 76.3
+},
+{
+"en": "The jambs of the window had fallen, and through the ragged rent the smoke was pouring out to the summer noon.",
+"ta": "ஜன்னலின் ஜம்ப்கள் விழுந்துவிட்டன, மேலும் கரடுமுரடான வாடகை வழியாக கோடை நண்பகல் வரை புகை வெளியேறியது.",
+"back": "The window jambs had fallen, and smoke was billowing through the rickety tenement until the summer afternoon.",
+"score": 54.8
+},
+{
+"en": "I stepped over the broken lintel, and found myself standing in a yard in a dense and acrid fog.",
+"ta": "நான் உடைந்த லிண்டலின் மீது காலடி எடுத்து வைத்தேன், அடர்த்தியான மற்றும் கடுமையான மூடுபனியில் ஒரு முற்றத்தில் நிற்பதைக் கண்டேன்.",
+"back": "I stepped over the broken lintel and found myself standing in a courtyard in a thick and heavy fog.",
+"score": 73.2
+},
+{
+"en": "I felt very sick and ill, but I could move my limbs, and I staggered blindly forward away from the house.",
+"ta": "நான் மிகவும் நோய்வாய்ப்பட்டதாகவும் நோய்வாய்ப்பட்டதாகவும் உணர்ந்தேன், ஆனால் என்னால் என் கைகால்களை நகர்த்த முடிந்தது, மேலும் நான் வீட்டிலிருந்து கண்மூடித்தனமாக முன்னேறிச் சென்றேன்.",
+"back": "I felt very sick and sick, but I could move my limbs and I walked blindly forward from the house.",
+"score": 72.1
+}
+],
+[
+{
+"en": "A small mill-lade ran in a wooden aqueduct at the other side of the yard, and into this I fell.",
+"ta": "முற்றத்தின் மறுபுறத்தில் ஒரு மரக் கால்வாயில் ஒரு சிறிய ஆலை ஓடுகிறது, அதில் நான் விழுந்தேன்.",
+"back": "On the other side of the courtyard runs a small mill in a wooden channel, into which I fell.",
+"score": 50.4
+},
+{
+"en": "The cool water revived me, and I had just enough wits left to think of escape.",
+"ta": "குளிர்ந்த நீர் எனக்கு புத்துயிர் அளித்தது, தப்பிக்க நினைப்பதற்கு போதுமான புத்திசாலித்தனம் என்னிடம் இருந்தது.",
+"back": "The cold water revived me, and I had enough sense to think of escape.",
+"score": 67.1
+},
+{
+"en": "I squirmed up the lade among the slippery green slime till I reached the mill-wheel.",
+"ta": "நான் ஆலை சக்கரத்தை அடையும் வரை வழுக்கும் பச்சை சேற்றுக்கு இடையில் மடிப்பை சுழற்றினேன்.",
+"back": "I swiveled the seam between the slippery green mud until I reached the mill wheel.",
+"score": 53.7
+},
+{
+"en": "Then I wriggled through the axle hole into the old mill and tumbled on to a bed of chaff.",
+"ta": "பின்னர் நான் அச்சு துளை வழியாக பழைய ஆலைக்குள் நுழைந்து தண்டு படுக்கையில் விழுந்தேன்.",
+"back": "Then I entered the old mill through the axle hole and fell into the shaft bed.",
+"score": 51.6
+},
+{
+"en": "A nail caught the seat of my trousers, and I left a wisp of heather-mixture behind me.",
+"ta": "ஒரு ஆணி என் கால்சட்டையின் இருக்கையைப் பிடித்தது, நான் எனக்கு பின்னால் ஹீதர்-கலவையின் ஒரு துண்டை விட்டுச் சென்றேன்.",
+"back": "A nail caught the seat of my trousers, and I left a piece of heather-mix behind me.",
+"score": 82.0
+}
+],
+[
+{
+"en": "The mill had been long out of use.",
+"ta": "ஆலை நீண்ட காலமாக பயன்படுத்தப்படாமல் இருந்தது.",
+"back": "The plant had been lying unused for a long time.",
+"score": 38.1,
+"retried": true
+},
+{
+"en": "The ladders were rotten with age, and in the loft the rats had gnawed great holes in the floor.",
+"ta": "ஏணி வயதுக்கு ஏற்ப அழுகியிருந்தது, மேலும் மாடிப்பகுதியில் எலிகள் தரையில் பெரிய துளைகளை கடித்திருந்தன.",
+"back": "The ladder had rotted with age, and the rats in the attic had bitten large holes in the floor.",
+"score": 56.3
+},
+{
+"en": "Nausea shook me, and a wheel in my head kept turning, while my left shoulder and arm seemed to be stricken with the palsy.",
+"ta": "குமட்டல் என்னை உலுக்கியது, என் தலையில் ஒரு சக்கரம் திரும்பிக்கொண்டே இருந்தது, அதே நேரத்தில் என் இடது தோள்பட்டை மற்றும் கை முடக்குவாதத்தால் பாதிக்கப்பட்டதாகத் தோன்றியது.",
+"back": "Nausea shook me, a wheel kept turning in my head, while my left shoulder and arm seemed to be paralyzed.",
+"score": 69.7
+},
+{
+"en": "I looked out of the window and saw a fog still hanging over the house and smoke escaping from an upper window.",
+"ta": "நான் ஜன்னலுக்கு வெளியே பார்த்தபோது, வீட்டின் மீது இன்னும் ஒரு மூடுபனி தொங்கிக்கொண்டிருப்பதைக் கண்டேன், மேல் ஜன்னலிலிருந்து புகை வெளியேறுகிறது.",
+"back": "When I looked out the window, I saw a mist still hanging over the house, and smoke was coming out of the upper window.",
+"score": 66.4
+},
+{
+"en": "Please God I had set the place on fire, for I could hear confused cries coming from the other side.",
+"ta": "தயவுசெய்து கடவுளே, நான் அந்த இடத்திற்கு தீ வைத்தேன், ஏனென்றால் மறுபுறத்தில் இருந்து குழப்பமான அழுகுரல்கள் வருவதைக் கேட்க முடிந்தது.",
+"back": "Please God, I set the place on fire because I could hear the disturbing screams coming from the other side.",
+"score": 67.2
+}
+],
+[
+{
+"en": "But I had no time to linger, since this mill was obviously a bad hiding-place.",
+"ta": "ஆனால் இந்த ஆலை வெளிப்படையாக ஒரு மோசமான மறைவிடமாக இருந்ததால், எனக்கு நீடிக்க நேரம் இல்லை.",
+"back": "But since the plant was obviously a poor hideout, I didn't have time to linger.",
+"score": 48.1,
+"retried": true
+},
+{
+"en": "Anyone looking for me would naturally follow the lade, and I made certain the search would begin as soon as they found that my body was not in the storeroom.",
+"ta": "என்னைத் தேடும் எவரும் இயற்கையாகவே லேடைப் பின்தொடர்வார்கள், மேலும் எனது உடல் ஸ்டோர் ரூமில் இல்லை என்பதைக் கண்டறிந்தவுடன் தேடல் தொடங்கும் என்பதை நான் உறுதி செய்தேன்.",
+"back": "Anyone looking for me would naturally follow the lede, and I made sure that the search would begin as soon as I found out that my body was not in the storeroom.",
+"score": 83.3
+},
+{
+"en": "From another window I saw that on the far side of the mill stood an old stone dovecot.",
+"ta": "மற்றொரு ஜன்னலில் இருந்து, ஆலையின் தொலைதூரத்தில் ஒரு பழைய கல் புறா நிற்பதைக் கண்டேன்.",
+"back": "From another window, I saw an old stone dove standing on the far side of the mill.",
+"score": 71.3
+},
+{
+"en": "If I could get there without leaving tracks I might find a hiding-place, for I argued that my enemies, if they thought I could move, would conclude I had made for open country, and would go seeking me on the moor.",
+"ta": "தடங்களை விட்டு வெளியேறாமல் நான் அங்கு செல்ல முடிந்தால், நான் ஒரு மறைவிடத்தைக் காணலாம், ஏனென்றால் என் எதிரிகள், நான் செல்ல முடியும் என்று நினைத்தால், நான் திறந்த நாட்டிற்காக செய்தேன் என்று முடிவு செய்து, என்னைத் தேடிச் செல்வார்கள் என்று நான் வாதிட்டேன்.",
+"back": "I argued that if I could get there without leaving the tracks, I might find a hiding place, because my enemies, if they thought I could go, would decide that I did it for the open country and go after me.",
+"score": 62.8
+}
+],
+[
+{
+"en": "I crawled down the broken ladder, scattering chaff behind me to cover my footsteps.",
+"ta": "நான் உடைந்த ஏணியில் கீழே ஊர்ந்து சென்றேன், என் அடிச்சுவடுகளை மறைக்க எனக்குப் பின்னால் தண்டு சிதறிக் கொண்டிருந்தது.",
+"back": "I crawled down the broken ladder, the cord scattering behind me to cover my footsteps.",
+"score": 85.0
+},
+{
+"en": "I did the same on the mill floor, and on the threshold where the door hung on broken hinges.",
+"ta": "ஆலைத் தளத்திலும், உடைந்த கீல்களில் கதவு தொங்கவிடப்பட்ட வாசலிலும் அதையே செய்தேன்.",
+"back": "I did the same thing on the mill floor and in the doorway where the door hung on broken hinges.",
+"score": 73.2
+},
+{
+"en": "Peeping out, I saw that between me and the dovecot was a piece of bare cobbled ground, where no footmarks would show.",
+"ta": "வெளியே பாய்ந்தபோது, எனக்கும் புறாக்கும் இடையில் வெற்று செதுக்கப்பட்ட தரையில் ஒரு துண்டு இருப்பதை நான் கண்டேன், அங்கு எந்த கால்தடங்களும் காட்டப்படாது.",
+"back": "On the way out, I saw a piece of plain carved ground between me and the pigeon, where no footprints would be shown.",
+"score": 52.0
+},
+{
+"en": "Also it was mercifully hid by the mill buildings from any view from the house.",
+"ta": "மேலும் அது ஆலை கட்டிடங்களால் வீட்டின் எந்தக் காட்சியிலிருந்தும் இரக்கத்துடன் மறைக்கப்பட்டது.",
+"back": "And it was mercifully hidden from any view of the house by the mill buildings.",
+"score": 74.0
+},
+{
+"en": "I slipped across the space, got to the back of the dovecot and prospected a way of ascent.",
+"ta": "நான் இடத்தின் குறுக்கே நழுவி, புறாக்கோட்டின் பின்புறத்திற்கு வந்து, ஏறுவதற்கான ஒரு வழியை முன்னறிவித்தேன்.",
+"back": "I slipped across the space, and came to the back of the dovecote, foreshadowing a way to climb.",
+"score": 62.2
+}
+],
+[
+{
+"en": "That was one of the hardest jobs I ever took on.",
+"ta": "நான் எடுத்த கடினமான வேலைகளில் இதுவும் ஒன்று.",
+"back": "This was one of the hardest jobs I've ever had to do.",
+"score": 65.1
+},
+{
+"en": "My shoulder and arm ached like hell, and I was so sick and giddy that I was always on the verge of falling.",
+"ta": "என் தோள் மற்றும் கை நரகத்தைப் போல வலிக்கிறது, நான் மிகவும் நோய்வாய்ப்பட்டேன், நான் எப்போதும் விழும் விளிம்பில் இருந்தேன்.",
+"back": "My shoulder and arm hurt like hell, I was so sick I was always on the verge of falling.",
+"score": 69.6
+},
+{
+"en": "But I managed it somehow.",
+"ta": "ஆனால் எப்படியோ சமாளித்து விட்டேன்.",
+"back": "But I somehow managed to get through it.",
+"score": 52.4
+},
+{
+"en": "By the use of out-jutting stones and gaps in the masonry and a tough ivy root I got to the top in the end.",
+"ta": "வெளியே ஜட்டிங் கற்கள் மற்றும் கொத்து மற்றும் ஒரு கடினமான ஐவி வேர் இடைவெளிகளைப் பயன்படுத்துவதன் மூலம் நான் இறுதியில் மேலே சென்றேன்.",
+"back": "I eventually got to the top by using jutting stones and masonry outside and a hard ivy root gaps.",
+"score": 48.7,
+"retried": true
+},
+{
+"en": "There was a little parapet behind which I found space to lie down.",
+"ta": "ஒரு சிறிய பராபெட் இருந்தது, அதன் பின்னால் நான் படுத்துக் கொள்ள இடம் கிடைத்தது.",
+"back": "There was a small parapet behind which I got a place to lie down.",
+"score": 67.5
+},
+{
+"en": "Then I proceeded to go off into an old-fashioned swoon.",
+"ta": "பின்னர் நான் ஒரு பழைய பாணியிலான மயக்க நிலைக்குச் சென்றேன்.",
+"back": "Then I went into an old-fashioned trance.",
+"score": 50.0
+}
+],
+[
+{
+"en": "I woke with a burning head and the sun glaring in my face.",
+"ta": "எரியும் தலை மற்றும் என் முகத்தில் சூரியன் பிரகாசத்துடன் நான் விழித்தேன்.",
+"back": "I woke up with a burning head and the sun shining on my face.",
+"score": 72.0
+},
+{
+"en": "For a long time I lay motionless, for those horrible fumes seemed to have loosened my joints and dulled my brain.",
+"ta": "நீண்ட காலமாக நான் அசையாமல் கிடந்தேன், ஏனென்றால் அந்த பயங்கரமான புகைகள் என் மூட்டுகளை தளர்த்தி என் மூளையை மென்மையாக்கியது போல் தோன்றியது.",
+"back": "For a long time I lay motionless, for it seemed as if those terrible fumes had loosened my joints and softened my brain.",
+"score": 73.2
+},
+{
+"en": "Sounds came to me from the house⁠—men speaking throatily and the throbbing of a stationary car.",
+"ta": "வீட்டுக்காரர்கள் தொண்டையில் பேசுவதிலிருந்தும், நின்றுகொண்டிருந்த ஒரு காரின் துடிப்பிலிருந்தும் எனக்கு ஒலிகள் வந்தன.",
+"back": "I heard voices from the household members speaking into their throats and the thud of a car that was standing by.",
+"score": 41.4
+},
+{
+"en": "There was a little gap in the parapet to which I wriggled, and from which I had some sort of prospect of the yard.",
+"ta": "நான் சுழன்றுகொண்டிருந்த தரைவிரிப்பில் ஒரு சிறிய இடைவெளி இருந்தது, அதில் இருந்து முற்றத்தைப் பற்றிய ஒருவிதமான எதிர்பார்ப்பு எனக்கு இருந்தது.",
+"back": "There was a small gap in the carpet that I was spinning, from which I had some kind of anticipation of the courtyard.",
+"score": 44.6
+},
+{
+"en": "I saw figures come out⁠—a servant with his head bound up, and then a younger man in knickerbockers.",
+"ta": "உருவங்கள் வெளியே வருவதை நான் கண்டேன்-தலையை கட்டிய ஒரு வேலைக்காரன், பின்னர் நிக்கர்பொக்கர்கள் அணிந்த ஒரு இளைய மனிதர்.",
+"back": "I saw figures come out - a servant with his head tied, and then a younger man wearing knickerbockers.",
+"score": 77.2
+},
+{
+"en": "They were looking for something, and moved towards the mill.",
+"ta": "அவர்கள் எதையோ தேடி, ஆலையை நோக்கி நகர்ந்தனர்.",
+"back": "They looked for something and moved towards the plant.",
+"score": 60.6
+},
+{
+"en": "Then one of them caught sight of the wisp of cloth on the nail, and cried out to the other.",
+"ta": "பின்னர் அவர்களில் ஒருவர் ஆணி மீது துணி துண்டை பார்த்தார், மற்றவரிடம் அழுதார்.",
+"back": "Then one of them saw a piece of cloth on the nail and cried to the other.",
+"score": 58.6
+},
+{
+"en": "They both went back to the house, and brought two more to look at it.",
+"ta": "அவர்கள் இருவரும் வீட்டிற்குத் திரும்பிச் சென்று, அதைப் பார்க்க மேலும் இருவரைக் கொண்டு வந்தனர்.",
+"back": "They both went back to the house and brought two more people to look at it.",
+"score": 88.3
+},
+{
+"en": "I saw the rotund figure of my late captor, and I thought I made out the man with the lisp.",
+"ta": "நான் என் மறைந்த சிறைப்பிடிக்கப்பட்டவரின் சுழலும் உருவத்தைப் பார்த்தேன், நான் இடுப்பு கொண்ட மனிதனை உருவாக்கியதாக நினைத்தேன்.",
+"back": "I saw the rotating figure of my late captive, and thought I had made the man with the waist.",
+"score": 62.6
+},
+{
+"en": "I noticed that all had pistols.",
+"ta": "அனைவரிடமும் கைத்துப்பாக்கிகள் இருப்பதை நான் கவனித்தேன்.",
+"back": "I noticed that everyone had handguns.",
+"score": 45.0
+}
+],
+[
+{
+"en": "For half an hour they ransacked the mill.",
+"ta": "அரை மணி நேரம் அவர்கள் ஆலையை சூறையாடினர்.",
+"back": "They ransacked the plant for half an hour.",
+"score": 70.5
+},
+{
+"en": "I could hear them kicking over the barrels and pulling up the rotten planking.",
+"ta": "அவர்கள் பீப்பாய்களை உதைப்பதையும், அழுகிய பலகையை இழுத்துச் செல்வதையும் என்னால் கேட்க முடிந்தது.",
+"back": "I could hear them kicking barrels and pulling away the rotten board.",
+"score": 65.7
+},
+{
+"en": "Then they came outside, and stood just below the dovecot arguing fiercely.",
+"ta": "பின்னர் அவர்கள் வெளியே வந்து, புறாக்கோட்டுக்குக் கீழே நின்று கடுமையாக வாக்குவாதம் செய்தனர்.",
+"back": "Then they came out, and argued bitterly, standing below the dovecote.",
+"score": 53.4
+},
+{
+"en": "The servant with the bandage was being soundly rated.",
+"ta": "கட்டு வைத்திருந்த வேலைக்காரன் நன்றாக மதிப்பிடப்பட்டான்.",
+"back": "The servant who had the bandage was well valued.",
+"score": 50.5
+},
+{
+"en": "I heard them fiddling with the door of the dovecot and for one horrid moment I fancied they were coming up.",
+"ta": "அவர்கள் புறாவின் கதவைப் பற்றிப் பேசுவதைக் கேட்டேன், ஒரு பயங்கரமான கணம் அவர்கள் மேலே வருகிறார்கள் என்று நான் கற்பனை செய்தேன்.",
+"back": "I heard them talking about the dove's door, and I imagined that they were coming up at a terrible moment.",
+"score": 44.3,
+"retried": true
+},
+{
+"en": "Then they thought better of it, and went back to the house.",
+"ta": "பின்னர் அவர்கள் இதைப் பற்றி நன்கு யோசித்து, வீட்டிற்குத் திரும்பினர்.",
+"back": "Then they thought better of it and returned home.",
+"score": 57.1
+}
+],
+[
+{
+"en": "All that long blistering afternoon I lay baking on the rooftop.",
+"ta": "அந்த நீண்ட கொப்புளங்கள் நிறைந்த பிற்பகல் முழுவதும் நான் கூரையில் பேக்கிங் செய்து கொண்டிருந்தேன்.",
+"back": "I was packing on the roof all that long blistering afternoon.",
+"score": 75.3
+},
+{
+"en": "Thirst was my chief torment.",
+"ta": "தாகமே எனக்கு முக்கிய வேதனையாக இருந்தது.",
+"back": "The thirst was the main pain for me.",
+"score": 38.3
+},
+{
+"en": "My tongue was like a stick, and to make it worse I could hear the cool drip of water from the mill-lade.",
+"ta": "என் நாக்கு ஒரு குச்சி போல இருந்தது, அதை மோசமாக்க ஆலை-லேட்டில் இருந்து குளிர்ந்த சொட்டு நீர் கேட்க முடிந்தது.",
+"back": "My tongue was like a stick, and I could hear the cold dripping from the plant-lad to make it worse.",
+"score": 69.6
+},
+{
+"en": "I watched the course of the little stream as it came in from the moor, and my fancy followed it to the top of the glen, where it must issue from an icy fountain fringed with cool ferns and mosses.",
+"ta": "சிறிய நீரோடை மூரிடமிருந்து உள்ளே வருவதை நான் பார்த்தேன், என் ஆடம்பரம் அதை க்ளெனின் மேற்பகுதி வரை பின்தொடர்ந்தது, அங்கு அது குளிர்ந்த ஃபெர்ன்கள் மற்றும் பாசிகளால் சூழப்பட்ட ஒரு பனிக்கட்டி நீரூற்றில் இருந்து வெளியேற வேண்டும்.",
+"back": "I watched the little stream come in from the moor, and my fancy followed it up to the top of the glen, where it had to exit through an icy spring surrounded by cold ferns and mosses.",
+"score": 65.6
+},
+{
+"en": "I would have given a thousand pounds to plunge my face into that.",
+"ta": "அதில் என் முகத்தை மூழ்கடிக்க நான் ஆயிரம் பவுண்டுகள் கொடுத்திருப்பேன்.",
+"back": "I would have paid a thousand pounds to have my face covered in it.",
+"score": 56.9
+}
+],
+[
+{
+"en": "I had a fine prospect of the whole ring of moorland.",
+"ta": "முழு மூர்லாந்தின் வளையத்தைப் பற்றிய சிறந்த எதிர்பார்ப்பு எனக்கு இருந்தது.",
+"back": "I had the best hope of the whole ring of moorland.",
+"score": 64.4
+},
+{
+"en": "I saw the car speed away with two occupants, and a man on a hill pony riding east.",
+"ta": "இரண்டு பயணிகளுடன் கார் வேகமாக செல்வதை நான் கண்டேன், மேலும் ஒரு மனிதர் கிழக்கு நோக்கி குதிரை சவாரி செய்கிறார்.",
+"back": "I saw the car speeding away with two passengers, and a man riding a horse towards the east.",
+"score": 55.3
+},
+{
+"en": "I judged they were looking for me, and I wished them joy of their quest.",
+"ta": "அவர்கள் என்னைத் தேடுகிறார்கள் என்று நான் முடிவு செய்தேன், அவர்களின் தேடலின் மகிழ்ச்சியை நான் விரும்புகிறேன்.",
+"back": "I decided that they were looking for me and I wanted the joy of their search.",
+"score": 57.3
+}
+],
+[
+{
+"en": "But I saw something else more interesting.",
+"ta": "ஆனால் அதை விட இன்னொரு சுவாரஸ்யமான விஷயத்தையும் நான் பார்த்தேன்.",
+"back": "But I found something even more interesting.",
+"score": 66.8
+},
+{
+"en": "The house stood almost on the summit of a swell of moorland which crowned a sort of plateau, and there was no higher point nearer than the big hills six miles off.",
+"ta": "இந்த வீடு கிட்டத்தட்ட ஒரு வகையான பீடபூமியின் உச்சியில் நின்றது, மேலும் ஆறு மைல் தொலைவில் உள்ள பெரிய மலைகளை விட உயர்ந்த இடம் எதுவும் இல்லை.",
+"back": "The house stood almost on the top of a kind of plateau, and there was no higher place than the great mountains six miles away.",
+"score": 53.7
+},
+{
+"en": "The actual summit, as I have mentioned, was a biggish clump of trees⁠—firs mostly, with a few ashes and beeches.",
+"ta": "உண்மையான உச்சிமாநாடு, நான் குறிப்பிட்டுள்ளபடி, பெரும்பாலும் ஒரு சில சாம்பல் மற்றும் பீச்சுகளுடன் கூடிய மரங்களின் பெரிய கூட்டமாக இருந்தது.",
+"back": "The actual summit, as I mentioned, was mostly a large gathering of trees with a few ash and beech.",
+"score": 58.9
+},
+{
+"en": "On the dovecot I was almost on a level with the treetops, and could see what lay beyond.",
+"ta": "புறாக்கோட்டில் நான் மரங்களின் உச்சிகளுடன் கிட்டத்தட்ட ஒரு மட்டத்தில் இருந்தேன், அதற்கு அப்பால் என்ன இருக்கிறது என்பதைப் பார்க்க முடிந்தது.",
+"back": "In the dovecote I was almost at a level with the tops of the trees and could see what lay beyond.",
+"score": 79.1
+},
+{
+"en": "The wood was not solid, but only a ring, and inside was an oval of green turf, for all the world like a big cricket-field.",
+"ta": "மரம் திடமாக இல்லை, ஆனால் ஒரு வளையம் மட்டுமே, மற்றும் உள்ளே பச்சை தரை ஒரு ஓவல் இருந்தது, ஒரு பெரிய கிரிக்கெட் மைதானம் போன்ற உலகம் முழுவதும்.",
+"back": "The tree was not solid, but only a ring, and inside was an oval of green turf, like a great cricket ground throughout the world.",
+"score": 70.2
+}
+],
+[
+{
+"en": "I didn’t take long to guess what it was.",
+"ta": "அது என்னவென்று யூகிக்க எனக்கு அதிக நேரம் எடுக்கவில்லை.",
+"back": "It didn't take me long to figure out what it was.",
+"score": 53.3
+},
+{
+"en": "It was an aerodrome, and a secret one.",
+"ta": "அது ஒரு விமான நிலையமாகவும், ரகசியமாகவும் இருந்தது.",
+"back": "It was an airport and a secret.",
+"score": 49.3
+},
+{
+"en": "The place had been most cunningly chosen.",
+"ta": "இந்த இடம் மிகவும் புத்திசாலித்தனமாக தேர்ந்தெடுக்கப்பட்டது.",
+"back": "This place was very wisely chosen.",
+"score": 32.2,
+"retried": true
+},
+{
+"en": "For suppose anyone were watching an aeroplane descending here, he would think it had gone over the hill beyond the trees.",
+"ta": "யாராவது ஒரு விமானம் இங்கு இறங்குவதைப் பார்த்துக் கொண்டிருந்தால், அது மரங்களுக்கு அப்பால் மலையின் மீது சென்றுவிட்டதாக அவர் நினைப்பார்.",
+"back": "If someone was watching a plane land here, he would think it had gone over the hill beyond the trees.",
+"score": 65.3
+},
+{
+"en": "As the place was on the top of a rise in the midst of a big amphitheatre, any observer from any direction would conclude it had passed out of view behind the hill.",
+"ta": "இந்த இடம் ஒரு பெரிய ஆம்பிதியேட்டரின் நடுவில் ஒரு உயரத்தின் உச்சியில் இருந்ததால், எந்த திசையிலிருந்தும் எந்தவொரு பார்வையாளரும் அது மலையின் பின்னால் பார்வைக்கு வெளியே சென்றுவிட்டதாக முடிவு செய்வார்கள்.",
+"back": "Since the site was at the top of a rise in the middle of a large amphitheater, any observer from any direction would conclude that it had gone out of sight behind the hill.",
+"score": 67.6
+},
+{
+"en": "Only a man very close at hand would realize that the aeroplane had not gone over but had descended in the midst of the wood.",
+"ta": "அருகில் இருந்த ஒரு மனிதர் மட்டுமே விமானம் கடந்து செல்லவில்லை, ஆனால் மரத்தின் நடுவே இறங்கியது என்பதை உணருவார்.",
+"back": "Only a man nearby would realize that the plane had not passed, but had landed in the middle of the tree.",
+"score": 53.3
+},
+{
+"en": "An observer with a telescope on one of the higher hills might have discovered the truth, but only herds went there, and herds do not carry spyglasses.",
+"ta": "உயரமான மலைகளில் ஒன்றில் தொலைநோக்கி வைத்திருக்கும் ஒரு பார்வையாளர் உண்மையைக் கண்டுபிடித்திருக்கலாம், ஆனால் மந்தைகள் மட்டுமே அங்கு சென்றன, மந்தைகள் உளவு கண்ணாடிகளை எடுத்துச் செல்வதில்லை.",
+"back": "An observer with a telescope on one of the high hills may have discovered the truth, but only the herds went there, and the herds do not carry spy glasses.",
+"score": 87.3
+},
+{
+"en": "When I looked from the dovecot I could see far away a blue line which I knew was the sea, and I grew furious to think that our enemies had this secret conning-tower to rake our waterways.",
+"ta": "நான் புறாக்கோட்டிலிருந்து பார்த்தபோது, கடல் என்று எனக்குத் தெரிந்த ஒரு நீலக் கோட்டை வெகு தொலைவில் இருப்பதை என்னால் காண முடிந்தது, மேலும் நமது நீர்வழிகளை அடுக்குவதற்கு நமது எதிரிகளிடம் இந்த ரகசிய கோபுரம் இருப்பதாக நினைத்து கோபமடைந்தேன்.",
+"back": "As I looked out from the dovecote, I could see a blue line far away that I knew was the sea, and I was angry that our enemies had this secret tower to lay our waterways.",
+"score": 64.1
+}
+],
+[
+{
+"en": "Then I reflected that if that aeroplane came back the chances were ten to one that I would be discovered.",
+"ta": "அந்த விமானம் திரும்பி வந்தால் நான் கண்டுபிடிக்கப்படுவதற்கான வாய்ப்புகள் பத்து முதல் ஒன்று வரை இருக்கும் என்று நான் நினைத்தேன்.",
+"back": "I thought the chances of me being found were ten to one if that plane came back.",
+"score": 43.1,
+"retried": true
+},
+{
+"en": "So through the afternoon I lay and prayed for the coming of darkness, and glad I was when the sun went down over the big western hills and the twilight haze crept over the moor.",
+"ta": "எனவே பிற்பகல் முழுவதும் நான் படுத்து, இருள் வருவதற்காக பிரார்த்தனை செய்தேன், சூரியன் பெரிய மேற்கத்திய மலைகளின் மீது இறங்கி, அந்தி மூடுபனி மூரின் மீது விழுந்தபோது நான் மகிழ்ச்சியடைந்தேன்.",
+"back": "So all afternoon I lay down and prayed for darkness to come, and I rejoiced when the sun descended over the great western mountains and the twilight mist fell over the moor.",
+"score": 53.8
+},
+{
+"en": "The aeroplane was late.",
+"ta": "விமானம் தாமதமாக வந்து கொண்டிருந்தது.",
+"back": "The plane was late.",
+"score": 67.9,
+"retried": true
+},
+{
+"en": "The gloaming was far advanced when I heard the beat of wings and saw it volplaning downward to its home in the wood.",
+"ta": "சிறகுகளின் துடிப்பைக் கேட்டு, அது மரத்தில் தனது வீட்டிற்கு கீழ்நோக்கி சுழன்று வருவதைக் கண்டபோது ஒளிரும் ஒளி மிகவும் முன்னேறியது.",
+"back": "The flashing light was far advanced when he heard the beating of the wings and saw it hovering low over his house in the tree.",
+"score": 50.9
+},
+{
+"en": "Lights twinkled for a bit and there was much coming and going from the house.",
+"ta": "சிறிது நேரம் விளக்குகள் மின்னின, வீட்டிலிருந்து நிறைய வரவும் போகவும் இருந்தது.",
+"back": "The lights flickered for a while, and there was a lot of coming and going from the house.",
+"score": 64.7
+},
+{
+"en": "Then the dark fell, and silence.",
+"ta": "பின்னர் இருள் விழுந்தது, அமைதி நிலவியது.",
+"back": "Then darkness fell, and there was silence.",
+"score": 56.7
+}
+],
+[
+{
+"en": "Thank God it was a black night.",
+"ta": "கடவுளுக்கு நன்றி, அது ஒரு கருப்பு இரவு.",
+"back": "Thank God, it was a black night.",
+"score": 87.5
+},
+{
+"en": "The moon was well on its last quarter and would not rise till late.",
+"ta": "சந்திரன் அதன் கடைசி காலாண்டில் நன்றாக இருந்தது, தாமதமாக எழவில்லை.",
+"back": "The moon was well into its last quarter and did not rise late.",
+"score": 67.9
+},
+{
+"en": "My thirst was too great to allow me to tarry, so about nine o’clock, so far as I could judge, I started to descend.",
+"ta": "என் தாகம் என்னைத் தாமதிக்க அனுமதிக்கும் அளவுக்கு அதிகமாக இருந்தது, எனவே சுமார் ஒன்பது மணிக்கு, என்னால் தீர்மானிக்க முடிந்தவரை, நான் இறங்க ஆரம்பித்தேன்.",
+"back": "My thirst was too great to allow me to delay, so at about nine o'clock, as soon as I could decide, I began to descend.",
+"score": 63.1
+},
+{
+"en": "It wasn’t easy, and halfway down I heard the back door of the house open, and saw the gleam of a lantern against the mill wall.",
+"ta": "அது எளிதானது அல்ல, பாதியிலேயே வீட்டின் பின்புற கதவு திறக்கப்படுவதைக் கேட்டேன், ஆலைச் சுவரில் ஒரு விளக்கின் ஒளியைக் கண்டேன்.",
+"back": "It was not easy, and halfway through I heard the back door of the house open and saw a light on the mill wall.",
+"score": 63.2
+},
+{
+"en": "For some agonizing minutes I hung by the ivy and prayed that whoever it was would not come round by the dovecot.",
+"ta": "சில வேதனையான நிமிடங்கள் நான் ஐவியுடன் தொங்கவிட்டேன், அது யாராக இருந்தாலும் புறாக்களால் சுற்றி வரக்கூடாது என்று பிரார்த்தனை செய்தேன்.",
+"back": "I hung out with Ivy for a few agonizing minutes, praying that whoever it was wouldn't be pigeonholed.",
+"score": 47.9
+},
+{
+"en": "Then the light disappeared, and I dropped as softly as I could on to the hard soil of the yard.",
+"ta": "பின்னர் ஒளி மறைந்து, என்னால் முடிந்தவரை மென்மையாக முற்றத்தின் கடினமான மண்ணில் விழுந்தேன்.",
+"back": "Then the light faded and I fell as softly as I could into the hard soil of the courtyard.",
+"score": 62.7
+}
+],
+[
+{
+"en": "I crawled on my belly in the lee of a stone dyke till I reached the fringe of trees which surrounded the house.",
+"ta": "வீட்டைச் சுற்றியுள்ள மரங்களின் விளிம்பை அடையும் வரை நான் ஒரு கல் டைக்கின் லீயில் என் வயிற்றில் ஊர்ந்து சென்றேன்.",
+"back": "I crawled on my stomach in the lee of a stone dyke until I reached the edge of the trees surrounding the house.",
+"score": 65.2
+},
+{
+"en": "If I had known how to do it I would have tried to put that aeroplane out of action, but I realized that any attempt would probably be futile.",
+"ta": "அதை எப்படி செய்வது என்று எனக்குத் தெரிந்திருந்தால், அந்த விமானத்தை செயலிழக்கச் செய்ய முயற்சித்திருப்பேன், ஆனால் எந்தவொரு முயற்சியும் பயனற்றதாக இருக்கும் என்பதை நான் உணர்ந்தேன்.",
+"back": "If I had known how to do it, I would have tried to crash that plane, but I realized that any attempt would be futile.",
+"score": 68.1
+},
+{
+"en": "I was pretty certain that there would be some kind of defence round the house, so I went through the wood on hands and knees, feeling carefully every inch before me.",
+"ta": "வீட்டைச் சுற்றி ஒருவித பாதுகாப்பு இருக்கும் என்று நான் உறுதியாக இருந்தேன், எனவே நான் கைகளிலும் முழங்கால்களிலும் மரத்தின் வழியாகச் சென்றேன், எனக்கு முன்னால் ஒவ்வொரு அங்குலத்தையும் கவனமாக உணர்ந்தேன்.",
+"back": "I was sure there would be some sort of protection around the house, so I went through the wood on my hands and knees, carefully feeling every inch in front of me.",
+"score": 64.4
+},
+{
+"en": "It was as well, for presently I came on a wire about two feet from the ground.",
+"ta": "அது போலவே, தற்போது நான் தரையில் இருந்து சுமார் இரண்டு அடி தூரத்தில் ஒரு கம்பியின் மீது வந்தேன்.",
+"back": "Just like that, I came upon a wire about two feet off the ground at the moment.",
+"score": 48.7,
+"retried": true
+},
+{
+"en": "If I had tripped over that, it would doubtless have rung some bell in the house and I would have been captured.",
+"ta": "நான் அதைக் கடந்து சென்றிருந்தால், அது சந்தேகத்திற்கு இடமின்றி வீட்டில் சில மணியை அடித்திருக்கும், நான் பிடிபட்டிருப்பேன்.",
+"back": "If I had passed it, it would have undoubtedly rung some bell in the house and I would have been caught.",
+"score": 64.2
+}
+],
+[
+{
+"en": "A hundred yards farther on I found another wire cunningly placed on the edge of a small stream.",
+"ta": "நூறு கெஜம் தொலைவில், ஒரு சிறிய நீரோடையின் விளிம்பில் தந்திரமாக வைக்கப்பட்டிருந்த மற்றொரு கம்பியைக் கண்டேன்.",
+"back": "A hundred yards away, I saw another wire, placed cunningly on the edge of a small stream.",
+"score": 68.0
+},
+{
+"en": "Beyond that lay the moor, and in five minutes I was deep in bracken and heather.",
+"ta": "அதற்கு அப்பால் மூர் கிடந்தது, ஐந்து நிமிடங்களில் நான் பிராக்கன் மற்றும் ஹீதரில் ஆழமாக இருந்தேன்.",
+"back": "Beyond lay the moor, and in five minutes I was deep in the bracken and heather.",
+"score": 86.5
+},
+{
+"en": "Soon I was round the shoulder of the rise, in the little glen from which the mill-lade flowed.",
+"ta": "விரைவில் நான் உயரத்தின் தோளைச் சுற்றி வந்தேன், ஆலை-லேட் பாயும் சிறிய பளபளப்பில்.",
+"back": "Soon I was around the shoulder of the height, in the little glitter of the mill-lad flowing.",
+"score": 64.3
+},
+{
+"en": "Ten minutes later my face was in the spring, and I was soaking down pints of the blessed water.",
+"ta": "பத்து நிமிடங்களுக்குப் பிறகு என் முகம் வசந்தத்தில் இருந்தது, நான் ஆசீர்வதிக்கப்பட்ட தண்ணீரை ஊறவைத்துக் கொண்டிருந்தேன்.",
+"back": "Ten minutes later my face was in the spring, and I was soaking up the blessed water.",
+"score": 84.1
+}
+],
+[
+{
+"en": "But I did not stop till I had put half a dozen miles between me and that accursed dwelling.",
+"ta": "ஆனால் எனக்கும் அந்த சபிக்கப்பட்ட குடியிருப்புக்கும் இடையில் அரை டஜன் மைல்கள் இருக்கும் வரை நான் நிறுத்தவில்லை.",
+"back": "But I didn't stop until there were half a dozen miles between me and that accursed apartment.",
+"score": 66.4
+}
+]
+]
+}

@@ -1,0 +1,1437 @@
+{
+"title_en": "The Thirty-Nine Steps",
+"title_ta": "முப்பத்தொன்பது படிகள்",
+"model": "ai4bharat/indictrans2-en-indic-1B",
+"back": "ai4bharat/indictrans2-indic-en-1B",
+"test": false,
+"complete": true,
+"paras": [
+[
+{
+"en": "“Nonsense!” said the official from the Admiralty.",
+"ta": "\"முட்டாள்தனம்!\" என்றார் அட்மிரால்டியின் அதிகாரி.",
+"back": "\"Stupid!\" said the officer of the Admiralty.",
+"score": 53.1,
+"retried": true
+}
+],
+[
+{
+"en": "Sir Walter got up and left the room while we looked blankly at the table.",
+"ta": "சர் வால்டர் எழுந்து அறையை விட்டு வெளியேறினார், நாங்கள் மேசையை வெறுமனே பார்த்தோம்.",
+"back": "Sir Walter got up and left the room, and we looked at the table blankly.",
+"score": 76.4
+},
+{
+"en": "He came back in ten minutes with a long face.",
+"ta": "பத்து நிமிடங்களில் நீண்ட முகத்துடன் திரும்பி வந்தார்.",
+"back": "He returned in ten minutes with a long face.",
+"score": 71.9
+},
+{
+"en": "“I have spoken to Alloa,” he said.",
+"ta": "\"நான் அலோவாவிடம் பேசியுள்ளேன்\", என்று அவர் கூறினார்.",
+"back": "\"I have spoken to Aloa,\" he said.",
+"score": 72.2
+},
+{
+"en": "“Had him out of bed⁠—very grumpy.",
+"ta": "\"அவரை படுக்கையிலிருந்து எழுப்பினார்-மிகவும் கோபமாக இருந்தது.",
+"back": "\"He got him up from bed - very angry.",
+"score": 22.3,
+"retried": true
+},
+{
+"en": "He went straight home after Mulross’s dinner.”",
+"ta": "முல்ரோஸின் இரவு உணவுக்குப் பிறகு அவர் நேராக வீட்டிற்குச் சென்றார்.",
+"back": "He went straight home after Mulrose's dinner.",
+"score": 85.6
+}
+],
+[
+{
+"en": "“But it’s madness,” broke in General Winstanley.",
+"ta": "\"ஆனால் இது பைத்தியக்காரத்தனம்\" என்று ஜெனரல் வின்ஸ்டன்லி கூறினார்.",
+"back": "\"But this is madness,\" said General Winstanley.",
+"score": 59.3
+},
+{
+"en": "“Do you mean to tell me that that man came here and sat beside me for the best part of half an hour and that I didn’t detect the imposture?",
+"ta": "\"அந்த மனிதர் இங்கு வந்து அரை மணி நேரத்தின் சிறந்த பகுதியை என் அருகில் அமர்ந்தார் என்றும், ஏமாற்றுக்காரரை நான் கண்டுபிடிக்கவில்லை என்றும் நீங்கள் என்னிடம் சொல்ல விரும்புகிறீர்களா?",
+"back": "\"You mean to tell me that the man came here and sat next to me for the better part of half an hour and I didn't find the impostor?",
+"score": 64.6
+},
+{
+"en": "Alloa must be out of his mind.”",
+"ta": "அலோவா அவரது மனதில் இருந்து விலகி இருக்க வேண்டும் \".",
+"back": "Aloa must be out of his mind. \"",
+"score": 88.7
+}
+],
+[
+{
+"en": "“Don’t you see the cleverness of it?”",
+"ta": "\"அதன் புத்திசாலித்தனத்தை நீங்கள் காணவில்லையா?\"",
+"back": "Dont you see the brilliance of it?",
+"score": 41.3,
+"retried": true
+},
+{
+"en": "I said.",
+"ta": "நான் சொன்னேன்.",
+"back": "I said.",
+"score": 100.0
+},
+{
+"en": "“You were too interested in other things to have any eyes.",
+"ta": "\"நீங்கள் வேறு விஷயங்களில் அதிக ஆர்வம் கொண்டிருந்தீர்கள்.",
+"back": "\"You were more interested in other things.",
+"score": 59.3
+},
+{
+"en": "You took Lord Alloa for granted.",
+"ta": "நீங்கள் லார்ட் அலோவாவை சாதாரணமாக எடுத்துக் கொண்டீர்கள்.",
+"back": "You took Lord Aloa for granted.",
+"score": 89.4
+},
+{
+"en": "If it had been anybody else you might have looked more closely, but it was natural for him to be here, and that put you all to sleep.”",
+"ta": "வேறு யாராவது இருந்திருந்தால் நீங்கள் இன்னும் உன்னிப்பாகப் பார்த்திருப்பீர்கள், ஆனால் அவர் இங்கு இருப்பது இயல்பானது, அது உங்கள் அனைவரையும் தூங்க வைத்தது \".",
+"back": "If there had been someone else you would have looked more closely, but it was normal for him to be here and it put you all to sleep.",
+"score": 66.9
+}
+],
+[
+{
+"en": "Then the Frenchman spoke, very slowly and in good English.",
+"ta": "பின்னர் பிரெஞ்சுக்காரர் மிகவும் மெதுவாகவும் நல்ல ஆங்கிலத்திலும் பேசினார்.",
+"back": "Then the Frenchman spoke very slowly and in good English.",
+"score": 92.7
+}
+],
+[
+{
+"en": "“The young man is right.",
+"ta": "\"இளைஞன் சொல்வது சரிதான்.",
+"back": "\"The young man is right.",
+"score": 94.2
+},
+{
+"en": "His psychology is good.",
+"ta": "அவரது உளவியல் நன்றாக உள்ளது.",
+"back": "His psychology is good.",
+"score": 100.0
+},
+{
+"en": "Our enemies have not been foolish!”",
+"ta": "நமது எதிரிகள் முட்டாள்கள் அல்ல!",
+"back": "Our enemies are not fools!",
+"score": 42.6,
+"retried": true
+}
+],
+[
+{
+"en": "He bent his wise brows on the assembly.",
+"ta": "அவர் சபையில் தனது புத்திசாலித்தனமான புருவங்களை வளைத்தார்.",
+"back": "He furrowed his intelligent brows in the assembly.",
+"score": 49.9
+}
+],
+[
+{
+"en": "“I will tell you a tale,” he said.",
+"ta": "\"நான் உங்களுக்கு ஒரு கதை சொல்கிறேன்\", என்று அவர் கூறினார்.",
+"back": "\"I'll tell you a story,\" he said.",
+"score": 50.1
+},
+{
+"en": "“It happened many years ago in Senegal.",
+"ta": "\"இது பல ஆண்டுகளுக்கு முன்பு செனகலில் நடந்தது.",
+"back": "\"This happened in Senegal many years ago.",
+"score": 69.4
+},
+{
+"en": "I was quartered in a remote station, and to pass the time used to go fishing for big barbel in the river.",
+"ta": "நான் ஒரு தொலைதூர நிலையத்தில் தங்க வைக்கப்பட்டேன், நேரத்தை செலவிட ஆற்றில் பெரிய பார்பெல் மீன்பிடிக்கச் செல்வது வழக்கம்.",
+"back": "I was accommodated in a remote station and used to go for big barbell fishing in the river to pass time.",
+"score": 64.5
+},
+{
+"en": "A little Arab mare used to carry my luncheon basket⁠—one of the salted dun breed you got at Timbuktu in the old days.",
+"ta": "ஒரு சிறிய அரபு குதிரை என் மதிய உணவு கூடையை எடுத்துச் சென்றது-பழைய நாட்களில் நீங்கள் டிம்பக்டுவில் பெற்ற உப்பு நிறைந்த டன் இனங்களில் ஒன்று.",
+"back": "A small Arab horse carried my lunch basket - one of those salt-laden tons you got in Timbuktu in the old days.",
+"score": 48.2
+},
+{
+"en": "Well, one morning I had good sport, and the mare was unaccountably restless.",
+"ta": "சரி, ஒரு நாள் காலையில் நான் நல்ல விளையாட்டைக் கொண்டிருந்தேன், குதிரை பொறுப்பற்ற அமைதியற்றதாக இருந்தது.",
+"back": "Well, one morning I had a good game and the horse was recklessly restless.",
+"score": 54.8
+},
+{
+"en": "I could hear her whinnying and squealing and stamping her feet, and I kept soothing her with my voice while my mind was intent on fish.",
+"ta": "அவள் அலறுவதையும், சத்தம் போடுவதையும், அவள் கால்களை முத்திரையிடுவதையும் என்னால் கேட்க முடிந்தது, என் மனம் மீன் மீது நோக்கமாக இருந்தபோது நான் என் குரலால் அவளை அமைதிப்படுத்தினேன்.",
+"back": "I could hear her howling, making noises, and stamping her feet, and I calmed her with my voice while my mind was focused on the fish.",
+"score": 61.1
+},
+{
+"en": "I could see her all the time, as I thought, out of a corner of my eye, tethered to a tree twenty yards away.",
+"ta": "இருபது கெஜம் தொலைவில் உள்ள ஒரு மரத்தில் கட்டப்பட்டிருந்த அவளை என் கண்ணின் ஒரு மூலையில் இருந்து என்னால் எப்போதும் பார்க்க முடிந்தது.",
+"back": "I could always see her from a corner of my eye, tied to a tree twenty yards away.",
+"score": 57.0
+},
+{
+"en": "After a couple of hours I began to think of food.",
+"ta": "ஓரிரு மணி நேரங்களுக்குப் பிறகு நான் உணவைப் பற்றி சிந்திக்க ஆரம்பித்தேன்.",
+"back": "A couple of hours later I started thinking about food.",
+"score": 47.7
+},
+{
+"en": "I collected my fish in a tarpaulin bag, and moved down the stream towards the mare, trolling my line.",
+"ta": "நான் என் மீனை ஒரு தார்பாலின் பையில் சேகரித்து, ஆற்றில் இருந்து குதிரையை நோக்கி நகர்ந்து, என் வரிசையை ட்ரோல் செய்தேன்.",
+"back": "I gathered my fish in a tarpaulin bag, moved from the river to the horse, and trolled my line.",
+"score": 48.9
+},
+{
+"en": "When I got up to her I flung the tarpaulin on her back⁠—”",
+"ta": "நான் அவளிடம் எழுந்ததும் அவள் முதுகில் தார்பாலினை எறிந்தேன்-\"",
+"back": "When I got up to her, I threw the tarpaulin on her back. \"",
+"score": 73.1
+}
+],
+[
+{
+"en": "He paused and looked round.",
+"ta": "சிறிது நேரம் நிறுத்திவிட்டு சுற்றிலும் பார்த்தார்.",
+"back": "He paused for a moment and looked around.",
+"score": 68.4
+}
+],
+[
+{
+"en": "“It was the smell that gave me warning.",
+"ta": "\"அந்த வாசனை தான் எனக்கு எச்சரிக்கையை அளித்தது.",
+"back": "\"It was the smell that gave me the warning.",
+"score": 88.8
+},
+{
+"en": "I turned my head and found myself looking at a lion three feet off⁠ ⁠… An old man-eater, that was the terror of the village⁠ ⁠… What was left of the mare, a mass of blood and bones and hide, was behind him.”",
+"ta": "நான் தலையைத் திருப்பி, மூன்று அடி தூரத்தில் ஒரு சிங்கத்தைப் பார்த்தேன்... ஒரு முதியவர்-சாப்பிடுபவர், அதுதான் கிராமத்தின் பயங்கரம்... குதிரையில் எஞ்சியிருந்தது, இரத்தம், எலும்புகள் மற்றும் மறைப்பு, அவருக்குப் பின்னால் இருந்தது \".",
+"back": "I turned my head and saw a lion three feet away... an old man-eater, that was the terror of the village... what was left of the horse, the blood, the bones, and the hide, was behind him. \"",
+"score": 63.6
+}
+],
+[
+{
+"en": "“What happened?”",
+"ta": "\"என்ன நடந்தது?\".",
+"back": "\"What happened?",
+"score": 85.1
+},
+{
+"en": "I asked.",
+"ta": "நான் கேட்டேன்.",
+"back": " I asked.",
+"score": 95.2
+},
+{
+"en": "I was enough of a hunter to know a true yarn when I heard it.",
+"ta": "நான் அதைக் கேட்டபோது ஒரு உண்மையான நூலை அறிய போதுமான வேட்டைக்காரனாக இருந்தேன்.",
+"back": "When I heard it I was hunched over enough to know a real thread.",
+"score": 45.9
+}
+],
+[
+{
+"en": "“I stuffed my fishing-rod into his jaws, and I had a pistol.",
+"ta": "\"நான் என் மீன்பிடி கம்பியை அவரது தாடையில் வைத்தேன், என்னிடம் ஒரு கைத்துப்பாக்கி இருந்தது.",
+"back": "\"I put my fishing rod in his jaw, and I had a pistol.",
+"score": 58.5
+},
+{
+"en": "Also my servants came presently with rifles.",
+"ta": "என் ஊழியர்களும் தற்போது துப்பாக்கிகளுடன் வந்தனர்.",
+"back": "My servants also now came with guns.",
+"score": 33.0
+},
+{
+"en": "But he left his mark on me.”",
+"ta": "ஆனால் அவர் என் மீது தனது அடையாளத்தை விட்டுச் சென்றார்.",
+"back": "But he left his mark on me.",
+"score": 95.8
+},
+{
+"en": "He held up a hand which lacked three fingers.",
+"ta": "மூன்று விரல்கள் இல்லாத ஒரு கையை அவர் எடுத்தார்.",
+"back": "He held out a hand that had no three fingers.",
+"score": 50.7,
+"retried": true
+}
+],
+[
+{
+"en": "“Consider,” he said.",
+"ta": "\"யோசித்துப் பாருங்கள்\" என்றார்.",
+"back": "\"Think about it,\" he said.",
+"score": 30.3
+},
+{
+"en": "“The mare had been dead more than an hour, and the brute had been patiently watching me ever since.",
+"ta": "\"குதிரை ஒரு மணி நேரத்திற்கும் மேலாக இறந்துவிட்டது, அன்றிலிருந்து அந்த மிருகம் பொறுமையாக என்னைப் பார்த்துக் கொண்டிருந்தது.",
+"back": "The horse had been dead for over an hour, and the animal had been watching me patiently ever since.",
+"score": 62.5
+},
+{
+"en": "I never saw the kill, for I was accustomed to the mare’s fretting, and I never marked her absence, for my consciousness of her was only of something tawny, and the lion filled that part.",
+"ta": "அந்தக் கொலையை நான் ஒருபோதும் பார்த்ததில்லை, ஏனென்றால் குதிரையின் கோபத்திற்கு நான் பழகிவிட்டேன், அவள் இல்லாததை நான் ஒருபோதும் குறிக்கவில்லை, ஏனென்றால் அவளைப் பற்றிய என் உணர்வு ஏதோ கசப்பானதாக இருந்தது, சிங்கம் அந்த பகுதியை நிரப்பியது.",
+"back": "I never saw the murder, for I was used to the horse's fury, and I never meant her absence, for my feeling of her was something bitter, and the lion filled the part.",
+"score": 54.7
+},
+{
+"en": "If I could blunder thus, gentlemen, in a land where men’s senses are keen, why should we busy preoccupied urban folk not err also?”",
+"ta": "ஆண்களே, ஆண்களின் புலன்கள் தீவிரமாக இருக்கும் ஒரு நாட்டில் நான் இவ்வாறு தவறு செய்ய முடிந்தால், நகர்ப்புற மக்களில் நாம் ஏன் பிஸியாக இருக்க வேண்டும், தவறாக இருக்கக்கூடாது?",
+"back": "Men, if I can thus err in a country where men's senses are keen, why should we be busy and not err in the urban population?",
+"score": 47.0,
+"retried": true
+}
+],
+[
+{
+"en": "Sir Walter nodded.",
+"ta": "சர் வால்டர் தலையசைத்தார்.",
+"back": "Sir Walter nodded.",
+"score": 100.0
+},
+{
+"en": "No one was ready to gainsay him.",
+"ta": "அவரைக் கண்டிக்க யாரும் தயாராக இல்லை.",
+"back": "No one is ready to condemn him.",
+"score": 41.5
+}
+],
+[
+{
+"en": "“But I don’t see,” went on Winstanley.",
+"ta": "\"ஆனால் நான் பார்க்கவில்லை\" என்று வின்ஸ்டன்லி தொடர்ந்தார்.",
+"back": "\"But I didn't see it,\" continued Winstanley.",
+"score": 45.1,
+"retried": true
+},
+{
+"en": "“Their object was to get these dispositions without our knowing it.",
+"ta": "\"எங்களுக்குத் தெரியாமல் இந்த மனநிலைகளைப் பெறுவதே அவர்களின் நோக்கமாக இருந்தது.",
+"back": "\"Their intention was to get these mindsets without our knowledge.",
+"score": 53.2
+},
+{
+"en": "Now it only required one of us to mention to Alloa our meeting tonight for the whole fraud to be exposed.”",
+"ta": "இப்போது முழு மோசடியும் அம்பலப்படுத்த எங்களில் ஒருவர் மட்டுமே இன்று இரவு நடந்த எங்கள் சந்திப்பை அலோவாவிடம் குறிப்பிட வேண்டும் \".",
+"back": "Now only one of us has to mention our meeting tonight to Aloa to expose the whole scam.",
+"score": 51.1
+}
+],
+[
+{
+"en": "Sir Walter laughed dryly.",
+"ta": "சர் வால்டர் வறண்டு சிரித்தார்.",
+"back": "Sir Walter laughed dryly.",
+"score": 100.0
+},
+{
+"en": "“The selection of Alloa shows their acumen.",
+"ta": "\"அலோவாவின் தேர்வு அவர்களின் புத்திசாலித்தனத்தை காட்டுகிறது.",
+"back": "\"Aloa's selection shows their brilliance.",
+"score": 47.0
+},
+{
+"en": "Which of us was likely to speak to him about tonight?",
+"ta": "நம்மில் யார் இன்றிரவு அவருடன் பேச வாய்ப்புள்ளது?",
+"back": "Who among us is likely to speak to him tonight?",
+"score": 59.8,
+"retried": true
+},
+{
+"en": "Or was he likely to open the subject?”",
+"ta": "அல்லது அவர் விஷயத்தைத் திறக்க வாய்ப்புள்ளதா?",
+"back": "Or is he likely to open the matter?",
+"score": 59.2
+}
+],
+[
+{
+"en": "I remembered the First Sea Lord’s reputation for taciturnity and shortness of temper.",
+"ta": "முதல் கடல் ஆண்டவரின் நற்பெயரை நான் நினைவுகூர்ந்தேன் மெளனம் மற்றும் கோபத்தின் குறுகிய தன்மை.",
+"back": "I remembered the reputation of the first Sea Lord as one of reticence and shortness of temper.",
+"score": 66.4
+}
+],
+[
+{
+"en": "“The one thing that puzzles me,” said the General, “is what good his visit here would do that spy fellow?",
+"ta": "ஜெனரல் கூறினார், \"என்னை குழப்பத்தில் ஆழ்த்தும் ஒரு விஷயம் என்னவென்றால், அவர் இங்கு வருகை தந்தால் அந்த உளவாளிக்கு என்ன லாபம்?",
+"back": "The general said, \"One thing that puzzles me is what would be the use of the spy if he were to visit here?",
+"score": 48.9,
+"retried": true
+},
+{
+"en": "He could not carry away several pages of figures and strange names in his head.”",
+"ta": "அவர் தனது தலையில் பல பக்க உருவங்களையும் விசித்திரமான பெயர்களையும் எடுத்துச் செல்ல முடியவில்லை \".",
+"back": "He could not carry many page pictures and strange names in his head.",
+"score": 66.7
+}
+],
+[
+{
+"en": "“That is not difficult,” the Frenchman replied.",
+"ta": "\"அது கடினம் அல்ல\" என்று பிரெஞ்சுக்காரர் பதிலளித்தார்.",
+"back": "\"That is not difficult,\" replied the Frenchman.",
+"score": 79.2
+},
+{
+"en": "“A good spy is trained to have a photographic memory.",
+"ta": "\"ஒரு நல்ல உளவாளிக்கு புகைப்பட நினைவகம் இருக்க பயிற்சி அளிக்கப்படுகிறது.",
+"back": "\"A good spy is trained to have a photographic memory.",
+"score": 97.6
+},
+{
+"en": "Like your own Macaulay.",
+"ta": "உங்கள் சொந்த மெக்காலே போல.",
+"back": "Like your own Macaulay.",
+"score": 100.0
+},
+{
+"en": "You noticed he said nothing, but went through these papers again and again.",
+"ta": "அவர் எதுவும் சொல்லவில்லை என்பதை நீங்கள் கவனித்தீர்கள், ஆனால் இந்த ஆவணங்களை மீண்டும் மீண்டும் பார்த்தீர்கள்.",
+"back": "You noticed that he didn't say anything, but you saw these documents over and over again.",
+"score": 42.4,
+"retried": true
+},
+{
+"en": "I think we may assume that he has every detail stamped on his mind.",
+"ta": "ஒவ்வொரு விவரமும் அவரது மனதில் முத்திரையிடப்பட்டதாக நாம் கருதலாம் என்று நான் நினைக்கிறேன்.",
+"back": "I think we can assume that every detail was sealed in his mind.",
+"score": 58.1
+},
+{
+"en": "When I was younger I could do the same trick.”",
+"ta": "நான் இளமையாக இருந்தபோது அதே தந்திரத்தை செய்ய முடிந்தது \".",
+"back": "I was able to do the same trick when I was younger.",
+"score": 67.0
+}
+],
+[
+{
+"en": "“Well, I suppose there is nothing for it but to change the plans,” said Sir Walter ruefully.",
+"ta": "\"சரி, திட்டங்களை மாற்றுவதைத் தவிர வேறு எதுவும் இல்லை என்று நான் நினைக்கிறேன்\", என்று சர் வால்டர் வருத்தத்துடன் கூறினார்.",
+"back": "\"Well, I suppose there is nothing to do but change plans,\" said Sir Walter ruefully.",
+"score": 73.8
+}
+],
+[
+{
+"en": "Whittaker was looking very glum.",
+"ta": "விட்டேகர் மிகவும் பளபளப்பாக இருந்தார்.",
+"back": "Whittaker was very polished.",
+"score": 46.6
+},
+{
+"en": "“Did you tell Lord Alloa what has happened?” he asked.",
+"ta": "\"என்ன நடந்தது என்று அல்லாஹ்விடம் சொன்னாயா?\" என்று கேட்டார்.",
+"back": "\"Did you tell Allah what happened?\" he asked.",
+"score": 57.3
+},
+{
+"en": "“No?",
+"ta": "\"இல்லையே?",
+"back": "\"No?",
+"score": 47.9
+},
+{
+"en": "Well, I can’t speak with absolute assurance, but I’m nearly certain we can’t make any serious change unless we alter the geography of England.”",
+"ta": "சரி, என்னால் முழு உறுதியுடன் பேச முடியாது, ஆனால் இங்கிலாந்தின் புவியியலை நாம் மாற்றாவிட்டால் எந்தவொரு தீவிரமான மாற்றத்தையும் செய்ய முடியாது என்று நான் உறுதியாக நம்புகிறேன் \".",
+"back": "Well, I can't speak with absolute certainty, but I'm pretty sure that we can't make any serious change unless we change the geography of the UK. \"",
+"score": 61.9
+}
+],
+[
+{
+"en": "“Another thing must be said,” it was Royer who spoke.",
+"ta": "\"இன்னொரு விஷயத்தைச் சொல்ல வேண்டும்\", என்று ரோயர் பேசினார்.",
+"back": "\"I have one more thing to say,\" Royer said.",
+"score": 22.6
+},
+{
+"en": "“I talked freely when that man was here.",
+"ta": "\"அந்த மனிதர் இங்கு இருந்தபோது நான் சுதந்திரமாக பேசினேன்.",
+"back": "\"I spoke freely while the man was here.",
+"score": 50.8
+},
+{
+"en": "I told something of the military plans of my government.",
+"ta": "எனது அரசாங்கத்தின் இராணுவத் திட்டங்களைப் பற்றி நான் சிலவற்றைச் சொன்னேன்.",
+"back": "I said something about my government's military plans.",
+"score": 62.9
+},
+{
+"en": "I was permitted to say so much.",
+"ta": "இவ்வளவு பேச எனக்கு அனுமதி வழங்கப்பட்டது.",
+"back": "I was allowed to talk so much.",
+"score": 35.8
+},
+{
+"en": "But that information would be worth many millions to our enemies.",
+"ta": "ஆனால் அந்த தகவல் நமது எதிரிகளுக்கு பல மில்லியன் மதிப்புடையதாக இருக்கும்.",
+"back": "But that information would be worth millions to our enemies.",
+"score": 90.5
+},
+{
+"en": "No, my friends, I see no other way.",
+"ta": "இல்லை, என் நண்பர்களே, எனக்கு வேறு வழியில்லை.",
+"back": "No, my friends, I have no choice.",
+"score": 51.9
+},
+{
+"en": "The man who came here and his confederates must be taken, and taken at once.”",
+"ta": "இங்கு வந்த மனிதரும் அவரது கூட்டமைப்பினரும் உடனடியாக அழைத்துச் செல்லப்பட வேண்டும் \"என்று கூறினார்.",
+"back": "The man and his confederates who came here should be taken away immediately. \"",
+"score": 57.1,
+"retried": true
+}
+],
+[
+{
+"en": "“Good God,” I cried, “and we have not a rag of a clue.”",
+"ta": "\"நல்ல கடவுளே\", என்று அழுதேன், \"எங்களிடம் ஒரு துப்பும் இல்லை\".",
+"back": "\"Good God,\" I cried, \"we have no clue.\"",
+"score": 46.3,
+"retried": true
+}
+],
+[
+{
+"en": "“Besides,” said Whittaker, “there is the post.",
+"ta": "\"தவிர\", என்று விட்டேகர் கூறினார், \"இடுகை உள்ளது.",
+"back": "\"Besides,\" Whittaker said, \"there's the post.",
+"score": 60.0
+},
+{
+"en": "By this time the news will be on its way.”",
+"ta": "இந்த நேரத்தில் செய்தி அதன் வழியில் இருக்கும் \".",
+"back": "The news will be on its way this time.",
+"score": 79.9,
+"retried": true
+}
+],
+[
+{
+"en": "“No,” said the Frenchman.",
+"ta": "\"இல்லை\" என்றார் பிரெஞ்சுக்காரர்.",
+"back": "\"No,\" said the Frenchman.",
+"score": 78.9
+},
+{
+"en": "“You do not understand the habits of the spy.",
+"ta": "\"உளவாளியின் பழக்கவழக்கங்களை நீங்கள் புரிந்து கொள்ளவில்லை.",
+"back": "\"You do not understand the habits of the spy.",
+"score": 97.1
+},
+{
+"en": "He receives personally his reward, and he delivers personally his intelligence.",
+"ta": "அவர் தனிப்பட்ட முறையில் தனது வெகுமதியைப் பெறுகிறார், மேலும் அவர் தனிப்பட்ட முறையில் தனது புத்திசாலித்தனத்தை வழங்குகிறார்.",
+"back": "He personally receives his reward, and he personally bestows his intellect.",
+"score": 61.8
+},
+{
+"en": "We in France know something of the breed.",
+"ta": "பிரான்சில் உள்ள எங்களுக்கு இந்த இனத்தைப் பற்றி ஏதோ தெரியும்.",
+"back": "We in France know something about this breed.",
+"score": 75.9
+},
+{
+"en": "There is still a chance, mes amis.",
+"ta": "இன்னும் ஒரு வாய்ப்பு உள்ளது, என் நண்பர்களே.",
+"back": "There is one more chance, my friends.",
+"score": 41.1,
+"retried": true
+},
+{
+"en": "These men must cross the sea, and there are ships to be searched and ports to be watched.",
+"ta": "இந்த மனிதர்கள் கடலைக் கடக்க வேண்டும், மேலும் தேடப்பட வேண்டிய கப்பல்களும், கண்காணிக்கப்பட வேண்டிய துறைமுகங்களும் உள்ளன.",
+"back": "These men must cross the sea, and there are ships to be searched and ports to be watched.",
+"score": 100.0
+},
+{
+"en": "Believe me, the need is desperate for both France and Britain.”",
+"ta": "என்னை நம்புங்கள், பிரான்ஸ் மற்றும் பிரிட்டன் ஆகிய இரு நாடுகளுக்கும் தேவை மிகவும் அதிகமாக உள்ளது.",
+"back": "Believe me, the demand is very high for both France and Britain.",
+"score": 68.0
+}
+],
+[
+{
+"en": "Royer’s grave good sense seemed to pull us together.",
+"ta": "ரோயரின் ஆழமான நல்ல உணர்வு எங்களை ஒன்றாக இழுத்தது போல் தோன்றியது.",
+"back": "Royer's deep sense of goodness seemed to pull us together.",
+"score": 64.5,
+"retried": true
+},
+{
+"en": "He was the man of action among fumblers.",
+"ta": "தோல்வியுற்றவர்களிடையே அவர் செயல்பாட்டு மனிதராக இருந்தார்.",
+"back": "He was a man of action among losers.",
+"score": 59.3
+},
+{
+"en": "But I saw no hope in any face, and I felt none.",
+"ta": "ஆனால் நான் எந்த முகத்திலும் எந்த நம்பிக்கையையும் காணவில்லை, நான் எதுவும் உணரவில்லை.",
+"back": "But I saw no hope in any face, and I felt nothing.",
+"score": 90.3
+},
+{
+"en": "Where among the fifty millions of these islands and within a dozen hours were we to lay hands on the three cleverest rogues in Europe?",
+"ta": "இந்த ஐம்பது மில்லியன் தீவுகளில், ஒரு டஜன் மணி நேரத்திற்குள் ஐரோப்பாவின் மூன்று புத்திசாலித்தனமான கொள்ளைக்காரர்கள் மீது நாம் எங்கே கை வைப்பது?",
+"back": "Of these fifty million islands, where are we to lay our hands on three of Europe's smartest bandits in a dozen hours?",
+"score": 51.9
+}
+],
+[
+{
+"en": "Then suddenly I had an inspiration.",
+"ta": "திடீரென்று எனக்கு ஒரு உத்வேகம் கிடைத்தது.",
+"back": "Suddenly, I had an inspiration.",
+"score": 73.8,
+"retried": true
+}
+],
+[
+{
+"en": "“Where is Scudder’s book?”",
+"ta": "\"ஸ்கட்டரின் புத்தகம் எங்கே?\"",
+"back": "Where is Scutter's book?",
+"score": 55.9
+},
+{
+"en": "I cried to Sir Walter.",
+"ta": "நான் சர் வால்டரிடம் அழுதேன்.",
+"back": "I cried to Sir Walter.",
+"score": 100.0
+},
+{
+"en": "“Quick, man, I remember something in it.”",
+"ta": "\"சீக்கிரம், மனிதனே, எனக்கு அதில் ஏதோ நினைவிருக்கிறது\".",
+"back": "\"Quick, man, I remember something about that.\"",
+"score": 77.5
+}
+],
+[
+{
+"en": "He unlocked the door of a bureau and gave it to me.",
+"ta": "அவர் ஒரு பணியகத்தின் கதவைத் திறந்து என்னிடம் கொடுத்தார்.",
+"back": "He opened the door of a bureau and gave it to me.",
+"score": 81.6
+}
+],
+[
+{
+"en": "I found the place.",
+"ta": "இடத்தைக் கண்டுபிடித்தேன்.",
+"back": "I found the place.",
+"score": 100.0
+},
+{
+"en": "Thirty-nine steps, I read, and again, thirty-nine steps⁠—I counted them⁠—high tide 10:17 p.m.",
+"ta": "முப்பத்தொன்பது படிகள், நான் படித்தேன், மீண்டும், முப்பத்தொன்பது படிகள்-நான் அவற்றை உச்ச அலை என்று எண்ணினேன்.",
+"back": "Thirty-nine steps, I read, and again, thirty-nine steps - I counted them as the peak wave.",
+"score": 72.1
+}
+],
+[
+{
+"en": "The Admiralty man was looking at me as if he thought I had gone mad.",
+"ta": "அட்மிரால்டி மனிதர் நான் பைத்தியம் பிடித்துவிட்டேன் என்று நினைப்பது போல் என்னைப் பார்த்துக் கொண்டிருந்தார்.",
+"back": "The Admiralty man was looking at me as if he thought I was crazy.",
+"score": 80.2
+}
+],
+[
+{
+"en": "“Don’t you see it’s a clue,” I shouted.",
+"ta": "\"இது ஒரு துப்பு என்று நீங்கள் பார்க்கவில்லையா\", நான் கத்தினேன்.",
+"back": "\"Don't you see that this is a clue,\" I shouted.",
+"score": 53.8
+},
+{
+"en": "“Scudder knew where these fellows laired⁠—he knew where they were going to leave the country, though he kept the name to himself.",
+"ta": "\"இந்த கூட்டாளிகள் எங்கு சிரித்தார்கள் என்பது ஸ்கட்டருக்குத் தெரியும்-அவர்கள் நாட்டை விட்டு எங்கு செல்லப் போகிறார்கள் என்பது அவருக்குத் தெரியும், இருப்பினும் அவர் பெயரைத் தனக்குத்தானே வைத்துக்கொண்டார்.",
+"back": "\"Scutter knew where these fellows had laughed - he knew where they were going to leave the country, though he kept the name to himself.",
+"score": 85.9
+},
+{
+"en": "Tomorrow was the day, and it was some place where high tide was at 10:17.”",
+"ta": "நாளை அந்த நாளாக இருந்தது, அது அதிக அலை 10:17 இல் இருந்த ஒரு இடமாக இருந்தது \".",
+"back": "Tomorrow was that day, it was a place at high tide 10:17. \"",
+"score": 49.5
+}
+],
+[
+{
+"en": "“They may have gone tonight,” someone said.",
+"ta": "\"அவர்கள் இன்றிரவு சென்றிருக்கலாம்\" என்று ஒருவர் கூறினார்.",
+"back": "\"They could have gone tonight,\" said one.",
+"score": 52.5
+}
+],
+[
+{
+"en": "“Not they.",
+"ta": "\"இல்லை அவர்கள்.",
+"back": "\"No they are not.",
+"score": 31.2,
+"retried": true
+},
+{
+"en": "They have their own snug secret way, and they won’t be hurried.",
+"ta": "அவர்கள் தங்கள் சொந்த வசதியான ரகசிய வழியைக் கொண்டுள்ளனர், அவர்கள் அவசரப்பட மாட்டார்கள்.",
+"back": "They have their own convenient secret route and they won't be rushed.",
+"score": 54.7
+},
+{
+"en": "I know Germans, and they are mad about working to a plan.",
+"ta": "எனக்கு ஜெர்மானியர்களை தெரியும், அவர்கள் ஒரு திட்டத்திற்கு வேலை செய்வதில் பைத்தியம் பிடித்துள்ளனர்.",
+"back": "I know Germans who are crazy about working on a project.",
+"score": 50.4
+},
+{
+"en": "Where the devil can I get a book of tide tables?”",
+"ta": "டைட் டேபிள்களின் புத்தகத்தை நான் எங்கே பெற முடியும்? \"",
+"back": "Where can I get a book of tide tables?",
+"score": 71.7,
+"retried": true
+}
+],
+[
+{
+"en": "Whittaker brightened up.",
+"ta": "விட்டேகர் பிரகாசமானான்.",
+"back": "Whittaker was bright.",
+"score": 52.5,
+"retried": true
+},
+{
+"en": "“It’s a chance,” he said.",
+"ta": "\"இது ஒரு வாய்ப்பு\", என்று அவர் கூறினார்.",
+"back": "\"This is an opportunity,\" he said.",
+"score": 27.8
+},
+{
+"en": "“Let’s go over to the Admiralty.”",
+"ta": "\"அட்மிரால்டிக்கு செல்வோம்\".",
+"back": "\"Let's go to the Admiralty.\"",
+"score": 57.9
+}
+],
+[
+{
+"en": "We got into two of the waiting motorcars⁠—all but Sir Walter, who went off to Scotland Yard⁠—to “mobilize MacGillivray,” so he said.",
+"ta": "காத்திருந்த இரண்டு மோட்டார் கார்களில் நாங்கள் ஏறினோம்-ஆனால் சர் வால்டர், ஸ்காட்லாந்து யார்டுக்குச் சென்றார்-\"மேக் கில்லிவ்ரேவை அணிதிரட்ட\", என்று அவர் கூறினார்.",
+"back": "We got into the two waiting motor cars - but Sir Walter went to Scotland Yard - \"to rally MacGillivray,\" he said.",
+"score": 59.2
+},
+{
+"en": "We marched through empty corridors and big bare chambers where the charwomen were busy, till we reached a little room lined with books and maps.",
+"ta": "வெற்று தாழ்வாரங்கள் மற்றும் பெரிய வெற்று அறைகள் வழியாக நாங்கள் அணிவகுத்துச் சென்றோம், அங்கு பெண்கள் பிஸியாக இருந்தனர், புத்தகங்கள் மற்றும் வரைபடங்களால் வரிசையாக ஒரு சிறிய அறையை அடைவதற்கு வரை.",
+"back": "We marched through empty corridors and large empty rooms, where the women were busy, until we reached a small room lined with books and maps.",
+"score": 70.9
+},
+{
+"en": "A resident clerk was unearthed, who presently fetched from the library the Admiralty Tide Tables.",
+"ta": "ஒரு குடியிருப்பு எழுத்தர் கண்டுபிடிக்கப்பட்டார், அவர் தற்போது நூலகத்திலிருந்து அட்மிரால்டி டைட் அட்டவணைகளை கொண்டு வந்தார்.",
+"back": "A resident clerk was found, who brought the Admiralty Tide Tables from the library at present.",
+"score": 67.7
+},
+{
+"en": "I sat at the desk and the others stood round, for somehow or other I had got charge of this expedition.",
+"ta": "நான் மேசையில் அமர்ந்தேன், மற்றவர்கள் சுற்றிலும் நின்றனர், ஏனென்றால் எப்படியோ எனக்கு இந்த பயணத்தின் பொறுப்பு கிடைத்தது.",
+"back": "I sat at the table, and others stood around, because somehow I got the responsibility of this journey.",
+"score": 42.0
+}
+],
+[
+{
+"en": "It was no good.",
+"ta": "அது நல்லதாக இருக்கவில்லை.",
+"back": "It wasn't good.",
+"score": 57.3
+},
+{
+"en": "There were hundreds of entries, and so far as I could see 10:17 might cover fifty places.",
+"ta": "நூற்றுக்கணக்கான உள்ளீடுகள் இருந்தன, என்னால் பார்க்க முடிந்தவரை 10:17 ஐம்பது இடங்களை உள்ளடக்கியிருக்கலாம்.",
+"back": "There were hundreds of entries, and as far as I could see 10:17 probably covered fifty places.",
+"score": 78.6
+},
+{
+"en": "We had to find some way of narrowing the possibilities.",
+"ta": "சாத்தியக்கூறுகளைக் குறைப்பதற்கான வழியை நாம் கண்டுபிடிக்க வேண்டியிருந்தது.",
+"back": "We had to find a way to reduce the possibilities.",
+"score": 57.9
+}
+],
+[
+{
+"en": "I took my head in my hands and thought.",
+"ta": "நான் என் தலையை என் கைகளில் எடுத்து யோசித்தேன்.",
+"back": "I thought, taking my head in my hands.",
+"score": 62.9
+},
+{
+"en": "There must be some way of reading this riddle.",
+"ta": "இந்த புதிரைப் படிக்க ஏதாவது வழி இருக்க வேண்டும்.",
+"back": "There must be some way to read this puzzle.",
+"score": 56.6
+},
+{
+"en": "What did Scudder mean by steps?",
+"ta": "படிகள் என்பதன் மூலம் ஸ்கடர் என்ன அர்த்தப்படுத்தினார்?",
+"back": "What did Scudder mean by steps?",
+"score": 100.0
+},
+{
+"en": "I thought of dock steps, but if he had meant that I didn’t think he would have mentioned the number.",
+"ta": "நான் கப்பல்துறை படிகளைப் பற்றி நினைத்தேன், ஆனால் அவர் எண்ணைக் குறிப்பிட்டிருப்பார் என்று நான் நினைக்கவில்லை என்று அவர் அர்த்தப்படுத்தினால்.",
+"back": "I thought of the dock steps, but if he meant that I don't think he would have mentioned the number.",
+"score": 82.0
+},
+{
+"en": "It must be some place where there were several staircases, and one marked out from the others by having thirty-nine steps.",
+"ta": "இது பல படிக்கட்டுகள் இருந்த இடமாகவும், முப்பத்தொன்பது படிகள் கொண்ட மற்ற இடங்களிலிருந்து ஒரு இடத்தைக் குறிக்கவும் இருக்க வேண்டும்.",
+"back": "It was to be a place where there were many stairs and to mark a place from the other places of thirty-nine steps.",
+"score": 52.3,
+"retried": true
+}
+],
+[
+{
+"en": "Then I had a sudden thought, and hunted up all the steamer sailings.",
+"ta": "பின்னர் நான் திடீரென்று ஒரு யோசனை செய்தேன், நீராவி பாய்மரங்கள் அனைத்தையும் வேட்டையாடினேன்.",
+"back": "Then I suddenly had an idea and hunted down all the steamships.",
+"score": 46.5,
+"retried": true
+},
+{
+"en": "There was no boat which left for the Continent at 10:17 p.m.",
+"ta": "பிற்பகல் 10:17 மணிக்கு கண்டத்திற்கு புறப்பட்ட படகு எதுவும் இல்லை.",
+"back": "There was no boat that left for the continent at 10:17 in the afternoon.",
+"score": 66.3
+}
+],
+[
+{
+"en": "Why was high tide so important?",
+"ta": "உயர் அலை ஏன் மிகவும் முக்கியமானது?",
+"back": "Why is high tide so important?",
+"score": 83.3
+},
+{
+"en": "If it was a harbour it must be some little place where the tide mattered, or else it was a heavy-draught boat.",
+"ta": "அது ஒரு துறைமுகமாக இருந்தால், அது அலை முக்கியத்துவம் வாய்ந்த ஒரு சிறிய இடமாக இருக்க வேண்டும், அல்லது அது ஒரு கனமான படகு.",
+"back": "If it is a port, it must be a small place where the tide is significant, or it is a heavy boat.",
+"score": 40.2,
+"retried": true
+},
+{
+"en": "But there was no regular steamer sailing at that hour, and somehow I didn’t think they would travel by a big boat from a regular harbour.",
+"ta": "ஆனால் அந்த நேரத்தில் வழக்கமான நீராவி பயணம் இல்லை, எப்படியோ அவர்கள் ஒரு வழக்கமான துறைமுகத்திலிருந்து ஒரு பெரிய படகில் பயணிப்பார்கள் என்று நான் நினைக்கவில்லை.",
+"back": "But at that time there was no regular steamer, and somehow I don't think they would travel in a big boat from a regular port.",
+"score": 70.1
+},
+{
+"en": "So it must be some little harbour where the tide was important, or perhaps no harbour at all.",
+"ta": "எனவே அது அலை முக்கியமானதாக இருந்த ஒரு சிறிய துறைமுகமாக இருக்க வேண்டும், அல்லது ஒருவேளை துறைமுகம் இல்லை.",
+"back": "So it must have been a small port where the tide was important, or maybe there was no port.",
+"score": 49.9
+}
+],
+[
+{
+"en": "But if it was a little port I couldn’t see what the steps signified.",
+"ta": "ஆனால் அது ஒரு சிறிய துறைமுகமாக இருந்தால், படிகள் எதைக் குறிக்கின்றன என்பதை என்னால் பார்க்க முடியவில்லை.",
+"back": "But if it was a small port, I couldn't see what the steps represented.",
+"score": 57.1
+},
+{
+"en": "There were no sets of staircases on any harbour that I had ever seen.",
+"ta": "நான் இதுவரை பார்த்திராத எந்த துறைமுகத்திலும் படிக்கட்டுகளின் தொகுப்புகள் இல்லை.",
+"back": "There are no sets of stairs in any port that I have ever seen.",
+"score": 54.8
+},
+{
+"en": "It must be some place which a particular staircase identified, and where the tide was full at 10:17.",
+"ta": "ஒரு குறிப்பிட்ட படிக்கட்டு அடையாளம் காணப்பட்ட இடமாகவும், 10:17 இல் அலை நிரம்பிய இடமாகவும் இது இருக்க வேண்டும்.",
+"back": "This should be the location where a particular staircase is identified and where the wave is packed in 10:17.",
+"score": 53.4,
+"retried": true
+},
+{
+"en": "On the whole it seemed to me that the place must be a bit of open coast.",
+"ta": "மொத்தத்தில், அந்த இடம் சற்று திறந்த கடற்கரையாக இருக்க வேண்டும் என்று எனக்குத் தோன்றியது.",
+"back": "All in all, it seemed to me that the place should be a bit of an open beach.",
+"score": 56.3
+},
+{
+"en": "But the staircases kept puzzling me.",
+"ta": "ஆனால் படிக்கட்டுகள் என்னை குழப்பிக்கொண்டே இருந்தன.",
+"back": "But the stairs kept confusing me.",
+"score": 52.7
+}
+],
+[
+{
+"en": "Then I went back to wider considerations.",
+"ta": "பின்னர் நான் பரந்த கருத்துக்களுக்கு திரும்பிச் சென்றேன்.",
+"back": "Then I went back to the broad concepts.",
+"score": 46.8
+},
+{
+"en": "Whereabouts would a man be likely to leave for Germany, a man in a hurry, who wanted a speedy and a secret passage?",
+"ta": "ஒரு மனிதர் ஜெர்மனிக்கு புறப்பட வாய்ப்புள்ளது, அவசரத்தில் ஒரு மனிதர், ஒரு விரைவான மற்றும் ரகசிய பாதையை விரும்பினார்?",
+"back": "A man likely to leave for Germany, a man in a hurry, who wanted a quick and secret route?",
+"score": 60.0
+},
+{
+"en": "Not from any of the big harbours.",
+"ta": "பெரிய துறைமுகங்களில் எதிலிருந்தும் அல்ல.",
+"back": "Not from any of the major ports.",
+"score": 55.6
+},
+{
+"en": "And not from the Channel or the West Coast or Scotland, for, remember, he was starting from London.",
+"ta": "கால்வாய் அல்லது மேற்கு கடற்கரை அல்லது ஸ்காட்லாந்திலிருந்து அல்ல, ஏனென்றால், நினைவில் கொள்ளுங்கள், அவர் லண்டனில் இருந்து தொடங்கினார்.",
+"back": "Not from the canal or the west coast or Scotland, because, remember, he started from London.",
+"score": 57.8
+},
+{
+"en": "I measured the distance on the map, and tried to put myself in the enemy’s shoes.",
+"ta": "நான் வரைபடத்தில் தூரத்தை அளந்தேன், எதிரியின் காலணிகளில் என்னை வைக்க முயற்சித்தேன்.",
+"back": "I measured the distance on the map and tried to put myself in the shoes of the opponent.",
+"score": 78.1
+},
+{
+"en": "I should try for Ostend or Antwerp or Rotterdam, and I should sail from somewhere on the East Coast between Cromer and Dover.",
+"ta": "நான் ஆஸ்டெண்ட் அல்லது ஆண்ட்வெர்ப் அல்லது ராட்டர்டாமிற்கு முயற்சி செய்ய வேண்டும், மேலும் நான் கிழக்கு கடற்கரையில் எங்காவது க்ரோமருக்கும் டோவருக்கும் இடையில் பயணம் செய்ய வேண்டும்.",
+"back": "I should try to get to Ostend or Antwerp or Rotterdam, and I should travel between Cromer and Dover somewhere on the east coast.",
+"score": 74.8
+}
+],
+[
+{
+"en": "All this was very loose guessing, and I don’t pretend it was ingenious or scientific.",
+"ta": "இவை அனைத்தும் மிகவும் தளர்வான யூகமாக இருந்தன, மேலும் இது புத்திசாலித்தனமானது அல்லது விஞ்ஞானமானது என்று நான் பாசாங்கு செய்யவில்லை.",
+"back": "It was all a very loose guess, and I'm not pretending it was wise or scientific.",
+"score": 54.8
+},
+{
+"en": "I wasn’t any kind of Sherlock Holmes.",
+"ta": "நான் ஷெர்லாக் ஹோம்ஸ் மாதிரி இல்லை.",
+"back": "I am not like Sherlock Holmes.",
+"score": 49.5
+},
+{
+"en": "But I have always fancied I had a kind of instinct about questions like this.",
+"ta": "ஆனால் இது போன்ற கேள்விகளைப் பற்றி எனக்கு ஒரு வகையான உள்ளுணர்வு இருப்பதாக நான் எப்போதும் கற்பனை செய்துள்ளேன்.",
+"back": "But I've always imagined myself having a kind of intuition about questions like this.",
+"score": 59.5
+},
+{
+"en": "I don’t know if I can explain myself, but I used to use my brains as far as they went, and after they came to a blank wall I guessed, and I usually found my guesses pretty right.",
+"ta": "என்னை நானே விளக்க முடியுமா என்று எனக்குத் தெரியவில்லை, ஆனால் அவர்கள் சென்றவரை நான் என் மூளையைப் பயன்படுத்தினேன், அவர்கள் ஒரு வெற்று சுவருக்கு வந்த பிறகு நான் யூகித்தேன், வழக்கமாக எனது யூகங்கள் மிகவும் சரியானவை என்று நான் கண்டேன்.",
+"back": "I don't know if I can explain myself, but I used my brain until they were gone, and I guessed after they came to a blank wall, and usually I found my guesses to be pretty accurate.",
+"score": 68.6
+}
+],
+[
+{
+"en": "So I set out all my conclusions on a bit of Admiralty paper.",
+"ta": "எனவே நான் எனது அனைத்து முடிவுகளையும் ஒரு சிறிய அட்மிரால்டி காகிதத்தில் அமைத்தேன்.",
+"back": "So I set all my decisions on a small piece of Admiralty paper.",
+"score": 59.4
+},
+{
+"en": "They ran like this:",
+"ta": "அவர்கள் பின்வருமாறு ஓடினர்ஃ",
+"back": "They ran as follows:",
+"score": 36.0
+}
+],
+[
+{
+"en": "Place where there are several sets of stairs; one that matters distinguished by having thirty-nine steps.",
+"ta": "பல செட் படிக்கட்டுகள் உள்ள இடம்; முப்பத்தொன்பது படிகளைக் கொண்டிருப்பதன் மூலம் வேறுபடுத்துவது முக்கியம்.",
+"back": "A space with multiple sets of stairs; it is important to distinguish by having thirty-nine steps.",
+"score": 53.9
+}
+],
+[
+{
+"en": "Full tide at 10:17 p.m.",
+"ta": "பிற்பகல் 10:17 மணிக்கு முழு அலை.",
+"back": "Full tide at 10:17 in the afternoon.",
+"score": 67.4
+},
+{
+"en": "Leaving shore only possible at full tide.",
+"ta": "முழு அலைகளின் போது மட்டுமே கரையை விட்டு வெளியேற முடியும்.",
+"back": "It is possible to leave the shore only during full tides.",
+"score": 56.4
+}
+],
+[
+{
+"en": "Steps not dock steps, and so place probably not harbour.",
+"ta": "படிகள் படிநிலையை அடைவதில்லை, எனவே அந்த இடம் அநேகமாக துறைமுகமாக இருக்காது.",
+"back": "The steps do not reach the step, so the place is probably not a port.",
+"score": 39.6,
+"retried": true
+}
+],
+[
+{
+"en": "No regular night steamer at 10:17.",
+"ta": "10:17 இல் வழக்கமான இரவு நீராவி இல்லை.",
+"back": "There is no regular night steam on the 10:17.",
+"score": 69.3
+},
+{
+"en": "Means of transport must be tramp (unlikely), yacht, or fishing-boat.",
+"ta": "போக்குவரத்து வழிமுறைகள் மிதவை (சாத்தியமில்லை), படகு அல்லது மீன்பிடி படகாக இருக்க வேண்டும்.",
+"back": "Means of transport should be float (not possible), canoe or fishing boat.",
+"score": 45.1
+}
+],
+[
+{
+"en": "There my reasoning stopped.",
+"ta": "அங்கேயே என் சிந்தனை நின்றுபோனது.",
+"back": "And that's where my thinking stopped.",
+"score": 53.1
+},
+{
+"en": "I made another list, which I headed “Guessed,” but I was just as sure of the one as the other.",
+"ta": "நான் மற்றொரு பட்டியலை உருவாக்கினேன், அதற்கு நான் \"யூகிக்கப்பட்டது\" என்று தலைப்பிட்டேன், ஆனால் மற்றொன்றைப் போலவே நானும் உறுதியாக இருந்தேன்.",
+"back": "I made another list, which I titled \"Guessed,\" but I was as sure as any.",
+"score": 52.0
+}
+],
+[
+{
+"en": "Place not harbour but open coast.",
+"ta": "துறைமுகத்தை அல்ல, திறந்த கடற்கரையை அமைக்கவும்.",
+"back": "Set up an open beach, not a harbor.",
+"score": 25.2
+}
+],
+[
+{
+"en": "Boat small⁠—trawler, yacht, or launch.",
+"ta": "படகு சிறிய டிராலர், படகு அல்லது ஏவுதல்.",
+"back": "Boat Small trawler, boat, or launch.",
+"score": 55.6
+}
+],
+[
+{
+"en": "Place somewhere on East Coast between Cromer and Dover.",
+"ta": "குரோமர் மற்றும் டோவர் இடையே கிழக்கு கடற்கரையில் எங்காவது வைக்கவும்.",
+"back": "Place somewhere on the east coast between Cromer and Dover.",
+"score": 84.0
+}
+],
+[
+{
+"en": "It struck me as odd that I should be sitting at that desk with a Cabinet minister, a field marshal, two high government officials, and a French general watching me, while from the scribble of a dead man I was trying to drag a secret which meant life or death for us.",
+"ta": "ஒரு அமைச்சரவை மந்திரி, ஒரு கள மார்ஷல், இரண்டு உயர் அரசாங்க அதிகாரிகள் மற்றும் ஒரு பிரெஞ்சு ஜெனரல் என்னைப் பார்த்துக் கொண்டு அந்த மேசையில் அமர்ந்திருப்பது எனக்கு விசித்திரமாகத் தோன்றியது, அதே நேரத்தில் ஒரு இறந்த மனிதனின் எழுத்திலிருந்து நான் ஒரு ரகசியத்தை இழுக்க முயற்சிக்கிறேன், இது எங்களுக்கு வாழ்க்கை அல்லது மரணம் என்று பொருள்படும்.",
+"back": "It seemed strange to me that a cabinet minister, a field marshal, two high government officials and a French general were sitting at that table looking at me while I was trying to pull a secret from a dead man's writing, which to us meant life or death.",
+"score": 62.8
+}
+],
+[
+{
+"en": "Sir Walter had joined us, and presently MacGillivray arrived.",
+"ta": "சர் வால்டர் எங்களுடன் சேர்ந்தார், தற்போது மேக் கில்லிவ்ரே வந்தார்.",
+"back": "Sir Walter joined us, and now Mac Gillivray arrived.",
+"score": 68.8
+},
+{
+"en": "He had sent out instructions to watch the ports and railway stations for the three men whom I had described to Sir Walter.",
+"ta": "சர் வால்டரிடம் நான் விவரித்த மூன்று நபர்களுக்கு துறைமுகங்கள் மற்றும் ரயில் நிலையங்களை கண்காணிக்க அவர் அறிவுறுத்தல்களை அனுப்பியிருந்தார்.",
+"back": "He had sent instructions to watch the docks and railway stations to three persons whom I had described to Sir Walter.",
+"score": 76.2
+},
+{
+"en": "Not that he or anybody else thought that that would do much good.",
+"ta": "அவர் அல்லது வேறு யாரும் அது மிகவும் நன்மை செய்யும் என்று நினைக்கவில்லை.",
+"back": "Neither he nor anyone else thought it would do much good.",
+"score": 54.3,
+"retried": true
+}
+],
+[
+{
+"en": "“Here’s the most I can make of it,” I said.",
+"ta": "\"என்னால் முடிந்ததை இங்குதான் செய்ய முடியும்\", என்று நான் சொன்னேன்.",
+"back": "\"I can only do what I can here,\" I said.",
+"score": 24.9,
+"retried": true
+},
+{
+"en": "“We have got to find a place where there are several staircases down to the beach, one of which has thirty-nine steps.",
+"ta": "\"கடற்கரைக்கு கீழே பல படிக்கட்டுகள் இருக்கும் ஒரு இடத்தைக் கண்டுபிடிக்க வேண்டும், அதில் ஒன்று முப்பத்தொன்பது படிகளைக் கொண்டுள்ளது.",
+"back": "\"I have to find a place where there are several stairs down to the beach, one of which has thirty-nine steps.",
+"score": 85.7
+},
+{
+"en": "I think it’s a piece of open coast with biggish cliffs, somewhere between the Wash and the Channel.",
+"ta": "இது வாஷ் மற்றும் கால்வாய்க்கு இடையில் எங்காவது பெரிய பாறைகளைக் கொண்ட திறந்த கடற்கரையின் ஒரு பகுதி என்று நான் நினைக்கிறேன்.",
+"back": "I think it's a stretch of open beach with big rocks somewhere between the wash and the channel.",
+"score": 55.5
+},
+{
+"en": "Also it’s a place where full tide is at 10:17 tomorrow night.”",
+"ta": "மேலும் இது நாளை இரவு 10:17 மணிக்கு முழு அலை இருக்கும் இடமாகும்.",
+"back": "And it's a full tide tomorrow night at 10:17.",
+"score": 47.3,
+"retried": true
+}
+],
+[
+{
+"en": "Then an idea struck me.",
+"ta": "அப்போது எனக்கு ஒரு யோசனை உதித்தது.",
+"back": "And then an idea occurred to me.",
+"score": 44.1,
+"retried": true
+},
+{
+"en": "“Is there no Inspector of Coastguards or some fellow like that who knows the East Coast?”",
+"ta": "\"கிழக்குக் கடற்கரையை அறிந்த கடலோர காவல்படை ஆய்வாளரோ அல்லது அது போன்ற சக ஊழியர்களோ இல்லையா?\"",
+"back": "\"Isn't there a Coast Guard inspector or similar colleague who knows the East Coast?\"",
+"score": 49.4
+}
+],
+[
+{
+"en": "Whittaker said there was, and that he lived in Clapham.",
+"ta": "விட்டேகர் அங்கு இருப்பதாகவும், அவர் கிளாபாமில் வசித்து வருவதாகவும் கூறினார்.",
+"back": "Whittaker said he was there and that he lived in Clapham.",
+"score": 81.9
+},
+{
+"en": "He went off in a car to fetch him, and the rest of us sat about the little room and talked of anything that came into our heads.",
+"ta": "அவர் அவரை அழைத்துச் செல்ல ஒரு காரில் சென்றார், மீதமுள்ளவர்கள் சிறிய அறையைச் சுற்றி உட்கார்ந்து எங்கள் தலையில் வரும் எதையும் பற்றி பேசினோம்.",
+"back": "He got into a car to pick him up and the rest of us sat around the small room talking about anything that popped into our heads.",
+"score": 52.0
+},
+{
+"en": "I lit a pipe and went over the whole thing again till my brain grew weary.",
+"ta": "நான் ஒரு குழாயை ஏற்றி, என் மூளை சோர்வடையும் வரை மீண்டும் முழு விஷயத்தையும் பார்த்தேன்.",
+"back": "I lit a tube and watched the whole thing again until my brain was exhausted.",
+"score": 49.7,
+"retried": true
+}
+],
+[
+{
+"en": "About one in the morning the coastguard man arrived.",
+"ta": "அதிகாலை சுமார் ஒரு மணி நேரத்தில் கடலோர காவல்படை வீரர் வந்தார்.",
+"back": "The coast guard arrived about an hour early in the morning.",
+"score": 60.9,
+"retried": true
+},
+{
+"en": "He was a fine old fellow, with the look of a naval officer, and was desperately respectful to the company.",
+"ta": "அவர் ஒரு நல்ல முதியவர், ஒரு கடற்படை அதிகாரியின் தோற்றத்துடன், நிறுவனத்திற்கு மிகுந்த மரியாதை செலுத்தினார்.",
+"back": "He was a good old man, with the appearance of a naval officer, and had great respect for the company.",
+"score": 51.8
+},
+{
+"en": "I left the War Minister to cross-examine him, for I felt he would think it cheek in me to talk.",
+"ta": "போர் அமைச்சரை குறுக்கு விசாரணை செய்வதற்காக நான் அவரை விட்டுவிட்டேன், ஏனென்றால் அவர் பேசுவது எனக்கு கன்னமாக இருக்கும் என்று நினைத்தேன்.",
+"back": "I left him to cross-examine the Minister of War, because I thought it would be tongue-in-cheek for me to speak.",
+"score": 45.3
+}
+],
+[
+{
+"en": "“We want you to tell us the places you know on the East Coast where there are cliffs, and where several sets of steps run down to the beach.”",
+"ta": "\"கிழக்கு கடற்கரையில் பாறைகள் உள்ள இடங்களையும், கடற்கரைக்கு கீழே பல படிகள் உள்ள இடங்களையும் நீங்கள் எங்களுக்குச் சொல்ல வேண்டும் என்று நாங்கள் விரும்புகிறோம்\".",
+"back": "\"We want you to tell us where there are rocks on the east coast and where there are many steps down to the beach.\"",
+"score": 51.1
+}
+],
+[
+{
+"en": "He thought for a bit.",
+"ta": "சிறிது நேரம் யோசித்தார்.",
+"back": "He thought for a while.",
+"score": 72.0
+},
+{
+"en": "“What kind of steps do you mean, Sir?",
+"ta": "\"என்ன மாதிரியான நடவடிக்கைகளை எடுக்கிறீர்கள், ஐயா?",
+"back": "\"What kind of steps are you taking, sir?",
+"score": 53.1
+},
+{
+"en": "There are plenty of places with roads cut down through the cliffs, and most roads have a step or two in them.",
+"ta": "பாறைகள் வழியாக வெட்டப்பட்ட சாலைகள் ஏராளமான இடங்களில் உள்ளன, பெரும்பாலான சாலைகளில் ஒன்று அல்லது இரண்டு படிகள் உள்ளன.",
+"back": "There are numerous places with roads cut through the rocks, most roads have one or two steps.",
+"score": 54.1
+},
+{
+"en": "Or do you mean regular staircases⁠—all steps, so to speak?”",
+"ta": "அல்லது வழக்கமான படிக்கட்டுகள்-அனைத்து படிகளும் என்று நீங்கள் அர்த்தப்படுத்துகிறீர்களா?",
+"back": "Or do you mean the usual staircase-all steps?",
+"score": 47.5
+}
+],
+[
+{
+"en": "Sir Arthur looked towards me.",
+"ta": "சர் ஆர்தர் என்னை நோக்கினார்.",
+"back": "Sir Arthur looked at me.",
+"score": 63.6
+},
+{
+"en": "“We mean regular staircases,” I said.",
+"ta": "\"நாங்கள் வழக்கமான படிக்கட்டுகளை குறிக்கிறோம்\", என்று நான் சொன்னேன்.",
+"back": "\"We mean regular stairs,\" I said.",
+"score": 67.3,
+"retried": true
+}
+],
+[
+{
+"en": "He reflected a minute or two.",
+"ta": "அவர் ஒரு நிமிடம் அல்லது இரண்டு நிமிடங்கள் பிரதிபலித்தார்.",
+"back": "He reflected for a minute or two.",
+"score": 85.3
+},
+{
+"en": "“I don’t know that I can think of any.",
+"ta": "\"நான் எதைப் பற்றியும் சிந்திக்க முடியும் என்று எனக்குத் தெரியவில்லை.",
+"back": "\"I don't know what I can think of.",
+"score": 57.9
+},
+{
+"en": "Wait a second.",
+"ta": "ஒரு நிமிடம் காத்திருங்கள்.",
+"back": "Wait a moment.",
+"score": 29.3
+},
+{
+"en": "There’s a place in Norfolk⁠—Brattlesham⁠—beside a golf-course, where there are a couple of staircases, to let the gentlemen get a lost ball.”",
+"ta": "நோர்போக்-பிராட்ல்ஷாமில் ஒரு கோல்ஃப் மைதானத்தின் பக்கவாட்டில் ஒரு இடம் உள்ளது, அங்கு இரண்டு படிக்கட்டுகள் உள்ளன, அங்கு ஜென்டில்மேன் ஒரு இழந்த பந்தைப் பெற அனுமதிக்கிறது \".",
+"back": "There is a place on the side of a golf course in Norfolk-Bradlesham where there are two staircases that allow the gentleman to get a lost ball. \"",
+"score": 56.5
+}
+],
+[
+{
+"en": "“That’s not it,” I said.",
+"ta": "\"அதெல்லாம் இல்லை\" என்றேன் நான்.",
+"back": "\"That's not it,\" I said.",
+"score": 53.0,
+"retried": true
+}
+],
+[
+{
+"en": "“Then there are plenty of Marine Parades, if that’s what you mean.",
+"ta": "\"நீங்கள் அதைத்தான் சொல்கிறீர்கள் என்றால், ஏராளமான மரைன் அணிவகுப்புகள் உள்ளன.",
+"back": "\"If that's what you mean, there are a lot of Marine marches.",
+"score": 48.5
+},
+{
+"en": "Every seaside resort has them.”",
+"ta": "ஒவ்வொரு கடலோர ரிசார்ட்டிலும் அவை உள்ளன \".",
+"back": "Every seaside resort has them.",
+"score": 96.7
+}
+],
+[
+{
+"en": "I shook my head.",
+"ta": "நான் தலையை அசைத்தேன்.",
+"back": "I shook my head.",
+"score": 100.0
+},
+{
+"en": "“It’s got to be more retired than that,” I said.",
+"ta": "\"அது விட ஓய்வு பெற்றிருக்க வேண்டும்\", என்று நான் சொன்னேன்.",
+"back": "\"It should have been more retired,\" I said.",
+"score": 39.2,
+"retried": true
+}
+],
+[
+{
+"en": "“Well, gentlemen, I can’t think of anywhere else.",
+"ta": "\"சரி, மனிதர்களே, நான் வேறு எங்கும் யோசிக்க முடியாது.",
+"back": "\"Well, gentlemen, I can't think of anywhere else.",
+"score": 88.4
+},
+{
+"en": "Of course, there’s the Ruff⁠—”",
+"ta": "நிச்சயமாக, ஒரு ரஃப் உள்ளது-\"",
+"back": "Of course, there is a ruff - \"",
+"score": 54.6
+}
+],
+[
+{
+"en": "“What’s that?”",
+"ta": "\"அது என்ன?\".",
+"back": "\"What's that?",
+"score": 46.3,
+"retried": true
+},
+{
+"en": "I asked.",
+"ta": "நான் கேட்டேன்.",
+"back": " I asked.",
+"score": 95.2
+}
+],
+[
+{
+"en": "“The big chalk headland in Kent, close to Bradgate.",
+"ta": "\"கென்ட்டில் உள்ள பெரிய சுண்ணாம்பு தலைநிலம், பிராட்கேட்டுக்கு அருகில் உள்ளது.",
+"back": "The large limestone headland in Kent is near Broadgate.",
+"score": 46.1
+},
+{
+"en": "It’s got a lot of villas on the top, and some of the houses have staircases down to a private beach.",
+"ta": "அதன் மேலே நிறைய வில்லாக்கள் உள்ளன, மேலும் சில வீடுகளில் ஒரு தனியார் கடற்கரைக்கு கீழே படிக்கட்டுகள் உள்ளன.",
+"back": "There are a lot of villas above it, and some houses have stairs down to a private beach.",
+"score": 63.4
+},
+{
+"en": "It’s a very high-toned sort of place, and the residents there like to keep by themselves.”",
+"ta": "இது மிகவும் உயர்ந்த தொனியில் உள்ள இடம், அங்குள்ள குடியிருப்பாளர்கள் தனியாக வைத்திருக்க விரும்புகிறார்கள் \".",
+"back": "It's a very high-pitched place, and the residents like to be left alone. \"",
+"score": 49.2
+}
+],
+[
+{
+"en": "I tore open the Tide Tables and found Bradgate.",
+"ta": "நான் டைட் அட்டவணைகளைத் திறந்து பிராட்கேட்டைக் கண்டேன்.",
+"back": "I opened the tide tables and found Broadgate.",
+"score": 57.9
+},
+{
+"en": "High tide there was at 10:27 p.m. on the 15th of June.",
+"ta": "ஜூன் 15 ஆம் தேதி பிற்பகல் 10:27 மணிக்கு அதிக அலை இருந்தது.",
+"back": "The high tide was at 10:27 on the afternoon of 15 June.",
+"score": 48.6
+}
+],
+[
+{
+"en": "“We’re on the scent at last,” I cried excitedly.",
+"ta": "\"நாங்கள் இறுதியாக வாசனையில் இருக்கிறோம்\", நான் உற்சாகமாக அழுதேன்.",
+"back": "\"We are finally in the smell,\" I cried excitedly.",
+"score": 47.1
+},
+{
+"en": "“How can I find out what is the tide at the Ruff?”",
+"ta": "\"ரஃபில் அலை என்ன என்பதை நான் எப்படிக் கண்டுபிடிக்க முடியும்?\"",
+"back": "\"How can I find out what the wave is in the raffle?\"",
+"score": 54.0,
+"retried": true
+}
+],
+[
+{
+"en": "“I can tell you that, sir,” said the coastguard man.",
+"ta": "\"அதை நான் உங்களுக்குச் சொல்ல முடியும், ஐயா\" என்று கடலோர காவல்படை அதிகாரி கூறினார்.",
+"back": "\"I can tell you that, sir,\" said the Coast Guard officer.",
+"score": 61.6
+},
+{
+"en": "“I once was lent a house there in this very month, and I used to go out at night to the deep-sea fishing.",
+"ta": "\"இதே மாதத்தில் ஒரு முறை எனக்கு அங்கு ஒரு வீடு கொடுக்கப்பட்டது, நான் இரவில் ஆழ்கடல் மீன்பிடிக்க வெளியே செல்வது வழக்கம்.",
+"back": "Once in the same month, I was given a house there, and I used to go out deep sea fishing at night.",
+"score": 57.0
+},
+{
+"en": "The tide’s ten minutes before Bradgate.”",
+"ta": "அலை பிராட்கேட்டுக்கு பத்து நிமிடங்களுக்கு முன்பு உள்ளது \".",
+"back": "The tide is ten minutes before Broadgate. \"",
+"score": 77.4
+}
+],
+[
+{
+"en": "I closed the book and looked round at the company.",
+"ta": "நான் புத்தகத்தை மூடிவிட்டு நிறுவனத்தை சுற்றிப் பார்த்தேன்.",
+"back": "I closed the book and looked around the company.",
+"score": 82.6
+}
+],
+[
+{
+"en": "“If one of those staircases has thirty-nine steps we have solved the mystery, gentlemen,” I said.",
+"ta": "\"அந்த படிக்கட்டுகளில் ஒன்றில் முப்பத்தொன்பது படிகள் இருந்தால், நாங்கள் மர்மத்தைத் தீர்த்துவிட்டோம், ஜென்டில்மேன்\", என்று நான் சொன்னேன்.",
+"back": "\"If there are thirty-nine steps on one of those stairs, we have solved the mystery, gentlemen,\" I said.",
+"score": 76.0
+},
+{
+"en": "“I want the loan of your car, Sir Walter, and a map of the roads.",
+"ta": "\"சார் வால்டர், எனக்கு உங்கள் காரின் கடனும் சாலைகளின் வரைபடமும் வேண்டும்.",
+"back": "\"Sir Walter, I want a loan for your car and a map of the roads.",
+"score": 66.0
+},
+{
+"en": "If Mr. MacGillivray will spare me ten minutes, I think we can prepare something for tomorrow.”",
+"ta": "திரு. மேக் கில்லிவ்ரே எனக்கு பத்து நிமிடங்கள் அவகாசம் அளித்தால், நாளைய நாளுக்காக நாம் ஏதாவது தயார் செய்ய முடியும் என்று நான் நினைக்கிறேன் \".",
+"back": "If Mr. MacGillivray would give me ten minutes, I think we could prepare something for tomorrow.",
+"score": 80.7
+}
+],
+[
+{
+"en": "It was ridiculous in me to take charge of the business like this, but they didn’t seem to mind, and after all I had been in the show from the start.",
+"ta": "இது போன்ற வணிகத்தின் பொறுப்பை ஏற்றுக்கொள்வது எனக்கு அபத்தமானது, ஆனால் அவர்கள் அதைப் பொருட்படுத்தவில்லை, எல்லாவற்றிற்கும் மேலாக நான் ஆரம்பத்தில் இருந்தே நிகழ்ச்சியில் இருந்தேன்.",
+"back": "It's ridiculous for me to take responsibility for business like this, but they don't care, after all I was on the show from the beginning.",
+"score": 55.0
+},
+{
+"en": "Besides, I was used to rough jobs, and these eminent gentlemen were too clever not to see it.",
+"ta": "தவிர, நான் கடினமான வேலைகளுக்கு பழகிவிட்டேன், இந்த புகழ்பெற்ற மனிதர்கள் அதைப் பார்க்க முடியாத அளவுக்கு புத்திசாலிகள்.",
+"back": "Besides, I am used to hard work and these eminent men are too intelligent to see it.",
+"score": 49.6
+},
+{
+"en": "It was General Royer who gave me my commission.",
+"ta": "ஜெனரல் ரோயர் தான் எனக்கு எனது கமிஷனை வழங்கினார்.",
+"back": "It was General Royer who gave me my commission.",
+"score": 100.0
+},
+{
+"en": "“I for one,” he said, “am content to leave the matter in Mr. Hannay’s hands.”",
+"ta": "\"இந்த விஷயத்தை திரு. ஹன்னேயின் கைகளில் விட்டுவிடுவதில் நான் திருப்தி அடைகிறேன்\" என்று அவர் கூறினார்.",
+"back": "\"I am content to leave the matter in Mr. Hannay's hands,\" he said.",
+"score": 69.6
+}
+],
+[
+{
+"en": "By half-past three I was tearing past the moonlit hedgerows of Kent, with MacGillivray’s best man on the seat beside me.",
+"ta": "மூன்றரை மணிக்கு நான் கென்ட்டின் நிலவொளி ஹெட்ஜெரோக்களைக் கடந்து சென்றேன், மேக் கில்லிவ்ரேயின் பெஸ்ட் மேன் எனக்கு அருகில் இருக்கையில் இருந்தார்.",
+"back": "At half past three I passed Kent's moonlit hedgerows, and MacGillivray's best man was sitting next to me.",
+"score": 48.7
+}
+]
+]
+}
