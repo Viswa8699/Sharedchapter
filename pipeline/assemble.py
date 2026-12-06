@@ -108,6 +108,7 @@ def build(slug, n, review):
     meta = {"book": slug, "chapter": n, "title_en": work["title_en"], "title_ta": title,
             "model": work.get("model", ""), "test": work.get("test", False),
             "fixed": len(fixes)}
+    os.makedirs(f"books/{slug}/ta", exist_ok=True)
     with open(f"books/{slug}/ta/chapter-{n:02d}.md", "w", encoding="utf-8") as f:
         f.write("---\n" + "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items()) + "\n---\n\n")
         f.write(f"# {title}\n\n" + "\n\n".join(paras) + "\n")
