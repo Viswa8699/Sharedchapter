@@ -48,13 +48,32 @@ print(f"model {repo}/{fname} ready in {time.time()-t0:.0f}s", flush=True)
 from llama_cpp import Llama
 llm = Llama(model_path=path, n_ctx=4096, n_threads=a.threads, verbose=False)
 
+PROMPT = "<start_of_turn>user\nTranslate the text below to Tamil.\n\n{text}<end_of_turn>\n<start_of_turn>model\n"
+STOP = None
+
+
+def ask(text, temp):
+    """Generate with the Gemma chat format and detokenize with special=True.
+    Some Tamil tokens (e.g. the one for "கொண்டிருந்த") are flagged as special in this GGUF, so the normal
+    chat call silently drops them ("விளக்கிக்கொண்டிருந்தார்" came out as "விளக்கிக்ார்")."""
+    global STOP
+    if STOP is None:
+        STOP = {llm.token_eos()} | {t for w in ("<end_of_turn>", "<eos>") for t in llm.tokenize(w.encode(), add_bos=False, special=True)[:1]}
+    toks = llm.tokenize(PROMPT.format(text=text).encode("utf-8"), add_bos=True, special=True)
+    out, limit = [], min(3000, 40 + len(text) * 2)
+    for t in llm.generate(toks, temp=temp, top_k=40, top_p=0.95, repeat_penalty=1.0, reset=True):
+        if t in STOP or len(out) >= limit:
+            break
+        out.append(t)
+    txt = llm.detokenize(out, special=True).decode("utf-8", "replace")
+    txt = re.sub(r"<[^<>\s]{1,30}>", "", txt)   # any stray markup token
+    return txt.strip(), len(out)
+
+
 B = f"books/{a.slug}"
 if a.meta:
     def _ask(text):
-        r = llm.create_chat_completion(messages=[{"role": "system", "content": "Translate the text below to Tamil."},
-                                                 {"role": "user", "content": text}], temperature=0.01,
-                                       max_tokens=min(3000, 40 + len(text) * 2))
-        return r["choices"][0]["message"]["content"].strip()
+        return ask(text, 0.01)[0]
     book = json.load(open(f"{B}/book.json", encoding="utf-8"))
     meta = {"title_ta": _ask(book["title_en"]), "author_ta": _ask(book["author_en"]) if book.get("author_en") else ""}
     if book.get("about_en"):
@@ -84,14 +103,6 @@ def bad(t):
     return bool(re.search(r"[A-Za-z]{3,}", t) or re.search(r"[\u0900-\u0B7F\u0C00-\u0DFF]", t)
                 # a pulli (்) followed by a vowel sign is impossible Tamil: the model skipped part of a word
                 or re.search(r"\u0BCD[\u0BBE-\u0BCC\u0BD7]", t))
-
-
-def ask(text, temp):
-    r = llm.create_chat_completion(
-        messages=[{"role": "system", "content": "Translate the text below to Tamil."},
-                  {"role": "user", "content": text}],
-        temperature=temp, max_tokens=min(3000, 40 + len(text) * 2))
-    return r["choices"][0]["message"]["content"].strip(), r["usage"]["completion_tokens"]
 
 
 def translate(text, sents=None):
