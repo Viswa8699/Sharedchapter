@@ -48,6 +48,23 @@ print(f"model {repo}/{fname} ready in {time.time()-t0:.0f}s", flush=True)
 from llama_cpp import Llama
 llm = Llama(model_path=path, n_ctx=4096, n_threads=a.threads, verbose=False)
 
+import numpy as np
+from llama_cpp import LogitsProcessorList
+
+# Tokens that turn into nothing when written out. The model sometimes picks one of them in the middle of a word
+# ("விளக்கிக்கொண்டிருந்தார்" came out as "விளக்கிக்ார்"), so they are forbidden during generation.
+_t = time.time()
+_special = {llm.token_eos(), llm.token_bos()}
+EMPTY = np.array([i for i in range(llm.n_vocab()) if i not in _special and llm.detokenize([i], special=True) == b""], dtype=np.int64)
+print(f"{len(EMPTY)} empty tokens forbidden (scan {time.time()-_t:.0f}s)", flush=True)
+
+
+def _forbid(input_ids, scores):
+    if len(EMPTY):
+        scores[EMPTY] = -np.inf
+    return scores
+
+
 PROMPT = "<start_of_turn>user\nTranslate the text below to Tamil.\n\n{text}<end_of_turn>\n<start_of_turn>model\n"
 STOP = None
 
@@ -61,7 +78,8 @@ def ask(text, temp):
         STOP = {llm.token_eos()} | {t for w in ("<end_of_turn>", "<eos>") for t in llm.tokenize(w.encode(), add_bos=False, special=True)[:1]}
     toks = llm.tokenize(PROMPT.format(text=text).encode("utf-8"), add_bos=True, special=True)
     out, limit = [], min(3000, 40 + len(text) * 2)
-    for t in llm.generate(toks, temp=temp, top_k=40, top_p=0.95, repeat_penalty=1.0, reset=True):
+    for t in llm.generate(toks, temp=temp, top_k=40, top_p=0.95, repeat_penalty=1.0, reset=True,
+                          logits_processor=LogitsProcessorList([_forbid])):
         if t in STOP or len(out) >= limit:
             break
         out.append(t)
