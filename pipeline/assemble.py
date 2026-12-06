@@ -37,14 +37,14 @@ LABELS = {"chapter": "அத்தியாயம்", "letter": "கடித�
 
 def label_ta(t):
     """'Chapter XII' -> 'அத்தியாயம் 12', 'Preface' -> 'முன்னுரை'; None for real titles."""
-    m = re.fullmatch(r"(Chapter|Letter|Part|Book|Volume)\s+([IVXLC]+|\d+)\.?", t.strip(), re.I)
+    m = re.fullmatch(r"(?:(Chapter|Letter|Part|Book|Volume)\s+)?([IVXLC]+|\d+)\.?", t.strip(), re.I)
     if m:
         r = m.group(2).upper()
         if r.isdigit():
             v = int(r)
         else:
             v = sum(-ROMAN[c] if ROMAN[c] < ROMAN.get(r[i + 1:i + 2], 0) else ROMAN[c] for i, c in enumerate(r))
-        return f"{LABELS[m.group(1).lower()]} {v}"
+        return f"{LABELS[(m.group(1) or 'chapter').lower()]} {v}"
     return LABELS.get(t.strip().lower())
 
 
