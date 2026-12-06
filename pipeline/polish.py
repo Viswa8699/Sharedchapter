@@ -67,6 +67,15 @@ def example_block():
     return "\n\n".join(lines)
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        print(f"  redirect {code} -> {newurl} (not followed: it would turn the POST into a GET)", flush=True)
+        return None
+
+
+NOREDIRECT = urllib.request.build_opener(_NoRedirect)
+
+
 class QuotaDone(Exception):
     pass
 
@@ -78,11 +87,16 @@ def call(items, context):
     body = json.dumps({"model": a.model, "temperature": 0.3, "max_tokens": 4000, "response_format": {"type": "json_object"},
                        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]}).encode()
     for attempt in range(6):
-        req = urllib.request.Request(URL, data=body, headers={
-            "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "Accept": "application/json"})
+        req = urllib.request.Request(URL, data=body, method="POST", headers={
+            "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "shared-chapter-polish"})
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with NOREDIRECT.open(req, timeout=180) as r:
                 raw = r.read().decode("utf-8", "replace")
+                if not raw.lstrip().startswith("{"):
+                    print(f"  unexpected reply: HTTP {r.status} {r.headers.get('content-type')} url={r.geturl()} body={raw[:200]!r}", flush=True)
+                    return {}
             resp = json.loads(raw)
             ch = resp["choices"][0]
             out = ch["message"].get("content") or ""
