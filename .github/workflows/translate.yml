@@ -78,28 +78,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/download-artifact@v4
         with: { path: art }
-      - name: Collect results and status
-        run: |
-          SLUG=$(jq -r .slug queue/current.json)
-          mkdir -p status
-          for d in art/ch-*; do
-            [ -d "$d/books" ] && cp -r "$d/books" .
-          done
-          {
-            echo "# Translate run $(date -u +%F' '%H:%M) UTC — $SLUG"
-            echo "result: ${{ needs.translate.result }}"
-            for f in art/ch-*/logs/*.log; do echo; echo "## $(basename $f)"; echo '```'; head -n 3 "$f"; echo '...'; tail -n 25 "$f"; echo '```'; done
-          } > status/last-run.md
-      - name: Commit
-        run: |
-          git config user.name "shared-chapter-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python pipeline/assemble.py
-          git add books status
-          git commit -m "Translation run: $(jq -r .slug queue/current.json) chapters $(jq -c .chapters queue/current.json)" || exit 0
-          git pull --rebase && git push
+      - run: pipeline/collect.sh "${{ needs.translate.result }}"
       - name: Rebuild website
         env: {GH_TOKEN: '${{ github.token }}'}
         run: gh workflow run deploy.yml --repo ${{ github.repository }} || true

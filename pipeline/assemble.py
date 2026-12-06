@@ -52,6 +52,7 @@ def build(slug, n, review):
         return False   # unfinished run: keep the chapter file we already have
     titles = load_json(f"books/{slug}/titles.json", {})
     fixes = load_json(f"books/{slug}/fixes.json", {}).get(str(n), {})
+    polish = load_json(f"books/{slug}/polish.json", {}).get(str(n), {})   # LLM-polished (pipeline/polish.py)
     rep = load_replace(f"books/{slug}/replace.txt")
 
     def tidy(t):
@@ -67,6 +68,8 @@ def build(slug, n, review):
             key = f"{pi}.{si}"
             if key in fixes:
                 out.append(fixes[key]); continue
+            if key in polish:
+                out.append(tidy(polish[key])); continue
             ta = tidy(s["ta"])
             out.append(ta)
             fl = flags_for(dict(s, ta=ta))

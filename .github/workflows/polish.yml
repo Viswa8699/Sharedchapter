@@ -1,0 +1,42 @@
+name: Polish Tamil (GitHub Models, free)
+# Rewrites the machine Tamil with a free GitHub Models LLM. Runs every day and continues where the
+# free daily quota stopped it; can also be started by hand for chosen chapters.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "Book", default: "39-steps" }
+      chapters: { description: "Chapters, e.g. 1,3 (empty = all finished)", default: "" }
+      model: { description: "Model", default: "openai/gpt-4.1-mini" }
+  schedule:
+    - cron: "17 20 * * *"   # daily, 01:47 IST
+permissions:
+  contents: write
+  actions: write
+  models: read
+concurrency: { group: polish, cancel-in-progress: false }
+jobs:
+  polish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Polish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          SLUG="${{ inputs.slug }}"; SLUG="${SLUG:-$(jq -r .slug queue/current.json)}"
+          MODEL="${{ inputs.model }}"; MODEL="${MODEL:-openai/gpt-4.1-mini}"
+          mkdir -p status
+          python pipeline/polish.py --slug "$SLUG" --chapters "${{ inputs.chapters }}" --model "$MODEL" 2>&1 | tee status/last-polish.md
+      - name: Commit and redeploy
+        if: always()
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          python pipeline/assemble.py
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books status
+          git commit -m "Polish Tamil with GitHub Models" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true
