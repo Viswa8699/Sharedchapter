@@ -1,0 +1,108 @@
+name: Add a book (one button)
+# Give a Standard Ebooks repo name (e.g. mary-shelley_frankenstein). The bot downloads the book, translates
+# every chapter with Sarvam-Translate in parallel, translates the title/author/description, and publishes it.
+on:
+  workflow_dispatch:
+    inputs:
+      repo: { description: "Standard Ebooks repo, e.g. mary-shelley_frankenstein (or its github.com link)", required: true }
+      slug: { description: "Short web name (optional, e.g. frankenstein)", default: "" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: "add-book-${{ inputs.repo }}", cancel-in-progress: false }
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      slug: ${{ steps.nb.outputs.slug }}
+      chapters: ${{ steps.nb.outputs.chapters }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: nb
+        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}"
+      - name: Save the English text
+        run: |
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books
+          git commit -m "New book: ${{ steps.nb.outputs.slug }} (English text)" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+
+  translate:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        chapter: ${{ fromJson(needs.prepare.outputs.chapters) }}
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+    steps: &llm
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: gguf-sarvam-q8-${{ github.run_id }}
+          restore-keys: gguf-sarvam-q8-
+      - name: Install
+        run: |
+          pip install -q huggingface_hub
+          pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - name: Translate
+        timeout-minutes: 330
+        run: |
+          mkdir -p logs
+          S="${{ needs.prepare.outputs.slug }}"
+          if [ -n "${{ matrix.chapter }}" ]; then
+            python pipeline/llm_translate.py --slug "$S" --chapter ${{ matrix.chapter }} 2>&1 | tee logs/ch${{ matrix.chapter }}.log
+          else
+            python pipeline/llm_translate.py --slug "$S" --meta 2>&1 | tee logs/meta.log
+          fi
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.chapter || 'meta' }}
+          path: |
+            books/${{ needs.prepare.outputs.slug }}/llm/chapter-*.json
+            books/${{ needs.prepare.outputs.slug }}/meta_ta.json
+            logs/
+
+  meta:
+    needs: prepare
+    runs-on: ubuntu-latest
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+    steps: *llm
+
+  publish:
+    needs: [prepare, translate, meta]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: art }
+      - name: Publish
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          S="${{ needs.prepare.outputs.slug }}"; mkdir -p "books/$S/llm" status
+          for d in art/out-*; do
+            k="${d##*-}"
+            if [ "$k" = meta ]; then f=$(find "$d" -name meta_ta.json | head -1); [ -n "$f" ] && cp "$f" "books/$S/"
+            else n=$(printf %02d "$k"); f=$(find "$d" -name "chapter-$n.json" | head -1); [ -n "$f" ] && cp "$f" "books/$S/llm/chapter-$n.json"; fi
+          done
+          { echo "# Add book: $S"; echo "translate: ${{ needs.translate.result }}, meta: ${{ needs.meta.result }}";
+            grep -hE "meta:|done chapter|wrong-script|Error|rror:" art/out-*/logs/*.log; } > status/last-book.md || true
+          python pipeline/finish_book.py "$S"
+          python pipeline/assemble.py
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books status
+          git commit -m "Publish book: $S" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true

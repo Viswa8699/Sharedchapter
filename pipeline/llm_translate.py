@@ -11,13 +11,16 @@ import argparse, json, os, re, sys, time
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--slug", required=True)
-ap.add_argument("--chapter", type=int, required=True)
-ap.add_argument("--repo", default="", help="GGUF repo on Hugging Face (empty = search for a Sarvam-Translate GGUF)")
-ap.add_argument("--file", default="", help="GGUF file name (empty = pick a Q4_K_M / Q5_K_M file)")
+ap.add_argument("--chapter", type=int, default=0)
+ap.add_argument("--meta", action="store_true", help="translate the book title, author and description into books/<slug>/meta_ta.json")
+ap.add_argument("--repo", default="mradermacher/sarvam-translate-GGUF", help="GGUF repo on Hugging Face (empty = search for a Sarvam-Translate GGUF)")
+ap.add_argument("--file", default="sarvam-translate.Q8_0.gguf", help="GGUF file name (empty = pick a Q4_K_M / Q5_K_M file)")
 ap.add_argument("--limit", type=int, default=0, help="only the first N paragraphs (test)")
 ap.add_argument("--recheck", action="store_true", help="only redo paragraphs whose output has wrong-script letters")
 ap.add_argument("--threads", type=int, default=os.cpu_count() or 4)
 a = ap.parse_args()
+a.repo = a.repo or "mradermacher/sarvam-translate-GGUF"
+a.file = a.file if a.repo != "mradermacher/sarvam-translate-GGUF" or a.file else "sarvam-translate.Q8_0.gguf"
 
 from huggingface_hub import HfApi, hf_hub_download
 
@@ -46,6 +49,19 @@ from llama_cpp import Llama
 llm = Llama(model_path=path, n_ctx=4096, n_threads=a.threads, verbose=False)
 
 B = f"books/{a.slug}"
+if a.meta:
+    def _ask(text):
+        r = llm.create_chat_completion(messages=[{"role": "system", "content": "Translate the text below to Tamil."},
+                                                 {"role": "user", "content": text}], temperature=0.01,
+                                       max_tokens=min(3000, 40 + len(text) * 2))
+        return r["choices"][0]["message"]["content"].strip()
+    book = json.load(open(f"{B}/book.json", encoding="utf-8"))
+    meta = {"title_ta": _ask(book["title_en"]), "author_ta": _ask(book["author_en"]) if book.get("author_en") else ""}
+    if book.get("about_en"):
+        meta["about"] = _ask(book["about_en"])
+    json.dump(meta, open(f"{B}/meta_ta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("meta:", meta, flush=True)
+    sys.exit(0)
 work = json.load(open(f"{B}/work/chapter-{a.chapter:02d}.json", encoding="utf-8"))
 paras_en = [" ".join(s["en"] for s in p) for p in work["paras"]]
 if a.limit:
@@ -97,6 +113,8 @@ def translate(text, sents=None):
     return t, n
 
 
+if not out.get("title"):
+    out["title"] = translate(work["title_en"])[0]
 print(f"chapter {a.chapter}: {len(paras_en)} paragraphs, {len(out['paras'])} already done", flush=True)
 toks = 0
 for i, p in enumerate(paras_en, 1):

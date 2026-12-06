@@ -30,6 +30,24 @@ def load_replace(path):
     return out
 
 
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+LABELS = {"chapter": "அத்தியாயம்", "letter": "கடிதம்", "part": "பகுதி", "book": "புத்தகம்", "volume": "தொகுதி",
+          "preface": "முன்னுரை", "prologue": "முன்கதை", "epilogue": "பின்கதை", "conclusion": "முடிவுரை"}
+
+
+def label_ta(t):
+    """'Chapter XII' -> 'அத்தியாயம் 12', 'Preface' -> 'முன்னுரை'; None for real titles."""
+    m = re.fullmatch(r"(Chapter|Letter|Part|Book|Volume)\s+([IVXLC]+|\d+)\.?", t.strip(), re.I)
+    if m:
+        r = m.group(2).upper()
+        if r.isdigit():
+            v = int(r)
+        else:
+            v = sum(-ROMAN[c] if ROMAN[c] < ROMAN.get(r[i + 1:i + 2], 0) else ROMAN[c] for i, c in enumerate(r))
+        return f"{LABELS[m.group(1).lower()]} {v}"
+    return LABELS.get(t.strip().lower())
+
+
 def flags_for(s):
     """Reasons a sentence looks wrong. Empty list = looks fine."""
     f, ta, en = [], s.get("ta", ""), s.get("en", "")
@@ -53,8 +71,8 @@ def build(slug, n, review):
     titles = load_json(f"books/{slug}/titles.json", {})
     fixes = load_json(f"books/{slug}/fixes.json", {}).get(str(n), {})
     polish = load_json(f"books/{slug}/polish.json", {}).get(str(n), {})   # LLM-polished (pipeline/polish.py)
-    llm = load_json(f"books/{slug}/llm/chapter-{n:02d}.json", {})
-    llm = llm.get("paras", {}) if llm.get("complete") else {}   # paragraph-level LLM (llm_translate.py)
+    llm_all = load_json(f"books/{slug}/llm/chapter-{n:02d}.json", {})
+    llm = llm_all.get("paras", {}) if llm_all.get("complete") else {}   # paragraph-level LLM (llm_translate.py)
     rep = load_replace(f"books/{slug}/replace.txt")
 
     def tidy(t):
@@ -62,7 +80,10 @@ def build(slug, n, review):
             t = t.replace(k, v)
         return t
 
-    title = titles.get(str(n)) or tidy(work["title_ta"])
+    title = titles.get(str(n)) or label_ta(work["title_en"]) or tidy(work.get("title_ta") or llm_all.get("title") or "") \
+        or f"அத்தியாயம் {n}"
+    if not llm and not any(s.get("ta") for p in work["paras"] for s in p):
+        return False   # nothing translated yet
     paras = []
     for pi, para in enumerate(work["paras"], 1):
         hand = any(f"{pi}.{si}" in fixes for si in range(1, len(para) + 1))
@@ -75,6 +96,8 @@ def build(slug, n, review):
                 out.append(fixes[key]); continue
             if key in polish:
                 out.append(tidy(polish[key])); continue
+            if not s.get("ta") and str(pi) in llm:   # hand-fixed paragraph of an LLM-only book
+                out = [llm[str(pi)]]; break
             ta = tidy(s["ta"])
             out.append(ta)
             fl = flags_for(dict(s, ta=ta))

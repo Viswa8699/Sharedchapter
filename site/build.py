@@ -35,6 +35,9 @@ def load_books():
             chs.append({"n": int(meta.get("chapter", 0)), "title": titles.get(str(meta.get("chapter", 0))) or meta.get("title_ta", ""), "title_en": meta.get("title_en", ""),
                         "paras": paras, "words": sum(len(x.split()) for x in paras)})
         b["chapters"] = sorted(chs, key=lambda c: c["n"])
+        if not b.get("title_ta") or not b["chapters"]:
+            continue   # still being prepared
+        b.setdefault("author_ta", b.get("author_en", ""))
         books.append(b)
     return books
 
