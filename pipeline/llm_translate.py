@@ -15,6 +15,7 @@ ap.add_argument("--chapter", type=int, required=True)
 ap.add_argument("--repo", default="", help="GGUF repo on Hugging Face (empty = search for a Sarvam-Translate GGUF)")
 ap.add_argument("--file", default="", help="GGUF file name (empty = pick a Q4_K_M / Q5_K_M file)")
 ap.add_argument("--limit", type=int, default=0, help="only the first N paragraphs (test)")
+ap.add_argument("--recheck", action="store_true", help="only redo paragraphs whose output has wrong-script letters")
 ap.add_argument("--threads", type=int, default=os.cpu_count() or 4)
 a = ap.parse_args()
 
@@ -62,33 +63,56 @@ if os.path.exists(f"{B}/replace.txt"):
             k, v = line.rstrip("\n").split("=", 1); replace.append((k, v))
 
 
-def translate(text):
+def bad(t):
+    """Letters that do not belong in Tamil text: Latin words, or other Indian scripts (e.g. Kannada)."""
+    return bool(re.search(r"[A-Za-z]{3,}", t) or re.search(r"[\u0900-\u0B7F\u0C00-\u0DFF]", t))
+
+
+def ask(text, temp):
     r = llm.create_chat_completion(
         messages=[{"role": "system", "content": "Translate the text below to Tamil."},
                   {"role": "user", "content": text}],
-        temperature=0.01, max_tokens=min(3000, 40 + len(text) * 2))
-    t = r["choices"][0]["message"]["content"].strip()
+        temperature=temp, max_tokens=min(3000, 40 + len(text) * 2))
+    return r["choices"][0]["message"]["content"].strip(), r["usage"]["completion_tokens"]
+
+
+def translate(text, sents=None):
+    t, n = ask(text, 0.01)
+    for temp in (0.3, 0.6):
+        if not bad(t):
+            break
+        print("    wrong-script letters, retrying", flush=True)
+        t, m = ask(text, temp); n += m
+    if bad(t) and sents and len(sents) > 1:   # last resort: sentence by sentence
+        print("    still wrong, going sentence by sentence", flush=True)
+        parts = []
+        for x in sents:
+            y, m = ask(x, 0.01); n += m
+            if bad(y):
+                y, m = ask(x, 0.4); n += m
+            parts.append(y)
+        t = " ".join(parts)
     for k, v in replace:
         t = t.replace(k, v)
-    return t, r["usage"]["completion_tokens"]
+    return t, n
 
 
 print(f"chapter {a.chapter}: {len(paras_en)} paragraphs, {len(out['paras'])} already done", flush=True)
 toks = 0
 for i, p in enumerate(paras_en, 1):
-    if str(i) in out["paras"]:
+    if str(i) in out["paras"] and not (a.recheck and bad(out["paras"][str(i)])):
         continue
     t1 = time.time()
-    ta, n = translate(p)
+    ta, n = translate(p, [s_["en"] for s_ in work["paras"][i - 1]])
     toks += n
-    if re.search(r"[A-Za-z]{4,}", ta):
-        print(f"  para {i}: English letters left in output", flush=True)
+    if bad(ta):
+        print(f"  para {i}: wrong-script letters still in output: {ta[:120]!r}", flush=True)
     out["paras"][str(i)] = ta
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"  para {i}/{len(paras_en)}: {len(p.split())} words -> {n} tokens in {time.time()-t1:.0f}s "
           f"({n/max(time.time()-t1, 1e-6):.1f} tok/s), total {(time.time()-t0)/60:.1f} min", flush=True)
-out["complete"] = not a.limit and len(out["paras"]) == len(work["paras"])
+out["complete"] = out.get("complete") or (not a.limit and len(out["paras"]) == len(work["paras"]))
 with open(out_path, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 print(f"done chapter {a.chapter}: {len(out['paras'])} paragraphs, complete={out['complete']}, "

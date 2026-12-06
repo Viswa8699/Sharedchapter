@@ -8,6 +8,7 @@ on:
       limit: { description: "Only first N paragraphs (0 = all)", default: "0" }
       repo: { description: "GGUF repo (empty = search)", default: "" }
       file: { description: "GGUF file (empty = auto)", default: "" }
+      recheck: { description: "Only redo paragraphs with wrong-script letters", type: boolean, default: false }
 permissions:
   contents: write
   actions: write
@@ -41,7 +42,7 @@ jobs:
         run: |
           mkdir -p logs
           python pipeline/llm_translate.py --slug "${{ inputs.slug }}" --chapter ${{ matrix.chapter }} \
-            --limit "${{ inputs.limit }}" --repo "${{ inputs.repo }}" --file "${{ inputs.file }}" 2>&1 | tee logs/llm-ch${{ matrix.chapter }}.log
+            --limit "${{ inputs.limit }}" --repo "${{ inputs.repo }}" --file "${{ inputs.file }}" ${{ inputs.recheck && '--recheck' || '' }} 2>&1 | tee logs/llm-ch${{ matrix.chapter }}.log
       - if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -62,7 +63,10 @@ jobs:
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           S="${{ inputs.slug }}"; mkdir -p "books/$S/llm" status
-          for d in art/llm-ch-*; do cp "$d"/books/$S/llm/*.json "books/$S/llm/" 2>/dev/null || cp "$d"/llm/*.json "books/$S/llm/" 2>/dev/null || true; done
+          for d in art/llm-ch-*; do   # each job's own chapter only (the artifact also holds stale copies of the others)
+            n=$(printf %02d "${d##*-}"); f=$(find "$d" -name "chapter-$n.json" | head -1)
+            [ -n "$f" ] && cp "$f" "books/$S/llm/chapter-$n.json"
+          done
           cat art/llm-ch-*/logs/*.log art/llm-ch-*/*.log 2>/dev/null > status/last-llm.md || true
           python pipeline/assemble.py
           git config user.name "shared-chapter-bot"
