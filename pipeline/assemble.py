@@ -53,6 +53,8 @@ def build(slug, n, review):
     titles = load_json(f"books/{slug}/titles.json", {})
     fixes = load_json(f"books/{slug}/fixes.json", {}).get(str(n), {})
     polish = load_json(f"books/{slug}/polish.json", {}).get(str(n), {})   # LLM-polished (pipeline/polish.py)
+    llm = load_json(f"books/{slug}/llm/chapter-{n:02d}.json", {})
+    llm = llm.get("paras", {}) if llm.get("complete") else {}   # paragraph-level LLM (llm_translate.py)
     rep = load_replace(f"books/{slug}/replace.txt")
 
     def tidy(t):
@@ -63,6 +65,9 @@ def build(slug, n, review):
     title = titles.get(str(n)) or tidy(work["title_ta"])
     paras = []
     for pi, para in enumerate(work["paras"], 1):
+        hand = any(f"{pi}.{si}" in fixes for si in range(1, len(para) + 1))
+        if not hand and str(pi) in llm:
+            paras.append(tidy(llm[str(pi)])); continue
         out = []
         for si, s in enumerate(para, 1):
             key = f"{pi}.{si}"

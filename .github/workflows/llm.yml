@@ -1,0 +1,73 @@
+name: Translate with Sarvam-Translate (free, CPU)
+# Paragraph-level translation with an open LLM on the runner CPU. One job per chapter, in parallel.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "Book", default: "39-steps" }
+      chapters: { description: "Chapters as JSON list", default: "[2]" }
+      limit: { description: "Only first N paragraphs (0 = all)", default: "0" }
+      repo: { description: "GGUF repo (empty = search)", default: "" }
+      file: { description: "GGUF file (empty = auto)", default: "" }
+permissions:
+  contents: write
+  actions: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        chapter: ${{ fromJson(inputs.chapters) }}
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: gguf-${{ inputs.repo }}-${{ inputs.file }}-${{ github.run_id }}
+          restore-keys: gguf-${{ inputs.repo }}-${{ inputs.file }}-
+      - name: Install
+        run: |
+          pip install -q huggingface_hub
+          pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+      - name: Translate chapter ${{ matrix.chapter }}
+        timeout-minutes: 330
+        run: |
+          mkdir -p logs
+          python pipeline/llm_translate.py --slug "${{ inputs.slug }}" --chapter ${{ matrix.chapter }} \
+            --limit "${{ inputs.limit }}" --repo "${{ inputs.repo }}" --file "${{ inputs.file }}" 2>&1 | tee logs/llm-ch${{ matrix.chapter }}.log
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: llm-ch-${{ matrix.chapter }}
+          path: |
+            books/${{ inputs.slug }}/llm/
+            logs/
+  commit:
+    needs: translate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: art }
+      - name: Commit
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          S="${{ inputs.slug }}"; mkdir -p "books/$S/llm" status
+          for d in art/llm-ch-*; do cp "$d"/books/$S/llm/*.json "books/$S/llm/" 2>/dev/null || cp "$d"/llm/*.json "books/$S/llm/" 2>/dev/null || true; done
+          cat art/llm-ch-*/logs/*.log art/llm-ch-*/*.log 2>/dev/null > status/last-llm.md || true
+          python pipeline/assemble.py
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books status
+          git commit -m "Sarvam-Translate run: $S ${{ inputs.chapters }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true
