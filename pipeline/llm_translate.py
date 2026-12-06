@@ -81,7 +81,9 @@ if os.path.exists(f"{B}/replace.txt"):
 
 def bad(t):
     """Letters that do not belong in Tamil text: Latin words, or other Indian scripts (e.g. Kannada)."""
-    return bool(re.search(r"[A-Za-z]{3,}", t) or re.search(r"[\u0900-\u0B7F\u0C00-\u0DFF]", t))
+    return bool(re.search(r"[A-Za-z]{3,}", t) or re.search(r"[\u0900-\u0B7F\u0C00-\u0DFF]", t)
+                # a pulli (்) followed by a vowel sign is impossible Tamil: the model skipped part of a word
+                or re.search(r"\u0BCD[\u0BBE-\u0BCC\u0BD7]", t))
 
 
 def ask(text, temp):
@@ -97,7 +99,7 @@ def translate(text, sents=None):
     for temp in (0.3, 0.6):
         if not bad(t):
             break
-        print("    wrong-script letters, retrying", flush=True)
+        print("    broken letters, retrying", flush=True)
         t, m = ask(text, temp); n += m
     if bad(t) and sents and len(sents) > 1:   # last resort: sentence by sentence
         print("    still wrong, going sentence by sentence", flush=True)
