@@ -75,15 +75,26 @@ def call(items, context):
     user = (example_block() + "\n\n---\nContext (previous sentences, already done):\n" + context +
             "\n\n---\nTranslate these items:\n" +
             "\n".join(f'{k}\nEN: {en}\nDRAFT: {dr}' for k, en, dr in items))
-    body = json.dumps({"model": a.model, "temperature": 0.3, "response_format": {"type": "json_object"},
+    body = json.dumps({"model": a.model, "temperature": 0.3, "max_tokens": 4000, "response_format": {"type": "json_object"},
                        "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]}).encode()
     for attempt in range(6):
         req = urllib.request.Request(URL, data=body, headers={
             "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json", "Accept": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=180) as r:
-                out = json.loads(r.read())["choices"][0]["message"]["content"]
-            return json.loads(out)
+                raw = r.read().decode("utf-8", "replace")
+            resp = json.loads(raw)
+            ch = resp["choices"][0]
+            out = ch["message"].get("content") or ""
+            m = re.search(r"\{.*\}", out, re.S)   # tolerate ```json fences or text around the object
+            if not m:
+                print(f"  no JSON in reply (finish_reason={ch.get('finish_reason')}): {out[:300]!r} | raw: {raw[:300]!r}", flush=True)
+                return {}
+            try:
+                return json.loads(m.group(0))
+            except json.JSONDecodeError as e:
+                print(f"  bad JSON ({e}; finish_reason={ch.get('finish_reason')}): {out[:200]!r} ... {out[-200:]!r}", flush=True)
+                return {}
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:400]
             if e.code == 429:
@@ -95,8 +106,8 @@ def call(items, context):
             if e.code in (401, 403):
                 raise SystemExit(f"GitHub Models refused the token ({e.code}): {msg}")
             print(f"  HTTP {e.code}: {msg}", flush=True)
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as e:
-            print(f"  error: {type(e).__name__} {e}", flush=True)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, IndexError) as e:
+            print(f"  error: {type(e).__name__} {e} | raw: {locals().get('raw', '')[:300]!r}", flush=True)
         time.sleep(10 * (attempt + 1))
     return {}
 
