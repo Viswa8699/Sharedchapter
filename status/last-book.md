@@ -1,22 +1,16 @@
-# Add book: art-of-war
+# Add book: meditations
 translate: success, meta: success
-  para 43: wrong-script letters still in output: 'சூ-மா சியெனின் வரலாற்றில் சன் வுவின் ஆளுமையை நிராகரிக்கும் அதே வேளையில், யே ஷுய்-ஹ்சின் மற்றும் சென் சென்-சன் ஆகிய இருவர'
-done chapter 1: 52 paragraphs, complete=True, 29.5 min
-done chapter 10: 23 paragraphs, complete=True, 4.5 min
-done chapter 11: 34 paragraphs, complete=True, 4.9 min
-done chapter 12: 37 paragraphs, complete=True, 5.3 min
-done chapter 13: 19 paragraphs, complete=True, 2.5 min
-done chapter 14: 45 paragraphs, complete=True, 7.5 min
-done chapter 15: 31 paragraphs, complete=True, 5.2 min
-done chapter 16: 68 paragraphs, complete=True, 13.2 min
-done chapter 17: 22 paragraphs, complete=True, 2.2 min
-done chapter 18: 27 paragraphs, complete=True, 3.4 min
-done chapter 2: 6 paragraphs, complete=True, 10.8 min
-done chapter 3: 17 paragraphs, complete=True, 12.3 min
-done chapter 4: 5 paragraphs, complete=True, 2.2 min
-done chapter 5: 15 paragraphs, complete=True, 8.5 min
-done chapter 6: 31 paragraphs, complete=True, 2.8 min
-done chapter 7: 19 paragraphs, complete=True, 3.9 min
-done chapter 8: 24 paragraphs, complete=True, 4.0 min
-done chapter 9: 20 paragraphs, complete=True, 2.2 min
-meta: {'title_ta': 'போர் கலை', 'author_ta': 'சன் சூ', 'about': 'சன் சூவின் போர் கலை பற்றிய பண்டைய நூல், ஆசிய மற்றும் மேற்கத்திய வீரர்கள் இருவரையும் பெரிதும் கவர்ந்துள்ளது. இது மன உறுதி மற்றும் ஒழுக்கம் முதல் உளவாளிகளை சரியாகப் பயன்படுத்தும் முறை வரை பல விஷயங்களை உள்ளடக்கியது. ஆசிரியரின் வரலாற்றுத் தன்மை குறித்து கேள்விகள் இருந்தபோதிலும், இந்த நூல் காலத்தின் சோதனையைத் தாண்டி இன்றுவரை வியூகவாதிகள், அரசியல்வாதிகள் மற்றும் வணிகத் தலைவர்களால் பரவலாகப் படிக்கப்படுகிறது. டாக்டர் லியோனல் கில்ஸ் சன் சூவை ஆங்கிலத்தில் மொழிபெயர்த்த முதல் நபர் அல்ல என்றாலும், அவர் அதை ஒரு முறையான மற்றும் அறிவார்ந்த முறையில் மொழிபெயர்த்த முதல் நபர் ஆவார். அவரது மொழிபெயர்ப்பு 20 ஆம் நூற்றாண்டு நடுப்பகுதி வரை இணையற்றதாக இருந்தது, மேலும் அவரது ஏராளமான குறிப்புகள் காரணமாக இன்றுவரை பொருத்தமானதாக உள்ளது.'}
+done chapter 1: 18 paragraphs, complete=True, 13.5 min
+done chapter 10: 43 paragraphs, complete=True, 24.0 min
+done chapter 11: 55 paragraphs, complete=True, 18.5 min
+  para 38: wrong-script letters still in output: 'எந்த மனிதனுக்கு சரியான நேரத்தில் வரும் காரியம் மட்டுமே நல்லதாகத் தோன்றுகிறதோ, மேலும் சரியான காரணத்திற்கு ஏற்ப அவன் அதிக '
+done chapter 12: 39 paragraphs, complete=True, 17.9 min
+done chapter 2: 18 paragraphs, complete=True, 11.3 min
+done chapter 3: 16 paragraphs, complete=True, 15.5 min
+done chapter 4: 54 paragraphs, complete=True, 25.8 min
+done chapter 5: 41 paragraphs, complete=True, 23.8 min
+done chapter 6: 58 paragraphs, complete=True, 25.7 min
+done chapter 7: 76 paragraphs, complete=True, 19.5 min
+done chapter 8: 64 paragraphs, complete=True, 24.8 min
+done chapter 9: 43 paragraphs, complete=True, 22.4 min
+meta: {'title_ta': 'தியானங்கள்', 'author_ta': 'மார்கஸ் ஆரேலியஸ்', 'about': 'ரோமானியப் பேரரசர் மார்கஸ் ஆரேலியஸ் அன்டோனினஸ் அகஸ்டஸ் ஒரு தத்துவஞானி-மன்னர் என்று நாம் அழைக்கும் ஒரு முன்மாதிரியாக இருந்தார். அவருடைய ஆட்சி போர் மற்றும் மோதல்களால் கலங்கியிருந்தாலும், அவர் ஒரு சிந்தனையுள்ள மற்றும் சமமான ஆட்சியாளராகவே இருந்தார். மெடிடேஷன்ஸ் ஒரு முழுமையான புத்தகம் அல்ல, மாறாக கிரீஸில் பத்து வருட பிரச்சாரத்தின்போது எழுதப்பட்ட அவருடைய தனிப்பட்ட நாட்குறிப்பு பதிவுகளின் தொகுப்பாகும். அந்தப் பதிவுகள் வெளியிடப்பட வேண்டும் என்று ஒருபோதும் கருதப்படவில்லை; மாறாக, மோசமான சூழ்நிலைகளில் கூட எப்படி அமைதியாகவும், சாந்தமாகவும், கனிவாகவும் இருப்பது என்பதை அவருக்கு நினைவூட்டுவதாகவே இருந்தன. எரிச்சலூட்டும் சக ஊழியர்கள், கடினமான குடும்ப உறுப்பினர்கள், மற்றவர்களின் எதிர்பார்ப்புகள், நிறைவேறாத இலக்குகள் மற்றும் சாதனைகள், மற்றும் இறுதியில் மகிழ்ச்சி என நாம் அனைவரும் எதிர்கொள்ளும் அன்றாடப் பிரச்சினைகளை எப்படி கையாள்வது என்று பேரரசர் அதில் வேலை செய்வதை நாம் காண்கிறோம். மெடிடேஷன்ஸின் தொடர்ச்சியான தன்மை சில நேரங்களில் அதைப் பின்பற்றுவதை கடினமாக்குகிறது, ஆனால் அதற்கு பதிலாக ரோமின் மிகவும் தனித்துவமான பேரரசர்களில் ஒருவரின் வாழ்க்கையைப் பற்றிய ஆழமான தனிப்பட்ட கண்ணோட்டத்தையும், அதைவிட முக்கியமாக, அமைதியான, திருப்தியான மற்றும் உற்பத்தி வாழ்க்கையை எப்படி வாழ்வது என்பதற்கான சிந்தனைமிக்க ஆலோசனைகளின் கையேட்டையும் நாம் பெறுகிறோம்.'}
