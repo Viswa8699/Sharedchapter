@@ -1,7 +1,24 @@
-# Add book: enchiridion
+# Add book: power-of-concentration
 translate: success, meta: success
-done chapter 1: 69 paragraphs, complete=True, 41.0 min
-  para 185: wrong-script letters still in output: 'அவுல். கெல்லியஸ், XVII 19.'
-  para 187: wrong-script letters still in output: 'அவுல். கெல்லியஸ், XIX 1.'
-done chapter 2: 190 paragraphs, complete=True, 47.0 min
-meta: {'title_ta': 'குறும்படைப்புகள்', 'author_ta': 'எபிக்டெட்டஸ்', 'about': 'எபிப்டெட்டஸ் அடிமையாகப் பிறந்து, தனது எஜமானனால் முடமாக்கப்பட்டார். அடிமைத்தனத்தில் இருந்தபோதே ஸ்டோயிச தத்துவத்தைப் படித்தார். விடுவிக்கப்பட்டதும், டொமிஷியன் அனைத்து தத்துவஞானிகளையும் ரோமில் இருந்து கிரேக்கத்தில் குடியேறத் தடை விதித்த பிறகும், அவர் தப்பிப்பிழைத்தார். அங்கு அவர் ஒரு தத்துவப் பள்ளியை நிறுவினார். அவர் விரைவில் ஒரு புகழ்பெற்ற ஸ்டோயிச அறிஞராகவும் ஆசிரியராகவும் உயர்ந்தார். பேரரசர்களால் தனிப்பட்ட முறையில் ஆதரிக்கப்பட்டாலும், அவர் ஒரு எளிய வாழ்க்கையை வாழ்ந்தார். எபிப்டெட்டஸின் எழுத்துக்கள் அவரது மாணவர் நிக்கோமீடியாவின் ஏரியனால் "டிஸ்கோர்ஸஸ்" என்ற நூலில் தொகுக்கப்பட்டிருந்தாலும், அவரது எழுத்துக்கள் "என்சிரிடியோன்" எனப்படும் ஒரு சிறிய கையேட்டில் சுருக்கமாகக் கூறப்பட்டன. நல்ல மற்றும் திருப்திகரமான வாழ்க்கையை எவ்வாறு வாழ்வது என்பதற்கான நடைமுறை ஆலோசனைகளைக் கொண்ட ஒரு சிறிய கையேடு இது. இது 1493 ஆம் ஆண்டிலேயே வெவ்வேறு மொழிகளில் மொழிபெயர்க்கப்பட்டு பல நூற்றாண்டுகளாக பிரபலமாக இருந்தது. மேலும் 18 ஆம் நூற்றாண்டுகளில் ஸ்காட்லாந்தில் இது ஒரு பொதுவான பள்ளிப் பாடமாக இருந்தது. இந்த ஸ்டாண்டர்ட் ஈபுக்குகள் பதிப்பு "என்சிரிடியோனை" எபிப்டெட்டஸின் இதர துண்டு துண்டான போதனைகளுடன் சேர்த்து தொகுக்கிறது.'}
+done chapter 1: 13 paragraphs, complete=True, 2.9 min
+done chapter 10: 30 paragraphs, complete=True, 10.1 min
+done chapter 11: 23 paragraphs, complete=True, 9.4 min
+done chapter 12: 17 paragraphs, complete=True, 4.7 min
+done chapter 13: 22 paragraphs, complete=True, 7.4 min
+done chapter 14: 13 paragraphs, complete=True, 4.9 min
+done chapter 15: 92 paragraphs, complete=True, 30.2 min
+done chapter 16: 14 paragraphs, complete=True, 3.9 min
+done chapter 17: 23 paragraphs, complete=True, 7.1 min
+done chapter 18: 21 paragraphs, complete=True, 4.9 min
+done chapter 19: 23 paragraphs, complete=True, 9.4 min
+done chapter 2: 18 paragraphs, complete=True, 8.7 min
+done chapter 20: 51 paragraphs, complete=True, 13.6 min
+done chapter 21: 27 paragraphs, complete=True, 9.4 min
+done chapter 3: 44 paragraphs, complete=True, 13.6 min
+done chapter 4: 9 paragraphs, complete=True, 4.5 min
+done chapter 5: 18 paragraphs, complete=True, 5.2 min
+done chapter 6: 24 paragraphs, complete=True, 7.7 min
+done chapter 7: 21 paragraphs, complete=True, 3.9 min
+done chapter 8: 25 paragraphs, complete=True, 1.4 min
+done chapter 9: 24 paragraphs, complete=True, 8.2 min
+meta: {'title_ta': 'ஒருமுகத்தன்மையின் சக்தி', 'author_ta': 'தெரான் கியூ. டுமாண்ட்', 'about': 'கவனத்திற்கு'}
