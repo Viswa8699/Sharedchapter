@@ -120,6 +120,8 @@ for f in items:
         t = re.search(r'<(p|h\d|span)\b[^>]*epub:type="(?:[^"]*\s)?title(?:\s[^"]*)?"[^>]*>(.*?)</\1>', body, re.S)
         head_title = clean(re.search(r"<title>(.*?)</title>", src, re.S).group(1))
         ch_title = clean(t.group(2)) if t else head_title
+    body = re.sub(r'<a[^>]*epub:type="noteref"[^>]*>.*?</a>', "", body, flags=re.S)   # footnote numbers
+    ch_title = re.sub(r"(?<=[A-Za-z])\d+$", "", ch_title)
     body = re.sub(r"<h[1-6][^>]*>.*?</h[1-6]>", "", body, flags=re.S)
     body = re.sub(r"<hgroup[^>]*>.*?</hgroup>", "", body, flags=re.S)
     body = re.sub(r'<p\b[^>]*epub:type="(?:[^"]*\s)?(?:title|subtitle|z3998:subtitle|ordinal|z3998:ordinal)(?:\s[^"]*)?"[^>]*>.*?</p>', "", body, flags=re.S)
