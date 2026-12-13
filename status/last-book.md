@@ -1,21 +1,22 @@
-# Add book: time-machine
+# Add book: art-of-war
 translate: success, meta: success
-done chapter 1: 78 paragraphs, complete=True, 15.0 min
-done chapter 10: 14 paragraphs, complete=True, 4.9 min
-done chapter 11: 12 paragraphs, complete=True, 6.6 min
-    wrong-script letters, retrying
-    wrong-script letters, retrying
-done chapter 12: 33 paragraphs, complete=True, 8.5 min
-done chapter 2: 23 paragraphs, complete=True, 10.7 min
-    wrong-script letters, retrying
-    wrong-script letters, retrying
-done chapter 3: 14 paragraphs, complete=True, 9.6 min
-done chapter 4: 32 paragraphs, complete=True, 16.0 min
-done chapter 5: 41 paragraphs, complete=True, 36.7 min
-done chapter 6: 13 paragraphs, complete=True, 13.3 min
-    wrong-script letters, retrying
-    wrong-script letters, retrying
-done chapter 7: 16 paragraphs, complete=True, 11.7 min
-done chapter 8: 14 paragraphs, complete=True, 11.7 min
-done chapter 9: 17 paragraphs, complete=True, 12.3 min
-meta: {'title_ta': 'கால இயந்திரம்', 'author_ta': 'ஹெச். ஜி. வெல்ஸ்', 'about': '"டைம் மெஷின்" என்ற நாவல்தான் "டைம் மெஷின்" என்ற கருத்தை நமக்குக் கொடுத்தது - ஏன், அதற்கான வார்த்தையையே கொடுத்தது. இது வெல்ஸின் முதல் காலப் பயணம் சம்பந்தப்பட்ட கதை இல்லையென்றாலும், ஒருவரை காலத்தின் பின்னோக்கி மற்றும் முன்னோக்கி முழு துல்லியத்துடன் அனுப்பக்கூடிய ஒரு கருவியை முழுமையாக விளக்கியது இதுவே. டைம் மெஷின்கள் அறிவியல் புனைகதை மற்றும் கற்பனை வகைகளின் முக்கிய அங்கமாக மாறிவிட்டன, இதனால் "டைம் மெஷின்" அந்த காலகட்டத்தின் மிகவும் ஆழமான செல்வாக்கு செலுத்திய அறிவியல் புனைகதை நாவல்களில் ஒன்றாக விளங்குகிறது.'}
+  para 43: wrong-script letters still in output: 'சூ-மா சியெனின் வரலாற்றில் சன் வுவின் ஆளுமையை நிராகரிக்கும் அதே வேளையில், யே ஷுய்-ஹ்சின் மற்றும் சென் சென்-சன் ஆகிய இருவர'
+done chapter 1: 52 paragraphs, complete=True, 29.5 min
+done chapter 10: 23 paragraphs, complete=True, 4.5 min
+done chapter 11: 34 paragraphs, complete=True, 4.9 min
+done chapter 12: 37 paragraphs, complete=True, 5.3 min
+done chapter 13: 19 paragraphs, complete=True, 2.5 min
+done chapter 14: 45 paragraphs, complete=True, 7.5 min
+done chapter 15: 31 paragraphs, complete=True, 5.2 min
+done chapter 16: 68 paragraphs, complete=True, 13.2 min
+done chapter 17: 22 paragraphs, complete=True, 2.2 min
+done chapter 18: 27 paragraphs, complete=True, 3.4 min
+done chapter 2: 6 paragraphs, complete=True, 10.8 min
+done chapter 3: 17 paragraphs, complete=True, 12.3 min
+done chapter 4: 5 paragraphs, complete=True, 2.2 min
+done chapter 5: 15 paragraphs, complete=True, 8.5 min
+done chapter 6: 31 paragraphs, complete=True, 2.8 min
+done chapter 7: 19 paragraphs, complete=True, 3.9 min
+done chapter 8: 24 paragraphs, complete=True, 4.0 min
+done chapter 9: 20 paragraphs, complete=True, 2.2 min
+meta: {'title_ta': 'போர் கலை', 'author_ta': 'சன் சூ', 'about': 'சன் சூவின் போர் கலை பற்றிய பண்டைய நூல், ஆசிய மற்றும் மேற்கத்திய வீரர்கள் இருவரையும் பெரிதும் கவர்ந்துள்ளது. இது மன உறுதி மற்றும் ஒழுக்கம் முதல் உளவாளிகளை சரியாகப் பயன்படுத்தும் முறை வரை பல விஷயங்களை உள்ளடக்கியது. ஆசிரியரின் வரலாற்றுத் தன்மை குறித்து கேள்விகள் இருந்தபோதிலும், இந்த நூல் காலத்தின் சோதனையைத் தாண்டி இன்றுவரை வியூகவாதிகள், அரசியல்வாதிகள் மற்றும் வணிகத் தலைவர்களால் பரவலாகப் படிக்கப்படுகிறது. டாக்டர் லியோனல் கில்ஸ் சன் சூவை ஆங்கிலத்தில் மொழிபெயர்த்த முதல் நபர் அல்ல என்றாலும், அவர் அதை ஒரு முறையான மற்றும் அறிவார்ந்த முறையில் மொழிபெயர்த்த முதல் நபர் ஆவார். அவரது மொழிபெயர்ப்பு 20 ஆம் நூற்றாண்டு நடுப்பகுதி வரை இணையற்றதாக இருந்தது, மேலும் அவரது ஏராளமான குறிப்புகள் காரணமாக இன்றுவரை பொருத்தமானதாக உள்ளது.'}
