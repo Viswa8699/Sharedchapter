@@ -11,9 +11,14 @@ import argparse, hashlib, html, json, os, re, urllib.request
 ap = argparse.ArgumentParser()
 ap.add_argument("--repo", required=True, help="Standard Ebooks repo name, e.g. mary-shelley_frankenstein")
 ap.add_argument("--slug", default="")
+ap.add_argument("--author", default="", help="override the author name (e.g. a pen name)")
+ap.add_argument("--genre", default="", help="English genre for Gutenberg books, e.g. Self-Help")
 a = ap.parse_args()
 repo = a.repo.strip().rstrip("/").split("/")[-1]
 RAW = f"https://raw.githubusercontent.com/standardebooks/{repo}/master/src/epub"
+# A Project Gutenberg book: "gutenberg:1570", "1570" or a gutenberg.org link
+gm = re.fullmatch(r"(?:gutenberg:|pg)?(\d+)", repo) or re.search(r"gutenberg\.org/(?:ebooks|cache/epub|files)/(\d+)", a.repo)
+GUT = gm.group(1) if gm else None
 
 
 def get(url):
@@ -21,7 +26,21 @@ def get(url):
 
 
 clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()
-opf = get(f"{RAW}/content.opf")
+if GUT:
+    ghtml = get(f"https://www.gutenberg.org/cache/epub/{GUT}/pg{GUT}-images.html")
+    gmeta = lambda n: (re.findall(r'<meta name="%s" content="([^"]*)"' % n, ghtml, re.I) or [""])[0]
+    gtitle = html.unescape(gmeta("dc.title")) or clean(re.search(r"<title>(.*?)</title>", ghtml, re.S).group(1)).split("|")[0]
+    gauthor = a.author or html.unescape(gmeta("dc.creator"))
+    gauthor = re.sub(r",\s*\d{4}.*$", "", gauthor)
+    if "," in gauthor and not a.author:
+        last, first = [x.strip() for x in gauthor.split(",", 1)]; gauthor = f"{first} {last}"
+    gsub = html.unescape(gmeta("dcterms.subject") or gmeta("dc.subject"))
+    opf = (f'<dc:title id="title">{html.escape(gtitle)}</dc:title><dc:creator id="author">{html.escape(gauthor)}</dc:creator>'
+           f'<meta property="se:long-description">{html.escape(gsub)}</meta>'
+           + (f'<meta property="schema:genre">{a.genre}</meta>' if a.genre else ""))
+    repo = f"gutenberg-{GUT}"
+else:
+    opf = get(f"{RAW}/content.opf")
 meta = lambda pat: [clean(m) for m in re.findall(pat, opf, re.S)]
 title = (meta(r'<dc:title id="title">(.*?)</dc:title>') or meta(r"<dc:title[^>]*>(.*?)</dc:title>"))[0]
 author = (meta(r'<dc:creator id="author">(.*?)</dc:creator>') or meta(r"<dc:creator[^>]*>(.*?)</dc:creator>") or [""])[0]
@@ -35,7 +54,7 @@ GENRE_TA = {"Mystery": "மர்மம்", "Adventure": "சாகசம்", 
             "Romance": "காதல்", "Fantasy": "கற்பனை", "Satire": "நையாண்டி", "Philosophy": "தத்துவம்",
             "Children’s": "சிறுவர் கதைகள்", "Children's": "சிறுவர் கதைகள்", "Shorts": "சிறுகதைகள்",
             "Spirituality": "ஆன்மிகம்", "Humor": "நகைச்சுவை", "Drama": "நாடகம்", "Poetry": "கவிதை",
-            "Memoir": "நினைவுக் குறிப்புகள்", "Travel": "பயணம்", "Fiction": "புனைவு"}
+            "Memoir": "நினைவுக் குறிப்புகள்", "Self-Help": "சுய முன்னேற்றம்", "Travel": "பயணம்", "Fiction": "புனைவு"}
 genre_ta = next((GENRE_TA[g] for g in genres if g in GENRE_TA and g != "Fiction"), GENRE_TA.get(genres[0] if genres else "", "புனைவு"))
 MOTIF = {"Horror": "bat", "Mystery": "moon", "Adventure": "moon"}
 motif = next((MOTIF[g] for g in genres if g in MOTIF), "circles")
@@ -65,15 +84,42 @@ def sentences(p):
     return [x for x in out if x]
 
 
+def gutenberg_parts():
+    """Split a Gutenberg HTML book into (title, body-html) pieces at its chapter headings."""
+    b = re.search(r"<body[^>]*>(.*)</body>", ghtml, re.S).group(1)
+    b = re.sub(r'<section[^>]*id="pg-(?:header|footer)".*?</section>', "", b, flags=re.S)
+    b = re.sub(r'<div[^>]*id="pg-(?:header|footer)".*?</div>', "", b, flags=re.S)
+    st = re.search(r"\*\*\* ?START OF (?:THE|THIS) PROJECT GUTENBERG.*?\*\*\*", b, re.S)
+    if st: b = b[st.end():]
+    en = re.search(r"\*\*\* ?END OF (?:THE|THIS) PROJECT GUTENBERG", b)
+    if en: b = b[:en.start()]
+    for lvl in ("2", "3"):
+        cuts = list(re.finditer(rf"<h{lvl}[^>]*>(.*?)</h{lvl}>", b, re.S))
+        if len(cuts) >= 3: break
+    out = []
+    for i, m in enumerate(cuts):
+        end = cuts[i + 1].start() if i + 1 < len(cuts) else len(b)
+        t = clean(m.group(1))
+        if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|preface|introduction|foreword)\.?", t):
+            continue
+        out.append((t, b[m.end():end]))
+    return out
+
+
 os.makedirs(f"books/{slug}/en", exist_ok=True)
 os.makedirs(f"books/{slug}/work", exist_ok=True)
 chapters = []
-for f in files:
-    src = get(f"{RAW}/{f}")
-    body = re.search(r"<body[^>]*>(.*)</body>", src, re.S).group(1)
-    t = re.search(r'<(p|h\d|span)\b[^>]*epub:type="(?:[^"]*\s)?title(?:\s[^"]*)?"[^>]*>(.*?)</\1>', body, re.S)
-    head_title = clean(re.search(r"<title>(.*?)</title>", src, re.S).group(1))
-    ch_title = clean(t.group(2)) if t else head_title
+items = gutenberg_parts() if GUT else files
+for f in items:
+    if GUT:
+        ch_title, body = f
+        f = f"gutenberg {GUT}: {ch_title}"
+    else:
+        src = get(f"{RAW}/{f}")
+        body = re.search(r"<body[^>]*>(.*)</body>", src, re.S).group(1)
+        t = re.search(r'<(p|h\d|span)\b[^>]*epub:type="(?:[^"]*\s)?title(?:\s[^"]*)?"[^>]*>(.*?)</\1>', body, re.S)
+        head_title = clean(re.search(r"<title>(.*?)</title>", src, re.S).group(1))
+        ch_title = clean(t.group(2)) if t else head_title
     body = re.sub(r"<h[1-6][^>]*>.*?</h[1-6]>", "", body, flags=re.S)
     body = re.sub(r"<hgroup[^>]*>.*?</hgroup>", "", body, flags=re.S)
     body = re.sub(r'<p\b[^>]*epub:type="(?:[^"]*\s)?(?:title|subtitle|z3998:subtitle|ordinal|z3998:ordinal)(?:\s[^"]*)?"[^>]*>.*?</p>', "", body, flags=re.S)
@@ -92,7 +138,7 @@ bj = f"books/{slug}/book.json"
 book = json.load(open(bj, encoding="utf-8")) if os.path.exists(bj) else {}
 book.update({k: v for k, v in {
     "slug": slug, "title_en": title, "author_en": author, "about_en": desc, "genres_en": genres,
-    "source": f"https://github.com/standardebooks/{repo}", "repo": repo}.items()})
+    "source": f"https://www.gutenberg.org/ebooks/{GUT}" if GUT else f"https://github.com/standardebooks/{repo}", "repo": repo}.items()})
 for k, v in {"title_ta": "", "author_ta": "", "about": "", "genre": genre_ta, "year": "", "colors": colors,
              "motif": motif, "youtube": ""}.items():
     book.setdefault(k, v)

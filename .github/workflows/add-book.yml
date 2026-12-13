@@ -6,6 +6,8 @@ on:
     inputs:
       repo: { description: "Standard Ebooks repo, e.g. mary-shelley_frankenstein (or its github.com link)", required: true }
       slug: { description: "Short web name (optional, e.g. frankenstein)", default: "" }
+      author: { description: "Author name override (optional; for Gutenberg books)", default: "" }
+      genre: { description: "Genre for Gutenberg books (optional, e.g. Self-Help, Philosophy)", default: "" }
 permissions:
   contents: write
   actions: write
@@ -20,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: nb
-        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}"
+        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}" --author "${{ inputs.author }}" --genre "${{ inputs.genre }}"
       - name: Save the English text
         run: |
           git config user.name "shared-chapter-bot"
