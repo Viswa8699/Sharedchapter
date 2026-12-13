@@ -1,3 +1,3 @@
 # Review list: enchiridion
 
-0 sentences flagged in 0 chapters. Fix one by adding it to books/enchiridion/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
+0 sentences flagged in 2 chapters. Fix one by adding it to books/enchiridion/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
