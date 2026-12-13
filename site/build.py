@@ -41,9 +41,14 @@ def load_books():
         books.append(b)
     return books
 
+def cover_file(b):
+    """The book's own cover picture, if it has one: cover.svg (hand-drawn) or cover.jpg (painting + Tamil title)."""
+    return next((f for f in ("cover.svg", "cover.jpg") if os.path.exists(os.path.join(ROOT, "books", b["slug"], f))), None)
+
+
 def cover_svg(b, k=0):
-    if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.svg")):
-        return f'<img src="{BASE}/books/{b["slug"]}/cover.svg" alt="{e(b["title_ta"])} அட்டைப்படம்" loading="lazy">'
+    if cover_file(b):
+        return f'<img src="{BASE}/books/{b["slug"]}/{cover_file(b)}" alt="{e(b["title_ta"])} அட்டைப்படம்" loading="lazy">'
     a, c = b.get("colors", ["#1c2638", "#4c8dff"])
     m = b.get("motif", "moon"); seed = [k * 977 + 13]
     def r():
@@ -99,7 +104,7 @@ def shell(main, active="home"):
 
 def book_card(b, k):
     url = f"{BASE}/books/{b['slug']}/"
-    return f"""<a class="sq" href="{url}"><span class="cv">{cover_svg(b,k)}{"" if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.svg")) else "<em>" + e(b['title_ta']) + "</em>"}</span>
+    return f"""<a class="sq" href="{url}"><span class="cv">{cover_svg(b,k)}{"" if cover_file(b) else "<em>" + e(b['title_ta']) + "</em>"}</span>
 <b>{e(b['title_ta'])}</b><span>{e(b['author_ta'])}</span></a>"""
 
 def build():
@@ -138,9 +143,10 @@ def build():
     for i, b in enumerate(books):
         bdir = os.path.join(OUT, "books", b["slug"]); os.makedirs(bdir, exist_ok=True)
         og = ""
-        if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.png")):
-            og = f'<meta property="og:image" content="{SITE_URL}/books/{b["slug"]}/cover.png"><meta name="twitter:card" content="summary_large_image">'
-        for f in ("cover.svg", "cover.png"):
+        ogf = next((f for f in ("cover.png", "cover.jpg") if os.path.exists(os.path.join(ROOT, "books", b["slug"], f))), None)
+        if ogf:
+            og = f'<meta property="og:image" content="{SITE_URL}/books/{b["slug"]}/{ogf}"><meta name="twitter:card" content="summary_large_image">'
+        for f in ("cover.svg", "cover.png", "cover.jpg"):
             src = os.path.join(ROOT, "books", b["slug"], f)
             if os.path.exists(src): shutil.copy(src, bdir)
         bpath = f"/books/{b['slug']}/"
@@ -150,13 +156,13 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "Book", "name": b["title_ta"], "alternateName": b["title_en"], "inLanguage": "ta",
               "author": {"@type": "Person", "name": b["author_en"]}, "translationOfWork": {"@type": "Book", "name": b["title_en"], "inLanguage": "en"},
               "isAccessibleForFree": True, "url": SITE_URL + bpath, "numberOfPages": len(b["chapters"])}
-        if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/cover.png'
+        if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))} · {b.get('year','')}</p>
 <h1>{e(b['title_ta'])}</h1><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
 <p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}</div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
-<p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">Standard Ebooks</a> (பொது உரிமை).</p>"""
+<p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{"Project Gutenberg" if "gutenberg" in b.get('source','') else "Standard Ebooks"}</a> (பொது உரிமை).</p>"""
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
             f"{b['title_ta']} ({b['title_en']}) தமிழில் – {b['author_ta']} | Shared Chapter",
             f"{b['title_en']} – {b['author_en']} எழுதிய நாவல் தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாக. " + b.get("about", "")[:110],

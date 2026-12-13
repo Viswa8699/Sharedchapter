@@ -102,6 +102,9 @@ jobs:
             grep -hE "meta:|done chapter|wrong-script|Error|rror:" art/out-*/logs/*.log; } > status/last-book.md || true
           python pipeline/finish_book.py "$S"
           python pipeline/assemble.py
+          if [ ! -f "books/$S/cover.jpg" ] && [ ! -f "books/$S/cover.svg" ]; then
+            (npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium && node pipeline/make_cover.js "$S") || echo "cover failed" >> status/last-book.md
+          fi
           git config user.name "shared-chapter-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add books status
