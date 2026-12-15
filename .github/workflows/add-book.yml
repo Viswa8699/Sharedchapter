@@ -28,7 +28,18 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: nb
-        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}" --author "${{ inputs.author }}" --genre "${{ inputs.genre }}" --only "${{ inputs.only }}" --title "${{ inputs.title }}" --chapter-re "${{ inputs.chapter_re }}" --drop-re "${{ inputs.drop_re }}" --titles "${{ inputs.titles }}" --source-url "${{ inputs.source_url }}"
+        env:
+          I_REPO: ${{ inputs.repo }}
+          I_SLUG: ${{ inputs.slug }}
+          I_AUTHOR: ${{ inputs.author }}
+          I_GENRE: ${{ inputs.genre }}
+          I_ONLY: ${{ inputs.only }}
+          I_TITLE: ${{ inputs.title }}
+          I_CHRE: ${{ inputs.chapter_re }}
+          I_DROPRE: ${{ inputs.drop_re }}
+          I_TITLES: ${{ inputs.titles }}
+          I_SRC: ${{ inputs.source_url }}
+        run: python pipeline/new_book.py --repo "$I_REPO" --slug "$I_SLUG" --author "$I_AUTHOR" --genre "$I_GENRE" --only "$I_ONLY" --title "$I_TITLE" --chapter-re "$I_CHRE" --drop-re "$I_DROPRE" --titles "$I_TITLES" --source-url "$I_SRC"
       - name: Save the English text
         run: |
           git config user.name "shared-chapter-bot"

@@ -11,9 +11,9 @@ const ROOT = path.join(__dirname, '..');
 function get(url) {
   return new Promise((ok, bad) => https.get(url, r => {
     if (r.statusCode >= 300 && r.statusCode < 400 && r.headers.location) return get(r.headers.location).then(ok, bad);
-    if (r.statusCode !== 200) return bad(new Error(url + ' ' + r.statusCode));
+    if (r.statusCode !== 200) { r.resume(); return bad(new Error(url + ' ' + r.statusCode)); }
     const parts = []; r.on('data', d => parts.push(d)); r.on('end', () => ok(Buffer.concat(parts)));
-  }).on('error', bad));
+  }).on('error', bad).setTimeout(60000, function () { this.destroy(new Error('timeout')); }));
 }
 const font = f => 'data:font/ttf;base64,' + fs.readFileSync(path.join(__dirname, 'fonts', f)).toString('base64');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -61,4 +61,5 @@ p{font-size:34px;color:${accent};font-weight:400;text-shadow:0 2px 10px rgba(0,0
     console.log(slug + ': cover.jpg made' + (img ? '' : ' (no picture)'));
   }
   await browser.close();
+  process.exit(0);
 })();
