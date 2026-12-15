@@ -1,0 +1,21 @@
+name: Fetch a source text
+# Downloads a public-domain text (e.g. an Internet Archive OCR file) into sources/ so it can be prepared as a book.
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "Download link", required: true }
+      name: { description: "File name to save as, e.g. marden-right-thought.txt", required: true }
+permissions: { contents: write }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p sources
+          curl -sSfL --retry 3 -o "sources/${{ inputs.name }}" "${{ inputs.url }}"
+          wc -w "sources/${{ inputs.name }}"
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources && git commit -m "Source text: ${{ inputs.name }}" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
