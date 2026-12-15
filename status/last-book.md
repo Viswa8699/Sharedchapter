@@ -1,4 +1,31 @@
-# Add book: shortness-of-life
+# Add book: miracle-of-right-thought
 translate: success, meta: success
-done chapter 1: 25 paragraphs, complete=True, 53.1 min
-meta: {'title_ta': 'வாழ்வின் சுருக்கம்', 'author_ta': 'செனிகா', 'about': 'செனிகா இளையவர் ஒரு அரசியல்வாதி மற்றும் தத்துவஞானி. அவர் பொது சகாப்தத்தின் விடியலில் ரோமில் வாழ்ந்தார். அவர் நிறைய சோக நாடகங்களையும் பிற படைப்புகளையும் எழுதியிருந்தாலும், இன்று அவர் ஸ்டோயிச தத்துவம் மற்றும் கொள்கைகள் பற்றிய எழுத்துக்களுக்காக மிகவும் பிரபலமானவர். செனிகா ஸ்டோயிசிசம் பற்றி புத்தகங்கள் எழுதவில்லை; மாறாக, அவர் தனது வாழ்நாளில் கட்டுரைகளை எழுதி, அந்த தத்துவத்தை உரையாற்றிய கடிதங்களை அனுப்பினார். இந்த கட்டுரைகள் மற்றும் கடிதங்கள் அவரது நண்பர்கள் மற்றும் சமகாலத்தவர்களுக்கு அனுப்பப்பட்டதால், அவை உரையாடல் பாணியில் எழுதப்பட்டவை, எனவே அவை அவரது "உரையாடல்கள்" என்று குறிப்பிடப்படுகின்றன. சில, அன்புக்குரியவர்களின் மரணத்தில் நண்பர்களுக்கு ஆறுதல் மற்றும் ஆறுதல் அளிக்கும் முயற்சியாக எழுதப்பட்டன. மற்றவை, கோபம் போன்ற ஆளுமை குறைபாடுகளுடன் நண்பர்களுக்கு உதவ எழுதப்பட்டன. "கருணை பற்றி" என்ற ஒரு கட்டுரை, நல்ல அரசியல்வாதியின் பாதையில் அவருக்கு வழிகாட்ட ஒரு முயற்சியாக பேரரசர் நீரோவுக்கு எழுதப்பட்டது. இந்தத் தொகுப்பில் அவரது உரையாடல்கள் அனைத்தும் உள்ளன, இதில் நீண்ட "நன்மைகள் பற்றி" கட்டுரையும் அடங்கும்.'}
+  para 8: wrong-script letters still in output: 'அதிகாரம் III'
+  para 15: wrong-script letters still in output: 'அதிகாரம் VII'
+  para 17: wrong-script letters still in output: 'அத்தியாயம் VIII'
+  para 20: wrong-script letters still in output: 'தெய்வீகத்துடன் ஒன்று I97 xii பொருளடக்கம்'
+  para 21: wrong-script letters still in output: 'அத்தியாயம் X »AGB'
+  para 26: wrong-script letters still in output: 'அதிகாரம் XIV'
+done chapter 1: 28 paragraphs, complete=True, 2.5 min
+done chapter 10: 45 paragraphs, complete=True, 11.4 min
+done chapter 11: 47 paragraphs, complete=True, 14.5 min
+done chapter 12: 58 paragraphs, complete=True, 14.3 min
+  para 13: wrong-script letters still in output: ",|a4te«Ba«h£lUi''' *^^ அனைத்து துன்பங்களையும் குணமாக்கும் உலகளாவிய தைலம்."
+done chapter 13: 77 paragraphs, complete=True, 24.4 min
+done chapter 14: 85 paragraphs, complete=True, 22.4 min
+done chapter 15: 55 paragraphs, complete=True, 16.4 min
+done chapter 16: 124 paragraphs, complete=True, 27.3 min
+done chapter 2: 73 paragraphs, complete=True, 19.5 min
+  para 28: wrong-script letters still in output: "^^.^X-^^fe-^KS l?.??lUSfo«' ஒரு விஷயத்திற்காக உழைத்துவிட்டு வேறொன்றை எதிர்பார்த்திருப்பது ஆபத்தானது. ஒருவர் எவ்வளவுதான் "
+  para 33: wrong-script letters still in output: '-eartii is.fuy__^a_J!££2!E£££»J«SmnSkw»?^ இன்னும் தொடக்கூட இல்லை. " \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' \' '
+  para 37: wrong-script letters still in output: 'வறுமை என்ற எண்ணத்தை நீங்கள் புறக்கணிப்பீர்கள் என்றும், வளத்தை நீங்கள் தீவிரமாக எதிர்பார்ப்பீர்கள் என்றும், உங்கள் இயல்பு'
+done chapter 3: 73 paragraphs, complete=True, 25.4 min
+done chapter 4: 93 paragraphs, complete=True, 25.2 min
+done chapter 5: 127 paragraphs, complete=True, 34.0 min
+done chapter 6: 68 paragraphs, complete=True, 19.6 min
+done chapter 7: 91 paragraphs, complete=True, 30.4 min
+done chapter 8: 75 paragraphs, complete=True, 20.6 min
+  para 69: wrong-script letters still in output: '.^appearmg பல வருடங்கள் பழமையானதாகத் தோன்றுகிறது~^-"வாவ்!”-8 ஈஈ»»-<«!^டபுள்யூஆர்!!!நம்பிக்கை நிறைந்த, நம்பிக்கையான, உற்ச'
+  para 76: wrong-script letters still in output: '^Whajjgj^eaxi* இவ்வளவு பேரைக் கழுத்தை நெரித்து, பலவீனப்படுத்த, ஏழையாக்க, திறமையற்றவர்களாக ஆக்குவதற்கு இவ்வளவு சக்தி எங்க'
+done chapter 9: 89 paragraphs, complete=True, 27.6 min
+meta: {'title_ta': 'சரியான சிந்தனையின் அற்புதம்', 'author_ta': 'ஓரிசன் ஸ்வெட் மார்டன்'}
