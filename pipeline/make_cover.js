@@ -22,7 +22,7 @@ async function art(slug, book) {
   const dir = path.join(ROOT, 'books', slug);
   if (fs.existsSync(path.join(dir, 'art.svg'))) return 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(dir, 'art.svg')).toString('base64');
   if (fs.existsSync(path.join(dir, 'art.jpg'))) return 'data:image/jpeg;base64,' + fs.readFileSync(path.join(dir, 'art.jpg')).toString('base64');
-  if (book.repo && !book.repo.startsWith('gutenberg'))
+  if (book.repo && !/^(gutenberg|text-)/.test(book.repo))
     return 'data:image/jpeg;base64,' + (await get(`https://raw.githubusercontent.com/standardebooks/${book.repo}/master/images/cover.jpg`)).toString('base64');
   return null;
 }
