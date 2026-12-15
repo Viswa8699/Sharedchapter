@@ -12,6 +12,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--repo", required=True, help="Standard Ebooks repo name, e.g. mary-shelley_frankenstein")
 ap.add_argument("--slug", default="")
 ap.add_argument("--author", default="", help="override the author name (e.g. a pen name)")
+ap.add_argument("--only", default="", help="comma-separated parts of file names to keep, e.g. on-the-shortness-of-life")
+ap.add_argument("--title", default="", help="override the English book title")
 ap.add_argument("--genre", default="", help="English genre for Gutenberg books, e.g. Self-Help")
 a = ap.parse_args()
 repo = a.repo.strip().rstrip("/").split("/")[-1]
@@ -69,6 +71,12 @@ manifest = dict(re.findall(r'<item href="([^"]+)" id="([^"]+)"', opf))
 manifest = {v: k for k, v in manifest.items()}
 spine = [manifest[i] for i in re.findall(r'<itemref idref="([^"]+)"', opf) if i in manifest]
 files = [h for h in spine if h.startswith("text/") and os.path.splitext(os.path.basename(h))[0] not in SKIP]
+if a.only:
+    files = [h for h in files if any(k.strip() and k.strip() in h for k in a.only.split(","))]
+if a.title:
+    title = a.title
+if a.author:
+    author = a.author
 
 ABBR = {"Mr", "Mrs", "Dr", "St", "Mt", "No", "Col", "Gen", "Capt", "Sir", "Lt", "Sgt", "Messrs", "Rev", "Prof"}
 
