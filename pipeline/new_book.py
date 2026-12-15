@@ -14,6 +14,10 @@ ap.add_argument("--slug", default="")
 ap.add_argument("--author", default="", help="override the author name (e.g. a pen name)")
 ap.add_argument("--only", default="", help="comma-separated parts of file names to keep, e.g. on-the-shortness-of-life")
 ap.add_argument("--title", default="", help="override the English book title")
+ap.add_argument("--chapter-re", default="", help="for a plain-text source: regex for a chapter heading line (group 'title' = its title)")
+ap.add_argument("--drop-re", default="", help="for a plain-text source: regex for lines to drop (running heads etc.)")
+ap.add_argument("--source-url", default="", help="for a plain-text source: where the text came from")
+ap.add_argument("--titles", default="", help="chapter titles in order, separated by |, to replace the ones found")
 ap.add_argument("--genre", default="", help="English genre for Gutenberg books, e.g. Self-Help")
 a = ap.parse_args()
 repo = a.repo.strip().rstrip("/").split("/")[-1]
@@ -21,6 +25,7 @@ RAW = f"https://raw.githubusercontent.com/standardebooks/{repo}/master/src/epub"
 # A Project Gutenberg book: "gutenberg:1570", "1570" or a gutenberg.org link
 gm = re.fullmatch(r"(?:gutenberg:|pg)?(\d+)", repo) or re.search(r"gutenberg\.org/(?:ebooks|cache/epub|files)/(\d+)", a.repo)
 GUT = gm.group(1) if gm else None
+TXT = a.repo.strip()[5:] if a.repo.strip().startswith("file:") else None   # e.g. file:sources/book.txt (OCR text)
 
 
 def get(url):
@@ -28,7 +33,11 @@ def get(url):
 
 
 clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()
-if GUT:
+if TXT:
+    opf = (f'<dc:title id="title">{html.escape(a.title)}</dc:title><dc:creator id="author">{html.escape(a.author)}</dc:creator>'
+           + (f'<meta property="schema:genre">{a.genre}</meta>' if a.genre else ""))
+    repo = "text-" + os.path.splitext(os.path.basename(TXT))[0]
+elif GUT:
     ghtml = get(f"https://www.gutenberg.org/cache/epub/{GUT}/pg{GUT}-images.html")
     gmeta = lambda n: (re.findall(r'<meta name="%s" content="([^"]*)"' % n, ghtml, re.I) or [""])[0]
     gtitle = html.unescape(gmeta("dc.title")) or clean(re.search(r"<title>(.*?)</title>", ghtml, re.S).group(1)).split("|")[0]
@@ -114,14 +123,49 @@ def gutenberg_parts():
     return out
 
 
+def text_parts():
+    """Split a plain (OCR) text into chapters: drop running heads and page numbers, mend hyphenation and page breaks."""
+    chre, drop = re.compile(a.chapter_re), re.compile(a.drop_re) if a.drop_re else None
+    lines = [re.sub(r"\s+", " ", x).strip() for x in open(TXT, encoding="utf-8", errors="replace").read().splitlines()]
+    out, cur, block = [], None, []
+
+    def flush():
+        if block and cur is not None:
+            t = ""
+            for x in block:
+                t = t[:-1] + x if t.endswith("-") and x[:1].islower() else (t + " " + x if t else x)
+            t = re.sub(r"\s+([,.;:!?])", r"\1", t).strip()
+            paras = cur[1]
+            if paras and not re.search(r"[.!?:\"”’')—]$", paras[-1]) and t[:1].islower():
+                paras[-1] = paras[-1][:-1] + t if paras[-1].endswith("-") else paras[-1] + " " + t   # cut by a page break
+            elif t:
+                paras.append(t)
+        block.clear()
+
+    for x in lines:
+        m = chre.fullmatch(x)
+        if m:
+            flush()
+            t = (m.groupdict().get("title") or x).strip(" .")
+            if cur and cur[0] == t and not cur[1]:
+                continue                       # the same heading printed twice
+            cur = [t, []]; out.append(cur); continue
+        if not x or (drop and drop.fullmatch(x)) or re.fullmatch(r"[—\-–•·* ]*[0-9ivxlcIVXLC]{1,5}[—\-–• ]*", x):
+            if not x: flush()
+            continue
+        block.append(x)
+    flush()
+    return [(t, "".join(f"<p>{html.escape(p_)}</p>" for p_ in ps)) for t, ps in out]
+
+
 os.makedirs(f"books/{slug}/en", exist_ok=True)
 os.makedirs(f"books/{slug}/work", exist_ok=True)
 chapters = []
-items = gutenberg_parts() if GUT else files
+items = text_parts() if TXT else gutenberg_parts() if GUT else files
 for f in items:
-    if GUT:
+    if TXT or GUT:
         ch_title, body = f
-        f = f"gutenberg {GUT}: {ch_title}"
+        f = f"{TXT or 'gutenberg ' + GUT}: {ch_title}"
     else:
         src = get(f"{RAW}/{f}")
         body = re.search(r"<body[^>]*>(.*)</body>", src, re.S).group(1)
@@ -138,6 +182,8 @@ for f in items:
         continue
     n = len(chapters) + 1
     chapters.append(n)
+    if a.titles and n <= len(a.titles.split("|")):
+        ch_title = a.titles.split("|")[n - 1].strip()
     open(f"books/{slug}/en/chapter-{n:02d}.txt", "w", encoding="utf-8").write(ch_title + "\n\n" + "\n\n".join(paras) + "\n")
     work = {"title_en": ch_title, "title_ta": "", "model": "", "source": f, "complete": True,
             "paras": [[{"en": s, "ta": ""} for s in sentences(p)] for p in paras]}
@@ -148,7 +194,7 @@ bj = f"books/{slug}/book.json"
 book = json.load(open(bj, encoding="utf-8")) if os.path.exists(bj) else {}
 book.update({k: v for k, v in {
     "slug": slug, "title_en": title, "author_en": author, "about_en": desc, "genres_en": genres,
-    "source": f"https://www.gutenberg.org/ebooks/{GUT}" if GUT else f"https://github.com/standardebooks/{repo}", "repo": repo}.items()})
+    "source": a.source_url if TXT else f"https://www.gutenberg.org/ebooks/{GUT}" if GUT else f"https://github.com/standardebooks/{repo}", "repo": repo}.items()})
 for k, v in {"title_ta": "", "author_ta": "", "about": "", "genre": genre_ta, "year": "", "colors": colors,
              "motif": motif, "youtube": ""}.items():
     book.setdefault(k, v)

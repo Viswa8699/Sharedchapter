@@ -9,6 +9,10 @@ on:
       author: { description: "Author name override (optional; for Gutenberg books)", default: "" }
       only: { description: "Keep only these parts of a collection (optional, comma-separated file names)", default: "" }
       title: { description: "English title override (optional)", default: "" }
+      chapter_re: { description: "Plain-text source only: chapter heading regex", default: "" }
+      drop_re: { description: "Plain-text source only: lines to drop (regex)", default: "" }
+      titles: { description: "Chapter titles in order, separated by | (optional)", default: "" }
+      source_url: { description: "Plain-text source only: where the text came from", default: "" }
       genre: { description: "Genre for Gutenberg books (optional, e.g. Self-Help, Philosophy)", default: "" }
 permissions:
   contents: write
@@ -24,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: nb
-        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}" --author "${{ inputs.author }}" --genre "${{ inputs.genre }}" --only "${{ inputs.only }}" --title "${{ inputs.title }}"
+        run: python pipeline/new_book.py --repo "${{ inputs.repo }}" --slug "${{ inputs.slug }}" --author "${{ inputs.author }}" --genre "${{ inputs.genre }}" --only "${{ inputs.only }}" --title "${{ inputs.title }}" --chapter-re "${{ inputs.chapter_re }}" --drop-re "${{ inputs.drop_re }}" --titles "${{ inputs.titles }}" --source-url "${{ inputs.source_url }}"
       - name: Save the English text
         run: |
           git config user.name "shared-chapter-bot"
