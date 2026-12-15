@@ -1,27 +1,4 @@
-# Add book: master-key-system
+# Add book: shortness-of-life
 translate: success, meta: success
-done chapter 1: 72 paragraphs, complete=True, 13.3 min
-done chapter 10: 56 paragraphs, complete=True, 9.8 min
-done chapter 11: 63 paragraphs, complete=True, 13.4 min
-done chapter 12: 57 paragraphs, complete=True, 11.8 min
-done chapter 13: 59 paragraphs, complete=True, 11.8 min
-done chapter 14: 62 paragraphs, complete=True, 8.1 min
-done chapter 15: 72 paragraphs, complete=True, 11.8 min
-done chapter 16: 71 paragraphs, complete=True, 13.0 min
-done chapter 17: 65 paragraphs, complete=True, 9.4 min
-done chapter 18: 62 paragraphs, complete=True, 12.0 min
-done chapter 19: 58 paragraphs, complete=True, 10.9 min
-done chapter 2: 62 paragraphs, complete=True, 13.6 min
-done chapter 20: 73 paragraphs, complete=True, 11.8 min
-done chapter 21: 57 paragraphs, complete=True, 15.0 min
-done chapter 22: 65 paragraphs, complete=True, 11.9 min
-done chapter 23: 54 paragraphs, complete=True, 12.4 min
-done chapter 24: 62 paragraphs, complete=True, 15.5 min
-done chapter 3: 62 paragraphs, complete=True, 11.0 min
-done chapter 4: 63 paragraphs, complete=True, 10.8 min
-done chapter 5: 57 paragraphs, complete=True, 10.6 min
-done chapter 6: 64 paragraphs, complete=True, 8.4 min
-done chapter 7: 62 paragraphs, complete=True, 15.9 min
-done chapter 8: 65 paragraphs, complete=True, 14.1 min
-done chapter 9: 66 paragraphs, complete=True, 14.1 min
-meta: {'title_ta': 'முதன்மை திறவுகோல் முறை', 'author_ta': 'சார்லஸ் எஃப். ஹானெல்'}
+done chapter 1: 25 paragraphs, complete=True, 53.1 min
+meta: {'title_ta': 'வாழ்வின் சுருக்கம்', 'author_ta': 'செனிகா', 'about': 'செனிகா இளையவர் ஒரு அரசியல்வாதி மற்றும் தத்துவஞானி. அவர் பொது சகாப்தத்தின் விடியலில் ரோமில் வாழ்ந்தார். அவர் நிறைய சோக நாடகங்களையும் பிற படைப்புகளையும் எழுதியிருந்தாலும், இன்று அவர் ஸ்டோயிச தத்துவம் மற்றும் கொள்கைகள் பற்றிய எழுத்துக்களுக்காக மிகவும் பிரபலமானவர். செனிகா ஸ்டோயிசிசம் பற்றி புத்தகங்கள் எழுதவில்லை; மாறாக, அவர் தனது வாழ்நாளில் கட்டுரைகளை எழுதி, அந்த தத்துவத்தை உரையாற்றிய கடிதங்களை அனுப்பினார். இந்த கட்டுரைகள் மற்றும் கடிதங்கள் அவரது நண்பர்கள் மற்றும் சமகாலத்தவர்களுக்கு அனுப்பப்பட்டதால், அவை உரையாடல் பாணியில் எழுதப்பட்டவை, எனவே அவை அவரது "உரையாடல்கள்" என்று குறிப்பிடப்படுகின்றன. சில, அன்புக்குரியவர்களின் மரணத்தில் நண்பர்களுக்கு ஆறுதல் மற்றும் ஆறுதல் அளிக்கும் முயற்சியாக எழுதப்பட்டன. மற்றவை, கோபம் போன்ற ஆளுமை குறைபாடுகளுடன் நண்பர்களுக்கு உதவ எழுதப்பட்டன. "கருணை பற்றி" என்ற ஒரு கட்டுரை, நல்ல அரசியல்வாதியின் பாதையில் அவருக்கு வழிகாட்ட ஒரு முயற்சியாக பேரரசர் நீரோவுக்கு எழுதப்பட்டது. இந்தத் தொகுப்பில் அவரது உரையாடல்கள் அனைத்தும் உள்ளன, இதில் நீண்ட "நன்மைகள் பற்றி" கட்டுரையும் அடங்கும்.'}
