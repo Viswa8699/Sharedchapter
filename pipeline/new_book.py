@@ -110,17 +110,31 @@ def gutenberg_parts():
     if st: b = b[st.end():]
     en = re.search(r"\*\*\* ?END OF (?:THE|THIS) PROJECT GUTENBERG", b)
     if en: b = b[:en.start()]
-    for lvl in ("2", "3"):
+    def parts_at(lvl):
         cuts = list(re.finditer(rf"<h{lvl}[^>]*>(.*?)</h{lvl}>", b, re.S))
-        if len(cuts) >= 3: break
-    out = []
-    for i, m in enumerate(cuts):
-        end = cuts[i + 1].start() if i + 1 < len(cuts) else len(b)
-        t = clean(m.group(1))
-        if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|preface|introduction|foreword)\.?", t):
-            continue
-        out.append((t, b[m.end():end]))
-    return out
+        out = []
+        for i, m in enumerate(cuts):
+            end = cuts[i + 1].start() if i + 1 < len(cuts) else len(b)
+            t = clean(m.group(1))
+            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|preface|introduction|foreword|transcriber.s notes?:?)\.?", t):
+                continue
+            out.append((t, b[m.end():end]))
+        return out
+
+    def words(h):
+        return len(re.sub(r"<[^>]+>", " ", h).split())
+
+    # Books put their chapter headings at different levels (h1 in some, h3 in others), and front matter
+    # often uses the other levels. Use the level that yields the most real chapters (>= 300 words each).
+    best, best_score = [], 0
+    for lvl in ("1", "2", "3", "4"):
+        parts = parts_at(lvl)
+        score = sum(words(h) >= 300 for _, h in parts)
+        if score > best_score:
+            best, best_score = parts, score
+    # Drop tiny pieces (title pages, epigraphs) when there are real chapters.
+    big = [(t, h) for t, h in best if words(h) >= 100]
+    return big or best
 
 
 def text_parts():
