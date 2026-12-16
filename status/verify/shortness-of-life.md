@@ -6,8 +6,8 @@
 |---|---|---|---|---|
 | book title | On the Shortness of Life | வாழ்க்கை குறுகியதா? | Is life short? | 0.81 |
 | author | Seneca | செனெகா | Seneca | 1.00 |
-| chapter 1 | On the Shortness of Life | வாழ்வின் சுருக்கம் | Summary of life | 0.59 |
+| chapter 1 | On the Shortness of Life | வாழ்வின் சுருக்கம் | A summary of life | 0.62 |
 
 ## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 6, சந்தேகம் 0, bot தானே சரிசெய்தது 0, இன்னும் சந்தேகம் 0.
+சோதித்த பத்திகள் 25, சந்தேகம் 0, bot தானே சரிசெய்தது 0, இன்னும் சந்தேகம் 0.

@@ -1,0 +1,464 @@
+{
+ "chapter": 22,
+ "paras": 63,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.19,
+ "mean_sim": 0.802,
+ "paras_detail": {
+  "1": {
+   "sim": 0.691,
+   "chrf": 43.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The diary of Jonathan Harger."
+  },
+  "2": {
+   "sim": 0.782,
+   "chrf": 57.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "October 3. I must be doing something or going crazy, so I am writing this diary. It is now six o'clock, and in half an hour we shall meet in the study room and eat something; for both Dr. Van Helsing and Dr. Sievert have agreed that if we do not eat we cannot do well. Today our best talent will be needed, God knows. I must keep writing at every opportunity, because I dare not stop to think. Everyone has to step down, big or small; perhaps in the end, the little things can teach us more. No teaching, big or small, could have made Meena or me worse off than we are today. But we have to believe and have faith. Poor Meena just told me, with tears in her loving cheeks, that it is in danger and trial that our faith is tested - we must continue to believe; God will help us to the end. The end! My God! What's the conclusion? ... Let's work! Let's work!"
+  },
+  "3": {
+   "sim": 0.953,
+   "chrf": 61.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "When Dr. Van Helsing and Dr. Seward returned from seeing poor Renfield, we thought hard about what to do. First, Dr. Sievert told us that when he and Dr. Van Helsing went to the room below, Renfield was lying on the floor in a heap. His entire face was covered with bruises and abrasions, and the neck bones were broken."
+  },
+  "4": {
+   "sim": 0.891,
+   "chrf": 54.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Dr. Seward asked the attendant on duty on the sidewalk if he heard any noise. He admitted that he was sitting and was semi-conscious. He said he heard loud noises in the room and then Renfield repeatedly shouted \"God! Oh God! God! \"he said, screaming loudly, then heard a fall and was lying face down on the floor, just as the doctors saw when he entered the room. Van Helsing asked if he heard \"voices\" or \"a voice,\" to which he said he could not tell; at first it was as if he heard two voices, but since there was no one in the room it could only be one. He was sure that the patient had said the word \"God\" if necessary. When we were alone, Dr. Sievert told us that he did not wish to interfere in that matter; a coroner's inquest was required and no one would be trusted to reveal the truth. In any case, he thought that on the testimony of the attendant, he could produce a certificate of death caused by a fall from the bed. If the coroner asks, a formal coroner's inquest will be required to reach the same conclusion."
+  },
+  "5": {
+   "sim": 0.678,
+   "chrf": 58.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "When the question of what our next course of action should be began to be discussed, the first thing we decided was that Meena should be full of confidence; no matter how painful it might be, no matter what, it should not be hidden from her. She herself confessed the wisdom of it, and it was a pity to see her so bold and at the same time so sad, and in such deep despair. \"Nothing to hide,\" she said. \"Oh! We have already experienced a lot. Besides, there is nothing in the world that can cause me more pain than what I already have - than what I am experiencing now! Whatever happens, it must be new hope or new courage for me! \"Van Helsing looked at her as she spoke, and said suddenly but quietly:"
+  },
+  "6": {
+   "sim": 0.874,
+   "chrf": 57.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"But dear mother Mina, are you not afraid? Not you, but others, after what has happened to you? \"Her face tightened, but her eyes shone with the devotion of a martyr, and she replied:"
+  },
+  "7": {
+   "sim": 0.938,
+   "chrf": 56.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh! No no! My mind is made up!",
+   "old_ta": "\"அட! இல்லை! என் மனம் உறுதியாக உள்ளது!\"",
+   "old_sim": 0.454,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.636,
+   "chrf": 32.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"What about?\" he asked slowly, and we all remained unmoved; for each had a vague idea of what he was talking about. His answer was straightforward, as if he were telling a truth:"
+  },
+  "9": {
+   "sim": 0.744,
+   "chrf": 25.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"If I have any sign of harming anyone I love - I will look into it - I will die!\""
+  },
+  "10": {
+   "sim": 0.925,
+   "chrf": 48.3,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Won't you kill yourself?\" he asked in a hoarse voice."
+  },
+  "11": {
+   "sim": 0.847,
+   "chrf": 51.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I will; who will save me so much pain and so much effort if I have no friend who loves me!\" she spoke to him. He was sitting down; but now he rose and came to her, and put his hand on her head. \""
+  },
+  "12": {
+   "sim": 0.826,
+   "chrf": 50.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "My child, there is something that can benefit you. I will seek an euthanasia for you and do it even if it is for the best now, even if I have it on my account with God. I would do it even if it was safe. But my child... \"For a moment he seemed to be out of breath, and a great cry arose in his throat; swallowing it, he continued:"
+  },
+  "13": {
+   "sim": 0.885,
+   "chrf": 49.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Between you and death there will be some. You must not die. You shall not die by any hand, but you shall not die by your own hand. You must not die until the other person who spoiled your happy life is completely dead, because while he is still alive, your death will make you like him. No, you have to live! Even if death seems an unspeakable gift, you have to fight and strive to live. Whether death comes to you as pain or joy, you must fight; day or night; safely or in danger! In your living soul, I command you not to die until this great evil has passed - no, not to think of death. \"The poor dear one became pale as death, and was shocked and trembling, and I saw the wave coming and trembling with fury. We were all silent; there was nothing we could do. After a long moment she calmed down and extended her hand to him, sweetly but very sadly:"
+  },
+  "14": {
+   "sim": 0.738,
+   "chrf": 60.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"My dear friend,\" said she, \"if God will let me live, I promise to try to do so; if, in His good time, this horror will leave me.\" We all felt that our hearts were strengthened to work and endure for her because she was so good and brave, and we began to discuss what we should do. I told her that she would keep all the documents in the safe, all the papers or diaries and sound recordings that we could use from now on, and would maintain the records as she had done before. She was happy to have the opportunity to do something - doubtful if the word \"happy\" could be associated with something so bad."
+  },
+  "15": {
+   "sim": 0.828,
+   "chrf": 39.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "As usual Van Helsing was more than willing to think ahead of others and sort our work out."
+  },
+  "16": {
+   "sim": 0.752,
+   "chrf": 53.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"After we went to Carfax, we decided not to do anything with the boxes of soil that were lying there, maybe for good,\" he said. \"If it did, the Count would know what our intention was, and, as for the others, he would have taken precautions to thwart such an attempt. But now he doesn't know our intentions. In fact, he does not know that we have a power that can make his dungeons sterile. So he cannot use them as before. We are now very advanced about their location. If we explore the house at Piccadilly, we may even find the last trace of them. Today is ours; in it is our hope. This morning the sun, which rose in our sorrow, is guarding us in its path. The demon must retain its present form until it fades tonight. He is confined within his earthly boundaries. He cannot dissolve in thin air or disappear through cracks, crevices, or crevices. If he goes through a door, he should open the door like a normal person. So today we have to hunt down and sterilize all of his dungeons. If we still don't capture and destroy him, we will chase him to the place where the capture and destruction will take place at the right time. \"Here I woke up. Because I could not bear to see Meena's life and moments of joy flying away from us. Because we cannot take action while we are talking. But Van Helsing raised his hand in a warning manner. \"No, my friend Jonathan,\" he said, \"the quickest way home is the long way, your saying goes. When the time comes, we will all act with extreme speed. But think about it, the key to the situation is in that house on Piccadilly. The Count may have had several houses purchased by him. They will contain the documents, keys, and other things that were purchased. He will have paper to write on; his checkbook will be there. There must be many possessions that he has somewhere; why not in this central, quiet place where he can come at any time to the front or the back, and no one will notice in that huge traffic. We'll go and search the house; and if we find out what it holds, we'll do as our friend Arthur did in the hunt called'Stop the Earthlings ', and so we'll chase our old fox away - right? \""
+  },
+  "17": {
+   "sim": 0.778,
+   "chrf": 41.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Then we'll be right back,\" I shouted, \"We're wasting precious time!\" The professor was unmoved and simply said:"
+  },
+  "18": {
+   "sim": 0.98,
+   "chrf": 59.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"How do we get into that house on Piccadilly?\""
+  },
+  "19": {
+   "sim": 0.639,
+   "chrf": 25.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Anyway!\" I shouted. \"We can enter if we need to.\""
+  },
+  "20": {
+   "sim": 0.972,
+   "chrf": 69.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Where will your police be, and what will they say?\""
+  },
+  "21": {
+   "sim": 0.842,
+   "chrf": 69.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I was taken aback; but I knew that if he wanted to delay, there was a good reason for it. So I said as quietly as I could:"
+  },
+  "22": {
+   "sim": 0.901,
+   "chrf": 42.4,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"Don't wait any longer; you know what torture I am under, and I know for sure.\""
+  },
+  "23": {
+   "sim": 0.905,
+   "chrf": 54.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Ah, my child, that is what I am doing; in fact I do not wish to add to your agony. But think what we can do until the whole world runs. And then our time will come. I thought and thought and thought, I think, the simplest way is the best of all. Now we want to go inside the house, but we don't have the key; so? \"I nodded."
+  },
+  "24": {
+   "sim": 0.794,
+   "chrf": 39.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"In fact, suppose you were the owner of the house, but if you still can't get it, and you don't have any guilt about being the one who broke it down, what do you do?\""
+  },
+  "25": {
+   "sim": 0.908,
+   "chrf": 49.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I should call a respectable locksmith and entrust him with the job of opening the lock.\""
+  },
+  "26": {
+   "sim": 0.603,
+   "chrf": 31.3,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Your police will intervene, won't they?"
+  },
+  "27": {
+   "sim": 0.724,
+   "chrf": 30.9,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Oh! They won't believe it if they know the man is going to the right job. \""
+  },
+  "28": {
+   "sim": 0.901,
+   "chrf": 58.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well, then,\" he said, looking at me as he spoke, \"all that is in doubt is the employer's conscience, and your police's belief as to whether the employer has a good conscience or a bad conscience. Your guards must be curious and intelligent - oh, how clever! - In studying the heart, they are disturbing themselves in such a matter. No, no, my friend Jonathan, you go to open the lock of a hundred empty houses in this London, or any city in the world; if you do it at the time of doing things right that you can do it right, no one will interfere. I have read of a gentleman who had a fine house in London, and when he went to Switzerland for several months in the summer and locked his house, a robber came in and broke the window at the back. He then went and opened the front shutters, went out through the door before the police could see him and entered. He then puts up an auction on the house, advertises it, and puts up the big announcement; when that day comes, he sells all the other man's possessions through a big auctioneer. He then goes to a builder and sells the house to him, as per a contract, asking him to demolish it within a period of time and take away everything. Your police and other authorities are doing their best to help him. When the owner returns from a vacation in Switzerland, he finds that his house is just a hole in the ground. It all happened in the right way; we will do it in the right way in our work too. We don't go so early that the police think it's strange that they don't have much to think about; but we go over ten o'clock and there'll be a lot of people, and if we were really the owners of the house, things like this would have happened. '"
+  },
+  "29": {
+   "sim": 0.645,
+   "chrf": 64.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "I could not help but notice how right he was, and the terrible despair on Meena's face was reduced to a thought; there was hope in such good advice. Van Helsing continued:"
+  },
+  "30": {
+   "sim": 0.822,
+   "chrf": 47.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Once inside the house, we can see some more clues; in any case, some of us can stay there, while others can go and find more earthboxes in places like Bermondsey and Mile End."
+  },
+  "31": {
+   "sim": 0.735,
+   "chrf": 43.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "God God stood up. \"I can do something here,\" he said. I will send horses and wagons to the most convenient places for my people, and I will send the message by wire."
+  },
+  "32": {
+   "sim": 0.666,
+   "chrf": 62.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Look, old man,\" said Morris, \"if you want to go horse-riding, it would be a good idea to have everything ready; but don't you think that your ponies, with their fancy decorations, would attract too much attention for our purposes in an alley like Walworth or Mile End?\" It seems to me that we should take the rental cars when we go south or east; and we can leave them somewhere near the neighborhood we're going to. \""
+  },
+  "33": {
+   "sim": 0.588,
+   "chrf": 45.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Friend Quincy is right!\" said the professor. \"It's like you see his head on the horizon. It's a tough thing for us to do, and we don't want any people to overlook us if that happens."
+  },
+  "34": {
+   "sim": 0.683,
+   "chrf": 57.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Meena became interested in everything and I was happy to see that the urgent matters of the day helped her to forget the terrible experience of that night for a while. She was very, very pale - horrible to look at, and very thin with her lips slightly protruding and her teeth slightly protruding. I did not tell her about it last, lest it should give her unnecessary pain; but my blood began to clot at the thought of what had happened to poor Lucy when the Count sucked her blood. There was still no sign of the teeth growing sharp; but the time was still short, and there was time to be afraid."
+  },
+  "35": {
+   "sim": 0.905,
+   "chrf": 58.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When it came to the discussion of the order of our efforts and the disposition of our forces, there were new grounds for suspicion. It was finally agreed that the Count's hideout should be destroyed nearby before he could set out for Piccadilly. If he finds it very soon, we shall still be in the vanguard of our destruction; and his presence, in his complete material form, in a weakened state, may give us some new clues."
+  },
+  "36": {
+   "sim": 0.744,
+   "chrf": 61.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Concerning the march of the troops, after Carfax had gone, it was suggested by the professor that we should all enter the house at Piccadilly; I and the two doctors should stay there, while Lord Godalming and Quincy should find and destroy the dungeons at Walworth and Mile End. The Count is likely to appear at Piccadilly during the day, and the Professor insists that if he does, we can deal with him there. In any case, we can go after him. I strongly objected to this plan and said that till I left, I wanted to stay and provide security to Meena, so I thought my mind was set on that; but Meena did not listen to my objection. She said that there might be some legal matters on which I might be useful, and that there might be some clues in the Count's papers which I could understand from my experience in Transylvania, and that it required all the strength we could muster to overcome the Count's extraordinary power. I had to give up because Meena's decision was firm; she said the last thing she could hope for was for us to work together. \"As for me,\" she said, \"I have no fear. Things could have been worse; there must be an element of hope or comfort in whatever happens. My husband, go! If God wills, he can protect me from being alone and with those who are now. \"So I started crying:\" Then in God's name, let's come immediately, because we are losing time. The Count may arrive at Piccadilly earlier than we think."
+  },
+  "37": {
+   "sim": 0.913,
+   "chrf": 54.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"No!\" said Van Helsing, raising his hand."
+  },
+  "38": {
+   "sim": 0.985,
+   "chrf": 64.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"But why?\" I asked."
+  },
+  "39": {
+   "sim": 0.815,
+   "chrf": 35.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Did you forget that he had dinner last night and was going to be up late?\" he asked with a smile."
+  },
+  "40": {
+   "sim": 0.726,
+   "chrf": 57.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I forgot! I've always been - ever! Can any of us ever forget that horrible scene! Meena fought hard to keep her brave face; but the pain overwhelmed her, and she put her hands in front of her face, and trembled when she bent down. Van Helsing did not want to recall her terrible experience. He simply missed her and her role in the matter in his intellectual pursuit. When he knew what she said, he was horrified at her thoughtlessness and tried to calm her down. \"Oh, madame Meena,\" he said, \"dear, dear madame Meena, oh! I should not have forgotten you so much. My stupid old lips and stupid old head are not worth it; but you will forget it, won't you? \"he said, leaning close to her as he spoke; she took his hand, and looking at him with tears in her eyes, said in a hoarse voice:"
+  },
+  "41": {
+   "sim": 0.948,
+   "chrf": 50.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No, I will not forget, for I have better remember; and with that there are many pleasant memories of you, which I take together. Now, you all have to go soon. Breakfast is ready, we all need to eat, only then can we be strong."
+  },
+  "42": {
+   "sim": 0.755,
+   "chrf": 69.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Breakfast was a strange meal for us. We tried to be happy and cheer each other up, and Meena was the brightest and happiest of us. When it was over, Van Helsing stood up and said:"
+  },
+  "43": {
+   "sim": 0.828,
+   "chrf": 56.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Now, my dear friends, we are going to make our terrible attempt. Are we all armed, as we were on that night when we first went into the position of our enemy; armed against demonic and physical attack? \"We all assured him. \"That's good. Now, Madam Meena, you are by all means very safe here till the sun sets; before that we will go back - we will go back! But before we leave, I see you're up in arms against the personal attack. Since you came down, I have prepared your room myself with some items that we know will be taken from him. I will protect you now. I touch this sacred piece of wafer on your forehead in the name of the Father, the Son, and the. \""
+  },
+  "44": {
+   "sim": 0.735,
+   "chrf": 55.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A terrible scream was heard, and our hearts froze when we heard it. When he placed the wafer on Meena's forehead, it burned her forehead - burning into flesh like a white hot metal. The more quickly my sinful pet's brain received the sensation of pain, the faster her nerves told her the significance of the matter; and the more both of them overwhelmed her, the more her passionate nature resounded in that terrible scream. But the words to her thoughts came quickly; the echo of the scream did not cease to ring in the air, and there was a reaction, and she knelt on the ground in the agony of shame. Pulling her beautiful hair to her face, like an old-fashioned leper's cloak, she cried out:"
+  },
+  "45": {
+   "sim": 0.821,
+   "chrf": 61.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Dirty! Dirty! Even the Almighty God hates my unclean flesh! I must bear this mark of shame on my forehead until the Day of Judgment. \"They all remained silent for a while. I found myself beside her in pitiful grief, holding her tightly with my hands. For a few minutes our sorrowful hearts beat together, while the friends around us turned teary-eyed. Van Helsing then turned and said seriously; I could not help feeling that he was being provoked in some way and saying things outside of himself:"
+  },
+  "46": {
+   "sim": 0.927,
+   "chrf": 50.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You may have to bear the mark until God decides to do with it according to His will on the day of judgment to undo all the wrongs on earth and in His children whom He has placed on it.\" And, Madame Meena, my dear, we who love you will be there to see it when that red scar, which is symbolic of what God knows has happened, disappears and sanctifies your forehead like the heart we know. Because as long as we are alive, that scar will disappear when God does the right thing to relieve us of the heavy burden. Until then, we bear his cross, just as his Son did in obedience to his will. We can be chosen instruments of his good will, and we can, like others, be struck down, humiliated, and led up to his commandment through tears and blood, through doubts and fears, by making a distinction between God and man."
+  },
+  "47": {
+   "sim": 0.717,
+   "chrf": 66.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "There was hope and comfort in his words; they led to depression. Meena and I felt it, while we both took one of the old man's hands and bent down and kissed him. Then without a word we all knelt down together, held hands and swore to be true to each other. We men took a vow to remove the veil of sorrow from the head of her whom each of us loved in his own way; and we prayed for help and guidance in the terrible task before us."
+  },
+  "48": {
+   "sim": 0.589,
+   "chrf": 36.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "And then it was time to leave. So I said goodbye to Meena, and the farewell was unforgettable for both of us; we set off."
+  },
+  "49": {
+   "sim": 0.584,
+   "chrf": 55.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I have made up my mind on one thing: if it is finally certain that Meena is a vampire, she must not go alone into that unknown and terrible land. I think that in antiquity a vampire meant many people; the most holy love was the sergeant of recruitment to their dreaded ranks, just as their cruel bodies could only rest in the Holy Land.",
+   "old_ta": "நான் ஒரு விஷயத்தில் என் மனதை உறுதியாகத் தீர்மானித்திருக்கிறேன்: இறுதியில் மீனா ஒரு காட்டேரி என்பது தெரியவந்தால், அவள் அந்த அறியப்படாத மற்றும் பயங்கரமான நிலத்திற்கு தனியாகச் செல்லக்கூடாது. பழைய காலங்களில் ஒரு காட்டேரி என்பது பலரைக் குறிக்கும் என்று நான் நினைக்கிறேன்; அவர்களின் கொடூரமான உடல்கள் புனித பூமியில் மட்டுமே ஓய்வெடுக்க முடியும், அதேபோல் புனிதமான காதல் அவர்களின் பயங்கரமான படைகளுக்கான ஆட்சேர்ப்பு சார்ஜெண்டாக இருந்தது.",
+   "old_sim": 0.532,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "50": {
+   "sim": 0.899,
+   "chrf": 52.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "We entered Carfax without any difficulty and everything was as it had been the first time. In that monotonous atmosphere of neglect, dust, and decay, it was hard to believe that there could be any reason for the fear that we already knew was occurring. If our minds were not fixed, if we had not had terrible memories to inspire us, we could not have continued our work. We found no documents or any sign of use in the house; the large boxes in the old church were the same as the last we saw. Dr. Van Helsing, standing in front of us, said to us with regret:"
+  },
+  "51": {
+   "sim": 0.875,
+   "chrf": 56.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Friends, now we have to perform a duty here. We must castrate this earth, which is considered sacred by pure memories, for such a wrong use that he brought it from a distant land. He chose this land because it was sacred. Thus we defeat him with his weapon, for we make it more sacred. It was consecrated for such use by man, and now we consecrate it to God. \"As he spoke, he took a screwdriver and a crowbar from his bag, and soon the lid on top of a box was open. The earth gave off a sort of a pungent and intimate smell; but we did not seem to be concerned about it, for our attention was fixed on the professor. He took a piece of the sacred wafer from his box, placed it respectfully on the earth, then closed the lid and began to screw it inward, and we helped him as he worked."
+  },
+  "52": {
+   "sim": 0.626,
+   "chrf": 37.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "We treated each large box the same way, leaving them as they were; but each box contained a portion of the army."
+  },
+  "53": {
+   "sim": 0.762,
+   "chrf": 51.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "When we closed the door, the professor also said in a deep voice:"
+  },
+  "54": {
+   "sim": 0.69,
+   "chrf": 39.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"A lot has happened already. If we can win along with everyone else, then when the sun sets this evening, Madam Meena will shine bright like ivory, without any blemish on her white forehead!"
+  },
+  "55": {
+   "sim": 0.804,
+   "chrf": 57.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "As we walked across the lawn on our way to the station to catch the train, we saw the facade of the mental asylum. I looked around, and there was Meena at the window of my room. I waved to her and told her that our work there had been successful. She nodded to make sure he understood. The last thing I saw was her waving goodbye. With a heavy heart, we searched the station and caught the train that came with the smoke when we reached the platform."
+  },
+  "56": {
+   "sim": 0.872,
+   "chrf": 43.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "I wrote this on the train."
+  },
+  "57": {
+   "sim": 0.965,
+   "chrf": 76.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Piccadilly, 12:30 hour. - Just before we reached Fenchurch Street, God God Godalming said to me:"
+  },
+  "58": {
+   "sim": 0.679,
+   "chrf": 53.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Quincy and I will find a locksmith. If there is any difficulty, you may not come with us; for we do not know it so badly to enter an empty house in this situation. But you are a lawyer, and the Incorporated Law Society might say you should know better. \"I objected because I shared no risk, but he continued:\" Also, it would attract less attention because there aren't many of us. My position is to fix everything with the locker and any police that may come. You'd better go with Jack and the professor and stay somewhere in Green Park, in sight of the house; when the door opens and the killer leaves, you all come there. We will find you and let you in."
+  },
+  "59": {
+   "sim": 0.915,
+   "chrf": 55.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"The advice is good!\" said Van Helsing, so we said nothing. Godalming and Morris left in a taxi, and we followed in another taxi. Our group got off at the corner of Arlington Street and walked toward Green Park. My heart leapt when I saw the house, which had been the subject of much of our faith, rise majestically and calmly in the midst of a deserted landscape, livelier and greener than the houses around it. We sat down on a bench with a nice view and started smoking cigarettes to avoid attracting as much attention as possible. The minutes seemed to move very slowly, as we waited for others to arrive."
+  },
+  "60": {
+   "sim": 0.834,
+   "chrf": 55.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "On one way we saw a four wheeler coming. From it, calmly, Lord Godalming and Morris descended; from the box a short-bodied workman, with a basket full of reeds, descended. Morris paid the taxi driver, who touched the cap and drove off. The two of them climbed the stairs together, and Lord Godalming indicated what he wanted to do. The worker relaxed and took off his coat, hung it at one end of the railing, and said something to a guard who was walking slowly. The guard nodded in agreement, and the man knelt down and put his bag nearby. After searching it, he picked up some tools and lined them up next to him. Then he got up, looked into the keyhole, blew into it, and said something to his bosses. Lord Godalming smiled, and the man took a large key-bind; he took one of them, and began to touch the lock. After a moment's hesitation, he tried a second time and a third time. As soon as he pushed lightly, the door opened and he and two others entered the hall. We sat motionless; my own curls burned faster, but Van Helsing's curls were completely burnt out. We patiently watched as the worker came out and picked up his bag. He then opened the door half-way, grabbed it with his knees, and attached a key to the lock. Finally it was given to Lord Godalming, who took out his purse and gave him something. The man touched his hat, took his bag, put on his coat, and went out; no one took any notice of the transaction."
+  },
+  "61": {
+   "sim": 0.833,
+   "chrf": 54.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "When the man had gone a little distance, the three of us crossed the road and knocked on the door. Immediately, Quincy Morris opened the door, and next to him was Lord Godalming, clutching a cigar."
+  },
+  "62": {
+   "sim": 0.752,
+   "chrf": 55.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Once inside, \"this place stinks so bad,\" he said. It really stank - like the old church at Carfax - and it was clear to us, through our previous experience, that the Lord had used the place very freely. Since everyone was supposed to be together in case of an attack, we went to look around the house; as we had to deal with a strong and cunning enemy, we still did not know whether Prabhu was in the house or not. In the dining room at the back of the hall, we found eight boxes of soil. There were only eight boxes out of the nine we searched for! Our work is not yet finished, and it will not be finished until we find the missing box. First, we opened the shutters of the window overlooking a narrow stone-lined courtyard that showed the empty facade of a horse stable, which was like the front of a small house. It had no windows, so we weren't afraid to go unnoticed. We wasted no time in inspecting the boxes. With the tools we brought with us, we opened them one by one and handled them just as we had handled the other boxes in the old church. It was clear to us that Prabhu was not at home at the moment and we started searching for his belongings."
+  },
+  "63": {
+   "sim": 0.927,
+   "chrf": 56.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "After looking over the rest of the rooms from the attic to the basement, we came to the conclusion that the Count may have had any possessions in the dining room; so we began to examine them closely. They were haphazardly perched on the large dining room table. The ownership papers of the Piccadilly house were a large bundle; there were documents of the purchase of the Mile End and Bermondsey houses; there were notebooks, envelopes, pens and ink. All of this was covered in thin paper to prevent dust from settling. There was a clothes dryer, brush and comb, a mug and basin - the latter held dirty water red with blood. Last, there was a small pile of keys of all kinds and sizes, thought to belong to other houses. As we explored this last discovery, Lord Godalming and Quincy Morris pinpointed the various addresses of houses in the east and south, took the keys in a huge pile, and began to destroy the boxes in those places. We all, with all the patience we can muster, wait for them to return - or for the Count to arrive."
+  }
+ }
+}

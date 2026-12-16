@@ -1,11 +1,11 @@
 {
  "chapter": 1,
- "paras": 3,
- "suspect_before": 1,
- "fixed": 1,
- "suspect_after": 0,
- "median_ratio": 1.25,
- "mean_sim": 0.865,
+ "paras": 69,
+ "suspect_before": 5,
+ "fixed": 5,
+ "suspect_after": 1,
+ "median_ratio": 1.14,
+ "mean_sim": 0.783,
  "paras_detail": {
   "1": {
    "sim": 0.903,
@@ -15,17 +15,11 @@
    "back": "Some things are in our power, some things are not in our power. Our power consists in opinion (πόληψις), movement towards something (ρμή), desire, aversion (κκλισις, to leave something); and in a word, whatever our own actions are, are not in our power: whatever is not in our power is not in our power, physical, property, fame, positions (judicial power), and in a word, whatever is not in our own actions is not in our power. The things in our power are inherently free, not under constraint or constraint: but the things not in our power are weak, servile, subject to constraint, under the power of others. So remember that if you think things that are inherently servile as free, and things that are in the power of others as yours, you will be blocked, you will lament, you will be disturbed, and you will blame gods and men. But if you think that yours is yours alone, and that the other's, as it really is, belongs to the other, no man will ever force you, no man will ever stop you, you will never accuse any man, you will never accuse any man, you will never do anything voluntarily (against your will), no man will harm you, and you will have no enemies, because you will suffer no harm."
   },
   "2": {
-   "sim": 0.863,
-   "chrf": 60.5,
-   "ratio": 1.21,
+   "sim": 0.875,
+   "chrf": 60.0,
+   "ratio": 1.16,
    "why": [],
-   "back": "If, then, you desire such great things, you must remember not to seize them with little effort; but you must leave some things altogether, and postpone others for the present. But if you desire these things (such great things), and power (authority) and wealth, you will not perhaps obtain even these things (power and wealth), because you desire the former things (such great things): surely you will fail in those things, and only through them will happiness and freedom be preserved. So, get used to saying, \"You are an impression, not what you seem,\" to every stern look. Then examine it by the rules you have, and examine first and foremost whether it relates to things in our power or things not in our power: if it relates to something not in our power, be prepared to say that it is not about you.",
-   "old_ta": "அப்படியானால், நீங்கள் இத்தகைய பெரிய விஷயங்களை விரும்பினால், அவற்றைச் சிறிய முயற்சியால் அடைய முயற்சிக்கக் கூடாது என்பதை நினைவில் வைத்துக் கொள்ள வேண்டும்; ஆனால் சில விஷயங்களை முழுவதுமாக விட்டுவிட வேண்டும், மற்றவற்றை இப்போதைக்கு ஒத்திவைக்க வேண்டும். ஆனால் இந்த விஷயங்களையும் (இத்தகைய பெரிய விஷயங்களையும்), அதிகாரத்தையும் (அலுவலகம்) செல்வத்தையும் நீங்கள் விரும்பினால், ஒருவேளை இந்த விஷயங்களைக்கூட (அதிகாரம் மற்றும் செல்வத்தை) நீங்கள் பெற மாட்டீர்கள், ஏனெனில் நீங்கள் முந்தைய விஷயங்களையும் (இத்தகைய பெரிய விஷயங்களையும்) விரும்புகிறீர்கள்: நிச்சயமாக, மகிழ்ச்சியும் சுதந்திரமும் பாதுகாக்கப்படும் விஷயங்களில் நீங்கள் தோல்வியடைவீர்கள். எனவே, ஒவ்வொரு கடுமையான தோற்றத்தையும் நோக்கி, \"நீங்கள் ஒரு தோற்றம், நீங்கள் எப்படித் தோன்றுகிறீர்களோ அப்படி இல்லை\" என்று சொல்லப் பழகுங்கள். பின்னர், உங்களிடம் உள்ள விதிகளால் அதை ஆராயுங்கள், மேலும் இது நம் அதிகாரத்தில் உள்ள விஷயங்களோடு தொடர்புடையதா அல்லது நம் அதிகாரத்தில் இல்லாத விஷயங்களோடு தொடர்புடையதா என்பதை முதன்மையாக ஆராயுங்கள்: அது நம் அதிகாரத்தில் இல்லாத எதோடு தொடர்புடையதாக இருந்தால், அது உங்களைப் பற்றியது அல்ல என்று சொல்லத் தயாராக இருங்கள்.",
-   "old_sim": 0.875,
-   "old_why": [
-    "test"
-   ],
-   "fixed": true
+   "back": "If, then, you desire such great things, you must remember not to attempt them with little effort; but to leave some things altogether, and to postpone others for the present. But if you desire these things (such great things), and power (office) and wealth, perhaps you will not obtain even these things (power and wealth), because you desire the former things (such great things): for you will fail in the things in which happiness and freedom are preserved. So, get used to saying, \"You are an impression, not what you seem,\" to every stern look. Then, examine it by the rules you have, and examine first and foremost whether it relates to things in our power or things not in our power: if it relates to something not in our power, be prepared to say that it is not about you."
   },
   "3": {
    "sim": 0.828,
@@ -33,6 +27,500 @@
    "ratio": 1.17,
    "why": [],
    "back": "Note that the profession (faith) in the will is to get what you want; the profession (faith) in the aversion (to give up a thing) is that you will not fall into what you are trying to avoid: and he who fails in his will is unfortunate; and if he falls into what he wants to avoid, he is unhappy. Therefore, if you try to avoid only the things that are contrary to nature that are within your power, you will not engage in anything that you want to avoid. But if you try to avoid sickness or death or poverty, you will be unhappy. Therefore, remove hatred from all things that are not in our power and transfer it to things that are contrary to nature in our power. But for now, eliminate the option altogether. For if you want anything that is not in our power, you must be unlucky: but if it is desirable in the things that are in our power, nothing is yet before you. But use only the force to move towards an object and away from it; and these forces are really small and only with exceptions and relaxations உள்ளன.4."
+  },
+  "4": {
+   "sim": 0.658,
+   "chrf": 53.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Remember to include (in the description or concept) everything that is pleasing to the soul, or that is lacking, or that is desirable; what is the nature of each thing, starting from the smallest? If you like the pot, say that you like the pot; if it breaks, you won't be disturbed. If you kiss a child or a wife, say you are the man kissing; because if the wife or child dies, you will not be disturbed."
+  },
+  "5": {
+   "sim": 0.875,
+   "chrf": 46.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "When you do something, remind yourself what it is that you are about to do. If you are going to take a bath, keep in mind what is happening in the bath: some people are splashing water, some people are pushing each other, some people are scolding each other, some people are stealing: Thus, if you keep telling yourself that I want to take a bath now and uphold my will in accordance with nature, you will safely go through with the matter. This is how you will do every action: for if there is any obstacle to bathing, let this thought be ready: I did not want to do this alone, but to establish my will in accordance with nature; but if I regret what is happening, I will not establish it in that way."
+  },
+  "6": {
+   "sim": 0.82,
+   "chrf": 57.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Humans are disturbed not by things that happen, but by ideas about those things. For example, death was not a terrible thing, and if it were, it would have seemed terrible to Socrates. The idea that death is terrible is the only thing that is terrible. Whenever we are restricted, disturbed, or upset, we will not blame others but blame ourselves, that is, our opinions. A man who has received a wrong advice is wrong to blame others for his own bad condition; he who has begun to receive advice is wrong to blame himself; he who has had the advice fulfilled should neither blame others nor himself."
+  },
+  "7": {
+   "sim": 0.661,
+   "chrf": 44.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Don't be proud of any benefit (special) you get to others. When a horse is happy and says, \"I am beautiful,\" one can tolerate it. But when you are happy and say I have a beautiful horse, you should know that you are happy because you have a good horse. 5 What, then, is yours? Use of appearances. So, if you are in harmony with nature when you use the look, be happy because then you will be happy with the good thing that is yours.",
+   "old_ta": "பிறருக்குச் சொந்தமான எந்த ஒரு நன்மையிலும் (சிறப்பு) மகிழ்ச்சியடைய வேண்டாம். குதிரை மகிழ்ச்சியடையும்போது, \"நான் அழகாக இருக்கிறேன்\" என்று சொன்னால், அதை ஒருவர் பொறுத்துக்கொள்ளலாம். ஆனால் நீங்கள் மகிழ்ச்சியடையும்போது, \"எனக்கு அழகான குதிரை இருக்கிறது\" என்று சொன்னால், நல்ல குதிரை வைத்திருப்பதில் நீங்கள் மகிழ்ச்சியடைகிறீர்கள் என்பதை நீங்கள் தெரிந்து கொள்ள வேண்டும். அப்படியானால் உங்களுடையது எது? அது தோற்றங்களைப் பயன்படுத்திக் கொள்வது. எனவே, தோற்றங்களைப் பயன்படுத்தும்போது நீங்கள் இயற்கைக்கு ஏற்றவராக இருக்கும்போது, மகிழ்ச்சியடையுங்கள், ஏனென்றால் அப்போது உங்கள் சொந்தமான நல்ல விஷயத்தில் நீங்கள் மகிழ்ச்சியடைவீர்கள்.",
+   "old_sim": 0.531,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.887,
+   "chrf": 57.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Once a ship reaches port, if you go out to get water, it can be a fun way to grab an oyster or some bulbs. But your thoughts should be directed towards the ship, and you should constantly watch if the captain calls, and then throw away all those things so that you are not tied to the ship like sheep. In life too, if you are given a wife and a child instead of a small bulb and a sip, there will be nothing to stop you (from taking them). But if the captain calls, run to the ship and leave all those things unattended. If you are older, don't go too far off the ship, as you may miss out if you are invited."
+  },
+  "9": {
+   "sim": 0.661,
+   "chrf": 36.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Don't expect things to happen the way you want them to happen, but rather want things to happen the way they are, so that there is a peaceful flow in your life."
+  },
+  "10": {
+   "sim": 0.655,
+   "chrf": 45.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Disease is an obstacle to the body, but not to the mind, unless the mind chooses to. The paralysis is a hindrance to the leg, but not to the mind. And include this thought in all that is happening, for it will hinder something else, but not you."
+  },
+  "11": {
+   "sim": 0.829,
+   "chrf": 53.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "With each accident (incident) you have, ask yourself what power you have to put it back to use. If you look at a handsome man or a beautiful woman, you will see that the power to resist is mental control. If you are given to labor (pain), you will find that it is endurance. If it's abusive words, you'll find that it's patience. And if you are made for (proper) habits like this, appearances will not take you away from them."
+  },
+  "12": {
+   "sim": 0.868,
+   "chrf": 62.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Never say of anything, I have lost it, but say I have regained it. Is your child dead? It was restored. Is your wife dead? She was rescued. Has your property been taken away from you? So this is also not restored? But the one who took it from me was a bad man. But what is it to you, whose hands the giver has asked for it back? As long as he lets you, treat it as an item that belongs to the other person, just like travelers do with their hostel."
+  },
+  "13": {
+   "sim": 0.859,
+   "chrf": 51.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "If you want to advance, throw away these thoughts: If I neglect my affairs, I shall have no means of life; if I do not punish my slave, he will be corrupted. For it is better to die of hunger and be left without sorrow and fear than to live in misery and fear; and to be unhappy than to be your slave and be ruined. Is the oil spilled? Was some alcohol stolen? In that case, the word is that the absence of suffering is sold for so much; peace is sold for so much, but nothing for nothing. When you call your slave, think that he may not listen; even if he asks, he will not do what you want. But things are not well with him, but all is well with you, and it is in his power that you should not be disturbed."
+  },
+  "14": {
+   "sim": 0.665,
+   "chrf": 43.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "If you want to progress, you must be thought of as ignorant and stupid about external things. You want to be seen as ignorant: and if you seem important to some people, don't believe yourself. For you must know that it is not easy to establish your will in a natural and external state: but it is absolutely necessary that if one is careful of one thing, he neglects another."
+  },
+  "15": {
+   "sim": 0.86,
+   "chrf": 51.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "If you want your children, your wife, and your friends to live forever, you are a fool, because you cannot bring things beyond your control into your power and make things that belong to others your own. If you want your slave to be innocent, you are a fool; for you want evil to be something other than evil. If you want to avoid failing at your options, you should be able to do that. Do what you can. He is the master of every man who has the power to give or take for the other what he likes or dislikes. Therefore, whoever wants to be free must not want or avoid anything that depends on others: if he does not observe this rule, he must be a slave."
+  },
+  "16": {
+   "sim": 0.826,
+   "chrf": 48.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Remember that in life you should behave as if you were at a party. If something is being carried around and appears to be facing you, extend your hand and politely take a piece. If it's going to pass you by, don't stop it. Let's say it hasn't come to you yet. Don't send your desire ahead of time, but wait for it to come right in front of you. Behave so towards children, so towards wife, so towards positions of power, so towards wealth, and you will be a worthy partner in the feasts of the gods. But if you do not take any of the things that are set before you and hate them, you are not only a fellow worker at the feast with the gods, but you are also a partner with them in power. Because by doing so Dionysus, Heraclitus, and their ilk were deified and qualified to be called so."
+  },
+  "17": {
+   "sim": 0.847,
+   "chrf": 47.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "When you see someone weeping in grief, whether it is a child going abroad, or if he has died, or the person has lost his property, as if he were suffering in external things, so that the appearance does not rush you பார்த்துக்கொள்ளுங்கள்.10 but be prepared to make a difference in your mind immediately and say, \"Not what happened, it hurts this man, because it does not hurt others, but the idea of the thing itself hurts the man.\" As long as words do not hesitate to sympathize with him, 11 even if it does, do not hesitate to lament with him. But make sure you don't cry yourself to the core."
+  },
+  "18": {
+   "sim": 0.833,
+   "chrf": 50.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Remember, you are an actor in a play, in a kind of play that the teacher (the teacher) may choose; if short, in a short play; if long, in a long play: if he wants you to play the role of a poor man, make sure you play the role naturally; if the role of a lame man, a judge, or a private person, (do the same). Because it is your duty to perform well in the role given to you, but it is for someone else to choose the role."
+  },
+  "19": {
+   "sim": 0.621,
+   "chrf": 35.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "If the crow makes a bad noise, do not be hasty; I do not mean any of these things, making a difference in your mind, for my poor body, my little possessions, my fame, my children, or my wife; but if I wish, I consider all these things good for me. Whatever happens to these, it is in my power to benefit from them."
+  },
+  "20": {
+   "sim": 0.875,
+   "chrf": 48.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "If you don't engage in any unwinnable competition, you can be invincible. When you notice a man being honored before others or having great power or being highly esteemed for any reason, don't think he is happy and don't be carried away by appearances. Because if the nature of virtue is within our control, envy or malice will not find a place in us. But you would not want to be a general, or a senator (πρύτανις), or a diplomat, but a free man: the only way to do this is to hate (not to notice) things that are out of our control."
+  },
+  "21": {
+   "sim": 0.806,
+   "chrf": 44.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Remember that it is not the person who is insulting you, or hitting you, or insulting you, but the insult is the thought that you are insulting about these things. If a man annoys you, you should know that it is your own opinion that has annoyed you. So try not to be particularly triggered by looks. Because once you delay time, you can easily be controlled."
+  },
+  "22": {
+   "sim": 0.846,
+   "chrf": 40.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Let death, banishment, and other things that seem terrible be daily before your eyes, but let death be the highest of all: you will think nothing bad, and desire nothing too much."
+  },
+  "23": {
+   "sim": 0.754,
+   "chrf": 54.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "If you love philosophy, prepare yourself to be ridiculed from the beginning, and to be asked by many,'He has come back to us at once a philosopher; and where does he get this superiority complex? ' Do you not look superior, but hold on to what seems best to you as one who has been appointed by God to this position? If you stick to the same principles, remember that these men who made fun of you in the first place will praise you later: but if you are defeated by them, you will earn double the amount of the joke."
+  },
+  "24": {
+   "sim": 0.852,
+   "chrf": 53.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "If you ever have to turn extroverted to please someone, you need to know that your purpose in life is lost. So, be content to be a philosopher in all things; and if you want to appear to any one a philosopher, appear to yourself so, and you will be able to do this."
+  },
+  "25": {
+   "sim": 0.913,
+   "chrf": 53.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Don't let these thoughts bother you, I will live as a irreverent and a nobody anywhere. Because if someone's lack of respect (ατιμία) is an evil, you cannot engage in evil because of the faults of others. Similarly, is it important for you to reach the rank of a judge or to be welcomed at a party? Certainly not. How, then, can this be a dishonor? How can you be a nobody anywhere, you have to be somebody in your own power, you are actually allowed to be a man of great worth. But your friends will be unhelpful! What does it mean to be without help? They will not take money from you, and you will not make them Roman citizens. Who told you that these are some of the things in our power and not in the power of others? And who can give what someone else does not have? Make money, your friends say, so we'll have something too. If I earn money and at the same time am modest, honest, and magnanimous, show me the way and I will earn it. But if you ask me to lose good things and my own, and to gain good things, see how unreasonable and foolish you are. Besides, do you want money or a faithful and modest friend? To this end, help me to be a good person and not to lose my character. But you say that my country, for me, will be without my help. I ask again, what do you mean, help? What does it mean by corridors or baths? Because, it was not supplied with shoes by a killer or weapons by a sandal stitcher. But it is enough if every man does his own work perfectly: and if you offer it to another citizen, faithful and humble, will you not be useful to him? Yes. If so, you too cannot be useless. If so, what place in the city do you say I will occupy? As much as you can, at the same time, keep your faith and your composure. But if you want to be useful to the state, and you lose these qualities, and you are made shameless and hopeless, what is the use of you?"
+  },
+  "26": {
+   "sim": 0.689,
+   "chrf": 49.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Has anyone been invited to a banquet, a greeting, or counsel before you? If these are good things, you should be glad he got them. But if they're bad things, don't feel bad that you didn't get them. Remember that we cannot be considered worthy of the same (equal) things if we cannot receive what is not in our power. How can a man have an equal share with another man when he does not visit him at his home, when he does not see him when he is out, when he does not praise him as another man praises him? If you don't pay the price at which those things were sold and want to get them for free, you'll be unfair and unsatisfying. What is the price of a potato? An opolus can be 16. If a man gave opal and received lettuce, and you did not give opal and received lettuce, do not think you received less than the one who received lettuce. Because you have opalus that you don't give, like he has spinach. Likewise, in the case of the banquet, you were not invited to the guest's party. You are not paying the host the price for being invited to the party. But he sells it for praise, he sells it for personal attention. So, if it's to your benefit that it was sold, pay the price. But if you don't want to pay the price and get the goods at the same time, you're being unsatisfactory and stupid. Don't you have anything to replace the party? You don't get the praise of someone you don't choose to praise; you don't tolerate the man when he enters the room."
+  },
+  "27": {
+   "sim": 0.702,
+   "chrf": 49.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "We can learn nature's will from things that are not mutually exclusive: for example, if your neighbor's slave breaks his cup or something else happens, we are willing to immediately say that it is one of the things that happens. You should know that when your file is broken, you should think the same way you did when your neighbor's file was broken. Shift this thinking to bigger things as well. Has someone else's child or spouse died? There will be no one who will not say that this is a phenomenon that occurs to man. But if one's own child or wife dies, he immediately cries out, \"Alas! how desolate I am!\" But we need to remember how we feel when we hear that it happened to others."
+  },
+  "28": {
+   "sim": 0.774,
+   "chrf": 35.1,
+   "ratio": 0.62,
+   "why": [],
+   "back": "The mark is not set for error, so there is no evil nature in the world."
+  },
+  "29": {
+   "sim": 0.605,
+   "chrf": 35.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "You will be upset if someone wants to hand over your body to someone you met on the way; but if you are insulted by someone you meet because he hands over your knowledge, it is disturbed and disturbed, are you not ashamed of this?"
+  },
+  "30": {
+   "sim": 0.817,
+   "chrf": 64.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "In every action, notice the first and the next, and do the same. If you do not, you will approach it with speed, without thinking of what comes after, when you first do it; but later, when some trifling (ugly) thing is revealed, you will be ashamed. A man wants to win at the Olympic Games. I like that too, because it's a great thing. But notice the first thing that comes up, and the next thing that comes up, and then start the action. You must do everything according to the rules, eat according to strict orders, avoid savory foods, exercise at designated times, you must not drink cold water in the heat and cold, nor drink wine of your choice; in a word, you must entrust yourself to the gym teacher, as well as to the doctors, and then continue the competition. Sometimes you'll bend your arm, pull out your ankle, swallow a lot of dust, and sometimes you'll get whipped and defeated after doing all of this. After you have thought it all over, and if you still wish, go to the match: if you do not, you will behave like children, who at one time play as wrestlers, at another play as flute players, again as gladiators, then as trumpet players, then as tragic actors: so you too will be at one time an athlete, at another a gladiator, then a rhetorician, then a philosopher, but you will be nothing in your whole soul; but like a monkey you follow whatever you see, and you like one thing after another. Because you have not done anything carefully, you have not investigated it thoroughly; but carelessly, and with a cold will. Thus those who saw the philosopher, and heard him speak, as Euphrates speaks - who can he speak to? - They want to be philosophers, just like themselves. My man, first think what kind of thing it is: then examine your own nature and see if you can establish that quality. Do you want to be a pentathlete or a wrestler? Look at your arms, your thighs, and examine your hips. Because different people are created by nature for different things. If you do these things, do you think you can eat the same way, drink the same way, and hate certain things the same way? You must go through sleepless nights, endure toil, be shunned by your relatives, be hated by a slave, have the lowest part of everything, in honor, in office, in the courts, in every little thing. If you want to exchange them, consider these things, freedom from emotions, freedom, peace. If not, like little children, you are not to be a philosopher now, then a servant of the laity, then a rhetorician, then a procurator (manager) for Caesar. These things are not mutually exclusive. You have to be a human being, good or bad. You have to develop your own governing capacity for external things; you have to use your skill in internal things or external things; that means you have to maintain the position of the philosopher or the position of the layman."
+  },
+  "31": {
+   "sim": 0.919,
+   "chrf": 55.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Duties are universally measured by relations (ταις σχέσεσι). Is a man a father? The rule is to take care of him, to submit to him in everything, to be obedient when he rebukes, when he strikes. But let's assume he's a bad father. So you were naturally made a relative of a good father? No, but you were made a relative of a father. Is a brother harming you? Maintain your own position about him, do not examine what he is doing, but only what you should do in accordance with your own natural inclination. No one else can harm you unless you want to; but when you think you are harmed, you are harmed. In this way, you will find your duty from relationships with a neighbor, a citizen, and a commander, if you are used to thinking about relationships."
+  },
+  "32": {
+   "sim": 0.735,
+   "chrf": 55.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "What you need to know about devotion to deities is that it is vital to have correct ideas about them, to think they exist, and to think they govern all things well and justly. You must be sustained in this principle (duty). They must be followed. They have to be involved in everything that happens. And it must be willingly followed that it is accomplished by intelligent knowledge. If you do, you will never blame the gods or accuse them of ignoring you. This can be done by moving away from things that are not in our power and placing good and evil only in things that are in our power. If you think any things are good or bad that are not in our power, it is absolutely necessary that when you do not get what you want and when you fall into things that you do not like, you will find fault and hate those responsible for them. For every animal is thus designed by nature to fly and to move away from harmful things and harmful causes, but to follow and admire useful things and useful causes. It is impossible for the one who thinks harm is doing to like what he thinks harm is doing. For it is impossible to love what has caused harm. It is for this reason that when a father does not give his son any share in what is considered good, the son blasphemes him. Polyneices and Eteocles became enemies because of the idea that royal power was good. It is for this reason that the cultivator of the land blasphemes the gods, it is for this reason that the malumi blasphemes, the merchant blasphemes, and it is for this reason that those who lose their wives and children blaspheme. Where there is usefulness (your welfare), there is devotion. Thus, one is concerned with liking what one ought to like and avoiding what one ought to like (εκκλίνειν). At the same time, he also takes care of devotion. But it is for all to offer drinks, to offer sacrifices, to offer first-fruits, according to the custom of our fathers, pure, humble, carefree, lowly, and not exceeding our ability."
+  },
+  "33": {
+   "sim": 0.686,
+   "chrf": 52.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "When you seek out a signer, remember that you don't know how it's possible, but remember that you're there to ask the signer. If you're a philosopher, you know what kind of thing it is when you come up with it. If there is something in things that is out of our control, it is not necessarily good or bad. Therefore, do not bring desire or hatred (εκκλισιν) to the teller: if you do, you will approach him with fear. But come to trust in the gods as your advisors, deciding in your mind that everything that is going to happen (the outcome) is different, that it is not about you, whatever it is, that you can make good use of it, and that no one can stop it. Also, whatever advice is given, remember who you took on as advisors and who you ignored if you didn't listen to them. And, as Socrates said, go to the point where you say sign. That is, in the case where the investigation is about the result, in the case where the matter is to be investigated by reason or any other art, instructions are not given to know the matter. So, when we have to share a friend's danger or our country's danger, we should not ask the signer if we should share it. Although the signer says the signs of the victims are unfortunate, it is clear that this is a sign of death or partial mutilation of the body or exile. But the reason says that even with these dangers we must share the danger of our friend and the danger of our country. So pay attention to the great soothsayer, the mad god, who will not help his friend when he is murdered, from the temple."
+  },
+  "34": {
+   "sim": 0.661,
+   "chrf": 40.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Instantly suggest to yourself certain qualities and patterns that you should practice when you are alone and when you are meeting others."
+  },
+  "35": {
+   "sim": 0.707,
+   "chrf": 41.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Let peace prevail, or say only what is necessary, in a few words. Occasionally, you may say something only when the occasion arises; but do not say anything about general matters. Don't talk about the usual things like boxers, horse racing, athletes, food, drink, etc. Avoid blaming, praising, or comparing people, especially about them. If you can, bring your friends'conversation to the right topic. But if you happen to be with strangers, keep quiet."
+  },
+  "36": {
+   "sim": 0.877,
+   "chrf": 52.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Don't let your laughter be too much, too many occasions, or too much."
+  },
+  "37": {
+   "sim": 0.86,
+   "chrf": 25.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "If possible, don't take the oath at all: if you can't, avoid it as much as you can."
+  },
+  "38": {
+   "sim": 0.669,
+   "chrf": 36.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Avoid parties hosted by strangers and strangers. But if you ever have to attend them, be careful not to slip into the habits of the (untrained) public. You should know that if your companion is unclean, then the one who is with him must also be unclean, even if he is clean.",
+   "old_ta": "அந்நியர்களால் வழங்கப்படும் விருந்துகளையும், அறிவில்லாதவர்களால் வழங்கப்படும் விருந்துகளையும் தவிர்க்கவும். ஆனால் எப்போதாவது அவற்றில் கலந்துகொள்ள வேண்டிய சந்தர்ப்பம் ஏற்பட்டால், உங்கள் கவனம் கவனமாக இருக்கட்டும், நீங்கள் கீழ்த்தரமானவர்களின் (அறிவில்லாதவர்களின்) பழக்கவழக்கங்களில் வழுக்காமல் இருக்க வேண்டும். ஏனெனில் உங்கள் நண்பர் தூய்மையற்றவராக இருந்தால், அவருடன் பழகுபவரும் தூய்மையற்றவராக வேண்டும் என்பதை நீங்கள் அறிந்திருக்க வேண்டும், அவர் தூய்மையானவராக இருந்தாலும்கூட.",
+   "old_sim": 0.543,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "39": {
+   "sim": 0.858,
+   "chrf": 53.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Take (use) only things that pertain to the body, such as food, drink, clothing, houses, slaves, etc.: but leave out everything that is for show or luxury."
+  },
+  "40": {
+   "sim": 0.937,
+   "chrf": 64.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "As to pleasure with women, abstain as much as you can before marriage; but if you indulge in it, you do it in a manner that is agreeable to the habit. 25 But you must not be unpleasant or condescending to those who indulge in these pleasures, and do not often boast that you do not enjoy them."
+  },
+  "41": {
+   "sim": 0.752,
+   "chrf": 26.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "If anyone tells you,'Someone is speaking ill of you,'do not answer him; he does not know my other faults, and he will only say these."
+  },
+  "42": {
+   "sim": 0.845,
+   "chrf": 55.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It is not necessary to go to the theatres often: but if ever there is a proper occasion to go, do not pretend to be a supporter of any man other than yourself, that is, to do only what is to be done, and only the recipient of the prize will receive the prize; for in this way you will have no obstacle. But avoid shouting and laughing or violent emotions at any (thing or person) altogether. Once you're out, don't talk too much about what happened on stage, except for things that lead to your own improvement. Because if you talk too much, it's clear that you over-appreciated the scene."
+  },
+  "43": {
+   "sim": 0.53,
+   "chrf": 31.2,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "Don't go to some people's reading conferences, meet them வேண்டாம்.27 but if you do attend, be polite and relaxed, and don't make yourself feel uncomfortable.",
+   "old_ta": "சிலர் சொல்லும் விஷயங்களைக் கேட்கச் செல்ல வேண்டாம். அவர்களைச் சந்திக்கவும் வேண்டாம். ஆனால் நீங்கள் அங்கு சென்றால், மன அமைதியையும் நிதானத்தையும் கடைப்பிடித்து, உங்களை சங்கடப்படுத்திக் கொள்ளாதீர்கள்.",
+   "old_sim": 0.465,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "44": {
+   "sim": 0.863,
+   "chrf": 58.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "When you go to meet someone, especially someone who is considered to be in a high position, keep in mind what Socrates or Zeno would have done in such circumstances, and you will have no difficulty in using the occasion properly."
+  },
+  "45": {
+   "sim": 0.773,
+   "chrf": 49.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Keep in mind that when you go to meet someone in great authority, that person will not be at home, you will be kept apart, the door will not be open to you, and that person will not be concerned about you. If it is your duty to meet him in spite of all this, bear with whatever happens and never tell yourself that it is not a bother. Because it is nonsense, and it refers to the quality of a man who is offended by external things."
+  },
+  "46": {
+   "sim": 0.781,
+   "chrf": 54.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "In the association, be careful not to talk too much or too much about your own actions or dangers: just as it is nice for you to mention your own dangers, it may not be as pleasant for others to hear what happened to you. Be careful not to provoke laughter; as this is a slippery path that leads to indecent habits and is also suitable for lowering the esteem of your neighbours. Access to obscene speech is also a dangerous habit. So, if something like this happens, if there is a good chance, rebuke the person who is involved in this speech: but if there is no chance, then clearly show that you are dissatisfied with such speech by expressing your silence, shame, and displeasure on your face."
+  },
+  "47": {
+   "sim": 0.851,
+   "chrf": 43.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Whatever idea of pleasure (φαντασίαν) you may have had, guard yourself against being carried away by it; but let the matter wait for you, and delay it for a while, of your own accord. Think of the time when you are enjoying that pleasure and when you regret it and rebuke yourself after enjoying it. Think about how you would feel happy and appreciate yourself if you avoided that pleasure. But if it seems right to you to take the matter, see to it that its charm, pleasure, and attraction do not overcome you: but think of how great it is that you have had this success."
+  },
+  "48": {
+   "sim": 0.889,
+   "chrf": 47.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "While you are deciding on something to do and doing it, never avoid being seen as doing it. Because if it's not right, then avoid doing it; but if it's right, then why are you afraid of those who find fault?"
+  },
+  "49": {
+   "sim": 0.677,
+   "chrf": 40.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "According to one claim, it being day or night is very important to the attachment argument, but attachment has no value. Therefore, choosing a larger role in a seminar (entertainment) is more valuable to the body, but it does nothing to maintain a sense of community. When you eat with someone else, you need to remember not only the physical value of the items placed in front of you, but also the behavioral value you owe the host."
+  },
+  "50": {
+   "sim": 0.702,
+   "chrf": 48.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "If you accept a role that is above your strength, you have acted inappropriately in this regard and you have neglected something that you could have accomplished."
+  },
+  "51": {
+   "sim": 0.841,
+   "chrf": 53.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Just as you would not step on a nail or sprain your foot while walking, you should take care not to damage your own governing power: if we follow this rule in every action, we will perform that action with greater security."
+  },
+  "52": {
+   "sim": 0.736,
+   "chrf": 38.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The quantity of property (property) for each human being is as much for the body as the foot is for the shoe. But, if you go over it, you should be in a hurry, like you're going down a steep slope. In the case of the shoe, too, if you exceed the (foot requirements), the shoe will be gold-plated, then purple, then embroidered: 31 because there is no limit to something exceeding the actual size."
+  },
+  "53": {
+   "sim": 0.792,
+   "chrf": 52.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "From the age of fourteen, women are immediately called by men (κυρίαι, domine). So, they start decorating themselves and putting all their hopes into it because they realize that they cannot get anything else, only the power to lie down and sleep with humans. It is our duty to observe that they should know that they are not respected (by men) for anything other than that they appear polite, modest, and discreet."
+  },
+  "54": {
+   "sim": 0.695,
+   "chrf": 44.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "It is a sign of the average person's ability to spend more time on physical activities, such as exercising, eating more, drinking more, and having sex. But these things must be done as auxiliary things: all your attention must be directed to the mind.",
+   "old_ta": "உடலைச் சார்ந்த விஷயங்களான உடற்பயிற்சி, உணவு, பானம், உடலைத் தளர்த்துதல், உடலுறவு போன்றவற்றுக்கு அதிக நேரம் செலவிடுவதே ஒரு சராசரித் திறமையின் அடையாளம். ஆனால் இந்த விஷயங்கள் துணை விஷயங்களாகவே இருக்க வேண்டும். உங்கள் முழு கவனமும் மனதின் மீது செலுத்தப்பட வேண்டும்.",
+   "old_sim": 0.523,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "55": {
+   "sim": 0.834,
+   "chrf": 51.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Remember that if any one person treats you badly or talks ill of you, it is because he thinks it is his duty to do or say so. He can't follow what seems right to you then, but he can follow what seems right to him. So, if he is wrong in his opinion, it is he who is hurt because he is deceived; if a man thinks true fusion is false, it is not fusion that is forbidden, but the man who is deceived about it. If you act from these considerations, you will be gentle with the one who reproaches you: for on every occasion, say, \"It seemed so to him.\""
+  },
+  "56": {
+   "sim": 0.76,
+   "chrf": 42.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Everything has two handles. One is the handle that holds it, the other is the handle that cannot hold it. If your brother does something wrong, don't hold on to the wrong hand he did. Because it is an unbearable burden. But because he is your brother and was raised with you, take hold of the other hand. It can be sustained."
+  },
+  "57": {
+   "sim": 0.808,
+   "chrf": 60.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "These are not mutually exclusive: I am richer than you, and therefore better than you; I am a better orator than you, and therefore better than you. On the contrary, these are mutually exclusive: I am richer than you, and therefore my property is greater than yours: I am a better orator than you, and therefore my discourse is superior to yours. But you are neither property nor discourse."
+  },
+  "58": {
+   "sim": 0.755,
+   "chrf": 31.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Does one take a quick (early) bath? Don't say he's taking a bad shower, say he's taking a quick shower. Does one drink a lot of wine? Don't say he's doing so badly, say he's drinking a lot. Because how do you know if he's making a mistake before you even decide to make one? Thus, you may not be able to understand some things you can understand and may not agree with others."
+  },
+  "59": {
+   "sim": 0.722,
+   "chrf": 58.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Never call yourself a philosopher. Also, do not talk too much about philosophical theories (philosophical rules, precepts) to people who are not trained in them. Instead, do what you can get out of them. For example, at a party, don't tell someone how to eat, but eat how you want them to eat. Because remember that even Socrates avoided luxury in this way. People would come to him and ask him to refer them to philosophers, and he would take them to philosophers. One can understand how easily he was overlooked. Accordingly, if there is a conversation about any philosophical theory among those who are not trained, generally keep quiet. This is because there is a risk that you will vomit immediately on what you haven't digested. And if someone tells you that you do not know anything, and you do not care, be sure that you have started the work (of philosophy). This is because even goats do not vomit their grass and do not show the shepherds how much they have eaten. But they produce wool and milk externally, after digesting pasture internally. You too, do not show your philosophical theories to untrained people, but show them the actions that come from their digestion."
+  },
+  "60": {
+   "sim": 0.853,
+   "chrf": 53.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When you have everything that the body needs at a low cost, do not boast about it; if you drink water, do not say, \"I drink water\" at every opportunity. First notice how much more economical the poor are than us and how much more hard work they endure. If you ever want to indulge in hard work and endurance, do it for yourself, not for others: வேண்டாம்.37 to embrace idols, but if you're too thirsty, take a mug of cold water, spit it out, and don't tell anyone."
+  },
+  "61": {
+   "sim": 0.763,
+   "chrf": 42.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "This is the state and nature of the ignorant man; he does not expect profit or gain for himself, but only what is outward. This is the condition and quality of the philosopher; he expects profit and good for himself. This is the mark of the one who is advancing: he does not reproach anyone, does not praise anyone, does not blame anyone, does not blame anyone, does not say that he is someone or knows something; when he is hindered or restricted, he reproaches himself; when someone praises him, he mocks the one who praises himself; if someone reproaches him, he does not defend himself; he does not act like a weakling; he is careful not to shake off anything that is fixed; he removes all desire from himself; and he only changes what is unnatural, what is within our power; he is unfettered about everything; he is not foolish or anxious, whether he is seen as a fool or a fool; and he does not think himself to be a fool, whether he is seen as a fool or a fool."
+  },
+  "62": {
+   "sim": 0.874,
+   "chrf": 60.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "If one is proud of being able to understand and interpret Chrysippus'writings, and Chrysippus does not write without clarity, tell yourself that this man has nothing to be proud of. But I want what? To understand nature and follow it. So, I inquire who is the translator; when I hear that it is Chrysippus, I come to him (the translator). But I don't understand what is written, so I am looking for a translator. Nothing to be proud of yet. But once I find the translator, the rest of the thing is to use the upadesam (lessons). This is the only thing to be proud of. But if I appreciate interpretation, what else could I have been made if I had not been made a grammarian instead of a philosopher? Except that I'm explaining Chrysippus instead of Homer. When a man says to me,'Read Crispus to me,'I am ashamed that I cannot show my actions in a manner consistent with his words."
+  },
+  "63": {
+   "sim": 0.58,
+   "chrf": 33.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Treat any things (rules) presented to you as laws and abide by them. Breaking any of them will be considered an act of defiance against God. If someone says something about you, don't mind it. Because it's not yours."
+  },
+  "64": {
+   "sim": 0.813,
+   "chrf": 49.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "How long will you think yourself superior and defer to no particular reason? 39 Have you accepted the principles (rules) that you are supposed to agree with? Which teacher do you still trust to correct you? You are not young, but a full grown man. If you are indifferent and lazy, constantly delaying, constantly planning, constantly deciding day after day, and then taking care of yourself, you will not know that you are not making progress, but you will remain ignorant (untaught) for the rest of your life, until death. Immediately think it right to live as a full-grown man and a talent, and whatever seems best to you, let it be a law that cannot be broken. Whatever seems to you difficult, pleasant, glorious, or unglorious, remember that this is the match, this is the Olympic Games, and they cannot be postponed; and that a defeat, and a surrender, depends on progress being lost or retained. Socrates perfected in this way, improving himself in everything, focusing on nothing but reason. But you must live as one who wants to be Socrates, even if you are not Socrates yet."
+  },
+  "65": {
+   "sim": 0.877,
+   "chrf": 54.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The first and most important place in philosophy (part, τόπος) is the place where theorems (commandments, φεωρήματα) are used. For example, we should not lie: second part explanations, for example, how to prove that we should not lie: third, to confirm and explain these two, for example, how is this an explanation? Because what is explanation, what is effect, what is contradiction, what is truth, what is falsehood? The third part (the title) is necessary for the second reason and the second for the first; but more importantly, the first is what we must stick to. But we do the opposite. Because we spend time on the third topic, and our whole interest is in it: but we completely ignore the first. So we lie; but the explanation that we should not lie is ready in our hands."
+  },
+  "66": {
+   "sim": 0.76,
+   "chrf": 57.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "In everything (circumstance) we must hold to these principles:"
+  },
+  "67": {
+   "sim": 0.848,
+   "chrf": 45.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Guide me, O Zeus, and you, O Destiny, on the path that you command me to follow: I am ready to follow. If I don't choose, I'll make myself a miser, and I'll follow வேண்டும்.40",
+   "old_ta": "நீயே வழி காட்டு, ஓ ஜீஸ், நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி காட்டு, நீயே விதி, நீயே வழி",
+   "old_sim": 0.567,
+   "old_why": [
+    "too-long"
+   ],
+   "fixed": true
+  },
+  "68": {
+   "sim": 0.645,
+   "chrf": 21.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "But he who submits himself to the requirements is wise and competent in divine matters."
+  },
+  "69": {
+   "sim": 0.815,
+   "chrf": 40.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Third: O Crito, if God wills it, so be it; Anitius and Melitus can kill me, but they can do me no harm."
   }
  }
 }

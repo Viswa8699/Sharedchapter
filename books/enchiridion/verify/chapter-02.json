@@ -1,11 +1,11 @@
 {
  "chapter": 2,
- "paras": 3,
- "suspect_before": 1,
- "fixed": 1,
- "suspect_after": 0,
- "median_ratio": 1.25,
- "mean_sim": 0.94,
+ "paras": 190,
+ "suspect_before": 11,
+ "fixed": 2,
+ "suspect_after": 10,
+ "median_ratio": 1.12,
+ "mean_sim": 0.801,
  "paras_detail": {
   "1": {
    "sim": 0.917,
@@ -19,13 +19,7 @@
    "chrf": 72.3,
    "ratio": 1.18,
    "why": [],
-   "back": "Nothing is known of Stobaeus or his time, except that he has preserved some moralistic passages from the New Platonist Hierocles, who lived in the middle of the fifth century AD; it is therefore concluded that Stobaeus lived after Hierocles. Fragments thought to have been written by Epictetus have been preserved by Stobaeus in his work Anfologiumion or Florilegium or Sermons.",
-   "old_ta": "கி.பி ஐந்தாம் நூற்றாண்டின் நடுப்பகுதியில் வாழ்ந்த புதிய பிளேட்டோவாதியான ஹியரோகிள்ஸிடமிருந்து சில அறநெறி சார்ந்த பகுதிகளை ஸ்டோபேயஸ் பாதுகாத்து வைத்திருந்தார் என்பதைத் தவிர, ஸ்டோபேயஸ் பற்றியோ அல்லது அவரது காலத்தைப் பற்றியோ வேறு எதுவும் தெரியவில்லை. எனவே, ஸ்டோபேயஸ் ஹியரோகிள்ஸுக்குப் பிறகு வாழ்ந்தவர் என்று முடிவு செய்யப்படுகிறது. எபிக்டெட்டஸிற்குரியதாகக் கூறப்படும் பகுதிகள், ஸ்டோபேயஸால் அவரது Ἁνφολόγιον அல்லது ஃப்ளோரிலீஜியம் அல்லது செர்மோன்ஸ் என்ற படைப்பில் பாதுகாக்கப்பட்டு உள்ளன.",
-   "old_sim": 0.907,
-   "old_why": [
-    "test"
-   ],
-   "fixed": true
+   "back": "Nothing is known of Stobaeus or his time, except that he has preserved some moralistic passages from the New Platonist Hierocles, who lived in the middle of the fifth century AD; it is therefore concluded that Stobaeus lived after Hierocles. Fragments thought to have been written by Epictetus have been preserved by Stobaeus in his work Anfologiumion or Florilegium or Sermons."
   },
   "3": {
    "sim": 0.94,
@@ -33,6 +27,1347 @@
    "ratio": 1.29,
    "why": [],
    "back": "The Greek monk Antonius Monachus also created a florilegium titled Melissa (Bee). His time is not certain, but it is certainly much later than that of Stobaeus."
+  },
+  "4": {
+   "sim": 0.898,
+   "chrf": 48.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Maximus, called the King, is venerated as a saint and saint, said to have been born in Constantinople around 580 CE."
+  },
+  "5": {
+   "sim": 0.923,
+   "chrf": 67.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Some of the fragments in the Schweighüser edition are certainly not from Epictetus. Many pieces are obscure; but they have been translated as accurately as I can, and the reader must give them the meaning he can."
+  },
+  "6": {
+   "sim": 0.846,
+   "chrf": 52.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Life associated with fortune (depending on luck) is like a winter flood: it is turbulent, muddy, difficult to cross, tyrannical, noisy, and short-lived."
+  },
+  "7": {
+   "sim": 0.801,
+   "chrf": 34.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The virtuous soul is like a stream that flows always, for it is pure, peaceful, drinkable, pleasant, socially connected, prosperous, harmless, and free from evil."
+  },
+  "8": {
+   "sim": 0.957,
+   "chrf": 86.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "If you want to be good, first believe that you are bad."
+  },
+  "9": {
+   "sim": 0.738,
+   "chrf": 35.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "It is better to make a mistake occasionally, to admit it, and to act correctly the majority of the time, than to admit to making a mistake and making a mistake more often."
+  },
+  "10": {
+   "sim": 0.526,
+   "chrf": 50.1,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "Control your emotions (desire), only then you may not be punished by them."
+  },
+  "11": {
+   "sim": 0.673,
+   "chrf": 35.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Do not be so ashamed of what is due to human opinion (shame) as to hesitate to fly away from the truth.",
+   "old_ta": "உண்மையிலிருந்து வரும் விஷயத்தை விட்டு விலகி, மனிதர்களின் கருத்திலிருந்து வரும் விஷயத்தை நினைத்து அதிகம் வெட்கப்பட வேண்டாம்.",
+   "old_sim": 0.519,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.789,
+   "chrf": 55.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "If you want to be well known, learn to speak well (about others): After you have learned to speak well of them, you will try to do well and thereby reap the rewards of good reputation."
+  },
+  "13": {
+   "sim": 0.735,
+   "chrf": 62.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Liberty and slavery, one the name of virtue, the other of vice: both are acts of the passions. But where there is no psychic interest, none of these touch (affect). But the soul is accustomed to be the master of the body, and the things belonging to the body have no part in the psyche. For no man can be a free slave to the passions of the mind. முடியாது.44"
+  },
+  "14": {
+   "sim": 0.897,
+   "chrf": 58.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The evil chain of the body, the fortune (chain), is the evil of the soul. The slave is he who is loose in body (free) but bound in spirit; but on the contrary, he who is bound in body but free in spirit (unbound) is free."
+  },
+  "15": {
+   "sim": 0.932,
+   "chrf": 69.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The bond of the body is loosened by death through nature, and money through evil habit: but the bond of the soul is loosened through learning, experience, and discipline."
+  },
+  "16": {
+   "sim": 0.622,
+   "chrf": 45.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "If you want to live happily without being disturbed, try to make sure that all those living with you are good. If you counsel those you love and push away those you dislike, you will win them over to be good, for wickedness and servitude will fly away with those who flee, and goodness and freedom will be with those who remain with you."
+  },
+  "17": {
+   "sim": 0.769,
+   "chrf": 44.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "It is an insult to those who make the drink sweet with the gifts of bees, making the cause bitter with evil, which they have received as a gift from the gods."
+  },
+  "18": {
+   "sim": 0.946,
+   "chrf": 75.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "No man loves mankind who loves money, who loves pleasure, who loves fame, but only he who loves virtue."
+  },
+  "19": {
+   "sim": 0.832,
+   "chrf": 48.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "You would not want to sail on a ship (or a ship decorated with gold) that is large and ornate and filled with gold and sink; so you do not want to live in a large and expensive house and be disturbed (by worries)."
+  },
+  "20": {
+   "sim": 0.846,
+   "chrf": 50.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "When invited to a feast, we take what is set before us. But if the host asks the host to put fish or sweet bread, he will be considered a fool. But in the world, we hear what the gods have not given; we do this in spite of the many things they have given."
+  },
+  "21": {
+   "sim": 0.804,
+   "chrf": 50.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Epictetus said that it is funny to boast about things that are beyond our power. One says, \"I am better than you because I have a lot of land and you are hungry.\" Another says, \"I am of the rank of a messenger.\" Another says, \"I'm a lawyer.\" Another says, \"I have curly hair.\" But a horse will not say to the horse, \"I am superior to you because I have more fodder, more barley, my bridles are of gold, and my harness is embroidered.\" But he says, \"I am faster than you.\" Each animal is either good or bad because of its own merit (virtue) or its own vice. Isn't human being just a human being? Should we look at hair, clothes, and our ancestors?"
+  },
+  "22": {
+   "sim": 0.865,
+   "chrf": 51.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The sick hate the doctor who has given them no advice and think he has abandoned them. But if a philosopher who says nothing useful to a man thinks that he has given up, that they are not going to be sane, why should they not have the same feeling for the philosopher?"
+  },
+  "23": {
+   "sim": 0.861,
+   "chrf": 52.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Those who are well situated in the body bear the heat and cold: those who are well situated in the soul bear the anger and sorrow, the excess of pleasure and other emotions."
+  },
+  "24": {
+   "sim": 0.926,
+   "chrf": 63.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Examine yourself to see if you want to be rich or happy. If you want to be rich, you must know that it is not a good thing or in your power: but if you want to be happy, you must know that it is a good thing and in your power, because one is a debt of temporary fortune, and happiness comes by choice."
+  },
+  "25": {
+   "sim": 0.773,
+   "chrf": 42.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When you see a viper, a snake, or a scorpion-like creature kept in ivory or gold, you do not love or rejoice because the price of the item is high. But because its nature is harmful, you hate it. Therefore, when you see evil thoughts dwelling in wealth and the abundance of fortune, do not be amazed at the luxury of the thing, but be disgusted at the falsehood of the discipline."
+  },
+  "26": {
+   "sim": 0.822,
+   "chrf": 64.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Wealth is not one of the good things; high spending is one of the bad things; moderation (sofofrosyny) is one of the good things. Moderation calls for thrift and the acquisition of good things: but wealth calls for overspending and excludes us from moderation. It is difficult for a rich man to be a moderate and for a moderate to be rich."
+  },
+  "27": {
+   "sim": 0.806,
+   "chrf": 43.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "If you were born or bred on a ship, you would not want to be its leader (κυβερνήτης). So, 47 the ship will not be naturally attached to you, nor will wealth; but reason will be naturally attached to you. Reasoning is naturally yours and is born in you. So, consider this one too as yours and protect it carefully."
+  },
+  "28": {
+   "sim": 0.988,
+   "chrf": 74.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "If you were born among the Persians, you would not have wanted to live in Hellas (Greece), but you would have lived happily in Persia: so if you were born in poverty, why do you want to grow rich, and why not in poverty and be happy? 48"
+  },
+  "29": {
+   "sim": 0.64,
+   "chrf": 44.0,
+   "ratio": 0.87,
+   "why": [],
+   "back": "It is better to lie down on a narrow bed and be healthy than to lie down on a wide mattress. Likewise, it is better to be happy in a small capacity than to be miserable in a large one."
+  },
+  "30": {
+   "sim": 0.9,
+   "chrf": 47.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Poverty does not produce sorrow, it is produced by desire; wealth does not eliminate fear, it eliminates knowledge (causality, logismos). Therefore, if you acquire this power of reason, you will not desire wealth nor will you lament poverty."
+  },
+  "31": {
+   "sim": 0.816,
+   "chrf": 45.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The horse does not boast of his feeding trough, his ornaments, his blankets, and the bird does not boast of his little clothes and his nest. But both of them will be proud of their speed. One will boast of the speed of his feet, and the other will boast of his wings. You too, take pride in your food, dress, and in short, your honesty and good deeds (ευποιία), not in any external things."
+  },
+  "32": {
+   "sim": 0.859,
+   "chrf": 47.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Living well is distinct from a life of luxury: the former comes from a life of moderation and sufficiency (αυταρκείας), discipline and moral ethics, and frugality; the latter comes from uncontrolledness, extravagance, disorder, and a deficiency of moral ethics. The end (effect) of the first is true praise, and the end of the other is blame. So, if you want to live well, don't want to be praised for overspending."
+  },
+  "33": {
+   "sim": 0.932,
+   "chrf": 58.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Let the amount of food and drink all be to satisfy your desire first; let food and pleasure be the desire (appetite): you will not take more than you need, no cooks are needed, and you will be satisfied with the drink that comes along the way."
+  },
+  "34": {
+   "sim": 0.854,
+   "chrf": 40.5,
+   "ratio": 0.78,
+   "why": [],
+   "back": "Make your diet brisk and frugal, without ostentation and gloom, so that the soul is not deceived by the pleasures of the body, and is not distracted by them, and the soul is not distressed by the pleasures of the present, and is not afflicted by illness later on."
+  },
+  "35": {
+   "sim": 0.767,
+   "chrf": 28.7,
+   "ratio": 0.86,
+   "why": [],
+   "back": "The food you eat should be a joy to the mind, not make you fat (nourished): for food is wasted and thrown out, and urine is also thrown out; but even if the soul is divided, joy is always without blemish."
+  },
+  "36": {
+   "sim": 0.754,
+   "chrf": 58.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "At parties you must remember that you are hosting two guests, body and soul: and you are soon putting out what you have given to the body: but you are always keeping what you have given to the soul."
+  },
+  "37": {
+   "sim": 0.88,
+   "chrf": 39.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Don't mix anger with high spending; serve it to guests. The gluttony that fills the body will soon be gone; but the anger will remain in the soul for a long time. So don't go with the anger of insulting guests at a high cost; instead, please them by being thrifty and gentle."
+  },
+  "38": {
+   "sim": 0.65,
+   "chrf": 41.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Note that the people serving (food) at your parties should not be more than those being served; as many lives (persons) are foolish to care for a few sofas (seats)."
+  },
+  "39": {
+   "sim": 0.872,
+   "chrf": 51.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Even in the preparations for the feast, you better have a share of the labor. When eating, you should share the items in front of you with the waiters when you're partying. But if such conduct is inappropriate for the occasion, remember that you are served by those who labor when you do not labor, by those who do not eat when you do not eat, by those who do not drink when you do not drink, by those who do not speak when you do speak, and by those who are restrained when you are at ease; if you remember this, you will not be irritated with anger, will not be guilty of any folly, and will not cause any harm by irritating the other."
+  },
+  "40": {
+   "sim": 0.771,
+   "chrf": 35.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "It is foolish everywhere to quarrel, and especially inappropriate to talk while drinking: for a drunkard cannot teach a plain man, and a plain man cannot pacify a drunkard. But where there is no clarity, it will seem that your efforts to make peace have been in vain."
+  },
+  "41": {
+   "sim": 0.828,
+   "chrf": 49.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Locusts (Cicidae) play music: snails have no voice. Snails are happy to be wet, but grasshoppers are happy to be dry. Next the snow calls out the snails, for which they crawl: but when the sun is hot, on the contrary, it wakes up the locusts, which sing in the sun. So if you want to be a musical person and get along well with others, when the soul is soaked with wine on the cups, do not let the soul go out and be polluted at that time; but when it is burning with reason in the meeting (feasts), tell her to chant the words of prophecy and sing the prophecies of righteousness."
+  },
+  "42": {
+   "sim": 0.816,
+   "chrf": 57.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Look at the one who is talking to you in three ways: superior, inferior, and equal; if he is superior, listen to him and be satisfied by him; if he is inferior, you will satisfy him; if he is equal, you will agree with him; thus you will never be guilty of strife."
+  },
+  "43": {
+   "sim": 0.323,
+   "chrf": 21.2,
+   "ratio": 0.99,
+   "why": [
+    "meaning"
+   ],
+   "back": "It is better to be won by the idea than by the idea."
+  },
+  "44": {
+   "sim": 0.934,
+   "chrf": 56.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "If you seek the truth, you will not search all the way to victory; if you find the truth, you will gain by not being defeated."
+  },
+  "45": {
+   "sim": 0.774,
+   "chrf": 35.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Truth conquers itself, but among the unbelievers வெல்லும்.54"
+  },
+  "46": {
+   "sim": 0.982,
+   "chrf": 77.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It is better to live with a free man and be free without fear than to be a slave with many."
+  },
+  "47": {
+   "sim": 0.724,
+   "chrf": 44.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "You will avoid being hurt, and do not try to hurt others. You shall avoid slavery: be careful that others do not become slaves to you. Because if you endure carrying a slave, you are the first to appear a slave. For evil has nothing to do with good, and slavery has no freedom."
+  },
+  "48": {
+   "sim": 0.812,
+   "chrf": 38.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The healthy man will not want to be served by the sick, nor will he want his fellow-dwellers to be sick, nor will the free man tolerate being served by slaves or his fellow-dwellers being slaves."
+  },
+  "49": {
+   "sim": 0.896,
+   "chrf": 61.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "If you do not want to be one of the number of slaves, free yourself from slavery. If you are not addicted to desire, you will be free. Aristides, Epaminondas, and Lycurgus, though rich and served by slaves, were not called one righteous, the other a god, and the third a savior. But because they were poor, they freed Hellas (Greece) from slavery."
+  },
+  "50": {
+   "sim": 0.872,
+   "chrf": 56.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "If you want your home to be well-managed, follow Spartan LigerCus. For he did not fence his city with walls, but strengthened the citizens with virtues, and he always defended the city freely; 56 in the same way, do not build a large courtyard around (your house), and do not erect high towers, but strengthen the citizens with good will, loyalty, and friendship, so that nothing harmful enters it, even if a whole band of evil people march against it."
+  },
+  "51": {
+   "sim": 0.652,
+   "chrf": 62.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Do not decorate your house with tablets and pictures, but decorate it modestly (sofofrosyani): for one is of a foreign (inappropriate) kind, and a temporary disappointment to the eyes; but the other is a natural and immortal, permanent ornament of the house."
+  },
+  "52": {
+   "sim": 0.583,
+   "chrf": 45.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Instead of a herd of cows, try gathering a group of friends in your home."
+  },
+  "53": {
+   "sim": 0.77,
+   "chrf": 32.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The wolf is like a dog, the flatterer, the prostitute, and the parasite are like a friend. So, keep guard dogs and make sure you don't let stray wolves in."
+  },
+  "54": {
+   "sim": 0.86,
+   "chrf": 41.4,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"To desire to be admired by whitewashing your house with gypsum is the mark of a tasteless man; but to improve our morals by our good manners is the mark of a man who loves beauty.\""
+  },
+  "55": {
+   "sim": 0.793,
+   "chrf": 61.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "If you begin to appreciate small things, 57 you will not be considered worthy of great things: but if you insult small things, you will be greatly appreciated."
+  },
+  "56": {
+   "sim": 0.746,
+   "chrf": 53.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Nothing is less (severe) than love of pleasure, love of gain and pride. Nothing is higher than generosity, gentleness, humanity, and goodness."
+  },
+  "57": {
+   "sim": 0.811,
+   "chrf": 52.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "They present annoying philosophers (Stoics) (they name, they mention). Their view is that pleasure is not a thing that is in harmony with nature, but a thing that results from things in harmony with nature, such as justice, morality, and freedom. Does the soul, then, as Epicurus says, rejoice and be at peace with the pleasures of the body? And, most important, is it unhappy with its own good things? In fact, nature has given me modesty and I feel very ashamed when I think of saying something mean (indecent). This sense (sense) does not allow me to regard pleasure as the benefit and end (purpose) of life."
+  },
+  "58": {
+   "sim": 0.937,
+   "chrf": 60.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "In Rome, women would hold Plato's polity (the Republic) in hand because it allowed women to be common (consult), as they paid attention only to Plato's words, not to his meaning. Now he does not prescribe marriage, and that a man should live with a woman, and then that women should be common: but he abolishes such marriage, and introduces another kind of marriage. Also, men are happy to find excuses for their mistakes. However, philosophy says that we should not extend a finger without reason."
+  },
+  "59": {
+   "sim": 0.671,
+   "chrf": 33.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The greatest happiness is the enjoyment that occurs very rarely."
+  },
+  "60": {
+   "sim": 0.756,
+   "chrf": 49.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "If one transgresses moderation, the things that bring him the most pleasure become the things that bring him the least pleasure."
+  },
+  "61": {
+   "sim": 0.874,
+   "chrf": 52.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Although Agrippinus was a man of high merit, it is reasonable to praise him for never speaking highly of himself. But if another praised him, he would be ashamed. And he was a man (Epictetus said) who would write praise about anything unpleasant that happened to him; if it was a fever, he would write about the flu; if he was humiliated, he would write about the humiliation; if he was exiled, he would write about the exile. On one occasion (he noted) when he went to eat, a messenger brought him word that Nero had ordered his exile; Agrippinus replied, \"Then we may go to Abrycia and eat.\""
+  },
+  "62": {
+   "sim": 0.666,
+   "chrf": 44.6,
+   "ratio": 0.68,
+   "why": [],
+   "back": "Diogenes said that no work is good, except in the courage and strength of the body (tonos)."
+  },
+  "63": {
+   "sim": 0.836,
+   "chrf": 51.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "True balance is not corrected by true balance or judged by false balance, nor is a fair judge corrected by fair judges or judged by unfair judges."
+  },
+  "64": {
+   "sim": 0.479,
+   "chrf": 32.8,
+   "ratio": 0.82,
+   "why": [
+    "meaning"
+   ],
+   "back": "A straight person does not need a straight person, so an honest person does not need an honest person."
+  },
+  "65": {
+   "sim": 0.755,
+   "chrf": 31.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Don't judge in a court of law before you've been tried in court."
+  },
+  "66": {
+   "sim": 0.695,
+   "chrf": 31.5,
+   "ratio": 0.71,
+   "why": [],
+   "back": "When dispensing justice, listen to justice, not to any of the people involved in the case, nor to the people arguing the case."
+  },
+  "67": {
+   "sim": 0.588,
+   "chrf": 37.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The less you make mistakes in your life, the less you will make in your judgments."
+  },
+  "68": {
+   "sim": 0.678,
+   "chrf": 33.2,
+   "ratio": 0.79,
+   "why": [],
+   "back": "It is better to be unjustly accused by the accused than to be justly accused before nature."
+  },
+  "69": {
+   "sim": 0.784,
+   "chrf": 36.0,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Such is the one who has the ability to judge, just as a stone that tests gold is not tested by gold."
+  },
+  "70": {
+   "sim": 0.956,
+   "chrf": 57.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It is a shame that the judge is judged by others."
+  },
+  "71": {
+   "sim": 0.672,
+   "chrf": 37.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "There is nothing more honest than what is straight, and nothing more just than what is fair."
+  },
+  "72": {
+   "sim": 0.836,
+   "chrf": 54.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Who among us would not admire the work of Licertus Lacedaemonian? Because after one of his eyes was injured by a civilian, the young man was handed over to him by the people. They thought that he could punish them as he wished. But Lygardus left him. And, after giving him advice and making him a good human being, he took him to the theatre. When the Lacedaemonians looked on in amazement, Lygardus said, \"I received this young man from you when he was insubordinate and violent. Now I will return him to you as a good citizen and a gentle man. \""
+  },
+  "73": {
+   "sim": 0.883,
+   "chrf": 66.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Despite being mistreated by someone and having the power to punish him, Pittacus released him, saying, \"Forgiveness is better than revenge: for forgiveness is the sign of a gentle nature, but revenge is the sign of barbarity.\""
+  },
+  "74": {
+   "sim": 0.713,
+   "chrf": 43.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "But before all else, it is the operation of nature, which unites, unites and fits the movement towards the emergence of something useful and useful."
+  },
+  "75": {
+   "sim": 0.676,
+   "chrf": 36.8,
+   "ratio": 1.01,
+   "why": [],
+   "back": "It is the mark of the most ignoble and stupid of men to think that we are easily insulted by others, if we fail to harm those who unexpectedly oppose us: for we assert that a man is insulted because he cannot do harm (thus); but it is very true that a man is insulted because he cannot do good (useful)."
+  },
+  "76": {
+   "sim": 0.898,
+   "chrf": 60.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "When you attack (or are about to attack) someone violently and with threats, you should first tell yourself that you are (by nature) gentle; if you do nothing barbaric, you will continue to live with no repentance and no guilt."
+  },
+  "77": {
+   "sim": 0.914,
+   "chrf": 73.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "If a man does not say the same things every day, does not ask the same things, and does not apply them to life at the same time, he should know that it is not easy for him to have an opinion (or a fixed principle)."
+  },
+  "78": {
+   "sim": 0.817,
+   "chrf": 55.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "[Because Nicias was so fond of labor (hard work), he often asked his slaves if he took a bath and if he ate food.]"
+  },
+  "79": {
+   "sim": 0.88,
+   "chrf": 48.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "[Archimedes'slaves would forcibly pull him from his drawing table and anoint him; Archimedes would then paint his figures on his body.]"
+  },
+  "80": {
+   "sim": 0.912,
+   "chrf": 54.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "[When the shipowner asked Lampis how he had acquired such wealth, he replied, \"I acquired such a large fortune without difficulty; but my small fortune (my first gain), with much labour.\"]"
+  },
+  "81": {
+   "sim": 0.869,
+   "chrf": 45.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "When Periander asked Solon about their trophies (παρλο πότον), and whether he was silent without words or was he stupid because he had nothing to say, Solon replied that no fool could be silent about his trophies."
+  },
+  "82": {
+   "sim": 0.787,
+   "chrf": 27.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Try to offer only what is safe in any case: it is safer to be silent than to speak. And avoid talking about anything meaningless and uncaused."
+  },
+  "83": {
+   "sim": 0.703,
+   "chrf": 43.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Just as in harbours the lamps kindle a great flame with some dry wood, and give ample help to ships that wander the sea, so in a storm-tossed state a nobleman, though content with a few things, renders great services to his subjects."
+  },
+  "84": {
+   "sim": 0.827,
+   "chrf": 50.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "You will certainly learn the sailor's art as thoroughly as you would try to manage a ship, [so if you want to manage a state, learn the art of managing a state]. Because just like managing the entire ship, managing the entire state will also be in your power."
+  },
+  "85": {
+   "sim": 0.836,
+   "chrf": 55.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "If you want to decorate your city by dedicating offerings (souvenirs), first dedicate to yourself (to decorate yourself) the supreme gift of gentleness, justice, and goodness."
+  },
+  "86": {
+   "sim": 0.94,
+   "chrf": 64.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "If you raise the souls of the citizens without raising the roofs of the houses, you will be doing great services to the state: for in small houses great souls dwell, and it is better for lowly slaves to lurk than in great houses."
+  },
+  "87": {
+   "sim": 0.905,
+   "chrf": 68.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Do not adorn the walls of your house with precious stones from Euboea and Sparta; but adorn the minds (breasts) of the citizens and the administrators of the state by instruction from Hellas (Greek). For by the wisdom (judgment) of men kingdoms are well ruled, but by stone and wood."
+  },
+  "88": {
+   "sim": 0.866,
+   "chrf": 52.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "If you want to breed lions, you'll be concerned about the habits of the animals, not worrying about the cost of their dens. Therefore, if you try to lead your subjects, be careful about the characteristics of the inhabitants of the buildings, not worrying about their cost."
+  },
+  "89": {
+   "sim": 0.851,
+   "chrf": 41.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A skilled horse trainer feeds only the good colts and starves those who do not obey the bridle. But he feeds both equally, punishing the one more and making the other equal. Likewise, a careful man and skilled in political power strives to treat well-meaning citizens. But, people with different personalities do not want to go extinct immediately. Moreover, he shows no mercy to either of them in food, and punishes most severely anyone who opposes the cause and the law."
+  },
+  "90": {
+   "sim": 0.566,
+   "chrf": 23.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Don't be afraid of the duckling, don't be afraid of the goat, so don't let the noise of the ignorant crowd scare you."
+  },
+  "91": {
+   "sim": 0.479,
+   "chrf": 38.9,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "As a crowd, don't let yourself get distracted when they ask something of you without reason, so don't give up on your cause even when a mob tries to move you inappropriately."
+  },
+  "92": {
+   "sim": 0.805,
+   "chrf": 58.1,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Pay the state's dues as quickly as you can, and you'll never be asked for a non-payment."
+  },
+  "93": {
+   "sim": 0.642,
+   "chrf": 35.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Be a doer of good yourself, not waiting for the sun to shine and be worshipped by all, not waiting for prayers and chanting, but just like the sun, you too, be a doer of good, and you too, like the sun, will be loved."
+  },
+  "94": {
+   "sim": 0.898,
+   "chrf": 52.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "A ship should not rely on a small anchor, nor should a hope be the only source of life."
+  },
+  "95": {
+   "sim": 0.588,
+   "chrf": 18.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "We should only hope for what we can and expand our beliefs."
+  },
+  "96": {
+   "sim": 0.711,
+   "chrf": 67.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "When Thales was asked what was most universal, he replied that faith is because faith exists only with those who have nothing else."
+  },
+  "97": {
+   "sim": 0.918,
+   "chrf": 67.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Healing the soul is more necessary than healing the body, for it is better to die than to live a wretched life."
+  },
+  "98": {
+   "sim": 0.693,
+   "chrf": 61.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Bhairon used to say that there is no difference between dying and living: a man asked him, \"Why don't you die?\" Bhairon replied that there was no difference."
+  },
+  "99": {
+   "sim": 0.887,
+   "chrf": 55.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Nature is admirable, and as Xenophon says, a lover of creatures. The body is the most unpleasant and the most unclean (dirty) of all, and we love and care for it; for if we have to take care of our neighbour's body for only five days, we cannot bear it. Think of how hard it would be to wake up in the morning and brush someone else's teeth and do some of the work required to wash those areas. In fact, it's amazing to love something that we do such services for every day. I fill this bag, then I empty it; what is more disturbing? But I must act as God's servant. This is why I am (here), and I endure to wash, feed, and clothe this miserable body. But when I was young, God also decreed another thing for me, and I obeyed. Why do you not obey when nature itself, which has given us this body, takes it away? You can say I love the body. Well, as I just said, nature also gave you love for this body: but nature says, leave it now, (so) no more trouble."
+  },
+  "100": {
+   "sim": 0.918,
+   "chrf": 51.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "When a man dies young, he blames the gods. When he does not die of old age, he blames the gods for suffering when he should have stopped suffering. However, when death approaches, he wants to live and sends for the doctor, pleading for any care and to avoid any trouble. He said that people who live and do not want to die are amazing."
+  },
+  "101": {
+   "sim": 0.76,
+   "chrf": 35.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Short life is worse than long life, and if it is better, it is better to choose it all the way."
+  },
+  "102": {
+   "sim": 0.749,
+   "chrf": 49.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "When we are children, our parents entrust us to a pediatrician. They will make sure that we do not suffer any harm at all. But when we become adults, God gives us over to our inner conscience (συνειδήσει). It will take care of us. We must not in any way disrespect this protection. Because we will be an abomination to God and an enemy to our conscience."
+  },
+  "103": {
+   "sim": 0.955,
+   "chrf": 54.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "[We should use wealth as a raw material for some action, not all actions alike.]"
+  },
+  "104": {
+   "sim": 0.871,
+   "chrf": 44.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "[All men should prefer virtue to wealth, which is a danger to the wise, for wealth multiplies the evil of men. Furthermore, when a man is unconscious, he is bound to commit violence because he has the means to satisfy his obsessive desire for pleasures.]"
+  },
+  "105": {
+   "sim": 0.919,
+   "chrf": 66.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "We should not even think of doing what we should not do."
+  },
+  "106": {
+   "sim": 0.771,
+   "chrf": 41.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Think well before you say or do anything, as you may not have the power to recall what you said or did."
+  },
+  "107": {
+   "sim": 0.754,
+   "chrf": 33.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Every place where he dwells in righteousness will be safe for him."
+  },
+  "108": {
+   "sim": 0.991,
+   "chrf": 83.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Crows devour the eyes of the dead when the dead do not need them. But flatterers destroy the souls of the living and blind their eyes."
+  },
+  "109": {
+   "sim": 0.901,
+   "chrf": 83.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The anger of a monkey and the threats of a flatterer should be considered the same."
+  },
+  "110": {
+   "sim": 0.745,
+   "chrf": 51.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Ask those who want to give helpful advice, but don't ask those who want to be praised all the time. For the first really sees what is useful; but the second sees what is in accord with the opinion of those in authority; and they agree with what the powerful say, imitating the shades of bodies."
+  },
+  "111": {
+   "sim": 0.713,
+   "chrf": 54.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The man giving advice should first consider the modesty and character (reputation) of those giving advice, for those who have lost their ability to be shy will not relent."
+  },
+  "112": {
+   "sim": 0.748,
+   "chrf": 57.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "It is better to admonish than to rebuke: for admonition is gentle and friendly, but rebuke is harsh and humiliating; and admonition corrects wrongdoers, but rebuke only proves them guilty."
+  },
+  "113": {
+   "sim": 0.648,
+   "chrf": 54.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Give what you have to strangers and to those in need: for he who does not give to the needy will not receive anything from him when he needs it."
+  },
+  "114": {
+   "sim": 0.783,
+   "chrf": 42.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "A pirate was driven ashore and drowned in a storm. One man gave him clothing, took him into his house, and gave him everything he needed. When the man was rebuked by someone for doing good to the evil one, he replied, I showed this concern not to the man but to mankind."
+  },
+  "115": {
+   "sim": 0.769,
+   "chrf": 41.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "A man should not desire all pleasures (to enjoy) but only that which leads to good."
+  },
+  "116": {
+   "sim": 0.783,
+   "chrf": 62.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "It is the characteristic of a wise man to resist pleasures, but it is a fool to be addicted to them."
+  },
+  "117": {
+   "sim": 0.861,
+   "chrf": 40.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Pleasure is actually kind of induced before all that is bad, and it easily attracts greedy souls to the stimulus of destruction."
+  },
+  "118": {
+   "sim": 0.847,
+   "chrf": 46.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Choose to punish your hunger rather than being punished by your hunger."
+  },
+  "119": {
+   "sim": 0.844,
+   "chrf": 58.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "No man is free who does not control himself."
+  },
+  "120": {
+   "sim": 0.724,
+   "chrf": 63.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The flag has three clusters of grapes: the first is pleasure, the second is drunkenness, and the third is violence."
+  },
+  "121": {
+   "sim": 0.555,
+   "chrf": 31.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Don't talk too much to show off your learning while drinking alcohol, as you'll be exposing yourself to potentially toxic material."
+  },
+  "122": {
+   "sim": 0.953,
+   "chrf": 72.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He who drinks more than three cups will be intoxicated: if he is not intoxicated, he will be beyond moderation."
+  },
+  "123": {
+   "sim": 0.844,
+   "chrf": 51.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "More than your food, you should renew your talk about God every day."
+  },
+  "124": {
+   "sim": 0.995,
+   "chrf": 70.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Think of God more often than you breathe."
+  },
+  "125": {
+   "sim": 0.7,
+   "chrf": 49.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "If you always remember that God is a judge of whatever you do, whether inwardly or in body, you will never go wrong with all your prayers and actions, but God will be with you."
+  },
+  "126": {
+   "sim": 0.611,
+   "chrf": 52.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "As pleasant as it is to look at the sea from the land, so is it to think of those who have escaped adversity."
+  },
+  "127": {
+   "sim": 0.835,
+   "chrf": 52.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The law intends to serve human life, but it is incapable when men do not choose to accept its services, for it expresses its special characteristics only to those who submit to it."
+  },
+  "128": {
+   "sim": 0.865,
+   "chrf": 37.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Just as sick doctors are saviours, so are the laws for the victims of injustice."
+  },
+  "129": {
+   "sim": 0.621,
+   "chrf": 26.7,
+   "ratio": 0.79,
+   "why": [],
+   "back": "The laws of the righteous are true."
+  },
+  "130": {
+   "sim": 0.556,
+   "chrf": 23.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It is better to obey the law, a judge, and someone smarter than you."
+  },
+  "131": {
+   "sim": 0.905,
+   "chrf": 48.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Things done contrary to the law and things not done are one and the same."
+  },
+  "132": {
+   "sim": 0.973,
+   "chrf": 65.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "It is very easy to find a friend in prosperity, but it is very difficult in adversity."
+  },
+  "133": {
+   "sim": 0.717,
+   "chrf": 27.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Time frees the fool from misery, and the prudent from prudence."
+  },
+  "134": {
+   "sim": 0.836,
+   "chrf": 48.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "He is a wise man who does not regret things that are not there, but rejoices over things that are."
+  },
+  "135": {
+   "sim": 0.885,
+   "chrf": 63.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "When Epictetus was asked how a man should inflict pain on his enemy, he responded by preparing himself to live the best life he could."
+  },
+  "136": {
+   "sim": 0.619,
+   "chrf": 46.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "No sane person should refuse to accept the office of a judge (toù â €œRocheîn): for it is a sin for a man to leave his services useful to those who need them, and it is an abomination to give way to those who are useless; for it is foolish to prefer bad government to good governance."
+  },
+  "137": {
+   "sim": 0.466,
+   "chrf": 20.7,
+   "ratio": 0.9,
+   "why": [
+    "meaning"
+   ],
+   "back": "For a ruler, one should not insult or be arrogant, but should treat everyone equally.",
+   "old_ta": "ஆட்சி செய்யும் ஒருவருக்கு, யாரையும் அவமதிப்பதும், ஆணவம் காட்டாமல், அனைவரையும் சமமாக கவனிப்பதும் மிகச் சிறந்தது.",
+   "old_sim": 0.354,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "138": {
+   "sim": 0.958,
+   "chrf": 66.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "[In poverty any man can live happily, but in wealth and power (ἀρχαις) it is very rare.] The value of poverty was so high that no honest man (νόμιμος) would exchange poverty for ignoble wealth, unless Themistocles, the son of Neocles, the wealthy Athenian nobleman, was better than Aristides and Socrates, who was poor in virtue. But Themistocles'wealth and Themistocles's had perished, leaving no name. For in the bad man everything dies with death, but virtue is eternal.] 86"
+  },
+  "139": {
+   "sim": 0.696,
+   "chrf": 48.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Thus it must be remembered that the nature of the universe was, is, and will be. It could not be any different than it is now. Not only humans, but all living beings on earth and divine things have participated in this change and transformation. In fact, the four ghosts change, morph, go up and come down. The earth becomes water and the water becomes air. The air again transforms into other things. A similar transformation takes place from top to bottom. If a man endeavours to direct his mind to these thoughts and to accept willingly what is necessary, he will live in perfect tranquility and harmony."
+  },
+  "140": {
+   "sim": 0.829,
+   "chrf": 71.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A man who is not satisfied with things that are, and with what is given by the master, is an ignorant man in life (διώτης); but he who accepts them nobly and rationally and does right by the things that proceed from them is worthy of being considered a good man."
+  },
+  "141": {
+   "sim": 0.92,
+   "chrf": 51.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "All things are in obedience and service, the world (universe), the earth, the sea, the sun and other stars, the plants and animals of the earth. Our body also obeys it, both in sickness and in health, when it chooses (the universe), in both youth and old age, and when it passes through other changes. This, then, is what is just and in our power, since our judgment alone should not oppose it (the universe): for it is strong and exalted, and it has judged us well by governing us all together. Furthermore, this opposition is unjust, and it only causes us to suffer ineffectually, to fall into pain and sorrow."
+  },
+  "142": {
+   "sim": 0.944,
+   "chrf": 72.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The following fragments were assigned in part to Epictetus, in part to others."
+  },
+  "143": {
+   "sim": 0.821,
+   "chrf": 63.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Contentment is a short and pleasant path that brings great joy and little trouble."
+  },
+  "144": {
+   "sim": 0.695,
+   "chrf": 58.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Make yourself strong with contentment, for this is a fortress that no one can penetrate."
+  },
+  "145": {
+   "sim": 0.79,
+   "chrf": 38.8,
+   "ratio": 0.73,
+   "why": [],
+   "back": "Do not value anything more than the truth: Do not even let the choice of friendship be made where justice is confused and darkened by the impact (of things)."
+  },
+  "146": {
+   "sim": 0.905,
+   "chrf": 52.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Truth is something immortal and constant, and it gives us beauty that does not fade with time, and it does not take away the freedom of speech that comes from justice; but it gives us knowledge that is just and legal, distinguishing it from injustice and denying it."
+  },
+  "147": {
+   "sim": 0.907,
+   "chrf": 53.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "We must not have a blunt knife or mismanaged freedom of speech."
+  },
+  "148": {
+   "sim": 0.895,
+   "chrf": 47.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Nature has endowed humans with a tongue and two ears, so that we can hear twice as much as others."
+  },
+  "149": {
+   "sim": 0.834,
+   "chrf": 65.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Nothing really pleasant or unpleasant by nature lasts, but everything becomes so by habit (custom)."
+  },
+  "150": {
+   "sim": 0.796,
+   "chrf": 54.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Choose the best life, because habit will make it sweet."
+  },
+  "151": {
+   "sim": 0.837,
+   "chrf": 70.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Be careful to make your sons well-informed rather than rich, for the beliefs of the wise are better than the wealth of the ignorant."
+  },
+  "152": {
+   "sim": 0.874,
+   "chrf": 46.7,
+   "ratio": 0.79,
+   "why": [],
+   "back": "A daughter is an asset that does not belong to her father."
+  },
+  "153": {
+   "sim": 0.957,
+   "chrf": 87.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The same man advised to leave modesty to children rather than gold."
+  },
+  "154": {
+   "sim": 0.573,
+   "chrf": 24.7,
+   "ratio": 0.84,
+   "why": [],
+   "back": "A father's strictness is a soothing balm because it has more useful things than painful ones."
+  },
+  "155": {
+   "sim": 0.844,
+   "chrf": 34.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "The lucky one to have a son-in-law had a son, but the unlucky one lost a daughter too."
+  },
+  "156": {
+   "sim": 0.96,
+   "chrf": 64.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The value of education (knowledge) is valued everywhere like gold."
+  },
+  "157": {
+   "sim": 0.797,
+   "chrf": 34.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The one who practices wisdom practices knowledge of God."
+  },
+  "158": {
+   "sim": 0.803,
+   "chrf": 49.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Nothing is as beautiful in animals as man, who is adorned with education (knowledge)."
+  },
+  "159": {
+   "sim": 0.906,
+   "chrf": 37.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "We should avoid friendship with evil and enmity with good."
+  },
+  "160": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The necessity of circumstances proves friends and detects enemies."
+  },
+  "161": {
+   "sim": 0.845,
+   "chrf": 42.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "When we have friends, we should treat them well; when they don't, we should talk about them well."
+  },
+  "162": {
+   "sim": 0.908,
+   "chrf": 69.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "When a man loves no man, he should not think that he is loved by any man."
+  },
+  "163": {
+   "sim": 0.836,
+   "chrf": 49.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "You should choose both the doctor and the friend, not the most compatible, but the most effective."
+  },
+  "164": {
+   "sim": 0.962,
+   "chrf": 73.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "If you want to live a life free of sorrow, think of what is about to happen as if it has already happened."
+  },
+  "165": {
+   "sim": 0.697,
+   "chrf": 32.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Be sorrowless like a virtuous man, not by being senseless like ignorant beasts, or thoughtless like fools, but by having prudence as a consolation for sorrow."
+  },
+  "166": {
+   "sim": 0.495,
+   "chrf": 36.8,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "Those who are not affected much by disasters mentally and those who actively fight against them are better people in government and in private life."
+  },
+  "167": {
+   "sim": 0.656,
+   "chrf": 44.8,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Trained people, like those trained in the balestra, will quickly and efficiently overcome their misfortune and rise again, even if they fall."
+  },
+  "168": {
+   "sim": 0.717,
+   "chrf": 29.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "When misfortune strikes, we should seek discernment, as a good doctor would."
+  },
+  "169": {
+   "sim": 0.819,
+   "chrf": 33.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "If a fool enjoys good fortune as much as a drug, he becomes more stupid."
+  },
+  "170": {
+   "sim": 0.752,
+   "chrf": 23.2,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Jealousy is the enemy of the lucky."
+  },
+  "171": {
+   "sim": 0.612,
+   "chrf": 26.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The man who has in mind what he is, does not care about what."
+  },
+  "172": {
+   "sim": 0.862,
+   "chrf": 61.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "A pilot (leader) and wind are necessary to make a good journey: and reason and art are necessary for happiness."
+  },
+  "173": {
+   "sim": 0.889,
+   "chrf": 61.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Like the fruits of autumn, it should be enjoyed while good fortune prevails."
+  },
+  "174": {
+   "sim": 0.511,
+   "chrf": 31.4,
+   "ratio": 0.73,
+   "why": [
+    "meaning"
+   ],
+   "back": "It is unfair for the one who is upset by things happening to be in need of nature."
+  },
+  "175": {
+   "sim": 0.827,
+   "chrf": 47.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "God has placed some things in our power and left some things unplaced. The best and most important of these is to have in our power the thing that actually makes use of the appearances of the thing (φαντασιών) with which he delights, and to use it properly, to obtain freedom, happiness, peace, and certainty. This is justice, law, morality, and all virtues. But he did not put everything else in our power. Therefore, we must be in agreement with God. And we must separate these things and take care of what is in our power. We must willingly give up things that are not in our power, whether it be our children, our country, our bodies, or anything else."
+  },
+  "176": {
+   "sim": 0.945,
+   "chrf": 72.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "A young man boasted in the theatre and said, \"I am wise because I have conversed with many wise men.\" Epictetus said, \"I have also conversed with many rich men, but I am not rich.\""
+  },
+  "177": {
+   "sim": 0.787,
+   "chrf": 53.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "The same person, well-taught, said that it is not good to talk to those who are not taught, and likewise, it is not right for the drunkard to talk to those who are drunk."
+  },
+  "178": {
+   "sim": 0.874,
+   "chrf": 48.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "When Epictetus was asked which man was the richest, he replied, the one who was content (who had enough)."
+  },
+  "179": {
+   "sim": 0.765,
+   "chrf": 59.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Santippe blamed Socrates, for he was making little preparations to receive his friends: but Socrates said, if they were our friends, they would not care about it; if they were not, we would not care about them."
+  },
+  "180": {
+   "sim": 0.906,
+   "chrf": 53.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When Archelaus called Socrates to make him rich, Socrates asked the ambassadors to give the following answer: In Athens four measures (sonices) of food are sold for an opolus (one-sixth of a drachma), and springs flow with water: If what I have is not enough for me, I am enough for what I have, so it becomes enough for me. Do you not see in what higher voice Oedipus spoke when he acted as a king, than when he was a vagabond and a beggar in Colonus? Then the good man will appear inferior to Bholas and will not be able to perform every role (personality) that the deity has imposed on him? And would he not imitate Ulysses, who did not even make a worse image in rags than Ulysses with his soft purple robe?"
+  },
+  "181": {
+   "sim": 0.826,
+   "chrf": 54.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He (Epictetus) says, \"Should I be concerned whether all things are composed of atoms (ἀτόμων), or of homogeneous parts (μοιομερών), or of fire and earth?\" Is it not enough to know the nature of good and evil, the degrees of likes and dislikes (μέτρα), and the movements towards and away from things? These can be used as rules to manage life's affairs, but don't we care about things above us? For these things may be incomprehensible to the human mind: and what profit is it if they are understood, even if one thinks he can understand them to a very high degree? Are we not to say that those who consider these things necessary for the philosopher's conversation suffer undue troubles? Is it, then, also unnecessary to have the commandment \"Know thyself\" written in Delphi? He says it is not. And if so, what does that mean? If a man gives a command to a choreut (member of a vocal group) to become aware of himself, will he not heed the command to turn his attention to himself?"
+  },
+  "182": {
+   "sim": 0.85,
+   "chrf": 71.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "As Epictetus said, you are a little ஆன்மா.94 carrying a dead body."
+  },
+  "183": {
+   "sim": 0.92,
+   "chrf": 58.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He (Epictetus) said that he had discovered an art in approving; and that, in the subject of movements (matter), we must observe attention, that movements are subject to exception (μεφ'πεξαιρέσεως), that they are social, that they must be in accordance with the value of each, that we must abstain from desire altogether, and that we must exercise aversion (εκκλίσει) in any matter beyond our control."
+  },
+  "184": {
+   "sim": 0.689,
+   "chrf": 37.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "He said that it is not about the ordinary thing, but about whether the match (controversy) is mad or not mad."
+  },
+  "185": {
+   "sim": 0.932,
+   "chrf": 51.2,
+   "ratio": 1.18,
+   "why": [
+    "letters"
+   ],
+   "back": "Awl. Gellius, XVII 19."
+  },
+  "186": {
+   "sim": 0.837,
+   "chrf": 49.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Favorino Eco Audii Diccere Epictetus Philosophorum Dicce, \"Plerosque istos que philosopharii vitandur, philosophos ese vujusquemodi, annuto pratzein, merihi do legene.\" 97 This means, factis procul, verbis tenus. Jaume illut est vimentius, quod arianus solitum eum dictataræ in libris, ros de dissertationes ejus composite, scriptum religuit. Nam, \"kum,\" inquite, \"animadvertate hominem budore amisso, impertuna industria, corapsis moribus, autacem, confidenem lingua, cadera qui omnia praeter animum procurantem; istiusmodi,\" inquite, \"hominemie kum viterat studia quoc et disciplinas philosophorii contractorae, et fisica atre et meditari dialectica, multec et genus teremata suspicari siscitaric, incalmbate team ad hominem fidem, ac pleramque, inter clamuntum hisum verbis increpat: anthropase, pooleis scabata ei toi. On γarthr is tianna oi hidiv vallis, opollato. Hien Chabi, Hien Oron Hien Valkos Kenoed'on, Hien the Toyotone Kairon. \"Nihil profecto His Verbis Gravius, Nihil Verius, Quibus Teclabat Maximus Philosophorum,\" Litras ad Doratinas Philosophorae, Cum in Hominem Falsam ad Degenerum, Damuam in Vas Spargum ad Bullutum Influentes, Verdi, Mutari, Corrambi, et (Quod ipsae Cunicitoron id) Urinum Fieri, et si Quid est Urina Spergius. \"Praeteria Idem il Epictetus, Gualerot ex Eotem Favorino Amadeus, Decusetus a Mulceum in De Vitam Vitae Vitamis, Et (Quod ipsae Cunicatoron id.) Et quod est Urinum Spergius.\" Praeteria Idem il Epictatus, Gualerot ex Eotem Favorino Amadeus, Decus et Mulceum in Vitam et Idaghe, \"inquite,\" si quis hac heque tuo verba cordi habet, eque si imperanto ad observanto curate, es erit plerumque imperficilis vitalum quae vivet translucissimam. Verba tuo hake dispat, anekshugai aekkshu. \""
+  },
+  "187": {
+   "sim": 0.923,
+   "chrf": 55.0,
+   "ratio": 1.2,
+   "why": [
+    "letters"
+   ],
+   "back": "Awl. Gellius, XIX 1."
+  },
+  "188": {
+   "sim": 0.785,
+   "chrf": 59.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The Stoica is celebrated in the order Philosophiae... X. Charcinula Cia published his Epicteti Philosophiae fifth dictionary: Cos arriano digestas congruere scriptis genonis et crispi non dubium est. In this book Gracia Cilicet Aratione Scriptum et Hans Sententium Legimus: \"Visa animi,\" Cos Fantavalas Philosophiae Appeal, \"Qui Bus Mens Hominis Prima Statim Species Occidentis et Ani Mum Re Bellider, Non Voluntaris Sunt, Nec Arbitaria, Set V Quatum Sia Inferent ses Hominibus Noscinda. Propositions Autem causa civitatensis vocant, quibus eutem visa noscander ac tjudicantor, voluntaria sunt fiuntque hominum arbitratu. Propteria quam sonus alivis ad caelo ad ex ruina ad dentenitus [Necessus pericali nuntius vel quid aliud ejusmodi factum, sapientis quoc animum polysper moveri et contrahi et bellesare nessem est, non opinione alicugus mali precepta, set budgabion modibus rabidis et in consultis officium mentis ad rationes praevertendibus. Mox damen ilae sapiens epidem [itm?] tanox totaeudas fantavalas, et est, visa est iztec animi sui terrifica non approbate: hoc est ouvzincatatei oudle prosepidoxae, set absurd res obuit cu, nec ei menduntum esse in his quid quam vidader. At qui et inter incipientis sapientis animum deferre decant, quod incipiens, qualia esse primo animi sui pulsu visa sunt save et aspera, talia esse vero putut, et eadem insepta damuam jure metunda sint, sia quoc ascensione approbat qui aprosepidoxae (hoc anim verba stoici cum super esta rei discerunt utundat). Sapiens autem cum praevertar et strictem calorae et vultud woodes modus est, ouvsingatae, sed statem vicorum qui sententiae sui redinet, quam de hujuscemode visis semper habuit, ut de minim metundares, sed fronte falsa et formidinae inani territundibus. \""
+  },
+  "189": {
+   "sim": 0.947,
+   "chrf": 83.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Arnobius Adversus. Gentes, fine libri secundi."
+  },
+  "190": {
+   "sim": 0.292,
+   "chrf": 23.2,
+   "ratio": 0.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "The Epictetus said that creatures must live and pay homage; \"without knowledge it is necessary to do so,\" and this was approved by Arisen."
   }
  }
 }
