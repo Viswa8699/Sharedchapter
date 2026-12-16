@@ -1,0 +1,24 @@
+name: Look up Gutenberg books
+# Prints Project Gutenberg ids for book titles (via the free Gutendex catalogue), to fill queue files.
+on:
+  workflow_dispatch:
+    inputs:
+      queries: { description: "Titles separated by |", required: true }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { Q: "${{ inputs.queries }}" }
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          for q in os.environ["Q"].split("|"):
+              q = q.strip()
+              try:
+                  d = json.load(urllib.request.urlopen("https://gutendex.com/books/?search=" + urllib.parse.quote(q), timeout=60))
+              except Exception as e:
+                  print("ERR", q, e); continue
+              for b in d.get("results", [])[:3]:
+                  print("HIT", q, "=>", b["id"], "|", b["title"][:70], "|", ";".join(a["name"] for a in b["authors"]), "| copyright:", b.get("copyright"), "| en" if "en" in b.get("languages", []) else "")
+          PY
