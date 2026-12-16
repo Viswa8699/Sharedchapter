@@ -1,0 +1,120 @@
+name: Verify translations (checker bot)
+# Translates every Tamil paragraph back into English with a second model (IndicTrans2) and compares it with the
+# original. Suspect paragraphs are re-translated and the better version kept (fix=true). Reports: status/verify.md
+on:
+  workflow_dispatch:
+    inputs:
+      books: { description: "Book slugs, comma-separated, or 'all'", default: "all" }
+      fix: { description: "Re-translate suspect paragraphs (true/false)", default: "true" }
+      limit: { description: "Test: only the first N paragraphs of each chapter (0 = all)", default: "0" }
+  workflow_call:
+    inputs:
+      books: { type: string, required: true }
+      fix: { type: string, default: "true" }
+      limit: { type: string, default: "0" }
+permissions:
+  contents: write
+  actions: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - id: p
+        env: { I_BOOKS: "${{ inputs.books }}" }
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import glob, json, os
+          want = os.environ["I_BOOKS"].strip()
+          slugs = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("books/*/book.json"))
+          if want != "all":
+              slugs = [s for s in (x.strip() for x in want.split(",")) if s in slugs]
+          jobs = []
+          for s in slugs:
+              jobs.append({"slug": s, "ch": 0})
+              jobs += [{"slug": s, "ch": int(f[-7:-5])} for f in sorted(glob.glob(f"books/{s}/llm/chapter-*.json"))]
+          print("jobs=" + json.dumps(jobs))
+          EOF
+
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: verify-models-${{ github.run_id }}
+          restore-keys: verify-models-
+      - name: Install
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "transformers==4.46.3" sentencepiece sacremoses sacrebleu sentence-transformers huggingface_hub
+          pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
+          if [ "${{ inputs.fix }}" = true ] && [ "${{ matrix.job.ch }}" != 0 ]; then
+            pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+          fi
+      - name: Check ${{ matrix.job.slug }} ${{ matrix.job.ch }}
+        run: |
+          mkdir -p logs
+          S="${{ matrix.job.slug }}"; C="${{ matrix.job.ch }}"
+          if [ "$C" = 0 ]; then python pipeline/verify.py --slug "$S" --meta 2>&1 | tee logs/meta.log
+          else
+            F=""; [ "${{ inputs.fix }}" = true ] && F="--fix"
+            python pipeline/verify.py --slug "$S" --chapter "$C" --limit "${{ inputs.limit }}" $F 2>&1 | tee logs/ch$C.log
+          fi
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v-${{ matrix.job.slug }}-${{ matrix.job.ch }}
+          path: |
+            books/${{ matrix.job.slug }}/verify/
+            books/${{ matrix.job.slug }}/llm/
+            logs/
+
+  report:
+    needs: check
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: art }
+      - name: Collect and publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for d in art/v-*; do
+            n="${d#art/v-}"; ch="${n##*-}"; slug="${n%-*}"
+            mkdir -p "books/$slug/verify"
+            if [ "$ch" = 0 ]; then cp "$d/books/$slug/verify/meta.json" "books/$slug/verify/" 2>/dev/null || true
+            else
+              c=$(printf %02d "$ch")
+              cp "$d/books/$slug/verify/chapter-$c.json" "books/$slug/verify/" 2>/dev/null || true
+              # a repaired chapter: take its new Tamil paragraphs
+              if grep -q '"fixed": true' "books/$slug/verify/chapter-$c.json" 2>/dev/null; then
+                cp "$d/books/$slug/llm/chapter-$c.json" "books/$slug/llm/"
+              fi
+            fi
+          done
+          python pipeline/verify_report.py
+          python pipeline/assemble.py
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books status
+          git commit -m "Verification bot: check and repair translations" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true
