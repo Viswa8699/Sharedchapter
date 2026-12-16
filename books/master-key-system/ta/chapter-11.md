@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 11
 title_en: "Part Eleven"
-title_ta: "பகுதி பதினொன்று"
+title_ta: "பாகம் 11"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி பதினொன்று
+# பாகம் 11
 
 நோக்க மனது
 

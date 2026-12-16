@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 12
 title_en: "Part Twelve"
-title_ta: "பகுதி பன்னிரண்டு"
+title_ta: "பாகம் 12"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி பன்னிரண்டு
+# பாகம் 12
 
 அனுப்புதல் கடிதம்
 

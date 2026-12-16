@@ -3,7 +3,7 @@
  "paras": 18,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.726,
  "paras_detail": {
@@ -53,16 +53,15 @@
    "sim": 0.533,
    "chrf": 49.9,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Do external things that fall on you distract you? Give yourself time to learn something new and good, and stop hanging around. But you should also avoid being transported the other way. Because they too are exhausted by life through their activity and have no intention of putting all their thoughts into action, every move, in a word.",
    "old_ta": "உன்னைப் பற்றிக் கவலைப்படும் வெளிப்புற விஷயங்கள் உன்னைத் திசை திருப்பக் கூடாது. புதிதாகவும் நல்லதாகவும் ஏதாவது கற்றுக்கொள்ள உனக்கு நீயே நேரம் ஒதுக்கி, சுற்றிக் கொண்டிருப்பதை நிறுத்து. ஆனால், மற்ற வழியில் உன்னைச் சுற்றிக் கொண்டிருப்பதையும் நீ தவிர்க்க வேண்டும். ஏனெனில், அவர்களும் வாழ்க்கையில் தங்கள் செயல்பாடுகளால் சோர்வடைந்து, ஒவ்வொரு அசைவையும், ஒரு வார்த்தையில் சொல்வதானால், தங்கள் எண்ணங்களையும் செலுத்த எந்த நோக்கமும் இல்லாமல் இருப்பவர்கள்.",
    "old_sim": 0.483,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.862,

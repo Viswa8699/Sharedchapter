@@ -3,7 +3,7 @@
  "paras": 56,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.834,
  "paras_detail": {
@@ -347,10 +347,9 @@
    "sim": 0.429,
    "chrf": 19.0,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "98. Why are many not able to get better?"
+   "why": [],
+   "back": "98. Why are many not able to get better?",
+   "reviewed": true
   },
   "50": {
    "sim": 0.644,

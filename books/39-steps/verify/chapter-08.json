@@ -3,7 +3,7 @@
  "paras": 60,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.812,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.518,
    "chrf": 28.0,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Can't you change your mind?\" I asked."
+   "why": [],
+   "back": "\"Can't you change your mind?\" I asked.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.861,

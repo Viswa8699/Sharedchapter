@@ -3,7 +3,7 @@
  "paras": 69,
  "suspect_before": 5,
  "fixed": 5,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.783,
  "paras_detail": {
@@ -317,16 +317,15 @@
    "sim": 0.53,
    "chrf": 31.2,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Don't go to some people's reading conferences, meet them வேண்டாம்.27 but if you do attend, be polite and relaxed, and don't make yourself feel uncomfortable.",
    "old_ta": "சிலர் சொல்லும் விஷயங்களைக் கேட்கச் செல்ல வேண்டாம். அவர்களைச் சந்திக்கவும் வேண்டாம். ஆனால் நீங்கள் அங்கு சென்றால், மன அமைதியையும் நிதானத்தையும் கடைப்பிடித்து, உங்களை சங்கடப்படுத்திக் கொள்ளாதீர்கள்.",
    "old_sim": 0.465,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "44": {
    "sim": 0.863,

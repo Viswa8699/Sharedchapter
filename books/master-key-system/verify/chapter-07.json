@@ -3,7 +3,7 @@
  "paras": 62,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.849,
  "paras_detail": {
@@ -144,16 +144,15 @@
    "sim": 0.514,
    "chrf": 33.7,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"My device always works as I assumed; not once in twenty years has it failed.\"",
    "old_ta": "\"நான் நினைத்தபடி எனது கருவி எப்போதும் வேலை செய்கிறது; இருபது ஆண்டுகளில் ஒருமுறை கூட இதில் எந்தவிதமான விதிவிலக்கும் ஏற்பட்டதில்லை.\"",
    "old_sim": 0.35,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "21": {
    "sim": 0.903,

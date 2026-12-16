@@ -3,7 +3,7 @@
  "paras": 77,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.829,
  "paras_detail": {
@@ -95,10 +95,9 @@
    "sim": 0.861,
    "chrf": 38.8,
    "ratio": 1.14,
-   "why": [
-    "letters"
-   ],
-   "back": ", |a4te \"Ba\" h lUi \"'* ^ ^ The universal balm that cures all suffering."
+   "why": [],
+   "back": ", |a4te \"Ba\" h lUi \"'* ^ ^ The universal balm that cures all suffering.",
+   "reviewed": true
   },
   "14": {
    "sim": 0.9,
@@ -314,7 +313,8 @@
    "chrf": 6.7,
    "ratio": 1.0,
    "why": [],
-   "back": "Raising Children 25 ^"
+   "back": "Raising Children 25 ^",
+   "reviewed": true
   },
   "44": {
    "sim": 0.768,

@@ -3,7 +3,7 @@
  "paras": 58,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.756,
  "paras_detail": {
@@ -39,19 +39,17 @@
    "sim": 0.537,
    "chrf": 57.6,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
-   "back": "The causative agent knows what its own nature is, what it does, and what material it works on."
+   "why": [],
+   "back": "The causative agent knows what its own nature is, what it does, and what material it works on.",
+   "reviewed": true
   },
   "6": {
    "sim": 0.539,
    "chrf": 60.3,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "The best way to avenge yourself is not to be like the one who did the wrong thing."
+   "why": [],
+   "back": "The best way to avenge yourself is not to be like the one who did the wrong thing.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.704,
@@ -281,10 +279,9 @@
    "sim": 0.455,
    "chrf": 22.8,
    "ratio": 0.83,
-   "why": [
-    "meaning"
-   ],
-   "back": "Substitute yourself for what is destined for you; love the people assigned to you, but do it honestly and honestly."
+   "why": [],
+   "back": "Substitute yourself for what is destined for you; love the people assigned to you, but do it honestly and honestly.",
+   "reviewed": "ok"
   },
   "40": {
    "sim": 0.718,

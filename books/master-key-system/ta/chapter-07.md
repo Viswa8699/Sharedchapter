@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 7
 title_en: "Part Seven"
-title_ta: "பகுதி ஏழாம்"
+title_ta: "பாகம் 7"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி ஏழாம்
+# பாகம் 7
 
 அனுப்புதல் கடிதம்
 

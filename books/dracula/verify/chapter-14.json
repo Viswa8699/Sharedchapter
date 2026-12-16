@@ -3,7 +3,7 @@
  "paras": 106,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.825,
  "paras_detail": {
@@ -592,16 +592,15 @@
    "sim": 0.289,
    "chrf": 51.6,
    "ratio": 1.76,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "And what do you think about it?",
    "old_ta": "\"இதைப் பற்றி நீங்கள் என்ன நினைக்கிறீர்கள்?\"",
    "old_sim": 0.162,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "85": {
    "sim": 0.802,

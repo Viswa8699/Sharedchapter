@@ -161,6 +161,11 @@ for k, e, t, b, (s, c), r in zip(keys, en, ta, backs, sc, ratios):
     if not t:
         res[k]["why"] = ["missing"]
 
+# paragraphs a person (or Claude, by hand) has already checked and corrected: never flag or replace them
+reviewed = json.load(open(f"{B}/reviewed.json", encoding="utf-8")).get(str(a.chapter), []) if os.path.exists(f"{B}/reviewed.json") else []
+for k in map(str, reviewed):
+    if k in res:
+        res[k]["why"] = []; res[k]["reviewed"] = True
 for k in filter(None, a.force_flag.split(",")):
     if k in res and not res[k]["why"]:
         res[k]["why"] = ["test"]

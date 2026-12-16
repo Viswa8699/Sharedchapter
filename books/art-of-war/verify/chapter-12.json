@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 7,
  "fixed": 2,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.05,
  "mean_sim": 0.682,
  "paras_detail": {
@@ -116,10 +116,9 @@
    "sim": 0.459,
    "chrf": 49.0,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "Whether to integrate or split your forces should be decided depending on the circumstances."
+   "why": [],
+   "back": "Whether to integrate or split your forces should be decided depending on the circumstances.",
+   "reviewed": "ok"
   },
   "17": {
    "sim": 0.638,
@@ -153,19 +152,17 @@
    "sim": 0.385,
    "chrf": 24.7,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "Think before you take any action."
+   "why": [],
+   "back": "Think before you take any action.",
+   "reviewed": true
   },
   "22": {
    "sim": 0.377,
    "chrf": 22.7,
    "ratio": 0.8,
-   "why": [
-    "meaning"
-   ],
-   "back": "The one who learned the trick of turning is the winner பெறுவார்.376 This is the தந்திரம்.377"
+   "why": [],
+   "back": "The one who learned the trick of turning is the winner பெறுவார்.376 This is the தந்திரம்.377",
+   "reviewed": true
   },
   "23": {
    "sim": 0.61,
@@ -178,10 +175,9 @@
    "sim": 0.473,
    "chrf": 41.9,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "The ears and eyes of the guests can be concentrated in one point through chandeliers and mela, banners and flags."
+   "why": [],
+   "back": "The ears and eyes of the guests can be concentrated in one point through chandeliers and mela, banners and flags.",
+   "reviewed": true
   },
   "25": {
    "sim": 0.631,
@@ -269,11 +265,9 @@
    "sim": 0.289,
    "chrf": 14.5,
    "ratio": 10.65,
-   "why": [
-    "meaning",
-    "too-long"
-   ],
-   "back": "The opponent falls on the bait and falls, and the opponent falls on the bait."
+   "why": [],
+   "back": "The opponent falls on the bait and falls, and the opponent falls on the bait.",
+   "reviewed": true
   },
   "36": {
    "sim": 0.716,

@@ -3,7 +3,7 @@
  "paras": 102,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.821,
  "paras_detail": {
@@ -109,10 +109,9 @@
    "sim": 0.484,
    "chrf": 39.9,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Why,'he'lifted the boxes like they were pounds of tea, and I was blowing before I could somehow flip mine over - I'm not a coward."
+   "why": [],
+   "back": "Why,'he'lifted the boxes like they were pounds of tea, and I was blowing before I could somehow flip mine over - I'm not a coward.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.996,
@@ -614,10 +613,9 @@
    "sim": 0.39,
    "chrf": 9.6,
    "ratio": 0.85,
-   "why": [
-    "meaning"
-   ],
-   "back": "Is that a promise?"
+   "why": [],
+   "back": "Is that a promise?",
+   "reviewed": "ok"
   },
   "87": {
    "sim": 0.785,

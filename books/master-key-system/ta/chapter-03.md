@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 3
 title_en: "Part Three"
-title_ta: "மூன்றாம் பாகம்"
+title_ta: "பாகம் 3"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மூன்றாம் பாகம்
+# பாகம் 3
 
 அனுப்புதல் கடிதம்
 

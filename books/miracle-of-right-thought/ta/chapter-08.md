@@ -2,13 +2,13 @@
 book: "miracle-of-right-thought"
 chapter: 8
 title_en: "Change the Thought, Change the Man"
-title_ta: "சிந்தனை மாற்று, மனிதனை மாற்று"
+title_ta: "எண்ணத்தை மாற்று, மனிதனை மாற்று"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சிந்தனை மாற்று, மனிதனை மாற்று
+# எண்ணத்தை மாற்று, மனிதனை மாற்று
 
 அந்த மனிதன்
 

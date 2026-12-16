@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 24
 title_en: "Part Twenty-Four"
-title_ta: "பகுதி இருபத்து நான்கு"
+title_ta: "பாகம் 24"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி இருபத்து நான்கு
+# பாகம் 24
 
 இத்துடன் இருபத்தி நான்காம் வாரம் இணைக்கப்பட்டு உள்ளது. இதுவே இறுதிப் பாடம்.
 

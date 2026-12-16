@@ -3,7 +3,7 @@
  "paras": 57,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.829,
  "paras_detail": {
@@ -312,10 +312,9 @@
    "sim": 0.515,
    "chrf": 26.5,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "45. What does gravity bring us?"
+   "why": [],
+   "back": "45. What does gravity bring us?",
+   "reviewed": true
   },
   "45": {
    "sim": 0.846,

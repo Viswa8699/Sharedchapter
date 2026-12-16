@@ -3,7 +3,7 @@
  "paras": 80,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.8,
  "paras_detail": {
@@ -130,10 +130,9 @@
    "sim": 0.297,
    "chrf": 7.1,
    "ratio": 0.69,
-   "why": [
-    "meaning"
-   ],
-   "back": "I don't know if he was a great man!"
+   "why": [],
+   "back": "I don't know if he was a great man!",
+   "reviewed": true
   },
   "19": {
    "sim": 0.7,

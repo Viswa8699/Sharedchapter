@@ -3,7 +3,7 @@
  "paras": 76,
  "suspect_before": 7,
  "fixed": 2,
- "suspect_after": 7,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.739,
  "paras_detail": {
@@ -88,10 +88,9 @@
    "sim": 0.353,
    "chrf": 11.7,
    "ratio": 1.59,
-   "why": [
-    "meaning"
-   ],
-   "back": "You stand up, or make yourself stand up."
+   "why": [],
+   "back": "You stand up, or make yourself stand up.",
+   "reviewed": true
   },
   "13": {
    "sim": 0.719,
@@ -195,16 +194,15 @@
    "sim": 0.509,
    "chrf": 32.6,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Don't think too much about what you don't have, think about what you do have. But choose the best one you can. If you don't have them, think about how eagerly you would have looked for them. At the same time, don't overestimate their value so that you can't be too proud of them and regret losing them.",
    "old_ta": "உன்னிடம் இல்லாதவற்றைப் பற்றி அதிகம் சிந்திக்காதே, உன்னிடம் இருப்பவற்றைப் பற்றி சிந்தி. ஆனால், உன்னிடம் உள்ளவற்றில் சிறந்தவற்றைத் தேர்ந்தெடு. அவை உன்னிடம் இல்லையென்றால், அவற்றை எவ்வளவு ஆவலுடன் தேடியிருப்பார்கள் என்று சிந்தித்துப் பார். அதே நேரத்தில், அவற்றால் மிகவும் மகிழ்ச்சியடைந்து, அவற்றை மிகைப்படுத்தி மதிப்பிட்டு, ஒருவேளை அவை உன்னிடம் இல்லையென்றால் வருத்தப்படாமல் இருக்க கவனமாக இரு.",
    "old_sim": 0.448,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "28": {
    "sim": 0.66,
@@ -273,10 +271,9 @@
    "sim": 0.409,
    "chrf": 25.4,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "It makes no sense for us to worry about things because they don't worry about anything."
+   "why": [],
+   "back": "It makes no sense for us to worry about things because they don't worry about anything.",
+   "reviewed": "ok"
   },
   "38": {
    "sim": 0.802,
@@ -289,10 +286,9 @@
    "sim": 0.473,
    "chrf": 39.1,
    "ratio": 1.43,
-   "why": [
-    "meaning"
-   ],
-   "back": "Life is to be harvested, as the rays are harvested: one is born; another dies."
+   "why": [],
+   "back": "Life is to be harvested, as the rays are harvested: one is born; another dies.",
+   "reviewed": "ok"
   },
   "40": {
    "sim": 0.868,
@@ -305,16 +301,15 @@
    "sim": 0.541,
    "chrf": 28.4,
    "ratio": 0.93,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "58 Goodness and justice are with me.",
    "old_ta": "ஏனெனில் நன்மை என்னுடனும், நீதியுடனும் இருக்கிறது.58",
    "old_sim": 0.438,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "42": {
    "sim": 0.721,
@@ -439,10 +434,9 @@
    "sim": 0.546,
    "chrf": 47.4,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "Whatever happens, keep your eyes peeled for who had the same things happen to them, how they were upset, how they were treated as strangers, and why they were blamed. Where are they now? Not anywhere. So why do you choose to act the same way? Should these unnatural struggles not be left to those who create them and those who are provoked by them? Why are you not paying close attention to the things that are happening to you to make the best of them? Only then can you use them well and they will be an item for you to work with. Just be sure to take care of yourself and be a good person in everything you do: and remember... 64"
+   "why": [],
+   "back": "Whatever happens, keep your eyes peeled for who had the same things happen to them, how they were upset, how they were treated as strangers, and why they were blamed. Where are they now? Not anywhere. So why do you choose to act the same way? Should these unnatural struggles not be left to those who create them and those who are provoked by them? Why are you not paying close attention to the things that are happening to you to make the best of them? Only then can you use them well and they will be an item for you to work with. Just be sure to take care of yourself and be a good person in everything you do: and remember... 64",
+   "reviewed": "ok"
   },
   "60": {
    "sim": 0.722,
@@ -469,10 +463,9 @@
    "sim": 0.351,
    "chrf": 30.9,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "Keep track of who you want to recognize and what policies they have in place. Then, if you notice what causes their opinions and preferences, you won't blame the unintentional wrongdoers and you won't want their recognition."
+   "why": [],
+   "back": "Keep track of who you want to recognize and what policies they have in place. Then, if you notice what causes their opinions and preferences, you won't blame the unintentional wrongdoers and you won't want their recognition.",
+   "reviewed": true
   },
   "64": {
    "sim": 0.805,

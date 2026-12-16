@@ -3,7 +3,7 @@
  "paras": 105,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.826,
  "paras_detail": {
@@ -25,10 +25,9 @@
    "sim": 0.528,
    "chrf": 56.0,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "I had no way to get in. Every window and door was locked, and I returned to the hallway in a state of confusion. As I did so, I heard the galloping sound of the galloping horse's horns. They stopped at the gate, and within seconds I found myself running down Van Helsing Avenue. When he saw me, he gasped:"
+   "why": [],
+   "back": "I had no way to get in. Every window and door was locked, and I returned to the hallway in a state of confusion. As I did so, I heard the galloping sound of the galloping horse's horns. They stopped at the gate, and within seconds I found myself running down Van Helsing Avenue. When he saw me, he gasped:",
+   "reviewed": true
   },
   "4": {
    "sim": 0.727,
@@ -153,10 +152,9 @@
    "sim": 0.198,
    "chrf": 12.2,
    "ratio": 0.61,
-   "why": [
-    "meaning"
-   ],
-   "back": "What is my problem?"
+   "why": [],
+   "back": "What is my problem?",
+   "reviewed": "ok"
   },
   "22": {
    "sim": 0.824,
@@ -441,16 +439,15 @@
    "sim": 0.218,
    "chrf": 41.6,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "John Seward, எம்.டி.க்கு report from Patrick Hennessy, எம்.டி., எம்.ஆர்.சி.எஸ்.எல்.கே.கியூ.சி.பி.ஐ., et al.",
    "old_ta": "பேட்ரிக் ஹென்னெஸ்ஸி, எம்.டி., எம்.ஆர்.சி.எஸ்.எல்.கே.கியூ.சி.பி.ஐ., போன்றவற்றிலிருந்து ஜான் சீவர்ட், எம்.டி.க்கு அறிக்கை.",
    "old_sim": 0.155,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "62": {
    "sim": 0.721,

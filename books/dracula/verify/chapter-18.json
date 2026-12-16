@@ -3,7 +3,7 @@
  "paras": 83,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.828,
  "paras_detail": {
@@ -95,10 +95,9 @@
    "sim": 0.334,
    "chrf": 44.6,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "What a stupid question!"
+   "why": [],
+   "back": "What a stupid question!",
+   "reviewed": "ok"
   },
   "14": {
    "sim": 0.852,
@@ -496,16 +495,15 @@
    "sim": 0.465,
    "chrf": 5.2,
    "ratio": 0.74,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Could I be wrong?\" \"\"",
    "old_ta": "\"நான் நினைத்தது தவறாக இருக்க வாய்ப்பு இருக்கிறதா?\"",
    "old_sim": 0.302,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "71": {
    "sim": 0.861,

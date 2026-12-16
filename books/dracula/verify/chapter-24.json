@@ -3,7 +3,7 @@
  "paras": 68,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.812,
  "paras_detail": {
@@ -192,10 +192,9 @@
    "sim": 0.521,
    "chrf": 40.0,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "Van Helsing comes to my room a little earlier than the others. I try to talk to him about it."
+   "why": [],
+   "back": "Van Helsing comes to my room a little earlier than the others. I try to talk to him about it.",
+   "reviewed": "ok"
   },
   "27": {
    "sim": 0.817,

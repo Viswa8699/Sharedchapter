@@ -3,7 +3,7 @@
  "paras": 64,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.02,
  "mean_sim": 0.84,
  "paras_detail": {
@@ -367,10 +367,9 @@
    "sim": 0.535,
    "chrf": 31.3,
    "ratio": 0.81,
-   "why": [
-    "meaning"
-   ],
-   "back": "By changing the way the global form is distinguished."
+   "why": [],
+   "back": "By changing the way the global form is distinguished.",
+   "reviewed": true
   },
   "52": {
    "sim": 0.691,
@@ -404,10 +403,9 @@
    "sim": 0.495,
    "chrf": 40.1,
    "ratio": 0.94,
-   "why": [
-    "meaning"
-   ],
-   "back": "57. What is the value of the power of singularity?"
+   "why": [],
+   "back": "57. What is the value of the power of singularity?",
+   "reviewed": "ok"
   },
   "57": {
    "sim": 0.723,

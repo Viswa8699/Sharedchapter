@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 1
 title_en: "Part One"
-title_ta: "பகுதி ஒன்று"
+title_ta: "பாகம் 1"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி ஒன்று
+# பாகம் 1
 
 அனுப்புதல் கடிதம்
 

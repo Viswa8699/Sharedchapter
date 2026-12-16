@@ -3,7 +3,7 @@
  "paras": 70,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -269,10 +269,9 @@
    "sim": 0.529,
    "chrf": 46.7,
    "ratio": 1.71,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I'm in bed with a stomachache,\" I replied, and the crowd moved on."
+   "why": [],
+   "back": "\"I'm in bed with a stomachache,\" I replied, and the crowd moved on.",
+   "reviewed": "ok"
   },
   "38": {
    "sim": 0.792,
@@ -333,10 +332,9 @@
    "sim": 0.428,
    "chrf": 28.7,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "I saw it as normal. \"Yes, it's the right time. I saw that the paper was published last Saturday, and I was a few days late."
+   "why": [],
+   "back": "I saw it as normal. \"Yes, it's the right time. I saw that the paper was published last Saturday, and I was a few days late.",
+   "reviewed": true
   },
   "46": {
    "sim": 0.865,

@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 9
 title_en: "Part Nine"
-title_ta: "பகுதி ஒன்பதாம்"
+title_ta: "பாகம் 9"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி ஒன்பதாம்
+# பாகம் 9
 
 அனுப்புதல் கடிதம்
 

@@ -3,7 +3,7 @@
  "paras": 45,
  "suspect_before": 5,
  "fixed": 1,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.774,
  "paras_detail": {
@@ -186,10 +186,9 @@
    "sim": 0.521,
    "chrf": 31.9,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "Peace proposals not linked to the Pledge of Allegiance constitute a conspiracy."
+   "why": [],
+   "back": "Peace proposals not linked to the Pledge of Allegiance constitute a conspiracy.",
+   "reviewed": "ok"
   },
   "27": {
    "sim": 0.882,
@@ -202,10 +201,9 @@
    "sim": 0.371,
    "chrf": 28.4,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "When you see some people moving forward and some people moving back, it's an கவர்ச்சியாகும்.483"
+   "why": [],
+   "back": "When you see some people moving forward and some people moving back, it's an கவர்ச்சியாகும்.483",
+   "reviewed": true
   },
   "29": {
    "sim": 0.739,
@@ -267,10 +265,9 @@
    "sim": 0.538,
    "chrf": 27.0,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "To first exclaim, and then to be afraid of the number of the enemy, shows superior knowledge."
+   "why": [],
+   "back": "To first exclaim, and then to be afraid of the number of the enemy, shows superior knowledge.",
+   "reviewed": "ok"
   },
   "38": {
    "sim": 0.728,
@@ -297,16 +294,15 @@
    "sim": 0.514,
    "chrf": 33.9,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "He who treats his enemies with indifference without forethought will surely be seized by them.",
    "old_ta": "முன்கூட்டியே சிந்திக்காமல் எதிராளிகளை எளிதாக வெல்ல நினைப்பவர், அவர்களால் நிச்சயமாகவே பிடிக்கப்படுவார்.",
    "old_sim": 0.412,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "42": {
    "sim": 0.795,
@@ -333,10 +329,9 @@
    "sim": 0.48,
    "chrf": 34.3,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "If a commander is confident in his soldiers and insists on obeying his orders, both sides benefit."
+   "why": [],
+   "back": "If a commander is confident in his soldiers and insists on obeying his orders, both sides benefit.",
+   "reviewed": "ok"
   }
  }
 }

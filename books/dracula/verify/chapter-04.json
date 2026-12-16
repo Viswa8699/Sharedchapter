@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.802,
  "paras_detail": {
@@ -339,10 +339,9 @@
    "sim": 0.368,
    "chrf": 9.2,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "Your possessions?"
+   "why": [],
+   "back": "Your possessions?",
+   "reviewed": "ok"
   },
   "48": {
    "sim": 0.618,

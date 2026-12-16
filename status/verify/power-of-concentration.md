@@ -28,30 +28,6 @@
 | chapter 20 | LESSON XIX. A CONCENTRATED WILL DEVELOPMENT | பதினொன்றாம் பாடம். ஒருமுகப்பட்ட மன உறுதியுடைய வளர்ச்சி | The eleventh lesson. Focused Development of Willpower | 0.59 |
 | chapter 21 | LESSON XX. CONCENTRATION REVIEWED | பாடம் XX. ஒருமுகத்தன்மை மறுபரிசீலனை செய்யப்படுகிறது. | The lesson XX. The singularity is reconsidered. | 0.42 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 3
+## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 552, சந்தேகம் 10, bot தானே சரிசெய்தது 7, இன்னும் சந்தேகம் 3.
-
-### அத்தியாயம் 10, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
-
-**English:** You will find the following maxims worth remembering.
-
-**தமிழ்:** பின்வரும் கொள்கைகளை நீங்கள் நினைவில் கொள்ள வேண்டியது அவசியம்.
-
-**தமிழ் சொல்வது (back-translation):** It is important that you remember the following principles.
-
-### அத்தியாயம் 10, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
-
-**English:** Second Maxim:
-
-**தமிழ்:** இரண்டாவது நியமம்:
-
-**தமிழ் சொல்வது (back-translation):** The second rule:
-
-### அத்தியாயம் 18, பத்தி 21 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** You know that the only thing in the world that you have got to count upon is yourself.
-
-**தமிழ்:** உலகில் நீங்கள் நம்ப வேண்டிய ஒரே விஷயம் உங்களை மட்டுமே என்பதை நீங்கள் அறிவீர்கள்.
-
-**தமிழ் சொல்வது (back-translation):** You know that the only thing in the world you have to trust is yourself.
+சோதித்த பத்திகள் 552, சந்தேகம் 10, bot தானே சரிசெய்தது 7, இன்னும் சந்தேகம் 0.

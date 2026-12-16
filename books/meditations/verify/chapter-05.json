@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 7,
  "fixed": 6,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.05,
  "mean_sim": 0.736,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.52,
    "chrf": 31.1,
    "ratio": 0.78,
-   "why": [
-    "meaning"
-   ],
-   "back": "How easy it is to remove any annoying or inappropriate posture and calm down immediately."
+   "why": [],
+   "back": "How easy it is to remove any annoying or inappropriate posture and calm down immediately.",
+   "reviewed": true
   },
   "3": {
    "sim": 0.782,
@@ -303,16 +302,15 @@
    "sim": 0.522,
    "chrf": 39.1,
    "ratio": 1.08,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "If it is not my own evil or the result of my own evil, and has no effect on the public good, why am I concerned about this? And what harm is there to the public good?",
    "old_ta": "இது என் தீமை அல்ல, என் தீமையின் விளைவும் அல்ல, பொது நலத்திற்கு பாதிப்பு ஏற்படவில்லை என்றால், அதற்காக நான் ஏன் கவலைப்பட வேண்டும்? பொது நலத்திற்கு என்ன தீங்கு?",
    "old_sim": 0.318,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "40": {
    "sim": 0.616,

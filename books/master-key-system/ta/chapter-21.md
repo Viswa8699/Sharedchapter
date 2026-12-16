@@ -2,13 +2,13 @@
 book: "master-key-system"
 chapter: 21
 title_en: "Part Twenty-One"
-title_ta: "பகுதி இருபத்தி ஒன்று"
+title_ta: "பாகம் 21"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி இருபத்தி ஒன்று
+# பாகம் 21
 
 அனுப்புதல் கடிதம்
 

@@ -3,7 +3,7 @@
  "paras": 65,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.839,
  "paras_detail": {
@@ -459,10 +459,9 @@
    "sim": 0.363,
    "chrf": 9.9,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "- Golden"
+   "why": [],
+   "back": "- Golden",
+   "reviewed": "ok"
   }
  }
 }

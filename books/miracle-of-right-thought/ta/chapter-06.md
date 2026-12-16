@@ -2,13 +2,13 @@
 book: "miracle-of-right-thought"
 chapter: 6
 title_en: "Self-Encouragement by Self-Suggestion"
-title_ta: "சுயமுனைப்புத் தூண்டுதல்"
+title_ta: "சுய-ஆலோசனை மூலம் சுய ஊக்கம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சுயமுனைப்புத் தூண்டுதல்
+# சுய-ஆலோசனை மூலம் சுய ஊக்கம்
 
 பரிந்துரை
 

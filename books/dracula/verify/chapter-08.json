@@ -3,7 +3,7 @@
  "paras": 57,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.848,
  "paras_detail": {
@@ -151,16 +151,15 @@
    "sim": 0.549,
    "chrf": 39.8,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Don't consider us to be overstepping the bounds of business etiquette in urging you all the way to use maximum promptness.\"",
    "old_ta": "\"எங்களை வணிக மரியாதையின் வரம்புகளை மீறி, உங்களை எல்லா வகையிலும் விரைவாகப் பயன்படுத்தும்படி வற்புறுத்துவதாகக் கருத வேண்டாம்.\"",
    "old_sim": 0.466,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": "ok"
   },
   "22": {
    "sim": 0.947,

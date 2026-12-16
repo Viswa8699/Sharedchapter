@@ -3,7 +3,7 @@
  "paras": 27,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.765,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.505,
    "chrf": 34.5,
    "ratio": 1.03,
-   "why": [
-    "meaning"
-   ],
-   "back": "One can only know about the enemy's mood from others."
+   "why": [],
+   "back": "One can only know about the enemy's mood from others.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.901,

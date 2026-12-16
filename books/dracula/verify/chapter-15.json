@@ -3,7 +3,7 @@
  "paras": 103,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.822,
  "paras_detail": {
@@ -53,10 +53,9 @@
    "sim": 0.54,
    "chrf": 32.0,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Prove the truth he hated so much."
+   "why": [],
+   "back": "Prove the truth he hated so much.",
+   "reviewed": "ok"
   },
   "8": {
    "sim": 0.958,
@@ -307,10 +306,9 @@
    "sim": 0.536,
    "chrf": 29.3,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Is this an adventure?\" I asked him."
+   "why": [],
+   "back": "\"Is this an adventure?\" I asked him.",
+   "reviewed": true
   },
   "44": {
    "sim": 0.879,
