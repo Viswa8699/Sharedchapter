@@ -26,6 +26,7 @@ ap.add_argument("--meta", action="store_true")
 ap.add_argument("--fix", action="store_true", help="re-translate flagged paragraphs with Sarvam-Translate")
 ap.add_argument("--limit", type=int, default=0, help="only the first N paragraphs (test)")
 ap.add_argument("--back", default="ai4bharat/indictrans2-indic-en-1B")
+ap.add_argument("--force-flag", default="", help="test: treat these paragraph numbers as suspect (comma-separated)")
 a = ap.parse_args()
 B = f"books/{a.slug}"
 t0 = time.time()
@@ -67,15 +68,21 @@ def to_english(texts, bs=16):
     for k, t in enumerate(texts):
         ss = sents_of(t) or [t or "."]
         flat += ss; owner += [k] * len(ss)
-    out = []
-    for i in range(0, len(flat), bs):
-        chunk = flat[i:i + bs]
+    # sort by length so each batch has little padding, then put the results back in order
+    order = sorted(range(len(flat)), key=lambda j: len(flat[j]))
+    srt = [flat[j] for j in order]
+    out_s = []
+    for i in range(0, len(srt), bs):
+        chunk = srt[i:i + bs]
         batch = ip.preprocess_batch(chunk, src_lang="tam_Taml", tgt_lang="eng_Latn")
         enc = tok(batch, truncation=True, padding="longest", return_tensors="pt", return_attention_mask=True)
         with torch.no_grad():
-            gen = mdl.generate(**enc, use_cache=True, min_length=0, max_length=256, num_beams=2)
+            gen = mdl.generate(**enc, use_cache=True, min_length=0, max_length=256, num_beams=1)
         raw = tok.batch_decode(gen, skip_special_tokens=True, clean_up_tokenization_spaces=True)
-        out += ip.postprocess_batch(raw, lang="eng_Latn")
+        out_s += ip.postprocess_batch(raw, lang="eng_Latn")
+    out = [None] * len(flat)
+    for j, o in zip(order, out_s):
+        out[j] = o
     res = [[] for _ in texts]
     for k, s in zip(owner, out):
         res[k].append(s)
@@ -154,6 +161,9 @@ for k, e, t, b, (s, c), r in zip(keys, en, ta, backs, sc, ratios):
     if not t:
         res[k]["why"] = ["missing"]
 
+for k in filter(None, a.force_flag.split(",")):
+    if k in res and not res[k]["why"]:
+        res[k]["why"] = ["test"]
 fixed = []
 bad = [k for k in keys if res[k]["why"]]
 print(f"suspect paragraphs: {len(bad)}/{len(keys)}", flush=True)

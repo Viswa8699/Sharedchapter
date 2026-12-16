@@ -7,6 +7,7 @@ on:
       books: { description: "Book slugs, comma-separated, or 'all'", default: "all" }
       fix: { description: "Re-translate suspect paragraphs (true/false)", default: "true" }
       limit: { description: "Test: only the first N paragraphs of each chapter (0 = all)", default: "0" }
+      force: { description: "Test: paragraph numbers to treat as suspect", default: "" }
   workflow_call:
     inputs:
       books: { type: string, required: true }
@@ -74,7 +75,7 @@ jobs:
           if [ "$C" = 0 ]; then python pipeline/verify.py --slug "$S" --meta 2>&1 | tee logs/meta.log
           else
             F=""; [ "${{ inputs.fix }}" = true ] && F="--fix"
-            python pipeline/verify.py --slug "$S" --chapter "$C" --limit "${{ inputs.limit }}" $F 2>&1 | tee logs/ch$C.log
+            python pipeline/verify.py --slug "$S" --chapter "$C" --limit "${{ inputs.limit }}" --force-flag "${{ inputs.force }}" $F 2>&1 | tee logs/ch$C.log
           fi
       - if: always()
         uses: actions/upload-artifact@v4
