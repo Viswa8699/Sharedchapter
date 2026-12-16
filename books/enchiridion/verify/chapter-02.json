@@ -1,25 +1,31 @@
 {
  "chapter": 2,
- "paras": 6,
- "suspect_before": 0,
- "fixed": 0,
+ "paras": 3,
+ "suspect_before": 1,
+ "fixed": 1,
  "suspect_after": 0,
- "median_ratio": 1.19,
- "mean_sim": 0.903,
+ "median_ratio": 1.25,
+ "mean_sim": 0.94,
  "paras_detail": {
   "1": {
-   "sim": 0.907,
-   "chrf": 46.2,
+   "sim": 0.917,
+   "chrf": 50.7,
    "ratio": 1.16,
    "why": [],
-   "back": "These fragments are included in the \"Epictetie fragmenta Maximo X Ion Stobbio, Antonio, et Maximo Collecta\" (ed. Swig). There are some references and corrections to these pieces, and a short thesis written by Schieveser."
+   "back": "These fragments are included in the \"Epicteti fragmenta maximi ex Ion Stobbio, Antonio, et Maximo collecta\" (ed. are titled Sweeq). There are some references and corrections to these pieces, and a short thesis written by Schieveser."
   },
   "2": {
-   "sim": 0.9,
-   "chrf": 57.2,
-   "ratio": 1.22,
+   "sim": 0.964,
+   "chrf": 72.3,
+   "ratio": 1.18,
    "why": [],
-   "back": "Nothing is known about Stobaeus or his time except that Stobaeus preserved some moral passages from the mid-fifth-century neo-Platoan Heracles. Thus, it is concluded that Stobaeus lived after Heracles. The parts attributed to Epictetus are preserved by Stobaeus in his work Żnfołόγιον or Florilegium or Sermons."
+   "back": "Nothing is known of Stobaeus or his time, except that he has preserved some moralistic passages from the New Platonist Hierocles, who lived in the middle of the fifth century AD; it is therefore concluded that Stobaeus lived after Hierocles. Fragments thought to have been written by Epictetus have been preserved by Stobaeus in his work Anfologiumion or Florilegium or Sermons.",
+   "old_ta": "கி.பி ஐந்தாம் நூற்றாண்டின் நடுப்பகுதியில் வாழ்ந்த புதிய பிளேட்டோவாதியான ஹியரோகிள்ஸிடமிருந்து சில அறநெறி சார்ந்த பகுதிகளை ஸ்டோபேயஸ் பாதுகாத்து வைத்திருந்தார் என்பதைத் தவிர, ஸ்டோபேயஸ் பற்றியோ அல்லது அவரது காலத்தைப் பற்றியோ வேறு எதுவும் தெரியவில்லை. எனவே, ஸ்டோபேயஸ் ஹியரோகிள்ஸுக்குப் பிறகு வாழ்ந்தவர் என்று முடிவு செய்யப்படுகிறது. எபிக்டெட்டஸிற்குரியதாகக் கூறப்படும் பகுதிகள், ஸ்டோபேயஸால் அவரது Ἁνφολόγιον அல்லது ஃப்ளோரிலீஜியம் அல்லது செர்மோன்ஸ் என்ற படைப்பில் பாதுகாக்கப்பட்டு உள்ளன.",
+   "old_sim": 0.907,
+   "old_why": [
+    "test"
+   ],
+   "fixed": true
   },
   "3": {
    "sim": 0.94,
@@ -27,27 +33,6 @@
    "ratio": 1.29,
    "why": [],
    "back": "The Greek monk Antonius Monachus also created a florilegium titled Melissa (Bee). His time is not certain, but it is certainly much later than that of Stobaeus."
-  },
-  "4": {
-   "sim": 0.898,
-   "chrf": 50.4,
-   "ratio": 1.52,
-   "why": [],
-   "back": "Maximus, known as the King, is venerated as a saint and saint, said to have been from Constantinople and born around 580 CE."
-  },
-  "5": {
-   "sim": 0.928,
-   "chrf": 72.6,
-   "ratio": 0.98,
-   "why": [],
-   "back": "Some of the fragments in the Schweighüser edition are certainly not from Epictetus. Many of the fragments are obscure; but they have been translated as accurately as I can, and the reader must give them the meaning he can."
-  },
-  "6": {
-   "sim": 0.846,
-   "chrf": 52.3,
-   "ratio": 1.11,
-   "why": [],
-   "back": "Life associated with fortune (depending on luck) is like a winter flood: it is turbulent, muddy, difficult to cross, tyrannical, noisy, and short-lived."
   }
  }
 }
