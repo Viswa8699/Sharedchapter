@@ -45,6 +45,16 @@ jobs:
               if "=" in p:
                   k, v = p.split("=", 1); out[k.strip()] = v.strip()
           yt = out.pop("youtube", "")
+          import glob
+          src = out["repo"].rstrip("/").split("/")[-1]
+          gid = src.split(":", 1)[1] if src.startswith("gutenberg:") else ""
+          for bj in glob.glob("books/*/book.json"):
+              b = json.load(open(bj, encoding="utf-8"))
+              if b.get("repo") in (src, f"gutenberg-{gid}"):   # already on the site: only add the YouTube link
+                  if yt:
+                      b["youtube"] = yt
+                      json.dump(b, open(bj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                  print("EXISTS"); sys.exit(0)
           if yt:   # add-book has no youtube input: finish_book.py picks the link up from this file
               with open("queue/youtube-links.txt", "a", encoding="utf-8") as f:
                   f.write(f"{out['repo']} {yt}\n")
@@ -55,5 +65,6 @@ jobs:
           git commit -m "Daily books: ${LINE:-nothing new} ($Q)" || true
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
           [ -z "$LINE" ] && { echo "queue $Q is empty"; exit 0; }
+          if [ "$ARGS" = EXISTS ]; then echo "already on the site; YouTube link added"; gh workflow run deploy.yml -R "$GITHUB_REPOSITORY"; exit 0; fi
           echo "starting: $LINE"
           eval gh workflow run add-book.yml -R "$GITHUB_REPOSITORY" $ARGS
