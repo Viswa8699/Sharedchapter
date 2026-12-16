@@ -21,6 +21,30 @@ if(recent.length&&(lib||cont))withBooks(function(B){
     a.innerHTML='<span class="cv">'+B[s].c+'</span><b></b><small>தொடர்ந்து படியுங்கள்</small><i style="width:'+Math.round((r.p||0)*100)+'%"></i>';
     a.querySelector('b').textContent=B[s].t+' · அத். '+r.k.split('/')[1];cont.appendChild(a);}
 });
+// share: phone share sheet when there is one, else the WhatsApp link
+document.querySelectorAll('[data-share]').forEach(function(a){a.addEventListener('click',function(ev){
+  if(navigator.share){ev.preventDefault();navigator.share({title:document.title,text:a.dataset.text,url:a.dataset.share}).catch(function(){})}})});
+// search
+var q=document.getElementById('q'),res=document.getElementById('res');
+if(q&&res){
+  var idx=null,norm=function(t){return (t||'').toLowerCase().replace(/[\u200c\u200d]/g,'')};
+  function esc(t){return t.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function show(){var v=norm(q.value).trim();
+    try{history.replaceState(null,'',v?'?q='+encodeURIComponent(q.value):location.pathname)}catch(e){}
+    if(!v){res.innerHTML='';return}
+    var words=v.split(/\s+/);
+    var hits=idx.filter(function(r){var h=norm(r.t+' '+r.s+' '+r.x);return words.every(function(w){return h.indexOf(w)>=0})});
+    hits.sort(function(a,b){return (a.k==='b'?0:1)-(b.k==='b'?0:1)});
+    withBooks(function(B){
+      res.innerHTML=hits.length?hits.slice(0,60).map(function(r){var cv=B[r.c]?B[r.c].c:'';
+        return '<a href="'+BASE+r.u+'"><span class="cv">'+cv+'</span><span><b>'+esc(r.t)+'</b><small><span class="k">'+(r.k==='b'?'நூல்':'அத்தியாயம்')+'</span>'+esc(r.s)+'</small></span></a>'}).join('')
+        :'<p>"'+esc(q.value)+'" — எதுவும் கிடைக்கவில்லை. வேறு சொல்லில் தேடிப் பாருங்கள்.</p>';});
+  }
+  fetch(BASE+'/assets/search.json').then(function(r){return r.json()}).then(function(j){idx=j;
+    var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '))}
+    show();q.addEventListener('input',show)});
+  q.focus();
+}
 // reader
 var text=document.getElementById('text');
 if(text){

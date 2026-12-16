@@ -88,6 +88,8 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 ICONS = {
  "home": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>',
  "books": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+ "search": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+ "wa": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>',
  "yt": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg>',
 }
 
@@ -96,11 +98,29 @@ def shell(main, active="home"):
 <aside class="side"><nav class="box nav">
 <a class="ib{' on' if active=='home' else ''}" href="{BASE}/" aria-label="முகப்பு">{ICONS['home']}</a>
 <a class="ib{' on' if active=='books' else ''}" href="{BASE}/books/" aria-label="எல்லா நூல்களும்">{ICONS['books']}</a>
+<a class="ib{' on' if active=='search' else ''}" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
 <a class="ib" href="https://www.youtube.com/@sharedchapter" aria-label="YouTube ஒலிப்புத்தகங்கள்" rel="noopener">{ICONS['yt']}</a>
 </nav><div class="box lib" id="lib"></div></aside>
 <main class="main">{main}
 <footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{REPO}">GitHub</a></footer>
 </main></div>"""
+
+def share(url, text):
+    """WhatsApp share (opens the app on phones); the script swaps in the phone's own share sheet when it has one."""
+    from urllib.parse import quote
+    return (f'<a class="btn ghost wa" data-share="{e(url)}" data-text="{e(text)}" href="https://wa.me/?text={quote(text + " " + url)}" rel="noopener">'
+            f'{ICONS["wa"]} பகிருங்கள்</a>')
+
+
+def source_name(b):
+    s = b.get("source", "")
+    return "Project Gutenberg" if "gutenberg" in s else "Internet Archive" if "archive.org" in s else "Standard Ebooks"
+
+
+def yt_id(b):
+    m = re.search(r"(?:v=|youtu\.be/)([\w-]{11})", b.get("youtube", ""))
+    return m.group(1) if m else None
+
 
 def book_card(b, k):
     url = f"{BASE}/books/{b['slug']}/"
@@ -116,22 +136,47 @@ def build():
     data = {b["slug"]: {"t": b["title_ta"], "c": cover_svg(b, i), "n": len(b["chapters"])} for i, b in enumerate(books)}
     open(os.path.join(OUT, "assets", "books.json"), "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False))
 
+    # search index: books and chapters
+    idx = []
+    for b in books:
+        idx.append({"k": "b", "t": b["title_ta"], "s": f'{b["author_ta"]} · {b["title_en"]}', "x": f'{b["title_en"]} {b["author_en"]} {b.get("genre","")} {b.get("about","")}', "u": f'/books/{b["slug"]}/', "c": b["slug"]})
+        for c in b["chapters"]:
+            idx.append({"k": "c", "t": c["title"], "s": f'{b["title_ta"]} · அத்தியாயம் {c["n"]}', "x": c["title_en"], "u": f'/books/{b["slug"]}/{c["n"]}/', "c": b["slug"]})
+    open(os.path.join(OUT, "assets", "search.json"), "w", encoding="utf-8").write(json.dumps(idx, ensure_ascii=False))
+    os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
+    sbody = """<div class="top"><span class="brand">Shared Chapter</span></div><h1>தேடல்</h1>
+<div class="sbox">""" + ICONS["search"] + """<input id="q" type="search" placeholder="நூல், ஆசிரியர், அத்தியாயம்… (தமிழ் / English)" autocomplete="off" aria-label="தேடல்"></div>
+<div id="res" class="res"></div><noscript><p class="lead">தேட JavaScript தேவை.</p></noscript>"""
+    open(os.path.join(OUT, "search", "index.html"), "w", encoding="utf-8").write(page("தேடல் – Shared Chapter", "Shared Chapter நூல்களையும் அத்தியாயங்களையும் தேடுங்கள்.", "/search/", shell(sbody, "search")))
+
     # home
+    ogb = next((b for b in books if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.jpg"))), None)
+    home_og = f'<meta property="og:image" content="{SITE_URL}/books/{ogb["slug"]}/cover.jpg">' if ogb else ""
     genres = {}
-    for i, b in enumerate(books): genres.setdefault(b.get("genre", "நூல்கள்"), []).append((i, b))
+    FICTION = {"மர்மம்", "சாகசம்", "திகில்", "அறிவியல் புனைவு", "புனைவு", "காதல்", "கற்பனை", "மர்மமும் சாகசமும்"}
+    for i, b in enumerate(books):
+        g = b.get("genre") or "நூல்கள்"
+        genres.setdefault("கதைகள்" if g in FICTION else g, []).append((i, b))
+    order = ["சுய முன்னேற்றம்", "தத்துவம்", "கதைகள்"]
+    genres = dict(sorted(genres.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else len(order)))
     shelves = "".join(f'<h2>{e(g)}</h2><div class="shelf">' + "".join(book_card(b, i) for i, b in lst) + "</div>" for g, lst in genres.items())
-    feat = books[0] if books else None
+    feat = next((b for b in books if b.get("featured")), books[0] if books else None)
     hero = ""
     if feat and feat["chapters"]:
         tiles = "".join(f'<a class="tile" href="{BASE}/books/{feat["slug"]}/{c["n"]}/"><span class="cv">{cover_svg(feat,0)}</span><b>{e(c["title"])}</b><small>அத். {c["n"]}</small></a>' for c in feat["chapters"][:6])
         hero = f'<h2 class="sub">இப்போது படிக்க: {e(feat["title_ta"])}</h2><div class="tiles">{tiles}</div>'
-    main = f"""<div class="top"><span class="brand">Shared Chapter</span></div>
+    yts = [b for b in books if yt_id(b)]
+    listen = ""
+    if yts:
+        listen = '<h2>YouTube-ல் கேளுங்கள்</h2><div class="shelf vids">' + "".join(
+            f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + "</div>"
+    main = f"""<div class="top"><span class="brand">Shared Chapter</span><a class="ib sm" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a></div>
 <h1 id="hello">வணக்கம்</h1>
 <p class="lead">உலகின் சிறந்த நூல்கள், தமிழில், இலவசமாக. விளம்பரம் இல்லை, பதிவு தேவையில்லை.</p>
-<div id="cont"></div>{hero}{shelves}"""
+<div id="cont"></div>{hero}{shelves}{listen}"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
-        "Shared Chapter – உலக நூல்கள் தமிழில் இலவசமாக படிக்க", "காப்புரிமை முடிந்த உலகப் புகழ்பெற்ற ஆங்கில நூல்களை தமிழில் இலவசமாகப் படியுங்கள். முப்பத்தொன்பது படிகள் மற்றும் பல.",
-        "/", shell(main)))
+        "Shared Chapter – உலக நூல்கள் தமிழில் இலவசமாக படிக்க", "உலகப் புகழ்பெற்ற நூல்களை தமிழில் இலவசமாகப் படியுங்கள்: " + ", ".join(b["title_ta"] for b in books[:6]) + " மற்றும் பல. விளம்பரம் இல்லை, பதிவு தேவையில்லை.",
+        "/", shell(main), home_og))
     urls.append("/")
 
     # all books
@@ -158,14 +203,14 @@ def build():
               "isAccessibleForFree": True, "url": SITE_URL + bpath, "numberOfPages": len(b["chapters"])}
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
-<p class="kicker">{e(b.get('genre',''))} · {b.get('year','')}</p>
+<p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
 <h1>{e(b['title_ta'])}</h1><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
-<p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}</div></div></div>
+<p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
-<p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{"Project Gutenberg" if "gutenberg" in b.get('source','') else "Standard Ebooks"}</a> (பொது உரிமை).</p>"""
+<p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (பொது உரிமை).</p>"""
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
             f"{b['title_ta']} ({b['title_en']}) தமிழில் – {b['author_ta']} | Shared Chapter",
-            f"{b['title_en']} – {b['author_en']} எழுதிய நாவல் தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாக. " + b.get("about", "")[:110],
+            f"{b['title_ta']} ({b['title_en']}) – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110],
             bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' + og))
         urls.append(bpath)
 
@@ -181,12 +226,13 @@ def build():
             body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a>
 <div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}</span></div>
 <div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
-<div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div></header>
+{f'<a class="ytb" href="{e(b["youtube"])}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if b.get("youtube") else ""}<div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div></header>
 <div class="prog"><i id="pbar"></i></div>
 <article class="text" id="text" data-key="{b['slug']}/{c['n']}" data-book="{b['slug']}" data-title="{e(c['title'])}">
 <p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
+<div class="endbox">{f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if b.get("youtube") else ""}{share(SITE_URL + cpath, c['title'] + ' – ' + b['title_ta'] + ' (தமிழில்):')}</div>
 <nav class="pager">{nav}</nav>
-<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i> ({b.get('year','')}), பொது உரிமை.</p>
+<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{f" ({b['year']})" if b.get('year') else ""}, பொது உரிமை.</p>
 </article>"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
                 f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
