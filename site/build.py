@@ -3,8 +3,8 @@ import glob, html, json, os, re, shutil, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
-SITE_URL = os.environ.get("SITE_URL", "https://viswa8699.github.io/Sharedchapter").rstrip("/")
-BASE = os.environ.get("BASE_PATH", "/Sharedchapter").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://sharedchapter.org").rstrip("/")
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 REPO = "https://github.com/Viswa8699/Sharedchapter"
 e = html.escape
 
@@ -246,6 +246,7 @@ def build():
     open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"<url><loc>{SITE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+    open(os.path.join(OUT, "CNAME"), "w").write(SITE_URL.split("//", 1)[1] + "\n")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     print(f"built {len(urls)} pages for {len(books)} book(s) -> {OUT}")
 
