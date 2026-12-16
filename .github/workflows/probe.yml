@@ -3,13 +3,22 @@ name: Look up Gutenberg books
 on:
   workflow_dispatch:
     inputs:
-      queries: { description: "Titles separated by |", required: true }
+      queries: { description: "Titles separated by |", required: false, default: "" }
+      html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - env: { Q: "${{ inputs.queries }}" }
+      - if: inputs.html != ''
+        env: { H: "${{ inputs.html }}" }
+        run: |
+          for n in ${H//,/ }; do
+            curl -sL -A "SharedChapterBot/1.0" -o b$n.html https://www.gutenberg.org/cache/epub/$n/pg$n-images.html
+            echo "=== $n"; grep -n -o -E '<h[1-6][^>]*>.{0,120}|<p[^>]*class="[^"]*(center|chapter|title|head)[^"]*"[^>]*>.{0,100}|<(b|strong)>[A-Z ,.'"'"'-]{4,60}</(b|strong)>' b$n.html | head -60
+          done
+      - if: inputs.queries != ''
+        env: { Q: "${{ inputs.queries }}" }
         run: |
           curl -sL -A "SharedChapterBot/1.0" -o cat.csv https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv
           ls -la cat.csv
