@@ -11,14 +11,17 @@ jobs:
     steps:
       - env: { Q: "${{ inputs.queries }}" }
         run: |
+          curl -sL -A "SharedChapterBot/1.0" -o cat.csv https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv
+          ls -la cat.csv
           python3 - <<'PY'
-          import json, os, urllib.parse, urllib.request
+          import csv, os
+          rows = list(csv.DictReader(open("cat.csv", encoding="utf-8")))
           for q in os.environ["Q"].split("|"):
-              q = q.strip()
-              try:
-                  d = json.load(urllib.request.urlopen("https://gutendex.com/books/?search=" + urllib.parse.quote(q), timeout=60))
-              except Exception as e:
-                  print("ERR", q, e); continue
-              for b in d.get("results", [])[:3]:
-                  print("HIT", q, "=>", b["id"], "|", b["title"][:70], "|", ";".join(a["name"] for a in b["authors"]), "| copyright:", b.get("copyright"), "| en" if "en" in b.get("languages", []) else "")
+              words = [w.lower() for w in q.split()]
+              hits = [r for r in rows if r.get("Type") == "Text" and "en" in r.get("Language", "")
+                      and all(w in (r["Title"] + " " + r["Authors"]).lower() for w in words)]
+              for r in hits[:3]:
+                  print("HIT", q, "=>", r["Text#"], "|", r["Title"][:70].replace("\n", " "), "|", r["Authors"][:50])
+              if not hits:
+                  print("NONE", q)
           PY

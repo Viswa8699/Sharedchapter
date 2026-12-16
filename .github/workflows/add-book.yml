@@ -117,7 +117,10 @@ jobs:
           done
           { echo "# Add book: $S"; echo "translate: ${{ needs.translate.result }}, meta: ${{ needs.meta.result }}";
             grep -hE "meta:|done chapter|wrong-script|Error|rror:" art/out-*/logs/*.log; } > status/last-book.md || true
+          # a brand-new book stays hidden until the checker bot has passed it (verify.yml, gate=true)
+          NEW=0; [ -z "$(git ls-files "books/$S/ta")" ] && NEW=1
           python pipeline/finish_book.py "$S"
+          if [ "$NEW" = 1 ]; then python3 -c "import json,sys; p='books/$S/book.json'; b=json.load(open(p)); b['hidden']=True; json.dump(b,open(p,'w'),ensure_ascii=False,indent=1)"; fi
           python pipeline/assemble.py
           if [ ! -f "books/$S/cover.jpg" ] && [ ! -f "books/$S/cover.svg" ]; then
             (npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium && node pipeline/make_cover.js "$S") || echo "cover failed" >> status/last-book.md
@@ -127,4 +130,5 @@ jobs:
           git add books status
           git commit -m "Publish book: $S" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
-          gh workflow run deploy.yml --repo ${{ github.repository }} || true
+          if [ "$NEW" = 1 ]; then gh workflow run verify.yml --repo ${{ github.repository }} -f books="$S" -f fix=true -f gate=true || true
+          else gh workflow run deploy.yml --repo ${{ github.repository }} || true; fi

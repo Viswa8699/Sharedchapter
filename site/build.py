@@ -25,6 +25,8 @@ def load_books():
     books = []
     for bj in sorted(glob.glob(os.path.join(ROOT, "books", "*", "book.json"))):
         b = json.load(open(bj, encoding="utf-8"))
+        if b.get("hidden"):
+            continue   # new book still waiting for the checker bot (see verify.yml)
         chs = []
         tp = os.path.join(os.path.dirname(bj), "titles.json")
         titles = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else {}

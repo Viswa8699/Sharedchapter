@@ -1,0 +1,59 @@
+name: Daily books (automatic)
+# Three times a day this takes the next book from a queue and starts "Add a book" for it:
+#   two slots from queue/public-domain.txt, one slot from queue/youtube.txt (books we read on YouTube).
+# A new book stays hidden until the checker bot (verify.yml) passes it; status/gate.md says what happened.
+# The YouTube slot also lists new channel videos whose book is not on the site yet: status/youtube-new.md.
+on:
+  schedule:
+    - cron: "37 18 * * *"   # 00:07 IST  public-domain slot
+    - cron: "37 1 * * *"    # 07:07 IST  YouTube slot
+    - cron: "37 9 * * *"    # 15:07 IST  public-domain slot
+  workflow_dispatch:
+    inputs:
+      queue: { description: "public-domain or youtube", default: "public-domain" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: daily-books, cancel-in-progress: false }
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Pick and start the next book
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCHED: ${{ github.event.schedule }}
+          MANUAL: ${{ inputs.queue }}
+        run: |
+          Q=public-domain; [ "$SCHED" = "37 1 * * *" ] && Q=youtube; [ -n "$MANUAL" ] && Q="$MANUAL"
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$Q" = youtube ]; then python3 pipeline/youtube_new.py || true; fi
+          # don't pile up: skip this slot if two books are still being translated
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w add-book.yml --json status -q '[.[]|select(.status!="completed")]|length')
+          if [ "${busy:-0}" -ge 2 ]; then echo "two books still running, skipping this slot"; Q=none; fi
+          LINE=""
+          if [ "$Q" != none ]; then LINE=$(python3 pipeline/queue_pop.py "queue/$Q.txt"); fi
+          ARGS=""
+          if [ -n "$LINE" ]; then ARGS=$(python3 - "$LINE" <<'PY'
+          import json, sys
+          parts = [p.strip() for p in sys.argv[1].split("|")]
+          out = {"repo": parts[0]}
+          for p in parts[1:]:
+              if "=" in p:
+                  k, v = p.split("=", 1); out[k.strip()] = v.strip()
+          yt = out.pop("youtube", "")
+          if yt:   # add-book has no youtube input: finish_book.py picks the link up from this file
+              with open("queue/youtube-links.txt", "a", encoding="utf-8") as f:
+                  f.write(f"{out['repo']} {yt}\n")
+          print(" ".join(f"-f {k}={json.dumps(v)}" for k, v in out.items()))
+          PY
+          ); fi
+          git add queue status 2>/dev/null || true
+          git commit -m "Daily books: ${LINE:-nothing new} ($Q)" || true
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          [ -z "$LINE" ] && { echo "queue $Q is empty"; exit 0; }
+          echo "starting: $LINE"
+          eval gh workflow run add-book.yml -R "$GITHUB_REPOSITORY" $ARGS
