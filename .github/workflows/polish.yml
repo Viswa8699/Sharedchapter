@@ -8,8 +8,6 @@ on:
       chapters: { description: "Chapters, e.g. 1,3 (empty = all finished)", default: "" }
       model: { description: "Model", default: "openai/gpt-4.1-mini" }
       max_requests: { description: "Max requests this run", default: "140" }
-  schedule:
-    - cron: "17 20 * * *"   # daily, 01:47 IST
 permissions:
   contents: write
   actions: write

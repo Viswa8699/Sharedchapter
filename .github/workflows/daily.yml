@@ -4,10 +4,6 @@ name: Daily books (automatic)
 # A new book stays hidden until the checker bot (verify.yml) passes it; status/gate.md says what happened.
 # The YouTube slot also lists new channel videos whose book is not on the site yet: status/youtube-new.md.
 on:
-  schedule:
-    - cron: "37 18 * * *"   # 00:07 IST  public-domain slot
-    - cron: "37 1 * * *"    # 07:07 IST  YouTube slot
-    - cron: "37 9 * * *"    # 15:07 IST  public-domain slot
   workflow_dispatch:
     inputs:
       queue: { description: "public-domain, youtube or tamil", default: "public-domain" }
