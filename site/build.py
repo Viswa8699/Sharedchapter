@@ -1,5 +1,8 @@
 """Build the Shared Chapter static site into _site/ from books/*/book.json and books/*/ta/chapter-NN.md."""
 import glob, html, json, os, re, shutil, datetime
+import hashlib as _hl
+_ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
@@ -80,11 +83,11 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{BASE}/assets/style.css">
+<link rel="stylesheet" href="{BASE}/assets/style.css?v={ASSET_V}">
 {extra_head}
 </head><body class="{body_class}" data-base="{BASE}">
 {body}
-<script src="{BASE}/assets/app.js" defer></script>
+<script src="{BASE}/assets/app.js?v={ASSET_V}" defer></script>
 </body></html>"""
 
 ICONS = {

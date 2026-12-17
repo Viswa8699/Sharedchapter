@@ -23,8 +23,8 @@ h2.sub{font-size:clamp(20px,2vw,26px);color:var(--soft)}
 .cv{position:relative;display:block;overflow:hidden}
 .cv svg,.cv img{object-fit:cover;position:absolute;inset:0;width:100%;height:100%}
 .cv em{position:absolute;left:9%;right:9%;bottom:9%;font:700 clamp(13px,1.2vw,16px)/1.25 'Noto Sans Tamil',sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);overflow-wrap:break-word}
-.tiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(310px,340px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.tiles::-webkit-scrollbar{display:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px 20px;max-height:375px;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y proximity;padding-right:4px;scrollbar-width:thin;scrollbar-color:var(--soft) transparent;-webkit-overflow-scrolling:touch}
+.tiles::-webkit-scrollbar{width:4px}.tiles::-webkit-scrollbar-thumb{background:var(--soft);border-radius:4px}
 .tiles>.tile{scroll-snap-align:start;height:96px}
 .tiles .tile .cv{width:96px;height:96px}
 .tiles .tile b{padding:20px 14px 0;font-size:15px;line-height:1.35;align-self:stretch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -124,7 +124,7 @@ body.reader .btn.ghost{color:var(--pink);border-color:var(--pline)}
  .side{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:9;padding:6px 10px max(6px,env(safe-area-inset-bottom))}
  .lib{display:none}
  .nav{flex-direction:row;justify-content:space-around;padding:4px}
- .tiles{grid-auto-columns:80%;gap:10px}
+ .tiles{grid-template-columns:1fr;gap:10px;max-height:345px}
  .tiles>.tile{height:90px}.tiles .tile .cv{width:90px;height:90px}.tiles .tile small{left:104px}
  .tile{height:70px}.tile .cv{width:70px;height:70px}
  .bookhead{grid-template-columns:1fr;justify-items:start}.bookhead>.cv,.bookhead>:first-child{width:min(200px,60vw)}.bookhead h1{font-size:clamp(28px,8vw,40px);overflow-wrap:break-word}
