@@ -4,12 +4,21 @@ on:
   workflow_dispatch:
     inputs:
       queries: { description: "Titles separated by |", required: false, default: "" }
+      dns: { description: "Domain: print its DNS records and HTTPS status", required: false, default: "" }
       html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - if: inputs.dns != ''
+        env: { D: "${{ inputs.dns }}" }
+        run: |
+          for t in A AAAA CNAME CAA NS TXT; do echo "== $t $D"; dig +short $t "$D"; done
+          echo "== www"; dig +short CNAME "www.$D"; dig +short A "www.$D"
+          echo "== http"; curl -sI -m 20 "http://$D" | head -5
+          echo "== https"; curl -sIv -m 20 "https://$D" 2>&1 | grep -iE "subject:|issuer:|expire|HTTP/|SSL|error" | head -10
+          echo "== certs"; curl -s -m 30 "https://crt.sh/?q=$D&output=json" | python3 -c "import json,sys;[print(c['not_before'],c['issuer_name'][:60],c['name_value']) for c in json.load(sys.stdin)[:10]]" || true
       - if: inputs.html != ''
         env: { H: "${{ inputs.html }}" }
         run: |
