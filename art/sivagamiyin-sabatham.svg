@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1640"/><stop offset=".5" stop-color="#b4557a"/><stop offset=".68" stop-color="#f4b36a"/><stop offset="1" stop-color="#20142a"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e09a6a"/><stop offset="1" stop-color="#140c1e"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#s)"/>
+  <circle cx="560" cy="330" r="58" fill="#ffe2b0" opacity=".9"/>
+  <!-- shore temple: two stepped towers -->
+  <g fill="#1e1024">
+    <path d="M150 430 L170 300 L186 300 L190 270 L214 270 L218 300 L234 300 L254 430z"/>
+    <path d="M190 270 L202 236 L214 270z"/><circle cx="202" cy="230" r="7"/>
+    <path d="M262 430 L276 340 L288 340 L292 318 L310 318 L314 340 L326 340 L340 430z"/>
+    <path d="M292 318 L301 292 L310 318z"/>
+    <path d="M100 430 H400 V448 H100z"/>
+    <path d="M168 330 h70 M164 360 h78 M160 392 h86 M278 366 h46 M274 396 h56" stroke="#3a2036" stroke-width="5"/>
+  </g>
+  <!-- dancer silhouette on the rock -->
+  <g fill="#1e1024">
+    <path d="M520 430 L640 430 L630 446 L528 446z"/>
+    <circle cx="585" cy="318" r="12"/>
+    <path d="M585 330 C580 350 582 368 588 380 L560 426 L572 428 L594 392 L608 426 L620 424 L600 380 C604 366 600 348 594 332z"/>
+    <path d="M588 344 L548 322 L544 328 L586 356z M592 342 L626 312 L632 318 L596 352z"/>
+  </g>
+  <rect y="446" width="800" height="354" fill="url(#w)"/>
+  <g stroke="#ffd2a0" stroke-linecap="round" opacity=".5"><path d="M520 470 h80" stroke-width="5"/><path d="M500 492 h120" stroke-width="4"/><path d="M150 480 h120" stroke-width="3"/><path d="M190 506 h70" stroke-width="3"/></g>
+</svg>
