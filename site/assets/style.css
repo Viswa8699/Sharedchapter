@@ -203,3 +203,4 @@ body.reader .cmform textarea{border-color:var(--pline)}
 .gbtn:hover{box-shadow:0 3px 10px rgba(0,0,0,.35)}.gbtn:active{transform:scale(.98)}.gbtn[disabled]{opacity:.6}
 .gbtn svg{flex:none}
 a.sq[data-pv],a.sq[data-pv] *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.text p.verse{padding-left:1em;border-left:2px solid rgba(127,127,127,.25)}
