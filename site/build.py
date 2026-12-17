@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
 SITE_URL = os.environ.get("SITE_URL", "https://sharedchapter.org").rstrip("/")
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")
+API = os.environ.get("API_URL", "").rstrip("/")  # Shared Chapter API (Cloudflare Worker); empty hides login/reviews/comments
 REPO = "https://github.com/Viswa8699/Sharedchapter"
 e = html.escape
 
@@ -88,7 +89,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{BASE}/assets/style.css?v={ASSET_V}">
 {extra_head}
-</head><body class="{body_class}" data-base="{BASE}">
+</head><body class="{body_class}" data-base="{BASE}" data-api="{API}">
 {body}
 <script src="{BASE}/assets/app.js?v={ASSET_V}" defer></script>
 </body></html>"""
@@ -214,10 +215,11 @@ def build():
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
-<h1>{e(b['title_ta'])}</h1><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
+<h1>{e(b['title_ta'])}</h1><a class="stars" id="rating" href="#reviews" hidden></a><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
 <p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div>
 <div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{BASE}{bpath}{b['slug']}.epub" download>📘 EPUB (Kindle / Play Books)</a></div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
+{'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (பொது உரிமை).</p>"""
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
             f"{b['title_ta']} ({b['title_en']}) தமிழில் – {b['author_ta']} | Shared Chapter",
@@ -249,7 +251,8 @@ def build():
 <div class="endbox">{f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if b.get("youtube") else ""}{share(SITE_URL + cpath, c['title'] + ' – ' + b['title_ta'] + ' (தமிழில்):')}</div>
 <nav class="pager">{nav}</nav>
 <p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{f" ({b['year']})" if b.get('year') else ""}, பொது உரிமை.</p>
-</article>"""
+</article>
+{'' if not API else f'''<section class="cm" id="comments" data-slug="{b['slug']}" data-ch="{c['n']}"><h2>வாசகர் கருத்துகள்</h2><div class="cmform"></div><div class="cmlist"></div></section>'''}"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
                 f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
                 f"{b['title_ta']} ({b['title_en']}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
@@ -259,7 +262,7 @@ def build():
     # my library: filled in by the script from what this browser has read or saved
     os.makedirs(os.path.join(OUT, "library"), exist_ok=True)
     lbody = ('<div class="top"><span class="brand">Shared Chapter</span></div><h1>என் நூலகம்</h1>'
-             '<p class="lead">நீங்கள் படிக்கும் நூல்களும் சேமித்த நூல்களும். இவை இந்தச் சாதனத்தில் மட்டும் இருக்கும்; பதிவு தேவையில்லை.</p><div id="mylib" class="mylib"></div>')
+             '<p class="lead">நீங்கள் படிக்கும் நூல்களும் சேமித்த நூல்களும். Google மூலம் உள்நுழைந்தால் எந்தப் போனிலும் கணினியிலும் இவை உங்களுடன் வரும்.</p><div id="mylib" class="mylib"></div>')
     open(os.path.join(OUT, "library", "index.html"), "w", encoding="utf-8").write(page("என் நூலகம் – Shared Chapter", "நீங்கள் படிக்கும் நூல்கள்.", "/library/", shell(lbody, "lib")))
     # installable app + offline reading + EPUB downloads
     json.dump({"name": "Shared Chapter – தமிழ் நூல்கள்", "short_name": "Shared Chapter", "lang": "ta", "start_url": BASE + "/", "scope": BASE + "/",

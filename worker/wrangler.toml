@@ -1,0 +1,14 @@
+name = "api"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[vars]
+ORIGINS = "https://sharedchapter.org,http://localhost:8765"
+GOOGLE_CLIENT_ID = ""
+ADMINS = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sharedchapter"
+database_id = "00000000-0000-0000-0000-000000000000"

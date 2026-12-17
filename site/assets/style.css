@@ -170,3 +170,26 @@ a.sq{-webkit-touch-callout:none}
 .lb i{position:absolute;left:0;bottom:0;height:3px;background:#4c8dff}
 .empty{color:var(--soft);max-width:560px;line-height:1.7}
 @media(max-width:700px){.ib{width:48px;height:48px}.mylib{grid-template-columns:1fr}.btns.sm .btn{flex:1 1 100%;justify-content:center}}
+/* account, reviews, comments */
+.acct{display:flex;align-items:center;gap:14px;background:var(--card,#141b2b);border-radius:14px;padding:16px;margin-top:18px;flex-wrap:wrap}
+.acct>div{flex:1;min-width:200px;display:flex;flex-direction:column}.acct small{color:var(--soft);margin-top:3px;line-height:1.5}
+.av{width:40px;height:40px;border-radius:50%;flex:none;object-fit:cover;background:#2a3550;display:grid;place-items:center;font-weight:700;color:#fff}
+.acct .av{width:52px;height:52px}
+.lgn{width:100%}.lgn p{margin:0 0 12px;line-height:1.7;color:var(--soft)}.lgn p b{color:inherit}
+.gbtn{min-height:44px}
+.stars{display:inline-block;margin:6px 0 2px;color:inherit;font-size:15px;opacity:.9}.stars span,.st{color:#f5b301;letter-spacing:1px}
+.rv,.cm{margin-top:36px}
+.cm{max-width:min(1100px,92%);margin:10px auto 120px;padding:0 max(18px,5vw);font-family:'Noto Sans Tamil',sans-serif}
+@media(max-width:899px){.cm{max-width:700px}}
+.rvsum{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}.rvsum .big{font-size:40px;line-height:1}.rvsum .st{font-size:22px}.rvsum small{color:var(--soft)}
+.st.sm{font-size:13px}
+.rvform,.cmform{margin:10px 0 20px}
+.lbl{margin:0 0 6px;color:var(--soft)}
+.pick button{font-size:32px;background:none;border:0;color:#7d879b;cursor:pointer;padding:0 3px}.pick button.on{color:#f5b301}
+.rvform textarea,.cmform textarea{display:block;width:100%;margin:10px 0;padding:12px;border-radius:12px;border:1px solid #3a4660;background:rgba(127,127,127,.08);color:inherit;font:15px/1.6 'Noto Sans Tamil',sans-serif;resize:vertical}
+body.reader .cmform textarea{border-color:var(--pline)}
+.cmt{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(127,127,127,.18)}.cmform .cmt{border:0}
+.cmt b{font-size:15px}.cmt small{opacity:.6;font-size:12px}.cmt p{margin:4px 0 0;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.lnk{background:none;border:0;color:#8fb6ff;font-size:13px;padding:4px 0;cursor:pointer}
+.rb{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.7);color:#f5b301;font:700 12px sans-serif;padding:2px 7px;border-radius:999px;z-index:2}
+.sq{position:relative}.sq .rb{top:20px;left:20px}
