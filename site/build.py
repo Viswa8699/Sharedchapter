@@ -1,6 +1,9 @@
 """Build the Shared Chapter static site into _site/ from books/*/book.json and books/*/ta/chapter-NN.md."""
 import glob, html, json, os, re, shutil, datetime
 import hashlib as _hl
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from extras import SW, make_epub
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
@@ -80,7 +83,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="book"><meta property="og:url" content="{canon}"><meta property="og:locale" content="ta_IN">
 <meta name="theme-color" content="#0a0f1c">
-<link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="{BASE}/manifest.json"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{BASE}/assets/style.css?v={ASSET_V}">
@@ -95,6 +98,7 @@ ICONS = {
  "books": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
  "search": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
  "wa": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>',
+ "lib": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
  "yt": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg>',
 }
 
@@ -104,6 +108,7 @@ def shell(main, active="home"):
 <a class="ib{' on' if active=='home' else ''}" href="{BASE}/" aria-label="முகப்பு">{ICONS['home']}</a>
 <a class="ib{' on' if active=='books' else ''}" href="{BASE}/books/" aria-label="எல்லா நூல்களும்">{ICONS['books']}</a>
 <a class="ib{' on' if active=='search' else ''}" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
+<a class="ib{' on' if active=='lib' else ''}" href="{BASE}/library/" aria-label="என் நூலகம்">{ICONS['lib']}</a>
 <a class="ib" href="https://www.youtube.com/@sharedchapter" aria-label="YouTube ஒலிப்புத்தகங்கள்" rel="noopener">{ICONS['yt']}</a>
 </nav><div class="box lib" id="lib"></div></aside>
 <main class="main">{main}
@@ -210,7 +215,8 @@ def build():
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
 <h1>{e(b['title_ta'])}</h1><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
-<p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div></div></div>
+<p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div>
+<div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{BASE}{bpath}{b['slug']}.epub" download>📘 EPUB (Kindle / Play Books)</a></div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 <p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (பொது உரிமை).</p>"""
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
@@ -229,9 +235,14 @@ def build():
             report = f'{REPO}/issues/new?title=' + html.escape(f"பிழை: {b['slug']} அத். {c['n']}") + '&body=' + html.escape("எந்த வரி / என்ன தவறு / சரியான சொல்:\n\n")
             text = "".join(f"<p>{e(p)}</p>" for p in c["paras"])
             body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a>
-<div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}</span></div>
-<div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
-{f'<a class="ytb" href="{e(b["youtube"])}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if b.get("youtube") else ""}<div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div></header>
+<div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>
+{f'<a class="ytb" href="{e(b["youtube"])}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if b.get("youtube") else ""}<button class="rbtn" id="tts" aria-label="வாசித்துக் காட்டு" title="வாசித்துக் காட்டு">🔊</button><button class="rbtn" id="aa" aria-label="வாசிப்பு அமைப்புகள்" aria-expanded="false">Aa</button>
+<div class="panel" id="panel" hidden>
+<p>பின்னணி</p><div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
+<p>எழுத்து அளவு</p><div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="fsv"></span><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div>
+<p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.6">நெருக்கம்</button><button data-l="1.95">இயல்பு</button><button data-l="2.3">விசாலம்</button></div>
+<p>எழுத்து வகை</p><div class="seg" id="ff"><button data-f="serif">அச்சு</button><button data-f="sans">எளிய</button></div>
+</div></header>
 <div class="prog"><i id="pbar"></i></div>
 <article class="text" id="text" data-key="{b['slug']}/{c['n']}" data-book="{b['slug']}" data-title="{e(c['title'])}">
 <p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
@@ -244,6 +255,21 @@ def build():
                 f"{b['title_ta']} ({b['title_en']}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
                 cpath, body, og, body_class="reader paper"))
             urls.append(cpath)
+
+    # my library: filled in by the script from what this browser has read or saved
+    os.makedirs(os.path.join(OUT, "library"), exist_ok=True)
+    lbody = ('<div class="top"><span class="brand">Shared Chapter</span></div><h1>என் நூலகம்</h1>'
+             '<p class="lead">நீங்கள் படிக்கும் நூல்களும் சேமித்த நூல்களும். இவை இந்தச் சாதனத்தில் மட்டும் இருக்கும்; பதிவு தேவையில்லை.</p><div id="mylib" class="mylib"></div>')
+    open(os.path.join(OUT, "library", "index.html"), "w", encoding="utf-8").write(page("என் நூலகம் – Shared Chapter", "நீங்கள் படிக்கும் நூல்கள்.", "/library/", shell(lbody, "lib")))
+    # installable app + offline reading + EPUB downloads
+    json.dump({"name": "Shared Chapter – தமிழ் நூல்கள்", "short_name": "Shared Chapter", "lang": "ta", "start_url": BASE + "/", "scope": BASE + "/",
+               "display": "standalone", "background_color": "#05080f", "theme_color": "#0a0f1c",
+               "icons": [{"src": BASE + "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                         {"src": BASE + "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
+              open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    open(os.path.join(OUT, "sw.js"), "w").write(SW.replace("__V__", ASSET_V))
+    for b in books:
+        make_epub(b, os.path.join(OUT, "books", b["slug"], b["slug"] + ".epub"), ROOT, SITE_URL)
 
     # 404, sitemap, robots
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(page("பக்கம் கிடைக்கவில்லை – Shared Chapter", "", "/404.html", shell('<h1>பக்கம் கிடைக்கவில்லை</h1><p class="lead"><a href="' + BASE + '/">முகப்புக்குச் செல்லுங்கள்</a></p>')))
