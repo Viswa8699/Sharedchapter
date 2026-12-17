@@ -86,11 +86,11 @@ if(text){
   document.querySelectorAll('a.sq[data-pv]').forEach(function(a){
     a.addEventListener('mouseenter',function(){clearTimeout(hideT);clearTimeout(timer);timer=setTimeout(function(){show(a)},1200)});
     a.addEventListener('mouseleave',function(){clearTimeout(timer);hideT=setTimeout(hide,250)});
-    var sx,sy;
-    a.addEventListener('touchstart',function(ev){var t=ev.touches[0];sx=t.clientX;sy=t.clientY;clearTimeout(timer);timer=setTimeout(function(){suppress=true;show(a);if(navigator.vibrate)navigator.vibrate(15)},550)},{passive:true});
+    var sx,sy,lastTouch=0;
+    a.addEventListener('touchstart',function(ev){lastTouch=Date.now();var t=ev.touches[0];sx=t.clientX;sy=t.clientY;clearTimeout(timer);timer=setTimeout(function(){suppress=true;show(a);if(navigator.vibrate)navigator.vibrate(15)},550)},{passive:true});
     a.addEventListener('touchmove',function(ev){var t=ev.touches[0];if(Math.abs(t.clientX-sx)>10||Math.abs(t.clientY-sy)>10)clearTimeout(timer)},{passive:true});
     a.addEventListener('touchend',function(){clearTimeout(timer)});
-    a.addEventListener('contextmenu',function(ev){if(suppress||cur)ev.preventDefault()});
+    a.addEventListener('contextmenu',function(ev){if(suppress||cur||Date.now()-lastTouch<2000){ev.preventDefault();if(!cur){clearTimeout(timer);suppress=true;show(a);if(navigator.vibrate)navigator.vibrate(15)}}});
     a.addEventListener('click',function(ev){if(suppress){ev.preventDefault();suppress=false}});
   });
   document.addEventListener('touchstart',function(ev){if(pop&&cur&&!pop.contains(ev.target)&&!cur.contains(ev.target))hide()},{passive:true});
@@ -201,8 +201,17 @@ if(text){
     fetch(API+'/config').then(function(r){return r.json()}).then(function(c){cid=c.googleClientId;if(!cid)return;
       var sc=document.createElement('script');sc.src='https://accounts.google.com/gsi/client';sc.async=true;sc.onload=function(){
         google.accounts.id.initialize({client_id:cid,callback:onCred,ux_mode:'popup',auto_select:false});gisWait.forEach(function(f){f()});gisWait=[]};document.head.appendChild(sc)}).catch(function(){})}
-  function loginBtn(el,note){if(!el)return;el.innerHTML='<div class="lgn"><p>'+(note||'Google கணக்கு மூலம் உள்நுழையுங்கள்')+'</p><div class="gbtn"></div></div>';
-    gis(function(){google.accounts.id.renderButton(el.querySelector('.gbtn'),{theme:'filled_black',size:'large',shape:'pill',text:'signin_with',locale:'ta'})})}
+  var G='<svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.6c0-1.6-.1-3.1-.4-4.6H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>';
+  var tc=null;
+  function signIn(btn){gis(function(){
+      if(!tc)tc=google.accounts.oauth2.initTokenClient({client_id:cid,scope:'openid profile',prompt:'select_account',callback:function(r){
+        if(!r||!r.access_token){if(btn)btn.disabled=false;return}
+        api('/auth/google',{method:'POST',body:{access_token:r.access_token}}).then(function(j){token=j.token;me=j.user;set('sc-token',token);set('sc-user',me);return sync(true)})
+          .then(function(){location.reload()}).catch(function(e){if(btn)btn.disabled=false;alert('உள்நுழைய முடியவில்லை: '+(e&&e.error||'பிணையப் பிழை'))})},
+        error_callback:function(){if(btn)btn.disabled=false}});
+      tc.requestAccessToken()})}
+  function loginBtn(el,note){if(!el)return;el.innerHTML='<div class="lgn"><p>'+(note||'Google கணக்கு மூலம் உள்நுழையுங்கள்')+'</p><button type="button" class="gbtn">'+G+'<span>Google மூலம் உள்நுழை</span></button></div>';
+    var b=el.querySelector('.gbtn');b.onclick=function(){signIn(b)};gis(function(){})}
   function onCred(r){api('/auth/google',{method:'POST',body:{credential:r.credential}}).then(function(j){token=j.token;me=j.user;set('sc-token',token);set('sc-user',me);
       return sync(true)}).then(function(){location.reload()}).catch(function(e){alert('உள்நுழைய முடியவில்லை: '+(e&&e.error||'பிணையப் பிழை'))})}
   function logoutLocal(){token=null;me=null;try{localStorage.removeItem('sc-token');localStorage.removeItem('sc-user')}catch(e){}}
@@ -239,7 +248,7 @@ if(text){
 
   // ---- sign-in chip on every page's top bar + Google one-tap on the home page ----
   var topb=document.querySelector('.top');
-  if(topb){var chip=document.createElement('a');chip.href=BASE+'/library/';chip.className='chip';
+  if(topb&&(token||!document.getElementById('mylib'))){var chip=document.createElement('a');chip.href=BASE+'/library/';chip.className='chip';
     if(token&&me){chip.innerHTML=av(me,'av sm');chip.setAttribute('aria-label','என் கணக்கு')}else chip.textContent='உள்நுழை';
     topb.appendChild(chip)}
   if(!token&&location.pathname.replace(BASE,'').replace(/index\.html$/,'')==='/'&&Date.now()-get('sc-onetap',0)>3*86400000){

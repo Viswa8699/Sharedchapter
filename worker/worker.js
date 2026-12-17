@@ -38,6 +38,16 @@ export async function verifyGoogle(token, env) {
   return body;
 }
 
+// Google sign-in from our own button: an access token from Google's popup. Check it was issued to this app, then read the profile.
+export async function verifyAccess(tok, env) {
+  const ti = await (await fetch('https://oauth2.googleapis.com/tokeninfo?access_token=' + encodeURIComponent(tok))).json();
+  if (ti.error || !(ti.aud === env.GOOGLE_CLIENT_ID || ti.azp === env.GOOGLE_CLIENT_ID)) throw new Error('wrong app');
+  if (!(+ti.expires_in > 0)) throw new Error('expired');
+  const u = await (await fetch('https://openidconnect.googleapis.com/v1/userinfo', { headers: { authorization: 'Bearer ' + tok } })).json();
+  if (!u.sub || (ti.sub && ti.sub !== u.sub)) throw new Error('no profile');
+  return u;
+}
+
 async function who(req, env) {
   const a = req.headers.get('authorization') || '';
   const t = a.startsWith('Bearer ') ? a.slice(7) : null;
@@ -69,7 +79,7 @@ async function route(req, env, url) {
 
   if (path === '/auth/google' && m === 'POST') {
     let g;
-    try { g = await verifyGoogle(String(body.credential || ''), env); } catch (e) { return json({ error: 'login failed: ' + e.message }, 401); }
+    try { g = body.access_token ? await verifyAccess(String(body.access_token), env) : await verifyGoogle(String(body.credential || ''), env); } catch (e) { return json({ error: 'login failed: ' + e.message }, 401); }
     await env.DB.prepare('INSERT INTO users (id, name, pic, created) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(id) DO UPDATE SET name = ?2, pic = ?3')
       .bind(g.sub, clean(g.name || g.given_name || 'வாசகர்', 60), clean(g.picture, 300), now()).run();
     const token = [...crypto.getRandomValues(new Uint8Array(32))].map(b => b.toString(16).padStart(2, '0')).join('');

@@ -198,3 +198,8 @@ body.reader .cmform textarea{border-color:var(--pline)}
 .chip:has(.av){padding:0;background:none}
 .av.sm{width:36px;height:36px;font-size:15px}
 .prose{max-width:760px;line-height:1.85}.prose h2{font-size:20px;margin:26px 0 8px}
+/* own Google sign-in button */
+.gbtn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 24px 0 16px;border-radius:999px;border:1px solid #dadce0;background:#fff;color:#1f1f1f;font:600 16px 'Noto Sans Tamil',sans-serif;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:box-shadow .2s,transform .1s}
+.gbtn:hover{box-shadow:0 3px 10px rgba(0,0,0,.35)}.gbtn:active{transform:scale(.98)}.gbtn[disabled]{opacity:.6}
+.gbtn svg{flex:none}
+a.sq[data-pv],a.sq[data-pv] *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
