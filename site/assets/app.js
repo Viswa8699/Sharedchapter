@@ -63,3 +63,35 @@ if(text){
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 }
 })();
+
+// book preview: hold the pointer on a book (or long-press on a phone) to see its summary
+(function(){
+  var pop=null,timer=null,hideT=null,cur=null,suppress=false;
+  function make(){pop=document.createElement('div');pop.className='pv';pop.setAttribute('role','dialog');document.body.appendChild(pop);
+    pop.addEventListener('mouseenter',function(){clearTimeout(hideT)});pop.addEventListener('mouseleave',hide);}
+  function show(a){if(!a.dataset.pv)return;if(!pop)make();cur=a;
+    pop.innerHTML='<b></b><span class="pa"></span><p></p><a class="btn pr">படிக்கத் தொடங்குங்கள் →</a><button class="px" aria-label="மூடு">×</button>';
+    pop.querySelector('b').textContent=a.dataset.t;pop.querySelector('.pa').textContent=a.dataset.a+' · '+a.dataset.n+' அத்தியாயங்கள்';
+    pop.querySelector('p').textContent=a.dataset.pv;pop.querySelector('.pr').href=a.href;pop.querySelector('.px').onclick=hide;
+    var r=a.getBoundingClientRect(),w=Math.min(380,innerWidth-24);pop.style.width=w+'px';
+    var mob=innerWidth<700;
+    if(mob){pop.style.left='12px';pop.style.right='12px';pop.style.width='auto';pop.style.top='';pop.style.bottom='calc(84px + env(safe-area-inset-bottom))';pop.classList.add('sheet');}
+    else{pop.classList.remove('sheet');pop.style.bottom='';pop.style.right='';var x=r.right+12;if(x+w>innerWidth-12)x=r.left-w-12;if(x<12)x=12;pop.style.left=x+'px';
+      pop.style.top=Math.max(12,Math.min(r.top,innerHeight-pop.offsetHeight-12))+'px';}
+    requestAnimationFrame(function(){pop.classList.add('on')});
+    if(!mob)requestAnimationFrame(function(){pop.style.top=Math.max(12,Math.min(r.top,innerHeight-pop.offsetHeight-12))+'px'});}
+  function hide(){clearTimeout(timer);if(pop)pop.classList.remove('on');cur=null}
+  document.querySelectorAll('a.sq[data-pv]').forEach(function(a){
+    a.addEventListener('mouseenter',function(){clearTimeout(hideT);clearTimeout(timer);timer=setTimeout(function(){show(a)},1200)});
+    a.addEventListener('mouseleave',function(){clearTimeout(timer);hideT=setTimeout(hide,250)});
+    var sx,sy;
+    a.addEventListener('touchstart',function(ev){var t=ev.touches[0];sx=t.clientX;sy=t.clientY;clearTimeout(timer);timer=setTimeout(function(){suppress=true;show(a);if(navigator.vibrate)navigator.vibrate(15)},550)},{passive:true});
+    a.addEventListener('touchmove',function(ev){var t=ev.touches[0];if(Math.abs(t.clientX-sx)>10||Math.abs(t.clientY-sy)>10)clearTimeout(timer)},{passive:true});
+    a.addEventListener('touchend',function(){clearTimeout(timer)});
+    a.addEventListener('contextmenu',function(ev){if(suppress||cur)ev.preventDefault()});
+    a.addEventListener('click',function(ev){if(suppress){ev.preventDefault();suppress=false}});
+  });
+  document.addEventListener('touchstart',function(ev){if(pop&&cur&&!pop.contains(ev.target)&&!cur.contains(ev.target))hide()},{passive:true});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hide()});
+  addEventListener('scroll',function(){if(cur&&innerWidth>=700)hide()},{passive:true});
+})();

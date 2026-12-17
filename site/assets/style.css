@@ -135,3 +135,13 @@ body.reader .btn.ghost{color:var(--pink);border-color:var(--pline)}
  .prog{top:auto}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* book preview popup */
+.pv{position:fixed;z-index:50;background:#1b2436;color:#e9edf5;border:1px solid #2f3c57;border-radius:16px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(0,0,0,.55);opacity:0;transform:translateY(8px) scale(.98);pointer-events:none;transition:opacity .18s,transform .18s;font-family:'Noto Sans Tamil',sans-serif}
+.pv.on{opacity:1;transform:none;pointer-events:auto}
+.pv b{display:block;font-size:19px;line-height:1.35;padding-right:26px}
+.pv .pa{display:block;font-size:13px;color:var(--soft);margin:4px 0 10px}
+.pv p{margin:0 0 14px;font-size:15px;line-height:1.7;color:#d7deea;display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
+.pv .pr{display:inline-block;background:var(--blue);color:#fff;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600}
+.pv .px{position:absolute;top:8px;right:10px;width:32px;height:32px;border-radius:50%;font-size:22px;line-height:1;color:var(--soft);background:none;border:0;cursor:pointer}
+.pv.sheet p{-webkit-line-clamp:7}
+a.sq{-webkit-touch-callout:none}

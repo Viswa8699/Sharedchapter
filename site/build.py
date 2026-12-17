@@ -129,7 +129,7 @@ def yt_id(b):
 
 def book_card(b, k):
     url = f"{BASE}/books/{b['slug']}/"
-    return f"""<a class="sq" href="{url}"><span class="cv">{cover_svg(b,k)}{"" if cover_file(b) else "<em>" + e(b['title_ta']) + "</em>"}</span>
+    return f"""<a class="sq" href="{url}" data-pv="{e(b.get('about',''))}" data-t="{e(b['title_ta'])}" data-a="{e(b['author_ta'])}" data-n="{len(b['chapters'])}"><span class="cv">{cover_svg(b,k)}{"" if cover_file(b) else "<em>" + e(b['title_ta']) + "</em>"}</span>
 <b>{e(b['title_ta'])}</b><span>{e(b['author_ta'])}</span></a>"""
 
 def build():
