@@ -113,7 +113,7 @@ def shell(main, active="home"):
 <a class="ib" href="https://www.youtube.com/@sharedchapter" aria-label="YouTube ஒலிப்புத்தகங்கள்" rel="noopener">{ICONS['yt']}</a>
 </nav><div class="box lib" id="lib"></div></aside>
 <main class="main">{main}
-<footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{REPO}">GitHub</a></footer>
+<footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{BASE}/privacy/">தனியுரிமை</a> · <a href="{REPO}">GitHub</a></footer>
 </main></div>"""
 
 def share(url, text):
@@ -273,6 +273,24 @@ def build():
     open(os.path.join(OUT, "sw.js"), "w").write(SW.replace("__V__", ASSET_V))
     for b in books:
         make_epub(b, os.path.join(OUT, "books", b["slug"], b["slug"] + ".epub"), ROOT, SITE_URL)
+
+    # privacy policy (needed for Google sign-in)
+    os.makedirs(os.path.join(OUT, "privacy"), exist_ok=True)
+    pbody = """<div class="top"><span class="brand">Shared Chapter</span></div><h1>தனியுரிமைக் கொள்கை</h1>
+<div class="prose">
+<p>Shared Chapter (sharedchapter.org) என்பது பொது உரிமை (Public Domain) நூல்களின் தமிழ் மொழிபெயர்ப்புகளை இலவசமாக வழங்கும் வலைத்தளம். விளம்பரங்கள் இல்லை; உங்கள் தகவலை யாருக்கும் விற்பதில்லை.</p>
+<h2>பதிவு இல்லாமல் படிக்கும்போது</h2>
+<p>நீங்கள் படித்த இடம், நூலகம், எழுத்து அளவு போன்ற அமைப்புகள் உங்கள் சாதனத்தின் உலாவியில் (localStorage) மட்டுமே சேமிக்கப்படும். அவை எங்களுக்கு அனுப்பப்படுவதில்லை.</p>
+<h2>Google மூலம் உள்நுழையும்போது</h2>
+<p>Google எங்களுக்கு உங்கள் பெயர், சுயவிவரப் படம், ஒரு கணக்கு அடையாள எண் ஆகியவற்றை மட்டும் தருகிறது. உங்கள் மின்னஞ்சல் முகவரியை நாங்கள் சேமிப்பதில்லை. நாங்கள் சேமிப்பவை: உங்கள் பெயர் மற்றும் படம் (மதிப்புரை, கருத்துகளுக்கு அருகில் காட்ட), நீங்கள் படித்த இடம், நூலகம், வாசிப்பு அமைப்புகள் (எந்தச் சாதனத்திலும் தொடர), நீங்கள் எழுதும் மதிப்புரைகள், கருத்துகள்.</p>
+<p>இவை Cloudflare சேவையகத்தில் சேமிக்கப்படுகின்றன. மதிப்புரைகளும் கருத்துகளும் உங்கள் பெயருடன் அனைவருக்கும் தெரியும்.</p>
+<h2>நீக்குதல்</h2>
+<p>உங்கள் மதிப்புரை அல்லது கருத்தை அதன் கீழுள்ள "நீக்கு" மூலம் எப்போது வேண்டுமானாலும் நீக்கலாம். உங்கள் கணக்கையும் எல்லாத் தகவல்களையும் முழுமையாக நீக்க, <a href="https://github.com/Viswa8699/Sharedchapter/issues">GitHub</a> வழியாக அல்லது எங்கள் YouTube சேனல் மூலம் கேளுங்கள்.</p>
+<h2>குக்கீகள், கண்காணிப்பு</h2>
+<p>விளம்பர அல்லது கண்காணிப்பு குக்கீகள் இல்லை. Google உள்நுழைவு பொத்தான் Google-இன் சொந்தக் கொள்கையின்படி இயங்குகிறது.</p>
+<p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
+</div>"""
+    open(os.path.join(OUT, "privacy", "index.html"), "w", encoding="utf-8").write(page("தனியுரிமைக் கொள்கை – Shared Chapter", "Shared Chapter தனியுரிமைக் கொள்கை.", "/privacy/", shell(pbody, "lib")))
 
     # 404, sitemap, robots
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(page("பக்கம் கிடைக்கவில்லை – Shared Chapter", "", "/404.html", shell('<h1>பக்கம் கிடைக்கவில்லை</h1><p class="lead"><a href="' + BASE + '/">முகப்புக்குச் செல்லுங்கள்</a></p>')))

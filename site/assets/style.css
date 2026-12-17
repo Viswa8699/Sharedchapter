@@ -197,3 +197,4 @@ body.reader .cmform textarea{border-color:var(--pline)}
 .chip{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 16px;border-radius:999px;background:#fff;color:#000;font:700 14px 'Noto Sans Tamil',sans-serif;white-space:nowrap}
 .chip:has(.av){padding:0;background:none}
 .av.sm{width:36px;height:36px;font-size:15px}
+.prose{max-width:760px;line-height:1.85}.prose h2{font-size:20px;margin:26px 0 8px}
