@@ -1,5 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-17
+- ✅ **ஃபிராங்கண்ஸ்டைன்** (frankenstein) published: 768 paragraphs, 4 still suspect
+
 ## 2026-12-16
 - ✅ **ஒரு மனிதன் நினைப்பது போல** (as-a-man-thinketh) published: 103 paragraphs, 0 still suspect
 
