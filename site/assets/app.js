@@ -237,6 +237,14 @@ if(text){
       setInterval(function(){var n=JSON.stringify(get('sc-progress',{}));if(n!==last){last=n;sync(false).catch(function(){})}},45000);
       document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sync(false,true).catch(function(){})})}}
 
+  // ---- sign-in chip on every page's top bar + Google one-tap on the home page ----
+  var topb=document.querySelector('.top');
+  if(topb){var chip=document.createElement('a');chip.href=BASE+'/library/';chip.className='chip';
+    if(token&&me){chip.innerHTML=av(me,'av sm');chip.setAttribute('aria-label','என் கணக்கு')}else chip.textContent='உள்நுழை';
+    topb.appendChild(chip)}
+  if(!token&&location.pathname.replace(BASE,'').replace(/index\.html$/,'')==='/'&&Date.now()-get('sc-onetap',0)>3*86400000){
+    setTimeout(function(){gis(function(){set('sc-onetap',Date.now());try{google.accounts.id.prompt()}catch(e){}})},2500)}
+
   // ---- library page: account box ----
   var ml=document.getElementById('mylib');
   if(ml){var box=document.createElement('div');box.className='acct';ml.parentNode.insertBefore(box,ml);

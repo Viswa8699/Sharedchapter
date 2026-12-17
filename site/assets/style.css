@@ -193,3 +193,7 @@ body.reader .cmform textarea{border-color:var(--pline)}
 .lnk{background:none;border:0;color:#8fb6ff;font-size:13px;padding:4px 0;cursor:pointer}
 .rb{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.7);color:#f5b301;font:700 12px sans-serif;padding:2px 7px;border-radius:999px;z-index:2}
 .sq{position:relative}.sq .rb{top:20px;left:20px}
+.top{gap:10px}.top .brand{margin-right:auto}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 16px;border-radius:999px;background:#fff;color:#000;font:700 14px 'Noto Sans Tamil',sans-serif;white-space:nowrap}
+.chip:has(.av){padding:0;background:none}
+.av.sm{width:36px;height:36px;font-size:15px}
