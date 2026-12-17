@@ -238,6 +238,8 @@ def build():
             nav = (f'<a class="pn" href="{BASE}{bpath}{prev["n"]}/">‹ {e(prev["title"])}</a>' if prev else f'<a class="pn" href="{BASE}{bpath}">‹ நூல் பக்கம்</a>') + \
                   (f'<a class="pn nx" href="{BASE}{bpath}{nxt["n"]}/">{e(nxt["title"])} ›</a>' if nxt else f'<a class="pn nx" href="{BASE}{bpath}">நூல் முடிந்தது ✓</a>')
             report = f'{REPO}/issues/new?title=' + html.escape(f"பிழை: {b['slug']} அத். {c['n']}") + '&body=' + html.escape("எந்த வரி / என்ன தவறு / சரியான சொல்:\n\n")
+            yr = f" ({b['year']})" if b.get('year') else ""
+            chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
             text = "".join(f"<p>{e(p)}</p>" if "\n" not in p else f'<p class="verse">{e(p).replace(chr(10), "<br>")}</p>' for p in c["paras"])
             body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a>
 <div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>
@@ -253,7 +255,7 @@ def build():
 <p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
 <div class="endbox">{f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if b.get("youtube") else ""}{share(SITE_URL + cpath, c['title'] + ' – ' + b['title_ta'] + ' (தமிழில்):')}</div>
 <nav class="pager">{nav}</nav>
-{f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{f" ({b['year']})" if b.get('year') else ""} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{f" ({b['year']})" if b.get('year') else ""}, பொது உரிமை.</p>"""}
+{chnote}
 </article>
 {'' if not API else f'''<section class="cm" id="comments" data-slug="{b['slug']}" data-ch="{c['n']}"><h2>வாசகர் கருத்துகள்</h2><div class="cmform"></div><div class="cmlist"></div></section>'''}"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(

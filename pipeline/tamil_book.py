@@ -131,6 +131,9 @@ def main():
             paras = paras[1:]
         titles[str(n)] = name
         body = "\n\n".join(paras)
+        segs = page.split("/")
+        if not part and len(segs) >= 3:   # "Book/Part/Chapter": take the part from the page path
+            part = segs[1]
         fm = {"book": a.slug, "chapter": n, "title_en": "", "title_ta": name, "source_page": page, "part": part}
         with open(os.path.join(bdir, "ta", f"chapter-{n:02d}.md"), "w", encoding="utf-8") as f:
             f.write("---\n" + "".join(f"{k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in fm.items()) + f"---\n\n# {name}\n\n{body}\n")
