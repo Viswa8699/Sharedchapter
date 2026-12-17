@@ -1,0 +1,54 @@
+name: Add a Tamil book (Wikisource)
+# Public-domain Tamil books from Tamil Wikisource. No translation: the text is taken as it is, split into
+# chapters and published. mode=list only prints the book's chapter layout (to check before importing).
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "list or import", default: "list" }
+      page: { description: "Wikisource page title, e.g. பார்த்திபன் கனவு", required: true }
+      slug: { description: "Short web name, e.g. parthiban-kanavu (import)", default: "" }
+      title: { description: "Title shown on the site (optional)", default: "" }
+      author: { description: "Author in Tamil, e.g. கல்கி", default: "" }
+      genre: { description: "Genre in Tamil", default: "" }
+      year: { description: "Year first published (optional)", default: "" }
+      part: { description: "Only this part (its label on the book page), optional", default: "" }
+      about: { description: "Short description in Tamil (optional)", default: "" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: "tamil-${{ inputs.slug || inputs.page }}", cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: pip install -q beautifulsoup4
+      - name: List
+        if: inputs.mode == 'list'
+        env: { I_PAGE: "${{ inputs.page }}" }
+        run: python pipeline/tamil_book.py --list "$I_PAGE" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Import
+        if: inputs.mode == 'import'
+        env:
+          I_PAGE: ${{ inputs.page }}
+          I_SLUG: ${{ inputs.slug }}
+          I_TITLE: ${{ inputs.title }}
+          I_AUTHOR: ${{ inputs.author }}
+          I_GENRE: ${{ inputs.genre }}
+          I_YEAR: ${{ inputs.year }}
+          I_PART: ${{ inputs.part }}
+          I_ABOUT: ${{ inputs.about }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python pipeline/tamil_book.py --page "$I_PAGE" --slug "$I_SLUG" --title "$I_TITLE" --author "$I_AUTHOR" --genre "$I_GENRE" --year "$I_YEAR" --only_part "$I_PART" --about "$I_ABOUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ ! -f "books/$I_SLUG/cover.jpg" ]; then
+            (npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium && node pipeline/make_cover.js "$I_SLUG") || echo "cover failed"
+          fi
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add books
+          git commit -m "Tamil book: $I_SLUG (from Tamil Wikisource)" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true

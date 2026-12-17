@@ -47,6 +47,7 @@ def load_books():
         if not b.get("title_ta") or not b["chapters"]:
             continue   # still being prepared
         b.setdefault("author_ta", b.get("author_en", ""))
+        b.setdefault("title_en", ""); b.setdefault("author_en", "")
         books.append(b)
     return books
 
@@ -125,6 +126,7 @@ def share(url, text):
 
 def source_name(b):
     s = b.get("source", "")
+    if b.get("source_name"): return b["source_name"]
     return "Project Gutenberg" if "gutenberg" in s else "Internet Archive" if "archive.org" in s else "Standard Ebooks"
 
 
@@ -215,15 +217,16 @@ def build():
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
-<h1>{e(b['title_ta'])}</h1><a class="stars" id="rating" href="#reviews" hidden></a><p class="by">{e(b['author_ta'])} · <i>{e(b['title_en'])}</i></p>
+<h1>{e(b['title_ta'])}</h1><a class="stars" id="rating" href="#reviews" hidden></a><p class="by">{e(b['author_ta'])}{f" · <i>{e(b['title_en'])}</i>" if b['title_en'] else " · தமிழ் மூல நூல்"}</p>
 <p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div>
 <div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{BASE}{bpath}{b['slug']}.epub" download>📘 EPUB (Kindle / Play Books)</a></div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
-<p class="note">இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (பொது உரிமை).</p>"""
+<p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{" (CC BY-SA)" if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
+        ten = f" ({b['title_en']})" if b["title_en"] else ""
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
-            f"{b['title_ta']} ({b['title_en']}) தமிழில் – {b['author_ta']} | Shared Chapter",
-            f"{b['title_ta']} ({b['title_en']}) – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110],
+            f"{b['title_ta']}{ten} தமிழில் – {b['author_ta']} | Shared Chapter",
+            f"{b['title_ta']} – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110],
             bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' + og))
         urls.append(bpath)
 
@@ -250,7 +253,7 @@ def build():
 <p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
 <div class="endbox">{f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if b.get("youtube") else ""}{share(SITE_URL + cpath, c['title'] + ' – ' + b['title_ta'] + ' (தமிழில்):')}</div>
 <nav class="pager">{nav}</nav>
-<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{f" ({b['year']})" if b.get('year') else ""}, பொது உரிமை.</p>
+{f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{f" ({b['year']})" if b.get('year') else ""} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{f" ({b['year']})" if b.get('year') else ""}, பொது உரிமை.</p>"""}
 </article>
 {'' if not API else f'''<section class="cm" id="comments" data-slug="{b['slug']}" data-ch="{c['n']}"><h2>வாசகர் கருத்துகள்</h2><div class="cmform"></div><div class="cmlist"></div></section>'''}"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(

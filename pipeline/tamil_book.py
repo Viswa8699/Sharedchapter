@@ -1,0 +1,146 @@
+"""Import a public-domain Tamil book from Tamil Wikisource (ta.wikisource.org) — no translation needed.
+
+  python pipeline/tamil_book.py --list "பொன்னியின் செல்வன்"            # show how the book is laid out
+  python pipeline/tamil_book.py --page "பார்த்திபன் கனவு" --slug parthiban-kanavu \
+         --title "பார்த்திபன் கனவு" --author "கல்கி" --genre "வரலாற்றுப் புதினம்" --year 1942
+
+Chapters are the book page's sub-pages, in the order the book page links them. A sub-page that is itself a
+list of chapters (a "part") is opened and its chapters taken in turn. Wikisource asks bots to go slowly and
+to say who they are, so every request waits a second and carries a User-Agent with the site address.
+"""
+import argparse, json, os, re, sys, time, urllib.parse, urllib.request
+from bs4 import BeautifulSoup
+
+API = "https://ta.wikisource.org/w/api.php"
+UA = "SharedChapterBot/1.0 (https://sharedchapter.org; imports public-domain Tamil books for free reading)"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DROP = ["ws-noexport", "wst-header", "header_template", "ws-header", "navbox", "reference", "references", "mw-editsection",
+        "noprint", "licenseContainer", "mw-heading", "ws-pagenum", "pagenum", "mw-references-wrap", "catlinks", "ws-summary"]
+
+
+def api(**p):
+    p.update(format="json", formatversion=2, maxlag=5)
+    url = API + "?" + urllib.parse.urlencode(p)
+    for i in range(8):
+        try:
+            time.sleep(1.0)
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+                j = json.load(r)
+            if j.get("error", {}).get("code") == "maxlag":
+                time.sleep(5 * (i + 1)); continue
+            return j
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503):
+                time.sleep(int(e.headers.get("retry-after") or 10) + 5 * i); continue
+            raise
+    raise SystemExit("Wikisource kept refusing: " + url)
+
+
+def parse(title):
+    j = api(action="parse", page=title, prop="text|displaytitle", redirects=1)
+    if "error" in j:
+        raise SystemExit(f"{title}: {j['error'].get('info')}")
+    return j["parse"]["title"], BeautifulSoup(j["parse"]["text"], "html.parser")
+
+
+def sublinks(title, soup):
+    """Links to this page's own sub-pages, in page order."""
+    out, seen = [], set()
+    for a in soup.select("a[href^='/wiki/']"):
+        t = urllib.parse.unquote(a["href"][6:].split("#")[0]).replace("_", " ")
+        if t.startswith(title + "/") and t not in seen and ":" not in t.split("/")[0]:
+            seen.add(t); out.append((t, a.get_text(" ", strip=True)))
+    return out
+
+
+def paragraphs(soup):
+    for el in soup.select(",".join("." + c for c in DROP) + ",table,style,script,sup.reference,.mw-empty-elt"):
+        el.decompose()
+    paras = []
+    for el in soup.find_all(["p", "div", "dd", "li"]):
+        if el.name == "div" and "poem" not in (el.get("class") or []):
+            continue
+        if el.find_parent(["p"]) or (el.name != "div" and el.find_parent(class_="poem")):
+            continue
+        t = el.get_text("\n" if el.name == "div" else " ", strip=False)
+        t = re.sub(r"[ \t\u00a0]+", " ", t)
+        t = "\n".join(x.strip() for x in t.split("\n") if x.strip())
+        t = re.sub(r"\[\d+\]", "", t).strip()
+        if len(t) > 1 and not re.fullmatch(r"[\W\d_]+", t):
+            paras.append(t)
+    return paras
+
+
+def outline(title, depth=0, seen=None):
+    """[(page, label, part_label)] chapters, opening part pages that are mostly links."""
+    seen = seen or set()
+    t, soup = parse(title)
+    links = sublinks(t, soup)
+    paras = paragraphs(BeautifulSoup(str(soup), "html.parser"))
+    if depth > 0 and (not links or len(" ".join(paras)) > 1500):
+        return None   # a real chapter
+    chs = []
+    for page, label in links:
+        if page in seen: continue
+        seen.add(page)
+        sub = outline(page, depth + 1, seen) if depth < 2 else None
+        if sub:
+            chs += [(p, l, label if depth == 0 else part) for p, l, part in sub]
+        else:
+            chs.append((page, label, ""))
+    return chs
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--list"); ap.add_argument("--page"); ap.add_argument("--slug")
+    ap.add_argument("--title", default=""); ap.add_argument("--author", default=""); ap.add_argument("--genre", default="")
+    ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--only_part", default="")
+    ap.add_argument("--motif", default="moon")
+    a = ap.parse_args()
+    if a.list:
+        chs = outline(a.list)
+        print(f"{a.list}: {len(chs)} chapters")
+        for i, (p, l, part) in enumerate(chs, 1):
+            print(f"{i:4d}  [{part}]  {l}  ->  {p}")
+        return
+    chs = outline(a.page)
+    if a.only_part:
+        chs = [c for c in chs if c[2] == a.only_part]
+    if not chs:
+        raise SystemExit("no chapters found")
+    bdir = os.path.join(ROOT, "books", a.slug); os.makedirs(os.path.join(bdir, "ta"), exist_ok=True)
+    titles, n = {}, 0
+    for page, label, part in chs:
+        _, soup = parse(page)
+        paras = paragraphs(soup)
+        if sum(len(p) for p in paras) < 200:
+            print("skip (too short):", page); continue
+        n += 1
+        name = re.sub(r"^\s*(அத்தியாயம்|அதிகாரம்)\s*[\d௦-௯]+\s*[:.\-–—]?\s*", "", label).strip() or page.split("/")[-1]
+        if paras and paras[0].strip() in (label, page.split("/")[-1], name):
+            paras = paras[1:]
+        titles[str(n)] = name
+        body = "\n\n".join(paras)
+        fm = {"book": a.slug, "chapter": n, "title_en": "", "title_ta": name, "source_page": page, "part": part}
+        with open(os.path.join(bdir, "ta", f"chapter-{n:02d}.md"), "w", encoding="utf-8") as f:
+            f.write("---\n" + "".join(f"{k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in fm.items()) + f"---\n\n# {name}\n\n{body}\n")
+        print(f"{n:3d}  {name}  ({len(paras)} paragraphs)")
+    json.dump(titles, open(os.path.join(bdir, "titles.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    first = " ".join(open(os.path.join(bdir, "ta", "chapter-01.md"), encoding="utf-8").read().split("\n\n")[2:4])[:400]
+    book = {"slug": a.slug, "title_ta": a.title or a.page, "author_ta": a.author, "title_en": "", "author_en": "",
+            "original_ta": True, "about": a.about or first, "genre": a.genre, "year": a.year,
+            "source": "https://ta.wikisource.org/wiki/" + urllib.parse.quote(a.page.replace(" ", "_")),
+            "source_name": "தமிழ் விக்கிமூலம்", "colors": ["#2a1a10", "#e2b05a"], "motif": a.motif, "youtube": ""}
+    bj = os.path.join(bdir, "book.json")
+    if os.path.exists(bj):
+        old = json.load(open(bj, encoding="utf-8")); old.update({k: v for k, v in book.items() if k not in ("about", "youtube", "featured") or not old.get(k)}); book = old
+    json.dump(book, open(bj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        open(out, "a").write(f"slug={a.slug}\nchapters={n}\n")
+    print(f"done: {n} chapters -> books/{a.slug}")
+
+
+if __name__ == "__main__":
+    main()
