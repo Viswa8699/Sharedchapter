@@ -4,11 +4,11 @@ compatibility_date = "2025-06-01"
 workers_dev = true
 
 [vars]
-ORIGINS = "https://sharedchapter.org,http://localhost:8765"
+ORIGINS = "https://sharedchapter.org,https://www.sharedchapter.org"
 GOOGLE_CLIENT_ID = ""
 ADMINS = ""
 
 [[d1_databases]]
 binding = "DB"
 database_name = "sharedchapter"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "2d321492-69c2-4268-9494-7e27d5773b64"
