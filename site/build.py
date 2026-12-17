@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
 SITE_URL = os.environ.get("SITE_URL", "https://sharedchapter.org").rstrip("/")
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")
-API = os.environ.get("API_URL", "").rstrip("/")  # Shared Chapter API (Cloudflare Worker); empty hides login/reviews/comments
+API = os.environ.get("API_URL", "https://api.sharedchapter.workers.dev").rstrip("/")  # Shared Chapter API (Cloudflare Worker); empty hides login/reviews/comments
 REPO = "https://github.com/Viswa8699/Sharedchapter"
 e = html.escape
 
