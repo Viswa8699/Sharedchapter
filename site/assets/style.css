@@ -23,7 +23,14 @@ h2.sub{font-size:clamp(20px,2vw,26px);color:var(--soft)}
 .cv{position:relative;display:block;overflow:hidden}
 .cv svg,.cv img{object-fit:cover;position:absolute;inset:0;width:100%;height:100%}
 .cv em{position:absolute;left:9%;right:9%;bottom:9%;font:700 clamp(13px,1.2vw,16px)/1.25 'Noto Sans Tamil',sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);overflow-wrap:break-word}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px}
+.tiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(310px,340px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tiles::-webkit-scrollbar{display:none}
+.tiles>.tile{scroll-snap-align:start;height:96px}
+.tiles .tile .cv{width:96px;height:96px}
+.tiles .tile b{padding:20px 14px 0;font-size:15px;line-height:1.35;align-self:stretch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tiles .tile small{left:110px;right:auto;top:6px}
+.kick{margin:28px 0 2px;font-size:13px;letter-spacing:.04em;color:var(--soft)}
+h2.feat{margin-top:0}h2.feat a{color:inherit}
 .tile{display:flex;align-items:center;gap:0;height:84px;background:var(--card);border-radius:10px;overflow:hidden;transition:background .2s;position:relative}
 .tile:hover{background:var(--hover)}
 .tile .cv{width:84px;height:84px;flex:none}
@@ -112,13 +119,13 @@ body.night{--pbg:#121417;--pink:#d1d3d8;--pline:rgba(255,255,255,.1);--pbar:#1a1
 .ytb svg{width:26px;height:26px}
 .endbox{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;font-family:'Noto Sans Tamil',sans-serif}
 body.reader .btn.ghost{color:var(--pink);border-color:var(--pline)}
-@media(max-width:980px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){
  .app{grid-template-columns:1fr;padding-bottom:76px}
  .side{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;z-index:9;padding:6px 10px max(6px,env(safe-area-inset-bottom))}
  .lib{display:none}
  .nav{flex-direction:row;justify-content:space-around;padding:4px}
- .tiles{grid-template-columns:1fr;gap:10px}.tiles .tile:nth-child(n+4){display:none}
+ .tiles{grid-auto-columns:80%;gap:10px}
+ .tiles>.tile{height:90px}.tiles .tile .cv{width:90px;height:90px}.tiles .tile small{left:104px}
  .tile{height:70px}.tile .cv{width:70px;height:70px}
  .bookhead{grid-template-columns:1fr;justify-items:start}.bookhead>.cv,.bookhead>:first-child{width:min(200px,60vw)}.bookhead h1{font-size:clamp(28px,8vw,40px);overflow-wrap:break-word}
  .bookhead .about,.bookhead .btns{grid-column:1/-1}

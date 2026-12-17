@@ -165,8 +165,8 @@ def build():
     feat = next((b for b in books if b.get("featured")), books[0] if books else None)
     hero = ""
     if feat and feat["chapters"]:
-        tiles = "".join(f'<a class="tile" href="{BASE}/books/{feat["slug"]}/{c["n"]}/"><span class="cv">{cover_svg(feat,0)}</span><b>{e(c["title"])}</b><small>அத். {c["n"]}</small></a>' for c in feat["chapters"][:6])
-        hero = f'<h2 class="sub">இப்போது படிக்க: {e(feat["title_ta"])}</h2><div class="tiles">{tiles}</div>'
+        tiles = "".join(f'<a class="tile" href="{BASE}/books/{feat["slug"]}/{c["n"]}/"><span class="cv">{cover_svg(feat,0)}</span><b>{e(c["title"])}</b><small>அத். {c["n"]}</small></a>' for c in feat["chapters"])
+        hero = f'<p class="kick">இப்போது படிக்க</p><h2 class="feat"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></h2><div class="tiles">{tiles}</div>'
     yts = [b for b in books if yt_id(b)]
     listen = ""
     if yts:
