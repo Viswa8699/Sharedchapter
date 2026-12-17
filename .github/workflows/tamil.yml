@@ -4,8 +4,8 @@ name: Add a Tamil book (Wikisource)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "list or import", default: "list" }
-      page: { description: "Wikisource page title, e.g. பார்த்திபன் கனவு", required: true }
+      mode: { description: "list, import, or queue (every book in queue/tamil.txt)", default: "list" }
+      page: { description: "Wikisource page title, e.g. பார்த்திபன் கனவு", default: "" }
       slug: { description: "Short web name, e.g. parthiban-kanavu (import)", default: "" }
       title: { description: "Title shown on the site (optional)", default: "" }
       author: { description: "Author in Tamil, e.g. கல்கி", default: "" }
@@ -16,7 +16,7 @@ on:
 permissions:
   contents: write
   actions: write
-concurrency: { group: "tamil-${{ inputs.slug || github.run_id }}", cancel-in-progress: false }
+concurrency: { group: "tamil-${{ inputs.mode == 'queue' && 'queue' || inputs.slug || github.run_id }}", cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -51,4 +51,13 @@ jobs:
           git add books
           git commit -m "Tamil book: $I_SLUG (from Tamil Wikisource)" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true
+      - name: Whole queue
+        if: inputs.mode == 'queue'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium || echo "no cover tool"
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python pipeline/tamil_queue.py | tee -a "$GITHUB_STEP_SUMMARY"
           gh workflow run deploy.yml --repo ${{ github.repository }} || true

@@ -8,8 +8,6 @@ on:
     - cron: "37 18 * * *"   # 00:07 IST  public-domain slot
     - cron: "37 1 * * *"    # 07:07 IST  YouTube slot
     - cron: "37 9 * * *"    # 15:07 IST  public-domain slot
-    - cron: "37 5 * * *"    # 11:07 IST  Tamil slot (queue/tamil.txt, Tamil Wikisource)
-    - cron: "37 13 * * *"   # 19:07 IST  Tamil slot
   workflow_dispatch:
     inputs:
       queue: { description: "public-domain, youtube or tamil", default: "public-domain" }
