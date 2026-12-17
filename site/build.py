@@ -113,7 +113,7 @@ def shell(main, active="home"):
 <a class="ib" href="https://www.youtube.com/@sharedchapter" aria-label="YouTube ஒலிப்புத்தகங்கள்" rel="noopener">{ICONS['yt']}</a>
 </nav><div class="box lib" id="lib"></div></aside>
 <main class="main">{main}
-<footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{BASE}/privacy/">தனியுரிமை</a> · <a href="{REPO}">GitHub</a></footer>
+<footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{BASE}/privacy/">தனியுரிமை</a> · <a href="{BASE}/terms/">விதிமுறைகள்</a> · <a href="{REPO}">GitHub</a></footer>
 </main></div>"""
 
 def share(url, text):
@@ -291,6 +291,22 @@ def build():
 <p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
 </div>"""
     open(os.path.join(OUT, "privacy", "index.html"), "w", encoding="utf-8").write(page("தனியுரிமைக் கொள்கை – Shared Chapter", "Shared Chapter தனியுரிமைக் கொள்கை.", "/privacy/", shell(pbody, "lib")))
+
+    os.makedirs(os.path.join(OUT, "terms"), exist_ok=True)
+    tbody = """<div class="top"><span class="brand">Shared Chapter</span></div><h1>பயன்பாட்டு விதிமுறைகள்</h1>
+<div class="prose">
+<p>Shared Chapter (sharedchapter.org) இலவச வாசிப்புத் தளம். இதைப் பயன்படுத்துவதன் மூலம் கீழ்க்கண்டவற்றை ஏற்கிறீர்கள்.</p>
+<h2>நூல்கள்</h2>
+<p>இங்குள்ள மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain). தமிழ் மொழிபெயர்ப்புகள் AI உதவியுடன் செய்யப்பட்டு படிப்படியாகத் திருத்தப்படுகின்றன; பிழைகள் இருக்கலாம். தனிப்பட்ட வாசிப்புக்கும் பகிர்வுக்கும் இலவசமாகப் பயன்படுத்தலாம்.</p>
+<h2>கணக்கு</h2>
+<p>Google மூலம் உள்நுழைவது விருப்பம் மட்டுமே. உங்கள் கணக்கை நீங்களே பாதுகாக்க வேண்டும். தகவல்களை எப்படிக் கையாள்கிறோம் என்பது <a href="/privacy/">தனியுரிமைக் கொள்கையில்</a> உள்ளது.</p>
+<h2>மதிப்புரைகள், கருத்துகள்</h2>
+<p>மரியாதையாக எழுதுங்கள். திட்டுதல், வெறுப்புப் பேச்சு, விளம்பரம், ஸ்பேம், பிறர் தனிப்பட்ட தகவல், சட்டவிரோத உள்ளடக்கம் கூடாது. இவற்றை முன்னறிவிப்பின்றி நீக்கவும், மீண்டும் மீறும் கணக்குகளைத் தடுக்கவும் எங்களுக்கு உரிமை உண்டு. நீங்கள் எழுதுவதற்கு நீங்களே பொறுப்பு.</p>
+<h2>உத்தரவாதம் இல்லை</h2>
+<p>இந்தச் சேவை "உள்ளபடியே" இலவசமாக வழங்கப்படுகிறது. எப்போதும் இயங்கும் என்றோ பிழையற்றது என்றோ உத்தரவாதம் இல்லை. இந்த விதிமுறைகளை அவ்வப்போது புதுப்பிக்கலாம்.</p>
+<p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
+</div>"""
+    open(os.path.join(OUT, "terms", "index.html"), "w", encoding="utf-8").write(page("பயன்பாட்டு விதிமுறைகள் – Shared Chapter", "Shared Chapter பயன்பாட்டு விதிமுறைகள்.", "/terms/", shell(tbody, "lib")))
 
     # 404, sitemap, robots
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(page("பக்கம் கிடைக்கவில்லை – Shared Chapter", "", "/404.html", shell('<h1>பக்கம் கிடைக்கவில்லை</h1><p class="lead"><a href="' + BASE + '/">முகப்புக்குச் செல்லுங்கள்</a></p>')))
