@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f2e"/><stop offset=".45" stop-color="#a8402a"/><stop offset=".62" stop-color="#f2a23c"/><stop offset="1" stop-color="#3a1a10"/></linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c4"/><stop offset=".5" stop-color="#ffc35a" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9822e"/><stop offset="1" stop-color="#1a0c08"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="400" cy="300" r="170" fill="url(#sun)"/>
+  <circle cx="400" cy="300" r="62" fill="#ffe7a8"/>
+  <!-- temple tower (gopuram) and palms on the far bank -->
+  <g fill="#2a120c">
+    <path d="M560 372 L566 250 L574 250 L576 232 L604 232 L606 250 L614 250 L620 372z"/>
+    <path d="M572 250 h36 M570 280 h40 M568 310 h44 M566 340 h48" stroke="#4a2414" stroke-width="5"/>
+    <rect x="584" y="214" width="12" height="18" rx="6"/>
+    <path d="M0 378 Q120 360 230 372 T470 366 T800 370 V400 H0z"/>
+    <path d="M150 372 q-4-60 6-96 M150 276 q-34-6-52 14 M150 276 q30-14 50 6 M150 276 q-14-26-40-28 M150 276 q18-24 44-20" stroke="#2a120c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M700 370 q6-50-4-84 M696 286 q-30-8-48 10 M696 286 q28-12 46 6 M696 286 q-10-24-34-26 M696 286 q16-22 40-16" stroke="#2a120c" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- river -->
+  <rect y="390" width="800" height="410" fill="url(#water)"/>
+  <g stroke="#ffd08a" stroke-linecap="round" opacity=".55">
+    <path d="M360 410 h80" stroke-width="5"/><path d="M340 428 h120" stroke-width="4"/><path d="M372 448 h56" stroke-width="4"/><path d="M330 470 h140" stroke-width="3" opacity=".7"/>
+  </g>
+  <!-- boat with sail -->
+  <g fill="#160806">
+    <path d="M250 470 Q330 500 430 470 L412 492 Q330 512 268 492z"/>
+    <path d="M336 470 V338" stroke="#160806" stroke-width="6"/>
+    <path d="M340 342 Q392 392 344 462z"/>
+    <path d="M332 350 Q296 400 330 462z" opacity=".85"/>
+  </g>
+  <path d="M256 494 Q330 520 424 494" stroke="#ffcf86" stroke-width="2" fill="none" opacity=".4"/>
+</svg>
