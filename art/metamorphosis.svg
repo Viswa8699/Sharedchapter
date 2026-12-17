@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".3" r=".9"><stop offset="0" stop-color="#4a4636"/><stop offset=".6" stop-color="#1e1c15"/><stop offset="1" stop-color="#0a0907"/></radialGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8dfe6"/><stop offset="1" stop-color="#8a9aa8"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a3a1c"/><stop offset="1" stop-color="#1a0f06"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect x="470" y="80" width="200" height="280" fill="url(#win)"/>
+  <path d="M570 80 v280 M470 220 h200" stroke="#2a2618" stroke-width="10"/>
+  <rect x="460" y="70" width="220" height="300" fill="none" stroke="#2a2618" stroke-width="12"/>
+  <path d="M470 360 L250 560 H720 L670 360Z" fill="#d8dfe6" opacity=".08"/>
+  <g transform="translate(330 380) rotate(-20)">
+    <g stroke="#140c05" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M-40 -30 l-60 -40 M-50 0 l-70 -6 M-40 30 l-60 40 M40 -30 l60 -40 M50 0 l70 -6 M40 30 l60 40"/>
+      <path d="M-12 -92 q-20 -40 -40 -46 M12 -92 q20 -40 40 -46"/>
+    </g>
+    <ellipse cx="0" cy="10" rx="62" ry="96" fill="url(#shell)"/>
+    <path d="M0 -80 V100" stroke="#0e0804" stroke-width="3"/>
+    <ellipse cx="0" cy="-84" rx="30" ry="22" fill="#2a1a0c"/>
+    <path d="M-40 -30 q40 20 80 0 M-50 20 q50 20 100 0" stroke="#7a5430" stroke-width="2" fill="none" opacity=".6"/>
+  </g>
+</svg>

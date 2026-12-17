@@ -1,6 +1,6 @@
 // Make a book cover: the book's public-domain cover painting with the Tamil title on it.
 //   node pipeline/make_cover.js <slug> [<slug> ...]
-// Picture source, in order: books/<slug>/art.svg (our own drawing), books/<slug>/art.jpg,
+// Picture source, in order: books/<slug>/art.svg (our own drawing; art/<slug>.svg is copied there first), books/<slug>/art.jpg,
 // or the Standard Ebooks cover painting (images/cover.jpg in the book's repo, public domain).
 // Writes books/<slug>/cover.jpg (800x800). Optional book.json keys: "cover_pos" (CSS object-position,
 // e.g. "50% 20%") and "cover_title" (title text with \n for line breaks).
@@ -20,6 +20,8 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 async function art(slug, book) {
   const dir = path.join(ROOT, 'books', slug);
+  const pre = path.join(ROOT, 'art', slug + '.svg');   // drawn ahead of time for queued books
+  if (!fs.existsSync(path.join(dir, 'art.svg')) && fs.existsSync(pre)) fs.copyFileSync(pre, path.join(dir, 'art.svg'));
   if (fs.existsSync(path.join(dir, 'art.svg'))) return 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(dir, 'art.svg')).toString('base64');
   if (fs.existsSync(path.join(dir, 'art.jpg'))) return 'data:image/jpeg;base64,' + fs.readFileSync(path.join(dir, 'art.jpg')).toString('base64');
   if (book.repo && !/^(gutenberg|text-)/.test(book.repo))

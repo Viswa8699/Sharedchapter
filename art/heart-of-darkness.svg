@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0f0c"/><stop offset=".5" stop-color="#3a3a22"/><stop offset=".62" stop-color="#9a6a32"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a2e"/><stop offset="1" stop-color="#050604"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="400" cy="380" r="40" fill="#e6a85a" opacity=".55"/>
+  <path d="M0 0 V470 C40 400 60 300 30 220 C80 180 70 100 120 60 C140 30 130 10 150 0Z" fill="#060906"/>
+  <path d="M800 0 V470 C760 400 740 300 770 220 C720 180 730 100 680 60 C660 30 670 10 650 0Z" fill="#060906"/>
+  <g fill="#0a110a"><path d="M0 420 C80 360 160 380 240 400 C300 410 340 404 400 400 C460 404 500 410 560 400 C640 380 720 360 800 420 V470 H0Z"/></g>
+  <rect y="460" width="800" height="340" fill="url(#river)"/>
+  <g transform="translate(400 450)" fill="#050605">
+    <path d="M-80 0 h160 l-14 14 h-132z"/><rect x="-50" y="-26" width="90" height="26"/><rect x="-10" y="-70" width="12" height="46"/>
+  </g>
+  <path d="M-4 0" />
+  <g fill="#9a9a8a" opacity=".35"><ellipse cx="400" cy="370" rx="20" ry="10"/><ellipse cx="410" cy="350" rx="26" ry="12"/></g>
+  <g stroke="#e6a85a" stroke-width="3" opacity=".5"><path d="M370 490h60M350 510h100M380 530h40"/></g>
+</svg>
