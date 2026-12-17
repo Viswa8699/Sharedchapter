@@ -41,7 +41,7 @@ def load_books():
             meta, paras = read_chapter(p)
             if meta.get("test"):
                 continue
-            chs.append({"n": int(meta.get("chapter", 0)), "title": titles.get(str(meta.get("chapter", 0))) or meta.get("title_ta", ""), "title_en": meta.get("title_en", ""),
+            chs.append({"n": int(meta.get("chapter", 0)), "title": titles.get(str(meta.get("chapter", 0))) or meta.get("title_ta", ""), "title_en": meta.get("title_en", "") or meta.get("part", ""),
                         "paras": paras, "words": sum(len(x.split()) for x in paras)})
         b["chapters"] = sorted(chs, key=lambda c: c["n"])
         if not b.get("title_ta") or not b["chapters"]:
@@ -168,9 +168,9 @@ def build():
     genres = {}
     FICTION = {"மர்மம்", "சாகசம்", "திகில்", "அறிவியல் புனைவு", "புனைவு", "காதல்", "கற்பனை", "மர்மமும் சாகசமும்"}
     for i, b in enumerate(books):
-        g = b.get("genre") or "நூல்கள்"
+        g = "தமிழ் மூல நூல்கள்" if b.get("original_ta") else (b.get("genre") or "நூல்கள்")
         genres.setdefault("கதைகள்" if g in FICTION else g, []).append((i, b))
-    order = ["சுய முன்னேற்றம்", "தத்துவம்", "கதைகள்"]
+    order = ["தமிழ் மூல நூல்கள்", "சுய முன்னேற்றம்", "தத்துவம்", "கதைகள்"]
     genres = dict(sorted(genres.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else len(order)))
     shelves = "".join(f'<h2>{e(g)}</h2><div class="shelf">' + "".join(book_card(b, i) for i, b in lst) + "</div>" for g, lst in genres.items())
     feat = next((b for b in books if b.get("featured")), books[0] if books else None)

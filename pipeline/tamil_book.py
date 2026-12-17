@@ -98,6 +98,15 @@ def main():
     ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--only_part", default="")
     ap.add_argument("--motif", default="moon")
     a = ap.parse_args()
+    if a.list and ";" in a.list:   # quick check of several books: chapter count and parts
+        for page in [x.strip() for x in a.list.split(";") if x.strip()]:
+            try:
+                chs = outline(page)
+                parts = list(dict.fromkeys(c[2] for c in chs if c[2]))
+                print(f"OK  {page}: {len(chs)} chapters" + (f"; parts: {' | '.join(parts)}" if parts else ""))
+            except SystemExit as e:
+                print(f"--  {page}: {e}")
+        return
     if a.list:
         chs = outline(a.list)
         print(f"{a.list}: {len(chs)} chapters")

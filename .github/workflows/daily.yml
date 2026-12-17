@@ -8,9 +8,11 @@ on:
     - cron: "37 18 * * *"   # 00:07 IST  public-domain slot
     - cron: "37 1 * * *"    # 07:07 IST  YouTube slot
     - cron: "37 9 * * *"    # 15:07 IST  public-domain slot
+    - cron: "37 5 * * *"    # 11:07 IST  Tamil slot (queue/tamil.txt, Tamil Wikisource)
+    - cron: "37 13 * * *"   # 19:07 IST  Tamil slot
   workflow_dispatch:
     inputs:
-      queue: { description: "public-domain or youtube", default: "public-domain" }
+      queue: { description: "public-domain, youtube or tamil", default: "public-domain" }
 permissions:
   contents: write
   actions: write
@@ -27,13 +29,30 @@ jobs:
           SCHED: ${{ github.event.schedule }}
           MANUAL: ${{ inputs.queue }}
         run: |
-          Q=public-domain; [ "$SCHED" = "37 1 * * *" ] && Q=youtube; [ -n "$MANUAL" ] && Q="$MANUAL"
+          Q=public-domain; [ "$SCHED" = "37 1 * * *" ] && Q=youtube; case "$SCHED" in "37 5 * * *"|"37 13 * * *") Q=tamil;; esac; [ -n "$MANUAL" ] && Q="$MANUAL"
           git config user.name "shared-chapter-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ "$Q" = youtube ]; then python3 pipeline/youtube_new.py || true; fi
           # don't pile up: skip this slot if two books are still being translated
           busy=$(gh run list -R "$GITHUB_REPOSITORY" -w add-book.yml --json status -q '[.[]|select(.status!="completed")]|length')
-          if [ "${busy:-0}" -ge 2 ]; then echo "two books still running, skipping this slot"; Q=none; fi
+          if [ "$Q" != tamil ] && [ "${busy:-0}" -ge 2 ]; then echo "two books still running, skipping this slot"; Q=none; fi
+          if [ "$Q" = tamil ]; then   # Tamil originals: no translation, straight from Tamil Wikisource
+            LINE=$(python3 pipeline/queue_pop.py queue/tamil.txt)
+            git add queue; git commit -m "Daily books: ${LINE:-nothing new} (tamil)" || true
+            for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+            [ -z "$LINE" ] && { echo "queue tamil is empty"; exit 0; }
+            ARGS=$(python3 - "$LINE" <<'PY2'
+          import json, sys
+          parts = [p.strip() for p in sys.argv[1].split("|")]
+          out = {"mode": "import", "page": parts[0]}
+          for p in parts[1:]:
+              if "=" in p:
+                  k, v = p.split("=", 1); out[k.strip()] = v.strip()
+          print(" ".join(f"-f {k}={json.dumps(v, ensure_ascii=False)}" for k, v in out.items()))
+          PY2
+            )
+            echo "starting Tamil: $LINE"; eval gh workflow run tamil.yml -R "$GITHUB_REPOSITORY" $ARGS; exit 0
+          fi
           LINE=""
           if [ "$Q" != none ]; then LINE=$(python3 pipeline/queue_pop.py "queue/$Q.txt"); fi
           ARGS=""
