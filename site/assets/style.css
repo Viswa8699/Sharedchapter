@@ -44,7 +44,8 @@ h2.feat{margin-top:0}h2.feat a{color:inherit}
 .sq .cv{aspect-ratio:1;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.4)}
 .sq b{display:block;font:700 15px/1.35 'Noto Sans Tamil',sans-serif;margin-top:12px}
 .sq>span:last-child{display:block;font-size:13px;color:var(--soft)}
-.bookhead{display:grid;grid-template-columns:minmax(160px,260px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:end;margin-top:10px}
+.bookhead{display:grid;grid-template-columns:minmax(200px,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:10px}
+.bookhead>.cv.big{box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06)}
 .cv.big{aspect-ratio:1;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .kicker{color:var(--soft);font-size:14px;margin:0}
 .by{color:var(--soft);margin:0 0 12px}

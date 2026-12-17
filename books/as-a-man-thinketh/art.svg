@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".32" r=".8">
+      <stop offset="0" stop-color="#6a3a24"/><stop offset=".55" stop-color="#2e1912"/><stop offset="1" stop-color="#110907"/>
+    </radialGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd48a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd48a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2218"/><stop offset="1" stop-color="#1a0e0a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#b9772f"/><stop offset=".6" stop-color="#f0b65a"/><stop offset="1" stop-color="#ffe3a3"/>
+    </linearGradient>
+    <clipPath id="hc"><path id="hp" d="M300 560 C292 520 300 492 296 470 C270 455 246 430 240 400 C232 362 252 334 250 300 C246 236 290 160 380 136 C470 112 560 150 590 228 C606 270 604 300 616 324 C626 344 650 362 646 378 C642 392 624 392 620 404 C628 414 622 424 614 428 C620 440 616 452 604 456 C606 478 596 494 572 496 C548 498 520 494 506 512 C496 528 498 548 500 560 Z"/></clipPath>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <g fill="#ffe7b5" opacity=".7">
+    <circle cx="120" cy="120" r="2"/><circle cx="690" cy="90" r="2.4"/><circle cx="720" cy="230" r="1.6"/><circle cx="80" cy="300" r="1.8"/><circle cx="160" cy="210" r="1.2"/><circle cx="650" cy="170" r="1.2"/><circle cx="740" cy="360" r="1.6"/>
+  </g>
+  <g transform="translate(0,-50)"><circle cx="420" cy="300" r="260" fill="url(#halo)"/>
+  <use href="#hp" fill="url(#head)" stroke="#e2a85a" stroke-opacity=".55" stroke-width="3"/>
+  <g clip-path="url(#hc)">
+    <circle cx="420" cy="300" r="170" fill="url(#halo)" opacity=".8"/>
+    <!-- trunk and branches -->
+    <g stroke="url(#gold)" stroke-linecap="round" fill="none">
+      <path d="M420 560 C418 480 424 420 420 360" stroke-width="16"/>
+      <path d="M420 420 C390 390 360 380 330 350" stroke-width="9"/>
+      <path d="M421 400 C452 372 486 360 512 330" stroke-width="9"/>
+      <path d="M420 370 C406 330 400 300 404 260" stroke-width="7"/>
+      <path d="M420 360 C444 326 452 296 470 268" stroke-width="7"/>
+      <path d="M340 358 C326 330 320 310 322 286" stroke-width="5"/>
+      <path d="M500 340 C520 316 534 300 548 284" stroke-width="5"/>
+    </g>
+    <!-- leaves -->
+    <g fill="#ffd27a">
+      <circle cx="330" cy="340" r="22" opacity=".9"/><circle cx="318" cy="290" r="26" opacity=".85"/><circle cx="360" cy="250" r="30" opacity=".9"/>
+      <circle cx="404" cy="226" r="34"/><circle cx="458" cy="236" r="32" opacity=".95"/><circle cx="508" cy="262" r="28" opacity=".9"/>
+      <circle cx="548" cy="296" r="22" opacity=".85"/><circle cx="516" cy="324" r="20" opacity=".9"/><circle cx="440" cy="286" r="26" opacity=".8"/>
+      <circle cx="378" cy="300" r="24" opacity=".8"/>
+    </g>
+    <g fill="#fff3d0" opacity=".9">
+      <circle cx="404" cy="214" r="6"/><circle cx="460" cy="226" r="5"/><circle cx="356" cy="244" r="5"/><circle cx="508" cy="256" r="4"/><circle cx="320" cy="284" r="4"/>
+    </g>
+  </g>
+  <!-- roots / ground glow under the head -->
+  <ellipse cx="400" cy="566" rx="210" ry="18" fill="#e2a85a" opacity=".25"/>
+</g></svg>
