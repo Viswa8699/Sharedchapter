@@ -1,5 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-18
+- ✅ **பணக்காரர் ஆவதற்கான விஞ்ஞானம்** (science-of-getting-rich) published: 550 paragraphs, 4 still suspect
+
 ## 2026-12-17
 - ✅ **ஃபிராங்கண்ஸ்டைன்** (frankenstein) published: 768 paragraphs, 4 still suspect
 
