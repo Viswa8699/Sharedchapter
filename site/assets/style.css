@@ -244,3 +244,19 @@ body.paged .prog{position:fixed;left:0;right:0;top:0;z-index:19}
 body.paged.ui .rbar{transform:none}
 body.paged .text{top:max(12px,env(safe-area-inset-top));bottom:30px}
 body.paged .pgfoot{height:30px;padding-bottom:env(safe-area-inset-bottom)}
+/* light (white) theme – switched with the sun/moon button, saved as sc-theme */
+.theme .moon{display:none}
+html.light .theme .sun{display:none}html.light .theme .moon{display:block}
+html.light{--app:#e9edf3;--panel:#ffffff;--side:#ffffff;--card:#eef2f8;--hover:#e1e7f1;--ink:#141a26;--soft:#5a6476;--blue:#1f6feb;color-scheme:light}
+html.light .ib.on,html.light .ib:hover{color:#141a26}
+html.light .main{background:linear-gradient(180deg,#f3f6fb 0,var(--panel) 340px)}
+html.light .box{box-shadow:0 1px 3px rgba(20,26,38,.08)}
+html.light .about,html.light .pv p{color:#3a4354}
+html.light .btn{background:#141a26;color:#fff}
+html.light .btn.ghost{background:transparent;color:#141a26;border-color:#c9d1de}
+html.light .sbox{border-color:#d3dae6}html.light .sbox input{color:#141a26}
+html.light .res .k{border-color:#b9cdf3}
+html.light .pv{background:#fff;color:#141a26;border-color:#d3dae6;box-shadow:0 18px 50px rgba(20,26,38,.18)}
+html.light .rvform textarea,html.light .cmform textarea{border-color:#c9d1de}
+html.light .tile,html.light .sq{box-shadow:none}
+html.light .chip,html.light .gbtn{border:1px solid #c9d1de}

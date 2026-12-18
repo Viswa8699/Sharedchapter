@@ -84,7 +84,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="book"><meta property="og:url" content="{canon}"><meta property="og:locale" content="ta_IN">
-<meta name="theme-color" content="#0a0f1c">
+<meta name="theme-color" content="#0a0f1c"><script>try{{if(JSON.parse(localStorage.getItem('sc-theme'))==='light'){{document.documentElement.classList.add('light');document.querySelector('meta[name=theme-color]').content='#eef1f6'}}}}catch(e){{}}</script>
 <link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="{BASE}/manifest.json"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
@@ -112,6 +112,7 @@ def shell(main, active="home"):
 <a class="ib{' on' if active=='search' else ''}" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
 <a class="ib{' on' if active=='lib' else ''}" href="{BASE}/library/" aria-label="என் நூலகம்">{ICONS['lib']}</a>
 <a class="ib" href="https://www.youtube.com/@sharedchapter" aria-label="YouTube ஒலிப்புத்தகங்கள்" rel="noopener">{ICONS['yt']}</a>
+<button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
 </nav><div class="box lib" id="lib"></div></aside>
 <main class="main">{main}
 <footer class="foot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) · <a href="{BASE}/privacy/">தனியுரிமை</a> · <a href="{BASE}/terms/">விதிமுறைகள்</a> · <a href="{REPO}">GitHub</a></footer>

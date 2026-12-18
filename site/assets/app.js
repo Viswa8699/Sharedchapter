@@ -387,3 +387,8 @@ if(text){
   addEventListener('resize',re);new MutationObserver(re).observe(document.documentElement,{attributes:true,attributeFilter:['style','class']});
   new MutationObserver(function(){if(end.nextSibling)text.appendChild(end);re()}).observe(text,{childList:true,subtree:true});
 })();
+// white / black theme
+(function(){var b=document.getElementById('theme');if(!b)return;
+  b.addEventListener('click',function(){var on=document.documentElement.classList.toggle('light');
+    try{localStorage.setItem('sc-theme',JSON.stringify(on?'light':'dark'))}catch(e){}
+    var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#eef1f6':'#0a0f1c'})})();
