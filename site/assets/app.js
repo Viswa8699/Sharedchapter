@@ -21,6 +21,21 @@ if(recent.length&&(lib||cont))withBooks(function(B){
     a.innerHTML='<span class="cv">'+B[s].c+'</span><span class="tx"><b></b><small>▶ தொடர்ந்து படியுங்கள்</small></span><i style="width:'+Math.round((r.p||0)*100)+'%"></i>';
     a.querySelector('b').textContent=B[s].t+' · அத். '+r.k.split('/')[1];cont.appendChild(a);}
 });
+// most read: count one read per book per day on this phone; the home page shows the book read most in the last 14 days
+(function(){var API=document.body.dataset.api;if(!API)return;
+  var t=document.getElementById('text'),day=new Date().toISOString().slice(0,10);
+  if(t&&t.dataset.key){var slug=t.dataset.key.split('/')[0],vk='sc-v-'+slug;
+    try{if(localStorage.getItem(vk)!==day){localStorage.setItem(vk,day);
+      fetch(API+'/view',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug}),keepalive:true}).catch(function(){})}}catch(e){}}
+  var f=document.getElementById('feat');if(!f)return;
+  fetch(API+'/popular').then(function(r){return r.json()}).then(function(list){withBooks(function(B){
+    var top=(list||[]).filter(function(x){return B[x.slug]})[0];if(!top||top.slug===f.dataset.slug)return;var s=top.slug;
+    fetch(BASE+'/books/'+s+'/toc.json').then(function(r){return r.json()}).then(function(toc){
+      var h=f.querySelector('h2 a');h.href=BASE+'/books/'+s+'/';h.textContent=B[s].t;f.dataset.slug=s;
+      f.querySelector('.tiles').innerHTML=toc.map(function(c){var a=document.createElement('a');a.className='tile';a.href=BASE+'/books/'+s+'/'+c[0]+'/';
+        a.innerHTML='<span class="cv">'+B[s].c+'</span><b></b><small>அத். '+c[0]+'</small>';a.querySelector('b').textContent=c[1];return a.outerHTML}).join('');
+    })})}).catch(function(){});
+})();
 // share: phone share sheet when there is one, else the WhatsApp link
 document.querySelectorAll('[data-share]').forEach(function(a){a.addEventListener('click',function(ev){
   if(navigator.share){ev.preventDefault();navigator.share({title:document.title,text:a.dataset.text,url:a.dataset.share}).catch(function(){})}})});

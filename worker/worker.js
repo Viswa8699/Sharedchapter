@@ -107,6 +107,20 @@ async function route(req, env, url) {
     return json({ list: r.results });
   }
 
+  // ---- reading counts: one count per book per device per day (the site sends it), no personal data ----
+  if (path === '/view' && m === 'POST') {
+    const b = body;
+    if (!okSlug(b.slug)) return json({ error: 'slug' }, 400);
+    const day = new Date().toISOString().slice(0, 10);
+    await env.DB.prepare('INSERT INTO views (slug, day, n) VALUES (?, ?, 1) ON CONFLICT(slug, day) DO UPDATE SET n = n + 1').bind(b.slug, day).run();
+    return json({ ok: true });
+  }
+  if (path === '/popular' && m === 'GET') {
+    const since = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+    const r = await env.DB.prepare('SELECT slug, SUM(n) AS n FROM views WHERE day >= ? GROUP BY slug ORDER BY n DESC LIMIT 10').bind(since).all();
+    return json(r.results, 200, { 'cache-control': 'public, max-age=300' });
+  }
+
   // ---- signed-in ----
   const u = await who(req, env);
   if (!u) return json({ error: 'login needed' }, 401);

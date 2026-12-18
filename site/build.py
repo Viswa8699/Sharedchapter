@@ -160,6 +160,9 @@ def build():
     urls = []
     data = {b["slug"]: {"t": b["title_ta"], "c": cover_svg(b, i), "n": len(b["chapters"])} for i, b in enumerate(books)}
     open(os.path.join(OUT, "assets", "books.json"), "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False))
+    for b in books:   # chapter list per book, for the home page's "most read" section filled in on the phone
+        os.makedirs(os.path.join(OUT, "books", b["slug"]), exist_ok=True)
+        open(os.path.join(OUT, "books", b["slug"], "toc.json"), "w", encoding="utf-8").write(json.dumps([[c["n"], c["title"]] for c in b["chapters"]], ensure_ascii=False))
 
     # search index: books and chapters
     idx = []
@@ -189,7 +192,7 @@ def build():
     hero = ""
     if feat and feat["chapters"]:
         tiles = "".join(f'<a class="tile" href="{BASE}/books/{feat["slug"]}/{c["n"]}/"><span class="cv">{cover_svg(feat,0)}</span><b>{e(c["title"])}</b><small>அத். {c["n"]}</small></a>' for c in feat["chapters"])
-        hero = f'<p class="kick">🔥 அதிகம் படிக்கப்படுவது</p><h2 class="feat"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></h2><div class="tiles">{tiles}</div>'
+        hero = f'<section id="feat" data-slug="{feat["slug"]}"><p class="kick">🔥 அதிகம் படிக்கப்படுவது</p><h2 class="feat"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></h2><div class="tiles">{tiles}</div></section>'
     yts = [b for b in books if yt_id(b)]
     listen = ""
     if yts:
@@ -298,6 +301,8 @@ def build():
 <p>Shared Chapter (sharedchapter.org) என்பது பொது உரிமை (Public Domain) நூல்களின் தமிழ் மொழிபெயர்ப்புகளை இலவசமாக வழங்கும் வலைத்தளம். விளம்பரங்கள் இல்லை; உங்கள் தகவலை யாருக்கும் விற்பதில்லை.</p>
 <h2>பதிவு இல்லாமல் படிக்கும்போது</h2>
 <p>நீங்கள் படித்த இடம், நூலகம், எழுத்து அளவு போன்ற அமைப்புகள் உங்கள் சாதனத்தின் உலாவியில் (localStorage) மட்டுமே சேமிக்கப்படும். அவை எங்களுக்கு அனுப்பப்படுவதில்லை.</p>
+<h2>"அதிகம் படிக்கப்படுவது" எண்ணிக்கை</h2>
+<p>ஒரு நூலின் அத்தியாயத்தைத் திறக்கும்போது, அந்த நூலுக்கு நாளுக்கு ஒரு எண்ணிக்கை மட்டும் சேர்க்கிறோம் (நூலின் பெயரும் தேதியும் மட்டும்). யார் படித்தார் என்பதோ, IP முகவரியோ சேமிக்கப்படுவதில்லை.</p>
 <h2>Google மூலம் உள்நுழையும்போது</h2>
 <p>Google எங்களுக்கு உங்கள் பெயர், சுயவிவரப் படம், ஒரு கணக்கு அடையாள எண் ஆகியவற்றை மட்டும் தருகிறது. உங்கள் மின்னஞ்சல் முகவரியை நாங்கள் சேமிப்பதில்லை. நாங்கள் சேமிப்பவை: உங்கள் பெயர் மற்றும் படம் (மதிப்புரை, கருத்துகளுக்கு அருகில் காட்ட), நீங்கள் படித்த இடம், நூலகம், வாசிப்பு அமைப்புகள் (எந்தச் சாதனத்திலும் தொடர), நீங்கள் எழுதும் மதிப்புரைகள், கருத்துகள்.</p>
 <p>இவை Cloudflare சேவையகத்தில் சேமிக்கப்படுகின்றன. மதிப்புரைகளும் கருத்துகளும் உங்கள் பெயருடன் அனைவருக்கும் தெரியும்.</p>
