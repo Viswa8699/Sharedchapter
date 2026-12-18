@@ -1,20 +1,15 @@
-# Add book: science-of-getting-rich
+# Add book: acres-of-diamonds
 translate: success, meta: success
-done chapter 1: 17 paragraphs, complete=True, 4.5 min
-done chapter 10: 43 paragraphs, complete=True, 7.3 min
-done chapter 11: 44 paragraphs, complete=True, 8.2 min
-done chapter 12: 40 paragraphs, complete=True, 4.7 min
-done chapter 13: 29 paragraphs, complete=True, 6.1 min
-done chapter 14: 31 paragraphs, complete=True, 7.3 min
-done chapter 15: 28 paragraphs, complete=True, 5.9 min
-done chapter 16: 34 paragraphs, complete=True, 6.5 min
-done chapter 17: 20 paragraphs, complete=True, 5.8 min
-done chapter 2: 25 paragraphs, complete=True, 6.3 min
-done chapter 3: 19 paragraphs, complete=True, 4.0 min
-done chapter 4: 39 paragraphs, complete=True, 8.1 min
-done chapter 5: 44 paragraphs, complete=True, 6.0 min
-done chapter 6: 32 paragraphs, complete=True, 7.2 min
-done chapter 7: 31 paragraphs, complete=True, 5.8 min
-done chapter 8: 31 paragraphs, complete=True, 4.8 min
-done chapter 9: 43 paragraphs, complete=True, 6.6 min
-meta: {'title_ta': 'பணக்காரர் ஆவதற்கான விஞ்ஞானம்', 'author_ta': 'டபிள்யூ. டி. (வாலஸ் டெலோயிஸ்) வாட்டில்ஸ்', 'about': 'வெற்றி'}
+done chapter 1: 7 paragraphs, complete=True, 1.6 min
+done chapter 10: 28 paragraphs, complete=True, 14.1 min
+done chapter 11: 26 paragraphs, complete=True, 13.1 min
+done chapter 12: 22 paragraphs, complete=True, 10.6 min
+done chapter 2: 98 paragraphs, complete=True, 77.7 min
+done chapter 3: 39 paragraphs, complete=True, 11.4 min
+done chapter 4: 42 paragraphs, complete=True, 15.8 min
+done chapter 5: 17 paragraphs, complete=True, 5.4 min
+done chapter 6: 32 paragraphs, complete=True, 13.4 min
+done chapter 7: 30 paragraphs, complete=True, 14.5 min
+done chapter 8: 30 paragraphs, complete=True, 19.1 min
+done chapter 9: 59 paragraphs, complete=True, 13.9 min
+meta: {'title_ta': 'ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்', 'author_ta': 'ரஸ்ஸல் எச். கான்வெல்', 'about': 'வெற்றி'}
