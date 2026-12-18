@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-18
+- ✅ **ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்** (acres-of-diamonds) published: 430 paragraphs, 1 still suspect
+
+## 2026-12-18
 - ✅ **பணக்காரர் ஆவதற்கான விஞ்ஞானம்** (science-of-getting-rich) published: 550 paragraphs, 4 still suspect
 
 ## 2026-12-17
