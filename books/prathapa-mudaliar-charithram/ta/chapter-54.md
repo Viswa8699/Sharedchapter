@@ -56,7 +56,7 @@ Only a few men deserve the name of Gentlemen.“ and
 
 Letters of Condolence
 
-Madras Christian College, 27th July 1889. ⁠ ⁠
+Madras Christian College, 27th July 1889.  
 
 Dear Gnanapragasam,
 
@@ -66,7 +66,7 @@ his, which I have heard well spoken of. How are you
 employed yourself? Accept of my sincere sympathy with
 you, and
 
-I am ﻿ ﻿ Yours truly, ⁠ ⁠ (Signed) Wm. MILLER
+I am   Yours truly,   (Signed) Wm. MILLER
 
 Madras, July 26th 1889
 
@@ -76,8 +76,8 @@ I have received your letters to which I should have
 replied but that I have been laid aside with illness. I little thought that your letter of to-day would have contained such sad news. Your father's death is a great loss to you. for no one can fill his place. It is a great grief to me. I respected him much both for his goodness and ability. His writings will continue to do much good, and you and all of us who knew him either personally or by his works will continue to cherish his memory. We know that he has gone home to be with God and now what can we do better than follow him as he followed Christ. I pray that God may comfort you and all your bereaved friends. and that you may exert yourself with God's help and prove worthy son of so worthy a man. I wish he could have lived to have seen "Prathaba Mudaliar's in English (the 1st hundred pages of which are now printed.) But God had
 better things in store for him and we can only bow to His will. I should greatly like to have a photograph of him if you have one to spare, and I hope you will call on me if you come to Madras. I will say nomore now, but assuring you of my sincere sympathy and praying that God may comfort and bless you and all your sorrowing relatives.
 
-I remain, my dear friend, ⁠
-Yours sincerely, ﻿
+I remain, my dear friend, 
+Yours sincerely, 
 (Signed) C. Mackenzie Cobban
 
 The Madras Mail, 11th July 1912.
