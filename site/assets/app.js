@@ -347,7 +347,6 @@ if(text){
   var hdr=document.querySelector('.rbar'),foot=document.createElement('div');foot.className='pgfoot';document.body.appendChild(foot);
   var page=0,n=1,step=1;
   function layout(keep){var f=n>1?page/(n-1):0;
-    var top=(hdr?hdr.getBoundingClientRect().bottom:0)+3;text.style.top=top+'px';
     step=text.clientWidth;text.style.columnWidth=(step-40)+'px';
     var tr=text.getBoundingClientRect(),mx=0,el=end.previousElementSibling;   // last page = the furthest column with something in it
     while(el&&!(el.innerText||'').trim())el=el.previousElementSibling;
@@ -355,7 +354,7 @@ if(text){
       [].forEach.call(last.getClientRects(),function(r){if(r.height>2)mx=Math.max(mx,r.left)})}
     n=Math.max(1,Math.floor((mx-tr.left+text.scrollLeft+1)/step)+1);
     if(keep)page=Math.round(f*(n-1));show()}
-  function show(){page=Math.max(0,Math.min(n-1,page));text.scrollLeft=page*step;
+  function show(){page=Math.max(0,Math.min(n-1,page));var pn=document.getElementById('panel');if(!pn||pn.hidden)body.classList.remove('ui');text.scrollLeft=page*step;
     foot.textContent='பக்கம் '+(page+1)+' / '+n;var bar=document.getElementById('pbar');if(bar)bar.style.width=(n>1?page/(n-1)*100:100)+'%';
     dispatchEvent(new Event('scpage'));save()}
   var st;function save(){clearTimeout(st);st=setTimeout(function(){var all=get('sc-progress',{}),p=n>1?page/(n-1):1;
@@ -365,12 +364,16 @@ if(text){
   window.scPaged={p:function(){return n>1?page/(n-1):1},to:function(f){page=Math.round(f*(n-1));show()},
     show:function(el){var p=Math.floor((el.offsetLeft+4)/step);if(p!==page){page=p;show()}}};
   // turning
-  text.addEventListener('click',function(e){if(e.target.closest('a,button,input,textarea,select,.cm'))return;
-    var x=e.clientX/innerWidth;if(x<0.33)prev();else if(x>0.67)next()});
+  // full screen: the bar on top hides while reading; tap the middle of the page to show it (like Kindle)
+  function ui(on){body.classList.toggle('ui',on)}
+  function full(){var d=document.documentElement;if(document.fullscreenEnabled&&!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen({navigationUI:'hide'}).catch(function(){})}
+  text.addEventListener('click',function(e){if(e.target.closest('a,button,input,textarea,select,.cm'))return;full();
+    var x=e.clientX/innerWidth;if(x<0.3)prev();else if(x>0.7)next();else ui(!body.classList.contains('ui'))});
+  document.addEventListener('click',function(e){if(body.classList.contains('ui')&&!e.target.closest('.rbar,#text'))ui(false)});
   var sx=0,sy=0,t0=0;
   text.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;t0=Date.now()},{passive:true});
   text.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
-    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-t0<800){dx<0?next():prev()}},{passive:true});
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-t0<800){full();dx<0?next():prev()}},{passive:true});
   addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;
     if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();e.stopImmediatePropagation();next()}
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();e.stopImmediatePropagation();prev()}},true);

@@ -287,7 +287,7 @@ def build():
     open(os.path.join(OUT, "library", "index.html"), "w", encoding="utf-8").write(page("என் நூலகம் – Shared Chapter", "நீங்கள் படிக்கும் நூல்கள்.", "/library/", shell(lbody, "lib")))
     # installable app + offline reading + EPUB downloads
     json.dump({"name": "Shared Chapter – தமிழ் நூல்கள்", "short_name": "Shared Chapter", "lang": "ta", "start_url": BASE + "/", "scope": BASE + "/",
-               "display": "standalone", "background_color": "#05080f", "theme_color": "#0a0f1c",
+               "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "background_color": "#05080f", "theme_color": "#0a0f1c",
                "icons": [{"src": BASE + "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
                          {"src": BASE + "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
               open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
