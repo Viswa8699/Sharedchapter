@@ -136,6 +136,18 @@ def skel(t):
         if k: out.append(k)
     return " ".join(out)
 
+AUTH_ROM = {"கல்கி": "Kalki", "பாரதிதாசன்": "Bharathidasan", "சுப்பிரமணிய பாரதியார்": "Bharathiyar",
+            "கம்பர்": "Kambar", "இளங்கோவடிகள்": "Ilango Adigal", "திருவள்ளுவர்": "Thiruvalluvar",
+            "மாயூரம் வேதநாயகம் பிள்ளை": "Vedanayagam Pillai"}
+KIND_ROM = {"புதினம்": "Tamil novel", "வரலாற்றுப் புதினம்": "Tamil historical novel", "கவிதை": "Tamil poems",
+            "காப்பியம்": "Tamil epic", "அற நூல்": "Tamil classic"}
+
+def rom(b):
+    """English-letter name, author and kind for a Tamil original (used in titles and search data only)."""
+    if not b.get("original_ta"): return None
+    name = " ".join(w.capitalize() for w in b["slug"].split("-"))
+    return name, AUTH_ROM.get(b.get("author_ta", ""), ""), KIND_ROM.get(b.get("genre", ""), "Tamil book")
+
 def source_name(b):
     s = b.get("source", "")
     if b.get("source_name"): return b["source_name"]
@@ -200,17 +212,19 @@ def build():
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + "</div>"
     main = f"""<div class="top"><span class="brand">Shared Chapter</span><a class="ib sm" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a></div>
 <h1 id="hello">வணக்கம்</h1>
-<p class="lead">உலகின் சிறந்த நூல்கள், தமிழில், இலவசமாக. விளம்பரம் இல்லை, பதிவு தேவையில்லை.</p>
+<p class="lead">இலவச தமிழ் புத்தகங்கள்: கல்கியின் நாவல்கள், திருக்குறள், பாரதியார், பாரதிதாசன் கவிதைகள், காப்பியங்கள், உலகின் சிறந்த நூல்கள் தமிழில். விளம்பரம் இல்லை, பதிவு தேவையில்லை.</p>
 <div id="cont"></div>{hero}{shelves}{listen}"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
-        "Shared Chapter – உலக நூல்கள் தமிழில் இலவசமாக படிக்க", "உலகப் புகழ்பெற்ற நூல்களை தமிழில் இலவசமாகப் படியுங்கள்: " + ", ".join(b["title_ta"] for b in books[:6]) + " மற்றும் பல. விளம்பரம் இல்லை, பதிவு தேவையில்லை.",
-        "/", shell(main), home_og))
+        "Free Tamil Books Online – இலவச தமிழ் புத்தகங்கள் படிக்க | Shared Chapter",
+        "Read free Tamil books online: Ponniyin Selvan, Sivagamiyin Sabatham, Thirukkural, Bharathiyar poems and world classics in Tamil. இலவச தமிழ் நாவல்கள், கவிதைகள் – " + ", ".join(b["title_ta"] for b in books[:5]) + ". EPUB download, no ads, no sign-up.",
+        "/", shell(main), home_og + '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "Shared Chapter", "alternateName": "Free Tamil Books", "url": SITE_URL + "/", "inLanguage": "ta",
+            "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={q}", "query-input": "required name=q"}}, ensure_ascii=False) + "</script>"))
     urls.append("/")
 
     # all books
     allb = '<div class="top"><span class="brand">Shared Chapter</span></div><h1>எல்லா நூல்களும்</h1><div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
     os.makedirs(os.path.join(OUT, "books"), exist_ok=True)
-    open(os.path.join(OUT, "books", "index.html"), "w", encoding="utf-8").write(page("எல்லா நூல்களும் – Shared Chapter", "Shared Chapter தளத்தில் தமிழில் படிக்கக் கிடைக்கும் அனைத்து நூல்களும்.", "/books/", shell(allb, "books")))
+    open(os.path.join(OUT, "books", "index.html"), "w", encoding="utf-8").write(page("All Free Tamil Books – எல்லா தமிழ் நூல்களும் | Shared Chapter", "All free Tamil books on Shared Chapter: Kalki novels, Thirukkural, Silappathikaram, Kambaramayanam, Bharathiyar and world classics in Tamil. தமிழில் படிக்கக் கிடைக்கும் அனைத்து நூல்களும்.", "/books/", shell(allb, "books")))
     urls.append("/books/")
 
     for i, b in enumerate(books):
@@ -229,6 +243,9 @@ def build():
         ld = {"@context": "https://schema.org", "@type": "Book", "name": b["title_ta"], "alternateName": b["title_en"], "inLanguage": "ta",
               "author": {"@type": "Person", "name": b["author_en"]}, "translationOfWork": {"@type": "Book", "name": b["title_en"], "inLanguage": "en"},
               "isAccessibleForFree": True, "url": SITE_URL + bpath, "numberOfPages": len(b["chapters"])}
+        r = rom(b)
+        if r:
+            ld.pop("translationOfWork"); ld["alternateName"] = r[0]; ld["author"] = {"@type": "Person", "name": b["author_ta"], "alternateName": r[1]}; ld["genre"] = r[2]
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
 <p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
@@ -239,9 +256,14 @@ def build():
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{" (CC BY-SA)" if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
         ten = f" ({b['title_en']})" if b["title_en"] else ""
+        if r:
+            btitle = f"{b['title_ta']} ({r[0]}) – {b['author_ta']} | Free {r[2]} online | Shared Chapter"
+            bdesc = f"{r[0]} by {r[1]} – read the full {r[2]} free online. {b['title_ta']} – {b['author_ta']}, முழுவதும் இலவசமாகப் படியுங்கள், EPUB பதிவிறக்கம். " + b.get("about", "")[:80]
+        else:
+            btitle = f"{b['title_ta']}{ten} தமிழில் – {b['author_ta']} | Shared Chapter"
+            bdesc = f"{b['title_ta']} – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110]
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
-            f"{b['title_ta']}{ten} தமிழில் – {b['author_ta']} | Shared Chapter",
-            f"{b['title_ta']} – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110],
+            btitle, bdesc,
             bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' + og))
         urls.append(bpath)
 
