@@ -17,8 +17,8 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   recent.forEach(function(r){var s=r.k.split('/')[0];if(!seen[s]&&B[s]){seen[s]=1;rows.push(r)}});
   if(lib)lib.innerHTML=rows.map(function(r){var s=r.k.split('/')[0];return '<a href="'+BASE+'/books/'+r.k+'/" title="'+B[s].t.replace(/"/g,'')+'"><span class="cv" style="width:100%;height:100%">'+B[s].c+'</span></a>'}).join('');
   if(cont&&rows.length){var r=rows[0],s=r.k.split('/')[0];
-    var a=document.createElement('a');a.className='tile';a.href=BASE+'/books/'+r.k+'/';a.style.maxWidth='520px';a.style.marginTop='18px';
-    a.innerHTML='<span class="cv">'+B[s].c+'</span><b></b><small>தொடர்ந்து படியுங்கள்</small><i style="width:'+Math.round((r.p||0)*100)+'%"></i>';
+    var a=document.createElement('a');a.className='tile ct';a.href=BASE+'/books/'+r.k+'/';a.style.maxWidth='520px';a.style.marginTop='18px';
+    a.innerHTML='<span class="cv">'+B[s].c+'</span><span class="tx"><b></b><small>▶ தொடர்ந்து படியுங்கள்</small></span><i style="width:'+Math.round((r.p||0)*100)+'%"></i>';
     a.querySelector('b').textContent=B[s].t+' · அத். '+r.k.split('/')[1];cont.appendChild(a);}
 });
 // share: phone share sheet when there is one, else the WhatsApp link
