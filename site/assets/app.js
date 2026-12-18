@@ -28,13 +28,20 @@ document.querySelectorAll('[data-share]').forEach(function(a){a.addEventListener
 var q=document.getElementById('q'),res=document.getElementById('res');
 if(q&&res){
   var idx=null,norm=function(t){return (t||'').toLowerCase().replace(/[\u200c\u200d]/g,'')};
+  // Tanglish: "ponniyin selvan", "kalki", "frankenstein" -> consonant outline, same as skel() in build.py
+  function lsk(t){t=(t||'').toLowerCase().replace(/zh/g,'l').replace(/[sc]h/g,'s').replace(/[td]h/g,'t').replace(/[pb]h/g,'p').replace(/[kg]h/g,'k')
+    .replace(/f/g,'p').replace(/b/g,'p').replace(/d/g,'t').replace(/g/g,'k').replace(/[jz]/g,'s').replace(/w/g,'v').replace(/x/g,'ks').replace(/[qc]/g,'k')
+    .replace(/[^a-z ]/g,'').replace(/[aeiouh]/g,'');return t.replace(/(.)\1+/g,'$1')}
   function esc(t){return t.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function show(){var v=norm(q.value).trim();
     try{history.replaceState(null,'',v?'?q='+encodeURIComponent(q.value):location.pathname)}catch(e){}
     if(!v){res.innerHTML='';return}
     var words=v.split(/\s+/);
-    var hits=idx.filter(function(r){var h=norm(r.t+' '+r.s+' '+r.x);return words.every(function(w){return h.indexOf(w)>=0})});
-    hits.sort(function(a,b){return (a.k==='b'?0:1)-(b.k==='b'?0:1)});
+    var sk=words.map(lsk).filter(function(w){return w.length>=2});
+    var hits=idx.filter(function(r){var h=norm(r.t+' '+r.s+' '+r.x);r._e=words.every(function(w){return h.indexOf(w)>=0});
+      if(r._e)return true;if(!sk.length||sk.length<words.length)return false;
+      var hs=((r.r||'')+lsk(r.x+' '+r.u.replace(/[\/-]/g,' '))).replace(/ /g,'');return sk.every(function(w){return hs.indexOf(w)>=0})});
+    hits.sort(function(a,b){return ((a._e?0:2)+(a.k==='b'?0:1))-((b._e?0:2)+(b.k==='b'?0:1))});
     withBooks(function(B){
       res.innerHTML=hits.length?hits.slice(0,60).map(function(r){var cv=B[r.c]?B[r.c].c:'';
         return '<a href="'+BASE+r.u+'"><span class="cv">'+cv+'</span><span><b>'+esc(r.t)+'</b><small><span class="k">'+(r.k==='b'?'நூல்':'அத்தியாயம்')+'</span>'+esc(r.s)+'</small></span></a>'}).join('')
@@ -48,7 +55,7 @@ if(q&&res){
 // reader
 var text=document.getElementById('text');
 if(text){
-  var body=document.body,mode=get('sc-mode','paper'),fs=get('sc-fs',18);
+  var body=document.body,mode=get('sc-mode','paper'),fs=get('sc-fs',innerWidth<640?16:18);
   function setMode(m){body.classList.remove('paper','sepia','night');body.classList.add(m);set('sc-mode',m);
     document.querySelectorAll('#mode button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m)})}
   function setFs(v){fs=Math.min(30,Math.max(14,v));document.documentElement.style.setProperty('--fs',fs+'px');set('sc-fs',fs);var fv=document.getElementById('fsv');if(fv)fv.textContent=fs}
@@ -145,7 +152,7 @@ if(text){
   function pick(id,attr,key,def,apply){var v=get(key,def),bs=document.querySelectorAll('#'+id+' button');
     function go(x){v=x;set(key,x);apply(x);bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset[attr]==x)})}
     bs.forEach(function(b){b.onclick=function(){go(b.dataset[attr])}});go(v)}
-  pick('lh','l','sc-lh','1.95',function(x){root.style.setProperty('--lh',x)});
+  pick('lh','l','sc-lh','1.75',function(x){root.style.setProperty('--lh',x)});
   pick('ff','f','sc-ff','serif',function(x){root.style.setProperty('--ff',x==='sans'?"'Noto Sans Tamil',sans-serif":"'Noto Serif Tamil',serif")});
 
   // minutes left in this chapter

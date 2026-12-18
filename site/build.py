@@ -124,6 +124,18 @@ def share(url, text):
             f'{ICONS["wa"]} பகிருங்கள்</a>')
 
 
+
+TA_CONS = {"க":"k","ங":"n","ச":"s","ஞ":"n","ட":"t","ண":"n","த":"t","ந":"n","ப":"p","ம":"m","ய":"y","ர":"r","ல":"l","வ":"v",
+           "ழ":"l","ள":"l","ற":"r","ன":"n","ஜ":"s","ஷ":"s","ஸ":"s","ஃ":"p"}
+def skel(t):
+    """Consonant outline of Tamil text, matching how the search page outlines English letters (Tanglish search)."""
+    out = []
+    for w in (t or "").split():
+        k = "".join(TA_CONS.get(ch, "") for ch in w)
+        k = "".join(c for i, c in enumerate(k) if i == 0 or c != k[i - 1])
+        if k: out.append(k)
+    return " ".join(out)
+
 def source_name(b):
     s = b.get("source", "")
     if b.get("source_name"): return b["source_name"]
@@ -152,9 +164,9 @@ def build():
     # search index: books and chapters
     idx = []
     for b in books:
-        idx.append({"k": "b", "t": b["title_ta"], "s": f'{b["author_ta"]} · {b["title_en"]}', "x": f'{b["title_en"]} {b["author_en"]} {b.get("genre","")} {b.get("about","")}', "u": f'/books/{b["slug"]}/', "c": b["slug"]})
+        idx.append({"k": "b", "t": b["title_ta"], "s": f'{b["author_ta"]} · {b["title_en"]}', "x": f'{b["title_en"]} {b["author_en"]} {b.get("genre","")} {b.get("about","")}', "r": skel(b["title_ta"] + " " + b["author_ta"]), "u": f'/books/{b["slug"]}/', "c": b["slug"]})
         for c in b["chapters"]:
-            idx.append({"k": "c", "t": c["title"], "s": f'{b["title_ta"]} · அத்தியாயம் {c["n"]}', "x": c["title_en"], "u": f'/books/{b["slug"]}/{c["n"]}/', "c": b["slug"]})
+            idx.append({"k": "c", "r": skel(c["title"]), "t": c["title"], "s": f'{b["title_ta"]} · அத்தியாயம் {c["n"]}', "x": c["title_en"], "u": f'/books/{b["slug"]}/{c["n"]}/', "c": b["slug"]})
     open(os.path.join(OUT, "assets", "search.json"), "w", encoding="utf-8").write(json.dumps(idx, ensure_ascii=False))
     os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
     sbody = """<div class="top"><span class="brand">Shared Chapter</span></div><h1>தேடல்</h1>
@@ -247,7 +259,7 @@ def build():
 <div class="panel" id="panel" hidden>
 <p>பின்னணி</p><div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
 <p>எழுத்து அளவு</p><div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="fsv"></span><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div>
-<p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.6">நெருக்கம்</button><button data-l="1.95">இயல்பு</button><button data-l="2.3">விசாலம்</button></div>
+<p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.5">நெருக்கம்</button><button data-l="1.75">இயல்பு</button><button data-l="2.1">விசாலம்</button></div>
 <p>எழுத்து வகை</p><div class="seg" id="ff"><button data-f="serif">அச்சு</button><button data-f="sans">எளிய</button></div>
 </div></header>
 <div class="prog"><i id="pbar"></i></div>

@@ -204,3 +204,15 @@ body.reader .cmform textarea{border-color:var(--pline)}
 .gbtn svg{flex:none}
 a.sq[data-pv],a.sq[data-pv] *{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .text p.verse{padding-left:1em;border-left:2px solid rgba(127,127,127,.25)}
+
+/* long Tamil words: stay inside cards and the book page */
+.sq,.bookhead>*{min-width:0}.sq b,.sq small,.sq span,h1,.by{overflow-wrap:anywhere}
+.bookhead h1{font-size:clamp(26px,7vw,48px)}
+/* reader: set like a printed book page */
+.text{line-height:var(--lh,1.75)}
+.text p{margin:0;text-indent:1.6em;text-align:justify;text-justify:inter-word;hyphens:none}
+.text h1+p,.text p.verse,.text p.verse+p,.text .note{text-indent:0}
+.text h1{text-align:center;margin:8px 0 6px}.text .ch{text-align:center}
+.text h1::after{content:"❦";display:block;font-size:20px;opacity:.45;margin:14px 0 26px;font-weight:400}
+.text p.verse{text-align:left;margin:.9em 0;border-left:0;padding-left:1.2em}
+@media(max-width:640px){.text{padding-left:20px;padding-right:20px}}
