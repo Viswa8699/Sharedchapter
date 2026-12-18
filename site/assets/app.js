@@ -74,15 +74,16 @@ if(text){
   function setMode(m){body.classList.remove('paper','sepia','night');body.classList.add(m);set('sc-mode',m);
     document.querySelectorAll('#mode button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m)})}
   function setFs(v){fs=Math.min(30,Math.max(14,v));document.documentElement.style.setProperty('--fs',fs+'px');set('sc-fs',fs);var fv=document.getElementById('fsv');if(fv)fv.textContent=fs}
+  if(get('sc-flow','page')==='page')body.classList.add('paged');
   setMode(mode);setFs(fs);
   document.querySelectorAll('#mode button').forEach(function(b){b.onclick=function(){setMode(b.dataset.m)}});
   document.querySelectorAll('[data-z]').forEach(function(b){b.onclick=function(){setFs(fs+2*(+b.dataset.z))}});
   var key=text.dataset.key,bar=document.getElementById('pbar'),saved=prog[key];
   function maxY(){return Math.min(document.documentElement.scrollHeight,text.offsetTop+text.offsetHeight)-innerHeight}
   window.scMaxY=maxY;
-  if(saved&&saved.y&&saved.p<0.98)window.scrollTo(0,saved.y*maxY());
+  if(saved&&saved.y&&saved.p<0.98&&!body.classList.contains('paged'))window.scrollTo(0,saved.y*maxY());
   var tmr;
-  function onScroll(){var max=maxY(),p=max>0?Math.min(1,scrollY/max):1;bar.style.width=(p*100)+'%';
+  function onScroll(){if(body.classList.contains('paged'))return;var max=maxY(),p=max>0?Math.min(1,scrollY/max):1;bar.style.width=(p*100)+'%';
     clearTimeout(tmr);tmr=setTimeout(function(){var all=get('sc-progress',{});if(p<0.01&&!all[key])return;all[key]={p:p,y:p,t:Date.now()};set('sc-progress',all)},400)}
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 }
@@ -172,9 +173,9 @@ if(text){
 
   // minutes left in this chapter
   var words=(text.innerText||'').split(/\s+/).length,left=document.getElementById('left');
-  function tl(){if(!left)return;var max=window.scMaxY?scMaxY():root.scrollHeight-innerHeight,p=max>0?Math.min(1,scrollY/max):1,m=Math.ceil(words*(1-p)/120);
+  function tl(){if(!left)return;var max=window.scMaxY?scMaxY():root.scrollHeight-innerHeight,p=window.scPaged?scPaged.p():max>0?Math.min(1,scrollY/max):1,m=Math.ceil(words*(1-p)/120);
     left.textContent=p>0.98?' · முடிந்தது':' · '+m+' நிமி. மீதம்'}
-  addEventListener('scroll',tl,{passive:true});tl();
+  addEventListener('scroll',tl,{passive:true});addEventListener('scpage',tl);tl();
 
   // keyboard: ← / → for previous / next chapter
   addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;
@@ -193,7 +194,7 @@ if(text){
     function stop(){on=false;ss.cancel();if(cur)cur.classList.remove('speak');tts.textContent='🔊';tts.classList.remove('on')}
     function say(){if(!on||i>=paras.length){stop();return}
       if(cur)cur.classList.remove('speak');cur=paras[i];cur.classList.add('speak');
-      var r=cur.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight)scrollTo({top:scrollY+r.top-90,behavior:'smooth'});
+      if(window.scPaged)scPaged.show(cur);else{var r=cur.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight)scrollTo({top:scrollY+r.top-90,behavior:'smooth'})}
       var u=new SpeechSynthesisUtterance(cur.textContent),v=voice();u.lang='ta-IN';if(v)u.voice=v;u.rate=0.95;
       u.onend=function(){i++;say()};u.onerror=function(){};ss.speak(u)}
     tts.onclick=function(){if(on){stop();return}
@@ -239,7 +240,7 @@ if(text){
   function logoutLocal(){token=null;me=null;try{localStorage.removeItem('sc-token');localStorage.removeItem('sc-user')}catch(e){}}
 
   // ---- sync ----
-  var PK=['sc-mode','sc-fs','sc-lh','sc-ff'];
+  var PK=['sc-mode','sc-fs','sc-lh','sc-ff','sc-flow'];
   function prefsNow(){var p={saved:get('sc-saved',[]),removed:get('sc-removed',[])};PK.forEach(function(k){var v=get(k,null);if(v!==null)p[k]=v});return p}
   var syncing=null;
   function sync(first,keep){if(!token)return Promise.resolve();
@@ -251,7 +252,7 @@ if(text){
       var pf=st.prefs||{};if(pf.saved)set('sc-saved',pf.saved);set('sc-removed',[]);
       var changed=false;PK.forEach(function(k){if(pf[k]!=null&&JSON.stringify(pf[k])!==JSON.stringify(get(k,null))){set(k,pf[k]);changed=true}});
       set('sc-prefsT',st.prefsT||0);
-      if(jump&&jump>0.02&&jump<0.98&&window.scMaxY&&scrollY<innerHeight)scrollTo(0,jump*scMaxY());
+      if(jump&&jump>0.02&&jump<0.98&&window.scPaged)scPaged.to(jump);else if(jump&&jump>0.02&&jump<0.98&&window.scMaxY&&scrollY<innerHeight)scrollTo(0,jump*scMaxY());
       if(changed&&first&&key){applyPrefs(pf)}
     })}
   function applyPrefs(pf){var r=document.documentElement;if(pf['sc-fs'])r.style.setProperty('--fs',pf['sc-fs']+'px');if(pf['sc-lh'])r.style.setProperty('--lh',pf['sc-lh']);
@@ -329,4 +330,57 @@ if(text){
       f.querySelector('#cmgo').onclick=function(){var ta=f.querySelector('textarea'),g=this;if(!ta.value.trim())return;g.disabled=true;
         api('/comments',{method:'POST',body:{slug:cs,ch:cc,body:ta.value}}).then(function(){ta.value='';loadC()}).catch(function(e){alert(e&&e.error||'பதிவிட முடியவில்லை')}).then(function(){g.disabled=false})}}
     var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting){io2.disconnect();loadC()}},{rootMargin:'800px'});io2.observe(cm)}
+})();
+
+// Kindle-style pages: the chapter is laid out in screen-sized pages that turn sideways
+// (swipe, tap the left / right side, or the arrow keys). "உருட்டு" in the Aa panel brings back scrolling.
+(function(){
+  function get(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+  function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var text=document.getElementById('text');if(!text)return;
+  var body=document.body,KEY=text.dataset.key,flowBs=document.querySelectorAll('#flow button');
+  flowBs.forEach(function(b){b.setAttribute('aria-pressed',(get('sc-flow','page')==='page')===(b.dataset.w==='page'));
+    b.onclick=function(){set('sc-flow',b.dataset.w);location.reload()}});
+  if(!body.classList.contains('paged'))return;
+  var cm=document.getElementById('comments');if(cm)text.appendChild(cm);   // comments become the last pages
+  var end=document.createElement('span');end.className='pgend';text.appendChild(end);
+  var hdr=document.querySelector('.rbar'),foot=document.createElement('div');foot.className='pgfoot';document.body.appendChild(foot);
+  var page=0,n=1,step=1;
+  function layout(keep){var f=n>1?page/(n-1):0;
+    var top=(hdr?hdr.getBoundingClientRect().bottom:0)+3;text.style.top=top+'px';
+    step=text.clientWidth;text.style.columnWidth=(step-40)+'px';
+    var tr=text.getBoundingClientRect(),mx=0,el=end.previousElementSibling;   // last page = the furthest column with something in it
+    while(el&&!(el.innerText||'').trim())el=el.previousElementSibling;
+    if(el){var last=el;while(last.lastElementChild&&(last.lastElementChild.innerText||'').trim())last=last.lastElementChild;
+      [].forEach.call(last.getClientRects(),function(r){if(r.height>2)mx=Math.max(mx,r.left)})}
+    n=Math.max(1,Math.floor((mx-tr.left+text.scrollLeft+1)/step)+1);
+    if(keep)page=Math.round(f*(n-1));show()}
+  function show(){page=Math.max(0,Math.min(n-1,page));text.scrollLeft=page*step;
+    foot.textContent='பக்கம் '+(page+1)+' / '+n;var bar=document.getElementById('pbar');if(bar)bar.style.width=(n>1?page/(n-1)*100:100)+'%';
+    dispatchEvent(new Event('scpage'));save()}
+  var st;function save(){clearTimeout(st);st=setTimeout(function(){var all=get('sc-progress',{}),p=n>1?page/(n-1):1;
+    if(p<0.01&&!all[KEY])return;all[KEY]={p:p,y:p,t:Date.now()};set('sc-progress',all)},300)}
+  function next(){if(page<n-1){page++;show()}else{var a=document.querySelector('a.pn.nx');if(a)location.href=a.href}}
+  function prev(){if(page>0){page--;show()}else{var a=document.querySelector('a.pn:not(.nx)');if(a)location.href=a.href+'#last'}}
+  window.scPaged={p:function(){return n>1?page/(n-1):1},to:function(f){page=Math.round(f*(n-1));show()},
+    show:function(el){var p=Math.floor((el.offsetLeft+4)/step);if(p!==page){page=p;show()}}};
+  // turning
+  text.addEventListener('click',function(e){if(e.target.closest('a,button,input,textarea,select,.cm'))return;
+    var x=e.clientX/innerWidth;if(x<0.33)prev();else if(x>0.67)next()});
+  var sx=0,sy=0,t0=0;
+  text.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;t0=Date.now()},{passive:true});
+  text.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-t0<800){dx<0?next():prev()}},{passive:true});
+  addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();e.stopImmediatePropagation();next()}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();e.stopImmediatePropagation();prev()}},true);
+  // first layout, then again once fonts are in; keep the place when the size or settings change
+  var saved=get('sc-progress',{})[KEY];
+  layout(false);
+  if(location.hash==='#last'){page=n-1;show()}else if(saved&&saved.p>0.01&&saved.p<0.98){page=Math.round(saved.p*(n-1));show()}
+  var f0=n>1?page/(n-1):0;
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){var keep=page;layout(true)});
+  var rt;function re(){clearTimeout(rt);rt=setTimeout(function(){layout(true)},150)}
+  addEventListener('resize',re);new MutationObserver(re).observe(document.documentElement,{attributes:true,attributeFilter:['style','class']});
+  new MutationObserver(function(){if(end.nextSibling)text.appendChild(end);re()}).observe(text,{childList:true,subtree:true});
 })();

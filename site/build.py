@@ -263,6 +263,7 @@ def build():
 <p>பின்னணி</p><div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
 <p>எழுத்து அளவு</p><div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="fsv"></span><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div>
 <p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.5">நெருக்கம்</button><button data-l="1.75">இயல்பு</button><button data-l="2.1">விசாலம்</button></div>
+<p>படிக்கும் முறை</p><div class="seg" id="flow"><button data-w="page">பக்கம் பக்கமாக</button><button data-w="scroll">கீழே உருட்டு</button></div>
 <p>எழுத்து வகை</p><div class="seg" id="ff"><button data-f="serif">அச்சு</button><button data-f="sans">எளிய</button></div>
 </div></header>
 <div class="prog"><i id="pbar"></i></div>

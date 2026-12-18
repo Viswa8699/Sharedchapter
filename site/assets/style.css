@@ -222,3 +222,18 @@ a.sq[data-pv],a.sq[data-pv] *{-webkit-touch-callout:none;-webkit-user-select:non
 .tile.ct .tx{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:10px 16px}
 .tile.ct b{padding:0;flex:none;overflow-wrap:anywhere}
 .tile.ct small{position:static;font-size:13px;color:var(--blue)}
+
+/* Kindle-style pages */
+body.paged{overflow:hidden;height:100dvh}
+body.paged .text{position:fixed;top:64px;bottom:34px;left:0;right:0;margin:0 auto;width:min(100vw,780px);max-width:none;box-sizing:border-box;
+  padding:18px 20px 0;column-gap:40px;column-fill:auto;overflow:hidden;font-size:var(--fs,18px)}
+@media(min-width:900px){body.paged .text{font-size:calc(var(--fs,18px) * 1.1)}}
+body.paged .text>*{break-inside:auto}
+body.paged .text h1,body.paged .text .ch{break-after:avoid}
+body.paged .pager,body.paged .endbox{break-inside:avoid}
+body.paged .text p{text-align:left}
+body.paged .cm{margin-top:28px}
+.pgfoot{position:fixed;left:0;right:0;bottom:0;height:34px;display:flex;align-items:center;justify-content:center;font:13px 'Noto Sans Tamil',sans-serif;opacity:.55;pointer-events:none}
+body:not(.paged) .pgfoot{display:none}
+.pgend{display:block;height:1px}
+body.paged .text .ch{text-align:center}
