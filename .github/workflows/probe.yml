@@ -6,6 +6,7 @@ on:
       queries: { description: "Titles separated by |", required: false, default: "" }
       dns: { description: "Domain: print its DNS records and HTTPS status", required: false, default: "" }
       html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
+      wsearch: { description: "Tamil Wikisource: words to search, separated by | (prints matching page titles)", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probe:
@@ -26,6 +27,29 @@ jobs:
             curl -sL -A "SharedChapterBot/1.0" -o b$n.html https://www.gutenberg.org/cache/epub/$n/pg$n-images.html
             echo "=== $n"; grep -n -o -E '<h[1-6][^>]*>.{0,120}|<p[^>]*class="[^"]*(center|chapter|title|head)[^"]*"[^>]*>.{0,100}|<(b|strong)>[A-Z ,.'"'"'-]{4,60}</(b|strong)>' b$n.html | head -60
           done
+      - if: inputs.wsearch != ''
+        env: { W: "${{ inputs.wsearch }}" }
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.parse, urllib.request
+          def api(**p):
+              p.update(format="json", formatversion=2)
+              r = urllib.request.Request("https://ta.wikisource.org/w/api.php?" + urllib.parse.urlencode(p), headers={"User-Agent": "SharedChapterBot/1.0"})
+              return json.load(urllib.request.urlopen(r, timeout=60))
+          for q in os.environ["W"].split("|"):
+              q = q.strip(); print("==", q)
+              seen = []
+              for t in [x["title"] for x in api(action="query", list="search", srsearch=q, srnamespace=0, srlimit=40)["query"]["search"]]:
+                  root = t.split("/")[0]
+                  if root not in seen: seen.append(root)
+              for t in [x["title"] for x in api(action="query", list="prefixsearch", pssearch=q, pslimit=20)["query"]["prefixsearch"]]:
+                  root = t.split("/")[0]
+                  if root not in seen: seen.append(root)
+              for t in seen[:30]:
+                  n = api(action="query", list="prefixsearch", pssearch=t + "/", pslimit=500)["query"]["prefixsearch"]
+                  print(f"  {t}  [{len(n)} sub-pages]")
+              time.sleep(2)
+          PY
       - if: inputs.queries != ''
         env: { Q: "${{ inputs.queries }}" }
         run: |
