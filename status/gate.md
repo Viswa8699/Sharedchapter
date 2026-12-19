@@ -1,5 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-19
+- ✅ **ஒரு சிவப்புப் படிப்பு** (study-in-scarlet) published: 790 paragraphs, 10 still suspect
+
 ## 2026-12-18
 - ✅ **ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்** (acres-of-diamonds) published: 430 paragraphs, 1 still suspect
 
