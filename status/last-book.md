@@ -1,15 +1,18 @@
-# Add book: acres-of-diamonds
+# Add book: study-in-scarlet
 translate: success, meta: success
-done chapter 1: 7 paragraphs, complete=True, 1.6 min
-done chapter 10: 28 paragraphs, complete=True, 14.1 min
-done chapter 11: 26 paragraphs, complete=True, 13.1 min
-done chapter 12: 22 paragraphs, complete=True, 10.6 min
-done chapter 2: 98 paragraphs, complete=True, 77.7 min
-done chapter 3: 39 paragraphs, complete=True, 11.4 min
-done chapter 4: 42 paragraphs, complete=True, 15.8 min
-done chapter 5: 17 paragraphs, complete=True, 5.4 min
-done chapter 6: 32 paragraphs, complete=True, 13.4 min
-done chapter 7: 30 paragraphs, complete=True, 14.5 min
-done chapter 8: 30 paragraphs, complete=True, 19.1 min
-done chapter 9: 59 paragraphs, complete=True, 13.9 min
-meta: {'title_ta': 'ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்', 'author_ta': 'ரஸ்ஸல் எச். கான்வெல்', 'about': 'வெற்றி'}
+done chapter 1: 69 paragraphs, complete=True, 11.1 min
+done chapter 10: 37 paragraphs, complete=True, 11.2 min
+done chapter 11: 64 paragraphs, complete=True, 18.1 min
+done chapter 12: 31 paragraphs, complete=True, 13.1 min
+done chapter 13: 56 paragraphs, complete=True, 18.8 min
+done chapter 14: 26 paragraphs, complete=True, 9.7 min
+done chapter 2: 49 paragraphs, complete=True, 16.8 min
+done chapter 3: 102 paragraphs, complete=True, 20.5 min
+done chapter 4: 57 paragraphs, complete=True, 10.4 min
+  para 30: wrong-script letters still in output: '"ஆமாம். அவர் இன்னும் சில நிமிடங்களில் இங்கு வந்துவிடுவார். கதவை கொஞ்சம் திற. அது போதும். இப்போது திறவுகோலை உள்ளே வைக்கவு'
+done chapter 5: 54 paragraphs, complete=True, 14.9 min
+done chapter 6: 88 paragraphs, complete=True, 21.9 min
+done chapter 7: 58 paragraphs, complete=True, 20.6 min
+done chapter 8: 68 paragraphs, complete=True, 19.3 min
+done chapter 9: 31 paragraphs, complete=True, 10.3 min
+meta: {'title_ta': 'ஒரு சிவப்புப் படிப்பு', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': 'ஆர்தர் கோனன் டாயிலின் புகழ்பெற்ற கதாபாத்திரங்களான ஷெர்லாக் ஹோம்ஸ் மற்றும் டாக்டர் வாட்சனை முதன்முதலில் அறிமுகப்படுத்திய நாவல் "எ ஸ்டடி இன் ஸ்கார்லெட்". இது 1887 ஆம் ஆண்டில் பிரபலமான பத்திரிகையான பீட்டனின் கிறிஸ்துமஸ் ஆண்டு மலரில் வெளியிடப்பட்டது. அந்த நேரத்தில் இது பொதுமக்களின் கவனத்தை அதிகம் ஈர்க்கவில்லை, ஆனால் டாயில் எழுதிய தொடர்ச்சியான சிறுகதைகளில் ஹோம்ஸின் மீதான ஆர்வம் தொடர்ந்து அதிகரித்தது. அதில் கண்டிப்பான, பகுப்பாய்வு செய்யும் துப்பறியும் நிபுணர் இடம்பெற்றிருந்தார் - அவர் இப்போது ஆங்கில இலக்கியத்தில் மிகவும் பிரபலமான கதாபாத்திரங்களில் ஒருவர். "எ ஸ்டடி இன் ஸ்கார்லெட்" டாக்டர் ஜான் வாட்சனின் பார்வையில் இருந்து சொல்லப்படுகிறது. அவர் ஒரு மருத்துவ மருத்துவர், ஆப்கானிஸ்தானுக்கு அனுப்பப்பட்ட இராணுவ மருத்துவத் துறையின் ஒரு பகுதியாக கடுமையான காயம் மற்றும் நோயால் பாதிக்கப்பட்டு சமீபத்தில் லண்டனுக்குத் திரும்பியுள்ளார். மோசமான உடல்நலத்துடன், அதைவிட மோசமான நிதி நெருக்கடியிலும், அவர் மலிவான தங்குமிடங்களைத் தேடுகிறார், அப்போது ஒரு நண்பர் ஷெர்லாக் ஹோம்ஸை அவருக்கு அறிமுகப்படுத்துகிறார். ஹோம்ஸ் கண்டுபிடித்த ஒரு வீட்டின் வாடகையை இருவரும் பகிர்ந்து கொள்ள ஒப்புக்கொள்கிறார்கள். வாட்சன் தனது நண்பரின் விசித்திரமான இயல்பு, அவரது தனித்துவமான ஆர்வங்கள், சில துறைகளில் அவரது அசாதாரணமான அறிவு மற்றும் மற்றவற்றில் அவரது அதிர்ச்சியூட்டும் அறியாமை மற்றும் அவரது பல விசித்திரமான பார்வையாளர்கள் ஆகியவற்றால் குழப்பமடைகிறார். ஹோம்ஸ் தன்னை உலகின் முதல் "ஆலோசனை துப்பறியும் நிபுணர்" என்று அமைத்துக் கொண்டிருப்பதை வாட்சன் இறுதியில் தான் கண்டுபிடித்தார், மேலும் வாட்சன் ஒரு மர்மமான வழக்கில் ஹோம்ஸுக்கு உதவி செய்வதை விரைவில் காண்கிறார். ஒரு மனிதனின் உடல் கைவிடப்பட்ட வீட்டில் கண்டெடுக்கப்பட்டது, அதில் காயங்கள் அல்லது பிற காயம் அடையாளங்கள் எதுவும் இல்லை. ஆனால் சுவரில், இரத்தத்தில் கிறுக்கப்பட்டிருந்தது, RACHE என்ற வார்த்தை. மர்மம் அவிழ்க்கப்படுவது பல எதிர்பாராத திருப்பங்களை எடுக்கிறது.'}
