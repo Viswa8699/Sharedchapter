@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-19
+- ✅ **டாக்டர் ஜெகில் மற்றும் மிஸ்டர் ஹைடு விசித்திர வழக்கு** (jekyll-and-hyde) published: 340 paragraphs, 3 still suspect
+
+## 2026-12-19
 - ✅ **ஒரு சிவப்புப் படிப்பு** (study-in-scarlet) published: 790 paragraphs, 10 still suspect
 
 ## 2026-12-18
