@@ -1,0 +1,139 @@
+"""Import a Tamil book from Project Madurai (projectmadurai.org) — Unicode HTML texts, no translation needed.
+
+  python pipeline/pm_book.py --list "pmuni0454.html;pmuni0503_01.html,pmuni0503_02.html"   # check the layout
+  python pipeline/pm_book.py --files pmuni0454.html --slug kapadapuram --title "கபாடபுரம்" \
+         --author "நா. பார்த்தசாரதி" --genre "வரலாற்றுப் புதினம்"
+
+A book is one or more files (comma list, in order; each file is a part). Inside a file, Project Madurai puts
+its header first ("You are welcome to freely distribute this file, provided this header page is kept
+intact."), then the book's own title page and contents, then the chapters separated by lines of dashes.
+Only books whose authors' works are public domain or nationalised (நாட்டுடைமை) should be imported.
+"""
+import argparse, html, json, os, re, time, urllib.request
+
+BASE = "https://www.projectmadurai.org/pm_etexts/utf8/"
+UA = "SharedChapterBot/1.0 (https://sharedchapter.org; free Tamil reading)"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SEP = re.compile(r"^\s*([-_*=~]\s*){3,}$")
+
+
+def fetch(name):
+    for i in range(5):
+        try:
+            time.sleep(1.0)
+            raw = urllib.request.urlopen(urllib.request.Request(BASE + name, headers={"User-Agent": UA}), timeout=90).read()
+            return raw.decode("utf-8", "replace").lstrip("\ufeff")
+        except Exception as e:
+            print("retry", name, e); time.sleep(10 * (i + 1))
+    raise SystemExit("could not fetch " + name)
+
+
+def lines(doc):
+    doc = re.sub(r"(?is)<(script|style|head).*?</\1>", "", doc)
+    doc = re.sub(r"(?i)<(br|p|tr|li|h\d|div|hr|table|center|blockquote)\b[^>]*>", "\n", doc)
+    doc = re.sub(r"(?i)</(p|h\d|div|li|tr|center|blockquote)>", "\n", doc)
+    doc = re.sub(r"(?i)<hr[^>]*>", "\n-----\n", doc)
+    doc = html.unescape(re.sub(r"<[^>]+>", "", doc)).replace("\u00a0", " ")
+    return [" ".join(l.split()) for l in doc.split("\n")]
+
+
+def is_title(l):
+    return 0 < len(l) <= 90 and not l.endswith((".\"", "?\"", "!\"")) and len(l.split()) <= 12
+
+
+def clean_title(l):
+    l = re.sub(r"^\s*(அத்தியாயம்|அதிகாரம்|பகுதி)\s*[-:.]?\s*[\d௦-௯]+\s*[:.\-–—]?\s*", "", l)
+    l = re.sub(r"^\s*[\d௦-௯]+\s*[.:)\-–—]\s*", "", l)
+    return l.strip(" .:-–—") or l
+
+
+def chapters(name):
+    """[(title, [paragraphs])] for one Project Madurai file."""
+    L = lines(fetch(name))
+    start = next((i for i, l in enumerate(L) if "header page is kept intact" in l), -1) + 1
+    end = next((i for i, l in enumerate(L) if l.startswith("This file was last updated")), len(L))
+    L = L[start:end]
+    blocks, cur = [], []
+    for l in L:
+        if SEP.match(l):
+            blocks.append(cur); cur = []
+        elif l:
+            cur.append(l)
+    blocks.append(cur)
+    out = []
+    for bi, b in enumerate(blocks):
+        b = [l for l in b if l not in ("முற்றும்", "முற்றும்.", "* * *", "***")]
+        if not b: continue
+        if bi == 0 or not is_title(b[0]):
+            # the title page / contents block: the story starts at the first short line followed by real prose,
+            # after the contents list if there is one
+            toc = next((i for i, l in enumerate(b) if l.strip() in ("உள்ளடக்கம்", "பொருளடக்கம்", "பொருளடக்கம்:", "உள்ளடக்கம்:")), -1)
+            k = next((i for i in range(toc + 1, len(b) - 1) if is_title(b[i]) and len(b[i + 1]) > 150), None)
+            if k is None: continue
+            b = b[k:]
+        title, paras = clean_title(b[0]), b[1:]
+        if sum(len(p) for p in paras) < 300:
+            continue
+        out.append((title, paras))
+    return out
+
+
+def book(files):
+    parts = []
+    for f in files:
+        chs = chapters(f)
+        parts.append((f, chs))
+    return parts
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--list"); ap.add_argument("--files"); ap.add_argument("--slug")
+    ap.add_argument("--title", default=""); ap.add_argument("--author", default=""); ap.add_argument("--genre", default="")
+    ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--motif", default="moon")
+    ap.add_argument("--parts", default="", help="part names, ; separated, one per file (optional)")
+    ap.add_argument("--skip", default="", help="regex: leave out chapters whose title matches")
+    a = ap.parse_args()
+    if a.list:
+        for one in [x.strip() for x in a.list.split(";") if x.strip()]:
+            files = [f.strip() for f in one.split(",") if f.strip()]
+            total = 0
+            for f, chs in book(files):
+                print(f"== {f}: {len(chs)} chapters")
+                for t, p in chs:
+                    print(f"   {t[:60]}  ({len(p)} paras, {sum(len(x) for x in p)} chars)  | {p[0][:50] if p else ''}")
+                total += len(chs)
+            print(f"TOTAL {one}: {total}\n")
+        return
+    files = [f.strip() for f in a.files.split(",") if f.strip()]
+    pnames = [p.strip() for p in a.parts.split(";")] if a.parts else []
+    rx = re.compile(a.skip) if a.skip else None
+    bdir = os.path.join(ROOT, "books", a.slug); os.makedirs(os.path.join(bdir, "ta"), exist_ok=True)
+    titles, n = {}, 0
+    for fi, (f, chs) in enumerate(book(files)):
+        part = pnames[fi] if fi < len(pnames) else (f"பாகம் {fi + 1}" if len(files) > 1 else "")
+        for title, paras in chs:
+            if rx and rx.search(title):
+                print("left out:", title); continue
+            n += 1
+            titles[str(n)] = title
+            fm = {"book": a.slug, "chapter": n, "title_en": "", "title_ta": title, "source_page": f, "part": part}
+            with open(os.path.join(bdir, "ta", f"chapter-{n:02d}.md"), "w", encoding="utf-8") as fh:
+                fh.write("---\n" + "".join(f"{k}: {json.dumps(v, ensure_ascii=False)}\n" for k, v in fm.items()) + f"---\n\n# {title}\n\n" + "\n\n".join(paras) + "\n")
+            print(f"{n:3d}  [{part}] {title}  ({len(paras)} paragraphs)")
+    if not n:
+        raise SystemExit("no chapters found")
+    json.dump(titles, open(os.path.join(bdir, "titles.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    first = " ".join(open(os.path.join(bdir, "ta", "chapter-01.md"), encoding="utf-8").read().split("\n\n")[2:4])[:400]
+    bk = {"slug": a.slug, "title_ta": a.title, "author_ta": a.author, "title_en": "", "author_en": "",
+          "original_ta": True, "about": a.about or first, "genre": a.genre, "year": a.year,
+          "source": BASE + files[0], "source_name": "Project Madurai", "colors": ["#2a1a10", "#e2b05a"], "motif": a.motif, "youtube": ""}
+    bj = os.path.join(bdir, "book.json")
+    if os.path.exists(bj):
+        old = json.load(open(bj, encoding="utf-8")); old.update({k: v for k, v in bk.items() if k not in ("about", "youtube", "featured") or not old.get(k)}); bk = old
+    json.dump(bk, open(bj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"done: {n} chapters -> books/{a.slug}")
+
+
+if __name__ == "__main__":
+    main()

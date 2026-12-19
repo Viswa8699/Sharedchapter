@@ -1,0 +1,32 @@
+name: Add a Tamil book (Project Madurai)
+# Tamil books from Project Madurai (public domain / nationalised authors only). mode=list prints how the
+# files split into chapters; mode=queue imports every book in queue/pm.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "list or queue", default: "list" }
+      files: { description: "list mode: books separated by ; each a comma list of files, e.g. pmuni0454.html", default: "" }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: "pm-${{ inputs.mode }}-${{ github.run_id }}", cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: List
+        if: inputs.mode == 'list'
+        env: { I_FILES: "${{ inputs.files }}" }
+        run: python pipeline/pm_book.py --list "$I_FILES" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Whole queue
+        if: inputs.mode == 'queue'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium || echo "no cover tool"
+          git config user.name "shared-chapter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python pipeline/pm_queue.py | tee -a "$GITHUB_STEP_SUMMARY"
+          gh workflow run deploy.yml --repo ${{ github.repository }} || true
