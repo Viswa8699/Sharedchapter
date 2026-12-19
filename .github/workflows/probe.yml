@@ -34,8 +34,13 @@ jobs:
           import json, os, time, urllib.parse, urllib.request
           def api(**p):
               p.update(format="json", formatversion=2)
-              r = urllib.request.Request("https://ta.wikisource.org/w/api.php?" + urllib.parse.urlencode(p), headers={"User-Agent": "SharedChapterBot/1.0"})
-              return json.load(urllib.request.urlopen(r, timeout=60))
+              r = urllib.request.Request("https://ta.wikisource.org/w/api.php?" + urllib.parse.urlencode(p), headers={"User-Agent": "SharedChapterBot/1.0 (https://sharedchapter.org)"})
+              for k in range(6):
+                  try:
+                      time.sleep(1.5); return json.load(urllib.request.urlopen(r, timeout=60))
+                  except Exception as ex:
+                      print("   (wait)", ex); time.sleep(20 * (k + 1))
+              return {"query": {"search": [], "prefixsearch": []}}
           for q in os.environ["W"].split("|"):
               q = q.strip(); print("==", q)
               seen = []
@@ -45,7 +50,7 @@ jobs:
               for t in [x["title"] for x in api(action="query", list="prefixsearch", pssearch=q, pslimit=20)["query"]["prefixsearch"]]:
                   root = t.split("/")[0]
                   if root not in seen: seen.append(root)
-              for t in seen[:30]:
+              for t in seen[:15]:
                   n = api(action="query", list="prefixsearch", pssearch=t + "/", pslimit=500)["query"]["prefixsearch"]
                   print(f"  {t}  [{len(n)} sub-pages]")
               time.sleep(2)
