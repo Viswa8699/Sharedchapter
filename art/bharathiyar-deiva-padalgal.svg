@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a12"/><stop offset=".65" stop-color="#7a1424"/><stop offset="1" stop-color="#c2552a"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd76a" stop-opacity=".7"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a4a1a"/><stop offset=".5" stop-color="#c27a32"/><stop offset="1" stop-color="#7a3e14"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#s)"/>
+  <circle cx="400" cy="250" r="230" fill="url(#g)"/>
+  <!-- sun rays (devotion) -->
+  <g stroke="#ffd76a" stroke-width="4" opacity=".35"><path d="M400 250 L400 40M400 250 L250 90M400 250 L550 90M400 250 L160 200M400 250 L640 200"/></g>
+  <!-- veena -->
+  <g transform="rotate(-14 400 470)">
+    <circle cx="190" cy="470" r="92" fill="url(#w)" stroke="#3a1606" stroke-width="5"/>
+    <circle cx="190" cy="470" r="60" fill="none" stroke="#e8b45a" stroke-width="4" opacity=".7"/>
+    <path d="M260 448 L640 448 Q660 448 660 470 Q660 492 640 492 L260 492z" fill="url(#w)" stroke="#3a1606" stroke-width="5"/>
+    <circle cx="560" cy="510" r="44" fill="url(#w)" stroke="#3a1606" stroke-width="5"/>
+    <path d="M660 470 q50 -10 70 -60 q-30 20 -50 20z" fill="#e8b45a" stroke="#3a1606" stroke-width="4"/>
+    <g stroke="#f6e6b8" stroke-width="2"><path d="M220 458 H700M220 466 H700M220 474 H700M220 482 H700"/></g>
+    <g fill="#e8b45a"><rect x="300" y="440" width="6" height="60"/><rect x="350" y="440" width="6" height="60"/><rect x="400" y="440" width="6" height="60"/><rect x="450" y="440" width="6" height="60"/><rect x="500" y="440" width="6" height="60"/></g>
+  </g>
+  <!-- kuthuvilakku -->
+  <g fill="#e8b45a" stroke="#5a2a08" stroke-width="3">
+    <path d="M370 760 h60 l-10 -20 h-40z"/><rect x="394" y="620" width="12" height="120"/>
+    <path d="M350 620 q50 26 100 0 q-6 -14 -50 -14 q-44 0 -50 14z"/>
+  </g>
+  <g fill="#ffe08a"><path d="M360 606 q-8 -18 0 -34 q8 16 0 34z"/><path d="M400 600 q-8 -20 0 -40 q8 20 0 40z"/><path d="M440 606 q-8 -18 0 -34 q8 16 0 34z"/></g>
+</svg>
