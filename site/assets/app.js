@@ -214,6 +214,12 @@ if(text){
   function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
   function ago(t){var s=(Date.now()-t)/1000;if(s<60)return 'இப்போது';if(s<3600)return Math.floor(s/60)+' நிமி. முன்';if(s<86400)return Math.floor(s/3600)+' மணி முன்';if(s<2592000)return Math.floor(s/86400)+' நாள் முன்';var d=new Date(t);return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear()}
   var token=get('sc-token',null),me=get('sc-user',null);
+  // home page sign-in box: when already signed in, greet instead of asking to sign in again
+  (function(){var j=document.querySelector('.join');if(!j||!token||!me)return;
+    j.querySelector('.jic').innerHTML=av(me,'av jav');
+    j.querySelector('b').textContent='வணக்கம், '+(me.name||'')+'!';
+    j.querySelector('p').textContent='நீங்கள் உள்நுழைந்துள்ளீர்கள். படித்த இடமும் உங்கள் நூலகமும் எல்லா சாதனங்களிலும் ஒன்றாகச் சேமிக்கப்படுகின்றன.';
+    var a=j.querySelector('.btn');a.firstChild.textContent='என் நூலகம் ';})();
   function api(path,opt){opt=opt||{};var h={'content-type':'application/json'};if(token)h.authorization='Bearer '+token;
     return fetch(API+path,{method:opt.method||'GET',headers:h,body:opt.body?JSON.stringify(opt.body):undefined,keepalive:!!opt.keepalive})
       .then(function(r){return r.json().then(function(j){if(r.status===401&&token&&path!=='/auth/google'){logoutLocal()}if(!r.ok)throw j;return j})})}
