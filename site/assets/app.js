@@ -30,11 +30,12 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   var f=document.getElementById('feat');if(!f)return;
   fetch(API+'/popular').then(function(r){return r.json()}).then(function(list){withBooks(function(B){
     var top=(list||[]).filter(function(x){return B[x.slug]})[0];if(!top||top.slug===f.dataset.slug)return;var s=top.slug;
-    fetch(BASE+'/books/'+s+'/toc.json').then(function(r){return r.json()}).then(function(toc){
-      var h=f.querySelector('h2 a');h.href=BASE+'/books/'+s+'/';h.textContent=B[s].t;f.dataset.slug=s;
-      f.querySelector('.tiles').innerHTML=toc.map(function(c){var a=document.createElement('a');a.className='tile';a.href=BASE+'/books/'+s+'/'+c[0]+'/';
-        a.innerHTML='<span class="cv">'+B[s].c+'</span><b></b><small>அத். '+c[0]+'</small>';a.querySelector('b').textContent=c[1];return a.outerHTML}).join('');
-    })})}).catch(function(){});
+    var u=BASE+'/books/'+s+'/';f.dataset.slug=s;
+    var cv=f.querySelector('.fcv');cv.href=u;cv.innerHTML=B[s].c;
+    var h=f.querySelector('.ft a');h.href=u;h.textContent=B[s].t;
+    f.querySelector('.fa').textContent=B[s].a||'';f.querySelector('.fn').textContent=B[s].n+' அத்தியாயங்கள்';
+    f.querySelector('.btn').href=u+(B[s].f||1)+'/';
+  })}).catch(function(){});
 })();
 // share: phone share sheet when there is one, else the WhatsApp link
 document.querySelectorAll('[data-share]').forEach(function(a){a.addEventListener('click',function(ev){
@@ -387,8 +388,8 @@ if(text){
   addEventListener('resize',re);new MutationObserver(re).observe(document.documentElement,{attributes:true,attributeFilter:['style','class']});
   new MutationObserver(function(){if(end.nextSibling)text.appendChild(end);re()}).observe(text,{childList:true,subtree:true});
 })();
-// white / black theme
+// white / dark theme
 (function(){var b=document.getElementById('theme');if(!b)return;
-  b.addEventListener('click',function(){var on=document.documentElement.classList.toggle('light');
-    try{localStorage.setItem('sc-theme',JSON.stringify(on?'light':'dark'))}catch(e){}
-    var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#eef1f6':'#0a0f1c'})})();
+  b.addEventListener('click',function(){var on=document.documentElement.classList.toggle('dark');
+    try{localStorage.setItem('sc-theme',JSON.stringify(on?'dark':'light'))}catch(e){}
+    var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#141714':'#f6f1e9'})})();
