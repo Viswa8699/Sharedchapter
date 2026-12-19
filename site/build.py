@@ -276,7 +276,7 @@ def build():
 <div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{BASE}{bpath}{b['slug']}.epub" download>📘 EPUB (Kindle / Play Books)</a></div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
-<p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{" (CC BY-SA)" if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
+<p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{(" – இலவசப் பகிர்வு அனுமதியுடன், நன்றி" if "Madurai" in source_name(b) else " (CC BY-SA)") if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
         ten = f" ({b['title_en']})" if b["title_en"] else ""
         if r:
             btitle = f"{b['title_ta']} ({r[0]}) – {b['author_ta']} | Free {r[2]} online | Shared Chapter"

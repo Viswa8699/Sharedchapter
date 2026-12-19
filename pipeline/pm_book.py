@@ -90,7 +90,7 @@ def chapters(name):
                   and (re.fullmatch(r"\s*[\d௦-௯]+\s*\.?\s*", b[i + 1]) or len(b[i + 2]) > 150) and (i == 0 or bi == 0)), None)
         if k is not None and (bi == 0 or k == 0):
             b = b[k + 1:]
-        elif bi == 0 or not is_title(b[0]) or sum(1 for l in b[:6] if is_title(l)) >= 4:
+        elif bi == 0 or not is_title(b[0]) or (sum(1 for l in b[:6] if is_title(l)) >= 4 and not is_num(b[0]) and not b[0].startswith(("அத்தியாயம்", "அதிகாரம்")) and " : " not in b[0]):
             # the title page / contents block: the story starts at the first short line followed by real prose,
             # after the contents list if there is one
             toc = next((i for i, l in enumerate(b) if re.search(r"உள்ளடக்கம்|பொருளடக்கம்|அட்டவணை", l) and len(l) < 60), -1)
