@@ -34,6 +34,7 @@ def lines(doc):
     doc = re.sub(r"(?i)</(p|h\d|div|li|tr|center|blockquote)>", "\n", doc)
     doc = re.sub(r"(?i)<hr[^>]*>", "\n-----\n", doc)
     doc = html.unescape(re.sub(r"<[^>]+>", "", doc)).replace("\u00a0", " ")
+    doc = re.sub(r"[\u200b\u200d\ufeff]", "", doc)
     return [" ".join(l.split()) for l in doc.split("\n")]
 
 
@@ -45,6 +46,13 @@ def clean_title(l):
     l = re.sub(r"^\s*(அத்தியாயம்|அதிகாரம்|பகுதி)\s*[-:.]?\s*[\d௦-௯]+\s*[:.\-–—]?\s*", "", l)
     l = re.sub(r"^\s*[\d௦-௯]+\s*[.:)\-–—]\s*", "", l)
     return l.strip(" .:-–—") or l
+
+
+def raw(name):
+    L = lines(fetch(name)); blk = 0; show = 0
+    for l in L:
+        if SEP.match(l): blk += 1; show = 0; print(f"--- block {blk}"); continue
+        if l and show < 4: print("   ", repr(l[:90])); show += 1
 
 
 def chapters(name):
@@ -93,7 +101,11 @@ def main():
     ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--motif", default="moon")
     ap.add_argument("--parts", default="", help="part names, ; separated, one per file (optional)")
     ap.add_argument("--skip", default="", help="regex: leave out chapters whose title matches")
+    ap.add_argument("--raw", default="")
     a = ap.parse_args()
+    if a.raw:
+        for f in a.raw.split(","): print("=====", f); raw(f.strip())
+        return
     if a.list:
         for one in [x.strip() for x in a.list.split(";") if x.strip()]:
             files = [f.strip() for f in one.split(",") if f.strip()]

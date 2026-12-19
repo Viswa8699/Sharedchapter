@@ -21,6 +21,10 @@ jobs:
         if: inputs.mode == 'list'
         env: { I_FILES: "${{ inputs.files }}" }
         run: python pipeline/pm_book.py --list "$I_FILES" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Raw blocks
+        if: inputs.mode == 'raw'
+        env: { I_FILES: "${{ inputs.files }}" }
+        run: python pipeline/pm_book.py --raw "$I_FILES"
       - name: Whole queue
         if: inputs.mode == 'queue'
         env: { GH_TOKEN: "${{ github.token }}" }
