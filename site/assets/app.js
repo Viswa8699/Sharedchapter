@@ -16,10 +16,16 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   var seen={},rows=[];
   recent.forEach(function(r){var s=r.k.split('/')[0];if(!seen[s]&&B[s]){seen[s]=1;rows.push(r)}});
   if(lib)lib.innerHTML=rows.map(function(r){var s=r.k.split('/')[0];return '<a href="'+BASE+'/books/'+r.k+'/" title="'+B[s].t.replace(/"/g,'')+'"><span class="cv" style="width:100%;height:100%">'+B[s].c+'</span></a>'}).join('');
-  if(cont&&rows.length){var r=rows[0],s=r.k.split('/')[0];
-    var a=document.createElement('a');a.className='tile ct';a.href=BASE+'/books/'+r.k+'/';a.style.maxWidth='520px';a.style.marginTop='18px';
-    a.innerHTML='<span class="cv">'+B[s].c+'</span><span class="tx"><b></b><small>▶ தொடர்ந்து படியுங்கள்</small></span><i style="width:'+Math.round((r.p||0)*100)+'%"></i>';
-    a.querySelector('b').textContent=B[s].t+' · அத். '+r.k.split('/')[1];cont.appendChild(a);}
+  if(cont&&rows.length){var r=rows[0],s=r.k.split('/')[0],cn=+r.k.split('/')[1],b0=B[s],ci=Math.max(1,cn-(b0.f||1)+1),
+      pc=Math.max(1,Math.min(100,Math.round((ci-1+(r.p||0))/b0.n*100))),u=BASE+'/books/'+r.k+'/';
+    var a=document.createElement('section');a.className='kcard kcont';
+    a.innerHTML='<a class="cv kcv" href="'+u+'">'+b0.c+'</a><div class="ktx"><p class="kick">தொடர்ந்து படியுங்கள்</p><b class="ft"><a href="'+u+'"></a></b><span class="fa"></span><span class="kbar"><i style="width:'+pc+'%"></i></span><span class="kch">அத்தியாயம் '+ci+' / '+b0.n+' · '+pc+'%</span><a class="btn" href="'+u+'">தொடர்ந்து படி</a></div>';
+    a.querySelector('.ft a').textContent=b0.t;a.querySelector('.fa').textContent=b0.a||'';cont.appendChild(a);
+    var f=document.getElementById('feat');if(f)f.hidden=true;
+    if(rows.length>1){var rs=document.createElement('section');rs.className='row krec';
+      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2><a class="more" href="'+BASE+'/library/">என் நூலகம் ›</a></div><div class="shelf">'+rows.slice(1,13).map(function(x){var t=x.k.split('/')[0];
+        return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div>';
+      cont.appendChild(rs)}}
 });
 // most read: count one read per book per day on this phone; the home page shows the book read most in the last 14 days
 (function(){var API=document.body.dataset.api;if(!API)return;
@@ -398,4 +404,4 @@ if(text){
 (function(){var b=document.getElementById('theme');if(!b)return;
   b.addEventListener('click',function(){var on=document.documentElement.classList.toggle('dark');
     try{localStorage.setItem('sc-theme',JSON.stringify(on?'dark':'light'))}catch(e){}
-    var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#141714':'#f6f1e9'})})();
+    var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#0f0f0f':'#ffffff'})})();

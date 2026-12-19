@@ -84,7 +84,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="book"><meta property="og:url" content="{canon}"><meta property="og:locale" content="ta_IN">
-<meta name="theme-color" content="#f6f1e9"><script>try{{if(JSON.parse(localStorage.getItem('sc-theme'))==='dark'){{document.documentElement.classList.add('dark');document.querySelector('meta[name=theme-color]').content='#141714'}}}}catch(e){{}}</script>
+<meta name="theme-color" content="#ffffff"><script>try{{if(JSON.parse(localStorage.getItem('sc-theme'))==='dark'){{document.documentElement.classList.add('dark');document.querySelector('meta[name=theme-color]').content='#0f0f0f'}}}}catch(e){{}}</script>
 <link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="{BASE}/manifest.json"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
@@ -116,23 +116,16 @@ ICONS = {
 def shell(main, active="home"):
     def tab(key, href, icon, label, extra=""):
         return f'<a class="tab{" on" if active == key else ""}" href="{href}"{extra}>{ICONS[icon]}<span>{label}</span></a>'
-    return f"""<div class="strip"><span>{ICONS['free']} 100% இலவசம்</span><span>{ICONS['noad']} விளம்பரம் இல்லை</span><span>{ICONS['sync']} பதிவு தேவையில்லை</span></div>
-<header class="hd"><div class="hdin top">
-<a class="logo" href="{BASE}/" aria-label="Shared Chapter முகப்பு"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 10.5c-2.4-1.7-5.4-2.3-8.5-2v14c3.1-.3 6.1.3 8.5 2 2.4-1.7 5.4-2.3 8.5-2v-14c-3.1-.3-6.1.3-8.5 2zM16 10.5v14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>Shared Chapter</b><small>இலவச தமிழ் புத்தகங்கள்</small></span></a>
+    return f"""<header class="hd"><div class="hdin top">
+<a class="logo" href="{BASE}/" aria-label="Shared Chapter முகப்பு"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 10.5c-2.4-1.7-5.4-2.3-8.5-2v14c3.1-.3 6.1.3 8.5 2 2.4-1.7 5.4-2.3 8.5-2v-14c-3.1-.3-6.1.3-8.5 2zM16 10.5v14" fill="none" stroke="var(--bg)" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>Shared Chapter</b><small>இலவச தமிழ் புத்தகங்கள்</small></span></a>
 <nav class="tabs" aria-label="பட்டி">
-{tab("home", BASE + "/", "home", "முகப்பு")}{tab("books", BASE + "/books/", "books", "நூல்கள்")}{tab("search", BASE + "/search/", "search", "தேடல்")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener"')}
+{tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("books", BASE + "/books/", "books", "நூல்கள்")}{tab("search", BASE + "/search/", "search", "தேடல்")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
 </nav>
 <a class="ib hsrch" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
 <button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
 </div></header>
 <main class="main">{main}</main>
-<footer class="foot"><div class="fin">
-<div class="fcol fabout"><a class="logo" href="{BASE}/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 10.5c-2.4-1.7-5.4-2.3-8.5-2v14c3.1-.3 6.1.3 8.5 2 2.4-1.7 5.4-2.3 8.5-2v-14c-3.1-.3-6.1.3-8.5 2zM16 10.5v14" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>Shared Chapter</b></span></a>
-<p>உலகின் சிறந்த நூல்களும் தமிழின் பொக்கிஷங்களும், ஒரே இடத்தில், முழுவதும் இலவசமாக.</p></div>
-<div class="fcol"><b>நூல்கள்</b><a href="{BASE}/books/">எல்லா நூல்களும்</a><a href="{BASE}/#g-0">தமிழ் மூல நூல்கள்</a><a href="{BASE}/search/">தேடல்</a><a href="{BASE}/library/">என் நூலகம்</a></div>
-<div class="fcol"><b>கேளுங்கள்</b><a href="https://www.youtube.com/@sharedchapter" rel="noopener">YouTube ஒலிப்புத்தகங்கள்</a><a href="{REPO}">GitHub</a></div>
-<div class="fcol"><b>தகவல்</b><a href="{BASE}/privacy/">தனியுரிமைக் கொள்கை</a><a href="{BASE}/terms/">பயன்பாட்டு விதிமுறைகள்</a></div>
-</div><p class="fbot">© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain) / நாட்டுடைமை</p></footer>"""
+<footer class="foot"><nav><a href="{BASE}/books/">எல்லா நூல்களும்</a><a href="https://www.youtube.com/@sharedchapter" rel="noopener">YouTube</a><a href="{REPO}">GitHub</a><a href="{BASE}/privacy/">தனியுரிமை</a><a href="{BASE}/terms/">விதிமுறைகள்</a></nav><p>© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை / நாட்டுடைமை</p></footer>"""
 
 def share(url, text):
     """WhatsApp share (opens the app on phones); the script swaps in the phone's own share sheet when it has one."""
@@ -217,46 +210,32 @@ def build():
     order = ["தமிழ் மூல நூல்கள்", "சுய முன்னேற்றம்", "தத்துவம்", "கதைகள்"]
     genres = dict(sorted(genres.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else len(order)))
     glist = list(genres.items())
-    shelves = "".join(f'<section class="box shelfbox" id="g-{gi}"><div class="shh"><h2>{e(g)}</h2><span class="cnt">{len(lst)} நூல்கள்</span></div><div class="shelf">' + "".join(book_card(b, i) for i, b in lst) + "</div></section>" for gi, (g, lst) in enumerate(glist))
-    cats = "".join(f'<a class="cat" href="#g-{gi}"><span class="cc cv">{cover_svg(lst[0][1], lst[0][0])}</span><b>{e(g)}</b><small>{len(lst)} நூல்கள்</small></a>' for gi, (g, lst) in enumerate(glist))
+    def row(title, cards, rid="", more=""):
+        return (f'<section class="row"{f" id={chr(34)}{rid}{chr(34)}" if rid else ""}><div class="shh"><h2>{e(title)}</h2>'
+                + (f'<a class="more" href="{more}">எல்லாம் ›</a>' if more else "") + f'</div><div class="shelf">{cards}</div></section>')
+    shelves = "".join(row(g, "".join(book_card(b, i) for i, b in lst), f"g-{gi}") for gi, (g, lst) in enumerate(glist))
     feat = next((b for b in books if b.get("featured")), books[0] if books else None)
     fi = books.index(feat) if feat else 0
-    hero_card = ""
+    kcard = ""
     if feat and feat["chapters"]:
-        hero_card = (f'<section id="feat" class="fcard" data-slug="{feat["slug"]}"><a class="fcv cv" href="{BASE}/books/{feat["slug"]}/">{cover_svg(feat, fi)}</a>'
-                     f'<p class="kick">🔥 அதிகம் படிக்கப்படுவது</p><b class="ft"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></b>'
-                     f'<span class="fa">{e(feat["author_ta"])}</span><span class="fn">{len(feat["chapters"])} அத்தியாயங்கள்</span>'
-                     f'<a class="btn" href="{BASE}/books/{feat["slug"]}/{feat["chapters"][0]["n"]}/">படிக்கத் தொடங்கு</a></section>')
-    tam = [b for b in books if b.get("original_ta")]
-    SPN = ["ponniyin-selvan", "thirukkural", "sivagamiyin-sabatham", "alai-osai"]
-    spb = [b for s_ in SPN for b in books if b["slug"] == s_] or (tam or books)[:4]
-    spines = "".join(f'<a class="sp sp{k}" href="{BASE}/books/{b["slug"]}/"><span>{e(b["title_ta"])}</span><i>{e(b["author_ta"])}</i></a>' for k, b in enumerate(spb[:4]))
+        kcard = (f'<section id="feat" class="kcard" data-slug="{feat["slug"]}"><a class="fcv cv kcv" href="{BASE}/books/{feat["slug"]}/">{cover_svg(feat, fi)}</a>'
+                 f'<div class="ktx"><p class="kick">அதிகம் படிக்கப்படுவது</p><b class="ft"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></b>'
+                 f'<span class="fa">{e(feat["author_ta"])}</span><span class="fn">{len(feat["chapters"])} அத்தியாயங்கள்</span>'
+                 f'<a class="btn" href="{BASE}/books/{feat["slug"]}/{feat["chapters"][0]["n"]}/">படிக்கத் தொடங்கு</a></div></section>')
     PREF = ["ponniyin-selvan", "sivagamiyin-sabatham", "thirukkural", "pudhumaipithan-kathaigal", "parthiban-kanavu", "study-in-scarlet", "art-of-war", "as-a-man-thinketh", "dracula", "en-sarithiram", "jekyll-and-hyde", "kalvanin-kadhali"]
     pop = [b for s_ in PREF for b in books if b["slug"] == s_]
     pop += [b for b in books if b not in pop][:max(0, 12 - len(pop))]
-    popular = '<section class="box shelfbox"><div class="shh"><h2>பிரபலமான நூல்கள்</h2><a class="more" href="' + BASE + '/books/">எல்லாம் ' + ICONS["arrow"] + '</a></div><div class="shelf">' + "".join(book_card(b, books.index(b)) for b in pop[:12]) + "</div></section>"
+    popular = row("பிரபலமான நூல்கள்", "".join(book_card(b, books.index(b)) for b in pop[:12]), more=BASE + "/books/")
     yts = [b for b in books if yt_id(b)]
     listen = ""
     if yts:
-        listen = '<section class="box shelfbox"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2><a class="more" href="https://www.youtube.com/@sharedchapter" rel="noopener">சேனல் ' + ICONS["arrow"] + '</a></div><div class="shelf vids">' + "".join(
+        listen = '<section class="row"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2><a class="more" href="https://www.youtube.com/@sharedchapter" rel="noopener">சேனல் ›</a></div><div class="shelf vids">' + "".join(
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + "</div></section>"
-    collage = "".join(f'<span class="pc pc{k} cv">{cover_svg(b, books.index(b))}</span>' for k, b in enumerate(pop[:3]))
-    promo = f"""<section class="promo"><div class="ptx"><p class="eyebrow">{ICONS['audio']} தமிழ் ஒலிப்புத்தகங்கள்</p><h2>கேட்டுக்கொண்டே<br>படியுங்கள்!</h2><p>இந்த நூல்கள் Shared Chapter YouTube சேனலில் தமிழ் ஒலிப்புத்தகங்களாகவும் கிடைக்கின்றன.</p>
-<a class="btn gold" href="https://www.youtube.com/@sharedchapter" rel="noopener">YouTube-ல் கேளுங்கள் {ICONS['arrow']}</a></div><div class="pbadge"><small>முழுவதும்</small><b>100%</b><small>இலவசம்</small></div><div class="pimg">{collage}</div></section>"""
     nch = sum(len(b["chapters"]) for b in books)
-    perks = f"""<ul class="perks"><li>{ICONS['free']}<b>100% இலவசம்</b><small>பணம் தேவையில்லை</small></li><li>{ICONS['noad']}<b>விளம்பரம் இல்லை</b><small>அமைதியான வாசிப்பு</small></li><li>{ICONS['offline']}<b>இணையம் இல்லாமல்</b><small>சேமித்துப் படிக்கலாம்</small></li><li>{ICONS['audio']}<b>ஒலிப்புத்தகம்</b><small>YouTube-ல் கேளுங்கள்</small></li></ul>"""
-    join = f"""<section class="join"><span class="jic">{ICONS['sync']}</span><div><b>எந்த phone-லும் தொடர்ந்து படியுங்கள்</b><p>Google கணக்கில் உள்நுழைந்தால் படித்த இடமும் உங்கள் நூலகமும் எல்லா சாதனங்களிலும் ஒன்றாக இருக்கும்.</p></div><a class="btn" href="{BASE}/library/">உள்நுழை {ICONS['arrow']}</a><span class="jleaf">{ICONS['leaf']}</span></section>"""
-    facts = f"""<ul class="facts"><li>{ICONS['kindle']}<b>{len(books)} நூல்கள்</b><small>{nch} அத்தியாயங்கள்</small></li><li>{ICONS['tamil']}<b>{len(tam)} தமிழ் மூல நூல்கள்</b><small>கல்கி, பாரதி, திருக்குறள்…</small></li><li>{ICONS['books']}<b>உலக நூல்கள் தமிழில்</b><small>படிப்படியாகத் திருத்தப்படுகின்றன</small></li><li>{ICONS['offline']}<b>EPUB பதிவிறக்கம்</b><small>Kindle / Play Books</small></li><li>{ICONS['leaf']}<b>பொது உரிமை</b><small>சட்டப்படி இலவச நூல்கள்</small></li></ul>"""
-    main = f"""<section class="hero"><div class="htx"><p class="eyebrow">இலவச தமிழ் புத்தகங்கள்</p>
-<h1>படிக்கப் படிக்க<br><em>மனம் மலரும்.</em></h1>
-<p class="lead">கல்கியின் நாவல்கள், திருக்குறள், பாரதியார், புதுமைப்பித்தன் முதல் உலகின் சிறந்த நூல்கள் வரை, தமிழில், முழுவதும் இலவசமாக.</p>
-<div class="btns"><a class="btn" href="{BASE}/books/">நூல்களைப் பாருங்கள் {ICONS['arrow']}</a><a class="btn ghost" href="{BASE}/search/">{ICONS['search']} தேடுங்கள்</a></div>
-<div id="cont"></div>{perks}</div>
-<div class="hart"><div class="arch"></div><div class="spines">{spines}</div>
-<svg class="plant" viewBox="0 0 200 300" aria-hidden="true"><g fill="none" stroke="#5f7d4e" stroke-width="3" stroke-linecap="round"><path d="M100 190 C96 140 80 100 60 60"/><path d="M100 190 C104 130 120 90 140 40"/><path d="M100 190 C100 150 100 110 98 70"/></g><g fill="#6f8f5a"><ellipse cx="60" cy="60" rx="9" ry="20" transform="rotate(-30 60 60)"/><ellipse cx="76" cy="96" rx="8" ry="18" transform="rotate(40 76 96)"/><ellipse cx="66" cy="128" rx="8" ry="17" transform="rotate(-50 66 128)"/><ellipse cx="140" cy="40" rx="9" ry="20" transform="rotate(30 140 40)"/><ellipse cx="124" cy="82" rx="8" ry="18" transform="rotate(-40 124 82)"/><ellipse cx="132" cy="120" rx="8" ry="17" transform="rotate(50 132 120)"/><ellipse cx="98" cy="70" rx="8" ry="18"/><ellipse cx="110" cy="104" rx="7" ry="15" transform="rotate(30 110 104)"/></g><path d="M62 190 Q58 230 70 290 H130 Q142 230 138 190z" fill="#e9dfcf" stroke="#cbbba3" stroke-width="2"/><path d="M60 190 h80" stroke="#cbbba3" stroke-width="4" stroke-linecap="round"/></svg>
-{hero_card}</div></section>
-<section class="box cats"><div class="shh"><h2>வகை வாரியாக</h2><a class="more" href="{BASE}/books/">எல்லாம் {ICONS['arrow']}</a></div><div class="catrow">{cats}</div></section>
-{promo}{popular}{shelves}{listen}{join}{facts}"""
+    main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
+<div id="cont"></div>{kcard}
+{popular}{shelves}{listen}
+<p class="tagline">{len(books)} நூல்கள் · {nch} அத்தியாயங்கள் · முழுவதும் இலவசம் · விளம்பரம் இல்லை</p>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
         "Free Tamil Books Online – இலவச தமிழ் புத்தகங்கள் படிக்க | Shared Chapter",
         "Read free Tamil books online: Ponniyin Selvan, Sivagamiyin Sabatham, Thirukkural, Bharathiyar poems and world classics in Tamil. இலவச தமிழ் நாவல்கள், கவிதைகள் – " + ", ".join(b["title_ta"] for b in books[:5]) + ". EPUB download, no ads, no sign-up.",
