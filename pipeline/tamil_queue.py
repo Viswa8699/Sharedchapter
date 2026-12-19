@@ -21,7 +21,7 @@ for line in todo:
         print("skip (already there):", slug); done.append(slug); continue
     rc = sh([sys.executable, "pipeline/tamil_book.py", "--page", a["page"], "--slug", slug,
              "--title", a.get("title", ""), "--author", a.get("author", ""), "--genre", a.get("genre", ""),
-             "--year", a.get("year", ""), "--only_part", a.get("part", ""), "--about", a.get("about", "")])
+             "--year", a.get("year", ""), "--only_part", a.get("part", ""), "--about", a.get("about", ""), "--skip", a.get("skip", "").replace(";", "|")])
     if rc != 0 or not os.path.exists(f"books/{slug}/book.json"):
         print("FAILED:", slug); left.append(line); continue
     if not os.path.exists(f"books/{slug}/cover.jpg"):

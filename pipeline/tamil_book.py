@@ -97,6 +97,7 @@ def main():
     ap.add_argument("--title", default=""); ap.add_argument("--author", default=""); ap.add_argument("--genre", default="")
     ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--only_part", default="")
     ap.add_argument("--motif", default="moon")
+    ap.add_argument("--skip", default="", help="regex: leave out chapters whose label matches (e.g. a modern editor's notes)")
     a = ap.parse_args()
     if a.list and ";" in a.list:   # quick check of several books: chapter count and parts
         for page in [x.strip() for x in a.list.split(";") if x.strip()]:
@@ -116,6 +117,11 @@ def main():
     chs = outline(a.page)
     if a.only_part:
         chs = [c for c in chs if c[2] == a.only_part]
+    if a.skip:
+        rx = re.compile(a.skip)
+        for c in chs:
+            if rx.search(c[1].replace("\u200c", "")): print("left out:", c[1])
+        chs = [c for c in chs if not rx.search(c[1].replace("\u200c", ""))]
     if not chs:
         raise SystemExit("no chapters found")
     bdir = os.path.join(ROOT, "books", a.slug); os.makedirs(os.path.join(bdir, "ta"), exist_ok=True)
