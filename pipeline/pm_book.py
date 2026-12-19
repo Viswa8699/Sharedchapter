@@ -42,10 +42,23 @@ def is_title(l):
     return 0 < len(l) <= 90 and not l.endswith((".\"", "?\"", "!\"")) and len(l.split()) <= 12
 
 
+NUMH = re.compile(r"^\s*[\d௦-௯]+(\s*[.,]\s*[\d௦-௯]+)?\s*[.:)\-–—]?\s*(\S.*)?$")
+
+
 def clean_title(l):
-    l = re.sub(r"^\s*(அத்தியாயம்|அதிகாரம்|பகுதி)\s*[-:.]?\s*[\d௦-௯]+\s*[:.\-–—]?\s*", "", l)
-    l = re.sub(r"^\s*[\d௦-௯]+\s*[.:)\-–—]\s*", "", l)
-    return l.strip(" .:-–—") or l
+    o = l
+    l = re.sub(r"^.{2,60}?\s:\s*(?=.{2,40}$)", "", l)          # "Book name : அத்தியாயம் 1" / "Book name : முன்னுரை"
+    m = re.match(r"^\s*(அத்தியாயம்|அதிகாரம்|பகுதி)\s*[-:.]?\s*([\d௦-௯]+)\s*[:.\-–—]?\s*(.*)$", l)
+    if m:
+        return m.group(3).strip(" .:-–—") or f"அத்தியாயம் {m.group(2)}"
+    m = NUMH.match(l)
+    if m and re.match(r"^\s*[\d௦-௯]", l):
+        return (m.group(2) or "").strip(" .:-–—") or "அத்தியாயம் " + re.match(r"\s*([\d௦-௯]+)", l).group(1)
+    return l.strip(" .:-–—") or o
+
+
+def is_num(l):
+    return bool(re.match(r"^\s*[\d௦-௯]+(\s*[.,]\s*[\d௦-௯]+)?\s*[.:)\-–—]?(\s|$)", l)) and len(l) <= 90
 
 
 def raw(name):
@@ -72,10 +85,15 @@ def chapters(name):
     for bi, b in enumerate(blocks):
         b = [l for l in b if l not in ("முற்றும்", "முற்றும்.", "* * *", "***")]
         if not b: continue
-        if bi == 0 or not is_title(b[0]):
+        # "Book name" then "14" (or "2,1. Chapter name") on the next line: the second line is the heading
+        k = next((i for i in range(0, min(len(b) - 2, 400)) if is_title(b[i]) and is_num(b[i + 1]) and not is_num(b[i])
+                  and (re.fullmatch(r"\s*[\d௦-௯]+\s*\.?\s*", b[i + 1]) or len(b[i + 2]) > 150) and (i == 0 or bi == 0)), None)
+        if k is not None and (bi == 0 or k == 0):
+            b = b[k + 1:]
+        elif bi == 0 or not is_title(b[0]) or sum(1 for l in b[:6] if is_title(l)) >= 4:
             # the title page / contents block: the story starts at the first short line followed by real prose,
             # after the contents list if there is one
-            toc = next((i for i, l in enumerate(b) if l.strip() in ("உள்ளடக்கம்", "பொருளடக்கம்", "பொருளடக்கம்:", "உள்ளடக்கம்:")), -1)
+            toc = next((i for i, l in enumerate(b) if re.search(r"உள்ளடக்கம்|பொருளடக்கம்|அட்டவணை", l) and len(l) < 60), -1)
             k = next((i for i in range(toc + 1, len(b) - 1) if is_title(b[i]) and len(b[i + 1]) > 150), None)
             if k is None: continue
             b = b[k:]
