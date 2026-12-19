@@ -327,7 +327,7 @@ def build():
     # my library: filled in by the script from what this browser has read or saved
     os.makedirs(os.path.join(OUT, "library"), exist_ok=True)
     lbody = ('<h1>என் நூலகம்</h1>'
-             '<p class="lead">நீங்கள் படிக்கும் நூல்களும் சேமித்த நூல்களும். Google மூலம் உள்நுழைந்தால் எந்தப் போனிலும் கணினியிலும் இவை உங்களுடன் வரும்.</p><div id="mylib" class="mylib"></div>')
+             '<div id="mylib" class="mylib"></div>')
     open(os.path.join(OUT, "library", "index.html"), "w", encoding="utf-8").write(page("என் நூலகம் – Shared Chapter", "நீங்கள் படிக்கும் நூல்கள்.", "/library/", shell(lbody, "lib")))
     # installable app + offline reading + EPUB downloads
     json.dump({"name": "Shared Chapter – தமிழ் நூல்கள்", "short_name": "Shared Chapter", "lang": "ta", "start_url": BASE + "/", "scope": BASE + "/",

@@ -304,8 +304,7 @@ if(text){
   // ---- library page: account box ----
   var ml=document.getElementById('mylib');
   if(ml){var box=document.createElement('div');box.className='acct';ml.parentNode.insertBefore(box,ml);
-    if(token&&me){box.innerHTML=av(me)+'<div><b>'+esc(me.name)+'</b><small>உள்நுழைந்துள்ளீர்கள் · உங்கள் வாசிப்பு எல்லா சாதனங்களிலும் ஒத்திசைக்கப்படுகிறது ✓</small></div><button class="btn ghost" id="lo">வெளியேறு</button>';
-      box.querySelector('#lo').onclick=function(){api('/logout',{method:'POST'}).catch(function(){}).then(function(){logoutLocal();location.reload()})}}
+    if(token&&me){box.remove()}
     else loginBtn(box,'<b>போன் மாறினாலும் படித்த இடத்திலிருந்தே தொடர</b> Google கணக்கு மூலம் உள்நுழையுங்கள். உங்கள் நூலகம், படித்த இடம், அமைப்புகள் எல்லாம் சேமிக்கப்படும்.')}
 
   // ---- ratings & reviews (book page) ----
