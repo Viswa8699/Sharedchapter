@@ -7,11 +7,34 @@ on:
       dns: { description: "Domain: print its DNS records and HTTPS status", required: false, default: "" }
       html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
       wsearch: { description: "Tamil Wikisource: words to search, separated by | (prints matching page titles)", required: false, default: "" }
+      page: { description: "Project Madurai page paths (| list, e.g. pmworks.html): print its text and links", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - if: inputs.page != ''
+        env: { P: "${{ inputs.page }}" }
+        run: |
+          python3 - <<'PY'
+          import os, re, html, urllib.request
+          for path in os.environ["P"].split("|"):
+              path = path.strip().lstrip("/")
+              if not re.fullmatch(r"[\w./-]+", path): continue
+              u = "https://www.projectmadurai.org/" + path
+              raw = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "SharedChapterBot/1.0"}), timeout=60).read()
+              for enc in ("utf-8", "cp1252"):
+                  try: t = raw.decode(enc); break
+                  except UnicodeDecodeError: pass
+              print("=====", u, len(raw), "bytes")
+              t = re.sub(r"(?is)<(script|style).*?</\1>", "", t)
+              t = re.sub(r'(?is)<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', lambda m: " [" + re.sub("<[^>]+>", "", m.group(2)).strip() + " -> " + m.group(1) + "] ", t)
+              t = re.sub(r"(?i)<(br|p|tr|li|h\d|div)[^>]*>", "\n", t)
+              t = html.unescape(re.sub("<[^>]+>", " ", t))
+              for line in t.splitlines():
+                  line = " ".join(line.split())
+                  if line: print(line[:300])
+          PY
       - if: inputs.dns != ''
         env: { D: "${{ inputs.dns }}" }
         run: |
