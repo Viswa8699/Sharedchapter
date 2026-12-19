@@ -85,6 +85,17 @@ if(text){
   setMode(mode);setFs(fs);
   document.querySelectorAll('#mode button').forEach(function(b){b.onclick=function(){setMode(b.dataset.m)}});
   document.querySelectorAll('[data-z]').forEach(function(b){b.onclick=function(){setFs(fs+2*(+b.dataset.z))}});
+  // pinch with two fingers on the page: letters grow / shrink (saved like the Aa buttons)
+  (function(){var d0=0,f0=fs,live=fs,tip=null,ht;
+    function dist(t){return Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)}
+    document.addEventListener('touchstart',function(e){if(e.touches.length===2&&e.target.closest('#text')){d0=dist(e.touches);f0=fs;live=fs;window.scPinch=Date.now();
+      if(!tip){tip=document.createElement('div');tip.className='zoomtip';document.body.appendChild(tip)}}},{passive:true});
+    document.addEventListener('touchmove',function(e){if(!d0||e.touches.length!==2)return;e.preventDefault();window.scPinch=Date.now();
+      live=Math.min(30,Math.max(14,f0*dist(e.touches)/d0));document.documentElement.style.setProperty('--fs',live.toFixed(1)+'px');
+      tip.textContent='எழுத்து அளவு '+Math.round(live);tip.classList.add('on');clearTimeout(ht)},{passive:false});
+    document.addEventListener('touchend',function(e){if(!d0||e.touches.length>1)return;d0=0;window.scPinch=Date.now();setFs(Math.round(live));
+      ht=setTimeout(function(){tip&&tip.classList.remove('on')},700)},{passive:true});
+  })();
   var key=text.dataset.key,bar=document.getElementById('pbar'),saved=prog[key];
   function maxY(){return Math.min(document.documentElement.scrollHeight,text.offsetTop+text.offsetHeight)-innerHeight}
   window.scMaxY=maxY;
@@ -380,12 +391,12 @@ if(text){
   // full screen: the bar on top hides while reading; tap the middle of the page to show it (like Kindle)
   function ui(on){body.classList.toggle('ui',on)}
   function full(){var d=document.documentElement;if(document.fullscreenEnabled&&!document.fullscreenElement&&d.requestFullscreen)d.requestFullscreen({navigationUI:'hide'}).catch(function(){})}
-  text.addEventListener('click',function(e){if(e.target.closest('a,button,input,textarea,select,.cm'))return;full();
+  text.addEventListener('click',function(e){if(e.target.closest('a,button,input,textarea,select,.cm'))return;if(Date.now()-(window.scPinch||0)<600)return;full();
     var x=e.clientX/innerWidth;if(x<0.3)prev();else if(x>0.7)next();else ui(!body.classList.contains('ui'))});
   document.addEventListener('click',function(e){if(body.classList.contains('ui')&&!e.target.closest('.rbar,#text'))ui(false)});
   var sx=0,sy=0,t0=0;
   text.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;t0=Date.now()},{passive:true});
-  text.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+  text.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Date.now()-(window.scPinch||0)<600||e.touches.length)return;
     if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&Date.now()-t0<800){full();dx<0?next():prev()}},{passive:true});
   addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;
     if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();e.stopImmediatePropagation();next()}
