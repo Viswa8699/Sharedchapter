@@ -1,7 +1,7 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
-- ✅ **தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று** (dhammapada) published: 414 paragraphs, 2 still suspect
+- ⏸️ **கண்ணுக்குத் தெரியாத மனிதன்** (the-invisible-man) held back: 37 of 1109 paragraphs still suspect (3.3%)
 
 ## 2026-12-20
 - ✅ **இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை** (in-tune-with-the-infinite) published: 426 paragraphs, 1 still suspect
