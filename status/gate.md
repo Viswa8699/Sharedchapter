@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"** (way-to-wealth) held back: 3 of 37 paragraphs still suspect (8.1%)
+
+## 2026-12-20
 - ⏸️ **பாஸ்கர்வில்லெஸின் வேட்டை நாய்** (hound-of-baskervilles) held back: 45 of 1474 paragraphs still suspect (3.1%)
 
 ## 2026-12-20
