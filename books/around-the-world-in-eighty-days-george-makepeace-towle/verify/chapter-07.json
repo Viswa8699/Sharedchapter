@@ -1,0 +1,299 @@
+{
+ "chapter": 7,
+ "paras": 40,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.26,
+ "mean_sim": 0.828,
+ "paras_detail": {
+  "1": {
+   "sim": 0.951,
+   "chrf": 54.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "This once again proves that passports are useless as aids to detectives."
+  },
+  "2": {
+   "sim": 0.677,
+   "chrf": 45.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The detective crossed the riverbank and quickly went to the ambassador's office, where he was immediately admitted to the officer's salon.",
+   "old_ta": "காவல்துறை அதிகாரி அந்தத் துறைமுகத்தைக் கடந்து விரைவாக தூதரக அலுவலகத்திற்குச் சென்றார், அங்கு அவர் உடனடியாக அந்த அதிகாரியின் முன்னிலைக்கு அனுமதிக்கப்பட்டார்.",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "3": {
+   "sim": 0.907,
+   "chrf": 51.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Ambassador,\" he said without preamble, \"I have strong reasons to believe that my man is travelling in Mongolia.\" And he described what happened with the passport."
+  },
+  "4": {
+   "sim": 0.755,
+   "chrf": 49.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Okay, sir. Fix, \"replied the ambassador,\" I shall not be sorry to see the face of the irresponsible man; but perhaps he will not come here - that is, if he is what you think he is. A robber does not want to leave traces of his escape, and he does not need to re-sign his passport."
+  },
+  "5": {
+   "sim": 0.682,
+   "chrf": 43.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"If he's as smart as I think he is, Ambassador, he'll come.\""
+  },
+  "6": {
+   "sim": 0.918,
+   "chrf": 41.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Do you want to put a visa on his passport?\""
+  },
+  "7": {
+   "sim": 0.894,
+   "chrf": 62.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Yes. The passport is useful only for annoying the honest and helping the flight of scammers. I assure you it will be a very good thing for him to do; but I hope you will not grant a visa for a passport. \""
+  },
+  "8": {
+   "sim": 0.966,
+   "chrf": 75.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Why not? Is the passport genuine? I have no right to refuse. \""
+  },
+  "9": {
+   "sim": 0.979,
+   "chrf": 67.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"However, I must keep this man here until I can obtain a warrant for his arrest from London.\""
+  },
+  "10": {
+   "sim": 0.601,
+   "chrf": 39.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Ah, that is your responsibility. But I can't. \""
+  },
+  "11": {
+   "sim": 0.82,
+   "chrf": 57.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The messenger had not finished his sentence, and as he was speaking he heard a knock at the door, and two strangers entered, one of whom was a servant whom Fix had met at the dock. The other, his master, requested that the ambassador help him with a visa for his passport. The ambassador picked up the document and read it carefully, while Fixx watched, or swallowed, the stranger from a corner of the room."
+  },
+  "12": {
+   "sim": 0.871,
+   "chrf": 62.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "After reading the passport, the ambassador said, \"You are Mr. Is it Phileas Fogg? \"he asked."
+  },
+  "13": {
+   "sim": 0.969,
+   "chrf": 35.0,
+   "ratio": 2.71,
+   "why": [],
+   "back": "\"I am.\""
+  },
+  "14": {
+   "sim": 0.795,
+   "chrf": 62.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Is this man your servant?"
+  },
+  "15": {
+   "sim": 0.856,
+   "chrf": 85.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He is a Frenchman, named Passepartout."
+  },
+  "16": {
+   "sim": 0.709,
+   "chrf": 58.6,
+   "ratio": 1.64,
+   "why": [],
+   "back": "Have you come from London?"
+  },
+  "17": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "18": {
+   "sim": 0.774,
+   "chrf": 26.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Are you going?"
+  },
+  "19": {
+   "sim": 0.976,
+   "chrf": 75.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"To Bombay.\""
+  },
+  "20": {
+   "sim": 0.931,
+   "chrf": 57.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Very well, sir. Did you know that a visa is useless and does not require a passport?"
+  },
+  "21": {
+   "sim": 0.975,
+   "chrf": 60.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I know that, sir,\" replied Phileas Fogg; \"but I want to prove by your visa that I came through Suez.\""
+  },
+  "22": {
+   "sim": 0.987,
+   "chrf": 83.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Very well, sir.\""
+  },
+  "23": {
+   "sim": 0.873,
+   "chrf": 58.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "After the ambassador signed and dated the passport, he affixed his official seal to it. Mr. Fogg paid the usual fee, bowed indifferently and went out, followed by his servant."
+  },
+  "24": {
+   "sim": 0.769,
+   "chrf": 42.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Okay?\" the detective asked."
+  },
+  "25": {
+   "sim": 0.831,
+   "chrf": 80.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Well, he looks and acts like a perfectly honest man,\" replied the ambassador."
+  },
+  "26": {
+   "sim": 0.702,
+   "chrf": 49.3,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Maybe, but that is not the question. Do you think this gentle man is the same as the description of the robber I received?"
+  },
+  "27": {
+   "sim": 0.687,
+   "chrf": 28.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I admit it; but you know all the explanations.\""
+  },
+  "28": {
+   "sim": 0.892,
+   "chrf": 45.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I'll make sure of that,\" interrupted Fix. \"The servant did not seem to me more mysterious than the master; moreover, he was a Frenchman and could not be without speech. Pardon me a moment, Ambassador."
+  },
+  "29": {
+   "sim": 0.359,
+   "chrf": 40.9,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "Fix set out on a journey in search of the passport."
+  },
+  "30": {
+   "sim": 0.631,
+   "chrf": 52.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Meanwhile, Shri. After leaving the embassy, Fakh arrived at the dockyard, gave Pasparta some orders, and sailed to Mongolia by boat, disembarking in his cabin. He took out his notebook, which contained the following notes:"
+  },
+  "31": {
+   "sim": 0.76,
+   "chrf": 53.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "He left London at 1: 45 pm on Wednesday, 2nd October."
+  },
+  "32": {
+   "sim": 0.774,
+   "chrf": 55.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I arrived in Paris on Thursday, October 3, at 1: 20 a.m."
+  },
+  "33": {
+   "sim": 0.894,
+   "chrf": 47.3,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"He left Paris at\\ 1: 40 am on Thursday."
+  },
+  "34": {
+   "sim": 0.833,
+   "chrf": 53.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "On Friday, October 4, at 1: 35 a.m., I arrived in Turin via Mont Cenis."
+  },
+  "35": {
+   "sim": 0.881,
+   "chrf": 29.8,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Friday morning at 1: 20 AM, Turin departed."
+  },
+  "36": {
+   "sim": 0.956,
+   "chrf": 61.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I arrived in Brindisi on Saturday, October 5, at 4 pm."
+  },
+  "37": {
+   "sim": 0.672,
+   "chrf": 42.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He travelled to Mongolia at 5 pm on Saturday."
+  },
+  "38": {
+   "sim": 0.844,
+   "chrf": 53.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I arrived in Suez on Wednesday, October 9, at 11: 00 a.m."
+  },
+  "39": {
+   "sim": 0.856,
+   "chrf": 51.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "A total of 158 + hours were spent; or, in terms of days, six and a half."
+  },
+  "40": {
+   "sim": 0.952,
+   "chrf": 65.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "These dates were inscribed on a itinerary divided into columns. It specified fixed and actual arrival dates for each of the major destinations: Paris, Brindisi, Suez, Bombay, Calcutta, Singapore, Hong Kong, Yokohama, San Francisco, New York, and London, from 2 October to 21 December. And each location provided a place to mark the gain or loss on arrival. This formal record contained an account of everything necessary, and Mr. Fogg always knew whether he was behind the times or ahead of the times. This Friday, October 9, he noted his arrival at Suez and observed that he had not yet gained or lost. He sat down to breakfast quietly in his room, never once thinking of visiting the city, as he was one of the Englishmen who saw foreign countries through the eyes of their domestic servants."
+  }
+ }
+}

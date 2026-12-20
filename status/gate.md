@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **எண்பது நாட்களில் உலகைச் சுற்றி** (around-the-world-in-eighty-days-george-makepeace-towle) published: 1650 paragraphs, 37 still suspect
+
+## 2026-12-20
 - ✅ **காட்டின் அழைப்பு** (the-call-of-the-wild) published: 331 paragraphs, 5 still suspect
 
 ## 2026-12-20
