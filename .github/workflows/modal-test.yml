@@ -29,6 +29,9 @@ jobs:
           set -o pipefail
           [ -n "$MODAL_TOKEN_ID" ] || { echo "::error::MODAL_TOKEN_ID secret is missing or empty"; exit 1; }
           [ -n "$MODAL_TOKEN_SECRET" ] || { echo "::error::MODAL_TOKEN_SECRET secret is missing or empty"; exit 1; }
+          export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
+          case "$MODAL_TOKEN_ID" in ak-*) echo "Token ID format: ok";; as-*) echo "::error::MODAL_TOKEN_ID holds the Token Secret (as-...). Put the ak-... value there";; *) echo "::error::MODAL_TOKEN_ID does not start with ak-";; esac
+          case "$MODAL_TOKEN_SECRET" in as-*) echo "Token Secret format: ok";; ak-*) echo "::error::MODAL_TOKEN_SECRET holds the Token ID (ak-...). Put the as-... value there";; *) echo "::error::MODAL_TOKEN_SECRET does not start with as-";; esac
           time modal run pipeline/modal_translate.py --slug "$S" --chapters "$C" --limit "$L" --no-meta 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
           python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
           import json, os

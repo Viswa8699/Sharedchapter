@@ -70,6 +70,7 @@ jobs:
       - name: Translate on a Modal GPU
         run: |
           mkdir -p logs; S="${{ needs.prepare.outputs.slug }}"
+          export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
           git pull -q origin main || true
           modal run pipeline/modal_translate.py --slug "$S" 2>&1 | tee logs/modal.log
           ls books/$S/llm/chapter-*.json
