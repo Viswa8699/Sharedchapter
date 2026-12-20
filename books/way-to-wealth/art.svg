@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16223a"/><stop offset=".6" stop-color="#2f4a5e"/><stop offset="1" stop-color="#0c1420"/></linearGradient>
+    <linearGradient id="kite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4d58a"/><stop offset="1" stop-color="#b8752f"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <g fill="#0a1220" opacity=".9"><path d="M60 170 q60 -40 140 -10 q60 -30 120 10 q-40 30 -130 20 q-80 20 -130 -20z"/><path d="M480 120 q70 -40 160 -6 q60 -10 100 20 q-60 30 -150 14 q-70 10 -110 -28z"/></g>
+  <path d="M520 110 l-40 90 h34 l-44 100" stroke="#ffe9a8" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <g transform="translate(330 220) rotate(-14)">
+    <path d="M0 -90 L70 0 L0 110 L-70 0Z" fill="url(#kite)" stroke="#6b4318" stroke-width="3"/>
+    <path d="M0 -90 V110 M-70 0 H70" stroke="#6b4318" stroke-width="3"/>
+  </g>
+  <path d="M360 330 C380 400 330 440 360 500 C380 540 350 570 370 600" stroke="#d9c79a" stroke-width="2" fill="none"/>
+  <g transform="translate(362 470)"><circle r="16" fill="none" stroke="#e8b84e" stroke-width="6"/><path d="M0 16 v40 h12 M0 40 h10" stroke="#e8b84e" stroke-width="6" fill="none"/></g>
+  <g fill="#e8b84e"><circle cx="150" cy="420" r="18"/><circle cx="196" cy="440" r="14"/><circle cx="620" cy="430" r="16"/></g>
+  <g fill="#fff4cc" opacity=".6"><circle cx="680" cy="250" r="2"/><circle cx="120" cy="280" r="2"/></g>
+</svg>
