@@ -1,0 +1,678 @@
+{
+ "chapter": 9,
+ "paras": 91,
+ "suspect_before": 9,
+ "fixed": 3,
+ "suspect_after": 6,
+ "median_ratio": 1.12,
+ "mean_sim": 0.749,
+ "paras_detail": {
+  "1": {
+   "sim": 0.862,
+   "chrf": 58.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It was at this time that I conceived the bold and difficult project of attaining perfect discipline. I wanted to live without making any mistakes at any time; wherever natural inclination, habit, or association led me, I would conquer it. I knew what was right and wrong, or thought I knew, so I didn't know why I should always do one and avoid the other. But I soon discovered that I had a task harder than I had thought. While my attention was engaged in preventing one error, I was often surprised by another; habit took advantage of carelessness; sometimes will outweighed reason. I concluded that the mere speculative belief that it is in our best interest to be perfectly virtuous is not enough to prevent us from slipping away, and that before we can have consistent, consistent discipline, habits of the contrary must be broken, and good habits acquired and upheld. For this purpose I developed the following method."
+  },
+  "2": {
+   "sim": 0.834,
+   "chrf": 49.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "In the books I have read, I have seen many places of moral virtues. The list was almost endless, with different authors adding more or less than one comment with the same name. For example, some defined restraint as being limited to food and drink. But it was expanded by others to include why every pleasure, appetite, desire, or craving, whether physical or mental, should be restricted to our greed and ambition. For clarity, I proposed to myself that I use more names with fewer ideas than I would use some names with more ideas. And I added to the thirteen names the virtues that seemed to me at that time necessary or desirable. I attached a small command to each name. It fully revealed my interpretation of the meaning of the name."
+  },
+  "3": {
+   "sim": 0.833,
+   "chrf": 52.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The names of the virtues with their principles are:",
+   "old_ta": "அறங்களின் பெயர்கள், அவற்றின் நியதிகளுடன், பின்வருமாறு இருந்தன:",
+   "old_sim": 0.312,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.251,
+   "chrf": 4.9,
+   "ratio": 0.73,
+   "why": [
+    "meaning"
+   ],
+   "back": "Burial."
+  },
+  "5": {
+   "sim": 0.609,
+   "chrf": 26.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Eating is not dull; drinking is not high."
+  },
+  "6": {
+   "sim": 0.57,
+   "chrf": 16.8,
+   "ratio": 0.75,
+   "why": [],
+   "back": "Peace."
+  },
+  "7": {
+   "sim": 0.729,
+   "chrf": 64.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Talk only about things that will benefit others or yourself; avoid trivial conversations."
+  },
+  "8": {
+   "sim": 0.865,
+   "chrf": 51.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The order."
+  },
+  "9": {
+   "sim": 0.788,
+   "chrf": 49.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Have all of your items in their proper places; have time for every part of your business."
+  },
+  "10": {
+   "sim": 0.369,
+   "chrf": 19.5,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "The decision."
+  },
+  "11": {
+   "sim": 0.594,
+   "chrf": 24.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Decide to do what you have to do; consistently accomplish what you have decided.",
+   "old_ta": "நீங்கள் செய்ய வேண்டியதைச் செய்யத் தீர்மானியுங்கள்; நீங்கள் தீர்மானித்ததை தவறாமல் செய்யுங்கள்.",
+   "old_sim": 0.501,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.172,
+   "chrf": 10.2,
+   "ratio": 0.9,
+   "why": [
+    "meaning"
+   ],
+   "back": "Difficulty"
+  },
+  "13": {
+   "sim": 0.738,
+   "chrf": 41.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Don't spend on anything other than doing good for others or yourself; that is, don't waste anything."
+  },
+  "14": {
+   "sim": 0.943,
+   "chrf": 76.1,
+   "ratio": 0.78,
+   "why": [],
+   "back": "The industry."
+  },
+  "15": {
+   "sim": 0.784,
+   "chrf": 49.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Don't waste time; always do something useful; avoid unnecessary activities."
+  },
+  "16": {
+   "sim": 0.23,
+   "chrf": 6.8,
+   "ratio": 1.3,
+   "why": [
+    "meaning"
+   ],
+   "back": "It's true."
+  },
+  "17": {
+   "sim": 0.579,
+   "chrf": 59.9,
+   "ratio": 1.61,
+   "why": [],
+   "back": "Don't do any hurtful juggling act; think innocently and fairly; if you speak up, speak up accordingly."
+  },
+  "18": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.62,
+   "why": [],
+   "back": "Justice."
+  },
+  "19": {
+   "sim": 0.686,
+   "chrf": 45.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "You should not make any mistakes by causing injury or avoiding benefits that are your obligation."
+  },
+  "20": {
+   "sim": 0.319,
+   "chrf": 10.4,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "Measurement."
+  },
+  "21": {
+   "sim": 0.701,
+   "chrf": 50.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Avoid extremes; don't hate injuries as much as you think you do."
+  },
+  "22": {
+   "sim": 0.596,
+   "chrf": 30.3,
+   "ratio": 0.67,
+   "why": [],
+   "back": "Cleanse."
+  },
+  "23": {
+   "sim": 0.635,
+   "chrf": 38.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Do not tolerate any kind of impurity on the body, clothes or residence."
+  },
+  "24": {
+   "sim": 0.526,
+   "chrf": 2.9,
+   "ratio": 0.46,
+   "why": [],
+   "back": "Peace."
+  },
+  "25": {
+   "sim": 0.625,
+   "chrf": 42.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Don't get distracted by small things or unavoidable accidents."
+  },
+  "26": {
+   "sim": 0.267,
+   "chrf": 3.7,
+   "ratio": 0.67,
+   "why": [
+    "meaning"
+   ],
+   "back": "Sacrifice"
+  },
+  "27": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.67,
+   "why": [],
+   "back": "Humility."
+  },
+  "28": {
+   "sim": 0.877,
+   "chrf": 67.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Follow Jesus and Socrates."
+  },
+  "29": {
+   "sim": 0.672,
+   "chrf": 44.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "With the idea that I should imbibe all these virtues, I thought I could try everything at once and imbibe them one by one, without distracting myself. Once you've mastered it, you can move on to the next one. Thus I decided to try all the thirteen virtues until I had learned them. Since learning some virtues first will help you learn others easier, I sorted them as mentioned above. First, you need to calm down and get some clarity. For, in an atmosphere of constant vigilance, it is very necessary to guard against the constant temptation and perpetual temptation of old habits. Once this is internalized and established, peace is easily achieved. Also, I wanted to acquire knowledge while cultivating virtues. Realizing that the tongue was as important as the ears, I wanted to change my habitual manner of talking, joking, and teasing. Because it only made me comfortable with the little ones. So I gave peace a second chance. I hoped that this, and discipline next, would help me devote more time to my project and studies. If willpower becomes a habit, it will be determined in its efforts to acquire subsequent virtues. Austerity and labor will free me from any remaining debt, give me prosperity and freedom, and facilitate fairness and justice. In accordance with Pythagoras's dictum, I developed the following method of conducting self-examination, considering it necessary to do so daily."
+  },
+  "30": {
+   "sim": 0.747,
+   "chrf": 45.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I did a little book. I set aside a page for each virtue in it. I wrote seven programs in red ink on each page. One program for each day of the week, and I specified the writing for that day in each program. I cut these programs with thirteen red lines. I mentioned the first letter of a virtue at the beginning of each line. I marked that virtue with a small black dot on the line, on the program, on the mistakes made that day."
+  },
+  "31": {
+   "sim": 0.781,
+   "chrf": 63.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The shape of the pages."
+  },
+  "32": {
+   "sim": 0.729,
+   "chrf": 22.6,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Food will not be dull."
+  },
+  "33": {
+   "sim": 0.724,
+   "chrf": 17.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Don't drink to high"
+  },
+  "34": {
+   "sim": 0.816,
+   "chrf": 51.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I resolved to devote a week's full attention to each virtue. So, for the first week, my best guard was to avoid every little mistake, leave the other virtues to their normal chance, and take note of the day's mistakes every evening. Thus, I thought that if I could keep my first-order T clear without dots during the first week, the habit of virtue would have been greatly strengthened and its opposite weakened. So I dared to widen my focus to include the next virtue and keep the two lines clear of dots the following week. This way, you can complete a full course in thirteen weeks and four in a year. When there is a garden to weed, it will be beyond his power, like one who does not make an effort to remove all the bad herbs at once. But, having worked on one bed at a time, he finishes the first one and moves on to the second. Likewise, I hoped to see the progress of virtue I had made in my pages by making my lines without dots in succession. In the end, after thirteen weeks of daily experimentation through many subjects, I would be happy to see a clean book."
+  },
+  "35": {
+   "sim": 0.831,
+   "chrf": 58.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The motto of this little book of mine is these lines from Addison's Caddo:"
+  },
+  "36": {
+   "sim": 0.821,
+   "chrf": 40.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I'll be here. If there is a power above us (and it is, and all nature cries out loudly through all its creations), he should rejoice in virtue; whatever he rejoices in, it should be joy."
+  },
+  "37": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Another from Cicero,"
+  },
+  "38": {
+   "sim": 0.613,
+   "chrf": 19.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh, you fool! Oh, Virtuum Indacatrix Explicitis Vitorum! Your works are well appreciated, and your deeds are immortal."
+  },
+  "39": {
+   "sim": 0.952,
+   "chrf": 72.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Another from the Proverbs of Solomon speaks of wisdom or goodness:"
+  },
+  "40": {
+   "sim": 0.934,
+   "chrf": 72.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"In her right hand are the length of days, and in her left hand are riches and honor.\" Her ways are pleasant ways, and all her paths are peace."
+  },
+  "41": {
+   "sim": 0.854,
+   "chrf": 53.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Furthermore, I thought it proper and necessary to seek God's help in obtaining it, considering Him to be the fountain of wisdom; for this, I composed the following little prayer, which preceded my study schedules for my daily use."
+  },
+  "42": {
+   "sim": 0.789,
+   "chrf": 49.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh, the mighty one! Dear father! Kindly guide! Increase in me the wisdom that reveals my true welfare. Strengthen my resolutions to fulfill what that wisdom commands me to do. In return for your continued kindness to me, accept my kind help for your other children as well."
+  },
+  "43": {
+   "sim": 0.757,
+   "chrf": 49.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "I sometimes used a little prayer taken from Thompson's poems, such as:"
+  },
+  "44": {
+   "sim": 0.816,
+   "chrf": 52.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Father of light and life, the Most High, the Good! Teach me what is good; teach me yourself! Save me from every folly, vain pride, evil, and mean pursuit; fill my soul with knowing, emotional peace, pure virtue; holy, firm, immortal bliss!"
+  },
+  "45": {
+   "sim": 0.729,
+   "chrf": 55.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "According to regulatory theory, there should be time allotted to each part of my business. On one page in my little book were the following details of the work program for the twenty-four hours of a normal day."
+  },
+  "46": {
+   "sim": 0.915,
+   "chrf": 68.2,
+   "ratio": 0.42,
+   "why": [],
+   "back": "Morning."
+  },
+  "47": {
+   "sim": 0.824,
+   "chrf": 50.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The question What good should I do today?"
+  },
+  "48": {
+   "sim": 0.595,
+   "chrf": 45.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Get up, wash, and speak mighty goodness! Plan out the business for the day and make a resolution for the day: keep up with current studies and breakfast.",
+   "old_ta": "எழுந்து, கழுவி, வல்லமைமிக்க நன்மையைப் பற்றிப் பேசுங்கள்! அன்றைய வேலையைத் திட்டமிடுங்கள், அன்றைய தீர்மானத்தை எடுத்துக் கொள்ளுங்கள்: தற்போதைய படிப்பையும் காலை உணவையும் தொடருங்கள்.",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "49": {
+   "sim": 0.734,
+   "chrf": 46.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The work."
+  },
+  "50": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Noon."
+  },
+  "51": {
+   "sim": 0.693,
+   "chrf": 36.8,
+   "ratio": 1.95,
+   "why": [],
+   "back": "Read my accounts or ignore them and eat."
+  },
+  "52": {
+   "sim": 0.734,
+   "chrf": 46.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The work."
+  },
+  "53": {
+   "sim": 0.933,
+   "chrf": 55.4,
+   "ratio": 0.62,
+   "why": [],
+   "back": "The evening"
+  },
+  "54": {
+   "sim": 0.939,
+   "chrf": 83.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The question What good have I done today?"
+  },
+  "55": {
+   "sim": 0.769,
+   "chrf": 63.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Put things in their places. Dinner. Music or something else, or conversation. A review of the day."
+  },
+  "56": {
+   "sim": 0.829,
+   "chrf": 32.2,
+   "ratio": 0.83,
+   "why": [],
+   "back": "The night"
+  },
+  "57": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Sleep."
+  },
+  "58": {
+   "sim": 0.845,
+   "chrf": 57.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "I entered upon this plan of self-examination, and continued it with periodic intervals for some time. I was surprised to find that I was more full of shortcomings than I had thought; but I was satisfied to find them less. To avoid the hassle of periodically updating my little book, exploiting the marks on the paper of old mistakes to make room for new ones on the new track, I transferred my tables and theories to the ivory leaves of a reference book, with lines drawn on it in red ink, which left a lasting stain, and marked my mistakes on those lines with a black-lead pencil, and those marks could be easily wiped off with wet glue. After a while I studied only one subject in a year, then only one subject in several years, and at the end I gave them up completely, and was occupied with foreign travels and business, and many jobs interrupted; but I always carried my little book with me."
+  },
+  "59": {
+   "sim": 0.663,
+   "chrf": 49.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "My system of regulation gave me much trouble; I found that a master could not keep a good watch if his work, for instance, was such as to allow him to spend his time as he pleased, as was the work of an ordinary printer. Because the master has to mix with the world and meet the business people on their own time. As for places for things, papers, etc., it was very difficult to follow the rule. I was not used to it initially, and because I had a good memory, I did not feel the strain of the disorder. So, this article got me a lot of attention, and the mistakes I made in it made me very upset, and I made very little progress in revision, and I made mistakes often. So, I was almost willing to give up and be content with a flawed character for that matter. When I bought an axe from a thief who was my neighbor, he wanted it to have a surface that was as bright as the edge. If Koller screwed the wheel, he agreed to grind it brighter; he screwed, while Koller pressed the broadside of the axe hard and heavy against the stone, which made turning it very tiring. The man would periodically come off the wheel to see how the work was going, and would eventually pick up his axe without further grinding. \"No,\" said Koller, \"spin, spin; let's make it a little brighter; still, it's dots.\" Yes, says the man, \"but I like the dotted axe best.\" I believe that many people, who have had difficulty in reforming other evil and good habits, because they have not had some of the means I have used, have decided that \"the dotted axe is best\"; for something, pretending to be the cause, has informed me from time to time that such extreme elegance as I practice in myself may be a sort of hypocrisy in morals, and that, if it were known, would make me a mockery, and that a perfect character might have the difficulty of envy and hatred, and that a kind man should allow some mistakes to keep his friends happy."
+  },
+  "60": {
+   "sim": 0.636,
+   "chrf": 42.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "In fact, I was inflexible in matters of discipline; now that I am old and my memory has deteriorated, I feel the need for it. But, on the whole, I have been a better and happier man, having tried to achieve the goal which I thought I could not, than if I had not; and those who follow the copies of the engravings to attain perfect scribal skill, though they cannot attain the desired excellence of the copies, are cured of their hand by their effort, and are tolerable so long as it is clear and legible."
+  },
+  "61": {
+   "sim": 0.787,
+   "chrf": 48.7,
+   "ratio": 0.89,
+   "why": [],
+   "back": "A message to my descendants: By the grace of God, this little trick was the reason for the continued happiness of life that my ancestors lived until the age of seventy-nine. Whatever happens to the rest is in God's hands. But, if they do occur, memories of past joys can help you face them with more patience. He gained a certain reputation among the learned for his long health, the residue of good health, industry and thrift, for the early simplicity of his circumstances, for the knowledge which enabled him to be an effective citizen; for honesty and justice, for the confidence of his country, and for the honourable employment which it afforded him; and, for the collective influence of all the virtues, which he was able to acquire even in his defective condition, for his poise of mind, for his delight in conversation, for his friends still pursuing him, and even for his youngest acquaintances. Therefore, I hope that some of my descendants will follow this example and benefit."
+  },
+  "62": {
+   "sim": 0.901,
+   "chrf": 61.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It will be noted that my project, though not entirely non-religious, does not have any semblance of the distinctive tenets of any particular sect. I deliberately avoided them, because I would never publish anything that would be offensive to people of any religion, believing fully in the usefulness and excellence of my method, and that it would be useful to all religions. I would have liked to write a little comment on each virtue, in which I would have shown the advantages of possessing it, and the disadvantages of its opposite; and I would have called my book \"The Art of Virtue,\" because it would have shown the means and methods of acquiring virtue, which would distinguish it from the mere instruction to be good, which does not instruct and point out the means, but is like the verbal charity of the apostle, who, without showing how or where the clothes or food are to be found for the naked and hungry, advises them to eat and dress. - James\\ 1: 15, 16."
+  },
+  "63": {
+   "sim": 0.639,
+   "chrf": 42.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "But my intention to write and publish this opinion was never fulfilled. From time to time, I had briefly mentioned the feelings, reasons, etc. to be used in it. I still have some of them. But I put it off because I had to focus more on personal things early in my life and then on public things. Because it was connected in my mind with a larger and more detailed plan. It took a whole man to carry out the plan. It remains unfinished to this day, as unexpected assignments have prevented my attention."
+  },
+  "64": {
+   "sim": 0.805,
+   "chrf": 50.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "In this article, my intention was to explain and put into practice the theory that evil acts are forbidden not because they are forbidden, but because they are hurtful. It is well for every person to be virtuous, who only considers the nature of man and wants to be happy in this world. In this situation (where there are always many rich merchants, nobles, statesmen, and princes in the world who need honest tools to manage their affairs properly, and are rarely seen), I tried to convince the youth that it is the qualities of honesty and discipline that will raise a poor man's fortunes."
+  },
+  "65": {
+   "sim": 0.927,
+   "chrf": 54.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "My list of virtues originally consisted of twelve; but a Quaker friend kindly informed me that he thought I was generally conceited; that my conceit often came up in conversations; that I was not satisfied with correct consideration when discussing any subject, but was rather obstinate and a little impetuous, which he explained to me by giving many examples; and that, like other vices, I decided to try, if I could, to cure myself of this vice or folly, and added it to my list, giving the word humility a more elaborate meaning."
+  },
+  "66": {
+   "sim": 0.856,
+   "chrf": 50.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "I cannot boast of great success in attaining the truth of this virtue, but I was well rewarded in regard to its appearance. I made a rule to avoid direct contradictions to the opinions of others and to assert my own. I forbade the use of every word or phrase in the language that expresses a fixed idea, such as \"of course,\" \"without a doubt,\" etc. Instead, I have accepted a thing as it is, or as \"it seems to me now,\" as \"I suppose,\" \"I feel,\" or \"I imagine.\" If the other insisted on something I thought was a mistake, I immediately avoided the pleasure of contradicting him and showing some folly in his opinion; and in replying, I observed that his opinion was correct in some cases or circumstances, but began to feel that I had some differences in the present. I soon saw the benefit of this change; the conversations I engaged in went very smoothly. The humble way in which I presented my ideas made them easier to accept and less contradictory; I felt less humiliated when I was found to be wrong, and I easily persuaded others to leave their mistakes behind and join me when I was wrong."
+  },
+  "67": {
+   "sim": 0.66,
+   "chrf": 49.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "This method, which I had originally used with some violence against natural will, became more easy and familiar to me in the long run. No one in fifty years would have heard me express a dogmatic opinion. For this habit (after my honest character), when I proposed new institutions or made changes in old ones, I had more influence among my fellow citizens. And when I became a member, I had more influence in the general councils. Because I was a poor speaker, never fluent, overly hesitant in my choice of words, and not good at language, I generally carried my opinions."
+  },
+  "68": {
+   "sim": 0.859,
+   "chrf": 46.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "In fact, there is nothing so difficult in our natural instincts as to suppress pride. Hide it, fight it, beat it, cover it, humiliate it however much you want, it will still be alive, and will show itself from time to time; perhaps, you will see it often in this history; for, though I think I have completely conquered it, I shall perhaps be proud of my humility."
+  },
+  "69": {
+   "sim": 0.76,
+   "chrf": 39.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "[So far as Bassey, written in 1784.]"
+  },
+  "70": {
+   "sim": 0.96,
+   "chrf": 71.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "[\"I am now going to write at home, August, 1788, but I am unable to obtain the help expected from my papers, many of which have been lost in the war. However, I have found the following. \"]"
+  },
+  "71": {
+   "sim": 0.662,
+   "chrf": 47.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Since I was referring to a large and elaborate project that I had conceived, it seems appropriate to say a little about the project and its purpose here. It first appeared in my mind in the following little piece of paper, preserved by chance, namely:"
+  },
+  "72": {
+   "sim": 0.935,
+   "chrf": 61.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Notes on my reading history in the library, May 19, 1731."
+  },
+  "73": {
+   "sim": 0.896,
+   "chrf": 76.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"The great affairs of the world, wars, revolutions, etc., are carried on and carried on by parties.\""
+  },
+  "74": {
+   "sim": 0.78,
+   "chrf": 47.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The view of these parties should be their current public interest or they should assume that they are."
+  },
+  "75": {
+   "sim": 0.818,
+   "chrf": 64.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It is the different opinions of these different parties that are causing all the confusion.\""
+  },
+  "76": {
+   "sim": 0.736,
+   "chrf": 31.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"When a party implements a common design, each will have its own individual vested interests."
+  },
+  "77": {
+   "sim": 0.848,
+   "chrf": 46.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Once a party has achieved its common point, each member focuses on his particular interest; this hinders the others and breaks the party into factions, causing further chaos.\""
+  },
+  "78": {
+   "sim": 0.874,
+   "chrf": 55.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"In public affairs few people act with the interest of their country in mind, and whatever they do, whatever their actions bring real benefits to their country, men have primarily regarded their own interest and the interest of their country as united, and they have not acted on the principle of mercy.\""
+  },
+  "79": {
+   "sim": 0.574,
+   "chrf": 35.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "There are still few who act in the affairs of the state for the benefit of mankind."
+  },
+  "80": {
+   "sim": 0.859,
+   "chrf": 44.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It seems to me at present a good opportunity to form a united virtuous party, to form a system of virtuous and good men of all nations, to lay down good and wise rules suitable to them, and to make the general public more unanimously obedient to the general laws than to them.\""
+  },
+  "81": {
+   "sim": 0.566,
+   "chrf": 35.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I now think that whoever does this right and deserves it will not fail to please God and succeed."
+  },
+  "82": {
+   "sim": 0.985,
+   "chrf": 35.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"B. F. \""
+  },
+  "83": {
+   "sim": 0.626,
+   "chrf": 49.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I flipped the plan over in my mind and wrote down what I thought about it, in bits of paper from time to time, when my circumstances allowed me the rest I needed. Most of them are lost; but I have found something that can be said to be the essence of a principle. It contained, as I thought, the foundations of all religions. Moreover, it contains nothing that could shock the professors of any religion. It is expressed in the following words:"
+  },
+  "84": {
+   "sim": 0.773,
+   "chrf": 53.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "There is only one God who created all things."
+  },
+  "85": {
+   "sim": 0.666,
+   "chrf": 37.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He rules the world by the grace of his Lord."
+  },
+  "86": {
+   "sim": 0.928,
+   "chrf": 65.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"He is to be worshipped with adoration, prayer and thanksgiving."
+  },
+  "87": {
+   "sim": 0.959,
+   "chrf": 86.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"But the most acceptable service of God is that of doing good to man.\""
+  },
+  "88": {
+   "sim": 0.809,
+   "chrf": 75.7,
+   "ratio": 0.63,
+   "why": [],
+   "back": "The soul is immortal."
+  },
+  "89": {
+   "sim": 0.759,
+   "chrf": 40.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"And God will surely reward the good and punish the bad, whether here or in the world to come.\""
+  },
+  "90": {
+   "sim": 0.654,
+   "chrf": 52.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "My opinion at that time was that this congregation should be first initiated and spread among the young and unmarried men; that each should not only declare his acceptance of the faith, but that he should study and practise the qualifications for thirteen weeks, as in the earlier model; and that its existence should be kept secret until such a congregation had attained a considerable membership. Attempts to recruit the wrong people should be stopped. But each of the members should look for sincere, good-natured young people among their friends and acquaintances. They must be carefully informed of the plan; members must advise, assist, and support each other in furthering their interests, business, and advancement in life; and for the sake of individuality, we must be called a \"free and easy congregation\": free, because by the common practice and practice of the virtues, freed from the dominion of vice; free from debt, especially through labor and austerity, which would lead a man into prison, and make him a sort of slave to debtors."
+  },
+  "91": {
+   "sim": 0.638,
+   "chrf": 39.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "As far back as I can remember now, this project was as good as I could get. But I did tell it to two young men. They accepted it with great enthusiasm. However, due to my short circumstances and the need for me to be intimate in my work, I was unable to pursue it at that time. Also, my public and private jobs kept me busy. So, the project was shelved until I had enough power or function. However, I still believe that it was a viable project and would have been very useful in creating good citizens. I have always thought that if a man makes a good plan, avoids distracting hobbies or other chores, and gives his full attention to that plan alone, he can make great changes and achieve great things for mankind. I am not discouraged by the seemingly large scale of this project."
+  }
+ }
+}

@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை** (the-autobiography-of-benjamin-franklin) published: 453 paragraphs, 9 still suspect
+
+## 2026-12-20
 - ⏸️ **கண்ணுக்குத் தெரியாத மனிதன்** (the-invisible-man) held back: 37 of 1109 paragraphs still suspect (3.3%)
 
 ## 2026-12-20
