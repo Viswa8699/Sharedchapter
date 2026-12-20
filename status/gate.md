@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **காட்டின் அழைப்பு** (the-call-of-the-wild) published: 331 paragraphs, 5 still suspect
+
+## 2026-12-20
 - ✅ **பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை** (the-autobiography-of-benjamin-franklin) published: 453 paragraphs, 9 still suspect
 
 ## 2026-12-20
