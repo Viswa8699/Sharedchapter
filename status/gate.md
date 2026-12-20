@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை** (game-of-life) published: 631 paragraphs, 8 still suspect
+
+## 2026-12-20
 - ✅ **சிக்கனம்** (thrift) published: 1140 paragraphs, 17 still suspect
 
 ## 2026-12-20
