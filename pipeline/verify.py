@@ -90,7 +90,7 @@ def to_english(texts, bs=16):
 
 
 def letters_bad(t):
-    return bool(re.search(r"[A-Za-z]{3,}", t) or re.search(r"[ऀ-୿ఀ-෿]", t)
+    return bool(re.search(r"\b(?![IVXLC]+\b)[A-Za-z]{3,}", t) or re.search(r"[ऀ-୿ఀ-෿]", t)
                 or re.search(r"்[ா-ௌௗ]", t))
 
 
