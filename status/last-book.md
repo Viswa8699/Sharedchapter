@@ -1,30 +1,5 @@
-# Add book: hidden-power
+# Add book: gitanjali
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 8 paragraphs, complete=True
-done chapter 2: 77 paragraphs, complete=True
-done chapter 3: 32 paragraphs, complete=True
-done chapter 4: 12 paragraphs, complete=True
-done chapter 5: 8 paragraphs, complete=True
-done chapter 6: 15 paragraphs, complete=True
-done chapter 7: 13 paragraphs, complete=True
-done chapter 8: 8 paragraphs, complete=True
-done chapter 9: 14 paragraphs, complete=True
-done chapter 10: 9 paragraphs, complete=True
-done chapter 11: 7 paragraphs, complete=True
-done chapter 12: 12 paragraphs, complete=True
-done chapter 13: 16 paragraphs, complete=True
-done chapter 14: 11 paragraphs, complete=True
-done chapter 15: 10 paragraphs, complete=True
-done chapter 16: 8 paragraphs, complete=True
-done chapter 17: 26 paragraphs, complete=True
-done chapter 18: 9 paragraphs, complete=True
-done chapter 19: 10 paragraphs, complete=True
-done chapter 20: 68 paragraphs, complete=True
-done chapter 21: 12 paragraphs, complete=True
-done chapter 22: 13 paragraphs, complete=True
-done chapter 23: 7 paragraphs, complete=True
-done chapter 24: 7 paragraphs, complete=True
-done chapter 25: 6 paragraphs, complete=True
-done chapter 26: 18 paragraphs, complete=True
-meta: {'title_ta': 'மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்', 'author_ta': 'டி. (தாமஸ்) ட்ராவர்ட்', 'about': 'புதிய சிந்தனை'}
-wrong-script paragraphs left: 3
+done chapter 1: 410 paragraphs, complete=True
+meta: {'title_ta': 'கீதாஞ்சலி', 'author_ta': 'ரவீந்திரநாத் தாகூர்', 'about': 'இந்திய (குறிப்பாக வங்காள) இலக்கிய வரலாற்றில் மிக முக்கியமான நபர்களில் ஒருவராக பரவலாகக் கருதப்படும் ரவீந்திரநாத் தாகூர், இலக்கியத்திற்கான நோபல் பரிசை வென்ற முதல் இந்தியர்—உண்மையில், ஐரோப்பாவுக்கு வெளியே முதல் நபர்—அவரது "பாடல்களின் ஆன்மீக காணிக்கை", கீதாஞ்சலிக்கு கிடைத்த அங்கீகாரமாகவே பெரும்பாலும் இது அமைந்தது. தாகூர் கவிதைகளை அசல் வங்காள மொழியிலிருந்து மொழிபெயர்த்தார், மேலும் பல மாற்றங்களைச் செய்தார். அவரது ஆங்கில மொழிபெயர்ப்பு வங்காள மொழியில் இருந்து வேறுபட்ட ஒரு படைப்பாக சரியாக அங்கீகரிக்கப்பட்டுள்ளது, இதில் முக்கியமான திருத்தங்கள், பல நீக்கங்கள் மற்றும் பிற தொகுப்புகளில் முதலில் வெளியிடப்பட்ட பல கவிதைகள் உள்ளன. தாகூரின் பாடல் வரிகளின் எளிமை, தெளிவான உருவகங்கள் மற்றும் இயற்கை, ஆன்மீகம், மரணம் மற்றும் மீட்சி போன்ற கருப்பொருள்கள் ஒரு தனித்துவமான, சக்திவாய்ந்த, சிந்தனைமிக்க அழகை உருவாக்குகின்றன. அதை படித்த பலருக்கு, பாடல் XCVI இல் தாகூரின் வார்த்தைகள் உண்மையாகத் தெரிகின்றன: "நான் பார்த்தது எல்லாவற்றையும் மீறியது. ஒளியின் கடலில் விரிவடையும் இந்த தாமரையின் மறைந்திருக்கும் தேனை நான் சுவைத்தேன், அதனால் நான் ஆசீர்வதிக்கப்பட்டேன்."'}
+wrong-script paragraphs left: 0
