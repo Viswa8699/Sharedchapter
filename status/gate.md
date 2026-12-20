@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை** (in-tune-with-the-infinite) published: 426 paragraphs, 1 still suspect
+
+## 2026-12-20
 - ✅ **இளவரசன்** (the-prince-w-k-marriott) published: 205 paragraphs, 1 still suspect
 
 ## 2026-12-20
