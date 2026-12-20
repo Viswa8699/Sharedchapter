@@ -1,11 +1,32 @@
-# Add book: the-call-of-the-wild
+# Add book: the-invisible-man
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 49 paragraphs, complete=True
-done chapter 2: 26 paragraphs, complete=True
+done chapter 1: 35 paragraphs, complete=True
+done chapter 2: 45 paragraphs, complete=True
 done chapter 3: 42 paragraphs, complete=True
-done chapter 4: 36 paragraphs, complete=True
-done chapter 5: 66 paragraphs, complete=True
-done chapter 6: 62 paragraphs, complete=True
-done chapter 7: 50 paragraphs, complete=True
-meta: {'title_ta': 'காட்டின் அழைப்பு', 'author_ta': 'ஜாக் லண்டன்', 'about': 'ஜாக் லண்டன் ஏறக்குறைய ஒரு வருடம் அலாஸ்காவிலும் க்ளோண்டிகேயிலும் தங்கி, தங்கம் வெட்டி, அலாஸ்காவின் குளிர்காலத்தை எதிர்கொண்டார். அங்கு அவர் "தி கால் ஆஃப் தி வைல்ட்" என்ற தனது மிகவும் பிரபலமான நாவலை எழுத தூண்டப்பட்டார். "தி கால் ஆஃப் தி வைல்ட்" கலிபோர்னியாவில் இருந்த அவரது குடும்பத்திடம் இருந்து திருடப்பட்டு அலாஸ்காவில் உள்ள சறுக்கு வண்டி ஓட்டுபவர்களுக்கு விற்கப்பட்ட ஒரு வீட்டு நாய் கதையைச் சொல்கிறது. கடுமையான மற்றும் காட்டுச் சூழலுக்கு அவர் தன்னை மாற்றியமைக்கும்போது, அவர் மெதுவாக வீட்டுப் பழக்கத்தை விட்டுவிட்டு தனது ஆதி நிலைக்குத் திரும்புகிறார். "தி கால் ஆஃப் தி வைல்ட்" லண்டனின் முதல் பெரிய வெற்றி, இது அவரது எதிர்கால எழுத்துக்களுக்கு வாசகர்களை உறுதி செய்தது, மேலும் அவரது புனைகதைகளிலிருந்து மட்டுமே ஒரு பெரிய செல்வத்தை ஈட்டிய முதல் எழுத்தாளர்களில் ஒருவராக அவர் ஆவதற்கு வழி வகுத்தது.'}
+done chapter 4: 30 paragraphs, complete=True
+done chapter 5: 14 paragraphs, complete=True
+done chapter 6: 24 paragraphs, complete=True
+done chapter 7: 71 paragraphs, complete=True
+done chapter 8: 71 paragraphs, complete=True
+done chapter 9: 7 paragraphs, complete=True
+done chapter 10: 34 paragraphs, complete=True
+done chapter 11: 51 paragraphs, complete=True
+done chapter 12: 39 paragraphs, complete=True
+done chapter 13: 68 paragraphs, complete=True
+done chapter 14: 11 paragraphs, complete=True
+done chapter 15: 35 paragraphs, complete=True
+done chapter 16: 99 paragraphs, complete=True
+done chapter 17: 32 paragraphs, complete=True
+done chapter 18: 43 paragraphs, complete=True
+done chapter 19: 55 paragraphs, complete=True
+done chapter 20: 19 paragraphs, complete=True
+done chapter 21: 19 paragraphs, complete=True
+done chapter 22: 62 paragraphs, complete=True
+done chapter 23: 43 paragraphs, complete=True
+done chapter 24: 18 paragraphs, complete=True
+done chapter 25: 12 paragraphs, complete=True
+done chapter 26: 90 paragraphs, complete=True
+done chapter 27: 29 paragraphs, complete=True
+done chapter 28: 11 paragraphs, complete=True
+meta: {'title_ta': 'கண்ணுக்குத் தெரியாத மனிதன்', 'author_ta': 'ஹெச். ஜி. வெல்ஸ்', 'about': 'ஒரு விஞ்ஞானியான கிரிஃபின், ஒளியியல் ஆய்வில் தன் வாழ்வை அர்ப்பணித்துள்ளார். அவருடைய பணி முன்னேறும்போது, ஒருவரை கண்ணுக்கு தெரியாதவராக மாற்றும் முறையை அவர் கண்டுபிடிக்கிறார். அந்த பரிசோதனையை அவர் மீது செய்து பார்த்த பிறகு, அந்த பரிசோதனை முழு வெற்றி பெற்றாலும், தனது கண்ணுக்கு தெரியாத நிலையை மாற்ற அவருக்கு எந்த வழியும் இல்லை என்பதை அவர் உணர்கிறார். விரைவான அறிவியல் முன்னேற்றம் மற்றும் தொழில்துறை வளர்ச்சியின் காலத்தில் எழுதப்பட்ட வெல்ஸ், கிரிஃபின் தனது நிலையுடன் போராடுவதையும், வெறி மற்றும் பைத்தியத்தில் மூழ்குவதையும் கருணையோ அல்லது மனிதநேயமோ இல்லாமல் கட்டுக்கடங்காத அறிவியல் முன்னேற்றத்தின் ஆபத்துகளைப் பிரதிபலிக்கப் பயன்படுத்துகிறார். "தி இன்விசிபிள் மேன்" முதலில் 1897 இல் பியர்சன்ஸ் வீக்லியில் தொடராக வெளியிடப்பட்டது, பின்னர் அதே ஆண்டில் முழு நாவலாக வெளியிடப்பட்டது.'}
 wrong-script paragraphs left: 0
