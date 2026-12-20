@@ -68,9 +68,9 @@
 | chapter 60 | LX | LX | LX | 1.00 |
 | chapter 61 | LXI | எல்.எக்ஸ்.ஐ | எல்.எக்ஸ்.ஐ | 0.12 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 18
+## சந்தேகமான பத்திகள்: 16
 
-சோதித்த பத்திகள் 2037, சந்தேகம் 22, bot தானே சரிசெய்தது 5, இன்னும் சந்தேகம் 18.
+சோதித்த பத்திகள் 2043, சந்தேகம் 19, bot தானே சரிசெய்தது 4, இன்னும் சந்தேகம் 16.
 
 ### அத்தியாயம் 1, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
@@ -120,14 +120,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "Will you permit me to postpone your sermons before I write again?" I have no place to put them right now.
 
-### அத்தியாயம் 10, பத்தி 56 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “Have you anything else to propose for my domestic felicity?”
-
-**தமிழ்:** "என் குடும்பத்தின் மகிழ்ச்சிக்கு நீங்கள் வேறு ஏதாவது சொல்ல விரும்புகிறீர்களா?"
-
-**தமிழ் சொல்வது (back-translation):** "Is there anything else you would like to say to my family's happiness?"
-
 ### அத்தியாயம் 18, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “I dare say you will find him very agreeable.”
@@ -176,13 +168,13 @@
 
 **தமிழ் சொல்வது (back-translation):** I dont remember us doing that.
 
-### அத்தியாயம் 52, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+### அத்தியாயம் 52, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “I did hear, too, that there was a time, when sermon-making was not so palatable to you as it seems to be at present; that you actually declared your resolution of never taking orders, and that the business had been compromised accordingly.”
 
-**தமிழ்:** "தற்போதைய நிலையில் இருப்பதாகத் தோன்றுவது போல, ஒரு காலத்தில் உங்களுக்கு போதனை செய்வது மிகவும் சுவையாக இல்லை என்றும், நீங்கள் உண்மையில் எந்த உத்தரவையும் ஏற்க மாட்டேன் என்று தீர்மானித்ததாகவும், அதற்கேற்ப அந்த பணி சமரசம் செய்யப்பட்டதாகவும் நான் கேள்விப்பட்டேன்."
+**தமிழ்:** "உங்களுக்கு இப்போது தோன்றுகிறதைப் போல, ஒரு காலத்தில் போதனைகள் அவ்வளவு விருப்பமானதாக இல்லை என்றும், நீங்கள் உண்மையில் எந்த உத்தரவையும் ஏற்க மாட்டேன் என்று தீர்மானித்ததாகவும், அதற்கேற்ப அந்தப் பணி சமரசம் செய்யப்பட்டதாகவும் நான் கேள்விப்பட்டேன்."
 
-**தமிழ் சொல்வது (back-translation):** I have heard that, as it seems at the present time, it was once not very pleasant to instruct you, and that you had actually resolved not to accept any orders, and that the assignment was accordingly compromised.
+**தமிழ் சொல்வது (back-translation):** As it seems to you now, I have heard that at one time the teachings were not so optional, that you actually decided not to accept any orders, and that the mission was accordingly compromised.
 
 ### அத்தியாயம் 55, பத்தி 50 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
@@ -191,14 +183,6 @@
 **தமிழ்:** இது இயல்பாகவே ஜேன் தனது தயக்கத்தைப் பற்றியும், தனது சொந்த நல்ல குணங்களுக்கு அவர் அளித்த குறைந்த மதிப்பைப் பற்றியும் ஒரு பரவலான விமர்சனத்தை அறிமுகப்படுத்தியது.
 
 **தமிழ் சொல்வது (back-translation):** This naturally introduced a widespread criticism of Jane for her reluctance and her low regard for her own good qualities.
-
-### அத்தியாயம் 56, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** “Your ladyship has declared it to be impossible.”
-
-**தமிழ்:** "உங்களது பிரபுவி அதை சாத்தியமற்றது என்று அறிவித்துள்ளார்."
-
-**தமிழ் சொல்வது (back-translation):** Your Lordship has declared it impossible.
 
 ### அத்தியாயம் 56, பத்தி 37 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
 

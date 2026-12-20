@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **பெருமையும் தப்பெண்ணமும்** (pride-and-prejudice) published: 2043 paragraphs, 16 still suspect
+
+## 2026-12-20
 - ⏸️ **பெருமையும் தப்பெண்ணமும்** (pride-and-prejudice) held back: chapter 35 not checked
 
 ## 2026-12-20

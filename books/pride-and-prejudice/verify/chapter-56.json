@@ -2,8 +2,8 @@
  "chapter": 56,
  "paras": 77,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.17,
  "mean_sim": 0.8,
  "paras_detail": {
@@ -246,13 +246,17 @@
    "back": "\"This cannot be tolerated. Miss Bennet, I insist on being satisfied. Did he, my son-in-law, propose marriage to you?"
   },
   "35": {
-   "sim": 0.518,
-   "chrf": 64.8,
+   "sim": 0.569,
+   "chrf": 51.1,
    "ratio": 1.18,
-   "why": [
+   "why": [],
+   "back": "Your princess has declared that this is impossible.",
+   "old_ta": "\"உங்களது பிரபுவி அதை சாத்தியமற்றது என்று அறிவித்துள்ளார்.\"",
+   "old_sim": 0.518,
+   "old_why": [
     "meaning"
    ],
-   "back": "Your Lordship has declared it impossible."
+   "fixed": true
   },
   "36": {
    "sim": 0.811,
