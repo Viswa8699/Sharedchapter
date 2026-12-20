@@ -1,10 +1,10 @@
 {
  "chapter": 19,
  "paras": 67,
- "suspect_before": 2,
- "fixed": 2,
+ "suspect_before": 1,
+ "fixed": 0,
  "suspect_after": 1,
- "median_ratio": 1.16,
+ "median_ratio": 1.15,
  "mean_sim": 0.793,
  "paras_detail": {
   "1": {
@@ -376,13 +376,7 @@
    "chrf": 6.6,
    "ratio": 0.73,
    "why": [],
-   "back": "\"No!\" he said.",
-   "old_ta": "\"இல்லை, நீ செய்யக்கூடாது!\"",
-   "old_sim": 0.355,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"No!\" he said."
   },
   "54": {
    "sim": 0.746,
@@ -419,13 +413,7 @@
    "why": [
     "meaning"
    ],
-   "back": "'Oh! I gasp in surprise! \"exclaimed the dog walker.",
-   "old_ta": "\"அடடா! நான் ஆச்சரியத்தில் மூச்சுத்திணறிக் கொண்டிருப்பேன்!\" என்று அந்த நாய்களை ஓட்டிச் செல்லும் நாய் மேய்ப்பன் ஆச்சரியத்துடன் கூறினார்.",
-   "old_sim": 0.473,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "'Oh! I gasp in surprise! \"exclaimed the dog walker."
   },
   "59": {
    "sim": 0.919,

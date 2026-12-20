@@ -1,9 +1,9 @@
 {
  "chapter": 18,
  "paras": 97,
- "suspect_before": 4,
- "fixed": 3,
- "suspect_after": 2,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.16,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -112,13 +112,7 @@
    "why": [
     "meaning"
    ],
-   "back": "The old woman became angry when she heard the name.",
-   "old_ta": "அந்தப் பேரைச் சொன்னதும் அந்த முதியவர் கோபத்தில் கொதித்தார்.",
-   "old_sim": 0.222,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "The old woman became angry when she heard the name."
   },
   "16": {
    "sim": 0.91,
@@ -310,13 +304,17 @@
    "back": "\"Look around that corner, Curtis,\" I said, pointing to the spot where Kakul had pointed."
   },
   "43": {
-   "sim": 0.542,
-   "chrf": 21.7,
-   "ratio": 1.21,
-   "why": [
+   "sim": 0.572,
+   "chrf": 21.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Hello, all of you,\" he shouted, \"here's a break. Oh God! Look here. \"",
+   "old_ta": "\"ஹல்லோ, நீங்கள் அனைவரும்,\" என்று அவர் கத்தினார், \"இங்கே ஒரு இடைவேளை. ஆஹா! இங்கே பாருங்கள்.\"",
+   "old_sim": 0.542,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"Hello, all of you,\" he shouted, \"here's a break. Aha! Look here. \""
+   "fixed": true
   },
   "44": {
    "sim": 0.798,
@@ -561,13 +559,7 @@
    "chrf": 59.1,
    "ratio": 1.29,
    "why": [],
-   "back": "We stood there for a few minutes, horrified, over Faulata's corpse. It seemed as if all our manhood had gone out of us. The first shock of thought prevailed that a slow and miserable end awaited us. We have seen it all now; the devil had planned this trap for us from the beginning.",
-   "old_ta": "சில நிமிடங்களுக்கு நாங்கள் அங்கே ஃபவுலதாவின் சடலத்தின் மீது பயத்தில் நின்றோம். எங்கள் ஆண்மை அனைத்தும் எங்களிடமிருந்து வெளியேறியது போல் இருந்தது. மெதுவான மற்றும் பரிதாபகரமான முடிவு எங்களை எதிர்பார்த்து காத்திருந்தது என்ற எண்ணத்தின் முதல் அதிர்ச்சி மேலோங்கியது. இப்போது நாங்கள் எல்லாவற்றையும் பார்த்தோம்; அந்தப் பிசாசு ககூல் தான் எங்களுக்கு இந்த வலையை முதல் நாளிலிருந்தே திட்டமிட்டிருந்தான்.",
-   "old_sim": 0.543,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "We stood there for a few minutes, horrified, over Faulata's corpse. It seemed as if all our manhood had gone out of us. The first shock of thought prevailed that a slow and miserable end awaited us. We have seen it all now; the devil had planned this trap for us from the beginning."
   },
   "79": {
    "sim": 0.872,
@@ -588,13 +580,7 @@
    "chrf": 35.6,
    "ratio": 1.1,
    "why": [],
-   "back": "We hurried forward with great energy, stood in the bloody mud, and began to feel for the door further afield. But we did not detect any button or scroll.",
-   "old_ta": "நாங்கள் அவசர அவசரமாக முன்னேறிச் சென்றோம், இரத்தம் தோய்ந்த சேற்றில் நின்றுகொண்டு கதவின் பக்கங்களிலும், தாழ்வாரத்தின் ஓரங்களிலும் தேடினோம். ஆனால் எந்தப் பொத்தானும், சுருள் கொக்கியும் கிடைக்கவில்லை.",
-   "old_sim": 0.472,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "We hurried forward with great energy, stood in the bloody mud, and began to feel for the door further afield. But we did not detect any button or scroll."
   },
   "82": {
    "sim": 0.709,

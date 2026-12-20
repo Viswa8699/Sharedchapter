@@ -1,11 +1,11 @@
 {
  "chapter": 13,
  "paras": 228,
- "suspect_before": 15,
- "fixed": 4,
- "suspect_after": 11,
+ "suspect_before": 11,
+ "fixed": 1,
+ "suspect_after": 10,
  "median_ratio": 1.12,
- "mean_sim": 0.882,
+ "mean_sim": 0.884,
  "paras_detail": {
   "1": {
    "sim": 1.0,
@@ -117,13 +117,7 @@
    "chrf": 90.2,
    "ratio": 0.96,
    "why": [],
-   "back": "1016 (return) [Michelet's'History of Rome ', p. 374.]",
-   "old_ta": "1016 (திரும்ப) [ Michelet's 'History of Rome,' பக். 374.]",
-   "old_sim": 0.993,
-   "old_why": [
-    "letters"
-   ],
-   "fixed": true
+   "back": "1016 (return) [Michelet's'History of Rome ', p. 374.]"
   },
   "17": {
    "sim": 0.955,
@@ -435,14 +429,7 @@
    "chrf": 58.2,
    "ratio": 1.0,
    "why": [],
-   "back": "134 (Re) [Same. End of the concluding chapter.]",
-   "old_ta": "134 (திரும்ப) [இப்.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ.இ",
-   "old_sim": 0.536,
-   "old_why": [
-    "meaning",
-    "too-long"
-   ],
-   "fixed": true
+   "back": "134 (Re) [Same. End of the concluding chapter.]"
   },
   "61": {
    "sim": 0.629,
@@ -500,13 +487,7 @@
    "chrf": 54.2,
    "ratio": 0.92,
    "why": [],
-   "back": "1312 (Return) [Saudi comments in The Doctor that one's character may be better known by the letters others write to him than by what he writes.]",
-   "old_ta": "1312 (திரும்ப) [ஒருவர் தன்னைப்பற்றி எழுதும் எழுத்துக்களைவிட, மற்றவர்கள் அவருக்கு எழுதும் எழுத்துக்களே அவரைப் பற்றி நன்கு அறிய உதவும் என்று 'தி டாக்டர்' இதழில் சவுதி கருத்து தெரிவித்துள்ளார்.]",
-   "old_sim": 0.524,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "1312 (Return) [Saudi comments in The Doctor that one's character may be better known by the letters others write to him than by what he writes.]"
   },
   "69": {
    "sim": 0.671,
@@ -937,13 +918,7 @@
    "chrf": 74.4,
    "ratio": 1.39,
    "why": [],
-   "back": "1611 (return) [See'Memoir of George Wilson, எம்.டி., எஃப்.ஆர்.எஸ்.இ.யின். by his sister [Footnote 16 Edinburgh, 1860].",
-   "old_ta": "1611 (திரும்ப) [அவரது சகோதரியால் எழுதப்பட்ட 'ஜார்ஜ் வில்சன், எம்.டி., எஃப்.ஆர்.எஸ்.இ.யின் நினைவுக் குறிப்பு' ஐப் பார்க்கவும் [ அடிக்குறிப்பு 16 எடின்பர்க், 1860].",
-   "old_sim": 0.546,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "1611 (return) [See'Memoir of George Wilson, எம்.டி., எஃப்.ஆர்.எஸ்.இ.யின். by his sister [Footnote 16 Edinburgh, 1860]."
   },
   "130": {
    "sim": 0.932,
@@ -1635,13 +1610,17 @@
    "back": "2116 (Repetition) ['Sacred Life and Death,'Chapter ii. The Division. 6.]"
   },
   "227": {
-   "sim": 0.412,
-   "chrf": 20.0,
-   "ratio": 1.12,
-   "why": [
+   "sim": 0.739,
+   "chrf": 19.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "2117 (Re) [Same, Chapter III. Section 6.]",
+   "old_ta": "2117 (மறுதல்) [இதே, அத்தியாயம் III. பிரிவு 6.]",
+   "old_sim": 0.412,
+   "old_why": [
     "meaning"
    ],
-   "back": "2117 (Forgetting) [Same, Chapter III. Section 6.]"
+   "fixed": true
   },
   "228": {
    "sim": 0.987,

@@ -2,10 +2,10 @@
  "chapter": 18,
  "paras": 87,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 2,
+ "suspect_after": 1,
  "median_ratio": 1.16,
- "mean_sim": 0.814,
+ "mean_sim": 0.817,
  "paras_detail": {
   "1": {
    "sim": 0.88,
@@ -260,13 +260,19 @@
    "back": "But help was not forthcoming. Instead, the crowd began to jeer him and filled him with witty suggestions."
   },
   "37": {
-   "sim": 0.384,
-   "chrf": 18.5,
-   "ratio": 1.41,
+   "sim": 0.482,
+   "chrf": 22.3,
+   "ratio": 1.36,
    "why": [
     "meaning"
    ],
-   "back": "\"You should buy a fry,\" Matt advised."
+   "back": "\"You should get a fry,\" Matt advised.",
+   "old_ta": "\"நீங்கள் ஒரு பிரை வாங்க வேண்டும்,\" என்று மாட் அறிவுறுத்தினார்.",
+   "old_sim": 0.384,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "38": {
    "sim": 0.94,
@@ -612,13 +618,17 @@
    "back": "\"Oh, one of them is a crackerjack mining expert. He is the cause of all great errors. If you have no problem, stay away from him, that's what I'm saying. He has a good relationship with the officers. The Gold Commissioner has a special friendship with him."
   },
   "87": {
-   "sim": 0.546,
-   "chrf": 24.0,
-   "ratio": 1.14,
-   "why": [
+   "sim": 0.7,
+   "chrf": 40.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I thought he must be somebody big,\" said the Farrow dealer. That is why I did not approach him at first.",
+   "old_ta": "\"அவர் பெரிய ஆளாக இருக்க வேண்டும் என்று நினைத்தேன்,\" என்று ஃபாரோ டீலர் கூறினார். \"அதனால் தான் ஆரம்பத்தில் நான் அவரை நெருங்கவே இல்லை.\"",
+   "old_sim": 0.546,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"I thought he was going to be big,\" Farrow said. That is why I did not approach him at first."
+   "fixed": true
   }
  }
 }

@@ -1,11 +1,11 @@
 {
  "chapter": 2,
  "paras": 45,
- "suspect_before": 6,
+ "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 4,
- "median_ratio": 1.21,
- "mean_sim": 0.788,
+ "suspect_after": 2,
+ "median_ratio": 1.22,
+ "mean_sim": 0.795,
  "paras_detail": {
   "1": {
    "sim": 0.926,
@@ -22,13 +22,17 @@
    "back": "Mrs. Hall agreed, then noticed that he was holding her bag. \"Now you are here, Mr. Teddy, \"he said,\" I'd be happy if you'd take a look at the old clock in the saloon. It works, and strikes well; but the bell-belt shows only six. \""
   },
   "3": {
-   "sim": 0.544,
-   "chrf": 31.6,
-   "ratio": 0.68,
-   "why": [
+   "sim": 0.651,
+   "chrf": 20.7,
+   "ratio": 0.8,
+   "why": [],
+   "back": "She gave way and knocked on the reception door to enter.",
+   "old_ta": "அவர் வழிகாட்டி, வரவேற்பறை கதவை தட்டி உள்ளே நுழைந்தார்.",
+   "old_sim": 0.544,
+   "old_why": [
     "meaning"
    ],
-   "back": "He guided and knocked on the reception door and entered."
+   "fixed": true
   },
   "4": {
    "sim": 0.913,
@@ -66,13 +70,17 @@
    "back": "\"Good afternoon,\" said the stranger, looking at him - Mr. Henfrey said, \"Like a shrimp,\" when he was clearly referring to the black glasses."
   },
   "9": {
-   "sim": 0.446,
-   "chrf": 25.9,
-   "ratio": 1.62,
-   "why": [
+   "sim": 0.661,
+   "chrf": 43.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I hope this is not a violation,\" said Mr. Henfrey.",
+   "old_ta": "\"இது எந்தவித இடையூறும் ஏற்படுத்தாது என்று நம்புகிறேன்\" என்று திரு. ஹென்ஃப்ரே கூறினார்.",
+   "old_sim": 0.446,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"I hope it will not cause any disturbance,\" Mr. Henrie said."
+   "fixed": true
   },
   "10": {
    "sim": 0.909,
@@ -214,13 +222,7 @@
    "chrf": 36.1,
    "ratio": 1.24,
    "why": [],
-   "back": "\"Why don't you just finish and go?\" said the stiff figure, obviously very angry. \"All you have to do is fix the bell to the axis on which it is. You are simply deceiving yourself. \"",
-   "old_ta": "\"ஏன் முடிச்சுட்டு போகக் கூடாது?\" என்று அந்த விறைப்பான உருவம் கேட்டது, வெளிப்படையாகவே அது தாங்க முடியாத கோபத்தில் இருந்தது. \"நீ செய்ய வேண்டியதெல்லாம் மணி முள்ளை அதன் அச்சில் சரி செய்வதுதான். நீ சும்மா ஏமாத்துற—\"",
-   "old_sim": 0.484,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Why don't you just finish and go?\" said the stiff figure, obviously very angry. \"All you have to do is fix the bell to the axis on which it is. You are simply deceiving yourself. \""
   },
   "30": {
    "sim": 0.736,
@@ -290,13 +292,7 @@
    "chrf": 21.0,
    "ratio": 0.79,
    "why": [],
-   "back": "\"Yes!\" said Hall, slowly becoming suspicious.",
-   "old_ta": "\"அப்படியா!\" என்று மெதுவாகச் சொன்னார் ஹால்.",
-   "old_sim": 0.477,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Yes!\" said Hall, slowly becoming suspicious."
   },
   "40": {
    "sim": 0.838,

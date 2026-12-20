@@ -2,10 +2,10 @@
  "chapter": 20,
  "paras": 50,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
- "mean_sim": 0.769,
+ "mean_sim": 0.77,
  "paras_detail": {
   "1": {
    "sim": 0.797,
@@ -29,13 +29,17 @@
    "back": "\"Stay inside,\" the captain said. The ratio of ten to one is a trick."
   },
   "4": {
-   "sim": 0.359,
-   "chrf": 27.1,
-   "ratio": 1.66,
-   "why": [
+   "sim": 0.4,
+   "chrf": 20.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "He then praised the pirate.",
+   "old_ta": "பின்னர் அவர் அந்த துணிச்சலான வீரரை பாராட்டினார்.",
+   "old_sim": 0.359,
+   "old_why": [
     "meaning"
    ],
-   "back": "He then praised the brave soldier."
+   "fixed": true
   },
   "5": {
    "sim": 0.589,

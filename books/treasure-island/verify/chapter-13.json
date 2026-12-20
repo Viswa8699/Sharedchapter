@@ -2,10 +2,10 @@
  "chapter": 13,
  "paras": 29,
  "suspect_before": 1,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 1,
  "median_ratio": 1.13,
- "mean_sim": 0.816,
+ "mean_sim": 0.818,
  "paras_detail": {
   "1": {
    "sim": 0.836,
@@ -57,13 +57,19 @@
    "back": "Even on the way in, Long John stood by the sailor's side and tricked the ship. The route was easy for him; although the man in chains got more water than on the map, John did not hesitate once."
   },
   "8": {
-   "sim": 0.473,
-   "chrf": 32.2,
-   "ratio": 1.27,
+   "sim": 0.545,
+   "chrf": 31.4,
+   "ratio": 1.06,
    "why": [
     "meaning"
    ],
-   "back": "\"There is heavy erosion during the leisure time,\" he said, \"and this track here has been dug, literally, by a shovel.\""
+   "back": "\"There is a strong erosion after the retirement,\" he said, \"and this area here, so to speak, was dug up by a shovel.\"",
+   "old_ta": "\"ஓய்வு நேரத்தின் போது பலத்த அரிப்பு ஏற்படுகிறது,\" என்று அவர் கூறினார், \"இங்குள்ள இந்த பாதை தோண்டப்பட்டுள்ளது, சொல்லப்போனால், ஒரு மண்வெட்டியால் தோண்டப்பட்டுள்ளது.\"",
+   "old_sim": 0.473,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "9": {
    "sim": 0.945,

@@ -2,10 +2,10 @@
  "chapter": 24,
  "paras": 39,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
- "mean_sim": 0.75,
+ "mean_sim": 0.753,
  "paras_detail": {
   "1": {
    "sim": 0.574,
@@ -134,13 +134,17 @@
    "back": "White Fang knows what \"home\" means, and although he does not understand the rest of the master's language, he knows that it is his wish that he should go home. He turned back. Then he looked back over his shoulder, undeterred."
   },
   "19": {
-   "sim": 0.531,
-   "chrf": 41.0,
-   "ratio": 1.29,
-   "why": [
+   "sim": 0.657,
+   "chrf": 56.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Go home!\" came a stern command, and this time he listened.",
+   "old_ta": "\"வீட்டுக்கு போ!\" என்ற கடுமையான கட்டளை வந்தது, இந்த முறை அவர் அதைக் கேட்டார்.",
+   "old_sim": 0.531,
+   "old_why": [
     "meaning"
    ],
-   "back": "A stern order came, \"Go home!\" and this time he listened."
+   "fixed": true
   },
   "20": {
    "sim": 0.636,

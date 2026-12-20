@@ -1,11 +1,11 @@
 {
  "chapter": 10,
  "paras": 34,
- "suspect_before": 5,
- "fixed": 4,
- "suspect_after": 2,
- "median_ratio": 1.17,
- "mean_sim": 0.74,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.742,
  "paras_detail": {
   "1": {
    "sim": 0.969,
@@ -56,13 +56,7 @@
    "chrf": 36.8,
    "ratio": 1.24,
    "why": [],
-   "back": "\"No maps?\" asked Mr. Ponting asked. \"There are no pictures that throw light -\"",
-   "old_ta": "\"வரைபடங்கள் எதுவும் இல்லையா?\" என்று திரு. பண்டிங் கேட்டார். \"விளக்கு வெளிச்சம் தரும் படங்கள் எதுவும் இல்லையா?\"",
-   "old_sim": 0.519,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"No maps?\" asked Mr. Ponting asked. \"There are no pictures that throw light -\""
   },
   "8": {
    "sim": 0.792,
@@ -90,13 +84,7 @@
    "chrf": 48.9,
    "ratio": 1.29,
    "why": [],
-   "back": "\"I want to see the books firsthand,\" Mr. Ponting said, still wiping. \"First a general impression, okay, then, you know, we can look for clues.\"",
-   "old_ta": "\"முதலில் புத்தகங்களை மேலோட்டமாகப் பார்த்துவிடலாம்,\" என்று திரு. பண்டிங் துடைத்துக் கொண்டே கூறினார். \"முதலில் ஒரு பொதுவான அபிப்பிராயம், பிறகு தடயங்களைத் தேடலாம்.\"",
-   "old_sim": 0.468,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I want to see the books firsthand,\" Mr. Ponting said, still wiping. \"First a general impression, okay, then, you know, we can look for clues.\""
   },
   "12": {
    "sim": 0.723,
@@ -169,15 +157,13 @@
    "back": "Someone poked his nose when he did so."
   },
   "22": {
-   "sim": 0.501,
-   "chrf": 46.3,
-   "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"One thing is undeniable,\" said Ponting, pulling a chair next to Guss. \"Very strange things happened in Iping in the last few days - very strange. I can't believe this ridiculous obituary. \"",
-   "old_ta": "\"ஒரு விஷயம் மறுக்க முடியாதது,\" என்று பண்டிங் கஸ்ஸின் அருகில் ஒரு நாற்காலியை இழுத்து அமர்ந்தார். \"கடந்த சில நாட்களில் ஐபிங்கில் மிகவும் விசித்திரமான விஷயங்கள் நடந்திருக்கின்றன - மிகவும் விசித்திரமானவை. இந்த அபத்தமான மறைவு கதையை என்னால் நம்ப முடியாது—\"",
-   "old_sim": 0.387,
+   "sim": 0.565,
+   "chrf": 44.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"One thing is undeniable,\" said Ponting, pulling a chair close to Gus's. \"Very strange things happened in Iping in the last few days - very strange. I can't believe this ridiculous missing story. \"",
+   "old_ta": "\"ஒரு விஷயம் மறுக்க முடியாதது,\" என்று பண்டிங் கஸ்ஸின் அருகில் ஒரு நாற்காலியை இழுத்து அமர்ந்தார். \"கடந்த சில நாட்களில் ஐப்பிங்கில் மிகவும் விசித்திரமான விஷயங்கள் நடந்தன - மிகவும் விசித்திரமானவை. இந்த அபத்தமான மறைவு கதையை என்னால் நம்ப முடியாது—\"",
+   "old_sim": 0.501,
    "old_why": [
     "meaning"
    ],
@@ -188,13 +174,7 @@
    "chrf": 48.1,
    "ratio": 1.29,
    "why": [],
-   "back": "\"It's unbelievable,\" Gus said - \"unbelievable. But the fact remains that I saw - I certainly saw under his shirt - \"",
-   "old_ta": "\"இது நம்பமுடியாதது,\" என்று கஸ் கூறினார் -\"நம்பமுடியாதது. ஆனால் நான் பார்த்தேன் என்ற உண்மை அப்படியே உள்ளது- நான் நிச்சயமாக அவரது கையில் பார்த்தேன்-\"",
-   "old_sim": 0.546,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"It's unbelievable,\" Gus said - \"unbelievable. But the fact remains that I saw - I certainly saw under his shirt - \""
   },
   "24": {
    "sim": 0.706,

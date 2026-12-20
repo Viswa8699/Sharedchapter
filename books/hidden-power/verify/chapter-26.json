@@ -2,10 +2,10 @@
  "chapter": 26,
  "paras": 18,
  "suspect_before": 3,
- "fixed": 0,
- "suspect_after": 3,
+ "fixed": 2,
+ "suspect_after": 1,
  "median_ratio": 1.01,
- "mean_sim": 0.741,
+ "mean_sim": 0.745,
  "paras_detail": {
   "1": {
    "sim": 0.918,
@@ -36,13 +36,17 @@
    "back": "The three-union relationship - always consisting of these three things:"
   },
   "5": {
-   "sim": 0.395,
+   "sim": 0.421,
    "chrf": 18.5,
-   "ratio": 0.87,
-   "why": [
+   "ratio": 0.88,
+   "why": [],
+   "back": "(I) Possibility (II) Objective (III) Certain.",
+   "old_ta": "(I) சாத்தியம்—(II) இலட்சியம்—(III) நிதர்சனம்.",
+   "old_sim": 0.395,
+   "old_why": [
     "meaning"
    ],
-   "back": "(I) Possibility - (II) Goal - (III) Reality."
+   "fixed": true
   },
   "6": {
    "sim": 0.624,
@@ -52,13 +56,17 @@
    "back": "(I) Possibility is life in its highest abstract form, and it has not yet taken shape even as thought. It is not unique in any way."
   },
   "7": {
-   "sim": 0.523,
-   "chrf": 26.1,
-   "ratio": 0.74,
-   "why": [
+   "sim": 0.574,
+   "chrf": 31.9,
+   "ratio": 0.79,
+   "why": [],
+   "back": "(II) The goal is to convert the possibility into a definite form of thought.",
+   "old_ta": "(II) சாத்தியத்தை ஒரு குறிப்பிட்ட சிந்தனையாக வடிவமைப்பதே இலட்சியம்.",
+   "old_sim": 0.523,
+   "old_why": [
     "meaning"
    ],
-   "back": "(II) The goal is to frame the possibility as a specific thought."
+   "fixed": true
   },
   "8": {
    "sim": 0.822,

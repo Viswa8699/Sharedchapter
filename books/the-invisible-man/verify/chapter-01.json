@@ -1,11 +1,11 @@
 {
  "chapter": 1,
  "paras": 35,
- "suspect_before": 2,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
- "mean_sim": 0.77,
+ "mean_sim": 0.772,
  "paras_detail": {
   "1": {
    "sim": 0.881,
@@ -197,13 +197,17 @@
    "back": "\"I understand that very well,\" said the guest."
   },
   "28": {
-   "sim": 0.485,
-   "chrf": 47.2,
-   "ratio": 1.4,
-   "why": [
+   "sim": 0.577,
+   "chrf": 33.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Once they were afraid that he would have to undergo surgery - he was so bad, sir.\"",
+   "old_ta": "\"ஒரு முறை அவருக்கு அறுவை சிகிச்சை செய்ய வேண்டியிருக்கும் என்று அவர் பயந்தார்-அவர் அந்த அளவுக்கு மோசமாக இருந்தார், ஐயா.\"",
+   "old_sim": 0.485,
+   "old_why": [
     "meaning"
    ],
-   "back": "He was once afraid he would have to have surgery - he was that bad, sir."
+   "fixed": true
   },
   "29": {
    "sim": 0.758,
@@ -224,13 +228,7 @@
    "chrf": 33.1,
    "ratio": 1.34,
    "why": [],
-   "back": "\"Can I have some matchboxes?\" the host asked abruptly. My pipe has broken.",
-   "old_ta": "\"எனக்கு கொஞ்சம் தீப்பெட்டிகள் கிடைக்குமா?\" என்று அந்த விருந்தாளி திடீரென கேட்டார். \"எனது பைப் தீர்ந்துவிட்டது.\"",
-   "old_sim": 0.538,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Can I have some matchboxes?\" the host asked abruptly. My pipe has broken."
   },
   "32": {
    "sim": 0.654,

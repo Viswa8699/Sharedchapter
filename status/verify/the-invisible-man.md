@@ -35,33 +35,9 @@
 | chapter 27 | The Hunter Hunted | வேட்டைக்காரன் வேட்டையாடப்பட்டான் | The hunter was hunted down | 0.89 |
 | chapter 28 | Epilogue | பொருளுரை | subject | 0.28 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 37
+## சந்தேகமான பத்திகள்: 31
 
-சோதித்த பத்திகள் 1109, சந்தேகம் 50, bot தானே சரிசெய்தது 15, இன்னும் சந்தேகம் 37.
-
-### அத்தியாயம் 1, பத்தி 28 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
-
-**English:** “He was afraid, one time, that he’d have to have an op’ration⁠—he was that bad, sir.”
-
-**தமிழ்:** "ஒரு முறை அவருக்கு அறுவை சிகிச்சை செய்ய வேண்டியிருக்கும் என்று அவர் பயந்தார்-அவர் அந்த அளவுக்கு மோசமாக இருந்தார், ஐயா."
-
-**தமிழ் சொல்வது (back-translation):** He was once afraid he would have to have surgery - he was that bad, sir.
-
-### அத்தியாயம் 2, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** And leading the way, she went across to the parlour door and rapped and entered.
-
-**தமிழ்:** அவர் வழிகாட்டி, வரவேற்பறை கதவை தட்டி உள்ளே நுழைந்தார்.
-
-**தமிழ் சொல்வது (back-translation):** He guided and knocked on the reception door and entered.
-
-### அத்தியாயம் 2, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.45)
-
-**English:** “I hope,” said Mr. Henfrey, “that it’s no intrusion.”
-
-**தமிழ்:** "இது எந்தவித இடையூறும் ஏற்படுத்தாது என்று நம்புகிறேன்" என்று திரு. ஹென்ஃப்ரே கூறினார்.
-
-**தமிழ் சொல்வது (back-translation):** "I hope it will not cause any disturbance," Mr. Henrie said.
+சோதித்த பத்திகள் 1109, சந்தேகம் 37, bot தானே சரிசெய்தது 9, இன்னும் சந்தேகம் 31.
 
 ### அத்தியாயம் 2, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
@@ -78,14 +54,6 @@
 **தமிழ்:** "ஹால், நீ உன் வேலையைச் செய், நான் என் வேலையைச் செய்கிறேன்" என்று திருமதி ஹால் கூறினார்.
 
 **தமிழ் சொல்வது (back-translation):** "Hal, you do your job, I do mine," said Mrs. Hal.
-
-### அத்தியாயம் 3, பத்தி 27 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** “This stror, sir, if I might make so bold as to remark⁠—”
-
-**தமிழ்:** "ஐயா, இந்த ஸ்ட்ரோ, நான் தைரியமாக ஏதாவது சொல்ல விரும்பினால்—"
-
-**தமிழ் சொல்வது (back-translation):** "Sir, this straw, if I dare say anything -"
 
 ### அத்தியாயம் 8, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
@@ -134,14 +102,6 @@
 **தமிழ்:** கஸ் ஏமாற்றத்துடன் பக்கங்களை புரட்டினார். "அடடா! இது எல்லாமே சைகைதான், பண்டிங்."
 
 **தமிழ் சொல்வது (back-translation):** Gus flipped through the pages in disappointment. 'Oh damn! It's all gesture, bunting. "
-
-### அத்தியாயம் 10, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** “One thing is indisputable,” said Bunting, drawing up a chair next to that of Cuss. “There certainly have been very strange things happen in Iping during the last few days⁠—very strange. I cannot of course believe in this absurd invisibility story⁠—”
-
-**தமிழ்:** "ஒரு விஷயம் மறுக்க முடியாதது," என்று பண்டிங் கஸ்ஸின் அருகில் ஒரு நாற்காலியை இழுத்து அமர்ந்தார். "கடந்த சில நாட்களில் ஐப்பிங்கில் மிகவும் விசித்திரமான விஷயங்கள் நடந்தன - மிகவும் விசித்திரமானவை. இந்த அபத்தமான மறைவு கதையை என்னால் நம்ப முடியாது—"
-
-**தமிழ் சொல்வது (back-translation):** "One thing is undeniable," said Ponting, pulling a chair next to Guss. "Very strange things happened in Iping in the last few days - very strange. I can't believe this ridiculous obituary. "
 
 ### அத்தியாயம் 11, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
@@ -207,13 +167,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "This is the newspaper," said the malumi.
 
-### அத்தியாயம் 13, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
+### அத்தியாயம் 13, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “Iping’s the place he started at,” said the mariner.
 
-**தமிழ்:** "அவர் இப்பிங்கில் தான் தொடங்கினார்," என்று மாலுமி கூறினார்.
+**தமிழ்:** "அவர் இப்பிங் என்ற இடத்தில் தான் தொடங்கினார்," என்று மாலுமி கூறினார்.
 
-**தமிழ் சொல்வது (back-translation):** "He just started at Epping," Malumi said.
+**தமிழ் சொல்வது (back-translation):** "He started in Iping," said Malumi.
 
 ### அத்தியாயம் 13, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
@@ -295,14 +255,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "What a stupid devil!" said Malumi, looking at the figure that was retreating with its legs wide apart and hands raised. "I'll show you, you idiot! You're cheating on me! Look at the paper!
 
-### அத்தியாயம் 13, பத்தி 68 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** It was ten days after⁠—and indeed only when the Burdock story was already old⁠—that the mariner collated these facts and began to understand how near he had been to the wonderful invisible man.
-
-**தமிழ்:** பத்து நாட்களுக்குப் பிறகுதான், உண்மையில் பர்டாக் கதை பழையதாகிவிட்ட பிறகுதான், அந்த மாலுமி இந்த உண்மைகளைத் திரட்டி, தான் அந்த அற்புதமான கண்ணுக்குத் தெரியாத மனிதனுக்கு எவ்வளவு அருகில் இருந்தோம் என்பதைப் புரிந்து கொள்ளத் தொடங்கினார்.
-
-**தமிழ் சொல்வது (back-translation):** Only ten days later, when the Bardock story had actually become old, did the Malumi begin to gather these facts and understand how close she was to the wonderful invisible man.
-
 ### அத்தியாயம் 17, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
 
 **English:** “For instance, would it be a breach of faith if⁠—? No.”
@@ -311,13 +263,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "For example, would that be treachery? No. "
 
-### அத்தியாயம் 18, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
+### அத்தியாயம் 18, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “You’re rather liable to that sort of thing.”
 
-**தமிழ்:** "இது போன்ற விஷயங்களில் நீங்கள் சிக்கிக் கொள்ள வாய்ப்புள்ளது."
+**தமிழ்:** “நீங்கள் இதுபோன்ற விஷயங்களுக்கு ஆளாக நேரிடும்”.
 
-**தமிழ் சொல்வது (back-translation):** You are likely to get caught up in things like this.
+**தமிழ் சொல்வது (back-translation):** You will be exposed to such things.
 
 ### அத்தியாயம் 22, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
 
@@ -327,10 +279,10 @@
 
 **தமிழ் சொல்வது (back-translation):** What happened when you went to the beach?
 
-### அத்தியாயம் 23, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 23, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “But that hangs up your plans a little.”
 
-**தமிழ்:** "ஆனால் அது உங்கள் திட்டங்களை சற்று தாமதப்படுத்தும்."
+**தமிழ்:** "ஆனால் அது உங்கள் திட்டங்களை சற்று தாமதப்படுத்துகிறது."
 
-**தமிழ் சொல்வது (back-translation):** But that will delay your plans a bit.
+**தமிழ் சொல்வது (back-translation):** But that slows your plans down a bit.

@@ -20,9 +20,9 @@
 | chapter 12 | CHAPTER XII—THE DISCIPLINE OF EXPERIENCE. | பன்னிரண்டாம் அதிகாரம்—அனுபவத்தின் ஒழுக்கம். | Chapter XII - The Discipline of Experience. | 0.99 |
 | chapter 13 | FOOTNOTES: | அடிக்குறிப்புகள்: | Footnotes: | 1.00 |
 
-## சந்தேகமான பத்திகள்: 21
+## சந்தேகமான பத்திகள்: 19
 
-சோதித்த பத்திகள் 1110, சந்தேகம் 30, bot தானே சரிசெய்தது 9, இன்னும் சந்தேகம் 21.
+சோதித்த பத்திகள் 1110, சந்தேகம் 21, bot தானே சரிசெய்தது 2, இன்னும் சந்தேகம் 19.
 
 ### அத்தியாயம் 2, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
@@ -95,14 +95,6 @@
 **தமிழ்:** பொதுவாக ஆடம்பரத்திற்கு சேவை செய்யும் கலை பயிரிடுதல் மனித முன்னேற்றத்திற்கு பொதுவாக கருதப்படுவது போல் நிறைய செய்துள்ளதா என்பது சந்தேகமே. அதிகப்படியான தனித்துவமான கலாச்சாரம், புலன்களின் தூண்டுதல்களுக்கு அதிக வாய்ப்பளிப்பதன் மூலம், அந்தப் பாத்திரத்தை வலுப்படுத்துவதற்குப் பதிலாக அதை பெண்மைக்கு உட்படுத்தக்கூடும். "கலைகளால் வளர்க்கப்படும் கற்பனை மனோபாவத்தின் இயல்பு என்னவென்றால், அது தைரியத்தை குறைத்து, குணத்தின் வலிமையைக் குறைத்து, மனிதர்களை எளிதில் அடிபணிய வைக்கும் - Sequaces, CEREOS, ET AD MANDATA DUCTILES." என்று சர் ஹென்றி டெய்லர் கூறுகிறார். 1817. ஒரு கலைஞனின் திறமை ஒரு சிந்தனையாளரின் திறமையிலிருந்து மிகவும் வேறுபட்டது; ஓவியம், இசை அல்லது இலக்கியம் எதுவாக இருந்தாலும், அவரது உயர்ந்த எண்ணம் தனது கருப்பொருளை அந்த சரியான வடிவ அழகாக வடிவமைப்பதாகும், அதில் சிந்தனை [18 அது ஆழமானதாக இல்லாவிட்டாலும்] அதன் தெய்வீகத்தையும் அழியாமையையும் அடைகிறது.
 
 **தமிழ் சொல்வது (back-translation):** It is doubtful whether the cultivation of art, which generally serves luxury, has done as much for human progress as is generally supposed. An overly individualistic culture may subject the role to feminization instead of reinforcement, by giving more room to sensory stimuli. Sir Henry Taylor says, "The nature of the imaginative temper fostered by the arts is such that it can diminish courage, diminish strength of character, and make men easily submissive - sequaces, ceores, et ad mandata ducitiles." 1817. The skill of an artist is very different from that of a thinker; whether painting, music, or literature, his highest intention is to mould his subject into that perfect form of beauty in which thought [18 though it is not profound] attains its divinity and immortality.
-
-### அத்தியாயம் 11, பத்தி 51 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** "Her politeness flows rather from a natural disposition to oblige, than from any rules on that subject, and therefore never fails to strike those who understand good breeding and those who do not.
-
-**தமிழ்:** "அவரது பண்பு, அந்த விஷயத்தில் உள்ள எந்த விதிகளாலும் அல்ல, மாறாக, அவருக்குக் கடமைப்பட்டிருக்க வேண்டும் என்ற இயல்பான மனப்பான்மையால் ஏற்படுகிறது, எனவே நல்ல பண்புகளைப் புரிந்துகொள்பவர்களையும், புரிந்து கொள்ளாதவர்களையும் தாக்கத் தவறுவதில்லை."
-
-**தமிழ் சொல்வது (back-translation):** His character is due, not to any rules in the matter, but to a natural disposition to be obliged to him, and therefore does not fail to strike those who understand good traits, and those who do not.
 
 ### அத்தியாயம் 13, பத்தி 35 — தவறான எழுத்துகள் (ஒற்றுமை 0.96)
 
@@ -183,11 +175,3 @@
 **தமிழ்:** 2011 (திரும்ப) [ "Plus je roule dans ce monde, et plus je suis améne a penser qu'il n'y a que le bonheur domestique qui signifie quelque chose."—OEUVRES ET CORRESPONDENCE.]
 
 **தமிழ் சொல்வது (back-translation):** 2011 (return) ["Plus je roule dans ce monde, et plus je suis amne a penser qu'il n'y a que le bonheur domestique qui signifie quelque chose." - OEUVRES ET CORRESPONDENCE.]
-
-### அத்தியாயம் 13, பத்தி 227 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
-
-**English:** 2117 (return) [ Ibid., ch. iii. sect. 6.]
-
-**தமிழ்:** 2117 (மறுதல்) [இதே, அத்தியாயம் III. பிரிவு 6.]
-
-**தமிழ் சொல்வது (back-translation):** 2117 (Forgetting) [Same, Chapter III. Section 6.]

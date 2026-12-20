@@ -32,33 +32,17 @@
 | chapter 24 | The Call of Kind | அன்பின் அழைப்பு | The call of love | 0.59 |
 | chapter 25 | The Sleeping Wolf | தூங்கும் ஓநாய் | Sleeping wolf | 0.95 |
 
-## சந்தேகமான பத்திகள்: 7
+## சந்தேகமான பத்திகள்: 3
 
-சோதித்த பத்திகள் 1061, சந்தேகம் 30, bot தானே சரிசெய்தது 25, இன்னும் சந்தேகம் 7.
+சோதித்த பத்திகள் 1061, சந்தேகம் 7, bot தானே சரிசெய்தது 5, இன்னும் சந்தேகம் 3.
 
-### அத்தியாயம் 2, பத்தி 12 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** “It’s damned tame, whatever it is, comin’ in here at feedin’ time an’ gettin’ its whack of fish.”
-
-**தமிழ்:** "இது மிகவும் சலிப்பைத் தருகிறது, எதுவாக இருந்தாலும், உணவு நேரத்தில் இங்கே வந்து மீன் பிடிப்பது மிகவும் சலிப்பைத் தருகிறது."
-
-**தமிழ் சொல்வது (back-translation):** "It's very boring, whatever, coming here at mealtimes and fishing is very boring."
-
-### அத்தியாயம் 18, பத்தி 37 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
+### அத்தியாயம் 18, பத்தி 37 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “You’ll have to get a pry,” Matt counselled.
 
-**தமிழ்:** "நீங்கள் ஒரு பிரை வாங்க வேண்டும்," என்று மாட் அறிவுறுத்தினார்.
+**தமிழ்:** "நீங்கள் ஒரு பிரை பெற வேண்டும்," என்று மாட் அறிவுறுத்தினார்.
 
-**தமிழ் சொல்வது (back-translation):** "You should buy a fry," Matt advised.
-
-### அத்தியாயம் 18, பத்தி 87 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
-
-**English:** “I thought he must be somebody,” was the faro-dealer’s comment. “That’s why I kept my hands offen him at the start.”
-
-**தமிழ்:** "அவர் பெரிய ஆளாக இருக்க வேண்டும் என்று நினைத்தேன்," என்று ஃபாரோ டீலர் கூறினார். "அதனால் தான் ஆரம்பத்தில் நான் அவரை நெருங்கவே இல்லை."
-
-**தமிழ் சொல்வது (back-translation):** "I thought he was going to be big," Farrow said. That is why I did not approach him at first.
+**தமிழ் சொல்வது (back-translation):** "You should get a fry," Matt advised.
 
 ### அத்தியாயம் 19, பத்தி 58 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -68,14 +52,6 @@
 
 **தமிழ் சொல்வது (back-translation):** 'Oh! I gasp in surprise! "exclaimed the dog walker.
 
-### அத்தியாயம் 20, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
-
-**English:** “Well, I’ll be gosh-swoggled!”
-
-**தமிழ்:** "அடடா! நான் ஆச்சரியத்தில் உறைந்துவிட்டேன்!"
-
-**தமிழ் சொல்வது (back-translation):** 'Oh damn! I was frozen in wonder!
-
 ### அத்தியாயம் 22, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.45)
 
 **English:** “Here, Collie!” called the strange man in the carriage.
@@ -83,11 +59,3 @@
 **தமிழ்:** "இதோ, கோலி!" என்று காரில் இருந்த அந்த விசித்திரமான மனிதர் கூப்பிட்டார்.
 
 **தமிழ் சொல்வது (back-translation):** "Here, Kohli!" the strange man in the car called out.
-
-### அத்தியாயம் 24, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “Go home!” came the sharp command, and this time he obeyed.
-
-**தமிழ்:** "வீட்டுக்கு போ!" என்ற கடுமையான கட்டளை வந்தது, இந்த முறை அவர் அதைக் கேட்டார்.
-
-**தமிழ் சொல்வது (back-translation):** A stern order came, "Go home!" and this time he listened.

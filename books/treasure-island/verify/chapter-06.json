@@ -2,10 +2,10 @@
  "chapter": 6,
  "paras": 54,
  "suspect_before": 1,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 1,
  "median_ratio": 1.24,
- "mean_sim": 0.814,
+ "mean_sim": 0.815,
  "paras_detail": {
   "1": {
    "sim": 0.687,
@@ -330,13 +330,19 @@
    "back": "The silver bars are in the northern recess; you can see it by the course of the eastern ridge, the south face of the black rock being ten feet deep."
   },
   "47": {
-   "sim": 0.408,
-   "chrf": 29.1,
-   "ratio": 1.46,
+   "sim": 0.465,
+   "chrf": 28.9,
+   "ratio": 1.35,
    "why": [
     "meaning"
    ],
-   "back": "The northern innermost crater, the easternmost of the north, is supported by sand dune-bearing banks, the easternmost and northernmost a quarter."
+   "back": "The banks were easily seen in the sand dunes around the northern inner cape, the northeastern cape, the eastern and the northern cape.",
+   "old_ta": "\"வடக்கு உள்முகக் குடா முனை, வடக்கின் கிழக்கு முனை, மணல் குன்றில் எளிதாகக் காணப்படும் கரைகள், கிழக்கையும், வடக்கில் கால் பகுதியையும் தாங்கி உள்ளன.\"",
+   "old_sim": 0.408,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "48": {
    "sim": 0.985,

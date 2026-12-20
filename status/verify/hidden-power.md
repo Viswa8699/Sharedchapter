@@ -33,9 +33,9 @@
 | chapter 25 | XXIV What Is Higher Thought? | XXIV உயர்ந்த சிந்தனை என்பது என்ன? | What is the XXIV thought of the Most High? | 0.79 |
 | chapter 26 | XXV Fragments | XXV துணுக்குகள் | XXV Snippets | 0.61 |
 
-## சந்தேகமான பத்திகள்: 4
+## சந்தேகமான பத்திகள்: 2
 
-சோதித்த பத்திகள் 436, சந்தேகம் 7, bot தானே சரிசெய்தது 3, இன்னும் சந்தேகம் 4.
+சோதித்த பத்திகள் 436, சந்தேகம் 4, bot தானே சரிசெய்தது 2, இன்னும் சந்தேகம் 2.
 
 ### அத்தியாயம் 17, பத்தி 3 — தவறான எழுத்துகள் (ஒற்றுமை 0.84)
 
@@ -44,22 +44,6 @@
 **தமிழ்:** உலகில் இரண்டு எதிர் சக்திகள் உள்ளன என்ற கருத்தை எதிர்த்துப் போராடுவதே பைபிளின் முழு நோக்கமாகும். "சமாதானம்" (2 கொரிந்தியர் 5:18) என்பதே நற்செய்தி என்று கூறப்படுகிறது. "எல்லா விஷயங்களும் கடவுளிடமிருந்து வந்தவை" என்று அங்கு கூறப்பட்டுள்ளது. எனவே, வேறு எந்த சக்திக்கோ அல்லது வேறு எந்தப் பொருளுக்கோ இடமில்லை. நற்செய்தியின் நோக்கம் வெளிச்சம் போட்டுக் காட்டுவது என்னவென்றால், அது ஒரு பெரிய பொய்யாகும். பைபிளில் எல்லா இடங்களிலும் இருமைத்தன்மை இருப்பதாக அறிவிக்கப்படுகிறது. அது வேறு ஒரு வாழ்க்கை முறை. அது ஒரே வாழ்க்கை அல்ல, ஆனால் அதிலிருந்து வேறுபட்ட ஒன்று. ஒரு முரண்பாடு இல்லாமல் அதைத் தெளிவாகக் கூற முடியாது. பைபிள் எல்லா இடங்களிலும் பிரிவின் இரட்டைத்தன்மையை ஒரு பெரிய பொய்யாக வெளிப்படுத்துகிறது, ஆனால் வெளிப்படுத்துதலின் அற்புதமான பகுதியில் விலங்குகளின் மர்மமான எண்ணத்தில் அது உருவகப்படுத்தப்பட்டதைப் போல எந்த இடத்திலும் அவ்வளவு அழுத்தமாகவும், ஒருமுகப்படுத்தப்பட்ட முறையிலும் வெளிப்படுத்தப்படவில்லை. "புத்தியுள்ளவன் மிருகத்தின் எண்ணிக்கையை எண்ணட்டும்... அதன் எண்ணிக்கை அறுநூற்று அறுபத்தாறு" (ரவ். xiii, 18, ஆர்.வி.). இந்த மர்மமான எண்ணில் வெளிப்படுத்தப்பட்ட சிறந்த கொள்கையை நான் சுட்டிக்காட்டுகிறேன். இது இன்னும் பல குறிப்பிட்ட பயன்பாடுகளைக் கொண்டுள்ளது, ஆனால் இந்த பொதுவான கொள்கை தான் அவை அனைத்திற்கும் அடிப்படையாக உள்ளது.
 
 **தமிழ் சொல்வது (back-translation):** The whole purpose of the Bible is to combat the idea that there are two opposing forces in the world. The gospel is said to be peace (2 Corinthians\ 1: 18). It says, "All things are from God." So, there is no room for any other force or any other object. The purpose of the gospel is to shed light on what is, in itself, a great lie. Duality is declared to exist everywhere in the Bible. It's a different way of life. It is not the same life, but something different from it. It cannot be stated clearly without a contradiction. The Bible everywhere reveals the duality of the division as a great lie, but nowhere is it so stressed and concentrated as in the miraculous part of Revelation, when it is embodied in the mysterious thought of the beast. "Let the one who has understanding count the number of the beast..." Its number is six hundred and sixty-six "(Rev. xiii, 18, ஆர்.வி.). I point out the great principle expressed in this mysterious number. It has many more specific uses, but it is this general principle that underlies them all.
-
-### அத்தியாயம் 26, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
-
-**English:** (I) The Potential—(II) The Ideal—(III) The Concrete.
-
-**தமிழ்:** (I) சாத்தியம்—(II) இலட்சியம்—(III) நிதர்சனம்.
-
-**தமிழ் சொல்வது (back-translation):** (I) Possibility - (II) Goal - (III) Reality.
-
-### அத்தியாயம் 26, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** (II) The Ideal is the particularising of the Potential into a certain Formulated Thought.
-
-**தமிழ்:** (II) சாத்தியத்தை ஒரு குறிப்பிட்ட சிந்தனையாக வடிவமைப்பதே இலட்சியம்.
-
-**தமிழ் சொல்வது (back-translation):** (II) The goal is to frame the possibility as a specific thought.
 
 ### அத்தியாயம் 26, பத்தி 10 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.37)
 

@@ -2,10 +2,10 @@
  "chapter": 22,
  "paras": 32,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
- "mean_sim": 0.79,
+ "mean_sim": 0.792,
  "paras_detail": {
   "1": {
    "sim": 0.686,
@@ -197,13 +197,17 @@
    "back": "I went down the ditch and raised the side of the tent, where Ben Gann's boat was - if ever there was anything done in the house - a rickety, side-sloping structure made of hard wood, with a ram's head covered over it and hair inside. It was so small even for me that I could not imagine a full-fledged human being floating on it. A plate was set as low as possible, there was some sort of stretcher in the bow, and there was a double fin for propulsion."
   },
   "28": {
-   "sim": 0.494,
-   "chrf": 54.9,
-   "ratio": 1.35,
-   "why": [
+   "sim": 0.561,
+   "chrf": 49.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I have never seen a rope boat like the one the ancient Britons did, but I have seen one after that, and I cannot give you a fair idea of Ben Gann's boat, except to say that it was like the first and worst man-made rope boat. But the big advantage that the rope boat had was that it was very light and portable.",
+   "old_ta": "பண்டைய பிரிட்டானியர்கள் செய்ததைப் போன்ற ஒரு மரப்பந்தினை நான் அப்பொழுது பார்த்ததில்லை, ஆனால் அதன் பிறகு நான் ஒன்றைப் பார்த்திருக்கிறேன், பென் கன்னின் படகைப் பற்றி, அது மனிதனால் செய்யப்பட்ட முதல் மற்றும் மோசமான மரப்பந்தினைப் போன்றது என்று சொல்வதைத் தவிர வேறு எந்த நியாயமான கருத்தையும் என்னால் உங்களுக்குக் கொடுக்க முடியாது. ஆனால் மரப்பந்தினில் இருந்த மிகப்பெரிய நன்மை என்னவென்றால், அது மிகவும் இலகுவாகவும் எடுத்துச் செல்லக்கூடியதாகவும் இருந்தது.",
+   "old_sim": 0.494,
+   "old_why": [
     "meaning"
    ],
-   "back": "I have never seen a log like that of the ancient Britons, but I have seen one since, and I cannot give you any more reasonable opinion of Ben Cahn's boat than to say that it was like the first and worst log made by man. But the biggest advantage of the wooden pallet was that it was very light and portable."
+   "fixed": true
   },
   "29": {
    "sim": 0.847,

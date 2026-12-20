@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **கார்சியாவுக்கு ஒரு செய்தி&#100;ஒரு பிரசங்கம்** (message-to-garcia) held back: 3 of 31 paragraphs still suspect (9.7%)
+- ✅ **கண்ணுக்குத் தெரியாத மனிதன்** (the-invisible-man) published: 1109 paragraphs, 31 still suspect
+
+## 2026-12-20
 - ✅ **பொதுப் பேச்சுக்கலை** (art-of-public-speaking) published: 2362 paragraphs, 46 still suspect
 
 ## 2026-12-20

@@ -1,11 +1,11 @@
 {
  "chapter": 13,
  "paras": 68,
- "suspect_before": 18,
+ "suspect_before": 16,
  "fixed": 2,
- "suspect_after": 16,
+ "suspect_after": 15,
  "median_ratio": 1.21,
- "mean_sim": 0.695,
+ "mean_sim": 0.701,
  "paras_detail": {
   "1": {
    "sim": 0.711,
@@ -146,13 +146,7 @@
    "chrf": 26.6,
    "ratio": 1.19,
    "why": [],
-   "back": "\"No,\" said the lady. \"Here.\"",
-   "old_ta": "\"இரண்டுமில்லை,\" என்றார் மாலுமி. \"இதோ.\"",
-   "old_sim": 0.28,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"No,\" said the lady. \"Here.\""
   },
   "20": {
    "sim": 0.459,
@@ -190,13 +184,19 @@
    "back": "\"I haven't seen any magazines in the last four days,\" Marvel said."
   },
   "25": {
-   "sim": 0.276,
-   "chrf": 28.7,
-   "ratio": 1.13,
+   "sim": 0.482,
+   "chrf": 27.7,
+   "ratio": 1.33,
    "why": [
     "meaning"
    ],
-   "back": "\"He just started at Epping,\" Malumi said."
+   "back": "\"He started in Iping,\" said Malumi.",
+   "old_ta": "\"அவர் இப்பிங்கில் தான் தொடங்கினார்,\" என்று மாலுமி கூறினார்.",
+   "old_sim": 0.276,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "26": {
    "sim": 0.853,
@@ -466,13 +466,7 @@
    "chrf": 41.7,
    "ratio": 1.18,
    "why": [],
-   "back": "\"Don't play with my words,\" said Mr. Marvel.",
-   "old_ta": "\"என்னிடம் வார்த்தைகளைச் சுழற்றிப் பேசாதே,\" என்று திரு. மார்வெல் கூறினார்.",
-   "old_sim": 0.435,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Don't play with my words,\" said Mr. Marvel."
   },
   "62": {
    "sim": 0.615,
@@ -519,13 +513,17 @@
    "back": "The story of the flying money is true. Throughout the neighborhood, from the famous London and Country Banking Company to the retail outlets of shops and inns - the doors were open even in the sunshine - and money was quietly and efficiently floating slowly through the hands, rolls, walls, and shadows, quickly escaping the approaching eyes of men. Though no man found it, it ended its mysterious journey in the pocket of the restless gentleman in the old silk cap, sitting outside the little inn on the outskirts of Port Stowe."
   },
   "68": {
-   "sim": 0.496,
-   "chrf": 51.3,
-   "ratio": 1.19,
-   "why": [
+   "sim": 0.676,
+   "chrf": 59.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Ten days later, when the Burdock story was actually old, the Malumi gathered these facts and began to understand how close she was to the wonderful invisible man.",
+   "old_ta": "பத்து நாட்களுக்குப் பிறகுதான், உண்மையில் பர்டாக் கதை பழையதாகிவிட்ட பிறகுதான், அந்த மாலுமி இந்த உண்மைகளைத் திரட்டி, தான் அந்த அற்புதமான கண்ணுக்குத் தெரியாத மனிதனுக்கு எவ்வளவு அருகில் இருந்தோம் என்பதைப் புரிந்து கொள்ளத் தொடங்கினார்.",
+   "old_sim": 0.496,
+   "old_why": [
     "meaning"
    ],
-   "back": "Only ten days later, when the Bardock story had actually become old, did the Malumi begin to gather these facts and understand how close she was to the wonderful invisible man."
+   "fixed": true
   }
  }
 }

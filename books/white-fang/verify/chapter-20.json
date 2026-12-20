@@ -1,11 +1,11 @@
 {
  "chapter": 20,
  "paras": 70,
- "suspect_before": 3,
- "fixed": 2,
- "suspect_after": 1,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.14,
- "mean_sim": 0.794,
+ "mean_sim": 0.796,
  "paras_detail": {
   "1": {
    "sim": 0.704,
@@ -92,13 +92,17 @@
    "back": "But God spoke slowly, always with hands raised and hands lowered with uncontested claps. The white ship experienced double emotions. It was a disgrace to his conscience. It restricted him, and opposed his desire towards personal freedom. But it's not physically painful. Instead, it was physically sweet. The tapping motion slowly and carefully became a movement of rubbing the base of the ears, and the physical pleasure increased a little more. But he continued to be afraid, he stood guard, anticipating the unpredictable evil, alternately suffering and experiencing it, as one or the other prevailed and shook him."
   },
   "13": {
-   "sim": 0.34,
-   "chrf": 6.8,
-   "ratio": 1.43,
-   "why": [
+   "sim": 0.421,
+   "chrf": 4.6,
+   "ratio": 0.7,
+   "why": [],
+   "back": "\"Oh, what a surprise!\"",
+   "old_ta": "\"அடடா! நான் ஆச்சரியத்தில் உறைந்துவிட்டேன்!\"",
+   "old_sim": 0.34,
+   "old_why": [
     "meaning"
    ],
-   "back": "'Oh damn! I was frozen in wonder!"
+   "fixed": true
   },
   "14": {
    "sim": 0.772,
@@ -378,13 +382,7 @@
    "chrf": 52.3,
    "ratio": 1.09,
    "why": [],
-   "back": "With the return of the love-leader, White Fang quickly recovered. He spent two nights and a day in the hut. Then he left. The skiing dogs forgot about his talent. They only remembered the latest, and that was his weakness and illness. They attacked him when he came out of the room.",
-   "old_ta": "காதல் குரு திரும்பியதும், வெள்ளைப்பல்லியின் உடல்நிலை விரைவாக குணமடைந்தது. இரண்டு இரவுகளும் ஒரு பகலும் அவர் குடிசையில் கழித்தார். பின்னர் அவர் வெளியேறினார். பனிச்சறுக்கு நாய்கள் அவரது திறமையை மறந்துவிட்டன. அவர்கள் சமீபத்தியதை மட்டுமே நினைவில் வைத்திருந்தனர், அது அவரது பலவீனம் மற்றும் நோய். அவர் குடிசையிலிருந்து வெளியே வந்ததும், அவர்கள் அவரை நோக்கி பாய்ந்தனர்.",
-   "old_sim": 0.453,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "With the return of the love-leader, White Fang quickly recovered. He spent two nights and a day in the hut. Then he left. The skiing dogs forgot about his talent. They only remembered the latest, and that was his weakness and illness. They attacked him when he came out of the room."
   },
   "54": {
    "sim": 0.803,
@@ -489,13 +487,7 @@
    "chrf": 31.8,
    "ratio": 1.08,
    "why": [],
-   "back": "\"Are you trying to steal? You don't want that! Well, well, he was wrong, wasn't he?",
-   "old_ta": "“உன்ன திருடப் பார்த்த, அப்படியா? அதுக்கு நீ ஒத்துக்கல! சரி, சரி, அவன் தப்பு பண்ணிட்டான், இல்லையா?”",
-   "old_sim": 0.316,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Are you trying to steal? You don't want that! Well, well, he was wrong, wasn't he?"
   },
   "69": {
    "sim": 0.765,

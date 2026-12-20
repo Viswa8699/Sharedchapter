@@ -2,10 +2,10 @@
  "chapter": 7,
  "paras": 19,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
- "mean_sim": 0.792,
+ "mean_sim": 0.797,
  "paras_detail": {
   "1": {
    "sim": 0.661,
@@ -92,13 +92,17 @@
    "back": "But more specifically, Mr. Coleman is alleged to have reported mainly only on the expensive experiments of farmers, my expenses -"
   },
   "13": {
-   "sim": 0.474,
-   "chrf": 24.0,
-   "ratio": 1.35,
-   "why": [
+   "sim": 0.564,
+   "chrf": 24.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "My income (my family was forced to sell, I wasn't forced to sell)",
+   "old_ta": "என் வருமானம் (என் குடும்பம் விற்க வேண்டிய கட்டாயத்தில் இருந்தது, அதனால் நான் மெலிந்து போகவில்லை)",
+   "old_sim": 0.474,
+   "old_why": [
     "meaning"
    ],
-   "back": "My income (my family was forced to sell, so I didn't get slacked)"
+   "fixed": true
   },
   "14": {
    "sim": 0.551,

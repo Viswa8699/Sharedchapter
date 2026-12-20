@@ -41,9 +41,9 @@
 | chapter 33 | The Fall of a Chieftain | தலைவன் வீழ்ச்சி | The fall of the leader | 0.64 |
 | chapter 34 | And Last | இறுதியாக | Finally | 0.58 |
 
-## சந்தேகமான பத்திகள்: 14
+## சந்தேகமான பத்திகள்: 10
 
-சோதித்த பத்திகள் 1396, சந்தேகம் 35, bot தானே சரிசெய்தது 22, இன்னும் சந்தேகம் 14.
+சோதித்த பத்திகள் 1396, சந்தேகம் 14, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 10.
 
 ### அத்தியாயம் 2, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
 
@@ -53,13 +53,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Which side, my son? Which side has he gone to?
 
-### அத்தியாயம் 6, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
+### அத்தியாயம் 6, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “The arms are easy found, in the sandhill, N. point of north inlet cape, bearing E. and a quarter N.
 
-**தமிழ்:** "வடக்கு உள்முகக் குடா முனை, வடக்கின் கிழக்கு முனை, மணல் குன்றில் எளிதாகக் காணப்படும் கரைகள், கிழக்கையும், வடக்கில் கால் பகுதியையும் தாங்கி உள்ளன."
+**தமிழ்:** "வடக்கு உள்முகக் குடா முனை, வடகிழக்கு முனை, கிழக்கு மற்றும் கால் வடக்கு திசையைச் சுற்றியுள்ள மணல் குன்றில் கரைகள் எளிதாகக் காணப்பட்டன."
 
-**தமிழ் சொல்வது (back-translation):** The northern innermost crater, the easternmost of the north, is supported by sand dune-bearing banks, the easternmost and northernmost a quarter.
+**தமிழ் சொல்வது (back-translation):** The banks were easily seen in the sand dunes around the northern inner cape, the northeastern cape, the eastern and the northern cape.
 
 ### அத்தியாயம் 8, பத்தி 27 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
@@ -77,13 +77,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Well, it doesn't do much," said the young Malumi.
 
-### அத்தியாயம் 13, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 13, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 
 **English:** “There’s a strong scour with the ebb,” he said, “and this here passage has been dug out, in a manner of speaking, with a spade.”
 
-**தமிழ்:** "ஓய்வு நேரத்தின் போது பலத்த அரிப்பு ஏற்படுகிறது," என்று அவர் கூறினார், "இங்குள்ள இந்த பாதை தோண்டப்பட்டுள்ளது, சொல்லப்போனால், ஒரு மண்வெட்டியால் தோண்டப்பட்டுள்ளது."
+**தமிழ்:** "ஓய்வுக்குப்பின் ஒரு வலுவான அரிப்பு உள்ளது," என்று அவர் கூறினார், "இங்குள்ள இந்த பகுதி, சொல்லப்போனால், ஒரு மண்வெட்டியால் தோண்டப்பட்டது."
 
-**தமிழ் சொல்வது (back-translation):** "There is heavy erosion during the leisure time," he said, "and this track here has been dug, literally, by a shovel."
+**தமிழ் சொல்வது (back-translation):** "There is a strong erosion after the retirement," he said, "and this area here, so to speak, was dug up by a shovel."
 
 ### அத்தியாயம் 15, பத்தி 27 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -93,22 +93,6 @@
 
 **தமிழ் சொல்வது (back-translation):** I was so happy to hear this. I began to believe that I had found a partner and immediately responded to him.
 
-### அத்தியாயம் 15, பத்தி 38 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** “I am sure he would,” said I. “As it was, all hands were to share.”
-
-**தமிழ்:** "அவர் செய்வார் என்று நான் நம்புகிறேன்," என்று நான் சொன்னேன். "எப்படியிருந்தாலும், எல்லோரும் பங்களிக்க வேண்டும்."
-
-**தமிழ் சொல்வது (back-translation):** "I hope he does," I said. In any case, everyone should contribute.
-
-### அத்தியாயம் 15, பத்தி 45 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
-
-**English:** And with that he winked and pinched me hard.
-
-**தமிழ்:** அதோடு அவர் கண்ணடித்துவிட்டு என்னை பலமாக கிள்ளினார்.
-
-**தமிழ் சொல்வது (back-translation):** And he looked at me and shook his head.
-
 ### அத்தியாயம் 19, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** “Far more likely it’s the mutineers,” I answered.
@@ -116,22 +100,6 @@
 **தமிழ்:** "பெரும்பாலும் அது கிளர்ச்சியாளர்களாகத்தான் இருக்கும்" என்று நான் பதிலளித்தேன்.
 
 **தமிழ் சொல்வது (back-translation):** "Most likely it will be rebels," I replied.
-
-### அத்தியாயம் 20, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
-
-**English:** Then he hailed the buccaneer.
-
-**தமிழ்:** பின்னர் அவர் அந்த துணிச்சலான வீரரை பாராட்டினார்.
-
-**தமிழ் சொல்வது (back-translation):** He then praised the brave soldier.
-
-### அத்தியாயம் 22, பத்தி 28 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** I had not then seen a coracle, such as the ancient Britons made, but I have seen one since, and I can give you no fairer idea of Ben Gunn’s boat than by saying it was like the first and the worst coracle ever made by man. But the great advantage of the coracle it certainly possessed, for it was exceedingly light and portable.
-
-**தமிழ்:** பண்டைய பிரிட்டானியர்கள் செய்ததைப் போன்ற ஒரு மரப்பந்தினை நான் அப்பொழுது பார்த்ததில்லை, ஆனால் அதன் பிறகு நான் ஒன்றைப் பார்த்திருக்கிறேன், பென் கன்னின் படகைப் பற்றி, அது மனிதனால் செய்யப்பட்ட முதல் மற்றும் மோசமான மரப்பந்தினைப் போன்றது என்று சொல்வதைத் தவிர வேறு எந்த நியாயமான கருத்தையும் என்னால் உங்களுக்குக் கொடுக்க முடியாது. ஆனால் மரப்பந்தினில் இருந்த மிகப்பெரிய நன்மை என்னவென்றால், அது மிகவும் இலகுவாகவும் எடுத்துச் செல்லக்கூடியதாகவும் இருந்தது.
-
-**தமிழ் சொல்வது (back-translation):** I have never seen a log like that of the ancient Britons, but I have seen one since, and I cannot give you any more reasonable opinion of Ben Cahn's boat than to say that it was like the first and worst log made by man. But the biggest advantage of the wooden pallet was that it was very light and portable.
 
 ### அத்தியாயம் 28, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
