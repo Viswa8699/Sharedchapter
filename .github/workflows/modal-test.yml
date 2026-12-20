@@ -1,6 +1,6 @@
 name: Modal GPU test
 # Translates a few paragraphs of a book that is already in the repo on a Modal GPU and prints them with the time
-# taken. Nothing is saved. Used to check the Modal keys and measure speed / cost before a whole book.
+# taken. Nothing is saved unless 'save' is ticked (then the chapters are committed and the checker bot runs). Used to check the Modal keys and measure speed / cost before a whole book.
 on:
   workflow_dispatch:
     inputs:
@@ -8,8 +8,9 @@ on:
       chapters: { description: "Chapter numbers, comma list", default: "1" }
       limit: { description: "Paragraphs per chapter (0 = all)", default: "10" }
       gpu: { description: "Modal GPU type", default: "A10G" }
+      save: { description: "Save the chapters, commit, then run the checker bot (gate)", type: boolean, default: false }
       probe: { description: "Only check that CPU / T4 / L4 containers start", type: boolean, default: false }
-permissions: { contents: read }
+permissions: { contents: write, actions: write }
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -51,3 +52,13 @@ jobs:
               for k in list(o["paras"])[:5]:
                   print("EN:", " ".join(x["en"] for x in w["paras"][int(k) - 1])[:300]); print("TA:", o["paras"][k][:400]); print()
           PY
+      - name: Save and check
+        if: ${{ inputs.save && !inputs.probe }}
+        env: { S: "${{ inputs.slug }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          python pipeline/assemble.py --slug "$S"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "books/$S"
+          git commit -m "Modal GPU: $S chapters ${{ inputs.chapters }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          gh workflow run verify.yml --repo ${{ github.repository }} -f books="$S" -f fix=true -f gate=true
