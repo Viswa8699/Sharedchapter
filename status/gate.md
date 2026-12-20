@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **புதையல் தீவு** (treasure-island) published: 1396 paragraphs, 14 still suspect
+
+## 2026-12-20
 - ✅ **சாலமன் மன்னனின் சுரங்கங்கள்** (king-solomons-mines) published: 1525 paragraphs, 15 still suspect
 
 ## 2026-12-20
