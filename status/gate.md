@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **கார்சியாவுக்கு ஒரு செய்தி&#100;ஒரு பிரசங்கம்** (message-to-garcia) held back: 3 of 31 paragraphs still suspect (9.7%)
+
+## 2026-12-20
 - ✅ **எண்பது நாட்களில் உலகைச் சுற்றி** (around-the-world-in-eighty-days-george-makepeace-towle) published: 1650 paragraphs, 37 still suspect
 
 ## 2026-12-20
