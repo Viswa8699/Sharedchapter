@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **தீர்க்கதரிசி** (the-prophet) held back: 28 of 807 paragraphs still suspect (3.5%)
+
+## 2026-12-20
 - ✅ **நால்வரின் அடையாளம்** (sign-of-four) published: 773 paragraphs, 5 still suspect
 
 ## 2026-12-20
