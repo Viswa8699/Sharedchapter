@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **டோரியன் கிரேவின் சித்திரம்** (dorian-gray) published: 1499 paragraphs, 18 still suspect
+
+## 2026-12-20
 - ✅ **தாவோ தே சிங்** (tao-te-ching) published: 342 paragraphs, 8 still suspect
 
 ## 2026-12-20

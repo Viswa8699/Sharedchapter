@@ -1,0 +1,836 @@
+{
+ "chapter": 18,
+ "paras": 115,
+ "suspect_before": 7,
+ "fixed": 1,
+ "suspect_after": 7,
+ "median_ratio": 1.25,
+ "mean_sim": 0.795,
+ "paras_detail": {
+  "1": {
+   "sim": 0.944,
+   "chrf": 60.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "A week later, Dorian Gray was sitting in the greenhouse at Selby Royal, talking to the beautiful Duchess of Monmouth. The Duchess was accompanied by her husband, a bored-looking man in his sixties, among her guests. At tea time, the soft glow of the large, lace-wrapped lamps on the table illuminated the delicate porcelain and hand-stitched silverware at the banquet at which the Duchess presided. Her white hands moved gracefully between the cups, and her red lips smiled at something Dorian had whispered to her. Lord Henry was watching them, leaning on a cane chair covered with silk cloth. Lady Norborough, in a peach-coloured divan, acted as if she were listening to the lord describing the last Brazilian beetle he had collected. Three young men in fancy smoking suits were handing out tea cakes to some women. There were twelve people at the party, and more were expected to arrive the next day."
+  },
+  "2": {
+   "sim": 0.876,
+   "chrf": 66.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"What are you two talking about?\" said Lord Henry, walking over to the table and putting down his cup. \"I hope Dorian has told you, Gladys, about my plans to baptize everything again. That's a wonderful idea."
+  },
+  "3": {
+   "sim": 0.893,
+   "chrf": 64.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But I don't want to be renamed, Harry,\" the Duchess replied again, looking at him with her wonderful eyes. \"I am very much satisfied with my own name, Mr. I believe that Gray should be satisfied with his name."
+  },
+  "4": {
+   "sim": 0.881,
+   "chrf": 58.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "My dear Gladys, I do not wish to change any names. Both are correct. I was mainly thinking about flowers. Yesterday I cut an orchid flower, and it was for my buttonhole flower. It was a wonderful speckled flower, as effective as the seven deadly sins. In a thoughtless moment, I asked one of the gardeners what it was. He said it was a great sample of Robinsoniana or something terrible like that. It's a sad reality, but we have lost the ability to give beautiful names to things. All the names. I never fight with actions. My only struggle is with words. That's why I hate substandard realism in literature. The man who can call a shovel a shovel must be obliged to use it. That's the only thing for him."
+  },
+  "5": {
+   "sim": 0.965,
+   "chrf": 54.4,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"What shall we call you then, Harry?\" she asked."
+  },
+  "6": {
+   "sim": 0.99,
+   "chrf": 86.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"His name is Prince Paradox,\" said Dorian."
+  },
+  "7": {
+   "sim": 0.76,
+   "chrf": 40.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I recognised him in a second,\" said the Duchess."
+  },
+  "8": {
+   "sim": 0.72,
+   "chrf": 34.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I won't hear it,\" said Lord Henry, smiling, sitting down on a chair. \"You can't escape a stamp! I will not accept that title."
+  },
+  "9": {
+   "sim": 0.51,
+   "chrf": 29.4,
+   "ratio": 1.54,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The royals will not step down,\" was the warning that came from the beautiful lips."
+  },
+  "10": {
+   "sim": 0.932,
+   "chrf": 56.5,
+   "ratio": 2.3,
+   "why": [],
+   "back": "\"So, you want me to defend my throne?\""
+  },
+  "11": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "12": {
+   "sim": 0.299,
+   "chrf": 40.4,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "I will give you the facts for tomorrow."
+  },
+  "13": {
+   "sim": 0.866,
+   "chrf": 30.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I like today's mistakes,\" he replied."
+  },
+  "14": {
+   "sim": 0.885,
+   "chrf": 55.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"You disarm me, Gladys,\" he cried, feeling the rudeness of his disposition."
+  },
+  "15": {
+   "sim": 0.741,
+   "chrf": 47.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Harry, use your shield, not your fly.\""
+  },
+  "16": {
+   "sim": 0.866,
+   "chrf": 56.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I never lean against beauty,\" he said, waving his hand."
+  },
+  "17": {
+   "sim": 0.921,
+   "chrf": 52.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"That's your fault, Harry, trust me. You value beauty too much."
+  },
+  "18": {
+   "sim": 0.902,
+   "chrf": 74.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"How can you say that? I agree that I think it's better to be good than beautiful. But on the other hand, no one is more willing than I am to admit that it is better to be good than to be beautiful."
+  },
+  "19": {
+   "sim": 0.895,
+   "chrf": 54.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Is ugliness, then, one of the seven deadly sins?\" asked the Duchess. What happened to the parable you told about the orchid?"
+  },
+  "20": {
+   "sim": 0.852,
+   "chrf": 76.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Ugly is one of the seven deadly virtues, Gladys. You shouldn't underestimate them as a good tori. Beer, the Bible, and the seven deadly virtues have made our England what it is."
+  },
+  "21": {
+   "sim": 0.829,
+   "chrf": 47.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Don't you love your country?\" she asked."
+  },
+  "22": {
+   "sim": 0.985,
+   "chrf": 78.2,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I live in it.\""
+  },
+  "23": {
+   "sim": 0.296,
+   "chrf": 23.9,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "You can condemn it even better.",
+   "old_ta": "\"நீங்கள் அதை இன்னும் சிறப்பாகக் கண்டிக்க வேண்டும்.\"",
+   "old_sim": 0.245,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "24": {
+   "sim": 0.811,
+   "chrf": 23.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"May I carry the judgment of Europe?\" he asked."
+  },
+  "25": {
+   "sim": 0.725,
+   "chrf": 64.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "What do they say about us?"
+  },
+  "26": {
+   "sim": 0.826,
+   "chrf": 69.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The tartuffe has moved to England and opened a shop."
+  },
+  "27": {
+   "sim": 0.794,
+   "chrf": 90.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Is that yours, Harry?"
+  },
+  "28": {
+   "sim": 0.943,
+   "chrf": 73.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I'll give it to you.\""
+  },
+  "29": {
+   "sim": 0.93,
+   "chrf": 57.1,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"I couldn't use it. It is very true. \""
+  },
+  "30": {
+   "sim": 0.653,
+   "chrf": 22.6,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"You don't have to be scared. Our people will never accept anything that is wrong about anyone. \""
+  },
+  "31": {
+   "sim": 0.692,
+   "chrf": 90.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "They are practical."
+  },
+  "32": {
+   "sim": 0.77,
+   "chrf": 50.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"They are tactful as opposed to practical. When they make their account book, they equate stupidity with wealth and evil with hypocrisy."
+  },
+  "33": {
+   "sim": 0.77,
+   "chrf": 94.1,
+   "ratio": 1.66,
+   "why": [],
+   "back": "Still, we have done great things."
+  },
+  "34": {
+   "sim": 0.922,
+   "chrf": 74.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Better things have been thrust upon us, Gladys.\""
+  },
+  "35": {
+   "sim": 0.796,
+   "chrf": 55.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "We have borne their burden."
+  },
+  "36": {
+   "sim": 0.499,
+   "chrf": 19.8,
+   "ratio": 0.78,
+   "why": [],
+   "back": "Only up to the stock market."
+  },
+  "37": {
+   "sim": 0.577,
+   "chrf": 40.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She nodded her head and said, \"I believe in this breed.\""
+  },
+  "38": {
+   "sim": 0.587,
+   "chrf": 46.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "This indicates the survival of the attack."
+  },
+  "39": {
+   "sim": 0.678,
+   "chrf": 23.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It has evolved.\""
+  },
+  "40": {
+   "sim": 0.694,
+   "chrf": 48.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"The rot fascinates me the most.\""
+  },
+  "41": {
+   "sim": 0.953,
+   "chrf": 50.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"What about art?\" she asked."
+  },
+  "42": {
+   "sim": 0.684,
+   "chrf": 14.7,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"It's a disease."
+  },
+  "43": {
+   "sim": 0.943,
+   "chrf": 48.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Love?"
+  },
+  "44": {
+   "sim": 0.654,
+   "chrf": 2.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"A myth.\""
+  },
+  "45": {
+   "sim": 0.964,
+   "chrf": 75.4,
+   "ratio": 0.64,
+   "why": [],
+   "back": "\"Religion?\""
+  },
+  "46": {
+   "sim": 0.336,
+   "chrf": 14.0,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "Replace hope with a glorious alternative."
+  },
+  "47": {
+   "sim": 0.928,
+   "chrf": 60.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"You are a skeptic.\""
+  },
+  "48": {
+   "sim": 0.675,
+   "chrf": 49.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Never! Doubt is the beginning of hope."
+  },
+  "49": {
+   "sim": 0.92,
+   "chrf": 77.4,
+   "ratio": 0.67,
+   "why": [],
+   "back": "\"What are you?\" \"\""
+  },
+  "50": {
+   "sim": 0.523,
+   "chrf": 57.2,
+   "ratio": 1.79,
+   "why": [],
+   "back": "To define is to control."
+  },
+  "51": {
+   "sim": 0.991,
+   "chrf": 82.2,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Give me a clue.\""
+  },
+  "52": {
+   "sim": 0.524,
+   "chrf": 18.5,
+   "ratio": 1.51,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The books will be torn. You will go astray and be in a mess. \""
+  },
+  "53": {
+   "sim": 0.742,
+   "chrf": 46.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"You are confusing me. Let's talk about someone else. \""
+  },
+  "54": {
+   "sim": 0.83,
+   "chrf": 46.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Our host is a happy title. He was named Prince Charming many years ago."
+  },
+  "55": {
+   "sim": 0.987,
+   "chrf": 72.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Oh! Don't remind me of that, \"cried Dorian Gray."
+  },
+  "56": {
+   "sim": 0.773,
+   "chrf": 47.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Our host this evening is very bad,\" replied the Duchess. \"He saw me as the ideal model of a modern butterfly, and I am sure he thinks he married me purely on scientific principles.\""
+  },
+  "57": {
+   "sim": 0.826,
+   "chrf": 52.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Well, I hope he doesn't inject you, Duchess,\" Dorian laughed."
+  },
+  "58": {
+   "sim": 0.922,
+   "chrf": 46.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh! My maid already does that, Mr. Grey, when she's mad at me."
+  },
+  "59": {
+   "sim": 0.913,
+   "chrf": 26.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Duchess, why is she annoying you?\""
+  },
+  "60": {
+   "sim": 0.911,
+   "chrf": 63.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"For the most trivial things, Mr. Gray, I promise you. Usually I would arrive by ten minutes past nine and tell her that I should be dressed by eight or three."
+  },
+  "61": {
+   "sim": 0.796,
+   "chrf": 37.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"How unfair she is! You'll give her a warning."
+  },
+  "62": {
+   "sim": 0.899,
+   "chrf": 55.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I will not dare, Mr. Grey. Because he makes hats for me. Do you remember the hat I wore to Lady Hilsden's garden party? You don't remember, but it's nice to act like you think you do. Well, he did it out of nothing. All good hats are made from nothing."
+  },
+  "63": {
+   "sim": 0.884,
+   "chrf": 59.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Gladys, like all good names,\" Lord Henry interrupted. \"Every effect one produces yields an enemy. To be popular, one must be average."
+  },
+  "64": {
+   "sim": 0.907,
+   "chrf": 65.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Not with women,\" said the Duchess, shaking her head; \"women rule the world. I promise you, we can't be anything ordinary. As someone said, we women love with our ears, as you men love with your eyes, if you ever love."
+  },
+  "65": {
+   "sim": 0.934,
+   "chrf": 76.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It seems to me that we don't do anything else,\" murmured Dorian."
+  },
+  "66": {
+   "sim": 0.92,
+   "chrf": 39.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Aha! If so, you've never really loved, Mr. Grey, \"the Duchess replied sadly."
+  },
+  "67": {
+   "sim": 0.834,
+   "chrf": 63.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"My dear Gladys!\" cried Lord Henry. \"How can you say that? Love lives by being repeated, and repetition turns an appetite into art. Moreover, every time someone falls in love, it is the only time he has ever fallen in love. The difference in meaning does not change the uniqueness of love. It only intensifies it. We can only have one great experience in life, and the secret of life is to recreate that experience as often as possible."
+  },
+  "68": {
+   "sim": 0.935,
+   "chrf": 40.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Harry, even if one is injured by it?\" asked the Duchess after a while."
+  },
+  "69": {
+   "sim": 0.835,
+   "chrf": 39.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Lord Henry replied, \"Especially if one is injured by it.\""
+  },
+  "70": {
+   "sim": 0.97,
+   "chrf": 63.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The Duchess turned and looked at Dorian Gray with a curious look in her eyes, \"What do you say about this, Mr. Grey? \"she asked."
+  },
+  "71": {
+   "sim": 0.878,
+   "chrf": 59.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Dorian hesitated for a moment. Then he shook his head and smiled. \"I will always support Harry, Duchess.\""
+  },
+  "72": {
+   "sim": 0.647,
+   "chrf": 53.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Even if he is wrong?"
+  },
+  "73": {
+   "sim": 0.956,
+   "chrf": 61.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Harry would never be wrong, Duchess.\""
+  },
+  "74": {
+   "sim": 0.826,
+   "chrf": 84.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Does his philosophy make you happy?"
+  },
+  "75": {
+   "sim": 0.907,
+   "chrf": 51.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I have never sought happiness. Who wants to be happy? I was looking for pleasure."
+  },
+  "76": {
+   "sim": 0.895,
+   "chrf": 46.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Did you find it, Mr. Grey?"
+  },
+  "77": {
+   "sim": 0.903,
+   "chrf": 45.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Often. Too much. \""
+  },
+  "78": {
+   "sim": 0.802,
+   "chrf": 45.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The princess was stunned. \"I am looking for peace,\" she said, \"and if I don't dress up, I won't have peace this evening.\""
+  },
+  "79": {
+   "sim": 0.848,
+   "chrf": 42.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I'll buy you some orchids, Duchess,\" Dorian shouted, and walked through the botanical gallery, feet on the ground."
+  },
+  "80": {
+   "sim": 0.813,
+   "chrf": 41.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You are disgusting to him,\" Lord Henry said to his cousin. \"You be careful. He is very charming. \""
+  },
+  "81": {
+   "sim": 0.501,
+   "chrf": 33.2,
+   "ratio": 0.98,
+   "why": [
+    "meaning"
+   ],
+   "back": "If it were not for him, the war would not have taken place."
+  },
+  "82": {
+   "sim": 0.928,
+   "chrf": 54.2,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"The Greek meets the Greek, right?\""
+  },
+  "83": {
+   "sim": 0.848,
+   "chrf": 83.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I am on the side of the Troyes. They fought for a woman."
+  },
+  "84": {
+   "sim": 0.987,
+   "chrf": 87.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"They were defeated.\""
+  },
+  "85": {
+   "sim": 0.893,
+   "chrf": 64.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"There are worse things than being captured,\" she replied."
+  },
+  "86": {
+   "sim": 0.395,
+   "chrf": 40.9,
+   "ratio": 1.55,
+   "why": [
+    "meaning"
+   ],
+   "back": "You are riding a horse with a loose bridle."
+  },
+  "87": {
+   "sim": 0.404,
+   "chrf": 20.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The answer is \"Speed is life.\""
+  },
+  "88": {
+   "sim": 0.669,
+   "chrf": 70.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "I will write it down in my diary tonight."
+  },
+  "89": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "90": {
+   "sim": 0.866,
+   "chrf": 28.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"A child burned by fire will love fire\""
+  },
+  "91": {
+   "sim": 0.664,
+   "chrf": 35.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I wasn't injured. My wings are intact."
+  },
+  "92": {
+   "sim": 0.726,
+   "chrf": 73.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "You use them for everything except flying."
+  },
+  "93": {
+   "sim": 0.912,
+   "chrf": 61.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Women have lost courage to men. It is a new experience for us."
+  },
+  "94": {
+   "sim": 0.571,
+   "chrf": 41.1,
+   "ratio": 2.16,
+   "why": [],
+   "back": "You have a competitor."
+  },
+  "95": {
+   "sim": 0.883,
+   "chrf": 44.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Who?"
+  },
+  "96": {
+   "sim": 0.658,
+   "chrf": 42.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He smiled. \"Lady Norborough,\" he whispered. She loves him very much."
+  },
+  "97": {
+   "sim": 0.559,
+   "chrf": 31.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"You are scaring me. The attraction to conservatism is dangerous for us, the romanticists."
+  },
+  "98": {
+   "sim": 0.819,
+   "chrf": 72.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Lovers! You have all the methods of science."
+  },
+  "99": {
+   "sim": 0.834,
+   "chrf": 90.6,
+   "ratio": 1.91,
+   "why": [],
+   "back": "Men have educated us."
+  },
+  "100": {
+   "sim": 0.892,
+   "chrf": 50.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"But you did not explain.\""
+  },
+  "101": {
+   "sim": 0.874,
+   "chrf": 55.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Her challenge is to \"describe us as a gender.\""
+  },
+  "102": {
+   "sim": 0.589,
+   "chrf": 62.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"The Simhis without secrets.\""
+  },
+  "103": {
+   "sim": 0.691,
+   "chrf": 53.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "She looked at him and smiled. \"What a great man!\" she said. \"We will go and help him. I have not told him the color of my dress yet."
+  },
+  "104": {
+   "sim": 0.819,
+   "chrf": 42.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Aha! You should style your dress to fit her flowers, Gladys."
+  },
+  "105": {
+   "sim": 0.617,
+   "chrf": 45.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "It would be like surrendering early."
+  },
+  "106": {
+   "sim": 0.821,
+   "chrf": 61.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The art of love begins with its climax."
+  },
+  "107": {
+   "sim": 0.447,
+   "chrf": 44.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I must have an opportunity to back out."
+  },
+  "108": {
+   "sim": 0.76,
+   "chrf": 34.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "In Parthian style?"
+  },
+  "109": {
+   "sim": 0.889,
+   "chrf": 52.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"They were safe in the desert. I couldn't be like that. \""
+  },
+  "110": {
+   "sim": 0.831,
+   "chrf": 50.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Women don't always get a chance,\" she replied, but before she could finish the sentence, a suffocating moan could be heard from the faraway greenhouse, followed by the dull sound of a heavy fall. Everyone was aghast. The Duchess stood motionless in horror. With frightened eyes, Lord Henry ran quickly to look, and Dorian Gray lay face down on the wooden floor, dead in the wood."
+  },
+  "111": {
+   "sim": 0.783,
+   "chrf": 42.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He was immediately ushered into the blue saloon and made to lie down on a sofa. After a while, he regained consciousness and looked around with a dazed face."
+  },
+  "112": {
+   "sim": 0.979,
+   "chrf": 67.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"What happened?\" he asked. \"Oh! I remember. Harry, am I safe here? \"he began to tremble."
+  },
+  "113": {
+   "sim": 0.934,
+   "chrf": 49.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"My dear Dorian,\" replied Lord Henry, \"you have fainted. That's just it. You will be very tired. You don't come down for dinner. I will be in your place. \""
+  },
+  "114": {
+   "sim": 0.884,
+   "chrf": 31.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"No, I'm coming down,\" he said, and he went down on his knees. \"I just want to get down. I don't want to be alone. \""
+  },
+  "115": {
+   "sim": 0.824,
+   "chrf": 50.7,
+   "ratio": 0.9,
+   "why": [],
+   "back": "He went to his room and dressed. There was a wild glee in his manner as he sat at the table, but from time to time a sense of dread seized him, as he looked out of the window of the greenhouse, as if he were a white handkerchief, at James Vane's face."
+  }
+ }
+}
