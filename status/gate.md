@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)** (analects) published: 216 paragraphs, 2 still suspect
+
+## 2026-12-20
 - ✅ **உரைகள்** (discourses-george-long) published: 459 paragraphs, 6 still suspect
 
 ## 2026-12-20
