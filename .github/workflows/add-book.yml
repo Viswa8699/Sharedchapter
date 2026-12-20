@@ -72,7 +72,13 @@ jobs:
           mkdir -p logs; S="${{ needs.prepare.outputs.slug }}"
           export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
           git pull -q origin main || true
-          modal run pipeline/modal_translate.py --slug "$S" 2>&1 | tee logs/modal.log
+          set -o pipefail
+          sleep $((RANDOM % 60))   # many books started together would hit Modal's app-create rate limit
+          for t in 1 2 3 4 5 6; do
+            modal run pipeline/modal_translate.py --slug "$S" 2>&1 | tee logs/modal.log && break
+            grep -q "rate limit" logs/modal.log || exit 1
+            echo "Modal rate limit, retry $t"; sleep $((60 + RANDOM % 90))
+          done
           ls books/$S/llm/chapter-*.json
       - if: always()
         uses: actions/upload-artifact@v4
