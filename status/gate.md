@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **வால்டன்** (walden) published: 496 paragraphs, 9 still suspect
+
+## 2026-12-20
 - ✅ **குணம்** (character) published: 1110 paragraphs, 21 still suspect
 
 ## 2026-12-20
