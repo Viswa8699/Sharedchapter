@@ -58,7 +58,8 @@ jobs:
         run: |
           python pipeline/assemble.py --slug "$S"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "books/$S"
+          git add books status
           git commit -m "Modal GPU: $S chapters ${{ inputs.chapters }}" || exit 0
+          git stash -u || true   # drop leftover scratch files so the rebase can run
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
           gh workflow run verify.yml --repo ${{ github.repository }} -f books="$S" -f fix=true -f gate=true
