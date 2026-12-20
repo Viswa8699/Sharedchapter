@@ -1,0 +1,491 @@
+{
+ "chapter": 10,
+ "paras": 66,
+ "suspect_before": 5,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.17,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.833,
+   "chrf": 59.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The day passed just like the day before. Mrs. Hurst and Miss Bingley both spent a few hours in the morning with the man, who was not feeling well. He was slowly recovering. In the evening, Elizabeth joined them at the reception. But there is no toilet. Mr. Darcy was writing, and Miss Bingley sat beside him, watching the progress of his letter, sending messages to his sister and frequently diverting his attention. Mr. Hurst and Mr. Both Bingleys were awake and on guard, with Mrs. Hurst watching their game."
+  },
+  "2": {
+   "sim": 0.902,
+   "chrf": 50.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Elizabeth was a little involved in needlework and took enough interest in the things that went on between Darcy and his friend. The lady's constant praise of his handwriting, or the consistency of the lines, or the length of his letter, created a curious conversation, as her compliments were accepted without any concern, and coincided perfectly with her opinion of each."
+  },
+  "3": {
+   "sim": 0.949,
+   "chrf": 62.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"How happy Miss Darcy would be to receive such a letter!\""
+  },
+  "4": {
+   "sim": 0.676,
+   "chrf": 9.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "He didn't reply."
+  },
+  "5": {
+   "sim": 0.726,
+   "chrf": 43.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "You write extraordinarily fast."
+  },
+  "6": {
+   "sim": 0.958,
+   "chrf": 71.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"You are mistaken. I write very slowly."
+  },
+  "7": {
+   "sim": 0.833,
+   "chrf": 43.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"How many letters you will have to write throughout the year! Even business letters! How disgusting they are, I think!"
+  },
+  "8": {
+   "sim": 0.745,
+   "chrf": 36.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"In that case, they are lucky to fall into my share instead of yours.\""
+  },
+  "9": {
+   "sim": 0.774,
+   "chrf": 65.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Tell your sister that I want to see her."
+  },
+  "10": {
+   "sim": 0.633,
+   "chrf": 57.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I have already told her once, at your request."
+  },
+  "11": {
+   "sim": 0.758,
+   "chrf": 28.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I think you don't like your pen. I'll fix it. I will fix the pens. \""
+  },
+  "12": {
+   "sim": 0.643,
+   "chrf": 27.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Thanks - but I'll always correct myself.\"",
+   "old_ta": "\"நன்றி-ஆனால் நான் எப்போதும் நானே சரிசெய்கிறேன்.\"",
+   "old_sim": 0.371,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "13": {
+   "sim": 0.585,
+   "chrf": 39.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "How can you write so smoothly?"
+  },
+  "14": {
+   "sim": 0.911,
+   "chrf": 31.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "He was quiet."
+  },
+  "15": {
+   "sim": 0.934,
+   "chrf": 53.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Tell your sister that I am glad to know that she has made progress on the harp, and let her know that I am very pleased with her beautiful little design for the table, which I think is much better than Miss Grantley's.\""
+  },
+  "16": {
+   "sim": 0.498,
+   "chrf": 33.3,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Will you permit me to postpone your sermons before I write again?\" I have no place to put them right now."
+  },
+  "17": {
+   "sim": 0.894,
+   "chrf": 55.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh! It's not a thing. I'll see her in January. But will you always write such beautifully long letters, Mr. Darcy?"
+  },
+  "18": {
+   "sim": 0.794,
+   "chrf": 50.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"They are usually long; but it is not for me to judge whether they will always be beautiful.\""
+  },
+  "19": {
+   "sim": 0.805,
+   "chrf": 51.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"It is my rule that a person who can easily write a long letter cannot be mistaken.\""
+  },
+  "20": {
+   "sim": 0.907,
+   "chrf": 54.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Don't say it as a compliment to Darcy, Caroline,\" said her brother, \"because he doesn't write easily. He reads more for words that have four syllables. Darcy, are you doing the same?"
+  },
+  "21": {
+   "sim": 0.81,
+   "chrf": 96.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "My style of writing is very different from yours."
+  },
+  "22": {
+   "sim": 0.899,
+   "chrf": 50.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh!\" cried Mrs. Bingley, \"Charles writes very carelessly. He leaves out half the words and crushes the rest."
+  },
+  "23": {
+   "sim": 0.818,
+   "chrf": 56.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My thoughts flow so fast that I hardly have time to express them, and my letters sometimes do not convey any thoughts to my correspondents.\""
+  },
+  "24": {
+   "sim": 0.719,
+   "chrf": 38.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Your Highness, Mr. Bingley, Elizabeth said, \"will drop the charges.\""
+  },
+  "25": {
+   "sim": 0.737,
+   "chrf": 33.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "There is no worse deception than to pretend to be polite, said Darcy. This can often be seen as ignoring comments, sometimes even bragging indirectly."
+  },
+  "26": {
+   "sim": 0.662,
+   "chrf": 44.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Which of the two do you consider my latest little humble act?\""
+  },
+  "27": {
+   "sim": 0.803,
+   "chrf": 43.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"You boast that you have deficiencies in your writing skills. Because you think they are caused by fast thinking and careless processing. You think they are very interesting, if not admirable. The ability to do anything quickly is always very valuable to the one who has it. Also, they do not worry about the shortcomings in performance. When you told Mrs. Bennet this morning that you could leave Netherfield in five minutes if she decided to, she thought it was some kind of compliment and compliment on you. But what is there to be commended in a hasty decision that leaves a very important job and does no good to you or anyone else?"
+  },
+  "28": {
+   "sim": 0.717,
+   "chrf": 50.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"No,\" cried Bingley, \"it is very difficult to remember at night all the stupid things that have been said in the morning.\" Yet, on my dignity, I believed what I said about myself was true, and I believe it at this moment. At least, so I don't show undue haste to pose in front of women. \""
+  },
+  "29": {
+   "sim": 0.825,
+   "chrf": 48.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I can say with certainty that you believed it; but I do not believe that you would go so hastily. Your behavior is as dependent on chance as any man I know; if, when you get on your horse, a friend says,'Bingley, you'd better wait until next week,'you'll probably do it, and you probably won't - in other words, maybe a month. \""
+  },
+  "30": {
+   "sim": 0.88,
+   "chrf": 50.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You have hereby proved that Mr. Bingley has not done justice to his own choice,\" said Elizabeth, \"and that you have now betrayed him more than he has betrayed himself.\""
+  },
+  "31": {
+   "sim": 0.755,
+   "chrf": 39.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I'm so glad I turned what my friend was saying into a compliment to the sweetness of my heart,\" Bingley said. \"But I am afraid you are taking it to a point of no avail, and the great man does not like it; for if I give a categorical rebuttal in such a situation and go as fast as I can, he will surely be mistaken about me.\""
+  },
+  "32": {
+   "sim": 0.807,
+   "chrf": 48.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Mr. Speaker, then, the urgency of your original intention has been addressed by your stubbornness in adhering to it. Can you imagine Darcy?"
+  },
+  "33": {
+   "sim": 0.916,
+   "chrf": 32.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I can't explain this on my own terms, Darcy is the one who has to speak.\""
+  },
+  "34": {
+   "sim": 0.702,
+   "chrf": 47.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You think I should reply to your claims of my views, but I have never admitted them. If you allow the case to stand according to your representation, you must remember that Miss Bennett, the friend who you think was seeking her wish to return home and the delay of her plan, simply wanted it and asked for it without making an argument supporting its fairness."
+  },
+  "35": {
+   "sim": 0.525,
+   "chrf": 29.9,
+   "ratio": 1.1,
+   "why": [
+    "meaning"
+   ],
+   "back": "It is not worth it for you to give in easily to the insistence of a friend."
+  },
+  "36": {
+   "sim": 0.695,
+   "chrf": 56.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Giving up without conviction is not an appreciation for the understanding of both.",
+   "old_ta": "\"உறுதி இல்லாமல் விட்டுக்கொடுப்பது இருவரின் புரிதலுக்கும் பாராட்டு அல்ல.\"",
+   "old_sim": 0.457,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "37": {
+   "sim": 0.88,
+   "chrf": 57.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Mr. Darcy, it seems to me that you allow nothing to influence friendship and affection. A reverence for a requester will make one immediately comply with a request, without waiting for arguments to cause one to do so. Mr. I'm not talking specifically about a subject like what you thought of Bingley. We can wait for the situation to arise before we discuss the wisdom of his behavior. But in general and in ordinary cases, if one of them is desired by the other to change a very important resolution between friend and friend, should you mistake that person for waiting, without arguing, for the other to comply with that desire?"
+  },
+  "38": {
+   "sim": 0.781,
+   "chrf": 50.9,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Would it not be advisable to arrange more precisely the degree of importance of this demand and the degree of closeness between the parties before we proceed in this matter?\""
+  },
+  "39": {
+   "sim": 0.935,
+   "chrf": 50.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Of course,\" cried Bingley; \"you may ask for all the details, not forgetting their relative height and size; for that will give more weight to the discussion, Miss Bennet, as you may know.\" I can assure you that if Darcy hadn't been a big taller man than I am, I wouldn't have paid him so much respect. I declare that I have never known a worse person than Darcy, especially in some cases, and especially in some places; especially in his own house, and on a Sunday evening when he had no work. \""
+  },
+  "40": {
+   "sim": 0.922,
+   "chrf": 42.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Mr. Darcy smiled; but Elizabeth realized that he was a little upset, and so she suppressed the laughter. Miss Bingley was heartbroken at the insult, and she reproved her brother for such a stupid thing to say."
+  },
+  "41": {
+   "sim": 0.768,
+   "chrf": 58.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I see your plan, Bingley,\" said his friend. \"You don't like an argument, and you want to calm this down.\""
+  },
+  "42": {
+   "sim": 0.867,
+   "chrf": 57.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Maybe I will. Arguments are similar to disputes. If you and Mrs. Bennet both postpone your arguments until after I have left the room, I shall be very grateful; and then you may say whatever you wish about me."
+  },
+  "43": {
+   "sim": 0.957,
+   "chrf": 57.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You hear, there is no sacrifice on my part; and Mr. Darcy should have finished his letter better, \"said Elizabeth."
+  },
+  "44": {
+   "sim": 0.93,
+   "chrf": 56.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Mr. Darcy took his advice and concluded his letter."
+  },
+  "45": {
+   "sim": 0.836,
+   "chrf": 45.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "When the work was finished, he asked Miss Bingley and Elizabeth for permission to enjoy the music. Miss Bingley immediately went to the piano and politely asked Elizabeth to lead the way. But Elizabeth refused it very politely, and at the same time more seriously, so she sat alone."
+  },
+  "46": {
+   "sim": 0.915,
+   "chrf": 51.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mrs. Hurst was singing along with her sister. While they were both singing, Elizabeth kept her music books on the instrument, and she could not help but notice that Darcy's eyes were often looking at her. She did not know how to believe that she could be an object of admiration for such a great man; but it was still strange to see him so much as because he hated her. Anyway, she imagined that in the end, he only noticed her because there was something wrong and reprehensible about her. It was more wrong in his eyes than in others. The thought did not bother her. She is not so much obsessed with him as worried about his recognition."
+  },
+  "47": {
+   "sim": 0.857,
+   "chrf": 56.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "After playing some Italian songs, Miss Bingley changed the beat with a vibrant Scottish tune; and soon Mr. Darcy approached Elizabeth and said to her -"
+  },
+  "48": {
+   "sim": 0.73,
+   "chrf": 40.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Bennett Miss, wouldn't you be willing to take such an opportunity to dance a reel?\""
+  },
+  "49": {
+   "sim": 0.895,
+   "chrf": 66.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "She laughed, but made no reply. He repeated the question, a little surprised at her silence."
+  },
+  "50": {
+   "sim": 0.848,
+   "chrf": 44.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh!\" said she, \"I have heard you before; but I cannot at once decide what to say in reply. I know you wanted to say'yes'so that you could have the pleasure of hating my choice; but I am always happy to thwart such schemes and save someone from their planned insult. So I've decided to tell you something, I don't want to dance - now hate me if you dare."
+  },
+  "51": {
+   "sim": 0.66,
+   "chrf": 15.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Of course I don't have the courage.\""
+  },
+  "52": {
+   "sim": 0.903,
+   "chrf": 45.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Elizabeth, though expecting to be insulted by him, was astonished at his bravery; but she found it difficult to insult anyone, for there was a sweetness and a certain firmness to his demeanour; no other woman was so charmed by Darcy as she was by him. He truly believed that if it had not been for the low point of her relationships, he would have been in some danger."
+  },
+  "53": {
+   "sim": 0.961,
+   "chrf": 68.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Miss Bingley saw, or suspected enough to be jealous; and she was much anxious for the recovery of her dear friend Jane, who had been helped somewhat by her desire to get rid of Elizabeth."
+  },
+  "54": {
+   "sim": 0.946,
+   "chrf": 61.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "She often tried to provoke Darcy to hate his guest, talking about their marriage and planning his happiness in such a marriage."
+  },
+  "55": {
+   "sim": 0.819,
+   "chrf": 48.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The next day as they were both walking among the bushes, \"I hope so,\" she said, \"that when this desirable event takes place, you will give your mother-in-law some tips on the advantages of keeping her mouth shut; and if you can, tell the younger girls to stop chasing the officers. Also, if I want to talk about something important, try to control some of your mother's pride and bravado."
+  },
+  "56": {
+   "sim": 0.531,
+   "chrf": 32.6,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Is there anything else you would like to say to my family's happiness?\""
+  },
+  "57": {
+   "sim": 0.964,
+   "chrf": 64.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh! Yes. You can place your Uncle and Aunt Phillips'portraits in the art gallery in Pemberley. Place them next to your great-uncle judge. They are in the same profession, you know; but in different ways. As for your picture of Elizabeth, don't try to take it, because what painter could do justice to those beautiful eyes? '"
+  },
+  "58": {
+   "sim": 0.773,
+   "chrf": 47.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"It may not be easy to capture their expression, but their colour and shape and eyelids can be mimicked very subtly.\""
+  },
+  "59": {
+   "sim": 0.925,
+   "chrf": 59.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "At that time they were met on another route by Mrs. Hurst and Elizabeth."
+  },
+  "60": {
+   "sim": 0.921,
+   "chrf": 40.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I didn't know you were going to walk,\" said Miss Bingley, puzzled, if they had heard anything."
+  },
+  "61": {
+   "sim": 0.731,
+   "chrf": 30.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You treated us very badly,\" replied Mrs. Hurst, \"for leaving without informing us of your departure.\""
+  },
+  "62": {
+   "sim": 0.89,
+   "chrf": 35.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Later, Mr. She took Darcy's withdrawn hand and left Elizabeth to walk alone. Only three people can go on that route. Realizing their callousness, Mr. Darcy said at once:"
+  },
+  "63": {
+   "sim": 0.74,
+   "chrf": 43.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"The corridor is not sufficient for our group. We'd better get into the avenue. '"
+  },
+  "64": {
+   "sim": 0.903,
+   "chrf": 44.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "But Elizabeth, who had no desire to be with them, replied with a laugh -"
+  },
+  "65": {
+   "sim": 0.826,
+   "chrf": 40.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"No, no, stay where you are. You're grouped beautifully and seem to be getting extraordinary benefits. Allowing a fourth person will spoil the look. Goodbye. \""
+  },
+  "66": {
+   "sim": 0.728,
+   "chrf": 30.6,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Jane ran away, happy and content, hoping to be home in a couple of days. That evening, Jane was to leave the room for two hours."
+  }
+ }
+}

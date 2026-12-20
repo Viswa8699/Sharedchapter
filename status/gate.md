@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **பெருமையும் தப்பெண்ணமும்** (pride-and-prejudice) held back: chapter 35 not translated; chapter 35 not checked; chapter 52 not translated; chapter 52 not checked
+
+## 2026-12-20
 - ✅ **பாஸ்கர்வில்லெஸின் வேட்டை நாய்** (hound-of-baskervilles) published: 1474 paragraphs, 39 still suspect
 - ✅ **தீர்க்கதரிசி** (the-prophet) published: 807 paragraphs, 23 still suspect
 - ⏸️ **ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"** (way-to-wealth) held back: 3 of 37 paragraphs still suspect (8.1%)
