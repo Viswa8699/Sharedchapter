@@ -1,7 +1,7 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
-- ✅ **வால்டன்** (walden) published: 496 paragraphs, 9 still suspect
+- ✅ **மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்** (hidden-power) published: 436 paragraphs, 4 still suspect
 
 ## 2026-12-20
 - ✅ **குணம்** (character) published: 1110 paragraphs, 21 still suspect
