@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **நால்வரின் அடையாளம்** (sign-of-four) published: 773 paragraphs, 5 still suspect
+
+## 2026-12-20
 - ✅ **டோரியன் கிரேவின் சித்திரம்** (dorian-gray) published: 1499 paragraphs, 18 still suspect
 
 ## 2026-12-20

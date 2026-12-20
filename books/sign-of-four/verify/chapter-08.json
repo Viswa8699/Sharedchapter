@@ -1,0 +1,595 @@
+{
+ "chapter": 8,
+ "paras": 82,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.21,
+ "mean_sim": 0.787,
+ "paras_detail": {
+  "1": {
+   "sim": 0.774,
+   "chrf": 35.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Now what?\" I asked. Toby has lost his trustworthiness."
+  },
+  "2": {
+   "sim": 0.774,
+   "chrf": 46.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"He did what he knew,\" Holmes said, lifting him out of the barrel and leading him out of the log. \"If you consider how much greaseport is carried in a day in London, it's no surprise that our route has been crossed. It is now used more, especially for processing wood. There is no blame on the sin Toby."
+  },
+  "3": {
+   "sim": 0.918,
+   "chrf": 32.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I think we should go back to the main scent.\""
+  },
+  "4": {
+   "sim": 0.904,
+   "chrf": 58.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes. Fortunately, we don't have far to go. What confused the dog at the corner of Knights Place was that there were two different paths in the opposite direction. We chose the wrong path. Now all that is left is to follow the other path."
+  },
+  "5": {
+   "sim": 0.874,
+   "chrf": 54.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "There is no difficulty in this. Once he had taken Toby to the place where he had made his mistake, he circled around in a wide circle, finally hurrying off in a new direction."
+  },
+  "6": {
+   "sim": 0.889,
+   "chrf": 50.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"He should now stop taking us to where the creosote barrel came from,\" I observed."
+  },
+  "7": {
+   "sim": 0.758,
+   "chrf": 52.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"And I thought about it. But you notice he is on the sidewalk, whereas the barrel went down the road. No, we are on the right track now."
+  },
+  "8": {
+   "sim": 0.821,
+   "chrf": 54.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It ran along Belmont Place and Prince Street, heading towards the riverbank. At the end of Broad Street, it went up to the water's edge, where there was a small wooden sector. Toby led us to its edge, where a dog was barking and staring at the dark stream in the distance."
+  },
+  "9": {
+   "sim": 0.86,
+   "chrf": 44.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We're not having any luck,\" Holmes said. \"They have boarded a boat here.\" Several small boats and small craft lay in the water and along the side of the dock. We took each boat to Toby, but he didn't make any gestures, even though he was sniffing intensely."
+  },
+  "10": {
+   "sim": 0.716,
+   "chrf": 49.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "There was a small brick house near the rugged landing platform. A wooden board hung from its second window. It had \"Mortgag Smith\" printed in large letters, with \"Boats for hire by the hour or day\" written below it. A second message above the door reported that a steamboat was docked - a claim corroborated by large roundabouts on the jetty. Sherlock Holmes looked around slowly, his face giving the impression of a bad omen."
+  },
+  "11": {
+   "sim": 0.726,
+   "chrf": 54.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"It looks bad,\" he said. \"These guys are sharper than I expected. They seem to have closed their tracks. I fear that there may have been a pre-planned administration. '"
+  },
+  "12": {
+   "sim": 0.84,
+   "chrf": 64.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "As he was approaching the door of the house, it opened, and a six-year-old curly-headed boy came running, followed by a fat, red-faced woman holding a large sponge."
+  },
+  "13": {
+   "sim": 0.921,
+   "chrf": 48.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You come back and wash up, Jack,\" she shouted. \"Come back, little boy; your father will come home and tell us if he sees you like this.\""
+  },
+  "14": {
+   "sim": 0.824,
+   "chrf": 37.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Dear little boy!\" said Holmes, cunningly. \"What a cute little guy! Now, Jack, do you want anything?"
+  },
+  "15": {
+   "sim": 0.848,
+   "chrf": 41.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The young man thought for a moment. \"I want a shillin,\" he said."
+  },
+  "16": {
+   "sim": 0.752,
+   "chrf": 19.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Do you want anything else?\"",
+   "old_ta": "\"உங்களுக்கு வேறு எதுவும் தேவையா?\"",
+   "old_sim": 0.293,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.46,
+   "chrf": 30.7,
+   "ratio": 1.36,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I want two shillings,\" replied the genius, after thinking for a moment."
+  },
+  "18": {
+   "sim": 0.814,
+   "chrf": 35.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Look here! Catch it! A beautiful baby, Mrs. Smith!"
+  },
+  "19": {
+   "sim": 0.625,
+   "chrf": 42.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"God bless you sir, he is very progressive. He talks too much for me to handle, especially on days when my husband is away."
+  },
+  "20": {
+   "sim": 0.879,
+   "chrf": 53.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Is he gone?\" said Holmes, looking disappointed. \"I am sorry for that, because I am Mr. I wanted to talk to Smith."
+  },
+  "21": {
+   "sim": 0.792,
+   "chrf": 50.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"He has been out since yesterday morning, sir, and to tell the truth, I am beginning to be afraid of him. But if it's a boat thing, sir, maybe I can go to work too. \""
+  },
+  "22": {
+   "sim": 0.459,
+   "chrf": 47.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "I wanted to rent his steamboat."
+  },
+  "23": {
+   "sim": 0.76,
+   "chrf": 49.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why, God bless you, sir, he has gone by steamboat. That's what baffles me, because I know he doesn't have enough coal to go all the way to Woolwich and back. I would not have minded if he had gone on the cargo ship, for many times a job has taken him as far as Gravesend, and if there was any work he could have stayed there. But what good is a steamboat without coal?"
+  },
+  "24": {
+   "sim": 0.682,
+   "chrf": 57.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He may have bought some in a dock down the river."
+  },
+  "25": {
+   "sim": 0.809,
+   "chrf": 53.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He may have done so, sir, but it was not his way. I have heard him shout a few times about the prices they charge for some odd bags. Besides, I didn't like the man with the wooden legs, his ugly face and his strange speech. Why did he always want to hang out here?"
+  },
+  "26": {
+   "sim": 0.818,
+   "chrf": 35.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Is that a man with wooden legs?\" asked Holmes, with a monotonous exclamation."
+  },
+  "27": {
+   "sim": 0.691,
+   "chrf": 37.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes sir, a brown monkey-faced man, who often talks about my father. He was the one who woke him up last night, and besides, my dad knew he was coming because he was angry. I tell you, sir, I am not feeling well about this."
+  },
+  "28": {
+   "sim": 0.854,
+   "chrf": 50.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But, dear Mrs. Smith,\" said Holmes, shaking her shoulders, \"you are frightening yourself without cause. How can you be sure that the man with the logs came at night? I don't understand how you are so sure. \""
+  },
+  "29": {
+   "sim": 0.724,
+   "chrf": 42.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"His voice, sir. I know his voice, it's a little hoarse and foggy. He tapped the cart - it was about three o'clock. 'Get a leg, buddy,'he said.'It's time to leave.'My dad woke Jim - that's my oldest son - and they left without saying a word to me. I heard the sound of footsteps tapping on the wooden footstones."
+  },
+  "30": {
+   "sim": 0.782,
+   "chrf": 27.1,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Was this man with the tree limbs alone?\""
+  },
+  "31": {
+   "sim": 0.87,
+   "chrf": 45.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I can't say for sure, sir. I didn't hear anyone else say anything. '"
+  },
+  "32": {
+   "sim": 0.656,
+   "chrf": 39.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Excuse me, Mrs. Smith, I want a steamboat, and I've heard good things about it - see what's the name, what's the name?\""
+  },
+  "33": {
+   "sim": 0.958,
+   "chrf": 65.3,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Aurora, sir.\""
+  },
+  "34": {
+   "sim": 0.826,
+   "chrf": 45.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Aha! Isn't that an old green launch pad with a yellow stripe, and its beam is very wide? \""
+  },
+  "35": {
+   "sim": 0.792,
+   "chrf": 40.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"No, actually. She is as skinny as the rest of the people in the river. She has been newly painted black and has two red stripes."
+  },
+  "36": {
+   "sim": 0.902,
+   "chrf": 46.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Thanks. Soon, Mr. I hope you get the information from Smith. I'm going down to the river; if I find anything about Aurora there, I'll let him know you're worried. You mean the black funnel?"
+  },
+  "37": {
+   "sim": 0.732,
+   "chrf": 56.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"No, sir. Black will have a white stripe. \""
+  },
+  "38": {
+   "sim": 0.787,
+   "chrf": 53.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, definitely. The pages were black. Good morning, Mrs. Smith. Here is a rower named Watson with a small boat. We will take it and go across the river."
+  },
+  "39": {
+   "sim": 0.873,
+   "chrf": 53.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "As Holmes sat on the boat's deck, he said, \"The important thing for people like that is that they don't think the information they give you can't be of the slightest importance.\" If they think so, they immediately shut their mouth like an oyster. If you listen to them when you protest, it will be very helpful to get what you want."
+  },
+  "40": {
+   "sim": 0.746,
+   "chrf": 25.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Now our path is very clear,\" I said."
+  },
+  "41": {
+   "sim": 0.51,
+   "chrf": 38.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "What will you do then?"
+  },
+  "42": {
+   "sim": 0.608,
+   "chrf": 48.0,
+   "ratio": 0.84,
+   "why": [],
+   "back": "I will take a boat and go down the river on the way to Aurora."
+  },
+  "43": {
+   "sim": 0.763,
+   "chrf": 40.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Dear friend, this will be a huge task. You could have touched any port on either side of the river from here to Greenwich. There are miles of right-of-way below the bridge. If you go alone, it will take you several days to see them around."
+  },
+  "44": {
+   "sim": 0.814,
+   "chrf": 37.2,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Then enforce the police.\""
+  },
+  "45": {
+   "sim": 0.897,
+   "chrf": 34.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"No. I might call Athelney Jones at the last minute. He's not bad and I don't want to do anything that could harm his career. But since we've come this far, I want to try it myself."
+  },
+  "46": {
+   "sim": 0.646,
+   "chrf": 39.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"So, can you advertise to the dockers for information?\""
+  },
+  "47": {
+   "sim": 0.897,
+   "chrf": 45.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Bad situation! Our men will know that their pursuers are near and will leave the country. They are likely to leave anyway, but don't rush out until they feel safe. Jones's energy will be of use to us there, as his opinion of the case will appear in the daily press and those who have fled will think they are all on the wrong track. '"
+  },
+  "48": {
+   "sim": 0.798,
+   "chrf": 46.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"What are we going to do then?\" I asked as we landed near the Mleng prison."
+  },
+  "49": {
+   "sim": 0.785,
+   "chrf": 46.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Take this horse-drawn carriage, drive home, eat breakfast and sleep for an hour. We will have to travel again tonight. Stop at a telegraph office, you horse-drawn carriage driver! Let's hold Toby back because he can still be of use to us. '"
+  },
+  "50": {
+   "sim": 0.89,
+   "chrf": 58.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "We stopped at the Great Peter Street Post Office and Holmes sent his wire. \"Who do you think it was for?\" he asked, and we resumed our journey."
+  },
+  "51": {
+   "sim": 0.922,
+   "chrf": 48.4,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"I'm pretty sure I don't know.\""
+  },
+  "52": {
+   "sim": 0.961,
+   "chrf": 68.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Do you remember the Baker Street unit of the detective police department I hired in the Jefferson Hope case?\""
+  },
+  "53": {
+   "sim": 0.629,
+   "chrf": 12.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Okay,\" I said."
+  },
+  "54": {
+   "sim": 0.841,
+   "chrf": 55.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It's a situation where they can be invaluable. If they fail, I have other options; but I'll try them first. The wire was sent to my dirty little Lieutenant Vicuñez, and I am sure he and his crew will be with us by the time breakfast is over."
+  },
+  "55": {
+   "sim": 0.908,
+   "chrf": 49.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "It was between 8 and 9. I had a sort of strong reaction after a series of tantrums during the night. I was exhausted and tired, mentally and physically. I didn't have the professional zeal to take my friend down and didn't see the matter as a mere intellectual problem. As for the death of Bartholomew Sholto, I have not heard much about him, and I have no serious hatred for his murderers. But that's a different matter. It, or part of it, regularly belonged to Miss Morstan. When there was a chance to reclaim it, I was willing to dedicate my life to that one thing. That may be true, and if I find it, it will take her away from my grasp forever. Yet, it will remain a frivolous and selfish love, influenced by such thought. If Holmes works to find the culprits, I can multiply the reason for finding the treasure."
+  },
+  "56": {
+   "sim": 0.832,
+   "chrf": 42.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "I took a bath in Baker Street and was completely transformed. Breakfast was ready when I arrived at our room, and Holmes was pouring coffee."
+  },
+  "57": {
+   "sim": 0.752,
+   "chrf": 57.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Here it is,\" he said, pointing to a newspaper open. \"The energetic Jones and the ubiquitous reporter have made up for this. But you have enough of this case. Eat your eggs and pork first."
+  },
+  "58": {
+   "sim": 0.821,
+   "chrf": 60.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I took the magazine from him and read the news item entitled \"Mysterious Business at Upper Norwood.\""
+  },
+  "59": {
+   "sim": 0.793,
+   "chrf": 56.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Last night at about twelve o'clock, Mr. John of Pondicherry Lodge, Upper Norwood, was Bartholomew Soldo was found dead in his room. The Standard said this points to something sinister going on. Mr. No signs of violence were found on Sholto's body. However, the precious Indian gems that the deceased had inherited from his father had been stolen. Mr. Sherlock Holmes and Dr. Watson are Mr. They had come to the house with Thaddeus Soldatov. The brother of Thaddeus Soldatov. They were the first to make this discovery. Fortunately, a popular member of the detective police force, Mr. Adlene Jones had arrived at Norwood Police Station. He arrived on the scene less than half an hour after the first alarm was raised. His trained and experienced skills were immediately put to use in tracking down criminals. As a result, Tadeusz Scholdtow has been arrested. Also, his domestic help Smt. Bernstone, an Indian cook named Lal Rao, and a porter (doorman) named McMurdo have also been arrested. The house was certainly well known to the thief or thieves. Because Mr. With Jones's meticulous knowledge and keen observation skills, he has conclusively demonstrated that the men could not have entered through the door or through the window. They must have entered through the roof of the building and went through a secret doorway to the room where the body was found. This fact has been clearly demonstrated, and it is certain that this was no ordinary robbery. The prompt and energetic action of the law officers shows the importance of the presence of a strong and competent mind in such cases. We might think that this would be an argument for those who want our detectives to be more decentralized. This way they can get a close and effective connection to the cases they need to investigate."
+  },
+  "60": {
+   "sim": 0.881,
+   "chrf": 43.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"How beautiful this is!\" said Holmes, smiling at his coffee cup. What do you think about this?"
+  },
+  "61": {
+   "sim": 0.76,
+   "chrf": 31.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I think we have escaped arrest for this crime in a hair's breadth.\""
+  },
+  "62": {
+   "sim": 0.557,
+   "chrf": 25.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's me. If he has a seizure again, I will not be responsible for our safety now."
+  },
+  "63": {
+   "sim": 0.91,
+   "chrf": 46.9,
+   "ratio": 0.77,
+   "why": [],
+   "back": "At that moment the bell rang and we heard the sound of our landlady, Mrs. Hudson, raising her voice and lamenting."
+  },
+  "64": {
+   "sim": 0.776,
+   "chrf": 50.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh my God, Holmes,\" I said, half-awake, \"I believe they are really looking for us.\""
+  },
+  "65": {
+   "sim": 0.847,
+   "chrf": 52.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"No, it's not that bad. It's the unofficial legion - the Baker Street Irregulars. \""
+  },
+  "66": {
+   "sim": 0.877,
+   "chrf": 57.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "As he spoke, the rapid rhythm of naked feet on the stairs was heard, the sound of loud voices was heard, and a dozen dirty and torn street Arabs hurriedly arrived. Despite their tumultuous entry, there was discipline among them as they immediately lined up and faced us with expectant faces. One of them, taller and older than the others, stood forward with a privileged superiority that was so amusing in such a nasty little insect."
+  },
+  "67": {
+   "sim": 0.715,
+   "chrf": 50.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I have received your message, sir,\" he said, \"and I have brought them at once. Three Pops and a Tanner for the tickets."
+  },
+  "68": {
+   "sim": 0.793,
+   "chrf": 52.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Here for you,\" said Holmes, showing some silver coins. \"They may report to you in the future, Wiggins, you may report to me. I don't want to besiege the house in this manner. However, it is better that you all listen to the instructions. I want to know where the steam yacht Aurora is, and the owner, Mortegai Smith, and the details: two red stripes on black, a black funnel, and a white stripe. She is somewhere down the river. A boy had to be at Mortgage Smith's landing opposite Milbank to tell him if the boat was coming back. You have to share it among yourself and clean both the banks completely. Let me know when you get the message. Is everything clear?"
+  },
+  "69": {
+   "sim": 0.708,
+   "chrf": 53.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Yes, Governor,\" said Wiggins."
+  },
+  "70": {
+   "sim": 0.722,
+   "chrf": 48.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The old pay rate was one guinea for the boy who found the boat. Here's a day early. Go away! So they gave each one a shilling, and they went down the stairs, and after a moment I saw them running fast down the street."
+  },
+  "71": {
+   "sim": 0.806,
+   "chrf": 57.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If the launch is above water, they'll find her,\" Holmes said, getting up from the table and lighting his tobacco. \"They can go anywhere, see everything, and hear everyone. I hope to hear by the evening that they have found her. Until then, there is nothing we can do but wait for the results. Arora or Mr. Until Smith finds someone to replace Mordecai, we can't continue on the broken track. '"
+  },
+  "72": {
+   "sim": 0.905,
+   "chrf": 47.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I think Toby can eat these pieces. Are you going to sleep, Holmes?"
+  },
+  "73": {
+   "sim": 0.565,
+   "chrf": 48.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No, I'm not nervous. I have a weird body shape. I don't remember being tired of working, but the laziness exhausts me completely. I'm going to smoke and think about this bizarre thing that my honest customer introduced us to. If man ever had an easy job, this one should be ours. People with wooden legs are not that common, but I think the other person must be unique."
+  },
+  "74": {
+   "sim": 0.775,
+   "chrf": 29.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"That guy again!\" \"\""
+  },
+  "75": {
+   "sim": 0.799,
+   "chrf": 63.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I don't want to make a mystery about him - about you, anyway. But you must have formed your own opinion. Now, look at the data. Small footprints, feet never restrained by boots, bare feet, stone-headed wooden kathak, great agility, small poisoned arrows. What do you think of all this?"
+  },
+  "76": {
+   "sim": 0.919,
+   "chrf": 45.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"A savage!\" I shouted. Perhaps one of Jonathan Small's fellow Indians."
+  },
+  "77": {
+   "sim": 0.835,
+   "chrf": 52.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's not like that,\" he said. \"At first I thought I saw strange marks of arms; but the remarkable nature of the footprints made me reconsider my views. Some of the people of the Indian peninsula are dwarfs, but none of them could have left such marks. Hindus have long and thin legs. Mohammedans who wear sandals have well-separated thumbs from the other fingers, as the sandal tape usually passes between them. These small arrows can only be shot one way. They come from a mouthpiece. Now, where can we find our savage?"
+  },
+  "78": {
+   "sim": 0.744,
+   "chrf": 43.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"South America,\" I said boldly."
+  },
+  "79": {
+   "sim": 0.928,
+   "chrf": 63.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He raised his hand and pulled a large book from the shelf. \"This is the first volume of an encyclopedia that is being published now. This can be seen as a very recent authority. What is there here? The Andaman Islands are located 340 miles north of Sumatra, in the Bay of Bengal. Hmmm! What is this Humid climate, coral reefs, sharks, Port Blair, places where criminals are detained, Rutland Island, Cottonwoods - aha, here we are. The Andaman Islands tribe may perhaps claim the distinction of being the smallest race on earth, but some anthropologists prefer the Bushmen of Africa, the Digger Indians of America, and the Terra del Fuegians. The average height is less than four feet, but many full-grown adults may appear much smaller than this. They are a cruel, sad, and insubordinate people, but once they have their trust, they are capable of very devoted friendships.'Watch out, Watson. Now, listen to this. \"\" \"They are naturally gory, with large, disfigured heads, small, hideous eyes, and disfigured features.\" Their legs and arms, however, are much smaller. They are so insubordinate and cruel that all efforts of the British officers have failed to win them over in any way. They have always been a terror to shipwreck crews, brainwashing survivors with their stone-headed rods, or shooting them with poisoned arrows. These massacres would always end with a human flesh-eating feast.'Good, kind people, Watson! Had this man been left to his own helpless efforts, the matter might have taken a more sinister turn. Even if it were, I think it would have been better if Jonathan Small hadn't hired him."
+  },
+  "80": {
+   "sim": 0.326,
+   "chrf": 19.7,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "But how did he get such a unique assistant?"
+  },
+  "81": {
+   "sim": 0.947,
+   "chrf": 52.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Ah, I can't say much more than that. In any case, it was not so surprising that this islander was with Small, since we had already determined that he was from the Andamans. We will know all about it in time. Watson, look here; you're sleeping well. Lie down on the couch and I'll see if I can get you to sleep."
+  },
+  "82": {
+   "sim": 0.917,
+   "chrf": 48.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He picked up the violin from the corner, and as I stretched myself out, he began to play a soft, dreamy, sweet tune - his own, for he had an instant musical talent. I faintly remember his lean physique, intense face, and the ups and downs of his bow. Then I felt as if I were floating quietly in a soft sounding sea, and I was in dreamland, and the sweet face of Mary Morstan stared at me."
+  }
+ }
+}
