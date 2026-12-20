@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **குணம்** (character) published: 1110 paragraphs, 21 still suspect
+
+## 2026-12-20
 - ✅ **தி கிரேட் கேட்ஸ்பி** (the-great-gatsby) published: 1609 paragraphs, 19 still suspect
 
 ## 2026-12-20
