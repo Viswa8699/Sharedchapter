@@ -24,7 +24,11 @@ jobs:
     outputs:
       slug: ${{ steps.nb.outputs.slug }}
       chapters: ${{ steps.nb.outputs.chapters }}
+      engine: ${{ steps.eng.outputs.engine }}
     steps:
+      - id: eng   # a Modal GPU when its keys are saved in the repo secrets, else the free runners' CPUs
+        env: { MID: "${{ secrets.MODAL_TOKEN_ID }}" }
+        run: if [ -n "$MID" ]; then echo engine=modal >> "$GITHUB_OUTPUT"; else echo engine=cpu >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: nb
@@ -48,8 +52,39 @@ jobs:
           git commit -m "New book: ${{ steps.nb.outputs.slug }} (English text)" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
 
-  translate:
+  modal:
     needs: prepare
+    if: needs.prepare.outputs.engine == 'modal'
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q modal==1.1.0
+      - name: Translate on a Modal GPU
+        run: |
+          mkdir -p logs; S="${{ needs.prepare.outputs.slug }}"
+          git pull -q origin main || true
+          modal run pipeline/modal_translate.py --slug "$S" 2>&1 | tee logs/modal.log
+          ls books/$S/llm/chapter-*.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-modal
+          path: |
+            books/${{ needs.prepare.outputs.slug }}/llm/chapter-*.json
+            books/${{ needs.prepare.outputs.slug }}/meta_ta.json
+            logs/
+
+  translate:
+    needs: [prepare, modal]
+    if: always() && needs.prepare.result == 'success' && (needs.prepare.outputs.engine != 'modal' || needs.modal.result == 'failure')
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -92,13 +127,14 @@ jobs:
             logs/
 
   meta:
-    needs: prepare
+    needs: [prepare, modal]
+    if: always() && needs.prepare.result == 'success' && (needs.prepare.outputs.engine != 'modal' || needs.modal.result == 'failure')
     runs-on: ubuntu-latest
     env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
     steps: *llm
 
   publish:
-    needs: [prepare, translate, meta]
+    needs: [prepare, modal, translate, meta]
     if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
     steps:
@@ -110,12 +146,16 @@ jobs:
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           S="${{ needs.prepare.outputs.slug }}"; mkdir -p "books/$S/llm" status
+          if [ -d art/out-modal ] && [ "${{ needs.modal.result }}" = success ]; then
+            find art/out-modal -name "chapter-*.json" -exec cp {} "books/$S/llm/" \;
+            f=$(find art/out-modal -name meta_ta.json | head -1); [ -n "$f" ] && cp "$f" "books/$S/"
+          fi
           for d in art/out-*; do
-            k="${d##*-}"
+            k="${d##*-}"; [ "$k" = modal ] && continue
             if [ "$k" = meta ]; then f=$(find "$d" -name meta_ta.json | head -1); [ -n "$f" ] && cp "$f" "books/$S/"
             else n=$(printf %02d "$k"); f=$(find "$d" -name "chapter-$n.json" | head -1); [ -n "$f" ] && cp "$f" "books/$S/llm/chapter-$n.json"; fi
           done
-          { echo "# Add book: $S"; echo "translate: ${{ needs.translate.result }}, meta: ${{ needs.meta.result }}";
+          { echo "# Add book: $S"; echo "engine: ${{ needs.prepare.outputs.engine }}, modal: ${{ needs.modal.result }}, translate: ${{ needs.translate.result }}, meta: ${{ needs.meta.result }}";
             grep -hE "meta:|done chapter|wrong-script|Error|rror:" art/out-*/logs/*.log; } > status/last-book.md || true
           # a brand-new book stays hidden until the checker bot has passed it (verify.yml, gate=true)
           NEW=0; [ -z "$(git ls-files "books/$S/ta")" ] && NEW=1

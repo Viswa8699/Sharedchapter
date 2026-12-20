@@ -1,0 +1,40 @@
+name: Modal GPU test
+# Translates a few paragraphs of a book that is already in the repo on a Modal GPU and prints them with the time
+# taken. Nothing is saved. Used to check the Modal keys and measure speed / cost before a whole book.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "Book already in the repo, e.g. 39-steps", default: "39-steps" }
+      chapters: { description: "Chapter numbers, comma list", default: "1" }
+      limit: { description: "Paragraphs per chapter (0 = all)", default: "10" }
+      gpu: { description: "Modal GPU type", default: "L4" }
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      SC_GPU: ${{ inputs.gpu }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q modal==1.1.0
+      - name: Run
+        env: { S: "${{ inputs.slug }}", C: "${{ inputs.chapters }}", L: "${{ inputs.limit }}" }
+        run: |
+          [ -n "$MODAL_TOKEN_ID" ] || { echo "MODAL_TOKEN_ID secret is missing"; exit 1; }
+          time modal run pipeline/modal_translate.py --slug "$S" --chapters "$C" --limit "$L" --no-meta 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, os
+          s = os.environ["S"]
+          for c in os.environ["C"].split(","):
+              o = json.load(open(f"books/{s}/llm/chapter-{int(c):02d}.json", encoding="utf-8"))
+              w = json.load(open(f"books/{s}/work/chapter-{int(c):02d}.json", encoding="utf-8"))
+              print("## chapter", c, "-", o.get("title"))
+              for k in list(o["paras"])[:5]:
+                  print("EN:", " ".join(x["en"] for x in w["paras"][int(k) - 1])[:300]); print("TA:", o["paras"][k][:400]); print()
+          PY
