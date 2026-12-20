@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **சிக்கனம்** (thrift) published: 1140 paragraphs, 17 still suspect
+
+## 2026-12-20
 - ✅ **அடிமைத்தனத்திலிருந்து விடுதலை** (up-from-slavery) published: 604 paragraphs, 6 still suspect
 
 ## 2026-12-20
