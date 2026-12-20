@@ -1,29 +1,25 @@
-# Add book: white-fang
+# Add book: king-solomons-mines
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 75 paragraphs, complete=True
-done chapter 2: 117 paragraphs, complete=True
-done chapter 3: 52 paragraphs, complete=True
-done chapter 4: 35 paragraphs, complete=True
-done chapter 5: 28 paragraphs, complete=True
-done chapter 6: 17 paragraphs, complete=True
-done chapter 7: 38 paragraphs, complete=True
-done chapter 8: 19 paragraphs, complete=True
-done chapter 9: 40 paragraphs, complete=True
-done chapter 10: 28 paragraphs, complete=True
-done chapter 11: 12 paragraphs, complete=True
-done chapter 12: 17 paragraphs, complete=True
-done chapter 13: 25 paragraphs, complete=True
-done chapter 14: 29 paragraphs, complete=True
-done chapter 15: 30 paragraphs, complete=True
-done chapter 16: 30 paragraphs, complete=True
-done chapter 17: 16 paragraphs, complete=True
-done chapter 18: 87 paragraphs, complete=True
-done chapter 19: 67 paragraphs, complete=True
-done chapter 20: 70 paragraphs, complete=True
-done chapter 21: 62 paragraphs, complete=True
-done chapter 22: 41 paragraphs, complete=True
-done chapter 23: 42 paragraphs, complete=True
-done chapter 24: 39 paragraphs, complete=True
-done chapter 25: 45 paragraphs, complete=True
-meta: {'title_ta': 'வெள்ளைப் பல்லி', 'author_ta': 'ஜாக் லண்டன்', 'about': "வெள்ளை ஃபேன்ஜ் என்பது ஜாக் லண்டனின் 'தி கால் ஆஃப் தி வைல்ட்' நாவலின் துணை நாவல் ஆகும். 'தி கால் ஆஃப் தி வைல்ட்' நாவலில், ஒரு நாய் பழக்கப்படுத்தப்படுவதிலிருந்து வனப்பகுதிக்குச் செல்லும் பயணத்தை நாம் பின்பற்றுகிறோம். ஆனால் வெள்ளை ஃபேன்ஜ் நாவலில் இதற்கு நேர்மாறான ஒரு காட்சியைக் காண்கிறோம்: ஒரு காட்டு ஓநாய்-நாய் மனிதர்களால் பிடிக்கப்பட்டு இறுதியில் பழக்கப்படுத்தப்படுகிறது. வெள்ளை ஃபேன்ஜ் நாவலின் பயணம் எளிதானது அல்ல; காட்டு மற்றும் நாகரிகம் இரண்டிலும் கொடூரமான வன்முறை உள்ளது. ஆனால் இறுதியில் அவர் ஒரு அன்பான குடும்பத்துடன் வீட்டில் மகிழ்ச்சியாக இருப்பதாகத் தோன்றுகிறது. 'தி கால் ஆஃப் தி வைல்ட்' உடன் ஒப்பிட்டுப் படிக்கும்போது, வெள்ளை ஃபேன்ஜ் ஒரு சுவாரஸ்யமான கேள்வியை எழுப்புகிறது: வனப்பகுதி உண்மையில் நாகரிகத்தை விட ஒரு முன்னேற்றமா? வாழ்வதற்கு ஒரு சரியான வழி இருக்கிறதா?"}
+done chapter 1: 7 paragraphs, complete=True
+done chapter 2: 52 paragraphs, complete=True
+done chapter 3: 71 paragraphs, complete=True
+done chapter 4: 55 paragraphs, complete=True
+done chapter 5: 44 paragraphs, complete=True
+done chapter 6: 88 paragraphs, complete=True
+done chapter 7: 63 paragraphs, complete=True
+done chapter 8: 130 paragraphs, complete=True
+done chapter 9: 50 paragraphs, complete=True
+done chapter 10: 117 paragraphs, complete=True
+done chapter 11: 130 paragraphs, complete=True
+done chapter 12: 109 paragraphs, complete=True
+done chapter 13: 54 paragraphs, complete=True
+done chapter 14: 50 paragraphs, complete=True
+done chapter 15: 106 paragraphs, complete=True
+done chapter 16: 72 paragraphs, complete=True
+done chapter 17: 56 paragraphs, complete=True
+done chapter 18: 97 paragraphs, complete=True
+done chapter 19: 81 paragraphs, complete=True
+done chapter 20: 56 paragraphs, complete=True
+done chapter 21: 37 paragraphs, complete=True
+meta: {'title_ta': 'சாலமன் மன்னனின் சுரங்கங்கள்', 'author_ta': 'ஹெச். ரைடர் ஹாகார்ட்', 'about': 'கிங் சாலமன் மைன்ஸ் செப்டம்பர் 1885 இல் வெளியிடப்பட்டது, இது ஆப்பிரிக்காவின் ஆராயப்படாத பகுதிகள் குறித்த மக்களின் ஆர்வத்தைத் தூண்டி, உடனடியாக அதிகம் விற்பனையாகும் புத்தகமாக மாறியது. ஹாகார்ட் இந்த நாவலை மிகக் குறுகிய காலத்தில், அதாவது ஆறு முதல் பதினாறு மாதங்களுக்குள், ராபர்ட் லூயிஸ் ஸ்டீவன்சனின் ட்ரெஷர் ஐலேண்ட்டை மிஞ்சும் வகையில் தனது சகோதரருடன் போட்டியில் எழுதினார். இதன் மூலம் அவர் "தொலைந்த உலகம்" என்ற புதிய இலக்கிய வகையை உருவாக்கினார், இது பின்னர் ஆர்தர் கோனன் டாயில் மற்றும் எச். பி. லவ்கிராஃப்ட் போன்ற மற்ற எழுத்தாளர்களை பாதித்தது. இந்த புத்தகம் ஆலன் குவாட்டர்மெயின் என்ற சாகசக்காரர் மற்றும் வேட்டைக்காரரின் கதையைச் சொல்கிறது. சர் ஹென்றி கர்டிஸ் மற்றும் கேப்டன் குட் ஆகியோர் கர்டிஸின் காணாமல் போன சகோதரனை கண்டுபிடிக்க உதவி செய்ய அவரை அணுகுகிறார்கள். கர்டிஸின் சகோதரர் புகழ்பெற்ற கிங் சாலமன் மைன்ஸைக் கண்டுபிடிக்க முயன்றபோது காணாமல் போனார். இந்த புத்தகம் திரைப்படங்கள், காமிக்ஸ் மற்றும் தொலைக்காட்சி நிகழ்ச்சிகள் வடிவில் பல தழுவல்களை உருவாக்கியுள்ளது.'}
 wrong-script paragraphs left: 0
