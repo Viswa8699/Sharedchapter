@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **கார்சியாவுக்கு ஒரு செய்தி** (message-to-garcia) held back: 2 of 61 paragraphs still suspect (3.3%)
+
+## 2026-12-20
 - ⏸️ **கார்சியாவுக்கு ஒரு செய்தி&#100;ஒரு பிரசங்கம்** (message-to-garcia) held back: 3 of 31 paragraphs still suspect (9.7%)
 - ✅ **கண்ணுக்குத் தெரியாத மனிதன்** (the-invisible-man) published: 1109 paragraphs, 31 still suspect
 
