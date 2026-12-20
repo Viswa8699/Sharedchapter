@@ -2,10 +2,10 @@
  "chapter": 60,
  "paras": 30,
  "suspect_before": 1,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 1,
  "median_ratio": 1.16,
- "mean_sim": 0.822,
+ "mean_sim": 0.827,
  "paras_detail": {
   "1": {
    "sim": 0.923,
@@ -29,13 +29,19 @@
    "back": "\"You bore my charms early on, and my manners - the way I treated you, at least, always remained uncivilized, and I spoke to you without wanting to hurt you. Now be honest; did you admire me for my bravery?"
   },
   "4": {
-   "sim": 0.323,
-   "chrf": 19.2,
-   "ratio": 1.44,
+   "sim": 0.479,
+   "chrf": 19.8,
+   "ratio": 1.29,
    "why": [
     "meaning"
    ],
-   "back": "I did this to feel your heartbeat."
+   "back": "\"I did this for your own excitement.\"",
+   "old_ta": "\"உங்கள் மனதின் துடிப்பை உணர்வதற்காகவே நான் இதைச் செய்தேன்.\"",
+   "old_sim": 0.323,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "5": {
    "sim": 0.62,

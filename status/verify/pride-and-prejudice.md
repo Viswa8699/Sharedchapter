@@ -8,69 +8,69 @@
 | author | Jane Austen | ஜேன் ஆஸ்டின் | Jane Austen | 1.00 |
 | chapter 1 | I | நான் | I am | 0.59 |
 | chapter 2 | II | II | II | 1.00 |
-| chapter 3 | III | III | III. | 0.90 ⚠️ |
+| chapter 3 | III | III | III. | 0.90 |
 | chapter 4 | IV | IV | IV. | 0.92 |
 | chapter 5 | V | வி | V | 1.00 |
 | chapter 6 | VI | VI | VI. | 0.95 |
-| chapter 7 | VII | VII | VII. | 0.95 ⚠️ |
+| chapter 7 | VII | VII | VII. | 0.95 |
 | chapter 8 | VIII | எட்டாம் | Eighth | 0.40 ⚠️ |
 | chapter 9 | IX | ஒன்பதாம் | The ninth | 0.20 ⚠️ |
 | chapter 10 | X | X | X | 1.00 |
 | chapter 11 | XI | XI | XI | 1.00 |
-| chapter 12 | XII | XII | XII. | 0.96 ⚠️ |
-| chapter 13 | XIII | XIII | XIII. | 0.95 ⚠️ |
+| chapter 12 | XII | XII | XII. | 0.96 |
+| chapter 13 | XIII | XIII | XIII. | 0.95 |
 | chapter 14 | XIV | பதினான்கு | fourteen | 0.32 ⚠️ |
 | chapter 15 | XV | XV | XV | 1.00 |
 | chapter 16 | XVI | பதினாறு | sixteen | 0.35 ⚠️ |
 | chapter 17 | XVII | பதினேழாம் | Seventeenth | 0.32 ⚠️ |
-| chapter 18 | XVIII | XVIII | XVIII | 1.00 ⚠️ |
-| chapter 19 | XIX | XIX | XIX | 1.00 ⚠️ |
+| chapter 18 | XVIII | XVIII | XVIII | 1.00 |
+| chapter 19 | XIX | XIX | XIX | 1.00 |
 | chapter 20 | XX | XX | XX | 1.00 |
-| chapter 21 | XXI | XXI | XXI | 1.00 ⚠️ |
-| chapter 22 | XXII | XXII | XXII | 1.00 ⚠️ |
-| chapter 23 | XXIII | XXIII | XXIII | 1.00 ⚠️ |
-| chapter 24 | XXIV | XXIV | XXIV | 1.00 ⚠️ |
-| chapter 25 | XXV | XXV | XXV | 1.00 ⚠️ |
-| chapter 26 | XXVI | XXVI | XXVI | 1.00 ⚠️ |
-| chapter 27 | XXVII | XXVII | XXVII | 1.00 ⚠️ |
-| chapter 28 | XXVIII | XXVIII | XXVIII | 1.00 ⚠️ |
-| chapter 29 | XXIX | XXIX | XXIX | 1.00 ⚠️ |
-| chapter 30 | XXX | XXX | XXX | 1.00 ⚠️ |
-| chapter 31 | XXXI | XXXI | XXXI | 1.00 ⚠️ |
-| chapter 32 | XXXII | XXXII | XXXII | 1.00 ⚠️ |
-| chapter 33 | XXXIII | XXXIII | XXXIII | 1.00 ⚠️ |
-| chapter 34 | XXXIV | XXXIV | XXXIV | 1.00 ⚠️ |
-| chapter 35 | XXXV | XXXV | XXXV | 1.00 ⚠️ |
-| chapter 36 | XXXVI | XXXVI | XXXVI | 1.00 ⚠️ |
-| chapter 37 | XXXVII | XXXVII | XXXVII | 1.00 ⚠️ |
-| chapter 38 | XXXVIII | XXXVIII | XXXVIII | 1.00 ⚠️ |
-| chapter 39 | XXXIX | XXXIX | XXXIX | 1.00 ⚠️ |
+| chapter 21 | XXI | XXI | XXI | 1.00 |
+| chapter 22 | XXII | XXII | XXII | 1.00 |
+| chapter 23 | XXIII | XXIII | XXIII | 1.00 |
+| chapter 24 | XXIV | XXIV | XXIV | 1.00 |
+| chapter 25 | XXV | XXV | XXV | 1.00 |
+| chapter 26 | XXVI | XXVI | XXVI | 1.00 |
+| chapter 27 | XXVII | XXVII | XXVII | 1.00 |
+| chapter 28 | XXVIII | XXVIII | XXVIII | 1.00 |
+| chapter 29 | XXIX | XXIX | XXIX | 1.00 |
+| chapter 30 | XXX | XXX | XXX | 1.00 |
+| chapter 31 | XXXI | XXXI | XXXI | 1.00 |
+| chapter 32 | XXXII | XXXII | XXXII | 1.00 |
+| chapter 33 | XXXIII | XXXIII | XXXIII | 1.00 |
+| chapter 34 | XXXIV | XXXIV | XXXIV | 1.00 |
+| chapter 35 | XXXV | XXXV | XXXV | 1.00 |
+| chapter 36 | XXXVI | XXXVI | XXXVI | 1.00 |
+| chapter 37 | XXXVII | XXXVII | XXXVII | 1.00 |
+| chapter 38 | XXXVIII | XXXVIII | XXXVIII | 1.00 |
+| chapter 39 | XXXIX | XXXIX | XXXIX | 1.00 |
 | chapter 40 | XL | எக்ஸ்.எல். | எக்ஸ்.எல். | 0.06 ⚠️ |
-| chapter 41 | XLI | XLI | XLI | 1.00 ⚠️ |
+| chapter 41 | XLI | XLI | XLI | 1.00 |
 | chapter 42 | XLII | எக்ஸ்.எல்.ஐ.ஐ. | எக்ஸ்.எல்.ஐ.ஐ. | 0.04 ⚠️ |
 | chapter 43 | XLIII | நாற்பத்து மூன்று | forty-three | 0.23 ⚠️ |
 | chapter 44 | XLIV | நாற்பத்து நான்கு | forty-four | 0.17 ⚠️ |
 | chapter 45 | XLV | எக்ஸ்.எல்.வி. | எக்ஸ்.எல்.வி. | 0.08 ⚠️ |
-| chapter 46 | XLVI | XLVI | XLVI | 1.00 ⚠️ |
+| chapter 46 | XLVI | XLVI | XLVI | 1.00 |
 | chapter 47 | XLVII | நாற்பத்தேழு | forty-seven | 0.19 ⚠️ |
 | chapter 48 | XLVIII | எக்ஸ்.எல்.எக்ஸ்.எட்டு.எட்டாம் | எக்ஸ்.எல்.எக்ஸ்.எட்டு.எட்டாம் | 0.06 ⚠️ |
 | chapter 49 | XLIX | எக்ஸ்.எல்.ஐ.எக்ஸ். | எக்ஸ்.எல்.ஐ.எக்ஸ். | 0.03 ⚠️ |
 | chapter 50 | L | L | L | 1.00 |
 | chapter 51 | LI | LI | LI | 1.00 |
-| chapter 52 | LII | LII | LII | 1.00 ⚠️ |
-| chapter 53 | LIII | LIII | LIII | 1.00 ⚠️ |
-| chapter 54 | LIV | LIV | LIV | 1.00 ⚠️ |
+| chapter 52 | LII | LII | LII | 1.00 |
+| chapter 53 | LIII | LIII | LIII | 1.00 |
+| chapter 54 | LIV | LIV | LIV | 1.00 |
 | chapter 55 | LV | எல்.வி. | எல்.வி. | 0.16 ⚠️ |
-| chapter 56 | LVI | LVI | LVI | 1.00 ⚠️ |
-| chapter 57 | LVII | LVII | LVII | 1.00 ⚠️ |
+| chapter 56 | LVI | LVI | LVI | 1.00 |
+| chapter 57 | LVII | LVII | LVII | 1.00 |
 | chapter 58 | LVIII | எழுபத்தி மூன்று | seventy-three | 0.23 ⚠️ |
-| chapter 59 | LIX | LIX | LIX | 1.00 ⚠️ |
+| chapter 59 | LIX | LIX | LIX | 1.00 |
 | chapter 60 | LX | LX | LX | 1.00 |
 | chapter 61 | LXI | எல்.எக்ஸ்.ஐ | எல்.எக்ஸ்.ஐ | 0.12 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 21
+## சந்தேகமான பத்திகள்: 19
 
-சோதித்த பத்திகள் 1998, சந்தேகம் 38, bot தானே சரிசெய்தது 20, இன்னும் சந்தேகம் 21.
+சோதித்த பத்திகள் 1998, சந்தேகம் 21, bot தானே சரிசெய்தது 4, இன்னும் சந்தேகம் 19.
 
 ### அத்தியாயம் 1, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
@@ -79,14 +79,6 @@
 **தமிழ்:** "ஆனால் நீங்கள் இதிலிருந்து மீண்டு வருவீர்கள் என்றும், ஆண்டுக்கு நான்காயிரம் இளைஞர்கள் இந்த சுற்றுவட்டாரத்திற்கு வருவதை நீங்கள் பார்ப்பீர்கள் என்றும் நான் நம்புகிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** But I hope you will recover from this and see four thousand young people a year coming to this circuit.
-
-### அத்தியாயம் 2, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “Impossible, Mr. Bennet, impossible, when I am not acquainted with him myself; how can you be so teasing?”
-
-**தமிழ்:** "முடியாது, திரு. பென்னட், நான் அவரைப் பற்றி அறியாத நிலையில், எப்படி உங்களால் இப்படி கிண்டல் செய்ய முடிகிறது?"
-
-**தமிழ் சொல்வது (back-translation):** "No, sir. Bennett, how can you be so sarcastic when I don't know him? "
 
 ### அத்தியாயம் 6, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
@@ -144,13 +136,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Is there anything else you would like to say to my family's happiness?"
 
-### அத்தியாயம் 18, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
+### அத்தியாயம் 18, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “I dare say you will find him very agreeable.”
 
-**தமிழ்:** "அவர் மிகவும் இணக்கமானவராக இருப்பார் என்று நான் உறுதியாகக் கூறுகிறேன்."
+**தமிழ்:** "அவர் மிகவும் இணக்கமானவர் என்று நீங்கள் கூறுவீர்கள் என்று நான் உறுதியாக நம்புகிறேன்."
 
-**தமிழ் சொல்வது (back-translation):** I am sure he will be very accommodating.
+**தமிழ் சொல்வது (back-translation):** "I'm sure you'd say he's very accommodating."
 
 ### அத்தியாயம் 18, பத்தி 40 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 
@@ -216,14 +208,6 @@
 
 **தமிழ் சொல்வது (back-translation):** If I did, I would be the last person to admit it.
 
-### அத்தியாயம் 58, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
-
-**English:** “And your assurance of it, I suppose, carried immediate conviction to him.”
-
-**தமிழ்:** "மேலும், நீங்கள் அளித்த உறுதிமொழி அவருக்கு உடனடியாக நம்பிக்கை அளித்திருக்கும் என்று நான் நினைக்கிறேன்."
-
-**தமிழ் சொல்வது (back-translation):** And I think your promise would have given him immediate confidence.
-
 ### அத்தியாயம் 59, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.16)
 
 **English:** “What do you mean?”
@@ -232,10 +216,10 @@
 
 **தமிழ் சொல்வது (back-translation):** What are you saying?
 
-### அத்தியாயம் 60, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
+### அத்தியாயம் 60, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “For the liveliness of your mind, I did.”
 
-**தமிழ்:** "உங்கள் மனதின் துடிப்பை உணர்வதற்காகவே நான் இதைச் செய்தேன்."
+**தமிழ்:** "உங்கள் மனதின் உற்சாகத்திற்காக, நான் இதைச் செய்தேன்."
 
-**தமிழ் சொல்வது (back-translation):** I did this to feel your heartbeat.
+**தமிழ் சொல்வது (back-translation):** "I did this for your own excitement."

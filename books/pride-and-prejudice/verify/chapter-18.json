@@ -2,10 +2,10 @@
  "chapter": 18,
  "paras": 76,
  "suspect_before": 2,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 2,
  "median_ratio": 1.18,
- "mean_sim": 0.817,
+ "mean_sim": 0.819,
  "paras_detail": {
   "1": {
    "sim": 0.864,
@@ -43,13 +43,19 @@
    "back": "Next he danced with an officer and got a chance to talk about Wicked and hear that he was liked by everyone. When the dances were over he turned to Charlotte Lucas, and while talking to her, suddenly saw Mr. Darcy approached him. When he asked permission to marry her, Charlotte accepted, not knowing what he had done. He left again immediately, only to be upset by Charlotte's reluctance; Charlotte tried to calm her down."
   },
   "6": {
-   "sim": 0.31,
-   "chrf": 21.1,
-   "ratio": 1.54,
+   "sim": 0.473,
+   "chrf": 19.1,
+   "ratio": 1.85,
    "why": [
     "meaning"
    ],
-   "back": "I am sure he will be very accommodating."
+   "back": "\"I'm sure you'd say he's very accommodating.\"",
+   "old_ta": "\"அவர் மிகவும் இணக்கமானவராக இருப்பார் என்று நான் உறுதியாகக் கூறுகிறேன்.\"",
+   "old_sim": 0.31,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "7": {
    "sim": 0.653,

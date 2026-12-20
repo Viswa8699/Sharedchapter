@@ -2,10 +2,10 @@
  "chapter": 58,
  "paras": 46,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
- "mean_sim": 0.833,
+ "mean_sim": 0.84,
  "paras_detail": {
   "1": {
    "sim": 0.954,
@@ -309,13 +309,17 @@
    "back": "\"From the former woman. I have observed her closely twice recently; I have trusted her love."
   },
   "44": {
-   "sim": 0.406,
-   "chrf": 29.2,
-   "ratio": 1.37,
-   "why": [
+   "sim": 0.724,
+   "chrf": 38.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"And I think he was immediately convinced by your assurance.\"",
+   "old_ta": "\"மேலும், நீங்கள் அளித்த உறுதிமொழி அவருக்கு உடனடியாக நம்பிக்கை அளித்திருக்கும் என்று நான் நினைக்கிறேன்.\"",
+   "old_sim": 0.406,
+   "old_why": [
     "meaning"
    ],
-   "back": "And I think your promise would have given him immediate confidence."
+   "fixed": true
   },
   "45": {
    "sim": 0.923,

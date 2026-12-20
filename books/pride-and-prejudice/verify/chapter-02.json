@@ -1,11 +1,11 @@
 {
  "chapter": 2,
  "paras": 28,
- "suspect_before": 2,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
- "median_ratio": 1.24,
- "mean_sim": 0.806,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.809,
  "paras_detail": {
   "1": {
    "sim": 0.789,
@@ -106,26 +106,24 @@
    "back": "\"Well, then, my dear, you may take your friend's help and introduce Mr. Bingley to her.\""
   },
   "15": {
-   "sim": 0.53,
-   "chrf": 29.4,
-   "ratio": 1.03,
-   "why": [
+   "sim": 0.616,
+   "chrf": 22.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"No, sir. Bennett, how could you tease me like this when I didn't know him? \"",
+   "old_ta": "\"முடியாது, திரு. பென்னட், நான் அவரைப் பற்றி அறியாத நிலையில், எப்படி உங்களால் இப்படி கிண்டல் செய்ய முடிகிறது?\"",
+   "old_sim": 0.53,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"No, sir. Bennett, how can you be so sarcastic when I don't know him? \""
+   "fixed": true
   },
   "16": {
    "sim": 0.646,
    "chrf": 50.4,
    "ratio": 1.33,
    "why": [],
-   "back": "\"I appreciate your kindness. Fifteen days is definitely a very short introduction. A man can only know what he really is after a fortnight. But if we do not venture to come forward, someone else will; and above all, Mrs. Long and her sisters must take advantage of their opportunity; and therefore, if you refuse the position, and he thinks I will accept it, I shall consider it an act of kindness.",
-   "old_ta": "\"உங்களுடைய விவேகத்தை நான் மதிக்கிறேன். இரண்டு வார அறிமுகம் என்பது நிச்சயமாக மிகக் குறைவு. ஒரு மனிதன் உண்மையில் எப்படிப்பட்டவன் என்பதை இரண்டு வார இறுதியில் தெரிந்து கொள்ள முடியாது. ஆனால் நாம் துணியாவிட்டால், வேறு யாராவது துணிவார்கள்; எல்லாவற்றிற்கும் மேலாக, திருமதி லாங் மற்றும் அவரது சகோதரிகள் தங்கள் வாய்ப்பை பயன்படுத்த வேண்டும்; எனவே, நீங்கள் அந்தப் பதவியை மறுத்தால், அதை நான் ஏற்றுக்கொள்வேன் என்று அவர் நினைப்பார், அது ஒரு தயவு செய்யும் செயலாக இருக்கும்.\"",
-   "old_sim": 0.538,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I appreciate your kindness. Fifteen days is definitely a very short introduction. A man can only know what he really is after a fortnight. But if we do not venture to come forward, someone else will; and above all, Mrs. Long and her sisters must take advantage of their opportunity; and therefore, if you refuse the position, and he thinks I will accept it, I shall consider it an act of kindness."
   },
   "17": {
    "sim": 0.729,
