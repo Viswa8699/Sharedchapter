@@ -7,7 +7,7 @@ on:
       slug: { description: "Book already in the repo, e.g. 39-steps", default: "39-steps" }
       chapters: { description: "Chapter numbers, comma list", default: "1" }
       limit: { description: "Paragraphs per chapter (0 = all)", default: "10" }
-      gpu: { description: "Modal GPU type", default: "L4" }
+      gpu: { description: "Modal GPU type", default: "A10G" }
       probe: { description: "Only check that CPU / T4 / L4 containers start", type: boolean, default: false }
 permissions: { contents: read }
 jobs:

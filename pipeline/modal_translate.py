@@ -13,7 +13,7 @@ import json, os, re, time
 import modal
 
 MODEL = "sarvamai/sarvam-translate"
-GPU = os.environ.get("SC_GPU", "L4")
+GPU = os.environ.get("SC_GPU", "A10G")
 app = modal.App("sharedchapter-translate")
 image = modal.Image.debian_slim(python_version="3.11").pip_install("vllm==0.9.2", "huggingface_hub[hf_transfer]==0.33.4").env(
     {"HF_HUB_ENABLE_HF_TRANSFER": "0", "HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1"})
