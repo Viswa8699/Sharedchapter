@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **தொலைந்த உலகம்** (the-lost-world) published: 1195 paragraphs, 14 still suspect
+
+## 2026-12-20
 - ✅ **நிலத்தடிக்குக் கீழே** (notes-from-underground-constance-garnett) published: 486 paragraphs, 10 still suspect
 
 ## 2026-12-20
