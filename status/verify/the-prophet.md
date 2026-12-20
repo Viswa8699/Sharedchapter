@@ -35,9 +35,9 @@
 | chapter 27 | On Death | மரணத்தின் மேல் | On top of the death | 0.75 |
 | chapter 28 | The Farewell | பிரியாவிடை | Farewell | 0.91 |
 
-## சந்தேகமான பத்திகள்: 28
+## சந்தேகமான பத்திகள்: 23
 
-சோதித்த பத்திகள் 807, சந்தேகம் 40, bot தானே சரிசெய்தது 13, இன்னும் சந்தேகம் 28.
+சோதித்த பத்திகள் 807, சந்தேகம் 28, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 23.
 
 ### அத்தியாயம் 1, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
 
@@ -79,14 +79,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Even when a yajna's veins are separate, they vibrate with the same music.
 
-### அத்தியாயம் 5, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** It is when you give of yourself that you truly give.
-
-**தமிழ்:** உங்களை நீங்களே அர்ப்பணிக்கும்போதுதான் நீங்கள் உண்மையாகவே அர்ப்பணிப்பீர்கள்.
-
-**தமிழ் சொல்வது (back-translation):** You are truly dedicated when you dedicate yourself.
-
 ### அத்தியாயம் 5, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
 
 **English:** And is there aught you would withhold?
@@ -111,14 +103,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Yes, it becomes a docile one and toys with your big desires with hook and crook.
 
-### அத்தியாயம் 10, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
-
-**English:** But shame was his loom, and the softening of the sinews was his thread.
-
-**தமிழ்:** ஆனால் அவனது தறி அவனது வெட்கம், அவனது தசை நாண்கள் மென்மையாவது அவனது நூல்.
-
-**தமிழ் சொல்வது (back-translation):** But his rod is his shame, and his muscular cord is his tenderness.
-
 ### அத்தியாயம் 12, பத்தி 32 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** You cannot separate the just from the unjust and the good from the wicked;
@@ -135,13 +119,13 @@
 
 **தமிழ் சொல்வது (back-translation):** And how should a deceitful and cruel person be punished when acting?
 
-### அத்தியாயம் 19, பத்தி 16 — பொருள் மாறியிருக்கலாம், சில வரிகள் விடுபட்டிருக்கலாம் (ஒற்றுமை 0.50)
+### அத்தியாயம் 19, பத்தி 16 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** For what is your friend that you should seek him with hours to kill?
 
-**தமிழ்:** நேரம் செலவிட உங்கள் நண்பர் எதற்காக?
+**தமிழ்:** உங்கள் நண்பர் எதற்காக, அவரை மணிக்கணக்கில் தேடிக் கொண்டிருக்க வேண்டும்?
 
-**தமிழ் சொல்வது (back-translation):** What is your friend spending time on?
+**தமிழ் சொல்வது (back-translation):** Why should your friend be looking for you for hours?
 
 ### அத்தியாயம் 22, பத்தி 1 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
@@ -150,14 +134,6 @@
 **தமிழ்:** நகரத்தின் மூத்தவர்களில் ஒருவர், நன்மை தீமைகளைப் பற்றி எங்களிடம் பேசுங்கள் என்று கூறினார்.
 
 **தமிழ் சொல்வது (back-translation):** One of the elders of the town said, talk to us about the pros and cons.
-
-### அத்தியாயம் 22, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
-
-**English:** You are only loitering and sluggard.
-
-**தமிழ்:** நீ சும்மா உலாவுற, சோம்பேறி.
-
-**தமிழ் சொல்வது (back-translation):** You're just walking around, lazy.
 
 ### அத்தியாயம் 23, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -215,14 +191,6 @@
 
 **தமிழ் சொல்வது (back-translation):** You are not concerned about its expansion but lamenting the decline of your life.
 
-### அத்தியாயம் 28, பத்தி 82 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** And some of you have called me aloof, and drunk with my own aloneness,
-
-**தமிழ்:** உங்களில் சிலர் என்னை ஒதுங்கியிருப்பவள் என்றும், என் தனிமையிலேயே மூழ்கியிருப்பவள் என்றும் கூறியிருக்கிறீர்கள்.
-
-**தமிழ் சொல்வது (back-translation):** Some of you have said that she is aloof from me and is absorbed in my solitude.
-
 ### அத்தியாயம் 28, பத்தி 93 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
 **English:** Come and be one of us.
@@ -238,14 +206,6 @@
 **தமிழ்:** மேலும், பறக்கும் பறவையே கொடியாகவும் இருந்தது.
 
 **தமிழ் சொல்வது (back-translation):** Also, the flag was a flying bird.
-
-### அத்தியாயம் 28, பத்தி 102 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** And I the believer was also the doubter;
-
-**தமிழ்:** நம்பிக்கை கொண்ட நான் கூட சந்தேகப்பட்டேன்.
-
-**தமிழ் சொல்வது (back-translation):** Even I was skeptical.
 
 ### அத்தியாயம் 28, பத்தி 111 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 

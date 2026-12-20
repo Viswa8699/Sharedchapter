@@ -3,9 +3,9 @@
  "paras": 132,
  "suspect_before": 5,
  "fixed": 1,
- "suspect_after": 5,
+ "suspect_after": 4,
  "median_ratio": 1.21,
- "mean_sim": 0.792,
+ "mean_sim": 0.793,
  "paras_detail": {
   "1": {
    "sim": 0.834,
@@ -410,13 +410,7 @@
    "why": [
     "meaning"
    ],
-   "back": "Yes, they seem to be more prosperous than the others.",
-   "old_ta": "\"ஆமாம், அவை மற்றவற்றை விட அதிக வளமானதாகத் தெரிகிறது.\"",
-   "old_sim": 0.257,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Yes, they seem to be more prosperous than the others."
   },
   "58": {
    "sim": 0.698,
@@ -820,13 +814,17 @@
    "back": "\"We have books, we have our courses, and we have interesting neighbours. Dr. Mortimer is highly learned in his field. Charles the Pious was also a wonderful friend. We knew him well and miss him as much as I can tell. Do you think I should interrupt if I call this afternoon and introduce Sir Henry?"
   },
   "115": {
-   "sim": 0.533,
-   "chrf": 12.3,
-   "ratio": 1.41,
-   "why": [
+   "sim": 0.566,
+   "chrf": 25.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I am sure he will be happy.",
+   "old_ta": "\"அவர் மிகவும் மகிழ்ச்சியடைவார் என்று நான் நம்புகிறேன்.\"",
+   "old_sim": 0.533,
+   "old_why": [
     "meaning"
    ],
-   "back": "I hope he will be very happy."
+   "fixed": true
   },
   "116": {
    "sim": 0.799,

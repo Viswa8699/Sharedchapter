@@ -2,10 +2,10 @@
  "chapter": 22,
  "paras": 29,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.29,
- "mean_sim": 0.736,
+ "mean_sim": 0.74,
  "paras_detail": {
   "1": {
    "sim": 0.467,
@@ -164,13 +164,17 @@
    "back": "You are good in countless ways, and you are not evil when you are not good."
   },
   "23": {
-   "sim": 0.304,
-   "chrf": 19.4,
-   "ratio": 0.75,
-   "why": [
+   "sim": 0.41,
+   "chrf": 36.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "You are just wandering and lazy.",
+   "old_ta": "நீ சும்மா உலாவுற, சோம்பேறி.",
+   "old_sim": 0.304,
+   "old_why": [
     "meaning"
    ],
-   "back": "You're just walking around, lazy."
+   "fixed": true
   },
   "24": {
    "sim": 0.558,

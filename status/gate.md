@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **பாஸ்கர்வில்லெஸின் வேட்டை நாய்** (hound-of-baskervilles) published: 1474 paragraphs, 39 still suspect
+- ✅ **தீர்க்கதரிசி** (the-prophet) published: 807 paragraphs, 23 still suspect
+- ⏸️ **ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"** (way-to-wealth) held back: 3 of 37 paragraphs still suspect (8.1%)
+
+## 2026-12-20
 - ✅ **தி ஜங்கிள் புக்** (jungle-book) published: 968 paragraphs, 13 still suspect
 
 ## 2026-12-20

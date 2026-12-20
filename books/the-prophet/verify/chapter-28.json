@@ -1,11 +1,11 @@
 {
  "chapter": 28,
  "paras": 157,
- "suspect_before": 12,
- "fixed": 3,
- "suspect_after": 9,
+ "suspect_before": 9,
+ "fixed": 2,
+ "suspect_after": 7,
  "median_ratio": 1.19,
- "mean_sim": 0.787,
+ "mean_sim": 0.788,
  "paras_detail": {
   "1": {
    "sim": 0.714,
@@ -359,13 +359,7 @@
    "chrf": 37.4,
    "ratio": 1.27,
    "why": [],
-   "back": "Yet, the spring is asleep within you, smiling in its sleep and not angry.",
-   "old_ta": "இருப்பினும், வசந்தம் உங்களுக்குள் உறங்கிக் கொண்டிருப்பதால், தனது தூக்கக் கலக்கத்தில் புன்னகைக்கிறாள், மேலும் அவள் கோபப்படுவதில்லை.",
-   "old_sim": 0.506,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Yet, the spring is asleep within you, smiling in its sleep and not angry."
   },
   "51": {
    "sim": 0.657,
@@ -587,13 +581,17 @@
    "back": "A good deed that calls itself by soft names causes a curse."
   },
   "82": {
-   "sim": 0.489,
-   "chrf": 32.6,
-   "ratio": 1.56,
-   "why": [
+   "sim": 0.602,
+   "chrf": 39.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Some of you have said that she is aloof from me and is intoxicated with my loneliness.",
+   "old_ta": "உங்களில் சிலர் என்னை ஒதுங்கியிருப்பவள் என்றும், என் தனிமையிலேயே மூழ்கியிருப்பவள் என்றும் கூறியிருக்கிறீர்கள்.",
+   "old_sim": 0.489,
+   "old_why": [
     "meaning"
    ],
-   "back": "Some of you have said that she is aloof from me and is absorbed in my solitude."
+   "fixed": true
   },
   "83": {
    "sim": 0.846,
@@ -635,13 +633,7 @@
    "chrf": 27.0,
    "ratio": 0.92,
    "why": [],
-   "back": "Some of you, without calling me by words, said to me,",
-   "old_ta": "உங்களில் சிலர் என்னை வார்த்தைகளால் அழைக்காமல்,",
-   "old_sim": 0.531,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Some of you, without calling me by words, said to me,"
   },
   "89": {
    "sim": 0.916,
@@ -739,13 +731,17 @@
    "back": "When my wings spread out in the sunlight, their shadow was like a turtle on the earth."
   },
   "102": {
-   "sim": 0.537,
-   "chrf": 10.1,
-   "ratio": 1.02,
-   "why": [
+   "sim": 0.659,
+   "chrf": 28.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I was a believer and a skeptic.",
+   "old_ta": "நம்பிக்கை கொண்ட நான் கூட சந்தேகப்பட்டேன்.",
+   "old_sim": 0.537,
+   "old_why": [
     "meaning"
    ],
-   "back": "Even I was skeptical."
+   "fixed": true
   },
   "103": {
    "sim": 0.773,
@@ -773,13 +769,7 @@
    "chrf": 48.9,
    "ratio": 0.9,
    "why": [],
-   "back": "It lives on top of the mountain and runs with the wind.",
-   "old_ta": "அது நீயாக மலைக்கு மேலே வசிப்பதோடு காற்றோடு சேர்ந்து அலைந்து திரிகிறது.",
-   "old_sim": 0.513,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "It lives on top of the mountain and runs with the wind."
   },
   "107": {
    "sim": 0.922,

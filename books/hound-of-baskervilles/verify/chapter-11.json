@@ -1,11 +1,11 @@
 {
  "chapter": 11,
  "paras": 115,
- "suspect_before": 4,
- "fixed": 2,
- "suspect_after": 2,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.18,
- "mean_sim": 0.81,
+ "mean_sim": 0.814,
  "paras_detail": {
   "1": {
    "sim": 0.891,
@@ -218,13 +218,17 @@
    "back": "\"Sorry Mom, but I have to say it again.\""
   },
   "31": {
-   "sim": 0.362,
-   "chrf": 55.3,
-   "ratio": 1.77,
-   "why": [
+   "sim": 0.726,
+   "chrf": 16.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Absolutely not,\" I replied.",
+   "old_ta": "\"அப்படியானால் நிச்சயமாக இல்லை என்று நான் பதிலளிப்பேன்.\"",
+   "old_sim": 0.362,
+   "old_why": [
     "meaning"
    ],
-   "back": "If so, I would answer, Certainly not."
+   "fixed": true
   },
   "32": {
    "sim": 0.791,
@@ -336,13 +340,7 @@
    "chrf": 39.7,
    "ratio": 0.69,
    "why": [],
-   "back": "\"What is that?\" he asked.",
-   "old_ta": "\"அது என்ன சத்தம்?\"",
-   "old_sim": 0.346,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What is that?\" he asked."
   },
   "48": {
    "sim": 0.633,
@@ -729,13 +727,7 @@
    "chrf": 37.4,
    "ratio": 0.95,
    "why": [],
-   "back": "\"Sure, there seems to be some secret work by a young boy.\"",
-   "old_ta": "\"நிச்சயமாக, ஒரு சிறுவனுக்கு ஏதோ ரகசிய வேலை இருப்பதாகத் தெரிகிறது.\"",
-   "old_sim": 0.484,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Sure, there seems to be some secret work by a young boy.\""
   },
   "103": {
    "sim": 0.72,

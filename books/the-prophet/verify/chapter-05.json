@@ -2,10 +2,10 @@
  "chapter": 5,
  "paras": 33,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.28,
- "mean_sim": 0.793,
+ "mean_sim": 0.798,
  "paras_detail": {
   "1": {
    "sim": 0.856,
@@ -29,13 +29,17 @@
    "back": "You give very little when you give from your possessions."
   },
   "4": {
-   "sim": 0.519,
-   "chrf": 35.6,
-   "ratio": 1.44,
-   "why": [
+   "sim": 0.713,
+   "chrf": 45.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "You only truly give when you commit to yourself.",
+   "old_ta": "உங்களை நீங்களே அர்ப்பணிக்கும்போதுதான் நீங்கள் உண்மையாகவே அர்ப்பணிப்பீர்கள்.",
+   "old_sim": 0.519,
+   "old_why": [
     "meaning"
    ],
-   "back": "You are truly dedicated when you dedicate yourself."
+   "fixed": true
   },
   "5": {
    "sim": 0.849,

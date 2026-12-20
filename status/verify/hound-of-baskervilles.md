@@ -22,9 +22,9 @@
 | chapter 14 | The Hound of the Baskervilles | பாஸ்கர்வில்லெஸின் வேட்டை நாய் | The Baskervilles'hunting dog | 0.81 |
 | chapter 15 | A Retrospection | ஒரு பின்னோக்கிப் பார்வை | A look back | 0.38 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 45
+## சந்தேகமான பத்திகள்: 39
 
-சோதித்த பத்திகள் 1474, சந்தேகம் 54, bot தானே சரிசெய்தது 12, இன்னும் சந்தேகம் 45.
+சோதித்த பத்திகள் 1474, சந்தேகம் 45, bot தானே சரிசெய்தது 8, இன்னும் சந்தேகம் 39.
 
 ### அத்தியாயம் 1, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
 
@@ -162,29 +162,13 @@
 
 **தமிழ் சொல்வது (back-translation):** A turbulent German barber appeared on the scene.
 
-### அத்தியாயம் 5, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
-
-**English:** “How do you explain it?”
-
-**தமிழ்:** "இதை எப்படி விளக்குவீர்கள்?"
-
-**தமிழ் சொல்வது (back-translation):** How would you explain this?
-
-### அத்தியாயம் 5, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
-
-**English:** “What do you make of it yourself?”
-
-**தமிழ்:** "நீங்களே இதை எப்படிச் செய்தீர்கள்?"
-
-**தமிழ் சொல்வது (back-translation):** How did you do this yourself?
-
-### அத்தியாயம் 5, பத்தி 60 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
+### அத்தியாயம் 5, பத்தி 60 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “And how much was the residue?”
 
-**தமிழ்:** "எஞ்சியிருந்த உணவு எவ்வளவு?"
+**தமிழ்:** "எஞ்சியிருந்தவை எவ்வளவு?"
 
-**தமிழ் சொல்வது (back-translation):** How much food was left?
+**தமிழ் சொல்வது (back-translation):** How much was left?
 
 ### அத்தியாயம் 5, பத்தி 102 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.45)
 
@@ -226,14 +210,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Anger flashed across her face. "We were talking against each other," she said.
 
-### அத்தியாயம் 7, பத்தி 115 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “I am sure that he would be delighted.”
-
-**தமிழ்:** "அவர் மிகவும் மகிழ்ச்சியடைவார் என்று நான் நம்புகிறேன்."
-
-**தமிழ் சொல்வது (back-translation):** I hope he will be very happy.
-
 ### அத்தியாயம் 9, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “That depends on whether you are going on the moor,” said I.
@@ -257,14 +233,6 @@
 **தமிழ்:** "அந்தச் சீட்டு உங்களிடம் இருக்கிறதா?"
 
 **தமிழ் சொல்வது (back-translation):** Do you have that ticket?
-
-### அத்தியாயம் 11, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
-
-**English:** “Then I answer, certainly not.”
-
-**தமிழ்:** "அப்படியானால் நிச்சயமாக இல்லை என்று நான் பதிலளிப்பேன்."
-
-**தமிழ் சொல்வது (back-translation):** If so, I would answer, Certainly not.
 
 ### அத்தியாயம் 11, பத்தி 60 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -298,14 +266,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Do you know something?
 
-### அத்தியாயம் 12, பத்தி 79 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.37)
-
-**English:** “But, hark, what is that?”
-
-**தமிழ்:** "ஆனால், என்ன அது?"
-
-**தமிழ் சொல்வது (back-translation):** But what is it?
-
 ### அத்தியாயம் 12, பத்தி 87 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.45)
 
 **English:** “Why should we not seize him at once?”
@@ -314,13 +274,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Why dont we arrest him immediately?
 
-### அத்தியாயம் 12, பத்தி 102 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 12, பத்தி 102 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** “A greater mystery to me is why this hound, presuming that all our conjectures are correct⁠—”
 
-**தமிழ்:** "எங்கள் ஊகங்கள் அனைத்தும் சரியானவை என்று கருதும் இந்த வேட்டை நாய் ஏன் இப்படிச் செய்கிறது என்பது எனக்குப் புரியவில்லை."
+**தமிழ்:** "எங்கள் அனுமானங்கள் அனைத்தும் சரியானது என்று கருதும் இந்த நாய் ஏன் இப்படிச் செய்கிறது என்பது எனக்குப் புரியவில்லை-"
 
-**தமிழ் சொல்வது (back-translation):** I dont understand why this hunting dog is doing this, assuming all our speculations are correct.
+**தமிழ் சொல்வது (back-translation):** "I don't understand why this dog is doing what he is doing, assuming all our assumptions are correct."
 
 ### அத்தியாயம் 12, பத்தி 103 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
@@ -369,14 +329,6 @@
 **தமிழ்:** "இதுதான் சரியானது," என்று அவர் கூறினார். "வலதுபுறத்தில் உள்ள இந்த பாறைகள் ஒரு அழகான திரைச்சீலையை உருவாக்குகின்றன."
 
 **தமிழ் சொல்வது (back-translation):** "This is the right thing to do," he said. These rocks on the right form a beautiful curtain.
-
-### அத்தியாயம் 14, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.37)
-
-**English:** “Phosphorus,” I said.
-
-**தமிழ்:** "பாஸ்பரஸ்" என்றேன்.
-
-**தமிழ் சொல்வது (back-translation):** "I said," Baz. "
 
 ### அத்தியாயம் 14, பத்தி 66 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 

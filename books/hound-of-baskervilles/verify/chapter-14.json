@@ -1,11 +1,11 @@
 {
  "chapter": 14,
  "paras": 83,
- "suspect_before": 5,
- "fixed": 2,
- "suspect_after": 4,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
  "median_ratio": 1.17,
- "mean_sim": 0.821,
+ "mean_sim": 0.828,
  "paras_detail": {
   "1": {
    "sim": 0.917,
@@ -86,13 +86,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"This is the right thing to do,\" he said. These rocks on the right form a beautiful curtain.",
-   "old_ta": "\"இது போதும்,\" என்று அவர் கூறினார். \"வலதுபுறத்தில் உள்ள இந்த பாறைகள் ஒரு அழகான திரைச்சீலையை உருவாக்குகின்றன.\"",
-   "old_sim": 0.463,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"This is the right thing to do,\" he said. These rocks on the right form a beautiful curtain."
   },
   "12": {
    "sim": 0.892,
@@ -120,13 +114,7 @@
    "chrf": 23.8,
    "ratio": 1.0,
    "why": [],
-   "back": "\"Is there anything that glows as brightly as that?\"",
-   "old_ta": "\"அதற்கு அப்பால், மிகவும் பிரகாசமாக ஒளிரும் ஒன்று இருக்கிறதா?\"",
-   "old_sim": 0.541,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Is there anything that glows as brightly as that?\""
   },
   "16": {
    "sim": 0.928,
@@ -325,13 +313,17 @@
    "back": "It was a monstrous creature in sheer size and strength, and it stretched out before us. It was not a pure bloodhound, nor was it a pure mastiff; but it seemed a mixture of the two - lean, savage, and as big as a little lion. Now even in the silence of death, those big jaws seemed to drip with blue flames, and the small, deep-set, ferocious eyes were surrounded by fire. I put my hand on that glowing mask, and when I lifted them my fingers glowed in the darkness."
   },
   "44": {
-   "sim": 0.37,
-   "chrf": 17.2,
-   "ratio": 0.9,
-   "why": [
+   "sim": 0.993,
+   "chrf": 71.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Phosphorus,\" I said.",
+   "old_ta": "\"பாஸ்பரஸ்\" என்றேன்.",
+   "old_sim": 0.37,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"I said,\" Baz. \""
+   "fixed": true
   },
   "45": {
    "sim": 0.908,
