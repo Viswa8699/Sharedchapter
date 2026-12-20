@@ -189,6 +189,13 @@ if a.fix and bad:
         return scores
 
     def ask(text, temp):
+        try:
+            return _ask(text, temp)
+        except RuntimeError as err:   # paragraph too long for the CPU model's context: keep the old translation
+            print(f"  skipped a too-long text ({len(text)} chars): {err}", flush=True)
+            return ""
+
+    def _ask(text, temp):
         toks = llmm.tokenize(PROMPT.format(text=text).encode("utf-8"), add_bos=True, special=True)
         out = []
         for t in llmm.generate(toks, temp=temp, top_k=40, top_p=0.95, repeat_penalty=1.0, reset=True,
