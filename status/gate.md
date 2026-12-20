@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **வெள்ளைப் பல்லி** (white-fang) published: 1061 paragraphs, 7 still suspect
+
+## 2026-12-20
 - ✅ **மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்** (hidden-power) published: 436 paragraphs, 4 still suspect
 
 ## 2026-12-20
