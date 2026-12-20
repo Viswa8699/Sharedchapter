@@ -16,7 +16,7 @@ MODEL = "sarvamai/sarvam-translate"
 GPU = os.environ.get("SC_GPU", "L4")
 app = modal.App("sharedchapter-translate")
 image = modal.Image.debian_slim(python_version="3.11").pip_install("vllm==0.9.2", "huggingface_hub[hf_transfer]==0.33.4").env(
-    {"HF_HUB_ENABLE_HF_TRANSFER": "1", "HF_HOME": "/cache/hf"})
+    {"HF_HUB_ENABLE_HF_TRANSFER": "0", "HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1"})
 cache = modal.Volume.from_name("sharedchapter-hf-cache", create_if_missing=True)
 secrets = [modal.Secret.from_dict({"HF_TOKEN": os.environ.get("HF_TOKEN", "")})]
 
@@ -27,12 +27,19 @@ def bad(t):
                 or re.search(r"\u0BCD[\u0BBE-\u0BCC\u0BD7]", t))
 
 
-@app.function(image=image, gpu=GPU, volumes={"/cache": cache}, secrets=secrets, timeout=3 * 3600)
+@app.function(image=image, gpu=GPU, volumes={"/cache": cache}, secrets=secrets,
+              timeout=int(os.environ.get("SC_TIMEOUT", 3 * 3600)))
 def translate_all(texts: list, sents: list) -> list:
-    from vllm import LLM, SamplingParams
+    import subprocess
     t0 = time.time()
-    llm = LLM(model=MODEL, max_model_len=4096, dtype="bfloat16", gpu_memory_utilization=0.9)
+    print("container started:", subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv,noheader"],
+                                               capture_output=True, text=True).stdout.strip(), flush=True)
+    from huggingface_hub import snapshot_download
+    path = snapshot_download(MODEL, allow_patterns=["*.json", "*.safetensors", "*.model", "*.txt", "*.jinja"])
     cache.commit()
+    print(f"weights ready in {time.time() - t0:.0f}s at {path}", flush=True)
+    from vllm import LLM, SamplingParams
+    llm = LLM(model=path, max_model_len=4096, dtype="bfloat16", gpu_memory_utilization=0.9, enforce_eager=True)
     print(f"model ready in {time.time() - t0:.0f}s; {len(texts)} texts", flush=True)
 
     def run(batch, temp):
