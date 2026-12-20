@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **தி ஜங்கிள் புக்** (jungle-book) published: 968 paragraphs, 13 still suspect
+
+## 2026-12-20
 - ⏸️ **தீர்க்கதரிசி** (the-prophet) held back: 28 of 807 paragraphs still suspect (3.5%)
 
 ## 2026-12-20
