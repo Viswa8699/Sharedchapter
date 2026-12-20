@@ -1,0 +1,983 @@
+{
+ "chapter": 3,
+ "paras": 136,
+ "suspect_before": 8,
+ "fixed": 1,
+ "suspect_after": 7,
+ "median_ratio": 1.16,
+ "mean_sim": 0.75,
+ "paras_detail": {
+  "1": {
+   "sim": 0.861,
+   "chrf": 52.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "As I acknowledged these words, a tremor passed over me. There was a rebellion in the doctor's voice and it showed that he was very emotional by the thing he was saying. Holmes leaned forward in his excitement, a hard, dry gleam in his eyes as he became sharply interested."
+  },
+  "2": {
+   "sim": 0.855,
+   "chrf": 28.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Did you see this?\""
+  },
+  "3": {
+   "sim": 0.869,
+   "chrf": 55.9,
+   "ratio": 3.0,
+   "why": [],
+   "back": "\"You are as clear as I see you.\""
+  },
+  "4": {
+   "sim": 0.792,
+   "chrf": 30.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You didn't say anything?\" \"\""
+  },
+  "5": {
+   "sim": 0.55,
+   "chrf": 53.2,
+   "ratio": 0.63,
+   "why": [],
+   "back": "What is the use?"
+  },
+  "6": {
+   "sim": 0.612,
+   "chrf": 36.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "How could no one else see it?"
+  },
+  "7": {
+   "sim": 0.969,
+   "chrf": 55.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"The marks were about twenty yards from the body and no one thought of it. I think I wouldn't have done it if I didn't know this legend. \""
+  },
+  "8": {
+   "sim": 0.991,
+   "chrf": 78.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Are there many sheepdogs on the moor?\""
+  },
+  "9": {
+   "sim": 0.465,
+   "chrf": 54.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "No doubt, but this is no herding dog."
+  },
+  "10": {
+   "sim": 0.832,
+   "chrf": 22.9,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"You mean it was big?\" \"\""
+  },
+  "11": {
+   "sim": 0.804,
+   "chrf": 4.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It's huge.\""
+  },
+  "12": {
+   "sim": 0.542,
+   "chrf": 31.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "But did it not come near the body?"
+  },
+  "13": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "14": {
+   "sim": 0.553,
+   "chrf": 28.8,
+   "ratio": 0.86,
+   "why": [],
+   "back": "What a night that was."
+  },
+  "15": {
+   "sim": 0.202,
+   "chrf": 11.4,
+   "ratio": 2.47,
+   "why": [
+    "meaning"
+   ],
+   "back": "It is wet and green."
+  },
+  "16": {
+   "sim": 0.606,
+   "chrf": 50.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "But is it really raining?"
+  },
+  "17": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "18": {
+   "sim": 0.259,
+   "chrf": 19.9,
+   "ratio": 1.68,
+   "why": [
+    "meaning"
+   ],
+   "back": "How is the situation at the meeting?"
+  },
+  "19": {
+   "sim": 0.805,
+   "chrf": 74.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"There are two rows of old yew bushes, which are twelve feet high and impenetrable. The walk in the center is about eight feet wide."
+  },
+  "20": {
+   "sim": 0.51,
+   "chrf": 71.9,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "Is there anything between the fence and the sidewalk?"
+  },
+  "21": {
+   "sim": 0.608,
+   "chrf": 44.5,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Yes, there is a lawn about six feet wide on both sides."
+  },
+  "22": {
+   "sim": 0.754,
+   "chrf": 41.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I understand that at some point a gate has entered the Yu fence?\""
+  },
+  "23": {
+   "sim": 0.813,
+   "chrf": 43.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Yes, it is the wicket-gate leading to Moore.\""
+  },
+  "24": {
+   "sim": 0.644,
+   "chrf": 92.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Is there any other opening?"
+  },
+  "25": {
+   "sim": 0.715,
+   "chrf": 11.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Nothing.\""
+  },
+  "26": {
+   "sim": 0.945,
+   "chrf": 41.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"So, does one have to come down from the house or enter through the Moor-gate to go to Yew Alley?\""
+  },
+  "27": {
+   "sim": 0.875,
+   "chrf": 58.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You can leave through a summer house in the far end.\""
+  },
+  "28": {
+   "sim": 0.803,
+   "chrf": 62.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Did Sir Charles reach this place?"
+  },
+  "29": {
+   "sim": 0.895,
+   "chrf": 73.2,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"No; he was lying about fifty yards from it.\""
+  },
+  "30": {
+   "sim": 0.914,
+   "chrf": 58.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Now, Dr. Mortimer, tell me - this is important - were the marks you saw on the track, or not on the grass?\""
+  },
+  "31": {
+   "sim": 0.534,
+   "chrf": 18.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "No signage was found on the lawn."
+  },
+  "32": {
+   "sim": 0.764,
+   "chrf": 65.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Were they on the same side of the road as Moore-gate?\""
+  },
+  "33": {
+   "sim": 0.967,
+   "chrf": 72.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes; they were on the same side as the Moor-gate by the side of the path.\""
+  },
+  "34": {
+   "sim": 0.841,
+   "chrf": 48.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You have impressed me a lot. Another thing. Was the wicket gate closed?"
+  },
+  "35": {
+   "sim": 0.571,
+   "chrf": 58.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "It is closed and locked."
+  },
+  "36": {
+   "sim": 0.718,
+   "chrf": 86.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "How high was it?"
+  },
+  "37": {
+   "sim": 0.749,
+   "chrf": 90.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "About four feet high."
+  },
+  "38": {
+   "sim": 0.718,
+   "chrf": 31.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"So could anyone have passed it?\""
+  },
+  "39": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "40": {
+   "sim": 0.899,
+   "chrf": 65.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"And what signs did you see near the wicket-gate?\""
+  },
+  "41": {
+   "sim": 0.627,
+   "chrf": 12.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No one mentioned.\""
+  },
+  "42": {
+   "sim": 0.665,
+   "chrf": 31.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh, God! Did no one check?"
+  },
+  "43": {
+   "sim": 0.701,
+   "chrf": 35.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Yes, I saw it myself.\""
+  },
+  "44": {
+   "sim": 0.809,
+   "chrf": 30.0,
+   "ratio": 2.05,
+   "why": [],
+   "back": "\"So you didn't find anything?\""
+  },
+  "45": {
+   "sim": 0.949,
+   "chrf": 58.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"All of it was very, very confusing. Sir Charles would have been standing there for five or ten minutes. '"
+  },
+  "46": {
+   "sim": 0.415,
+   "chrf": 62.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "How do you know?"
+  },
+  "47": {
+   "sim": 0.639,
+   "chrf": 37.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Because ash fell from his curls twice."
+  },
+  "48": {
+   "sim": 0.751,
+   "chrf": 48.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Special! This is a colleague, Watson, who is like us. But these signs?"
+  },
+  "49": {
+   "sim": 0.868,
+   "chrf": 44.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"He had left his own marks on those small gravel stones. I couldn't find anything else. \""
+  },
+  "50": {
+   "sim": 0.879,
+   "chrf": 52.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Sherlock Holmes impatiently placed his hand on his knee and struck."
+  },
+  "51": {
+   "sim": 0.733,
+   "chrf": 53.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"How much better it would have been if I had been the only one there!\" he exclaimed. \"This was obviously a matter of extraordinary interest, and it presented tremendous opportunities for the science professional. The gravel side, where I could have read a lot, is damaged by the rain and soiled by the feet of curious farmers. Oh, Dr. Mortimer, Dr. Mortimer, I think you might not have called me! You have a lot to answer for."
+  },
+  "52": {
+   "sim": 0.911,
+   "chrf": 64.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Mr. Holmes, you cannot be called without revealing these facts to the world, and I have already given reasons for not wishing to do so. And more. \""
+  },
+  "53": {
+   "sim": 0.26,
+   "chrf": 51.5,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "Why are you hesitating?"
+  },
+  "54": {
+   "sim": 0.85,
+   "chrf": 62.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"There is an empire in which even the most rigorous and most experienced detectives are helpless.\""
+  },
+  "55": {
+   "sim": 0.646,
+   "chrf": 53.7,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"So you're saying that the thing is unnatural?\""
+  },
+  "56": {
+   "sim": 0.689,
+   "chrf": 18.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"I didn't say that."
+  },
+  "57": {
+   "sim": 0.742,
+   "chrf": 44.8,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"No, but you think it's obvious.\""
+  },
+  "58": {
+   "sim": 0.922,
+   "chrf": 41.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Mr. Holmes, after that tragic event, I had many incidents that did not accord with the settled order of nature."
+  },
+  "59": {
+   "sim": 0.441,
+   "chrf": 83.7,
+   "ratio": 0.79,
+   "why": [],
+   "back": "For example?"
+  },
+  "60": {
+   "sim": 0.632,
+   "chrf": 50.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Before the horrific incident took place, many people claim to have seen a creature in the swamp. It coincides with Baskerville Bay. It cannot be any animal known to science. They all agreed that it was a large, luminous, terrible, and terrifying creature. I cross-examined the men. One of them was a stubborn folk man, one a hoofed artist, and one a marsh farmer. They all tell the same story about this terrible apparition. That aligns perfectly with the infernal dog in the legend. I assure you that a terrible regime prevails in that district. Only a tough man can cross the swamp at night."
+  },
+  "61": {
+   "sim": 0.948,
+   "chrf": 50.3,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"And you are a trained scientist and you believe that this is supernatural?\""
+  },
+  "62": {
+   "sim": 0.51,
+   "chrf": 78.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I dont know what to believe."
+  },
+  "63": {
+   "sim": 0.861,
+   "chrf": 55.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Holmes shrugged his shoulders. \"So far I have confined my investigations to this world,\" he said. \"I have fought evil in a simple way, but to face the father of evil myself is perhaps the most ambitious task. However, you have to admit that the footnote is important."
+  },
+  "64": {
+   "sim": 0.503,
+   "chrf": 32.3,
+   "ratio": 1.45,
+   "why": [
+    "meaning"
+   ],
+   "back": "Initially, the dog was strong enough to pull a man's throat out, while it was also like a devil."
+  },
+  "65": {
+   "sim": 0.936,
+   "chrf": 60.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I see that you have become a believer in supernatural things. But now, Dr. Mortimer, tell me this. If you have these views, why did you come to me for advice? You say in one breath that there is no need to investigate Sir Charles's death, and that I must do it."
+  },
+  "66": {
+   "sim": 0.9,
+   "chrf": 45.6,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"I didn't say I wanted you to do it.\""
+  },
+  "67": {
+   "sim": 0.877,
+   "chrf": 26.8,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"How can I help you?\""
+  },
+  "68": {
+   "sim": 0.956,
+   "chrf": 63.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"By advising me what I should do, Sir Henry Baskerville, who was coming to Waterloo station\" - Dr. Mortimer looked at his watch - \"exactly at an hour and a half.\""
+  },
+  "69": {
+   "sim": 0.745,
+   "chrf": 40.8,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Is he the heir?"
+  },
+  "70": {
+   "sim": 0.95,
+   "chrf": 54.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Yes. After Sir Charles died, we inquired about this young man. He was known to be farming in Canada. According to the information we have, he is the best in every way. I speak now not as a medical practitioner, but as a trustee and executor of Sir Charles's will. '"
+  },
+  "71": {
+   "sim": 0.817,
+   "chrf": 20.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I guess no one else has claimed?\""
+  },
+  "72": {
+   "sim": 0.901,
+   "chrf": 69.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"There's no one. The only relative we could find was Rodger Baskerville. He was the youngest of three brothers, including the elder brother of the poor Sir Charles. A second brother, who died young, was the father of this young Henry. The third brother, Rodger, was the blackhead of the family. He is a descendant of the old Baskerville, and they tell me he is an exact replica of the old Hugo's family photo. He made England unbearably hot, fled to Central America, and died of yellow fever in 1876. Henry was the last member of the Baskerville family. I meet him at Waterloo station in an hour and five minutes. I have received a telegram that he has arrived in Southampton this morning. Now, Mr. Holmes, what would you advise me to do with him?"
+  },
+  "73": {
+   "sim": 0.822,
+   "chrf": 62.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Why should he not go to his father's house?"
+  },
+  "74": {
+   "sim": 0.97,
+   "chrf": 65.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"It seems natural, doesn't it? Notice, though, that every Baskerville who goes there meets a bad fate. I am sure that if Sir Charles had spoken to me before his death, he would have resisted the last of the old race, and the heir to a great fortune, in bringing me to that dangerous place. But it cannot be denied that the prosperity of the poor, bleak countryside depends on his presence. All the good work done by Sir Charles would be lost if there were no tenant in the hall. I am afraid that I may not be too much occupied with this matter for my own sake, and that is why I bring the matter before you and ask for your advice."
+  },
+  "75": {
+   "sim": 0.8,
+   "chrf": 23.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Holmes thought for a moment."
+  },
+  "76": {
+   "sim": 0.823,
+   "chrf": 34.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"In simple terms, this is the point,\" he said. Do you think there is an evil force behind Baskerville being an unsafe place for Dartmoor - is that your view?"
+  },
+  "77": {
+   "sim": 0.561,
+   "chrf": 48.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "I can say that there is at least some evidence that this is the case.",
+   "old_ta": "\"இது இவ்வாறு இருக்கலாம் என்பதற்கு சில சான்றுகள் உள்ளன என்று நான் குறைந்தபட்சம் சொல்ல முடியும்.\"",
+   "old_sim": 0.538,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "78": {
+   "sim": 0.887,
+   "chrf": 57.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You're right. But, if your supernatural theory is correct, the young man in London can be harmed just as easily as he is in Devonshire. A devil with local powers, like a priest of a church, would be a very imaginative thing."
+  },
+  "79": {
+   "sim": 0.919,
+   "chrf": 58.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Mr. Holmes, if you had met these things personally, you would not have spoken more indifferently. I understand that the young man will be as safe in Devonshire as he is in London, if that is what you mean. He will be back in fifty minutes. What would you recommend?"
+  },
+  "80": {
+   "sim": 0.954,
+   "chrf": 65.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I suggest you take a hire car, sir, call your spaniel who is scratching my front door, and go to Waterloo and meet Sir Henry Baskerville.\""
+  },
+  "81": {
+   "sim": 0.773,
+   "chrf": 20.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Then?"
+  },
+  "82": {
+   "sim": 0.844,
+   "chrf": 35.0,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"You must not say anything to him until I decide on the matter.\""
+  },
+  "83": {
+   "sim": 0.626,
+   "chrf": 72.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "How long will it take you to change your mind?"
+  },
+  "84": {
+   "sim": 0.955,
+   "chrf": 69.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Twenty-four hours. I shall be much obliged to you, Dr. Mortimer, if you will call me here tomorrow at ten o'clock, and bring Sir Henry Baskerville with you, and that will be helpful in my plans for the future."
+  },
+  "85": {
+   "sim": 0.873,
+   "chrf": 47.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I will do it, Mr. Holmes. \"The man said, marking the time of the meeting on the sleeve of his shirt, and hurrying off in a strange, pensive, forgetful mood. Holmes stopped him at the top of the stairs."
+  },
+  "86": {
+   "sim": 0.819,
+   "chrf": 65.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Just one more question, Dr. Mortimer. You say that many people saw this spirit before Sir Charles Baskerville died?"
+  },
+  "87": {
+   "sim": 0.779,
+   "chrf": 88.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Three people did."
+  },
+  "88": {
+   "sim": 0.52,
+   "chrf": 62.4,
+   "ratio": 1.96,
+   "why": [],
+   "back": "Did anyone see it after that?"
+  },
+  "89": {
+   "sim": 0.569,
+   "chrf": 48.5,
+   "ratio": 1.62,
+   "why": [],
+   "back": "I had never heard of anything."
+  },
+  "90": {
+   "sim": 0.965,
+   "chrf": 63.7,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Thanks. Good morning. \""
+  },
+  "91": {
+   "sim": 0.736,
+   "chrf": 48.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "When Holmes returned to his seat, he sat down with a calm composure, which meant that he had a suitable assignment."
+  },
+  "92": {
+   "sim": 0.81,
+   "chrf": 76.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Are you going out, Watson?"
+  },
+  "93": {
+   "sim": 0.907,
+   "chrf": 40.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"If I can't help you.\""
+  },
+  "94": {
+   "sim": 0.823,
+   "chrf": 45.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"No, my dear friend, I come to you in time of need. But it is also very special, and unique in some ways. When you pass Bradley's place, will you ask him to send you a pound of quality tobacco? Diolch. It's best if you can't return before evening. I would be very happy to compare the thoughts on this very interesting problem that were sent to us this morning."
+  },
+  "95": {
+   "sim": 0.843,
+   "chrf": 47.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "In those hours when my friend with extreme mental integrity weighs every piece of evidence, develops alternative theories, equates one with the other, and decides which things are important and which are unimportant, I know that solitude and detachment are very necessary. So, I stayed at my club all day and didn't return to Baker Street until the evening. It was almost nine hours when I was back at the reception."
+  },
+  "96": {
+   "sim": 0.945,
+   "chrf": 47.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When I opened the door, the first thing that came to my mind was that there must have been a fire. Because the whole room was full of smoke. The light on the table was dim. But once I got in, my fear was gone. Because the heavy tobacco smoke there was blocking my throat and making me cough. Through the smoke, I could see a vague scene of Holmes curled up in a chair with his coat on and a black clay pipe between his lips. There were a few sheets of paper around him."
+  },
+  "97": {
+   "sim": 0.855,
+   "chrf": 32.8,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"Do you like colds, Watson?\" he asked."
+  },
+  "98": {
+   "sim": 0.947,
+   "chrf": 74.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No, it's because of this poisonous atmosphere.\""
+  },
+  "99": {
+   "sim": 0.86,
+   "chrf": 31.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I think it's going to be pretty thick after you say it.\""
+  },
+  "100": {
+   "sim": 0.604,
+   "chrf": 25.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"It's tough! This cannot be tolerated. \""
+  },
+  "101": {
+   "sim": 0.92,
+   "chrf": 66.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Open the window, then! I feel like you've been at your club all day."
+  },
+  "102": {
+   "sim": 0.847,
+   "chrf": 86.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "My dear Holmes!"
+  },
+  "103": {
+   "sim": 0.474,
+   "chrf": 79.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Am I right?"
+  },
+  "104": {
+   "sim": 0.47,
+   "chrf": 37.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Sure, but how?"
+  },
+  "105": {
+   "sim": 0.809,
+   "chrf": 45.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He looked at me and smiled. \"Watson, you have a wonderful freshness about you. So I am happy to use the little powers I have at your expense. A gentleman goes out on a rainy and muddy day. He returns in the evening spotless with glitter on his cap and boots. So, he is there all day. He had no close friends. If so, where could he have been? Isn't that obvious? '"
+  },
+  "106": {
+   "sim": 0.942,
+   "chrf": 47.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, it's very obvious.\""
+  },
+  "107": {
+   "sim": 0.816,
+   "chrf": 50.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"The world is full of obvious things, but no one notices it. Where do you think I was?"
+  },
+  "108": {
+   "sim": 0.451,
+   "chrf": 5.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Even one thing.\""
+  },
+  "109": {
+   "sim": 0.77,
+   "chrf": 44.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Instead, I have gone to Devonshire."
+  },
+  "110": {
+   "sim": 0.443,
+   "chrf": 12.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Inside?\" \"\""
+  },
+  "111": {
+   "sim": 0.718,
+   "chrf": 44.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You're right. My body was in this chair. I've had two large pots of coffee and an incredible amount of tobacco in my absence. After you left, I sent a map of this swamp to Stamford. I thought about it all day. I think I have somehow found a way."
+  },
+  "112": {
+   "sim": 0.954,
+   "chrf": 49.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"A large scale map, I suppose?\""
+  },
+  "113": {
+   "sim": 0.947,
+   "chrf": 18.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Very big.\""
+  },
+  "114": {
+   "sim": 0.861,
+   "chrf": 58.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He stretched out a section and placed it on his knee. \"Here you can find the particular district. That's Baskerville Hall in the middle. \""
+  },
+  "115": {
+   "sim": 0.401,
+   "chrf": 19.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Is it a wooden ball?"
+  },
+  "116": {
+   "sim": 0.675,
+   "chrf": 56.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "You said right. I think the path should be long with the mangrove on the right of the path, as you can see, although it is not marked by the name, which is full of yew trees. The village of Crimpun is a small cluster of buildings. Our friend Dr. Mortimer has his headquarters here. As you can see, there are very few scattered houses within a five-mile radius. Here is the Laughter Hall, which is mentioned in the story. A house is indicated here, which may be the naturalist's house - I think Stapleton, that is his name. There are two swamp farmhouses, High Tor and Fowlmire. Then fourteen miles away is the Princeton jail. Between and around these scattered sites is a desolate, lifeless swamp. This is the stage where the tragedy was staged, and we can help stage it again."
+  },
+  "117": {
+   "sim": 0.361,
+   "chrf": 18.0,
+   "ratio": 1.69,
+   "why": [
+    "meaning"
+   ],
+   "back": "It will be a forest area."
+  },
+  "118": {
+   "sim": 0.833,
+   "chrf": 51.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes, this is a worthy situation. If you want the devil to have a part in the affairs of men - \""
+  },
+  "119": {
+   "sim": 0.873,
+   "chrf": 57.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Then you are heading for a supernatural explanation.\""
+  },
+  "120": {
+   "sim": 0.894,
+   "chrf": 57.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The agents of the devil may be flesh and blood, no? Two questions await us at the outset. The first is whether any crime has been committed; the second is what is the crime and how did it happen? Of course, if Dr. Mortimer's guess is correct and we are dealing with forces beyond the normal laws of nature, our investigation will be over. But before we return to this one concept we must examine all the other assumptions. If you don't mind, I think we'll close that window again. It is a strange thing, but I think that concentrated situation helps concentration of thought. I don't stretch it out like I'm going into a box to think, but it's a logical consequence of my beliefs. Have you replicated this custom in your mind?"
+  },
+  "121": {
+   "sim": 0.769,
+   "chrf": 40.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Yes, I have thought about it a lot all day.\""
+  },
+  "122": {
+   "sim": 0.193,
+   "chrf": 39.8,
+   "ratio": 1.84,
+   "why": [
+    "meaning"
+   ],
+   "back": "What do you think about this?"
+  },
+  "123": {
+   "sim": 0.51,
+   "chrf": 22.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"It's very confusing.\""
+  },
+  "124": {
+   "sim": 0.634,
+   "chrf": 42.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It definitely has a uniqueness to it. There are some differences on this. For example, a change in footprints. What do you think about that?"
+  },
+  "125": {
+   "sim": 0.75,
+   "chrf": 41.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mortimer said the man was walking on his toes in a section of the intersection."
+  },
+  "126": {
+   "sim": 0.704,
+   "chrf": 47.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"He repeated what an idiot said during the trial. Why should a man walk down that alley on his toes?"
+  },
+  "127": {
+   "sim": 0.664,
+   "chrf": 14.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"So what?\" he said."
+  },
+  "128": {
+   "sim": 0.848,
+   "chrf": 46.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He was running, and Watson - rushing, running for his life, until his heart exploded - then he fell face down and died."
+  },
+  "129": {
+   "sim": 0.612,
+   "chrf": 48.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "From what are you running?"
+  },
+  "130": {
+   "sim": 0.847,
+   "chrf": 54.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"And that's where we have a problem. There are indications that the man was paranoid before he started running."
+  },
+  "131": {
+   "sim": 0.54,
+   "chrf": 90.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "How can you say that?"
+  },
+  "132": {
+   "sim": 0.673,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I think the reason for his fears was that he had come across the swamp. If so, it seems more likely that only a man of intellect would have run away from home, instead of running towards it. If the testimony of the nomad is taken as true, he ran for help in a direction where help was not likely to be found. Again, who was he waiting for that night, and why was he waiting for him in the alley full of yew trees, and not in his own house?"
+  },
+  "133": {
+   "sim": 0.77,
+   "chrf": 73.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Do you think he was waiting for someone?"
+  },
+  "134": {
+   "sim": 0.835,
+   "chrf": 57.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The man was old and frail. We can understand that he went for a walk in the evening, but the ground was wet and the night was bad. Could Dr. Mortimer, with more practical knowledge than I have given him, have stood for five or ten minutes, as he had inferred from the ashes of the cigar?"
+  },
+  "135": {
+   "sim": 0.819,
+   "chrf": 93.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "But he went out every evening."
+  },
+  "136": {
+   "sim": 0.868,
+   "chrf": 65.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I think it is unlikely that he would be waiting at the swamp gate every evening. On the contrary, there is evidence that he avoided the swamp. He was there that night. It was the night before he was to leave for London. Things take shape, Watson. It gets a full. May I ask you to give me my violin, and we will postpone all thought of the matter until we have had occasion to see Dr. Mortimer and Sir Henry Baskerville in the morning."
+  }
+ }
+}

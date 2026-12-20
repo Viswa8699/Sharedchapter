@@ -1,0 +1,941 @@
+{
+ "chapter": 4,
+ "paras": 132,
+ "suspect_before": 3,
+ "fixed": 0,
+ "suspect_after": 3,
+ "median_ratio": 1.2,
+ "mean_sim": 0.814,
+ "paras_detail": {
+  "1": {
+   "sim": 0.843,
+   "chrf": 54.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Our breakfast table was soon emptied, and Holz waited for the promised interview with his boss. Our customers had arrived on time, for the clock had struck ten when Dr. Mortimer arrived, followed by the young lord. He is a small, alert, thirty-year-old with irises, a very sturdy physique, thick black eyebrows, and a strong, fighting face. He wore a red tweed suit and had the appearance of someone who spent a lot of time out in the open, yet there was something about his steady eye and quiet determination that suggested a gentleman."
+  },
+  "2": {
+   "sim": 0.996,
+   "chrf": 89.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"This is Sir Henry Baskerville,\" said Dr. Mortimer."
+  },
+  "3": {
+   "sim": 0.832,
+   "chrf": 55.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Why, yes,\" he said, \"and the strangest thing is that Mr. Sherlock Holmes, if my friend had not come to you this morning, I would have come of my own free will. I understand you're solving little puzzles, and this morning I got a puzzle that requires more thought than I can give it."
+  },
+  "4": {
+   "sim": 0.824,
+   "chrf": 50.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Please sit down, Sir Henry. Am I correct in assuming that you have had some significant experiences since you arrived in London?"
+  },
+  "5": {
+   "sim": 0.641,
+   "chrf": 39.8,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Nothing of great importance, Mr. The Homes. It's like a joke. This is the letter I received this morning."
+  },
+  "6": {
+   "sim": 0.97,
+   "chrf": 68.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He placed an envelope on the table, and we all leaned towards it. It was of normal quality, grey in colour. The address, \"Sir Henry Baskerville, Northumberland Hotel,\" was printed in rough letters; the postmark was \"Charing Cross,\" and the date sent the previous evening."
+  },
+  "7": {
+   "sim": 0.95,
+   "chrf": 57.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Who knew you were going to the Northumberland Hotel?\" Holmes asked, looking intently at our host."
+  },
+  "8": {
+   "sim": 0.902,
+   "chrf": 47.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No one knows. We decided only after meeting with Dr. Mortimer."
+  },
+  "9": {
+   "sim": 0.783,
+   "chrf": 68.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "But there is no doubt that Dr. Mortimer was already staying there?"
+  },
+  "10": {
+   "sim": 0.971,
+   "chrf": 61.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"No, I was staying with a friend,\" the doctor said."
+  },
+  "11": {
+   "sim": 0.883,
+   "chrf": 58.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"There is no indication that we want to go to this hotel.\""
+  },
+  "12": {
+   "sim": 0.891,
+   "chrf": 51.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Hmmm! Someone is very keen on your movements. \"He took out a half-sheet of foolscap paper folded into four folds from the envelope. He opened it and spread it on the table. A sentence was created with the words printed in the middle. It was as follows:"
+  },
+  "13": {
+   "sim": 0.562,
+   "chrf": 48.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "When you value your life or your cause, leave no room for doubt."
+  },
+  "14": {
+   "sim": 0.655,
+   "chrf": 61.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Only the word \"Moore\" was printed in ink."
+  },
+  "15": {
+   "sim": 0.778,
+   "chrf": 52.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Now,\" said Sir Henry Baskerville, \"perhaps you will tell me, Mr. What does it mean, Holmes, and who is so concerned with my affairs?"
+  },
+  "16": {
+   "sim": 0.969,
+   "chrf": 64.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"What do you think of this, Dr. Mortimer? By all means, you must not allow that there is nothing supernatural in it? \""
+  },
+  "17": {
+   "sim": 0.96,
+   "chrf": 59.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"No, sir, but it may have come from someone who believed that business was supernatural.\""
+  },
+  "18": {
+   "sim": 0.91,
+   "chrf": 57.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What business?\" asked Sir Henry, sternly. \"It seems to me that you all know more about my own affairs than I do.\""
+  },
+  "19": {
+   "sim": 0.953,
+   "chrf": 66.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Before you leave this room, you will share our knowledge with you, Henry Sir. I promise you, \"said Sherlock Holmes. \"Let us confine ourselves for the time being, with your permission, to this interesting document which should have been put together and sent last evening. Watson, do you have yesterday's Times? '"
+  },
+  "20": {
+   "sim": 0.933,
+   "chrf": 69.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It's right here in the corner.\""
+  },
+  "21": {
+   "sim": 0.773,
+   "chrf": 36.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Please pick up the main articles on the inside page, if you find them disturbing.\" He looked up suddenly, poring over the article's paragraphs from top to bottom. \"This is an important article on free trade. Can I give you a portion of it?"
+  },
+  "22": {
+   "sim": 0.875,
+   "chrf": 69.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "You may be tempted to imagine that your own special trade or your own industry will be encouraged by a protective tax, but it is only fair that such a law should in the long run keep out the wealth of the country, depreciate the value of our imports, and reduce the general conditions of life on this island."
+  },
+  "23": {
+   "sim": 0.82,
+   "chrf": 44.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Watson, what do you think of that?\" shouted Holz, rubbing his hands in delight. \"Don't you think that's a commendable feeling?\""
+  },
+  "24": {
+   "sim": 0.971,
+   "chrf": 74.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Dr. Mortimer looked at Holmes with a professional interest, and Sir Henry Baskerville looked at me and turned a confused dark eye."
+  },
+  "25": {
+   "sim": 0.634,
+   "chrf": 42.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't know much about tolls and things like that,\" he said, \"but on that note it seems to me that we're going a bit down the wrong path.\""
+  },
+  "26": {
+   "sim": 0.817,
+   "chrf": 77.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"On the contrary, I think we are particularly on the right track, Sir Henry. Watson knows more about my methods here than you do, but I fear he does not quite grasp the significance of this sentence."
+  },
+  "27": {
+   "sim": 0.885,
+   "chrf": 42.5,
+   "ratio": 2.07,
+   "why": [],
+   "back": "\"No, I admit that I don't seem to have any connection.\""
+  },
+  "28": {
+   "sim": 0.894,
+   "chrf": 40.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yet, my dear Watson, there is a very intimate connection, one that is separated from the other. 'You ','your ','your ','life ','cause ','value ','distance ','from '. Now do you not see where these words were taken from?"
+  },
+  "29": {
+   "sim": 0.611,
+   "chrf": 31.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "'Oh damn! You're right! It is a brilliant idea! \"said Sir Henry."
+  },
+  "30": {
+   "sim": 0.63,
+   "chrf": 25.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Any doubt left is resolved by having \"put away\" and \"from\" cut into the same piece."
+  },
+  "31": {
+   "sim": 0.674,
+   "chrf": 33.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Well, now - if that's the case!\""
+  },
+  "32": {
+   "sim": 0.877,
+   "chrf": 47.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Indeed, Mr. Holmes, it is more than I thought, \"said Dr. Mortimer, looking at my friend with surprise. \"Anyone can say that these words came from a newspaper; but if you mention which newspaper it is and say that it came from the lead article, that is one of the most important things I know. How did you do this?"
+  },
+  "33": {
+   "sim": 0.965,
+   "chrf": 32.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Doctor, I think you can tell a Negro's skull from an Eskimo's.\""
+  },
+  "34": {
+   "sim": 0.757,
+   "chrf": 6.7,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "35": {
+   "sim": 0.57,
+   "chrf": 71.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "But how?"
+  },
+  "36": {
+   "sim": 0.834,
+   "chrf": 61.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Because that's my special hobby. The differences are evident. supra orbital ridge, facial angle, maxillary arch,"
+  },
+  "37": {
+   "sim": 0.787,
+   "chrf": 55.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But this is my unique hobby, and the differences are obvious. The difference between the leading bourgeois of a Times article and the haphazard print of a half-penny newspaper one evening is as great as the difference that can exist between your Negro and your Eskimo. Spotting fonts is one of the most basic cognitive skills for someone specializing in crime. However, I admit that I messed up the Leeds Mercury and Western Morning News when I was younger. But a Times president is completely unique, and these words could not have been taken from anything else. It is more likely that those words will appear in yesterday's issue, as they did yesterday."
+  },
+  "38": {
+   "sim": 0.977,
+   "chrf": 66.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"As long as I can follow you, Mr. Holmes, \"said Sir Henry Baskerville,\" someone has cut the message with scissors - \""
+  },
+  "39": {
+   "sim": 0.892,
+   "chrf": 56.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Nail-cutting scissors,\" Holmes said. You can see that it was a very short scissor because the cutter had to cut twice past the'keep away '."
+  },
+  "40": {
+   "sim": 0.828,
+   "chrf": 41.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"If so, someone would cut the message with a pair of small scissors and glue it on.\""
+  },
+  "41": {
+   "sim": 0.613,
+   "chrf": 57.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Come on,\" said Holmes."
+  },
+  "42": {
+   "sim": 0.511,
+   "chrf": 65.6,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The paper is full of glue. But I want to know why the word'Moore'should have been written."
+  },
+  "43": {
+   "sim": 0.903,
+   "chrf": 61.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"He could not find it in print. The other words are all simpler and can be found in any version, but'moor'is less common."
+  },
+  "44": {
+   "sim": 0.572,
+   "chrf": 85.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Why, of course, that would explain it. Did you read anything else in this message, Mr. Hommes?"
+  },
+  "45": {
+   "sim": 0.874,
+   "chrf": 58.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"There are one or two signs, but maximum efforts have been made to remove all traces.\" The address you notice is printed in rough letters. But the Times is rarely seen by anyone except those with higher education. So, we can assume that the letter was written by someone who was educated and he wanted to pose as uneducated and he tried to hide his own writings, indicating that the writings may be known or known to you. Again, you'll notice that the words aren't pasted in the correct order, and some are much higher than others. For example,'life'is something that is completely out of its proper place. This may indicate carelessness or indicate the cutter's restlessness and haste. On the whole I support the latter view, since the matter is of great importance, and it is unlikely that the author of such a letter was careless. If he is in a hurry, the interesting question arises why he should be in a hurry, since any letter sent early in the morning will reach Sir Henry before he leaves the hotel. Was the composer afraid of a disturbance - and that too from whom?"
+  },
+  "46": {
+   "sim": 0.862,
+   "chrf": 43.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"We're getting into the guesswork now,\" Dr. Mortimer said."
+  },
+  "47": {
+   "sim": 0.945,
+   "chrf": 68.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Instead, we'll go to the area where we'll balance probabilities and pick the most likely. This is the scientific application of imagination, but we always have some material basis from which to begin our speculation. Now, you'd call that a guess, no doubt, but I'm almost certain that this address is written in a hotel."
+  },
+  "48": {
+   "sim": 0.783,
+   "chrf": 39.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"How can you say this?\""
+  },
+  "49": {
+   "sim": 0.865,
+   "chrf": 62.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"If you examine it carefully, you will find that the pen and ink have caused trouble for the writer. The pen had spilled twice in one word and dried three times in a short text, showing that the bottle had a very small amount of ink. Now, it is rare for an individual pen or ink bottle to be in such a position, and a combination of the two should be very rare. But you know about hotel ink and hotel pen, where you rarely find anything else. Yes, until we examine the waste paper baskets of hotels around Charing Cross and find the remains of the person who sent this unique message, I have very little hesitation in saying whether we can find the remains of that disfigured Times president. Hallo! Hallo! What is this?"
+  },
+  "50": {
+   "sim": 0.712,
+   "chrf": 61.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "He was carefully examining the stupid card, with the words stuck on it, which he had kept only an inch or two away from his eyes."
+  },
+  "51": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "52": {
+   "sim": 0.975,
+   "chrf": 75.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Nothing,\" he said, throwing it down. \"It is a blank half-sheet of paper, which does not even have a watermark. I think we have drawn as much as we can from this curious letter; and now, Sir Henry, has anything else interesting happened since you were in London? \""
+  },
+  "53": {
+   "sim": 0.504,
+   "chrf": 38.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Why, no, sir. The Homes. I don't think so. \""
+  },
+  "54": {
+   "sim": 0.839,
+   "chrf": 42.3,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Did you notice anyone following you or watching you?\""
+  },
+  "55": {
+   "sim": 0.674,
+   "chrf": 51.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"It seems I have walked into the heart of a cheap novel,\" said our host. \"Why should anyone follow or watch me in anything I do?\""
+  },
+  "56": {
+   "sim": 0.617,
+   "chrf": 42.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"We talk about it. Did you not inform us of anything else before we went into this matter?"
+  },
+  "57": {
+   "sim": 0.981,
+   "chrf": 79.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, it depends on what you think is worth reporting.\""
+  },
+  "58": {
+   "sim": 0.578,
+   "chrf": 47.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I think it is worth reporting on anything that is different from the usual course of life."
+  },
+  "59": {
+   "sim": 0.942,
+   "chrf": 55.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Sir Henry smiled. \"I still don't know much about British life, as I have lived almost all my life in the United States and Canada. But I hope losing one of your shoes is not part of the normal routine of life here. \""
+  },
+  "60": {
+   "sim": 0.747,
+   "chrf": 71.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Have you lost one of your boots?"
+  },
+  "61": {
+   "sim": 0.8,
+   "chrf": 39.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Dear sir,\" said Dr. Mortimer, \"it is lost. You'll find out when you get back to the hotel. For such small things, Mr. What good is it to disturb Holmes?"
+  },
+  "62": {
+   "sim": 0.82,
+   "chrf": 59.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Well, he asked me anything out of the ordinary.\""
+  },
+  "63": {
+   "sim": 0.946,
+   "chrf": 61.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Exactly,\" said Holmes, \"no matter how silly the incident may seem. You're saying you lost one of your boots, aren't you? '"
+  },
+  "64": {
+   "sim": 0.676,
+   "chrf": 49.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Well, somehow it got lost. I had one at my door last night and only one in the morning. There is no response from the person who cleaned it. The worst part is, I bought the pair at the Strand just last night, and I had never put them on before."
+  },
+  "65": {
+   "sim": 0.95,
+   "chrf": 62.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If you've never worn them, why did you have to clean them?\""
+  },
+  "66": {
+   "sim": 0.675,
+   "chrf": 55.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"They were brown and they were unvarnished. That's why I put them out."
+  },
+  "67": {
+   "sim": 0.957,
+   "chrf": 75.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I now understand that you went out immediately upon your arrival in London yesterday and bought a pair of boots.\""
+  },
+  "68": {
+   "sim": 0.886,
+   "chrf": 49.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I did a lot of shopping. Dr. Mortimer also accompanied me. If I want to be a noble there, I must wear the appropriate clothes. I may have been a little careless in the West. Among other things, I bought these brown boots - six dollars - and one was stolen before I could wear them."
+  },
+  "69": {
+   "sim": 0.95,
+   "chrf": 50.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Stealing seems the most useless thing,\" said Sherlock Holmes. I also believe that Dr. Mortimer believes that the missing boot will be found soon."
+  },
+  "70": {
+   "sim": 0.859,
+   "chrf": 46.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now, gentlemen,\" said the baronet firmly, \"I seem to have spoken sufficiently of the little things I know. It's time for you to keep your promise and be fully informed about what we are all working towards."
+  },
+  "71": {
+   "sim": 0.949,
+   "chrf": 54.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Your request is very reasonable,\" Holmes replied. \"I think it's best to tell your story as you told ours, Dr. Mortimer.\""
+  },
+  "72": {
+   "sim": 0.965,
+   "chrf": 76.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Thus encouraged, our scientific friend took his papers out of his pocket and presented the whole case as he had done the previous morning. Sir Henry Baskerville listened with the deepest attention and occasional surprise."
+  },
+  "73": {
+   "sim": 0.784,
+   "chrf": 47.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "When the long story was over, he said, \"Well, it looks like I've come to a property with a vengeance.\" \"I have heard about that hunting dog since I was a child. It was a family pet story, but I had never thought of taking it seriously before. But my uncle's death - it all seems to boil over in my mind, and I still can't understand it clearly. As if you haven't decided yet whether this is a case for a policeman or a priest. \""
+  },
+  "74": {
+   "sim": 0.571,
+   "chrf": 3.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Right.\""
+  },
+  "75": {
+   "sim": 0.823,
+   "chrf": 48.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Now there is the matter of the letter that was sent to me at the hotel. I think it would be appropriate for the place."
+  },
+  "76": {
+   "sim": 0.742,
+   "chrf": 47.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"This shows that no one knows more about what's going on in the swamp than we do,\" said Dr Mortimer."
+  },
+  "77": {
+   "sim": 0.862,
+   "chrf": 45.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"And,\" Holmes said, \"someone is not wrong about you because they warn you of danger.\""
+  },
+  "78": {
+   "sim": 0.888,
+   "chrf": 51.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Or they may want to scare me for their own purposes.\""
+  },
+  "79": {
+   "sim": 0.897,
+   "chrf": 53.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Well, that's possible. I owe a lot to Dr. Mortimer, who introduced me to many interesting alternatives. But the practical thing we have to decide now is whether or not it is expedient for you to go to Baskerville Hall, Sir Henry. \""
+  },
+  "80": {
+   "sim": 0.697,
+   "chrf": 51.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Why shouldnt I go?"
+  },
+  "81": {
+   "sim": 0.842,
+   "chrf": 58.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"There seems to be a risk.\""
+  },
+  "82": {
+   "sim": 0.857,
+   "chrf": 68.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Do you mean the danger from this family devil or do you mean the danger from humans?\""
+  },
+  "83": {
+   "sim": 0.932,
+   "chrf": 71.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Well, that's what we'll have to find out.\""
+  },
+  "84": {
+   "sim": 0.936,
+   "chrf": 60.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Whatever it is, my answer is definitive. There is no devil in hell, Mr. Holmes, and there is no man on earth who can prevent me from going to the house of my own people, and you may take that as my final answer. \"His dark eyebrows narrowed as he spoke, and his face turned a dark red. It was evident that the anger of the Baskerville family did not die down in their last representative either. \"Meanwhile,\" he said, \"I have not had time to think about all the things you have said to me. It is great that a man can understand and decide in one sitting. I need a quiet time to change my mind. Now, look at Mr. Holmes, it is eleven o'clock, and I am at once returning to my hotel. If you and your friend Dr. Watson come to lunch with us at two o'clock, I can tell you exactly how this affects me."
+  },
+  "85": {
+   "sim": 0.768,
+   "chrf": 37.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Would that be comfortable for you, Watson?\""
+  },
+  "86": {
+   "sim": 0.583,
+   "chrf": 3.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Right.\""
+  },
+  "87": {
+   "sim": 0.79,
+   "chrf": 34.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Then you can expect us. Will I take a taxi?"
+  },
+  "88": {
+   "sim": 0.523,
+   "chrf": 48.0,
+   "ratio": 1.61,
+   "why": [
+    "meaning"
+   ],
+   "back": "I prefer to walk, for this matter has disturbed me greatly."
+  },
+  "89": {
+   "sim": 0.775,
+   "chrf": 24.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I am gladly willing to walk with you,\" said his friend."
+  },
+  "90": {
+   "sim": 0.919,
+   "chrf": 62.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Then we will meet again at two o'clock. All the best Revoir, good morning!"
+  },
+  "91": {
+   "sim": 0.745,
+   "chrf": 41.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The sound of visitors coming down the stairs and the front door opening shook us. In an instant, Holmes was lazy and had become a player of action."
+  },
+  "92": {
+   "sim": 0.943,
+   "chrf": 61.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Watson, your hat and boots are coming soon! Don't waste a second! \"he said, and hurried into his room in his suit. Within seconds, he was out again with a skirt coat. We both went down the stairs together and came to the street. Dr. Mortimer and Baskerville were still two hundred yards away in the direction of Oxford Street."
+  },
+  "93": {
+   "sim": 0.917,
+   "chrf": 55.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"May I run and stop them?\""
+  },
+  "94": {
+   "sim": 0.781,
+   "chrf": 52.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"My dear Watson, I did not do this for the world. If you accept my friendship, I am very satisfied with your friendship. Our friends are wise, for this is certainly a great day for walking."
+  },
+  "95": {
+   "sim": 0.911,
+   "chrf": 57.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He increased his pace until he had reduced the distance we were separated by almost half. Then, from a hundred yards behind, we went up Oxford Street, and then along Regent Street. When our friends peeked into a store window, Holmes did the same. A moment later he gave a small shout of satisfaction, and, following the direction of his curious eyes, I saw a horse-drawn carriage slowly moving forward again, which had stopped on the other side of the street."
+  },
+  "96": {
+   "sim": 0.852,
+   "chrf": 36.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Look at that, Watson! Come on! We'll take good care of him and throw him out if we can."
+  },
+  "97": {
+   "sim": 0.888,
+   "chrf": 45.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "At that moment, I felt a thick black beard and sharp eyes coming towards us through the side window of the taxi cab. Immediately the top door opened, something screamed at the driver, and the taxi sped down Regent Street. Holmes looked around curiously, but saw no empty space. He then wildly chased the taxi, but the taxi went out of sight due to the high speed."
+  },
+  "98": {
+   "sim": 0.859,
+   "chrf": 53.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It's here!\" said Holmes, bitterly, as he came out of the crowd of vehicles, gasping and fuming. \"Could there have been such bad luck and bad management? Watson, Watson, if you are an honest man, record this and put it against my winnings!"
+  },
+  "99": {
+   "sim": 0.512,
+   "chrf": 27.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Who is that man?"
+  },
+  "100": {
+   "sim": 0.832,
+   "chrf": 48.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I have no idea.\""
+  },
+  "101": {
+   "sim": 0.805,
+   "chrf": 61.7,
+   "ratio": 1.88,
+   "why": [],
+   "back": "A spy?"
+  },
+  "102": {
+   "sim": 0.926,
+   "chrf": 56.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"From what we heard, it was clear that someone had been following Baskerville closely since he arrived in town. How did he know so early that the Northumberland Hotel was his choice? As I argued the first day, they would have followed him the second day. You may have noticed that I went near the window twice while Dr. Mortimer was reading his legend."
+  },
+  "103": {
+   "sim": 0.991,
+   "chrf": 84.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Yes, I remember.\""
+  },
+  "104": {
+   "sim": 0.554,
+   "chrf": 46.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I was watching people roaming the street but didn't see anyone. Watson, we are dealing with a smart man. The matter is very deep and I have not yet decided whether it is a beneficial act or a malicious act. But I have always been aware of power and planning. When our friends left, I followed them in the hope of identifying their invisible partner. He was so cunning that he didn't trust himself even if he walked by, but he took advantage of a rental car to either wander behind them or overtake them and escape their attention. If they took the car on rent, I was ready to follow them. However, there is an obvious drawback to it."
+  },
+  "105": {
+   "sim": 0.544,
+   "chrf": 28.6,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "This puts him under the authority of the taxi driver."
+  },
+  "106": {
+   "sim": 0.592,
+   "chrf": 3.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Right.\""
+  },
+  "107": {
+   "sim": 0.72,
+   "chrf": 22.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"We don't have that number, so sorry!\""
+  },
+  "108": {
+   "sim": 0.921,
+   "chrf": 41.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Dear Watson, don't you seriously think that I failed to take the number, no matter how much I did wrong?\" No. 2704 is our man. But we don't need that now. \""
+  },
+  "109": {
+   "sim": 0.578,
+   "chrf": 64.9,
+   "ratio": 2.11,
+   "why": [],
+   "back": "I cannot understand how you could have done more."
+  },
+  "110": {
+   "sim": 0.833,
+   "chrf": 58.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I should have turned and walked in the other direction as soon as I noticed the rental car. Then, at my discretion, I should have hired a second hire car and followed the first car a respectable distance, or more importantly, gone to the Northumberland Hotel and waited there. When our stranger followed Baskerville home, we might have reached a conclusion about him ourselves and seen where he was going. But, out of an unwise curiosity, which our opponent used with extraordinary speed and energy, we betrayed ourselves and lost our man."
+  },
+  "111": {
+   "sim": 0.928,
+   "chrf": 64.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "During this conversation we were walking slowly down Regent Street, and Dr. Mortimer had long since disappeared before us with his companion."
+  },
+  "112": {
+   "sim": 0.825,
+   "chrf": 48.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"There's no point in following them,\" Holmes said. \"The shadow is gone, it will not return. We need to see what weapons we still have in our hands and use them with determination. Can you swear right in the man's face, right in the taxi? '"
+  },
+  "113": {
+   "sim": 0.96,
+   "chrf": 38.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I can only swear on my beard.\""
+  },
+  "114": {
+   "sim": 0.812,
+   "chrf": 30.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I think it could have been a mistake from that - it could have been possible for me too. A wise man in such a delicate task needs a beard only to cover his face. Come on in, Watson!"
+  },
+  "115": {
+   "sim": 0.676,
+   "chrf": 54.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He went to one of the district embassy offices, where the manager received him warmly."
+  },
+  "116": {
+   "sim": 0.971,
+   "chrf": 81.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Ah, Wilson, I see you haven't forgotten the little case I had the good fortune to help you with.\""
+  },
+  "117": {
+   "sim": 0.71,
+   "chrf": 53.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"No, sir, I did not actually do that. You saved my reputation and perhaps my life."
+  },
+  "118": {
+   "sim": 0.838,
+   "chrf": 41.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Dear friend, you are exaggerating. I remember that you had a boy named Cartwright, and he showed his talent during the trial, Wilson."
+  },
+  "119": {
+   "sim": 0.993,
+   "chrf": 91.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Yes, sir, he is still with us.\""
+  },
+  "120": {
+   "sim": 0.69,
+   "chrf": 29.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Can I call him? Diolch! I would be happy if this five pound note had retail."
+  },
+  "121": {
+   "sim": 0.817,
+   "chrf": 52.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The fourteen-year-old boy with a bright, sharp face obeyed the manager's call. He was now looking at the famous detective with great respect."
+  },
+  "122": {
+   "sim": 0.965,
+   "chrf": 75.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Give me the hotel directory,\" said Holmes. \"Thank you! Now, Cartwright, here are the names of twenty-three hotels, all in the immediate neighborhood of Charing Cross. Do you understand?"
+  },
+  "123": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "124": {
+   "sim": 0.568,
+   "chrf": 44.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "You will visit these one by one."
+  },
+  "125": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "126": {
+   "sim": 0.913,
+   "chrf": 54.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Every time you first have to pay a shilling to the porter outside. Here are twenty-three shillings. \""
+  },
+  "127": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "128": {
+   "sim": 0.805,
+   "chrf": 55.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You tell him you need yesterday's toilet paper. You say that an important telegram has gone wrong and you are looking for it. Do you understand?"
+  },
+  "129": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "130": {
+   "sim": 0.938,
+   "chrf": 64.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But what you're really looking for is the centre page of the Times, with a few holes cut out of the scissors. Here is a copy of the Times. This is that page. You can easily identify it, can't you?"
+  },
+  "131": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "132": {
+   "sim": 0.811,
+   "chrf": 51.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "In each case, the porter outside will summon the hall porter, who you will also pay a shilling to. Here are twenty-three shillings. On twenty out of twenty three occasions you will know if the waste was burned or disposed of the previous day. In the other three cases you will be shown a piece of paper on which you will search for this page of the Times. The chances of you finding it are very low. Ten shillings is more in emergencies. Send me a report from Baker Street by evening. Now, Watson, the taxi driver No. We telegram 2704 to find out who it is, then we go to one of the movie theaters on Bond Street and spend time until we get to the hotel."
+  }
+ }
+}

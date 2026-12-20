@@ -1,0 +1,1037 @@
+{
+ "chapter": 5,
+ "paras": 143,
+ "suspect_before": 9,
+ "fixed": 1,
+ "suspect_after": 9,
+ "median_ratio": 1.2,
+ "mean_sim": 0.812,
+ "paras_detail": {
+  "1": {
+   "sim": 0.929,
+   "chrf": 48.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Sherlock Holmes had a great ability to change his mind on purpose. The curious thing we were engaged in seemed to be forgotten for two hours, and he was completely absorbed in the pictures of modern Belgian painters. From the time we left the art gallery until we were at the Northumberland Hotel, he only talked about art, and had very little knowledge of it."
+  },
+  "2": {
+   "sim": 0.725,
+   "chrf": 44.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Sir Henry Baskerville is waiting for you on the terrace, said the clerk. He told me to take you there immediately upon your arrival."
+  },
+  "3": {
+   "sim": 0.863,
+   "chrf": 54.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Do you mind my looking at your register?\" asked Holmes."
+  },
+  "4": {
+   "sim": 0.678,
+   "chrf": 11.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Not at all.\""
+  },
+  "5": {
+   "sim": 0.985,
+   "chrf": 71.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "The book shows that two names were added after Baskerville's. One was Theophilus Johnson and his family from the town of Newcastle; the other was Mrs. Oldmore and maid from the High Lodge of Alton."
+  },
+  "6": {
+   "sim": 0.776,
+   "chrf": 29.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"He's definitely the Johnson I knew before,\" Holz told Porter. \"Is he a lawyer himself, with a grey head, and a lame walk?\""
+  },
+  "7": {
+   "sim": 0.945,
+   "chrf": 60.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No, sir, this is Mr. Coal Owner. Johnson, a very active big man, is not older than you."
+  },
+  "8": {
+   "sim": 0.348,
+   "chrf": 67.7,
+   "ratio": 1.67,
+   "why": [
+    "meaning"
+   ],
+   "back": "Surely you are not mistaken about his profession?"
+  },
+  "9": {
+   "sim": 0.914,
+   "chrf": 49.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No, Sir! He has been using this hotel for many years and he is familiar to us."
+  },
+  "10": {
+   "sim": 0.904,
+   "chrf": 49.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Oh, that's right. Mrs. Oldmore, too; I remember that name. Forgive my curiosity, but when you call a friend, you get another."
+  },
+  "11": {
+   "sim": 0.901,
+   "chrf": 71.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"She is an old lady, sir. Her husband was once mayor of Gloucester. She comes to us whenever she comes to town."
+  },
+  "12": {
+   "sim": 0.905,
+   "chrf": 55.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Thank you; I don't think I can claim to know her. Watson, we have established a very important point with these questions, \"he continued in a low voice, and we went upstairs together. \"Now we know that people who were more interested in our friend did not stay at his own hotel. That is, they are equally interested in him not seeing them, even though they are very interested in seeing him. Now, this is a very telling fact."
+  },
+  "13": {
+   "sim": 0.367,
+   "chrf": 52.5,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "What does it say?"
+  },
+  "14": {
+   "sim": 0.501,
+   "chrf": 21.8,
+   "ratio": 0.52,
+   "why": [
+    "meaning",
+    "too-short"
+   ],
+   "back": "\"What's the matter?\" he asked."
+  },
+  "15": {
+   "sim": 0.869,
+   "chrf": 53.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "As we came up the stairs, we met Sir Henry Baskerville in person. His face was red with anger, and he was holding one of his old and dusty boots in his hands. He was so angry that he could not speak properly, and when he spoke, he spoke in a much wider and more westernized manner than we had heard him in the morning."
+  },
+  "16": {
+   "sim": 0.742,
+   "chrf": 35.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I feel like this hotel is cheating on me,\" he shouted. \"It is obvious that he has started playing the wrong guy. If my missing boot isn't there, there's a big problem. I can take any joke, Mr. Holmes, but this time I'll be a little more blunt."
+  },
+  "17": {
+   "sim": 0.367,
+   "chrf": 71.9,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "Still looking for your shoes?",
+   "old_ta": "\"இன்னும் உங்கள் பூட்டைத் தேடுகிறீர்களா?\"",
+   "old_sim": 0.203,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.695,
+   "chrf": 40.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Yes, sir, I shall be diligent to find out.\""
+  },
+  "19": {
+   "sim": 0.961,
+   "chrf": 56.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"But, of course, you said it was a new brown boot, didn't you?\""
+  },
+  "20": {
+   "sim": 0.868,
+   "chrf": 33.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's it. Now it is an old black. \""
+  },
+  "21": {
+   "sim": 0.68,
+   "chrf": 19.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What! You didn't come to tell me -?"
+  },
+  "22": {
+   "sim": 0.759,
+   "chrf": 54.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "And this is what I'm saying. I had only three pairs in the world - the new brown, the old black, and the patent leather I was wearing. Last night they took away my brown pair and today they stole a black pair. Well, do you have it? Tell me, man, open your mouth and don't look around!"
+  },
+  "23": {
+   "sim": 0.48,
+   "chrf": 44.5,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "A turbulent German barber appeared on the scene."
+  },
+  "24": {
+   "sim": 0.781,
+   "chrf": 41.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No, sir; I have enquired about the whole hotel, but have not received any information about it.\""
+  },
+  "25": {
+   "sim": 0.93,
+   "chrf": 46.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, bring that boot back before the sun goes down, or I'll see the manager and leave this hotel.\""
+  },
+  "26": {
+   "sim": 0.76,
+   "chrf": 45.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It will be available, sir - I promise you it will be available if you are a little patient.\""
+  },
+  "27": {
+   "sim": 0.896,
+   "chrf": 47.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Be careful, because this is the last thing I'm going to lose in this thieves'den. Okay, okay, Mr. Holmes, you must forgive me for troubling you with such a trifle. \""
+  },
+  "28": {
+   "sim": 0.751,
+   "chrf": 38.0,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I think it's worthwhile to worry about.\""
+  },
+  "29": {
+   "sim": 0.841,
+   "chrf": 37.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Why, you're so serious about it.\""
+  },
+  "30": {
+   "sim": 0.352,
+   "chrf": 50.0,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "How would you explain this?"
+  },
+  "31": {
+   "sim": 0.73,
+   "chrf": 54.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"I'm not trying to explain it. It seems to me the worst, strangest thing that ever happened."
+  },
+  "32": {
+   "sim": 0.727,
+   "chrf": 52.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Probably the strangest -\" said Holmes thoughtfully."
+  },
+  "33": {
+   "sim": 0.379,
+   "chrf": 34.0,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "How did you do this yourself?"
+  },
+  "34": {
+   "sim": 0.708,
+   "chrf": 50.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well, I confess that I still do not fully understand this. Your case is very complicated, Henry Sir. I do not know if this will have a profound effect on the five hundred important cases I have dealt with, to be compared with the death of your uncle. But, we have many strands on our hands, and chances are one or more of them will lead us to the truth. We may waste time following the wrong path, but sooner or later we will find the right one."
+  },
+  "35": {
+   "sim": 0.881,
+   "chrf": 47.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "We had a pleasant lunch without much talk about the business that brought us together. Then when we went to the sitting room privately, Holmes asked what Baskerville's thoughts were."
+  },
+  "36": {
+   "sim": 0.731,
+   "chrf": 83.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "I have to go to Baskerville Hall."
+  },
+  "37": {
+   "sim": 0.826,
+   "chrf": 20.7,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"When?"
+  },
+  "38": {
+   "sim": 0.983,
+   "chrf": 88.5,
+   "ratio": 0.64,
+   "why": [],
+   "back": "\"At the end of the week.\""
+  },
+  "39": {
+   "sim": 0.908,
+   "chrf": 60.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"In general,\" said Holmes, \"I think your decision is a wise one. I have ample evidence that you are being relentlessly pursued in London, and it is difficult to find out, among the millions of people of this great city, who these persons are or what their motive is. If their thoughts are evil, they may cause you a harm that we cannot prevent. Dr. Mortimer, don't you know you're being followed from my house this morning? '"
+  },
+  "40": {
+   "sim": 0.92,
+   "chrf": 45.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Dr. Mortimer began aggressively. \"Follow me! By whom?"
+  },
+  "41": {
+   "sim": 0.862,
+   "chrf": 51.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Unfortunately, I can't tell you that. Do you have any black, full-bearded neighbors or acquaintances in the Dartmoor area?"
+  },
+  "42": {
+   "sim": 0.952,
+   "chrf": 56.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No - or, I see - why, yes. Barrymore, Sir Charles's butler, was black with a thick beard."
+  },
+  "43": {
+   "sim": 0.978,
+   "chrf": 90.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Ha! Where is Barrymore?"
+  },
+  "44": {
+   "sim": 0.813,
+   "chrf": 60.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He is the one in charge of the hall."
+  },
+  "45": {
+   "sim": 0.849,
+   "chrf": 26.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"We need to confirm whether he is indeed there or if he is in London.\""
+  },
+  "46": {
+   "sim": 0.409,
+   "chrf": 70.1,
+   "ratio": 1.77,
+   "why": [],
+   "back": "How can you do this?"
+  },
+  "47": {
+   "sim": 0.921,
+   "chrf": 60.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Give me a telegram form. 'Is everything ready for Sir Henry?'That's enough. Address: Mr. Barrymore, Baskerville Hall. Which is the nearest telegraph office? Crimpon. All right, let's send a second telegram to the Crimson Post Chief :'Mr. Send a telegram to Barrymore to be delivered to their hands. If he does not, Sir Henry Baskerville sends him back to the Northumberland Hotel.'It will tell us by evening whether Barrymore is at his place in Devonshire or not. '"
+  },
+  "48": {
+   "sim": 0.944,
+   "chrf": 46.8,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"That's right,\" Baskerville said. \"Doctor Mortimer, who is Barrymore?\""
+  },
+  "49": {
+   "sim": 0.841,
+   "chrf": 66.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"He is the son of the old guard who died. They have looked after the hall for four generations. As far as I know, he and his wife are a respectable couple, like everyone else in the district."
+  },
+  "50": {
+   "sim": 0.847,
+   "chrf": 46.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Baskerville said, \"At the same time, as long as there's no family in the hallway, it's pretty clear that these people are in a very nice house and they have no other work.\""
+  },
+  "51": {
+   "sim": 0.939,
+   "chrf": 45.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"That's true.\""
+  },
+  "52": {
+   "sim": 0.964,
+   "chrf": 55.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Holmes asked, \"Did Barrymore make any profit from Sir Charles's will?\""
+  },
+  "53": {
+   "sim": 0.888,
+   "chrf": 95.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He and his wife had five hundred pounds each."
+  },
+  "54": {
+   "sim": 0.796,
+   "chrf": 40.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Ha! Do they know they will get this?"
+  },
+  "55": {
+   "sim": 0.941,
+   "chrf": 73.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Yes; Sir Charles was very fond of talking about the arrangements for his will.\""
+  },
+  "56": {
+   "sim": 0.916,
+   "chrf": 69.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's very interesting.\""
+  },
+  "57": {
+   "sim": 0.819,
+   "chrf": 61.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I hope you will not look with suspicion on all those who received property from Sir Charles, said Dr. Mortimer, and I too had a thousand pounds left."
+  },
+  "58": {
+   "sim": 0.761,
+   "chrf": 41.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Of course! Is there anyone else?"
+  },
+  "59": {
+   "sim": 0.81,
+   "chrf": 57.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"There were many small sums of money with individuals and a large number of public trusts. Everything else went to Sir Henry."
+  },
+  "60": {
+   "sim": 0.275,
+   "chrf": 22.2,
+   "ratio": 0.9,
+   "why": [
+    "meaning"
+   ],
+   "back": "How much food was left?"
+  },
+  "61": {
+   "sim": 0.854,
+   "chrf": 95.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Seven hundred and forty thousand pounds."
+  },
+  "62": {
+   "sim": 0.889,
+   "chrf": 59.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Holmes raised his eyebrows in surprise. \"I don't know that such a large amount is involved,\" he said."
+  },
+  "63": {
+   "sim": 0.94,
+   "chrf": 53.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Sir Charles was known to be rich, but we don't know how rich he was until we examined his papers. The total value of the estate approached one million."
+  },
+  "64": {
+   "sim": 0.885,
+   "chrf": 58.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "'Oh damn! It is a role in which a man can play a very bad game. One more question, Dr. Mortimer. If something happens to our young friend - you will forgive this unpleasant hypothesis! - Who will inherit the estate?"
+  },
+  "65": {
+   "sim": 0.889,
+   "chrf": 61.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "As Sir Charles's younger brother, Rodger Baskerville, had died unmarried, the estate would pass to distant relatives, the Desmond family. James Desmond is the oldest priest in Westmorland."
+  },
+  "66": {
+   "sim": 0.946,
+   "chrf": 61.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Thanks. All of these details are very interesting. You are Mr. Have you met James Desmond?"
+  },
+  "67": {
+   "sim": 0.777,
+   "chrf": 50.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes; he came once to see Sir Charles. He has a respectable appearance and a pious life. I remember Sir Charles insisting on any compromise he wanted, but he refused to accept it."
+  },
+  "68": {
+   "sim": 0.938,
+   "chrf": 60.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"And this gentleman of simple tastes will inherit Sir Charles's thousands.\""
+  },
+  "69": {
+   "sim": 0.792,
+   "chrf": 36.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"He will inherit the property because it has been given to him. If the current owner does not otherwise bequeath the property, he will inherit the money, and he can do whatever he wants with it."
+  },
+  "70": {
+   "sim": 0.828,
+   "chrf": 61.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Have you written your will, Sir Henry?"
+  },
+  "71": {
+   "sim": 0.923,
+   "chrf": 54.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, sir. Holmes, I did not. I didn't get time because I knew how things were only yesterday. But I think that money should go with property and estate, whatever it is. It was my sinful uncle's idea. How is the owner going to restore the Baskervilles'glory if he doesn't have enough money to maintain the property? The house, the land, and the money must go together."
+  },
+  "72": {
+   "sim": 0.885,
+   "chrf": 43.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Yes. Sir Henry, I agree with you that you should not delay in going to Devonshire. There is only one arrangement I have to make. You should definitely not go alone."
+  },
+  "73": {
+   "sim": 0.834,
+   "chrf": 52.3,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Dr. Mortimer is coming back with me."
+  },
+  "74": {
+   "sim": 0.943,
+   "chrf": 57.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But Dr. Mortimer has to be careful in his medical work, his house is miles away from your house. He may not be able to help you. But you must take someone with you, Sir Henry, and he must be a man of conviction, who will always be at your side."
+  },
+  "75": {
+   "sim": 0.934,
+   "chrf": 43.3,
+   "ratio": 0.62,
+   "why": [],
+   "back": "\"Mr. Holmes, can you come yourself?"
+  },
+  "76": {
+   "sim": 0.846,
+   "chrf": 57.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I should try to be present when things come to a standstill; but with my extensive consultative process and the constant requests I receive from many quarters, you can understand that it is unlikely that I will be away from London indefinitely. One of the most respected names in the UK at the moment is being tarnished by an intimidating email, and only I can stop a devastating scandal. You will see how impossible it is for me to go to Dartmoor."
+  },
+  "77": {
+   "sim": 0.527,
+   "chrf": 82.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Who would you recommend, then?"
+  },
+  "78": {
+   "sim": 0.798,
+   "chrf": 51.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Holmes placed his hand on my arm. \"If my friend offers to do it, there is no one better than you to be by your side when you are in a crisis situation. No one can say this with more conviction than I can."
+  },
+  "79": {
+   "sim": 0.584,
+   "chrf": 37.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Upon hearing the motion, I was simply shocked, and Baskerville, who was about to answer, took me by the hand and nodded."
+  },
+  "80": {
+   "sim": 0.89,
+   "chrf": 51.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Well, now, that's your favor, Dr. Watson,\" he said. \"You know as much about me as I do. If you come to Baskerville Hall and see me, I will never forget it."
+  },
+  "81": {
+   "sim": 0.959,
+   "chrf": 72.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The promise of adventure always held a fascination for me, and I was also flattered by Holmes's words and the eagerness with which the baronet welcomed me as a companion."
+  },
+  "82": {
+   "sim": 0.799,
+   "chrf": 48.1,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"I will gladly come,\" I said. I dont know how I could use my time better."
+  },
+  "83": {
+   "sim": 0.891,
+   "chrf": 46.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"You'll have to inform me very carefully,\" Holmes said. \"When a crisis comes, when it comes, I will guide how you should act. I think everything will be ready by Saturday?"
+  },
+  "84": {
+   "sim": 0.682,
+   "chrf": 39.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Does this apply to Dr. Watson?"
+  },
+  "85": {
+   "sim": 0.583,
+   "chrf": 3.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Right.\""
+  },
+  "86": {
+   "sim": 0.809,
+   "chrf": 56.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "On Saturday, unless you say otherwise, we'll meet on the train from Paddington at ten thirty."
+  },
+  "87": {
+   "sim": 0.726,
+   "chrf": 38.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "As we were getting ready to leave, Baskerville made a victory cry, jumped into a corner of the room, and picked up a brown shoe from under the shelf."
+  },
+  "88": {
+   "sim": 0.733,
+   "chrf": 38.3,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"My missing shoe!\" he shouted."
+  },
+  "89": {
+   "sim": 0.856,
+   "chrf": 48.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Sherlock Holmes said, \"May all our troubles easily pass away!\""
+  },
+  "90": {
+   "sim": 0.872,
+   "chrf": 66.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"But it's a very strange thing,\" Dr. Mortimer said. I searched this room carefully before lunch."
+  },
+  "91": {
+   "sim": 0.928,
+   "chrf": 55.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I did the same,\" Baskerville said. \"Every inch of it.\""
+  },
+  "92": {
+   "sim": 0.919,
+   "chrf": 33.9,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Then of course there was no boot.\""
+  },
+  "93": {
+   "sim": 0.815,
+   "chrf": 36.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"So the waiter will have it there when we have lunch.\""
+  },
+  "94": {
+   "sim": 0.951,
+   "chrf": 59.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The German was sent for, but said he knew nothing about the matter, and no inquiry could clear it up. Another thing was added to the series of complete and apparently purposeless little mysteries of Sir Charles's death, which took place very rapidly in succession. Leaving aside the whole story of Sir Charles's death, there was a sequence of inexplicable events within two days, which included the receipt of the printed letter, the black-bearded spy arriving on a horse-drawn carriage, the new brown boot lost, the old black boot lost, and now the new brown boot returned. Holmes was sitting quietly in the taxi when we returned to Baker Street, and from his wrinkled eyebrows and sharp face, I knew that his mind, like mine, was busy trying to formulate a plan to match these strange and unrelated events. He was thinking all afternoon and into the evening, immersed in tobacco."
+  },
+  "95": {
+   "sim": 0.837,
+   "chrf": 58.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Two telegrams were delivered shortly before dinner. The first message:"
+  },
+  "96": {
+   "sim": 0.979,
+   "chrf": 68.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I just heard that Barrymore is in the hall."
+  },
+  "97": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Baskerville."
+  },
+  "98": {
+   "sim": 0.788,
+   "chrf": 47.5,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Second:"
+  },
+  "99": {
+   "sim": 0.639,
+   "chrf": 38.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I went to twenty-three hotels that had designs, but I couldn't find the cut-sheet with the Times."
+  },
+  "100": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Cartwright."
+  },
+  "101": {
+   "sim": 0.598,
+   "chrf": 57.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Look at that, Watson, my two strands. There is nothing more exciting than a lawsuit where everything goes against you. We need to look for another piece of cloth."
+  },
+  "102": {
+   "sim": 0.447,
+   "chrf": 31.5,
+   "ratio": 1.76,
+   "why": [
+    "meaning"
+   ],
+   "back": "We still have the taxi driver who picked up the single worker."
+  },
+  "103": {
+   "sim": 0.957,
+   "chrf": 74.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You're right. I have wired to get his name and address from the official registry. I wouldn't be surprised if this was the answer to my question."
+  },
+  "104": {
+   "sim": 0.876,
+   "chrf": 48.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "When the door was opened and a rude-looking man entered, the ringing of the bell was more satisfactory than an answer, and it was clear that he was the man."
+  },
+  "105": {
+   "sim": 0.747,
+   "chrf": 58.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I got a message from the head office that an adult at this address had inquired about number 2704,\" he said. I have been driving my rental car for seven years and have never had a complaint. I came here from the courtyard to ask you directly what is against you."
+  },
+  "106": {
+   "sim": 0.947,
+   "chrf": 69.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I have nothing against you, good man,\" said Holmes. \"On the contrary, if you give me a clear answer to my questions, I will give you half a sovereign.\""
+  },
+  "107": {
+   "sim": 0.814,
+   "chrf": 36.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Well, I had a good day today, nothing went wrong,\" said the taxi driver, smiling. \"What did you want to hear, sir?\""
+  },
+  "108": {
+   "sim": 0.898,
+   "chrf": 67.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"First of all, your name and address, if I ever want to see you again.\""
+  },
+  "109": {
+   "sim": 0.802,
+   "chrf": 54.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"John Clayton, 3 Derby Street, Borough. My rental car has just left Shipley Yard and is near Waterloo railway station."
+  },
+  "110": {
+   "sim": 0.763,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Sherlock Holmes noticed it."
+  },
+  "111": {
+   "sim": 0.814,
+   "chrf": 58.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Now, Clayton, look at this house at ten o'clock this morning and then tell me the details of the men who followed the two adults down Regent Street."
+  },
+  "112": {
+   "sim": 0.941,
+   "chrf": 59.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The man looked surprised and a little embarrassed. \"There is no use in me telling you things, because you would know what I know, too,\" he said. \"The fact is, the gentleman told me he was a detective and said I should not say anything about him to anyone.\""
+  },
+  "113": {
+   "sim": 0.771,
+   "chrf": 55.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"My friend, this is a very serious matter, and you may be caught in a very bad position if you try to hide anything from me. You're not claiming your travel bill says you're a detective, are you? '"
+  },
+  "114": {
+   "sim": 0.99,
+   "chrf": 78.2,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Yes, he did.\""
+  },
+  "115": {
+   "sim": 0.818,
+   "chrf": 90.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When did he say this?"
+  },
+  "116": {
+   "sim": 0.992,
+   "chrf": 83.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"When he left me.\""
+  },
+  "117": {
+   "sim": 0.678,
+   "chrf": 69.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Did he say anything else?"
+  },
+  "118": {
+   "sim": 0.805,
+   "chrf": 91.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "He mentioned his name."
+  },
+  "119": {
+   "sim": 0.761,
+   "chrf": 27.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Holmes looked at me with a quick winning look. \"Oh, did he tell you his name? That's stupid. What name did he say?"
+  },
+  "120": {
+   "sim": 0.926,
+   "chrf": 65.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"His name,\" said the cab driver, \"is Mr. Sherlock Holmes. \""
+  },
+  "121": {
+   "sim": 0.773,
+   "chrf": 29.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I had never seen my friend so surprised by the taxi driver's response. For a moment he was surprised. Then he let out a big laugh."
+  },
+  "122": {
+   "sim": 0.881,
+   "chrf": 49.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"A touch, Watson - an undeniable touch!\" he said. \"I feel a plate as fast and as flexible as mine. He was very nice to me at that time. I think his name is Sherlock Holmes, right?"
+  },
+  "123": {
+   "sim": 0.837,
+   "chrf": 45.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Yes, sir, that is the name of the great man.\""
+  },
+  "124": {
+   "sim": 0.628,
+   "chrf": 35.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Special! Tell me where you brought him from and what happened there."
+  },
+  "125": {
+   "sim": 0.932,
+   "chrf": 53.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"He was guiding me at nine o'clock at night in Trafalgar Square. He said he was a detective and offered him two guineas if he did whatever he was told to do all day and no questions asked. I agreed. First we went to the Northumberland Hotel and waited until two adults came out and took a taxi from the taxi stand. When they got the taxi, it stopped somewhere here."
+  },
+  "126": {
+   "sim": 0.923,
+   "chrf": 52.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"This is the door,\" said Holmes."
+  },
+  "127": {
+   "sim": 0.794,
+   "chrf": 49.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, I'm not sure about that, but I think my passengers know all about it. We stopped the car halfway up the street and waited for an hour and a half. Then two big men walked by, and we continued on Baker Street - \""
+  },
+  "128": {
+   "sim": 0.994,
+   "chrf": 71.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I know,\" said Holmes."
+  },
+  "129": {
+   "sim": 0.942,
+   "chrf": 52.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"We were three quarters of the way down Regent Street. My friend had a trap then. He yelled that I should immediately drive as fast as I could to Waterloo station. I rode the horse fast and within ten minutes we were there. Then he gave two guineas like a good man and went into the station. He turned around as he was about to leave and said,'You Mr. You might be interested in the fact that you have been driving a Sherlock Holmes. ' That's how I got the name."
+  },
+  "130": {
+   "sim": 0.708,
+   "chrf": 16.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Okay. Have you not seen him since?"
+  },
+  "131": {
+   "sim": 0.991,
+   "chrf": 93.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Not after he went into the station.\""
+  },
+  "132": {
+   "sim": 0.95,
+   "chrf": 74.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"And you, Mr. How would you describe Sherlock Holmes?"
+  },
+  "133": {
+   "sim": 0.821,
+   "chrf": 60.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The taxi driver scratched his head. \"Well, it's not so easy to describe him. I would think of him as forty years old, he is of medium height, two or three inches shorter than you. He was dressed like a nobleman, had a black beard, hair cut square at the ends, and a pale face. I don't know if I can say more than that. \""
+  },
+  "134": {
+   "sim": 0.695,
+   "chrf": 40.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "What color are his eyes?"
+  },
+  "135": {
+   "sim": 0.944,
+   "chrf": 66.0,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"No, I can't say that."
+  },
+  "136": {
+   "sim": 0.814,
+   "chrf": 37.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Is there anything else you remember?\""
+  },
+  "137": {
+   "sim": 0.938,
+   "chrf": 60.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"No, sir, nothing."
+  },
+  "138": {
+   "sim": 0.901,
+   "chrf": 65.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Well, then, here is your semi-sovereign. If you bring any more information, someone else is waiting for you. Good night!"
+  },
+  "139": {
+   "sim": 0.962,
+   "chrf": 71.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Good night, sir, thank you!\""
+  },
+  "140": {
+   "sim": 0.675,
+   "chrf": 50.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "John Clayton left smiling, and Holz returned to me shaking his shoulders and smiling sadly."
+  },
+  "141": {
+   "sim": 0.751,
+   "chrf": 60.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"The third thread is also cut and we are back where we started,\" he said. \"You stupid fool! He knew our number, knew that Sir Henry Baskerville had approached me, had found out who I was in Regent Street, had guessed that I had got the number of the hire car, and had thought that I was going to get close to the driver, and so he had sent back this brave message. Watson, I tell you, this time we have an enemy worthy of our steel. I have become a checkmate in London. I wish you good luck in Devonshire. But I'm not sure in my mind. \""
+  },
+  "142": {
+   "sim": 0.541,
+   "chrf": 81.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "About what?"
+  },
+  "143": {
+   "sim": 0.914,
+   "chrf": 57.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"About sending you. It's a bad business, Watson, a bad risky business, and I don't like it when I see it. Yes, my dear friend, you may laugh, but I promise you that I will be very glad to see you back on Baker Street, safe and sound."
+  }
+ }
+}

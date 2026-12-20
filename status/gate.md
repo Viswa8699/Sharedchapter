@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ⏸️ **பாஸ்கர்வில்லெஸின் வேட்டை நாய்** (hound-of-baskervilles) held back: 45 of 1474 paragraphs still suspect (3.1%)
+
+## 2026-12-20
 - ✅ **அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்** (majesty-of-calmness) published: 102 paragraphs, 0 still suspect
 
 ## 2026-12-19

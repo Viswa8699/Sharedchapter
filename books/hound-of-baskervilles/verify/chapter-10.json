@@ -1,0 +1,648 @@
+{
+ "chapter": 10,
+ "paras": 89,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.25,
+ "mean_sim": 0.811,
+ "paras_detail": {
+  "1": {
+   "sim": 0.877,
+   "chrf": 50.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "So far I have been able to quote from reports I sent to Sherlock Holmes. Now, I have reached a point in my story where I am forced to abandon this method and rely on my memories again with the help of the diary I kept at the time. Some excerpts from the latter will take me back to scenes that are etched in my memory with indelible detail. So, I continue from that morning, full of chases of the criminal and other strange experiences we had in the swamp."
+  },
+  "2": {
+   "sim": 0.652,
+   "chrf": 46.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "October 16. - A dull and foggy day, drizzle with drizzle. The house is surrounded by clouds that rise periodically, showing the sad curves of the marsh, the thin, silvery veins on the sides of the hills, and the rocks in the distance that glitter when the light hits the wet faces. It's sad inside and out. Prabhu is in black after the night's ramblings. I have a sense of a burden and impending danger in my heart - a danger that is always there, and it is so terrible that it cannot be defined."
+  },
+  "3": {
+   "sim": 0.808,
+   "chrf": 63.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Am I not supposed to feel this way? Notice the long sequence of events that point to some sinister force at work around us. The death of the last occupant of the hall fulfills exactly the conditions of the family legend, and the peasants repeatedly report that a strange creature appeared in the swamp. Twice have I heard with my ears a sound like the barking of a distant hunting dog. That it is beyond the ordinary laws of nature is unbelievable, impossible. It is certainly unthinkable for a ghost hunting dog to leave footprints and fill the air with its antics. Stapleton may fall into such superstition, and so may Mortimer, but if I have one quality on earth it is common sense, and nothing can convince me to believe in such a thing. To do so would be to descend to the level of poor peasants who, unsatisfied with a normal devil dog, would have to describe hellfire as shooting out of their mouths and eyes. Holmes would not heed such fantasies, and I was his agent. But facts are facts, and I have heard this cry in the swamp twice. Suppose a really big hunting dog was loose in it; that would go a long way to explain everything. But where could such a hunting dog hide, where did it get food, where did it come from, and how could no one see it during the day? It must be admitted that the natural explanation presents almost as many problems as the other. Always, apart from the hunting dog, there is the intervention of humans in London, the taxi driver, and the letter that warned Sir Henry against the swamp. This is at least as real, but it can be as much the work of a protecting friend as it is of an enemy. Where is that friend or foe now? Did he stay in London, or did he follow us here? He - could he be the stranger I saw in the swamp?"
+  },
+  "4": {
+   "sim": 0.883,
+   "chrf": 51.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Granted, I've only seen him once, but there are a few things I'm willing to swear by. He was none of the people I had seen here, and now I have met all the neighbours. The figure was much taller than Stapleton and much thinner than Frankland. It could have been Barrymore, but we left him behind us, and I'm pretty sure he couldn't have been following us. A stranger is still chasing us, just as a stranger chased us in London. We never let him down. If I touch that man, we can finally end all our troubles. I must now devote all my energy to this one purpose."
+  },
+  "5": {
+   "sim": 0.767,
+   "chrf": 51.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "My first thought was to tell Sir Henry all my plans. My second and smartest thought was that I play my own game and talk to no one less. He is calm and composed. Moore heard the noise and his nerves became strangely agitated. I won't say anything that will increase his worries, but I will take my own steps to achieve my own goal."
+  },
+  "6": {
+   "sim": 0.808,
+   "chrf": 53.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "After breakfast today, we had a small argument. Barrymore asked permission to speak to Sir Henry, and they were alone in his room for some time. Sitting in the billiards room, I heard voices rise and sound more than once, and I knew exactly what was being discussed. After a while, Prabhu opened the door and called me. \"Barrymore thinks she has a flaw,\" he said. \"Though his brother-in-law has told us the secret of his own free will, he thinks it is unfair that we hounded him.\""
+  },
+  "7": {
+   "sim": 0.762,
+   "chrf": 38.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Butler was very pale in front of us but very relaxed.",
+   "old_ta": "எங்களுக்கு முன் இருந்த அந்த பணியாளர் மிகவும் வெளிறிய நிறத்துடன் இருந்தபோதிலும் மிகவும் நிதானமாக இருந்தார்.",
+   "old_sim": 0.436,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.695,
+   "chrf": 49.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Sir, I could have spoken more kindly,\" he said, \"and if I have spoken so, I beg your pardon. At the same time, I was very surprised when you both came back this morning and heard that you were chasing Seldon. Before I inflict further suffering on the sinner, he has much to fight for."
+  },
+  "9": {
+   "sim": 0.922,
+   "chrf": 69.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It would have been a different matter if you had told us of your own free will,\" said the baronet, \"you told us, or your wife told us only when she was forced from you, and you could not control yourself.\""
+  },
+  "10": {
+   "sim": 0.902,
+   "chrf": 39.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't think you'll take advantage of this, Sir Henry - I really don't.\""
+  },
+  "11": {
+   "sim": 0.855,
+   "chrf": 46.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"The man is a danger to the public. Lonely houses are scattered in the swamp, and he is a man who is adamant about nothing. You want to see his face once to see it. For example, Mr. Look at Stapleton's house, there is no one but him to protect it. No one is safe until he is locked up. '"
+  },
+  "12": {
+   "sim": 0.931,
+   "chrf": 64.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"He will not enter any house and disturb you, sir. And I'll tell you that for sure. But he will not trouble anyone in this country anymore. Sir Henry, I assure you that in a few days the necessary arrangements will be made and he will leave for South America. Please, sir, I beg you not to let the police know that he is still in that swamp. They gave up the chase there, and he could keep quiet until the ship was ready. You can't find him without getting my wife and I into trouble. Please, sir, I beg you not to say anything to the police."
+  },
+  "13": {
+   "sim": 0.863,
+   "chrf": 63.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Watson, what do you say?"
+  },
+  "14": {
+   "sim": 0.805,
+   "chrf": 59.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I shrugged my shoulders. If he leaves the country safely, taxpayers will be relieved of the burden."
+  },
+  "15": {
+   "sim": 0.567,
+   "chrf": 35.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"But how is it possible that he could have caught someone before he left?\""
+  },
+  "16": {
+   "sim": 0.812,
+   "chrf": 37.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"He's not going to do anything stupid. We have given him everything he wanted. If he commits a crime, it will reveal where he is hiding. '"
+  },
+  "17": {
+   "sim": 0.979,
+   "chrf": 73.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"That is true,\" said Sir Henry. \"Well, Barrymore -\""
+  },
+  "18": {
+   "sim": 0.852,
+   "chrf": 64.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"God bless you, sir, thank you from the bottom of my heart! If he had been taken back, it would have killed my sinful wife."
+  },
+  "19": {
+   "sim": 0.874,
+   "chrf": 38.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Watson, I think we're helping a crime? But I think we can't leave the man after we ask, so it's over with. All right, Barrymore, you can go."
+  },
+  "20": {
+   "sim": 0.82,
+   "chrf": 57.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The man went back after saying a few words of thanks, but he hesitated and then came back."
+  },
+  "21": {
+   "sim": 0.921,
+   "chrf": 48.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Sir, you have been very kind to us, so I want to return what I can to you. I know one thing, Henry Sir, perhaps I should have said it earlier, but it was only after the inquiry that I knew. I have never said a word about it to any man. It was about the death of poor Charles. \""
+  },
+  "22": {
+   "sim": 0.908,
+   "chrf": 56.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "The baronet and I stood up and asked, \"Do you know how he died?\""
+  },
+  "23": {
+   "sim": 0.921,
+   "chrf": 53.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, sir, I don't know."
+  },
+  "24": {
+   "sim": 0.664,
+   "chrf": 14.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"So what?\" he said."
+  },
+  "25": {
+   "sim": 0.951,
+   "chrf": 71.9,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I know why he was at the gate at that time. He had come to meet a woman."
+  },
+  "26": {
+   "sim": 0.758,
+   "chrf": 13.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Meet a girl! Is he?"
+  },
+  "27": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "28": {
+   "sim": 0.628,
+   "chrf": 39.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "What is the name of the woman?"
+  },
+  "29": {
+   "sim": 0.809,
+   "chrf": 50.7,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I cannot tell you the name, but I can tell you the initials of the name. His first letters were L. L. \""
+  },
+  "30": {
+   "sim": 0.995,
+   "chrf": 92.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"How do you know this, Barrymore?\""
+  },
+  "31": {
+   "sim": 0.925,
+   "chrf": 50.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, Sir Henry, your uncle received a letter that morning. Everyone knows that he was a popular man and had a kind heart. So those in distress were happy to approach him. But that morning, by chance, the letter was the only one that came. So I looked at it more carefully. It was from Coombe Tracy, and it was in a woman's handwriting. \""
+  },
+  "32": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "33": {
+   "sim": 0.921,
+   "chrf": 58.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well sir, I haven't thought much about that subject, and I wouldn't have done it if it weren't for my wife. Only weeks earlier he had been cleaning Sir Charles's study - which had not been touched since his death - and found the ashes of the burnt letter at the back of the stove. Most of it was blacked out, but a small piece, the end of a page, was glued together and the grey text on a black background could still be read. It seemed to us like an appendix at the end of the letter, which read :'Please, please, since you are a gentleman, burn this letter and be at the door by ten o'clock. ' Below is the L. L. The initials were signed."
+  },
+  "34": {
+   "sim": 0.215,
+   "chrf": 22.4,
+   "ratio": 1.48,
+   "why": [
+    "meaning"
+   ],
+   "back": "Do you have that ticket?"
+  },
+  "35": {
+   "sim": 0.943,
+   "chrf": 64.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, sir, it has crumbled after we moved it.\""
+  },
+  "36": {
+   "sim": 0.814,
+   "chrf": 73.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Did Sir Charles receive any other letters in the same script?"
+  },
+  "37": {
+   "sim": 0.781,
+   "chrf": 40.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Sir, I have not seen his letters much. I should not have seen it at all, since this letter came alone."
+  },
+  "38": {
+   "sim": 0.633,
+   "chrf": 15.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"எல்.எல். Don't you know who that is? '"
+  },
+  "39": {
+   "sim": 0.907,
+   "chrf": 50.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No, sir. There's not much more than you have. But I hope that if we find the woman, we can learn more about Sir Charles's death. '"
+  },
+  "40": {
+   "sim": 0.956,
+   "chrf": 66.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I don't understand how you concealed this important information, Barrymore.\""
+  },
+  "41": {
+   "sim": 0.873,
+   "chrf": 49.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, sir, as soon as it was over, our own problem came to us. And, sir, we both liked Sir Charles very much, and we might have thought so, considering all that he had done for us. Stirring this up will not help our sinful master, and it is better to be careful when a woman is involved. Even the best of us - \""
+  },
+  "42": {
+   "sim": 0.826,
+   "chrf": 40.9,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Did you think it would tarnish his reputation?\""
+  },
+  "43": {
+   "sim": 0.773,
+   "chrf": 55.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Well, sir, I thought there was no good to come of it. But now that you have shown us mercy, it would be an injustice to you not to tell you everything I know about the matter."
+  },
+  "44": {
+   "sim": 0.93,
+   "chrf": 69.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Very well, Barrymore; you may go.\" Sir Henry turned to me when the steward left us. \"Well, Watson, what do you think of this new light?\""
+  },
+  "45": {
+   "sim": 0.602,
+   "chrf": 68.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "This seems to leave the darkness darker than before."
+  },
+  "46": {
+   "sim": 0.677,
+   "chrf": 47.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I think so. But if we find எல்.எல்.ஐயை, the issue is completely resolved. We have come such a long way. If we find her, we know there is someone who knows the facts. What do you think we should do?"
+  },
+  "47": {
+   "sim": 0.791,
+   "chrf": 27.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Tell Holmes everything at once. He will find the clue he was looking for. If he doesn't fall, it means I was very wrong. '"
+  },
+  "48": {
+   "sim": 0.946,
+   "chrf": 57.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I went immediately to my room and made a report of the conversation that morning for Holmes. It was clear to me that he had been very busy lately, as the notes that came to me from Baker Street were few and brief. There are no comments for the information I provided, and no references to my work. Undoubtedly, his blackmail case is getting all his attention. But this new thing will definitely catch his attention and revive his interest. I wish he was here."
+  },
+  "49": {
+   "sim": 0.793,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "October 17. - Today, it rained all day, rattling the flag-studded bushes, dripping from the roofs. I thought of the prisoner in the desolate, cold, destitute swamp. Sins! Whatever crimes he has committed, he has atoned for them. Then I thought of the other man - the face in the taxi, the figure against the moon. Was he also in the great flood - the invisible watchman, the man of darkness? In the evening I put on my waterproof suit and walked far into the wet marsh, full of dark fantasies, the rain hitting my face and the wind whistling around my ears. May God help those who are now reeling under the great mud, for even the firmest of the highlands are turning to mud. I found the black tower where I had seen the lone watchman, and from its rugged top I saw the sad plains. The rainstorms blew across their scarlet faces, and heavy, grey clouds hung over the landscape, spreading as grey clouds over the sides of the magnificent mountains. In the distance to the left, half-concealed by the mist, the two slender towers of Baskerville Hall rose above the trees. Apart from the prehistoric huts that were thick on the slopes of the hills, they were the only ones I saw as symbols of human life. There was no sign of the lonely man I had seen in the same spot two nights earlier."
+  },
+  "50": {
+   "sim": 0.877,
+   "chrf": 46.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "As I walked back, Dr. Mortimer overtook me in his dog-cart on the rough marshy track that came from the boundary of Fowlmire farmhouse. He is so caring towards us that there is hardly a day when he does not come to the hall to see how we are. He insisted that I get into his dog cart and he drove me home. He was very worried about his little spaniel going missing. It has gone to the swamp and will not return. I comforted him as best I could, but I thought of the horse in the crimson swamp, and I didn't think he would ever see his little dog again."
+  },
+  "51": {
+   "sim": 0.898,
+   "chrf": 46.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "By chance, Mortimer said, \"I said, as we rocked along the rough road,'I think there will be few people living far from this place who will drive by you unknown?'\""
+  },
+  "52": {
+   "sim": 0.652,
+   "chrf": 18.2,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"I don't think there is.\""
+  },
+  "53": {
+   "sim": 0.875,
+   "chrf": 41.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"If so, L. L. Can you name any woman with the initials?"
+  },
+  "54": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He thought for a few minutes."
+  },
+  "55": {
+   "sim": 0.796,
+   "chrf": 59.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"No,\" he said. \"There are a few vagabonds and labourers to whom I cannot answer, but there is no one among the peasants or the nobles who has those initials. Have some patience, \"he added after a pause. \"There is Laura Lyons - her initials are L. L. - But he lives in Coombe Tracey. \""
+  },
+  "56": {
+   "sim": 0.994,
+   "chrf": 69.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Who is she?\" I asked."
+  },
+  "57": {
+   "sim": 0.855,
+   "chrf": 78.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "She is Frankland's daughter."
+  },
+  "58": {
+   "sim": 0.595,
+   "chrf": 34.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"What! Is it old Franklin?"
+  },
+  "59": {
+   "sim": 0.778,
+   "chrf": 55.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "She was right. She married a painter named Lianz. He was painting in the swamp. He proved to be an irresponsible person and left her. From what I have heard, it is unlikely that the fault was on one side. Her father refused to have any relationship with her as he had married her without her consent. Maybe for one or two reasons. So, between the old sinner and the younger one, the woman has had a very bad time."
+  },
+  "60": {
+   "sim": 0.768,
+   "chrf": 88.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "How does she live?"
+  },
+  "61": {
+   "sim": 0.881,
+   "chrf": 56.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I think old Frankland allows her a small amount, but it cannot be much, because his own affairs are substantially involved in it. No matter what she deserves, she cannot be allowed to be hopelessly spoiled. Her story was widely talked about, and many people here did something to help her live an honest life. Stapleton did for one, Sir Charles for another. I also gave a small amount. It was intended to get her into a typing business."
+  },
+  "62": {
+   "sim": 0.906,
+   "chrf": 63.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He wanted to know the purpose of my investigation, but I could only assuage his curiosity without saying much to him, because there was no reason for us to take anyone into confidence. Tomorrow morning I will find Coombe Tracy, and if I see Mrs. Laura Lyons, who has a dubious reputation, a great step will have been taken in clarifying an incident in this chain of mysteries. I am certainly cultivating the serpent's wisdom, for when Mortimer pressed his questions to an uncomfortable degree, I casually asked him what type Frankland's skull belonged to, and so for the remainder of our journey asked nothing but about the art of skull-craft. I haven't lived with Sherlock Holmes for years."
+  },
+  "63": {
+   "sim": 0.843,
+   "chrf": 56.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I have only one incident to record on this stormy and sad day. This is my conversation with Barrymore just now, and it gives me a strong card that I can use in time."
+  },
+  "64": {
+   "sim": 0.884,
+   "chrf": 65.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Mortimer stayed until dinner, after which he and the baronet played solos. Butler brought me coffee at the library, and I took the opportunity to ask him a few questions."
+  },
+  "65": {
+   "sim": 0.751,
+   "chrf": 60.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Well,\" I said, \"is this precious relative of yours dead or is he still lurking outside?\""
+  },
+  "66": {
+   "sim": 0.792,
+   "chrf": 47.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I don't know, sir. I hope he's gone because he brought nothing but misery here! I haven't heard from him since the last time I fed him, which was three days ago."
+  },
+  "67": {
+   "sim": 0.668,
+   "chrf": 90.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "Did you see him then?"
+  },
+  "68": {
+   "sim": 0.981,
+   "chrf": 72.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"No, sir, but the next time I went that way, the food was gone.\""
+  },
+  "69": {
+   "sim": 0.896,
+   "chrf": 37.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"So he was definitely there?\""
+  },
+  "70": {
+   "sim": 0.868,
+   "chrf": 34.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Then you'll think it couldn't be the person who took it, sir.\""
+  },
+  "71": {
+   "sim": 0.856,
+   "chrf": 47.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I was looking at Barrymore with my coffee cup near my lips."
+  },
+  "72": {
+   "sim": 0.769,
+   "chrf": 26.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"So you know there's someone else?\""
+  },
+  "73": {
+   "sim": 0.705,
+   "chrf": 57.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, sir, there is another man in the swamp.\""
+  },
+  "74": {
+   "sim": 0.745,
+   "chrf": 88.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Have you seen him?"
+  },
+  "75": {
+   "sim": 0.888,
+   "chrf": 28.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir."
+  },
+  "76": {
+   "sim": 0.902,
+   "chrf": 46.5,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"So how do you know about him?\""
+  },
+  "77": {
+   "sim": 0.739,
+   "chrf": 41.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Seldon told me about him a week or so ago, sir. He would have also gone into hiding, but I think he is not a criminal. \"I don't like this, Dr. Watson, I'll tell you straight, sir, I don't like this.\" He spoke suddenly with intense interest.",
+   "old_ta": "\"செல்டன் அவரைப் பற்றி ஒரு வாரத்துக்கு முன்னாடி அல்லது அதற்கு மேல சொல்லிட்டாரு. அவரும் ஒளிஞ்சிக்கிட்டு இருக்காரு, ஆனா எனக்கு தெரிஞ்ச வரைக்கும் அவர் ஒரு குற்றவாளி இல்ல. எனக்கு இது பிடிக்கல, டாக்டர் வாட்சன்—நான் உங்களுக்கு நேர்மையா சொல்றேன், எனக்கு இது பிடிக்கல.\" அவர் திடீர்னு தீவிரமான ஆர்வத்தோட பேசினார்.",
+   "old_sim": 0.525,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "78": {
+   "sim": 0.856,
+   "chrf": 61.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Now, Barrymore, listen to me! I have no interest in this matter, but I have an interest in your master's matter. I have come here with no other intention than to help him. Make it clear what you dont want."
+  },
+  "79": {
+   "sim": 0.84,
+   "chrf": 55.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Barrymore hesitated for a moment, saying she was upset about her emotional breakdown or that it was difficult to put her own feelings into words."
+  },
+  "80": {
+   "sim": 0.838,
+   "chrf": 36.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Sir, this is all going on,\" he said, finally shouting, waving his hand at the rain-swept window overlooking the marsh. \"Something bad is going to happen, something bad is going to happen, I tell you the truth! I shall be very glad to see Sir Henry go back to London, sir!"
+  },
+  "81": {
+   "sim": 0.434,
+   "chrf": 63.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "But what is it that scares you?"
+  },
+  "82": {
+   "sim": 0.843,
+   "chrf": 55.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Look at the death of Lord Charles! The autopsy said that was not enough. Look at the sounds that you hear in the swamp at night. Even if you pay after the sun goes down, no human will pass through it. Look at this stranger, hiding in the distance, watching and waiting! What is he waiting for? What does this mean? This is not good for anyone with the name Baskerville, and I would be very glad if it were left to Sir Henry on the day when his new servants were ready to take over the Hall."
+  },
+  "83": {
+   "sim": 0.961,
+   "chrf": 75.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"But about this stranger,\" I said. \"Could you tell me something about him?\" \"\" \"\" What did Selden say? Did he find out where he was hiding or what he was doing?"
+  },
+  "84": {
+   "sim": 0.822,
+   "chrf": 50.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He has seen him once or twice, but he is very mysterious and does not reveal anything. At first he thought he was the police, but he soon found out what his own job was. He looked like a good man, but he couldn't figure out what he was doing."
+  },
+  "85": {
+   "sim": 0.715,
+   "chrf": 28.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He said, Where does he live?"
+  },
+  "86": {
+   "sim": 0.848,
+   "chrf": 67.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "In the old houses on the hillside - in the stone huts where the old people lived."
+  },
+  "87": {
+   "sim": 0.587,
+   "chrf": 35.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "How was his food?"
+  },
+  "88": {
+   "sim": 0.665,
+   "chrf": 57.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Seldon learned that he has a guy who works for him, he brings everything he needs. I bet he goes to Coombe Tracy to ask for what he wants."
+  },
+  "89": {
+   "sim": 0.785,
+   "chrf": 49.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Very well, Barrymore. Let's talk about this more in another context. \"When the waiter left, I went near the black window and saw through the dim glass the undulating appearance of clouds and wind-swept trees. A wild night inside, what would it be like in a stone hut in a swamp? What reason could there be for a man to lurk in such a place with such hatred, at such a bad time! And what a deep and intense purpose could there be for him in the face of such a great trial! It seems that the hut in the swamp is the focal point of the problem that has bothered me so much. I promise that not another day will pass before I have done everything man can do to reach the heart of that mystery."
+  }
+ }
+}
