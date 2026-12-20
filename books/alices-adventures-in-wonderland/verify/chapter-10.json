@@ -1,0 +1,615 @@
+{
+ "chapter": 10,
+ "paras": 84,
+ "suspect_before": 6,
+ "fixed": 1,
+ "suspect_after": 5,
+ "median_ratio": 1.2,
+ "mean_sim": 0.757,
+ "paras_detail": {
+  "1": {
+   "sim": 0.819,
+   "chrf": 51.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The fake turtle sighed, pulling the back of one of its wings across its eyes. It looked at Alice and tried to speak, but for a minute or two the crying stopped its voice. \"Like a bone in his throat,\" said the eagle: it shook him and began to stab him in the back. Finally the fake turtle regained its voice, and with tears rolling down its cheeks, it continued again:"
+  },
+  "2": {
+   "sim": 0.835,
+   "chrf": 38.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You've probably never lived under the sea -\" \"(\" \"I haven't,\" \"said Alice) -\" \"you've probably never had a shrimp introduction -\" \"(\" \"I've tasted one -\" \"Alice began, but hurriedly checked herself,\" \"no, never\" \") -\" \"so you don't know what a tasty thing a shrimp quadrille is!\" \"\""
+  },
+  "3": {
+   "sim": 0.899,
+   "chrf": 40.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No, really,\" said Alice. What kind of dance is this?"
+  },
+  "4": {
+   "sim": 0.505,
+   "chrf": 42.0,
+   "ratio": 1.16,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Why,\" said the wasp, \"march in a line along the shore first -\""
+  },
+  "5": {
+   "sim": 0.904,
+   "chrf": 57.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Two lines!\" cried the tortoise. \"Seals, turtles, salmon, and so on; then, if you remove all the jellyfish -\""
+  },
+  "6": {
+   "sim": 0.57,
+   "chrf": 39.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"That usually takes a while,\" the eagle's voice interrupted.",
+   "old_ta": "\"அதற்கு பொதுவாக சிறிது நேரம் எடுக்கும்,\" என்று கழுகி குறுக்கிட்டது.",
+   "old_sim": 0.529,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.865,
+   "chrf": 39.3,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"- You are twice advancing -\""
+  },
+  "8": {
+   "sim": 0.643,
+   "chrf": 29.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Everyone, with a crab as a companion!\" cried the eagle."
+  },
+  "9": {
+   "sim": 0.64,
+   "chrf": 28.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Of course,\" said the sarcastic tortoise: \"twice go ahead, and join the companions -\""
+  },
+  "10": {
+   "sim": 0.872,
+   "chrf": 58.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Change lobsters, retire in the same order,\" continued Griffon."
+  },
+  "11": {
+   "sim": 0.824,
+   "chrf": 35.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"If so, you know,\" the sarcastic turtle continued, \"you throw-\""
+  },
+  "12": {
+   "sim": 0.532,
+   "chrf": 19.6,
+   "ratio": 0.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Shrimp!\" he shouted, washing his hands and raising one."
+  },
+  "13": {
+   "sim": 0.856,
+   "chrf": 40.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"- Beyond the sea as far as you can -\""
+  },
+  "14": {
+   "sim": 0.482,
+   "chrf": 21.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Chase them!\" cried the eagle."
+  },
+  "15": {
+   "sim": 0.782,
+   "chrf": 35.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Have an adventure in the sea!\" cried the sarcastic turtle, roaming furiously."
+  },
+  "16": {
+   "sim": 0.669,
+   "chrf": 42.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Change the fish again!\" cried the eagle at the top of his voice."
+  },
+  "17": {
+   "sim": 0.914,
+   "chrf": 49.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Let us return to the land, this is the first figure,\" said the mocking turtle, suddenly lowering his voice; the two creatures, who had been galloping madly for so long, sat very sad and silent again, looking at Alice."
+  },
+  "18": {
+   "sim": 0.836,
+   "chrf": 52.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"It must be a very beautiful dance,\" said Alice, reluctantly."
+  },
+  "19": {
+   "sim": 0.651,
+   "chrf": 20.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Do you want to see some of this?\" asked the sarcastic tortoise."
+  },
+  "20": {
+   "sim": 0.838,
+   "chrf": 35.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Of course,\" said Alice."
+  },
+  "21": {
+   "sim": 0.717,
+   "chrf": 33.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Come on, let's try the first one!\" the sarcastic turtle said to the eagle. \"You know we don't need crabs. What should I sing?"
+  },
+  "22": {
+   "sim": 0.587,
+   "chrf": 39.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh, you sing?\" said the eagle. I forgot the lyrics to the song."
+  },
+  "23": {
+   "sim": 0.861,
+   "chrf": 55.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "So, they began to dance around Alice and lament, occasionally trampling her toes as they moved ever closer, and waving their front paws to mark the time, while the fake turtle sang this very slowly and sadly:"
+  },
+  "24": {
+   "sim": 0.799,
+   "chrf": 42.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Can you walk a little faster?\" a white dog said to a snail. There is a piglet next to us that is wagging my tail."
+  },
+  "25": {
+   "sim": 0.804,
+   "chrf": 48.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Look at how crabs and turtles are moving forward with great gusto! They are waiting in the pebbles - can you come and join the dance too?"
+  },
+  "26": {
+   "sim": 0.855,
+   "chrf": 48.8,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Will you join the dance, will you not join the dance, will you join the dance, will you not join the dance, will you not join the dance?"
+  },
+  "27": {
+   "sim": 0.799,
+   "chrf": 46.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You can't really feel how happy it would be if they took us away and threw us into the sea with the prawns!\" But the snail replied, \"Too far, too far!\" and gave a pointed look. It thanked the white fish, but it did not want to join in the dance."
+  },
+  "28": {
+   "sim": 0.73,
+   "chrf": 31.0,
+   "ratio": 0.81,
+   "why": [],
+   "back": "I will not join the dance, I cannot join, I will not join the dance, I cannot join, I will not join the dance, I cannot join."
+  },
+  "29": {
+   "sim": 0.905,
+   "chrf": 48.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"How far will we go? \"The friend replied. \"\" \"There's another shore, you know.\" The farther away from England the closer to France. So, dear snail, don't be afraid, come and join the dance."
+  },
+  "30": {
+   "sim": 0.845,
+   "chrf": 49.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Will you join the dance, will you not join, will you join the dance, will you not join, will you join the dance, will you not join?"
+  },
+  "31": {
+   "sim": 0.83,
+   "chrf": 66.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Thank you, it is a very interesting dance to watch,\" said Alice, and she was very glad it was finally over: \"I like that curious song about the white!\""
+  },
+  "32": {
+   "sim": 0.766,
+   "chrf": 40.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, about the white turtles,\" said the sarcastic turtle, \"they are - you've seen them, haven't you?\""
+  },
+  "33": {
+   "sim": 0.894,
+   "chrf": 56.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Yes,\" said Alice, \"I have often seen them at dinner -\" she said, checking herself."
+  },
+  "34": {
+   "sim": 0.647,
+   "chrf": 49.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I don't know where Tin is,\" said the sarcastic tortoise, \"but if you've seen them often enough, you know what they're like.\""
+  },
+  "35": {
+   "sim": 0.869,
+   "chrf": 53.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I hope so,\" Alice replied thoughtfully. They are spitting in their mouths and they are in all the crumbs."
+  },
+  "36": {
+   "sim": 0.713,
+   "chrf": 48.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You are mistaken about the snippets,\" said the sarcastic turtle: \"the snippets will all dissolve in the sea. But their tails are inside their mouths; the reason is that... \"Here the sarcastic turtle yawned and closed its eyes. \"Tell her the reason and all,\" it said to the eagle."
+  },
+  "37": {
+   "sim": 0.777,
+   "chrf": 56.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The reason is,\" said the vulture, \"they wanted to go dancing with the prawns. So they were thrown into the sea. So they had to fall a long way. So they rapidly injected their tails into the mouth. So they couldn't take them out again. That's all. \""
+  },
+  "38": {
+   "sim": 0.622,
+   "chrf": 61.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Thank you,\" said Alice, \"it is very interesting. I never thought I would know so much about whitefish."
+  },
+  "39": {
+   "sim": 0.458,
+   "chrf": 55.0,
+   "ratio": 1.61,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I can tell you more, if you like,\" said the vulture. \"Do you know why it's called white?\""
+  },
+  "40": {
+   "sim": 0.828,
+   "chrf": 58.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I never thought of it, said Alice. \"Why?"
+  },
+  "41": {
+   "sim": 0.661,
+   "chrf": 47.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It will fix the boots and shoes,\" the griffon replied, very worried."
+  },
+  "42": {
+   "sim": 0.869,
+   "chrf": 31.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Alice was in a panic. \"Boots and shoes too!\" she asked again, surprised."
+  },
+  "43": {
+   "sim": 0.753,
+   "chrf": 41.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, what are your shoes made of?\" asked the washer. Why are they so shiny?"
+  },
+  "44": {
+   "sim": 0.869,
+   "chrf": 50.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Alice looked down at them, thinking a little before she answered. \"I think they've done the black-coating job.\""
+  },
+  "45": {
+   "sim": 0.658,
+   "chrf": 52.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"The boots and shoes under the sea are whitened. Now you know, \"the eagle said in a deep voice."
+  },
+  "46": {
+   "sim": 0.942,
+   "chrf": 55.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"What were they made of?\" asked Alice, with great curiosity."
+  },
+  "47": {
+   "sim": 0.729,
+   "chrf": 49.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Foot and fish,\" replied the eagles impatiently: \"any shrimp would have told you that.\""
+  },
+  "48": {
+   "sim": 0.71,
+   "chrf": 51.7,
+   "ratio": 1.55,
+   "why": [],
+   "back": "If I were white, said Alice, her thoughts still running around the song, I would have said to the whale,'Please back off: we don't want you with us! '"
+  },
+  "49": {
+   "sim": 0.758,
+   "chrf": 33.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"They had to keep him company,\" said the sarcastic turtle: \"No clever fish goes anywhere without a pig's fin.\""
+  },
+  "50": {
+   "sim": 0.797,
+   "chrf": 29.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Really?\" asked Alice, surprised."
+  },
+  "51": {
+   "sim": 0.739,
+   "chrf": 37.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Of course not,\" said the sarcastic turtle: \"If a fish comes to me and says he is taking a trip, why should I say'with which whale?'\""
+  },
+  "52": {
+   "sim": 0.941,
+   "chrf": 41.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You mean'purpose '?\" asked Alice."
+  },
+  "53": {
+   "sim": 0.798,
+   "chrf": 49.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I say what I say,\" replied the sarcastic turtle. And the eagle said, \"Come, let us hear some of your adventures.\""
+  },
+  "54": {
+   "sim": 0.908,
+   "chrf": 60.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I can tell you my adventures since this morning, said Alice, somewhat reluctantly: But there is no use in going back to yesterday, for I was a different person then."
+  },
+  "55": {
+   "sim": 0.691,
+   "chrf": 35.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Explain them all,\" said the sarcastic tortoise."
+  },
+  "56": {
+   "sim": 0.65,
+   "chrf": 48.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No, no! Adventures come first, said the eagle, in an impatient voice: Explanations take too long."
+  },
+  "57": {
+   "sim": 0.949,
+   "chrf": 59.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Alice began to tell them of her adventures since she first saw the white rabbit. At first she was a little nervous, the two creatures were very close to her, one on each side, and opened their eyes and mouths very wide, but she was brave enough to go. Her listeners were completely silent until she came to the part where she repeatedly told the caterpillar, \"You're old, Daddy William,\" and the words all came differently, then the fake turtle drew a long breath and said, \"That's very strange.\""
+  },
+  "58": {
+   "sim": 0.405,
+   "chrf": 18.5,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It's very exciting,\" said the vulture."
+  },
+  "59": {
+   "sim": 0.833,
+   "chrf": 53.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Everything was different!\" the sarcastic turtle repeated thoughtfully. \"I want to hear her try to say something now. Tell her to start. \"He looked at the eagle as if it had some power over Alice."
+  },
+  "60": {
+   "sim": 0.478,
+   "chrf": 42.0,
+   "ratio": 1.2,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Stand up and say again,'This is the voice of a slothful man,'\" said the eagle."
+  },
+  "61": {
+   "sim": 0.782,
+   "chrf": 58.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"How creatures discipline one, and make one repeat lessons!\" thought Alice; \"I wish I could go to school at once too.\" She got up, however, and began to repeat it, but as her head was full of crab-square poetry, she did not know what she was saying, and the words came very strangely: -"
+  },
+  "62": {
+   "sim": 0.76,
+   "chrf": 40.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It was the crab's voice; I heard it say,'You shot me so brown, I'll sugarcoat my hair.'\" A duck with eyelids, it pecks at its belt and buttons with its nose and turns its toes out."
+  },
+  "63": {
+   "sim": 0.834,
+   "chrf": 54.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When the sand is completely dry, he is happy as a lard and speaks in a tone that is insulting to sharks, but when the tide rises and the sharks come around, his voice has a timid and trembling sound."
+  },
+  "64": {
+   "sim": 0.701,
+   "chrf": 46.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"It's different from what I said when I was a kid,\" the vulture said."
+  },
+  "65": {
+   "sim": 0.647,
+   "chrf": 34.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, I never heard of it,\" said the sarcastic tortoise; \"but it is rather uncharacteristically stupid.\""
+  },
+  "66": {
+   "sim": 0.902,
+   "chrf": 53.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Alice said nothing; she was holding her hands to her face, wondering if something natural would happen."
+  },
+  "67": {
+   "sim": 0.666,
+   "chrf": 28.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I need to explain it to you,\" said the sarcastic tortoise."
+  },
+  "68": {
+   "sim": 0.698,
+   "chrf": 43.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"She can't explain it,\" Washing said hurriedly. Sing the next verse."
+  },
+  "69": {
+   "sim": 0.802,
+   "chrf": 43.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But what about his toes?\" asked the sarcastic tortoise. How could he turn them away?"
+  },
+  "70": {
+   "sim": 0.889,
+   "chrf": 55.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Alice said, \"This is the first stage in dancing;\" but she was terribly confused about the whole thing, and wanted to change the subject."
+  },
+  "71": {
+   "sim": 0.601,
+   "chrf": 56.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Continue to the next song,\" the eagle repeated impatiently: \"it begins'I passed by his garden '.\""
+  },
+  "72": {
+   "sim": 0.856,
+   "chrf": 44.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Alice dared not transgress what she said, but was convinced it could go wrong, and she continued in a trembling voice:"
+  },
+  "73": {
+   "sim": 0.748,
+   "chrf": 37.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I walked through his garden and noticed with one eye how the owl and the leopard shared a loaf of bread. The leopard took the crust, broth and meat of the bread, and the owl thought that the food belonged to him alone. When the whole meal was over, the owl received a boon, allowing it to take the spoon: the leopard received the knife and fork as a rosary, ending the feast."
+  },
+  "74": {
+   "sim": 0.841,
+   "chrf": 53.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What's the use of repeating everything,\" the sarcastic turtle interrupted, \"if you don't explain it when you say it?\" This is the most disturbing thing I have ever heard!"
+  },
+  "75": {
+   "sim": 0.706,
+   "chrf": 36.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, you better stop,\" said the washerwoman, and Alice was very glad to hear it."
+  },
+  "76": {
+   "sim": 0.71,
+   "chrf": 32.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Can you try another version of the lobster quadrille?\" asked the eagle. Or do you want to hear a song?"
+  },
+  "77": {
+   "sim": 0.65,
+   "chrf": 26.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Oh, please sing a song,\" Alice asked eagerly. The eagle said, \"Hmm! The choice is different, the account is different! Will he sing'Dardil Soup ', Grandpa? \""
+  },
+  "78": {
+   "sim": 0.603,
+   "chrf": 53.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The voice of the comrade sighed deeply and began to sing, sometimes in a voice choked with weeping:"
+  },
+  "79": {
+   "sim": 0.832,
+   "chrf": 33.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Beautiful soup, very rich and lush, waiting in a bowl of hot! Who wouldn't go down for such delicious food? Evening soup, lovely soup! Evening soup, lovely soup! Beautiful soup! Beautiful soup! Evening soup, lovely, lovely soup!"
+  },
+  "80": {
+   "sim": 0.867,
+   "chrf": 32.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Beautiful soup! Who will look after the fish, cam, or any other food? Who wouldn't give everything else for a lovely soup that's worth two Pennyworths? Beautiful soup worth pennyworth? Beau-Outiful Sooo-Oop! Beau-Outiful Sooo-Oop! Soooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
+  },
+  "81": {
+   "sim": 0.731,
+   "chrf": 48.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Chorus again!\" shouted the eagle, and the satyr had begun to repeat it, when from a distance it was heard to shout, \"The trial begins!\""
+  },
+  "82": {
+   "sim": 0.794,
+   "chrf": 48.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Come on!\" he shouted, washed up, grabbed Alice's hand, and hurried off without waiting for the song to end."
+  },
+  "83": {
+   "sim": 0.685,
+   "chrf": 38.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"What inquiry?\" said Alice, running away to catch her breath; but the eagle answered only, \"Come!\" and ran even faster, while thin, sad words came into the air that followed them:"
+  },
+  "84": {
+   "sim": 0.903,
+   "chrf": 54.5,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"E-e- evening soup, beautiful, beautiful soup!\""
+  }
+ }
+}

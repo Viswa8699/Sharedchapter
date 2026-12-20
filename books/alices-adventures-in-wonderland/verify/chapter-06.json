@@ -1,0 +1,585 @@
+{
+ "chapter": 6,
+ "paras": 80,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.18,
+ "mean_sim": 0.847,
+ "paras_detail": {
+  "1": {
+   "sim": 0.808,
+   "chrf": 52.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "She stared at the house for a minute or two, wondering what to do next. Suddenly, a guard in uniform came running from the forest. (She thought he was a guard because he was in uniform: otherwise, if only she looked at his face, she would have called for a fish) - he knocked loudly on the door. Another guard in uniform, with a round face and large frog-like eyes, opened the door; and Alice noticed that both guards had curly powdery hair all over their heads. She was very curious to know what it was, so she came out of the forest a little way to ask."
+  },
+  "2": {
+   "sim": 0.88,
+   "chrf": 53.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The fish-footed man first began to make a large letter from under his arm, which was larger than himself, and handed it to the other, saying, \"To the Duchess. Queen's invitation to play croquet, \"he said in a majestic tone. The frog-legged man changed the order of the words only a little, in the same majestic tone, \"From the queen. The Duchess invites them to play croquet. \""
+  },
+  "3": {
+   "sim": 0.881,
+   "chrf": 55.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Then they both bowed, their curly hair stuck together."
+  },
+  "4": {
+   "sim": 0.861,
+   "chrf": 44.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Alice was so frightened that she ran back into the woods to see if they would listen; the next time she looked out, the fish-walker was not there, and the other was sitting on the floor by the door, foolishly looking up at the sky."
+  },
+  "5": {
+   "sim": 0.891,
+   "chrf": 55.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Alice reluctantly went to the door and knocked."
+  },
+  "6": {
+   "sim": 0.914,
+   "chrf": 47.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"There is no use in knocking,\" said the watchman, \"for two reasons. First, I am on the same side of the door; second, they make so much noise inside that no one is likely to hear you. \"There was a strange noise inside, of course - a constant whirring and sneezing, and occasionally a loud bang, as if a vessel or kettle had broken down."
+  },
+  "7": {
+   "sim": 0.91,
+   "chrf": 28.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"How can I get in, please?\" asked Alice."
+  },
+  "8": {
+   "sim": 0.849,
+   "chrf": 41.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You may mean when you knock,\" the infantryman continued, ignoring her, \"if we have the door in us. For example, if you're inside, you can tap, I can let you out, you know. \"He stared at the sky the entire time he spoke, which seemed unfashionable to Alice. \"But perhaps he could not avoid it,\" she said to herself; \"his eyes are almost above his head. He can answer questions, though. How can I go in? \"she asked again."
+  },
+  "9": {
+   "sim": 0.675,
+   "chrf": 35.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I'll sit here until tomorrow,\" said the infantryman.",
+   "old_ta": "\"நான் நாளை வரை இங்கேயே இருப்பேன்,\" என்று காலாட்படை வீரர் கூறினார்.",
+   "old_sim": 0.536,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.807,
+   "chrf": 60.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "At that moment the door of the house opened, and a large plate slid out and went towards the pedestrian's head: it touched his nose and crashed against one of the trees behind him."
+  },
+  "11": {
+   "sim": 0.774,
+   "chrf": 64.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"- Or the next day, perhaps,\" the infantryman continued in the same tone, as if nothing had happened."
+  },
+  "12": {
+   "sim": 0.946,
+   "chrf": 60.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"How can I get in?\" asked Alice again, in a loud voice."
+  },
+  "13": {
+   "sim": 0.687,
+   "chrf": 49.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Are you going to come in?\" asked the infantryman. \"That's the first question, you know?\""
+  },
+  "14": {
+   "sim": 0.849,
+   "chrf": 47.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "It was unquestionable: but Alice did not like it. The way all living creatures fight is so terrible, she murmured to herself. This is enough to drive someone crazy!"
+  },
+  "15": {
+   "sim": 0.675,
+   "chrf": 42.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The infantryman thought it a good opportunity to reiterate his point with variations. \"I would sit here, now and then, for days,\" he said.",
+   "old_ta": "கால்காப்பாளர் தனது கருத்தை வேறுபாடுகளுடன் மீண்டும் சொல்ல இது ஒரு நல்ல வாய்ப்பு என்று நினைத்தார். \"நான் இங்கே, அவ்வப்போது, பல நாட்களுக்கு இருப்பேன்\" என்று அவர் கூறினார்.",
+   "old_sim": 0.532,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.907,
+   "chrf": 41.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"But what shall I do?\" asked Alice."
+  },
+  "17": {
+   "sim": 0.683,
+   "chrf": 26.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "The pedestrian guard started to whistle, saying, \"Do whatever you like.\""
+  },
+  "18": {
+   "sim": 0.953,
+   "chrf": 49.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"There's no use talking to him,\" Alice said, despairing: \"He's a complete idiot!\" She opened the door and went in."
+  },
+  "19": {
+   "sim": 0.972,
+   "chrf": 79.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The door led straight into a large kitchen, which was filled with smoke from one end to the other: the Duchess was sitting on a three-legged stool in the middle, feeding the baby; the cook was leaning over the fire, stirring a large mug of what appeared to be soup."
+  },
+  "20": {
+   "sim": 0.924,
+   "chrf": 45.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Of course, there's more pepper in the soup!\" Alice said to herself, sneezing at the same time."
+  },
+  "21": {
+   "sim": 0.921,
+   "chrf": 41.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "There was definitely more of it in the air. The Duchess also sneezed from time to time; the baby sneezed and cried for a moment. Only the cook in the kitchen and a big cat sitting on the stove and laughing ear to ear did not sneeze."
+  },
+  "22": {
+   "sim": 0.908,
+   "chrf": 32.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Please tell me,\" Alice asked reluctantly, as she didn't know if it was a good habit to talk first, \"why is your cat laughing like that?\""
+  },
+  "23": {
+   "sim": 0.991,
+   "chrf": 69.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's a Cheshire cat,\" said the Duchess, \"and that's why. Pig! \""
+  },
+  "24": {
+   "sim": 0.903,
+   "chrf": 44.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She said her last word with a sudden burst of violence, and Alice was startled; but the next moment she felt that it referred to the child, not to herself, and she summoned up her courage and continued: -"
+  },
+  "25": {
+   "sim": 0.886,
+   "chrf": 72.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I didn't know that Cheshire cats always laughed; in fact, I didn't know that cats could laugh.\""
+  },
+  "26": {
+   "sim": 0.947,
+   "chrf": 51.7,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"They can all do it,\" said the Duchess; \"most of them do.\""
+  },
+  "27": {
+   "sim": 0.803,
+   "chrf": 42.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"There is no one like that, as far as I know,\" said Alice very politely, and she felt very happy to have taken part in a conversation."
+  },
+  "28": {
+   "sim": 0.942,
+   "chrf": 53.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"You don't know much,\" said the Duchess; \"that is true.\""
+  },
+  "29": {
+   "sim": 0.902,
+   "chrf": 54.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Alice didn't like the tone of the comment at all, and thought she might start a conversation about something else. While she was trying to concentrate on one thing, the cook dropped the pot of boiling soup from the stove and immediately began throwing everything he could at the Duchess and the baby - first the fire-brick rods were thrown; then the saucepans, plates and dishes were thrown in a heap. The Duchess did not notice when they struck her; it was impossible to tell whether the blows were painful or not, as the baby was already crying so much."
+  },
+  "30": {
+   "sim": 0.622,
+   "chrf": 23.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh bhai! Look what you're doing! \"she said, and jumped up in fear. \"Oh bhai! His nose was gone. \"When he saw a large vessel, it was in a state of beating its nose."
+  },
+  "31": {
+   "sim": 0.781,
+   "chrf": 49.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"If everyone concentrated on their work, the world would spin much faster than it does now,\" said the Duchess, in a hoarse voice."
+  },
+  "32": {
+   "sim": 0.706,
+   "chrf": 39.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"It's not going to be positive at all,\" Alice said. She was very happy to have a chance to show some of the knowledge she had. \"Think of what a day and night it will do!\" It takes twenty-four hours for the earth to rotate on its axis. \""
+  },
+  "33": {
+   "sim": 0.956,
+   "chrf": 65.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Speaking of axes,\" said the Duchess, \"cut off her head!\" \"\""
+  },
+  "34": {
+   "sim": 0.944,
+   "chrf": 48.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Alice looked at the cook, and wondered if he understood the note; but the cook was stirring the soup, and he did not seem to be listening, so she continued: \"I suppose twenty-four hours; or twelve?\" I am- \""
+  },
+  "35": {
+   "sim": 0.922,
+   "chrf": 43.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Alas, do not disturb me,\" said the Duchess; \"I hate to see figures!\" and she began to nurse her child again, singing and shaking the child vigorously at the end of each line:"
+  },
+  "36": {
+   "sim": 0.706,
+   "chrf": 43.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Talk to your child, and hit him when he sneezes: he is simply being annoying, because he knows it is teasing him."
+  },
+  "37": {
+   "sim": 0.663,
+   "chrf": 56.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The voice, (in which the cook and the child joined): -"
+  },
+  "38": {
+   "sim": 0.864,
+   "chrf": 25.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Wow! Wow! Wow! \"he said."
+  },
+  "39": {
+   "sim": 0.913,
+   "chrf": 55.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "While the Duchess was singing the second stanza of the song, she violently threw the baby over and under, and the child, who had sinned, screamed, so that Alice could not hear the words: -"
+  },
+  "40": {
+   "sim": 0.825,
+   "chrf": 37.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I talk to my son, I hit him when he sneezes because he can enjoy chilli peppers when he wants!\""
+  },
+  "41": {
+   "sim": 0.357,
+   "chrf": 6.8,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "The voice."
+  },
+  "42": {
+   "sim": 0.864,
+   "chrf": 25.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Wow! Wow! Wow! \"he said."
+  },
+  "43": {
+   "sim": 0.932,
+   "chrf": 61.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Here! If you wish, you may milk this for a while! \"said the Duchess to Alice, and as she spoke, threw the baby at her. \"I must get ready to play croquet with the queen,\" she said, and hurriedly left the room. The cook threw a frying pan behind her as she went out, but it missed her."
+  },
+  "44": {
+   "sim": 0.871,
+   "chrf": 59.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Alys caught the baby with some difficulty, as it was a small creature in a bizarre shape. It had arms and legs stretched out in all directions, \"like a starfish,\" thought Alice. The little sinful creature was breathing like a steam engine, and was folding and straightening itself, so that, for the first minute or two, she held on to it as long as she could."
+  },
+  "45": {
+   "sim": 0.847,
+   "chrf": 47.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Once she knew how to properly care for it (making it some kind of knot and holding its right ear and left leg tight so it wouldn't unravel on its own), she took it out into the open. \"If I don't take this child with me,\" thought Alice, \"in a day or two they will kill it: is it not murder to leave it?\" she said her last words aloud, to which the little creature nodded (it had stopped sneezing by this time). \"Don't be rash,\" said Alice; \"that's not the right way to express yourself.\""
+  },
+  "46": {
+   "sim": 0.942,
+   "chrf": 56.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The baby nodded again, and Alice looked very anxiously to see what was wrong with its face. It had a very high nose, no doubt more like a nose than a real one; and its eyes were too small for a child: on the whole, Alice did not like the thing at all. \"Maybe it was crying,\" she thought, looking into its eyes again to see if there were any tears."
+  },
+  "47": {
+   "sim": 0.946,
+   "chrf": 59.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "No, there were no tears. \"If you are going to become a pig, my dear,\" said Alice, gravely, \"I shall have nothing more to do with you. Now remember! \"The little sinful child cried again (or hesitated, it is impossible to say which), and they were silent for a while."
+  },
+  "48": {
+   "sim": 0.92,
+   "chrf": 41.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Alice began to think to herself, \"What if I take this creature home now?\" It moved so strongly again that she stared at its face in horror. This time there was no doubt: it was a pig, and she felt it would be foolish to take it any further."
+  },
+  "49": {
+   "sim": 0.965,
+   "chrf": 59.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "So, she put the little creature down and was relieved to see it calmly running away into the forest. \"If it had grown up, it would have been a very ugly child,\" she said to herself, \"but I think it has turned out to be a beautiful pig.\" She began to think of other children she knew who might do well as pigs, and she said to herself, \"If one knew the right way to change them -\" and was a little startled to see a Cheshire Cat sitting on a tree branch a few yards away."
+  },
+  "50": {
+   "sim": 0.917,
+   "chrf": 59.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The cat laughed when she saw Alice. It looked good, she thought: but it had very long nails and a lot of teeth, so she felt it should be treated with respect."
+  },
+  "51": {
+   "sim": 0.944,
+   "chrf": 45.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Cheshire Puss,\" she began, very reluctantly, not sure if the name appealed to her: it smiled a little too much, however. \"Come on, it's been a pleasure so far,\" thought Alice, and she continued. \"Can you please tell me which way I should go from here?\""
+  },
+  "52": {
+   "sim": 0.857,
+   "chrf": 52.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"It depends on where you want to go,\" said the cat."
+  },
+  "53": {
+   "sim": 0.823,
+   "chrf": 41.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "I dont care much for anything, said Alice."
+  },
+  "54": {
+   "sim": 0.989,
+   "chrf": 74.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Then it doesn't matter which way you go,\" said the cat."
+  },
+  "55": {
+   "sim": 0.775,
+   "chrf": 30.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I'll just go somewhere,\" Alice explained."
+  },
+  "56": {
+   "sim": 0.95,
+   "chrf": 50.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh, you can do that,\" said the cat, \"if you walk long enough.\""
+  },
+  "57": {
+   "sim": 0.856,
+   "chrf": 63.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Feeling that this could not be denied, Alice asked another question. What kind of people live here?"
+  },
+  "58": {
+   "sim": 0.86,
+   "chrf": 46.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"In that direction,\" said the cat, waving his right foot, \"there lives a hat shopkeeper: in that direction,\" said another, waving his foot, \"there lives a March hare.\" You can meet both of them if you want: they are both crazy. \""
+  },
+  "59": {
+   "sim": 0.844,
+   "chrf": 51.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "But I don't want to go among madmen, said Alice."
+  },
+  "60": {
+   "sim": 0.67,
+   "chrf": 27.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Oh, you can't avoid it,\" said the cat: \"Everyone here is crazy. I'm crazy. You're crazy too. \""
+  },
+  "61": {
+   "sim": 0.785,
+   "chrf": 53.7,
+   "ratio": 1.95,
+   "why": [],
+   "back": "\"How do you know I'm crazy?\" asked Alice."
+  },
+  "62": {
+   "sim": 0.848,
+   "chrf": 51.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You must be the one,\" said the cat, \"or you wouldn't be here.\""
+  },
+  "63": {
+   "sim": 0.635,
+   "chrf": 39.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Alys didn't think she had proven it; however, she continued, \"How do you know you're crazy?\""
+  },
+  "64": {
+   "sim": 0.804,
+   "chrf": 32.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"First,\" said the cat, \"a dog does not go mad. Do you agree with that?"
+  },
+  "65": {
+   "sim": 0.956,
+   "chrf": 42.2,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I think so,\" said Alice."
+  },
+  "66": {
+   "sim": 0.782,
+   "chrf": 38.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Well,\" continued the cat, \"a dog roars when it is angry, wagging its tail when it is happy. Now I roar when I'm happy and wag my tail when I'm angry. So I am crazy."
+  },
+  "67": {
+   "sim": 0.606,
+   "chrf": 44.4,
+   "ratio": 2.04,
+   "why": [],
+   "back": "I would say roaring, not prodding, said Alice."
+  },
+  "68": {
+   "sim": 0.921,
+   "chrf": 49.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Say what you want,\" said the cat. \"You're playing croquet with the queen today?\""
+  },
+  "69": {
+   "sim": 0.789,
+   "chrf": 49.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I like it very much,\" said Alice, \"but I haven't got a call yet.\""
+  },
+  "70": {
+   "sim": 0.952,
+   "chrf": 41.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"You will see that I am there,\" said the cat, and disappeared."
+  },
+  "71": {
+   "sim": 0.63,
+   "chrf": 61.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Alys wasn't too surprised about this, she was used to the bizarre things happening. As she was looking at the place, it suddenly appeared again."
+  },
+  "72": {
+   "sim": 0.863,
+   "chrf": 35.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Wait a minute, what happened to the baby?\" asked the cat. \"I forgot to ask.\""
+  },
+  "73": {
+   "sim": 0.934,
+   "chrf": 51.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"It has become a pig,\" said Alice quietly, as if it had come back naturally."
+  },
+  "74": {
+   "sim": 0.915,
+   "chrf": 46.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I thought so,\" said the cat, and disappeared again."
+  },
+  "75": {
+   "sim": 0.927,
+   "chrf": 59.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Alice waited for a while, perhaps expecting it to appear again, but it did not. After a minute or two, she walked in the direction where the March hare lived. \"I've seen hat makers before,\" she said to herself; \"the March hare is very interesting, and maybe it won't go crazy because it's May - at least not as crazy as it was in March.\" As she said this, she looked up and there was the cat sitting on a tree branch again."
+  },
+  "76": {
+   "sim": 0.893,
+   "chrf": 21.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Is it a pig or a fig?\" asked the cat."
+  },
+  "77": {
+   "sim": 0.879,
+   "chrf": 41.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I said pig,\" replied Alice; \"I don't want you to come so often and disappear so suddenly: you are making one very confused.\""
+  },
+  "78": {
+   "sim": 0.842,
+   "chrf": 54.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Well,\" said the cat; this time it disappeared very slowly, beginning with the tail, and ending with the laughter that remained a little while after the rest had disappeared."
+  },
+  "79": {
+   "sim": 0.78,
+   "chrf": 54.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Okay! I have often seen a cat without a laugh, \"thought Alice;\" but a laugh without a cat! This is the strangest thing I have ever seen in my life!"
+  },
+  "80": {
+   "sim": 0.923,
+   "chrf": 53.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "She did not go far, and that is when the house of the March hare came into view: she thought it must be the right house, for the chimneys were like ears and the roof was covered with fur. Since it was such a big house, she wanted to go closer only after biting the mushroom on the left side a little more and getting up to about two feet high: even then she walked towards it very reluctantly, \"What if it was just acting crazy!\" I think I might have gone to see the Hatter! \"she said to herself."
+  }
+ }
+}

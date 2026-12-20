@@ -1,0 +1,550 @@
+{
+ "chapter": 5,
+ "paras": 75,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.842,
+ "paras_detail": {
+  "1": {
+   "sim": 0.754,
+   "chrf": 45.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The worm and Alice stared at each other in silence for a while: at last the worm took the tobacco plant out of his mouth and called Alice in a lazy, sleep-wracking voice."
+  },
+  "2": {
+   "sim": 0.579,
+   "chrf": 32.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Who are you?\" he asked."
+  },
+  "3": {
+   "sim": 0.867,
+   "chrf": 62.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "This is not an encouraging start. Alice replied, with a sneer, \"I don't know, sir, for the moment - at least I know who I was when I got up this morning, but I think I've changed several times since then.\""
+  },
+  "4": {
+   "sim": 0.533,
+   "chrf": 32.7,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What are you saying?\" he asked. Explain yourself!",
+   "old_ta": "\"என்ன சொல்கிறாய்?\" என்று கம்பீரமாக கேட்டது கம்பளிப்பூச்சி. \"உன்னுடைய கருத்தை விளக்கிக் கூறு!\"",
+   "old_sim": 0.437,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.933,
+   "chrf": 54.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I cannot explain myself, sir,\" said Alice, \"because I am not myself, do you understand?\""
+  },
+  "6": {
+   "sim": 0.888,
+   "chrf": 51.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I don't know,\" said the caterpillar."
+  },
+  "7": {
+   "sim": 0.646,
+   "chrf": 50.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I cannot say it more plainly,\" replied Alice, very politely, \"for I could not understand it at first; and it is very confusing to be in so many different degrees in one day.\""
+  },
+  "8": {
+   "sim": 0.814,
+   "chrf": 50.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"No,\" said the caterpillar."
+  },
+  "9": {
+   "sim": 0.671,
+   "chrf": 48.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well, perhaps you haven't figured it out yet,\" said Alice; \"but when you have to become a compound worm - and you will one day, you know - and then become a butterfly, I suppose you feel a little strange, don't you?\""
+  },
+  "10": {
+   "sim": 0.987,
+   "chrf": 68.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Not a bit,\" said the caterpillar."
+  },
+  "11": {
+   "sim": 0.814,
+   "chrf": 55.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, perhaps your feelings are different,\" said Alice; \"and what I know is that it will be very strange to me.\""
+  },
+  "12": {
+   "sim": 0.898,
+   "chrf": 48.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You!\" the Caterpillar asked, scornfully. Who are you?"
+  },
+  "13": {
+   "sim": 0.947,
+   "chrf": 54.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "This brought them back to the beginning of the conversation. Alice was a little annoyed that the caterpillar said so briefly that she lifted herself up and said, very seriously, \"I think I should tell you who you are first.\""
+  },
+  "14": {
+   "sim": 0.532,
+   "chrf": 13.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Why?\" he asked."
+  },
+  "15": {
+   "sim": 0.968,
+   "chrf": 68.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Here arose another perplexing question; but Alice could think of no good reason, and as the caterpillar seemed to be in a very unpleasant mood, she turned away."
+  },
+  "16": {
+   "sim": 0.697,
+   "chrf": 52.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Come back!\" the coupler called out to her. \"I have something important to tell you!\""
+  },
+  "17": {
+   "sim": 0.873,
+   "chrf": 64.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "It seemed promising, of course: Alice returned and came back again."
+  },
+  "18": {
+   "sim": 0.822,
+   "chrf": 46.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Curb your anger,\" said the caterpillar."
+  },
+  "19": {
+   "sim": 0.922,
+   "chrf": 49.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Is that all?\" asked Alice, suppressing her anger as best she could."
+  },
+  "20": {
+   "sim": 0.988,
+   "chrf": 63.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No,\" said the caterpillar."
+  },
+  "21": {
+   "sim": 0.934,
+   "chrf": 48.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Alice thought she could wait because she had no other work, and maybe that would tell her something she needed to hear. It remained speechless for a few minutes, but at last it spread out its hands, pulled the hookah out of its mouth again, and asked, \"Do you think you have changed?\""
+  },
+  "22": {
+   "sim": 0.868,
+   "chrf": 48.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I am afraid, sir,\" said Alice; \"I cannot remember as well as I used to - and I have not kept the same measure for ten minutes!\""
+  },
+  "23": {
+   "sim": 0.924,
+   "chrf": 60.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Don't you remember what things are?\" asked the caterpillar."
+  },
+  "24": {
+   "sim": 0.846,
+   "chrf": 45.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, I tried to say,'How does this little bee work?'But it was all different!\" replied Alice, in a very sad voice."
+  },
+  "25": {
+   "sim": 0.971,
+   "chrf": 78.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You are old, Father William,\" repeat, \"said the Caterpillar.\""
+  },
+  "26": {
+   "sim": 0.929,
+   "chrf": 42.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Alice began with folded hands: -"
+  },
+  "27": {
+   "sim": 0.926,
+   "chrf": 54.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You are old, William,\" said the young man, \"and your hair is very white; but you continue to stand on your head - do you think this is right at your age?\""
+  },
+  "28": {
+   "sim": 0.823,
+   "chrf": 46.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"In my youth, I was afraid of brain injury; but now that I know for sure that I have no injury, I repeat it,\" Father William replied to his son."
+  },
+  "29": {
+   "sim": 0.7,
+   "chrf": 44.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You are old,\" said the young man, \"and as I have mentioned before, you have become very fat; but you came to the door and fell down - what is the reason, please?\""
+  },
+  "30": {
+   "sim": 0.672,
+   "chrf": 44.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"In my youth, I used to comb my frizzy hair and use this ointment to keep all my limbs very curvy. Will you sell me two bottles of this ointment, which is worth one shilling? \"said the sage."
+  },
+  "31": {
+   "sim": 0.702,
+   "chrf": 44.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You are old,\" said the young man, \"and your jaws are so weak that you cannot eat anything but fat; but you ate the duck whole, including the bone and the unit - how did you do it?\""
+  },
+  "32": {
+   "sim": 0.921,
+   "chrf": 50.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"In my youth, I chose law, argued every case with my wife; the muscle strength it gave my jaw, lasted all my life,\" said his father."
+  },
+  "33": {
+   "sim": 0.786,
+   "chrf": 49.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You are old,\" said the young man, \"and no one would think that your eye would be as firm as before; but you balanced a rib at the tip of your nose - what made you so clever?\""
+  },
+  "34": {
+   "sim": 0.821,
+   "chrf": 56.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I have answered three questions, and that is enough,\" said his father; \"don't think you are the greatest! Do you think I could have been listening to all this all day? Go, or I'll throw you down!"
+  },
+  "35": {
+   "sim": 0.936,
+   "chrf": 46.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"That's not right,\" Caterpillar said."
+  },
+  "36": {
+   "sim": 0.804,
+   "chrf": 37.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Not quite, sorry,\" said Alice, reluctantly; \"some words have been changed.\""
+  },
+  "37": {
+   "sim": 0.686,
+   "chrf": 62.3,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"This is wrong from beginning to end,\" it said firmly, and there was silence for a few minutes."
+  },
+  "38": {
+   "sim": 0.948,
+   "chrf": 71.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The caterpillar was the first to start talking."
+  },
+  "39": {
+   "sim": 0.997,
+   "chrf": 84.4,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"What size do you want to be?\" it asked."
+  },
+  "40": {
+   "sim": 0.943,
+   "chrf": 41.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, size doesn't matter to me,\" Alice replied hastily; \"nobody likes to change often, you know.\""
+  },
+  "41": {
+   "sim": 0.991,
+   "chrf": 60.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I don't know,\" said the caterpillar."
+  },
+  "42": {
+   "sim": 0.942,
+   "chrf": 76.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Alice said nothing: she had never before encountered so many conflicting opinions in her life, and she felt that she was losing her temper."
+  },
+  "43": {
+   "sim": 0.807,
+   "chrf": 44.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Are you satisfied now?\" asked the caterpillar."
+  },
+  "44": {
+   "sim": 0.923,
+   "chrf": 46.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, if you like, I'd like to be a little bigger,\" said Alice: \"three inches is a very bad height.\""
+  },
+  "45": {
+   "sim": 0.935,
+   "chrf": 46.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"That's a good height!\" said the caterpillar, angrily (it was exactly three inches tall)."
+  },
+  "46": {
+   "sim": 0.885,
+   "chrf": 55.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"But I'm not used to this!\" pleaded poor Alice in a pitiful voice. And she thought to herself, \"It would have been better if these creatures had not been easily hurt!\""
+  },
+  "47": {
+   "sim": 0.882,
+   "chrf": 50.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You'll get used to it over time,\" said Caterpillar; it put the tobacco pipe back in its mouth and started smoking."
+  },
+  "48": {
+   "sim": 0.99,
+   "chrf": 76.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "This time Alice waited patiently until it chose to speak again. Within a minute or two the caterpillar pulled the hookah out of its mouth and yawned once or twice, shaking itself. Then it descended from the mushroom and crawled into the grass, only to say, \"One side will make you grow taller, and the other side will make you grow shorter.\""
+  },
+  "49": {
+   "sim": 0.91,
+   "chrf": 50.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Which side? What's the other side? \"Alice thought to herself."
+  },
+  "50": {
+   "sim": 0.893,
+   "chrf": 39.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"About the mushroom,\" the caterpillar asked, and the next moment it disappeared from sight."
+  },
+  "51": {
+   "sim": 0.96,
+   "chrf": 54.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Alice looked at the mushroom for a minute, trying to figure out what two sides it had; it was round, so it was a very difficult question for her. However, she finally stretched her arms over it as far as she could, breaking a portion of its edge with each hand."
+  },
+  "52": {
+   "sim": 0.771,
+   "chrf": 44.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Now what?\" she said to herself, and looked a little bit at her right hand. The next moment, she felt a heavy blow under her jaw: it hit her leg!"
+  },
+  "53": {
+   "sim": 0.88,
+   "chrf": 50.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She was very afraid of this sudden change, but she felt that she had no time, because she was shrinking fast; so she immediately started eating other pieces. Her jaw was pressed close to her leg, leaving no room to open her mouth; but she did it at last, and swallowed a portion of the piece that had been bitten off with her left hand."
+  },
+  "54": {
+   "sim": 0.917,
+   "chrf": 43.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Come, my head is at last free!\" said Alice in a cheerful voice, but the next moment she was worried, for her shoulders were nowhere to be seen: when she looked down, she saw a great neck, as if it were rising like a trunk from the sea of green leaves beneath her."
+  },
+  "55": {
+   "sim": 0.94,
+   "chrf": 52.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"What will all that green stuff be?\" asked Alice. \"Where have my shoulders gone? Alas, my sin, why could not my hands see you? \"she said, shaking her hands as she spoke, but nothing came of it except a slight movement among the green leaves in the distance."
+  },
+  "56": {
+   "sim": 0.74,
+   "chrf": 37.2,
+   "ratio": 0.82,
+   "why": [],
+   "back": "She tried to lower her head, as there seemed to be no way to raise her hands above her head. She was happy to be able to bend her neck in any direction like a snake. She had turned it into a beautiful arch and was playing by plunging into the leaves. Then a sharp scream distracted her: a large dove flew into her face, striking her with its wings."
+  },
+  "57": {
+   "sim": 0.726,
+   "chrf": 17.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Snake!\" cried the dove."
+  },
+  "58": {
+   "sim": 0.881,
+   "chrf": 39.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I'm not a snake!\" said Alice, angrily. Leave me alone!"
+  },
+  "59": {
+   "sim": 0.754,
+   "chrf": 36.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Snake, I repeat!\" repeated the dove, but still in a low voice, and with a kind of cry, \"I have tried all the ways, but nothing suits them!\""
+  },
+  "60": {
+   "sim": 0.762,
+   "chrf": 49.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I don't understand a word of what you are talking about,\" said Alice."
+  },
+  "61": {
+   "sim": 0.783,
+   "chrf": 32.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I have tried the roots of the trees, the banks, and the fences,\" said the dove, ignoring her; \"but the snakes cannot be satisfied!\""
+  },
+  "62": {
+   "sim": 0.849,
+   "chrf": 58.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Alice became more and more confused, but she thought it was no use saying anything more until the dove finished speaking."
+  },
+  "63": {
+   "sim": 0.791,
+   "chrf": 28.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"I have always been conscious of snakes, that it is not enough to hatch eggs. I haven't slept in three weeks! \"said the dove."
+  },
+  "64": {
+   "sim": 0.898,
+   "chrf": 32.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I'm so sorry you were annoyed,\" Alice said, and she began to understand what he meant."
+  },
+  "65": {
+   "sim": 0.757,
+   "chrf": 26.5,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"When I went to the top of the tree, I thought I had gotten rid of them. But they came down from the sky! O snake! \"cried the dove, raising her voice."
+  },
+  "66": {
+   "sim": 0.861,
+   "chrf": 42.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"But I am not a snake, I tell you!\" said Alice. \"I am one - I am one -\""
+  },
+  "67": {
+   "sim": 0.639,
+   "chrf": 34.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Okay! \"What are you?\" asked the dove. You can see something new!",
+   "old_ta": "\"என்னது! நீ என்ன செய்கிறாய்?\" என்று புறா கேட்டது. \"நீ ஏதோ புதிதாக கண்டுபிடிக்க முயற்சிக்கிறாய் என்று தெரிகிறது!\"",
+   "old_sim": 0.494,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "68": {
+   "sim": 0.971,
+   "chrf": 65.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I am a little girl,\" Alice said doubtfully, recalling the number of changes she had gone through that day."
+  },
+  "69": {
+   "sim": 0.789,
+   "chrf": 40.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course, this is a false story!\" said the dove, with great disgust. \"I have seen many girls in my time, but I have never seen one with such a beautiful neck! No, no! You are a snake; there is no use denying it. I think you're going to say you've never eaten an egg!"
+  },
+  "70": {
+   "sim": 0.898,
+   "chrf": 46.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I have eaten eggs, of course,\" said Alice, and she was a very real child; \"but little girls eat eggs, you know, like snakes.\""
+  },
+  "71": {
+   "sim": 0.724,
+   "chrf": 44.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I cannot believe it,\" said the dove; \"but if they do, they will be a kind of snake, and I cannot say anything more than this.\""
+  },
+  "72": {
+   "sim": 0.855,
+   "chrf": 52.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "This was a very new idea to Alice, and she was silent for a minute or two, which gave the dove a chance to reply \"I know you are looking for eggs; whether you are a little girl or a snake, what is it to me?\""
+  },
+  "73": {
+   "sim": 0.886,
+   "chrf": 46.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It is very important to me,\" said Alice hastily; \"but I am not looking for eggs; if I were, I would not like your eggs: I would not like them raw.\""
+  },
+  "74": {
+   "sim": 0.825,
+   "chrf": 42.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Okay, go!\" said the dove in a bitter voice. It sat down again in its nest. Alice also sat down, leaning against the trees as best she could. Her neck remained stuck in the branches and had to be untied from time to time. After a while, she remembered that she had mushroom slices in her hand. She first bit one, then the other, and grew taller, sometimes shorter, and eventually reached her natural height."
+  },
+  "75": {
+   "sim": 0.887,
+   "chrf": 55.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "It had been a long time since she had been near the right height, so it was a little different at first; but in a few minutes she got used to it and began to speak to herself as usual. \"Come on, half of my plan is over now! How perplexing these changes are! I don't know what I'm going to be from one minute to the next! However, I have come back to my right height: the next thing is to go into that beautiful garden - I don't know how to do that? \"she says, when suddenly she finds an open space, with a small house about four feet high. \"Whoever lives there,\" thought Alice, \"is not right to see them at this height: if I do, I will frighten them away!\" So she began to bite her right arm again, and did not dare to go near the house until she was nine inches high."
+  }
+ }
+}
