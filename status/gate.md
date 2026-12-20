@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **கீதாஞ்சலி** (gitanjali) published: 410 paragraphs, 9 still suspect
+
+## 2026-12-20
 - ✅ **தொலைந்த உலகம்** (the-lost-world) published: 1195 paragraphs, 14 still suspect
 
 ## 2026-12-20
