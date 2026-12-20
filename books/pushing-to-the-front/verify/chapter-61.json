@@ -2,10 +2,10 @@
  "chapter": 61,
  "paras": 77,
  "suspect_before": 3,
- "fixed": 0,
- "suspect_after": 3,
+ "fixed": 2,
+ "suspect_after": 2,
  "median_ratio": 1.11,
- "mean_sim": 0.765,
+ "mean_sim": 0.769,
  "paras_detail": {
   "1": {
    "sim": 0.758,
@@ -127,13 +127,19 @@
    "back": "It seems strange for women to work hard to build a reputation and then throw it all away with some weakness in their character. What a great mass of brain-power there are in this country, men who are kings in their specialties, men who have laboured like slaves to attain their ends, men who have practically lost their reputation by the defect of filth!"
   },
   "18": {
-   "sim": 0.285,
-   "chrf": 55.6,
-   "ratio": 1.17,
+   "sim": 0.467,
+   "chrf": 51.0,
+   "ratio": 1.15,
    "why": [
     "meaning"
    ],
-   "back": "Practice is a record of our thoughts and actions. The more we think about it, the more our minds are constantly set on the ideals and intentions that prevail. What we constantly think about, aim at, and strive to achieve, becomes a permanent part of life."
+   "back": "Writing is the recording of our thoughts and actions. The more we think about it, the more the ideals and intentions that dominate our minds will continue to be written down. What we constantly think about, aim at, and strive to achieve, becomes a permanent part of life.",
+   "old_ta": "நடைமுறை என்பது நம்முடைய எண்ணங்கள் மற்றும் செயல்களின் பதிவு. நாம் எதைப்பற்றி அதிகம் சிந்திக்கிறோமோ, நம் மனதில் மேலோங்கி நிற்கும் இலட்சியங்கள் மற்றும் நோக்கங்கள், தொடர்ந்து நடைமுறையாக உறுதியடைகின்றன. நாம் எதைப்பற்றி தொடர்ந்து சிந்திக்கிறோமோ, அதை நோக்கி இலக்கு வைத்து அடைய முயற்சிக்கிறோமோ, அது வாழ்க்கையின் நிரந்தர பகுதியாக மாறுகிறது.",
+   "old_sim": 0.285,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "19": {
    "sim": 0.805,
@@ -360,13 +366,17 @@
    "back": "Napoleon's military rival and conqueror, Lord Wellington, had a simple life and strict morals. When he was buried in St Paul's Cathedral Cemetery, \"with the central roar of London,\" the poet who wrote his funeral poem could say of him:"
   },
   "51": {
-   "sim": 0.511,
-   "chrf": 33.4,
-   "ratio": 1.35,
-   "why": [
+   "sim": 0.605,
+   "chrf": 33.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "He will never be put to shame by any record he brings to light.",
+   "old_ta": "\"எந்தப் பதிவும் வெளிச்சத்துக்கு வந்தாலும் அவர் ஒருபோதும் அவமானப்பட மாட்டார்.\"",
+   "old_sim": 0.511,
+   "old_why": [
     "meaning"
    ],
-   "back": "He will never be humiliated no matter what record comes to light."
+   "fixed": true
   },
   "52": {
    "sim": 0.669,

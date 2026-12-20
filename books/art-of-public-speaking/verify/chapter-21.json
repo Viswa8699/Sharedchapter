@@ -2,10 +2,10 @@
  "chapter": 21,
  "paras": 36,
  "suspect_before": 4,
- "fixed": 2,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 3,
  "median_ratio": 1.19,
- "mean_sim": 0.724,
+ "mean_sim": 0.722,
  "paras_detail": {
   "1": {
    "sim": 0.961,
@@ -66,17 +66,13 @@
    "back": "There is also no violent kinetic force - although the force may be responsible for violent movement. Hamlet gave the actors advice:"
   },
   "9": {
-   "sim": 0.571,
-   "chrf": 42.3,
-   "ratio": 1.2,
-   "why": [],
-   "back": "Don't cut too much air with your hand; use everything softly; because in your flood of emotion, storm and (as I might say) hurricane, you have to gain a measure of control that will give you softness. It hurts my soul to see a rude, hair-dressing fellow tear a sentimental, and into very torn pieces, the ears of ordinary men; they can, for the most part, do nothing but make an inexplicable stupid scene and noise. I should have whipped such a one for exceeding Dermagant; it is greater than Herod. Please avoid it.",
-   "old_ta": "உங்கள் கைகளால் காற்றை அதிகமாக அறுக்காதீர்கள்; எல்லாவற்றையும் மென்மையாகப் பயன்படுத்துங்கள்; ஏனெனில் உங்கள் உணர்ச்சியின் பெருவெள்ளம், புயல் மற்றும் (நான் சொல்லக்கூடியது போல்) சூறாவளியில், நீங்கள் ஒரு கட்டுப்பாட்டைப் பெற்றுப் பெற வேண்டும், அது மென்மையை அளிக்கும். ஒரு முரட்டுத்தனமான, தலைமுடியை அலங்கரிக்கும் நண்பர் ஒரு உணர்ச்சியை கிழித்து, மிகவும் கிழிந்த துண்டுகளாக, சாதாரண மனிதர்களின் காதுகளைப் பிளப்பதைப் பார்ப்பது என் ஆன்மாவை புண்படுத்துகிறது; அவர்கள் பெரும்பாலும் விவரிக்க முடியாத முட்டாள்தனமான வெளிப்பாடு மற்றும் சத்தத்தைத் தவிர வேறு எதையும் செய்ய முடியாது. டெர்மாகண்டை அதிகமாகச் செய்ததற்காக அத்தகைய ஒரு நண்பரை நான் அடித்து விடுவேன்; அது ஏரோதுவை விட பெரியது. தயவுசெய்து அதைத் தவிர்க்கவும்.",
-   "old_sim": 0.54,
-   "old_why": [
+   "sim": 0.54,
+   "chrf": 39.9,
+   "ratio": 1.22,
+   "why": [
     "meaning"
    ],
-   "fixed": true
+   "back": "Don't over-cut the air with your hands; use everything softly; for in your flood of emotion, storm and (as I might say) hurricane, you must gain a measure of control that will give you softness. It hurts my soul to see a rude, hair-dressing friend tear a sentimental, and into very torn pieces, the ears of ordinary men; they can often do nothing but make indescribably stupid expression and noise. I would beat such a friend for doing too much for Dermagant; it is greater than Herod. Please avoid it."
   },
   "10": {
    "sim": 0.728,
@@ -200,11 +196,11 @@
    "back": "\"But,\" says one, \"isn't it honest to win over your audience by using an object's inherent curiosity, its own truthfulness, clarity, and honest presentation, and the beauty of the utterance?\" Shouldn't you be captivating people instead of capturing them through assault? '"
   },
   "27": {
-   "sim": 0.585,
-   "chrf": 22.2,
-   "ratio": 2.43,
+   "sim": 0.527,
+   "chrf": 15.2,
+   "ratio": 0.71,
    "why": [],
-   "back": "Why use violence?",
+   "back": "Why power?",
    "old_ta": "வலியே தேவை?",
    "old_sim": 0.207,
    "old_why": [

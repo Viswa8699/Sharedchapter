@@ -1,11 +1,11 @@
 {
  "chapter": 66,
  "paras": 53,
- "suspect_before": 2,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
- "mean_sim": 0.826,
+ "mean_sim": 0.831,
  "paras_detail": {
   "1": {
    "sim": 0.918,
@@ -47,13 +47,7 @@
    "chrf": 51.2,
    "ratio": 1.14,
    "why": [],
-   "back": "Many times patients are made to sleep with a weak solution of salt and water in their hands, which they think is morphia. Every more experienced doctor knows that pain can be reduced or even created with a consultation.",
-   "old_ta": "நோயாளிகளுக்கு வலிப்பு வரும்போது, அவர்களின் கைகளில் உப்பு மற்றும் தண்ணீர் கலந்த பலவீனமான கரைசலை ஊசி மூலம் செலுத்தி, அது மார்பியா என்று நினைத்து தூங்க வைக்கிறார்கள். வலிப்பு வரும்போது, வலி நிவாரணம் அளிக்கவோ அல்லது வலி உண்டாக்கவோ முடியும் என்று பெரிய அனுபவம் உள்ள ஒவ்வொரு மருத்துவருக்கும் தெரியும்.",
-   "old_sim": 0.502,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Many times patients are made to sleep with a weak solution of salt and water in their hands, which they think is morphia. Every more experienced doctor knows that pain can be reduced or even created with a consultation."
   },
   "7": {
    "sim": 0.913,
@@ -147,13 +141,17 @@
    "back": "Many men who have left their mark on history, who have raised civilization to a higher level, have achieved what they did largely because their ambition was stimulated; some book or an individual gave them a first glimpse of their possibilities and made them feel for the first time a stirring of power within them."
   },
   "20": {
-   "sim": 0.465,
-   "chrf": 34.4,
-   "ratio": 0.95,
-   "why": [
+   "sim": 0.738,
+   "chrf": 53.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Going through counseling for inferiority is a very difficult thing. Who can assess the damage to humanity and the lives that will be lost through it! Since childhood, I have known men who have practically ruined their entire life path, through constant suggestions that they are not worth anything.",
+   "old_ta": "தாழ்வு மனப்பான்மை என்பது மிகக் கடினமான ஒன்று. மனித குலத்திற்கு ஏற்படும் பாதிப்பையும், அதனால் சிதைந்து போகும் வாழ்க்கையையும் யாரால் மதிப்பிட முடியும்! சிறுவயதில், அவர்கள் எதற்கும் லாயக்கற்றவர்கள் என்ற தொடர்ச்சியான ஆலோசனையால், அவர்களின் தொழில் வாழ்க்கை முற்றிலும் சிதைந்து போனவர்களை நான் அறிவேன்.",
+   "old_sim": 0.465,
+   "old_why": [
     "meaning"
    ],
-   "back": "Being low is the hardest thing. Who can assess the impact on humanity and the life that is shattered by it! I know people whose careers were completely shattered by the constant advice that they were worth nothing as a child."
+   "fixed": true
   },
   "21": {
    "sim": 0.895,

@@ -3,9 +3,9 @@
  "paras": 11,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 0,
+ "suspect_after": 1,
  "median_ratio": 1.12,
- "mean_sim": 0.806,
+ "mean_sim": 0.789,
  "paras_detail": {
   "1": {
    "sim": 0.807,
@@ -36,11 +36,13 @@
    "back": "Tempo is the most important aspect of a good stage talk. This is because when a speaker delivers an entire speech at roughly the same speed, he loses one of his main pressure and energy channels. A baseball bowler, a bowler in cricket, a tennis server, all know the value of a change of pace in the delivery of the ball - that is, the value of a change of tempo. Therefore, a public speaker should also note its power."
   },
   "5": {
-   "sim": 0.581,
-   "chrf": 26.3,
-   "ratio": 0.76,
-   "why": [],
-   "back": "The speed of change provides the natural",
+   "sim": 0.4,
+   "chrf": 18.7,
+   "ratio": 0.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "The change in time gives the character",
    "old_ta": "வேக மாற்றத்தால் இயல்பான தன்மை",
    "old_sim": 0.208,
    "old_why": [

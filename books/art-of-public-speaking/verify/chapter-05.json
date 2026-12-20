@@ -5,7 +5,7 @@
  "fixed": 3,
  "suspect_after": 3,
  "median_ratio": 1.21,
- "mean_sim": 0.776,
+ "mean_sim": 0.77,
  "paras_detail": {
   "1": {
    "sim": 0.553,
@@ -50,24 +50,20 @@
    "back": "You can say mas-a-su-sets, emphasizing each syllable equally, giving equal stress to each word in the above sentences."
   },
   "7": {
-   "sim": 0.739,
-   "chrf": 50.3,
-   "ratio": 1.35,
-   "why": [],
-   "back": "Say it out loud. Of course you will want to emphasize destiny because that will be the main point in your announcement and you should not give some importance otherwise your listeners may think that you are confirming destiny as a coincidence. You should emphasize the possibility anyway, as it's one of the two big considerations in that statement.",
-   "old_ta": "சத்தமாகப் பேசிப் பாருங்கள். நிச்சயமாக நீங்கள் விதியை வலியுறுத்த விரும்புவீர்கள், ஏனெனில் அது உங்கள் பிரகடனத்தின் முக்கிய கருத்தாகும், மேலும் நீங்கள் இல்லை என்பதற்கு சில முக்கியத்துவம் கொடுப்பீர்கள், இல்லையெனில் உங்கள் கேட்பவர்கள் நீங்கள் விதியை ஒரு தற்செயலான விஷயமாக உறுதிப்படுத்துகிறீர்கள் என்று நினைக்கலாம். எப்படியிருந்தாலும் நீங்கள் தற்செயலை வலியுறுத்த வேண்டும், ஏனெனில் அது அறிக்கையில் உள்ள இரண்டு பெரிய யோசனைகளில் ஒன்றாகும்.",
-   "old_sim": 0.462,
-   "old_why": [
+   "sim": 0.462,
+   "chrf": 58.9,
+   "ratio": 1.29,
+   "why": [
     "meaning"
    ],
-   "fixed": true
+   "back": "Speak out loud. Of course you will want to emphasize the rule because that is the main idea of your declaration and you will give some emphasis to the fact that you are not, otherwise your listeners may think that you are affirming the rule as a matter of chance. You should emphasize contingency anyway, as that's one of the two big ideas in the report."
   },
   "8": {
-   "sim": 0.849,
+   "sim": 0.837,
    "chrf": 54.7,
-   "ratio": 1.18,
+   "ratio": 1.19,
    "why": [],
-   "back": "Another reason why emphasis is placed on chance is that it contrasts with choice in the next sentence. Clearly, the author has deliberately differentiated these concepts so that they are more pressing, and this distinction that we see here is one of the first tools that becomes important.",
+   "back": "Another reason why emphasis is placed on chance is that it contrasts with choice in the next sentence. Clearly, the author has deliberately distinguished these concepts so that they are more pressing, and this distinction that we see here is one of the first tools that becomes important.",
    "old_ta": "வாய்ப்புக்கு முக்கியத்துவம் கொடுக்கப்படுவதற்கான மற்றொரு காரணம் என்னவென்றால், அது அடுத்த வாக்கியத்தில் தெரிவு செய்வதோடு ஒப்பிட்டு வேறுபடுத்திக் காட்டப்படுகிறது. வெளிப்படையாக, ஆசிரியர் இந்த கருத்துக்களை வேண்டுமென்றே வேறுபடுத்திக் காட்டியுள்ளார், இதனால் அவை இன்னும் அழுத்தமாக இருக்கும். இங்கே, வேறுபாடு என்பது முக்கியத்துவம் பெறும் முதல் கருவிகளில் ஒன்று என்பதை நாம் காண்கிறோம்.",
    "old_sim": 0.428,
    "old_why": [
@@ -227,13 +223,17 @@
    "back": "Sometimes, more emphasis should be placed on each single letter of a word, as in the following sentence:"
   },
   "30": {
-   "sim": 0.397,
-   "chrf": 14.8,
-   "ratio": 1.23,
-   "why": [
+   "sim": 0.442,
+   "chrf": 21.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I cannot refuse your request.",
+   "old_ta": "உங்களுடைய கோரிக்கையை நான் கண்டிப்பா ஏத்துக்க மாட்டேன்.",
+   "old_sim": 0.397,
+   "old_why": [
     "meaning"
    ],
-   "back": "I will not accept your request."
+   "fixed": true
   },
   "31": {
    "sim": 0.738,

@@ -92,15 +92,15 @@
 
 ## சந்தேகமான பத்திகள்: 46
 
-சோதித்த பத்திகள் 2362, சந்தேகம் 84, bot தானே சரிசெய்தது 43, இன்னும் சந்தேகம் 46.
+சோதித்த பத்திகள் 2362, சந்தேகம் 70, bot தானே சரிசெய்தது 29, இன்னும் சந்தேகம் 46.
 
-### அத்தியாயம் 2, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
+### அத்தியாயம் 5, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
-**English:** Be Absorbed by Your Subject
+**English:** Speak it aloud and see. Of course you will want to emphasize destiny, for it is the principal idea in your declaration, and you will put some emphasis on not, else your hearers may think you are affirming that destiny is a matter of chance. By all means you must emphasize chance, for it is one of the two big ideas in the statement.
 
-**தமிழ்:** உங்கள் பாடத்தில் மூழ்கிவிடுங்கள்
+**தமிழ்:** சத்தமாகப் பேசிப் பாருங்கள். நிச்சயமாக நீங்கள் விதியை வலியுறுத்த விரும்புவீர்கள், ஏனெனில் அது உங்கள் பிரகடனத்தின் முக்கிய கருத்தாகும், மேலும் நீங்கள் இல்லை என்பதற்கு சில முக்கியத்துவம் கொடுப்பீர்கள், இல்லையெனில் உங்கள் கேட்பவர்கள் நீங்கள் விதியை ஒரு தற்செயலான விஷயமாக உறுதிப்படுத்துகிறீர்கள் என்று நினைக்கலாம். எப்படியிருந்தாலும் நீங்கள் தற்செயலை வலியுறுத்த வேண்டும், ஏனெனில் அது அறிக்கையில் உள்ள இரண்டு பெரிய யோசனைகளில் ஒன்றாகும்.
 
-**தமிழ் சொல்வது (back-translation):** Dive into your lesson
+**தமிழ் சொல்வது (back-translation):** Speak out loud. Of course you will want to emphasize the rule because that is the main idea of your declaration and you will give some emphasis to the fact that you are not, otherwise your listeners may think that you are affirming the rule as a matter of chance. You should emphasize contingency anyway, as that's one of the two big ideas in the report.
 
 ### அத்தியாயம் 5, பத்தி 19 — தவறான எழுத்துகள் (ஒற்றுமை 0.85)
 
@@ -118,14 +118,6 @@
 
 **தமிழ் சொல்வது (back-translation):** In this chapter, however, we only consider reinforcement for the keyword and subordination of non-keywords. Don't forget: this is one of the main methods you should use consistently to get your results.
 
-### அத்தியாயம் 5, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
-
-**English:** I ab-so-lute-ly refuse to grant your demand.
-
-**தமிழ்:** உங்களுடைய கோரிக்கையை நான் கண்டிப்பா ஏத்துக்க மாட்டேன்.
-
-**தமிழ் சொல்வது (back-translation):** I will not accept your request.
-
 ### அத்தியாயம் 8, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
 **English:** To engage our nation in such a compact would be an infamy.
@@ -133,6 +125,14 @@
 **தமிழ்:** நம் நாட்டை இத்தகைய ஒப்பந்தத்தில் ஈடுபடுத்துவது அவமானகரமானதாக இருக்கும்.
 
 **தமிழ் சொல்வது (back-translation):** It would be a shame to put our country in such a deal.
+
+### அத்தியாயம் 9, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
+
+**English:** Change of Tempo Lends Naturalness to the Delivery
+
+**தமிழ்:** காலம் மாறுதல் இயல்பான தன்மை அளிக்கிறது
+
+**தமிழ் சொல்வது (back-translation):** The change in time gives the character
 
 ### அத்தியாயம் 14, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
@@ -166,13 +166,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Sir, I do not know how others feel, but I have been stabbed around my educational institution, like Caesar in the Senate, and I have been stabbed in the back.
 
-### அத்தியாயம் 17, பத்தி 1 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 17, பத்தி 12 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
 
-**English:** 1. In your own words define (a) cadence, (b) modulation, (c) inflection, (d) emphasis.
+**English:** 10. Does a direct question always require a rising inflection? Illustrate.
 
-**தமிழ்:** 1. (அ) ஓசைநடை, (ஆ) ஏற்ற இறக்கம், (இ) வளைவு, (ஈ) அழுத்தம் ஆகியவற்றை உங்கள் சொந்த வார்த்தைகளில் வரையறுக்கவும்.
+**தமிழ்:** 10. நேரடியான கேள்விக்கு எப்போதும் எழுச்சி ஏற்றம் தேவைப்படுமா? விளக்குங்கள்.
 
-**தமிழ் சொல்வது (back-translation):** 1. Define (a) oscillation, (b) fluctuation, (c) curvature, and (d) pressure in your own words.
+**தமிழ் சொல்வது (back-translation):** 10. The straightforward question is whether a surge is always needed? Explain.
 
 ### அத்தியாயம் 21, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.17)
 
@@ -182,6 +182,14 @@
 
 **தமிழ் சொல்வது (back-translation):** What is a key?
 
+### அத்தியாயம் 21, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+
+**English:** Nor do not saw the air too much with your hand, thus; but use all gently; for in the very torrent, tempest, and (as I may say) whirlwind of your passion, you must acquire and beget a temperance, that may give it smoothness. Oh, it offends me to the soul, to hear a robustious periwig-pated fellow tear a passion to tatters, to very rags, to split the ears of the groundlings[2]; who, for the most part, are capable of nothing but inexplicable dumb show, and noise. I would have such a fellow whipped for o'er-doing Termagant; it out-herods Herod. Pray you avoid it.
+
+**தமிழ்:** உங்கள் கைகளால் காற்றை அதிகமாக அறுக்காதீர்கள்; எல்லாவற்றையும் மென்மையாகப் பயன்படுத்துங்கள்; ஏனெனில் உங்கள் உணர்ச்சியின் பெருவெள்ளம், புயல் மற்றும் (நான் சொல்லக்கூடியது போல்) சூறாவளியில், நீங்கள் ஒரு கட்டுப்பாட்டைப் பெற்றுப் பெற வேண்டும், அது மென்மையை அளிக்கும். ஒரு முரட்டுத்தனமான, தலைமுடியை அலங்கரிக்கும் நண்பர் ஒரு உணர்ச்சியை கிழித்து, மிகவும் கிழிந்த துண்டுகளாக, சாதாரண மனிதர்களின் காதுகளைப் பிளப்பதைப் பார்ப்பது என் ஆன்மாவை புண்படுத்துகிறது; அவர்கள் பெரும்பாலும் விவரிக்க முடியாத முட்டாள்தனமான வெளிப்பாடு மற்றும் சத்தத்தைத் தவிர வேறு எதையும் செய்ய முடியாது. டெர்மாகண்டை அதிகமாகச் செய்ததற்காக அத்தகைய ஒரு நண்பரை நான் அடித்து விடுவேன்; அது ஏரோதுவை விட பெரியது. தயவுசெய்து அதைத் தவிர்க்கவும்.
+
+**தமிழ் சொல்வது (back-translation):** Don't over-cut the air with your hands; use everything softly; for in your flood of emotion, storm and (as I might say) hurricane, you must gain a measure of control that will give you softness. It hurts my soul to see a rude, hair-dressing friend tear a sentimental, and into very torn pieces, the ears of ordinary men; they can often do nothing but make indescribably stupid expression and noise. I would beat such a friend for doing too much for Dermagant; it is greater than Herod. Please avoid it.
+
 ### அத்தியாயம் 21, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.37)
 
 **English:** Can Force be Acquired?
@@ -189,14 +197,6 @@
 **தமிழ்:** வலியைக் கையகப்படுத்த முடியுமா?
 
 **தமிழ் சொல்வது (back-translation):** Can pain be acquired?
-
-### அத்தியாயம் 22, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** 13. Define (a) bombast; (b) bathos; (c) sentimentality; (d) squeamish.
-
-**தமிழ்:** 13. (அ) மிகைப்படுத்தல்; (ஆ) முரண்; (இ) உணர்ச்சிவசப்படுதல்; (ஈ) உணர்ச்சிவசப்படுதல் ஆகிய சொற்களை வரையறுக்கவும்.
-
-**தமிழ் சொல்வது (back-translation):** 13. Define the terms (a) exaggeration; (b) contradiction; (c) emotionalization; and (d) emotionalization.
 
 ### அத்தியாயம் 25, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
 
@@ -226,9 +226,17 @@
 
 **English:** —J.B.E., How to Attract and Hold an Audience.
 
-**தமிழ்:** —ஜே.பி.இ., பார்வையாளர்களை ஈர்த்து அவர்களைக் கட்டுப்படுத்துவது எப்படி.
+**தமிழ்:** —ஜே.பி.ஈ., ஒரு பார்வையாளர்களை எவ்வாறு ஈர்ப்பது மற்றும் பிடித்து வைத்திருப்பது.
 
-**தமிழ் சொல்வது (back-translation):** - ஜே.பி.இ., How to attract and control audience.
+**தமிழ் சொல்வது (back-translation):** - ஜே.பி.ஈ., How to attract and retain an audience.
+
+### அத்தியாயம் 35, பத்தி 21 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+
+**English:** On the other hand, you may be so taken up with trying to recall your written words that you will not abandon yourself to the spirit of your address, and so fail to deliver it with that spontaneity which is so vital to forceful delivery.
+
+**தமிழ்:** மறுபுறம், நீங்கள் எழுத்து வடிவில் எழுதியதை நினைவுகூருவதில் மிகவும் கவனம் செலுத்துவதால், உங்களின் உரையின் சாராம்சத்தை உங்களால் முழுமையாகப் புரிந்துகொள்ள முடியாமல் போகலாம், எனவே உங்களால் அந்த உரையை இயல்பாக வழங்க முடியாமல் போகலாம், இது உங்களின் உரையை வலுவாக வழங்க மிகவும் இன்றியமையாதது.
+
+**தமிழ் சொல்வது (back-translation):** On the other hand, you may not be able to fully grasp the essence of your text because you are so focused on remembering what you wrote in writing, and therefore you may not be able to deliver the text naturally, which is very essential to deliver your text strongly.
 
 ### அத்தியாயம் 35, பத்தி 28 — தவறான எழுத்துகள் (ஒற்றுமை 0.74)
 
@@ -310,13 +318,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Midnight of the night கடந்துவிட்டது.-ஆர்டென்ஸ் Jones-Foster.
 
-### அத்தியாயம் 46, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
+### அத்தியாயம் 46, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** Three fundamental conditions make us all susceptive to suggestion:
 
-**தமிழ்:** மூன்று அடிப்படை நிலைமைகள்தான் நம் அனைவரையும் ஆலோசனைகளுக்கு உட்படுத்துகின்றன:
+**தமிழ்:** மூன்று அடிப்படை நிலைமைகளால் நாம் அனைவரும் ஒருவழியில் ஆதிக்கத்திற்கு உட்பட்டவர்களாக இருக்கிறோம்.
 
-**தமிழ் சொல்வது (back-translation):** Three basic conditions are what make us all consultants:
+**தமிழ் சொல்வது (back-translation):** We are all in some way dominated by three basic conditions.
 
 ### அத்தியாயம் 46, பத்தி 36 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
@@ -374,13 +382,13 @@
 
 **தமிழ் சொல்வது (back-translation):** The meeting must be chaired by
 
-### அத்தியாயம் 54, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.26)
+### அத்தியாயம் 54, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
 **English:** How the Crowd is Created
 
-**தமிழ்:** கூட்டம் எவ்வாறு உண்டாகிறது
+**தமிழ்:** கூட்டம் எவ்வாறு உருவாகிறது
 
-**தமிழ் சொல்வது (back-translation):** how is the meeting
+**தமிழ் சொல்வது (back-translation):** How the meeting is structured
 
 ### அத்தியாயம் 56, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
@@ -405,14 +413,6 @@
 **தமிழ்:** 1. இந்த அத்தியாயத்தில் பரிந்துரைக்கப்பட்ட ஒன்பது உதவிகளைத் தேர்ந்தெடுத்து சுருக்கமாகக் கூறுங்கள்.
 
 **தமிழ் சொல்வது (back-translation):** 1. Select and summarize the nine suggested aids in this chapter.
-
-### அத்தியாயம் 62, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.26)
-
-**English:** —General J.B. Gordon, C.s.a.
-
-**தமிழ்:** —ஜெனரல் ஜே.பி. கார்டன், சி.எஸ்.ஏ.
-
-**தமிழ் சொல்வது (back-translation):** - General ஜே.பி. Gordon, சி.எஸ்.ஏ.
 
 ### அத்தியாயம் 62, பத்தி 32 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 

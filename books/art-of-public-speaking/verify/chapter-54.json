@@ -2,10 +2,10 @@
  "chapter": 54,
  "paras": 24,
  "suspect_before": 2,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 2,
  "median_ratio": 1.15,
- "mean_sim": 0.783,
+ "mean_sim": 0.787,
  "paras_detail": {
   "1": {
    "sim": 0.831,
@@ -80,13 +80,19 @@
    "back": "The leader of the crowd or gang is its deciding factor. He is self-conscious about the idea of uniting his members, and his enthusiasm is contagious - as is their enthusiasm. The meeting is working as he suggested. Large crowds of people do not have sharply defined decisions on any subject outside their small circles, but when they become a crowd, they are readily available and completely willing to accept the ideas exchanged. They will follow a leader at any cost - in labour issues they follow a leader rather than a government, in war they will put aside their sense of self-defence and follow a leader amidst guns firing fourteen times a second. The mob will be without willpower and blindly obey its dictator. The Russian government, sensing the threat of mobs to its dictatorship, had previously banned public gatherings. History is full of such instances."
   },
   "11": {
-   "sim": 0.258,
-   "chrf": 13.5,
+   "sim": 0.358,
+   "chrf": 27.1,
    "ratio": 1.08,
    "why": [
     "meaning"
    ],
-   "back": "how is the meeting"
+   "back": "How the meeting is structured",
+   "old_ta": "கூட்டம் எவ்வாறு உண்டாகிறது",
+   "old_sim": 0.258,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "12": {
    "sim": 0.777,

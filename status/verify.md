@@ -11,7 +11,7 @@
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
-| [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 84 | 43 | 46 | 0.82 |
+| [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 46 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
 | [குணம்](verify/character.md) | 1110 | 30 | 9 | 21 | 0.86 |
@@ -39,7 +39,7 @@
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
-| [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 81 | 48 | 37 | 0.84 |
+| [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
@@ -60,4 +60,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 14 | 5 | 9 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 30 | 25 | 7 | 0.81 |
-| **மொத்தம்** | 47224 | 1271 | 628 | 560 | |
+| **மொத்தம்** | 47224 | 1213 | 579 | 551 | |

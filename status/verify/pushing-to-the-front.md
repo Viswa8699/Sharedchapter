@@ -89,9 +89,9 @@
 | chapter 81 | RICH WITHOUT MONEY | பணமில்லாத செல்வம் | Cashless wealth | 0.72 |
 | chapter 82 | Mark Twain | மார்க் ட்வைன் | Mark Twain | 1.00 |
 
-## சந்தேகமான பத்திகள்: 37
+## சந்தேகமான பத்திகள்: 28
 
-சோதித்த பத்திகள் 3689, சந்தேகம் 81, bot தானே சரிசெய்தது 48, இன்னும் சந்தேகம் 37.
+சோதித்த பத்திகள் 3689, சந்தேகம் 37, bot தானே சரிசெய்தது 13, இன்னும் சந்தேகம் 28.
 
 ### அத்தியாயம் 13, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
@@ -101,13 +101,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Every man has a castle," said Artemus Ward. "For some men, a castle is a job, for others, a job, while countless idlers roam around, with no job to do."
 
-### அத்தியாயம் 13, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 13, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** "Moral: Never don't do nothin' which isn't your Fort, for ef you do you'll find yourself splashin' round in the kanawl, figuratively speakin."
 
-**தமிழ்:** "நீதி: உங்கள் பலம் இல்லாத எதையும் செய்யாதீர்கள், ஏனெனில் நீங்கள் செய்தால், உங்களை நீங்களே கானாவலில் அடித்துக்கொள்வீர்கள், உருவகமாகப் பேசினால்."
+**தமிழ்:** "நீதி: உங்கள் கோட்டை அல்லாத எதையும் செய்யாதீர்கள், ஏனெனில் நீங்கள் செய்தால், உருவகமாகச் சொன்னால், நீங்கள் கானாவலில் குதிப்பீர்கள்."
 
-**தமிழ் சொல்வது (back-translation):** Justice: Do nothing without your strength, for if you do, you will be flogging yourself, if you speak metaphorically.
+**தமிழ் சொல்வது (back-translation):** Justice: Don't do anything that isn't your fortress, because if you do, metaphorically speaking, you'll jump into the abyss.
 
 ### அத்தியாயம் 16, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
@@ -133,14 +133,6 @@
 
 **தமிழ் சொல்வது (back-translation):** The property is likened to an air pillow that, although it contains nothing conspicuous, will brilliantly dampen our vibrations. - George L. Carrie.
 
-### அத்தியாயம் 23, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
-
-**English:** Cowper says:—
-
-**தமிழ்:** கௌபர் கூறுகிறார்:—
-
-**தமிழ் சொல்வது (back-translation):** Kaup says:
-
 ### அத்தியாயம் 24, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
 
 **English:** Of Unselfishness, three drachms;
@@ -165,14 +157,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "They will certainly come," replied his friend; "but why do you always talk of their terrible talent?"
 
-### அத்தியாயம் 26, பத்தி 56 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
-
-**English:** "But don't you regard it as a talent?"
-
-**தமிழ்:** "ஆனால் நீங்கள் அதை ஒரு திறமையாகக் கருதவில்லையா?"
-
-**தமிழ் சொல்வது (back-translation):** But dont you consider it a skill?
-
 ### அத்தியாயம் 32, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
 
 **English:** Grit is a permanent, solid quality, which enters into the very structure, the very tissues of the constitution.
@@ -189,14 +173,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Pure willpower is an element of character that enables a man to hold his goal with an iron grip and point the needle of his purpose towards the star of his hope. Through sunshine and storm, hurricane and storm, snow and rain, the leaky ship, with the crew in revolt, it works diligently; in fact, nothing can subdue it but death, and it still struggles and dies.
 
-### அத்தியாயம் 32, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
-
-**English:** It is victory after victory with the soldier, lesson after lesson with the scholar, blow after blow with the laborer, crop after crop with the farmer, picture after picture with the painter, and mile after mile with the traveler, that secures what all so much desire—SUCCESS.
-
-**தமிழ்:** வெற்றிக்கு வெற்றி, வீரனுக்கு வீரனுக்கு, பாடம் பாடம், தொழிலாளிக்கு தொழிலாளிக்கு, விளைவுக்கு விளைவுக்கு, ஓவியனுக்கு ஓவியனுக்கு, பயணியுக்கு பயணியுக்கு, வெற்றிதான் எதை எல்லாம் விரும்புகிறோமோ, அதை உறுதி செய்கிறது.
-
-**தமிழ் சொல்வது (back-translation):** Success to success, hero to hero, lesson to lesson, worker to worker, result to result, painter to painter, traveller to traveller, success is what ensures that all is aspired for.
-
 ### அத்தியாயம் 34, பத்தி 41 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** Two highwaymen chancing once to pass a gibbet, one of them exclaimed: "What a fine profession ours would be if there were no gibbets!" "Tut, you blockhead," replied the other, "gibbets are the making of us; for, if there were no gibbets, every one would be a highwayman." Just so with every art, trade, or pursuit; it is the difficulties that scare and keep out unworthy competitors.
@@ -204,14 +180,6 @@
 **தமிழ்:** இரண்டு கொள்ளையர்கள் ஒருமுறை தூக்கு மேடையைக் கடக்க நேர்ந்தபோது, அவர்களில் ஒருவர், "தூக்கு மேடைகள் இல்லாவிட்டால் நம் தொழில் எவ்வளவு நன்றாக இருக்கும்!" என்று வியந்தான். அதற்கு மற்றவன், "அட முட்டாளே, தூக்கு மேடைகள் தான் நம்மை உருவாக்கியது; தூக்கு மேடைகள் இல்லாவிட்டால் எல்லோரும் கொள்ளையர்களாகிவிடுவார்கள்" என்று பதிலளித்தான். ஒவ்வொரு கலை, தொழில் அல்லது முயற்சியிலும் இது அப்படியேதான்; சிரமங்களே தகுதியற்ற போட்டியாளர்களை பயமுறுத்தி விலக்கி வைக்கின்றன.
 
 **தமிழ் சொல்வது (back-translation):** When two robbers once happened to pass by the gallows, one of them exclaimed, "How good our business would be if there were no gallows!" The other replied, "Oh, fool, the gallows made us; if there were no gallows, everyone would be a robber." This is the case with every art, profession, or venture; it is the difficulties that scare away undeserving competitors.
-
-### அத்தியாயம் 34, பத்தி 78 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
-
-**English:** Then welcome each rebuff, That turns earth's smoothness rough, Each sting, that bids not sit nor stand but go. BROWNING.
-
-**தமிழ்:** பூமியின் மென்மையை கடினமாக்கும் ஒவ்வொரு மறுப்பையும், உட்காரவோ நிற்கவோ வேண்டாம், ஆனால் செல்லுங்கள் என்று கூறும் ஒவ்வொரு குத்தலையும் வரவேற்க வேண்டும்.
-
-**தமிழ் சொல்வது (back-translation):** Every rebuff that hardens the earth's softness, every stab that says, don't sit down or stand up, but go, is to be welcomed.
 
 ### அத்தியாயம் 35, பத்தி 1 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
 
@@ -237,21 +205,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Perseverance is to the machine what skill is to the steam engine. Perseverance is the driving force that enables a machine to do the work it is meant to do. Perseverance can go a long way with skill rather than skill without perseverance.
 
-### அத்தியாயம் 46, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.19)
+### அத்தியாயம் 46, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
 
 **English:** Fortune befriends the bold.—DRYDEN.
 
-**தமிழ்:** துணிச்சலானவர்களுடன் அதிர்ஷ்டம் நட்பாக இருக்கும்.—டிரைடன்.
+**தமிழ்:** துணிச்சல் உள்ளவர்களுடனேயே அதிர்ஷ்டம் துணை நிற்கும்.—டிரைடன்.
 
-**தமிழ் சொல்வது (back-translation):** Good luck with the brave இருக்கும்.-டிரைடன்.
-
-### அத்தியாயம் 46, பத்தி 38 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
-
-**English:** We live ridiculously for fear of being thought ridiculous.
-
-**தமிழ்:** எங்களோட பேச்சைக் கேக்கறவங்க நம்மள கேலி பண்ணுவாங்களோன்னு பயந்து பயந்து நாங்க வாழ்ந்துட்டு இருக்கோம்.
-
-**தமிழ் சொல்வது (back-translation):** We live in fear of being taunted by people who want to talk to us.
+**தமிழ் சொல்வது (back-translation):** Luck favours the brave. நிற்கும்.-டிரைடன்
 
 ### அத்தியாயம் 47, பத்தி 54 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
@@ -277,14 +237,6 @@
 
 **தமிழ் சொல்வது (back-translation):** The rush, having brought its own legs to a standstill, restrains itself. - Senka
 
-### அத்தியாயம் 54, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** There is no use in castigating yourself for not having done better.
-
-**தமிழ்:** இதைவிட சிறப்பாகச் செய்யவில்லை என்று உங்களையே குறை சொல்லிக்கொண்டிருப்பதில் எந்தப் பயனும் இல்லை.
-
-**தமிழ் சொல்வது (back-translation):** There's no point in blaming yourself for not doing better.
-
 ### அத்தியாயம் 54, பத்தி 11 — தவறான எழுத்துகள் (ஒற்றுமை 0.76)
 
 **English:** Most people are their own worst enemies. We are all the time "queering" our life game by our vicious, tearing-down thoughts and unfortunate moods. Everything depends upon our courage, our faith in ourselves, in our holding a hopeful, optimistic outlook; and yet, whenever things go wrong with us, whenever we have a discouraging day or an unfortunate experience, a loss or any misfortune, we let the tearing-down thought, doubt, fear, despondency, like a bull in a china shop, tear through our mentalities, perhaps breaking up and destroying the work of years of building up, and we have to start all over again. We work and live like the frog in the well; we climb up only to fall back, and often lose all we gain.
@@ -293,21 +245,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Most people are their own worst enemies. We always "make a mess" of our life game with our deadly, destructive thoughts and unfortunate attitudes. Everything depends on our courage, our faith in ourselves, our having a confident, optimistic outlook; yet, whenever we have any mistakes, whenever it is a depressing day or an unfortunate experience, a loss or any misfortune, we have to start all over again, shattering our mindset, doubts, fears, depression, like a bull in a Chinese shop, breaking down and destroying years of hard work. We live working like a frog in a well; we climb up and fall down again, often losing what we have.
 
-### அத்தியாயம் 61, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
+### அத்தியாயம் 61, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** Character is a record of our thoughts and acts. That which we think about most, the ideals and motives uppermost in our mind, are constantly solidifying into character. What we are constantly thinking about, and aiming toward and trying to obtain becomes a permanent part of the life.
 
-**தமிழ்:** நடைமுறை என்பது நம்முடைய எண்ணங்கள் மற்றும் செயல்களின் பதிவு. நாம் எதைப்பற்றி அதிகம் சிந்திக்கிறோமோ, நம் மனதில் மேலோங்கி நிற்கும் இலட்சியங்கள் மற்றும் நோக்கங்கள், தொடர்ந்து நடைமுறையாக உறுதியடைகின்றன. நாம் எதைப்பற்றி தொடர்ந்து சிந்திக்கிறோமோ, அதை நோக்கி இலக்கு வைத்து அடைய முயற்சிக்கிறோமோ, அது வாழ்க்கையின் நிரந்தர பகுதியாக மாறுகிறது.
+**தமிழ்:** எழுத்து என்பது நம்முடைய எண்ணங்கள் மற்றும் செயல்களின் பதிவு. நாம் எதைப்பற்றி அதிகம் சிந்திக்கிறோமோ, நம் மனதில் மேலோங்கியிருக்கும் இலட்சியங்கள் மற்றும் நோக்கங்கள் தொடர்ந்து எழுத்தில் இறுகிவிடும். நாம் எதைப்பற்றி தொடர்ந்து சிந்திக்கிறோமோ, அதை நோக்கி இலக்கு வைத்து அடைய முயற்சிக்கிறோமோ, அது வாழ்க்கையின் நிரந்தர பகுதியாக மாறிவிடும்.
 
-**தமிழ் சொல்வது (back-translation):** Practice is a record of our thoughts and actions. The more we think about it, the more our minds are constantly set on the ideals and intentions that prevail. What we constantly think about, aim at, and strive to achieve, becomes a permanent part of life.
-
-### அத்தியாயம் 61, பத்தி 51 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** "Whatever record leap to light He never shall be shamed."
-
-**தமிழ்:** "எந்தப் பதிவும் வெளிச்சத்துக்கு வந்தாலும் அவர் ஒருபோதும் அவமானப்பட மாட்டார்."
-
-**தமிழ் சொல்வது (back-translation):** He will never be humiliated no matter what record comes to light.
+**தமிழ் சொல்வது (back-translation):** Writing is the recording of our thoughts and actions. The more we think about it, the more the ideals and intentions that dominate our minds will continue to be written down. What we constantly think about, aim at, and strive to achieve, becomes a permanent part of life.
 
 ### அத்தியாயம் 61, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
@@ -317,21 +261,13 @@
 
 **தமிழ் சொல்வது (back-translation):** The stain of evil persuasive power left by a spurious, dubious image or story in the mind is immortal and satanic. Nothing is more dangerous than to destroy the ideals of life and to lower the standard of manhood and womanhood.
 
-### அத்தியாயம் 63, பத்தி 42 — பொருள் மாறியிருக்கலாம், தேவையில்லாத வரிகள் / திரும்பத் திரும்ப (ஒற்றுமை 0.16)
+### அத்தியாயம் 63, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** I have never seen a person who has lived a grasping, greedy, money-chasing life, who was not disappointed at what money has given him for his trouble.
 
-**தமிழ்:** பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக ஏமாந்து, பணத்துக்காக
+**தமிழ்:** பணத்தை நம்பி ஏமாந்து போன ஒருத்தரை நான் பார்த்ததே இல்ல, பணத்துக்காக ஏமாந்து போனதுக்கு அவர் ஏமாந்திருக்க மாட்டார்
 
-**தமிழ் சொல்வது (back-translation):** Cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating for money, cheating, cheating for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for money, for
-
-### அத்தியாயம் 66, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
-
-**English:** The suggestion of inferiority is one of the most difficult to overcome. Who can ever estimate the damage to humanity and the lives wrecked through it! I know men whose whole careers have been practically ruined through the constant suggestion, while they were children, that they would never amount to anything.
-
-**தமிழ்:** தாழ்வு மனப்பான்மை என்பது மிகக் கடினமான ஒன்று. மனித குலத்திற்கு ஏற்படும் பாதிப்பையும், அதனால் சிதைந்து போகும் வாழ்க்கையையும் யாரால் மதிப்பிட முடியும்! சிறுவயதில், அவர்கள் எதற்கும் லாயக்கற்றவர்கள் என்ற தொடர்ச்சியான ஆலோசனையால், அவர்களின் தொழில் வாழ்க்கை முற்றிலும் சிதைந்து போனவர்களை நான் அறிவேன்.
-
-**தமிழ் சொல்வது (back-translation):** Being low is the hardest thing. Who can assess the impact on humanity and the life that is shattered by it! I know people whose careers were completely shattered by the constant advice that they were worth nothing as a child.
+**தமிழ் சொல்வது (back-translation):** I have never seen a man who was deceived by money, and he would not be deceived by being deceived by money.
 
 ### அத்தியாயம் 78, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
@@ -340,14 +276,6 @@
 **தமிழ்:** லூ வாலஸின் "பென் ஹர்" வேதக் கதைகளில் மிகச் சிறந்ததாகும்.
 
 **தமிழ் சொல்வது (back-translation):** The best of the Vedic stories is "Ben Hur" by Lew Wallace.
-
-### அத்தியாயம் 79, பத்தி 11 — பொருள் மாறியிருக்கலாம், தேவையில்லாத வரிகள் / திரும்பத் திரும்ப (ஒற்றுமை 0.05)
-
-**English:** If youths learn to feed on the thoughts of the great men and women of all times, they will never again be satisfied with the common or low; they will never again be satisfied with mediocrity; they will aspire to something higher and nobler.
-
-**தமிழ்:** எல்லாக் காலத்திலும் வாழ்ந்த பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தகையர், பெருந்தக
-
-**தமிழ் சொல்வது (back-translation):** The great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great, great,
 
 ### அத்தியாயம் 79, பத்தி 62 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
 

@@ -2,10 +2,10 @@
  "chapter": 32,
  "paras": 50,
  "suspect_before": 3,
- "fixed": 2,
- "suspect_after": 3,
- "median_ratio": 1.18,
- "mean_sim": 0.808,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.2,
+ "mean_sim": 0.815,
  "paras_detail": {
   "1": {
    "sim": 0.833,
@@ -140,13 +140,7 @@
    "why": [
     "meaning"
    ],
-   "back": "Rigidity is a permanent, solid quality that enters the smallest structure of the anatomical system and into the smallest tissues.",
-   "old_ta": "கிரிட் என்பது ஒரு நிரந்தரமான, திடமான தரம், இது உடலமைப்பின் மிகச்சிறிய கட்டமைப்பிலும், மிகச்சிறிய திசுக்களிலும் நுழைகிறது.",
-   "old_sim": 0.285,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Rigidity is a permanent, solid quality that enters the smallest structure of the anatomical system and into the smallest tissues."
   },
   "20": {
    "sim": 0.872,
@@ -176,13 +170,7 @@
    "why": [
     "meaning"
    ],
-   "back": "Pure willpower is an element of character that enables a man to hold his goal with an iron grip and point the needle of his purpose towards the star of his hope. Through sunshine and storm, hurricane and storm, snow and rain, the leaky ship, with the crew in revolt, it works diligently; in fact, nothing can subdue it but death, and it still struggles and dies.",
-   "old_ta": "ஒரு மனிதன் தனது இலக்கை இரும்பு பிடியுடன் பற்றிக்கொண்டு, தனது நோக்கத்தின் ஊசியை நம்பிக்கையின் நட்சத்திரத்தை நோக்கி செலுத்த உதவும் குணத்தின் ஒரு அங்கமே தூய மன உறுதி. வெயில் மற்றும் புயல், சூறாவளி மற்றும் கொந்தளிப்பு, பனி மற்றும் மழை, கசியும் கப்பல், கலகத்தில் இருக்கும் குழு என எதுவாக இருந்தாலும், அது விடாமுயற்சியுடன் செயல்படுகிறது; உண்மையில், மரணத்தைத் தவிர வேறு எதுவும் அதை அடக்க முடியாது, அது இன்னும் போராடிக்கொண்டே இறக்கிறது.",
-   "old_sim": 0.396,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Pure willpower is an element of character that enables a man to hold his goal with an iron grip and point the needle of his purpose towards the star of his hope. Through sunshine and storm, hurricane and storm, snow and rain, the leaky ship, with the crew in revolt, it works diligently; in fact, nothing can subdue it but death, and it still struggles and dies."
   },
   "24": {
    "sim": 0.646,
@@ -227,13 +215,17 @@
    "back": "Once when Marshal Ney was going to battle, he looked at his interlocking knees and said, \"You may well tremble; you will tremble even worse if you know where I am going to take you.\""
   },
   "30": {
-   "sim": 0.441,
-   "chrf": 23.1,
-   "ratio": 0.76,
-   "why": [
+   "sim": 0.766,
+   "chrf": 33.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "Victory for victory is victory for the hero, lesson for the learner, labour for the labourer, farmer for the farmer, painter for the painter, traveller for the mile, saving so much desire.",
+   "old_ta": "வெற்றிக்கு வெற்றி, வீரனுக்கு வீரனுக்கு, பாடம் பாடம், தொழிலாளிக்கு தொழிலாளிக்கு, விளைவுக்கு விளைவுக்கு, ஓவியனுக்கு ஓவியனுக்கு, பயணியுக்கு பயணியுக்கு, வெற்றிதான் எதை எல்லாம் விரும்புகிறோமோ, அதை உறுதி செய்கிறது.",
+   "old_sim": 0.441,
+   "old_why": [
     "meaning"
    ],
-   "back": "Success to success, hero to hero, lesson to lesson, worker to worker, result to result, painter to painter, traveller to traveller, success is what ensures that all is aspired for."
+   "fixed": true
   },
   "31": {
    "sim": 0.934,

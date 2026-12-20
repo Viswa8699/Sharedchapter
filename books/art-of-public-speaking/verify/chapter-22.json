@@ -2,10 +2,10 @@
  "chapter": 22,
  "paras": 22,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
- "mean_sim": 0.816,
+ "mean_sim": 0.822,
  "paras_detail": {
   "1": {
    "sim": 0.919,
@@ -92,13 +92,17 @@
    "back": "12. According to your own view, do speakers generally make the mistake of using too much or too little power?"
   },
   "13": {
-   "sim": 0.507,
-   "chrf": 26.4,
-   "ratio": 1.56,
-   "why": [
+   "sim": 0.633,
+   "chrf": 49.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "13. Define (a) pretentiousness; (b) stupidity; (c) emotionality; and (d) sentimentality.",
+   "old_ta": "13. (அ) மிகைப்படுத்தல்; (ஆ) முரண்; (இ) உணர்ச்சிவசப்படுதல்; (ஈ) உணர்ச்சிவசப்படுதல் ஆகிய சொற்களை வரையறுக்கவும்.",
+   "old_sim": 0.507,
+   "old_why": [
     "meaning"
    ],
-   "back": "13. Define the terms (a) exaggeration; (b) contradiction; (c) emotionalization; and (d) emotionalization."
+   "fixed": true
   },
   "14": {
    "sim": 0.842,

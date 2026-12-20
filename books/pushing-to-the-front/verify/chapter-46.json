@@ -1,24 +1,18 @@
 {
  "chapter": 46,
  "paras": 81,
- "suspect_before": 3,
- "fixed": 1,
- "suspect_after": 2,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 1,
  "median_ratio": 1.19,
- "mean_sim": 0.839,
+ "mean_sim": 0.843,
  "paras_detail": {
   "1": {
    "sim": 0.901,
    "chrf": 63.6,
    "ratio": 1.64,
    "why": [],
-   "back": "The people of Sparta did not inquire how many enemies there were, but where they were. - AGIS II.",
-   "old_ta": "எதிரிகள் எத்தனை பேர், அவர்கள் எங்கே இருக்கிறார்கள் என்பதை ஸ்பார்டா மக்கள் விசாரிக்கவில்லை.—ஏஜிஐஎஸ் II.",
-   "old_sim": 0.499,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "The people of Sparta did not inquire how many enemies there were, but where they were. - AGIS II."
   },
   "2": {
    "sim": 0.899,
@@ -49,13 +43,19 @@
    "back": "No great work is done by fallible people who ask for certainty. - George Eliot."
   },
   "6": {
-   "sim": 0.194,
-   "chrf": 10.6,
-   "ratio": 1.63,
+   "sim": 0.348,
+   "chrf": 11.9,
+   "ratio": 1.71,
    "why": [
     "meaning"
    ],
-   "back": "Good luck with the brave இருக்கும்.-டிரைடன்."
+   "back": "Luck favours the brave. நிற்கும்.-டிரைடன்",
+   "old_ta": "துணிச்சலானவர்களுடன் அதிர்ஷ்டம் நட்பாக இருக்கும்.—டிரைடன்.",
+   "old_sim": 0.194,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "7": {
    "sim": 0.677,
@@ -275,13 +275,17 @@
    "back": "An honest man is not bad because a dog barks at him."
   },
   "38": {
-   "sim": 0.425,
-   "chrf": 34.3,
-   "ratio": 1.71,
-   "why": [
+   "sim": 0.626,
+   "chrf": 31.5,
+   "ratio": 2.09,
+   "why": [],
+   "back": "We are living in fear because we are afraid of what will happen if we talk to each other in a ridiculous way.",
+   "old_ta": "எங்களோட பேச்சைக் கேக்கறவங்க நம்மள கேலி பண்ணுவாங்களோன்னு பயந்து பயந்து நாங்க வாழ்ந்துட்டு இருக்கோம்.",
+   "old_sim": 0.425,
+   "old_why": [
     "meaning"
    ],
-   "back": "We live in fear of being taunted by people who want to talk to us."
+   "fixed": true
   },
   "39": {
    "sim": 0.727,

@@ -2,10 +2,10 @@
  "chapter": 34,
  "paras": 78,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.16,
- "mean_sim": 0.832,
+ "mean_sim": 0.834,
  "paras_detail": {
   "1": {
    "sim": 0.907,
@@ -549,13 +549,17 @@
    "back": "\"The hero is not fed sweet dishes, he eats his own heart every day; the rooms of the elders are prisons, and the directions are suitable for royal voyages.\""
   },
   "78": {
-   "sim": 0.48,
-   "chrf": 33.7,
-   "ratio": 1.23,
-   "why": [
+   "sim": 0.644,
+   "chrf": 39.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Then welcome every rejection, that hardens the earth's softness, every thorn, that commands it not to sit or stand but to go. Browning.",
+   "old_ta": "பூமியின் மென்மையை கடினமாக்கும் ஒவ்வொரு மறுப்பையும், உட்காரவோ நிற்கவோ வேண்டாம், ஆனால் செல்லுங்கள் என்று கூறும் ஒவ்வொரு குத்தலையும் வரவேற்க வேண்டும்.",
+   "old_sim": 0.48,
+   "old_why": [
     "meaning"
    ],
-   "back": "Every rebuff that hardens the earth's softness, every stab that says, don't sit down or stand up, but go, is to be welcomed."
+   "fixed": true
   }
  }
 }
