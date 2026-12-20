@@ -3,7 +3,7 @@
  "paras": 76,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 1,
  "median_ratio": 1.18,
  "mean_sim": 0.819,
  "paras_detail": {
@@ -49,13 +49,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"I'm sure you'd say he's very accommodating.\"",
-   "old_ta": "\"அவர் மிகவும் இணக்கமானவராக இருப்பார் என்று நான் உறுதியாகக் கூறுகிறேன்.\"",
-   "old_sim": 0.31,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I'm sure you'd say he's very accommodating.\""
   },
   "7": {
    "sim": 0.653,
@@ -289,13 +283,17 @@
    "back": "She shook her head. \"I don't understand what you are talking about. I don't know what you look like. \""
   },
   "40": {
-   "sim": 0.547,
-   "chrf": 48.9,
-   "ratio": 1.09,
-   "why": [
+   "sim": 0.561,
+   "chrf": 50.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I can easily believe that the statement may vary greatly about me; and I wish, Mr. Bennett, that you had not mapped out my character now, for there is reason to fear that the performance would be of no advantage to either.\"",
+   "old_ta": "\"அந்த அறிக்கை என்னைப் பற்றி பெரிதும் மாறுபடலாம் என்பதை நான் எளிதில் நம்புகிறேன்; மேலும், பென்னட் அவர்களே, இந்த நேரத்தில் நீங்கள் எனது குணாதிசயத்தை வரைய வேண்டாம் என்று நான் விரும்புகிறேன், ஏனெனில் அந்த நடிப்பு இருவருக்கும் எந்த நன்மையும் தராது என்று பயப்பட காரணம் இருக்கிறது\" என்று அவர் பதிலளித்தார்.",
+   "old_sim": 0.547,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"I am easily persuaded,\" he replied, \"that the statement may vary greatly about me; and I would prefer, Mr. Bennett, that you did not draw my character at this time, for there is reason to fear that the performance will be of no advantage to either.\""
+   "fixed": true
   },
   "41": {
    "sim": 0.694,

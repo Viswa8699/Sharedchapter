@@ -2,10 +2,10 @@
  "chapter": 31,
  "paras": 30,
  "suspect_before": 1,
- "fixed": 0,
- "suspect_after": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
- "mean_sim": 0.85,
+ "mean_sim": 0.853,
  "paras_detail": {
   "1": {
    "sim": 0.902,
@@ -134,13 +134,17 @@
    "back": "\"Then you will hear - but prepare yourself for something much more terrible. The first time I saw him in Hertfordshire, you know, at a dance party - what do you think he did at that dance party? He only did four dances! Sorry to hurt you - but that's the way it was. He only did four dances, but the gentlemen were few; and, as far as I know, more than one young lady sat unaccompanied. Mr. Darcy, you cannot deny the truth."
   },
   "19": {
-   "sim": 0.499,
-   "chrf": 32.5,
-   "ratio": 1.33,
-   "why": [
+   "sim": 0.587,
+   "chrf": 39.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "At that time, I had no honor to know any woman in the congregation except in my own party.",
+   "old_ta": "\"எனது சொந்தக் கட்சியைத் தவிர சபையில் வேறு எந்தப் பெண்ணையும் எனக்குத் தெரியும் என்ற பெருமை அப்போது எனக்குக் கிடைக்கவில்லை.\"",
+   "old_sim": 0.499,
+   "old_why": [
     "meaning"
    ],
-   "back": "I had no credit then that I knew any woman in the House except in my own party."
+   "fixed": true
   },
   "20": {
    "sim": 0.933,

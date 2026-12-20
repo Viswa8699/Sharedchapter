@@ -2,10 +2,10 @@
  "chapter": 10,
  "paras": 66,
  "suspect_before": 3,
- "fixed": 0,
- "suspect_after": 3,
+ "fixed": 1,
+ "suspect_after": 2,
  "median_ratio": 1.17,
- "mean_sim": 0.809,
+ "mean_sim": 0.81,
  "paras_detail": {
   "1": {
    "sim": 0.833,
@@ -248,13 +248,17 @@
    "back": "\"You think I should reply to your claims of my views, but I have never admitted them. If you allow the case to stand according to your representation, you must remember that Miss Bennett, the friend who you think was seeking her wish to return home and the delay of her plan, simply wanted it and asked for it without making an argument supporting its fairness."
   },
   "35": {
-   "sim": 0.525,
-   "chrf": 29.9,
-   "ratio": 1.1,
-   "why": [
+   "sim": 0.583,
+   "chrf": 26.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Giving in easily to a friend's insistence is not considered a virtue for you.",
+   "old_ta": "\"ஒரு நண்பரின் வற்புறுத்தலுக்கு எளிதில்—எளிதாக—ஒப்புக்கொள்வது உங்களுக்கு ஒரு தகுதியல்ல.\"",
+   "old_sim": 0.525,
+   "old_why": [
     "meaning"
    ],
-   "back": "It is not worth it for you to give in easily to the insistence of a friend."
+   "fixed": true
   },
   "36": {
    "sim": 0.695,

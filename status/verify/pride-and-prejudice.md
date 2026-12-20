@@ -68,9 +68,9 @@
 | chapter 60 | LX | LX | LX | 1.00 |
 | chapter 61 | LXI | எல்.எக்ஸ்.ஐ | எல்.எக்ஸ்.ஐ | 0.12 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 19
+## சந்தேகமான பத்திகள்: 18
 
-சோதித்த பத்திகள் 1998, சந்தேகம் 21, bot தானே சரிசெய்தது 4, இன்னும் சந்தேகம் 19.
+சோதித்த பத்திகள் 2037, சந்தேகம் 22, bot தானே சரிசெய்தது 5, இன்னும் சந்தேகம் 18.
 
 ### அத்தியாயம் 1, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
@@ -120,14 +120,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "Will you permit me to postpone your sermons before I write again?" I have no place to put them right now.
 
-### அத்தியாயம் 10, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “To yield readily⁠—easily⁠—to the persuasion of a friend is no merit with you.”
-
-**தமிழ்:** "ஒரு நண்பரின் வற்புறுத்தலுக்கு எளிதில்—எளிதாக—ஒப்புக்கொள்வது உங்களுக்கு ஒரு தகுதியல்ல."
-
-**தமிழ் சொல்வது (back-translation):** It is not worth it for you to give in easily to the insistence of a friend.
-
 ### அத்தியாயம் 10, பத்தி 56 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** “Have you anything else to propose for my domestic felicity?”
@@ -144,14 +136,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "I'm sure you'd say he's very accommodating."
 
-### அத்தியாயம் 18, பத்தி 40 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
-
-**English:** “I can readily believe,” answered he gravely, “that report may vary greatly with respect to me; and I could wish, Miss Bennet, that you were not to sketch my character at the present moment, as there is reason to fear that the performance would reflect no credit on either.”
-
-**தமிழ்:** "அந்த அறிக்கை என்னைப் பற்றி பெரிதும் மாறுபடலாம் என்பதை நான் எளிதில் நம்புகிறேன்; மேலும், பென்னட் அவர்களே, இந்த நேரத்தில் நீங்கள் எனது குணாதிசயத்தை வரைய வேண்டாம் என்று நான் விரும்புகிறேன், ஏனெனில் அந்த நடிப்பு இருவருக்கும் எந்த நன்மையும் தராது என்று பயப்பட காரணம் இருக்கிறது" என்று அவர் பதிலளித்தார்.
-
-**தமிழ் சொல்வது (back-translation):** "I am easily persuaded," he replied, "that the statement may vary greatly about me; and I would prefer, Mr. Bennett, that you did not draw my character at this time, for there is reason to fear that the performance will be of no advantage to either."
-
 ### அத்தியாயம் 23, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
 
 **English:** “Let us be thankful that you are preserved from a state of such insensibility.”
@@ -159,14 +143,6 @@
 **தமிழ்:** "இத்தகைய உணர்ச்சியற்ற நிலையிலிருந்து நீங்கள் பாதுகாக்கப்பட்டதற்கு நாம் நன்றியுள்ளவர்களாக இருப்போம்."
 
 **தமிழ் சொல்வது (back-translation):** We will be grateful that you were protected from such insensitivity.
-
-### அத்தியாயம் 31, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** “I had not at that time the honour of knowing any lady in the assembly beyond my own party.”
-
-**தமிழ்:** "எனது சொந்தக் கட்சியைத் தவிர சபையில் வேறு எந்தப் பெண்ணையும் எனக்குத் தெரியும் என்ற பெருமை அப்போது எனக்குக் கிடைக்கவில்லை."
-
-**தமிழ் சொல்வது (back-translation):** I had no credit then that I knew any woman in the House except in my own party.
 
 ### அத்தியாயம் 33, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.27)
 
@@ -183,6 +159,30 @@
 **தமிழ்:** "நான் அதைப் பற்றி குறிப்பிடாமல் இருப்பேன் என்று நீங்கள் நம்பலாம்."
 
 **தமிழ் சொல்வது (back-translation):** You can be sure I wont mention it.
+
+### அத்தியாயம் 52, பத்தி 28 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+
+**English:** “Did you go by the village of Kympton?”
+
+**தமிழ்:** "நீங்கள் கிம்ப்டன் கிராமத்தின் வழியாக சென்றீர்களா?"
+
+**தமிழ் சொல்வது (back-translation):** Did you pass through Kimpton Village?
+
+### அத்தியாயம் 52, பத்தி 29 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
+
+**English:** “I do not recollect that we did.”
+
+**தமிழ்:** "நாம் அப்படிச் செய்ததாக எனக்கு நினைவில்லை."
+
+**தமிழ் சொல்வது (back-translation):** I dont remember us doing that.
+
+### அத்தியாயம் 52, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+
+**English:** “I did hear, too, that there was a time, when sermon-making was not so palatable to you as it seems to be at present; that you actually declared your resolution of never taking orders, and that the business had been compromised accordingly.”
+
+**தமிழ்:** "தற்போதைய நிலையில் இருப்பதாகத் தோன்றுவது போல, ஒரு காலத்தில் உங்களுக்கு போதனை செய்வது மிகவும் சுவையாக இல்லை என்றும், நீங்கள் உண்மையில் எந்த உத்தரவையும் ஏற்க மாட்டேன் என்று தீர்மானித்ததாகவும், அதற்கேற்ப அந்த பணி சமரசம் செய்யப்பட்டதாகவும் நான் கேள்விப்பட்டேன்."
+
+**தமிழ் சொல்வது (back-translation):** I have heard that, as it seems at the present time, it was once not very pleasant to instruct you, and that you had actually resolved not to accept any orders, and that the assignment was accordingly compromised.
 
 ### அத்தியாயம் 55, பத்தி 50 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
@@ -215,11 +215,3 @@
 **தமிழ்:** "என்ன சொல்கிறாய்?"
 
 **தமிழ் சொல்வது (back-translation):** What are you saying?
-
-### அத்தியாயம் 60, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
-
-**English:** “For the liveliness of your mind, I did.”
-
-**தமிழ்:** "உங்கள் மனதின் உற்சாகத்திற்காக, நான் இதைச் செய்தேன்."
-
-**தமிழ் சொல்வது (back-translation):** "I did this for your own excitement."
