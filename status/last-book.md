@@ -1,9 +1,25 @@
-# Add book: tao-te-ching
+# Add book: dorian-gray
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 6 paragraphs, complete=True
-done chapter 2: 13 paragraphs, complete=True
-done chapter 3: 57 paragraphs, complete=True
-done chapter 4: 13 paragraphs, complete=True
-done chapter 5: 253 paragraphs, complete=True
-meta: {'title_ta': 'தாவோ தே சிங்', 'author_ta': 'லாவோஸி', 'about': 'தாவோ தே சிங் என்பது கிமு 6 ஆம் நூற்றாண்டைச் சேர்ந்த ஒரு உன்னதமான சீன நூல். இது சௌ வம்சத்தைச் சேர்ந்த அரசவை அதிகாரி லாவோசியால் எழுதப்பட்டது. இதன் ஆசிரியர் யார் என்பது குறித்து விவாதங்கள் இருந்தாலும், இந்த நூல் தாவோயிசத்தின் அடிப்படை கட்டுமானமாக உள்ளது. மேலும் அக்காலத்தின் மிகவும் செல்வாக்கு மிக்க படைப்புகளில் இதுவும் ஒன்றாகும். இன்று இது உலகளவில் அதிகம் மொழிபெயர்க்கப்பட்ட படைப்புகளில் ஒன்றாகும். இந்த நூல் 81 சிறிய கவிதை பிரிவுகளைக் கொண்டது. ஒவ்வொன்றும் தெளிவற்ற, தெளிவற்ற பாணியில் எழுதப்பட்டுள்ளது. இதனால் அவை பரந்த விளக்கத்திற்கு இடமளிக்கின்றன. அதிகாரத்தில் இருப்பவர்களுக்கு ஆலோசனை வழங்குவது முதல் சாதாரண மக்களுக்கு ஆலோசனை வழங்குவது மற்றும் அன்றாட வாழ்க்கைக்கு பழமொழிகள் வரை இதன் உள்ளடக்கம் உள்ளது. இதன் தெளிவற்ற தன்மை காரணமாக, தாவோ தே சிங் மொழிபெயர்ப்பது மிகவும் கடினம். மொழிபெயர்ப்பாளர்கள் அனைவருமே மொழிபெயர்ப்பின்போது தங்கள் மனநிலையால் பாதிக்கப்படுகிறார்கள். இந்த மொழிபெயர்ப்பு ஸ்காட்லாந்தைச் சேர்ந்த பிரபல சீனவியல் நிபுணரும், ஆக்ஸ்போர்டு பல்கலைக்கழகத்தில் சீன மொழியின் முதல் பேராசிரியருமான ஜேம்ஸ் லெக்கேயால் செய்யப்பட்டது.'}
-wrong-script paragraphs left: 3
+done chapter 1: 8 paragraphs, complete=True
+done chapter 2: 81 paragraphs, complete=True
+done chapter 3: 136 paragraphs, complete=True
+done chapter 4: 99 paragraphs, complete=True
+done chapter 5: 107 paragraphs, complete=True
+done chapter 6: 99 paragraphs, complete=True
+done chapter 7: 58 paragraphs, complete=True
+done chapter 8: 59 paragraphs, complete=True
+done chapter 9: 78 paragraphs, complete=True
+done chapter 10: 65 paragraphs, complete=True
+done chapter 11: 49 paragraphs, complete=True
+done chapter 12: 36 paragraphs, complete=True
+done chapter 13: 38 paragraphs, complete=True
+done chapter 14: 56 paragraphs, complete=True
+done chapter 15: 94 paragraphs, complete=True
+done chapter 16: 82 paragraphs, complete=True
+done chapter 17: 72 paragraphs, complete=True
+done chapter 18: 115 paragraphs, complete=True
+done chapter 19: 94 paragraphs, complete=True
+done chapter 20: 54 paragraphs, complete=True
+done chapter 21: 19 paragraphs, complete=True
+meta: {'title_ta': 'டோரியன் கிரேவின் சித்திரம்', 'author_ta': 'ஆஸ்கார் வைல்ட்', 'about': 'டோரியன் கிரேவின் படம் முதலில் லிப்பென்காட்டின் மாதாந்திர இதழில் தொடராக வெளியிடப்பட்டது. அது வாசகர்களை மிகவும் புண்படுத்தும் என்று பதிப்பாளர்கள் நினைத்ததால், வைல்டின் ஒப்புதல் இல்லாமல் கிட்டத்தட்ட 500 வார்த்தைகளை நீக்கினர். வைல்ட் விரைவில் அதை விரிவுபடுத்தி, தனது கலைத்திறனை நியாயப்படுத்தும் ஒரு சிறிய முன்னுரையுடன் ஒரு நாவலாக மறுபதிப்பு செய்தார். அவரது சமகாலத்தவர்கள் அதை மிகவும் புண்படுத்தும் என்று கருதியதால், சிலர் அவர் மீது வழக்குத் தொடர வாதிட்டனர். டோரியன் கிரே இன்று அழகியல் மற்றும் இரட்டை வாழ்க்கை கருப்பொருள்களை ஆராயும் ஒரு உன்னதமான தத்துவ நாவலாக நிலைத்து நிற்கிறது. வைல்டின் தனித்துவமான நையாண்டி நகைச்சுவையில் எழுதப்பட்ட டோரியன் கிரே இன்றுவரை தழுவி எடுக்கப்பட்டு வருகிறது. டோரியனும் அவரது பூஞ்சை படிந்த உருவப்படமும் கலாச்சார அடையாளங்களாக இன்னும் உள்ளன.'}
+wrong-script paragraphs left: 1
