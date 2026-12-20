@@ -26,7 +26,9 @@ jobs:
       - name: Run
         env: { S: "${{ inputs.slug }}", C: "${{ inputs.chapters }}", L: "${{ inputs.limit }}" }
         run: |
-          [ -n "$MODAL_TOKEN_ID" ] || { echo "MODAL_TOKEN_ID secret is missing"; exit 1; }
+          set -o pipefail
+          [ -n "$MODAL_TOKEN_ID" ] || { echo "::error::MODAL_TOKEN_ID secret is missing or empty"; exit 1; }
+          [ -n "$MODAL_TOKEN_SECRET" ] || { echo "::error::MODAL_TOKEN_SECRET secret is missing or empty"; exit 1; }
           time modal run pipeline/modal_translate.py --slug "$S" --chapters "$C" --limit "$L" --no-meta 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
           python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
           import json, os

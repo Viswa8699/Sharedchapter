@@ -27,8 +27,8 @@ jobs:
       engine: ${{ steps.eng.outputs.engine }}
     steps:
       - id: eng   # a Modal GPU when its keys are saved in the repo secrets, else the free runners' CPUs
-        env: { MID: "${{ secrets.MODAL_TOKEN_ID }}" }
-        run: if [ -n "$MID" ]; then echo engine=modal >> "$GITHUB_OUTPUT"; else echo engine=cpu >> "$GITHUB_OUTPUT"; fi
+        env: { MID: "${{ secrets.MODAL_TOKEN_ID }}", MSE: "${{ secrets.MODAL_TOKEN_SECRET }}" }
+        run: if [ -n "$MID" ] && [ -n "$MSE" ]; then echo engine=modal >> "$GITHUB_OUTPUT"; else echo engine=cpu >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
         with: { ref: main }
       - id: nb
