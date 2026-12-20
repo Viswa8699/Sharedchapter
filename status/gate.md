@@ -1,5 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-20
+- ✅ **அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்** (majesty-of-calmness) published: 102 paragraphs, 0 still suspect
+
 ## 2026-12-19
 - ✅ **டாக்டர் ஜெகில் மற்றும் மிஸ்டர் ஹைடு விசித்திர வழக்கு** (jekyll-and-hyde) published: 340 paragraphs, 3 still suspect
 

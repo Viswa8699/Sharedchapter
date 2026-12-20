@@ -1,10 +1,10 @@
-# சோதனை அறிக்கை: ஒரு சிவப்புப் படிப்பு (A Study in Scarlet)
+# சோதனை அறிக்கை: சிவப்பில் ஓர் ஆய்வு (A Study in Scarlet)
 
 ## பெயர்கள் (ஒரு நிமிடம் பார்த்து சரியா என்று சொல்லுங்கள்)
 
 | எது | ஆங்கிலம் | தமிழ் | தமிழ் திரும்ப ஆங்கிலத்தில் | ஒற்றுமை |
 |---|---|---|---|---|
-| book title | A Study in Scarlet | ஒரு சிவப்புப் படிப்பு | A Red Course | 0.23 ⚠️ |
+| book title | A Study in Scarlet | சிவப்பில் ஓர் ஆய்வு | A Red Course | 0.23 ⚠️ |
 | author | Arthur Conan Doyle | ஆர்தர் கோனன் டாயில் | Arthur Conan Doyle | 1.00 |
 | chapter 1 | Mr. Sherlock Holmes | மிஸ்டர் ஷெர்லாக் ஹோம்ஸ் | Mr. Sherlock Holmes | 1.00 |
 | chapter 2 | The Science of Deduction | அறிவியல் அனுமானம் | Scientific assumption | 0.46 ⚠️ |
