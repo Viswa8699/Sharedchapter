@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - run: pip install -q modal==1.1.0
+      - run: pip install -q modal==1.7.1
       - name: Run
         env: { S: "${{ inputs.slug }}", C: "${{ inputs.chapters }}", L: "${{ inputs.limit }}" }
         run: |
