@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **பொதுப் பேச்சுக்கலை** (art-of-public-speaking) published: 2362 paragraphs, 46 still suspect
+
+## 2026-12-20
 - ✅ **முன்னே தள்ளுதல்** (pushing-to-the-front) published: 3689 paragraphs, 37 still suspect
 
 ## 2026-12-20
