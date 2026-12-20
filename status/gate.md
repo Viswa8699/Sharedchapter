@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **கிறிஸ்துமஸ் கரோல்** (a-christmas-carol) published: 712 paragraphs, 4 still suspect
+
+## 2026-12-20
 - ✅ **கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)** (analects) published: 216 paragraphs, 2 still suspect
 
 ## 2026-12-20
