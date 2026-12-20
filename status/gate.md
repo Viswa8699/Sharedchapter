@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **முன்னே தள்ளுதல்** (pushing-to-the-front) published: 3689 paragraphs, 37 still suspect
+
+## 2026-12-20
 - ✅ **புதையல் தீவு** (treasure-island) published: 1396 paragraphs, 14 still suspect
 
 ## 2026-12-20

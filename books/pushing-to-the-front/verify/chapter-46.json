@@ -1,0 +1,588 @@
+{
+ "chapter": 46,
+ "paras": 81,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.19,
+ "mean_sim": 0.839,
+ "paras_detail": {
+  "1": {
+   "sim": 0.901,
+   "chrf": 63.6,
+   "ratio": 1.64,
+   "why": [],
+   "back": "The people of Sparta did not inquire how many enemies there were, but where they were. - AGIS II.",
+   "old_ta": "எதிரிகள் எத்தனை பேர், அவர்கள் எங்கே இருக்கிறார்கள் என்பதை ஸ்பார்டா மக்கள் விசாரிக்கவில்லை.—ஏஜிஐஎஸ் II.",
+   "old_sim": 0.499,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.899,
+   "chrf": 41.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "What is brave, what is noble, let us do it following the Roman style of exaltation, and let death make us proud. - Shakespeare."
+  },
+  "3": {
+   "sim": 0.972,
+   "chrf": 72.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Let me die facing the enemy. - Bayard."
+  },
+  "4": {
+   "sim": 0.593,
+   "chrf": 38.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He who overcomes me will find a stubborn enemy. - Brian."
+  },
+  "5": {
+   "sim": 0.683,
+   "chrf": 47.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "No great work is done by fallible people who ask for certainty. - George Eliot."
+  },
+  "6": {
+   "sim": 0.194,
+   "chrf": 10.6,
+   "ratio": 1.63,
+   "why": [
+    "meaning"
+   ],
+   "back": "Good luck with the brave இருக்கும்.-டிரைடன்."
+  },
+  "7": {
+   "sim": 0.677,
+   "chrf": 39.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Standing on a barbed wire with a smile, unable to escape it, is undoubtedly heroic. But true pride is submission to the inevitable. It is heroic to be allowed to crawl towards the heart of fire, to be unleashed, to walk with complete freedom, held only by the highest rights of duty. - F. W. Robertson."
+  },
+  "8": {
+   "sim": 0.866,
+   "chrf": 56.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Calm down, players! Every soldier must die where he stands! \"said Colin Campbell to the ninety-third Highlanders at Balaklava. A large force of Russian cavalry was rapidly approaching. \"Yes, yes, Sir Colin! We will do it! \"the players replied. Many of them had to obey and keep their promise."
+  },
+  "9": {
+   "sim": 0.897,
+   "chrf": 57.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Bring back the colours,\" shouted a captain at the Battle of Alma, as a flagman held his position in front, while the soldiers were retreating. \"No,\" cried the flag-bearer, \"bring the soldiers to the colours.\""
+  },
+  "10": {
+   "sim": 0.826,
+   "chrf": 54.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Daring, daring again, daring without end,\" was Danton's classic protest to France's enemies. \"The general population of France has resolved to debate,\" Mirabeau told de Braose, who brought an order from the king on 23 June 1789. \"We have heard the motives attributed to the King; you cannot be recognized as his representative in the National Assembly, you have no place, no voice, no right to speak, and you are not fit to bring his message to us. Tell those you sent that we have come here by the power of the people, and that only the gun can drive us from here."
+  },
+  "11": {
+   "sim": 0.916,
+   "chrf": 67.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When the council of Rome begged Regulus not to return to Carthage to fulfill the illegal promise, he calmly replied: \"Are you determined to humiliate me? Torture and death await me, but what are these for the shame of a despicable act or the wounds of a guilty mind? Although I am a slave to Carthage, I still have the spirit of the Roman. I promised myself I would be back. That's my duty. The gods will take care of the rest."
+  },
+  "12": {
+   "sim": 0.905,
+   "chrf": 50.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The courage that Cranmer had shown since Mary's accession faded the moment his final sentence was pronounced. The immoral cowardice manifested in his miserly acquiescence to Henry VIII's lust and tyranny was again manifested in the six successive declarations of refusal he hoped to obtain an apology. But forgiveness was impossible; Cranmer's peculiarly mixed nature found a force in its weakness when he was carried on the stake to St Mary's Church, Oxford, on 21 March, repeating his statement of refusal. \"Now,\" he addressed the crowd that had been silent before him, \"I come now to a great matter, which troubles my conscience more than all else, namely, the publication of writings which are not true; which I now renounce, and which I refuse to accept as things written by a hand contrary to the truth which I have conceived in my mind, for fear of death, to save my life. My hand has written against my mind, and my hand is the first to be punished; for if I come to the fire, it will be the first to burn. \"\" This is the hand that wrote this, \"he said again, and again,\" this is the first to be punished. \""
+  },
+  "13": {
+   "sim": 0.914,
+   "chrf": 63.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "On a calm, sunny day in 1750, a group of surveyors eating dinner in a northern Virginia forest were suddenly startled by a woman's sharp scream. The screams came back in quick succession, and the men rushed into the bushes to find out their cause. \"Sir,\" cried the woman, when she saw the eighteen-year-old, but he was like a great man in appearance and body; \"you will surely do something for me!\" Tell these friends to let me go. My son, my sinful son is drowning and they will not let me go! \"\" That would be madness; she would jump into the river, \"said one of those holding her;\" she would be torn to pieces by the current! \"\" Taking off his cloak, the young man jumped to the edge of the riverbank, peered at the rocks and the swirling currents for a moment, and then, seeing a part of the young man's dress, plunged into the roaring current. \"Thank God, he will save my child!\" cried the mother, and all rushed to the edge of the precipice; \"Look! My son, my beloved son! How can I leave you?"
+  },
+  "14": {
+   "sim": 0.847,
+   "chrf": 53.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "But amidst the swiftness of the swirling currents in the distance, everyone looked intently at the young man fighting with a strong heart and confidence. Now he had hit a rock, and it seemed as if water was foaming over it, and immediately a vortex would pull him in, and it seemed impossible to escape from it. The boy went out of sight twice, but he appeared a second time, though very near the most dangerous part of the river. The speed of the water was so high here that no one dared to approach it, even in the boat, for fear of being torn to pieces. The young man redoubled his efforts. Three times he tried to grab the child, but some strong swirls threw him away from him. He made one final attempt; the boy was lifted up by his strong right hand; but a scream of horror broke from the lips of every onlooker as the boy and the man leapt over the waterfall and disappeared into the boiling water below."
+  },
+  "15": {
+   "sim": 0.804,
+   "chrf": 61.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Come on!\" said the mother, after a moment of joy. \"Look! Be safe! Thank you, God! \"Sure enough, they emerged unscathed from the boiling vortex, reached the riverbank in a few minutes, and were pulled away by their friends, the boy unconscious but still alive, the young man almost exhausted. \"God will give you a reward,\" the grateful woman said respectfully. \"He will do great things for you in return for your labor this day, and you will have thousands of blessings besides my blessings.\""
+  },
+  "16": {
+   "sim": 0.849,
+   "chrf": 79.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The young man was George Washington."
+  },
+  "17": {
+   "sim": 0.729,
+   "chrf": 59.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The animal guts element to your compassion is not very developed,\" said a brain doctor examining Wellington's head. \"You are right,\" replied the Iron Lord, \"if it were not for my sense of duty, I would have withdrawn in the first engagement.\" That first engagement, on an Indian terrain, was one of the most terrible in history."
+  },
+  "18": {
+   "sim": 0.86,
+   "chrf": 63.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When General Jackson was a judge, the court was held in a small settlement. Then a violent, murderous and brave man from the border area entered the courtroom and disrupted the court with brutal violence. The judge ordered his arrest. The officer did not dare approach him. \"Call a team and arrest him,\" the judge said. But they were afraid of the violent man and retreated. \"Call me,\" said Jackson; \"this court is adjourned for five minutes.\" He rose from his seat in the courtroom and walked straight toward the man, frightening the violent man with his sharp gaze, who put down his weapons, and then said, \"There was something in his eye, which I could not avoid.\""
+  },
+  "19": {
+   "sim": 0.894,
+   "chrf": 57.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "One of President Carnot's last official actions was to send the French Legion of Honor medal to a little American girl living in Indiana. A train on the Bon Handle Railroad, which had several famous Frenchmen on board, was on its way to the Chicago and World's Fair when a ten-year-old girl named Jenny Carey discovered a log on fire. As the train was about to leave, she also realized that entering it would result in a terrible accident. Immediately she ran to the track and went to a place where she could see from a distance. She then took off her red wool skirt and waved back and forth on the track as the train came into view. It was seen, the train stopped. It had seven hundred people, many of whom must have survived thanks to Jenny's courage and fortitude. On their return to France, the French brought the event to the attention of Chancellor Corneau, who consequently sent this famous French Association medal, the purpose of which was to recognize courage and merit, wherever they may be found."
+  },
+  "20": {
+   "sim": 0.785,
+   "chrf": 50.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "When the mighty King Boughton ordered the taking of Captain John Smith's life, the heroic devotion of an Indian woman saved him. The colonial state, which was struggling at the time, could not save him."
+  },
+  "21": {
+   "sim": 0.906,
+   "chrf": 62.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "On 10 May 1796, Napoleon crossed the bridge at Lodi despite the protests of the Austrian artillery. Fourteen cannons were aimed at the French position - some accounts say thirty. Behind them were six thousand soldiers. Napoleon marched four thousand grenadiers on the bridgehead and a battalion of three hundred carbineers in front. At the sound of the drum beat, the vanguardmen rushed from the hiding place of the street wall under the dreadful grape and canister bombs and tried to cross the entrance of the bridge. The front-line soldiers fell like grain beams before the harvesters; the army staggered backwards, and the gallant grenadiers were shocked at the task before them. Without a word or a look of reproach, Napoleon began to lead them, and his aides and generals rushed to his side. They advanced again, this time over the piles of dead that had blocked the path, a rapid run that could be counted on a second, and took the force within two hundred yards, the Austrians firing no further than where the soldiers had turned for the first leap. The Austrian artillerymen immediately abandoned their guns and retreated in panic, before they could meet the French attack. This Napoleon thought of making a daring attack. The contrast between Napoleon's small figure and the large Grenadiers inspired the nickname \"the little corporal.\""
+  },
+  "22": {
+   "sim": 0.927,
+   "chrf": 61.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "When Stephen of Colonna fell into the hands of the inferior raiders, they asked him derisively, \"Where is your fortress now?\" \"Here,\" he replied boldly, and he placed his hand on the heart."
+  },
+  "23": {
+   "sim": 0.941,
+   "chrf": 65.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "After the Mexican War, General McClellan was employed as a geological engineer on a mission to survey the Pacific coast. From his headquarters in Vancouver, he had gone on an exploration trip with two friends, a soldier and a servant. One evening, he received word that the leaders of the Columbia River Tribe wanted to consult with him. He suspected that the ambassador's behaviour suggested that the Indians were intent on doing some harm, and so he warned his friends that they should be ready to leave the camp at any time."
+  },
+  "24": {
+   "sim": 0.952,
+   "chrf": 66.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Riding a horse, he boldly rode into the Indian village. About thirty leaders were consulting. McClellan was taken into the circle and seated on the right side of Saltese. He was familiar with the Chinook language and could understand every word spoken at the council meeting. The Saltese reported the grievances of the tribes. Two Indians were arrested by white pioneers and executed for theft. It seemed necessary to avenge this iniquity. The leaders thought for a long time, but had nothing to say. McClellan had been friendly with them and was not responsible for the Forest executions, but was a white man, and the chiefs had vowed revenge against the race. The consultation lasted several hours before the sentence was carried out, and then Saltese, in the name of the chiefs of the tribe, ordered that McClellan be put to death immediately."
+  },
+  "25": {
+   "sim": 0.919,
+   "chrf": 49.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "McClellan didn't say anything. He knows that attempts to plead and plead for justice or mercy are futile. He sat motionless, as if unconcerned with his fate. His captors were startled by his dull disposition. When the sentence was carried out, he acted with lightning speed. He threw his left arm around Saltis'neck, took out his pistol, and placed it near his head. \"Abolish the sentence, or I will kill you right now!\" he shouted, putting a gun to his finger. \"I cancel it!\" shouted Saltese, turning red with fear. \"You must assure me that I can leave this congregation safely.\" \"You have the vote of Saltese,\" was the immediate response."
+  },
+  "26": {
+   "sim": 0.953,
+   "chrf": 74.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "McClellan knew how sacred the promise he had received was. The revolver was lowered. Saltese was released from the grip of the strong arm. McClellan walked out of the tent with the revolver in his hand. No hand was raised against him. He rode his horse to his camp, where two of his followers were ready to climb on the saddle and escape from the villages. He owed his life to his keen sense of humour, his courage and his accurate knowledge of Indian character."
+  },
+  "27": {
+   "sim": 0.906,
+   "chrf": 57.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "In 1856, Rufus Choate addressed a crowd of nearly five thousand people in Lowell, Massachusetts, supporting James Buchanan's bid for the presidency. As he continued the speech, the stadium floor began to collapse, and more collapsed. If the sound of trees crashing down was heard, it would have caused a huge crowd, but B. F. It was avoided due to Butler's silence. He asked people to remain calm and said he would see if there was any danger. He said that the supports of the site were in such a bad condition that even the slightest clap would bury visitors in the ruins of the building. Slowly returning to the stage, he spoke to Chote and whispered, \"We will all perish in five minutes\"; he then told the crowd that there was no immediate danger if they slowly dispersed. He added that the danger is on the platform itself, which is very weakly supported, so he and those with him will be the last to leave. No doubt, many lives were saved by his silence."
+  },
+  "28": {
+   "sim": 0.887,
+   "chrf": 53.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Many famous foreign and American political leaders attended a lavish party. Wine was generously offered, but Schuyler Colfax, the Vice President of the United States, refused to drink from the cup that was offered. \"Colfax doesn't have the courage to drink,\" one senator, already heavily drunk, said sarcastically. \"You're right,\" said the vice president, \"I don't have the courage.\""
+  },
+  "29": {
+   "sim": 0.959,
+   "chrf": 65.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "When Grant arrived in Houston several years ago, he was given a rousing reception. Houstonians, naturally hospitable and fond of the appearance of someone like Grant, were determined to do more for the party and their expressions of goodwill and hospitality than any other Southern city. They made lavish arrangements for dinner, and the crew went to great lengths to provide the finest wine that could be put on the table that night. When it came time to serve the wine, the head waiter went to Grant first. Without a word, he quietly turned back all the glasses on his plate. The act was a big surprise for the Texans, but they rose to the occasion. Without a word being spoken, everyone in the long line of tables turned away their glasses, and not a drop of wine was taken that night."
+  },
+  "30": {
+   "sim": 0.923,
+   "chrf": 58.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "At Waterloo, two French officers were advancing towards the highest force. One observed that the other was showing signs of fear and said, \"Sir, I am sure you are afraid.\" \"Yes, I am afraid,\" he replied, \"and if you were half afraid, you would run.\""
+  },
+  "31": {
+   "sim": 0.869,
+   "chrf": 59.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He was a man of courage,\" said Wellington, who saw a soldier pale as he marched against an artillery barrage; \"he knew his danger and faced it.\""
+  },
+  "32": {
+   "sim": 0.966,
+   "chrf": 61.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "A friend told Luther that \"there are many cardinals and bishops in Worms.\" \"They will burn your body to ashes, as they did John Huss.\" Luther replied, \"Even if they make a fire from Worms to Wittenberg, and it burns to the sky, in the name of the Lord I will go through it and appear before them.\" He said to another, \"I will enter Worms, even if there are many tiles on the roofs of houses and even if there is a ghost.\" Another said to him, \"Duke George will certainly arrest you.\" He said, \"It is my duty to go, and I will go even if it rains continuously for nine days Duke George.\""
+  },
+  "33": {
+   "sim": 0.812,
+   "chrf": 71.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "A Western magazine recently invited surviving Union and Confederate officers to describe the most daring act they each witnessed during the Civil War. Colonel Thomas Wentworth Higginson, at a dinner at Beaufort, was the first to meet S. சி.இல், which was a free flow of alcohol, used obscene caricatures. The doctor looks like a childish boy who doesn't drink. The minor was told that he could not go until he had drunk a toast, told a story, or sung a song. He replied, \"I cannot sing, but I will give a toast, though I must drink it with water.\" It's our mothers. The men were so affected and ashamed that they took him by the hand and thanked him for displaying such admirable moral courage."
+  },
+  "34": {
+   "sim": 0.792,
+   "chrf": 44.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "A young man must have the courage to stand up while others bow down to fame and power. When your companions are wearing elaborate clothes, you must be brave enough to wear rags. When others cheat and grow rich, you must have the courage to be honest and poor. When people around you say \"yes,\" you must have the courage to say \"no\" straight away. You must have the courage to do your duty in silence and in darkness, even if others neglect sacred duties. You must have the courage to go through with what you really are, revealing your true flaws to a world that will judge you guilty."
+  },
+  "35": {
+   "sim": 0.801,
+   "chrf": 63.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "It takes courage and guts to be defeated, beaten, mocked, belittled, ridiculed, misunderstood, misjudged, and to stand alone when the whole world is against you."
+  },
+  "36": {
+   "sim": 0.767,
+   "chrf": 52.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Slaves are those who dare not be perfectly with two or three people."
+  },
+  "37": {
+   "sim": 0.811,
+   "chrf": 74.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "An honest man is not bad because a dog barks at him."
+  },
+  "38": {
+   "sim": 0.425,
+   "chrf": 34.3,
+   "ratio": 1.71,
+   "why": [
+    "meaning"
+   ],
+   "back": "We live in fear of being taunted by people who want to talk to us."
+  },
+  "39": {
+   "sim": 0.727,
+   "chrf": 57.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "A coward is one who lies to his oath, his manhood, his honor, for the sake of a laugh or a sneer."
+  },
+  "40": {
+   "sim": 0.795,
+   "chrf": 47.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The young person who is afraid to express his thoughts will usually be afraid to think what he wants."
+  },
+  "41": {
+   "sim": 0.898,
+   "chrf": 65.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "How we shrink from our activity! We live as others live. Habit or fashion, or your doctor or minister, dictate, they dare not withdraw from their schools. The dress, the life, the servants, the carriages, everything must conform, or we are neglected. Who dared to run his family or business affairs in his own way and finger-prick Dame Grundy?"
+  },
+  "42": {
+   "sim": 0.858,
+   "chrf": 56.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "It takes courage for a politician to not give in to popular prejudices rather than stand up as a man of integrity. It takes courage to refuse to follow customs when it harms his health and morals. How easy it is for a politician to avoid a problem!"
+  },
+  "43": {
+   "sim": 0.837,
+   "chrf": 43.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Where the strong has a weakness, so the great warrior has a cowardice. Peter dared to brandish his sword to save his master, but could not bear the scorn and contempt of the virgins in the high priest's hall, and refused the master's introduction, saying that he was ready to die."
+  },
+  "44": {
+   "sim": 0.645,
+   "chrf": 54.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Don't be like Uria Heep who apologizes to everyone for having the freedom to be in the world. There is nothing sexy about cowardice, and nothing loving about fear. Both are disgusting and disgusting. Male courage is always dignified and graceful."
+  },
+  "45": {
+   "sim": 0.849,
+   "chrf": 56.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Bruno, condemned to be burned alive in Rome, told his judge, \"You are more afraid of saying it than I am of receiving a sentence.\" Though tormented until her fractures, Annie Askew never wavered, but she silently faced her torturer and refused to commit her faith."
+  },
+  "46": {
+   "sim": 0.934,
+   "chrf": 64.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I should have thought that you would not have gone this far, that fear would have stopped you,\" said a relative who saw the boy, Nelson, wandering far from home. \"Afraid?\" said the future admiral, \"I don't know him.\""
+  },
+  "47": {
+   "sim": 0.781,
+   "chrf": 58.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"To think a thing is impossible is to make it impossible.\" Courage brings success, and cowardice brings failure."
+  },
+  "48": {
+   "sim": 0.768,
+   "chrf": 37.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The bravest thing the world has ever seen was the young David, a shepherd, who, having herded his sheep, stood with his staff and his staff, without aid or weapons, against a mighty warrior named Goliath."
+  },
+  "49": {
+   "sim": 0.966,
+   "chrf": 53.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Dent, I want you to come down and see what the problem is with that leg,\" Grant said. He was passing through a terrible fire, accompanied by Colonel Dent, and the fire was so intense and deadly that all his troops had to retreat. \"I suppose it is worth waiting for,\" said Dent, \"to watch your horse's feet.\" \"It is murder for us to sit here.\" \"Well,\" said Grant, \"if you don't want to watch, I will.\" He got off the horse, unrolled a telegraph wire that had begun to cut the horse's leg, and, examining it deliberately, got into his saddle. \"Dent,\" he said, \"if you love a horse very much, you should take no risks with him. If the wire had stayed there a little longer, he would have died a cripple, perhaps ruined for life."
+  },
+  "50": {
+   "sim": 0.922,
+   "chrf": 59.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Wellington says that at the battle at Waterloo, there was an orchard with a large fence around a farmhouse. It was a very important position in the British positions and orders were issued to hold it in case of any danger or sacrifice. Eventually the ammunition and bombs ran out, the fences caught fire, and flames rose up around the orchard. A messenger had been sent for the ammunition, and soon two wagons were loaded with ammunition and were rushing towards the farmhouse. \"The driver of the first carriage, with the gallant gallantry of an English boy, galloped his frightened horses through the burning heap; but the flames came around rapidly and seized the gunpowder, and in a second exploded, cutting the carriage, the horses, and the rider to pieces. For a moment the driver of the second carriage was shocked at his companion's condition; the next, noticing that the flames, temporarily blocked by the explosion, were giving him one last chance, mounted his horses on the smouldering cleft and, amid the deafening cheers of the guards, dropped his dreadful cargo safely in. The flames closed in behind him and started burning harder than before."
+  },
+  "51": {
+   "sim": 0.853,
+   "chrf": 63.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "In the Battle of Freetland, a cannonball landed above the heads of French soldiers, and a young soldier instinctively dodged it. Napoleon looked at him and said with a smile, \"My friend, if that ball is destined for you, it will find you there, even if you are buried a hundred feet deep.\""
+  },
+  "52": {
+   "sim": 0.82,
+   "chrf": 57.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Once the mine in front of Petersburg was ready, the bomb was ignited, and the enemy's soldiers were ready to march in when the explosion caused a breach. But seconds, minutes and ten minutes passed without any sound from the mine, and the anxiety became excruciating. Lieutenant Doughty and Sergeant Rees volunteered to test the explosive. They sped calmly through the long underground passages, but unaware that they were heading for a grisly death. They discovered the flaw and detonated the explosive bomb again, and soon a terrific jolt of earth signaled the march to victory."
+  },
+  "53": {
+   "sim": 0.945,
+   "chrf": 58.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "At the Battle of Copenhagen, as Nelson walked over the site covered in blood and dead, he said, \"It is a hot job, and in a second it may be the last day for any of us. But remember me, I won't be anywhere else for thousands of years. \" At the Battle of Trafalgar, when he was shot and carried down, he covered his face so that the combatants would not know that their leader had fallen."
+  },
+  "54": {
+   "sim": 0.848,
+   "chrf": 47.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "In a skirmish at Salamanca, when enemy guns were firing wildly at Sir William Napier's force, his men disobeyed. Immediately he struck four important leaders in the midst of the firing. The soldiers immediately surrendered and then marched three miles in silence like a parade, amidst heavy artillery fire."
+  },
+  "55": {
+   "sim": 0.892,
+   "chrf": 59.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Make your decisions quickly. Thoughts remain dreams until their effects are tested. Does competition bother you? Work hard and move forward; isn't your competitor a human being? Win your place in the world, as everything helps a brave soul. Fight hardship bravely; bear misfortune bravely; endure poverty with dignity; and face disappointment with courage. The influence of the brave man is contagious and creates an epidemic of noble passion in everyone around him. Every day sends mysterious men to the grave, who were only in mystery because their cowardice prevented them from taking the first attempt; and if they had been induced to begin, they would certainly have gone great distances in a life of utility and fame. No great work is done by stumbling blocks who ask for certainty, says George Eliot."
+  },
+  "56": {
+   "sim": 0.815,
+   "chrf": 55.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "After a great deal of internal struggle, Thomas More went to his deathbed in joy, having pledged his loyalty to his principles. He may have simply renounced his doctrines and obtained his release, as some bishops did, but his wife called him a fool for remaining in a dark, humid, filthy prison. But Thomas More preferred death to disgrace."
+  },
+  "57": {
+   "sim": 0.93,
+   "chrf": 54.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "His daughter showed the power of love and drove away fear. She was faithful to her father when everyone else, even her mother, abandoned her. After her head was cut off and displayed on a pole on London Bridge, the poor woman asked the authorities for permission to bury it herself. Her death was soon followed by the fulfillment of her request."
+  },
+  "58": {
+   "sim": 0.839,
+   "chrf": 58.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "When Sir Walter Raleigh arrived at the gallows, he was very weak and began his speech to the crowd by saying that he had had two seizures in the last two days. \"So, if you feel any weakness in me, I urge you to not think it is in me but to attribute it to my disease.\" He took the axe, kissed its blade, and said to the sheriff, \"This is a sharp medicine, but a good remedy for all diseases.\""
+  },
+  "59": {
+   "sim": 0.859,
+   "chrf": 52.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Don't waste time dreaming about obstacles you've never met or crossing bridges you've never reached. Losing the grip of your life is the reason for living half-heartedly and hanging on forever."
+  },
+  "60": {
+   "sim": 0.898,
+   "chrf": 62.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Abraham Lincoln's childhood was a long struggle with poverty, little education, and no influential friends. When he finally took up the profession of lawyer, it took some courage to put his fortunes on the weaker side of politics and thus risk his little-earned reputation. Only the highest moral courage would have enabled him to stand up to hostile criticism and a long series of disasters, to issue the Emancipation Proclamation, and to support Grant and Stanton against the outcry of politicians and journalists."
+  },
+  "61": {
+   "sim": 0.889,
+   "chrf": 50.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Lincoln never backed down from supporting something when he believed it was right, even if it was unpopular. When a young lawyer was forced to lose his livelihood to defend a runaway slave, Lincoln would always plead the cause of the runaway slave whenever he had the chance, even when the other lawyers refused. \"Go to Lincoln,\" the people would say, as these chased slaves sought safety; \"if it is right, he will fear no cause.\""
+  },
+  "62": {
+   "sim": 0.829,
+   "chrf": 56.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "It is better to stand on the side of truth when we share her pitiful skin, when her cause will bring fame and profit, and it is richer to be righteous: then the brave man chooses, the coward stands aside, and doubts his lowly spirit, until his Lord is crucified. Lowell."
+  },
+  "63": {
+   "sim": 0.886,
+   "chrf": 68.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Salmon B. Chase left the courtroom after an emotional plea for Mattilla, the escaped slave girl, and a man looked at him in surprise and said, \"Gone is a great young man who destroyed himself.\" But in doing so, Chase took the first important step in a career that would see him serve as governor of Ohio, United States senator from Ohio, United States Secretary of the Treasury, and Chief Justice of the United States Supreme Court."
+  },
+  "64": {
+   "sim": 0.906,
+   "chrf": 60.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "In the case of William Penn for speaking at a Quaker meeting, the registrar, dissatisfied with the first verdict, told the jury, \"With God's help we shall have a verdict, or you will starve.\" \"You are English,\" said Ben; \"mind your rights, and don't give up yours.\" After two days and two nights without food, the jury finally ruled him \"innocent.\" The registrar fined them forty marks for their independence."
+  },
+  "65": {
+   "sim": 0.817,
+   "chrf": 56.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "What did Christ care about in regard to the ridicules of the crowds? The paralyzed hand shook, the blind saw, the lepers were healed, and the dead spoke despite the jeers and jeers of the audience."
+  },
+  "66": {
+   "sim": 0.921,
+   "chrf": 58.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "What did Wendell Phillips care about - rotten eggs, contemptuous insults, and squeals? About him \"The world finally met its rival in disgrace.\" Should Beecher and Gough be silenced by the rogue English mob that came to extinguish them? No no! They held their ground and forced thousands of unwilling people to listen and be heard. Did Anna Dickinson leave the stage when Molly Maguire's gunshots flew above her head? He silenced those guns with his courage and arguments."
+  },
+  "67": {
+   "sim": 0.947,
+   "chrf": 58.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "What the world wants is a Knox who dares to preach with a gun to his head; a Garrison who is not afraid of a prison or a mob or a gallows set up before his door."
+  },
+  "68": {
+   "sim": 0.912,
+   "chrf": 60.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When General Butler was sent to suppress the New York riot with nine thousand soldiers, he arrived ahead of his troops. The streets were filled with angry mobs. They had already hanged many of them on lampposts. Without waiting for his soldiers, Butler went to the crowded place, turned over an ash barrel, stood on it and began: \"You deputies from Five Points, you scoundrels from Hell, you have killed your superiors.\" In a city that Mayor Fernando Wood could not control with the help of police and paramilitary, the bloodied crowd trembled at the brave words of one man."
+  },
+  "69": {
+   "sim": 0.913,
+   "chrf": 52.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The enemy is in front of us,\" the Spartans said loudly in the thermopile. \"We are ahead of them,\" was Leonidas's calm response. \"Hand over your weapons,\" came the message from the Xerxes. \"Come and get it,\" Leonidas replied. One Persian soldier said: \"Throwing spears and arrows cannot see the sun.\" \"Then we will fight in the shade,\" replied a Laestemonian. How amazing it was that a few men had stopped the advance of the greatest army ever to walk the earth!"
+  },
+  "70": {
+   "sim": 0.913,
+   "chrf": 66.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "When Napoleon gave directions for a daring project, one employee said, \"It's impossible.\" \"Impossible!\" roared the great commander, \"Impossible is the characteristic word of fools!\""
+  },
+  "71": {
+   "sim": 0.866,
+   "chrf": 58.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "A courageous man is an example of a courageous man. His influence is like a magnet. The men follow him to his death."
+  },
+  "72": {
+   "sim": 0.889,
+   "chrf": 70.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Courageous men have changed the world, often before they have reached the pinnacle of life. It is amazing how bold start and perseverance keep even the young ones achieving. Alexander ascended the throne at the age of twenty and conquered the known world before dying at thirty-three. Julius Caesar conquered eight hundred cities, conquered three hundred countries, defeated three million soldiers, became a great orator, and one of the best known statesmen, while still a young man. Washington was appointed a lieutenant general at the age of nineteen, sent as a diplomat at the age of twenty-one to negotiate with the French, and won his first battle as a colonel at the age of twenty-two. Lafayette was appointed commander-in-chief of the French army at the age of twenty. Charlemagne became the leader of France and Germany at the age of thirty. Galileo Paisa was only eighteen when he saw the philosophy of swinging on a swing at the church. Peel was in parliament at the age of twenty-one. Gladstone had been in parliament before he was twenty-two, and was Lord Treasurer at twenty-four. Elizabeth Barrett Browning was fluent in Greek and Latin by the age of twelve; de Quincey was proficient by the age of eleven. Robert Browning wrote the best poems at the age of eleven. Cowley, who sleeps in Westminster Abbey, published a collection of poems at the age of fifteen. Luther was only twenty-nine years old when he protested against the Pope by slamming his famous thesis on the bishop's door. Nelson was a lieutenant in the British Navy before he was twenty. He was forty-seven when he was mortally wounded at Trafalgar. At the age of thirty-six, Cortés conquered Mexico; at thirty-two, Clive established British authority in India. Hannibal, the greatest of military commanders, was only thirty when he struck a nearly devastating blow to the Roman Republic at Cannae, and twenty-seven when Napoleon defeated the senior Austrian generals one by one on the plains of Italy."
+  },
+  "73": {
+   "sim": 0.876,
+   "chrf": 62.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Men who have crossed the allotted limit of life often display equal courage and determination. Victor Hugo and Wellington reached their golden age only after they reached the age of sixty. Gladstone ruled England with a strong hand at the age of eighty-four and was a prodigy of literary and academic talent."
+  },
+  "74": {
+   "sim": 0.878,
+   "chrf": 61.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Shakespeare says: He is not worthy of the honeycomb, which hates the honeycomb because of the bee's shedding."
+  },
+  "75": {
+   "sim": 0.736,
+   "chrf": 40.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"The player is not the one who has no fear, for he is foolish and ignorant; but the player is the one whose fear subdues his higher self and who bravely faces the danger that nature fears.\""
+  },
+  "76": {
+   "sim": 0.712,
+   "chrf": 38.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Many intelligent young people have not made any worthwhile achievements for themselves or for the world because they did not dare to start their own ventures."
+  },
+  "77": {
+   "sim": 0.691,
+   "chrf": 27.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The beginning! The beginning! The beginning!!!"
+  },
+  "78": {
+   "sim": 0.813,
+   "chrf": 47.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Whatever people think of you, do what you believe is right. Don't take offense or praise. - Pythagoras."
+  },
+  "79": {
+   "sim": 0.81,
+   "chrf": 46.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I dared to do all that could become a man: there was no one who dared to do more. Shakespeare."
+  },
+  "80": {
+   "sim": 0.835,
+   "chrf": 55.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The great deeds of man are done in small struggles. There are also stubborn and unknown soldiers who defend themselves inch by inch in the shadows, against the deadly invasion of poverty and mistrust. There are noble and mysterious victories that no eye has seen, no glory has bestowed, no trumpet has sounded. Life, misfortune, loneliness, abandonment, and poverty are the battlefields that contain their soldiers. - Victor Hugo."
+  },
+  "81": {
+   "sim": 0.704,
+   "chrf": 47.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Free yourselves like men. கொள்ளுங்கள்.-1 Samuel\\ 1: 9."
+  }
+ }
+}
