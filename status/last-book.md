@@ -1,67 +1,30 @@
-# Add book: pride-and-prejudice
-engine: modal, modal: failure, translate: success, meta: success
-done chapter 1: 34 paragraphs, complete=True, 4.6 min
-done chapter 10: 66 paragraphs, complete=True, 11.8 min
-done chapter 11: 34 paragraphs, complete=True, 6.6 min
-done chapter 12: 7 paragraphs, complete=True, 3.8 min
-done chapter 13: 30 paragraphs, complete=True, 11.1 min
-done chapter 14: 17 paragraphs, complete=True, 5.9 min
-done chapter 15: 13 paragraphs, complete=True, 6.3 min
-done chapter 16: 59 paragraphs, complete=True, 19.8 min
-done chapter 17: 15 paragraphs, complete=True, 7.9 min
-done chapter 18: 76 paragraphs, complete=True, 28.9 min
-done chapter 19: 20 paragraphs, complete=True, 10.7 min
-done chapter 2: 28 paragraphs, complete=True, 4.4 min
-done chapter 20: 30 paragraphs, complete=True, 10.3 min
-done chapter 21: 30 paragraphs, complete=True, 10.3 min
-done chapter 22: 18 paragraphs, complete=True, 10.8 min
-done chapter 23: 25 paragraphs, complete=True, 8.7 min
-done chapter 24: 30 paragraphs, complete=True, 7.5 min
-done chapter 25: 20 paragraphs, complete=True, 9.2 min
-done chapter 26: 30 paragraphs, complete=True, 12.5 min
-done chapter 27: 23 paragraphs, complete=True, 4.6 min
-done chapter 28: 20 paragraphs, complete=True, 8.8 min
-done chapter 29: 41 paragraphs, complete=True, 9.4 min
-done chapter 3: 20 paragraphs, complete=True, 10.7 min
-done chapter 30: 12 paragraphs, complete=True, 6.3 min
-done chapter 31: 30 paragraphs, complete=True, 7.3 min
-done chapter 32: 31 paragraphs, complete=True, 7.8 min
-done chapter 33: 41 paragraphs, complete=True, 10.2 min
-done chapter 34: 32 paragraphs, complete=True, 11.1 min
-    raise RuntimeError(f"llama_decode returned {return_code}")
-RuntimeError: llama_decode returned 1
-done chapter 36: 13 paragraphs, complete=True, 10.5 min
-done chapter 37: 21 paragraphs, complete=True, 8.0 min
-done chapter 38: 17 paragraphs, complete=True, 3.7 min
-done chapter 39: 26 paragraphs, complete=True, 8.6 min
-done chapter 4: 16 paragraphs, complete=True, 6.6 min
-done chapter 40: 35 paragraphs, complete=True, 8.6 min
-done chapter 41: 40 paragraphs, complete=True, 12.1 min
-done chapter 42: 18 paragraphs, complete=True, 6.3 min
-done chapter 43: 77 paragraphs, complete=True, 17.4 min
-done chapter 44: 18 paragraphs, complete=True, 11.7 min
-done chapter 45: 20 paragraphs, complete=True, 10.7 min
-done chapter 46: 29 paragraphs, complete=True, 18.1 min
-done chapter 47: 72 paragraphs, complete=True, 19.5 min
-done chapter 48: 34 paragraphs, complete=True, 11.2 min
-done chapter 49: 57 paragraphs, complete=True, 12.1 min
-done chapter 5: 23 paragraphs, complete=True, 4.0 min
-done chapter 50: 23 paragraphs, complete=True, 7.5 min
-done chapter 51: 35 paragraphs, complete=True, 12.2 min
-    raise RuntimeError(f"llama_decode returned {return_code}")
-RuntimeError: llama_decode returned 1
-done chapter 53: 59 paragraphs, complete=True, 18.8 min
-done chapter 54: 36 paragraphs, complete=True, 8.3 min
-done chapter 55: 55 paragraphs, complete=True, 14.5 min
-done chapter 56: 77 paragraphs, complete=True, 10.5 min
-done chapter 57: 25 paragraphs, complete=True, 10.1 min
-done chapter 58: 46 paragraphs, complete=True, 9.7 min
-done chapter 59: 48 paragraphs, complete=True, 15.4 min
-done chapter 6: 54 paragraphs, complete=True, 12.8 min
-done chapter 60: 30 paragraphs, complete=True, 8.2 min
-done chapter 61: 15 paragraphs, complete=True, 6.1 min
-done chapter 7: 49 paragraphs, complete=True, 10.8 min
-done chapter 8: 59 paragraphs, complete=True, 9.8 min
-done chapter 9: 39 paragraphs, complete=True, 9.7 min
-meta: {'title_ta': 'பெருமையும் தப்பெண்ணமும்', 'author_ta': 'ஜேன் ஆஸ்டின்', 'about': '1813 ஆம் ஆண்டு வெளியானதிலிருந்து மேடை, திரை மற்றும் பிற ஊடகங்களுக்கு பரவலாக மாற்றியமைக்கப்பட்ட ஜேன் ஆஸ்டனின் மிகவும் நீடித்த நாவல்களில் ஒன்றாக இன்று பெருமையும் தப்பெண்ணமும் இருக்கலாம். திருமணம் ஆகாத ஐந்து சகோதரிகளின் கதையையும், ஒரு செல்வந்தரான தகுதியான இளங்கலை அவர்களின் சுற்றுப்புறத்திற்கு வரும்போது அவர்களின் வாழ்க்கை எவ்வாறு மாறுகிறது என்பதையும் இந்த நாவல் கூறுகிறது.'}
-Error: App create rate limit exceeded. Please wait and retry.
+# Add book: the-prince-w-k-marriott
+engine: modal, modal: success, translate: skipped, meta: skipped
+done chapter 1: 11 paragraphs, complete=True
+done chapter 2: 4 paragraphs, complete=True
+done chapter 3: 3 paragraphs, complete=True
+done chapter 4: 18 paragraphs, complete=True
+done chapter 5: 7 paragraphs, complete=True
+done chapter 6: 3 paragraphs, complete=True
+done chapter 7: 8 paragraphs, complete=True
+done chapter 8: 12 paragraphs, complete=True
+done chapter 9: 8 paragraphs, complete=True
+done chapter 10: 7 paragraphs, complete=True
+done chapter 11: 4 paragraphs, complete=True
+done chapter 12: 5 paragraphs, complete=True
+done chapter 13: 9 paragraphs, complete=True
+done chapter 14: 11 paragraphs, complete=True
+done chapter 15: 4 paragraphs, complete=True
+done chapter 16: 5 paragraphs, complete=True
+done chapter 17: 8 paragraphs, complete=True
+done chapter 18: 7 paragraphs, complete=True
+done chapter 19: 23 paragraphs, complete=True
+done chapter 20: 6 paragraphs, complete=True
+done chapter 21: 8 paragraphs, complete=True
+done chapter 22: 4 paragraphs, complete=True
+done chapter 23: 6 paragraphs, complete=True
+done chapter 24: 4 paragraphs, complete=True
+done chapter 25: 8 paragraphs, complete=True
+done chapter 26: 12 paragraphs, complete=True
+meta: {'title_ta': 'இளவரசன்', 'author_ta': 'நிக்கோலோ மாக்கியவெல்லி', 'about': 'இளவரசன் என்பது அச்சிடப்படுவதற்கு முன்பே சர்ச்சைக்குரியதாக இருந்த ஒரு புத்தகம். லத்தீன் மொழியில் எழுதப்படாமல், அன்றைய சக்திவாய்ந்த இத்தாலிய குடும்பங்களில் ஒருவருக்கு அர்ப்பணிக்கப்பட்டு, மக்கியாவெல்லியின் மரணத்திற்குப் பிறகு மட்டுமே அச்சிடப்பட்ட இந்த நூல், எவ்வாறு திறம்பட கொடுங்கோல் ஆட்சி செய்வது என்பது பற்றிய ஒரு ஆய்வாகும். இது அவரது சமகாலத்தவர்களாலேயே அதிர்ச்சியளிப்பதாகக் கருதப்பட்டது. இன்றுவரை தொடரும் இதன் ஒழுக்கம் பற்றிய விவாதம், நவீன கால வார்த்தையான மக்கியாவெல்லியன் என்ற வார்த்தையை நமக்கு வழங்குகிறது. இந்த புத்தகம் பல பிரிவுகளாக ஒழுங்கமைக்கப்பட்டுள்ளது, ஒவ்வொன்றும் மக்கியாவெல்லி வாசிப்பு மற்றும் தனிப்பட்ட அனுபவத்தின் அடிப்படையில் உருவாக்கிய இரக்கமற்ற ஆட்சியின் திசையை வழங்குகிறது. அதன் சர்ச்சைக்குரிய தன்மை இருந்தபோதிலும், இளவரசன் நவீன தத்துவ சிந்தனையின் முதல் எடுத்துக்காட்டுகளில் ஒன்றாக அடிக்கடி மேற்கோள் காட்டப்படுகிறது, மேலும் அதில் உள்ள "அறிவுரை" இன்றும் பொருத்தமானதாகக் கூறப்படுகிறது.'}
+wrong-script paragraphs left: 0
