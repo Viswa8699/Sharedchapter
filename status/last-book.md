@@ -1,32 +1,13 @@
-# Add book: the-prophet
+# Add book: jungle-book
 engine: modal, modal: failure, translate: success, meta: success
-done chapter 1: 64 paragraphs, complete=True, 7.2 min
-done chapter 10: 13 paragraphs, complete=True, 1.0 min
-done chapter 11: 15 paragraphs, complete=True, 1.2 min
-done chapter 12: 51 paragraphs, complete=True, 4.1 min
-done chapter 13: 24 paragraphs, complete=True, 1.8 min
-done chapter 14: 21 paragraphs, complete=True, 2.1 min
-done chapter 15: 15 paragraphs, complete=True, 1.8 min
-done chapter 16: 12 paragraphs, complete=True, 1.0 min
-done chapter 17: 17 paragraphs, complete=True, 1.1 min
-done chapter 18: 10 paragraphs, complete=True, 1.3 min
-done chapter 19: 20 paragraphs, complete=True, 1.7 min
-done chapter 2: 35 paragraphs, complete=True, 1.8 min
-done chapter 20: 15 paragraphs, complete=True, 1.1 min
-done chapter 21: 13 paragraphs, complete=True, 1.3 min
-done chapter 22: 29 paragraphs, complete=True, 2.9 min
-done chapter 23: 22 paragraphs, complete=True, 2.1 min
-done chapter 24: 41 paragraphs, complete=True, 2.9 min
-done chapter 25: 29 paragraphs, complete=True, 2.9 min
-done chapter 26: 24 paragraphs, complete=True, 1.9 min
-done chapter 27: 18 paragraphs, complete=True, 1.5 min
-done chapter 28: 157 paragraphs, complete=True, 11.9 min
-done chapter 3: 18 paragraphs, complete=True, 1.4 min
-done chapter 4: 16 paragraphs, complete=True, 1.1 min
-done chapter 5: 33 paragraphs, complete=True, 2.9 min
-done chapter 6: 19 paragraphs, complete=True, 1.5 min
-done chapter 7: 32 paragraphs, complete=True, 3.7 min
-done chapter 8: 16 paragraphs, complete=True, 1.4 min
-done chapter 9: 28 paragraphs, complete=True, 2.8 min
-meta: {'title_ta': 'தீர்க்கதரிசி', 'author_ta': 'கலீல் ஜிப்ரான்', 'about': 'நபிகள் நாயகம் என்பது லெபனான்-அமெரிக்க எழுத்தாளர் கலீல் ஜிப்ரானின் மிகவும் பிரபலமான படைப்பாகும். இந்த புத்தகத்தில், நபிகள் நாயகம் அல்முஸ்தபா 12 வருடங்கள் கற்பனையான ஆர்பலேஸ் நகரத்தில் கழித்தபின் வீடு திரும்புகிறார். அவர் தனது கப்பலில் ஏறுவதற்கு முன்பு, அன்பு, வேலை, திருமணம், அழகு மற்றும் மரணம் போன்ற பல உலகளாவிய கருப்பொருள்களைப் பற்றி ஆர்பலேஸ் மக்களிடம் பேசுகிறார். இது 26 சிறு நீதிக்கதைகள் அல்லது உரைநடை கவிதைகளின் தொகுப்பாகும். 1923 இல் முதன்முதலில் வெளியிடப்பட்ட "தி நபி", அப்போதிருந்து அச்சிடப்படாமல் இருந்ததில்லை, மேலும் நூற்றுக்கும் மேற்பட்ட மொழிகளில் மொழிபெயர்க்கப்பட்டது.'}
+done chapter 1: 160 paragraphs, complete=True, 41.9 min
+  para 169: wrong-script letters still in output: 'பாலூவும் பக்ீராவும் கல்லைப் போல அசையாமல் நின்றுகொண்டு, தங்கள் தொண்டையில் உறுமியபடி, தங்கள் கழுத்து முடியை கோர்த்துக்கொண்'
+done chapter 2: 198 paragraphs, complete=True, 38.8 min
+done chapter 3: 118 paragraphs, complete=True, 39.4 min
+done chapter 4: 118 paragraphs, complete=True, 43.1 min
+done chapter 5: 120 paragraphs, complete=True, 31.5 min
+done chapter 6: 90 paragraphs, complete=True, 41.3 min
+  para 162: wrong-script letters still in output: 'எங்களுக்குத் தனித்துவமான ஒரு கேமலி இசை இல்லை, அது எங்களை முன்னேறிச் செல்ல உதவும், ஆனால் ஒவ்வொரு கழுத்தும் ஒரு ரோமப் புல்'
+done chapter 7: 164 paragraphs, complete=True, 38.9 min
+meta: {'title_ta': 'தி ஜங்கிள் புக்', 'author_ta': 'ருட்யார்ட் கிப்ளிங்', 'about': 'தி ஜங்கிள் புக் (The Jungle Book) என்பது கிப்லிங் 1893 முதல் 1894 வரை பல்வேறு இதழ்களில் வெளியிட்ட சிறுகதைத் தொகுப்பாகும். கிப்லிங் தனது இளமை மற்றும் பிற்கால பருவ வயதினை இந்தியாவிலேயே கழித்தார். அமெரிக்காவின் வெர்மான்ட் நகரில் வாழ்ந்திருந்தபோதும் இக்கதைகளை எழுதினார். இக்கதைகள் கட்டுக்கதைகள் போன்றவையாகும். இவற்றில் பெரும்பகுதி மனித உருவமளிக்கப்பட்ட காட்டு விலங்குகளின் வாழ்க்கையை மையமாகக் கொண்டவை. சில கதைகள் இந்தியாவிலுள்ள மனித கதாபாத்திரங்களை மையமாகக் கொண்டவை. இக்கதைகள் தொடக்கத்திலிருந்தே பிரபலமாக இருந்தன. அச்சு, திரை மற்றும் பிற ஊடகங்களில் எண்ணற்ற வழிகளில் தழுவி எடுக்கப்பட்டன.'}
 Error: App create rate limit exceeded. Please wait and retry.
