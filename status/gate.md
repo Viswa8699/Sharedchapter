@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **உலகப் போர்** (the-war-of-the-worlds) published: 884 paragraphs, 4 still suspect
+
+## 2026-12-20
 - ✅ **கிறிஸ்துமஸ் கரோல்** (a-christmas-carol) published: 712 paragraphs, 4 still suspect
 
 ## 2026-12-20
