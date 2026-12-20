@@ -8,6 +8,7 @@ on:
       chapters: { description: "Chapter numbers, comma list", default: "1" }
       limit: { description: "Paragraphs per chapter (0 = all)", default: "10" }
       gpu: { description: "Modal GPU type", default: "L4" }
+      probe: { description: "Only check that CPU / T4 / L4 containers start", type: boolean, default: false }
 permissions: { contents: read }
 jobs:
   test:
@@ -24,7 +25,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q modal==1.7.1
+      - name: Probe
+        if: inputs.probe
+        run: |
+          export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
+          timeout 1200 modal run pipeline/modal_probe.py
       - name: Run
+        if: ${{ !inputs.probe }}
         env: { S: "${{ inputs.slug }}", C: "${{ inputs.chapters }}", L: "${{ inputs.limit }}" }
         run: |
           set -o pipefail
