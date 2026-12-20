@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **கார்சியாவுக்கு ஒரு செய்தி** (message-to-garcia) published: 61 paragraphs, 0 still suspect
+
+## 2026-12-20
 - ⏸️ **கார்சியாவுக்கு ஒரு செய்தி** (message-to-garcia) held back: 2 of 61 paragraphs still suspect (3.3%)
 
 ## 2026-12-20

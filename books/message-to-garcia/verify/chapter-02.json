@@ -1,11 +1,11 @@
 {
  "chapter": 2,
  "paras": 47,
- "suspect_before": 3,
- "fixed": 1,
- "suspect_after": 2,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
  "median_ratio": 1.23,
- "mean_sim": 0.824,
+ "mean_sim": 0.836,
  "paras_detail": {
   "1": {
    "sim": 0.897,
@@ -57,13 +57,11 @@
    "back": "Any human being who has tried to make an effort that requires many hands and is sometimes shocked by the stupidity of the average human being - the inability or unwillingness to focus on one thing and do it."
   },
   "8": {
-   "sim": 0.488,
-   "chrf": 44.9,
-   "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "Improper help, carelessness, indifference, and half-hearted work seem to be the norm; a man can succeed only if he forces or bribes others to help him in some way or other; perhaps, God will work a miracle by His mercy and send a light angel to help. Reader, take this as a test: You are now sitting in your office - six clerks are ready for the call. Call someone and ask, \"Please write a short note about Courageau's life in the encyclopedia and send it to me.\""
+   "sim": 0.751,
+   "chrf": 45.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Improper help, carelessness, indifference, and half-hearted work seem to be the norm; a man can succeed only if he forces or bribes others to help him in some way or other; perhaps, God will work a miracle by His mercy and send a light angel to help. Reader, take this as a test: You are now sitting in your office - six clerks are ready for the call. Call someone and ask, \"Please check the encyclopedia and write a short note about Correggio's life and send it to me.\""
   },
   "9": {
    "sim": 0.905,
@@ -133,13 +131,7 @@
    "chrf": 39.1,
    "ratio": 1.16,
    "why": [],
-   "back": "Is there no urgency?",
-   "old_ta": "அவசரம் இருக்கா?",
-   "old_sim": 0.352,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Is there no urgency?"
   },
   "19": {
    "sim": 0.8,
@@ -170,13 +162,11 @@
    "back": "After answering questions and explaining how to find the information and why you need it, the clerk will call another clerk to see if Garcia is available. But he will come back and say that there is no such man. Even if I were to lose my bet, I wouldn't lose by the law of averages."
   },
   "23": {
-   "sim": 0.498,
-   "chrf": 58.9,
-   "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "Now, if you're smart, you don't need to explain to your \"assistant\" that Coregio is not in K-Ketin, it's indexed in C-Ketin, but you'll smile very sweetly and say, \"It's okay,\" and go look for it yourself."
+   "sim": 0.812,
+   "chrf": 53.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Now, if you're smart, you wouldn't be explaining to your \"assistant\" that the name Correggio is in the encyclopedia under the letter \"C,\" not the letter \"K\"; instead, smile sweetly, say \"It's okay,\" and go look it up yourself."
   },
   "24": {
    "sim": 0.732,
