@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **தாவோ தே சிங்** (tao-te-ching) published: 342 paragraphs, 8 still suspect
+
+## 2026-12-20
 - ✅ **ஷெர்லக் ஹோம்ஸின் சாகசங்கள்** (adventures-of-sherlock-holmes) published: 2531 paragraphs, 56 still suspect
 
 ## 2026-12-20
