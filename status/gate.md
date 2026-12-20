@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-20
+- ✅ **உரைகள்** (discourses-george-long) published: 459 paragraphs, 6 still suspect
+
+## 2026-12-20
 - ⏸️ **கார்சியாவுக்கு ஒரு செய்தி&#100;ஒரு பிரசங்கம்** (message-to-garcia) held back: 3 of 31 paragraphs still suspect (9.7%)
 
 ## 2026-12-20
