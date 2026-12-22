@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **24 மணி நேரமும் வாழ்வது எப்படி** (how-to-live-on-24-hours-a-day) published: 154 paragraphs, 1 still suspect
+- ✅ **பணம் பெறுதல் கலை** (art-of-money-getting) published: 135 paragraphs, 2 still suspect
+- ✅ **அமைதிப் பாதை** (the-way-of-peace) published: 223 paragraphs, 1 still suspect
+- ✅ **கண்ணாடி வழியே** (through-the-looking-glass) published: 951 paragraphs, 11 still suspect
+- ✅ **சும்மா கதைகள்** (just-so-stories) published: 756 paragraphs, 9 still suspect
+- ✅ **கண்டிட்** (candide) published: 709 paragraphs, 13 still suspect
+
+## 2026-12-22
 - ✅ **ஷெர்லக் ஹோம்ஸின் மறு வருகை** (the-return-of-sherlock-holmes) published: 2553 paragraphs, 53 still suspect
 
 ## 2026-12-22
