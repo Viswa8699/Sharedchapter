@@ -1,16 +1,50 @@
-# Add book: just-so-stories
+# Add book: a-tale-of-two-cities
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 21 paragraphs, complete=True
-done chapter 2: 41 paragraphs, complete=True
-done chapter 3: 11 paragraphs, complete=True
-done chapter 4: 55 paragraphs, complete=True
-done chapter 5: 65 paragraphs, complete=True
-done chapter 6: 51 paragraphs, complete=True
-done chapter 7: 74 paragraphs, complete=True
-done chapter 8: 61 paragraphs, complete=True
-done chapter 9: 140 paragraphs, complete=True
-done chapter 10: 78 paragraphs, complete=True
-done chapter 11: 89 paragraphs, complete=True
-done chapter 12: 70 paragraphs, complete=True
-meta: {'title_ta': 'சும்மா கதைகள்', 'author_ta': 'ருட்யார்ட் கிப்ளிங்', 'about': 'ருட்யார்ட் கிப்லிங்கின் "ஜஸ்ட் சோ ஸ்டோரீஸ்" (Just So Stories) என்ற புத்தகம் 1902 இல் முதன்முதலில் வெளியிடப்பட்டது. இது இப்போது குழந்தைகள் இலக்கியத்தின் ஒரு உன்னதமான படைப்பாக கருதப்படுகிறது. இதில் உள்ள பன்னிரண்டு கதைகளும் சில விலங்குகள் எப்படி அவற்றின் தனித்துவமான அம்சங்களைப் பெற்றன என்பதை விவரிக்கும் நகைச்சுவையான "தோற்றம்" கதைகள் ஆகும். உதாரணமாக, "யானையின் குழந்தை" என்ற கதை, ஒரு குட்டி யானையின் மூக்கை முதலை இழுத்து நீட்டினால் யானைக்கு எப்படி நீண்ட தும்பிக்கை கிடைத்தது என்பதைப் பற்றி கூறுகிறது. கிப்லிங் தனது மகளுக்காக கண்டுபிடித்த மற்றும் ஒவ்வொரு இரவும் அவளிடம் சொல்லும் படுக்கை நேரக் கதைகளாக இந்த கதைகள் உருவானவை. கதைகள் ஒவ்வொரு இரவும் ஒரே வார்த்தைகளில் சொல்லப்பட வேண்டும் - "சரியாக அப்படியே" - இல்லையென்றால் அவரது மகள் புகார் செய்வாள். "ஜஸ்ட் சோ ஸ்டோரீஸ்" புத்தகத்தின் ஆரம்ப பதிப்புகள் கிப்லிங்கால் கருப்பு மற்றும் வெள்ளையில் வரையப்பட்டன, இது இந்தத் தொகுப்பிற்கு ஒரு தனி அழகைக் கொடுக்கிறது. இந்த விளக்கப்படங்களை புத்தகத்தின் ஸ்டாண்டர்ட் ஈபுக்குஸ் பதிப்பில் நாங்கள் மறுஉருவாக்கம் செய்துள்ளோம்.'}
+done chapter 1: 3 paragraphs, complete=True
+done chapter 2: 6 paragraphs, complete=True
+done chapter 3: 59 paragraphs, complete=True
+done chapter 4: 34 paragraphs, complete=True
+done chapter 5: 100 paragraphs, complete=True
+done chapter 6: 79 paragraphs, complete=True
+done chapter 7: 106 paragraphs, complete=True
+done chapter 8: 35 paragraphs, complete=True
+done chapter 9: 55 paragraphs, complete=True
+done chapter 10: 131 paragraphs, complete=True
+done chapter 11: 75 paragraphs, complete=True
+done chapter 12: 63 paragraphs, complete=True
+done chapter 13: 111 paragraphs, complete=True
+done chapter 14: 43 paragraphs, complete=True
+done chapter 15: 64 paragraphs, complete=True
+done chapter 16: 115 paragraphs, complete=True
+done chapter 17: 87 paragraphs, complete=True
+done chapter 18: 46 paragraphs, complete=True
+done chapter 19: 65 paragraphs, complete=True
+done chapter 20: 44 paragraphs, complete=True
+done chapter 21: 82 paragraphs, complete=True
+done chapter 22: 98 paragraphs, complete=True
+done chapter 23: 121 paragraphs, complete=True
+done chapter 24: 42 paragraphs, complete=True
+done chapter 25: 55 paragraphs, complete=True
+done chapter 26: 69 paragraphs, complete=True
+done chapter 27: 44 paragraphs, complete=True
+done chapter 28: 82 paragraphs, complete=True
+done chapter 29: 34 paragraphs, complete=True
+done chapter 30: 46 paragraphs, complete=True
+done chapter 31: 89 paragraphs, complete=True
+done chapter 32: 109 paragraphs, complete=True
+done chapter 33: 40 paragraphs, complete=True
+done chapter 34: 54 paragraphs, complete=True
+done chapter 35: 13 paragraphs, complete=True
+done chapter 36: 51 paragraphs, complete=True
+done chapter 37: 46 paragraphs, complete=True
+done chapter 38: 58 paragraphs, complete=True
+done chapter 39: 126 paragraphs, complete=True
+done chapter 40: 127 paragraphs, complete=True
+done chapter 41: 117 paragraphs, complete=True
+done chapter 42: 45 paragraphs, complete=True
+done chapter 43: 86 paragraphs, complete=True
+done chapter 44: 141 paragraphs, complete=True
+done chapter 45: 112 paragraphs, complete=True
+done chapter 46: 50 paragraphs, complete=True
+meta: {'title_ta': 'இரு நகரங்களின் கதை', 'author_ta': 'சார்லஸ் டிக்கன்ஸ்', 'about': 'ஒரு மருத்துவர் கிட்டத்தட்ட பதினெட்டு வருடங்கள் தவறாக சிறையில் அடைக்கப்பட்ட பிறகு பாஸ்டில் சிறையிலிருந்து விடுவிக்கப்படுகிறார். ஒரு இளம் பெண், தான் இதுவரை அறியாத ஒரு தந்தை இறக்கவில்லை என்றும், முழுமையாக நலமாக இல்லாவிட்டாலும் உயிருடன் இருக்கிறார் என்பதையும் கண்டுபிடிக்கிறாள். ஒரு இளைஞன் தேசத்துரோகி குற்றத்திலிருந்து விடுவிக்கப்படுகிறான், அதற்கு ஒரு காரணம், அந்த இளைஞனின் வழக்கறிஞருக்கு உதவி செய்யும் சுயநலமிக்க ஒரு முரட்டுத்தனமான மனிதனின் முயற்சிகள். பாரிஸில் ஒரு மதுக்கடை வைத்திருக்கும் ஒரு மனிதனுக்கு, மதுக்கடையிலேயே பின்னல் வேலை செய்யும் மனைவி இருக்கிறாள். இந்த வேறுபட்ட விஷயங்களை டிக்ன்ஸ் மட்டுமே இணைக்க முடியும், அந்த முயற்சியில் அவர் பிரெஞ்சுப் புரட்சியின் கதையைச் சொல்கிறார். சார்லஸ் டிக்ன்ஸ் தாமஸ் கார்லைலின் தலைசிறந்த படைப்பான "பிரெஞ்சுப் புரட்சி"யால் ஈர்க்கப்பட்டார்; டிக்ன்ஸின் கடிதங்களின்படி, அவர் அதை "500 முறை" படித்தார், மேலும் இந்த நாவலில் வேலை செய்யும் போது அதை எல்லா இடங்களிலும் தன்னுடன் எடுத்துச் சென்றார். பின்னணி தகவல்களைப் படிக்க புத்தகங்கள் வேண்டுமென்று கார்லைஸுக்கு அவர் எழுதியபோது, கார்லைல் இரண்டு வண்டி நிறைய புத்தகங்களை அனுப்பினார். டிக்ன்ஸ் கார்லைலின் பாணி, காலவரிசை மற்றும் புரட்சியின் ஒட்டுமொத்த சித்தரிப்பு ஆகியவற்றை பிரதிபலித்தார்; "இரண்டு நகரங்களின் கதை" புனைகதை என்றாலும், விவரிக்கப்பட்டுள்ள வரலாற்று நிகழ்வுகள் பெரும்பாலும் துல்லியமானவை, சில நேரங்களில் அப்படியே துல்லியமானவை. இருந்தபோதிலும், டிக்ன்ஸ் கதைகளில் முதலீடு செய்யக்கூடிய, அக்கறை கொள்ளக்கூடிய மற்றும் வெறுக்கக்கூடிய கதாபாத்திரங்களைக் கொண்டு கதைகளைச் சொல்லி தனது பெயரையும் புகழையும் சம்பாதித்தார், மேலும் இந்த நாவலில் அவை அனைத்தும் மற்றும் இன்னும் பல உள்ளன. மேலும், இதன் முதல் மற்றும் கடைசி வரிகளில், இலக்கியத்தில் மிகவும் பிரபலமான இரண்டு வரிகள் உள்ளன. "கிறிஸ்துமஸ் கரோல்" தவிர, இது அவரது மிகவும் பிரபலமான நாவல், மேலும் பலரின் கூற்றுப்படி, அவரது சிறந்த நாவல்.'}
 wrong-script paragraphs left: 0
