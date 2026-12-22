@@ -1,43 +1,17 @@
-# Add book: the-sea-wolf
+# Add book: the-return-of-sherlock-holmes
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 36 paragraphs, complete=True
-done chapter 2: 44 paragraphs, complete=True
-done chapter 3: 120 paragraphs, complete=True
-done chapter 4: 30 paragraphs, complete=True
-done chapter 5: 48 paragraphs, complete=True
-done chapter 6: 68 paragraphs, complete=True
-done chapter 7: 18 paragraphs, complete=True
-done chapter 8: 58 paragraphs, complete=True
-done chapter 9: 37 paragraphs, complete=True
-done chapter 10: 43 paragraphs, complete=True
-done chapter 11: 29 paragraphs, complete=True
-done chapter 12: 62 paragraphs, complete=True
-done chapter 13: 33 paragraphs, complete=True
-done chapter 14: 66 paragraphs, complete=True
-done chapter 15: 61 paragraphs, complete=True
-done chapter 16: 35 paragraphs, complete=True
-done chapter 17: 68 paragraphs, complete=True
-done chapter 18: 42 paragraphs, complete=True
-done chapter 19: 69 paragraphs, complete=True
-done chapter 20: 91 paragraphs, complete=True
-done chapter 21: 27 paragraphs, complete=True
-done chapter 22: 33 paragraphs, complete=True
-done chapter 23: 26 paragraphs, complete=True
-done chapter 24: 61 paragraphs, complete=True
-done chapter 25: 103 paragraphs, complete=True
-done chapter 26: 98 paragraphs, complete=True
-done chapter 27: 65 paragraphs, complete=True
-done chapter 28: 41 paragraphs, complete=True
-done chapter 29: 42 paragraphs, complete=True
-done chapter 30: 82 paragraphs, complete=True
-done chapter 31: 29 paragraphs, complete=True
-done chapter 32: 66 paragraphs, complete=True
-done chapter 33: 37 paragraphs, complete=True
-done chapter 34: 66 paragraphs, complete=True
-done chapter 35: 52 paragraphs, complete=True
-done chapter 36: 72 paragraphs, complete=True
-done chapter 37: 83 paragraphs, complete=True
-done chapter 38: 48 paragraphs, complete=True
-done chapter 39: 59 paragraphs, complete=True
-meta: {'title_ta': 'கடல்-ஓநாய்', 'author_ta': 'ஜாக் லண்டன்', 'about': 'சான் பிரான்சிஸ்கோ விரிகுடாவில் படகு விபத்துக்குள்ளான பிறகு, இலக்கிய விமர்சகர் ஹம்ப்ரி வான் வெய்டன் கடலில் அடித்துச் செல்லப்படுகிறார். பின்னர், சீல் வேட்டை செய்யும் கப்பலான கோஸ்ட் மூலம் மீட்கப்படுகிறார். கோஸ்ட் கப்பலின் கேப்டனாக இருக்கும் வுல்ஃப் லார்சன் கொடூரமானவர், அதே சமயம் மிகவும் புத்திசாலி. வான் வெய்டனை கரைக்குத் திருப்பியனுப்பும் எண்ணம் அவருக்கு இல்லை. வான் வெய்டன் கோஸ்ட் கப்பலில் பணியாற்ற வேண்டிய கட்டாயத்தில் இருக்கிறார். கரையில் இருந்த தனது வசதியான உலகத்தை விட்டுவிட்டு, கடலில் லார்சனுடன் உளவியல் ரீதியான போரில் ஈடுபடுகிறார். ஜாக் லண்டன் தனது முந்தைய நாவலான \'தி கால் ஆஃப் தி வைல்ட்\' வெற்றிக்குப் பிறகு 1904 இல் \'தி சீ-வுல்ஃப்\' எழுதினார். இது அவரது மிகவும் பிரபலமான நாவல்களில் ஒன்றாக மாறியது. லண்டன் தனது ஆரம்பகால வாழ்க்கையில் ஒரு சீல் வேட்டை கப்பலில் பணியாற்றினார். அந்த அனுபவம் கடலில் வாழ்க்கையை சித்தரிக்கும் அவரது படைப்புகளுக்கு ஒரு யதார்த்தமான தோற்றத்தை அளிக்கிறது. இந்த புத்தகத்தை ஒரு உளவியல் த்ரில்லர் மற்றும் சாகச நாவலாக படிக்கலாம். அதே நேரத்தில் நீட்சேவின் உபர்மன்ஷ் தத்துவத்தை விமர்சிக்கும் ஒரு படைப்பாகவும் படிக்கலாம். இதில் வுல்ஃப் லார்சன் வழக்கமான ஒழுக்கமில்லாத ஒரு "சூப்பர்மேனாக" உருவகப்படுத்தப்படுகிறார்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 114 paragraphs, complete=True
+done chapter 2: 215 paragraphs, complete=True
+done chapter 3: 210 paragraphs, complete=True
+done chapter 4: 145 paragraphs, complete=True
+done chapter 5: 347 paragraphs, complete=True
+done chapter 6: 194 paragraphs, complete=True
+done chapter 7: 126 paragraphs, complete=True
+done chapter 8: 150 paragraphs, complete=True
+done chapter 9: 212 paragraphs, complete=True
+done chapter 10: 181 paragraphs, complete=True
+done chapter 11: 212 paragraphs, complete=True
+done chapter 12: 180 paragraphs, complete=True
+done chapter 13: 267 paragraphs, complete=True
+meta: {'title_ta': 'ஷெர்லக் ஹோம்ஸின் மறு வருகை', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': 'ஆர்தர் கோனன் டாயில் எழுதிய "தி ரிட்டர்ன் ஆஃப் ஷெர்லாக் ஹோம்ஸ்" என்பது ஹோம்ஸ் கதைகளின் மூன்றாவது தொகுப்பாகும், இது 1905 இல் வெளியிடப்பட்டது. இதில் 1903 மற்றும் 1904 ஆம் ஆண்டுகளில் தி ஸ்ட்ராண்ட் இதழில் வெளியான கதைகள் உள்ளன, இது ஹோம்ஸை முதன்முறையாக இருபதாம் நூற்றாண்டுக்குக் கொண்டுவருகிறது. டாயில் தனது எதிரியான பேராசிரியர் மோரியார்டியுடன் 1893 இல் வெளிவந்த "தி ஃபைனல் ப்ராப்ளம்" கதையில் ஹோம்ஸை "கொலை செய்தார்", இது (தி மெமோர்ஸ் ஆஃப் ஷெர்லாக் ஹோம்ஸ் தொகுப்பில் சேர்க்கப்பட்டுள்ளது). அதன் பிறகு ஹோம்ஸ் பற்றிய கதைகளுக்கு அதிக தேவை இருந்ததால், டாயில் தி ஹவுண்ட் ஆஃப் தி பாஸ்கர்வில்ஸ் நாவலை எழுதினார், பின்னர் மீண்டும் ஹோம்ஸ் சிறுகதைகளை எழுதத் திரும்பினார். இந்தத் தொகுப்பில் உள்ள முதல் கதையான "தி அட்வென்ச்சர் ஆஃப் தி எம்ப்ளி ஹவுஸ்" டாக்டர் வாட்சன் தனது பழைய நண்பர் ஷெர்லாக் ஹோம்ஸுடன் மீண்டும் இணைகிறது, அவர் ரீச்சென்பாக் நீர்வீழ்ச்சியில் தனது மரணத்தை எப்படி, ஏன் போலியாகக் காட்டினார் என்பதை விளக்குகிறார். ஹோம்ஸை "உயிர்ப்பிக்கும்" முன்னணி கதையைத் தவிர, இந்தத் தொகுப்பில் மிகவும் பிரபலமான ஹோம்ஸ் கதைகள் பல உள்ளன. "தி அட்வென்ச்சர் ஆஃப் தி டான்சிங் மென்" ஒரு மர்மத்தை தீர்க்க ஹோம்ஸ் ஒரு குறியீட்டு எழுத்துக்களைப் புரிந்துகொள்கிறார்; "தி அட்வென்ச்சர் ஆஃப் சார்லஸ் அகஸ்டஸ் மில்வர்டன்" இல் இரக்கமற்ற ஒரு மிரட்டல் செய்பவரை எதிர்கொள்கிறார்; லண்டன் முழுவதும் நெப்போலியனின் மலிவான சிலைகள் ஏன் உடைக்கப்படுகின்றன என்பதைக் கண்டுபிடிக்கிறார்; மேலும் "தி அட்வென்ச்சர் ஆஃப் தி செகண்ட் ஸ்டெய்ன்" இல் ஒரு பெரிய ஐரோப்பிய போரைத் தடுக்கிறார்.'}
+wrong-script paragraphs left: 1
