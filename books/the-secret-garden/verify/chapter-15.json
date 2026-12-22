@@ -1,0 +1,674 @@
+{
+ "chapter": 15,
+ "paras": 91,
+ "suspect_before": 5,
+ "fixed": 4,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.796,
+ "paras_detail": {
+  "1": {
+   "sim": 0.835,
+   "chrf": 52.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Another week of rain, the high arc of blue sky appeared again, and the sun was shining. Mary was very happy, although she did not have the opportunity to see the secret garden or the tikon. This week doesn't seem to be long. She spent many hours each day with Colin in his room talking about kings, gardens, the deacon, and the cottage in the marsh. They saw wonderful books and pictures, sometimes Mary read things to Colin, sometimes he read a little to her. While he was amused and curious, he didn't seem to be ill, but his face was very pale and he was always on the couch."
+  },
+  "2": {
+   "sim": 0.822,
+   "chrf": 48.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You are a clever young man. You listened and got out of bed to go on with things as you did that night, \"Mrs. Medlock once said. \"But that's not to say that it could have been a blessing for many of us. He hasn't had any anger or crying since you became a friend. The nurse was about to drop the case because she hated him, but she says she doesn't mind staying now that you went to work with her, \"he laughed."
+  },
+  "3": {
+   "sim": 0.876,
+   "chrf": 58.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "In her conversations with Colin, Mary tried to be very careful about the secret garden. She wanted to know some things from him, but she thought she should find out without asking him questions directly. First, she wanted to find out if he was the guy who could tell her the secret because he liked being with her. He was not at all like Dickens, but he was so happy at the thought of a garden that no one knew about, that she thought she could trust him. But he doesn't know enough about her. The second thing she wanted to find out was this: If he could be trusted - if he really could be trusted - could anyone take him into the garden without being found? The grand doctor had told him he should breathe clean air, and Colin had said he wouldn't mind having clean air in a secret garden. If he got a lot of fresh air, if he saw a dikan and a robin, he wouldn't think much of death. Mary had recently looked at herself in the mirror and realized that she looked a different creature than the child she had seen when she arrived from India. The baby was beautiful to look at. Martha also saw a change in her."
+  },
+  "4": {
+   "sim": 0.619,
+   "chrf": 26.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The wind from this wind has already done you good,\" he had said. \"He's not that loud, not that thin. His hair did not even fall flat on his head. \"It looks a little different because it's a little bit alive.\"",
+   "old_ta": "\"கடல் காற்றே உனக்கு ஏற்கனவே நல்ல பலன் அளித்துவிட்டது,\" என்று அவள் கூறியிருந்தாள். \"நீ அவ்வளவு கூச்சலும், அவ்வளவு மெலிந்தும் இல்லை. உன் தலைமுடியும் அவ்வளவு தட்டையாகவும் இல்லை. அதில் கொஞ்சம் உயிர் இருக்கிறது, அதனால் அது கொஞ்சம் வெளியே தெரிகிறது.\"",
+   "old_sim": 0.496,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.896,
+   "chrf": 56.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"It's just like me,\" said Mary. \"It is still growing stronger and fatter. I hope there will be more. \""
+  },
+  "6": {
+   "sim": 0.744,
+   "chrf": 33.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Of course it is,\" said Martha, and she moved a little around her face. \"If it's a little red in the face, it's not that bad.\""
+  },
+  "7": {
+   "sim": 0.779,
+   "chrf": 40.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "If she liked gardens and fresh air, perhaps Colin liked it. But if he hates people looking at him, he might not want to see Digan."
+  },
+  "8": {
+   "sim": 0.874,
+   "chrf": 35.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "One day she asked, \"Why do you get angry when someone looks at you?\""
+  },
+  "9": {
+   "sim": 0.852,
+   "chrf": 46.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I always hated it,\" he replied, \"even when I was very young. Then he would take me to the beach, and while I was lying in my car, everyone would turn around, the women would stand and talk to my grandmother, and then slowly start talking. Then I knew that he was telling me that I should not live to grow up. Sometimes women would tap me on the cheek and say,'Damn baby! ' Once a woman did that, I screamed and bit her hand. He got scared and ran away."
+  },
+  "10": {
+   "sim": 0.887,
+   "chrf": 35.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"She thought you were mad as a dog,\" Mary said without appreciating."
+  },
+  "11": {
+   "sim": 0.868,
+   "chrf": 53.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I don't care what she thought,\" Colin said, his face contorted."
+  },
+  "12": {
+   "sim": 0.919,
+   "chrf": 53.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Why didn't you scream and bite when I came into your room?\" asked Mary. Then she started laughing."
+  },
+  "13": {
+   "sim": 0.948,
+   "chrf": 70.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I thought you were a ghost or a dream,\" he said. You cannot bite a ghost or a dreamer, and they will not care even if you scream."
+  },
+  "14": {
+   "sim": 0.819,
+   "chrf": 33.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Would you mind if a boy saw you?\" asked Mary, reluctantly."
+  },
+  "15": {
+   "sim": 0.603,
+   "chrf": 41.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He leaned back on his mattress and thought for a while."
+  },
+  "16": {
+   "sim": 0.758,
+   "chrf": 49.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"There is a boy,\" he said very slowly, as if he were thinking of every word, \"there is a boy, about whom I think I need not worry. There's the guy who knows where foxes live - Deacon."
+  },
+  "17": {
+   "sim": 0.936,
+   "chrf": 45.0,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"I hope you don't mind him,\" said Mary."
+  },
+  "18": {
+   "sim": 0.892,
+   "chrf": 54.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What birds and other animals don't do,\" he said, still thinking, \"maybe that's why I shouldn't. He's kind of an animal charmer, and I'm a little animal. \""
+  },
+  "19": {
+   "sim": 0.903,
+   "chrf": 54.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Then he laughed, and she laughed too; indeed it ended with both of them laughing so much that they found the idea of a small animal hiding in her cavity very amusing."
+  },
+  "20": {
+   "sim": 0.712,
+   "chrf": 36.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mary later realized that she had nothing to fear about Tikhon."
+  },
+  "21": {
+   "sim": 0.889,
+   "chrf": 56.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On that first morning, when the sky was blue again, Mary woke up early. The sun entered through the window screens with the tilted rays and seeing that something inside her was happy. She jumped out of bed and ran to the window. She raised the curtains and opened the window, when a large, fresh, fragrant wind surrounded her. The swamp was blue, and it was as if some magic had happened all over the world. Everywhere soft, small gurgling sounds were heard, as if many birds were beginning to prepare for a musical performance. Mary stretched out her hand outside the window and placed it in the sunlight."
+  },
+  "22": {
+   "sim": 0.631,
+   "chrf": 35.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Hot - hot!\" she said. This will push the green ends higher and higher, and it will work the stems and roots underneath the soil using all their power."
+  },
+  "23": {
+   "sim": 0.714,
+   "chrf": 55.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "She knelt down, leaning as far as she could outside the window, drawing in big breaths, sniffing the air and laughing. Because she remembered that his mother had said that Dikran's nose was shaking like a rabbit's."
+  },
+  "24": {
+   "sim": 0.855,
+   "chrf": 49.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Is it so early?\" she asked. \"The clouds are all pink. I've never seen the sky like this. No one got up. Nor did the boys working in the stables. '"
+  },
+  "25": {
+   "sim": 0.667,
+   "chrf": 57.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "A sudden thought made her stand up."
+  },
+  "26": {
+   "sim": 0.986,
+   "chrf": 73.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I can't wait! I'm going to see the garden!"
+  },
+  "27": {
+   "sim": 0.865,
+   "chrf": 58.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "She learned to dress herself by this time and put on her clothes in five minutes. She knew a small side door that she could lower herself through, and she went down fast with her feet in stockings, and her shoes on in the hallway. She unbuckled the chain, knocked on the door, and when the door opened she went up the stairs in one leap, and there she stood in the meadow, as if it had turned green, and the sun was pouring down on her, and a brisk sweet wind blew around her, and every bush and tree gave forth a clap, a clamour, and a song. She held her hands out for pure joy and looked up at the sky, which was blue, pink, pearly, white and filled with spring light, and she felt that she too should sing aloud, and knew that the sparrow, the robin, and the birds of the air could not stop her. She ran around the bushes and paths towards the secret garden."
+  },
+  "28": {
+   "sim": 0.834,
+   "chrf": 49.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Everything is different already,\" she said. \"The grass is green, plants are sprouting everywhere, and green leaves are blooming everywhere. I hope that Dicken will come this afternoon."
+  },
+  "29": {
+   "sim": 0.868,
+   "chrf": 45.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The long, hot rain had strangely altered the herbaceous plants that lined the walkway near the low wall. Sprouts were emerging from the roots of the plants. Royal purple and yellow colours were seen interspersed among the stalks of crocus plants. Six months ago, Mary was somehow unnoticed, but now she misses nothing."
+  },
+  "30": {
+   "sim": 0.9,
+   "chrf": 60.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "When she reached the place where the door was hidden under the flagstaff, a strange loud noise startled her. It was the howl of a crow - the crow's howl, it came from the top of the wall, and when she looked up, a blue-black bird with a large glossy plumage was looking at her very sensibly. She had never seen a crow so close before, which made her a little nervous, but the next moment it spread its wings and flew across the garden. She hoped it wasn't going to stay inside, and pushed the door open to see if it might stay inside. As she entered the garden, she saw it sitting on a dwarf apple tree, with a small red animal with a bushy tail under the apple tree, and they were both kneeling on the grass, looking at the hard-working Tiken's bent body and rusty red head."
+  },
+  "31": {
+   "sim": 0.91,
+   "chrf": 37.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Mary flew to him on the lawn."
+  },
+  "32": {
+   "sim": 0.569,
+   "chrf": 34.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh! Deccan! Tikon! \"she shouted. \"How did you get here so fast? How did you come? The sun has just risen!"
+  },
+  "33": {
+   "sim": 0.737,
+   "chrf": 29.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He stood up smiling and happy, with eyes that looked like they were part of the sky."
+  },
+  "34": {
+   "sim": 0.649,
+   "chrf": 42.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh!\" he said. \"I woke up before him.\" How could I have been in bed! This morning the world started fair again, and it has begun. And, it works, grunting, scratching, grunting, gurgling, nestling, and smelling until it suffocates, and you have to be on top of it instead of lying on top of it. As the sun rose, the moors erupted in joy, I was in the middle of Heather, I also ran frantically, screaming and singing. I'm coming straight here. I couldn't have stayed away. Why, the garden was lying here!",
+   "old_ta": "\"ஏ!\" என்று அவன் சொன்னான். \"நான் அவனுக்கு முன்பே எழுந்திருந்தேன். நான் எப்படி படுத்திருக்க முடியும்! உலகம் இன்று காலை மீண்டும் நியாயமாகத் தொடங்கியுள்ளது, அது தொடங்கியுள்ளது. அது வேலை செய்து, ரீங்காரமிட்டு, கீறுகிறது, குழப்புகிறது, கூடு கட்டுகிறது, வாசனை வெளியேற்றுகிறது, நீங்கள் அதில் இருக்க வேண்டும், உங்கள் முதுகில் படுத்துக் கிடக்காமல். சூரியன் உதித்ததும், மூர் மகிழ்ச்சியில் பைத்தியம் பிடித்தது, நான் ஹீத்தரின் நடுவில் இருந்தேன், நான் பைத்தியம் பிடித்தது போல் ஓடினேன், கத்தினேன், பாடினேன். நான் நேராக இங்கே வருகிறேன். என்னால் தள்ளி இருக்க முடியவில்லை. ஏன், தோட்டம் இங்கே காத்திருந்தது!\"",
+   "old_sim": 0.526,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.87,
+   "chrf": 41.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Mary held her hands to her chest, took a breath, and it was as if she had run."
+  },
+  "36": {
+   "sim": 0.626,
+   "chrf": 28.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, Dino! Digon! \"she said. I am having a hard time breathing!"
+  },
+  "37": {
+   "sim": 0.81,
+   "chrf": 72.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Seeing him talking to a stranger, the little bush-tailed beast rose from under the tree and came to him, when the crow once crowed, flew down from its branch and sat quietly on his shoulder."
+  },
+  "38": {
+   "sim": 0.721,
+   "chrf": 46.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"This is the little fox,\" he said, rubbing the little red animal's head. \"It's called Captain. Here's the suit. Suat flew with me across the swamp, and the captain ran as if he was being chased by hunting dogs. They both felt the same way about me."
+  },
+  "39": {
+   "sim": 0.726,
+   "chrf": 50.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "None of the creatures were afraid of Mary. As Deacon began to walk, the suit settled on his shoulder, and the captain walked quietly by his side."
+  },
+  "40": {
+   "sim": 0.636,
+   "chrf": 37.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Look here!\" said Digan. \"How these have been pushed up, look at this and this! Look here!"
+  },
+  "41": {
+   "sim": 0.901,
+   "chrf": 47.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He fell to his knees, and Mary stepped down beside him. They came upon a cluster of crocuses in purple, orange, and gold. Mary kept kissing them, tilting her face down."
+  },
+  "42": {
+   "sim": 0.937,
+   "chrf": 49.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You shouldn't kiss someone that way,\" she said as she raised her head. The flowers are very different."
+  },
+  "43": {
+   "sim": 0.934,
+   "chrf": 58.6,
+   "ratio": 1.83,
+   "why": [],
+   "back": "He looked confused, but smiled."
+  },
+  "44": {
+   "sim": 0.714,
+   "chrf": 35.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Aha!\" he said, \"I have kissed Amma many times when I come in, after a whole day of wandering around, and she was still standing at the door, sunny, very happy and comfortable.\""
+  },
+  "45": {
+   "sim": 0.808,
+   "chrf": 54.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "They ran from one part of the garden to another. There they saw many miracles. So they had to remind themselves to slow down or whisper. He showed swollen leaf buds on rose buds, which appeared to be dead. He showed ten thousand new green spots that were piercing through the fungus. They held their curious young noses close to the soil and sniffed the warm breath of spring; they dug, pulled, and enjoyed with a thin laugh. So Mary Mary's hair was red like Diccon's hair and her cheeks were almost like his."
+  },
+  "46": {
+   "sim": 0.851,
+   "chrf": 55.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "That morning the secret garden was filled with all the delights of the world. And in the midst of them came something more than anything else, because it was so wonderful. Something flew rapidly over the wall and went into a corner among the trees. A red-breasted bird had something hanging off its unit. The deacon stood motionless and placed his hand on Mary's, as if they were suddenly laughing in a church."
+  },
+  "47": {
+   "sim": 0.737,
+   "chrf": 42.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Let's not move,\" he whispered in loud Yorkshire fashion. \"We can't even breathe. I knew he was looking for male birds when I last saw him. This is Ben Weatherstaff's Robin Bird. He builds the nest. If we drive him away, he will stay here."
+  },
+  "48": {
+   "sim": 0.771,
+   "chrf": 35.1,
+   "ratio": 0.81,
+   "why": [],
+   "back": "They sat there motionless, slowly on the grass."
+  },
+  "49": {
+   "sim": 0.426,
+   "chrf": 34.8,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It shouldn't look like we're watching him too closely,\" Deacon said. \"If he gets the impression that we are interfering now, he will not be with us permanently. He'll be a little different until all this is done. He is ready to do household chores. He is shy and is willing to misunderstand things. He has no time to watch or chat. We should try to be a little quiet and be like grass, trees and bushes. Once he gets used to seeing us, I'll make a little fuss, and he'll know we won't be a hindrance to him."
+  },
+  "50": {
+   "sim": 0.699,
+   "chrf": 45.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Although Dickens knew how to make grass look like a tree or a shrub, it was doubtful that Mary knew. But Dickens said it like it was the simplest and most natural thing in the world. She thought it must have been very easy for him. So she watched him carefully for a few minutes to see if he could turn green quietly and leave the branches and leaves. But he was sitting still. When he spoke, he handled the voice very softly. He was surprised to hear that."
+  },
+  "51": {
+   "sim": 0.769,
+   "chrf": 43.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It's part of the spring, this nesting,\" he said. \"I am convinced that it has been the same every year since the world began. There are ways they think and do things, and it's best to have no one interfere. If you're too curious, you'll lose a friend easier in the spring than at any other time."
+  },
+  "52": {
+   "sim": 0.958,
+   "chrf": 63.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"If we talk about him, I can't help but look at him,\" Mary said softly. \"We need to talk about something else. There is something I want to tell you. \""
+  },
+  "53": {
+   "sim": 0.606,
+   "chrf": 32.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"He still likes it if we talk about something else,\" said Digan. What does he have to say to me?",
+   "old_ta": "\"நாம் வேறு ஏதாவது பேசினால் அவருக்கு நன்றாக இருக்கும்,\" என்று டிகோன் கூறினார். \"அவர் என்னிடம் சொல்ல வேண்டியது என்ன?\"",
+   "old_sim": 0.488,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "54": {
+   "sim": 0.964,
+   "chrf": 53.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well - you know Colin?\" she whispered."
+  },
+  "55": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "He turned his head to look at her."
+  },
+  "56": {
+   "sim": 0.917,
+   "chrf": 60.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What do you know about him?\" he asked."
+  },
+  "57": {
+   "sim": 0.93,
+   "chrf": 62.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I have seen him. I have been to see him every day this week. He asked me to come. He says I am making him forget that he is sick and dying, \"Mary replied."
+  },
+  "58": {
+   "sim": 0.749,
+   "chrf": 38.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He seemed relieved when the surprise on Dickens'round face was gone."
+  },
+  "59": {
+   "sim": 0.676,
+   "chrf": 25.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I'm happy,\" he said. \"I'm very happy. And that's easy for me. I knew I had nothing to say about him, and I didn't want to hide anything. \""
+  },
+  "60": {
+   "sim": 0.874,
+   "chrf": 49.7,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Don't you like playing hide and seek in the garden?\" asked Mary."
+  },
+  "61": {
+   "sim": 0.756,
+   "chrf": 46.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I'll never tell you about it,\" he replied. \"But I say to my mother,'Mother,'I say,'I have a secret to tell. It's not a bad secret, and those who know it know it. There is nothing worse than hiding where a bird's nest is. They have no objection to that, do they?"
+  },
+  "62": {
+   "sim": 0.973,
+   "chrf": 80.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Mary always wanted to hear about Mom."
+  },
+  "63": {
+   "sim": 0.923,
+   "chrf": 65.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What did she say?\" she asked, not afraid to ask."
+  },
+  "64": {
+   "sim": 0.587,
+   "chrf": 17.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Dixon smiled with a sweet disposition."
+  },
+  "65": {
+   "sim": 0.816,
+   "chrf": 36.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"It was just as she said,\" he replied. \"She lightly patted my head and laughed,'Hey, boy, you can have whatever secrets you want. I have known you for twelve years. '"
+  },
+  "66": {
+   "sim": 0.989,
+   "chrf": 73.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"How do you know about Colin?\" asked Mary."
+  },
+  "67": {
+   "sim": 0.761,
+   "chrf": 48.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Everyone knows about Meister Graven. They knew that a boy could be disabled. Meister Greven did not like to be talked about. People are upset with Meister Craven because Mrs. Craven is a very beautiful young woman. They loved each other very much. Mrs. Medlock would come to our cottage whenever she visited Thwaite. He doesn't hesitate to talk to Mom in front of our kids. Because he knows we've been raised to be trustworthy. How did you get to know about him? Martha was in big trouble when she last came home. She said she heard him bothering her and asking questions. She didn't know what to say."
+  },
+  "68": {
+   "sim": 0.837,
+   "chrf": 47.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Mary described to him the stormy winds that blew at midnight, the thin voice from a distance that carried her along the dark corridors with candles, and how she opened the door of the dimly lit room with a four-pillared bed made of wood in the corner. When she described her ivory-white little face and strange black-fringed eyes, Dicken nodded."
+  },
+  "69": {
+   "sim": 0.928,
+   "chrf": 42.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"His eyes are like his mother's, but she says her eyes are always smiling,\" he said. \"Mr. They say that Craven cannot see him when he is awake, for his eyes are like his mother's, but his pitiful face looks very different. \""
+  },
+  "70": {
+   "sim": 0.93,
+   "chrf": 40.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Does he think he should die?\" Mary whispered."
+  },
+  "71": {
+   "sim": 0.693,
+   "chrf": 50.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No, but he wishes he had not been born. Mom says that's the worst thing on earth for a baby. They never thrive because they are not wanted. Meister Graven will pay for and buy anything for the poor boy, but he wants to forget it while on Earth. For one thing, he is afraid that one day he will see him and find that he has grown up mute."
+  },
+  "72": {
+   "sim": 0.928,
+   "chrf": 46.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Colin is so scared of it that he wont sit down, said Mary. He always thinks that if he senses a lump coming up, he's going to go crazy and scream."
+  },
+  "73": {
+   "sim": 0.641,
+   "chrf": 34.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh! He shouldn't be lying there thinking like that, \"said Dicken. No boy can be healed if he thinks like that.",
+   "old_ta": "\"அட! அவன் அப்படி நினைத்துக்கொண்டு அங்கே படுத்திருக்கக் கூடாது,\" என்று டிகோன் கூறினார். \"அப்படி நினைத்துக்கொண்டிருந்தால் எந்தப் பையனும் குணமடைய முடியாது.\"",
+   "old_sim": 0.496,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "74": {
+   "sim": 0.755,
+   "chrf": 43.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The fox lay beside him on the lawn, watching him occasionally knock, and the Deacon leaned over and gently scratched his neck, thinking quietly for a few minutes. Then he raised his head and looked around the garden."
+  },
+  "75": {
+   "sim": 0.864,
+   "chrf": 52.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"When we came here, it seemed like everything was grey. Now look around and tell me if you see any difference, \"he said."
+  },
+  "76": {
+   "sim": 0.898,
+   "chrf": 38.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mary looked up, and took a breath."
+  },
+  "77": {
+   "sim": 0.931,
+   "chrf": 54.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Why!\" she cried, \"The grey wall is changing. It looks like a green mist has settled over it. It's almost like a green cloth. \""
+  },
+  "78": {
+   "sim": 0.617,
+   "chrf": 41.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Yes,\" said Dick. \"It will still be green until the grey fades completely. Can you guess what I was thinking?"
+  },
+  "79": {
+   "sim": 0.897,
+   "chrf": 41.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I know it's something good,\" Mary said excitedly. I'm sure it was about Colin."
+  },
+  "80": {
+   "sim": 0.609,
+   "chrf": 45.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I thought if he was here, he wouldn't notice lumps growing on his back; he would notice buds breaking off in the rose bushes, and he would be healthy,\" Deacon explained. \"I was wondering if I could get him here and have him lie down under the trees in his carriage.\""
+  },
+  "81": {
+   "sim": 0.914,
+   "chrf": 57.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"And I thought the same thing. I have thought about it every time I have spoken to him, \"Mary said. \"I have wondered if he could keep a secret and bring him here without seeing anyone. I thought maybe you could push his cart. The doctor said he needed fresh air, and if he wanted to take us out, no one could disobey him. He won't go out for others, maybe they will be happy if he goes out with us. He may order the gardeners to be put away so they won't find out. '"
+  },
+  "82": {
+   "sim": 0.751,
+   "chrf": 52.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Tikhon was thinking very seriously as the captain's back was scratching."
+  },
+  "83": {
+   "sim": 0.602,
+   "chrf": 38.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"It will be good for him, I assure you,\" he said. \"We don't think he was born. We are just two kids, one is looking to grow a garden, and he is the other. Two boys and a little girl will be springtime guests. I'm sure it'll be better than going to the doctor. '"
+  },
+  "84": {
+   "sim": 0.737,
+   "chrf": 46.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"He was in the room for a long time. He was always afraid of him. So he doesn't know anything, \"she said. \"He knows a lot about books. But I don't know anything else. He says he can't look after anything because he is sick. He does not like going out, going to the garden, or looking after the gardeners. But he was very interested to hear about this garden. This is a secret thing. I didn't dare say anything to him. But I want to see it. \""
+  },
+  "85": {
+   "sim": 0.613,
+   "chrf": 29.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"You can get him out of here anyway,\" said Ticone. \"He can bowl well. Robin and his friend, how did you manage to work while we were sitting here? Sitting on the branch, he thought about where he could put the stick that was with his nose. \""
+  },
+  "86": {
+   "sim": 0.705,
+   "chrf": 56.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He whistled softly, and Robin turned his head to ask him, still holding the stick. Deacon spoke to him as Ben Weatherstaff had, but Deacon's tone was one of friendly advice."
+  },
+  "87": {
+   "sim": 0.568,
+   "chrf": 29.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Wherever it is, whatever it is, it will be okay. He knows how to build a nest before he emerges from the egg. Get to work soon, boy. You don't have time. \""
+  },
+  "88": {
+   "sim": 0.937,
+   "chrf": 62.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh, I want to hear you talk to him!\" said Mary, smiling cheerfully. \"Ben Weatherstaff is scolding him, he jumps up and looks like he understood every word, and I know he likes it. Ben Weatherstaff says he is very proud of himself and would rather have stones thrown at him than be overlooked."
+  },
+  "89": {
+   "sim": 0.57,
+   "chrf": 22.6,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Diane laughed as well."
+  },
+  "90": {
+   "sim": 0.705,
+   "chrf": 23.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We know we won't disturb you,\" he said to Robin. \"We are going to be like wild birds. We are also coming together. Don't tell anyone about us. '"
+  },
+  "91": {
+   "sim": 0.812,
+   "chrf": 46.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Although Robin the bird did not respond, Mary knew that since its unit was engaged in a different work, it would not tell anyone its secret when it flew away with its flag to the corner of the garden, even though its snow-like eyes were hidden in the darkness."
+  }
+ }
+}
