@@ -53,7 +53,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      max-parallel: 17
+      max-parallel: 9   # two of these runs fit side by side and still leave room for the website
       matrix:
         job: ${{ fromJson(needs.plan.outputs.jobs) }}
     env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
