@@ -23,10 +23,10 @@ while True:
 print(pages, "pages,", len(sub), "roots", flush=True)
 books = [b for b, n in sub.items() if n >= 4]
 out = {b: {"subpages": sub[b], "cats": [], "authors": []} for b in books}
-for i in range(0, len(books), 50):
+for i in range(0, len(books), 10):
     c2 = {}
     while True:
-        j = api(action="query", titles="|".join(books[i:i + 50]), prop="categories|links|info", cllimit="max", plnamespace=102, pllimit="max", **c2)
+        j = api(action="query", titles="|".join(books[i:i + 10]), prop="categories|links|info", cllimit="max", plnamespace=102, pllimit="max", **c2)
         for p in j["query"]["pages"]:
             o = out.get(p["title"])
             if o is None: continue
