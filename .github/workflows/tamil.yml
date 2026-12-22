@@ -4,7 +4,7 @@ name: Add a Tamil book (Wikisource)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "list, import, or queue (every book in queue/tamil.txt)", default: "list" }
+      mode: { description: "list, catalog, import, or queue (every book in queue/tamil.txt)", default: "list" }
       page: { description: "Wikisource page title, e.g. பார்த்திபன் கனவு", default: "" }
       slug: { description: "Short web name, e.g. parthiban-kanavu (import)", default: "" }
       title: { description: "Title shown on the site (optional)", default: "" }
@@ -29,6 +29,12 @@ jobs:
         if: inputs.mode == 'list'
         env: { I_PAGE: "${{ inputs.page }}" }
         run: python pipeline/tamil_book.py --list "$I_PAGE" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Catalog
+        if: inputs.mode == 'catalog'
+        run: python pipeline/tamil_catalog.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: inputs.mode == 'catalog'
+        uses: actions/upload-artifact@v4
+        with: { name: catalog, path: catalog/ }
       - name: Import
         if: inputs.mode == 'import'
         env:
