@@ -110,13 +110,18 @@ def gutenberg_parts():
     if st: b = b[st.end():]
     en = re.search(r"\*\*\* ?END OF (?:THE|THIS) PROJECT GUTENBERG", b)
     if en: b = b[:en.start()]
+    # printed page numbers, footnote numbers and illustration notes are not part of the text
+    b = re.sub(r'<(span|a|div)\b[^>]*class="[^"]*(?:pagenum|pageno|pagebreak|page-?number)[^"]*"[^>]*>.*?</\1>', "", b, flags=re.S | re.I)
+    b = re.sub(r"\[(?:Pg|Page|p\.) ?[0-9ivxlc]+\]", "", b, flags=re.I)
     def parts_at(lvl):
         cuts = list(re.finditer(rf"<h{lvl}[^>]*>(.*?)</h{lvl}>", b, re.S))
         out = []
         for i, m in enumerate(cuts):
             end = cuts[i + 1].start() if i + 1 < len(cuts) else len(b)
-            t = clean(m.group(1))
-            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|preface|introduction|foreword|transcriber.s notes?:?)\.?", t):
+            t = clean(re.sub(r"<br\s*/?>|</span>", " ", m.group(1)))
+            t = re.sub(r"^p\. ?[0-9ivxlc]+\s*(?=[A-Z])", "", t)
+            t = re.sub(r"(?i)^chapter\s+[0-9ivxlc]+\b\s*[.:—–-]*\s*(?=\S)", "", t).strip(); t = re.sub(r"\s+([.,])", r"\1", t).rstrip(".")      # "CHAPTER I. START IN LIFE" -> "START IN LIFE"
+            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|bibliography|preface|introduction|foreword|transcriber.s notes?:?)\.?", t):
                 continue
             out.append((t, b[m.end():end]))
         return out
@@ -192,6 +197,11 @@ for f in items:
     body = re.sub(r"<hgroup[^>]*>.*?</hgroup>", "", body, flags=re.S)
     body = re.sub(r'<p\b[^>]*epub:type="(?:[^"]*\s)?(?:title|subtitle|z3998:subtitle|ordinal|z3998:ordinal)(?:\s[^"]*)?"[^>]*>.*?</p>', "", body, flags=re.S)
     paras = [p for p in (clean(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)) if p]
+    if GUT:
+        paras = [p for p in (re.sub(r"\s*\[(?:\d+[a-z]?|[A-Z*†])\]", "", p).strip() for p in paras if not re.match(r"\[(?:\d+[a-z]?|[A-Z*†])\]|Footnote|\[Illustration", p)) if p]
+        if not chapters and any(re.match(r"By\b|CONTENTS$", p) for p in [ch_title] + paras[:10]):   # title page / contents before the first chapter
+            k = next((i for i, p in enumerate(paras) if len(p.split()) > 25), 0)
+            paras = paras[k:]
     if len(paras) < 3:          # part title pages and the like
         continue
     n = len(chapters) + 1
