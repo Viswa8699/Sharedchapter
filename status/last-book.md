@@ -1,34 +1,44 @@
-# Add book: kidnapped
+# Add book: gullivers-travels
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 22 paragraphs, complete=True
-done chapter 2: 42 paragraphs, complete=True
-done chapter 3: 58 paragraphs, complete=True
-done chapter 4: 50 paragraphs, complete=True
-done chapter 5: 42 paragraphs, complete=True
-done chapter 6: 35 paragraphs, complete=True
-done chapter 7: 41 paragraphs, complete=True
-done chapter 8: 28 paragraphs, complete=True
-done chapter 9: 85 paragraphs, complete=True
-done chapter 10: 46 paragraphs, complete=True
-done chapter 11: 40 paragraphs, complete=True
-done chapter 12: 56 paragraphs, complete=True
-done chapter 13: 47 paragraphs, complete=True
-done chapter 14: 43 paragraphs, complete=True
-done chapter 15: 51 paragraphs, complete=True
-done chapter 16: 43 paragraphs, complete=True
-done chapter 17: 48 paragraphs, complete=True
-done chapter 18: 60 paragraphs, complete=True
-done chapter 19: 43 paragraphs, complete=True
-done chapter 20: 49 paragraphs, complete=True
-done chapter 21: 47 paragraphs, complete=True
-done chapter 22: 46 paragraphs, complete=True
-done chapter 23: 59 paragraphs, complete=True
-done chapter 24: 72 paragraphs, complete=True
-done chapter 25: 49 paragraphs, complete=True
-done chapter 26: 92 paragraphs, complete=True
-done chapter 27: 48 paragraphs, complete=True
-done chapter 28: 38 paragraphs, complete=True
-done chapter 29: 66 paragraphs, complete=True
-done chapter 30: 17 paragraphs, complete=True
-meta: {'title_ta': 'கடத்தப்பட்ட', 'author_ta': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன்', 'about': '1886 ஆம் ஆண்டில் எழுதப்பட்ட "கிட்க்னாப்" நாவல், 1700 களின் நடுப்பகுதியில் ஸ்காட்லாந்தில் நடக்கும் ஒரு சாகச நாவல் ஆகும். இது ஹைலேண்ட்ஸில் ஜேக்கபைட் கிளர்ச்சிக்குப் பிறகு வெகு விரைவில் நடக்கிறது. இந்த கிளர்ச்சி, போனி இளவரசர் சார்லியை அரியணையில் அமரவைக்க முயன்றது. அந்த கிளர்ச்சி கொடூரமாக ஒடுக்கப்பட்டது. பின்னர் அரசாங்கம் ஹைலேண்ட்ஸ் மக்களிடம் கடுமையான கட்டுப்பாடுகளை விதித்தது, மேலும் பல குலத் தலைவர்களை சட்டவிரோதமாக அறிவித்தது. ஸ்டீவன்சனின் நாவலின் கதாநாயகன் இளம் டேவிட் பால்ஃபர், அவர் தனது பதின்ம வயதின் இறுதியில் இருக்கிறார். டேவிட் தனது பெற்றோர்கள் இருவரின் மரணத்திற்குப் பிறகு, தனது ஒரே உறவினரான தனது மாமா எபனேசரைத் தேடி தனது சொந்த ஊரை விட்டுப் புறப்படுகிறார். வரவேற்கப்படுவார் என்று எதிர்பார்த்த அவர், வயதானவரின் விரோதமான வரவேற்பால் அதிர்ச்சியடைகிறார். அந்த வயதானவர் ஒரு துறவி, அவர் தனது அண்டை வீட்டாரால் மிகவும் வெறுக்கப்படுகிறார். எபனேசர் இளம் டேவிட்டை ஏமாற்றி, அவரைக் கடத்தி அடிமைத்தனத்தில் விற்க ஏற்பாடு செய்கிறார். இருப்பினும், எதிர்பாராத நிகழ்வுகள் தொடர்ச்சியாக நடக்கின்றன, டேவிட் ஹைலேண்ட்ஸில் தஞ்சம் புகுந்து, சட்டவிரோதியான ஆலன் பிரெக் ஸ்டீவர்ட்டின் உதவியை நாடுகிறார், அவர் டேவிட்டை மேலும் சிக்கல்களில் ஆழ்த்துகிறார். "கிட்க்னாப்" ஸ்டீவன்சனின் இளைஞர்களுக்கான மிகவும் பிரபலமான நாவல்களில் ஒன்றாகும், மேலும் இது பல முறை திரைப்படங்கள் மற்றும் தொலைக்காட்சிக்கு தழுவி எடுக்கப்பட்டுள்ளது.'}
-wrong-script paragraphs left: 1
+done chapter 1: 11 paragraphs, complete=True
+done chapter 2: 30 paragraphs, complete=True
+done chapter 3: 13 paragraphs, complete=True
+done chapter 4: 22 paragraphs, complete=True
+done chapter 5: 6 paragraphs, complete=True
+done chapter 6: 11 paragraphs, complete=True
+done chapter 7: 23 paragraphs, complete=True
+done chapter 8: 30 paragraphs, complete=True
+done chapter 9: 13 paragraphs, complete=True
+done chapter 10: 17 paragraphs, complete=True
+done chapter 11: 9 paragraphs, complete=True
+done chapter 12: 16 paragraphs, complete=True
+done chapter 13: 10 paragraphs, complete=True
+done chapter 14: 17 paragraphs, complete=True
+done chapter 15: 19 paragraphs, complete=True
+done chapter 16: 13 paragraphs, complete=True
+done chapter 17: 18 paragraphs, complete=True
+done chapter 18: 14 paragraphs, complete=True
+done chapter 19: 18 paragraphs, complete=True
+done chapter 20: 15 paragraphs, complete=True
+done chapter 21: 16 paragraphs, complete=True
+done chapter 22: 25 paragraphs, complete=True
+done chapter 23: 16 paragraphs, complete=True
+done chapter 24: 12 paragraphs, complete=True
+done chapter 25: 13 paragraphs, complete=True
+done chapter 26: 8 paragraphs, complete=True
+done chapter 27: 23 paragraphs, complete=True
+done chapter 28: 8 paragraphs, complete=True
+done chapter 29: 11 paragraphs, complete=True
+done chapter 30: 11 paragraphs, complete=True
+done chapter 31: 15 paragraphs, complete=True
+done chapter 32: 8 paragraphs, complete=True
+done chapter 33: 17 paragraphs, complete=True
+done chapter 34: 20 paragraphs, complete=True
+done chapter 35: 22 paragraphs, complete=True
+done chapter 36: 18 paragraphs, complete=True
+done chapter 37: 13 paragraphs, complete=True
+done chapter 38: 16 paragraphs, complete=True
+done chapter 39: 19 paragraphs, complete=True
+done chapter 40: 16 paragraphs, complete=True
+meta: {'title_ta': 'கல்லிவர் பயணம்', 'author_ta': 'ஜொனாதன் ஸ்விஃப்ட்', 'about': 'ஜொனாதன் ஸ்விஃப்ட் எழுதிய "கல்லிவர்ஸ் டிராவல்ஸ்" 1726-ல் வெளியிடப்பட்டது. இது ஒருவேளை அவர் எழுதிய மிக பிரபலமான படைப்பாக இருக்கலாம். இது வெளியான உடனேயே வெற்றி பெற்றது - ஒரு வாரத்திற்குள் விற்றுத் தீர்ந்தது - மேலும் இது அச்சிடப்படாமல் இருந்ததே இல்லை, அத்துடன் பலமுறை தழுவி எடுக்கப்பட்டுள்ளது. "ஆன்டிலோப்" கப்பலில் இருந்த ஆங்கிலேய அறுவை சிகிச்சை நிபுணர் லெமுவல் கல்லிவர் கப்பல் விபத்தில் சிக்கி, ஆறு அங்குலத்திற்கும் குறைவான உயரம் கொண்ட மக்கள் வசிக்கும் லில்லிபுட் தீவில் ஒதுங்குகிறார். புத்தகத்தின் இந்த பகுதி, அக்கால அரசியல் வகுப்பினரை மெல்லியதாக மறைக்கும் தாக்குதலாக உள்ளது. லில்லிபுட் மக்கள் வாழ்க்கையின் சிறு விஷயங்களில் கவனம் செலுத்துகிறார்கள். குறிப்பாக, ஒரு வேகவைத்த முட்டையின் எந்த முனை காலை உணவில் திறக்கப்பட வேண்டும் என்பதில் ஏற்பட்ட பிளவு - பெரிய முனையா அல்லது சிறிய முனையா என்பது முக்கியம். அவர் பதிவு செய்த இரண்டாவது பயணத்தில், அவர் ராட்சதர்கள் வாழும் தீவில் கைவிடப்படுகிறார். அங்கு அவர் உள்ளூர் சந்தைகள் மற்றும் கண்காட்சிகளில் ஒரு ஆர்வமாக அணிவகுத்துச் செல்லப்படுகிறார். அவரது மூன்றாவது பயணத்தில், அவர் கடற்கொள்ளையர்களால் சிறைபிடிக்கப்படுகிறார். இசை, கணிதம் மற்றும் வானியல் ஆகியவற்றிற்காக அர்ப்பணிக்கப்பட்ட ஒரு மிதக்கும் தீவின் மக்களால் காப்பாற்றப்படுகிறார். அவரது இறுதிப் பயணத்தில், அவர் ஹூய்ன்ஹ்மஸ் இனத்தவர்களைச் சந்திக்கிறார். அவர்கள் மனிதர்களைப் போன்ற தோற்றமுடைய யாஹூக்களை அடக்கிய பேச்சு பேசும் குதிரைகள். இங்கிலாந்துக்குத் திரும்பியதும், கல்லிவர் வாழ்க்கையைப் பற்றிய ஒரு வித்தியாசமான கண்ணோட்டத்தைக் கொண்டுள்ளார். மேலும் மனித இனத்தை முற்றிலும் மாறுபட்ட விதத்தில் பார்க்கிறார்.'}
+wrong-script paragraphs left: 2
