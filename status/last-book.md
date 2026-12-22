@@ -1,29 +1,27 @@
-# Add book: the-scarlet-letter
+# Add book: heidi
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 3 paragraphs, complete=True
-done chapter 2: 3 paragraphs, complete=True
-done chapter 3: 23 paragraphs, complete=True
-done chapter 4: 34 paragraphs, complete=True
-done chapter 5: 34 paragraphs, complete=True
-done chapter 6: 12 paragraphs, complete=True
-done chapter 7: 26 paragraphs, complete=True
-done chapter 8: 25 paragraphs, complete=True
-done chapter 9: 42 paragraphs, complete=True
-done chapter 10: 19 paragraphs, complete=True
-done chapter 11: 45 paragraphs, complete=True
-done chapter 12: 10 paragraphs, complete=True
-done chapter 13: 52 paragraphs, complete=True
-done chapter 14: 12 paragraphs, complete=True
-done chapter 15: 33 paragraphs, complete=True
-done chapter 16: 32 paragraphs, complete=True
-done chapter 17: 36 paragraphs, complete=True
-done chapter 18: 57 paragraphs, complete=True
-done chapter 19: 22 paragraphs, complete=True
-done chapter 20: 38 paragraphs, complete=True
-done chapter 21: 28 paragraphs, complete=True
-done chapter 22: 26 paragraphs, complete=True
-done chapter 23: 30 paragraphs, complete=True
-done chapter 24: 37 paragraphs, complete=True
-done chapter 25: 13 paragraphs, complete=True
-meta: {'title_ta': 'களரிப்பு கடிதம்', 'author_ta': 'நாதனியேல் ஹாவ்தோர்ன்', 'about': '1850 ஆம் ஆண்டில் "தி ஸ்கார்லெட் லெட்டர்" வெளியிடப்பட்டது; அமெரிக்காவில் அதிக அளவில் உற்பத்தி செய்யப்பட்ட முதல் புத்தகங்களில் இதுவும் ஒன்று. இது உடனடியாக பிரபலமடையவும், சமகால அலமாரிகளில் எங்கும் நிறைந்திருக்கவும் உதவியது. இதன் முதல் பதிப்பான 2,500 புத்தகங்கள் பத்து நாட்களில் விற்றுத் தீர்ந்தன. இந்த நாவல் 1642 மற்றும் 1649 ஆம் ஆண்டுகளுக்கு இடைப்பட்ட பியூரிட்டன் மாசசூசெட்ஸ் விரிகுடா காலனியில் நடக்கிறது. ஹெஸ்டர் பிரின் திருமணம் ஆகாமல் ஒரு குழந்தையைப் பெற்றிருக்கிறார், அதன் தந்தை யார் என்பது மர்மம். அவளுடைய பாவத்திற்காக, அவள் தனது ஆடைகளில் எம்பிராய்டரி செய்யப்பட்ட சிவப்பு நிற "A" ஐ அணிய வைக்கப்படுகிறாள் - "விபச்சாரி" என்பதற்காக. அவள் இப்போது கடுமையான மற்றும் மத பியூரிட்டன் காலனியில் முடிவில்லாத அவமானகரமான வாழ்க்கையை எதிர்கொள்கிறாள், உலகில் வேறு யாரும் இருக்காத ஒரு பகுதியில் இருக்கிறாள். கதை எளிமையானதாக இருந்தாலும், இந்த நாவல் மிகவும் உருவகமானது. இது பாவம், குற்ற உணர்வு, மனந்திரும்புதல், மன்னிப்பு, அந்நியமாதல் மற்றும் சட்டவாதம் போன்ற கருப்பொருள்களை ஆராய்கிறது. கதாபாத்திரங்களுக்கு அடையாளப் பெயர்களும் தோற்றங்களும் உள்ளன, மேலும் கதையின் பல அம்சங்களை ஒரு குறியீட்டு கண்ணோட்டத்தில் பார்க்கலாம். ஹாவ்தோர்ன் ஆரம்பத்தில் இந்த நாவல் தனியாக வெளியிடுவதற்கு மிகவும் சிறியது என்று நினைத்தார்; நீளத்தை அதிகரிக்க, அவர் "கஸ்டம்ஹவுஸ்" அறிமுகத்தை சேர்த்தார். இந்த அறிமுகம் சேலம் குடியிருப்பாளர்களை கோபப்படுத்தியது, ஏனெனில் அறிமுகம் அவர்களை கேலி செய்வதாக அவர்கள் நினைத்தார்கள். இது ஹாவ்தோர்னை "ஒரு வார்த்தை மாற்றமின்றி" புத்தகத்தை மறுபிரசுரம் செய்யத் தூண்டியது, ஆனால் அறிமுகம் நல்ல மனநிலையில் இருந்தது என்று உறுதியளித்தார். இந்த நாவல் வெளியானதிலிருந்து தொடர்ந்து பிரபலமாக உள்ளது, மேலும் இது பல அமெரிக்க உயர்நிலைப் பள்ளிகளில் கட்டாய வாசிப்பாக உள்ளது. டி. எச். லாரன்ஸ் இதை "அமெரிக்க கற்பனையின் சரியான படைப்பு" என்று அழைத்தார்.'}
+done chapter 1: 60 paragraphs, complete=True
+done chapter 2: 41 paragraphs, complete=True
+done chapter 3: 76 paragraphs, complete=True
+done chapter 4: 58 paragraphs, complete=True
+done chapter 5: 51 paragraphs, complete=True
+done chapter 6: 47 paragraphs, complete=True
+done chapter 7: 84 paragraphs, complete=True
+done chapter 8: 53 paragraphs, complete=True
+done chapter 9: 34 paragraphs, complete=True
+done chapter 10: 44 paragraphs, complete=True
+done chapter 11: 21 paragraphs, complete=True
+done chapter 12: 57 paragraphs, complete=True
+done chapter 13: 68 paragraphs, complete=True
+done chapter 14: 45 paragraphs, complete=True
+done chapter 15: 24 paragraphs, complete=True
+done chapter 16: 46 paragraphs, complete=True
+done chapter 17: 38 paragraphs, complete=True
+done chapter 18: 47 paragraphs, complete=True
+done chapter 19: 66 paragraphs, complete=True
+done chapter 20: 75 paragraphs, complete=True
+done chapter 21: 33 paragraphs, complete=True
+done chapter 22: 76 paragraphs, complete=True
+done chapter 23: 107 paragraphs, complete=True
+meta: {'title_ta': 'ஹெய்டி', 'author_ta': 'ஜோஹன்னா ஸ்பைரி', 'about': 'ஐந்து வயது அனாதையான ஹைடியை கவனித்துக்கொள்வது அவளுடைய அத்தை டேட்டாவுக்கு மிகவும் கடினமாக இருந்தது. அதனால், பிராங்பேர்ட்டில் ஒரு புதிய வேலை வாய்ப்பு வரும்போது, ஹைடி உடனடியாக அவளுடைய தாத்தாவின் பராமரிப்பில் ஒப்படைக்கப்படுகிறாள். சுவிஸ் ஆல்ப்ஸ் மலையில் உயரத்தில் இருக்கும் அவளுடைய குடிசையில் வழக்கமான வசதிகள் இல்லை. ஆனால், ஹைடி புல்வெளிகள் மற்றும் ஊசியிலை மரங்கள், நட்பான ஆடுகள் மற்றும் உள்ளூர் ஆடு மேய்ப்பன், அவளுடைய புதிய படுக்கையை உருவாக்கும் இனிமையான வாசனையுள்ள வைக்கோல் மற்றும் தாத்தா தவறாமல் கொடுக்கும் பெரிய துண்டுகள் சீஸ் ஆகியவற்றால் வசீகரிக்கப்படுகிறாள். இந்த அமைதியான வாழ்க்கை, டேட்டா ஹைடியை பிராங்பேர்ட்டில் உடல்நிலை சரியில்லாத ஒரு பெண்ணுக்குத் துணையாக இருக்க அழைத்துச் செல்ல முடிவு செய்தபோது சீர்குலைகிறது. இரண்டு தொகுதிகளாக முதலில் வெளியிடப்பட்ட ஹைடி, ஜோஹன்னா ஸ்பைரியின் நாவல் எழுத்தாளர் என்ற நற்பெயரை உறுதிப்படுத்தியது. பல மொழிகளில் மொழிபெயர்க்கப்பட்டதோடு மட்டுமல்லாமல், ஹைடி பலமுறை திரைப்படமாக்கப்பட்டுள்ளது, தொலைக்காட்சியில் ஒளிபரப்பப்பட்டுள்ளது மற்றும் மேடை நாடகமாக தயாரிக்கப்பட்டுள்ளது. ஜப்பானிய மொழிபெயர்ப்பு, நன்கு மதிக்கப்படும் மற்றும் பரவலாக விநியோகிக்கப்பட்ட அனிமேஷன் தொடராக கூடுதல் புகழைப் பெற்றது. ஜோஹன்னா ஸ்பைரி இந்த அசல் ஹைடி கதையை மட்டுமே எழுதியிருந்தாலும், அவரது பிரெஞ்சு மொழிபெயர்ப்பாளர் மரணத்திற்குப் பின் மேலும் ஆறு புத்தகங்களுக்கு தொடரைத் தொடர்ந்தார். இந்த ஸ்டாண்டர்ட் ஈபுக்குகள் பதிப்பு, எலிசபெத் பி. ஸ்டோர்க் மொழிபெயர்ப்பை அடிப்படையாகக் கொண்டது. இது சரளமான உரைநடை மற்றும் அசல் மூலத்திற்கான துல்லியத்தன்மை ஆகிய இரண்டையும் கொண்டுள்ளது.'}
 wrong-script paragraphs left: 0
