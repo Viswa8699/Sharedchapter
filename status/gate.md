@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **உணர்வும் உணர்திறனும்** (sense-and-sensibility) published: 1811 paragraphs, 42 still suspect
+- ✅ **உத்தரிங் ஹைட்ஸ்** (wuthering-heights) published: 1904 paragraphs, 36 still suspect
+- ✅ **சுய உதவி; நடத்தை மற்றும் விடாமுயற்சியின் எடுத்துக்காட்டுடன்** (self-help) published: 657 paragraphs, 10 still suspect
+- ✅ **இரு நகரங்களின் கதை** (a-tale-of-two-cities) published: 3258 paragraphs, 95 still suspect
+- ✅ **ஜேன் ஐர்** (jane-eyre) published: 4041 paragraphs, 84 still suspect
+
+## 2026-12-22
 - ✅ **அவள்** (she) published: 1251 paragraphs, 29 still suspect
 - ✅ **கிரீன் கேபிள்ஸ் அன்னே** (anne-of-green-gables) published: 1802 paragraphs, 6 still suspect
 - ✅ **ஆண்ட்ரூ கார்னகியின் சுயசரிதை** (autobiography-of-andrew-carnegie) published: 1341 paragraphs, 15 still suspect

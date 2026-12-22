@@ -1,0 +1,879 @@
+{
+ "chapter": 25,
+ "paras": 120,
+ "suspect_before": 7,
+ "fixed": 3,
+ "suspect_after": 5,
+ "median_ratio": 1.26,
+ "mean_sim": 0.796,
+ "paras_detail": {
+  "1": {
+   "sim": 0.836,
+   "chrf": 56.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "A splendid summer dawned over England: the sky was so pure, the sun was as bright as if it had been seen in long lines, and rarely were our waves seen together in a land surrounded by it. It was as if a group of Italian days from the south, arriving like a flock of magnificent migratory birds, had been illuminated to rest on the hills of Albion. The hay was all gathered; the fields around Thornfield were green and mown; the roads were white and dry; the trees were their darkest colour; the fence and the wood, with their full foliage and deep colour, contrasted well with the sunny colour of the mown lawns."
+  },
+  "2": {
+   "sim": 0.838,
+   "chrf": 53.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "In mid-summer, tired of collecting wild strawberries for half a day in Hay Lane, Adele went to bed with the sun. I saw her sleeping, and when I left her, I went in search of the garden."
+  },
+  "3": {
+   "sim": 0.896,
+   "chrf": 53.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "It was sweet time at twenty-four: \"The day was wasted in its boiling fires,\" and cold snow fell on the breathtaking plain and rugged peak. Where the sun was hidden in a simple position - pure from the luxury of the clouds - a sacred purple hue was spread, and in one place a red gem and furnace were burning with the light of the fire, on a hilltop, higher and wider, softer and more gentle, reaching half the sky. The East had its own charm, or elegant dark blue, and its own modest gem, a casino, and lonely star: soon it would boast of the moon; but she was still below the horizon."
+  },
+  "4": {
+   "sim": 0.906,
+   "chrf": 56.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I walked a little distance on the pavement; but a subtle, well-known smell - the smell of a curl - came from some window; I saw the library window open to a handle-width; from there I knew I might be tracked; so I went into the orchard alone. No corner of the place was so secure and like the Garden of Eden; it was full of trees and blossomed with flowers: on the one side, a very high wall blocked it from the courtyard; on the other, a beech tree cover concealed it from the lawn. Below was a low fence; the only place it separated from the lonely fields was: a winding walk, flanked by laurel trees, ending in a large horse-chestnut tree, at the base of which was a seat, which went down to the fence. You can roam around here without anyone noticing. Even if such a honey drop fell on the vine, such a silence set in, such a twilight gathered, I felt that I could remain forever in that shadow; but on entering the flower and fruit gardens in the upper part of the place, now stimulated by the light of the rising moon falling in this open area, my foot was pushed - not by the sound, not by the sight, but again for a warning smell."
+  },
+  "5": {
+   "sim": 0.898,
+   "chrf": 53.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Sweet grass and the southern tree, jasmine, pink and rose, have long been the incense of the evening: this new fragrance is not a shrub or flower; it is - as I well know - it is Mr. The Roll of Rochester. I look around and ask. I see trees with fruits. Half a mile away in a forest I hear a nightingale howling; no moving figure is visible, no approaching step is heard; but the smell increases: I must run. I'm on my way to the bush area, Mr. I see Rochester enter. I am setting aside the ivy; he will not stay long: he will soon return to where he came from, and he will never see me if I sit still."
+  },
+  "6": {
+   "sim": 0.697,
+   "chrf": 58.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "But no - the twilight is as pleasant to him as it is to me, and this ancient garden is as attractive to him as it is to me; now he walks, lifting branches of the gooseberry tree and looking at the fruits, which are as large as plums, and they are full of fruit; now he picks a ripe cherry from the wall; now he bends down to the flower buds, inhaling their fragrance or admiring the dewdrops on their petals. A large moth is ringing in my ears; it is Mr. It sits on a plant at the foot of Rochester: he looks at it, bending over to examine it."
+  },
+  "7": {
+   "sim": 0.76,
+   "chrf": 36.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Now, he is behind me,\" I thought, \"he is also busy at work; perhaps, if I go slow, he may slip away without anyone noticing.\""
+  },
+  "8": {
+   "sim": 0.769,
+   "chrf": 56.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I walked along the edge of a meadow. The noise of the pebbles might not betray me: he was standing in the middle of the beds, a yard or two from where I was to pass; the moth seems to have lured him. \"I'll deal with it better,\" I thought. As I passed his shadow cast long over the garden, and the moon was not yet risen, he said quietly, without turning."
+  },
+  "9": {
+   "sim": 0.837,
+   "chrf": 42.0,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Jane, come and see this man.\""
+  },
+  "10": {
+   "sim": 0.95,
+   "chrf": 55.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I made no noise: behind him there were no eyes - could you feel his shadow? I was startled at first, then approached him."
+  },
+  "11": {
+   "sim": 0.822,
+   "chrf": 49.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Look at his wings,\" he said, \"and he reminds me of a West Indian insect; no one in England ever sees so many large and cheerful nocturnal birds; look! He flew away. \""
+  },
+  "12": {
+   "sim": 0.822,
+   "chrf": 69.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The bird wandered away. I also retreated in shame; but Mr. Rochester followed me, and when we reached the wicket, he said -"
+  },
+  "13": {
+   "sim": 0.844,
+   "chrf": 45.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Go back: it was a very beautiful night, and it was a shame to sit at home; surely no one would want to go to bed when the sunset coincided with the moonrise.\""
+  },
+  "14": {
+   "sim": 0.69,
+   "chrf": 44.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "And that's one of my problems. My tongue sometimes is ready to respond, but sometimes fails to make an excuse; it is always in a crisis situation that this mistake is made. I need a simple word or convincing reason to get out of an uncomfortable situation. At that time, Mr. I did not like to walk alone with Rochester in the shady orchard; but I could not find a reason to leave him. I walked slowly, and my thoughts were keen on finding a way; but he seemed very calm and serious, and I was ashamed to feel any confusion: the fault - whether it happened or was about to happen - seemed to be mine alone; his mind was numb and silent."
+  },
+  "15": {
+   "sim": 0.95,
+   "chrf": 63.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Jane,\" he resumed, as we entered the laurel walkway, slowly descending the sunken fence and horse-chestnut direction, \"Thornfield is a pleasant place in the summer, isn't it?\""
+  },
+  "16": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "17": {
+   "sim": 0.575,
+   "chrf": 27.0,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"You're used to this house, in a way, with its ability to see natural beauties and create a sense of nostalgia?\"",
+   "old_ta": "\"இயற்கை அழகை ரசிப்பதிலும், பிணைப்பு உணர்வை உணர்வதிலும் உங்களுக்கு ஒரு ஈர்ப்பு இருந்திருக்க வேண்டும், இல்லையா?\"",
+   "old_sim": 0.508,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.323,
+   "chrf": 12.8,
+   "ratio": 1.47,
+   "why": [
+    "meaning"
+   ],
+   "back": "Of course I am involved."
+  },
+  "19": {
+   "sim": 0.849,
+   "chrf": 40.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Although I don't understand how it is, I feel that you have a certain respect for that stupid little kid Adele, and even for the normal girl Fairfax.\""
+  },
+  "20": {
+   "sim": 0.983,
+   "chrf": 81.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes, sir, in different ways, I have affection for both.\""
+  },
+  "21": {
+   "sim": 0.443,
+   "chrf": 19.0,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "Would you regret leaving them?"
+  },
+  "22": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "23": {
+   "sim": 0.705,
+   "chrf": 30.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Oh!\" he said. \"This is how it will be in life,\" he continued: \"as soon as you settle down in a good resting place, a voice calls you to get up and walk, because the time for rest is over.\""
+  },
+  "24": {
+   "sim": 0.934,
+   "chrf": 48.6,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Should I leave, sir?\" I asked. \"Do I have to leave Thornfield?\""
+  },
+  "25": {
+   "sim": 0.803,
+   "chrf": 62.3,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"I believe you should do it, Jane. I'm sorry, Janet, but I believe you should do it."
+  },
+  "26": {
+   "sim": 0.495,
+   "chrf": 34.0,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "It is a blow: but I am not about to see it."
+  },
+  "27": {
+   "sim": 0.948,
+   "chrf": 67.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Well, sir, I'll be ready when the order comes for the march.\""
+  },
+  "28": {
+   "sim": 0.821,
+   "chrf": 40.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"It's here now - I have to give it to you tonight.\""
+  },
+  "29": {
+   "sim": 0.924,
+   "chrf": 56.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"So you're going to get married, sir?\""
+  },
+  "30": {
+   "sim": 0.522,
+   "chrf": 32.0,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Ex-perfect-progressive: With your usual sharpness, you've found the right thing to do right.\"",
+   "old_ta": "\"முன்னாள்-சரியாக-முன்னே-சரியாக: உங்கள் வழக்கமான கூர்மையுடன், நீங்கள் சரியான விஷயத்தை சரியாகக் குறிப்பிட்டுள்ளீர்கள்.\"",
+   "old_sim": 0.437,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "31": {
+   "sim": 0.511,
+   "chrf": 26.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Quick, sir?"
+  },
+  "32": {
+   "sim": 0.819,
+   "chrf": 51.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Very soon, my - I mean, Miss Eyre: you remember, Jane, I or the rumour, told you plainly for the first time about my thought of entering upon the solemn state of marriage, by putting my old Kannada on the solemn cord - in short, to carry Miss Ingram on my breast, (she is of a large arm: but that is not important - I cannot get much of a thing better than my beautiful blanche): as I was saying - ask me, Jane! You're not looking for more flies, are you? It was a lady's watch, and the child said,'Fly home.'What I want to remind you is that I respect you with that prudence - with the foresight, prudence, and humility that are appropriate to your position of responsibility and dependency - and that you were the first to tell me that if I were to marry Miss Ingram, you and little Adele should run away immediately. I pass over the reproaches which have been said of my beloved's character in this counsel; indeed, while you are away, Janet, I shall try to forget it: I shall only observe its wisdom; for what it is, I have made it the rule of my action. Adele needs to go to school; and you, Miss Eyre, need to get a new atmosphere. \""
+  },
+  "33": {
+   "sim": 0.815,
+   "chrf": 49.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes sir, I am advertising immediately: till then, I think -\" I came to say, \"I think I may stay here till I find some other shelter:\" but I stopped, and thought not to take the risk of being subjected to a long sentence, for my voice was not yet under control."
+  },
+  "34": {
+   "sim": 0.895,
+   "chrf": 48.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I hope to be a bridegroom in about a month,\" said Mr. Rochester continued; \"In the meantime, I will try to find work for you and find you a place to stay.\""
+  },
+  "35": {
+   "sim": 0.824,
+   "chrf": 67.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Thank you, sir; I am sorry, I-\""
+  },
+  "36": {
+   "sim": 0.855,
+   "chrf": 55.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No need to apologize! I consider that a dependent, while doing his duty as you have done your duty, is entitled to the little help he can comfortably get from his employer; indeed, through my future mother-in-law, I have already heard of a place suitable for me: that is Mrs. of Bitternut Lodge, Connaught, Ireland. Educating the five daughters of Dionysius O'Call. I think you like Ireland: they say they are very kind there."
+  },
+  "37": {
+   "sim": 0.957,
+   "chrf": 73.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"That's a long way off, sir.\""
+  },
+  "38": {
+   "sim": 0.697,
+   "chrf": 34.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"A woman as knowledgeable as you would not object to travel or distance.\""
+  },
+  "39": {
+   "sim": 0.887,
+   "chrf": 55.9,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"It is not the journey, but the distance: then the sea will be a barrier.\""
+  },
+  "40": {
+   "sim": 0.807,
+   "chrf": 87.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "From what, Jane?"
+  },
+  "41": {
+   "sim": 0.96,
+   "chrf": 63.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"From England, and Thornfield: and -\""
+  },
+  "42": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "43": {
+   "sim": 0.991,
+   "chrf": 82.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"From you, sir.\""
+  },
+  "44": {
+   "sim": 0.869,
+   "chrf": 55.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I said this almost spontaneously, and, with the slightest acknowledgement of self-will, my tears welled up. However, I did not cry to be heard; I avoided the whimper. The thought of Mrs. O'Call and the Bitternut Lodge cooled in my heart; and the thought of salt and foam, which was destined to flow between me and the master I now walked with, and the memories of the vast ocean, became very cold - wealth, caste, habit, interspersed between me and what I had naturally and unavoidably loved."
+  },
+  "45": {
+   "sim": 0.877,
+   "chrf": 46.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It's a long way off,\" I said again."
+  },
+  "46": {
+   "sim": 0.935,
+   "chrf": 64.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course it is; once you have gone to Bitternut Lodge, Connaught, Ireland, I shall never see you again, Jane: that is morally certain. I have never been to Ireland and have no interest in the country. We've been good friends, Jane; haven't we?"
+  },
+  "47": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "48": {
+   "sim": 0.918,
+   "chrf": 53.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"When friends are on the verge of separation, they want to spend whatever little time they have left with each other. Come on! At this time when the stars in the sky are entering bright life, let's talk about travel and love for half an hour in silence: here's the chestnut tree: here's the bench in its old roots. Come, let us sit there quietly tonight, but let us not be made to sit there together any longer. \"He made me and himself sit."
+  },
+  "49": {
+   "sim": 0.869,
+   "chrf": 59.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I have a long way to go in Ireland, Janet, and I am sorry to send my little friend on such a tiresome journey: but if I cannot do this, how can I help? Do you think you are anything like me, Jane?"
+  },
+  "50": {
+   "sim": 0.76,
+   "chrf": 45.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "I could not help but respond at this moment: my heart was still."
+  },
+  "51": {
+   "sim": 0.768,
+   "chrf": 51.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Because,\" he said, \"I sometimes have a strange feeling about you - especially when you are near me, as now: there is a rope somewhere beneath my left ribs, which is tied tightly and inseparably to a similar rope located at the corresponding quarter of your small body. I fear that if the gushing canal and two hundred miles of land were to cut across our lines, the relationship would be cut off; and I feel a nervous sense of being reduced to a state of internal bleeding. As for you - you will forget me."
+  },
+  "52": {
+   "sim": 0.8,
+   "chrf": 48.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"I never should, sir: you know -\""
+  },
+  "53": {
+   "sim": 0.911,
+   "chrf": 81.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Jane, do you hear that nightingale singing in the forest?\" Listen!"
+  },
+  "54": {
+   "sim": 0.842,
+   "chrf": 44.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "While listening, I cried like I was having a seizure; I could not control what I could not bear; I had to give up, and I was shaken from head to foot by the intense suffering. When I spoke, I was expressing a burning desire never to have been born or to have come to Thornfield."
+  },
+  "55": {
+   "sim": 0.447,
+   "chrf": 27.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Are you sad to leave?"
+  },
+  "56": {
+   "sim": 0.782,
+   "chrf": 34.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The fierceness of emotion, fueled by sorrow and love within me, fought for complete domination, prevailed, conquered, lived, rose, and finally claimed to rule: Yes - and speak."
+  },
+  "57": {
+   "sim": 0.761,
+   "chrf": 49.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I am sorry to leave Thonfield: I love Thonfield: - I love it because I have lived a full and happy life in it - at least for a moment. I was not pushed. I did not become a stone. I am not buried with a low mind, and am not kept away from every view of the bright and the energetic and the connection with higher things. I have spoken face to face with things I love and I am happy with - with an original, a vigorous, an expansive mind. Mr. Rochester, I know you; it strikes me with horror and anguish when I feel that I must leave you forever. I see the need to leave; it is like seeing the need for death."
+  },
+  "58": {
+   "sim": 0.787,
+   "chrf": 37.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Where do you think you need it?\" he asked abruptly."
+  },
+  "59": {
+   "sim": 0.703,
+   "chrf": 49.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Where? You yourself have set it before me. \""
+  },
+  "60": {
+   "sim": 0.302,
+   "chrf": 31.6,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "In what form?"
+  },
+  "61": {
+   "sim": 0.902,
+   "chrf": 68.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"In the person of Miss Ingram; a noble and beautiful lady - your bride.\""
+  },
+  "62": {
+   "sim": 0.846,
+   "chrf": 51.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"My dear fellow! What is marriage? I have no bride!"
+  },
+  "63": {
+   "sim": 0.986,
+   "chrf": 86.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"But you will have.\""
+  },
+  "64": {
+   "sim": 0.772,
+   "chrf": 25.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Yes, I will! I will do it! \"he said."
+  },
+  "65": {
+   "sim": 0.959,
+   "chrf": 66.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Then I must go: you yourself have said it.\""
+  },
+  "66": {
+   "sim": 0.83,
+   "chrf": 54.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No: you must stay! I swear - the truth must be kept."
+  },
+  "67": {
+   "sim": 0.833,
+   "chrf": 49.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I tell you, I must go!\" I replied, as if some emotion had taken over. \"Do you think I can be anything to you?\" Do you think I am an automatic machine? A machine without emotions? Can I bear to have my food taken from my mouth and my living water spit out of my cup? Do you think that because I am poor, obscure, ordinary, small, I am soulless and merciless? You are wrong! I have the same soul as you, and the same heart! If God had given me beauty and wealth, you would have been as hard on me to separate from me as I am to separate from you. I am not now speaking to you in customs, traditions, or flesh; my spirit is conversing with your spirit; as if both were crossing the grave, standing equally at the feet of God - we are! \""
+  },
+  "68": {
+   "sim": 0.794,
+   "chrf": 38.2,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"How are we?\" said Mr. Rochester repeated - \"That's it,\" he said, and took me into his arms. He took me to his chest and pressed his lips to mine: \"That's it, Jane!\""
+  },
+  "69": {
+   "sim": 0.774,
+   "chrf": 53.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Yes, sir,\" I replied; \"but not at all; for you are a married man - or rather, like a married man, marrying someone inferior to you - and you have no sympathy for him - and I do not believe you really love him; for I have seen you look at him with scorn and listen to him.\" I would hate such a marriage: so I am better than you - let me go!"
+  },
+  "70": {
+   "sim": 0.776,
+   "chrf": 54.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Where are you, John? To Ireland?"
+  },
+  "71": {
+   "sim": 0.935,
+   "chrf": 58.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes - to Ireland. I have said what I had in mind, and now I can go anywhere I want."
+  },
+  "72": {
+   "sim": 0.752,
+   "chrf": 27.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Jane, keep quiet; don't fight like a wild bird plucking its own feathers.\""
+  },
+  "73": {
+   "sim": 0.849,
+   "chrf": 38.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I am not a bird; no net catches me; I am a free man with a free mind, which I now use to get away from you.\""
+  },
+  "74": {
+   "sim": 0.639,
+   "chrf": 34.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Another attempt freed me, and I stood up to him."
+  },
+  "75": {
+   "sim": 0.874,
+   "chrf": 55.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Your will determines your fate,\" he said, adding: \"I offer you my hand, my heart, and a share of all my property.\""
+  },
+  "76": {
+   "sim": 0.627,
+   "chrf": 24.9,
+   "ratio": 1.98,
+   "why": [],
+   "back": "\"You are enacting a comedy skit and I am simply laughing at it.\""
+  },
+  "77": {
+   "sim": 0.914,
+   "chrf": 62.6,
+   "ratio": 2.01,
+   "why": [],
+   "back": "\"I ask you to be by my side every moment of my life, to be my second self and best earthly companion.\""
+  },
+  "78": {
+   "sim": 0.571,
+   "chrf": 37.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "You have already chosen that destiny, and you must act accordingly.",
+   "old_ta": "\"அந்த விதியை நீங்கள் ஏற்கனவே தேர்ந்தெடுத்து விட்டீர்கள், அதை நீங்கள் கடைபிடிக்க வேண்டும்.\"",
+   "old_sim": 0.434,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "79": {
+   "sim": 0.664,
+   "chrf": 50.5,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Jane, be patient for a few more minutes: you are very excited: I will be patient for a little while too.\""
+  },
+  "80": {
+   "sim": 0.824,
+   "chrf": 40.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "A breeze blew across the laurel-wooded walkway, it shook through the chestnut trees: it went somewhere far - somewhere far - and disappeared. The only sound of the night at that moment was the singing of the nightingale: when I heard it, I wept again. Mr. Rochester was quietly, slowly and intensely watching me. It took him a moment to speak; at last he said,"
+  },
+  "81": {
+   "sim": 0.751,
+   "chrf": 74.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Come to me, Jane, and let us explain and understand each other."
+  },
+  "82": {
+   "sim": 0.887,
+   "chrf": 59.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I will never come to your side again: I am now separated and I cannot return.\""
+  },
+  "83": {
+   "sim": 0.881,
+   "chrf": 43.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"But, Jane, I call you my wife: you are the only one I want to marry.\""
+  },
+  "84": {
+   "sim": 0.722,
+   "chrf": 43.6,
+   "ratio": 1.86,
+   "why": [],
+   "back": "I kept quiet: I thought he was making fun of me."
+  },
+  "85": {
+   "sim": 0.821,
+   "chrf": 34.0,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Come on, Jane - come here.\""
+  },
+  "86": {
+   "sim": 0.761,
+   "chrf": 57.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Your bride stands among us."
+  },
+  "87": {
+   "sim": 0.723,
+   "chrf": 45.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He got up and reached me with a step."
+  },
+  "88": {
+   "sim": 0.843,
+   "chrf": 61.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"My bride is here,\" he pulled me back to him, \"because my equal is here, and my equal is here. Jane, will you marry me?"
+  },
+  "89": {
+   "sim": 0.554,
+   "chrf": 35.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I have not yet answered, and I have been delivered from his grasp: for I do not yet believe."
+  },
+  "90": {
+   "sim": 0.987,
+   "chrf": 60.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Jane, do you doubt me?\""
+  },
+  "91": {
+   "sim": 0.642,
+   "chrf": 6.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"All over.\""
+  },
+  "92": {
+   "sim": 0.46,
+   "chrf": 13.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "You dont trust me?"
+  },
+  "93": {
+   "sim": 0.493,
+   "chrf": 19.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Not at all.\""
+  },
+  "94": {
+   "sim": 0.692,
+   "chrf": 49.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Am I lying to your eyes?\" he asked, emotionally. \"You will believe, little doubter. What do I love about Miss In Gram? No: you know that. What does she love about me? No: I tried to prove: I spread a rumour to her that my fortune was not even one-third of what it was supposed to be, after which I showed myself; all I got from her and her mother was hatred. I will not marry Miss In Gram - I cannot - you - the strange, almost supernatural one! I love my own flesh. You - poor and obscure, and as small and ordinary as you are - I beg you to accept me as a husband. \""
+  },
+  "95": {
+   "sim": 0.757,
+   "chrf": 47.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What, me!\" I began to say openly, especially in his rudeness to convince him of his sincerity: \"I have no friend in the world but you - if you were my friend: not a penny, but what did you give me?\""
+  },
+  "96": {
+   "sim": 0.844,
+   "chrf": 48.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Jane, I must keep you as mine - absolutely as mine. Will you be mine? Say yes quickly."
+  },
+  "97": {
+   "sim": 0.987,
+   "chrf": 80.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Mr. Rochester, let me see your face: turn to the moonlight."
+  },
+  "98": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "99": {
+   "sim": 0.701,
+   "chrf": 58.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Because I want to read your face - turn around!\""
+  },
+  "100": {
+   "sim": 0.779,
+   "chrf": 38.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Look at that! You can read it as little more than a crumpled, scratched page. Keep reading: But hurry, I'm hurting."
+  },
+  "101": {
+   "sim": 0.777,
+   "chrf": 43.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "His face was very turbulent and red, there were strong emotions on his face, and there was a strange light in his eyes."
+  },
+  "102": {
+   "sim": 0.896,
+   "chrf": 58.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Oh, Jane, you are torturing me!\" he said. \"With that search, you torture me, seeing that you are faithful and generous at the same time!\""
+  },
+  "103": {
+   "sim": 0.7,
+   "chrf": 45.3,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"And how can I do that? If you are real and your promise is real, then I owe you, and I owe you - they cannot torture you."
+  },
+  "104": {
+   "sim": 0.846,
+   "chrf": 48.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Grateful!\" he said aloud; and, in a frantic manner, \"Jane, accept me quickly. Say, Edward - say my name - Edward - I will marry you."
+  },
+  "105": {
+   "sim": 0.806,
+   "chrf": 39.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Are you really in love with me?\" Do you want me to be your wife?"
+  },
+  "106": {
+   "sim": 0.945,
+   "chrf": 41.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I do; if it takes an oath to satisfy you, I do it.\""
+  },
+  "107": {
+   "sim": 0.995,
+   "chrf": 91.1,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"Then, sir, I will marry you.\""
+  },
+  "108": {
+   "sim": 0.87,
+   "chrf": 37.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Edward - My Little Wife!"
+  },
+  "109": {
+   "sim": 0.869,
+   "chrf": 83.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Dear Edward!"
+  },
+  "110": {
+   "sim": 0.853,
+   "chrf": 48.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Come to me - come to me now,\" he said; and, in his deep voice, speaking into my ear, with his cheek fixed on mine, he said, \"Make me happy - I will make you happy.\""
+  },
+  "111": {
+   "sim": 0.689,
+   "chrf": 24.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"God, forgive me!\" he said briefly; \"let no one disturb me: she is with me, and I will control her.\""
+  },
+  "112": {
+   "sim": 0.682,
+   "chrf": 52.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Sir, there is no one to interfere in this. I have no relatives to interfere."
+  },
+  "113": {
+   "sim": 0.793,
+   "chrf": 52.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"No - that's the best,\" he said. If I had loved him less, I would have thought his accent and cheerful appearance wild; but I thought only of the pleasure he gave me to sit by his side, to wake up from the dream of separation - to be invited to the united heaven - to drink in such an abundant flow. Again and again he asked, \"Jane, are you happy?\" Again, I answered \"yes.\" Then he murmured, \"This will remedy - this will remedy. Did I not find her friendless, cold, and without comfort? Shall I not guard, cherish, and comfort her? Is there no love in my heart, no certainty in my resolutions? This will atone for God's justice. I know that my Creator approves of what I do. For the judgment of the world - I wash my hands of it. For the human opinion - I oppose it."
+  },
+  "114": {
+   "sim": 0.771,
+   "chrf": 48.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "But how was the night? The moon had not yet set, and we were all in the shade: I could not see my master's face even from close quarters. What happened to the chesnut tree? It pounded, and darted; at the same time the wind roared along the laurel pavement, and blew upon us."
+  },
+  "115": {
+   "sim": 0.951,
+   "chrf": 61.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"We must go in,\" said Mr. Rochester said: \"The weather has changed. I could sit with you until morning, Jane."
+  },
+  "116": {
+   "sim": 0.786,
+   "chrf": 48.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Well, then,\" I thought, \"can I be with you?\" I should have said so, perhaps, but a pale, clear trap burst out of a cloud I was watching, and there was an explosion, a noise, and a close-up of a grunting noise; Mr. I only thought I should hide my eyes on the shoulder of Rochester."
+  },
+  "117": {
+   "sim": 0.859,
+   "chrf": 55.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The rain came down hard. He led me quickly through the corridor, through the grounds, into the house; but before we could cross the threshold, we were too drenched. He was in the hallway taking off my shawl and splashing water on my loose hair when Mrs. Fairfax came out of his room. I didn't notice her at first, Mr. Rochester didn't notice either. The lights were on. The bell rang."
+  },
+  "118": {
+   "sim": 0.83,
+   "chrf": 42.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Quickly take off your wet clothes,\" he said; \"and before you leave, good-night, my dear!\""
+  },
+  "119": {
+   "sim": 0.938,
+   "chrf": 48.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He kissed me again. As I looked up from his hands, the widow stood pale, worried and surprised. I smiled at him and ran upstairs. \"Another explanation is sufficient,\" I thought. However, when I arrived at my room, the thought of what he had seen, even if it was a temporary misunderstanding, kept nagging at me. But the joy soon overshadowed all other feelings; the wind was loud enough, the thunder was deep enough, the lightning was terrific enough, and the rain was heavy enough to fall during a storm that lasted two hours, and I had no fear or dread. Mr. Rochester came to my door three times and asked if I was safe and sound: that is comfort, and that is strength for anything."
+  },
+  "120": {
+   "sim": 0.81,
+   "chrf": 59.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Before I got out of bed in the morning, little Adel came running and told me that lightning had struck the big horse-chestnut tree at the bottom of the garden at night, and that half of it had split."
+  }
+ }
+}

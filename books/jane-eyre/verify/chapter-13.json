@@ -1,0 +1,894 @@
+{
+ "chapter": 13,
+ "paras": 125,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.832,
+ "paras_detail": {
+  "1": {
+   "sim": 0.901,
+   "chrf": 52.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A new chapter in a novel is like a new scene in a play; this time when I lift the curtain, reader, imagine a room in George's Inn, Milcote, as you see it. The walls of the room are plastered with large figurines, as in the hostel rooms; carpet, furniture, and a variety of decorative items, including a portrait of Emperor George III in the Mantle Piece, a portrait of the Prince of Wales, and a painting showing Wolfe's death. You know all this by the light of the oil lamp hung on the roof and by the light of a fine fire where I sit with my cloak and hat; my muff and umbrella are on the table, and I am reliving the feeling of being dead for sixteen hours in the cold of October: I left Lowton at four o'clock in the morning, and the town clock of Milcot is now exactly eight o'clock."
+  },
+  "2": {
+   "sim": 0.85,
+   "chrf": 58.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Reader, although I seem to be sitting comfortably, I am not very quiet in my mind. I thought someone would come to meet me when the train stopped here; and as I descended the wooden steps, which had \"boots\" for my comfort, I looked around eagerly to hear my name being called and details of a carriage waiting to take me to Thornfield. Nothing of the sort is known; and when I asked a waiter if any one had come to inquire of the Iyer Miss, the answer was no: I had no choice but to ask to be taken to a separate room: now I lay here waiting, while all sorts of doubts and fears troubled my thoughts."
+  },
+  "3": {
+   "sim": 0.855,
+   "chrf": 49.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "It can be a very strange feeling for inexperienced young people to feel that they are completely isolated in the world and that there are many obstacles to returning to where they left off, without any contact, without knowing if they can or will not reach the port they are supposed to go to. The charm of adventure sweetens the feeling, the glow of pride warms it; but the pulse of fear stirs it; and half an hour passed and fear prevailed while I was alone. I thought I'd ring the bell."
+  },
+  "4": {
+   "sim": 0.824,
+   "chrf": 61.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Is there a place called Thornfield in this circuit?\" I asked the waiter who answered the call."
+  },
+  "5": {
+   "sim": 0.754,
+   "chrf": 46.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Darnfield? I don't know, Mom; I'm just inquiring at the bar. \"He disappeared, but immediately reappeared -"
+  },
+  "6": {
+   "sim": 0.654,
+   "chrf": 37.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Your name is Ire, miss?\""
+  },
+  "7": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "8": {
+   "sim": 0.768,
+   "chrf": 57.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "There is someone waiting for you here."
+  },
+  "9": {
+   "sim": 0.898,
+   "chrf": 63.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I jumped up, took my muff and umbrella, and rushed along the inn's aisle: a man was standing in the open doorway, and I saw a horse-drawn carriage dimly on the lamp-lit street."
+  },
+  "10": {
+   "sim": 0.841,
+   "chrf": 45.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Is this your luggage?\" the man said, looking at me, pointing to my trunk in the parking lot."
+  },
+  "11": {
+   "sim": 0.951,
+   "chrf": 68.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes.\" He loaded it on to the vehicle, which was a kind of car, and then I went inside; before he could shut me up, I asked him how far I was from Thornfield."
+  },
+  "12": {
+   "sim": 0.625,
+   "chrf": 33.7,
+   "ratio": 0.88,
+   "why": [],
+   "back": "It is only six miles away."
+  },
+  "13": {
+   "sim": 0.595,
+   "chrf": 38.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "How long will it take us to get there?"
+  },
+  "14": {
+   "sim": 0.855,
+   "chrf": 67.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"It will happen in an hour and a half\"",
+   "old_ta": "\"ஒன்றரை மணி நேரம் ஆகும்.\"",
+   "old_sim": 0.393,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.817,
+   "chrf": 49.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "He closed the car door, got into his seat outside, and we started our journey. Our journey was slow and leisurely, and I had plenty of time, so that I could think a lot; I was content to be near the end of my journey; and, reclining in that comfortable, but not luxurious vehicle, I thought a great deal in peace."
+  },
+  "16": {
+   "sim": 0.813,
+   "chrf": 50.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I think,\" I thought, \"if you look at the servant and the carriage, Mrs. I think Fairfax is not so handsome: that is still better; I have only once lived with good men, and that too with them, when I was very bad. I wonder if he lives alone, except for this little girl; if he is at least kind, I can certainly live with her; I will do my best; it is sad that one's best is not always fruitful. At Louvre, I took that resolution, kept it, and succeeded in pleasing others; but Mrs. With Reed, I think everything I did was rejected with shame. Mrs. Fairfax was the second Mrs. I pray to God that Reed doesn't become Reed, but if he does, I don't have to be with him! Let the bad guys do the bad, and I can advertise again. I wonder how far we have come now?"
+  },
+  "17": {
+   "sim": 0.835,
+   "chrf": 60.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I opened the window and looked out; Milcot was behind us; and looking at the number of its lights, it seemed a much larger place than Lowton. Until I saw, we were now in a common place; but houses were scattered all over the district; and I felt that it was a different territory than Lut, more populous, less picturesque, more bustling, and less romantic."
+  },
+  "18": {
+   "sim": 0.915,
+   "chrf": 59.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The roads were crowded, and the night was covered with fog; my conductor had let his horse walk the whole way, and it was an hour and a half, two hours, I believe; and at last he returned to his seat, and said -"
+  },
+  "19": {
+   "sim": 0.549,
+   "chrf": 55.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "You are not far from Thornfield now."
+  },
+  "20": {
+   "sim": 0.898,
+   "chrf": 67.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Again I looked out: we passed a church; I saw its low broad tower against the sky, and its bell-quarter ringing; I saw a narrow constellation of lights on a hill, representing a village or a hamlet. About ten minutes later, the driver got down and opened two doors: we passed, and they crashed behind us. We now slowly climbed a path and saw the long facade of a house: candlelight shone from a curtain-mounted bow-window; everything else was dark. The car stopped at the front door; it was opened by a maid; I got off and went inside."
+  },
+  "21": {
+   "sim": 0.843,
+   "chrf": 59.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Will you come this way, mother?\" asked the woman; and I followed her, and went across a square hall with high doors all around: she led me into a room where the double glare of fire and candle had at first dazzled me, and which was in contrast to the darkness with which my eyes had been accustomed for two hours; and yet, when I could see, a comfortable and pleasant scene appeared before my eye."
+  },
+  "22": {
+   "sim": 0.891,
+   "chrf": 51.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A comfortable little room; a round table by a cheerful fire; a tall, old-fashioned reclining chair, on which sat a little old lady of unimaginable elegance, with a widow's hat, a black silk gown, and a cloak of snow-white muslin; as I had imagined Mrs. Fairfax, but less stately and delicate in appearance. He was engaged in knitting; a large cat sat politely at his feet; nothing less than the ideal goal of home comfort was accomplished. There could be no more convincing introduction to a new teacher; no more startling grandeur, no more embarrassing majesty; and when I entered, the old lady rose and came to meet me immediately and kindly."
+  },
+  "23": {
+   "sim": 0.86,
+   "chrf": 43.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"How are you, darling? You must have been very tired from the journey; John drove very slowly; you'll be cold, come to the fire."
+  },
+  "24": {
+   "sim": 0.943,
+   "chrf": 41.6,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I think Mrs. Fairfax?\" I said."
+  },
+  "25": {
+   "sim": 0.938,
+   "chrf": 71.7,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Yes, you are right: please sit down.\""
+  },
+  "26": {
+   "sim": 0.891,
+   "chrf": 55.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "She led me to her chair, and began to remove my shawl and unzip my cap, and I begged her not to cause herself so much trouble."
+  },
+  "27": {
+   "sim": 0.689,
+   "chrf": 61.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, it is not a nuisance; I am sure your hands are frozen in the cold. Leah, make some hot nexus and cut a sandwich or two: here are the keys to the storeroom."
+  },
+  "28": {
+   "sim": 0.857,
+   "chrf": 42.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "She took a housewife's key from her pocket and gave it to the servant."
+  },
+  "29": {
+   "sim": 0.786,
+   "chrf": 43.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Now come closer to the fire,\" she continued. \"Have you brought your things, my dear?\""
+  },
+  "30": {
+   "sim": 0.888,
+   "chrf": 19.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, Ma."
+  },
+  "31": {
+   "sim": 0.836,
+   "chrf": 49.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I'll take it to your room,\" she said, and hurried out."
+  },
+  "32": {
+   "sim": 0.728,
+   "chrf": 49.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"She treats me like a guest,\" I thought. \"I did not expect such a reception; I only expected coldness and stiffness: it was not like the teacherly manners I had heard of; but I should not be too soon pleased.\""
+  },
+  "33": {
+   "sim": 0.819,
+   "chrf": 55.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "She returned; and in order to make room for the plate which Leah had just brought, she removed the knitting tools with her own hands, and one or two books from the table, and then she herself gave me the snacks. I was much puzzled, and that too was shown by my boss and superior, as I had received more attention than I had before; but since she did not consider herself to be doing anything out of place, I thought it best to accept her treats in silence."
+  },
+  "34": {
+   "sim": 0.772,
+   "chrf": 29.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"May I meet the Fairfax Miss tonight?\" I asked after eating what he had given me."
+  },
+  "35": {
+   "sim": 0.944,
+   "chrf": 55.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"What did you say, my dear? I have a little deafness, \"said the good woman, reaching for my ear and reaching for my mouth."
+  },
+  "36": {
+   "sim": 0.82,
+   "chrf": 70.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I repeated the question more clearly."
+  },
+  "37": {
+   "sim": 0.62,
+   "chrf": 54.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Miss Fairfax? Oh, you're referring to Warren's Miss! Warrens is the name of your prospective student."
+  },
+  "38": {
+   "sim": 0.888,
+   "chrf": 50.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Of course! So she's not your daughter?"
+  },
+  "39": {
+   "sim": 0.91,
+   "chrf": 36.8,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"No, I don't have any family.\""
+  },
+  "40": {
+   "sim": 0.636,
+   "chrf": 46.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Hearing back what I had first inquired, Mrs. Varennes must have asked how he related to her; but I thought it was not fashionable to ask too many questions: and, in time, I was sure I would."
+  },
+  "41": {
+   "sim": 0.891,
+   "chrf": 56.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I am very happy,\" she continued, and she sat down opposite me, and took the cat in her lap; \"I am very glad you have come; it will be very pleasant to live here now with a companion. Of course it is pleasant at any time; for Thornfield is a pretty old stadium, and may have been a little neglected in recent years, but it is still a respectable place; yet you know that one feels bored if one is alone even in the best of places in winter. I say alone - Leah is certainly a good woman, and John and his wife are very good; but you see that they are mere servants, and cannot speak to them on an equal footing: one must keep them at a proper distance, lest one lose his power. Last winter (which was very severe if you remember, and when it did not snow, it rained), from November to February, no creature came to the house except the meat-shopkeeper and the postman; I was very sad because I sat alone at night; I had Leah read to me sometimes; but I think the poor girl did not like the work very much: she felt it as a refuge. It was nice in spring and summer: the sunshine and the long days make a big difference; earlier this fall, little Adela Warrens and her grandmother arrived: a baby brings life to a house at once; now I'll be so happy you're here."
+  },
+  "42": {
+   "sim": 0.777,
+   "chrf": 42.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When the lady spoke, I felt a great deal of respect for her; so I moved my chair a little closer to her and expressed my sincere wish that my association would please her as she had hoped."
+  },
+  "43": {
+   "sim": 0.894,
+   "chrf": 57.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But I will not make you sit late tonight,\" she said; \"and now it is twelve o'clock, and you have travelled all day: you will be tired. If your feet are warm enough, I'll show you your bedroom. I have prepared for you the room next to mine; it is a small room, but I thought you would like it better than the larger rooms: they certainly have the best furniture, but they are so boring and lonely that I never sleep in them."
+  },
+  "44": {
+   "sim": 0.941,
+   "chrf": 62.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "I thanked her for her kind choice and said I was ready to retire, as I felt so exhausted by my long journey. She took out her candle and I followed her out of the room. First she went to see if the hall door was locked; after taking the key from the lock, she showed the way upstairs. The stairs and handrails were of oak; the stair window was high and worked; and the long verandah from which the bedroom doors opened seemed to belong to a church rather than a house. A very cool and arch-like air pervaded the staircase and the corridor, giving way to sad thoughts of empty space and solitude; and when I was finally led into my room, I was glad to find it small in size and furnished in a casual, modern style."
+  },
+  "45": {
+   "sim": 0.864,
+   "chrf": 46.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Fairfax's mother bid me a fond farewell and I locked the door, looked around leisurely, and recalled that after physical exhaustion and distress, I was now in a safe haven, when the horrors of the great hall, the dark and spacious staircase, and the long, cold corridor, were somewhat forgotten by the bustle of my little room. Gratitude filled my heart, and I knelt down by the bedside, and thanked those who owed me thanks; before I rose, I did not forget to ask for help on my way forward, and the strength to receive the favor I had not received. There were no thorns in my bed that night; no fears in my lonely room. Tired and content, I soon slept well: it was early morning when I woke up."
+  },
+  "46": {
+   "sim": 0.634,
+   "chrf": 43.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The room seemed to me a very bright place. The sunlight showed silk and paper-lined walls between blue window curtains and carpeted flooring. Unlike Louvre's bare boards and stained walls, my mind was happy to see the scene. Outward appearance has a big impact on young people: I thought I was having a beautiful life. It will have flowers, pleasures, thorns, and labor. The new ground, which gave my senses hope, triggered by the change of place, seemed all buzzing. I couldn't quite pinpoint what they were expecting, but it was something sweet: maybe not that day or that month, but in an uncertain future."
+  },
+  "47": {
+   "sim": 0.898,
+   "chrf": 56.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I got up; I dressed carefully: I was obliged to be simple, as I did not wear any dress that was not very simple. Still, I wanted to be naturally elegant. It was not my habit to neglect appearance or to overlook the impression I made: on the contrary, I always wanted to be as beautiful as I could and to please others as much as the imperfections of my beauty would permit. I sometimes regretted that I was not pretty; sometimes I wished I had rose-colored cheeks, a straight nose, and a small cherry-like mouth; I wished I were tall, stately, and with a fair body; and I felt it was a misfortune that I was so small, pale, and with a dishevelled and scarred countenance. Why did I have these desires and regrets? It is difficult to say: I could not make it clear at the time; but I had a reason, a logical, even natural reason. However, when I combed my hair very softly and put on a black dress - which, though Quaker in style, was more than an orderly fit - after adjusting my clean white shirt, Mrs. I thought I should appear polite before Fairfax, and that my new pupil would not leave me in disgust. I opened the window of my room and came out, seeing that I had put everything on the toilet table, straight and in order."
+  },
+  "48": {
+   "sim": 0.87,
+   "chrf": 60.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Through the long and complicated corridor, I descended the slippery oak steps; then I reached the porch: I stood there a minute; I looked at some pictures on the walls (one, I remember, reflected a ferocious man with a suit of armour, the other a woman with powdered hair and a pearl wreath), a bronze lamp hanging from the ceiling, and a large clock, grotesquely carved out of oak and blackened by time and wear. Everything seemed very grand and grand to me; but I was not so used to luxury then. The half-glass door was open; I walked through the doorway. It was a beautiful autumnal morning; the early morning sun shone quietly in the oases and green fields covered with black; advancing towards the meadow, I looked up and surveyed the front of the mansion. It was three stories high, and of considerable proportions, if not larger: a gentleman's estate house, not a seat of nobility: the fortifications around the top gave it a graceful appearance. Its grey foreground looked good against a gull-covered background, and the cacophony of its gull-capped inhabitants was now flying: they flew over the lawn and grounds and descended into a large meadow, from which these were separated by a low fence, and where a parade of thorny trees, strong, knotty and broad as oaks, gave the etymology of the mansion's name. There were mountains in the distance: not so high, not so rugged, nor so like the barriers separating Louvre from the living world; but still quiet and solitary mountains enough, and it seemed to embrace Thornfield with a solitude I had not expected to find near the bustling place of Milcot. A small village, with roofs covered with trees, stretched along one of these hills; the church of the district was near Thornfield: the top of its old tower looked out over a cliff between the house and the gates."
+  },
+  "49": {
+   "sim": 0.75,
+   "chrf": 42.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I was enjoying the peaceful atmosphere and the pleasant breeze. I was listening to the crows'howls with delight. Looking at the vast, white facade of the hall, Smt. The woman appeared at the door, wondering how big a place it would be for a lonely woman like Fairfax."
+  },
+  "50": {
+   "sim": 0.841,
+   "chrf": 42.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What! Are you coming? \"she asked. \"You seem to be an early riser.\" I walked up to her and was greeted with a warm kiss and a handshake."
+  },
+  "51": {
+   "sim": 0.889,
+   "chrf": 43.1,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"How is Thornfield doing for you?\" she asked. \"I love it,\" I told her."
+  },
+  "52": {
+   "sim": 0.825,
+   "chrf": 45.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes,\" said she, \"it is a beautiful place; but Mr. I fear that this will only be in order if Rochester starts to settle here permanently; or, at least, to move frequently: large houses and beautiful plots of land require the presence of the owner."
+  },
+  "53": {
+   "sim": 0.938,
+   "chrf": 49.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Mr. Rochester! \"I asked in surprise. Who is he?"
+  },
+  "54": {
+   "sim": 0.969,
+   "chrf": 64.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"The owner of Thornfield,\" she replied quietly. \"Don't you know he's called Rochester?\""
+  },
+  "55": {
+   "sim": 0.557,
+   "chrf": 40.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Of course I did not ask him; but the old woman seemed to assume that he was a universal truth, which everyone should know by instinct."
+  },
+  "56": {
+   "sim": 0.972,
+   "chrf": 78.5,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I thought,\" I continued, \"that Thornfield belonged to you.\""
+  },
+  "57": {
+   "sim": 0.924,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"To me? God bless you, baby; what an idea! Me! I am just the housekeeper-manager. Of course I was related by motherly relation to the Rochester family, or at least my husband was; he was a priest, in charge of Hay - the little village on the hill - and the church near the gates was his. The current Mr. Rochester's mother was a Fairfax, a second cousin to my husband: but I never cared for the relationship - in fact, it was nothing to me; I considered myself a simple housekeeper: my boss was always respectful, and I expected no more than that."
+  },
+  "58": {
+   "sim": 0.575,
+   "chrf": 17.9,
+   "ratio": 0.88,
+   "why": [],
+   "back": "The girl - my student!"
+  },
+  "59": {
+   "sim": 0.776,
+   "chrf": 50.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"She is Mr. She is in charge of Rochester; he hired me to find a teacher for her. I believe he wanted to raise her in the Shire. Here she comes, and she calls her nurse'Bone.'\" The riddle was then explained: This kind and loving little widow was not a great lady; but belonged to someone like me. I didn't hate her for it; rather, I was more happy than ever. The equality between her and me was real; it was not the result of inferiority on her part: it was still better - my position was still independent."
+  },
+  "60": {
+   "sim": 0.877,
+   "chrf": 55.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "While I was meditating on this discovery, a little girl came running out into the meadow with her helper. I looked at my student, who had not noticed me at first: she was a large child, perhaps seven or eight years old, slightly gaunt, pale, with a small face and curly hair that fell down to the waist."
+  },
+  "61": {
+   "sim": 0.908,
+   "chrf": 58.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Good morning, Miss Adela,\" said Mrs. Fairfax. \"Come and speak to the woman who is going to teach you.\" He will make you a smart girl one day. \"He came closer."
+  },
+  "62": {
+   "sim": 0.668,
+   "chrf": 37.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Is this my governor?\" she said, pointing to me, and pointing to her nurse."
+  },
+  "63": {
+   "sim": 0.438,
+   "chrf": 22.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Mais y, centernen.\""
+  },
+  "64": {
+   "sim": 0.929,
+   "chrf": 38.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Are they foreigners?\" I asked in French, surprised."
+  },
+  "65": {
+   "sim": 0.948,
+   "chrf": 63.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"The nurse was a foreigner, and Adela was born on the European continent; and, I believe, she never left it until six months ago. When he first came here he did not speak English; now he can speak a little: I do not understand him, he mixes it with French; but I can assure you that you will understand very well what he says."
+  },
+  "66": {
+   "sim": 0.932,
+   "chrf": 53.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Fortunately, I had an opportunity, as I was taught French by a French lady; and I always had a habit of conversing with Madame Pierro as often as I could. In addition, for the past seven years, I had memorized a portion of French every day. I focused on my accent and mimicked my teacher's accent as much as possible. So, I had a certain amount of preparedness and a proper accent in that language. So, I had no qualms with Mademoiselle Adela. When she heard that I was her teacher, she came and shook hands with me. When I took her to breakfast, I told her a few phrases in her native language. At first she answered briefly, but after we sat down at the table, she examined me with her large brown eyes for about ten minutes. Then, she suddenly began to speak fluently."
+  },
+  "67": {
+   "sim": 0.957,
+   "chrf": 60.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Ah!\" she cried in French, \"Mr. You speak my language as Rochester does: I can speak to him the way I speak to you, and Sophie can speak to me. She will be glad: no one here understands her: Madame Fairfax is entirely English. Sophie was my nurse; she accompanied me by sea in a large ship with a smokestack - how much smoke came! - I was sick, Sophie was sick, too, Mr. Rochester was also ill. Mr. Rochester slept on a sofa in a beautiful room, which he called the saloon. Sophie and I had small beds in another place. I almost fell off my bed; it was like a wardrobe. And Mademoiselle - what is your name?"
+  },
+  "68": {
+   "sim": 0.377,
+   "chrf": 18.0,
+   "ratio": 0.94,
+   "why": [
+    "meaning"
+   ],
+   "back": "Iyer-Jane Iyer."
+  },
+  "69": {
+   "sim": 0.848,
+   "chrf": 60.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The wind? Shhh! I can't say it. Our ship stood in the morning, before it was well lighted, in a great city - a great city, with very dark houses and very smoky; not like the pretty neat town I had come from; Mr. Rochester carried me on a board to the shore, Sophie followed, and we all got into a horse-drawn carriage that took us to a beautiful big house, bigger and more elegant than this one, which was called a hotel. We stayed there for about a week: Sophie and I walked every day in a large green space with trees, called the Park; besides me there were many children, and there was a pond with beautiful birds, in which I put crumbs."
+  },
+  "70": {
+   "sim": 0.93,
+   "chrf": 62.3,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Can you understand her,\" asked Mrs. Fairfax, \"if you see the speed at which she runs?\""
+  },
+  "71": {
+   "sim": 0.818,
+   "chrf": 38.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "I was used to Madame Piero's fluency, and I understood her well."
+  },
+  "72": {
+   "sim": 0.804,
+   "chrf": 72.7,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I wish I could ask her a question or two about her parents, the nice lady continued, and I wonder if she remembers them."
+  },
+  "73": {
+   "sim": 0.915,
+   "chrf": 31.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Adele,\" I asked, \"who did you live with in that beautiful clean city you mentioned?\""
+  },
+  "74": {
+   "sim": 0.687,
+   "chrf": 49.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I lived with Amma long ago; but she has become a holy virgin. My mother taught me to dance, sing and recite poems. A lot of big men and big women came to see Amma, and I would dance in front of them, or sit on their knees and sing to them: I liked that. Can you hear me singing now?"
+  },
+  "75": {
+   "sim": 0.78,
+   "chrf": 56.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "She had just finished breakfast, so I let her give a sample of her accomplishments. Descending from the chair, she came and sat on my lap; then, folding her little hands shyly in front of her, she let loose her curly hair, lifted her eyes to the ceiling, and began to sing a song from some opera. It is the misery of a woman abandoned, who, after lamenting her lover's infidelity, invites Pride to help her; she wishes to dress her assistant in her bright jewels and rich clothes, and resolves to meet the liar at a dance party that night, and to demonstrate with her manners how little his abandonment has affected her."
+  },
+  "76": {
+   "sim": 0.837,
+   "chrf": 57.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The subject seemed oddly chosen to the child singer; but I think the object of the exhibition was to hear the tones of love and jealousy mixed with the stuttering sound of childhood; the object was of very bad taste: at least I thought so."
+  },
+  "77": {
+   "sim": 0.856,
+   "chrf": 54.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Adele sang the consonant sweetly enough, with the innocence of her age. Upon doing this, she jumped up from my knee and said, \"Now, Mademoiselle, I am going to repeat some poems to you.\""
+  },
+  "78": {
+   "sim": 0.905,
+   "chrf": 57.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Adopting a temperance stance, she began the story \"La Ligue des Rats: Fable de la Fontaine.\" Then, paying attention to the punctuation and stress, she described the small area with the flexibility of the voice and the appropriateness of the gestures. This was highly unusual for her age and proved that she had been carefully trained."
+  },
+  "79": {
+   "sim": 0.798,
+   "chrf": 33.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Did your mother teach you that song?\" I asked."
+  },
+  "80": {
+   "sim": 0.79,
+   "chrf": 44.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, this is what she was saying :'Quez vous fonca? Lou d'un d'es rots; parles!'she raised her hand to remind me to raise my voice when questioned. Shall I dance for you now?"
+  },
+  "81": {
+   "sim": 0.865,
+   "chrf": 61.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No, that is enough: but as you say, after your mother went to the Blessed Virgin, with whom did you live?\""
+  },
+  "82": {
+   "sim": 0.966,
+   "chrf": 65.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"With Madame Frédéric and her husband: he took care of me, but he had no relationship with me. I think he is poor because he does not have a good house like his mother had. And I haven't been there in a long time. Mr. Rochester asked me if I would like to come and live with him in England, and I said yes; for I knew Mr. Rochester before I knew Madame Frederick, who was always kind to me, and gave me beautiful clothes and toys: but he did not fulfil what he said, for he took me to England, and now he has returned again, and I do not see him."
+  },
+  "83": {
+   "sim": 0.795,
+   "chrf": 55.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "After breakfast, Edel and I went to the library. Mr. It appears that Rochester had ordered the room to be used as a classroom. Most books were locked behind glass doors, but one shelf was open, containing all the materials needed for primary school lessons, as well as many books of light literature, poetry, biography, travelogues, and some romances. I think the teacher would have thought that all these would be sufficient for his personal study; indeed, they were sufficient for me now; and compared with the few books I had collected from time to time at Louvre, they seemed to have provided a rich harvest of entertainment and information. In this room, there was a cabinet piano, which was new and had a great sound; there was also a easel for painting and two geodesics."
+  },
+  "84": {
+   "sim": 0.701,
+   "chrf": 41.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "My student was modest enough but unwilling to practice. She was not used to any kind of regular work. I thought it was unwise to over-control her initially; so, after I had talked to her a lot, I made her learn a little. When the morning turned to noon, I let her go back to her nanny. I proposed that I could spend the night up to dinnertime painting some small sketches for her."
+  },
+  "85": {
+   "sim": 0.953,
+   "chrf": 63.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "As I went upstairs to pick up the portfolio and pencils, Mrs. Fairfax called out to me: \"I think your morning school hours are over,\" she said. He was in a room, the doors of which were open: I went in when he called me. It consisted of a large, stately apartment, with purple chairs and curtains, a Turkish carpet, walls made of walnut wood, a large window with slanted glass, and a high ceiling with a stately design. Mrs. Fairfax was dusting some mugs of fine purple spar coating on a side table."
+  },
+  "86": {
+   "sim": 0.805,
+   "chrf": 48.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What a beautiful room!\" I said, looking around, for I had never seen such a large room before."
+  },
+  "87": {
+   "sim": 0.813,
+   "chrf": 48.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes, this is the dining room. I have just opened the window, and let some wind and sunshine in, for in the seldom-occupied quarters everything is wet; the saloon in the distance is like a dungeon. \""
+  },
+  "88": {
+   "sim": 0.846,
+   "chrf": 59.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She pointed to a large arch that fit the window, which was hung with Tyrian-dyed tapestry and was now curled up. Climbing two wide steps, and looking at it, I thought I had caught a glimpse of an angelic world, and a bright sight appeared beyond my new eyes. But it was merely a beautiful salon, with a boudoir inside, both spread out with white carpets, on which seemed to be placed bright flower garlands; both covered with snow-like designs of white grapes and flag leaves, beneath which were dark red sofas and ottomans; the ornaments on the pale barian mantlepiece were glossy bohemian glass, ruby red; and between the windows large mirrors repeated the common combination of snow and fire."
+  },
+  "89": {
+   "sim": 0.887,
+   "chrf": 43.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"In what order do you have these rooms, Mrs. Fairfax?\" I asked. No dust or canvas covers: if the air is cool, they will look like a daily living space."
+  },
+  "90": {
+   "sim": 0.816,
+   "chrf": 56.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Why, Iyer Amma, Mr. Although Rochester's visits are rare, they are always sudden and unexpected; and since I observed everything closed and the flurry of arrangements when he arrived, I thought it best to have the rooms ready. \""
+  },
+  "91": {
+   "sim": 0.831,
+   "chrf": 30.5,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Mr. Is Rochester a strict, strict man?"
+  },
+  "92": {
+   "sim": 0.886,
+   "chrf": 59.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Not particularly; but he has the tastes and habits of a good man, and he expects things to be managed according to them.\""
+  },
+  "93": {
+   "sim": 0.864,
+   "chrf": 72.6,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Do you like him? Does he generally like everyone?"
+  },
+  "94": {
+   "sim": 0.807,
+   "chrf": 66.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh, yes; this family has always been respected here. Almost all the land in this circuit, as far as you can see, has long been owned by the Rochester family."
+  },
+  "95": {
+   "sim": 0.9,
+   "chrf": 45.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, but if you leave his land, will you like him?\" Does he like himself?"
+  },
+  "96": {
+   "sim": 0.827,
+   "chrf": 48.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"There is no other way but to make him like him; and I am sure he is regarded by his tenants as a fair and generous landlord: but he has not lived much among them.\""
+  },
+  "97": {
+   "sim": 0.795,
+   "chrf": 58.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But does he not have special qualities? What is his character, in short?"
+  },
+  "98": {
+   "sim": 0.837,
+   "chrf": 40.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh! I don't think there is any deficiency in his character. He's a little strange, perhaps: I think he's traveled a lot and seen a lot of the world. I can say for sure that he is intelligent, but I have not had many conversations with him."
+  },
+  "99": {
+   "sim": 0.737,
+   "chrf": 52.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "In what way is he strange?"
+  },
+  "100": {
+   "sim": 0.651,
+   "chrf": 53.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I don't know - it's not easy to describe - nothing remarkable, but you feel it when he talks to you; you can't always tell for sure whether he's joking or serious, whether he's happy or vice versa; in short, you don't fully understand him - at least, I don't think so: but it doesn't matter, he's a very good master.\""
+  },
+  "101": {
+   "sim": 0.87,
+   "chrf": 48.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "That was all Mrs. Fairfax said about her boss and me. There are those who do not know how to draw a character, or how to observe and describe important things in people or objects: the good lady was obviously of that type; my questions were puzzling, but there was no response from her. Mr. Rochester looked Mr. Rochester was the same; a gentleman, a landlord - that was all: he did not inquire or search further, and was surprised that I wished to have a more definite idea of his identity."
+  },
+  "102": {
+   "sim": 0.906,
+   "chrf": 55.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "As we left the dining room, she offered to show me the rest of the house; I followed her upstairs and enjoyed everything because it was beautiful and elegant. The large salons were very grand: some of the rooms on the third floor, although dark and low, were charmed by the primitive appearance. The furniture reserved for the basements was periodically changed over time, as civilizations changed: the light coming through the narrow windows showed beds a hundred years old; boxes of oak or walnut wood, with their strange work of palm fronds and angel heads, appeared to be modelled on the Hebrew ark; rows of high and narrow chairs; and even more primitive stools, with traces of semi-extinct embroidery work on their cushioned surfaces, were made of two generations of casket dust with their fingers. All these monuments gave the third floor of Thornfield Hall the appearance of a house of the past: a shrine of memories. I liked the silence, the darkness, the strangeness of these recesses during the day; but I did not want to spend a night resting on one of those wide and heavy beds: some of them, blocked with oak doors; others, shaded by thickly worked Old English hangings, which depicted strange flowers, still strange birds, and still strange figures of men - all of which would have seemed strange in the dim light of the moonlight."
+  },
+  "103": {
+   "sim": 0.995,
+   "chrf": 87.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Do the servants sleep in these rooms?\" I asked."
+  },
+  "104": {
+   "sim": 0.881,
+   "chrf": 45.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No; they live in little quarters at the back; no one sleeps here: if there is a ghost at Thornfield Hall, one would say it is here.\""
+  },
+  "105": {
+   "sim": 0.934,
+   "chrf": 45.1,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Then I suppose you have no ghost.\""
+  },
+  "106": {
+   "sim": 0.776,
+   "chrf": 51.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I haven't heard,\" replied Mrs. Fairfax, smiling."
+  },
+  "107": {
+   "sim": 0.859,
+   "chrf": 63.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Or is it that one does not have traditions? No legends or ghost stories?"
+  },
+  "108": {
+   "sim": 0.941,
+   "chrf": 54.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I don't believe it. But the Rochesters are said to have been a more violent race than a peaceful race in their time: perhaps, that is why they now rest peacefully in their graves."
+  },
+  "109": {
+   "sim": 0.882,
+   "chrf": 56.7,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Yes -\" \"They sleep well after the fever of the turmoil of life,\" \"I murmured.\" \"Where are you going now, Mrs. Fairfax?\" because he was moving."
+  },
+  "110": {
+   "sim": 0.893,
+   "chrf": 56.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well, let's continue on the way; will you come from there to see the scene?\" I went up one more short flight of stairs, and from there, through a ladder and a toy door, to the roof of the hall. Now I had reached the height of the crow's nest and could see their nests. Leaning on the tower, I looked into the distance and measured the landscape, which was laid out like a map: the bright and velvety lawn closely surrounded the grey base of the mansion; the field, as wide as a park, was dotted with its oldest trees; the wood, withered and separated by a path, which was greener with moss than trees; the church at the gate, the road, the silent hills, still in the autumn sun; the horizon was surrounded by a good sky, which was blue and pearly white with marble. There was nothing unusual about the scene, but everything was delightful. When I turned away and crossed the toy door, I found it difficult to get down the ladder; the floor seemed black as a cave compared to the arc of blue sky I saw above, and the view of the sun-lit grove, pasture and green hills, the hall was central, and I was looking at it with pleasure."
+  },
+  "111": {
+   "sim": 0.871,
+   "chrf": 53.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Fairfax's mother paused for a moment and opened the trapdoor; I, by chance, found my way out of the attic and went down the narrow staircase. It led along the long passage separating the front and back rooms of the third floor: narrow, low and dingy, with only a small window in the distance, its two rows of small black doors all closed, something like a verandah in a bluebird's castle."
+  },
+  "112": {
+   "sim": 0.805,
+   "chrf": 52.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "As I walked slowly, the last sound I expected to hear in such a quiet area, a giggle, fell on my ears. It was a curious laugh; a clear, legitimate, unhappy laugh. I paused: the sound stopped for a moment; it began again, loudly: for at first, though clearly, it was very low. It passed like a noisy oar, and seemed to raise an echo in every lonely room; it seemed to originate in only one room, and I could tell where the sounds came from."
+  },
+  "113": {
+   "sim": 0.951,
+   "chrf": 63.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Mrs. Fairfax!\" I called out, for I now heard him coming down the great staircase. \"Did you hear that laugh? Who is that?"
+  },
+  "114": {
+   "sim": 0.903,
+   "chrf": 33.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Most likely some servants,\" she replied: \"maybe Gracepool.\""
+  },
+  "115": {
+   "sim": 0.893,
+   "chrf": 33.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Did you hear?\" he asked."
+  },
+  "116": {
+   "sim": 0.923,
+   "chrf": 56.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Yes, clearly: I often ask her: she sews in one of these rooms. Sometimes Leah would be with her too; they would often be loud."
+  },
+  "117": {
+   "sim": 0.887,
+   "chrf": 48.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "The laughter repeated itself in its thin, acoustic tone, and ended in a strange murmur."
+  },
+  "118": {
+   "sim": 0.948,
+   "chrf": 56.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Grace!\" said Mrs. Fairfax."
+  },
+  "119": {
+   "sim": 0.753,
+   "chrf": 46.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I did not expect any woman to answer; for the laugh was as sad and unnatural as any I had ever heard; and I would have been foolishly afraid, because it was noon, and with that strange laugh there was no ghostly atmosphere, and no scene, no period, gave rise to fear. However, that event showed me that I was an idiot for feeling surprised."
+  },
+  "120": {
+   "sim": 0.834,
+   "chrf": 48.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The door next to me opened, and out came a servant - a woman between thirty and forty years of age; a square figure with a thick head, with a hard, bare face; there could be no less romantic or demonic figure."
+  },
+  "121": {
+   "sim": 0.913,
+   "chrf": 62.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Too much noise, Grace,\" said Mrs. Fairfax. \"Remember the instructions!\" Grace nodded quietly and went inside."
+  },
+  "122": {
+   "sim": 0.715,
+   "chrf": 47.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"She is the only one who has to help Leah with her household chores,\" the widow continued; \"objectionable in some respects, but does well enough.\" That's right, how did you get along with your new student this morning?"
+  },
+  "123": {
+   "sim": 0.93,
+   "chrf": 59.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The conversation thus turned to Adele, and continued until we went downstairs to a bright and cheerful area. Adele came running to meet us in the hall,"
+  },
+  "124": {
+   "sim": 0.673,
+   "chrf": 33.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Madam, vous estes servir!\" he said, \"Joy be'en fam, moi!\""
+  },
+  "125": {
+   "sim": 0.978,
+   "chrf": 86.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "We found dinner ready, and it was waiting for us in Mrs. Fairfax's room."
+  }
+ }
+}

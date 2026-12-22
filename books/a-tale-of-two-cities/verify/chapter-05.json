@@ -1,0 +1,723 @@
+{
+ "chapter": 5,
+ "paras": 100,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.17,
+ "mean_sim": 0.785,
+ "paras_detail": {
+  "1": {
+   "sim": 0.926,
+   "chrf": 57.3,
+   "ratio": 0.82,
+   "why": [],
+   "back": "When the mail successfully arrived at Dover, the chief drawer at the Royal George Hotel opened the coach door as was his custom. Since a mail journey from London in winter was a feat for an adventurer, he did it with some luxury."
+  },
+  "2": {
+   "sim": 0.608,
+   "chrf": 45.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "At that time, only one adventurer was in a position to be congratulated: the other two had been dropped off at their roadside targets. The box's fungible interior, with its wet and dirty straw, its unpleasant smell, and its darkness, was like a large dog shed. Mr. Larry, the passenger, was writhing in his hay chains, a knotted blanket, a battering-hat, and muddy feet, like a large dog."
+  },
+  "3": {
+   "sim": 0.66,
+   "chrf": 39.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Will you put a packet of kale in tomorrow, Drawer?\""
+  },
+  "4": {
+   "sim": 0.766,
+   "chrf": 43.9,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Yes sir, if the weather cooperates and the wind is steady, the sea wave will be good at two o'clock in the afternoon. Do you want a bed, sir?"
+  },
+  "5": {
+   "sim": 0.934,
+   "chrf": 64.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I won't go to bed until night; but I want a bedroom, a barber shop.\""
+  },
+  "6": {
+   "sim": 0.942,
+   "chrf": 65.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Then breakfast, sir? Yes sir. That way, sir, if you will. Show the Concorde! Gentleman's valise and hot water for Concord. Take off the gentleman's boots in Concord. (You'll find a great sea-coal fire, sir.) Bring a hairdresser to Concord. Now, stir there for Concord!"
+  },
+  "7": {
+   "sim": 0.909,
+   "chrf": 57.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Since the Concorde bedroom is always assigned to a passenger by the postman, passengers sent by the postman are always very well rounded from head to toe. The room was of a peculiar interest to the Royal George Establishment. For though it seemed as if only one kind of man went there, yet all kinds and variety of men came out of it. As a result, another drawer, two porters, several maids, and the house owner accidentally wandered onto the road between the concord and the coffee room. A gentleman, then sixty years of age, was going to breakfast, dressed in a brown suit, well used but very well maintained, with a fancy dress with large square armbands and large pockets."
+  },
+  "8": {
+   "sim": 0.907,
+   "chrf": 52.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "There was no one in the coffee room except for the brown man that morning. His breakfast table was set before the fire, and as he sat, its light shone upon him, and he was immobile, as if sitting for his portrait, waiting for the food."
+  },
+  "9": {
+   "sim": 0.806,
+   "chrf": 49.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He was very organised and planned. He had a hand on each knee. A loud clock was ticking beneath his broad overcoat. It seemed to pit its gravity and longevity against the lightness and volatility of a rapid fire. He had a good leg, and he was a little proud of it, for his brown stockings were fine and tight, and they had a fine texture; even his shoes and hooks, though plain, were fine. He wore a strange little fine, crisp jute wig, which was very close to his head: the wig must be thought to be made of hair, but it was as if it had been spun from strands of silk or glass. His jute, though not as fine as his stockings, was white as the crest of a breaking wave on a nearby beach or as the specks of a sailing ship glinting in the sunshine in the distance. The usually subdued and calm face was still illuminated by moist bright eyes under the quaint wig cap. The calm and subdued appearance of Delson's bank must have caused some difficulty to its owner many years ago. His cheeks had a healthy tinge, and his face, despite the lines, had little trace of worry. But the secretive undergraduates of Delson's bank may be mainly concerned with the care of others; and, like used clothes, used care can come in handy."
+  },
+  "10": {
+   "sim": 0.692,
+   "chrf": 45.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Being like a man sitting for his portrait, Mr. Larry was asleep. He woke up after breakfast. As he moved his chair closer to it, he said to the cupboard:"
+  },
+  "11": {
+   "sim": 0.726,
+   "chrf": 51.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Today I want the shelter to be prepared for a young girl who can come here at any time. He is Mr. Jarvis can ask for Larry or just a gentleman from Delson's Bank. Please let me know. \""
+  },
+  "12": {
+   "sim": 0.84,
+   "chrf": 68.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes, sir. Delson's Bank in London, sir?"
+  },
+  "13": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "14": {
+   "sim": 0.765,
+   "chrf": 39.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Yes sir. We are often honoured to host your elders on their journeys between London and Paris, sir. You travel a lot, sir, in Delson and Company House. \""
+  },
+  "15": {
+   "sim": 0.939,
+   "chrf": 50.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Yes. We are a French house, and an English house."
+  },
+  "16": {
+   "sim": 0.875,
+   "chrf": 26.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Yes, sir. I assume you don't travel often, sir? '"
+  },
+  "17": {
+   "sim": 0.852,
+   "chrf": 49.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Not recently. It has been fifteen years since we - I - last came from France."
+  },
+  "18": {
+   "sim": 0.961,
+   "chrf": 71.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Really, sir? That was before I came here, sir. Before the time of our people came here, sir. George was in other hands at the time, sir."
+  },
+  "19": {
+   "sim": 0.795,
+   "chrf": 16.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I hope so.\""
+  },
+  "20": {
+   "sim": 0.548,
+   "chrf": 39.6,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "But I'll bet that a company like Delson and Company was thriving, let's not talk about fifty years ago, fifteen years ago."
+  },
+  "21": {
+   "sim": 0.612,
+   "chrf": 56.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "You can multiply that by three and say one hundred and fifty, but that wouldn't be far from the truth."
+  },
+  "22": {
+   "sim": 0.793,
+   "chrf": 22.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course, sir!\""
+  },
+  "23": {
+   "sim": 0.843,
+   "chrf": 54.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He stepped back from the table, closed his mouth and eyes, and the waiter shifted his handkerchief from his right hand to his left, and sat in a comfortable posture, watching the guest as he ate and drank, as if from a laboratory or watchtower. As per the ancient custom of the people serving at all times."
+  },
+  "24": {
+   "sim": 0.845,
+   "chrf": 50.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Mr. After Larry finished his breakfast, he went for a walk on the beach. The narrow, winding town of Dover was off the coast, like a seagull perched on a limestone cliff. The beach was like a desert with the sea and rocks piled up. The sea did what it liked, and destruction was what it liked. It thundered towards the city and the rocks, and whipped down the coast in a frenzy. The air between the houses had a fishy smell. It may have been thought that sick fish were drowned in it, as were sick people at sea. There was little fishing in the harbour, and many strolls at night, looking out to sea: especially at high tide and approaching flood. Small traders who did no business sometimes achieved unaccounted-for large fortunes, and it is notable that no one in the neighborhood could tolerate a lamppost."
+  },
+  "25": {
+   "sim": 0.708,
+   "chrf": 42.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "By dawn, the air had cleared to a point where the French coast was clearly visible, and the air was again foggy and steamy. Mr. Larry's thoughts seemed clouded as well. As darkness fell, he sat in front of the coffee-room fire, anticipating dinner just as he had hoped for breakfast, his mind exploring the burning red coal."
+  },
+  "26": {
+   "sim": 0.847,
+   "chrf": 49.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "A good bottle of claret after dinner is like digging a hole in red coal, and it does no harm but to throw him off course for work. Mr. Larry had been unemployed for a long time, and an elderly gentleman poured his last glass of wine with the satisfied look he gets when he finishes a bottle, when the sound of wheels rises up in the narrow street and rolls into the courtyard."
+  },
+  "27": {
+   "sim": 0.831,
+   "chrf": 46.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He put his glasses down without touching them. \"This is Mam'selle!\" he said.",
+   "old_ta": "அவர் தம் குவளையை தொடாமலேயே கீழே வைத்தார். \"இது மாம்செல்லே!\" என்றார்.",
+   "old_sim": 0.503,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "28": {
+   "sim": 0.592,
+   "chrf": 52.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Within a very short time, the waiter came in to announce that the mantle had come from London and that he would be glad to see the great man from Delson."
+  },
+  "29": {
+   "sim": 0.984,
+   "chrf": 66.8,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"So soon?\""
+  },
+  "30": {
+   "sim": 0.804,
+   "chrf": 49.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Miss Manette had eaten some refreshments on the way, and needed nothing, and was very anxious to see Delson's gentleman at once, if it was to her liking and convenience."
+  },
+  "31": {
+   "sim": 0.809,
+   "chrf": 62.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Delson's gentleman, emptying his glasses, blank, and in a sort of melancholy, with his strange little grey wig fixed on his ears, followed the waiter into Miss Manette's room. It was a large, dark room, in a funeral style decorated with black horsehair, and there were a lot of heavy black tables. They were oiled and oiled, and the two tall candles on the table in the middle of the room had a dark reflection on each leaf; it was as if they were buried in deep graves of black mahogany, and no light could be expected from them until they were dug out."
+  },
+  "32": {
+   "sim": 0.664,
+   "chrf": 47.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The area of darkness was too hard to penetrate. Mr. Laurie was walking slowly on a well-worn and polished Turkish carpet when she noticed Miss Manette, who at the time, thought she was in an adjacent room. After passing two tall candles, he saw a young woman standing to greet him at the table between him and the fire. She is not more than seventeen years old. She was wearing a horse-drawn coat and holding a straw hat with its tape. Her eyes fell on a small, thin, beautiful figure. She had a lot of blonde hair. Blue eyes met her eyes with a curious look. Also, her forehead had a unique ability (remember how young and soft it was). It did not elicit any emotion such as confusion, surprise, alarm, or a bright steady focus. However, it also included four emotions. As her eyes fell on the things, a scene suddenly appeared before his eyes, of her holding a child in her arms. One winter, when the sea was rough with heavy hail, she held the baby in her arms. The image disappeared. The thin pillar behind her was like a breath on the surface of the mirror, in its frame, a medical procession of black lovers, many headless and all crippled, offering black baskets of fruit to the black gods. Those black goddesses belong to the female gender. Mr. Laurie formally saluted Miss Manette."
+  },
+  "33": {
+   "sim": 0.769,
+   "chrf": 58.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Please sit down, sir.\" In a very clear and sweet young voice; there was a little foreign tone in its accent, but it was very low."
+  },
+  "34": {
+   "sim": 0.7,
+   "chrf": 42.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I kiss your hand,\" said Mr. Laurie, in the style of a previous meeting, bowed formally again and took his seat."
+  },
+  "35": {
+   "sim": 0.927,
+   "chrf": 59.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Yesterday I received a letter from the bank, which said there was some intelligence or discovery\""
+  },
+  "36": {
+   "sim": 0.403,
+   "chrf": 27.6,
+   "ratio": 0.98,
+   "why": [
+    "meaning"
+   ],
+   "back": "That word is not important, any word is right."
+  },
+  "37": {
+   "sim": 0.884,
+   "chrf": 56.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"To cherish the property of my poor father, whom I never saw, long after he was dead -\""
+  },
+  "38": {
+   "sim": 0.694,
+   "chrf": 51.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. Larry moved in his chair, casting a worried glance at the hospital procession of black lovers. As if anyone has any help in their ridiculous baskets!"
+  },
+  "39": {
+   "sim": 0.852,
+   "chrf": 37.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"- It has become necessary for me to go to Paris, where I shall have to correspond with a great man from a bank, and for that purpose I have been sent to Paris.\""
+  },
+  "40": {
+   "sim": 0.708,
+   "chrf": 3.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I am me.\""
+  },
+  "41": {
+   "sim": 0.829,
+   "chrf": 23.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I was ready to listen, sir.\""
+  },
+  "42": {
+   "sim": 0.848,
+   "chrf": 45.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Wanting to convey to her that he felt she was much older and wiser than he was, he bowed to her (as young women did in those days) and she gave him another bow."
+  },
+  "43": {
+   "sim": 0.846,
+   "chrf": 45.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I replied, sir, because the people at the bank, who knew me and advised me, thought it necessary for me to go to France. Since I am orphaned and have no friend to accompany me, I would consider it very high if I were allowed to be saved during the journey under the protection of that precious elder. The great man has left London, but I think an ambassador has been sent after him to beg him to wait for me."
+  },
+  "44": {
+   "sim": 0.522,
+   "chrf": 42.0,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I am happy that I have been entrusted with this responsibility,\" Mr. Larry said. I will be more than happy to accomplish this."
+  },
+  "45": {
+   "sim": 0.891,
+   "chrf": 55.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Thank you so much sir. And I am so very thankful for you. The bank told me that the big man would explain the details of the business to me and that I should prepare myself so that I would know that they were amazing. I did everything I could to prepare myself, and I naturally have a strong and curious curiosity to know what they are."
+  },
+  "46": {
+   "sim": 0.553,
+   "chrf": 47.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Naturally,\" said Mr. Larry. \"Yes, I am..."
+  },
+  "47": {
+   "sim": 0.74,
+   "chrf": 53.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "After a pause, he again fixed the rude jute wig cap on his ears and said, \"It is very difficult to begin with.\""
+  },
+  "48": {
+   "sim": 0.798,
+   "chrf": 42.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He did not start, but, in his hesitation, met her gaze. The young man's forehead rose in a unique pose - it was beautiful and unique - and she raised her hand, as if in a spontaneous act, to look at something or to hold back a passing shadow."
+  },
+  "49": {
+   "sim": 0.945,
+   "chrf": 63.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Are you a complete stranger to me, sir?\""
+  },
+  "50": {
+   "sim": 0.679,
+   "chrf": 55.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Am I not?\" Mr. Laurie opened her arms and extended them outward with a plaintive smile."
+  },
+  "51": {
+   "sim": 0.851,
+   "chrf": 50.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The expression deepened itself as she sat thoughtfully in the chair she had just stood on, the line between the eyebrows and above the little girl's nose, as thin as it could be. He saw that she was thinking, and when she raised her eyes again, he continued:"
+  },
+  "52": {
+   "sim": 0.914,
+   "chrf": 58.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I think I cannot speak better than I do in your adopted country, calling you a young English girl, Miss Manette.\""
+  },
+  "53": {
+   "sim": 0.779,
+   "chrf": 31.9,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"If you wish, sir.\""
+  },
+  "54": {
+   "sim": 0.638,
+   "chrf": 43.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Madam, I am a businessman. I am facing a business charge. In your acceptance of it, don't do anything more than what you would do if I were a talking machine - in fact, I am nothing more. With your permission, I'm telling you the story of one of our clients, my lady."
+  },
+  "55": {
+   "sim": 0.915,
+   "chrf": 61.8,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Story!"
+  },
+  "56": {
+   "sim": 0.917,
+   "chrf": 63.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He felt as if he had deliberately misunderstood her repeated word. He said in a hurry, \"Yes, customers; in the banking industry we usually call our contact customers. He was a French gentleman; a scientific gentleman; a man of great accomplishments - a doctor. \""
+  },
+  "57": {
+   "sim": 0.563,
+   "chrf": 48.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Are you from Beauvais?"
+  },
+  "58": {
+   "sim": 0.877,
+   "chrf": 62.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Why, yes, from Beauvais. Like your father Monsieur Manet, the gentleman was from Beauvais. Like your father Monsieur Manet, the gentleman was famous in Paris. I know him there. Our relationship was a business relationship, but a secret one. I was in our French home at the time, and I had been for twenty years."
+  },
+  "59": {
+   "sim": 0.964,
+   "chrf": 70.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"At that time - I might ask, at what time, sir?\""
+  },
+  "60": {
+   "sim": 0.859,
+   "chrf": 59.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I am talking about what happened twenty years ago. He was married to an Englishwoman and I was one of the trustees. His affairs were in Delson's hands, as were those of other French gentlemen and French families. Likewise, I am, or have been, a trustee for many of our clients in one way or another. These are just business relationships, miss; there is no friendship, no personal interest, no sentiment. Like I go from one person to another in my business life, I go from one customer to another in my business day; in short, I have no feelings; I am a machine. If you want to continue... \""
+  },
+  "61": {
+   "sim": 0.921,
+   "chrf": 56.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"But this is my father's story, sir; I am beginning to think,\" said the curiously coarse forehead, looking at him, and was very serious - \"I am almost certain that you were the one who brought me to England, when I was left an orphan because my mother outlived my father by two years.\""
+  },
+  "62": {
+   "sim": 0.655,
+   "chrf": 42.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Mr. Laurie reluctantly took the close-knit girl's hand, and attached it to her lips as if it were a ritual. He then led the young woman straight to her chair. He stood looking at her face as she was looking at him, holding the back of the chair with her left hand, rubbing her jaw with her right, pulling the wig cap to her ears, and pointing at what he was saying."
+  },
+  "63": {
+   "sim": 0.59,
+   "chrf": 44.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Ma'am, that's me. You will realize how true it is that I have just said that I have no emotions and that all my relationships with fellow beings are merely business relationships. Because I haven't seen you since. No; since then you are in the custody of Delson's House and I am also busy with other business of Delson's House. Emotions! I don't have time for them, nor do I have the opportunity to. I'm spending the rest of my life turning around a big-money business, Miss."
+  },
+  "64": {
+   "sim": 0.632,
+   "chrf": 48.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "After describing his daily routine in a quirky way, Mr. Laurie placed his jute wig flat on his head with both hands (which was unnecessary, as its shiny surface was now higher than before), then returned to his old position."
+  },
+  "65": {
+   "sim": 0.87,
+   "chrf": 53.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"So far, Miss (as you mentioned), this is your father's sad story. Now comes the difference. If your father was not dead when he died - fear not! How do you start!"
+  },
+  "66": {
+   "sim": 0.88,
+   "chrf": 44.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "She really started. She grabbed his wrist with both hands."
+  },
+  "67": {
+   "sim": 0.653,
+   "chrf": 43.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Please,\" said Mr. Laurie said in a sweet voice, taking his left hand from the back of the chair and placing it on his praying fingers, which were holding him in a most terrible tremor: \"Please control your restlessness - it is an important thing. As I said, \"I have been..."
+  },
+  "68": {
+   "sim": 0.883,
+   "chrf": 57.6,
+   "ratio": 1.69,
+   "why": [],
+   "back": "Her appearance so disturbed him that he stopped, wandered off, and started anew:"
+  },
+  "69": {
+   "sim": 0.824,
+   "chrf": 52.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "If Monsieur Manet had not died; if he had disappeared suddenly and quietly; if he had been carried away; if he had not been found by any art, and it had not been difficult to guess what terrible place he had gone to; if, beyond the sea, a fellow-countryman had been his enemy and had used any privilege, of which I never dared to speak in my time; if, for instance, he had the privilege of imprisoning and making anyone forget him for as long as he wanted; if he had begged his wife, the king, the queen, the court, and the clergy, in vain; if, then, the history of your father, had been the history of this unfortunate gentleman, Dr. Beauvais."
+  },
+  "70": {
+   "sim": 0.706,
+   "chrf": 34.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Sir, please tell me more,\" he pleaded."
+  },
+  "71": {
+   "sim": 0.681,
+   "chrf": 33.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"I will do it. I'm going to do it. Can you stand it?"
+  },
+  "72": {
+   "sim": 0.895,
+   "chrf": 51.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I can't bear the uncertainty you leave behind at this time.\""
+  },
+  "73": {
+   "sim": 0.654,
+   "chrf": 53.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You are speaking sober, you are sober. That's good! \"(though his expression was less satisfying than his words.)\" It's a business. Consider this a business case - a business to be done. Now if this doctor's wife, though a woman of great courage and fortitude, had been so severely affected by this cause before her little child was born - \""
+  },
+  "74": {
+   "sim": 0.97,
+   "chrf": 70.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"That little child is a daughter, sir.\""
+  },
+  "75": {
+   "sim": 0.83,
+   "chrf": 40.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"A daughter. One-on-one business - don't worry. Mother, if the poor woman has ever had the thought of leaving any part of the pain she has suffered before her child is born, and bringing up the poor man in the belief that his father is dead, please do not give me the knee! In God's name, why should I have to kneel? '"
+  },
+  "76": {
+   "sim": 0.84,
+   "chrf": 59.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"For the truth. Dear, good, merciful sir, for the truth!"
+  },
+  "77": {
+   "sim": 0.796,
+   "chrf": 53.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It's a business thing. You are confusing me, how can I do business if I am confused? We will be clear. For example, if you now kindly mention what nine times nine pence is, or how many shillings are for twenty guineas, that would be very encouraging. I will be very relaxed about your mood."
+  },
+  "78": {
+   "sim": 0.778,
+   "chrf": 43.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Without directly responding to this request, she was very silent when he lifted her very gently, and the hands holding her wrists were much more stable than before, and she was able to see Mr. Jarvis made some promises to Laurie."
+  },
+  "79": {
+   "sim": 0.769,
+   "chrf": 48.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "You were right, you were right. Courage! Business! You have an important job; a useful job. Mrs. Manette, your mother attended this class with you. When he died - I believe, heartbroken, never tired of searching for your father, leaving you at the age of two. You were left to grow up without a dark cloud over you, to blossom and grow beautiful and happy, uncertain whether your father would die in prison soon or spend many years there."
+  },
+  "80": {
+   "sim": 0.781,
+   "chrf": 38.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "As he spoke those words, he looked at his blonde hair with astonishment and pity; he thought to himself that it might already be gray."
+  },
+  "81": {
+   "sim": 0.891,
+   "chrf": 52.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You know your parents didn't have any great possessions, and the property they had was safe for your mother and you. No money or other property was newly discovered; but - \""
+  },
+  "82": {
+   "sim": 0.89,
+   "chrf": 57.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He felt his wrist clench closer and he stopped. The expression on his forehead, which had attracted his attention, was now immobile, deep in pain and horror."
+  },
+  "83": {
+   "sim": 0.943,
+   "chrf": 64.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"But he has been found. He's alive. He has changed greatly, it is very possible; is almost in a ruined state, it is possible; yet we shall hope for the best. He's still alive. Your father has been taken to an old servant's house in Paris, and we are going there: to identify him if I may; and you, to restore to him life, love, duty, leisure, and comfort."
+  },
+  "84": {
+   "sim": 0.885,
+   "chrf": 48.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A shiver went through her body, and from there it went through his whole body. She said in a thin, clear, awe-inspiring voice, as if in a dream."
+  },
+  "85": {
+   "sim": 0.669,
+   "chrf": 52.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I'm going to see his spirit! It will be his spirit - not hers!"
+  },
+  "86": {
+   "sim": 0.643,
+   "chrf": 40.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Mr. Laurie rubbed the hands that were holding his hand slowly in a trance. \"There, there, there! Look now, look now! You know what is good and what is bad. You are going to the poor, suffering gentleman. With a good sea voyage, a good land voyage, you will soon be on his loving side."
+  },
+  "87": {
+   "sim": 0.604,
+   "chrf": 42.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "In the same tone and tenor, he repeated, \"I was free, I was happy, yet his spirit never chased me!\""
+  },
+  "88": {
+   "sim": 0.728,
+   "chrf": 52.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Just one more thing,\" said Mr. Laurie said, emphasizing that it was a healthy way to get her attention: \"He's been found under another name; his own, a long-forgotten or long-hidden name. It is useless now to inquire whether he was overlooked for years, or always deliberately kept prisoner; it is useless to try to know. It is useless to make any inquiry now, because it is dangerous. It is better not to mention that matter anywhere, in any way, and to remove him from France for a time. Although I am safe as an Englishman, and Delson, important to French credibility, we avoid mentioning the matter. I have no written statement about it. This is a completely confidential service. All my testimonies, records, and notes are contained in a single line'called to life'; it can mean anything. But what the heck! She didn't even notice a word! Miss Manette!"
+  },
+  "89": {
+   "sim": 0.784,
+   "chrf": 36.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "She sat motionless, silent, under his arm, not even leaning back in the chair. She has no emotions. She opened her eyes and looked at him. Her last face was as if carved into her forehead. She held his hand very closely. He was afraid that he would not hurt her. So he asked for help and shouted loudly."
+  },
+  "90": {
+   "sim": 0.641,
+   "chrf": 36.5,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Mr. Even during his struggle, Laurie noticed a wild-looking woman in a red dress with red hair, wearing a magnificent hat on her head, the size of a Grenadier Wood. He was also good. The woman ran into the room in front of the innkeepers. He immediately settled the question of withdrawing from the poor young woman, and placed a strong hand on her chest, causing her to crash into a nearby wall."
+  },
+  "91": {
+   "sim": 0.811,
+   "chrf": 27.1,
+   "ratio": 0.86,
+   "why": [],
+   "back": "(\"Surely it must be a man!\" said Mr. He thought of choking when the lorry hit the wall.)"
+  },
+  "92": {
+   "sim": 0.79,
+   "chrf": 44.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, look at all of you!\" the figure shouted at the innkeepers. \"Why don't you go get the things, instead of staring at me? Am I not beautiful? You don't want to go and get the stuff? If you haven't brought spices, cold water, and vinegar, I'll let you know, bring them quickly."
+  },
+  "93": {
+   "sim": 0.722,
+   "chrf": 50.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The restorers immediately dispersed, and he slowly laid the patient down on a sofa and cared for him with great skill and tenderness: calling him \"My treasure!\" and \"My bird!\" and spreading his blond hair proudly and carefree over his shoulders."
+  },
+  "94": {
+   "sim": 0.798,
+   "chrf": 37.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You're brown too!\" said Mr. She turned angrily to Larry, \"Can't you just say what you have to say without scaring her?\" Look at her, her beautiful pale face and cold hands. You call that a banker?"
+  },
+  "95": {
+   "sim": 0.623,
+   "chrf": 45.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Mr. A question so perplexing that Larry could not answer it, he watched from a distance with feeble sympathy and humility. At the same time the strong woman, after expelling the staff of the inn under the mysterious sentence \"let them know if you stay there,\" restored her charge by formal gradual punishments and forced her to rest her hanging head on her shoulder."
+  },
+  "96": {
+   "sim": 0.663,
+   "chrf": 53.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I hope she does well now,\" said Mr. Larry."
+  },
+  "97": {
+   "sim": 0.924,
+   "chrf": 71.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No thanks to you brown, if she does. My darling, you are beautiful!"
+  },
+  "98": {
+   "sim": 0.771,
+   "chrf": 52.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I hope you will go to France with Miss Manette,\" said Mr. Laurie said after a moment of silence, with feeble sympathy and humility."
+  },
+  "99": {
+   "sim": 0.841,
+   "chrf": 41.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It is possible!\" the strong woman replied. \"If you had thought I would have to go through salt water, do you think God would have put me on an island?\""
+  },
+  "100": {
+   "sim": 0.681,
+   "chrf": 57.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Since this was another difficult question to answer, Mr. Jarvis Lawrie returned to consider it."
+  }
+ }
+}

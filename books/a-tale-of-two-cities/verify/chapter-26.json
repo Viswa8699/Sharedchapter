@@ -1,0 +1,532 @@
+{
+ "chapter": 26,
+ "paras": 69,
+ "suspect_before": 8,
+ "fixed": 5,
+ "suspect_after": 4,
+ "median_ratio": 1.18,
+ "mean_sim": 0.734,
+ "paras_detail": {
+  "1": {
+   "sim": 0.686,
+   "chrf": 53.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Frustrated by the anxious stare, Mr. Larry fell asleep at his desk. On the morning of the tenth day of his anxiety, he was startled to see the sun shining in the room where deep sleep had occupied him during the dark night."
+  },
+  "2": {
+   "sim": 0.853,
+   "chrf": 43.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He woke up with his eyes rubbed shut, but he doubted that he was still asleep when he awoke. Because, when I went to the doctor's room, the shoe stitching table and instruments were again kept aside and the doctor was sitting near the window and studying. He was in his usual morning dress, his face (Mr. clear to Larry), still pale, but calm and attentive."
+  },
+  "3": {
+   "sim": 0.634,
+   "chrf": 40.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "I am awake, Mr. Even when Laurie appeared, she was confused for a few moments whether the outdated shoe would be her own dream, for her eyes did not show her friend in his usual dress, in his usual appearance, working as usual; and there was no sign in their eyes that the change that had made him feel so strongly had actually taken place."
+  },
+  "4": {
+   "sim": 0.748,
+   "chrf": 47.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "It was his first inquiry of confusion and surprise, and the answer was obvious. If the idea didn't occur for a truly relevant and sufficient reason, how did Jarvis Lawrie get there? How did he sleep on the couch in Dr. Manette's consulting room, in his suit, and discuss these matters outside the doctor's room door in the early morning?"
+  },
+  "5": {
+   "sim": 0.687,
+   "chrf": 50.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Within a few minutes, Miss Brass stood beside him and began to whisper. If he had any doubt, his speech would have settled it; but he was in a clear frame of mind at that moment and he had no doubt. He advised that the time should be allowed to pass until the usual breakfast time, and then to visit the doctor as if nothing unusual had happened. If he seemed to be in his usual mood, Mr. Laurie would try to carefully seek guidance from the comment that she was eager to receive in her anxiety."
+  },
+  "6": {
+   "sim": 0.599,
+   "chrf": 45.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Miss Brass, devoting herself to his judgment, conceived the plan with care. Having plenty of time for his usual formal bath, Mr. Laurie showed herself at breakfast time with her usual white dress, and her usual clean legs. The doctor, who was invited on a regular basis, came for breakfast.",
+   "old_ta": "திருமதி. ப்ராஸ், அவரது தீர்ப்புக்கு தன்னை அர்ப்பணித்து, அந்தத் திட்டம் கவனமாக உருவாக்கப்பட்டது. வழக்கமான முறையான குளியலுக்கு நிறைய நேரம் இருந்ததால், திரு. லாரி தனது வழக்கமான வெள்ளை நிற ஆடையிலும், எப்போதும் நேர்த்தியான கால்களுடனும் காலை உணவு நேரத்தில் வந்தார். வழக்கமான முறையில் டாக்டர் வரவழைக்கப்பட்டார், அவர் காலை உணவிற்கு வந்தார்.",
+   "old_sim": 0.541,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.551,
+   "chrf": 41.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Mr. As far as he could understand Larry, without violating the gentle and gradual ways he could safely access them, he first thought his daughter's wedding was yesterday. A deliberate omission of the day of the week and the day of the month made him think and count, and it made him uncomfortable. In all other respects, he was very quiet, so Mr. Larry decided to get the help he needed. And he helped with that."
+  },
+  "8": {
+   "sim": 0.61,
+   "chrf": 35.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "So, after breakfast, when both he and the doctor were alone, Mr. Larry was emotional and said:"
+  },
+  "9": {
+   "sim": 0.863,
+   "chrf": 56.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"My dear Manette, I am anxious to know with confidence your opinion of a strange case, in which I am very much interested; that is, it is of great interest to me; perhaps it is too little for your best information.\""
+  },
+  "10": {
+   "sim": 0.874,
+   "chrf": 64.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The doctor, who had been watching his hands closely, looked worried by his hands discoloured by his latent work, and listened attentively. He had already seen his hands more than once."
+  },
+  "11": {
+   "sim": 0.75,
+   "chrf": 55.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Dr. Manet,\" said Mr. Laurie, touching his hand affectionately, said, \"This case is the case of a very close friend of mine. Please put your mind to it and give me sound advice for his sake and, above all, for the sake of his daughter - my dear Manette."
+  },
+  "12": {
+   "sim": 0.846,
+   "chrf": 43.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If I understand,\" said the doctor, in a low voice, \"what if there is some trauma -?\""
+  },
+  "13": {
+   "sim": 0.813,
+   "chrf": 26.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes!\" he said."
+  },
+  "14": {
+   "sim": 0.737,
+   "chrf": 32.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Tell me,\" said the doctor. Dont leave out any details."
+  },
+  "15": {
+   "sim": 0.495,
+   "chrf": 44.0,
+   "ratio": 1.44,
+   "why": [
+    "meaning"
+   ],
+   "back": "They understood each other. Larry saw, and he continued on."
+  },
+  "16": {
+   "sim": 0.821,
+   "chrf": 46.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"My dear Mane, this is a story of an old age and a long trauma. It is a story of emotions, sharpness of mind and intensity. The mind It is a story of a trauma from which the victim was unable to bear. No one can say how long, because I'm sure he can't count that time and there's no other way to know. It is a story of a trauma from which the victim recovered. I once heard of him in public, surprisingly, through a process he could not have discovered himself. It is a story of a trauma from which he has completely recovered. As a wise man, he is capable of concentrating the mind, of distressing the body, of constantly adding new things to the already great body of knowledge. But, unfortunately, there has been a slight setback, \"he paused and took a deep breath."
+  },
+  "17": {
+   "sim": 0.922,
+   "chrf": 44.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The doctor asked in a low voice, \"How long?\""
+  },
+  "18": {
+   "sim": 0.837,
+   "chrf": 90.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Nine days and nights."
+  },
+  "19": {
+   "sim": 0.664,
+   "chrf": 49.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"How did it manifest itself? I'm guessing that it was manifested in the re-continuation of some old effort associated with trauma, \"he said, looking at his hands again."
+  },
+  "20": {
+   "sim": 0.764,
+   "chrf": 24.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"That's the truth.\""
+  },
+  "21": {
+   "sim": 0.814,
+   "chrf": 42.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Now, have you ever seen him?\" asked the doctor, clear and relaxed, in the same low voice, \"have you seen the man who was first engaged in the search?\""
+  },
+  "22": {
+   "sim": 0.965,
+   "chrf": 46.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Once.\""
+  },
+  "23": {
+   "sim": 0.553,
+   "chrf": 39.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"And, when the disease came again, was he mostly or in all respects the same as before?\"",
+   "old_ta": "\"அவருக்கு மீண்டும் நோய் ஏற்பட்டபோது, அவர் பெரும்பாலான விஷயங்களில் - அல்லது அனைத்து விஷயங்களிலும் - முன்பு இருந்ததைப் போலவே இருந்தாரா?\"",
+   "old_sim": 0.532,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "24": {
+   "sim": 0.868,
+   "chrf": 32.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I think in every way.\""
+  },
+  "25": {
+   "sim": 0.774,
+   "chrf": 53.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"You spoke about his daughter. Did you know that his daughter has a recurrence of the disease?"
+  },
+  "26": {
+   "sim": 0.774,
+   "chrf": 39.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No. It is hidden from her and I hope it will always be hidden from her. Only I know that, and only someone reliable knows."
+  },
+  "27": {
+   "sim": 0.686,
+   "chrf": 46.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The doctor took him by the hand and said, \"That is a very kind act. It was very thoughtful! \"he murmured. Mr. Larry held his hand in response, and the two did not speak for a while."
+  },
+  "28": {
+   "sim": 0.684,
+   "chrf": 44.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Now, my dear Manette,\" said Mr. Laurie, for a long time, very kind and affectionate, said, \"I am an ordinary business man, not qualified to deal with such complex and difficult matters.\" I don't have the information I need; I don't have the knowledge I need; I need guidance. There is not a man in the world that I can trust for proper guidance like you. Tell me how this disease comes back. Is there another risk? Could it be prevented from happening again? How to react? How does it form? What can I do for my friend? No one could have aspired to serve a friend more than I have to serve a friend.",
+   "old_ta": "\"அன்புள்ள மனே, நான் ஒரு சாதாரண வியாபாரக்காரன். இவ்வளவு சிக்கலான விஷயங்களை என்னால் கையாள முடியாது. எனக்குத் தேவையான தகவல்கள் என்னிடம் இல்லை; எனக்குத் தேவையான அறிவு இல்லை. எனக்கு வழிகாட்டல் தேவை. உன்னைப் போல் சரியான வழிகாட்டுதலுக்காக நான் யாரையும் நம்ப முடியாது. இந்தத் தவறு எப்படி நடந்தது என்று சொல். வேறு தவறு நடக்க வாய்ப்பு இருக்கிறதா? அதைத் தடுக்க முடியுமா? அதைத் திரும்பச் செய்தால் என்ன செய்வது? அது எப்படி நடந்தது? என் நண்பனுக்காக நான் என்ன செய்ய முடியும்? ஒரு நண்பனுக்கு சேவை செய்ய நான் எவ்வளவு ஆசைப்படுகிறேனோ, அதைவிட அதிகமாக என் நண்பனுக்கு சேவை செய்ய வேறு யாரும் இருக்க முடியாது.",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "29": {
+   "sim": 0.694,
+   "chrf": 47.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But in this situation, I don't know how I will start. If your wisdom, knowledge and experience guide me on the right path, I can do a lot; less can I do without knowledge and direction. Please discuss this with me; please help me see it a little more clearly, and teach me how I can be a little more effective."
+  },
+  "30": {
+   "sim": 0.627,
+   "chrf": 54.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "After these intense words were spoken, Dr. Manet sat in meditation, and Mr. Larry didn't push him."
+  },
+  "31": {
+   "sim": 0.686,
+   "chrf": 37.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"The disease you described has returned, my dear friend, and I do not think you expected its meaning,\" said the doctor, slowly, in a state of silence."
+  },
+  "32": {
+   "sim": 0.572,
+   "chrf": 12.2,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Is he scared?\" asked Laurie."
+  },
+  "33": {
+   "sim": 0.836,
+   "chrf": 53.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Very much so.\" he said it with a spontaneous shudder. You never know how much such a fear can weigh on the victim's mind, and how difficult - almost impossible - it can be to force oneself to utter a word on the topic that is pressing him."
+  },
+  "34": {
+   "sim": 0.524,
+   "chrf": 35.8,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Would he be relieved if he forced himself to tell others the secret thought while it was still within him?\" said Mr. Larry asked me.",
+   "old_ta": "\"அவர் அந்த ரகசிய சிந்தனையை தனக்குள்ளேயே கொண்டு வந்து, அதை மற்றவர்களுக்குப் பகிர்ந்தளித்தால், அவர் மனநிறைவு அடைவாரா?\" என்று திரு. லாரி கேட்டார்.",
+   "old_sim": 0.448,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.781,
+   "chrf": 56.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I think so. But as I said, it's not impossible. I even believe that in some cases it is absolutely impossible."
+  },
+  "36": {
+   "sim": 0.795,
+   "chrf": 54.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Now,\" Mr. Laurie, after a moment of silence on both sides, put his hand gently on the doctor's hand again and asked, \"What would you refer to this attack?\""
+  },
+  "37": {
+   "sim": 0.755,
+   "chrf": 54.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I believe,\" replied Dr. Manet, \"that the first cause of the disease is the strong and extraordinary revival of thought and memory. I think some of the most painful, intense interactions were vividly recalled. The fear of being recalled for those interactions was in his mind for a long time - in certain situations, let's say, on a particular occasion. He tried to prepare himself; perhaps the effort to prepare himself made it unbearable."
+  },
+  "38": {
+   "sim": 0.58,
+   "chrf": 38.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Will he remember what happened in the repeat attack?\" Mr. Larry asked with a grin."
+  },
+  "39": {
+   "sim": 0.842,
+   "chrf": 50.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The doctor looked around the room blankly, nodded his head, and replied in a low voice, \"No.\""
+  },
+  "40": {
+   "sim": 0.568,
+   "chrf": 42.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Now, about the future,\" said Mr. Larry said."
+  },
+  "41": {
+   "sim": 0.833,
+   "chrf": 41.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"About the future,\" said the doctor, regaining his firm composure, \"I must have great hope. I must hope a lot, as God in his mercy wanted him to be cured soon. After the cloud has burst, having succumbed to the pressure of a complex matter, having recovered from a long-feared, obscure, and contested condition, I believe the worst is over."
+  },
+  "42": {
+   "sim": 0.583,
+   "chrf": 32.8,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Good! This is a good comfort. Thank you! \"said Larry."
+  },
+  "43": {
+   "sim": 0.859,
+   "chrf": 37.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I am grateful!\" the doctor repeated, bowing his head."
+  },
+  "44": {
+   "sim": 0.464,
+   "chrf": 29.7,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"There are two more things,\" said Mr. Laurie said, \"I should be advised of them. Can I continue?"
+  },
+  "45": {
+   "sim": 0.917,
+   "chrf": 51.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"You could not have done a better service to your friend,\" said the doctor, and took hold of his hand."
+  },
+  "46": {
+   "sim": 0.791,
+   "chrf": 53.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"So, for the first person. He is used to reading, and is unusually active; he devotes himself with great zeal to acquiring professional knowledge, conducting experiments, and many other things. Now, is he doing too much?"
+  },
+  "47": {
+   "sim": 0.761,
+   "chrf": 48.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't think so. Perhaps it was the nature of his mind, the longing to be always occupied with something. It may be in a way natural; in a way, the result of suffering. If he was less involved in healthy things, the risk of turning in an unhealthy direction would have been greater. Perhaps he noticed and found it himself."
+  },
+  "48": {
+   "sim": 0.727,
+   "chrf": 35.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Are you sure he's not under too much stress?\""
+  },
+  "49": {
+   "sim": 0.49,
+   "chrf": 46.5,
+   "ratio": 2.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "I think I am pretty sure of that."
+  },
+  "50": {
+   "sim": 0.969,
+   "chrf": 66.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"My dear Manette, if he is now overworked -\""
+  },
+  "51": {
+   "sim": 0.63,
+   "chrf": 53.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"My dear Laurie, I think it couldn't be easier. There is a violent pressure in one direction, and it requires a counterweight. \""
+  },
+  "52": {
+   "sim": 0.814,
+   "chrf": 38.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Sorry, as a diligent businessman, suppose he is a moment too busy; will that not be revealed in the renewal of this disorder?\""
+  },
+  "53": {
+   "sim": 0.665,
+   "chrf": 44.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I don't think so. I don't think, \"said Dr. Manette, with a firm sense of self-confidence,\" I don't think anything but that one line of communication will revive it. From now on, I think, the cord can only be renewed if it has an abnormal vibration. After what happened, after he recovered, I couldn't imagine that the nerve would make such a harsh sound again. I hope and almost hope that the circumstances in which it can be revived have been exhausted."
+  },
+  "54": {
+   "sim": 0.758,
+   "chrf": 63.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He spoke with the reluctance of a man who knew how easily a little thing could overturn the delicate constitution of the mind, while speaking with the confidence of a man who had slowly won his resolve out of personal endurance and adversity. It is not in his friend's best interest to undermine that trust. He said he was more relaxed and motivated than he actually was, and was nearing his second and last phase. He felt it was the most difficult of all; but, recalling an old conversation with Miss Brace on Sunday morning, and what he had seen in the last nine days, he knew he had to face it."
+  },
+  "55": {
+   "sim": 0.674,
+   "chrf": 44.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"The industry is starting again under the impact of this past adversity, and we have recovered from it happily,\" Mr. Laurie said, \"We'll call - blacksmith work, blacksmith work. Talk about a case and for the sake of explanation, let's say he was used to working in a small slaughterhouse during his worst days. Let's say he was unexpectedly found again in his backyard. Doesn't he regret keeping it to himself?",
+   "old_ta": "\"அவ்வளவு சந்தோஷமாக குணமடைந்த இந்த நோயின் தாக்கத்தால் தொழில் மீண்டும் தொடங்கியது,\" என்று திரு. லாரி தொண்டையைச் செருமிக் கொண்டு கூறினார், \"இதை நாம் கறையாள் வேலை, கறையாள் வேலை என்று அழைப்போம். ஒரு வழக்கிற்காகவும், உதாரணமாகவும், அவர் கஷ்ட காலத்தில் ஒரு சிறிய கொல்லுப்பட்டறையில் வேலை செய்ய பயன்படுத்தப்பட்டார் என்று கூறுவோம். அவர் எதிர்பாராத விதமாக மீண்டும் தனது கொல்லுப்பட்டறையில் கண்டுபிடிக்கப்பட்டார் என்று கூறுவோம். அவர் அதைத் தன்னுடன் வைத்திருப்பது வருத்தமாக இல்லையா?\"",
+   "old_sim": 0.473,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "56": {
+   "sim": 0.923,
+   "chrf": 62.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The doctor covered his forehead with his hand and nervously struck the ground with his foot."
+  },
+  "57": {
+   "sim": 0.591,
+   "chrf": 36.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"He always has it in him,\" Mr. Larry looked at his friend and said with concern. Now, shouldnt he just let it go?"
+  },
+  "58": {
+   "sim": 0.919,
+   "chrf": 55.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Still, the doctor with the shadowy forehead nervously struck the ground with his foot."
+  },
+  "59": {
+   "sim": 0.575,
+   "chrf": 34.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Isn't it easy for you to give me advice?\" said Mr. Larry asked me. \"I understand that this is a good question. But I think he did. \""
+  },
+  "60": {
+   "sim": 0.857,
+   "chrf": 51.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Look,\" said Dr. Manet, turning to him after an uncomfortable pause, \"it is very difficult to explain consistently the inner movements of this poor man's mind. He had once loved the work so eagerly that it was most welcome when it came; and no doubt it had greatly relieved his pain, as it had replaced the confusion of his brain with the confusion of his fingers, and the ingenuity of his hands with the ingenuity of his heartache; he could not bear the thought of letting it go entirely out of his hand. Even now, when I believe he is more confident than he used to be, he speaks of himself with a certain confidence, and the thought that he may need that old job, but may not have it, gives him a sudden horror like the fear in the heart of a lost child."
+  },
+  "61": {
+   "sim": 0.573,
+   "chrf": 29.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "When he saw Mr. Lawry's face, he looked exactly like his painting."
+  },
+  "62": {
+   "sim": 0.677,
+   "chrf": 48.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"But no - be careful! As a casual trader who only deals in commodities like guineas, shillings, and banknotes, I ask for information - does having that commodity mean having that idea too? If the thing is gone, my dear lady, will fear go with it? In short, is it not a concession to keep fear in mind and to hold on to it?"
+  },
+  "63": {
+   "sim": 0.908,
+   "chrf": 52.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Again, there was silence."
+  },
+  "64": {
+   "sim": 0.743,
+   "chrf": 41.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You see, too,\" said the doctor, trembling, \"what an old friend this is.\""
+  },
+  "65": {
+   "sim": 0.77,
+   "chrf": 55.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I will not keep it,\" said Mr. Laurie said, shaking his head, because he was reassured when he saw the doctor was distraught. \"I would recommend him to sacrifice it. I just want your power. I hope it does no good. Come on! Like a good man, give me your authority. For her daughter, my dear lady!"
+  },
+  "66": {
+   "sim": 0.898,
+   "chrf": 64.6,
+   "ratio": 1.56,
+   "why": [],
+   "back": "It was very strange to see what a struggle was going on inside him!"
+  },
+  "67": {
+   "sim": 0.889,
+   "chrf": 48.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"In her name, let it be done; I approve of it. But I won't take it when he is. Let him remove it when he is not; let him lose his old companion for his absence. \""
+  },
+  "68": {
+   "sim": 0.6,
+   "chrf": 51.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Mr. Larry immediately agreed, and the conference came to an end. They spent the day in the village and the doctor recovered completely. She was perfectly well for the next three days, and on the fourteenth she went to join Lucy and her husband. The precautionary measure taken to account for his silence was taken by Shri. Laurie explained to him earlier, and he wrote to Lucy accordingly, leaving her in no doubt."
+  },
+  "69": {
+   "sim": 0.663,
+   "chrf": 52.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The night he left home, Mr. Larry went into his room with a machete, chisel, and hammer. Miss Brass followed him with a lamp. With the doors closed, mysterious and guilty, Mr. Larry sliced the table on which he was sewing shoes. Miss Brass was holding the candle as if to assist in a murder - indeed, in her anger, she was not an inappropriate person. The burning of the body (which had previously been cut into pieces) began without delay in the kitchen fire; and the tools, shoes, and skin were buried in the garden. Destruction and secrecy seem very bad to honest minds. Mr. Larry and Miss Breeze were busy doing their job and removing traces of it when they felt and almost looked like they were complicit in a heinous crime."
+  }
+ }
+}

@@ -1,0 +1,995 @@
+{
+ "chapter": 15,
+ "paras": 136,
+ "suspect_before": 9,
+ "fixed": 3,
+ "suspect_after": 7,
+ "median_ratio": 1.2,
+ "mean_sim": 0.78,
+ "paras_detail": {
+  "1": {
+   "sim": 0.911,
+   "chrf": 55.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Mr. Rochester went to bed early that night, as the surgeon had ordered, and did not wake up early the next morning. When he came down, he had an important assignment: his agent and some of the tenants were waiting to come and talk to him."
+  },
+  "2": {
+   "sim": 0.926,
+   "chrf": 59.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Adele and I now had to vacate the library: it would be used daily as a reception for callers. The fire was put out in an apartment on the floor, where I took our books, and turned it into a futuristic classroom. I realized in the morning that Thornfield Hall was a changed place: it was no longer as quiet as the church, and the doorbell rang every hour or two; the staircase too often went through the hall, and new voices spoke in different voices below; a voice from the outside world ran through it; it had a master: in my eyes, I liked it."
+  },
+  "3": {
+   "sim": 0.86,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "It was not easy to teach Adele that day; she could not read anything with her mind: she ran to the door and saw Mr. She kept looking at the handle walls to see if she could ever see Rochester; then, as I had cunningly suspected, she made an excuse to go to the library, and went downstairs, where I knew she was not needed; and then, when I became a little angry and made her sit motionless, she called her \"Amy, Monsieur Edward Fairfax de Rochester\" incessantly (I had never heard his name before), and began to guess what presents he had brought: for he had told her the night before that when his luggage arrived from Milcot, there would be a small box in it, and she would have a right to it."
+  },
+  "4": {
+   "sim": 0.255,
+   "chrf": 17.4,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It must be a sign,\" she said, \"that I have a gift, and perhaps you too, young lady.\" A sir spoke of you: he asked me the name of my governor, who was not a small person, very thin and a bit pale. What did I say: because it's true, isn't it, young lady?",
+   "old_ta": "\"இதற்கு ஒரு அடையாளம் இருக்க வேண்டும்,\" என்று அவள் சொன்னாள், \"அதில் எனக்காக ஒரு பரிசு இருக்க வேண்டும், ஒருவேளை உங்களுக்காகவும் இருக்கலாம், இளம் பெண். மாமியார் உங்களைப் பற்றி பேசினார்: அவர் என் ஆளுநரின் பெயரை கேட்டார், அவர் சிறிய உருவம் கொண்டவராகவும், கொஞ்சம் வெளிறிய நிறம் கொண்டவராகவும் இருந்தால், நான் சொன்னேன்: ஏனென்றால் அது உண்மைதானே, இல்லையா, இளம் பெண்?\"",
+   "old_sim": 0.189,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.799,
+   "chrf": 57.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "My student and I are usually Mrs. We ate at Fairfax's reception; the afternoon was wild and snowy, so we spent it in the schoolroom. When it was dark, I took the books and the work of the château and let them run downstairs, for, from the relative silence below and the ringing of the bell, Mr. I guessed that Rochester would now be free. Left alone, I walked to the window; but nothing was visible from there: the twilight and the dew-drops together thickened the air and obscured the bushes in the meadow. I took off the curtain and went back to the fireplace."
+  },
+  "6": {
+   "sim": 0.776,
+   "chrf": 45.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "I was painting a scene on a clear fire, which was similar to a picture of Heidelberg Castle on the Rhine. When Mrs. Fairfax came in, she broke the fire-box painting I was stitching up at the entrance and scattered some of the heavy, unwanted thoughts that had begun to accumulate in my solitude."
+  },
+  "7": {
+   "sim": 0.791,
+   "chrf": 32.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"You will be with your student this evening, Mr. He'd be happy to have tea at the Rochester reception, \"she said, adding:\" He was so busy all day he couldn't meet you. \""
+  },
+  "8": {
+   "sim": 0.977,
+   "chrf": 60.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"When is his teatime?\" I asked."
+  },
+  "9": {
+   "sim": 0.837,
+   "chrf": 63.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, six o'clock: he works in the early hours of the morning in the country. You'd better change your clothes now; I'll go with you and tie it. Here is a candle. \""
+  },
+  "10": {
+   "sim": 0.51,
+   "chrf": 32.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Do I have to change my skirt?\""
+  },
+  "11": {
+   "sim": 0.899,
+   "chrf": 62.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Yes, you should be fine: Mr. I always dress for the evening when I come to Rochester."
+  },
+  "12": {
+   "sim": 0.729,
+   "chrf": 46.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The extra ceremony seemed a bit extravagant; however, I went to my room and asked Mrs. With Fairfax's help, I replaced my black suit with a black silk one; it was the only additional dress I had, other than the light grey one, which I thought was the best and only fit for important occasions, in the spirit of Louvre's clothes."
+  },
+  "13": {
+   "sim": 0.941,
+   "chrf": 59.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You want a brooch,\" said Mrs. Fairfax. Miss Temple had given me a small pearl ornament when she gave the farewell: I put it on, and then we went downstairs. Not accustomed to strangers, Mr. It was a trial for me to be so formally invited into Rochester's presence. I let Mrs. Fairfax into the dining-room, and was in her shadow as we passed that room; and, crossing the archway where the curtain was lowered, I entered the elegant space beyond."
+  },
+  "14": {
+   "sim": 0.899,
+   "chrf": 59.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Two candles were burning on the table and two on the mantlepiece; in the light and heat of a brilliant fire, the pilot was lying down - Adele was kneeling beside him. Half reclining on a mattress, Mr. Rochester appeared, his foot supported by the mattress; he was looking at Adele and the dog: the fire was fully shining in his face. I knew my passenger, who had broad and pointed eyebrows; his square forehead was further squared by the horizontal of his black hair. I recognized his decisive nose, more remarkable for character than beauty; his complete nostrils, I thought, represented anger; his stern mouth, jaw, and jaw - yes, all three very stern, and there was nothing wrong with that. I felt that his form, stripped to the waist, was in square harmony with his anatomy: I think it was a good figure in the field of sports - broad-chested and thin-sleeved, neither tall nor handsome."
+  },
+  "15": {
+   "sim": 0.891,
+   "chrf": 46.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mrs. Fairfax and I entered, accompanied by Mr. Rochester should have known; but it was clear that he did not want to notice us, and he did not raise his head when we approached."
+  },
+  "16": {
+   "sim": 0.719,
+   "chrf": 48.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Here is Ayer, mother,\" said Mrs. Fairfax, quietly. He still bowed without taking his eyes off the dog and the baby."
+  },
+  "17": {
+   "sim": 0.489,
+   "chrf": 37.2,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Sit down, Iyer Amma,\" he said. There was something in that forced bowing and impatient yet formal tone. It was more like revealing, \"What do I care if Iyer ma is there or not? I do not want to approach him at this time."
+  },
+  "18": {
+   "sim": 0.627,
+   "chrf": 32.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I was sitting very uneasy. If kindness had been shown in advance, I would have been confused: I could neither answer it nor repay it; but severe restraint of mind did not bind me to any duty; rather, a decent silence, strangely enough, favoured me. In addition, I was very impressed by the bizarre course of the affair: I was curious to see how he was going to cope.",
+   "old_ta": "நான் மிகவும் சங்கடத்துடன் உட்கார்ந்தேன். அவர் என்னை உபசரித்த விதத்தை நான் புரிந்து கொள்ள முடியாமல் குழம்பிப் போயிருப்பேன்: நான் அவருக்கு பதிலுக்கு உபசரிப்பு காட்டவோ அல்லது கௌரவமாகப் பேசவோ முடியாது. ஆனால் அவர் என்னை எந்த விதத்திலும் நிர்ப்பந்திக்கவில்லை; மாறாக, அவர் ஒரு மாதிரி வினோதமாகப் பேசினார், அது எனக்கு சாதகமாக அமைந்தது. மேலும், அவர் எப்படிப் பேசப் போகிறார் என்பதைப் பார்க்க நான் ஆர்வமாக இருந்தேன்.",
+   "old_sim": 0.549,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "19": {
+   "sim": 0.825,
+   "chrf": 47.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He was immobile like a statue, that is, neither speaking nor moving. Mrs. Fairfax seemed to think someone needed to be kinder, so he began to speak. As usual, he was kind and as usual, he lamented the business strain he had endured all day; he said how much the painful sprain would have annoyed him; and then he praised his patience and perseverance with which he had accomplished it."
+  },
+  "20": {
+   "sim": 0.879,
+   "chrf": 43.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Madam, I want some tea,\" was the only reply she got. She rushed to the bell; when the bell rang, she set the cups and spoons in order with great speed. Adele and I went to the table, but the master did not move from his bed."
+  },
+  "21": {
+   "sim": 0.861,
+   "chrf": 39.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Mr. Will you give me the Rochester trophy? \"asked Mrs. Fairfax;\" Adele might be thinking about it. \""
+  },
+  "22": {
+   "sim": 0.631,
+   "chrf": 38.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I did what I was asked to. When he took the cup from my hand, Adel thought it was a good moment to make a request on my behalf."
+  },
+  "23": {
+   "sim": 0.194,
+   "chrf": 11.7,
+   "ratio": 0.8,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Isn't there a gift for Airy Young Ladies in your little box, sir?\""
+  },
+  "24": {
+   "sim": 0.71,
+   "chrf": 46.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Who talks about gifts?\" he said sharply. \"Did you expect a present, Miss Eyre? Do you like presents? \"he asked, searching my face with dark, angry, penetrating eyes."
+  },
+  "25": {
+   "sim": 0.921,
+   "chrf": 58.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I don't know, sir; I don't know much about them: they are generally thought of as pleasant things.\""
+  },
+  "26": {
+   "sim": 0.737,
+   "chrf": 53.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You think so? But what do you think?"
+  },
+  "27": {
+   "sim": 0.694,
+   "chrf": 44.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I must take time to answer you, sir, before I can give you a fitting reply to your acknowledgement: A gift has many faces, does it not? One must consider all things before making a comment about its nature."
+  },
+  "28": {
+   "sim": 0.637,
+   "chrf": 34.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Miss Iyer, you are not so immature as Adele: she is demanding a'ketau'when she sees me: you are talking in circles.\""
+  },
+  "29": {
+   "sim": 0.885,
+   "chrf": 55.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Because I have less confidence in my deserts than Adele: she may want the old custom and the custom of propriety; for she says you were always in the habit of giving her toys; but if I had to settle a case I would be confused, for I am a stranger, and I have done nothing to merit a recognition.\""
+  },
+  "30": {
+   "sim": 0.726,
+   "chrf": 36.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, don't be too polite! I examined Adele and found that you had put in a lot of effort for her: she was not smart, she had no skills; yet she had made a lot of progress in a short time."
+  },
+  "31": {
+   "sim": 0.663,
+   "chrf": 45.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Sir, you have given me my'gift'; I owe it to you: it is the thing teachers love the most - appreciation of students'progress.\""
+  },
+  "32": {
+   "sim": 0.823,
+   "chrf": 63.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Hmmm!\" said Mr. Rochester said, and he sipped his tea in silence."
+  },
+  "33": {
+   "sim": 0.921,
+   "chrf": 55.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Come to the fire,\" said the master, and when the plate was carried away, Mrs. Fairfax was sitting in a corner with his knitting job; Adele took my hand and led me around the room, showing me the beautiful books on the wall and the chiffoniers. We obeyed dutifully; Adele wanted to sit on my lap, but she was ordered to entertain herself with the pilot."
+  },
+  "34": {
+   "sim": 0.654,
+   "chrf": 45.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Have you been staying at my house for three months?"
+  },
+  "35": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "36": {
+   "sim": 0.821,
+   "chrf": 34.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Where did you come from?\""
+  },
+  "37": {
+   "sim": 0.786,
+   "chrf": 43.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"From Loot School, in the Shire.\""
+  },
+  "38": {
+   "sim": 0.77,
+   "chrf": 48.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Aha! A charitable institution. How long have you been there?"
+  },
+  "39": {
+   "sim": 0.969,
+   "chrf": 80.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Eight years.\""
+  },
+  "40": {
+   "sim": 0.787,
+   "chrf": 57.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Eighty! You have to be consistent in life. I thought that half a time in such a place would destroy any constitution! It's not surprising that you have a vision of another world. I was wondering how you got such a face. When you approached me last night in Hay Lane, I thought of strange fairy tales, and had the idea of asking if you had bewitched my horse: I'm not sure yet. Who are your parents?"
+  },
+  "41": {
+   "sim": 0.847,
+   "chrf": 45.5,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"I have nothing.\""
+  },
+  "42": {
+   "sim": 0.807,
+   "chrf": 51.2,
+   "ratio": 2.04,
+   "why": [],
+   "back": "\"I don't think I've ever done this before: do you remember them?\""
+  },
+  "43": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "44": {
+   "sim": 0.761,
+   "chrf": 46.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I don't think so. Were you sitting in that style waiting for your people?"
+  },
+  "45": {
+   "sim": 0.809,
+   "chrf": 85.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "For whom, sir?"
+  },
+  "46": {
+   "sim": 0.805,
+   "chrf": 55.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"For those in green: it's a perfect moonlit evening for them. Did I break one of your rings so you spread the ice on the bridge?"
+  },
+  "47": {
+   "sim": 0.924,
+   "chrf": 56.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "I shook my head. \"The men in green had all left England a hundred years ago,\" I said, and I spoke as seriously as he did. \"You cannot find any trace of them in Hay Lane or even in the fields around it. I think summer, harvest, or winter moon will no longer shine in their celebrations."
+  },
+  "48": {
+   "sim": 0.88,
+   "chrf": 54.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mrs. Fairfax dropped her braid, raised her eyebrows, and wondered what kind of talk this was."
+  },
+  "49": {
+   "sim": 0.875,
+   "chrf": 41.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Okay,\" Mr. Rochester began to speak again, \"If you abandon your parents, do you have any relatives to turn to: uncles and aunts?\""
+  },
+  "50": {
+   "sim": 0.609,
+   "chrf": 14.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"No, I haven't seen it."
+  },
+  "51": {
+   "sim": 0.643,
+   "chrf": 25.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Your house?"
+  },
+  "52": {
+   "sim": 0.847,
+   "chrf": 45.5,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"I have nothing.\""
+  },
+  "53": {
+   "sim": 0.827,
+   "chrf": 95.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Where do your brothers and sisters live?"
+  },
+  "54": {
+   "sim": 0.732,
+   "chrf": 71.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "I have no brother or sister."
+  },
+  "55": {
+   "sim": 0.744,
+   "chrf": 55.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Who asked you to come here?"
+  },
+  "56": {
+   "sim": 0.866,
+   "chrf": 56.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I advertised, and Mrs. Fairfax responded to my ad."
+  },
+  "57": {
+   "sim": 0.684,
+   "chrf": 47.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes,\" said the good lady, who now knew the land we were in, \"I am daily grateful that the Lord has chosen me. Iyer was a precious companion to me and a kind and caring teacher to Adele."
+  },
+  "58": {
+   "sim": 0.748,
+   "chrf": 44.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Don't bother yourself to give her a role,\" Mr. Rochester replied: \"Praise will not affect me; I will judge myself. She cut down my horse."
+  },
+  "59": {
+   "sim": 0.997,
+   "chrf": 76.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Sir?\" said Mrs. Fairfax."
+  },
+  "60": {
+   "sim": 0.467,
+   "chrf": 74.5,
+   "ratio": 1.45,
+   "why": [
+    "meaning"
+   ],
+   "back": "I have to thank her for this snicker."
+  },
+  "61": {
+   "sim": 0.894,
+   "chrf": 55.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The widow looked confused."
+  },
+  "62": {
+   "sim": 0.639,
+   "chrf": 57.3,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Iyer ma, have you ever lived in a city?\""
+  },
+  "63": {
+   "sim": 0.888,
+   "chrf": 28.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir."
+  },
+  "64": {
+   "sim": 0.463,
+   "chrf": 58.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Have you seen much about the community?"
+  },
+  "65": {
+   "sim": 0.804,
+   "chrf": 41.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Lowood's students and teachers, now only prisoners at Thornfield."
+  },
+  "66": {
+   "sim": 0.676,
+   "chrf": 89.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Have you read much?"
+  },
+  "67": {
+   "sim": 0.917,
+   "chrf": 43.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"The only books that came my way were; they were neither numerous nor very learned.\""
+  },
+  "68": {
+   "sim": 0.619,
+   "chrf": 48.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You have lived the life of a nun: you are no doubt well trained in religious forms; the man who runs Louvre is a priest, isn't he?\""
+  },
+  "69": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "70": {
+   "sim": 0.852,
+   "chrf": 49.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"You women would have worshipped him, as a monastery full of religious people worships its director.\""
+  },
+  "71": {
+   "sim": 0.946,
+   "chrf": 61.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Oh, no."
+  },
+  "72": {
+   "sim": 0.739,
+   "chrf": 45.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"And you are so beautiful! No no! What the! A novice will not worship his Guru! It seems blasphemous. \""
+  },
+  "73": {
+   "sim": 0.905,
+   "chrf": 56.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Mr. I don't like Brocklehurst; I'm not the only one who has that feeling. He was a severe man; at once pompous and meddlesome; he cut our hair; and for austerity bought us poor needles and thread, which we could not sew with."
+  },
+  "74": {
+   "sim": 0.848,
+   "chrf": 45.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"That was a very wrong economy,\" said Mrs Fairfax, who now again felt the essence of the conversation."
+  },
+  "75": {
+   "sim": 0.798,
+   "chrf": 40.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Is this the head and face of the crime he committed?\" asked Mr. Rochester asked."
+  },
+  "76": {
+   "sim": 0.866,
+   "chrf": 71.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"When he was in full charge of the food supply department, before the committee was appointed, he starved us; he bored us with long lectures once a week and evening readings from his own writings about sudden deaths and judgments, which made us afraid to go to bed.\""
+  },
+  "77": {
+   "sim": 0.828,
+   "chrf": 74.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "How old were you when you went to Lowood?"
+  },
+  "78": {
+   "sim": 0.987,
+   "chrf": 75.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"About ten.\""
+  },
+  "79": {
+   "sim": 0.784,
+   "chrf": 56.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "You stayed there for eight years: are you now eighteen?"
+  },
+  "80": {
+   "sim": 0.467,
+   "chrf": 18.4,
+   "ratio": 1.91,
+   "why": [],
+   "back": "I agreed."
+  },
+  "81": {
+   "sim": 0.612,
+   "chrf": 47.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Math is useful, and without it, I can't guess your age.\" It's a difficult thing to fix, as in your case, where features and facial expression are so different. Now what did you learn at Louvre? Can you play?",
+   "old_ta": "\"கணிதம் பயனுள்ளது, அதன் உதவியின்றி, உங்கள் வயதை என்னால் யூகிக்க முடியாது. உங்கள் விஷயத்தில் உள்ளதைப் போல, அம்சங்கள் மற்றும் முகத்தோற்றம் மிகவும் மாறுபடும் இடத்தில் அதைச் சரிசெய்வது கடினம். இப்போது லூவுட்டில் என்ன கற்றுக்கொண்டீர்கள்? உங்களால் விளையாட முடியுமா?\"",
+   "old_sim": 0.528,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "82": {
+   "sim": 0.979,
+   "chrf": 71.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"A little.\""
+  },
+  "83": {
+   "sim": 0.867,
+   "chrf": 62.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Of course: that is the established answer. Go into the library - I mean, if you will. - (Forgive my tone of voice; I'm always used to saying,'Do this,'and it will happen: I can't change my usual habits for a new prisoner.) - Then, go into the library; take a candle with you; leave the door open; sit down by the piano and play a fiddle."
+  },
+  "84": {
+   "sim": 0.664,
+   "chrf": 25.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "I followed his instructions."
+  },
+  "85": {
+   "sim": 0.91,
+   "chrf": 56.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Enough!\" he shouted after a few moments. \"I think you play a little; like other English schoolgirls; maybe better than some, but not very well.\""
+  },
+  "86": {
+   "sim": 0.875,
+   "chrf": 55.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I closed the piano and turned back. Mr. Rochester continued - \"Adele showed me some paintings this morning, and she said they were yours. I don't know if you did them all; maybe a guru helped you? \""
+  },
+  "87": {
+   "sim": 0.701,
+   "chrf": 27.5,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"No, really!\" I interrupted."
+  },
+  "88": {
+   "sim": 0.72,
+   "chrf": 32.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Ah! It is a pride. Well, if you can say it, bring me your portfolio; but if you don't know, don't trust your word: I know."
+  },
+  "89": {
+   "sim": 0.82,
+   "chrf": 55.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Then I will not say anything, you decide for yourself, sir.\""
+  },
+  "90": {
+   "sim": 0.943,
+   "chrf": 75.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "I picked up the portfolio from the library."
+  },
+  "91": {
+   "sim": 0.922,
+   "chrf": 61.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Approach the table,\" he said; and I dragged it to his sofa. Adele and Mrs. Fairfax approached to see the pictures."
+  },
+  "92": {
+   "sim": 0.774,
+   "chrf": 50.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No meeting,\" said Mr. Rochester said: When I have finished the drawings, take them out of my hand; but do not thrust your faces in my face."
+  },
+  "93": {
+   "sim": 0.774,
+   "chrf": 37.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He carefully observed each drawing and drawing. He set aside three; after he had examined the others, he threw them away."
+  },
+  "94": {
+   "sim": 0.905,
+   "chrf": 50.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Take them,\" said Mrs. Fairfax, \"and carry them to the next table;\" see them with Adele; - you \"(mount me)\" take your seat, and answer my questions. \" I feel that the pictures were drawn by a hand: is that your hand?"
+  },
+  "95": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "96": {
+   "sim": 0.887,
+   "chrf": 55.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"When did you get the time to do them? They took a lot of time and some thought."
+  },
+  "97": {
+   "sim": 0.408,
+   "chrf": 51.4,
+   "ratio": 1.11,
+   "why": [
+    "meaning"
+   ],
+   "back": "The last two holidays I spent at Louvre, I did them when I had no other work."
+  },
+  "98": {
+   "sim": 0.705,
+   "chrf": 65.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Where did you get these copies?"
+  },
+  "99": {
+   "sim": 0.831,
+   "chrf": 39.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"From my head.\""
+  },
+  "100": {
+   "sim": 0.974,
+   "chrf": 64.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The head I see on your shoulders now?\""
+  },
+  "101": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "102": {
+   "sim": 0.892,
+   "chrf": 32.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Are there any other similar pieces of furniture inside?\""
+  },
+  "103": {
+   "sim": 0.703,
+   "chrf": 36.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I think it could have been: I should believe - that would be best.\""
+  },
+  "104": {
+   "sim": 0.752,
+   "chrf": 53.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He stretched out the pictures before him and looked at them again, alternating them."
+  },
+  "105": {
+   "sim": 0.755,
+   "chrf": 52.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Let me tell you, reader, what they are, when he is so careful: First, I must say that they are not wonderful things. Those things really came up clearly in my mind. When I looked at them with a spiritual eye, before I could attempt to embody them, they struck; but my hand was no match for my imagination, and on each occasion produced only a luminous portrait of the thing I had imagined."
+  },
+  "106": {
+   "sim": 0.782,
+   "chrf": 50.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "These paintings were done in watercolours. The first showed the dull, black clouds floating over the brewing sea: the whole distance was in the ecliptic; so, too, was the foreground; or the waves nearby, for there was no land. A light beamed down a half-submerged mast, on which sat a black, large water-body, its wings foamed; its unit held a gold ring, studded with gems, which I touched with the brightest of the shades my palette could give, and the sparkling clarity my pencil could give. A sunken body, submerged below the bird and the sailboat, floated in the green water; only a beautiful hand was evident, from which the ring was either washed or torn."
+  },
+  "107": {
+   "sim": 0.883,
+   "chrf": 51.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "In the second image, only the faint peak of a mountain was visible in the foreground. The grass and some leaves were tilted as if they were blowing wind. Beyond and above it, the sky was as broad as it was in the twilight: a bust of a woman was depicted in the sky, in the dusk-tinged colours and soft shades. The pale forehead was adorned with a star; the face beneath looked as if it were penetrated by steam; the eyes were dark and wildly shining; the hair was as a shadowy, hairless cloud torn by storm or lightning. There was a pale reflection of moonlight on the neck; the same dim light touched a series of thin clouds, from which the sight of this twilight star rose and bowed."
+  },
+  "108": {
+   "sim": 0.835,
+   "chrf": 49.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The third photo showed the glacier intruding into a polar winter sky: a parade of northern lights, with faint flashes of light, was seen close on the horizon. Thrown into the distance, a head appeared in front - a gigantic head, leaning against the iceberg, was holding it. Two thin hands joined under the forehead, bearing it, drew a black veil before the lower parts, which was white as bone, without blood, and a concave and fixed eye was blank, and only a mirror-like glow of disappointment was visible. Above the forehead, between the folds of the turban, which was tied with black cloth, a ring of white flame shone, obscuring it like a cloud, and it was further decorated with glittering glitter of bright shades. This pale crescent was \"the likeness of a royal crown\"; it wore \"a form without form.\""
+  },
+  "109": {
+   "sim": 0.934,
+   "chrf": 69.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Were you happy when you painted these paintings?\" asked Mr. Rochester asked."
+  },
+  "110": {
+   "sim": 0.715,
+   "chrf": 48.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I am immersed in it, sir: yes, I was happy. In short, drawing them was one of the most intense pleasures I had ever known."
+  },
+  "111": {
+   "sim": 0.847,
+   "chrf": 52.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"And it's not a big deal. By your own account, your pleasures were limited; but I suppose you must have been in some sort of artist's dreamland when you mixed and arranged these strange colours. Did you sit for long periods of time each day?"
+  },
+  "112": {
+   "sim": 0.552,
+   "chrf": 48.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I had no other work because it was a holiday, so I sat in front of them from morning to noon and from noon to night: the length of the summer was to my liking."
+  },
+  "113": {
+   "sim": 0.523,
+   "chrf": 52.9,
+   "ratio": 0.93,
+   "why": [
+    "meaning"
+   ],
+   "back": "Are you satisfied with the result of your hard work?"
+  },
+  "114": {
+   "sim": 0.736,
+   "chrf": 42.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"That's nothing. I was very much tormented by the difference between my thought and my craft: on each occasion I imagined something and had no power to accomplish it."
+  },
+  "115": {
+   "sim": 0.798,
+   "chrf": 55.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Not exactly: you have preserved the shadow of your thought; but not any longer, perhaps. You don't have enough artistic skill and science to give a complete picture: yet for a schoolgirl these drawings are strange. As for thoughts, they are like angels. You must have dreamed of the eyes on that Evening Star. How can they be made so clear and at the same time so unbright? This is because the planet above is suppressing their rays. And what is their sacred depth? Who taught you to draw the wind? In that sky, a huge storm is blowing on this hilltop. Where did you see Latmos? Because that is what LATMOS is. Look here! Get the maps!"
+  },
+  "116": {
+   "sim": 0.754,
+   "chrf": 37.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I was tying the portfolio's cords when he looked at his watch and suddenly said -"
+  },
+  "117": {
+   "sim": 0.971,
+   "chrf": 57.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's nine o'clock: what are you doing, Miss Eyre, making Adele sit for so long?\" Take her to bed."
+  },
+  "118": {
+   "sim": 0.891,
+   "chrf": 44.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Adele went to kiss him before leaving the room: she tolerated the kiss, but did not seem to enjoy it as much or more than the pilot."
+  },
+  "119": {
+   "sim": 0.75,
+   "chrf": 42.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I will say good night to you all,\" he said, waving his hand at the door, bored with our company and wanting us to leave. Mrs. Fairfax folded his trousers: I took my purse: we bowed to him, and receiving a cold salute in return, withdrew."
+  },
+  "120": {
+   "sim": 0.915,
+   "chrf": 47.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "After putting Adele to bed, I went to her room and said, \"Mr. You said Rochester wasn't strange, Mrs. Fairfax, \"I spoke to her again."
+  },
+  "121": {
+   "sim": 0.789,
+   "chrf": 48.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, is it?"
+  },
+  "122": {
+   "sim": 0.512,
+   "chrf": 52.3,
+   "ratio": 2.04,
+   "why": [
+    "meaning"
+   ],
+   "back": "I think so: he is very diverse and makes abrupt decisions."
+  },
+  "123": {
+   "sim": 0.737,
+   "chrf": 45.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"True: to a stranger he may seem so, but I never think of it, as I am so used to his behaviour; and if he has mental peculiarities, it must be accommodated.\""
+  },
+  "124": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "125": {
+   "sim": 0.771,
+   "chrf": 37.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"On the one hand because of his nature and because we cannot help his nature, and on the other hand because of the distressing thoughts that torment him and make his mood unbalanced.\""
+  },
+  "126": {
+   "sim": 0.598,
+   "chrf": 18.0,
+   "ratio": 0.69,
+   "why": [],
+   "back": "\"What is?"
+  },
+  "127": {
+   "sim": 0.629,
+   "chrf": 45.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Family problems, one thing."
+  },
+  "128": {
+   "sim": 0.775,
+   "chrf": 90.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "But he has no family."
+  },
+  "129": {
+   "sim": 0.94,
+   "chrf": 77.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Not now, but he has - or at least, has had relatives. He lost his elder brother a few years ago."
+  },
+  "130": {
+   "sim": 0.591,
+   "chrf": 40.0,
+   "ratio": 0.85,
+   "why": [],
+   "back": "Is he his brother?"
+  },
+  "131": {
+   "sim": 0.91,
+   "chrf": 51.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Yes. The current Mr. It hasn't been long since Rochester bought the property; it's only been about nine years. \""
+  },
+  "132": {
+   "sim": 0.883,
+   "chrf": 49.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Nine years is a tolerable period. Did he love his brother so much that he is still unable to find comfort in his loss?"
+  },
+  "133": {
+   "sim": 0.861,
+   "chrf": 55.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Why, no. Probably not. I believe there was some misunderstanding between them. Mr. Roland Rochester Mr. Edward was not well-behaved; perhaps he was Mr. He was prejudiced against Edward's father. The old gentleman had a penchant for money and was keen to keep the family's property together. He did not want to reduce the property by dividing it, while Mr. She wanted Edward to also gain wealth, only then would there be a continuation of the name; as he grew older, some unfair measures were taken, and they caused great confusion. Mr. Roland Rochester and Mr. Edward and Mr. To increase Edward's fortunes, he was carried to what he considered to be a painful condition: it was not clear to me what the exact nature of the condition was, but his mind could not bear what he had suffered in it. He is not so forgiving: he broke up with his family and for several years now he has been living a rather unstable life. I do not think he continued to live at Thornfield for a fortnight after his brother died without a will, as he was the head of the estate; indeed, it is not surprising that he hated the old place."
+  },
+  "134": {
+   "sim": 0.451,
+   "chrf": 53.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Why should he avoid it?"
+  },
+  "135": {
+   "sim": 0.482,
+   "chrf": 32.7,
+   "ratio": 1.73,
+   "why": [],
+   "back": "He thinks it's probably dark."
+  },
+  "136": {
+   "sim": 0.839,
+   "chrf": 45.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The answer was unclear. It might have been a little more obvious; but Mrs. Fairfax, Mr. I could not, or did not want to, be frank about the origin and nature of Rochester's sufferings. He said that it was a puzzle to him and that what he knew was largely based on guesswork. It was clear that he wanted me to drop the subject, and I did it accordingly."
+  }
+ }
+}

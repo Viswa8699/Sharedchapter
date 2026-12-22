@@ -1,0 +1,642 @@
+{
+ "chapter": 5,
+ "paras": 89,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.824,
+ "paras_detail": {
+  "1": {
+   "sim": 0.882,
+   "chrf": 56.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The next thing I remember was waking up feeling like I had a terrible dream. A terrible red light appeared in front of me, interrupted by blackened wires. I also heard voices speaking with a hollow sound, as if it were blocked by the speed of the wind or water: agitation, uncertainty, and a dominating fear perplexed my senses. Soon, I felt someone manipulating me; lifting me up, supporting me in a sitting position, and much more tender than I had ever been lifted or borne before. I leaned my head against a pillow or a hand and felt lighter."
+  },
+  "2": {
+   "sim": 0.745,
+   "chrf": 54.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The confusion was over in five minutes: I was in my own bed, and I knew very well that the red light was the fire in the baby's room. Nightfall: A candle was burning on the table; Bessie was standing under the bed with a basin in her hand, and a gentleman was sitting on a chair beside my pillow and leaning on me."
+  },
+  "3": {
+   "sim": 0.878,
+   "chrf": 51.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "When I learned that there was a stranger in the room, it brought me indescribable relief and a sweet reassurance of safety and security. He is not from Gateshead and is not a relative of Mrs Reid. Returning from Bessie's (whose presence would have been no more unpleasant to me than Abbott's), I looked at the gentleman's face: I knew him; he was Mr. Lloyd, a pharmacist, was the one Mrs. Reed would occasionally call when the servants were ill: there was a doctor for her and the children she employed."
+  },
+  "4": {
+   "sim": 0.996,
+   "chrf": 76.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Well, who am I?\" he asked."
+  },
+  "5": {
+   "sim": 0.82,
+   "chrf": 50.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I gave him my hand at the same time, saying his name: he took it, and smiling, said, \"We shall soon be well.\" Then he put me to bed and ordered Bessie to be very careful that I was not disturbed during the night. After giving some more instructions and asking him to come back the next day, he left; to my regret: while he was sitting on the chair next to my pillow, I felt very safe and friendly; when he closed the door, the whole room went dark, and my heart sank again: unspeakable sadness pressed upon it."
+  },
+  "6": {
+   "sim": 0.932,
+   "chrf": 56.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Do you think you should sleep, Miss?\" asked Bessie, slowly."
+  },
+  "7": {
+   "sim": 0.774,
+   "chrf": 40.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I didn't dare answer her; I was afraid the next sentence would be harder. \"I'm trying\""
+  },
+  "8": {
+   "sim": 0.552,
+   "chrf": 42.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Do you like to drink or eat something?"
+  },
+  "9": {
+   "sim": 0.986,
+   "chrf": 63.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"No, Bessie, thank you.\""
+  },
+  "10": {
+   "sim": 0.888,
+   "chrf": 47.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Then I suppose I can go to bed, for it is nearly twelve o'clock; but if you need anything at night, you can call me.\""
+  },
+  "11": {
+   "sim": 0.401,
+   "chrf": 36.7,
+   "ratio": 1.25,
+   "why": [
+    "meaning"
+   ],
+   "back": "Oh shit! What a culture. It gave me the courage to ask a question.",
+   "old_ta": "வாவ்! இந்த சடங்கு ரொம்ப நல்லா இருக்கு, இது எனக்கு ஒரு கேள்வி கேட்க தைரியம் கொடுத்திருக்கு.",
+   "old_sim": 0.308,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.585,
+   "chrf": 23.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"What's wrong with me, Betsy? Am I sick?"
+  },
+  "13": {
+   "sim": 0.861,
+   "chrf": 24.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I think you're sick of crying in the Red Room, and I'm sure you'll be fine soon.\""
+  },
+  "14": {
+   "sim": 0.833,
+   "chrf": 49.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Bessie went into the maid's room nearby. I heard her say..."
+  },
+  "15": {
+   "sim": 0.77,
+   "chrf": 40.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Sarah, come and sleep in my baby-room; I am afraid to be alone with the poor child; she may die; it is very strange that she has had the seizure; I doubt that she knows anything.\" Mrs. was very strict."
+  },
+  "16": {
+   "sim": 0.937,
+   "chrf": 53.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Sarah returned with her; they both went to bed; they both whispered for half an hour before falling asleep. I listened to parts of their conversation, from which I could clearly infer what they were talking about."
+  },
+  "17": {
+   "sim": 0.863,
+   "chrf": 51.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Something in a white dress passed her by, and disappeared\" - \"a large black dog behind him\" - \"three loud knocks on the door of the room\" - \"a light in the churchyard just above his grave,\" etc."
+  },
+  "18": {
+   "sim": 0.824,
+   "chrf": 55.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Finally, both of them fell asleep: the fire and the candle were extinguished. For me, the hours of that long night passed in a terrifying wakefulness: a fear that only children can feel."
+  },
+  "19": {
+   "sim": 0.899,
+   "chrf": 42.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "There was no acute or chronic illness following the Red Room incident; it was a shock to my nerves, and I feel its aftershocks to this day. Yes, Mrs. Reed, I owe you some terrible heartache, but since you do not know what you have done, I must forgive you: you thought you had only uprooted my vices, though you tore at my heart nerves."
+  },
+  "20": {
+   "sim": 0.859,
+   "chrf": 49.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The next day, at noon, I got up, dressed, and wrapped a shawl, and sat by the nursery fire. I felt physically weak and broken; but what was worse was the unspeakable heartache: the agony kept on sucking silent tears from me; and as soon as I wiped a drop of tear from my cheek, another drop came. Still, I thought I should have been happy, because there was no shame, they had all gone with their mother in the carriage. Abbott was also sewing in another room, and Bessie was moving here and there, picking up toys and arranging shelves, occasionally giving me a word of kind love. This state must have been a haven of peace for me, for I was accustomed to incessant reproach and ungrateful weariness; but in fact, my nerves were now in a state of never-quieting, never-pleasingly arousing pleasure."
+  },
+  "21": {
+   "sim": 0.884,
+   "chrf": 57.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Bessie had gone to the kitchen. She was carrying a dart of fruit on a brightly coloured ceramic plate. The fruit, the bird paradise nestled in a ring of konvalvuli and rose buds, made me feel very excited and adorable. I often asked permission to take the plate in my hand, but until then it was considered unworthy of such a privilege. The precious vessel was now placed on my lap, and I was cordially invited to eat the ring of soft pastry on it. Please please! Like most other favors, it was long overdue and often wanted too late! I could not eat the tart fruit; and the bird's feathers, the colours of the flowers, seemed strangely faded: I took the plate and the tart fruit. Bessie asked if I wanted the book: the word book served as a temporary trigger, and I begged her to bring Gulliver's Travels from the library. I have read this book with pleasure over and over again. I regarded it as a story of facts, and I found in it a deeper interest than I had found in fairy tales: as I had searched in vain for them among the foxglove leaves and bells, under the mushrooms, and under the ground-ivy plastered on the corners of the old wall, I had finally concluded on a sad fact that they had all gone from England to the savage country, where the forests were wild and dense, and the population was low; while, Lilliput and Proptygnac were solid parts of the earth's surface, and I did not doubt that one day I would make a long journey and see with my own eyes small fields, houses, and trees, little people, little cows, goats, and birds; and the cornfields of the other were forest-height, mighty men, mastiff-like men, and women. However, when this admired book was now placed in my hands - when I flipped through its pages and sought out the charm I had so far failed to find in its magnificent images - everything was terrible and boring; the giants were lean goblins, the dwarfs were evil and frightened imps, and Gulliver was a very lonely wanderer in the most terrible and dangerous parts. I closed the book, put it on the table, and I dared not read it any more."
+  },
+  "22": {
+   "sim": 0.919,
+   "chrf": 53.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Bessie had just finished dusting and cleaning the room. After washing her hands, she opened a small cupboard full of silk and pieces of satin and began to make a new hat for Georgiana's doll. Meanwhile she sang: Her song -"
+  },
+  "23": {
+   "sim": 0.613,
+   "chrf": 23.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Long ago, when we were nomads.\""
+  },
+  "24": {
+   "sim": 0.956,
+   "chrf": 59.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I had heard the song often before, always with a lively joy; for Bessie had a sweet voice - at least, I thought so. But now, though her voice was still sweet, I found an inexpressible sadness in its melody. Sometimes, while she was busy, she would sing the song's refrain very slowly and over a long period of time; \"A long time ago\" was like the mournful sound of a funeral pyre. She went into another song range, this time a very sad song."
+  },
+  "25": {
+   "sim": 0.875,
+   "chrf": 48.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"My feet will ache, my body will wear out; the long distance, the mountains are cruel; soon the twilight will be closed without a moon, and darkness will envelop the path of the poor orphan child."
+  },
+  "26": {
+   "sim": 0.769,
+   "chrf": 64.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Why did they send me so far away, alone, to a place where the hills are wide and the grey rocks are piled up? Men are hard-hearted, and kind fairies will only watch the steps of the poor orphan child."
+  },
+  "27": {
+   "sim": 0.904,
+   "chrf": 57.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Yet the distant and gentle night wind blows, there are no clouds, the clear stars shine softly, and God, by His mercy, shows protection, comfort, and hope to the poor orphan child."
+  },
+  "28": {
+   "sim": 0.633,
+   "chrf": 48.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Whether I fall on a broken bridge or am tricked by the wrong lights and lost in the marshes, my father will carry the poor orphaned child on his chest with promise and blessing."
+  },
+  "29": {
+   "sim": 0.824,
+   "chrf": 49.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I have the desire to get strength, even if both shelter and relatives are taken away, heaven is a home, I will not get rest; God is a friend to the poor orphan child.\""
+  },
+  "30": {
+   "sim": 0.823,
+   "chrf": 53.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Come on, Miss Jane, don't cry,\" said Bessie as she finished. She might have said to the fireplace, \"Don't burn!\" But how could I have guessed what kind of terrible agony I was in? In the morning, Mr. Lloyd was back."
+  },
+  "31": {
+   "sim": 0.775,
+   "chrf": 30.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What, are you up!\" asked the boy who entered the room. \"How are you, nurse?\""
+  },
+  "32": {
+   "sim": 0.815,
+   "chrf": 39.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Bessie replied that I was fine."
+  },
+  "33": {
+   "sim": 0.825,
+   "chrf": 44.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Then she should be even happier. Come here, Jane: Your name is Jane, isn't it? '"
+  },
+  "34": {
+   "sim": 0.99,
+   "chrf": 69.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Yes sir, Jane Eyre.\""
+  },
+  "35": {
+   "sim": 0.925,
+   "chrf": 59.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Well, you're crying, Jane Eyre's mother; can you tell me what it's about?\" Do you have any pain?"
+  },
+  "36": {
+   "sim": 0.888,
+   "chrf": 28.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir."
+  },
+  "37": {
+   "sim": 0.758,
+   "chrf": 46.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Oh! I think she's crying because she can't get in the car with Missy, \"Bessie interrupted."
+  },
+  "38": {
+   "sim": 0.763,
+   "chrf": 64.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Definitely not! Why, she is too old for such childishness."
+  },
+  "39": {
+   "sim": 0.846,
+   "chrf": 55.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I thought so too; and, my self-esteem having been hurt by the false accusation, I immediately replied, \"I have never cried over such a thing in my life: I hate riding in a horse-drawn carriage. I am crying because I am in distress. \""
+  },
+  "40": {
+   "sim": 0.835,
+   "chrf": 43.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, mother!\" said Bessie."
+  },
+  "41": {
+   "sim": 0.647,
+   "chrf": 54.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "The good pharmacist looked a little confused. I was standing in front of him; he looked firmly at me: his eyes were small and grey; not very bright, but I think I should think them wise now: he had a hard-looking, but good-natured face. After a moment of consideration, he said to me:"
+  },
+  "42": {
+   "sim": 0.418,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What was your problem yesterday?"
+  },
+  "43": {
+   "sim": 0.881,
+   "chrf": 28.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"She's fallen,\" Bessie said, speaking again."
+  },
+  "44": {
+   "sim": 0.793,
+   "chrf": 43.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Good! What's that, baby again! Doesn't she know how to walk? It must have been eight or nine years old. \""
+  },
+  "45": {
+   "sim": 0.739,
+   "chrf": 40.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I was put down,\" said a rude explanation, and another, with a disgraceful pride, pushed me out; \"but it did not make me sick,\" I added; at the same time Mr. Lloyd took a pinch of the nose peak."
+  },
+  "46": {
+   "sim": 0.919,
+   "chrf": 52.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "As he put the box back into his suitcase, the servants'dinner bell rang loudly, and he knew what it was. \"That is for you, nurse,\" he said; \"you may go down; I will give Miss Jane a lesson until you return.\""
+  },
+  "47": {
+   "sim": 0.866,
+   "chrf": 39.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Bessie wanted to stay but was forced to go as the rules at Gateshead Hall required that meals be eaten on time."
+  },
+  "48": {
+   "sim": 0.829,
+   "chrf": 34.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You didn't get sick from the fall; what was it that affected you?\" asked Mr. Bessie. Lloyd asked me."
+  },
+  "49": {
+   "sim": 0.702,
+   "chrf": 45.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I was locked in a room with a ghost until after dark."
+  },
+  "50": {
+   "sim": 0.749,
+   "chrf": 21.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I saw Lloyd sir laughing and angry."
+  },
+  "51": {
+   "sim": 0.842,
+   "chrf": 37.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Babe! You're still a kid! Are you afraid of ghosts?"
+  },
+  "52": {
+   "sim": 0.92,
+   "chrf": 64.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I am Mr. Reed's spirit: He died in that room and was laid to rest there. Neither Bessie nor anyone else would go into it at night, if they could; it was cruel to leave me alone without a candle - I think I'll never forget it. \""
+  },
+  "53": {
+   "sim": 0.834,
+   "chrf": 44.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"What nonsense! Does that make you feel so bad? Are you afraid of the light of day now?"
+  },
+  "54": {
+   "sim": 0.919,
+   "chrf": 59.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"No: but the night will soon come again: besides that - I am unhappy - very unhappy for other things.\""
+  },
+  "55": {
+   "sim": 0.874,
+   "chrf": 53.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What else is there? Can you tell us some of them?"
+  },
+  "56": {
+   "sim": 0.744,
+   "chrf": 54.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "How I wanted to answer this question completely! How difficult it was to form any response! Children can feel, but they cannot analyze their feelings; and if analysis goes to some extent in thinking, they do not know how to express the effect of that process in words. However, after a restless pause, I developed a small, but as genuine, response, fearing that I had missed this first and only opportunity to alleviate my distress by expressing it."
+  },
+  "57": {
+   "sim": 0.771,
+   "chrf": 82.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "For one thing, I have no father, mother, brothers, or sisters."
+  },
+  "58": {
+   "sim": 0.821,
+   "chrf": 93.8,
+   "ratio": 1.63,
+   "why": [],
+   "back": "You have a kind aunt and cousins."
+  },
+  "59": {
+   "sim": 0.61,
+   "chrf": 26.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "I stopped again, and then announced with a stutter -"
+  },
+  "60": {
+   "sim": 0.85,
+   "chrf": 59.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "But John Reed put me down, and my aunt put me in the red room."
+  },
+  "61": {
+   "sim": 0.989,
+   "chrf": 78.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Mr. Lloyd produced his snuffbox for the second time."
+  },
+  "62": {
+   "sim": 0.937,
+   "chrf": 53.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Don't you think Gateshead Hall is a very beautiful house?\" he asked. \"Aren't you grateful to live in such a beautiful place?\""
+  },
+  "63": {
+   "sim": 0.805,
+   "chrf": 80.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"This is not my house, sir; and Abed says I have less right to be here than I do as a servant.\""
+  },
+  "64": {
+   "sim": 0.679,
+   "chrf": 32.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Oh! Do you want to leave such a beautiful place? What nonsense is this?"
+  },
+  "65": {
+   "sim": 0.86,
+   "chrf": 55.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"If I had somewhere else to go, I would be happy to leave it; but I cannot get out of the gateshed until I am a woman.\""
+  },
+  "66": {
+   "sim": 0.808,
+   "chrf": 49.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Maybe you - who knows? Are there any other relatives besides Mrs. Reed?"
+  },
+  "67": {
+   "sim": 0.933,
+   "chrf": 36.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I don't think so, sir.\""
+  },
+  "68": {
+   "sim": 0.79,
+   "chrf": 33.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Doesn't your father have any relatives?\""
+  },
+  "69": {
+   "sim": 0.69,
+   "chrf": 61.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I don't know. I once asked Aunt Reed, who said that there might be some poor, lowly relatives called Iyers, but she knew nothing about them."
+  },
+  "70": {
+   "sim": 0.918,
+   "chrf": 58.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"If you had it, would you want to go to them?\""
+  },
+  "71": {
+   "sim": 0.846,
+   "chrf": 56.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I thought. Poverty seems cruel to grown-ups; it seems even more so to children: they know little about working, working, respectable poverty; they associate the word only with torn clothes, scanty food, fireless ovens, rude manners, and vile evil habits: for me poverty was synonymous with depravity."
+  },
+  "72": {
+   "sim": 0.876,
+   "chrf": 45.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"No; I do not want to belong to the poor people,\" I replied."
+  },
+  "73": {
+   "sim": 0.924,
+   "chrf": 55.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Even if they are kind to you, aren't they?\""
+  },
+  "74": {
+   "sim": 0.847,
+   "chrf": 54.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I nodded my head: I did not understand how I could be kind to the poor; then learn to speak like them, accept their customs, be uneducated, grow up like the poor women I sometimes saw tending to their children and washing clothes at the gates of the Gateshead village hut: no, I was not brave enough to buy freedom at the price of caste."
+  },
+  "75": {
+   "sim": 0.951,
+   "chrf": 63.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Are your relatives very poor? Are they workers?"
+  },
+  "76": {
+   "sim": 0.905,
+   "chrf": 38.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I don't know; if I have any, Aunt Reed says they must be the poor's: I don't want to beg.\""
+  },
+  "77": {
+   "sim": 0.718,
+   "chrf": 49.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Do you want to go to school?"
+  },
+  "78": {
+   "sim": 0.892,
+   "chrf": 57.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Again I thought: I don't know what school is: Bessie sometimes refers to it as a place where young girls could sit in wooden boxes, wear backpacks, and be very polite and elegant: John Reed hated his school, scolded his teacher; but John Reed's preferences were not the norm for my preferences, and although Bessie said some terrible things about school discipline (collected from young women of a family she lived with before coming to Gateshead), I thought her accounts of some of the achievements of those same young women were equally fascinating. She boasted of the beautiful landscapes and paintings of flowers they had painted; songs and musical pieces they could sing and play, handbags they could hold and hold in their nets, French books they could translate; and when I heard it my mind was moved and inspired to follow. Furthermore, school would be a complete change: it would involve a long journey, a complete separation from Gateshead, and entering a new life."
+  },
+  "79": {
+   "sim": 0.758,
+   "chrf": 45.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I want to go to school,\" was the obvious conclusion of my thoughts."
+  },
+  "80": {
+   "sim": 0.835,
+   "chrf": 40.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Okay, okay! Who knows what will happen? \"Mr. Lloyd stood up. \"The baby needs air and a change of scenery,\" he said to himself; \"the nerves are not in good shape.\""
+  },
+  "81": {
+   "sim": 0.93,
+   "chrf": 61.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Bessie had just returned; at the same time the carriage could be heard rolling along the gravel track."
+  },
+  "82": {
+   "sim": 0.863,
+   "chrf": 44.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Is she your maid, or a nurse?\" said Mr. Lloyd asked me. I want to talk to her before I go."
+  },
+  "83": {
+   "sim": 0.832,
+   "chrf": 40.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Bessie called him into the breakfast room and led him out. In the interview between him and Mrs. Reed, I think he suggested sending me to school; no doubt the suggestion was accepted immediately; for Abbott said one night while he was sewing with Bessie in the baby room, that Mrs. was \"very happy to leave a boring, nasty child who was always watching everybody and plotting underhandedly\" when I was lying down and thought they were sleeping. I think Abbott would have thought of me as a childlike Guy Fawkes."
+  },
+  "84": {
+   "sim": 0.83,
+   "chrf": 55.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On the same occasion, I learned for the first time from Miss Abbot Bessy's letters that my father was a poor clergyman, that my mother had married him against the wishes of her companions, that they considered the marriage unworthy of her, that my grandfather, Read, was so angry at her disobedience that he gave her up without a penny, and that after a year of marrying my mother and father, my father caught typhus when he was visiting the poor in a large manufacturing town, and that the town was then known for the disease, and through him my mother and I died."
+  },
+  "85": {
+   "sim": 0.879,
+   "chrf": 49.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Bessie sighed when she heard the story, \"Sorry Miss Jane, she should be pitied too, Abbott.\""
+  },
+  "86": {
+   "sim": 0.805,
+   "chrf": 40.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes,\" replied Abbott; \"if she is a good, beautiful child, one can pity her loneliness; but one cannot really care for such a small frog.\""
+  },
+  "87": {
+   "sim": 0.872,
+   "chrf": 40.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Of course it's no big deal,\" Bessie admitted: \"Anyway, it would be even better if a beauty like Georgiana was in the same position.\""
+  },
+  "88": {
+   "sim": 0.843,
+   "chrf": 41.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, I love Georgiana very much!\" cried the ardent monk. \"She has long curly hair, blue eyes, and the sweetest colour she has; it's like painting her! - Bessie, I might even like a Welsh rabbit for dinner. \""
+  },
+  "89": {
+   "sim": 0.916,
+   "chrf": 38.6,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Then, can I bring you a roasted onion?\" Come on, let's go down. \"They went."
+  }
+ }
+}

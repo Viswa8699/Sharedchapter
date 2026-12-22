@@ -1,4 +1,4 @@
-# சோதனை அறிக்கை: அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள் (The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar)
+# சோதனை அறிக்கை: கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள் (The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar)
 
 ## பெயர்கள் (ஒரு நிமிடம் பார்த்து சரியா என்று சொல்லுங்கள்)
 

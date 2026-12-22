@@ -1,4 +1,4 @@
-# சோதனை அறிக்கை: விண்ட் இன் தி வில்லோஸ் (names pending) (The Wind in the Willows)
+# சோதனை அறிக்கை: வில்லோ மரங்களில் காற்று (The Wind in the Willows)
 
 ## பெயர்கள் (ஒரு நிமிடம் பார்த்து சரியா என்று சொல்லுங்கள்)
 
@@ -41,25 +41,25 @@
 
 ### அத்தியாயம் 8, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
-**English:** “Then you can stop here as a Kannan,” replied the girl with much spirit. “I suppose you want to go off in a coach-and-four!”
+**English:** “Then you can stop here as a Toad,” replied the girl with much spirit. “I suppose you want to go off in a coach-and-four!”
 
-**தமிழ்:** "அப்படியானால் நீங்கள் இங்கே ஒரு கண்ணனாக நிறுத்திக்கொள்ளலாம்," என்று அந்தப் பெண் மிகுந்த உற்சாகத்துடன் பதிலளித்தாள். "நீங்கள் குதிரை வண்டியில் செல்ல விரும்புகிறீர்கள் என்று நினைக்கிறேன்!"
+**தமிழ்:** "அப்படியானால் நீங்கள் இங்கே ஒரு தேரையாக நிறுத்திக்கொள்ளலாம்," என்று அந்தப் பெண் மிகுந்த உற்சாகத்துடன் பதிலளித்தாள். "நீங்கள் குதிரை வண்டியில் செல்ல விரும்புகிறீர்கள் என்று நினைக்கிறேன்!"
 
 **தமிழ் சொல்வது (back-translation):** "Then you can stop here as a spectator," the woman replied with great enthusiasm. "I think you want to go on a horseback!"
 
 ### அத்தியாயம் 11, பத்தி 16 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.20)
 
-**English:** Kannan merely nodded.
+**English:** Toad merely nodded.
 
-**தமிழ்:** கண்ணன் வெறுமனே தலையசைத்தான்.
+**தமிழ்:** தேரை வெறுமனே தலையசைத்தான்.
 
 **தமிழ் சொல்வது (back-translation):** The eye is merely the head.
 
 ### அத்தியாயம் 11, பத்தி 79 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
-**English:** “We shall creep out quietly into the butler’s pantry⁠—” cried Mohan.
+**English:** “We shall creep out quietly into the butler’s pantry⁠—” cried the Mole.
 
-**தமிழ்:** "நாம் அமைதியாக சமையலறைக்குள் செல்லலாம்-" என்று மோகன் கத்தினான்.
+**தமிழ்:** "நாம் அமைதியாக சமையலறைக்குள் செல்லலாம்-" என்று மூஞ்சூறு கத்தினான்.
 
 **தமிழ் சொல்வது (back-translation):** "Let's go into the kitchen," Mohan shouted.
 

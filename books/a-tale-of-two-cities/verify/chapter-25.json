@@ -1,0 +1,422 @@
+{
+ "chapter": 25,
+ "paras": 55,
+ "suspect_before": 7,
+ "fixed": 3,
+ "suspect_after": 4,
+ "median_ratio": 1.13,
+ "mean_sim": 0.739,
+ "paras_detail": {
+  "1": {
+   "sim": 0.82,
+   "chrf": 60.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The wedding day was bright and they were ready outside the doctor's room. He was talking to Charles Darney. They were ready to go to church; the beautiful bride, Fr. Laurie, and Miss Brass - the event, through a gradual reconciliation to something inevitable, would have been a complete bliss, but the idea was still that her brother Solomon should have been the groom."
+  },
+  "2": {
+   "sim": 0.689,
+   "chrf": 34.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Mr. Larry could not adequately compliment the bride and was staring at every aspect of her serene, beautiful dress. He said, \"My dear Lucy, I brought you across the English sea as a child. I don't know what I did! How little I thought of what duty I had done to my friend Charles! \""
+  },
+  "3": {
+   "sim": 0.5,
+   "chrf": 25.5,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"You didn't say you wanted it,\" said the real Miss Brass, \"so how did you know? Stupid!"
+  },
+  "4": {
+   "sim": 0.695,
+   "chrf": 48.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Is that true? Okay, but don't cry, \"said the gentle Mr. Larry."
+  },
+  "5": {
+   "sim": 0.778,
+   "chrf": 49.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I am not crying,\" said Miss Brass; \"it is you who is crying.\""
+  },
+  "6": {
+   "sim": 0.537,
+   "chrf": 27.7,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Me, my Brass?\" (At this point, Mr. Laurie dared to speak sweetly to her from time to time.)"
+  },
+  "7": {
+   "sim": 0.723,
+   "chrf": 44.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"You just did it; I saw you do it, and I'm not surprised. The plate-like gift you have made is enough to bring tears to anyone's eyes. The package did not have a barbed wire or a spoon, \"said Ms. Brass said, \"After the box arrived last night, I didn't cry until I couldn't see it.\""
+  },
+  "8": {
+   "sim": 0.599,
+   "chrf": 47.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I am very happy,\" Mr. Laurie said, \"On my dignity, I have no intention of hiding those little souvenirs from anyone.\" Damn! It is an occasion that makes a man think of all that he has lost. Dear, dear, dear! It is amazing to think that Mrs. Laurie could have been around at any time in these fifty years!",
+   "old_ta": "\"நான் மிகவும் மகிழ்ச்சியடைகிறேன்,\" என்று திரு. லாரி கூறினார், \"எனது கௌரவத்தின் பேரில், அந்த அற்ப நினைவுப் பொருட்களை யாருக்கும் தெரியாமல் மறைக்க எனக்கு எந்த எண்ணமும் இல்லை. கடவுளே! இது ஒரு மனிதன் தான் இழந்த அனைத்தையும் பற்றி சிந்திக்கும் ஒரு சந்தர்ப்பம். அன்பே, அன்பே, அன்பே! இந்த ஐம்பது ஆண்டுகளில் எப்போதாவது திருமதி. லாரி இருந்திருக்கலாம் என்று நினைத்தால்!\"",
+   "old_sim": 0.483,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.614,
+   "chrf": 23.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"No, no!\" said Mother Pross.",
+   "old_ta": "\"இல்லைவே இல்லை!\" என்று திருமதி. ப்ராஸ் கூறினார்.",
+   "old_sim": 0.341,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.678,
+   "chrf": 54.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Do you think there never was a Mrs. Laurie?\" asked the big man of that name."
+  },
+  "11": {
+   "sim": 0.66,
+   "chrf": 39.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Boo!\" said Pross again; \"you were a bachelor when you were a child.\"",
+   "old_ta": "\"பூ!\" என்று மீண்டும் பதிலளித்தார் மிஸ் ப்ராஸ்; \"நீங்கள் குழந்தையாக இருந்தபோதே திருமணமாகாதவராக இருந்தீர்கள்.\"",
+   "old_sim": 0.474,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.669,
+   "chrf": 38.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Good!\" said Mr. Larry adjusted his little wig and said with a smile, \"That seems possible too.\""
+  },
+  "13": {
+   "sim": 0.523,
+   "chrf": 27.5,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"You are fit to be a single person,\" said Miss Brass, \"before you are put in the crib.\""
+  },
+  "14": {
+   "sim": 0.734,
+   "chrf": 51.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"In that case,\" said Lauri Saheb, \"I think I was treated very badly, and I should have had a voice in my choice of style. Enough is enough! Now, my dear Lucy, \"he said, putting his hand around her waist in comfort,\" I hear them moving in the next room, and Miss Browse and I, as two regular business people, do not want to miss the last chance to tell you something you want to hear. You leave your good father, my dear, in hands as eager and loving as your own; he will receive every care; and for the next two weeks, while you are at Warwickshire, even Delson's hand will be (if you compare it) pasted on the wall before him. And, at the end of two weeks, when he comes to Wales for a visit with you and your dear husband, you must say that we have sent him to you in excellent health and in a happy mood. Now, I hear someone's knock on the door. Before someone comes and celebrates, let me kiss my beloved lady with an old-fashioned Kannada blessing. \""
+  },
+  "15": {
+   "sim": 0.94,
+   "chrf": 58.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "For a moment, he turned that beautiful face away from her, and looked at the well-remembered facial expression on his forehead, and then placed the bright golden hair on his little brown wig, with true softness and finesse, which, if it were antique, was as old as Adam's time."
+  },
+  "16": {
+   "sim": 0.747,
+   "chrf": 45.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The doctor's room door opened and he came out, accompanied by Charles Darney. He was very pale - not like when they went in together - and no color was seen on his face. But there was no change in his behaviour. To Larry's sharp gaze, he revealed some shadowy signs that he had recently been through the old situation of avoidance and fear, like a cold wind."
+  },
+  "17": {
+   "sim": 0.887,
+   "chrf": 67.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He gave his hand to his daughter and asked her to celebrate the day with Mr. He took her down to the chariot that the lorry had hired. The others followed in another carriage, and soon, in the neighbouring chapel, where no strange eyes could see, Charles Tarnay and Lucy Manette were happily married."
+  },
+  "18": {
+   "sim": 0.879,
+   "chrf": 48.8,
+   "ratio": 0.81,
+   "why": [],
+   "back": "Apart from the tears that flickered between the small group's giggles, Mr. Some newly emerged diamonds from the lorry's pocket glittered in the bride's hand. They returned home for breakfast and all went well. On the terrace of the Paris mansion, the golden hair that had mixed with the poor shoemaker's white hair, mingled with them again in the morning sunshine, at the doorstep."
+  },
+  "19": {
+   "sim": 0.863,
+   "chrf": 51.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "It was a difficult farewell, though it did not last long. But her father encouraged her and finally, slowly releasing himself from her arms, said, \"Take her, Charles! She belongs to you! \"he said."
+  },
+  "20": {
+   "sim": 0.741,
+   "chrf": 40.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "She showed them her nervous hand from a chaise window and left."
+  },
+  "21": {
+   "sim": 0.734,
+   "chrf": 48.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Since the corner was not in the way of the idle but eager, and the arrangements were very simple and minimal, Dr. Laurie and Miss Brass were left completely alone. As they returned to the welcoming shade of the cool old hallway, Mr. He saw that a great change had come over the doctor. Larry noticed; their hands were raised there, as if they had poisoned him."
+  },
+  "22": {
+   "sim": 0.837,
+   "chrf": 44.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He was naturally very subdued, and he may have had some grudges when there was no occasion for repression. But it was the old, scared, lost look that Mr. The lorry was disturbed; and when they had gone upstairs, he went into his room sadly clutching his head, and Mr. Laurie remembered Defarge, the bartender, and the starlit journey."
+  },
+  "23": {
+   "sim": 0.744,
+   "chrf": 48.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I think,\" he said to Mrs. To Brass, after deep thought, he whispered, \"I think we better not talk to him now, or bother him. I must go to Delson's house, so I will go there at once and return now. Then we'll take him to the country house and have dinner there, and all will be well."
+  },
+  "24": {
+   "sim": 0.665,
+   "chrf": 49.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mr. It was easier for Larry to look inside Delson's room than out. He was detained for two hours. When he returned, without asking any questions of the servant, he went up the old stairs alone, and went into the doctor's chamber, when he heard someone knocking and stopped."
+  },
+  "25": {
+   "sim": 0.768,
+   "chrf": 16.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh my God!\" he asked, \"What is it?\""
+  },
+  "26": {
+   "sim": 0.708,
+   "chrf": 37.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Miss Brass clung to his ear with a frightened face. \"Oh! Oh ho! Everything is gone! \"he shouted, his hands clasped. \"What are we going to tell Ladybird? He doesn't know me, he's doing shoes!"
+  },
+  "27": {
+   "sim": 0.769,
+   "chrf": 61.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Mr. Laurie did what she could to calm her down and went into the doctor's room herself. The seat was turned towards the light, just as it had been when he had seen the shoemaker earlier. He kept his head down and was very busy."
+  },
+  "28": {
+   "sim": 0.95,
+   "chrf": 48.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Dr. My dear friend, Dr. Manette!"
+  },
+  "29": {
+   "sim": 0.93,
+   "chrf": 62.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The doctor looked at him for a moment - half inquiring, half angry at being spoken to - and went back to his work."
+  },
+  "30": {
+   "sim": 0.808,
+   "chrf": 49.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He had put down his coat and coat; his shirt was open at the neck, as it had been before when he had done the work; and the old, tired, faded surface of his face had also returned to him. Feeling something was off, he worked hard without patience."
+  },
+  "31": {
+   "sim": 0.783,
+   "chrf": 62.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Mr. Laurie looked at the work in his hand and noticed that it was a shoe of an old size and shape. He picked up another shoe lying nearby and asked what it was."
+  },
+  "32": {
+   "sim": 0.876,
+   "chrf": 48.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"A young lady's walking shoe,\" he murmured, not looking up. \"It should have been over. Let it be so. \""
+  },
+  "33": {
+   "sim": 0.837,
+   "chrf": 48.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"But, Dr. Manet. Look at me!"
+  },
+  "34": {
+   "sim": 0.891,
+   "chrf": 53.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He obeyed mechanically, without interruption in his work, and obeyed in the old way."
+  },
+  "35": {
+   "sim": 0.839,
+   "chrf": 67.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Do you know me, my dear friend? Think again. This is not a job for you. Think about it, my dear friend!"
+  },
+  "36": {
+   "sim": 0.646,
+   "chrf": 45.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Nothing prompted him to speak more. When he was asked to do so, he looked up for a moment; but no amount of coercion could take a word from him. He kept working silently, and the words fell on him like they were on a wall without echo or falling into the air. Mr. The only hope Larry can find is to secretly look up, even if he sometimes doesn't hear. In it, a thin curiosity or confusion was revealed, as if he were trying to correct some doubt that he had in his mind."
+  },
+  "37": {
+   "sim": 0.564,
+   "chrf": 52.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Mr. Two things struck Larry at once. First, it must be kept secret from Lucy; second, it must be kept secret from all who knew him. In conjunction with Miss Brass, he immediately took a second precautionary measure. The doctor said that he was feeling unwell and needed a few days of complete rest. To aid the kind deception that was to be done to her daughter, Miss Brass wrote that she was professionally called and referred to a fictitious letter of two or three urgent lines that she was told had been sent to her by the same post."
+  },
+  "38": {
+   "sim": 0.496,
+   "chrf": 49.8,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "These steps, which are to be taken in any case, are the work of Mr. Larry took them, hoping he would come to his senses. If it happened sooner, he set aside another way; that is, in the case of the doctor, to have a certain opinion of what he thought best."
+  },
+  "39": {
+   "sim": 0.597,
+   "chrf": 38.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Mr. Laurie decided to watch him carefully, hoping that he would recover and that this would make a third attempt possible. For this, he arranged for the first time in his life to leave Delson's hospital and worked in the same room by the window."
+  },
+  "40": {
+   "sim": 0.819,
+   "chrf": 59.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He soon discovered that it was useless to talk to him. Because, when forced, he was worried. He gave up on the first day. She resolved to keep herself always before him, as a silent protest against the illusion that she had fallen or was falling. So, in his seat near the window, reading and writing, he expressed, in the sweetest and most natural ways he could, that it was a free place."
+  },
+  "41": {
+   "sim": 0.702,
+   "chrf": 52.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Dr. Manette ate and drank what he was given, and worked all day long until it was too dark to see - Mr. Larry worked half an hour later, unable to read or write. When he had set aside his instruments to be useless until morning, Mr. Larry stood up and said to him:"
+  },
+  "42": {
+   "sim": 0.74,
+   "chrf": 86.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Will you go out?"
+  },
+  "43": {
+   "sim": 0.968,
+   "chrf": 78.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He looked at the floor on either side of him in the old fashion, looked up in the old fashion, and repeated in the old low voice:"
+  },
+  "44": {
+   "sim": 0.511,
+   "chrf": 17.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Outside?\" \"\""
+  },
+  "45": {
+   "sim": 0.701,
+   "chrf": 28.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, I can go. Why not?"
+  },
+  "46": {
+   "sim": 0.716,
+   "chrf": 56.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He made no effort to say why not, and did not say a word. But Mr. He saw the man, bending down in his seat at dusk, with his knees on his knees and his head in his hands, asking himself in some mysterious way, \"Why not?\" Larry thought he saw it. The merchant's sharp sense of humour sensed an advantage here and decided to retain it."
+  },
+  "47": {
+   "sim": 0.791,
+   "chrf": 58.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Pross matted and he divided the night into two watches, observing him from time to time from an adjacent room. He walked back and forth for a long time before falling asleep; but when he finally did, he fell asleep. In the morning, he got up early, went straight to his bench and worked."
+  },
+  "48": {
+   "sim": 0.576,
+   "chrf": 52.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "On the second day, Mr. Laurie nodded happily, calling his name and talking to him about things they had recently become familiar with. He made no reply, but it was clear that he heard what he said and thought about it, albeit confusedly. This is Mr. Laurie, along with her job, made Miss Brass come in several times during the day; during those times, they quietly talked about Lucy and her father's presence, as if nothing was wrong, in the usual way. This was done without any apparent accompaniment, and not for long or often enough to disturb him; and it was enough to make Mr. Boulton believe that he often looked up and that he seemed to be aroused by some sense of the contradictions around him. Larry's friendly mood eased."
+  },
+  "49": {
+   "sim": 0.602,
+   "chrf": 61.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "When it was dark again, Mr. Larry asked him the same thing he had asked before:"
+  },
+  "50": {
+   "sim": 0.996,
+   "chrf": 76.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Dear doctor, will you go out?\""
+  },
+  "51": {
+   "sim": 0.853,
+   "chrf": 45.6,
+   "ratio": 1.87,
+   "why": [],
+   "back": "As before, he asked again, \"Out?\""
+  },
+  "52": {
+   "sim": 0.701,
+   "chrf": 28.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, I can go. Why not?"
+  },
+  "53": {
+   "sim": 0.754,
+   "chrf": 45.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "This time, Mr. Larry pretended to leave when he got no response, went out for an hour, then came back. Meanwhile, the doctor had shifted to the window seat and was sitting there looking at the plane tree; but Mr. When the truck came back, he had gone to his bench."
+  },
+  "54": {
+   "sim": 0.797,
+   "chrf": 61.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Time moved so slowly that Mr. Laurie's confidence faded, his heart became heavy again, and it got heavier every day. The third day came, the fourth, the fifth. Five days, six days, seven days, eight days, nine days."
+  },
+  "55": {
+   "sim": 0.703,
+   "chrf": 56.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "With a hope that is ever darkening and a heart that is ever heavy, Mr. Larry went through this anxious time. The secret was well guarded, and Lucy was drowsy and happy; but she could not help noticing that the shoemaker, who had been a little mistaken at first, was growing terribly talented, and that he was as serious at his work as he had been on the ninth evening, and that his hands were so fast and dexterous."
+  }
+ }
+}
