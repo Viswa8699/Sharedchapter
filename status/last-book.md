@@ -1,16 +1,19 @@
-# Add book: the-innocence-of-father-brown
+# Add book: the-man-who-was-thursday
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 127 paragraphs, complete=True
-done chapter 2: 152 paragraphs, complete=True
-done chapter 3: 95 paragraphs, complete=True
-done chapter 4: 89 paragraphs, complete=True
-done chapter 5: 125 paragraphs, complete=True
-done chapter 6: 108 paragraphs, complete=True
-done chapter 7: 156 paragraphs, complete=True
-done chapter 8: 113 paragraphs, complete=True
-done chapter 9: 137 paragraphs, complete=True
-done chapter 10: 101 paragraphs, complete=True
-done chapter 11: 111 paragraphs, complete=True
-done chapter 12: 111 paragraphs, complete=True
-meta: {'title_ta': 'தந்தை பிரவுனின் அப்பாவியம்', 'author_ta': 'ஜி. கே. செஸ்டர்டன்', 'about': 'ஃபாதர் பிரவுன் ஒரு கத்தோலிக்க பாதிரியார், ஆனால் அவர் ஒரு அமெச்சூர் துப்பறியும் நிபுணராகவும் இருப்பது சற்று அசாதாரணமானது. அவரது புகழ்பெற்ற இலக்கிய உறவினரான ஷெர்லாக்கைப் போலல்லாமல், ஃபாதர் பிரவுன் தான் சந்திக்க நேரிடும் பல கொலைகளைத் தீர்ப்பதற்கு குறைவான பகுப்பாய்வு மற்றும் அதிக உள்ளுணர்வு சார்ந்த அணுகுமுறையை மேற்கொள்கிறார். இந்தச் சிறுகதைத் துப்பறியும் கதைகளின் தொகுப்பு பிரவுனின் முதல் இலக்கிய வெளியீடு ஆகும். இதில், அவர் தனது தனித்துவமான துப்பறியும் திறனை சில நேரங்களில் கூட்டாளியாக இருக்கும், சீர்திருத்தப்பட்ட குற்றவியல் நிபுணர் ஃப்ளாம்போவுடன் சேர்ந்து பயிற்சி செய்வதை நாம் காண்கிறோம்.'}
-wrong-script paragraphs left: 2
+done chapter 1: 76 paragraphs, complete=True
+done chapter 2: 69 paragraphs, complete=True
+done chapter 3: 89 paragraphs, complete=True
+done chapter 4: 57 paragraphs, complete=True
+done chapter 5: 38 paragraphs, complete=True
+done chapter 6: 43 paragraphs, complete=True
+done chapter 7: 44 paragraphs, complete=True
+done chapter 8: 108 paragraphs, complete=True
+done chapter 9: 131 paragraphs, complete=True
+done chapter 10: 121 paragraphs, complete=True
+done chapter 11: 59 paragraphs, complete=True
+done chapter 12: 170 paragraphs, complete=True
+done chapter 13: 107 paragraphs, complete=True
+done chapter 14: 90 paragraphs, complete=True
+done chapter 15: 50 paragraphs, complete=True
+meta: {'title_ta': 'வியாழக்கிழமை மனிதன்', 'author_ta': 'ஜி. கே. செஸ்டர்டன்', 'about': 'சில நேரங்களில் பரபரப்பானதாக, சில நேரங்களில் நகைச்சுவையாகவும், சில நேரங்களில் ஆன்மீக அல்லது தத்துவார்த்தமானதாக விவரிக்கப்படும் "தி மேன் ஹூ வாஸ் தர்ஸ்டே" புத்தகம், ஒருவேளை இவை ஒவ்வொன்றின் சாயல்களையும் கொண்டுள்ளது. ஒரு மாறுவேடமிட்ட காவலர் ஒரு மர்மமான அராஜகக் குழுவில் ஊடுருவும்போது கதை தொடங்குகிறது. நாவல் முன்னேறும்போது, விஷயங்கள் மேலும் நகைச்சுவையாகவும் நம்பமுடியாதவையாகவும் மாறுகின்றன, இறுதியில் ஒருவித abstract, கனவு போன்ற நிலைக்கு பரிணமிக்கின்றன. கிறிஸ்தவ உருவகக் கதைகளால் நிரப்பப்பட்ட "தர்ஸ்டே", சாகசம், நகைச்சுவை மற்றும் surreal ஆகியவற்றின் மூலம் நன்மை தீமை மற்றும் இறையியலைப் பற்றிய ஒரு பிரகாசமான, வசீகரிக்கும் ஆய்வாகும்.'}
+wrong-script paragraphs left: 0
