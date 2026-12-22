@@ -1,0 +1,721 @@
+{
+ "chapter": 6,
+ "paras": 100,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.3,
+ "mean_sim": 0.786,
+ "paras_detail": {
+  "1": {
+   "sim": 0.751,
+   "chrf": 51.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "We were in the king's changing room - Fritz von Dürlenheim, Zabd, and I. I slid myself into a chair, exhausted. Safed lit his smoke. He did not offer any congratulations on the spectacular success of our valiant effort, but his whole appearance showed satisfaction. Perhaps with the help of good wine, the victory had made Fritz a new man."
+  },
+  "2": {
+   "sim": 0.84,
+   "chrf": 49.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What a day, you think!\" he cried. \"God, I too would like to be king for twelve hours! But, in the razend, you shouldn't use your mind too much for the role. I think Black Michael was darker than ever - you and the princess had a lot to say to each other."
+  },
+  "3": {
+   "sim": 0.995,
+   "chrf": 83.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"How beautiful she is!\" I exclaimed."
+  },
+  "4": {
+   "sim": 0.635,
+   "chrf": 34.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Don't worry about that girl,\" the voice roared. Are you ready to get started?"
+  },
+  "5": {
+   "sim": 0.813,
+   "chrf": 19.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Yes,\" I said."
+  },
+  "6": {
+   "sim": 0.813,
+   "chrf": 34.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "It was five o'clock, twelve o'clock and I had to be Rudolf Rosendahl. I said it in jest."
+  },
+  "7": {
+   "sim": 0.729,
+   "chrf": 53.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You are lucky,\" the voice observed bitterly, \"unless you are Rudolf Raczendyl, who is dead. Oh God! I feel my head on my shoulders every minute you come to town. Dude, did you know Michael got the news from Zendaya? He went into a room alone to read it - he came out like a man possessed."
+  },
+  "8": {
+   "sim": 0.74,
+   "chrf": 24.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I am ready,\" I said, and the news caused me to delay further."
+  },
+  "9": {
+   "sim": 0.331,
+   "chrf": 53.4,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "The snake sat down."
+  },
+  "10": {
+   "sim": 0.962,
+   "chrf": 61.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I have to write an order that we must leave the city. Governor of Michael, you know, we have to be prepared for obstacles. You must sign the order."
+  },
+  "11": {
+   "sim": 0.673,
+   "chrf": 25.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Dear Colonel, I was not raised to be a con man!\""
+  },
+  "12": {
+   "sim": 0.731,
+   "chrf": 53.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Sapta took a piece of paper from his pocket."
+  },
+  "13": {
+   "sim": 0.667,
+   "chrf": 51.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Look,\" he said, \"this is the king's handwriting.\" Then, after another search of his pocket, he said, \"Here's a tracing paper. If you can't draw Rudolph in ten minutes, I can't."
+  },
+  "14": {
+   "sim": 0.849,
+   "chrf": 47.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Your education is more extensive than mine,\" I said. \"Write yourself.\""
+  },
+  "15": {
+   "sim": 0.767,
+   "chrf": 59.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Also, this versatile hero created a very tolerable fake."
+  },
+  "16": {
+   "sim": 0.964,
+   "chrf": 61.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Now, Fritz,\" he said, \"the king is going to bed. He is sad. No one is to see him until nine o'clock tomorrow. Do you understand - no one?"
+  },
+  "17": {
+   "sim": 0.938,
+   "chrf": 51.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I understand,\" Fritz replied."
+  },
+  "18": {
+   "sim": 0.949,
+   "chrf": 60.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Michael can come and request an audience right away. But you will answer that only princes of blood are entitled to it."
+  },
+  "19": {
+   "sim": 0.903,
+   "chrf": 37.3,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"That would irritate Michael,\" Fritz said, laughing."
+  },
+  "20": {
+   "sim": 0.867,
+   "chrf": 68.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Do you understand?\" asked Sapta again. \"If the door of this room is opened while we are out, you may not be alive to tell us about it.\""
+  },
+  "21": {
+   "sim": 0.862,
+   "chrf": 41.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I don't need school, Colonel,\" said Fritz, a little proudly."
+  },
+  "22": {
+   "sim": 0.781,
+   "chrf": 64.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Here, wrap yourself in this big coat,\" said Sapth to me, \"and put on this flat hat. My assistant is coming with me to the hunting lodge tonight."
+  },
+  "23": {
+   "sim": 0.86,
+   "chrf": 54.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There is a barrier,\" I observed. There is no horse that can carry me forty miles."
+  },
+  "24": {
+   "sim": 0.759,
+   "chrf": 50.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh, yes, he is - he is two: one here - one in the hostel. Now, are you ready?"
+  },
+  "25": {
+   "sim": 0.947,
+   "chrf": 43.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I'm ready,\" I said."
+  },
+  "26": {
+   "sim": 0.911,
+   "chrf": 46.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Fritz extended his hand."
+  },
+  "27": {
+   "sim": 0.742,
+   "chrf": 47.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Perhaps,\" he said; and we shook hands cordially."
+  },
+  "28": {
+   "sim": 0.476,
+   "chrf": 19.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Throw away your emotion!\" shouted Shabdam. \"Come on.\""
+  },
+  "29": {
+   "sim": 0.842,
+   "chrf": 49.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "He didn't go to the door, he went to a board on the wall."
+  },
+  "30": {
+   "sim": 0.984,
+   "chrf": 66.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"In the old king's time,\" he said, \"I knew this way well.\""
+  },
+  "31": {
+   "sim": 0.859,
+   "chrf": 57.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I followed him, and we walked, as I estimate, two hundred yards along a narrow path. Then we came to a large oak door. Safed opened it. We passed it and were on a quiet street leading to the back of the palace gardens. A man was waiting for us with two horses. One is a magnificent brown horse that can carry any weight; the other is a sturdy brown horse. Sapth motioned for me to get on the brown horse. Without saying a word to the man, we rode off on the horse. The whole town was noisy and bustling, but we chose solitary routes. My cloak covered half of my face; the large flat hat covered every hair of my treacherous hair. As directed by Safd, I leaned into my saddle and rode with a rounded back, never wanting to show up on a horse again. We took a long, narrow path, and met some vagabonds and some rioters; as we rode, the church bells were still ringing to welcome the king. It was 6: 30, and still light. Finally we came to the city wall and a gate."
+  },
+  "32": {
+   "sim": 0.746,
+   "chrf": 34.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Keep your weapon ready,\" said the voice. \"If he speaks, we must gag him.\""
+  },
+  "33": {
+   "sim": 0.793,
+   "chrf": 51.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I put my hand on my pistol. Shabdam greeted the doorman. The stars fought for us! A fourteen-year-old girl was stunned."
+  },
+  "34": {
+   "sim": 0.93,
+   "chrf": 68.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Please, sir, Daddy has gone to see the king.\""
+  },
+  "35": {
+   "sim": 0.677,
+   "chrf": 25.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He should have been here,\" Sapta told me, laughing."
+  },
+  "36": {
+   "sim": 0.952,
+   "chrf": 64.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But he said I should not open the gate, sir.\""
+  },
+  "37": {
+   "sim": 0.885,
+   "chrf": 58.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Did he, my dear?\" asked Sapt, getting down. \"Then give me the key.\""
+  },
+  "38": {
+   "sim": 0.905,
+   "chrf": 84.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "The key was in the child's hand. Sapta gave her a crown."
+  },
+  "39": {
+   "sim": 0.828,
+   "chrf": 57.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Behold, the decree of the king. Show this to your father. Properly, open the gate!"
+  },
+  "40": {
+   "sim": 0.91,
+   "chrf": 59.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "I fell down. Together we opened the great gate, led the horses out, and closed it again."
+  },
+  "41": {
+   "sim": 0.788,
+   "chrf": 43.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If Michael finds out that he is not there, I will regret it to the doorman. Now, boy, let's go for a horse-drawn carriage. We should not go too fast when we are close to town."
+  },
+  "42": {
+   "sim": 0.862,
+   "chrf": 51.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Once, outside the city, we had little danger, for all the others were happy inside; and as the evening drew nearer, we increased our speed, and my wonderful horse came galloping like a feather. It was a beautiful night, and soon the moon appeared. We talked less along the way, mainly just about how far we were progressing."
+  },
+  "43": {
+   "sim": 0.831,
+   "chrf": 48.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I wonder what the Duke's letters told him,\" I once said."
+  },
+  "44": {
+   "sim": 0.555,
+   "chrf": 13.8,
+   "ratio": 2.03,
+   "why": [],
+   "back": "\"Yes, I am surprised!\" replied Shabdam."
+  },
+  "45": {
+   "sim": 0.801,
+   "chrf": 56.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "We stopped for a drink and to feed the horses. It wasted half an hour. I did not dare to go into the inn, and stayed in the stables with the horses. Then we went again, and while we were passing about twenty-five miles, Sapta suddenly stopped."
+  },
+  "46": {
+   "sim": 0.625,
+   "chrf": 15.1,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Hurrah!\" he shouted."
+  },
+  "47": {
+   "sim": 0.715,
+   "chrf": 31.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "I noticed. In the distance, far away, at dusk - at nine o'clock - the horses'hoofbeats were heard. The sound reached us because of the strong wind. I saw the sound."
+  },
+  "48": {
+   "sim": 0.798,
+   "chrf": 37.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Come!\" he shouted, making the horse run faster. When we asked next, we didn't hear any more hoofbeats, so we slowed down. And then we heard it again. He jumped up and placed his ear on the ground."
+  },
+  "49": {
+   "sim": 0.917,
+   "chrf": 44.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"There are two,\" he said. \"It's a mile away. Thank God, the road will bend and the wind will turn back on us."
+  },
+  "50": {
+   "sim": 0.747,
+   "chrf": 56.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "We kept on going. We seemed to hold our ground. We entered the outskirts of the Genda forest, and the path curved and grooved as the trees came closer behind us, preventing us from seeing our pursuers and keeping them from seeing us."
+  },
+  "51": {
+   "sim": 0.608,
+   "chrf": 42.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "After another half an hour we reached a section of the road. Sapthan pulled the cord.",
+   "old_ta": "அடுத்த அரை மணி நேரத்தில் நாங்கள் சாலையின் ஒரு பிரிவை அடைந்தோம். சப்த் வண்டியை நிறுத்தினார்.",
+   "old_sim": 0.498,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "52": {
+   "sim": 0.965,
+   "chrf": 71.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Right is our road,\" he said. \"To the left, go to the castle. Each is about eight miles long. Get down. \""
+  },
+  "53": {
+   "sim": 0.582,
+   "chrf": 29.2,
+   "ratio": 2.12,
+   "why": [],
+   "back": "\"But they will come to attack us!\" I shouted."
+  },
+  "54": {
+   "sim": 0.805,
+   "chrf": 39.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Get down!\" he repeated sharply; I also got down. The forest was thick up to the edge of the road. We took our horses to the hideout and placed handcuffs near them, blindfolded."
+  },
+  "55": {
+   "sim": 0.997,
+   "chrf": 86.3,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"You want to see who they are?\" I whispered."
+  },
+  "56": {
+   "sim": 0.836,
+   "chrf": 32.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, where are they going?\" he replied."
+  },
+  "57": {
+   "sim": 0.964,
+   "chrf": 65.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I saw that he had a revolver in his hand."
+  },
+  "58": {
+   "sim": 0.838,
+   "chrf": 54.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The boulders were coming closer. The moon was now clear and fully illuminated, so that the road was all white. The ground was hard and we left no trace."
+  },
+  "59": {
+   "sim": 0.7,
+   "chrf": 39.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Here they are!\" shouted Sapta."
+  },
+  "60": {
+   "sim": 0.61,
+   "chrf": 16.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"He is the prince!\""
+  },
+  "61": {
+   "sim": 0.942,
+   "chrf": 49.6,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"I thought so,\" he replied."
+  },
+  "62": {
+   "sim": 0.769,
+   "chrf": 60.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "It was the nobleman; and with him was a great man whom I knew well and who was to know me later - Max Holff, the brother of Johann the Watchman and the physician to his Highness. They approached us; the lord subdued the horse. I saw Safd's finger curling lovingly towards the trigger. I believe he would have given ten years of his life to a shooting; and he could have easily killed Black Michael, as I catch a chicken in a farmyard. I held his hand. He nodded reassuringly; he was always willing to sacrifice will for duty."
+  },
+  "63": {
+   "sim": 0.84,
+   "chrf": 52.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Which side?\" asked the black Michael."
+  },
+  "64": {
+   "sim": 0.624,
+   "chrf": 28.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Come to the fort, Lord,\" his friend urged. There we will know the truth."
+  },
+  "65": {
+   "sim": 0.663,
+   "chrf": 37.3,
+   "ratio": 0.76,
+   "why": [],
+   "back": "The prince hesitated for a moment."
+  },
+  "66": {
+   "sim": 0.535,
+   "chrf": 52.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I thought I heard a footfall,\" he said."
+  },
+  "67": {
+   "sim": 0.716,
+   "chrf": 18.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I don't think so, sir.\""
+  },
+  "68": {
+   "sim": 0.451,
+   "chrf": 39.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Why dont we go to the hostel?"
+  },
+  "69": {
+   "sim": 0.77,
+   "chrf": 41.9,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"I have a fear of traps. If everything is fine, why go to the hostel? If not, it is a trap that will ensnare us."
+  },
+  "70": {
+   "sim": 0.794,
+   "chrf": 62.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Suddenly the lord's horse became wet. In a second we wrapped our coats around the heads of our horses, and, holding them, covered the lord and his attendant with our pistols. If they had found us, they would have been dead men, or our prisoners."
+  },
+  "71": {
+   "sim": 0.973,
+   "chrf": 74.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Michael waited a little longer. Then he cried out:"
+  },
+  "72": {
+   "sim": 0.684,
+   "chrf": 30.5,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Then let's go to Genda!\" he said, putting the reins on the horse and galloping away."
+  },
+  "73": {
+   "sim": 0.592,
+   "chrf": 37.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Safd followed him and raised his weapon, and I had a hard time suppressing the look of regret on his face."
+  },
+  "74": {
+   "sim": 0.799,
+   "chrf": 47.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "We were there for ten minutes."
+  },
+  "75": {
+   "sim": 0.769,
+   "chrf": 51.9,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Look,\" said Sapta, \"they have sent him a message that all is well.\""
+  },
+  "76": {
+   "sim": 0.988,
+   "chrf": 80.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"What does that mean?\" I asked."
+  },
+  "77": {
+   "sim": 0.822,
+   "chrf": 56.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"God knows,\" said Sapth, with a grim face. But it has brought him from Strelza into a rare puzzle."
+  },
+  "78": {
+   "sim": 0.929,
+   "chrf": 58.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Then we mounted up and rode at a pace where our tired horses were pacing their feet on the ground. We didn't talk for those last eight miles. Our minds were full of worry. What does \"all is well\" mean? Is all well with the king?"
+  },
+  "79": {
+   "sim": 0.585,
+   "chrf": 38.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The hotel was finally in sight. We made the horses run faster and headed for the gate. All was quiet and peaceful. No one came to meet us. We got off in a hurry. Suddenly, Safd took my hand."
+  },
+  "80": {
+   "sim": 0.996,
+   "chrf": 87.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Look there!\" he said, pointing to the ground."
+  },
+  "81": {
+   "sim": 0.799,
+   "chrf": 40.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "I looked down. Five or six pieces of silk lay torn, cut, and torn at my feet. I looked back at him as if to ask a question."
+  },
+  "82": {
+   "sim": 0.811,
+   "chrf": 30.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"It's all these things that I've tied up the old lady with,\" he said. Come on, tie horses."
+  },
+  "83": {
+   "sim": 0.926,
+   "chrf": 57.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The door handle turned without any resistance. We entered the room that was the scene of the fight last night. It was still littered with the remains of our food and empty bottles."
+  },
+  "84": {
+   "sim": 0.502,
+   "chrf": 22.5,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Come on,\" he shouted, his wonderful silence finally almost breaking."
+  },
+  "85": {
+   "sim": 0.646,
+   "chrf": 39.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "We rushed through the track to the tunnel. The door of the coal tunnel was open."
+  },
+  "86": {
+   "sim": 0.922,
+   "chrf": 65.6,
+   "ratio": 2.17,
+   "why": [],
+   "back": "\"They have found the old woman,\" I said."
+  },
+  "87": {
+   "sim": 0.918,
+   "chrf": 45.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You probably know it from handkerchiefs,\" he said."
+  },
+  "88": {
+   "sim": 0.731,
+   "chrf": 52.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Then we came up to the door of the bar. It was closed. Everything was as it had been when we left it that morning."
+  },
+  "89": {
+   "sim": 0.599,
+   "chrf": 14.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I said,'OK, everything is fine.\""
+  },
+  "90": {
+   "sim": 0.764,
+   "chrf": 51.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A loud sound was heard. His face brightened. He pointed to the ground again. A red stain from under the door spread across the floor of the verandah and dried up. He leaned against the wall in front of him. I opened the door. It was locked."
+  },
+  "91": {
+   "sim": 0.533,
+   "chrf": 26.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Where is Joseph?\" the voice murmured."
+  },
+  "92": {
+   "sim": 0.958,
+   "chrf": 43.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Where is the king?\" I replied."
+  },
+  "93": {
+   "sim": 0.808,
+   "chrf": 45.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Sapta took a flask and placed it on his lips. I ran to the fireplace in the dining room and grabbed a heavy fork. In fear and excitement, I banged the door. I threw a bomb at it. It broke open the door."
+  },
+  "94": {
+   "sim": 0.69,
+   "chrf": 57.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Give me light,\" I said; but Zabd was still leaning against the wall."
+  },
+  "95": {
+   "sim": 0.647,
+   "chrf": 54.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Of course, he felt more than me because he loved his master. He was not afraid of himself - no one had ever seen him like that; but any man's face would fade away at the thought of what might be in that dark dungeon. I went myself, took a silver candle from the dining-table, and lit it, and on my return, as the candle swayed back and forth, I felt the hot wax dripping down my naked hand; so that I could not underestimate Colonel Sabbath's nervousness."
+  },
+  "96": {
+   "sim": 0.886,
+   "chrf": 66.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I reached the door of the cellar. The reddish stain became more and more dull brown, and expanded inside. I walked two yards into the dungeon and held the candle aloft above my head. I saw wine-filled tanks; I saw spiders crawling on the walls; I saw two empty bottles lying on the floor; then, in the corner, I saw the body of a man, lying cross-legged, arms outstretched, with a scarlet cut on his neck. I walked up to him, knelt down beside him, and surrendered the soul of a faithful man to God. Because it was the body of Joseph, the little servant who was killed defending the king."
+  },
+  "97": {
+   "sim": 0.662,
+   "chrf": 45.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I felt a hand on my shoulders, and looking back, Safd's eyes were quivering in fear, and he was right next to me."
+  },
+  "98": {
+   "sim": 0.918,
+   "chrf": 43.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"King? Oh God! Is he a king? \"he whispered in a hoarse voice."
+  },
+  "99": {
+   "sim": 0.571,
+   "chrf": 45.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I threw the moonlight at every inch of the base."
+  },
+  "100": {
+   "sim": 0.955,
+   "chrf": 72.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"The king is not here,\" I said."
+  }
+ }
+}

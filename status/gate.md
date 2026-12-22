@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **செண்டாவின் சிறைவாசி** (the-prisoner-of-zenda) published: 1694 paragraphs, 29 still suspect
+
+## 2026-12-22
 - ✅ **மருத்துவர் மோரோவின் தீவு** (the-island-of-doctor-moreau) published: 724 paragraphs, 10 still suspect
 
 ## 2026-12-20
