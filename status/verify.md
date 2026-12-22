@@ -13,12 +13,14 @@
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
 | [ஆண்டர்சனின் தேவதைக் கதைகள்](verify/andersens-fairy-tales.md) | 954 | 18 | 11 | 9 | 0.83 |
+| [கிரீன் கேபிள்ஸ் அன்னே](verify/anne-of-green-gables.md) | 1802 | 19 | 13 | 6 | 0.83 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 43 | 0.79 |
 | [பணம் பெறுதல் கலை](verify/art-of-money-getting.md) | 135 | 3 | 2 | 2 | 0.84 |
 | [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 46 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
+| [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
 | [கருப்பு அழகு](verify/black-beauty.md) | 905 | 12 | 2 | 10 | 0.84 |
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
@@ -42,6 +44,7 @@
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 13 | 0.80 |
 | [சும்மா கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 9 | 0.81 |
 | [கடத்தப்பட்ட](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
+| [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
@@ -57,8 +60,10 @@
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
+| [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
 | [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
+| [அவள்](verify/she.md) | 1251 | 45 | 22 | 29 | 0.80 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
@@ -83,6 +88,7 @@
 | [ஷெர்லக் ஹோம்ஸின் மறு வருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [களரிப்பு கடிதம்](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
+| [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
@@ -99,4 +105,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 97224 | 2223 | 1000 | 1207 | |
+| **மொத்தம்** | 107059 | 2444 | 1124 | 1324 | |

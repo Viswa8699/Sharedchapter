@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **அவள்** (she) published: 1251 paragraphs, 29 still suspect
+- ✅ **கிரீன் கேபிள்ஸ் அன்னே** (anne-of-green-gables) published: 1802 paragraphs, 6 still suspect
+- ✅ **ஆண்ட்ரூ கார்னகியின் சுயசரிதை** (autobiography-of-andrew-carnegie) published: 1341 paragraphs, 15 still suspect
+- ✅ **ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்** (robinson-crusoe) published: 727 paragraphs, 5 still suspect
+- ✅ **கடல்-ஓநாய்** (the-sea-wolf) published: 2148 paragraphs, 26 still suspect
+- ✅ **கிம்** (kim) published: 2566 paragraphs, 36 still suspect
+
+## 2026-12-22
 - ✅ **ஓபரா பேண்டம்** (phantom-of-the-opera) published: 2328 paragraphs, 42 still suspect
 - ✅ **காடுகளின் டார்சன்** (tarzan-of-the-apes) published: 2662 paragraphs, 12 still suspect
 - ✅ **ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்** (the-memoirs-of-sherlock-holmes) published: 2188 paragraphs, 55 still suspect
