@@ -1,34 +1,13 @@
-# Add book: candide
+# Add book: arsene-lupin
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 8 paragraphs, complete=True
-done chapter 2: 19 paragraphs, complete=True
-done chapter 3: 14 paragraphs, complete=True
-done chapter 4: 22 paragraphs, complete=True
-done chapter 5: 20 paragraphs, complete=True
-done chapter 6: 6 paragraphs, complete=True
-done chapter 7: 21 paragraphs, complete=True
-done chapter 8: 10 paragraphs, complete=True
-done chapter 9: 14 paragraphs, complete=True
-done chapter 10: 17 paragraphs, complete=True
-done chapter 11: 7 paragraphs, complete=True
-done chapter 12: 18 paragraphs, complete=True
-done chapter 13: 13 paragraphs, complete=True
-done chapter 14: 34 paragraphs, complete=True
-done chapter 15: 16 paragraphs, complete=True
-done chapter 16: 24 paragraphs, complete=True
-done chapter 17: 24 paragraphs, complete=True
-done chapter 18: 40 paragraphs, complete=True
-done chapter 19: 37 paragraphs, complete=True
-done chapter 20: 19 paragraphs, complete=True
-done chapter 21: 19 paragraphs, complete=True
-done chapter 22: 97 paragraphs, complete=True
-done chapter 23: 14 paragraphs, complete=True
-done chapter 24: 36 paragraphs, complete=True
-done chapter 25: 40 paragraphs, complete=True
-done chapter 26: 35 paragraphs, complete=True
-done chapter 27: 39 paragraphs, complete=True
-done chapter 28: 6 paragraphs, complete=True
-done chapter 29: 7 paragraphs, complete=True
-done chapter 30: 33 paragraphs, complete=True
-meta: {'title_ta': 'கண்டிட்', 'author_ta': 'வால்டேர்', 'about': 'கேன்டைட் என்பது ஒரு அழகான கோட்டையில் தனிமைப்படுத்தப்பட்ட, இலட்சிய வாழ்க்கை வாழ்ந்த கதாப்பாத்திரத்தின் அற்புதமான பயணம் பற்றிய ஒரு வினோதமான கதை. இது நிஜ உலகத்தின் கஷ்டங்கள் மற்றும் தீமைகளை உள்ளடக்கியது. நையாண்டி, நகைச்சுவை, புத்திசாலித்தனம் மற்றும் கூர்மையான விமர்சனங்கள் நிறைந்த கேன்டைட், மதநிந்தனை மற்றும் தேசத்துரோக கருத்துக்களைக் கொண்டிருந்ததால் அக்காலத்தில் பரவலாக தடை செய்யப்பட்டது. இருந்தபோதிலும், அது சர்ச்சைகளைத் தாண்டி மேற்கத்திய இலக்கிய மரபில் ஒரு முக்கியமான புத்தகமாக நிலைத்துவிட்டது. இன்று கேன்டைட் ஒரு கலகலப்பான மற்றும் இருண்ட நகைச்சுவையான வாசிப்பாக உள்ளது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 130 paragraphs, complete=True
+done chapter 2: 271 paragraphs, complete=True
+done chapter 3: 208 paragraphs, complete=True
+done chapter 4: 153 paragraphs, complete=True
+done chapter 5: 200 paragraphs, complete=True
+done chapter 6: 454 paragraphs, complete=True
+done chapter 7: 102 paragraphs, complete=True
+done chapter 8: 158 paragraphs, complete=True
+done chapter 9: 289 paragraphs, complete=True
+meta: {'title_ta': 'அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'ஆர்சென் லூபின் தனது தனித்துவமான நகைச்சுவையுடன், ஒன்பது சிறுகதைகளில் பிரான்சின் தலைசிறந்த பழங்கால பொருட்கள் மற்றும் கலைப் படைப்புகளை அவற்றின் உரிமையாளர்களின் மூக்கின் கீழேயே திருட சதி செய்கிறார். அவரது பாரம்பரிய எதிரியான துப்பறிவாளர் கனிமார்டுக்கு மட்டுமே ஆர்செனின் திட்டங்களை முறியடிக்க முயற்சிக்கும் திறமை உள்ளது, இருப்பினும் கலவையான முடிவுகளையே தருகிறது. ஆர்சென் லூபின் கதைகளின் முதல் தொகுப்பு ஒன்பது கதைகள், முதலில் 1905 ஆம் ஆண்டு ஜெ சாய்ஸ் டூட் (Je Sais Tout) இதழில் தொடராக வெளியிடப்பட்டு 1910 ஆம் ஆண்டு ஆங்கிலத்தில் மொழிபெயர்க்கப்பட்டது. இந்தத் தொகுப்பின் இறுதி கதையில் ஹெர்லாக் ஷோம்ஸ் இடம்பெறுகிறார். அசல் பதிப்புகளில், ஷோம்ஸ் வெறுமனே அங்கீகரிக்கப்படாத ஷெர்லாக் ஹோம்ஸ் ஆக இருந்தார், ஆனால் இந்தத் தோற்றம் ஆர்தர் கோனன் டாயிலை எரிச்சலடையச் செய்தது; கதாபாத்திரத்தின் பெயர் பின்னர் அச்சிடுவதற்கும் எதிர்கால கதைகளுக்கும் "ஹெர்லாக் ஷோம்ஸ்" என்று மாற்றப்பட்டது. ஆர்சென் லூபின் பின்னர் மாரிஸ் லெபிளாங்கின் ஐம்பதுக்கும் மேற்பட்ட கதைகள் மற்றும் உலகெங்கிலும் உள்ள பல புத்தகங்கள், திரைப்படங்கள் மற்றும் நாடகங்களில் இடம்பெற்றார்.'}
+wrong-script paragraphs left: 1
