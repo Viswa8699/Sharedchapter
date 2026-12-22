@@ -1,0 +1,681 @@
+{
+ "chapter": 30,
+ "paras": 94,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.775,
+ "paras_detail": {
+  "1": {
+   "sim": 0.888,
+   "chrf": 69.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Pinocchio, instead of becoming a boy, flees to the land of toys with his friend Lamp-Wig."
+  },
+  "2": {
+   "sim": 0.651,
+   "chrf": 42.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "While the words of the imaginary angel had taken him by surprise, Pinnecio, who had finally recovered from it, asked permission to issue the invitations."
+  },
+  "3": {
+   "sim": 0.913,
+   "chrf": 65.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Of course, you can invite your friends to the party tomorrow. Just remember to get back home before dark. Do you understand?"
+  },
+  "4": {
+   "sim": 0.776,
+   "chrf": 41.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I will be back in an hour, regularly, replied the marionette."
+  },
+  "5": {
+   "sim": 0.89,
+   "chrf": 54.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Be careful, Pinocchio! Children make promises easily, but forget them easily."
+  },
+  "6": {
+   "sim": 0.923,
+   "chrf": 49.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"But I'm not like the others. If I give you a word, I will keep it. \""
+  },
+  "7": {
+   "sim": 0.909,
+   "chrf": 54.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"We'll see. If you disobey, you will suffer for yourself, not anyone else."
+  },
+  "8": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "9": {
+   "sim": 0.571,
+   "chrf": 45.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Because children who do not listen to adults are always exposed to suffering.",
+   "old_ta": "\"பெரியவர்களின் பேச்சைக் கேட்காத சிறுவர்கள் எப்போதும் துன்பத்திற்கு ஆளாகிறார்கள்.\"",
+   "old_sim": 0.516,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.818,
+   "chrf": 48.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Of course, I obey, said Pinocchio, but I will obey from now on."
+  },
+  "11": {
+   "sim": 0.637,
+   "chrf": 26.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "We will see if what you say is true or not.",
+   "old_ta": "\"நீங்கள் சொல்வது உண்மையா என்று பார்ப்போம்.\"",
+   "old_sim": 0.483,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.779,
+   "chrf": 57.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Without adding a word, the marionette said goodbye to the good angel and left her house, singing and dancing."
+  },
+  "13": {
+   "sim": 0.952,
+   "chrf": 65.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "An hour later, all his friends were called. Some accepted immediately and happily. The others had to be persuaded, but on hearing that the toast was to be buttered on both sides, they all accepted the invitation with the words \"We come to please you.\""
+  },
+  "14": {
+   "sim": 0.823,
+   "chrf": 48.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "By now, everyone should know that Pinocchio had a favorite over all of his friends. The boy's real name was Romeo, but everyone called him Lantern-Vikku because he had a long and lean physique and it was sad to see him."
+  },
+  "15": {
+   "sim": 0.662,
+   "chrf": 70.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Lantern-Vicu was the laziest boy in school and the biggest prankster, but Pinocchio loved him dearly."
+  },
+  "16": {
+   "sim": 0.603,
+   "chrf": 63.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "That day, he went straight to his friend's house to invite her for a party, but Lantern-V did not have her at home. He went on to a second and a third term, but without success."
+  },
+  "17": {
+   "sim": 0.977,
+   "chrf": 69.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Where could he be? Pinocchio searched everywhere, and finally found him hiding near a farmer's cart."
+  },
+  "18": {
+   "sim": 0.974,
+   "chrf": 82.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What are you doing there?\" asked Pinocchio, running to him."
+  },
+  "19": {
+   "sim": 0.767,
+   "chrf": 58.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I'm waiting for midnight to come.\""
+  },
+  "20": {
+   "sim": 0.897,
+   "chrf": 61.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "21": {
+   "sim": 0.745,
+   "chrf": 46.4,
+   "ratio": 0.81,
+   "why": [],
+   "back": "Far away!"
+  },
+  "22": {
+   "sim": 0.959,
+   "chrf": 63.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I have come to your house three times looking for you!\""
+  },
+  "23": {
+   "sim": 0.693,
+   "chrf": 69.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "What do you want from me?"
+  },
+  "24": {
+   "sim": 0.707,
+   "chrf": 40.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Don't you know this? Don't you know what good fortune I have? '"
+  },
+  "25": {
+   "sim": 0.733,
+   "chrf": 39.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"What is that?\" \"\""
+  },
+  "26": {
+   "sim": 0.616,
+   "chrf": 72.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Tomorrow I will end my days as a little girl and become a boy like you and all my other friends."
+  },
+  "27": {
+   "sim": 0.926,
+   "chrf": 63.6,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"May this bring you luck!\" \"\""
+  },
+  "28": {
+   "sim": 0.929,
+   "chrf": 77.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Can I see you at my party tomorrow?\""
+  },
+  "29": {
+   "sim": 0.902,
+   "chrf": 39.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"But I'll tell you what, I'm going tonight.\""
+  },
+  "30": {
+   "sim": 0.603,
+   "chrf": 55.4,
+   "ratio": 0.87,
+   "why": [],
+   "back": "What time?"
+  },
+  "31": {
+   "sim": 0.749,
+   "chrf": 8.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"In the evening.\""
+  },
+  "32": {
+   "sim": 0.664,
+   "chrf": 72.7,
+   "ratio": 0.77,
+   "why": [],
+   "back": "Where are you going?"
+  },
+  "33": {
+   "sim": 0.919,
+   "chrf": 68.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"For a real country - the best country in the world - wonderful place!\""
+  },
+  "34": {
+   "sim": 0.496,
+   "chrf": 55.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What is this called?"
+  },
+  "35": {
+   "sim": 0.99,
+   "chrf": 63.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"It is called the land of toys. Why don't you come too? '"
+  },
+  "36": {
+   "sim": 0.569,
+   "chrf": 11.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Am I? Is that so!"
+  },
+  "37": {
+   "sim": 0.902,
+   "chrf": 66.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Pinocchio, you are making a big mistake. Trust me, you'll regret it if you don't come. Where do you find a place that's right for you and me? No schools, no teachers, no books! There is no study in that holy place. Here, we have no school only on Saturdays. In the land of toys, all days are Saturdays except Sunday. The holiday begins on the first of January and ends on the last day of December. That's the place for me! All countries should be like this! How happy we all must be!"
+  },
+  "38": {
+   "sim": 0.752,
+   "chrf": 40.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "But how about spending a day in the land of toys?"
+  },
+  "39": {
+   "sim": 0.734,
+   "chrf": 74.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Days are spent in play and merriment from morning till night. At night one goes to bed and the next morning the good times begin again. What do you think about this?"
+  },
+  "40": {
+   "sim": 0.785,
+   "chrf": 45.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Hmmm!\" said Pinocchio, shaking his wooden head, as if to say, \"This is the life that suits me best.\""
+  },
+  "41": {
+   "sim": 0.788,
+   "chrf": 52.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"So you want to come with me? Yes or no? You need to change your mind."
+  },
+  "42": {
+   "sim": 0.895,
+   "chrf": 54.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"No, no, no, no! I have promised my species, the fairy, that I will be a good boy, and I want to keep my promise. Look here: The sun is setting, I have to run away from you. Good luck and good fortune to you!"
+  },
+  "43": {
+   "sim": 0.75,
+   "chrf": 94.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Where are you going in such a hurry?"
+  },
+  "44": {
+   "sim": 0.726,
+   "chrf": 46.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Home. My good angel wants me to be home by nightfall."
+  },
+  "45": {
+   "sim": 0.628,
+   "chrf": 62.5,
+   "ratio": 1.75,
+   "why": [],
+   "back": "Wait two more minutes."
+  },
+  "46": {
+   "sim": 0.895,
+   "chrf": 47.2,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"It's still too late!\" \"\""
+  },
+  "47": {
+   "sim": 0.978,
+   "chrf": 86.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Only two minutes.\""
+  },
+  "48": {
+   "sim": 0.693,
+   "chrf": 21.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Maybe the angel will scold me?\""
+  },
+  "49": {
+   "sim": 0.769,
+   "chrf": 61.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Let her plan. After she gets tired, she'll stop, \"Lamp-Wig said."
+  },
+  "50": {
+   "sim": 0.704,
+   "chrf": 65.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "Do you go alone or with others?"
+  },
+  "51": {
+   "sim": 0.91,
+   "chrf": 84.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Alone? There will be more than a hundred!"
+  },
+  "52": {
+   "sim": 0.781,
+   "chrf": 85.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Will you walk?"
+  },
+  "53": {
+   "sim": 0.699,
+   "chrf": 39.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The train goes here at midnight and will take us to the borders of that wonderful country."
+  },
+  "54": {
+   "sim": 0.773,
+   "chrf": 37.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"How good it would be if it were midnight!\""
+  },
+  "55": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "56": {
+   "sim": 0.71,
+   "chrf": 35.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"You should see that everyone leaves together.\""
+  },
+  "57": {
+   "sim": 0.966,
+   "chrf": 70.9,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Stay here a little longer, and you will see us!\""
+  },
+  "58": {
+   "sim": 0.904,
+   "chrf": 32.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"No, no, no. I need to get back home. \""
+  },
+  "59": {
+   "sim": 0.638,
+   "chrf": 91.1,
+   "ratio": 1.75,
+   "why": [],
+   "back": "Wait two more minutes."
+  },
+  "60": {
+   "sim": 0.815,
+   "chrf": 46.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I've waited a long time. The goddess will be worried. \""
+  },
+  "61": {
+   "sim": 0.767,
+   "chrf": 46.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, God! Are you afraid that bats will eat you?"
+  },
+  "62": {
+   "sim": 0.86,
+   "chrf": 52.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Listen, you lantern,\" said the marionette, \"are you sure there are no schools in the land of toys?\" \"There is not even a shadow of a school.\""
+  },
+  "63": {
+   "sim": 0.879,
+   "chrf": 55.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Not even a teacher?\" \"\""
+  },
+  "64": {
+   "sim": 0.572,
+   "chrf": 15.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Nothing.\""
+  },
+  "65": {
+   "sim": 0.621,
+   "chrf": 36.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Doesn't one need to study?"
+  },
+  "66": {
+   "sim": 0.592,
+   "chrf": 49.0,
+   "ratio": 2.09,
+   "why": [],
+   "back": "Not forever, not ever, not ever!"
+  },
+  "67": {
+   "sim": 0.931,
+   "chrf": 62.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What a wonderful land!\" said Pinocchio, his mouth watering. \"What a beautiful country! I haven't been there, but I can imagine it. \""
+  },
+  "68": {
+   "sim": 0.766,
+   "chrf": 55.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Why dont you come too?"
+  },
+  "69": {
+   "sim": 0.612,
+   "chrf": 39.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You're not trying to impress me! I promised the good angel that I would be good, and I am going to keep my promise."
+  },
+  "70": {
+   "sim": 0.78,
+   "chrf": 45.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"If so, I bid you farewell, and remember me, whether you go to grammar schools, high schools, or even colleges.\""
+  },
+  "71": {
+   "sim": 0.662,
+   "chrf": 46.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Say goodbye, light up. Have a pleasant journey, be cheerful, and remember your friends from time to time."
+  },
+  "72": {
+   "sim": 0.901,
+   "chrf": 57.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "With these words, the marionette set out for her home. Looking back at his friend once again, he asked him:"
+  },
+  "73": {
+   "sim": 0.823,
+   "chrf": 67.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "But are you sure that every week in that country will have six Saturdays and one Sunday?"
+  },
+  "74": {
+   "sim": 0.886,
+   "chrf": 72.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Very sure!\" \"\""
+  },
+  "75": {
+   "sim": 0.704,
+   "chrf": 65.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Is the holiday from the first of January and ending on the thirty-first of December?"
+  },
+  "76": {
+   "sim": 0.882,
+   "chrf": 82.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Very, very sure!\" \"\""
+  },
+  "77": {
+   "sim": 0.915,
+   "chrf": 47.1,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"What a wonderful country!\" said Pinocchio, repeating with confusion, not knowing what to do."
+  },
+  "78": {
+   "sim": 0.716,
+   "chrf": 45.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Then, with a sudden resolution, he said in a hurry:"
+  },
+  "79": {
+   "sim": 0.569,
+   "chrf": 20.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Finally, goodbye, and I wish you all the best.\""
+  },
+  "80": {
+   "sim": 0.575,
+   "chrf": 57.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Good-bye.\""
+  },
+  "81": {
+   "sim": 0.559,
+   "chrf": 71.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "How soon will you be gone?"
+  },
+  "82": {
+   "sim": 0.867,
+   "chrf": 54.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"In two hours.\""
+  },
+  "83": {
+   "sim": 0.843,
+   "chrf": 45.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What a shame! If it had only been an hour, I might have waited for you."
+  },
+  "84": {
+   "sim": 0.699,
+   "chrf": 31.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"And the angel?\""
+  },
+  "85": {
+   "sim": 0.914,
+   "chrf": 46.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I'm late at this point, and an hour more or less doesn't make a big difference.\""
+  },
+  "86": {
+   "sim": 0.558,
+   "chrf": 34.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Poor fellow! What if the angel scolds you?"
+  },
+  "87": {
+   "sim": 0.758,
+   "chrf": 66.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh, let her plan. After she gets tired, she will stop talking."
+  },
+  "88": {
+   "sim": 0.921,
+   "chrf": 50.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Meanwhile, the night was getting darker and darker. A small light in the distance flashed at once. A strange sound, soft as a small bell, faint and muffled as the hum of a mosquito in the distance."
+  },
+  "89": {
+   "sim": 0.769,
+   "chrf": 30.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"It's here!\" he shouted, and the lamp jumped to his feet."
+  },
+  "90": {
+   "sim": 0.552,
+   "chrf": 16.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What?\" he asked."
+  },
+  "91": {
+   "sim": 0.74,
+   "chrf": 46.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"The car is coming to pick me up. Finally, are you coming or not?"
+  },
+  "92": {
+   "sim": 0.667,
+   "chrf": 45.6,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Is it true that children in that country do not need to study?"
+  },
+  "93": {
+   "sim": 0.592,
+   "chrf": 49.0,
+   "ratio": 2.09,
+   "why": [],
+   "back": "Not forever, not ever, not ever!"
+  },
+  "94": {
+   "sim": 0.875,
+   "chrf": 63.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"What a wonderful, beautiful, wonderful country! Oh-hhhhhh!!"
+  }
+ }
+}

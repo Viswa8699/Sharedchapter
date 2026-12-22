@@ -41,10 +41,14 @@
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
+| [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 1 | 0.86 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
+| [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
+| [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
+| [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
@@ -63,10 +67,12 @@
 | [ஷெர்லக் ஹோம்ஸின் மறு வருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 36 | 19 | 19 | 0.82 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 38 | 28 | 12 | 0.83 |
+| [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 50 | 20 | 35 | 0.81 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [விண்ட் இன் தி வில்லோஸ்](verify/the-wind-in-the-willows.md) | 918 | 82 | 51 | 39 | 0.74 |
+| [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 8 | 0.86 |
 | [படகு ஒன்றில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 29 | 21 | 10 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
@@ -76,4 +82,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 66342 | 1644 | 801 | 798 | |
+| **மொத்தம்** | 72139 | 1783 | 872 | 870 | |

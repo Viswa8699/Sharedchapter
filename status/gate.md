@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **சாதனை: வாழ்வின் உணர்தல்** (sadhana) published: 308 paragraphs, 0 still suspect
+- ✅ **அதிசய ஓஸ் மந்திரவாதி** (the-wonderful-wizard-of-oz) published: 1104 paragraphs, 8 still suspect
+- ✅ **ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு** (narrative-of-the-life-of-frederick-douglass) published: 205 paragraphs, 1 still suspect
+- ✅ **பினோக்கியோவின் சாகசங்கள்** (pinocchio) published: 1739 paragraphs, 27 still suspect
+- ✅ **திருகின் திருப்பம்** (the-turn-of-the-screw) published: 787 paragraphs, 18 still suspect
+- ✅ **பீட்டரும் வெண்டியும்** (peter-and-wendy) published: 1654 paragraphs, 18 still suspect
+
+## 2026-12-22
 - ✅ **24 மணி நேரமும் வாழ்வது எப்படி** (how-to-live-on-24-hours-a-day) published: 154 paragraphs, 1 still suspect
 - ✅ **பணம் பெறுதல் கலை** (art-of-money-getting) published: 135 paragraphs, 2 still suspect
 - ✅ **அமைதிப் பாதை** (the-way-of-peace) published: 223 paragraphs, 1 still suspect

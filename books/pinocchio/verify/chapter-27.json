@@ -1,0 +1,557 @@
+{
+ "chapter": 27,
+ "paras": 76,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.2,
+ "mean_sim": 0.805,
+ "paras_detail": {
+  "1": {
+   "sim": 0.935,
+   "chrf": 86.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "There is a great battle between Pinocchio and his playmates. One is injured. Pinocchio is arrested."
+  },
+  "2": {
+   "sim": 0.918,
+   "chrf": 59.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Pinocchio took a very short time to reach the shore, going at wind speed. He looked around, but there was no sign of a shark. The sea was calm as a mirror."
+  },
+  "3": {
+   "sim": 0.923,
+   "chrf": 35.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Hey, boys! Where is the shark? \"he asked his friends."
+  },
+  "4": {
+   "sim": 0.952,
+   "chrf": 67.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"He might have gone to have breakfast,\" said one of them, laughing."
+  },
+  "5": {
+   "sim": 0.904,
+   "chrf": 47.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Or, maybe, he went to sleep,\" said another, laughing."
+  },
+  "6": {
+   "sim": 0.878,
+   "chrf": 68.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "From their answers and the laughter that followed, Pinocchio understood that the boys had deceived him."
+  },
+  "7": {
+   "sim": 0.701,
+   "chrf": 19.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What is it?\" he asked. \"What joke?"
+  },
+  "8": {
+   "sim": 0.727,
+   "chrf": 63.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Oh, we are teasing you!\" said the persecutors, laughing more heartily than ever, and dancing merrily around the marionette."
+  },
+  "9": {
+   "sim": 0.692,
+   "chrf": 28.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What is that?\""
+  },
+  "10": {
+   "sim": 0.828,
+   "chrf": 43.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"We told you not to go to school but to come with us. Aren't you ashamed to be such a good child and study so hard? You're never happy."
+  },
+  "11": {
+   "sim": 0.829,
+   "chrf": 26.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What do you want if I'm studying?\"",
+   "old_ta": "\"நான் படித்தால் உனக்கு என்ன?\"",
+   "old_sim": 0.485,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.96,
+   "chrf": 73.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"What does the teacher think of us, and what does it mean to you?\""
+  },
+  "13": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "14": {
+   "sim": 0.626,
+   "chrf": 45.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Don't you understand? If you read and we don't read, we pay for it. Above all, it is fair to take care of ourselves."
+  },
+  "15": {
+   "sim": 0.994,
+   "chrf": 89.7,
+   "ratio": 2.11,
+   "why": [],
+   "back": "\"What do you want me to do?\""
+  },
+  "16": {
+   "sim": 0.953,
+   "chrf": 68.1,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"We hate school, books, teachers, we all hate. They are your worst enemies, you know, and they want to make you as unhappy as possible."
+  },
+  "17": {
+   "sim": 0.927,
+   "chrf": 58.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"If I keep studying, what will you do for me?\""
+  },
+  "18": {
+   "sim": 0.912,
+   "chrf": 49.2,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"You'll have to pay for it!\""
+  },
+  "19": {
+   "sim": 0.819,
+   "chrf": 51.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Truly, you please me,\" replied the marionette, nodding her head."
+  },
+  "20": {
+   "sim": 0.919,
+   "chrf": 69.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Hey, Pinocchio,\" cried the tallest of them, \"that's enough. We're tired of hearing you talk about yourself with pride, you little chicken! You may not be afraid of us, but remember we are not afraid of you! You are alone, and there are seven of us."
+  },
+  "21": {
+   "sim": 0.97,
+   "chrf": 64.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Like seven sins,\" said Pinocchio, laughing."
+  },
+  "22": {
+   "sim": 0.853,
+   "chrf": 55.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Did you hear? He has shamed us all. He called us sinners. \""
+  },
+  "23": {
+   "sim": 0.924,
+   "chrf": 71.2,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Pinocchio, apologize for that, or else save yourself!\""
+  },
+  "24": {
+   "sim": 0.731,
+   "chrf": 47.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Chick-chick!\" said Marionette, putting her thumb on his nose and mocking them."
+  },
+  "25": {
+   "sim": 0.295,
+   "chrf": 13.9,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "You will regret it!"
+  },
+  "26": {
+   "sim": 0.5,
+   "chrf": 6.8,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Chak-oh!"
+  },
+  "27": {
+   "sim": 0.587,
+   "chrf": 11.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"We'll beat you up!\" \"\""
+  },
+  "28": {
+   "sim": 0.5,
+   "chrf": 6.8,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Chak-oh!"
+  },
+  "29": {
+   "sim": 0.648,
+   "chrf": 21.0,
+   "ratio": 0.83,
+   "why": [],
+   "back": "You're going to break your nose!"
+  },
+  "30": {
+   "sim": 0.5,
+   "chrf": 6.8,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Chak-oh!"
+  },
+  "31": {
+   "sim": 0.628,
+   "chrf": 35.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, yes! Take it, and keep it for dinner, \"said the bravest of the persecutors."
+  },
+  "32": {
+   "sim": 0.957,
+   "chrf": 58.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "And, with those words, he delivered a terrible blow to Pinocchio's head."
+  },
+  "33": {
+   "sim": 0.874,
+   "chrf": 45.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Pinocchio responded with another blow, which signaled the start of the fight. Within seconds, the fight heated up on both sides and started to burn."
+  },
+  "34": {
+   "sim": 0.962,
+   "chrf": 66.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Though alone, Pinocchio defended himself courageously. With his two wooden legs, he acted very fast, his opponents being at a respectable distance. Wherever they landed, they left their painful mark, and the boys could only run and scream."
+  },
+  "35": {
+   "sim": 0.942,
+   "chrf": 58.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Angered at not being able to fight the marionette up close, they began throwing all sorts of books at her. Readers flew in all directions: geography, history, grammar. But Pinocchio had a sharp vision and fast movement, and the books flew above his head and fell into the sea and disappeared."
+  },
+  "36": {
+   "sim": 0.835,
+   "chrf": 52.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The fish, thinking they could be eaten, came to the surface of the water in large numbers. Some of the fish were gnawing, some were biting, but as soon as they had tasted one or two sides, they spat them out with a mocking face, as they say:"
+  },
+  "37": {
+   "sim": 0.825,
+   "chrf": 41.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What a bad taste! Our food is so good!"
+  },
+  "38": {
+   "sim": 0.773,
+   "chrf": 49.0,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Meanwhile, the war was getting more and more intense. Hearing the noise, a large crab slowly came out of the water and said in a voice like a trombone playing, \"Catch the cold.\""
+  },
+  "39": {
+   "sim": 0.71,
+   "chrf": 33.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Don't fight! These fights between boys often do not end well. You will definitely have problems!"
+  },
+  "40": {
+   "sim": 0.727,
+   "chrf": 54.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Bad omen! He could have been talking to the wind. Instead of listening to good advice, Pinocchio told him, as harshly as he knew:"
+  },
+  "41": {
+   "sim": 0.843,
+   "chrf": 35.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Just be quiet! Take a few cough pills to relieve the cold you're having. Go sleep! You will be fine in the morning."
+  },
+  "42": {
+   "sim": 0.877,
+   "chrf": 45.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Meanwhile, the boys had used up all their books and were looking for new ammunition. They somehow picked up Pinocchio's bag when they saw it lying nearby."
+  },
+  "43": {
+   "sim": 0.94,
+   "chrf": 56.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "One of them was a very large book, a book of arithmetic, made of leather. That is the pride of Pinocchio. Of all his books, he liked this one the best."
+  },
+  "44": {
+   "sim": 0.899,
+   "chrf": 48.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Thinking it would be a good missile, one of the boys picked it up and threw it at Pinocchio's head with all his might. But it didn't hit the marionette, but one of the other boys. He fainted like a ghost and said, \"Mother, save me! I'm dying! \"he cried in a low voice, and fell unconscious."
+  },
+  "45": {
+   "sim": 0.879,
+   "chrf": 41.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The boys were so scared when they saw the pale little body that they turned and ran away. Within seconds, they were all gone."
+  },
+  "46": {
+   "sim": 0.935,
+   "chrf": 59.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "All except Pinocchio. Though scared to death of the atrocity, he ran to the sea and dipped his handkerchief in cold water, pouring it on the head of his poor little schoolmate. He called out to him, crying:"
+  },
+  "47": {
+   "sim": 0.705,
+   "chrf": 52.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yuki! My sin Eugene! Open your eyes and see me! Why don't you answer? You know I didn't hit you. Believe me, I didn't do that. Open your eyes, Eugene? If you keep closing, I'll die too. Oh, how can I go home now? How will I see my little mother again? What's happening to me? i going to where? Where will I hide? Alas, if I had gone to school, it would have been a thousand times better! Why did I ask those guys? They're always bad! And the teacher to me - to my mother too! He said,'Don't give room for bad company '! That's what he said. But I'm proud and proud of myself. I ask, but I always do as I please. And then I pay. I have never been silent for a minute since I was born! Oh ho! What's happening to me? What will happen to me?"
+  },
+  "48": {
+   "sim": 0.818,
+   "chrf": 37.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Pinocchio continued to cry and patted his head. He called his friend again. Suddenly, he heard someone walking in a hurry."
+  },
+  "49": {
+   "sim": 0.961,
+   "chrf": 53.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "When he looked up, he saw two tall carabiners standing next to him."
+  },
+  "50": {
+   "sim": 0.843,
+   "chrf": 58.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"What are you doing on the floor?\" they asked Pinocchio."
+  },
+  "51": {
+   "sim": 0.53,
+   "chrf": 32.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I am helping my schoolmate."
+  },
+  "52": {
+   "sim": 0.418,
+   "chrf": 9.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Is he crazy?\" \"\""
+  },
+  "53": {
+   "sim": 0.783,
+   "chrf": 43.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I must say,\" said one of the Carabinians, bending over to see Eugene. \"The boy has a head injury. Who hurt him?"
+  },
+  "54": {
+   "sim": 0.77,
+   "chrf": 30.3,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"I'm not,\" said the marionette, stumbling, not even breathing through her body."
+  },
+  "55": {
+   "sim": 0.745,
+   "chrf": 26.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If not you, who else, if anyone?\"",
+   "old_ta": "\"நீ இல்லையென்றால், வேறு யார் செய்தாய்?\"",
+   "old_sim": 0.183,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "56": {
+   "sim": 0.903,
+   "chrf": 55.5,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"I am not,\" Pinocchio repeated."
+  },
+  "57": {
+   "sim": 0.458,
+   "chrf": 18.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Why was he injured?"
+  },
+  "58": {
+   "sim": 0.793,
+   "chrf": 46.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"With this book,\" said Marionette, carrying the account book to show the officer."
+  },
+  "59": {
+   "sim": 0.782,
+   "chrf": 71.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Whose book is this?"
+  },
+  "60": {
+   "sim": 0.957,
+   "chrf": 46.9,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Mine.\""
+  },
+  "61": {
+   "sim": 0.96,
+   "chrf": 66.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Enough.\""
+  },
+  "62": {
+   "sim": 0.728,
+   "chrf": 27.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Don't say that! Get up and join us as soon as you can."
+  },
+  "63": {
+   "sim": 0.81,
+   "chrf": 26.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But I...\""
+  },
+  "64": {
+   "sim": 0.75,
+   "chrf": 83.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Come with us!"
+  },
+  "65": {
+   "sim": 0.783,
+   "chrf": 88.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "But I am innocent."
+  },
+  "66": {
+   "sim": 0.75,
+   "chrf": 83.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Come with us!"
+  },
+  "67": {
+   "sim": 0.902,
+   "chrf": 57.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Before starting, the officers called several fishermen who were on board and told them:"
+  },
+  "68": {
+   "sim": 0.83,
+   "chrf": 61.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Take care of this little boy who is injured. Take him home and bandage his wounds. Tomorrow we will come looking for him."
+  },
+  "69": {
+   "sim": 0.811,
+   "chrf": 32.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Then they seized Pinocchio, placed him in their midst, and said to him in a loud voice, \"Go ahead! Hurry up, or you will have bad consequences! \""
+  },
+  "70": {
+   "sim": 0.789,
+   "chrf": 61.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "They don't have to repeat their words. She walked briskly along the road leading to the village of Marionette. But the one who committed the sin does not know what he is doing. He had a bad dream. He was unwell. His eyes saw everything double, his legs trembled, his tongue was dry, and he could not utter a word no matter how hard he tried. Yet, in this numbness of emotion, he was deeply hurt at the thought of going under the windows of his beautiful angelic home. What would she say if she saw herself between two guards?"
+  },
+  "71": {
+   "sim": 0.887,
+   "chrf": 59.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Soon after they reached the village, a sudden gust of wind blew Pinocchio's hat off, causing it to fall far down the street."
+  },
+  "72": {
+   "sim": 0.803,
+   "chrf": 34.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Will you let me chase my hat?\" asked the marionette to the carabiniers."
+  },
+  "73": {
+   "sim": 0.907,
+   "chrf": 39.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Well, go; but go quickly.\""
+  },
+  "74": {
+   "sim": 0.843,
+   "chrf": 54.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The marionette went, took off his hat - but instead of wearing it on his head, she put it between her teeth and then hurried out to sea."
+  },
+  "75": {
+   "sim": 0.886,
+   "chrf": 69.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "He went like a bomb out of a gun."
+  },
+  "76": {
+   "sim": 0.921,
+   "chrf": 64.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The Carabiniers, finding him too difficult to catch, sent a large mastiff dog after him, the first prize winner in all dog races. Pinocchio ran faster, and the dog ran faster. With so much noise, people were hanging out of windows or gathering in the street, eager to see the outcome of the match. But they were disappointed, because the dog and Pinocchio had kicked up so much dust on the road that it was impossible to see them in a few seconds."
+  }
+ }
+}

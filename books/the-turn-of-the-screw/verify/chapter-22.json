@@ -1,0 +1,521 @@
+{
+ "chapter": 22,
+ "paras": 70,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 1,
+ "median_ratio": 1.25,
+ "mean_sim": 0.763,
+ "paras_detail": {
+  "1": {
+   "sim": 0.773,
+   "chrf": 33.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Before a new day began, my room was completely dark. Mrs., who came to my bed with bad news. I saw the cross. Flora had a high fever and seemed to be getting sick; she had been restless all night. In particular, it was not her former teacher but the current one who terrified her the most. She was afraid that Miss Jessel would come back. But I didn't want to fight her, I wanted to fight her. I immediately got up and asked her a lot of questions. My friend was now ready to meet me again. I realized this when I asked her what she thought of the child's honesty. \"She keeps denying that she saw or did not see anything?\""
+  },
+  "2": {
+   "sim": 0.571,
+   "chrf": 43.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "My guest's problem is really big. \"Ah, mother, this is not something I can push her away! But that's not it, I must say, if I need it most. It has made her, every inch of her, very old."
+  },
+  "3": {
+   "sim": 0.835,
+   "chrf": 43.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Oh, I can see her right from here. Like some great man, she resents the accusation made of her honesty and honor. \"That's Miss Jessel!\" \"\" Ah, she is'respectable,'that man! The impression she gave me yesterday, I am sure, was the strangest of all; it was very different from everything else. And I was wrong! She will never speak to me again."
+  },
+  "4": {
+   "sim": 0.413,
+   "chrf": 32.1,
+   "ratio": 1.51,
+   "why": [
+    "meaning"
+   ],
+   "back": "However sinister and obscure they were, Mrs. Croce was silent for a while; then he openly admitted my opinion, but I confirmed that there was some reason behind it. \"Of course, I think he will never agree. He has a great style!"
+  },
+  "5": {
+   "sim": 0.669,
+   "chrf": 32.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"In that way\" - I summed it up - \"it's about what she has a problem with now in practice!\""
+  },
+  "6": {
+   "sim": 0.758,
+   "chrf": 36.8,
+   "ratio": 0.77,
+   "why": [],
+   "back": "She asks me every three minutes \"do you think you're coming in?\""
+  },
+  "7": {
+   "sim": 0.823,
+   "chrf": 37.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I saw - I saw.\" There was more to it than that, on my side, too. \"Did she tell you anything about Miss Jessel other than to deny her habit of something terrible since yesterday?\""
+  },
+  "8": {
+   "sim": 0.742,
+   "chrf": 38.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"There is no one, Amma. You know, \"my friend added,\" I picked her up at the lakefront, and there was no one there. \""
+  },
+  "9": {
+   "sim": 0.776,
+   "chrf": 71.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"That's it! And, naturally, you take it from her."
+  },
+  "10": {
+   "sim": 0.683,
+   "chrf": 42.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I will not deny her. What else can be done?",
+   "old_ta": "\"நான் அவளை எதிர்க்கவில்லை. வேறு என்ன செய்ய முடியும்?\"",
+   "old_sim": 0.501,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.881,
+   "chrf": 48.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Nothing in the world! You are the smartest person to deal with. They have made their two friends wiser than nature; because it is a wonderful object to play with! Now Flora has a problem that she will work through to the end."
+  },
+  "12": {
+   "sim": 0.538,
+   "chrf": 24.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Yes, mother; but why?\""
+  },
+  "13": {
+   "sim": 0.895,
+   "chrf": 41.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Why, why should I speak to her uncle? She will portray me as the lowest creature in him!"
+  },
+  "14": {
+   "sim": 0.775,
+   "chrf": 45.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Mrs. I was startled when the look came over Grosz's face; she stared at the two of them for a minute. \"I see someone who thinks so well of you!\""
+  },
+  "15": {
+   "sim": 0.933,
+   "chrf": 64.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"He has a strange way of proving it - it gets to me now,\" I laughed, \"but it doesn't matter. What Flora wants, of course, is to get rid of me."
+  },
+  "16": {
+   "sim": 0.647,
+   "chrf": 22.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "My friend bravely agreed. \"I will never see you again.\""
+  },
+  "17": {
+   "sim": 0.806,
+   "chrf": 35.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Now,\" I asked, \"have you come to send me away quickly?\" Before she could answer, I had her under control. \"I have a great idea - it is the result of my thoughts. It looks like I'll be right to go, and I got close to it on Sunday. But that doesn't happen. You have to go. You'll have to take Flora. \""
+  },
+  "18": {
+   "sim": 0.692,
+   "chrf": 40.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "When my host heard this, he thought, \"But where in the world -?\""
+  },
+  "19": {
+   "sim": 0.838,
+   "chrf": 42.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Get out of here. Get away from them. Get away from me now more than anything. Go to her uncle. \""
+  },
+  "20": {
+   "sim": 0.461,
+   "chrf": 10.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You want to complain about me?\""
+  },
+  "21": {
+   "sim": 0.666,
+   "chrf": 30.2,
+   "ratio": 1.64,
+   "why": [],
+   "back": "Don't just say, \"No,\" just say \"Only \"! Also, do not leave me with my medicine."
+  },
+  "22": {
+   "sim": 0.651,
+   "chrf": 34.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "She was still unclear. What solution do you have?"
+  },
+  "23": {
+   "sim": 0.693,
+   "chrf": 26.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"First of all, your faith. Then Miles'faith. '"
+  },
+  "24": {
+   "sim": 0.853,
+   "chrf": 57.8,
+   "ratio": 1.72,
+   "why": [],
+   "back": "She looked at me. \"What do you think he was thinking?\""
+  },
+  "25": {
+   "sim": 0.839,
+   "chrf": 42.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If given a chance, wouldn't she turn against me? Yes, I still dare to think of it. Anyway, I'd love to try it out. Go with her sister as soon as possible and leave me alone with her. \"I was surprised that I had a little more courage, so I was a little more disturbed to see her hesitate. \"There is one thing,\" I continued: \"before she leaves, they must not see each other for three seconds.\" Then I had a thought that, although Flora had isolated herself immediately after returning from the swimming pool, it was probably already too late. \"You mean they met?\" I asked worriedly."
+  },
+  "26": {
+   "sim": 0.815,
+   "chrf": 43.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She was shocked to hear that. \"Oh, mother, I am not so stupid! I have had to leave her three or four times, but each time I have left with one of the maids. Now she is alone, but safely locked up. But - but! \"There were many things."
+  },
+  "27": {
+   "sim": 0.621,
+   "chrf": 11.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What else?"
+  },
+  "28": {
+   "sim": 0.969,
+   "chrf": 74.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Well, are you so sure about that little gentleman?\""
+  },
+  "29": {
+   "sim": 0.801,
+   "chrf": 63.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I'm not sure about anything else but you. But since last evening, I have a new hope. I think he wants to give me a chance. Poor, little, beautiful sin! I hope he wants to talk. Last evening, in the light of the fire and in the silence, he spoke to me for two hours, as if it were just happening."
+  },
+  "30": {
+   "sim": 0.792,
+   "chrf": 38.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Mrs. Grose looked out the window at the dull, dull day. Has it arrived?"
+  },
+  "31": {
+   "sim": 0.923,
+   "chrf": 44.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, no matter how much I waited, I admit that it did not happen. Without any breach of the peace, or even the slightest mention of his sister's health and her absence, we kissed good night and kissed for the last time. However, I continued, \"If his uncle sees her, he cannot agree to see his brother unless I give the boy some more time - after all, things have gotten so bad.\""
+  },
+  "32": {
+   "sim": 0.797,
+   "chrf": 62.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "My friend appeared more reluctant than I had thought on this ground. \"What do you mean by\" \"too much time\" \"? \""
+  },
+  "33": {
+   "sim": 0.791,
+   "chrf": 43.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Well, a couple of days - to really get it out. Then he'll be on my side - you see the importance of that. If nothing comes up, I'll fail, and when you get to town, you'll have helped me by doing what you can. \"So I put it to her, but she was still very uncomfortable for a while, so I helped her again. \"Unless you really want to go,\" I concluded."
+  },
+  "34": {
+   "sim": 0.784,
+   "chrf": 46.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "On her face, I saw it, and it was finally clear; she extended her hand to me as a promise. \"I will go - I will go. I will go this morning. \""
+  },
+  "35": {
+   "sim": 0.743,
+   "chrf": 36.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I wanted to be very fair. \"If you want to wait any longer, I'll tell her not to see me.\""
+  },
+  "36": {
+   "sim": 0.854,
+   "chrf": 50.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No, no: that is the place. She should leave it at that. \"She held me for a moment with heavy eyes, then revealed the rest. \"Your guess is right. Myself, Miss- \""
+  },
+  "37": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "38": {
+   "sim": 0.984,
+   "chrf": 45.5,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I can't stay.\""
+  },
+  "39": {
+   "sim": 0.821,
+   "chrf": 32.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She looked at me, a look that I could only suspect. \"I mean, you've seen it since yesterday -?\""
+  },
+  "40": {
+   "sim": 0.696,
+   "chrf": 30.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "She nodded her head respectfully. \"I have heard -!\""
+  },
+  "41": {
+   "sim": 0.747,
+   "chrf": 16.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Did you hear?"
+  },
+  "42": {
+   "sim": 0.881,
+   "chrf": 41.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "From the child - horrifying! There! \"she sighed with a sad sigh of relief. \"In my dignity, Mother, she says some things -!\" but she broke down as soon as she remembered; and suddenly with a cry, she fell on my couch, and as I had seen before, she felt the whole of the sorrow."
+  },
+  "43": {
+   "sim": 0.561,
+   "chrf": 35.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "It was different that I had let myself go. Thank God!"
+  },
+  "44": {
+   "sim": 0.752,
+   "chrf": 41.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "She got up again and wiped her eyes with a frown. \"\" \"Thank God\" \"? \""
+  },
+  "45": {
+   "sim": 0.602,
+   "chrf": 63.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "This justifies me!"
+  },
+  "46": {
+   "sim": 0.923,
+   "chrf": 40.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"That's what it does, miss!\""
+  },
+  "47": {
+   "sim": 0.711,
+   "chrf": 32.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I wanted to emphasize more, but hesitated. Is she really that bad?",
+   "old_ta": "இதைவிட வேறென்ன சொல்லணும்னு எனக்குத் தெரியல, ஆனா எனக்கு தயக்கமா இருந்துச்சு. \"அவ ரொம்ப மோசமானவையா?\"",
+   "old_sim": 0.458,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "48": {
+   "sim": 0.77,
+   "chrf": 50.4,
+   "ratio": 1.62,
+   "why": [],
+   "back": "I saw my colleague was at a loss to know how to say it. \"It's very shocking.\""
+  },
+  "49": {
+   "sim": 0.566,
+   "chrf": 47.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "About me?"
+  },
+  "50": {
+   "sim": 0.849,
+   "chrf": 40.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"About yourself, Miss - you must have it. It was, after all, for a young woman; I can't think where she would have taken it from - \""
+  },
+  "51": {
+   "sim": 0.657,
+   "chrf": 27.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"The bad words she said to me?\" \"I can, if I have to!\" I entered with a big smile, which was undoubtedly enough.",
+   "old_ta": "“அவ என்னிடம் பேசிய வார்த்தைகள் அருவருப்பாக இருந்தன? அப்படியானால் நான் பேசலாம்!” என்று நான் சிரித்தேன், அது சந்தேகத்திற்கு இடமின்றி போதுமானதாக இருந்தது.",
+   "old_sim": 0.509,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "52": {
+   "sim": 0.803,
+   "chrf": 40.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "In fact it left my friend even more serious. \"Well, maybe I am too - because I have already heard it! But I could not bear it, \"continued the poor woman, and with the same motion, she looked at the face of my watch on my table. \"But I have to go back.\""
+  },
+  "53": {
+   "sim": 0.944,
+   "chrf": 48.9,
+   "ratio": 1.7,
+   "why": [],
+   "back": "But I kept her anyway. \"Ah, if you cannot bear it -!\""
+  },
+  "54": {
+   "sim": 0.865,
+   "chrf": 44.6,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"How can I stop her, what are you saying? Why do you want to keep her away? Far from this, \"she continued,\" far from them - \""
+  },
+  "55": {
+   "sim": 0.923,
+   "chrf": 50.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Could she be different? May she be free? \"I held her in joy. \"In that case, in spite of what happened yesterday, you believe -\""
+  },
+  "56": {
+   "sim": 0.734,
+   "chrf": 56.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Such things?\" Her simple explanation, in the light of her expression, need not be taken further, and she gave me the whole thing as if it had never been done. \"I hope so.\""
+  },
+  "57": {
+   "sim": 0.888,
+   "chrf": 50.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Yes, it was a pleasure, and we still stood shoulder to shoulder: if I was sure that whatever else happened I could be as unconcerned about it, that my support during the disaster would be as much as my initial need for hope, and if my friend answered my sincerity, I would answer everything else. While bidding goodbye to her, I was somewhat embarrassed. \"There is one thing, of course - it seems to me - to remember. The letter I warned you about would have reached the town before you arrived."
+  },
+  "58": {
+   "sim": 0.711,
+   "chrf": 36.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I realized more now how she talked all around and how much it had exhausted her in the end. \"Your letter did not go there. Your letter has not gone. '"
+  },
+  "59": {
+   "sim": 0.404,
+   "chrf": 18.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "What happened after that?"
+  },
+  "60": {
+   "sim": 0.885,
+   "chrf": 43.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You know what! Master Miles - \""
+  },
+  "61": {
+   "sim": 0.841,
+   "chrf": 53.6,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"You mean he took it?\" I wondered."
+  },
+  "62": {
+   "sim": 0.699,
+   "chrf": 56.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She hesitated, but overcame the hesitation. \"Yesterday when I came back with Miss Flora, I saw that it was not where you had put it. Later in the evening I had the opportunity to question Luke, who said he had not noticed or touched it. \"We only exchanged about this, and it was one of our deepest mutual thoughts, Mrs. It was Croce who first began with a kind of cheerful \"Did you see!\""
+  },
+  "63": {
+   "sim": 0.953,
+   "chrf": 48.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes, I think if Miles had taken it, he would have read it and destroyed it.\""
+  },
+  "64": {
+   "sim": 0.683,
+   "chrf": 45.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You don't know anything else?\" \"\""
+  },
+  "65": {
+   "sim": 0.895,
+   "chrf": 49.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I faced her with a momentary sad smile. \"I feel like your eyes are more open than mine at this point.\""
+  },
+  "66": {
+   "sim": 0.76,
+   "chrf": 35.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It happened just as they said, but she was still too shy to reveal it. \"Now I know what he did in school,\" she said, her simple, disillusioned head nodding. He stole!"
+  },
+  "67": {
+   "sim": 0.65,
+   "chrf": 17.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "I looked back at it - I was still trying to be the judge. \"Well, maybe.\""
+  },
+  "68": {
+   "sim": 0.774,
+   "chrf": 31.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He was surprised to see me calm down. He stole the letters!"
+  },
+  "69": {
+   "sim": 0.813,
+   "chrf": 51.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "She cannot know the reasons for my silence; for they are too superficial. So I expressed them as much as I could. \"I hope, then, that it was for a different purpose than in this case! The note I left on the table yesterday, anyway, would have given him very little chance - because it only contained a frivolous request for an interview - he was very ashamed of having gone so far, and all he had in mind last evening was the need to confess. \"In that moment, I felt I had learned it completely and had seen it all. \"Leave us, leave us\" - I was already hurrying her out the door. \"I will get it out of him. He will meet me - he will agree. If he agreed, he was saved. If he is saved..."
+  },
+  "70": {
+   "sim": 0.928,
+   "chrf": 51.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"So are you?\" the dear lady kissed me, and I said goodbye to her. \"I'll save you without him!\" she cried as she went."
+  }
+ }
+}

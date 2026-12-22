@@ -1,0 +1,907 @@
+{
+ "chapter": 11,
+ "paras": 128,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.27,
+ "mean_sim": 0.827,
+ "paras_detail": {
+  "1": {
+   "sim": 0.869,
+   "chrf": 42.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Listen,\" Wendy said, beginning to tell her story. Michael was at her feet, and the seven boys were in bed. \"Once upon a time there was a great man -\""
+  },
+  "2": {
+   "sim": 0.686,
+   "chrf": 21.5,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"I wished he was a woman,\" Curley said."
+  },
+  "3": {
+   "sim": 0.851,
+   "chrf": 53.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"He must have been a white rat,\" said Nibbs."
+  },
+  "4": {
+   "sim": 0.785,
+   "chrf": 42.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Be quiet,\" their mother warned them. \"There was a woman there."
+  },
+  "5": {
+   "sim": 0.741,
+   "chrf": 41.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Mama,\" cried the first twin, \"you mean there's a mama, right? Is she not dead?"
+  },
+  "6": {
+   "sim": 0.737,
+   "chrf": 8.6,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "7": {
+   "sim": 0.875,
+   "chrf": 31.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"I'm so glad she didn't die,\" Tootles said. John, are you happy?"
+  },
+  "8": {
+   "sim": 0.987,
+   "chrf": 82.2,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Of course I am.\""
+  },
+  "9": {
+   "sim": 0.752,
+   "chrf": 30.8,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Are you happy, Nips?\""
+  },
+  "10": {
+   "sim": 0.553,
+   "chrf": 15.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"On the contrary.\""
+  },
+  "11": {
+   "sim": 0.909,
+   "chrf": 35.9,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Are you happy, twins?\""
+  },
+  "12": {
+   "sim": 0.554,
+   "chrf": 20.7,
+   "ratio": 1.84,
+   "why": [],
+   "back": "We are happy."
+  },
+  "13": {
+   "sim": 0.905,
+   "chrf": 30.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Oh,\" said Wendy, sighing."
+  },
+  "14": {
+   "sim": 0.846,
+   "chrf": 53.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Let there be a little less noise,\" said Peter, who was determined to have a fair game, however cruel the story might be in his opinion."
+  },
+  "15": {
+   "sim": 0.892,
+   "chrf": 52.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"The name of the great man,\" continued Wendy, \"is Mr. Darling, her name is Mrs. Darling. \""
+  },
+  "16": {
+   "sim": 0.943,
+   "chrf": 63.6,
+   "ratio": 1.74,
+   "why": [],
+   "back": "To annoy the others, John said, \"I know them.\""
+  },
+  "17": {
+   "sim": 0.958,
+   "chrf": 63.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I think I know them,\" said Michael, doubtfully."
+  },
+  "18": {
+   "sim": 0.981,
+   "chrf": 80.9,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"They were married, you know,\" Wendy explained, \"and what do you think they had?\""
+  },
+  "19": {
+   "sim": 0.648,
+   "chrf": 20.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"White mice,\" Nibs shouted excitedly."
+  },
+  "20": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "21": {
+   "sim": 0.872,
+   "chrf": 65.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's very confusing,\" said Tootles, who knew the story by heart."
+  },
+  "22": {
+   "sim": 0.834,
+   "chrf": 48.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Silently two tootles. They had three children."
+  },
+  "23": {
+   "sim": 0.48,
+   "chrf": 15.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "What are heirs?"
+  },
+  "24": {
+   "sim": 0.82,
+   "chrf": 62.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, you are one, you are two.\""
+  },
+  "25": {
+   "sim": 0.918,
+   "chrf": 49.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"John, are you listening? I am a descendant. \""
+  },
+  "26": {
+   "sim": 0.838,
+   "chrf": 60.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"The heirs are only children,\" said John."
+  },
+  "27": {
+   "sim": 0.971,
+   "chrf": 71.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Oh, oh, oh,\" Wendy sighed. Now these three children had a faithful nurse named Nana; but Mr. Darling was angry with her and chained her to the yard so that the children all flew away."
+  },
+  "28": {
+   "sim": 0.816,
+   "chrf": 40.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It's a very good story,\" Nibbs said."
+  },
+  "29": {
+   "sim": 0.979,
+   "chrf": 80.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"They flew away,\" Wendy continued, \"to Neverland, where the lost children are.\""
+  },
+  "30": {
+   "sim": 0.701,
+   "chrf": 38.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I thought he was going to be a little bit,\" Curly interrupted excitedly. \"I don't know how I felt, but I thought he was going to die.\""
+  },
+  "31": {
+   "sim": 0.942,
+   "chrf": 64.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, Wendy,\" cried Tootles, \"is Tootles one of the lost children?\""
+  },
+  "32": {
+   "sim": 0.823,
+   "chrf": 39.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Yes, he is.\""
+  },
+  "33": {
+   "sim": 0.963,
+   "chrf": 79.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I am in a story. Hurrah, I'm on a story, Nibs. \""
+  },
+  "34": {
+   "sim": 0.808,
+   "chrf": 68.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Just be still. You have to consider the feelings of unhappy parents who have now had all their children flown away."
+  },
+  "35": {
+   "sim": 0.839,
+   "chrf": 51.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh!\" they all murmured, but they really thought nothing of the feelings of those unhappy parents."
+  },
+  "36": {
+   "sim": 0.724,
+   "chrf": 47.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Just think of the beds!"
+  },
+  "37": {
+   "sim": 0.805,
+   "chrf": 8.0,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\""
+  },
+  "38": {
+   "sim": 0.915,
+   "chrf": 39.2,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"It's very sad,\" said the first twin, happily."
+  },
+  "39": {
+   "sim": 0.884,
+   "chrf": 52.3,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"I don't know how this can reach a happy ending,\" said the second twin. \"Do you think so, Nips?\""
+  },
+  "40": {
+   "sim": 0.53,
+   "chrf": 12.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "I am very nervous."
+  },
+  "41": {
+   "sim": 0.942,
+   "chrf": 66.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"If you knew how great a mother's love is, you would have no fear,\" Wendy told them in triumph. He has now come to the area that Peter hated."
+  },
+  "42": {
+   "sim": 0.967,
+   "chrf": 62.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I like a mother's love,\" Tootles said, pounding Nips with a pillow. \"Do you like a mother's love, Nibs?\""
+  },
+  "43": {
+   "sim": 0.781,
+   "chrf": 14.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I do,\" replied Nibs."
+  },
+  "44": {
+   "sim": 0.89,
+   "chrf": 50.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Look,\" said Wendy proudly, \"our heroine knows that Mother always has the window open for her children to fly; so they have been away for years and are happy.\""
+  },
+  "45": {
+   "sim": 0.721,
+   "chrf": 90.6,
+   "ratio": 1.83,
+   "why": [],
+   "back": "Did they ever go back?"
+  },
+  "46": {
+   "sim": 0.714,
+   "chrf": 26.5,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Now let's look to the future,\" Wendy said, getting ready to do her best. \"Years have passed; who is this beautiful lady getting off at the London railway station?\""
+  },
+  "47": {
+   "sim": 0.893,
+   "chrf": 49.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Oh Wendy, who is she?\" asked Nibs, as excited as he was not to know."
+  },
+  "48": {
+   "sim": 0.791,
+   "chrf": 23.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Could it be - yes - no - this - beautiful Wendy!\""
+  },
+  "49": {
+   "sim": 0.83,
+   "chrf": 21.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "50": {
+   "sim": 0.811,
+   "chrf": 56.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Who are the two majestic figures accompanying her, now grown into human form? Are they John and Michael? Yes! \"he said."
+  },
+  "51": {
+   "sim": 0.83,
+   "chrf": 21.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "52": {
+   "sim": 0.867,
+   "chrf": 43.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Look, dear brothers,\" Wendy says, pointing up, \"the window is still open. Our supreme trust in the love of the mother has now been rewarded. \"Immediately they flew to their mother and father; the pen was not enough to describe the joyous scene, we are hiding the joyous scene.\""
+  },
+  "53": {
+   "sim": 0.729,
+   "chrf": 47.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "That was the story, and they were as happy as she was to tell it. All seemed to be going well. We pass through what seem to be the most unkind things in the world, that is children, but very attractive; we enjoy a totally selfish time; and then when we need special attention, we come back with the hope of being embraced rather than tapped."
+  },
+  "54": {
+   "sim": 0.807,
+   "chrf": 56.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Their faith in a mother's love was so great that they felt they could be ruthless for a while longer."
+  },
+  "55": {
+   "sim": 0.909,
+   "chrf": 66.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "But there was someone there who knew better; he let out a blank groan when Wendy finished."
+  },
+  "56": {
+   "sim": 0.956,
+   "chrf": 54.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"What is it Peter?\" she cried, and ran to him, thinking he was ill. She looked at him anxiously, touching him further down her chest. \"Where is Peter?\" \"\""
+  },
+  "57": {
+   "sim": 0.921,
+   "chrf": 61.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"It's not that kind of pain,\" Peter replied in a dark voice."
+  },
+  "58": {
+   "sim": 0.89,
+   "chrf": 43.3,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"What kind is that?\""
+  },
+  "59": {
+   "sim": 0.99,
+   "chrf": 81.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Wendy, you're wrong about mothers.\""
+  },
+  "60": {
+   "sim": 0.577,
+   "chrf": 39.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "His nervousness was so shocking that they all gathered around him and he told them honestly what he had been hiding so far."
+  },
+  "61": {
+   "sim": 0.863,
+   "chrf": 65.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Long ago,\" he said, \"I thought, as you do, that my mother always had the window open for me; so I stayed away for months, and then came back; but the window was closed, for mother had completely forgotten me, and there was another boy sleeping in my bed.\""
+  },
+  "62": {
+   "sim": 0.987,
+   "chrf": 66.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I don't know if this is true, but Peter thought it was true; it scared them."
+  },
+  "63": {
+   "sim": 0.609,
+   "chrf": 32.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Is this how mothers are?"
+  },
+  "64": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "65": {
+   "sim": 0.564,
+   "chrf": 73.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "So this is the truth about mothers. The stars!"
+  },
+  "66": {
+   "sim": 0.866,
+   "chrf": 51.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Still, it's good to be careful; no one can know more quickly than you when to give up a child. \"Wendy, let's go home,\" John and Michael shouted together."
+  },
+  "67": {
+   "sim": 0.824,
+   "chrf": 45.3,
+   "ratio": 2.06,
+   "why": [],
+   "back": "\"Yes,\" she said, holding them tightly."
+  },
+  "68": {
+   "sim": 0.947,
+   "chrf": 55.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Isn't it tonight?\" asked the lost boys, puzzled. They felt in their hearts that they could live well without a mother and that mothers were the only ones who could think that you could not."
+  },
+  "69": {
+   "sim": 0.788,
+   "chrf": 35.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Right away,\" Wendy replied firmly, as the dreaded thought struck her: \"Perhaps at this moment Mother will be half-sorrowful.\""
+  },
+  "70": {
+   "sim": 0.809,
+   "chrf": 56.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "This fear made Peter forget his feelings, and he asked him sternly, \"Peter, will you make the necessary arrangements?\""
+  },
+  "71": {
+   "sim": 0.817,
+   "chrf": 58.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"If you want,\" he replied quietly, as if she had asked him to pick up the nuts."
+  },
+  "72": {
+   "sim": 0.773,
+   "chrf": 44.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "They are not so much as upsetting each other! Peter said that if she didn't regret the breakup, he was going to show her that he didn't either."
+  },
+  "73": {
+   "sim": 0.891,
+   "chrf": 49.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "But he was very concerned and was very angry with the elders who were spoiling everything as usual. Once he got inside his tree, he deliberately let out quick, short breaths at a rate of five times a second. There's a saying in Neverland, which is that every time you breathe, a giant dies; Peter was killing them as fast as he could in revenge."
+  },
+  "74": {
+   "sim": 0.879,
+   "chrf": 46.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Later, he returned home after giving the Redskins the necessary instructions, where an ineligible scene was staged due to his absence. Fearing that she would lose Wendy, the lost boys moved on, threatening her."
+  },
+  "75": {
+   "sim": 0.946,
+   "chrf": 69.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"It will be worse than before her arrival,\" they cried."
+  },
+  "76": {
+   "sim": 0.656,
+   "chrf": 49.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "We will not let her go."
+  },
+  "77": {
+   "sim": 0.751,
+   "chrf": 67.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "We will keep her prisoner."
+  },
+  "78": {
+   "sim": 0.808,
+   "chrf": 27.4,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"Ah, put her in chains.\""
+  },
+  "79": {
+   "sim": 0.591,
+   "chrf": 34.3,
+   "ratio": 2.06,
+   "why": [],
+   "back": "When she was in a very critical state, her instinct told her who should ask her back."
+  },
+  "80": {
+   "sim": 0.854,
+   "chrf": 45.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Tootles,\" she cried, \"I beg of you.\""
+  },
+  "81": {
+   "sim": 0.759,
+   "chrf": 30.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Isn't that strange? She asked the very stupid Tootles."
+  },
+  "82": {
+   "sim": 0.841,
+   "chrf": 57.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Tootles, however, responded very well. In that one moment he gave up his stupor and spoke with dignity."
+  },
+  "83": {
+   "sim": 0.823,
+   "chrf": 53.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I am a normal man,\" he said, \"and nobody cares for me. But I will severely execute the first person who does not act like an English gentleman to Wendy. \""
+  },
+  "84": {
+   "sim": 0.89,
+   "chrf": 58.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He pulled his hook; at that moment his sun was at noon. Others hesitated. Then Peter returned, and they immediately saw that they would not receive any support from him. He would never hold any woman against her will in Neverland."
+  },
+  "85": {
+   "sim": 0.935,
+   "chrf": 52.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Wendy,\" he said, \"I've asked the Redskins to guide you, and you go through the forest like flying tires.\""
+  },
+  "86": {
+   "sim": 0.99,
+   "chrf": 86.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Thank you, Peter.\""
+  },
+  "87": {
+   "sim": 0.936,
+   "chrf": 67.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Then,\" he continued, in the short, sharp voice of one accustomed to obedience, \"the tinker bell will take you beyond the sea. Wake her up, Nips. \""
+  },
+  "88": {
+   "sim": 0.845,
+   "chrf": 41.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Although Tink sat on the couch for a while listening, Nibs had to tap twice before he could get a response."
+  },
+  "89": {
+   "sim": 0.672,
+   "chrf": 35.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Who're you? How did you get the courage? Go, \"she said."
+  },
+  "90": {
+   "sim": 0.9,
+   "chrf": 47.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You get up, Dink,\" Nibs called, \"and take Wendy for a ride.\""
+  },
+  "91": {
+   "sim": 0.864,
+   "chrf": 37.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Tink was happy to hear that Wendy was leaving; but she did not want to be her messenger, and said it in even worse words. Then she went back to sleep."
+  },
+  "92": {
+   "sim": 0.713,
+   "chrf": 26.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"She says no,\" said Nibbs, shocked at the low act, and Peter went into the young woman's room."
+  },
+  "93": {
+   "sim": 0.739,
+   "chrf": 53.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Dink,\" he shouted, \"if you don't get up and get dressed right away, I'll open the curtains, and then we'll all see you at your nightie.\""
+  },
+  "94": {
+   "sim": 0.785,
+   "chrf": 29.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She fell to the ground. \"Who said I won't get up?\" she shouted."
+  },
+  "95": {
+   "sim": 0.912,
+   "chrf": 46.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Meanwhile, the boys were looking very longingly at Wendy, who was ready to travel with John and Michael. They were upset not only because they were going to miss her, but also because she was going to a nice place where they were not invited. As usual, innovation called for them."
+  },
+  "96": {
+   "sim": 0.796,
+   "chrf": 36.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Wendy melted away, making them proud."
+  },
+  "97": {
+   "sim": 0.952,
+   "chrf": 56.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Dear ones,\" he said, \"I am sure that if you all come with me, my father and mother will adopt you.\""
+  },
+  "98": {
+   "sim": 0.967,
+   "chrf": 60.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The invitation was specifically for Peter; but each boy was thinking only of himself, and they immediately jumped for joy."
+  },
+  "99": {
+   "sim": 0.698,
+   "chrf": 26.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But don't they think we're a catch?\" asked Niepce as he jumped."
+  },
+  "100": {
+   "sim": 0.697,
+   "chrf": 45.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Alas,\" said Wendy, thinking fast, \"that means there will be few beds in the saloon; they may be hidden behind curtains on the first Thursday.\""
+  },
+  "101": {
+   "sim": 0.893,
+   "chrf": 48.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Peter, shall we go?\" they all pleaded. They took it for granted that if they went, he would go too, but they really didn't care. Children are always ready to give up their loved ones if they are new."
+  },
+  "102": {
+   "sim": 0.891,
+   "chrf": 58.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well,\" replied Peter, with a bitter smile; and they hurried to get their things."
+  },
+  "103": {
+   "sim": 0.869,
+   "chrf": 64.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Now, Peter,\" said Wendy, thinking she had it all sorted out, \"I'm going to give you medicine before you go.\" She was more than willing to give them medicine, and undoubtedly too much. It was just water, but it came from a gourd, and she always counted the drops by shaking the gourd, which gave it a certain medicinal quality. However, on this occasion, she did not give Peter his drink, as a look on his face, just as she had prepared it, overwhelmed her heart."
+  },
+  "104": {
+   "sim": 0.888,
+   "chrf": 62.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Take your things, Peter,\" she cried, trembling."
+  },
+  "105": {
+   "sim": 0.83,
+   "chrf": 28.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No,\" he replied, \"I won't come with you, Wendy.\""
+  },
+  "106": {
+   "sim": 0.987,
+   "chrf": 78.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Yes, Peter.\""
+  },
+  "107": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "108": {
+   "sim": 0.74,
+   "chrf": 33.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He jumped into the room and played his pipe mercilessly, to show that he was not hurt even if she went. She had to chase him and run, even if it was a little awkward."
+  },
+  "109": {
+   "sim": 0.779,
+   "chrf": 51.2,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Find your mother,\" she pleaded."
+  },
+  "110": {
+   "sim": 0.877,
+   "chrf": 45.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "If Peter had had a mother, he would not have been upset about her. He would have lived well without his mother. He thought a lot about his mother, but only remembered her bad qualities."
+  },
+  "111": {
+   "sim": 0.748,
+   "chrf": 32.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"No, no,\" he said firmly to Wendt; \"maybe she'll say I'm old, I've always wanted to be a boy and have fun.\""
+  },
+  "112": {
+   "sim": 0.96,
+   "chrf": 62.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"But, Peter -\""
+  },
+  "113": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "114": {
+   "sim": 0.679,
+   "chrf": 30.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "So I had to tell others."
+  },
+  "115": {
+   "sim": 0.731,
+   "chrf": 27.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Peter did not come."
+  },
+  "116": {
+   "sim": 0.94,
+   "chrf": 63.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Peter is not coming! They stared at him, and they had sticks on their backs, each stick with a lump in it. Their first thought was that if Peter hadn't gone, he might have changed his mind about letting them go."
+  },
+  "117": {
+   "sim": 0.882,
+   "chrf": 51.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "But he was very proud of it. \"If you find your mother, I hope you like them,\" he said in a dark voice."
+  },
+  "118": {
+   "sim": 0.69,
+   "chrf": 63.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "His bad temper made an uncomfortable impression, and most of them began to look suspicious. After all, if you look at their faces, aren't they noodles that they don't want to go?"
+  },
+  "119": {
+   "sim": 0.814,
+   "chrf": 43.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well,\" cried Peter, \"don't be idle, don't cry; I bid you farewell, Wendy\"; he held out his hand, as if they were to go now, for he had an important business to attend to."
+  },
+  "120": {
+   "sim": 0.751,
+   "chrf": 55.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "He had to hold her hand as there was no indication that she would want a fingerpick."
+  },
+  "121": {
+   "sim": 0.693,
+   "chrf": 35.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Peter, do you remember changing your clothes?\" she asked him, drawing near. She is always very careful about her clothes."
+  },
+  "122": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "123": {
+   "sim": 0.653,
+   "chrf": 39.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Will you take the medicine?"
+  },
+  "124": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "125": {
+   "sim": 0.951,
+   "chrf": 51.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "That was all it seemed; there was an awkward pause after that. Peter, however, is not one to break down in front of people. \"Tinker Bell, are you ready?\" he called."
+  },
+  "126": {
+   "sim": 0.559,
+   "chrf": 10.7,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Aa, aa.\""
+  },
+  "127": {
+   "sim": 0.706,
+   "chrf": 14.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Then guide me.\""
+  },
+  "128": {
+   "sim": 0.822,
+   "chrf": 59.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Dink leapt onto a nearby tree, but no one followed her, for it was at that moment that the pirates launched their terrible attack on the Sevvirs. Above, where everything was quiet, screams and steel jostling tore the air. Below, there was the silence of death. The doors were open and shut. Wendy fell to her knees, but her arms were extended towards Peter. All hands were stretched out to him, as if suddenly throwing themselves in his direction; they were begging him in silence, not to leave them. As for Peter, he held his sword, thinking he had killed Barbecue with it; and the urge of battle was in his eyes."
+  }
+ }
+}
