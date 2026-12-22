@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-நெஞ்சை உருக்கும் நீதிக்கதைகள் | slug=nenjai-urukkum-needhi-kathaigal | title=நெஞ்சை உருக்கும் நீதிக்கதைகள் | author=வெள்ளியங்காட்டான் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=வெள்ளியங்காட்டானின் நீதிக் கதைகள்.
 அண்ணாவின் சிறுகதைகளில் பத்து | slug=anna-sirukathaigalil-pathu | title=அண்ணாவின் சிறுகதைகளில் பத்து | author=கா. ந. அண்ணாதுரை | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=கா. ந. அண்ணாதுரையின் பத்துச் சிறுகதைகள்.
 மின்சாரப்பூ | slug=minsarapoo | title=மின்சாரப்பூ | author=மேலாண்மை பொன்னுச்சாமி | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=மேலாண்மை பொன்னுச்சாமியின் சிறுகதைத் தொகுப்பு.
 ஊர்மண் | slug=oormann | title=ஊர்மண் | author=மேலாண்மை பொன்னுச்சாமி | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=மேலாண்மை பொன்னுச்சாமியின் புதினம்.
