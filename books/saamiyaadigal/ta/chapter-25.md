@@ -2,12 +2,12 @@
 book: "saamiyaadigal"
 chapter: 25
 title_en: ""
-title_ta: "சாமியாடிகள்/025"
+title_ta: "அத்தியாயம் 25"
 source_page: "சாமியாடிகள்/025"
 part: ""
 ---
 
-# சாமியாடிகள்/025
+# அத்தியாயம் 25
 
 கண்மூடித்தனமான இரவு_
 

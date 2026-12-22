@@ -2,12 +2,12 @@
 book: "anicha-malar"
 chapter: 2
 title_en: ""
-title_ta: "1"
+title_ta: "அத்தியாயம் 1"
 source_page: "அனிச்ச மலர்/1"
 part: ""
 ---
 
-# 1
+# அத்தியாயம் 1
 
 அனிச்சமலர்
 

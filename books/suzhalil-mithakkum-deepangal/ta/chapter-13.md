@@ -2,12 +2,12 @@
 book: "suzhalil-mithakkum-deepangal"
 chapter: 13
 title_en: ""
-title_ta: "12"
+title_ta: "அத்தியாயம் 12"
 source_page: "சுழலில் மிதக்கும் தீபங்கள்/12"
 part: ""
 ---
 
-# 12
+# அத்தியாயம் 12
 
 ‘ மா மி உங்களை உங்கள் விலாசத்தில் கொண்டு விடணுமா?...’
 

@@ -2,12 +2,12 @@
 book: "suzhalil-mithakkum-deepangal"
 chapter: 17
 title_en: ""
-title_ta: "16"
+title_ta: "அத்தியாயம் 16"
 source_page: "சுழலில் மிதக்கும் தீபங்கள்/16"
 part: ""
 ---
 
-# 16
+# அத்தியாயம் 16
 
 கிரிஜாவுக்கு ஆணி அடித்தாற்போல் ஒரே வரிதான் ஆழ்ந்து பதிகிறது.
 

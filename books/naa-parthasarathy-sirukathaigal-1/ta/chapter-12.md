@@ -2,12 +2,12 @@
 book: "naa-parthasarathy-sirukathaigal-1"
 chapter: 12
 title_en: ""
-title_ta: "12. மெய் (உமா, மே, 1957)"
+title_ta: "மெய் (உமா, மே, 1957)"
 source_page: "நா. பார்த்தசாரதி சிறுகதைகள் 1/மெய்"
 part: ""
 ---
 
-# 12. மெய் (உமா, மே, 1957)
+# மெய் (உமா, மே, 1957)
 
 12. மெய்
 

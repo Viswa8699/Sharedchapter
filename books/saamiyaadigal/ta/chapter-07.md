@@ -2,12 +2,12 @@
 book: "saamiyaadigal"
 chapter: 7
 title_en: ""
-title_ta: "சாமியாடிகள்/007"
+title_ta: "அத்தியாயம் 7"
 source_page: "சாமியாடிகள்/007"
 part: ""
 ---
 
-# சாமியாடிகள்/007
+# அத்தியாயம் 7
 
 அதே ஆலமர அடிவாரம்.
 

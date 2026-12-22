@@ -2,12 +2,12 @@
 book: "anna-sirukathaigalil-pathu"
 chapter: 8
 title_en: ""
-title_ta: "8. இரு காட்சிகள்"
+title_ta: "இரு காட்சிகள்"
 source_page: "அண்ணாவின் சிறுகதைகளில் பத்து/008"
 part: ""
 ---
 
-# 8. இரு காட்சிகள்
+# இரு காட்சிகள்
 
 43. இரு காட்சிகள்!
 
