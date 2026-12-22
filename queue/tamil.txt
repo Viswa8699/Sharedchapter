@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-சங்ககிரிக் கோட்டையின் மர்மம் | slug=sankagiri-kottaiyin-marmam | title=சங்ககிரிக் கோட்டையின் மர்மம் | author=பெரியசாமித் தூரன் | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=சிறுவர்களுக்கான மர்மக் கதை.
 அறிவுக் கதைகள் | slug=arivu-kathaigal | title=அறிவுக் கதைகள் | author=கி. ஆ. பெ. விசுவநாதம் | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=சிந்திக்க வைக்கும் குட்டிக் கதைகள்.
 தென்னைமரத் தீவினிலே | slug=thennaimara-theevinile | title=தென்னைமரத் தீவினிலே | author=கே. பி. நீலமணி | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=சிறுவர்களுக்கான கதை.
 ஹெர்க்குலிஸ் | slug=hercules | title=ஹெர்க்குலிஸ் | author=ப. ராமசாமி | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=கிரேக்க வீரன் ஹெர்க்குலிஸின் கதை.
