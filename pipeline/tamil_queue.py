@@ -1,6 +1,6 @@
 """Import every book in queue/tamil.txt one after another (gently, one Wikisource request a second),
 commit each as it finishes, and empty the queue. Used by tamil.yml mode=queue; one deploy runs at the end."""
-import os, subprocess, sys
+import json, os, subprocess, sys
 
 Q = "queue/tamil.txt"
 def sh(cmd, **kw):
@@ -24,6 +24,9 @@ for line in todo:
              "--year", a.get("year", ""), "--only_part", a.get("part", ""), "--about", a.get("about", ""), "--skip", a.get("skip", "").replace(";", "|")])
     if rc != 0 or not os.path.exists(f"books/{slug}/book.json"):
         print("FAILED:", slug); left.append(line); continue
+    if a.get("hidden"):   # stays off the site until someone has looked at it
+        p = f"books/{slug}/book.json"; b = json.load(open(p, encoding="utf-8")); b["hidden"] = True
+        json.dump(b, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not os.path.exists(f"books/{slug}/cover.jpg"):
         sh(["node", "pipeline/make_cover.js", slug])
     open(Q, "w", encoding="utf-8").write("\n".join(head + left + todo[todo.index(line) + 1:]) + "\n")
