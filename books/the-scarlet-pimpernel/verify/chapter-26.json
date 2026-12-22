@@ -1,8 +1,8 @@
 {
  "chapter": 26,
  "paras": 110,
- "suspect_before": 2,
- "fixed": 2,
+ "suspect_before": 0,
+ "fixed": 0,
  "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.816,
@@ -89,13 +89,7 @@
    "chrf": 4.4,
    "ratio": 1.16,
    "why": [],
-   "back": "\"Sita... I... \"",
-   "old_ta": "சிட்டோயன்... நான்...",
-   "old_sim": 0.279,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Sita... I... \""
   },
   "13": {
    "sim": 0.616,
@@ -543,13 +537,7 @@
    "chrf": 54.4,
    "ratio": 1.66,
    "why": [],
-   "back": "\"Your Excellency, what do you want to know?\"",
-   "old_ta": "\"உங்களது மேன்மைக்கு என்ன தெரிந்து கொள்ள வேண்டும்?\"",
-   "old_sim": 0.343,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Your Excellency, what do you want to know?\""
   },
   "77": {
    "sim": 0.845,

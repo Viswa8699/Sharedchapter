@@ -2,10 +2,10 @@
  "chapter": 9,
  "paras": 60,
  "suspect_before": 1,
- "fixed": 0,
+ "fixed": 1,
  "suspect_after": 1,
  "median_ratio": 1.14,
- "mean_sim": 0.827,
+ "mean_sim": 0.83,
  "paras_detail": {
   "1": {
    "sim": 0.736,
@@ -183,13 +183,19 @@
    "back": "\"Yes!\" he said, still thinking, \"Well!\""
   },
   "26": {
-   "sim": 0.211,
-   "chrf": 7.2,
-   "ratio": 2.55,
+   "sim": 0.385,
+   "chrf": 9.1,
+   "ratio": 2.27,
    "why": [
     "meaning"
    ],
-   "back": "Is there no obstacle?"
+   "back": "\"No obstacles?\" \"\"",
+   "old_ta": "\"எந்தவித இடையூறும் இல்லையா?\"",
+   "old_sim": 0.211,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "27": {
    "sim": 0.715,

@@ -2,10 +2,10 @@
  "chapter": 15,
  "paras": 58,
  "suspect_before": 2,
- "fixed": 0,
- "suspect_after": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.22,
- "mean_sim": 0.817,
+ "mean_sim": 0.821,
  "paras_detail": {
   "1": {
    "sim": 0.744,
@@ -353,13 +353,17 @@
    "back": "\"His blood or your brother's blood. Of course, at this moment, you must believe, as I do, that the enigmatic Scarlet Pimpernel will leave for Calais today - \""
   },
   "50": {
-   "sim": 0.468,
-   "chrf": 30.4,
-   "ratio": 1.09,
-   "why": [
+   "sim": 0.708,
+   "chrf": 30.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I have only one hope, my fellow citizen.\"",
+   "old_ta": "\"எனக்கு ஒரே ஒரு நம்பிக்கைதான் உள்ளது, குடிமனே.\"",
+   "old_sim": 0.468,
+   "old_why": [
     "meaning"
    ],
-   "back": "I have only one hope, my fellow citizen."
+   "fixed": true
   },
   "51": {
    "sim": 0.673,

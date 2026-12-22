@@ -1,0 +1,1305 @@
+{
+ "chapter": 10,
+ "paras": 180,
+ "suspect_before": 7,
+ "fixed": 5,
+ "suspect_after": 2,
+ "median_ratio": 1.19,
+ "mean_sim": 0.818,
+ "paras_detail": {
+  "1": {
+   "sim": 0.916,
+   "chrf": 53.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Mr. In my long and intimate acquaintance with Sherlock Holmes, I never heard him mention his relatives, and rarely did he speak of his early life. This silence of his only increased the inhuman effect he had on me. Sometimes, I considered him a private event, a brain without a heart, and a man without humanity. As much as he was high on intellect, his hatred of women and unwillingness to make new friendships were emblematic of his unemotional character. But it was not more than that that he avoided talking about his own people. I believed he would be an orphan with no relatives. But one day, to my great surprise, he started talking to me about his brother."
+  },
+  "2": {
+   "sim": 0.658,
+   "chrf": 48.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "After a summer evening of tea, the conversation, which had been going around haphazardly, from golf clubs to the reasons for the sun's change of course, finally came to the question of ancestral traits and hereditary skills. The extent to which an individual's unique talent is due to his ancestors and his early training was a matter of debate."
+  },
+  "3": {
+   "sim": 0.68,
+   "chrf": 48.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "In your case, I said,'it is clear from everything you have told me that your ability to observe and your unique ability to infer are due to your own systematic training. '",
+   "old_ta": "\"உங்கள் சொந்த விஷயத்தில்,\" நான் சொன்னேன், \"நீங்கள் எனக்குச் சொன்ன அனைத்திலிருந்தும், உங்கள் கவனிப்புத் திறனும், உங்கள் தனித்துவமான அனுமானத் திறனும் உங்கள் சொந்த முறையான பயிற்சியின் காரணமாகவே ஏற்பட்டவை என்பது தெளிவாகத் தெரிகிறது.\"",
+   "old_sim": 0.534,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.814,
+   "chrf": 42.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"To some extent,\" he replied, thinking deeply. \"My ancestors were farmers. They seem to have lived a normal life for their class. However, my legacy is also in my blood. It could have been with my grandmother. She was the sister of the French painter Vernet. Art mixed with blood can take strange forms."
+  },
+  "5": {
+   "sim": 0.858,
+   "chrf": 47.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"But how do you know it's inherited?\""
+  },
+  "6": {
+   "sim": 0.702,
+   "chrf": 54.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Because my brother Mycroft has it more than I do."
+  },
+  "7": {
+   "sim": 0.821,
+   "chrf": 59.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "This is really new news to me. If there was another man in England with such unique powers, how is it that the police or the public had never heard of him? I asked the question with the note that my friend's modesty had made him acknowledge his brother as his superior. Holz laughed at my comment."
+  },
+  "8": {
+   "sim": 0.945,
+   "chrf": 55.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"My dear Watson,\" he said, \"I cannot agree with those who regard modesty as one of the virtues. A logician has to see everything exactly as it is, and to exaggerate one's own powers is as much deviating from the truth as it is deviating from the truth. So when I say that Mycroft has better observation skills than I do, you can assume that I am speaking the truth, both correctly and directly."
+  },
+  "9": {
+   "sim": 0.794,
+   "chrf": 88.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Is he your junior?"
+  },
+  "10": {
+   "sim": 0.44,
+   "chrf": 39.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He is seven years older than I am."
+  },
+  "11": {
+   "sim": 0.712,
+   "chrf": 30.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "How was he unknown?",
+   "old_ta": "\"அவர் எப்படி தெரியாதவராக இருக்கிறார்?\"",
+   "old_sim": 0.313,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.657,
+   "chrf": 43.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh, he is very popular in his own locality.\""
+  },
+  "13": {
+   "sim": 0.904,
+   "chrf": 77.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Where, then?\" \"\""
+  },
+  "14": {
+   "sim": 0.958,
+   "chrf": 67.8,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"For example, in the Diogenes Club.\""
+  },
+  "15": {
+   "sim": 0.921,
+   "chrf": 54.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I had never heard of that institution, so Sherlock Holmes took the watch with him, and my face said so."
+  },
+  "16": {
+   "sim": 0.893,
+   "chrf": 65.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"The Diogenes Society is one of the queer societies in London, and Mycroft is one of the queer men. He is always there from quarter to five, twenty, eight o'clock. It's six o'clock, so if you want a stroll this beautiful evening, I'd be very happy to introduce you to a couple of curious things. \""
+  },
+  "17": {
+   "sim": 0.978,
+   "chrf": 77.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Five minutes later we were walking down the street towards Regent's Circus."
+  },
+  "18": {
+   "sim": 0.906,
+   "chrf": 46.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You wonder why Mycroft doesn't use his powers of detective work, he's not worth it,\" my friend said."
+  },
+  "19": {
+   "sim": 0.899,
+   "chrf": 78.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But I thought you said -\" \"\""
+  },
+  "20": {
+   "sim": 0.909,
+   "chrf": 47.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I said he was better than me at observing and speculating. If the beginning and end of the art of detective were in sitting in a chair and thinking logically, my brother would have been the greatest criminologist who ever lived. But he has no ambition, no power. He will not even bother to check his own solutions and will prefer to be misunderstood than try to prove himself. I repeatedly took a problem to him and then got an explanation that proved correct. Yet, he could not find practical things to look for before putting a case before a judge or jury."
+  },
+  "21": {
+   "sim": 0.675,
+   "chrf": 26.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"So it's not his business?\""
+  },
+  "22": {
+   "sim": 0.792,
+   "chrf": 52.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Certainly not. What is a livelihood for me is just a hobby for him. He has an uncanny knack for numbers and checks the accounts of some in government departments. Mycroft stays at Pall Mall, and he walks around a corner in Whitehall every morning, returning each evening. He does no other exercise from year-end to year-end and can only be seen at the Diogenes Club, which is directly opposite his rooms."
+  },
+  "23": {
+   "sim": 0.475,
+   "chrf": 33.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I dont remember the name."
+  },
+  "24": {
+   "sim": 0.837,
+   "chrf": 54.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It's not very possible. There are a lot of men in London, you know, some because of shyness, some because of being inhuman, and they have no desire to socialize with their colleagues. Yet they are not without a fondness for comfortable chairs and the latest magazines. It was for their convenience that the Diogenes Club was started, and now it houses the most antisocial and un-unionized men in the city. No member is allowed to look down on others. Speech is not permitted under any circumstances, except in the Strangers Room, and if three offenses come to the attention of the panel, the speaker may be ejected. My brother was one of its founders, and I found it a very pleasant environment."
+  },
+  "25": {
+   "sim": 0.945,
+   "chrf": 52.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "While talking we reached the Pal Mall. We were walking towards it from the St. James's end. Sherlock Holmes stood in a doorway a short distance from Carlton. He warned me not to speak and led me into the hall. Through the glass paneling, I saw a part of a large and luxurious room. Many of the men were sitting in their little spaces, reading the newspapers. Holmes led me to a small room that was visible as far as the mall. He left me for a minute and came back with a friend. I know he could be his brother."
+  },
+  "26": {
+   "sim": 0.843,
+   "chrf": 48.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "My Craft Holmes is a much bigger and fatter man than Sherlock. His body was very plump, but his face, though large, retained the sharp expression of his brother's face. His eyes, especially the pale, blue-grey ones, always seemed to have the distant, introspective look I had only seen when Sherlock was using his full power."
+  },
+  "27": {
+   "sim": 0.884,
+   "chrf": 51.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Nice to meet you, sir,\" he said, extending a large, bulky hand, like the paw of a sea dog. \"I have been hearing about him everywhere since you became Sherlock's historian. Sherlock, I thought I might meet you last week and ask you to advise me on that Manor House case. I thought you might be a little bit confused."
+  },
+  "28": {
+   "sim": 0.879,
+   "chrf": 49.9,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"No, I've solved it,\" my friend said, laughing."
+  },
+  "29": {
+   "sim": 0.772,
+   "chrf": 37.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course it is Adam.\""
+  },
+  "30": {
+   "sim": 0.79,
+   "chrf": 41.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes, it is Adam.\""
+  },
+  "31": {
+   "sim": 0.791,
+   "chrf": 44.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I was convinced of this from day one.\" The two sat together at the club's front window. \"This is the perfect place for anyone who wants to read about humanity,\" Mycroft said. \"Look at the beautiful people! For example, look at these two men coming at us."
+  },
+  "32": {
+   "sim": 0.785,
+   "chrf": 47.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Billiard-Marker and others?"
+  },
+  "33": {
+   "sim": 0.647,
+   "chrf": 47.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Right. What do you think of the others?"
+  },
+  "34": {
+   "sim": 0.863,
+   "chrf": 50.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Two men were standing in front of the window. I knew only a few chalk marks on the pocket of the cloak one was wearing as signs that one was playing billiards. The other was a very small, dark-looking man, who had his hat pushed back and was holding some packets under his arm."
+  },
+  "35": {
+   "sim": 0.816,
+   "chrf": 42.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"An old warrior, I suppose,\" said Sherlock."
+  },
+  "36": {
+   "sim": 0.921,
+   "chrf": 48.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"He was discharged recently,\" the brother said."
+  },
+  "37": {
+   "sim": 0.727,
+   "chrf": 65.6,
+   "ratio": 2.16,
+   "why": [],
+   "back": "\"You have worked in India, I see.\""
+  },
+  "38": {
+   "sim": 0.803,
+   "chrf": 71.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"And one non-commissioned officer.\""
+  },
+  "39": {
+   "sim": 0.924,
+   "chrf": 69.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Royal Artillery, I like it,\" said Sherlock."
+  },
+  "40": {
+   "sim": 0.409,
+   "chrf": 14.1,
+   "ratio": 1.69,
+   "why": [],
+   "back": "And he lost his wife."
+  },
+  "41": {
+   "sim": 0.978,
+   "chrf": 84.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"But with a child.\""
+  },
+  "42": {
+   "sim": 0.878,
+   "chrf": 70.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Children, my dear children, children."
+  },
+  "43": {
+   "sim": 0.924,
+   "chrf": 58.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Come on,\" I said, laughing, \"it's a little too much.\""
+  },
+  "44": {
+   "sim": 0.882,
+   "chrf": 55.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Of course,\" replied Holmes, \"it is not difficult to say that a man of such appearance, expression of authority, and sun-dried skin, is a soldier, and is not far from India.\""
+  },
+  "45": {
+   "sim": 0.929,
+   "chrf": 68.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"He shows that he hasn't been in the service long enough by still wearing his ammunition boots, as they are called,\" Mycroft noted."
+  },
+  "46": {
+   "sim": 0.845,
+   "chrf": 76.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"He had no cavalry style, but he wore his cap on one side, as shown by the lighter skin of that side of his brow. His weight is against being a chopper. He is in the artillery. \""
+  },
+  "47": {
+   "sim": 0.91,
+   "chrf": 57.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Then, of course, his utter grief shows that he has lost someone very dear. It seems like his wife that he does his own shopping. You realize that he is buying things for the kids. There is a cliche that shows one of them is much younger. The wife may have died in childbirth. Having a picture book under his arm shows that there is another child to think about."
+  },
+  "48": {
+   "sim": 0.868,
+   "chrf": 58.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When my friend told me that his brother had sharper skills than he did, I began to understand what he was saying. He looked at me and smiled. Mycroft took the snuff from a tortoise shell case and patted the dust off the front of his coat with a large, red silk handkerchief."
+  },
+  "49": {
+   "sim": 0.79,
+   "chrf": 43.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"By chance, Sherlock,\" he said, \"a matter close to your heart - a very strange problem - has been referred to my judgment. I had no energy to pursue it fully, but it gave me a basis for some happy speculation. If you want to know the facts... \""
+  },
+  "50": {
+   "sim": 0.812,
+   "chrf": 68.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "My dear Mycroft, I should be glad."
+  },
+  "51": {
+   "sim": 0.9,
+   "chrf": 58.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The brother wrote a note on the side of his pocketbook, struck the bell, and handed it to the waiter."
+  },
+  "52": {
+   "sim": 0.937,
+   "chrf": 48.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I am Mr. I have told Melas to come across, \"he said. \"He is staying above me and I know a little about him, so he came to me confused. Mr. I understand that Melas is a Greek, and he is a great language researcher. He makes his living as a translator in law courts and a guide to any wealthy Easterners who come to the Northumberland Avenue hotels. I think I'll leave him to tell his most important experience in his own style."
+  },
+  "53": {
+   "sim": 0.907,
+   "chrf": 51.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A few minutes later, a short, fat man joined us. His olive-coloured face and black hair revealed that he was a southerner. But he spoke like an educated Englishman. He shook hands with Sherlock Holmes with gusto. His irises glowed with delight as he realized that the expert was eager to hear his story."
+  },
+  "54": {
+   "sim": 0.828,
+   "chrf": 60.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I don't believe the police believe me - in my word, I don't believe,\" he said in a sobbing voice. \"They think that there cannot be such a thing, because they have never heard of it before. But I know I will never be easy on my mind until I find out what happened to that poor man with a patch on his face. \""
+  },
+  "55": {
+   "sim": 0.764,
+   "chrf": 60.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I am in full concentration,\" said Sherlock Holmes."
+  },
+  "56": {
+   "sim": 0.887,
+   "chrf": 59.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It is Wednesday evening,\" said Mr. Melas said. \"Well, it happened on Monday night - just two days ago, you know - and it all happened. I'm an interpreter, maybe my neighbor told you. I translate all languages - or almost all of them - but since I am a Greek by birth, with a Greek name, I am mainly associated with that particular language. For many years I have been the chief Greek translator in London, and my name is very popular in hotels."
+  },
+  "57": {
+   "sim": 0.893,
+   "chrf": 57.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Usually, I get called at odd hours by foreigners who are in trouble or by travellers who are late and want my services. So, on Monday night, Mr. I was not surprised when a man named Latimer, a very fashionably dressed young man, came to my room and asked to accompany me in a taxi waiting at the door. He said that a Greek friend had come to see him on business and that he needed the help of an interpreter because he could not speak anything other than his native language. He informed me that his house was a short distance away in Kensington, and he seemed to be in a hurry and quickly put me in a taxi as we drove down the street."
+  },
+  "58": {
+   "sim": 0.758,
+   "chrf": 41.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "I got into the taxi, but I was beginning to doubt that it was an ordinary cab that I had boarded. It was certainly larger than a typical London four-wheel drive car. Its parts were of good quality, though a little old. Mr. Latimer sat opposite me and we walked along Charing Cross to Shaftesbury Avenue. We arrived at Oxford Street. When I came to say something about it being a circuitous route to Kensington, my friend's unusual behaviour stopped me."
+  },
+  "59": {
+   "sim": 0.781,
+   "chrf": 52.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"He took a strong-looking stick filled with lead from his pocket and began to pull it back and forth several times, as if testing its weight and strength. He then placed it on the seat next to him without saying a word. When I did this, I opened the windows on each side. They were covered with paper so I couldn't see through them."
+  },
+  "60": {
+   "sim": 0.702,
+   "chrf": 40.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I am sorry to cut your eyes off, Mr. Melas, \"he said. \"Actually, I have no intention of you seeing where we are going. It might be difficult for me if you could go back there."
+  },
+  "61": {
+   "sim": 0.793,
+   "chrf": 61.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"As you can imagine, I was completely taken aback by such a speech. My companion was a powerful, broad-shouldered youth, and I would have had little chance in a duel with him, except with the weapon."
+  },
+  "62": {
+   "sim": 0.856,
+   "chrf": 53.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"This is very unusual behaviour, Mr. Latimer, \"I stammered. You should know that what you are doing is completely illegal."
+  },
+  "63": {
+   "sim": 0.815,
+   "chrf": 63.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Of course it is a liberty,\" he said, \"but we will make up for it. However, Mr. Melas, if you ever try to raise a hue and cry or do anything against my interests tonight, I must warn you that it will be a very serious matter. I ask you to remember that no one knows where you are, and whether you are in this carriage or in my house, you are equally in my power."
+  },
+  "64": {
+   "sim": 0.858,
+   "chrf": 43.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "His words were silent, but the way he said them was very frightening. I was quietly wondering why he had abducted me in such a bizarre way. Whatever the case, it was clear that there was no point in my resisting, and I had no choice but to wait and see what would happen."
+  },
+  "65": {
+   "sim": 0.838,
+   "chrf": 56.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "For about two hours, we drove around without knowing where we were going. Sometimes the sound of the stones told of a paved path, and at other times our smooth, silent path was like asphalt; but, apart from this difference in sound, there was nothing to help us guess where we were. The paper over each window was impervious to light, and the glasswork in front was blue-screened. It was seven o'clock when we left the mall, and my watch showed ten minutes to nine hours when we last stopped. My friend lowered the window and I caught a glimpse of a low, arched door with a lamp burning above it. When I got down from the cab in a hurry it opened and I entered the house and there was a vague impression inside me of a lawn and trees on either side of me. I am not sure if these are private land or real countryside."
+  },
+  "66": {
+   "sim": 0.877,
+   "chrf": 55.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"There was a coloured bomb. It was very bleak. The hall was a little bigger, but still had pictures hanging in it. In the dim light I could make out that the person who opened the door was a middle-aged man with a small figure, a bad face and rounded shoulders. When he turned to us, he was seen wearing glasses by the light on the lamp."
+  },
+  "67": {
+   "sim": 0.717,
+   "chrf": 33.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"'This is Harold, Mr. Melissa?'he asked."
+  },
+  "68": {
+   "sim": 0.901,
+   "chrf": 28.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"'Yes. \""
+  },
+  "69": {
+   "sim": 0.822,
+   "chrf": 51.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, well! I hope you don't have any bad thoughts, Mr. Melas, but we can't do anything without you. You won't regret it if you treat us fairly, but if you try any tricks, God help you! \"He spoke nervously and stammeringly, with a few small laughs in between, but somehow he instilled more fear in me than anyone else."
+  },
+  "70": {
+   "sim": 0.872,
+   "chrf": 54.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What do you want?\" he asked."
+  },
+  "71": {
+   "sim": 0.851,
+   "chrf": 40.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"We should ask a Greek gentleman who has come to see us some questions and get answers. But just say what you are told, or - \"he smiled nervously. \"You should not have been born.\""
+  },
+  "72": {
+   "sim": 0.917,
+   "chrf": 56.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "As he spoke, he opened a door and pointed the way to a room that was very lavishly decorated. But there was only one lamp in the room, which was not lit properly. The room was certainly large. As I walked across the room, I felt the grandeur of the carpet as my feet settled deeply on it. It had velvet chairs, a high white marble wall and on one side was a Japanese armored suit. There was a chair under the lamp, and the old man motioned for me to sit on it. The younger one had left us, but he suddenly came back through another door. He brought a large man with some kind of loose robe, who slowly moved towards us. When he came into the circle of dim light, I could see him more clearly, and I was horrified at his appearance. He looked very pale and very thin, and the sharp eyes of a man whose spirit was greater than his strength were gleaming out. But what shocked me more than any sign of physical weakness was that his face was cut into a grotesquely cramped pod with glued sand and a large sandal covered his mouth."
+  },
+  "73": {
+   "sim": 0.888,
+   "chrf": 51.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Harold, do you have a writing board?\" the old man shouted, and the strange figure fell down instead of sitting on the chair. \"Are his hands loose? If so, hand him the pencil. You're the one who should be asking questions, Mr. Melas, he will write the answers. First, ask him if he is willing to sign the papers."
+  },
+  "74": {
+   "sim": 0.89,
+   "chrf": 37.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"The man's eyes were shining like fire."
+  },
+  "75": {
+   "sim": 0.838,
+   "chrf": 33.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"'Never!'he writes in Greek."
+  },
+  "76": {
+   "sim": 0.862,
+   "chrf": 52.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Is there no condition?\" I asked, in accordance with the command of our tyrant."
+  },
+  "77": {
+   "sim": 0.879,
+   "chrf": 32.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"A Greek priest I know, if only I could marry her in front of my eyes...\""
+  },
+  "78": {
+   "sim": 0.896,
+   "chrf": 37.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The man laughed with his venom."
+  },
+  "79": {
+   "sim": 0.563,
+   "chrf": 39.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Do you know what you are waiting for?"
+  },
+  "80": {
+   "sim": 0.667,
+   "chrf": 28.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I'm not worried about myself."
+  },
+  "81": {
+   "sim": 0.873,
+   "chrf": 51.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"These are samples of the bizarre conversation we ended up having half-heartedly and written down. I had to repeatedly ask if he would agree to sign the papers. Again and again the same angry response was received. But I soon had a happy thought. To test if either of us knew anything about the subject, I started adding short sentences of my own to each question, and at first I was naive. But as they showed no signs, I started playing a dangerous game. Our conversation went something like this:"
+  },
+  "82": {
+   "sim": 0.65,
+   "chrf": 55.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You can do no good with this stubbornness. Who are you?"
+  },
+  "83": {
+   "sim": 0.841,
+   "chrf": 67.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I'm not worried. I am a stranger in London."
+  },
+  "84": {
+   "sim": 0.804,
+   "chrf": 63.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Your destiny will be in your head. How long have you been here?"
+  },
+  "85": {
+   "sim": 0.928,
+   "chrf": 86.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Let it be so. Three weeks. \""
+  },
+  "86": {
+   "sim": 0.824,
+   "chrf": 39.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"This property will never belong to you. What's wrong with you? '"
+  },
+  "87": {
+   "sim": 0.92,
+   "chrf": 74.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It doesn't go to villains. They are starving me."
+  },
+  "88": {
+   "sim": 0.813,
+   "chrf": 39.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If you sign, you will be released. What is this house?"
+  },
+  "89": {
+   "sim": 0.906,
+   "chrf": 64.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I will never sign it. I don't know. \""
+  },
+  "90": {
+   "sim": 0.66,
+   "chrf": 32.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"You didn't help her at all. What's your name?",
+   "old_ta": "\"நீங்கள் அவருக்கு எந்த உதவியும் செய்யவில்லை. உங்கள் பெயர் என்ன?\"",
+   "old_sim": 0.544,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "91": {
+   "sim": 0.547,
+   "chrf": 13.0,
+   "ratio": 0.89,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Let her tell you. Graetz. \""
+  },
+  "92": {
+   "sim": 0.927,
+   "chrf": 77.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"You can see her if you sign. Where are you from?"
+  },
+  "93": {
+   "sim": 0.89,
+   "chrf": 41.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I'm not going to see her. Athens. \""
+  },
+  "94": {
+   "sim": 0.914,
+   "chrf": 57.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"If only there were five more minutes, Mr. Holmes, I would have completely uncovered the story from under their noses. My next question might have clarified the matter, but at that moment the door opened and a woman entered the room. Nothing is clear to me except that she was tall, beautiful, had black hair, and was wearing some kind of loose white gown."
+  },
+  "95": {
+   "sim": 0.786,
+   "chrf": 40.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Harold,\" she said, speaking in English, with a stutter. \"I couldn't stay for long. It is very difficult to be alone there. Oh my God, how lonely Paul is there!"
+  },
+  "96": {
+   "sim": 0.829,
+   "chrf": 59.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"These last words were in Greek, while a man who had a seizure tore the plaster from his lips and shouted,'Sophie! Sophie!'he shouted, and jumped into the woman's arms. However, their embrace lasted only a moment, as the young man grabbed the woman and pushed her out of the room, while the elder easily overpowered his leaner victim, dragging him through the other door. For a moment I was left alone in the room, and I awoke with the vague thought that I would somehow get a clue as to what this house was. Fortunately, I took no action, for when I looked up, the old man was standing in the doorway, looking down at me."
+  },
+  "97": {
+   "sim": 0.875,
+   "chrf": 42.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Enough, sir. Melas, \"he said. \"You understand that we are relying on you for an important personal matter. We should not have disturbed you, but our Greek-speaking friend, who initiated these negotiations, was forced to return to the East. We desperately needed a replacement, and we were fortunate to hear about your talents."
+  },
+  "98": {
+   "sim": 0.562,
+   "chrf": 15.4,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"I prayed."
+  },
+  "99": {
+   "sim": 0.907,
+   "chrf": 56.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Here are five sovereigns,\" he said, walking up to me, \"and I hope this will be a sufficient payment. But remember, \"he said, tapping my chest lightly and laughing,\" if you are talking about a human soul - a human soul, mind - may God have mercy on your soul! \""
+  },
+  "100": {
+   "sim": 0.829,
+   "chrf": 53.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I cannot say that this frivolous-looking man aroused me with any hatred or horror. I could see him better now in the light. His face was sharp and pale, and his short sharp beard was thin and malnourished. He pushed his face forward as he spoke, and his lips and eyelids continued to beat like a man dancing at St. Vitus. I couldn't help but think that his strange, charming little laugh might be a sign of some neurotic disease. However, the horror of his face was in his eyes, which were steel grey in colour, and in their depths glowed cold with a deadly, merciless cruelty."
+  },
+  "101": {
+   "sim": 0.737,
+   "chrf": 51.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"We'll know if you talk about it,\" he said. \"We have our own information. Now you'll be waiting for the cab, and my friend will meet you on the way."
+  },
+  "102": {
+   "sim": 0.865,
+   "chrf": 51.0,
+   "ratio": 0.93,
+   "why": [],
+   "back": "I hurried through the hallway into the vehicle and took a moment to look at the trees and garden. Mr. Latimer came close behind me and sat down opposite me without saying a word. Quietly, we drove the carriage for an endless distance with the windows open, and finally the carriage stopped after midnight."
+  },
+  "103": {
+   "sim": 0.81,
+   "chrf": 49.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You go down here, Mr. Melas, \"said my friend. \"I am sorry to leave you so far away from your home, but there is no other way. If you try to follow the cart, it will only hurt you."
+  },
+  "104": {
+   "sim": 0.857,
+   "chrf": 44.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I didn't even have time to puke when he opened the door and was talking, and the horseman rode by the horse, and the horse rode away. I looked around me in amazement. I was in some kind of thickly-vegetated outdoors. In the distance was a row of houses, with light in the upper windows. I saw a red light on the other side of the railway. '"
+  },
+  "105": {
+   "sim": 0.838,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The car that had brought me disappeared from sight. I looked around and was wondering where I was when I saw someone in the dark looking at me. When he came to me, I knew he was a railway porter."
+  },
+  "106": {
+   "sim": 0.954,
+   "chrf": 84.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Can you tell me what place this is?\" I asked."
+  },
+  "107": {
+   "sim": 0.927,
+   "chrf": 68.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Wandsworth Common,\" he said."
+  },
+  "108": {
+   "sim": 0.954,
+   "chrf": 87.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Can I get a train into town?\""
+  },
+  "109": {
+   "sim": 0.894,
+   "chrf": 47.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"If we walk a mile to Clapham Junction, we'll have the last train to Victoria on time,\" he said."
+  },
+  "110": {
+   "sim": 0.913,
+   "chrf": 59.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Mr. Holmes, this is the end of my adventure. I don't know where I was, who I spoke to, or anything else but what I told you. But I know something sinister is at play, and I want to help the miserable man if I can. The next morning, Mr. I told Mycroft Holmes the whole story, and then I told the police."
+  },
+  "111": {
+   "sim": 0.916,
+   "chrf": 45.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "We all fell silent for a while after hearing this extraordinary story. Then Sherlock saw his brother."
+  },
+  "112": {
+   "sim": 0.718,
+   "chrf": 37.5,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"Is there any way?\" he asked."
+  },
+  "113": {
+   "sim": 0.974,
+   "chrf": 81.4,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Mycroft picked up the Daily News, which was on the side table."
+  },
+  "114": {
+   "sim": 0.838,
+   "chrf": 58.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"A reward will be offered for information about the whereabouts of a Greek gentleman from Athens named Paul Kratides. And he doesn't speak English. A similar reward will be offered for information about a Greek woman X 2473 whose maiden name is Sophie. It was in all the newspapers. There is no answer. \""
+  },
+  "115": {
+   "sim": 0.4,
+   "chrf": 31.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "What do you think of the Greek embassy?"
+  },
+  "116": {
+   "sim": 0.92,
+   "chrf": 53.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I inquired. They don't know anything. \""
+  },
+  "117": {
+   "sim": 0.743,
+   "chrf": 44.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "So, a tip to the Athens police chief?"
+  },
+  "118": {
+   "sim": 0.902,
+   "chrf": 54.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Sherlock has all the power of the family,\" Mycroft said back to me. \"Well, you take this routine anyway, and let me know if anything good happens.\""
+  },
+  "119": {
+   "sim": 0.752,
+   "chrf": 47.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Of course,\" my friend replied, getting up from his chair. \"I will inform you, Mr. I'll tell Melissa too. Meanwhile, Mr. If I were you, Melas, I would certainly be wary, because they should know through these ads that you have deceived them."
+  },
+  "120": {
+   "sim": 0.917,
+   "chrf": 85.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "As we walked home together, Holmes stopped at a telegraph office and sent several telegrams."
+  },
+  "121": {
+   "sim": 0.941,
+   "chrf": 43.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Watson, have you seen,\" he said, \"that our evening was not wasted. I've had some very interesting cases come through Mycroft. While there is only one explanation for the problem we just asked for, it has some unique features."
+  },
+  "122": {
+   "sim": 0.428,
+   "chrf": 18.4,
+   "ratio": 1.74,
+   "why": [],
+   "back": "Do you believe you can solve it?"
+  },
+  "123": {
+   "sim": 0.722,
+   "chrf": 44.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Well, given what we know, it would be unique if we failed to find the rest. You must have developed some theories yourself that can explain the facts we have heard."
+  },
+  "124": {
+   "sim": 0.627,
+   "chrf": 35.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"A little vaguely, yes.\""
+  },
+  "125": {
+   "sim": 0.462,
+   "chrf": 37.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What was the idea?"
+  },
+  "126": {
+   "sim": 0.83,
+   "chrf": 37.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "It was clear to me that Harold Latimer, an Englishman, had kidnapped this Greek woman."
+  },
+  "127": {
+   "sim": 0.451,
+   "chrf": 12.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Where was it taken?",
+   "old_ta": "\"எங்கிருந்து எடுத்துச் செல்லப்பட்டார்கள்?\"",
+   "old_sim": 0.398,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "128": {
+   "sim": 0.912,
+   "chrf": 25.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It could be Athens.\""
+  },
+  "129": {
+   "sim": 0.952,
+   "chrf": 54.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Sherlock Holmes shook his head. \"This young man does not speak a word of Greek. The woman is fluent in English. He has been in England for a while, but it is possible to speculate that he has not been in Greece. \""
+  },
+  "130": {
+   "sim": 0.837,
+   "chrf": 61.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Well, then, we may suppose that he came to visit England, and that this Harold persuaded him to fly with him."
+  },
+  "131": {
+   "sim": 0.762,
+   "chrf": 16.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"That's the most likely scenario.\""
+  },
+  "132": {
+   "sim": 0.911,
+   "chrf": 57.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Then the brother - I think that's the way the relationship should be - comes from Greece to intervene. He unwittingly thrusts himself into the power of the young man and his older associate. They capture him and force him to sign some papers to transfer the woman's property - which he may be the trustee of - to them, using violence. He refuses to do this. They must hire an interpreter to negotiate with him, who had previously used someone else, Mr. Melas is presented. The girl is not told of her brother's visit, and she accidentally discovers it."
+  },
+  "133": {
+   "sim": 0.79,
+   "chrf": 48.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Great, Watson!\" shouted Holmes. \"I don't think you are far from the truth. You see, everything is in our hands, and we should only be afraid if they suddenly engage in some violent act. If they give us time, we have to capture them."
+  },
+  "134": {
+   "sim": 0.922,
+   "chrf": 56.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"But how do we find out where this house is?\""
+  },
+  "135": {
+   "sim": 0.793,
+   "chrf": 51.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Well, if our guess is correct and the girl's name is Sophie Kratitz, we'll have no trouble finding her. That should be our main hope, because the brother is completely unfamiliar. It is clear that Harold had been having an affair with the woman for some time - at least a few weeks - and the brother in Greece had heard about it and had time to visit him. If they had lived in the same place during this time, we would have some answers to the ad Mycroft gave."
+  },
+  "136": {
+   "sim": 0.966,
+   "chrf": 58.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "We had reached our home on Baker Street. While talking, Holmes first climbed the stairs and opened the door to our room, to his surprise. I looked over his shoulder, equally surprised. His brother Mycroft was sitting in a slouching chair and smoking."
+  },
+  "137": {
+   "sim": 0.724,
+   "chrf": 51.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Buy it! Buy, sir, \"he said boredomily, and smiled at our surprised faces. \"You didn't expect this kind of power from me, did you, Sherlock? But somehow this case appeals to me."
+  },
+  "138": {
+   "sim": 0.748,
+   "chrf": 90.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "How did you get here?"
+  },
+  "139": {
+   "sim": 0.527,
+   "chrf": 56.2,
+   "ratio": 1.89,
+   "why": [],
+   "back": "I passed you in a horse-drawn carriage."
+  },
+  "140": {
+   "sim": 0.524,
+   "chrf": 27.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Has anything new been developed?"
+  },
+  "141": {
+   "sim": 0.812,
+   "chrf": 19.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I got a response to my ad.\""
+  },
+  "142": {
+   "sim": 0.781,
+   "chrf": 12.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Aha!\" he said."
+  },
+  "143": {
+   "sim": 0.842,
+   "chrf": 36.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, it arrived just a few minutes after you left.\""
+  },
+  "144": {
+   "sim": 0.2,
+   "chrf": 11.8,
+   "ratio": 0.9,
+   "why": [
+    "meaning"
+   ],
+   "back": "What good is that?"
+  },
+  "145": {
+   "sim": 0.921,
+   "chrf": 52.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Mycroft Holmes picked up a piece of paper."
+  },
+  "146": {
+   "sim": 0.883,
+   "chrf": 52.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Here it is,\" he said, \"a frail middle-aged man writing with a'J'pen on royal cream paper.\" 'Sir,'he says,'in response to your advertisement dated today, I wish to inform you that I know the young lady concerned well. If you want to call me, I can give you some details about her tragic history. He currently lives at The Myrtles in Beckenham. The Honest, J. Davenport. \""
+  },
+  "147": {
+   "sim": 0.908,
+   "chrf": 52.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"He writes from Lower Brixton,\" said Mycroft Holmes. \"Sherlock, don't you think we can meet him now and get to know these details?\""
+  },
+  "148": {
+   "sim": 0.969,
+   "chrf": 66.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My dear Mycroft, the life of a brother is more precious than the story of his sister. I think we should call Inspector Gregson at Scotland Yard and go straight to Beckenham. We know that one man is being killed, and every hour can be important."
+  },
+  "149": {
+   "sim": 0.908,
+   "chrf": 56.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Mr. It's better to take Melas, \"I suggested. We may need an interpreter."
+  },
+  "150": {
+   "sim": 0.954,
+   "chrf": 67.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Excellent,\" said Sherlock Holmes. \"Send the boy to a four-wheeler, and we'll leave right away.\" He opened the table drawer as he spoke, and I noticed he had pocketed his revolver. \"Yes,\" he said in reply to my glance; \"from what we have heard, I must say that we are dealing with a particularly dangerous gang.\""
+  },
+  "151": {
+   "sim": 0.775,
+   "chrf": 36.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "We went to Mr. Milk Mall. It was almost dark when they went to Melas's room. A large man called out to him, but he was not there."
+  },
+  "152": {
+   "sim": 0.998,
+   "chrf": 87.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Can you tell me where?\" asked Mycroft Holmes."
+  },
+  "153": {
+   "sim": 0.881,
+   "chrf": 55.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The lady who opened the door replied, \"I don't know, sir,\"; \"I only know that he has gone with the gentleman in a car.\""
+  },
+  "154": {
+   "sim": 0.689,
+   "chrf": 23.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Did you say the big man's name?\""
+  },
+  "155": {
+   "sim": 0.888,
+   "chrf": 28.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir."
+  },
+  "156": {
+   "sim": 0.903,
+   "chrf": 58.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Isn't he a tall, handsome, black young man?\""
+  },
+  "157": {
+   "sim": 0.806,
+   "chrf": 38.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"No, sir. He was a small gentleman, bespectacled, and thin in countenance, but he was very pleasant, as he kept smiling while he spoke."
+  },
+  "158": {
+   "sim": 0.903,
+   "chrf": 54.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Buy!\" shouted Sherlock Holmes suddenly. \"It's getting serious,\" he observed as we drove to Scotland Yard. \"These men have again captured Melas. As they learn from the experience the night before, Melas is physically powerless. This villain was able to scare him as soon as he saw him. No doubt they need his professional services, but after using him, they may want to punish him for what they consider his treachery."
+  },
+  "159": {
+   "sim": 0.904,
+   "chrf": 56.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "We believed that if we took the train, we would be able to get to Beckenham sooner or later than the train. But, after reaching Scotland Yard, it took more than an hour for Inspector Gregson to see and complete the legal formalities that would enable him to enter the house. It took us ten minutes to reach London Bridge, and half an hour for the four of us to get off the Bakenham platform. After a half-mile of driving, we came upon a large, dark house called The Myrtles. It was a little off the road and in its own ground. Here we stopped our rental car and went up the path together."
+  },
+  "160": {
+   "sim": 0.901,
+   "chrf": 54.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The windows are all dark,\" the inspector said. The house looks unoccupied."
+  },
+  "161": {
+   "sim": 0.918,
+   "chrf": 61.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Our birds have flown away and the nests are empty,\" Holmes said."
+  },
+  "162": {
+   "sim": 0.782,
+   "chrf": 62.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Why do you say that?",
+   "old_ta": "\"ஏன் அப்படி சொல்கிறாய்?\"",
+   "old_sim": 0.322,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "163": {
+   "sim": 0.644,
+   "chrf": 36.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "A cart full of luggage has gone out in the last hour."
+  },
+  "164": {
+   "sim": 0.906,
+   "chrf": 75.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The investigator laughed. \"I saw the wheel tracks in the light of the gate-lamp, but where is the luggage coming from?\""
+  },
+  "165": {
+   "sim": 0.851,
+   "chrf": 44.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"You may have noticed the same wheel tracks going the other way. But the wheelbarrows leading out were too deep - they were too deep, so the carriage was overweight. \""
+  },
+  "166": {
+   "sim": 0.709,
+   "chrf": 38.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You have a little thing beyond me,\" the inspector shrugged. \"It's not going to be an easy door to open, but if someone doesn't listen we'll try.\""
+  },
+  "167": {
+   "sim": 0.824,
+   "chrf": 48.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He banged the plate hard and pulled the bell, but to no avail. Holmes slipped away, but returned within a few minutes."
+  },
+  "168": {
+   "sim": 0.958,
+   "chrf": 70.8,
+   "ratio": 2.06,
+   "why": [],
+   "back": "\"I have a window open,\" he said."
+  },
+  "169": {
+   "sim": 0.868,
+   "chrf": 57.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"It is a mercy that you are on the side of the Force, not against it, Mr. Holmes, \"said the inspector, and he noticed how efficiently my friend had blocked the hold. \"Well, I suppose we can enter uninvited under the circumstances.\""
+  },
+  "170": {
+   "sim": 0.912,
+   "chrf": 54.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "One after another, we walked into a large apartment. It was Mr. It was evidently where Melas was staying. The inspector turned on his lamp. In its light, he could see two doors, curtain, lamp, and Japanese post box as he described them. On the table were two glasses, an empty bottle of brandy, and the rest of the food."
+  },
+  "171": {
+   "sim": 0.704,
+   "chrf": 73.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"What is that?\" asked Holles, suddenly."
+  },
+  "172": {
+   "sim": 0.931,
+   "chrf": 46.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "We all stood and watched. A low growl came from somewhere upstairs. Holmes rushed to the door. A terrible sound came from the roof. He, the inspector, and I ran after him. His brother Mycroft followed him, despite his large weight."
+  },
+  "173": {
+   "sim": 0.914,
+   "chrf": 49.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "There were three doors on the second floor, and it was from their center that the terrible noises were coming. Sometimes they become a dull murmur and then a sharp scream. The door was locked but the key was out and was not locked. Holmes opened the door and rushed in, but in a second he was out with his hand around his throat."
+  },
+  "174": {
+   "sim": 0.631,
+   "chrf": 36.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"This is black,\" he cried. \"Give me some time. It will be fine. \""
+  },
+  "175": {
+   "sim": 0.876,
+   "chrf": 51.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "When he peeped inside, the only light in the room was a dull blue flame. It glowed from the small brass triangle in the center. It formed a pale, unnatural circle on the ground. In the distance, two figures in the shadows were clinging to the wall. A terrible poisonous gas leaked from the open door, choking us to death. Holmes rushed up the stairs to inhale the fresh air, then, entering the room, opened the window and threw the bronze trident into the garden."
+  },
+  "176": {
+   "sim": 0.855,
+   "chrf": 49.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Let's go in a minute,\" he said, taking a deep breath, and he ran out again. \"Where is the candle? In that case, the matchbox is not even available. Hold the light on the door and bring them out, Mycroft, now!"
+  },
+  "177": {
+   "sim": 0.933,
+   "chrf": 57.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Quickly we went to the men who had been poisoned and dragged them to the well-lit hall. They were both blue-lipped, numb, with swollen, bruised faces and squinted eyes. In fact, their faces were so disfigured that apart from his black beard and bulky figure, we could not possibly have recognized one of them, the Greek interpreter who had parted from us a few hours earlier at the Diogenes Club. His hands and legs were tied together securely and there were marks of a heavy blow to one eye. The other, similarly preserved, was a tall man in a lean posture, with several sticky strips of silk arranged in a peculiar pattern on his face. He stopped snoring when we put him to bed, and a glance showed that our help had come to him too late. However, Mr. Melas was still alive, and within an hour, seeing him open his eyes with the help of ammonia and brandy, I was satisfied to know that my hand had brought him back from that dark valley where all paths meet."
+  },
+  "178": {
+   "sim": 0.84,
+   "chrf": 53.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It was a simple story that he had to tell, and it confirmed our own speculations. The bystander, who had entered his room, took the life-saving liquid from his shirt and kidnapped him a second time, as he had an immediate and inevitable fear of death. In fact, the laughing man almost knocked the hapless language researcher unconscious, as he could only speak with trembling hands and a pale chin. He was immediately taken to Beckenham and acted as interpreter in a second interview, more dramatic than the first, in which the two Englishmen threatened their captors with immediate execution. Finally, seeing that he had given evidence of every threat, they put him back in jail, and after rebuking Melas by his treachery, which was revealed by the newspaper advertisement, they beat him with a stick and put him in shock, and he did not remember anything until he saw us leaning on him."
+  },
+  "179": {
+   "sim": 0.812,
+   "chrf": 60.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "This is the unique case of the Greek translator. Its explanation is still shrouded in some mystery. By contacting the gentleman who responded to the advertisement, we were able to find out that the unfortunate young woman was from a wealthy Greek family and that she had gone to visit some friends in England. There he met a young man named Harold Latimer. He dominated her and eventually persuaded her to fly with him. Shocked by the event, his friends informed his brother in Athens and washed their hands of the matter. On Brother's arrival in England, he unwittingly placed himself in the power of Latimer and his associate Wilson Kemp - who had a very poor background. The two, realizing that he was helpless in their hands due to their ignorance of the language, held him prisoner and through cruelty and starvation tried to sign over his own and his sister's property. They had him in the house without the woman's knowledge and had a face plastered on so that it would be difficult to identify him if she ever saw him. However, when she saw him for the first time, during the translator's visit, her sense of womanhood immediately permeated the disguise. The poor woman, however, was a prisoner, as there was no one else in the house except the man who acted as a horseman and his wife, both of whom were instruments of the conspirators. Knowing that their secret had been revealed and that their prisoner was not to be forced, the two villains fled the house they had rented on a few hours'notice, first, as they thought, to avenge themselves on the man who had insulted and betrayed them."
+  },
+  "180": {
+   "sim": 0.859,
+   "chrf": 52.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "A few months later, we received a curious newspaper strip from Budapest. It told of how two Englishmen travelling with a woman met a tragic end. Each of them appears to have been stabbed, and Hungarian police assumed they had fought and inflicted fatal wounds on each other. However, I think Holmes thinks otherwise, and he believes to this day that if one can find the Greek woman, one can learn how her and her brother's wrongs were avenged."
+  }
+ }
+}

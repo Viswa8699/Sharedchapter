@@ -30,7 +30,8 @@
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
-| [பச்சை போர்வை](verify/greenmantle.md) | 1701 | 37 | 27 | 12 | 0.82 |
+| [பச்சை போர்வை](verify/greenmantle.md) | 1701 | 12 | 0 | 12 | 0.82 |
+| [கல்லிவர் பயணம்](verify/gullivers-travels.md) | 632 | 8 | 5 | 3 | 0.83 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
@@ -51,6 +52,7 @@
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 1 | 0.86 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
+| [ஓபரா பேண்டம்](verify/phantom-of-the-opera.md) | 2328 | 72 | 34 | 42 | 0.80 |
 | [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
@@ -61,6 +63,7 @@
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 8 | 0.81 |
+| [காடுகளின் டார்சன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
@@ -72,13 +75,14 @@
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
+| [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
 | [ஷெர்லக் ஹோம்ஸின் மறு வருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [களரிப்பு கடிதம்](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
-| [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 36 | 19 | 19 | 0.82 |
+| [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
@@ -95,4 +99,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 89414 | 2083 | 958 | 1098 | |
+| **மொத்தம்** | 97224 | 2223 | 1000 | 1207 | |

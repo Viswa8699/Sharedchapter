@@ -3,9 +3,9 @@
  "paras": 67,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 1,
  "median_ratio": 1.16,
- "mean_sim": 0.812,
+ "mean_sim": 0.819,
  "paras_detail": {
   "1": {
    "sim": 0.923,
@@ -246,13 +246,17 @@
    "back": "The Jew seemed to be in a very real distress; he was trembling from head to foot. It was clear that he was not the only one to be left alone on this lonely road. The man spoke truly; he may have been unconsciously, in fear, making a rant that was a warning to the cunning Scarlet Pimpernel."
   },
   "35": {
-   "sim": 0.29,
-   "chrf": 39.4,
-   "ratio": 0.88,
-   "why": [
+   "sim": 0.787,
+   "chrf": 57.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Chauvelin thought for a moment.",
+   "old_ta": "சாவெலின் ஒரு கணம் யோசித்தார்.",
+   "old_sim": 0.29,
+   "old_why": [
     "meaning"
    ],
-   "back": "Savelyn thought for a moment."
+   "fixed": true
   },
   "36": {
    "sim": 0.925,
@@ -275,13 +279,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"But what am I to do with this animal?\"",
-   "old_ta": "\"ஆனால் அந்த மிருகத்தை நான் என்ன செய்வது?\"",
-   "old_sim": 0.292,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"But what am I to do with this animal?\""
   },
   "39": {
    "sim": 0.931,

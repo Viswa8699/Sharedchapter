@@ -1,0 +1,719 @@
+{
+ "chapter": 20,
+ "paras": 100,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.2,
+ "mean_sim": 0.784,
+ "paras_detail": {
+  "1": {
+   "sim": 0.762,
+   "chrf": 58.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Raul now remembers that his brother once showed him a mysterious person, who was a Persian and lived in a small antique flat on the Rue de Rivoli, except that nothing is known."
+  },
+  "2": {
+   "sim": 0.554,
+   "chrf": 39.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The man with the black man, the man with the emerald eyes, the man with the Astragon hat, leaned over Raul."
+  },
+  "3": {
+   "sim": 0.722,
+   "chrf": 40.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"M. De Sagni, I hope you haven't betrayed Eric, \"he said."
+  },
+  "4": {
+   "sim": 0.718,
+   "chrf": 54.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Why should I hesitate to betray the demon, sir?\" replied Raul, again proudly, and tried to shake off the intruder. Is he your friend?"
+  },
+  "5": {
+   "sim": 0.841,
+   "chrf": 57.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I hope you didn't say anything about Eric, because Eric's secret applies to Christine Daaé too, and talking about one will make you talk about the other!\""
+  },
+  "6": {
+   "sim": 0.931,
+   "chrf": 52.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Oh, sir,\" said Raoul, impatiently, \"you know many things that interest me; but I have no time to talk to you!\""
+  },
+  "7": {
+   "sim": 0.703,
+   "chrf": 53.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Once again, M. Where are you going so fast, De Sagni?"
+  },
+  "8": {
+   "sim": 0.733,
+   "chrf": 30.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Can't you imagine? To the help of Christine Da... \""
+  },
+  "9": {
+   "sim": 0.911,
+   "chrf": 62.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"So, sir, stay here, Christine Da is here!\""
+  },
+  "10": {
+   "sim": 0.618,
+   "chrf": 55.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "With Eric?"
+  },
+  "11": {
+   "sim": 0.819,
+   "chrf": 52.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"With Eric.\""
+  },
+  "12": {
+   "sim": 0.421,
+   "chrf": 86.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "How do you know?"
+  },
+  "13": {
+   "sim": 0.669,
+   "chrf": 33.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I was on the show, and no one but Eric could have pulled off such a kidnapping! ... Oh, \"he said with a deep sigh,\" I felt the touch of the demon! \"..."
+  },
+  "14": {
+   "sim": 0.846,
+   "chrf": 46.3,
+   "ratio": 2.1,
+   "why": [],
+   "back": "\"So you know him?\""
+  },
+  "15": {
+   "sim": 0.869,
+   "chrf": 47.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "The Persian did not answer, but let out a new sigh."
+  },
+  "16": {
+   "sim": 0.92,
+   "chrf": 61.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Sir,\" said Raoul, \"I do not know what your thoughts are, but is there anything you can do to help me?\" I mean, can you help Christine Da?"
+  },
+  "17": {
+   "sim": 0.688,
+   "chrf": 58.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I think so, M. De Sagni, that's why I spoke to you."
+  },
+  "18": {
+   "sim": 0.447,
+   "chrf": 39.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "What can be done?"
+  },
+  "19": {
+   "sim": 0.471,
+   "chrf": 31.2,
+   "ratio": 1.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "Try to get yourself to him and from him to him."
+  },
+  "20": {
+   "sim": 0.701,
+   "chrf": 53.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Sir, if you do me that service, my life is yours! One more word: The Commissioner of Police tells me that Lord Philip, my brother, has kidnapped Christine Day."
+  },
+  "21": {
+   "sim": 0.663,
+   "chrf": 59.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh, M. De Sagni, I don't believe a word of it."
+  },
+  "22": {
+   "sim": 0.984,
+   "chrf": 77.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"It's not possible, is it?\""
+  },
+  "23": {
+   "sim": 0.891,
+   "chrf": 59.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"I don't know if it is possible or not; but there are ways to kidnap people; and M. Le Comte Philippe, as far as I know, was not involved in witchcraft."
+  },
+  "24": {
+   "sim": 0.741,
+   "chrf": 44.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Your arguments are convincing, sir, I am a fool! ... Oh, let's go fast! I give myself completely into your hands! ... If you're the only person who doesn't laugh when you say Eric's name, how can I not believe you? '"
+  },
+  "25": {
+   "sim": 0.852,
+   "chrf": 50.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "The young man hurried and took hold of the Persian's hands. They were as cold as ice."
+  },
+  "26": {
+   "sim": 0.835,
+   "chrf": 46.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"No noise!\" said the Persian, and he stopped at the distant sounds of the hall. \"Don't mention that name here. You can say'he'and'him ', so there's less risk of him getting attention."
+  },
+  "27": {
+   "sim": 0.768,
+   "chrf": 92.0,
+   "ratio": 1.66,
+   "why": [],
+   "back": "Do you think he is near us?"
+  },
+  "28": {
+   "sim": 0.862,
+   "chrf": 49.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"It may be possible, sir, if he is not with the victim at the lakeside home at this time.\""
+  },
+  "29": {
+   "sim": 0.987,
+   "chrf": 77.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Ah, so you know that house?\""
+  },
+  "30": {
+   "sim": 0.944,
+   "chrf": 73.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"If he is not there, he may be here, on this wall, on this floor, on this ceiling! ... Come on! \""
+  },
+  "31": {
+   "sim": 0.754,
+   "chrf": 47.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Furthermore, Persien requested that Raoul's footsteps be cut short, and even when Christine took him for a walk on the labyrinth, Raoul led him down paths he had never seen before."
+  },
+  "32": {
+   "sim": 0.866,
+   "chrf": 65.8,
+   "ratio": 2.09,
+   "why": [],
+   "back": "How good it would have been if only Darius had come! said the Persian."
+  },
+  "33": {
+   "sim": 0.843,
+   "chrf": 85.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Who is Darius?"
+  },
+  "34": {
+   "sim": 0.661,
+   "chrf": 61.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Daria? My servant. \""
+  },
+  "35": {
+   "sim": 0.78,
+   "chrf": 56.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "They were now in the center of a veritable desert square, a large apartment poorly illuminated by a small lantern. The Persian stopped Raul and asked in a low voice:"
+  },
+  "36": {
+   "sim": 0.578,
+   "chrf": 64.5,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"What did you say to the cook?\""
+  },
+  "37": {
+   "sim": 0.857,
+   "chrf": 41.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I said,'Christine Da's kidnapper is the angel of music, and the opera is the ghost, and his real name is...'\""
+  },
+  "38": {
+   "sim": 0.68,
+   "chrf": 16.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Oh! ... Did he trust you?"
+  },
+  "39": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "40": {
+   "sim": 0.945,
+   "chrf": 70.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Did he not attach any importance to what you said?\"",
+   "old_ta": "\"அவர் நீங்கள் சொன்னதை பெரிதாக எடுத்துக் கொள்ளவில்லையா?\"",
+   "old_sim": 0.415,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "41": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "42": {
+   "sim": 0.62,
+   "chrf": 12.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Did he think you were crazy?\""
+  },
+  "43": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "44": {
+   "sim": 0.832,
+   "chrf": 50.2,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Well, then!\" sighed the Persian."
+  },
+  "45": {
+   "sim": 0.685,
+   "chrf": 59.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "They continued on their way. After climbing down several stairs, which Raul had never seen before, the two men were in front of a door. The Persian opened the door with a key. The Persian and Raul were in plain clothes; but while Raul was wearing a tall hat, the Persian was wearing the Astrakhan hat I have already mentioned. This violated the rule that a tall hat was to be worn behind the scenes; but in France foreigners were allowed all rights: the Englishman could wear his travelling hat, and the Persian the astragan hat."
+  },
+  "46": {
+   "sim": 0.924,
+   "chrf": 55.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Sir,\" said the Persian, \"your tall hat will be a hindrance to you: you better leave it in the changing-room.\""
+  },
+  "47": {
+   "sim": 0.644,
+   "chrf": 35.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"What room?\" asked Raul."
+  },
+  "48": {
+   "sim": 0.643,
+   "chrf": 44.4,
+   "ratio": 0.79,
+   "why": [],
+   "back": "'Christine Tha'"
+  },
+  "49": {
+   "sim": 0.668,
+   "chrf": 56.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The Parsian then let Raul in through the door he had left open, and showed him the actress's room opposite."
+  },
+  "50": {
+   "sim": 0.662,
+   "chrf": 44.6,
+   "ratio": 0.75,
+   "why": [],
+   "back": "They were at the end of the lane that Raul usually crossed before knocking on Christine's door."
+  },
+  "51": {
+   "sim": 0.977,
+   "chrf": 68.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"How well you know opera, sir!\""
+  },
+  "52": {
+   "sim": 0.824,
+   "chrf": 43.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Not as good as he does!\" said the Persian, politely."
+  },
+  "53": {
+   "sim": 0.772,
+   "chrf": 70.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Furthermore, he pushed the young man into Christine's changing room, which was the same one that Raul had left a few minutes earlier."
+  },
+  "54": {
+   "sim": 0.89,
+   "chrf": 47.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Closing the door, the Persian went near the very thin barrier separating the large wooden room adjoining it from the changing room. He heard it, then coughed out loud."
+  },
+  "55": {
+   "sim": 0.778,
+   "chrf": 42.7,
+   "ratio": 0.85,
+   "why": [],
+   "back": "There was a sound like someone moving in the woodwork room; within seconds there was a knock on the door."
+  },
+  "56": {
+   "sim": 0.995,
+   "chrf": 78.3,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Come in,\" said the Persian."
+  },
+  "57": {
+   "sim": 0.835,
+   "chrf": 52.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "One entered wearing an astrakhan cap and a long robe. He bowed, took the carved box from under his cloak, placed it on the table, and bowed once more and went towards the door."
+  },
+  "58": {
+   "sim": 0.952,
+   "chrf": 60.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Darius, didn't anyone see you come in?\""
+  },
+  "59": {
+   "sim": 0.759,
+   "chrf": 15.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No, sir.\""
+  },
+  "60": {
+   "sim": 0.922,
+   "chrf": 63.7,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Don't let anyone see you go out.\""
+  },
+  "61": {
+   "sim": 0.855,
+   "chrf": 44.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The servant looked out at the corridor and quickly disappeared."
+  },
+  "62": {
+   "sim": 0.896,
+   "chrf": 70.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The Persian opened the box. It had a pair of long pistols."
+  },
+  "63": {
+   "sim": 0.856,
+   "chrf": 55.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"When Christine kidnapped Tha A, I told my servant to bring these pistols to me. I have had them for a long time, and they can be trusted."
+  },
+  "64": {
+   "sim": 0.782,
+   "chrf": 50.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Do you want to fight?\" the young man asked."
+  },
+  "65": {
+   "sim": 0.851,
+   "chrf": 56.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Surely this will be a fight we will have to fight,\" said the other, looking up as he readied his pistols. \"What a fight!\" he said, handing a pistol to Raoul, \"In this fight, we will be two against one; but you must be prepared for everything, for we are going to fight the most terrible enemy you can imagine. But you love Christine Da, don't you? \"he added."
+  },
+  "66": {
+   "sim": 0.805,
+   "chrf": 66.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I salute the ground she stands on! But you, sir, you who do not love her, tell me why I am willing to risk my life for her! You must hate Eric!"
+  },
+  "67": {
+   "sim": 0.959,
+   "chrf": 68.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"No, sir,\" said the Persian, sadly, \"I do not hate him. If I had hated him, he would have stopped doing harm."
+  },
+  "68": {
+   "sim": 0.407,
+   "chrf": 18.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "Did he do anything wrong to you?"
+  },
+  "69": {
+   "sim": 0.752,
+   "chrf": 51.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "I have forgiven him for the harm he did to me."
+  },
+  "70": {
+   "sim": 0.888,
+   "chrf": 57.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You don't understand. You treat him as a monster, you talk about his guilt, he has done you harm, and I see the same indescribable compassion in you that I despaired of when I saw Christine!"
+  },
+  "71": {
+   "sim": 0.973,
+   "chrf": 60.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The Persian did not reply. He took a stool and placed it on the wall, looking at the large mirror that filled the entire wall in front of him. Then he climbed up the stool, and it was as if he were looking for something with his nose against the wall."
+  },
+  "72": {
+   "sim": 0.788,
+   "chrf": 52.9,
+   "ratio": 1.67,
+   "why": [],
+   "back": "After a long search, he said, \"Wow, I found it!\""
+  },
+  "73": {
+   "sim": 0.919,
+   "chrf": 65.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Then, raising his finger above his head, he squeezed a corner in the shape of a sheet of paper. Then he turned and jumped out of the stool."
+  },
+  "74": {
+   "sim": 0.812,
+   "chrf": 48.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"In half a minute, we'll be on his trail!\" he said, and he felt the large mirror pass over the entire length of the changing room."
+  },
+  "75": {
+   "sim": 0.616,
+   "chrf": 24.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"It's not working yet,\" he said."
+  },
+  "76": {
+   "sim": 0.773,
+   "chrf": 60.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, are we going to the mirror?\" asked Raul. \"Like Christine.\""
+  },
+  "77": {
+   "sim": 0.799,
+   "chrf": 53.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"So you know that Christine Da went out through that glass?\""
+  },
+  "78": {
+   "sim": 0.901,
+   "chrf": 59.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"She did so before my eyes, sir! I was hiding behind the curtain of the inner chamber, and I did not see her disappear through the mirror, I saw her disappear in the mirror!"
+  },
+  "79": {
+   "sim": 0.474,
+   "chrf": 56.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "What did you do then?"
+  },
+  "80": {
+   "sim": 0.715,
+   "chrf": 52.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I thought it was a perversion of my feelings, and a mad dream...\""
+  },
+  "81": {
+   "sim": 0.774,
+   "chrf": 52.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Or some new decoration for the ghost? the Persian laughed. \"Oh, M. De Sagni, \"he continued, placing his hand on the mirror,\" how nice it would be if we had to be with a ghost! Then we can leave our guns in their casing. ... Please put your hat down... There... Now cover the front of your shirt with your coat as much as you can... As I do. ... Bring the folds forward... Lift your hips. ... We need to make ourselves as invisible as possible."
+  },
+  "82": {
+   "sim": 0.881,
+   "chrf": 42.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "After holding the mirror and remaining silent for a while, he said:"
+  },
+  "83": {
+   "sim": 0.828,
+   "chrf": 60.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"When you press on the coil from inside the chamber, it takes a while for the counterbalance to release. You can work directly on counterbalancing when you're behind the wall. Then the mirror turns at the same time and moves with incredible speed."
+  },
+  "84": {
+   "sim": 0.722,
+   "chrf": 74.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What counterbalance?\" asked Raul."
+  },
+  "85": {
+   "sim": 0.732,
+   "chrf": 42.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why, it is the balance wall that holds this wall up. You shouldn't think that it will move automatically by magic! If you look, you'll see the glass first rise an inch or two, then move an inch or two from left to right. Then it will be on an axis, rotating."
+  },
+  "86": {
+   "sim": 0.445,
+   "chrf": 33.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"This is not a return!\" said Raul, losing patience."
+  },
+  "87": {
+   "sim": 0.842,
+   "chrf": 41.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Oh! You don't have time to be patient, sir! The engine is rusting, or the spring is not working. Tell me if there is any other reason, \"said the Persian, nervously."
+  },
+  "88": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "89": {
+   "sim": 0.802,
+   "chrf": 58.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "He may have cut the counterbalance cord and disabled the entire apparatus."
+  },
+  "90": {
+   "sim": 0.902,
+   "chrf": 58.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Why should he come? He didn't know we were coming this way!"
+  },
+  "91": {
+   "sim": 0.778,
+   "chrf": 36.5,
+   "ratio": 1.99,
+   "why": [],
+   "back": "\"I think he has doubts about that because he knows that I know the system very well.\""
+  },
+  "92": {
+   "sim": 0.786,
+   "chrf": 61.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"It's not back! ... And Christine, sir, Christine?"
+  },
+  "93": {
+   "sim": 0.787,
+   "chrf": 66.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The Persian said sternly:"
+  },
+  "94": {
+   "sim": 0.85,
+   "chrf": 49.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"We will do everything that humans can do! But he might stop us at the first step! He is the builder of walls, doors and trap doors. In my country, he is known as the'trap door lover '."
+  },
+  "95": {
+   "sim": 0.907,
+   "chrf": 60.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But why are these walls subject only to him? He did not build them!"
+  },
+  "96": {
+   "sim": 0.729,
+   "chrf": 71.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Yes, sir, that is what he did!"
+  },
+  "97": {
+   "sim": 0.728,
+   "chrf": 51.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Raul looked at him in amazement, but the Persian gestured to him to be quiet and pointed to the mirror. . . A sort of trembling was reflected. Their figure was stirred like a rippling water, and then everything became still again."
+  },
+  "98": {
+   "sim": 0.55,
+   "chrf": 27.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Sir, you see it has not returned! Let's look the other way!"
+  },
+  "99": {
+   "sim": 0.852,
+   "chrf": 42.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"There is no one else tonight!\" declared the Persian in a distinctly sad voice. \"Now, be careful! Be ready to shoot. '"
+  },
+  "100": {
+   "sim": 0.775,
+   "chrf": 60.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He raised his pistol in front of the mirror. Raul copied his movement. With his bare hand, he pulled the Persian to his chest, and suddenly, the mirror, in a faint faint faint of cross-lights, spun, like one of the revolving doors lately fitted to the entrances of most restaurants, it took Raul and the Persian with it and suddenly threw them out of the full light into the deep darkness."
+  }
+ }
+}

@@ -2,10 +2,10 @@
  "chapter": 14,
  "paras": 67,
  "suspect_before": 3,
- "fixed": 0,
- "suspect_after": 3,
+ "fixed": 1,
+ "suspect_after": 2,
  "median_ratio": 1.18,
- "mean_sim": 0.807,
+ "mean_sim": 0.808,
  "paras_detail": {
   "1": {
    "sim": 0.663,
@@ -176,13 +176,17 @@
    "back": "She shook her head. Then she continued in the same steady, mechanical voice -"
   },
   "25": {
-   "sim": 0.895,
-   "chrf": 46.6,
-   "ratio": 4.9,
-   "why": [
+   "sim": 0.944,
+   "chrf": 63.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"There was a rough texture of a small star-shaped flower, typical of a corner of paper. I read two lines above it, and everything else was blackened by the flame.",
+   "old_ta": "\"காகிதத்தின் மூலையில் வழக்கமான ஒரு சிறிய நட்சத்திர வடிவ மலரின் தோராயமான அமைப்பு இருந்தது. அதன் மேல் இரண்டு வரிகளைப் படித்தேன், மற்ற அனைத்தும் தீயால் கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி கருகி",
+   "old_sim": 0.895,
+   "old_why": [
     "too-long"
    ],
-   "back": "\"The corner of the paper had a rough texture of a small star-shaped flower, typical of the paper. I read two lines on it, and all the rest were burnt with fire."
+   "fixed": true
   },
   "26": {
    "sim": 0.697,

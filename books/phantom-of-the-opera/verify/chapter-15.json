@@ -1,0 +1,655 @@
+{
+ "chapter": 15,
+ "paras": 90,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.18,
+ "mean_sim": 0.804,
+ "paras_detail": {
+  "1": {
+   "sim": 0.826,
+   "chrf": 67.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Behind the scenes, there was an inexplicable crowd. Artists, scene-changers, dancers, supers, singers, subscribers, everyone was asking questions, shouting and hugging each other."
+  },
+  "2": {
+   "sim": 0.559,
+   "chrf": 23.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What happened to her?"
+  },
+  "3": {
+   "sim": 0.875,
+   "chrf": 35.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"She ran away.\""
+  },
+  "4": {
+   "sim": 0.994,
+   "chrf": 93.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"With the Vicomte de Chagny, of course!\""
+  },
+  "5": {
+   "sim": 0.508,
+   "chrf": 33.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "No, with numbers!"
+  },
+  "6": {
+   "sim": 0.891,
+   "chrf": 53.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Oh, here it is! It was Carlotta who did the trick!"
+  },
+  "7": {
+   "sim": 0.91,
+   "chrf": 31.5,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"No, that's a ghost!\""
+  },
+  "8": {
+   "sim": 0.878,
+   "chrf": 66.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Some laughed, especially as careful examination of the trap doors and boards gave the impression that there was no possibility of an accident."
+  },
+  "9": {
+   "sim": 0.869,
+   "chrf": 50.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "In the midst of the noisy crowd, three men were speaking in hushed voices, with gestures of despair. They are the choir leader Gabriel; the acting manager Mercier; and the secretary Rémi. They rested in a corner of the lobby, which is connected to a wide path leading to the stage ballet hall. Here they were discussing some big \"property\" behind their backs."
+  },
+  "10": {
+   "sim": 0.894,
+   "chrf": 54.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I knocked on the door,\" Remy said. \"They didn't open the door. Maybe they're not in the office. In any case, it is impossible to find it, because they have taken away the key."
+  },
+  "11": {
+   "sim": 0.699,
+   "chrf": 38.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"They\" are the managers, who ordered during the last contract that they should not disturb them for any reason. They didn't talk to anyone."
+  },
+  "12": {
+   "sim": 0.831,
+   "chrf": 49.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"In any case,\" said Gabriel, \"you can't make a singer run from the middle of the stage every day!\""
+  },
+  "13": {
+   "sim": 0.744,
+   "chrf": 53.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Did you scream at them?\" asked Mercer impatiently."
+  },
+  "14": {
+   "sim": 0.901,
+   "chrf": 22.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I will come back,\" said Remy, and ran away."
+  },
+  "15": {
+   "sim": 0.829,
+   "chrf": 45.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Then the stage manager came there."
+  },
+  "16": {
+   "sim": 0.713,
+   "chrf": 65.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Okay, M. Mercer, are you coming? What are you two doing here? You are being sought, Mr. Executive Manager. \""
+  },
+  "17": {
+   "sim": 0.77,
+   "chrf": 60.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't want to know or do anything before the commissary arrives,\" Mercier said. \"I have summoned the miffed. We'll see when he comes!"
+  },
+  "18": {
+   "sim": 0.596,
+   "chrf": 25.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I tell you, you must go to that place immediately.\""
+  },
+  "19": {
+   "sim": 0.452,
+   "chrf": 31.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Not before Kamsaurya came.\""
+  },
+  "20": {
+   "sim": 0.867,
+   "chrf": 39.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"I've already gone to the organ.\""
+  },
+  "21": {
+   "sim": 0.87,
+   "chrf": 58.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Aha! What did you see?"
+  },
+  "22": {
+   "sim": 0.762,
+   "chrf": 19.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Well, I didn't see anyone! You ask - no one!"
+  },
+  "23": {
+   "sim": 0.804,
+   "chrf": 51.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Why do you want me to go there?\""
+  },
+  "24": {
+   "sim": 0.692,
+   "chrf": 56.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"You're right!\" said the stage manager, stroking his hair and rubbing his hands vigorously. \"You're right! But there may be someone near the organ who can tell how the stage suddenly went dark. Now Mowgler is nowhere to be found. Do you understand?"
+  },
+  "25": {
+   "sim": 0.748,
+   "chrf": 43.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mouclair was a gas distributor who provided gas at will day and night on the musical theatre stage."
+  },
+  "26": {
+   "sim": 0.586,
+   "chrf": 50.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Mowclere is missing!\" repeated Mercer, startled. \"Well, what about his assistants?\""
+  },
+  "27": {
+   "sim": 0.861,
+   "chrf": 63.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No mauclaire, no assistants! No one should come to the lights, I tell you! Imagine yourself, \"roared the stage manager,\" that the girl must have been carried off by someone else: she did not run away alone! It was a planned attack and we need to find out about it. ... What are the managers doing all this time? ... I ordered that no one go to the lights, and I posted a fireman in front of the gas stove near the organ. Isn't that right?"
+  },
+  "28": {
+   "sim": 0.478,
+   "chrf": 28.4,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Yes, yes, very well, very well. Now we wait for the food supplies to arrive."
+  },
+  "29": {
+   "sim": 0.709,
+   "chrf": 40.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The stage manager shrugged his shoulders in anger and left. When the whole theatre was in a jam, he looked at the poor people sitting quietly in a corner and scolded them furiously."
+  },
+  "30": {
+   "sim": 0.935,
+   "chrf": 53.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Gabriel and Mercier were not so silent. They were the only ones who had received an order that disabled them. Managers should not be disturbed for any reason. Remy defied the order and had no success."
+  },
+  "31": {
+   "sim": 0.732,
+   "chrf": 32.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "At that time he was returning from his new journey and he was with a strange look of shock."
+  },
+  "32": {
+   "sim": 0.996,
+   "chrf": 86.3,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Well, have you seen them?\" asked Mercier."
+  },
+  "33": {
+   "sim": 0.589,
+   "chrf": 51.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Monsarmin finally opened the door. His eyes popped out. I thought he was going to hit me. I couldn't say a word; what do you think he shouted at me? 'Do you have a needle?'' No!'' Okay, then go out!'I tried to tell him that something unheard of had happened on stage, but he roared,'Needles! Give me a needle at once!'A boy heard it - he roared like a bull - ran with a needle and gave it to him; immediately Monsarmin slammed the door in my face, and lo! '"
+  },
+  "34": {
+   "sim": 0.844,
+   "chrf": 46.6,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"You could have said Christine Da.\""
+  },
+  "35": {
+   "sim": 0.756,
+   "chrf": 56.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I wish I could have seen you in my place. He pushed the foam into his mouth. He didn't think of anything but his protective needle. If they hadn't brought him one immediately, I'm sure he would have gone down with a seizure! ... Oh, it's not all natural; and our managers are going crazy! ... Besides, it can't go on like this! I am not used to being treated that way!"
+  },
+  "36": {
+   "sim": 0.994,
+   "chrf": 87.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Suddenly, Gabriel whispered:"
+  },
+  "37": {
+   "sim": 0.727,
+   "chrf": 59.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"This is another trick of O. ஜி.எஸ்.",
+   "old_ta": "\"இது ஓ.ஜியின் மற்றொரு தந்திரம்.\"",
+   "old_sim": 0.391,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "38": {
+   "sim": 0.784,
+   "chrf": 46.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Rémi let out a smile and Mercier a sigh and began to speak... But looking into Gabriel's eyes, he said nothing."
+  },
+  "39": {
+   "sim": 0.961,
+   "chrf": 69.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "However, Mercier felt his responsibility had increased as minutes passed without managers appearing; ultimately, he could not stand it."
+  },
+  "40": {
+   "sim": 0.862,
+   "chrf": 26.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Look, I'm going to hunt them down!\""
+  },
+  "41": {
+   "sim": 0.863,
+   "chrf": 50.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Gabriel became very sad and serious and stopped him."
+  },
+  "42": {
+   "sim": 0.876,
+   "chrf": 61.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Be careful what you do, Mercier!\" If they stay in their office, it's because they have to. Oh. G has more than one trick!",
+   "old_ta": "\"மெர்சியர், நீங்கள் என்ன செய்கிறீர்கள் என்பதில் கவனமாக இருங்கள்! அவர்கள் தங்கள் அலுவலகத்தில் தங்கியிருந்தால், அவர்கள் தங்க வேண்டியிருப்பதால் இருக்கலாம்! ஓ.ஜி.யிடம் ஒன்றுக்கும் மேற்பட்ட தந்திரங்கள் உள்ளன!\"",
+   "old_sim": 0.423,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "43": {
+   "sim": 0.788,
+   "chrf": 62.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "But Mercier nodded his head."
+  },
+  "44": {
+   "sim": 0.78,
+   "chrf": 63.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It's their responsibility. I'm going! If people had listened to me, the police would have known!"
+  },
+  "45": {
+   "sim": 0.862,
+   "chrf": 47.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He went."
+  },
+  "46": {
+   "sim": 0.779,
+   "chrf": 41.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"What's the matter?\" asked Remy. \"What do you want to tell the police? Why didn't you answer, Gabrielle? ... Oh, you know something! You'd better tell me too, or I'll scream you crazy! ... Yes, you are crazy!"
+  },
+  "47": {
+   "sim": 0.676,
+   "chrf": 31.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Gabriel made a foolish appearance and acted as if he did not understand the soloist's undue anger."
+  },
+  "48": {
+   "sim": 0.835,
+   "chrf": 34.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"What's the'thing'I need to know about?\" he said. \"I don't understand what you're saying.\""
+  },
+  "49": {
+   "sim": 0.847,
+   "chrf": 34.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Remy began to get angry."
+  },
+  "50": {
+   "sim": 0.622,
+   "chrf": 46.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "This evening, Richard and Monsarmine behaved like madmen in the midst of the drama."
+  },
+  "51": {
+   "sim": 0.853,
+   "chrf": 25.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I didn't notice it at all,\" said Gabriel irritably."
+  },
+  "52": {
+   "sim": 0.914,
+   "chrf": 53.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You're the only one! ... You think I didn't see them? ... Credit Central Manager M. Do you think Parabiz didn't notice anything? ... Ambassador M. Don't have eyes to see for De La Borderie? ... Why, all the subscribers were pointing to our managers!"
+  },
+  "53": {
+   "sim": 0.911,
+   "chrf": 62.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"But what were our managers doing?\" asked Gabriel with a very innocent expression."
+  },
+  "54": {
+   "sim": 0.888,
+   "chrf": 57.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"And what were they doing? You know very well what they were doing! ... You were there! ... You and Mercier were watching them! ... You and Mercier were the only ones not laughing."
+  },
+  "55": {
+   "sim": 0.956,
+   "chrf": 67.2,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"I don't understand!"
+  },
+  "56": {
+   "sim": 0.85,
+   "chrf": 44.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Gabriel raised his hands and hung back to the side, indicating that the question was of little interest to him. Remy continued:"
+  },
+  "57": {
+   "sim": 0.552,
+   "chrf": 21.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What does this mean? Why is no one coming to his side now?"
+  },
+  "58": {
+   "sim": 0.834,
+   "chrf": 42.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"What the? No one will come near them?"
+  },
+  "59": {
+   "sim": 0.976,
+   "chrf": 69.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"They won't let anyone touch them!\""
+  },
+  "60": {
+   "sim": 0.753,
+   "chrf": 31.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Is that true? Are you going to let anyone touch you? That's very strange!"
+  },
+  "61": {
+   "sim": 0.761,
+   "chrf": 49.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Oh, then you agree with it! And it's just in time! Then, they walk backwards!"
+  },
+  "62": {
+   "sim": 0.944,
+   "chrf": 63.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Back! Have you seen our managers walking backwards? Why, I thought, only crabs would walk backwards!"
+  },
+  "63": {
+   "sim": 0.982,
+   "chrf": 49.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Gabriel, don't laugh; don't laugh!\""
+  },
+  "64": {
+   "sim": 0.894,
+   "chrf": 62.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I'm not laughing,\" said Gabriel, looking as serious as a judge."
+  },
+  "65": {
+   "sim": 0.773,
+   "chrf": 49.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Perhaps you can tell me this, Gabriel, since you are a close friend of the administration: I was sitting outside the front porch, during the Garden break, with M. When I went to Richard, I held out my hand, and M. Why did Monsarmine rush to me and say,'Go! Go! Whatever you do, M. Don't touch Le Tractor!'he whispered. Do I have to be infectious?"
+  },
+  "66": {
+   "sim": 0.697,
+   "chrf": 6.2,
+   "ratio": 0.61,
+   "why": [],
+   "back": "\"Wonderful!\""
+  },
+  "67": {
+   "sim": 0.686,
+   "chrf": 40.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"And, after a while, M. De la Porterie M. When he went to Richard, M. Monsarmine is seen to be putting himself between the two and saying,'M. L'Ambassier, M. Don't you see that he says,'I beg you not to touch Le Director? '"
+  },
+  "68": {
+   "sim": 0.897,
+   "chrf": 41.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"This is so bad! ... What was Richard doing in the meantime?"
+  },
+  "69": {
+   "sim": 0.903,
+   "chrf": 52.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"And what was he doing? Why, you saw him! He turned and bowed down before him, even though no one was in front of him. \""
+  },
+  "70": {
+   "sim": 0.635,
+   "chrf": 20.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Back?"
+  },
+  "71": {
+   "sim": 0.759,
+   "chrf": 54.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"And Monsarmine, who was behind Richard, turned around; that is, he described a semicircle behind Richard, and walked backwards! ... They walked back and forth, up and down the stairs to the managers'office... If they are not going crazy, can you explain what this means?"
+  },
+  "72": {
+   "sim": 0.854,
+   "chrf": 52.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Maybe they were practicing a figure in ballet,\" said Gabriel, with more instability in his voice."
+  },
+  "73": {
+   "sim": 0.683,
+   "chrf": 42.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Such a bad joke, that too at that moment, angered the officer. He narrowed his eyebrows and pursed his lips. He then put his mouth to Gabriel's ear:"
+  },
+  "74": {
+   "sim": 0.907,
+   "chrf": 52.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Don't be too cunning, Gabriel. There are things happening that you and Mercier have some responsibility for."
+  },
+  "75": {
+   "sim": 0.996,
+   "chrf": 82.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What do you mean?\" asked Gabriel."
+  },
+  "76": {
+   "sim": 0.798,
+   "chrf": 81.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Christine Da is the only one who suddenly disappeared tonight"
+  },
+  "77": {
+   "sim": 0.64,
+   "chrf": 9.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Oh, what a fool!\""
+  },
+  "78": {
+   "sim": 0.858,
+   "chrf": 67.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"There is no nonsense in this. Perhaps you can tell why, when Mother Gry had just arrived in the hallway, Mercier took her by the hand and hurried her away with him?"
+  },
+  "79": {
+   "sim": 0.959,
+   "chrf": 63.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Really?\" asked Gabriel, \"I never saw it.\""
+  },
+  "80": {
+   "sim": 0.772,
+   "chrf": 67.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You saw it, Gabrielle, because you went to Mercier's office with Mercier and Mama Gry. Since then, you and Mercier have been seen, but no one has seen Amma Giri."
+  },
+  "81": {
+   "sim": 0.926,
+   "chrf": 55.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Do you think we ate her?\""
+  },
+  "82": {
+   "sim": 0.746,
+   "chrf": 49.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No, but you have locked her in the office; anyone passing the office will say,'Oh, aye aye! Ao ao!'she can be heard screaming."
+  },
+  "83": {
+   "sim": 0.842,
+   "chrf": 62.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "At this point in this unique conversation, Mercier arrived there gasping for breath."
+  },
+  "84": {
+   "sim": 0.841,
+   "chrf": 51.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Look at that!\" he said in a sad voice. \"This is worse than ever! I shouted,'This is an important thing! ' Open the door! I am, Mercier.'I heard someone step in. The door opened, and Monsarmine arrived. He was very pale. He asked,'What do you want? ' I replied,'Someone ran off with Christine Da. ' What do you think he said? He said,'Well done!'and closed the door, then handed this to me."
+  },
+  "85": {
+   "sim": 0.991,
+   "chrf": 96.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Mercier opened his hand; Rémy and Gabriel looked on."
+  },
+  "86": {
+   "sim": 0.705,
+   "chrf": 23.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Safety injection!\" shouted Remy."
+  },
+  "87": {
+   "sim": 0.889,
+   "chrf": 68.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Strange! Strange! \"murmured Gabriel, who could not help but tremble."
+  },
+  "88": {
+   "sim": 0.788,
+   "chrf": 47.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Suddenly, a voice came from behind them and the three of them turned around."
+  },
+  "89": {
+   "sim": 0.869,
+   "chrf": 54.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Excuse me, gentleman. Can you tell me where Christine Da is?"
+  },
+  "90": {
+   "sim": 0.64,
+   "chrf": 38.2,
+   "ratio": 0.67,
+   "why": [],
+   "back": "They would have laughed and cheered at the absurdity of the question compared to the seriousness of the situation. But they had not seen the sad face."
+  }
+ }
+}

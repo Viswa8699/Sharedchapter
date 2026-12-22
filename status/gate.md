@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **ஓபரா பேண்டம்** (phantom-of-the-opera) published: 2328 paragraphs, 42 still suspect
+- ✅ **காடுகளின் டார்சன்** (tarzan-of-the-apes) published: 2662 paragraphs, 12 still suspect
+- ✅ **ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்** (the-memoirs-of-sherlock-holmes) published: 2188 paragraphs, 55 still suspect
+- ✅ **கல்லிவர் பயணம்** (gullivers-travels) published: 632 paragraphs, 3 still suspect
+
+## 2026-12-22
 - ✅ **சின்ன இளவரசி** (a-little-princess) published: 1724 paragraphs, 12 still suspect
 - ✅ **நிலவில் முதன்முதலில் மனிதர்கள்** (the-first-men-in-the-moon) published: 1411 paragraphs, 42 still suspect
 - ✅ **டாம் சாயரின் சாகசங்கள்** (the-adventures-of-tom-sawyer) published: 1858 paragraphs, 48 still suspect

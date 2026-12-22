@@ -1,0 +1,1384 @@
+{
+ "chapter": 4,
+ "paras": 191,
+ "suspect_before": 9,
+ "fixed": 4,
+ "suspect_after": 6,
+ "median_ratio": 1.2,
+ "mean_sim": 0.783,
+ "paras_detail": {
+  "1": {
+   "sim": 0.773,
+   "chrf": 54.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "After my marriage, I bought a medical practice in the Paddington district. I bought it from old Mr. Farquhar once had excellent general medical training; but his training was much reduced by his age and the illness he suffered, such as at the St. Vitus'dance. People instinctively go along the principle that he who wishes to heal others must himself be healed, and they look with suspicion on the healing powers of those whose own condition is beyond the reach of medicine. Thus, my predecessor weakened his practice, which declined and when I bought from him, it was only from one thousand two hundred rupees to over three hundred rupees a year. However, I had faith in my youth and energy and I believed that in a few years this industry would prosper as it always has."
+  },
+  "2": {
+   "sim": 0.855,
+   "chrf": 57.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "For three months after I accepted that medical position, I was so close to work that I could not see my friend Sherlock Holmes much because I was too busy to go to Baker Street and he rarely went anywhere except for matters involving business. So, one morning in June, while I was reading the British Medical Journal after breakfast, I was surprised to hear the bellows, followed by the loud, slightly harsh tone of my old friend's voice."
+  },
+  "3": {
+   "sim": 0.891,
+   "chrf": 53.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Ah, my dear Watson,\" he said as he entered the room, \"I am so glad to see you! I hope Mrs. Watson has completely recovered from all the minor complications associated with our Sign of the Four adventure."
+  },
+  "4": {
+   "sim": 0.931,
+   "chrf": 47.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Thank you, we're both fine,\" I said, shaking his hand warmly."
+  },
+  "5": {
+   "sim": 0.823,
+   "chrf": 48.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"And I hope the concerns of the medical practice have not completely destroyed the interest you were taking in our little conjecture problems,\" he continued, and he settled into an inclined chair."
+  },
+  "6": {
+   "sim": 0.77,
+   "chrf": 43.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Instead, I replied, \"Just last night I was looking through my old notes and categorizing some of our past decisions.\""
+  },
+  "7": {
+   "sim": 0.7,
+   "chrf": 39.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I hope you don't think your collection is finished.\""
+  },
+  "8": {
+   "sim": 0.796,
+   "chrf": 24.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"No. I wish I had more experiences like this."
+  },
+  "9": {
+   "sim": 0.693,
+   "chrf": 90.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Today, for example?"
+  },
+  "10": {
+   "sim": 0.823,
+   "chrf": 65.3,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Yes, today, if you wish.\""
+  },
+  "11": {
+   "sim": 0.696,
+   "chrf": 47.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "How far away is Birmingham?"
+  },
+  "12": {
+   "sim": 0.771,
+   "chrf": 26.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Of course, if you want to.\""
+  },
+  "13": {
+   "sim": 0.351,
+   "chrf": 12.9,
+   "ratio": 1.37,
+   "why": [
+    "meaning"
+   ],
+   "back": "How was the training?"
+  },
+  "14": {
+   "sim": 0.815,
+   "chrf": 49.2,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"When he leaves, I work for my neighbour. He is always ready to pay back the loan."
+  },
+  "15": {
+   "sim": 0.907,
+   "chrf": 53.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Ha! Nothing could be better, \"Holmes said, leaning back in his chair, looking me in the eye. \"I think you have been ill lately. The summer cold is always a little annoying."
+  },
+  "16": {
+   "sim": 0.493,
+   "chrf": 48.2,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "I was confined to my home for three days last week due to the severe cold. But I thought I had gotten away with it.",
+   "old_ta": "கடந்த வாரம் மூன்று நாட்களாக கடுமையான குளிர் காரணமாக நான் வீட்டிலேயே முடங்கிப் போயிருந்தேன். இருப்பினும், நான் அதிலிருந்து விடுபட்டுவிட்டேன் என்று நினைத்தேன்.",
+   "old_sim": 0.395,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.778,
+   "chrf": 49.9,
+   "ratio": 1.98,
+   "why": [],
+   "back": "\"So you have. You look very strong."
+  },
+  "18": {
+   "sim": 0.74,
+   "chrf": 25.8,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"So how do you know about that?\""
+  },
+  "19": {
+   "sim": 0.759,
+   "chrf": 35.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Dear friend, you know my ways.\""
+  },
+  "20": {
+   "sim": 0.502,
+   "chrf": 11.5,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Did you find it yourself?\""
+  },
+  "21": {
+   "sim": 0.807,
+   "chrf": 4.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "22": {
+   "sim": 0.471,
+   "chrf": 51.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "From what?"
+  },
+  "23": {
+   "sim": 0.768,
+   "chrf": 42.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"From your sandals.\""
+  },
+  "24": {
+   "sim": 0.747,
+   "chrf": 32.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I was having a look at the patented leather I had just purchased. I started with \"How-,\" but Holz answered before I could ask.",
+   "old_ta": "நான் அணிந்திருந்த புதிய காப்புத் தோல் காலணியை நான் கீழே பார்த்தேன். \"எப்படி—\" என்று நான் ஆரம்பித்தேன், ஆனால் ஹோல்ஸ் என் கேள்வி கேட்கப்படுவதற்கு முன்பே பதிலளித்தார்.",
+   "old_sim": 0.511,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "25": {
+   "sim": 0.783,
+   "chrf": 46.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Your sandals are new,\" he said. \"These should have been bought a few weeks ago. The bottom you're giving me now is a little brown. For a moment I thought they might have been dried in a damp state and turned brown. But, there is a small circular piece of paper on the top of the sandal. It has the shopkeeper's signature on it. It would have dried up because it was wet. You were sitting with your legs stretched out on the fire. A man would not do this even in this month of June, if he were healthy. \""
+  },
+  "26": {
+   "sim": 0.846,
+   "chrf": 48.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "As with all of Holmes'arguments, the matter seemed simple once explained. He read the thought on my face, and his smile was bitter."
+  },
+  "27": {
+   "sim": 0.821,
+   "chrf": 46.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I'm afraid I'll reveal what I'm about to say when I explain,\" he said. \"The results that come without reasons are very attractive. Are you ready to come to Birmingham?"
+  },
+  "28": {
+   "sim": 0.694,
+   "chrf": 23.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Of course. What's the matter?"
+  },
+  "29": {
+   "sim": 0.845,
+   "chrf": 69.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You can hear it on the train. My client is outside on a four-wheeler. Can you come right away?"
+  },
+  "30": {
+   "sim": 0.897,
+   "chrf": 72.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"In a second.\" I wrote a note to my neighbor, rushed upstairs to explain the matter to my wife, and joined Holmes at the door."
+  },
+  "31": {
+   "sim": 0.981,
+   "chrf": 83.6,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Your neighbor is a doctor,\" he said, nodding at the brass plate."
+  },
+  "32": {
+   "sim": 0.656,
+   "chrf": 40.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Yes; he bought a business like mine.\""
+  },
+  "33": {
+   "sim": 0.425,
+   "chrf": 12.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Is it something that is old?"
+  },
+  "34": {
+   "sim": 0.838,
+   "chrf": 46.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Just like me. Both houses have remained intact since they were built."
+  },
+  "35": {
+   "sim": 0.679,
+   "chrf": 34.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Aha! So you caught the better of the two."
+  },
+  "36": {
+   "sim": 0.993,
+   "chrf": 92.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"I think I did. But how do you know? \""
+  },
+  "37": {
+   "sim": 0.724,
+   "chrf": 48.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"My son, on the steps, yours is three inches deeper than his. But the big guy in this taxi is my customer, Mr. Hall Bikecraft. Let him introduce you. Make your horse run faster, cab driver, because we have less time to catch the train."
+  },
+  "38": {
+   "sim": 0.882,
+   "chrf": 50.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The man I met face to face was a well-built, fresh-coloured young man. He had a transparent, honest face and a light, dry, yellow moustache. He wore a very shiny hat and a neat black suit. It showed him as a smart city boy. He belongs to the class labelled as cocktails, but makes up our volunteer corps. And he makes better sportsmen and sports lovers than any of the men on these islands. His round, red face was naturally full of joy, but it seemed to me that the margins of his mouth were drawn in half-jokingly sorrow. However, only after we all got into the first-class carriage and started our journey to Birmingham could I know what was wrong that had prompted him to see Sherlock Holmes."
+  },
+  "39": {
+   "sim": 0.869,
+   "chrf": 51.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Here we have seventy minutes clear,\" Holmes said. \"Mr. Hal Bycroft, I would like you to tell me exactly the same interesting experience that you told me, or if possible, more in detail. It would be useful for me to hear the sequence of events. It's a case of, Watson, it may have something or it may not have anything, but at least it's going to be as interesting to me as it is to you, the unusual and strange features. Now, Mr. Pycroft, I will not interrupt you again."
+  },
+  "40": {
+   "sim": 0.57,
+   "chrf": 19.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The little boy who was also there gave me a mischievous look in the eye."
+  },
+  "41": {
+   "sim": 0.687,
+   "chrf": 43.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The worst part of the story,\" he said, \"is that I'm making a fool of myself. Maybe it will come right, I don't think I could have done otherwise; but if I lose my manual and get nothing in return, I'll feel how soft Johnny is. Dr. Watson, I don't know how to tell the story, but to me it is this: \""
+  },
+  "42": {
+   "sim": 0.702,
+   "chrf": 46.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I previously worked at Coxen & Woodhouse in Draper's Gardens. As you may recall, they were hired in early spring on a Venezuelan loan, but it was a bad experience. I was with them for five years, and Coxon gave me a good certificate when they fired him, but of course all twenty-seven of us clerks were rejected. I tried here and there, but there were a lot of people like me and it was freezing for a long time. I earned three pounds a week at Coxsons, of which I saved about seventy pounds, but soon spent it and went to work. I eventually lost patience and could not find stamps to reply to or envelopes to paste them on. Climbing the stairs to the office, my shoes were worn out, and getting a job was a long way off."
+  },
+  "43": {
+   "sim": 0.807,
+   "chrf": 49.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"The last thing I saw was a job offer at Mawson & Williams, a large stock exchange on Lombard Street. E.C. in your field. I think not so great, but I can tell this is the rich man's house in London. Advertising should be responded to only by letter. I sent my proof and application, but there was no hope of getting it. A reply came that if I came the following Monday, I could take up my new duties immediately, but only if I was satisfied. No one knows how these things work. Some say the manager will leave the hand on the pile and take the first one that comes up. Anyway, that was my turn, and I didn't want to feel any better. The pay was a pound a week increase, and the duties were similar to those of Coxen's."
+  },
+  "44": {
+   "sim": 0.822,
+   "chrf": 51.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Now I come to the curious part of the matter. I was digging at 17 Potters Terrace, on the Hampstead Road. While I was smoking that evening, my landlord came in with a card that said'Arthur later, Financial Agent '. I had never heard that name before, and I could not imagine what he would want to do to me; but, of course, I asked her to take him out. He entered, middle-aged, dark hair, dark eyes, black beard, and a sheeny tinge to his nose. He had a fast attitude and spoke sharply like a man who knew the value of time."
+  },
+  "45": {
+   "sim": 0.849,
+   "chrf": 24.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I think Hall Bycroft sir?\" he said."
+  },
+  "46": {
+   "sim": 0.942,
+   "chrf": 66.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Yes sir,\" I replied, pushing a chair towards him."
+  },
+  "47": {
+   "sim": 0.907,
+   "chrf": 61.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Recently engaged at Coxen & Woodhouse?\""
+  },
+  "48": {
+   "sim": 0.849,
+   "chrf": 28.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "49": {
+   "sim": 0.742,
+   "chrf": 32.1,
+   "ratio": 0.78,
+   "why": [],
+   "back": "Now the servants of Mawson."
+  },
+  "50": {
+   "sim": 0.511,
+   "chrf": 7.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"'Of course. '"
+  },
+  "51": {
+   "sim": 0.949,
+   "chrf": 61.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Well,\" he said, \"in fact, I have heard some extraordinary stories about your financial ability. Do you remember Parker, who was Coxons manager? No matter how much he says about it, it's not enough."
+  },
+  "52": {
+   "sim": 0.936,
+   "chrf": 49.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I was definitely happy to hear that. I was always very sharp in the office, but I never dreamed I would be talked about like this in the city."
+  },
+  "53": {
+   "sim": 0.895,
+   "chrf": 61.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Do you have a good memory?\" he asked."
+  },
+  "54": {
+   "sim": 0.801,
+   "chrf": 21.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Very fair,\" I replied politely."
+  },
+  "55": {
+   "sim": 0.892,
+   "chrf": 56.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Are you in touch with the market when you are out of work?\" he asked."
+  },
+  "56": {
+   "sim": 0.807,
+   "chrf": 40.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes. I read the stock market daily."
+  },
+  "57": {
+   "sim": 0.715,
+   "chrf": 37.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Only now does the real use appear!\" he shouted. \"This is the way to prosperity! Wouldn't you mind my checking you out? I'm watching. How is Ayrshire?"
+  },
+  "58": {
+   "sim": 0.844,
+   "chrf": 60.6,
+   "ratio": 0.8,
+   "why": [],
+   "back": "One hundred and six quarters one hundred and five and one eighth of seven."
+  },
+  "59": {
+   "sim": 0.698,
+   "chrf": 40.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "'Is New Zealand integrated? '"
+  },
+  "60": {
+   "sim": 0.851,
+   "chrf": 58.7,
+   "ratio": 0.68,
+   "why": [],
+   "back": "\"Four hundred and fifty."
+  },
+  "61": {
+   "sim": 0.944,
+   "chrf": 75.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "'And the British Broken Hills? '"
+  },
+  "62": {
+   "sim": 0.948,
+   "chrf": 71.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "'Seven to seven-and six. '"
+  },
+  "63": {
+   "sim": 0.802,
+   "chrf": 36.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Wonderful!\" he said, raising his hands. \"It's pretty much everything I've heard. My son, my son, you are very worthy to be Mawson's clerk! \""
+  },
+  "64": {
+   "sim": 0.584,
+   "chrf": 36.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"The explosion took me by surprise, as you might imagine. 'Well, others don't think of me as highly as you do, Mr. Later. I fought very hard to get this place and I am very happy to have got it, \"I said."
+  },
+  "65": {
+   "sim": 0.629,
+   "chrf": 38.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh, you must fly higher than this. You are not within your true limits. Now, let me tell you what I have. I have very little compared to your talent, but compared to Mawson, it will be like going from light to dark. I'm watching. When are you going to Mavs? '"
+  },
+  "66": {
+   "sim": 0.9,
+   "chrf": 68.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"On Monday.\""
+  },
+  "67": {
+   "sim": 0.632,
+   "chrf": 35.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Ha, ha! I think I'd be brave enough to play a little game without you going there.",
+   "old_ta": "\" 'ஹா, ஹா! நீங்கள் அங்கு செல்லாமல் இருந்தால், நான் ஒரு சிறிய விளையாட்டுப் பிழையைச் செய்யத் துணிவேன் என்று நினைக்கிறேன்.'",
+   "old_sim": 0.541,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "68": {
+   "sim": 0.384,
+   "chrf": 10.1,
+   "ratio": 1.57,
+   "why": [
+    "meaning"
+   ],
+   "back": "'Shouldn't Masaan go home? '"
+  },
+  "69": {
+   "sim": 0.899,
+   "chrf": 66.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No sir. Until that day, you will be the Business Manager of Midland Hardware Company Limited, France. There would be one hundred and thirty-four branches in French towns and villages. That would not include a branch in Brussels and one in San Remo."
+  },
+  "70": {
+   "sim": 0.636,
+   "chrf": 33.5,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"And that was a surprise to me. \"I said,\" \"I've never heard of that.\" \"\""
+  },
+  "71": {
+   "sim": 0.865,
+   "chrf": 58.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Mostly not. It's kept very secret because the whole capital was privately subscribed and it's a very good thing to let the public in. My brother, Harry, is the promoter, and joins the board as managing director after the allocation. He knew I was in critical condition here and asked me to choose a good man who was cheap. A young, vibrant man, he has a lot of talent. Parker talked about you, and that's what got me here tonight. We can only give you five hundred at first."
+  },
+  "72": {
+   "sim": 0.831,
+   "chrf": 66.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Five hundred rupees a year!\" I shouted."
+  },
+  "73": {
+   "sim": 0.875,
+   "chrf": 46.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"That's all at first; but you'll get a hefty commission of one percent on all the business your agents do, and you can be sure it'll be more than your salary.\""
+  },
+  "74": {
+   "sim": 0.909,
+   "chrf": 65.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But I don't know anything about hardware."
+  },
+  "75": {
+   "sim": 0.483,
+   "chrf": 22.4,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh, my son, do you know the numbers?\""
+  },
+  "76": {
+   "sim": 0.814,
+   "chrf": 42.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"My head was spinning, I couldn't sit still in the chair. But a small doubt suddenly surrounded me."
+  },
+  "77": {
+   "sim": 0.671,
+   "chrf": 54.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I must speak to you frankly,\" I said. \"Maasan gives me only two hundred, but Maasan is safe. Now, in fact, I know very little about your company - \""
+  },
+  "78": {
+   "sim": 0.758,
+   "chrf": 40.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Ah, wise, wise!\" he shouted, in a sort of ecstasy. \"You are our best friend. No one can blame you, that's okay. Here's a tip for a hundred pounds. If you think we can do business, you can put it in your pocket as an advance on your paycheck."
+  },
+  "79": {
+   "sim": 0.783,
+   "chrf": 42.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"It's very beautiful,\" I said. When should I assume my new duties?"
+  },
+  "80": {
+   "sim": 0.88,
+   "chrf": 61.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Stay in Birmingham for one hour tomorrow, he said. \"I have a note in my pocket, which you must give to my brother. You'll find him at 126b Corporation Street, where the company's temporary offices are located. Of course, he has to make sure you are engaged, but things will work out between us."
+  },
+  "81": {
+   "sim": 0.583,
+   "chrf": 22.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Honestly, I don't know how I can thank you, Mr. Then I said, \"No."
+  },
+  "82": {
+   "sim": 0.753,
+   "chrf": 53.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No, my son. You have come to pay for the wrong you have done. There are one or two small things - just formalities - that I need to fix with you. You have a paper. Please write, \"I am willing to work wholeheartedly for Franco-Midland Hardware Company Limited as their Business Manager for a minimum salary of £500.\""
+  },
+  "83": {
+   "sim": 0.821,
+   "chrf": 57.1,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I did what he said, and he put the sheet in his pocket."
+  },
+  "84": {
+   "sim": 0.846,
+   "chrf": 48.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"There is one more detail,\" he said. What are you going to do about Mawson?"
+  },
+  "85": {
+   "sim": 0.881,
+   "chrf": 47.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I forgot about Mawson. I said,'I will write and resign. '"
+  },
+  "86": {
+   "sim": 0.824,
+   "chrf": 43.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Exactly what I wish you would not do, that I have done. I argued with Mawson's manager about you. I had gone to ask him about you, and he behaved very badly; he accused me of having put you out of the company's service, and said things like that. In the end, I couldn't control my anger. I said,'If you want good people, you have to pay them well. '"
+  },
+  "87": {
+   "sim": 0.832,
+   "chrf": 32.8,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"He prefers the small price we have to the big price you have,\" he said."
+  },
+  "88": {
+   "sim": 0.554,
+   "chrf": 29.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I'll give you a dime,\" I said, \"and once he gets my consent, you'll never hear of him again.\""
+  },
+  "89": {
+   "sim": 0.667,
+   "chrf": 39.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It's over!\" he said. \"We picked him up from the sewer, he won't let us off that easily.\" These were his words."
+  },
+  "90": {
+   "sim": 0.595,
+   "chrf": 50.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"You stupid idiot!\" I shouted. \"I have never seen him in my life. Why should I consider him in any way? I won't write if you want me to. \""
+  },
+  "91": {
+   "sim": 0.923,
+   "chrf": 61.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Good! It is a promise, \"he said, rising from his chair. \"I am happy that I have got such a good man for my brother. Here's your hundred pound advance, here's the letter. Note the address, 126b Corporation Street, and remember that you have time scheduled for 1: 00 tomorrow. Good night, and may you have all the luck you deserve!"
+  },
+  "92": {
+   "sim": 0.782,
+   "chrf": 48.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I know that's all that happened between us. Dr. Watson, imagine for yourself how happy I was to have such a great fortune. I kept myself tied up for half the night, and the next day I took a train to Birmingham that brought me in time for my appointment. I took my belongings to a hotel on New Street and then went to the address I was given."
+  },
+  "93": {
+   "sim": 0.892,
+   "chrf": 67.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It was a quarter of an hour before my arrival time, but I thought it wouldn't make a difference. 126b was a corridor between two large shops that led to a curving stone staircase from which there were several flats that were left as offices for companies or professional men. The names of the occupants were painted at the bottom of the wall, but there was no name Franco-Midland Hardware Co., Ltd. For a few minutes, my heart skipped a beat, wondering if the place was a big scam or not, and a man came up and addressed me. He was the same man I had seen the night before, with the same appearance and voice, but he was clean shaven and had a light blond hair."
+  },
+  "94": {
+   "sim": 0.809,
+   "chrf": 49.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Are you Hal Bycroft?\" he asked."
+  },
+  "95": {
+   "sim": 0.86,
+   "chrf": 31.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes,\" I said."
+  },
+  "96": {
+   "sim": 0.668,
+   "chrf": 42.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"'Oh! I was waiting for you, but you came before time. This morning I received a letter from my brother who was very proud of you. '"
+  },
+  "97": {
+   "sim": 0.943,
+   "chrf": 67.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I was looking for offices when you came."
+  },
+  "98": {
+   "sim": 0.727,
+   "chrf": 37.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Our name has not been announced yet because we got this temporary place only last week. Come with me and we can talk about it. \""
+  },
+  "99": {
+   "sim": 0.86,
+   "chrf": 41.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I followed him up the steep staircase. There, down the stairs, were two small dusty rooms. They were carpeted and not curtained. He took me inside. I had thought of a large office with the shiny desks and rows of clerks I usually see. But I looked down at the two wooden chairs and a small table. The desk had only a notebook and a waste paper basket."
+  },
+  "100": {
+   "sim": 0.706,
+   "chrf": 53.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Mr. Bicraft, don't be discouraged, \"said my new acquaintance, looking at the length of my face. \"Rome wasn't built in a day, and we have a lot of money behind us, yet we're still not making big plays in the offices. Please sit down and hand me your letter."
+  },
+  "101": {
+   "sim": 0.978,
+   "chrf": 74.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I gave it to him and he read it very carefully."
+  },
+  "102": {
+   "sim": 0.9,
+   "chrf": 52.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I think you have made a great impression on my brother Arthur's mind,\" he said; \"and I know he is a brilliant judge. He believes in London, you know; I believe in Birmingham too; but this time I will follow his advice. Please think you are engaged."
+  },
+  "103": {
+   "sim": 0.957,
+   "chrf": 76.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"What are my duties?\" I asked."
+  },
+  "104": {
+   "sim": 0.873,
+   "chrf": 71.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"'You will eventually manage the great warehouse in Paris that will pour a flood of English utensils into the stores of one hundred and thirty-four agents in France. The purchase will be completed in a week, and you will be useful to yourself by staying in Birmingham in the meantime. '"
+  },
+  "105": {
+   "sim": 0.671,
+   "chrf": 37.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"How?"
+  },
+  "106": {
+   "sim": 0.794,
+   "chrf": 32.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "In return, he took a large red book from the shelf."
+  },
+  "107": {
+   "sim": 0.769,
+   "chrf": 36.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's a guide to Paris,\" he said, \"and it has trades behind people's names. You should take this home with you and note down the addresses of all hardware dealers. It would be very useful if I had them."
+  },
+  "108": {
+   "sim": 0.888,
+   "chrf": 71.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Surely there are classified lists?\" I asked."
+  },
+  "109": {
+   "sim": 0.63,
+   "chrf": 51.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You can't trust them. Their method is different from ours. Keep trying and give me the lists by twelve o'clock on Monday afternoon. Good day, Mr. Bicycle. If you continue to show interest and knowledge, this company will be a good master for you."
+  },
+  "110": {
+   "sim": 0.79,
+   "chrf": 57.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I returned to the hotel with the big book in my hand and a variety of conflicting feelings in my mind. On the one hand, I was engaged and had a hundred pounds in my pocket; on the other, the appearance of offices, the absence of a name on the wall, and other things that might strike a businessman, had left a bad impression on my bosses. However, whatever happened, I had money, so I started my work. I worked hard all Sunday, but only finished up to H until Monday. I went to my boss and found him in the same dilapidated room, told to continue working till Wednesday, then asked to come back. It didn't get done until Wednesday, so I kept hitting until Friday - that is, until yesterday. It was later taken over by Mr. Harry then took me to them."
+  },
+  "111": {
+   "sim": 0.817,
+   "chrf": 54.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"'Thank you very much,'he said ;'I think I have underestimated the difficulty of this work. This list will be very useful to me."
+  },
+  "112": {
+   "sim": 0.821,
+   "chrf": 27.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It took a while,\" I said."
+  },
+  "113": {
+   "sim": 0.69,
+   "chrf": 46.3,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Now, I want you to make a list of all the pottery shops because they all sell pottery,\" he said."
+  },
+  "114": {
+   "sim": 0.845,
+   "chrf": 68.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "'Very good. '"
+  },
+  "115": {
+   "sim": 0.771,
+   "chrf": 38.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Come back tomorrow at seven o'clock and tell me how you are.\" Don't be too hard on yourself. If you are tired, you better go to Dey's Music Hall in the evening. \"He laughed. When he rubbed the second tooth on the left side, I was surprised to see that it was filled with gold."
+  },
+  "116": {
+   "sim": 0.837,
+   "chrf": 55.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Sherlock Holmes was rubbing his hands in delight, and I wondered what our client would do."
+  },
+  "117": {
+   "sim": 0.869,
+   "chrf": 59.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"You may be surprised, Dr. Watson; but this is how it is,\" he said: \"I was talking to the other fellow in London, and when he laughed at my not going to Mawson's shop, I noticed that his tooth was similarly clamped. Every time, the glint of gold entered my eyes. I could not doubt that it was the same man, when the voice and figure were the same, and only the things had changed that could be changed by a razor or a wig. Of course you would expect both brothers to be the same, but they would not have the same set of teeth. He sent me out, and I stood dazed on the street not knowing what to do. I went back to my hotel, dipped my head in the cold water, and tried to think about it. Why did he send me from London to Birmingham? Why did he come there before me? And why did he write a letter to himself? It was too much for me, and I couldn't understand anything about it. Then suddenly I realized something, something that was dark to me, Mr. Sherlock may be too light for Holmes. I had time to take the night train into town this morning to see him and bring you both with me to Birmingham."
+  },
+  "118": {
+   "sim": 0.861,
+   "chrf": 52.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "There was a pause after the clerk of the stock exchange broker had finished his surprise experience. Then Sherlock Holmes looked at me with a smile, like a connoisseur drinking a compote of antique wine for the first time, happy and at the same time critical."
+  },
+  "119": {
+   "sim": 0.709,
+   "chrf": 42.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Very well Watson, isn't it?\" he said. \"There are things that I like about it. Mr. I think you'll agree that an interview with Arthur Harry later would be a very interesting experience for both of us."
+  },
+  "120": {
+   "sim": 0.942,
+   "chrf": 43.2,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"But how do we do this?\" I asked."
+  },
+  "121": {
+   "sim": 0.777,
+   "chrf": 45.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Oh, that's easy,\" said Hal Pycroft cheerfully. \"You two are friends of mine, you need work, what could be more natural than me taking you to the executive director?\""
+  },
+  "122": {
+   "sim": 0.935,
+   "chrf": 54.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Of course,\" said Holmes. \"I want to see the gentleman, to see if there is any sense in this little trick of his. My friend, what qualities do you possess that make your services so valuable? Or is it possible? \"he said, biting his nails and staring out of the window, not saying another word until we reached New Street."
+  },
+  "123": {
+   "sim": 0.938,
+   "chrf": 67.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "At seven o'clock that night, the three of us walked down Corporation Street to the company offices."
+  },
+  "124": {
+   "sim": 0.711,
+   "chrf": 40.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's no use us being ahead of our time,\" said our customer. \"It's like he's just coming to see me, because the place is deserted before his time.\""
+  },
+  "125": {
+   "sim": 0.67,
+   "chrf": 22.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"That's a clue,\" Holmes said."
+  },
+  "126": {
+   "sim": 0.737,
+   "chrf": 30.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"God, I didn't tell you!\" the clerk shouted. He is the one walking in front of us."
+  },
+  "127": {
+   "sim": 0.872,
+   "chrf": 59.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He pointed to a small, dark, well-dressed man who was busily walking on the other side of the road. As we were looking at him, he saw a boy. The boy read aloud the latest edition of the evening newspaper, ran between the taxi and the bus, and bought him one. Then, holding it in his hand, he disappeared through a door."
+  },
+  "128": {
+   "sim": 0.813,
+   "chrf": 45.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Look at that!\" shouted Hal Pycroft. \"He has gone inside the company's offices. Come with me, and I'll fix it easily."
+  },
+  "129": {
+   "sim": 0.913,
+   "chrf": 56.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "On his way, we climbed five floors and went out to a half-open door. Our customer knocked on the door. A voice said to enter, and we entered a bare, unfurnished room similar to the one described by Hal Pycroft. The man we saw on the street was sitting with his evening newspapers spread out. When he looked up at us, it seemed to me that I had never before seen a face with the marks of something beyond sorrow and sorrow - the horror that comes to life for a few men. His forehead was glistening with sweat, his cheeks were the dull, dead white of a fish's belly, and his eyes were wild and staring. He looked as if he had failed to recognize his clerk, and from the look of surprise on our conductor's face, I could understand that this was not the usual appearance of his boss."
+  },
+  "130": {
+   "sim": 0.485,
+   "chrf": 16.6,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"You are sick, Mr. Then! \"he said."
+  },
+  "131": {
+   "sim": 0.799,
+   "chrf": 43.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Yes, I am not well,\" he replied, and in an attempt to correct himself, he licked his dry lips before speaking. \"Who are these elders that you brought with you?\""
+  },
+  "132": {
+   "sim": 0.78,
+   "chrf": 45.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"One is Mr. Harris, the other being Mr. Price, \"our clerk said indifferently. \"They are my friends and experienced big men, but they have been out of work for a while, and they believe that maybe you see if there is a chance for them to get a job at the company.\""
+  },
+  "133": {
+   "sim": 0.74,
+   "chrf": 58.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Very possible! Very possible! \"said Mr. And then he said it with a big smile. \"Yes, I have no doubt that we can do something for you. What is your profession, Mr. Harris?"
+  },
+  "134": {
+   "sim": 0.98,
+   "chrf": 63.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I'm an accountant,\" Holmes said."
+  },
+  "135": {
+   "sim": 0.866,
+   "chrf": 43.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes, we will need something like that. What are you, Mr. Price?"
+  },
+  "136": {
+   "sim": 0.627,
+   "chrf": 19.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"A scribe,\" I said."
+  },
+  "137": {
+   "sim": 0.817,
+   "chrf": 37.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I hope this company can help you. I will let you know when we have reached a conclusion. I beg you to leave now. Please leave me alone!"
+  },
+  "138": {
+   "sim": 0.874,
+   "chrf": 52.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "These last words flowed from him, and the restraints he had imposed on himself suddenly seemed to break down completely. Holmes and I looked at each other, and Hal Pycroft took a step toward the table."
+  },
+  "139": {
+   "sim": 0.564,
+   "chrf": 29.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You have forgotten that I have come here to seek some guidance from you, Mr. Then, \"he said."
+  },
+  "140": {
+   "sim": 0.766,
+   "chrf": 50.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Of course, Mr. Bicraft, of course, \"the other continued in a quiet voice. \"You can wait here for a while; there's no reason why your friends shouldn't wait with you. If I break your patience, I will be at your service in three minutes. \"He rose with a very respectful look, saluted us, and went out the door at the other end of the room, and closed it."
+  },
+  "141": {
+   "sim": 0.798,
+   "chrf": 38.1,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Now what?\" whispered Holmes. Will he deceive us and flee?"
+  },
+  "142": {
+   "sim": 0.714,
+   "chrf": 35.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No,\" replied Pycroft."
+  },
+  "143": {
+   "sim": 0.739,
+   "chrf": 16.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Why is that?",
+   "old_ta": "\"ஏன் இப்படி?\"",
+   "old_sim": 0.328,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "144": {
+   "sim": 0.848,
+   "chrf": 82.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The door leads into an inner room."
+  },
+  "145": {
+   "sim": 0.325,
+   "chrf": 18.6,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "Is there no way out?"
+  },
+  "146": {
+   "sim": 0.715,
+   "chrf": 11.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Nothing.\""
+  },
+  "147": {
+   "sim": 0.41,
+   "chrf": 13.3,
+   "ratio": 1.89,
+   "why": [],
+   "back": "Does it have all the amenities?"
+  },
+  "148": {
+   "sim": 0.788,
+   "chrf": 63.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Yesterday it was empty."
+  },
+  "149": {
+   "sim": 0.716,
+   "chrf": 40.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"And what is he doing? There is something I don't understand about this. If a man is three times mad with fear, the man's name is next. What would have made him tremble?"
+  },
+  "150": {
+   "sim": 0.924,
+   "chrf": 56.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"He suspects we are detectives,\" I said."
+  },
+  "151": {
+   "sim": 0.8,
+   "chrf": 42.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"That's all,\" shouted Pycroft."
+  },
+  "152": {
+   "sim": 0.757,
+   "chrf": 50.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Holmes nodded his head. \"He did not come out. He was pale when we entered the room, \"he said. \"Maybe he's gone."
+  },
+  "153": {
+   "sim": 0.972,
+   "chrf": 94.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "His words were interrupted by a sharp rat-tat sound from the direction of the inner door."
+  },
+  "154": {
+   "sim": 0.809,
+   "chrf": 52.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Why is he knocking on his own door?\" asked the clerk."
+  },
+  "155": {
+   "sim": 0.923,
+   "chrf": 54.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Again, a very loud rat-tat-tat sound was heard. We waited and watched the door. I looked at Holmes's face, it was tight, and he leaned forward in intense excitement. Suddenly there was a soft gurgling, gurgling sound, and a rapid tapping on the wooden board. Holmes leapt across the room in a frenzy and pushed the door. It was locked from inside. Following his example, we pushed the door with all our weight. One hinge broke, and then another, and the door fell down with a bang. We rushed towards it and we were in the inner room. It was empty."
+  },
+  "156": {
+   "sim": 0.936,
+   "chrf": 55.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "But we were wrong for a moment. In a corner, very close to the room we left behind, was a second door. Holmes opened it at once. A coat and a robe were lying on the floor. From a hook behind the door, the managing director of the Franco-Midland Hardware Company was hanging. His knees were raised and his head was hanging at a terrible angle to his body. The sound of his heels slamming the door cut off our conversation. In a second I grabbed him by the waist and lifted him. Holmes and Pycroft unzipped the rubber bands that were hidden between the pale folds of his skin. Then we took him to another room. There he was, with a clay-colored face, stretching his purple lips in and out with each breath - a terrible disfigurement he had had five minutes before."
+  },
+  "157": {
+   "sim": 0.985,
+   "chrf": 74.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Watson, what do you think of him?\" asked Holmes."
+  },
+  "158": {
+   "sim": 0.785,
+   "chrf": 47.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I looked at him and nodded. His pulse was weak and wavering, but his breath grew longer and there was a slight tremor in his eyelids that revealed a thin white ball of cleft at the bottom."
+  },
+  "159": {
+   "sim": 0.724,
+   "chrf": 44.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"He is not alive,\" I said, \"but he will live now.\" Open that window and give me that water bottle. \"I unbuttoned his neckband, poured cold water on his face, lifted his hands, and lowered them until he let out a long, natural breath. \"Now is the time,\" I said, turning away from him."
+  },
+  "160": {
+   "sim": 0.919,
+   "chrf": 61.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Holmes stood around the table, his hands deep in his trouser pockets, his jaw on his chest."
+  },
+  "161": {
+   "sim": 0.896,
+   "chrf": 36.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I think we should call the police now,\" he said. \"However, I admit that when they arrive I want to give them a full case.\""
+  },
+  "162": {
+   "sim": 0.923,
+   "chrf": 50.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"It's a blessed mystery to me,\" Pycroft said, scratching his head. \"Why did they bring me all this way?\""
+  },
+  "163": {
+   "sim": 0.857,
+   "chrf": 52.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Boo! All of this is clear, \"Holmes said impatiently. This is the last sudden move."
+  },
+  "164": {
+   "sim": 0.594,
+   "chrf": 67.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Do you understand the rest?"
+  },
+  "165": {
+   "sim": 0.903,
+   "chrf": 54.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I think it's very obvious. What do you mean, Watson?"
+  },
+  "166": {
+   "sim": 0.616,
+   "chrf": 40.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I shrugged my shoulders. \"I'm very nervous,\" he said."
+  },
+  "167": {
+   "sim": 0.953,
+   "chrf": 61.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, if you consider the events first, they can point to the same conclusion.\""
+  },
+  "168": {
+   "sim": 0.344,
+   "chrf": 56.6,
+   "ratio": 1.74,
+   "why": [
+    "meaning"
+   ],
+   "back": "What do you think of them?"
+  },
+  "169": {
+   "sim": 0.812,
+   "chrf": 48.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, this whole thing depends on two things. The first was for Bycroft to write a report, through which he entered the service of this absurd company. Don't you know how far that goes? '"
+  },
+  "170": {
+   "sim": 0.587,
+   "chrf": 66.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I am afraid I have missed the point."
+  },
+  "171": {
+   "sim": 0.932,
+   "chrf": 63.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Well, why did they want him to do that? This is not a business case, as these arrangements are usually verbal, and there is no business reason for this to be an exception. My young friend, did you not see that they were so eager to get a sample of your handwriting that there was no other way to do it?"
+  },
+  "172": {
+   "sim": 0.757,
+   "chrf": 16.1,
+   "ratio": 0.6,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "173": {
+   "sim": 0.849,
+   "chrf": 64.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Of course. Why? When we respond that we have made some progress with our little problem. Why? There can be only one good reason for this. Someone wanted to learn to imitate your writing and had to get a sample of it first. Now if we go to the second thing, we see that each one sheds light on the other. That thing is that you should not resign from your post and Mr. It was also a plea later on to leave the manager of this important business with the full confidence that you had never seen a man named Hal Pycroft, who was due in the office on Monday morning."
+  },
+  "174": {
+   "sim": 0.778,
+   "chrf": 41.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Oh my God!\" cried our customer, \"how blind I have been!\""
+  },
+  "175": {
+   "sim": 0.748,
+   "chrf": 40.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Now you know the sign. If someone came in with a different handwriting than the one you applied for, the game was over. But in the interim, the thief learned to write like you, so his position was secure, because I don't think anyone in the office had ever seen you. \""
+  },
+  "176": {
+   "sim": 0.91,
+   "chrf": 48.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Not a soul,\" Hal Pycroft murmured."
+  },
+  "177": {
+   "sim": 0.878,
+   "chrf": 44.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Very good. This is vital so that you don't get it wrong and prevent someone from contacting you if they say your counterpart works at Mawson's office. That's why they gave you a substantial advance on your salary and flew you to the Midlands. There they gave you a job that prevented you from going to London. You may have uncovered their little trick there. This is all clear. \""
+  },
+  "178": {
+   "sim": 0.908,
+   "chrf": 68.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But why should this man act like his own brother?\""
+  },
+  "179": {
+   "sim": 0.747,
+   "chrf": 52.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "And, that sounds good. Apparently there are only two of them. The other person was acting like you in the office. This person acted as your representative and then realized that he could not find someone to hire you without involving a third person in his plot. He was very reluctant to do that. He changed his image as much as he could and hoped that the similarity, which you cannot ignore, would be downplayed as family resemblance. But if it wasn't for the luck of the golden package, your doubts would never have arisen."
+  },
+  "180": {
+   "sim": 0.809,
+   "chrf": 44.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Hal Pycroft raised his hands and played. \"Oh my God!\" he cried, \"what was this Hall Bicroft doing in Mawson's place, that I was so deceived? What should we do, Mr. Homes? Tell me what to do. \""
+  },
+  "181": {
+   "sim": 0.95,
+   "chrf": 29.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"We need to wire Mawson.\""
+  },
+  "182": {
+   "sim": 0.772,
+   "chrf": 52.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "On Saturdays they close at twelve."
+  },
+  "183": {
+   "sim": 0.696,
+   "chrf": 18.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"It's okay. Someone might be a doorman or a waiter. \""
+  },
+  "184": {
+   "sim": 0.737,
+   "chrf": 58.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes, they will have permanent guards there because of the value of the bonds they hold. I remember hearing it being talked about in the city."
+  },
+  "185": {
+   "sim": 0.686,
+   "chrf": 38.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Very well; we'll phone him and see if everything is okay and if there's a clerk working under your name. It is obvious, but it is not clear why one of the thieves immediately left the room and hanged himself when he saw us. \""
+  },
+  "186": {
+   "sim": 0.842,
+   "chrf": 45.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Paper!\" shouted a voice behind us. The man was sitting up, pale and frozen in fear, his eyes returning to clarity, and nervously rubbing the wide red band around his neck."
+  },
+  "187": {
+   "sim": 0.896,
+   "chrf": 52.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That's the news! Of course! \"shouted Holmes. \"How stupid of me! The magazine did not appear in my mind for a second, as I thought too much about our visit. Of course, the secret must be there. \"He spread it on the table, and a triumphant shout burst from his lips. \"Look at this, Watson,\" he shouted. \"This is an earlier edition of the London paper, Evening Standard. Anything we need is here. Look at the headlines :'Crime in the city. ' Murder at Mawson & Williams. A major robbery attempt. The perpetrator is arrested.'Watson, we are all eager to hear this, please read this out loud. '"
+  },
+  "188": {
+   "sim": 0.768,
+   "chrf": 36.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "It originated from its position on paper, as an important event in the city, and its description was as follows:"
+  },
+  "189": {
+   "sim": 0.842,
+   "chrf": 49.1,
+   "ratio": 0.91,
+   "why": [],
+   "back": "One person was killed in a robbery attempt in the city this afternoon and the perpetrator was arrested. The famous financial firm Mawson & Williams has been protecting securities worth more than a million sterling for some time. The manager of the company, due to his important responsibility, has used safes of the most modern construction. Also, an armed guard is posted in the building day and night. It appears that a new clerk, Hal Pycroft, was hired last week. He is none other than the legendary conman and crooksman, Beddington. He was recently released after serving a five-year sentence along with his brother. In some ways that are still unclear, he was able to obtain an official position in that office under a false name. He used the position to obtain prints of various locks and to gain a thorough knowledge of the state of the guard room and vaults."
+  },
+  "190": {
+   "sim": 0.819,
+   "chrf": 55.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Clerks are usually out in Mawson on Saturday afternoons. Sergeant Duceon of the city police was a little surprised to see a gentleman with a large bag come down the stairs ten minutes after one o'clock. When his suspicion arose, the sergeant followed the man, and with the assistance of Constable Pollock, after a very vigorous resistance, succeeded in arresting him. It was immediately apparent that a daring and gigantic robbery had taken place. Nearly 100,000 pounds worth of US railway bonds were found in the bag, including large amounts of stock in mines and other companies. On inspecting the place, the body of the unfortunate guard was found lying in a huge safe in a folded state. Without Sergeant Duason's prompt action, it would not have been found until Monday morning. The man's skull had been crushed by a barbed wire hammer from behind. No doubt Beddington entered pretending to have left something behind, and killed the guard, quickly opening the large safe, then taking the loot and fleeing. His brother, who usually works with him, has not appeared in the work as of now, though police are investigating his whereabouts."
+  },
+  "191": {
+   "sim": 0.9,
+   "chrf": 63.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, maybe the police won't be a little disturbed in that direction,\" said Holmes, looking at the tired figure leaning against the window. \"Human nature is a strange mixture, Watson. You see that even a villain and a murderer can arouse so much affection that he commits suicide if he finds out that a brother's neck has been snatched. However, we have no choice about our action. The doctor and I will be on the lookout, Mr. Bycroft, if you'd be willing to come out for the police."
+  }
+ }
+}
