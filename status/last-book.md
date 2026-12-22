@@ -1,23 +1,31 @@
-# Add book: three-men-in-a-boat
+# Add book: the-secret-garden
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 86 paragraphs, complete=True
-done chapter 2: 47 paragraphs, complete=True
-done chapter 3: 53 paragraphs, complete=True
-done chapter 4: 97 paragraphs, complete=True
-done chapter 5: 77 paragraphs, complete=True
-done chapter 6: 60 paragraphs, complete=True
-done chapter 7: 63 paragraphs, complete=True
-done chapter 8: 81 paragraphs, complete=True
-done chapter 9: 82 paragraphs, complete=True
-done chapter 10: 71 paragraphs, complete=True
-done chapter 11: 65 paragraphs, complete=True
-done chapter 12: 98 paragraphs, complete=True
-done chapter 13: 121 paragraphs, complete=True
-done chapter 14: 85 paragraphs, complete=True
-done chapter 15: 102 paragraphs, complete=True
-done chapter 16: 21 paragraphs, complete=True
-done chapter 17: 68 paragraphs, complete=True
-done chapter 18: 51 paragraphs, complete=True
-done chapter 19: 77 paragraphs, complete=True
-meta: {'title_ta': 'படகு ஒன்றில் மூன்று பேர்', 'author_ta': 'ஜெரோம் கே. ஜெரோம்', 'about': '"மூன்று பேர் படகில்" மிகவும் பிரபலமான ஆங்கில பயணக் கட்டுரைகளில் ஒன்றாகும். இது 1889 இல் வெளியிடப்பட்டதிலிருந்து அச்சிடப்படாமல் இல்லை. இதன் வெளியீட்டாளர், "நான் வெளியிடும் புத்தகத்தின் அனைத்து பிரதிகளும் என்னவாகின்றன என்று என்னால் கற்பனை செய்ய முடியவில்லை. பொதுமக்கள் அவற்றைச் சாப்பிட வேண்டும் என்று நான் அடிக்கடி நினைக்கிறேன்" என்று கருத்து தெரிவித்தார். இந்த நாவல் மூன்று நண்பர்கள் தேம்ஸ் நதியில் இரண்டு வார படகு விடுமுறையை எடுத்ததைப் பற்றிய ஒரு வேகமான, இலகுவான மற்றும் வேடிக்கையான கணக்கு ஆகும். ஜெரோம் ஒரு சாதாரண கதைசொல்லி, மேலும் அவரது சாகசத்தின் போது அவரும் அவரது நண்பர்களும் தங்களைக் காண்கின்ற சில சூழ்நிலைகள் மற்றும் புதிர்களுடன் மிகவும் மந்தமான வாசகர் கூட அனுதாபம் கொள்ளலாம். நகைச்சுவையான தருணங்களுக்கு இடையில், நண்பர்கள் ஆராயும் அழகிய கிராமங்கள் மற்றும் நிலப்பரப்புகளின் சற்று தீவிரமான விளக்கங்கள் உள்ளன, இது "மூன்று பேர் படகில்" ஒரு நகைச்சுவை நாவல் மட்டுமல்ல, 19 ஆம் நூற்றாண்டின் பிற்பகுதியில் கிரேட்டர் லண்டனின் வாழ்க்கை, காலம் மற்றும் நிலத்தின் உண்மையான கணக்கு ஆகும்.'}
-wrong-script paragraphs left: 1
+done chapter 1: 31 paragraphs, complete=True
+done chapter 2: 56 paragraphs, complete=True
+done chapter 3: 34 paragraphs, complete=True
+done chapter 4: 154 paragraphs, complete=True
+done chapter 5: 46 paragraphs, complete=True
+done chapter 6: 44 paragraphs, complete=True
+done chapter 7: 57 paragraphs, complete=True
+done chapter 8: 55 paragraphs, complete=True
+done chapter 9: 83 paragraphs, complete=True
+done chapter 10: 110 paragraphs, complete=True
+done chapter 11: 96 paragraphs, complete=True
+done chapter 12: 103 paragraphs, complete=True
+done chapter 13: 149 paragraphs, complete=True
+done chapter 14: 126 paragraphs, complete=True
+done chapter 15: 91 paragraphs, complete=True
+done chapter 16: 67 paragraphs, complete=True
+done chapter 17: 64 paragraphs, complete=True
+done chapter 18: 58 paragraphs, complete=True
+done chapter 19: 90 paragraphs, complete=True
+done chapter 20: 71 paragraphs, complete=True
+done chapter 21: 92 paragraphs, complete=True
+done chapter 22: 63 paragraphs, complete=True
+done chapter 23: 93 paragraphs, complete=True
+done chapter 24: 79 paragraphs, complete=True
+done chapter 25: 43 paragraphs, complete=True
+done chapter 26: 81 paragraphs, complete=True
+done chapter 27: 97 paragraphs, complete=True
+meta: {'title_ta': 'ரகசியத் தோட்டம்', 'author_ta': 'ஃபிரான்சஸ் ஹாட்ஜ்சன் பர்னெட்', 'about': 'மேரியின் பெற்றோர் நோய்வாய்ப்பட்டு இறந்துவிடுவதால், அவள் இந்தியாவிலிருந்து இங்கிலாந்து கிராமப்புறத்திற்கு மாற்றப்பட வேண்டிய கட்டாயத்தில் இருக்கிறாள். அவள் ஒரு விசித்திரமான மற்றும் அந்நிய தேசத்து மாளிகைக்கு வருகிறாள், அங்கு அவள் நீண்ட காலமாக கவனிக்கப்படாத ஒரு தோட்டத்தைக் கண்டுபிடித்து, இரவில் வினோதமான அழுகுரல்களைக் கேட்கிறாள். இவ்வாறு, வழக்கத்திற்கு மாறாக அடர்த்தியான கருப்பொருள்கள், சின்னங்கள் மற்றும் உருவங்களைக் கொண்ட ஒரு குழந்தைகளுக்கான புத்தகமான "தி சீக்ரெட் கார்டன்" தொடங்குகிறது. மேரியின் தனிப்பட்ட வளர்ச்சி, மறைக்கப்பட்ட தோட்டத்தின் ரகசியத்தை அவள் அவிழ்ப்பதை பிரதிபலிக்கிறது, மேலும் மாய யதார்த்தத்தின் நுட்பமான பின்னணி நடவடிக்கைகளுக்கு ஒரு மர்மமான சூழ்நிலையை சேர்க்கிறது. சமகால வரவேற்பு "தி சீக்ரெட் கார்டனை" பெரும்பாலும் கவனிக்காமல் விட்டது, ஹாட்ஜ்சனின் மற்ற படைப்பான "லிட்டில் லார்ட் ஃபான்ட்லிராய்" மூலம் மறைக்கப்பட்டது. இருப்பினும், அப்போதிருந்து, புத்தகத்தின் புகழ் சீராக வளர்ந்துள்ளது, நவீன விமர்சகர்கள் இதை 20 ஆம் நூற்றாண்டின் சிறந்த குழந்தைகளுக்கான புத்தகங்களில் ஒன்றாக கருதுகின்றனர்.'}
+wrong-script paragraphs left: 0
