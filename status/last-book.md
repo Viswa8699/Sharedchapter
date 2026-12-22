@@ -1,44 +1,30 @@
-# Add book: gullivers-travels
+# Add book: the-first-men-in-the-moon
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 11 paragraphs, complete=True
-done chapter 2: 30 paragraphs, complete=True
-done chapter 3: 13 paragraphs, complete=True
-done chapter 4: 22 paragraphs, complete=True
-done chapter 5: 6 paragraphs, complete=True
-done chapter 6: 11 paragraphs, complete=True
-done chapter 7: 23 paragraphs, complete=True
-done chapter 8: 30 paragraphs, complete=True
-done chapter 9: 13 paragraphs, complete=True
-done chapter 10: 17 paragraphs, complete=True
-done chapter 11: 9 paragraphs, complete=True
-done chapter 12: 16 paragraphs, complete=True
-done chapter 13: 10 paragraphs, complete=True
-done chapter 14: 17 paragraphs, complete=True
-done chapter 15: 19 paragraphs, complete=True
-done chapter 16: 13 paragraphs, complete=True
-done chapter 17: 18 paragraphs, complete=True
-done chapter 18: 14 paragraphs, complete=True
-done chapter 19: 18 paragraphs, complete=True
-done chapter 20: 15 paragraphs, complete=True
-done chapter 21: 16 paragraphs, complete=True
-done chapter 22: 25 paragraphs, complete=True
-done chapter 23: 16 paragraphs, complete=True
-done chapter 24: 12 paragraphs, complete=True
-done chapter 25: 13 paragraphs, complete=True
-done chapter 26: 8 paragraphs, complete=True
-done chapter 27: 23 paragraphs, complete=True
-done chapter 28: 8 paragraphs, complete=True
-done chapter 29: 11 paragraphs, complete=True
-done chapter 30: 11 paragraphs, complete=True
-done chapter 31: 15 paragraphs, complete=True
-done chapter 32: 8 paragraphs, complete=True
-done chapter 33: 17 paragraphs, complete=True
-done chapter 34: 20 paragraphs, complete=True
-done chapter 35: 22 paragraphs, complete=True
-done chapter 36: 18 paragraphs, complete=True
-done chapter 37: 13 paragraphs, complete=True
-done chapter 38: 16 paragraphs, complete=True
-done chapter 39: 19 paragraphs, complete=True
-done chapter 40: 16 paragraphs, complete=True
-meta: {'title_ta': 'கல்லிவர் பயணம்', 'author_ta': 'ஜொனாதன் ஸ்விஃப்ட்', 'about': 'ஜொனாதன் ஸ்விஃப்ட் எழுதிய "கல்லிவர்ஸ் டிராவல்ஸ்" 1726-ல் வெளியிடப்பட்டது. இது ஒருவேளை அவர் எழுதிய மிக பிரபலமான படைப்பாக இருக்கலாம். இது வெளியான உடனேயே வெற்றி பெற்றது - ஒரு வாரத்திற்குள் விற்றுத் தீர்ந்தது - மேலும் இது அச்சிடப்படாமல் இருந்ததே இல்லை, அத்துடன் பலமுறை தழுவி எடுக்கப்பட்டுள்ளது. "ஆன்டிலோப்" கப்பலில் இருந்த ஆங்கிலேய அறுவை சிகிச்சை நிபுணர் லெமுவல் கல்லிவர் கப்பல் விபத்தில் சிக்கி, ஆறு அங்குலத்திற்கும் குறைவான உயரம் கொண்ட மக்கள் வசிக்கும் லில்லிபுட் தீவில் ஒதுங்குகிறார். புத்தகத்தின் இந்த பகுதி, அக்கால அரசியல் வகுப்பினரை மெல்லியதாக மறைக்கும் தாக்குதலாக உள்ளது. லில்லிபுட் மக்கள் வாழ்க்கையின் சிறு விஷயங்களில் கவனம் செலுத்துகிறார்கள். குறிப்பாக, ஒரு வேகவைத்த முட்டையின் எந்த முனை காலை உணவில் திறக்கப்பட வேண்டும் என்பதில் ஏற்பட்ட பிளவு - பெரிய முனையா அல்லது சிறிய முனையா என்பது முக்கியம். அவர் பதிவு செய்த இரண்டாவது பயணத்தில், அவர் ராட்சதர்கள் வாழும் தீவில் கைவிடப்படுகிறார். அங்கு அவர் உள்ளூர் சந்தைகள் மற்றும் கண்காட்சிகளில் ஒரு ஆர்வமாக அணிவகுத்துச் செல்லப்படுகிறார். அவரது மூன்றாவது பயணத்தில், அவர் கடற்கொள்ளையர்களால் சிறைபிடிக்கப்படுகிறார். இசை, கணிதம் மற்றும் வானியல் ஆகியவற்றிற்காக அர்ப்பணிக்கப்பட்ட ஒரு மிதக்கும் தீவின் மக்களால் காப்பாற்றப்படுகிறார். அவரது இறுதிப் பயணத்தில், அவர் ஹூய்ன்ஹ்மஸ் இனத்தவர்களைச் சந்திக்கிறார். அவர்கள் மனிதர்களைப் போன்ற தோற்றமுடைய யாஹூக்களை அடக்கிய பேச்சு பேசும் குதிரைகள். இங்கிலாந்துக்குத் திரும்பியதும், கல்லிவர் வாழ்க்கையைப் பற்றிய ஒரு வித்தியாசமான கண்ணோட்டத்தைக் கொண்டுள்ளார். மேலும் மனித இனத்தை முற்றிலும் மாறுபட்ட விதத்தில் பார்க்கிறார்.'}
-wrong-script paragraphs left: 2
+done chapter 1: 112 paragraphs, complete=True
+done chapter 2: 44 paragraphs, complete=True
+done chapter 3: 91 paragraphs, complete=True
+done chapter 4: 43 paragraphs, complete=True
+done chapter 5: 42 paragraphs, complete=True
+done chapter 6: 23 paragraphs, complete=True
+done chapter 7: 35 paragraphs, complete=True
+done chapter 8: 21 paragraphs, complete=True
+done chapter 9: 71 paragraphs, complete=True
+done chapter 10: 53 paragraphs, complete=True
+done chapter 11: 65 paragraphs, complete=True
+done chapter 12: 40 paragraphs, complete=True
+done chapter 13: 74 paragraphs, complete=True
+done chapter 14: 35 paragraphs, complete=True
+done chapter 15: 106 paragraphs, complete=True
+done chapter 16: 92 paragraphs, complete=True
+done chapter 17: 66 paragraphs, complete=True
+done chapter 18: 73 paragraphs, complete=True
+done chapter 19: 64 paragraphs, complete=True
+done chapter 20: 19 paragraphs, complete=True
+done chapter 21: 89 paragraphs, complete=True
+done chapter 22: 7 paragraphs, complete=True
+done chapter 23: 19 paragraphs, complete=True
+done chapter 24: 51 paragraphs, complete=True
+done chapter 25: 69 paragraphs, complete=True
+done chapter 26: 7 paragraphs, complete=True
+meta: {'title_ta': 'நிலவில் முதன்முதலில் மனிதர்கள்', 'author_ta': 'ஹெச். ஜி. வெல்ஸ்', 'about': 'திரு. பெட்ஃபோர்ட், ஒரு நாடக எழுத்தாளராக விரும்புகிறார். தனது நிதி நெருக்கடியைத் தீர்க்கும் ஒரு வெற்றிகரமான நாடகத்தை எழுத வேண்டும் என்ற நம்பிக்கையில் பிரிட்டிஷ் கிராமப்புறத்திற்குச் செல்கிறார். அங்கு, ஈர்ப்பு விசைக்கு எதிரான பொருளை உருவாக்க விரும்பும் விசித்திரமான மற்றும் தனிமையான விஞ்ஞானியான திரு. கேவரை அவர் சந்திக்கிறார். அந்த இருவரும் தற்செயலாக அந்தப் பொருளை உருவாக்கிய பிறகு, அதை சந்திரனில் தரையிறக்கப் பயன்படுத்த முடிவு செய்கிறார்கள் - கேவர் அறிவின் எல்லைகளை விரிவுபடுத்துவதற்காகவும், பெட்ஃபோர்ட் சந்திர கனிமங்களை வெட்டி எடுப்பதற்காகவும் தூண்டப்படுகிறார்கள். அங்கு அவர்கள் ஆர்த்ரோபாய்டுகளின் ஒரு அறிவார்ந்த நாகரிகத்தை சந்திக்கிறார்கள், அவர்களுக்கு "செலினைட்டுகள்" என்று பெயரிடுகிறார்கள். நவம்பர் 1900 மற்றும் ஜூன் 1901 க்கு இடையில் தொடராக எழுதப்பட்ட இந்த நாவல் அதே ஆண்டில் ஒரே தொகுதியாக வெளியிடப்பட்டது. செலினைட் சமூகத்தை விக்டோரியன் இங்கிலாந்தின் சமூகத்துடன் ஒப்பிட்டு, வெல்ஸ் விக்டோரியன் பழக்கவழக்கங்களை விமர்சிக்கிறார் மற்றும் யூஜெனிக் மற்றும் சோசலிச கருத்துக்களை முன்மொழிகிறார்.'}
+wrong-script paragraphs left: 1
