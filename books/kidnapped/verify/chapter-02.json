@@ -1,0 +1,331 @@
+{
+ "chapter": 2,
+ "paras": 42,
+ "suspect_before": 4,
+ "fixed": 4,
+ "suspect_after": 1,
+ "median_ratio": 1.17,
+ "mean_sim": 0.756,
+ "paras_detail": {
+  "1": {
+   "sim": 0.913,
+   "chrf": 63.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "On the second morning, coming to the top of a cliff, I saw the whole country falling into the sea before my eyes; and in the midst of this slope, on a long ridge, the city of Edinburgh was smoking like a furnace. There was a flag on the fort, and the ships were moving or anchored in the Firth of Forth; the farther apart they were, the more clearly I could distinguish them; and they both brought my country-mind into my mouth."
+  },
+  "2": {
+   "sim": 0.903,
+   "chrf": 48.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Presently, I came to a house where a shepherd lived. There I heard the approximate route to the Gramont neighborhood. Then, going from one to another, I went through Colyndon to the west side of the capital. I finally reached Glasgow Road. There, I watched with great joy and amazement as I saw a regiment marching at a steady pace towards Fife. At one end was an elderly red-faced general on a grey horse and at the other a group of Grenadiers with papal hats. Seeing the players in red coats and listening to that happy music filled my mind with pride."
+  },
+  "3": {
+   "sim": 0.576,
+   "chrf": 53.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "After a short distance, I was informed that I was in the Cramond stockyard, and I began to change the name of the Schaus family in my investigations. It was as if the word had surprised those whom I had gone in search of. At first, I thought that the simplicity of my appearance, my country dress, and all the dust from the road, would not be appropriate for the glory of the place I was about to go. But after two, or three people gave the same view and the same answer, I began to think that there was something strange about the Shas family."
+  },
+  "4": {
+   "sim": 0.729,
+   "chrf": 53.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "To allay this fear, I changed the pattern of my inquiry; I saw an honest man coming down a lane on the track of his carriage, and asked him if he had ever heard of a house they called Shah's House."
+  },
+  "5": {
+   "sim": 0.809,
+   "chrf": 63.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He stopped his car, like everyone else, and looked at me."
+  },
+  "6": {
+   "sim": 0.475,
+   "chrf": 16.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh,\" he said. \"Why?"
+  },
+  "7": {
+   "sim": 0.884,
+   "chrf": 39.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Is this a nice house?\" I asked."
+  },
+  "8": {
+   "sim": 0.678,
+   "chrf": 38.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Of course,\" he says. This house is a big, grand house."
+  },
+  "9": {
+   "sim": 0.586,
+   "chrf": 29.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes,\" I said, \"but the people in it?\""
+  },
+  "10": {
+   "sim": 0.65,
+   "chrf": 22.4,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Is it the countryside?\" he shouted. \"What fool?\" There are no people called folk.",
+   "old_ta": "\"நாட்டுப்புற மக்களா?\" என்று அவர் கேட்டார். \"உங்களுக்குப் புத்தி பேதலித்து விட்டதா? நாட்டுப்புற மக்களை அழைக்க இங்கே யாருமில்லை.\"",
+   "old_sim": 0.425,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.945,
+   "chrf": 42.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"What?\" I ask; \"Mr. Is not Ebenezer?"
+  },
+  "12": {
+   "sim": 0.468,
+   "chrf": 33.2,
+   "ratio": 1.25,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh, yes,\" says the man; \"if you are looking for him, it is certainly the lord.\" How is your business, my friend?",
+   "old_ta": "\"ஓ, ஆமாம்,\" என்று அந்த மனிதன் கூறுகிறான்; \"நிச்சயமாக, நீங்கள் அவரைத்தான் தேடுகிறீர்கள் என்றால், அந்த பிரபு இருக்கிறார். உங்களுக்கு என்ன வேண்டும், நண்பரே?\"",
+   "old_sim": 0.39,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "13": {
+   "sim": 0.765,
+   "chrf": 37.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I thought I was going to be in a situation,\" I said as politely as I could."
+  },
+  "14": {
+   "sim": 0.592,
+   "chrf": 29.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What?\" cried Carthar, and his horse began to run; then he said, \"Well, my friend,\" added he, \"it is not my business; but you are a well-spoken boy; have you got a word for me, and stay away from the family of Shas.\""
+  },
+  "15": {
+   "sim": 0.926,
+   "chrf": 59.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The next person I met was a handsome little man in a beautiful white wig, who had been a barber on his tour; and I knew well that barbers were great gossipers, and Mr. Shaw's was a great barber. I asked him directly what kind of man Balfour was."
+  },
+  "16": {
+   "sim": 0.62,
+   "chrf": 46.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Goo, goo, goo,\" said the hairdresser, \"what kind of man, what kind of man is not;\" and he began to ask me very cunningly about my work; but I was smarter than he was, and he went on to the next customer, not knowing any more than he had come."
+  },
+  "17": {
+   "sim": 0.737,
+   "chrf": 54.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I can't describe the blow it caused to my imagination. The more vague the accusations, the less I liked them, as they left a wide space for imagination. What kind of big house was this, and should all the stakeholders start looking at it to know its way? Or what kind of gentleman, whose reputation should be so widespread? If an hour's walk had taken me to Essendine, I would have left my adventure there and gone to see Mr. I would have returned to Campbell. But when I had already come a long way, the usual shyness did not stop me, until I had put the matter to the touch of proof; and for self-respect I was obliged to fulfill it; and however much I liked the sound of what I heard, however slowly I began to travel, I still kept on listening to my way, and still kept on going."
+  },
+  "18": {
+   "sim": 0.872,
+   "chrf": 49.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "As the sun was setting, I saw a woman with a plump, dark, and leggy face coming down the mountain. She turned sharply to my usual question, and turning from where I had gone, she pointed to a large building standing idle in the green grass at the foot of the next valley. The place was pleasant all around, low hills, beautifully watered and wooded, and the crops were very good to my eyes; but the house was in a sort of dilapidated condition; it had no way out; no smoke rose from any chimney; and there was no semblance of any garden. My heart broke. \"That's it!\" I shouted."
+  },
+  "19": {
+   "sim": 0.654,
+   "chrf": 47.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The woman's face lit up with a frown. \"That's Shaaz's house!\" she shouted. \"Blood made it; blood prevented it from building; blood will bring it down.\" \"Look here!\" she cried again - \"I spit on the floor and break my thumb on it!\" \"Black is the fall!\" If you find the lord, tell him what you heard; tell him that Janet Clouston twelve times, nineteen times, had a curse on him and his house, his barn, his stables, his men, his guests, his master, his wife, his wife, or his boy - black, black! \"",
+   "old_ta": "அந்தப் பெண்ணின் முகம் கொடிய கோபத்தில் ஒளிர்ந்தது. \"அது ஷாஸின் வீடு!\" என்று அவள் கத்தினாள். \"இரத்தம் அதை கட்டியது; இரத்தம் அதை கட்டியதை நிறுத்தியது; இரத்தம் அதை கீழே கொண்டு வரும். இதோ பார்!\" என்று அவள் மீண்டும் கத்தினாள்—\"நான் தரையில் துப்பி, என் கட்டைவிரலை அதில் உடைக்கிறேன்! அதன் வீழ்ச்சி கருப்பு நிறமாக இருக்கட்டும்! நீங்கள் பிரபுவை பார்த்தால், நீங்கள் கேட்பதை அவரிடம் சொல்லுங்கள்; ஜென்னட் க்ளௌஸ்டன் பன்னிரண்டு முறை, பத்தொன்பது முறை ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜென்னட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்ளௌஸ்டன், ஜெனட் க்",
+   "old_sim": 0.593,
+   "old_why": [
+    "too-long"
+   ],
+   "fixed": true
+  },
+  "20": {
+   "sim": 0.854,
+   "chrf": 48.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The woman raised her voice like some kind of magical song, and suddenly turned and disappeared. I stood where she left me, my hair shaking. At that time people still believed in witches and trembled at the sight of the curse; before I could accomplish my purpose, she fell like a by-pass omen to arrest me, and took away the power of my feet."
+  },
+  "21": {
+   "sim": 0.63,
+   "chrf": 52.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I sat down and looked at Shah's house. The more I looked, the more the countryside seemed cheerful; the flowery hawthorn bushes were full; the fields were full of sheep; a beautiful flock of birds were in the sky; and there was every sign of a kind of soil and climate; yet the soldiers'shelter in the middle of it was hard against my imagination."
+  },
+  "22": {
+   "sim": 0.751,
+   "chrf": 54.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "As I sat on the edge of the ditch, the villagers from the field passed by, but I did not want to give them a good reception. The sun was finally out, and then, straight up into the yellow sky, I saw a chimney going up, which seemed to me no more thick than the smoke of a candle; but it was still there, and it represented a fire, and heat, and cooking, and some living inhabitants who should have lit it; and this calmed my mind."
+  },
+  "23": {
+   "sim": 0.812,
+   "chrf": 44.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "So, I proceeded on a small, obscure path that was in the meadow. It was the only way to get to a settlement. It was very obscure; but I knew nothing else. After walking some distance, it brought me to the stone pillars. Near them was a shelter without a roof, and above was the coat of arms. It seemed clear that it was to be a main entrance, but it was not finished; instead of cast-iron doors, there were two barricades made of straw rope; and since there were no park walls and no path of any kind, the path I followed passed along the right side of the pillars, and led to the house."
+  },
+  "24": {
+   "sim": 0.706,
+   "chrf": 55.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "As I got closer and closer to it, it seemed even more boring. It was like a side of the house that had never been finished. The space that was to be the innermost point was open on the upper floors and was visible against the sky with unfinished brick staircases and floors. Many of the windows were unglazed, and bats flew in and out like pigeons leaving the cage."
+  },
+  "25": {
+   "sim": 0.917,
+   "chrf": 64.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "As I drew near, night began to fall; and in the third of the lower windows, which was very high, narrow, and well-enclosed, the changing light of the little fire began to shine. Is this the palace I came to? Is it within these walls that I am going to start my search for new friends and great fortune? Why, in my father's Essen-Waterside home, the fire and bright lights would be visible for a mile, and the door would open to a beggar's plate!"
+  },
+  "26": {
+   "sim": 0.918,
+   "chrf": 67.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "I cautiously came forward, and when I came to, I heard someone knocking on the dishes, and a little dry, eager coughing; but there was no sound of speech, and not a dog barking."
+  },
+  "27": {
+   "sim": 0.935,
+   "chrf": 61.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The door, as far as I knew in the dim light, was a large piece of wood with nails; I lifted my hand with a thin heart under my jacket and knocked once. And then I waited. The house was plunged into a deathly silence; a full minute had passed, and nothing moved but the bats above. I asked again, and I answered again. By this time my ears were so accustomed to silence that I could hear the clock inside slowly counting down the seconds; but the man in the house was in a deathly silence, and must have been holding his breath."
+  },
+  "28": {
+   "sim": 0.726,
+   "chrf": 40.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "I hesitated whether to run away or not; but as anger prevailed, I kicked the door, punched it hard, and killed Mr. I started calling out loud to Balfour. I was running at full speed when I heard a coughing sound from above. Looking back, I saw a man's head in one of the first-floor windows, with a large hat and the cock of a small gun."
+  },
+  "29": {
+   "sim": 0.683,
+   "chrf": 28.4,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"It is full,\" a voice said."
+  },
+  "30": {
+   "sim": 0.893,
+   "chrf": 67.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I have come here with a letter,\" I said, \"Mr. of Shas. Is Ebenezer Balfour here?"
+  },
+  "31": {
+   "sim": 0.581,
+   "chrf": 47.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Whose is this?\" asked the man with the bunker."
+  },
+  "32": {
+   "sim": 0.55,
+   "chrf": 35.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It is not here, it is not there,\" I said, for I was very angry."
+  },
+  "33": {
+   "sim": 0.687,
+   "chrf": 29.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Well,\" came the reply, \"you can leave it at the door and go out.\""
+  },
+  "34": {
+   "sim": 0.835,
+   "chrf": 33.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I'm not going to do anything like that,\" I shouted. \"I am Mr. I will hand over to Balfour, and it shall be done for me. This is an introductory letter."
+  },
+  "35": {
+   "sim": 0.709,
+   "chrf": 30.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What?\" the voice asked."
+  },
+  "36": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I repeated what I had said."
+  },
+  "37": {
+   "sim": 0.746,
+   "chrf": 50.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Who are you?\" was the next question, after which there was silence for a while."
+  },
+  "38": {
+   "sim": 0.969,
+   "chrf": 80.4,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"I am not ashamed of my name,\" I said. They call me David Balfour."
+  },
+  "39": {
+   "sim": 0.873,
+   "chrf": 55.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Just then, I made sure that the man began to speak, for I heard the sound of the blunderbuss at the window edge; and after a long pause, the next question came in a curious voice:"
+  },
+  "40": {
+   "sim": 0.795,
+   "chrf": 90.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Is your father dead?"
+  },
+  "41": {
+   "sim": 0.642,
+   "chrf": 39.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "I was so surprised, I couldn't open my mouth to answer it, and just stared at it.",
+   "old_ta": "இதைக் கேட்டு எனக்கு ரொம்ப ஆச்சரியமா இருந்துச்சு, என்ன சொல்றதுன்னே தெரியல, அப்படியே அசந்து நின்னேன்.",
+   "old_sim": 0.451,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "42": {
+   "sim": 0.75,
+   "chrf": 37.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" continued the man, \"he will surely die; that is why you are standing at my door.\" Another pause, then a firm \"Okay, my friend,\" he said, \"I will let you in.\" He disappeared out of the window."
+  }
+ }
+}

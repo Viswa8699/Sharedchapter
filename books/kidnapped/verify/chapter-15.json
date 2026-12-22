@@ -1,0 +1,378 @@
+{
+ "chapter": 15,
+ "paras": 51,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.22,
+ "mean_sim": 0.792,
+ "paras_detail": {
+  "1": {
+   "sim": 0.717,
+   "chrf": 43.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The hillside of Mull, which I had just reached, was as rugged and unmarked as the island I had left; there was mud, thorny bushes, and large stones everywhere. Roads may be for those who know the country well; but I have no guide but my nose, and no sign but Ben More."
+  },
+  "2": {
+   "sim": 0.888,
+   "chrf": 54.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I pointed as far as I could towards the smoke I had often seen on the island; and in my great fatigue and difficulty of passage I found the house at the bottom of a small ditch about five or six o'clock at night. It was low and long, with a thatched roof, built of unglazed stone; on a hill in front of it, an old man was holding a cigarette in the sun."
+  },
+  "3": {
+   "sim": 0.828,
+   "chrf": 43.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "In the little English he knew, he told me to understand that my fellow sailors had safely reached the shore and that they had their food at the house the next day."
+  },
+  "4": {
+   "sim": 0.903,
+   "chrf": 43.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"One,\" I asked, \"was dressed as a gentleman.\""
+  },
+  "5": {
+   "sim": 0.891,
+   "chrf": 56.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He said that they were all wearing coarse coats; but certainly, the first of them came alone, wearing trousers and stockings, while the others were wearing sailors'trousers."
+  },
+  "6": {
+   "sim": 0.83,
+   "chrf": 29.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Wow,\" I said, \"will he have a hat with feathers?\""
+  },
+  "7": {
+   "sim": 0.644,
+   "chrf": 49.5,
+   "ratio": 1.76,
+   "why": [],
+   "back": "He told me, no, that his head was as bald as mine.",
+   "old_ta": "அவர் என்னிடம், இல்லை, அவர் என்னைப் போலவே தலைமுடியின்றி இருக்கிறார் என்று கூறினார்.",
+   "old_sim": 0.524,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.88,
+   "chrf": 41.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "At first I thought Alan had lost the hat; then the rain came to my mind, and I thought he had it safe under his cloak. My friend was safe, and on the one hand, I laughed at the luxury of his clothes."
+  },
+  "9": {
+   "sim": 0.821,
+   "chrf": 44.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Then the old man put his hand on his forehead and shouted that I was the young man with the silver button."
+  },
+  "10": {
+   "sim": 0.734,
+   "chrf": 27.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Why, yes!\" I exclaimed."
+  },
+  "11": {
+   "sim": 0.821,
+   "chrf": 66.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, then,\" said the old gentleman, \"I have a message for you, that you must follow your friend through the Dorosse to his country.\""
+  },
+  "12": {
+   "sim": 0.902,
+   "chrf": 62.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He asked me how I was, and I told him my story. A southern man would certainly have laughed; but this old gentleman (I call him that because of his mannerisms, for his clothes fell off his back) listened to me entirely, but he showed only partiality and pity. When I was done, he took my hand, led me into his hut (which was no better either) and set me down in front of his wife, as if she were the queen and I the lord."
+  },
+  "13": {
+   "sim": 0.846,
+   "chrf": 55.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The nice lady put oatmeal and a cold wild chicken in front of me, patted my shoulder, and smiled at me all the time because she didn't speak English; the old gentleman (not to be outdone) gave me a strong punch from their country brew. All the time I was eating, and afterwards I was drinking, it was hard to believe my good fortune; and the house, though full of currants, and perforated with holes in a filter, looked like a palace."
+  },
+  "14": {
+   "sim": 0.893,
+   "chrf": 42.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The punch had made me sweat profusely and sleep deeply; the good men had put me to bed; and it was nearly noon the day after I had left, and my throat was already light, and my mind was completely refreshed by the good food and the good news. The old gentleman, I had persuaded him not to take any money, gave me an old hat on my head; and I was not willing to admit that, as soon as I left the house, I washed this present he had given me in a fountain with envy."
+  },
+  "15": {
+   "sim": 0.654,
+   "chrf": 39.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "I thought to myself: \"If these were wild mountain people, I could have made my own people even more wild.\""
+  },
+  "16": {
+   "sim": 0.856,
+   "chrf": 57.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Not only did I start late, but I must have wandered off about half the time. True, I met a lot of people who worked in small miserable fields who could not even rear a cat or graze cows as small as donkeys. As Highland dress was banned by law after the rebellion and the people were exposed to the Lowland custom, they hated it so much that it was strange to see the variety of their parade. Some went with just a hanging cloak or top, and carried their trousers on their backs like a useless load: some had done like an old wives'cloak with small multi-coloured lines like a tartan; others, wearing Highland filabeg, but with some stitches between their legs, made it look like a Dutchman's trousers. All those makeshifts were condemned and punished, as the law was strictly enforced in the hope of breaking the clan spirit; but on that remote, sea-based island, there were few to comment on, and few to tell stories."
+  },
+  "17": {
+   "sim": 0.779,
+   "chrf": 55.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "They seemed to be in great poverty; that was natural, for the plunder had been suppressed, and the chiefs were no longer open house; and the roads (even on a remote, rural route such as I had followed) were full of beggars. Here again I noticed a difference from my own country's region. Our lowland beggars - even the monks who beg by patent - had a nasty, flattering way of approaching them, and would return a bottle if you gave them a plaque and asked for a spare, very civilized one. But these hillside beggars stood their ground, (according to their account) begging only to buy snuff and not retail."
+  },
+  "18": {
+   "sim": 0.77,
+   "chrf": 46.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Of course, it doesn't matter to me, let it go. But it was fun for me. More importantly, some people don't know English and some of them (unless they are beggars) aren't that interested in putting it to my service. I knew Dorosse was my target, and I repeated the name to them, pointing; but instead of simply pointing in reply, they gave me a large letter in Gaelic, which fooled me; so that it was no wonder that I went out of my way as often as I stayed on the road."
+  },
+  "19": {
+   "sim": 0.826,
+   "chrf": 48.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "At eight o'clock at night, I reached a secluded house, very tired. I asked permission to go in, but he refused. It was then that I thought of the power of money in a poor country. I held up a guinea coin that was on my finger and thumb. After that, the householder, who had acted as if he did not know English until then and had driven me past his door with gestures, suddenly began to speak clearly. He also agreed to pay five shillings for a night's stay and to guide Dorsey the next day."
+  },
+  "20": {
+   "sim": 0.931,
+   "chrf": 61.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "That night I slept restlessly, fearing to be robbed; but I might have escaped the agony; for my host was not a robber, but a wretched poor man and a great swindler. He was not alone in his poverty; for the next morning, to exchange one of my guinea coins, he had to go five miles to the house of someone he called rich. He may have been a rich man for Mull; he would not have thought so in the south; for he took everything he had - the whole house was turned upside down, and a neighbour was made to contribute, before he could collect twenty shillings of silver. He had a shilling for himself and protested, saying that he could not afford to \"lock up\" such a large sum of money. Although he was very respectful and a good talker, he made us both sit down to dinner with his family and made a punch in a fine ceramic bowl, of which my con-guide was very pleased and refused to start."
+  },
+  "21": {
+   "sim": 0.838,
+   "chrf": 55.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I was furious and appealed to the moneylender (Hector Maclean was his name) who witnessed our agreement and my payment of five shillings. But Maclean had had his share of drinking, and vowed that no gentleman should leave his table after the cup was brewed; so Jacobite had no choice but to keep on hearing greetings and mock songs, and everyone went intoxicated, to bed or to bed, and to rest for the night."
+  },
+  "22": {
+   "sim": 0.697,
+   "chrf": 50.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The next day (the fourth day of my journey) we were up by five o'clock; but my reckless guide was so drunk that he immediately fell unconscious, and it took three hours to get him out of the house, after which (as you will hear) there was still worse disappointment."
+  },
+  "23": {
+   "sim": 0.623,
+   "chrf": 48.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Mr. Everything was fine until we reached the valley of the meadow in front of McLean's house; my guide was the only one who often looked over his shoulder, and when I asked him the reason, he smiled at me. As we crossed the back of a cliff and left the house unable to see the windows, he said Dorosse was straight ahead and that a cliff top (which he pointed to) would be my best sign."
+  },
+  "24": {
+   "sim": 0.886,
+   "chrf": 38.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I don't care much about that,\" I said, \"because you're going with me.\""
+  },
+  "25": {
+   "sim": 0.886,
+   "chrf": 51.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "The rude cheat answered me in Gaelic, and he didn't know any English."
+  },
+  "26": {
+   "sim": 0.791,
+   "chrf": 48.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"My dear friend,\" I said, \"I know very well that you know English and do not know it. Tell me what to do to bring it back? Do you want more money?"
+  },
+  "27": {
+   "sim": 0.808,
+   "chrf": 44.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Five shillings maire,\" he said, \"Herzl will take you there.\""
+  },
+  "28": {
+   "sim": 0.883,
+   "chrf": 55.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "I thought for a while and gave him two, and he accepted it greedily and insisted on having it in his hand immediately, as he said, \"for luck,\" but I think it was for my bad luck."
+  },
+  "29": {
+   "sim": 0.82,
+   "chrf": 51.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Two shillings of money did not get him that far; at the end of the distance, he sat down on the roadside and, like a man about to retire, took off his shilling shoes."
+  },
+  "30": {
+   "sim": 0.628,
+   "chrf": 29.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I was very angry now. \"Ha!\" I said, \"Don't you speak English?\""
+  },
+  "31": {
+   "sim": 0.804,
+   "chrf": 25.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He said, \"No.\""
+  },
+  "32": {
+   "sim": 0.9,
+   "chrf": 59.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Then I was angry, and I took hold of his hand to strike him; and he took the knife from his rag-cloth, and bowed down, and smiled at me like a wild cat. Then, forgetting anything but my anger, I ran at him, and drew his knife with my left hand, and struck him in the mouth with my right. I was strong and very angry; he was a small man; he fell down before me with strength. As he fell, luckily, his knife also flew out of his hand."
+  },
+  "33": {
+   "sim": 0.663,
+   "chrf": 39.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "I took his shoes, said good morning to him, and went on my way barefoot, without weapons. I kept smiling for many reasons, convinced that I had finished the traitor. First, he knows he will not get my money anymore; second, the shoes are worth only a few pence in that country; and finally, the knife, actually a machete, is illegal to carry."
+  },
+  "34": {
+   "sim": 0.747,
+   "chrf": 53.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "About a half-hour's walk away, I overtook a large, ragged man. He was in front of me with a rod, although he moved fast. He is completely blind and told me he is a religious preacher, which should make me feel relieved. But his face was against me; it seemed dark, dangerous, and secretive; and as we began to go to the side, I saw under the pocket of his coat a steel pistol's blob fixed. Carrying such a thing would mean a fine of fifteen pounds for the first offence and deportation to the settlements for the second. I cannot understand exactly why a religious pastor should carry a weapon, or why a blind man could be armed with a handgun."
+  },
+  "35": {
+   "sim": 0.776,
+   "chrf": 48.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I told him about my mentor because I was proud of what I had done. My pride once surpassed my sanity. He shouted loudly when he was told about the five shillings. So I decided not to say anything about the other two. I was glad he couldn't see my shame."
+  },
+  "36": {
+   "sim": 0.84,
+   "chrf": 51.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Is that too much?\" I asked, a little puzzled."
+  },
+  "37": {
+   "sim": 0.658,
+   "chrf": 25.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Too much!\" he shouts. \"Why, I'm taking you to Dorsey for a dram. And I offer you my friendship (I am a little learned)."
+  },
+  "38": {
+   "sim": 0.943,
+   "chrf": 60.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I asked how a blind man could be a guide; and he laughed aloud and said that his stick was like the eyes of an eagle."
+  },
+  "39": {
+   "sim": 0.689,
+   "chrf": 42.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"At least on the island of Mull,\" he says, \"I know every stone and herb with a head mark. Look, \"he said, looking to the right and to the left,\" there runs a stream; at the beginning of it is a small hillock, on the top of which is a stone slab; and at the foot of the hillock, the path to Doroseh is difficult; the path here is clearly trodden, as it is for sheep pasture, and the meadow is visible among the herb bushes. \""
+  },
+  "40": {
+   "sim": 0.485,
+   "chrf": 41.6,
+   "ratio": 1.68,
+   "why": [
+    "meaning"
+   ],
+   "back": "I acknowledged that he was right in every aspect and expressed my surprise."
+  },
+  "41": {
+   "sim": 0.764,
+   "chrf": 42.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Ha!\" he says, \"That's nothing. Now would you believe that I could shoot when there were guns in this country, before this law came in? Yes, I can! \"he yells, then with a mischievous look:\" If you try to shoot with something like a handgun here, I'll show you how to do it. \""
+  },
+  "42": {
+   "sim": 0.867,
+   "chrf": 44.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I told him there was nothing like that and walked away from him a bit. If he knew, it was clear that his pistol was then out of his pocket, and I could see the sun shining on the gun's grip. But luckily for me, he didn't know anything and slept in the dark, thinking that everything was hidden."
+  },
+  "43": {
+   "sim": 0.848,
+   "chrf": 54.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Then he began to inquire of me slyly, where I came from, whether I was rich, whether I could exchange him for a five shilling coin (which he declared to have kept in his sporran bag), and he always drew near to me, and I avoided him. We were now on a sort of green-topped path that crossed the mountains towards Torosay, and we kept switching sides like dancers on a reel. My enthusiasm increased because I had the upper hand, and indeed I was amused at this blind man's puff; but the preacher became more and more angry, and finally began to scream in Gaelic, and to beat my feet with his staff."
+  },
+  "44": {
+   "sim": 0.895,
+   "chrf": 47.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Then I told him that, of course, he had a pistol, as did I, and that if he did not pass the hill to the south, I would poke his brain."
+  },
+  "45": {
+   "sim": 0.889,
+   "chrf": 50.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He was at once very polite, and tried to soften me for a while, but in vain, and once more cursed me in Gaelic, and went away. I watched him walk through the swamp and bush, tapping his stick. He crossed the end of one cliff and disappeared into the valley next. Then I went back to Torosay, and I liked being alone more than travelling with the wise man. It was an unfortunate day; and these two men, whom I had just left, were successors, the worst men I had ever met in the Highlands."
+  },
+  "46": {
+   "sim": 0.9,
+   "chrf": 56.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "There was an innkeeper at Dorosay, overlooking the Morven landscape on Mull Sound. He seemed to be of a Maclean's race, and belonged to an aristocratic family; for it is considered more honourable in the Highlands to have an inn than we do, perhaps to take part in the hospitality, or perhaps the business is idle and drunken. He spoke good English, and finding that I was a scholar, he tested me first in French, in which he easily defeated me, and then in Latin, in which I do not know which of us did better. This sweet match immediately put us at ease; I sat up and drank punch with him (or more accurately, sat down and watched him drink), and he drank so much that he cried on my shoulder."
+  },
+  "47": {
+   "sim": 0.646,
+   "chrf": 39.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When I saw Alan's button, I checked him, thinking it was by accident; but it was clear that he had not seen or heard it. In fact, he harbored some resentment against Ortzeil's family and friends. Drunk, he read a satirical song in good Latin about someone in the house with the worst connotations."
+  },
+  "48": {
+   "sim": 0.68,
+   "chrf": 58.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "When I told him about my religious teacher, he nodded his head and said I was lucky to escape. \"He was a very dangerous man,\" he said; \"Duncan was a name Magee; he could shoot through the ear at a distance of several yards, and he has been frequently accused of highway robberies and once of murder.\""
+  },
+  "49": {
+   "sim": 0.423,
+   "chrf": 43.3,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The highlight,\" I say, \"was that he called himself a religious preacher.\""
+  },
+  "50": {
+   "sim": 0.83,
+   "chrf": 51.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Why shouldn't he buy it?\" he asks, \"He's like that. Maclean of Duart gave it to him because he was blind. But maybe it was a good idea, \"says my host,\" because he always goes from place to place, on the road, to hear young people talk about their religion; no doubt, it is a great trial for the poor man. \""
+  },
+  "51": {
+   "sim": 0.865,
+   "chrf": 55.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "As a way out, when my landlord was not able to drink, he took me to a bed, and I lay down in a good mood; I travelled most of the large and curved island of Mull, from Erraide to Doroche, a distance of fifty miles by flight, and (with my wanderings) very near a hundred miles, in four days and with little fatigue. In fact at the end of that long journey I was in a much better state of mind and physical health than I had ever been."
+  }
+ }
+}

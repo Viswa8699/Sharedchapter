@@ -1,8 +1,8 @@
 {
  "chapter": 10,
  "paras": 110,
- "suspect_before": 4,
- "fixed": 2,
+ "suspect_before": 2,
+ "fixed": 0,
  "suspect_after": 2,
  "median_ratio": 1.24,
  "mean_sim": 0.82,
@@ -308,13 +308,7 @@
    "chrf": 63.6,
    "ratio": 1.11,
    "why": [],
-   "back": "Mary felt her face turn red. She was afraid to answer.",
-   "old_ta": "மேரிக்கு பதில் சொல்ல பயமாக இருந்தது.",
-   "old_sim": 0.721,
-   "old_why": [
-    "too-short"
-   ],
-   "fixed": true
+   "back": "Mary felt her face turn red. She was afraid to answer."
   },
   "44": {
    "sim": 0.835,
@@ -475,13 +469,7 @@
    "chrf": 40.3,
    "ratio": 1.26,
    "why": [],
-   "back": "\"I have tools for the garden.\" There is a small shovel, a spoon, a fork, and a shovel. Aha! They're good. There is also a spoon. When I bought the other seeds, the lady in the store gave me a packet of white poppy and a blue larkspur seeds for free.",
-   "old_ta": "தோட்ட வேலைக்கான கருவிகள் என்னிடம் உள்ளன. ஒரு சிறிய மண்வெட்டி, ஒரு கூடை, ஒரு முட்கரண்டி மற்றும் ஒரு மண்வெட்டி இருக்கின்றன. ஆஹா! அவை நல்ல கருவிகள். ஒரு கரண்டி கூட இருக்கிறது. நான் மற்ற விதைகளை வாங்கியபோது கடையில் இருந்த பெண்மணி ஒரு பாக்கெட் வெள்ளை பாப்பி மற்றும் ஒரு நீல லர்கஸ்பர் விதைகளை இலவசமாக கொடுத்தார்.",
-   "old_sim": 0.547,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I have tools for the garden.\" There is a small shovel, a spoon, a fork, and a shovel. Aha! They're good. There is also a spoon. When I bought the other seeds, the lady in the store gave me a packet of white poppy and a blue larkspur seeds for free."
   },
   "67": {
    "sim": 0.952,

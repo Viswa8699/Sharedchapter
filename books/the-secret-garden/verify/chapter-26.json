@@ -1,11 +1,11 @@
 {
  "chapter": 26,
  "paras": 81,
- "suspect_before": 4,
- "fixed": 2,
- "suspect_after": 2,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
  "median_ratio": 1.26,
- "mean_sim": 0.81,
+ "mean_sim": 0.812,
  "paras_detail": {
   "1": {
    "sim": 0.944,
@@ -168,13 +168,7 @@
    "chrf": 28.4,
    "ratio": 1.13,
    "why": [],
-   "back": "\"Ta'majdi sang ta'dakshalaji,\" he said in a very dry voice. He had no concept of doxology and did not give that advice with any devotion.",
-   "old_ta": "“தா’ மேஜ்டி சாங் த’ டாக்சாலஜி,” என்று அவர் கரகரப்பான குரலில் கூறினார். டாக்சாலஜி பற்றி அவருக்கு எந்த அபிப்ராயமும் இல்லை, மேலும் அவர் எந்தவிதமான பக்தியுடனும் அந்த ஆலோசனையை கூறவில்லை.",
-   "old_sim": 0.441,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Ta'majdi sang ta'dakshalaji,\" he said in a very dry voice. He had no concept of doxology and did not give that advice with any devotion."
   },
   "24": {
    "sim": 0.65,
@@ -198,13 +192,17 @@
    "back": "\"Dixon can sing it for you, I guarantee it,\" Ben Weatherstaff replied."
   },
   "27": {
-   "sim": 0.525,
-   "chrf": 43.6,
-   "ratio": 1.27,
-   "why": [
+   "sim": 0.63,
+   "chrf": 35.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Dixon responded with an animal-like charmed smile that knew all his feelings.",
+   "old_ta": "டிக்ஸன் தனது அனைத்தையும் உணரும் விலங்கு போன்ற வசீகரப் புன்னகையுடன் பதிலளித்தார்.",
+   "old_sim": 0.525,
+   "old_why": [
     "meaning"
    ],
-   "back": "Dixon responded with his all-consuming animal-like charm."
+   "fixed": true
   },
   "28": {
    "sim": 0.727,
@@ -484,13 +482,7 @@
    "chrf": 31.8,
    "ratio": 1.07,
    "why": [],
-   "back": "\"When I sang Ta'Taxology, I heard Ta'Magic. He would have heard anything that was sung. Happiness is the key. Oh hey! Boy, boy - what is the name of the one who gives happiness? \"she said, tapping him gently on the shoulder again.",
-   "old_ta": "\"அவன் இறைவணக்கப் பாடலைப் பாடும்போது, அந்த மாயாவி கேட்டாள். அவன் பாடிய எதையும் அவள் கேட்டிருப்பாள். மகிழ்ச்சியே முக்கியம். ஏ! பையனே, பையனே - மகிழ்ச்சியை உருவாக்குபவருக்கு என்ன பெயர்,\" என்று கூறி, அவள் மீண்டும் அவன் தோள்களை மெதுவாகத் தட்டினாள்.",
-   "old_sim": 0.408,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"When I sang Ta'Taxology, I heard Ta'Magic. He would have heard anything that was sung. Happiness is the key. Oh hey! Boy, boy - what is the name of the one who gives happiness? \"she said, tapping him gently on the shoulder again."
   },
   "68": {
    "sim": 0.849,

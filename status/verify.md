@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
 | [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 4 | 0.84 |
+| [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
 | [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 56 | 0.81 |
@@ -39,6 +40,7 @@
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 13 | 0.80 |
 | [சும்மா கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 9 | 0.81 |
+| [கடத்தப்பட்ட](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
@@ -59,10 +61,13 @@
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 8 | 0.81 |
+| [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
+| [நிலவில் முதன்முதலில் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
+| [தந்தை பிரவுனின் அப்பாவியம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
@@ -74,7 +79,7 @@
 | [ஷெர்லக் ஹோம்ஸின் மறு வருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [களரிப்பு கடிதம்](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 36 | 19 | 19 | 0.82 |
-| [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 38 | 28 | 12 | 0.83 |
+| [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
@@ -90,4 +95,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 81533 | 1885 | 881 | 964 | |
+| **மொத்தம்** | 89414 | 2083 | 958 | 1098 | |

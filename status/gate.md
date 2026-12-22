@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **சின்ன இளவரசி** (a-little-princess) published: 1724 paragraphs, 12 still suspect
+- ✅ **நிலவில் முதன்முதலில் மனிதர்கள்** (the-first-men-in-the-moon) published: 1411 paragraphs, 42 still suspect
+- ✅ **டாம் சாயரின் சாகசங்கள்** (the-adventures-of-tom-sawyer) published: 1858 paragraphs, 48 still suspect
+- ✅ **கடத்தப்பட்ட** (kidnapped) published: 1463 paragraphs, 28 still suspect
+- ✅ **தந்தை பிரவுனின் அப்பாவியம்** (the-innocence-of-father-brown) published: 1425 paragraphs, 5 still suspect
+
+## 2026-12-22
 - ⏸️ **விண்ட் இன் தி வில்லோஸ் (names pending)** (the-wind-in-the-willows) held back: titles need a look: விண்ட் இன் தி வில்லோஸ் (names pending)
 
 ## 2026-12-22

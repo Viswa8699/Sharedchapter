@@ -34,9 +34,9 @@
 | chapter 26 | “It’s Mother!” | "அம்மா!" | "Mamma! | 0.62 |
 | chapter 27 | In the Garden | தோட்டத்தில் | In the garden | 1.00 |
 
-## சந்தேகமான பத்திகள்: 12
+## சந்தேகமான பத்திகள்: 11
 
-சோதித்த பத்திகள் 2133, சந்தேகம் 38, bot தானே சரிசெய்தது 28, இன்னும் சந்தேகம் 12.
+சோதித்த பத்திகள் 2133, சந்தேகம் 12, bot தானே சரிசெய்தது 1, இன்னும் சந்தேகம் 11.
 
 ### அத்தியாயம் 7, பத்தி 2 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
@@ -125,11 +125,3 @@
 **தமிழ்:** "விரிவுரை செய்வதில் சிறந்த விஷயம் என்னவென்றால்," என்று பென் கூறினார், "ஒருவர் எழுந்து தனக்கு விருப்பமானதைச் சொல்ல முடியும், வேறு யாரும் அவருக்குப் பதில் சொல்ல முடியாது. சில நேரங்களில் நான் விரிவுரை செய்வதில் கொஞ்சம் கூட ஈடுபட மாட்டேன்."
 
 **தமிழ் சொல்வது (back-translation):** "The best thing about lecturing," said Ben, "is that one can get up and say what he likes, and no one else can answer him. Sometimes I don't even get involved in the lecture at all. "
-
-### அத்தியாயம் 26, பத்தி 27 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** Dickon answered with his all-perceiving animal charmer’s smile.
-
-**தமிழ்:** டிக்ஸன் தனது அனைத்தையும் உணரும் விலங்கு போன்ற வசீகரப் புன்னகையுடன் பதிலளித்தார்.
-
-**தமிழ் சொல்வது (back-translation):** Dixon responded with his all-consuming animal-like charm.
