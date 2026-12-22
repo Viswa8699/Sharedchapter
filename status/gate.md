@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **ஷெர்லக் ஹோம்ஸின் மறு வருகை** (the-return-of-sherlock-holmes) published: 2553 paragraphs, 53 still suspect
+
+## 2026-12-22
 - ✅ **பயத்தின் பள்ளத்தாக்கு** (the-valley-of-fear) published: 1517 paragraphs, 35 still suspect
 
 ## 2026-12-22
