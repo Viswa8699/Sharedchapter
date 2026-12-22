@@ -1,0 +1,620 @@
+{
+ "chapter": 1,
+ "paras": 81,
+ "suspect_before": 7,
+ "fixed": 6,
+ "suspect_after": 3,
+ "median_ratio": 1.16,
+ "mean_sim": 0.762,
+ "paras_detail": {
+  "1": {
+   "sim": 0.628,
+   "chrf": 19.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I think so,\" I said."
+  },
+  "2": {
+   "sim": 0.943,
+   "chrf": 54.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I must do so,\" said Sherlock Holmes, impatiently."
+  },
+  "3": {
+   "sim": 0.542,
+   "chrf": 29.8,
+   "ratio": 0.87,
+   "why": [
+    "meaning"
+   ],
+   "back": "I think I have suffered long enough, but that satirical interruption has been hard on me.",
+   "old_ta": "நான் ரொம்ப நாட்களா கஷ்டப்பட்டுட்டு இருக்கேன், ஆனா அந்த நையாண்டி பேச்ச கேட்டு எனக்கு கடுப்பா இருந்துச்சு.",
+   "old_sim": 0.331,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.712,
+   "chrf": 39.2,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Honestly, Holmes,\" I said sternly, \"sometimes you're a little naughty.\""
+  },
+  "5": {
+   "sim": 0.749,
+   "chrf": 50.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "He was so absorbed in his own thinking that he immediately responded to my protest. He leaned his hand against the tasteless breakfast in front of him and looked at the piece of paper he had just taken from the envelope. Then he took the envelope, put it in the light, and studied the outside and the fold very carefully."
+  },
+  "6": {
+   "sim": 0.607,
+   "chrf": 49.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"This is Borlaug's writing,\" he said thoughtfully. \"I have little doubt that this is Borlaug's writing, although I have only seen it twice before. The distinctive uppercase letter of the Greek letter'e'is unique. But if it is Borlaug's writing, it must be the most important one. \""
+  },
+  "7": {
+   "sim": 0.739,
+   "chrf": 41.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He was talking to himself instead of to me; but my resentment had vanished in the curiosity that those words had aroused."
+  },
+  "8": {
+   "sim": 0.582,
+   "chrf": 28.3,
+   "ratio": 1.87,
+   "why": [],
+   "back": "\"So who is Borlaug?\" I asked."
+  },
+  "9": {
+   "sim": 0.764,
+   "chrf": 52.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Borlaug, Watson, is only a nickname, a label; but behind it is a cunning and cunningly evasive personality. In an earlier letter, he had explicitly informed me that the name was not his, and challenged me not to find him among the crowded people of this great city. Borlaug is important, not for him, but for the great man he is in touch with. Pilot fish with a shark, fox with a lion - whatever, is insignificant compared to something that is threatening: not only threatening, but Watson, very deadly - deadly to the highest degree. That's where he comes into my sight. Did you hear me talk about Professor Moriarty?"
+  },
+  "10": {
+   "sim": 0.781,
+   "chrf": 28.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The popular science criminal, as is popular with fraudsters -\""
+  },
+  "11": {
+   "sim": 0.751,
+   "chrf": 33.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Look at my red face, Watson!\" exclaimed Holmes, in a low voice."
+  },
+  "12": {
+   "sim": 0.841,
+   "chrf": 45.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I came to tell you, because he is not known to the public.\""
+  },
+  "13": {
+   "sim": 0.882,
+   "chrf": 59.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Touch! A unique touch! \"shouted Holmes. \"Watson, you are developing some sort of unexpected sense of humor, which I must learn to cope with. But you are scandalizing Moriarty in the eyes of the law by calling him a criminal - that is his glory and wonder! The greatest schemer of all time, the synthesizer of every evil deed, the controlling brain of the underworld, a brain that may have created or corrupted the destiny of nations - he was the man! But he is so far from common suspicion, so safe from criticism, so admirable in his administration and self-control, that he might take you to court for the very words you said and claim that you would forfeit your annuity for his wounded health. Is he not the author of the famous work \"The Dynamics of an Asteroid,\" which goes to the highest heights of pure mathematics and is said to have no one in the scientific press who could criticize it? Is he a fraud? The foul-mouthed doctor and the scandalized professor - these will be your respective roles! That's the genius, Watson. But if I am saved by little men, our time will surely come."
+  },
+  "14": {
+   "sim": 0.582,
+   "chrf": 32.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I must go there and see!\" I said reverently. \"But you were talking about this Borlaug man.\"",
+   "old_ta": "\"நான் அங்கு சென்று பார்க்க முடியுமா!\" என்று நான் பக்தியுடன் கூறினேன். \"ஆனால் நீங்கள் இந்த போர்லாக் என்ற மனிதரைப் பற்றி பேசிக் கொண்டிருந்தீர்கள்.\"",
+   "old_sim": 0.547,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.536,
+   "chrf": 37.2,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Ah, yes - the so-called Borlaug is a link that is a little way off from its larger connection. The borlaq is not a perfect sound connection - it will be within us. He was the only one in the chain who was deficient until I checked.",
+   "old_ta": "\"ஆமாம், போர்டாக் என்று அழைக்கப்படுவது அதன் பெரிய இணைப்பிலிருந்து சற்று தூரத்தில் உள்ள ஒரு இணைப்பு. போர்டாக் ஒரு சரியான இணைப்பு அல்ல - நமக்கு இடையே. நான் சோதித்த வரை அந்த சங்கிலியில் உள்ள ஒரே குறைபாடு அவன்தான்.\"",
+   "old_sim": 0.439,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.836,
+   "chrf": 86.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "No chain is stronger than its weakest link."
+  },
+  "17": {
+   "sim": 0.674,
+   "chrf": 56.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You're right, my dear Watson!\" So Borok's importance is great. Guided by some early aspirations towards the right, and encouraged by the discreet persuasion of the ten pound note, which was sometimes sent to him by cunning means, he has once or twice given me advance information which was valuable - a far higher value than revenge for crime. I have no doubt that if we had that cipher, we should find that this exchange of information would have been of the nature that I am referring to.",
+   "old_ta": "சரியாகச் சொன்னீர்கள் வாட்சன்! அதனால்தான் போர்லாக்கின் முக்கியத்துவம் மிக அதிகம். சரியானதை நோக்கிய சில ஆரம்பகால ஆசைகளால் வழிநடத்தப்பட்டு, தந்திரமான வழிகளில் அவருக்கு அனுப்பப்பட்ட அவ்வப்போது பத்து பவுண்டு நோட்டின் மூலம் புத்திசாலித்தனமாக தூண்டப்பட்டு, அவர் ஒன்று அல்லது இரண்டு முறை எனக்கு முன்கூட்டியே தகவல்களைக் கொடுத்துள்ளார், அது மதிப்புமிக்கதாக இருந்துள்ளது - குற்றத்தை பழிவாங்குவதை விட அதை முன்னறிந்து தடுக்கும் மிக உயர்ந்த மதிப்பு அது. நம்மிடம் அந்த குறியீடு இருந்தால், இந்தத் தகவல் நான் சுட்டிக்காட்டும் தன்மையுடையது என்பதை நாம் கண்டுபிடிப்போம் என்பதில் எனக்குச் சந்தேகமில்லை.",
+   "old_sim": 0.512,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.893,
+   "chrf": 49.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Once again Holmes spread the paper flat on his unused plate. I got up, leaned over him, and stared at the following curious text:"
+  },
+  "19": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "534 C2 13 127 36 31 4 17 21 41"
+  },
+  "20": {
+   "sim": 0.911,
+   "chrf": 76.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Douglas 109 293 5 37 Burlestone"
+  },
+  "21": {
+   "sim": 0.882,
+   "chrf": 66.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "26 Burlestone 9 47 171"
+  },
+  "22": {
+   "sim": 0.697,
+   "chrf": 40.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Holmes, what do you think?"
+  },
+  "23": {
+   "sim": 0.642,
+   "chrf": 57.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "This is an attempt to communicate obviously confidential information."
+  },
+  "24": {
+   "sim": 0.871,
+   "chrf": 85.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "But what is the use of a cipher message without a cipher?",
+   "old_ta": "\"ஆனால் சைபர் இல்லாமல் சைபர் செய்தியின் பயன்பாடு என்ன?\"",
+   "old_sim": 0.404,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "25": {
+   "sim": 0.431,
+   "chrf": 24.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "In this case, there is nothing."
+  },
+  "26": {
+   "sim": 0.593,
+   "chrf": 47.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Why do you say \"in this case \"?"
+  },
+  "27": {
+   "sim": 0.758,
+   "chrf": 67.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Because there are so many symbols, which I can read as easily as the fiction of the agonist: such poor devices amuse the intellect without exhausting it. But this is different. This is clearly a reference to the words on the page of a book. Until I am told which page and which book, I am powerless."
+  },
+  "28": {
+   "sim": 0.708,
+   "chrf": 44.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "But why'Douglas'and'Bilstone '?"
+  },
+  "29": {
+   "sim": 0.696,
+   "chrf": 54.8,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Clearly, because they are words that do not appear on the page in question."
+  },
+  "30": {
+   "sim": 0.825,
+   "chrf": 28.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So why didn't he point to the book?\""
+  },
+  "31": {
+   "sim": 0.676,
+   "chrf": 51.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Your natural sharp intellect, my dear Watson, and that innate tactfulness which will delight your friends, will surely prevent you from confining the symbolic message and the message in one envelope. If it goes wrong, you'll be ruined. In any case, both must go wrong before any harm can come. Our second letter is now out of date, and I would be surprised if it did not bring us a further letter of explanation or a compilation of these numbers."
+  },
+  "32": {
+   "sim": 0.958,
+   "chrf": 62.5,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Holmes's calculation was fulfilled in a few minutes by the appearance of the page called Billy with the letter we were waiting for."
+  },
+  "33": {
+   "sim": 0.8,
+   "chrf": 43.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The same signature,\" Holmes said as he opened the envelope, \"and indeed signed it,\" he added in a cheerful voice as he spread the letter. \"Come on, let's go ahead, Watson.\" However, his forehead shrank when he saw the contents."
+  },
+  "34": {
+   "sim": 0.674,
+   "chrf": 36.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh, this is so disappointing! Watson, I fear that all our hopes will be in vain. I hope Borlaug is not harmed."
+  },
+  "35": {
+   "sim": 0.982,
+   "chrf": 73.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Dear Mr. Holmes [says]:"
+  },
+  "36": {
+   "sim": 0.766,
+   "chrf": 61.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I will not interfere in this matter anymore. It's very dangerous - he suspects me. I know he suspects me. After I had addressed the envelope with the intention of sending you the key to the signbox, he came up to me unexpectedly. I was able to hide it. If he had seen it, I would have had dire consequences. But I could see the doubt in his eyes. Please burn that message, it will be of no use to you now. \""
+  },
+  "37": {
+   "sim": 0.593,
+   "chrf": 23.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Fred Borlaug."
+  },
+  "38": {
+   "sim": 0.913,
+   "chrf": 60.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Holmes briefly put the letter between his fingers and twisted it, frowning as he stared into the fire."
+  },
+  "39": {
+   "sim": 0.932,
+   "chrf": 61.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"After all,\" he said finally, \"there may be nothing in it. It could just be his guilt. He may have read the accusation in the eyes of the other, perceiving himself as a traitor."
+  },
+  "40": {
+   "sim": 0.786,
+   "chrf": 49.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Another, I think, is Professor Moriarty."
+  },
+  "41": {
+   "sim": 0.748,
+   "chrf": 31.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"No! If anyone mentions'he'in those party talks, you know who they're referring to. They all have one'he '."
+  },
+  "42": {
+   "sim": 0.704,
+   "chrf": 88.5,
+   "ratio": 1.57,
+   "why": [],
+   "back": "But what can he do?"
+  },
+  "43": {
+   "sim": 0.659,
+   "chrf": 49.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Hmmm! And that's a big question. When one of the first wise men of Europe is against you and all the powers of darkness are on his side, there are innumerable possibilities. Anyway, friend Borlaug is paranoid - please compare the lettering on the note to the lettering on the envelope; he says it was made before this bad time came. One thing is clear and certain. The other is unreadable."
+  },
+  "44": {
+   "sim": 0.808,
+   "chrf": 37.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Why did he write it? Why not just leave it at that?"
+  },
+  "45": {
+   "sim": 0.697,
+   "chrf": 33.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He was afraid that I might investigate something about him in that case and that it might cause him trouble."
+  },
+  "46": {
+   "sim": 0.92,
+   "chrf": 56.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"No doubt,\" I said. \"Of course.\" I took the original cipher message and was thinking about it. \"It is very irritating to think that an important secret might be in this paper, and it is impossible for human power to penetrate it.\""
+  },
+  "47": {
+   "sim": 0.764,
+   "chrf": 62.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Sherlock Holmes threw away his tasteless breakfast and ignited the tasteless chimney that had been the companion of his deepest meditations. \"I'm surprised!\" he said, leaning back and looking at the ceiling. \"Perhaps there are things that have escaped your wits. Let us consider this problem in the light of pure reason. This man is referring to a book. That is our starting point."
+  },
+  "48": {
+   "sim": 0.615,
+   "chrf": 61.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Something somewhat vague."
+  },
+  "49": {
+   "sim": 0.896,
+   "chrf": 61.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"So, let us see if we can narrow it down. When I put my mind to it, it seems so impenetrable. What indications do we have of this book?"
+  },
+  "50": {
+   "sim": 0.715,
+   "chrf": 11.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Nothing.\""
+  },
+  "51": {
+   "sim": 0.793,
+   "chrf": 53.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Well, well, it's not likely to be that bad. That cryptic message starts with a big 534, right? We can take it as a assumption that 534 is the specific page that the secret message is referring to. So our book has already become a big book and that is definitely a big thing. What other indications are there of the nature of this great book? The next sign is C2. What do you think of that, Watson?"
+  },
+  "52": {
+   "sim": 0.741,
+   "chrf": 47.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Chapter Two, no doubt."
+  },
+  "53": {
+   "sim": 0.859,
+   "chrf": 50.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's not like that. Given that page, I'm sure you'll agree that the chapter number doesn't matter. And if we find ourselves only in the second chapter on page 534, the length of the first chapter must have been really unbearable."
+  },
+  "54": {
+   "sim": 0.601,
+   "chrf": 35.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Wow!\" I cried.",
+   "old_ta": "\"கால்!\" என்று நான் கத்தினேன்.",
+   "old_sim": 0.383,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "55": {
+   "sim": 0.79,
+   "chrf": 53.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Great shot. You're doing very well this morning. If this is not a paragraph, it means I was deceived. So now, we are looking at printing a large book in two paragraphs. Each paragraph is of considerable length, as the document is numbered one word two hundred and ninety-third. Have we reached the limits of what reason can offer?"
+  },
+  "56": {
+   "sim": 0.615,
+   "chrf": 40.6,
+   "ratio": 2.09,
+   "why": [],
+   "back": "I fear we have it."
+  },
+  "57": {
+   "sim": 0.951,
+   "chrf": 66.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Surely you do yourself a injustice. One more carcassation, my dear Watson - one more brainwave! If the volume was anything unusual, he would have sent it to me. Instead, he intended to send me the clue in this envelope before his plans were thwarted. He says so in his note. This suggests that this is a book he thought I would not have difficulty finding for myself. He had it - and he imagined it would be with me, too. In short, Watson, this is a very ordinary book."
+  },
+  "58": {
+   "sim": 0.483,
+   "chrf": 50.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "What you say is certainly credible."
+  },
+  "59": {
+   "sim": 0.829,
+   "chrf": 63.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"So we have condensed the search into a large book, printed in double-program and in common use.\""
+  },
+  "60": {
+   "sim": 0.767,
+   "chrf": 20.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Bible!\" I exclaimed."
+  },
+  "61": {
+   "sim": 0.873,
+   "chrf": 54.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Good Watson, good! But, if I may say so, good enough! While I accept the compliment for myself, I cannot mention any book that is unlikely to be in the hands of one of Moriarty's associates. Furthermore, he may assume that since the editions of the sacred texts are numerous, it is unlikely that two copies will have the same page numbers. This is a clearly standardized book. He knew that his page 534 would match my page 534 perfectly."
+  },
+  "62": {
+   "sim": 0.634,
+   "chrf": 48.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "But very few books will match that."
+  },
+  "63": {
+   "sim": 0.878,
+   "chrf": 36.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Right. That is our salvation. The books we are looking for should be standardized, and they should be available to anyone."
+  },
+  "64": {
+   "sim": 0.99,
+   "chrf": 75.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Bradshaw!\""
+  },
+  "65": {
+   "sim": 0.845,
+   "chrf": 48.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Watson, there are some problems. Bradshaw's vocabulary is tense and concise, but it is limited. The choice of words may not be ideal for sending general messages. Let's remove Bradshaw. I fear that the dictionary will not be accepted for the same reason. So what is left?"
+  },
+  "66": {
+   "sim": 0.311,
+   "chrf": 7.2,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"A prank!\" \"\""
+  },
+  "67": {
+   "sim": 0.91,
+   "chrf": 55.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Great, Watson! I think I am very wrong if you do not touch that place. A book of puns! We will consider the claims of Whittaker's Almanac. It is in common use. There are pages for this. It is in double paragraph. It becomes more fluent at the end, if I think right, even though it was reserved in the earlier glossary. \"He picked the book from his desk. \"Here is a large print on page 534, paragraph two, of what I feel is the trade and resources of British India. Write the words down, Watson! Number thirteen is the'Mahratta '. I'm afraid this is not a good start. Number one hundred and twenty-seven is'government'; this makes the least sense, although it is irrelevant to us and to Professor Moriarty. Now we can try again. What is the Mahratta government doing? Oh ho! The next word is'pig's hair '. We are doomed, my good Watson! It's over!"
+  },
+  "68": {
+   "sim": 0.665,
+   "chrf": 54.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Although he was joking, the pricking of his eyebrows revealed his disappointment and irritation. I was helpless and unhappy watching the fire. A long silence was broken by Holz's sudden remark, as he rushed towards a shelf, and emerged with a second yellow book in his hand."
+  },
+  "69": {
+   "sim": 0.847,
+   "chrf": 56.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Watson, we pay the price for being too modern!\" he shouted. \"We are ahead of our time and therefore suffer the usual punishments. Since January is the seventh, we are correctly marked in the new almanac. It is more likely that Borlaug took his message from the old almanac. If his letter of explanation had been written, he would no doubt have told us. Now let's see what page 534 has in store for us. The number thirteen is'there'and that is very promising. The number one hundred and twenty-seven is'there'-'there'- Holz's eyes sparkled with excitement, and his thin, tense fingers pricked up as he counted the words - \"'danger '. \" Ha! Ha! Great writing! Put it down, Watson. 'There's danger - soon - one may come.'Then there's the name'Douglas'-'Rich-country-now-Burlstone-house-Burlstone-belief-pressure.'Watson, look! What do you think of pure reason and its effect? If the vegetable vendor has a laurel wreath, I'll get Billy to pick it up."
+  },
+  "70": {
+   "sim": 0.677,
+   "chrf": 26.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He stared at the message on the paper on my knee, not knowing how I wrote it!"
+  },
+  "71": {
+   "sim": 0.558,
+   "chrf": 23.5,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"The way he expresses his opinion is very bizarre, and in a hurry,\" I said."
+  },
+  "72": {
+   "sim": 0.647,
+   "chrf": 48.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"On the contrary, he has done very well,\" Holmes said. \"When you search for words in a paragraph to express your opinion, you can't get everything you want. You may have to leave something up to your reporter's knowledge. The meaning is quite clear. There is something sinister about a Douglas, who, whoever he is, is said to be a rich country gentleman. He is convinced -'hope'was the closest thing to'hope'- that it was urgent. This is our conclusion - and this is a little analysis!"
+  },
+  "73": {
+   "sim": 0.946,
+   "chrf": 61.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Holmes had the personal joy of the true artist in his masterpiece, even if he mourned darkly when it fell below the high point he desired. When Billy opened the door and entered Scotland Yard's Inspector Macdonald's room, he was still smiling at his success."
+  },
+  "74": {
+   "sim": 0.914,
+   "chrf": 48.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "It was the early days of the late 80s. Alec Macdonald was far from the national celebrity he had now become. He was a promising young man in the detective department. He distinguished himself in many of the cases in which he was believed. His tall, skeleton-like physique showed extraordinary physical strength. His large skull-baring, deep, bright eyes also showed a sharp knowledge that glittered from behind his bushy eyebrows. He is a calm and precise man. He has a strict nature and a hard Aberdonian accent."
+  },
+  "75": {
+   "sim": 0.84,
+   "chrf": 53.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Holmes had already helped him win twice in his career. The only reward he got was the intellectual pleasure of the problem. This was why the Scot's affection and respect for his amateur colleague was deep. And, he demonstrated it through the openness with which he approached Holmes in every difficulty. The common man knows nothing higher than himself; but talent immediately recognizes genius. Macdonald was talented enough to realize that it was not disgraceful to seek the help of someone who already stood out in Europe in his skills and experience. Holmes was not amiable, but he tolerated the great Scot, and smiled at him."
+  },
+  "76": {
+   "sim": 0.774,
+   "chrf": 48.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"You get up early in the morning and do chores, Mr. Mac, \"he said. \"May you have luck with your worm. I fear that this means something is going to go wrong."
+  },
+  "77": {
+   "sim": 0.878,
+   "chrf": 46.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If you had said'hope'instead of'fear ', I think it would have been closer to the truth, Mr. Holmes, \"the inspector replied with a smile. \"Well, a little sucking can drive away that green morning cold. No, I don't smoke, thank you. I have to go; the early hours of a case are precious and no one knows it better than you. But - but -"
+  },
+  "78": {
+   "sim": 0.925,
+   "chrf": 48.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "The inspector suddenly stopped, looking at a piece of paper on the table in utter surprise. It was the sheet on which I had written that mysterious message."
+  },
+  "79": {
+   "sim": 0.795,
+   "chrf": 43.9,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Douglas!\" he stammered. \"Bilston! What is this, Mr. Holmes? This is magic! Where did all those names come from?"
+  },
+  "80": {
+   "sim": 0.805,
+   "chrf": 56.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"This is a puzzle that Dr. Watson and I have to solve. But why - what's wrong with the names?"
+  },
+  "81": {
+   "sim": 0.914,
+   "chrf": 48.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The inspector looked at all of us with bewilderment. \"This is exactly what,\" he said, \"Mr. of Brillstone Manor House.\" Douglas was brutally murdered last night!"
+  }
+ }
+}

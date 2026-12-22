@@ -1,10 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
-- ✅ **ரகசியத் தோட்டம்** (the-secret-garden) published: 2133 paragraphs, 12 still suspect
+- ✅ **பயத்தின் பள்ளத்தாக்கு** (the-valley-of-fear) published: 1517 paragraphs, 35 still suspect
 
 ## 2026-12-22
-- ✅ **பச்சை போர்வை** (greenmantle) published: 1701 paragraphs, 12 still suspect
+- ⏸️ **விண்ட் இன் தி வில்லோஸ்** (the-wind-in-the-willows) held back: 39 of 918 paragraphs still suspect (4.2%)
 
 ## 2026-12-22
 - ✅ **செண்டாவின் சிறைவாசி** (the-prisoner-of-zenda) published: 1694 paragraphs, 29 still suspect
