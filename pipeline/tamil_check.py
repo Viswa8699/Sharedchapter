@@ -2,7 +2,7 @@
   python pipeline/tamil_check.py [--publish slug,slug]"""
 import argparse, glob, json, os, re
 ap = argparse.ArgumentParser(); ap.add_argument("--publish", default=""); a = ap.parse_args()
-DROP = {"diwan-lodabada-singh-bahadur": [1, 2, 3, 4], "kollimalai-kullan": [1], "aval-oru-mohanam": [1], "thaai-gorky": [1, 2, 3], "samuthira-kathaigal": [14, 15], "tamil-thatha-uvesa": [64]}   # essays by other hands, blurbs, imprint pages
+DROP = {"diwan-lodabada-singh-bahadur": [1, 2, 3, 4], "kollimalai-kullan": [1], "aval-oru-mohanam": [1], "thaai-gorky": [1, 2, 3], "samuthira-kathaigal": [14, 15], "tamil-thatha-uvesa": [65]}   # essays by other hands, blurbs, imprint pages
 pub = {x for x in a.publish.split(",") if x}
 ZW = re.compile("[\ufeff\u200b\u200e\u200f\u00ad]")
 word = "அத்தியாயம்"

@@ -98,6 +98,7 @@ def main():
     ap.add_argument("--year", default=""); ap.add_argument("--about", default=""); ap.add_argument("--only_part", default="")
     ap.add_argument("--motif", default="moon")
     ap.add_argument("--skip", default="", help="regex: leave out chapters whose label matches (e.g. a modern editor's notes)")
+    ap.add_argument("--extra", default="", help="sub-pages the contents page forgot to link, comma separated; all are then sorted by name")
     a = ap.parse_args()
     if a.list and a.list.startswith("all:"):   # every sub-page there is with its size, linked from the contents or not
         for book in a.list[4:].split(";"):
@@ -120,6 +121,9 @@ def main():
             print(f"{i:4d}  [{part}]  {l}  ->  {p}")
         return
     chs = outline(a.page)
+    if a.extra:
+        have = {c[0] for c in chs}
+        chs = sorted(chs + [(f"{a.page}/{x}", f"{a.page}/{x}", "") for x in a.extra.split(",") if f"{a.page}/{x}" not in have], key=lambda c: c[0])
     if a.only_part:
         chs = [c for c in chs if c[2] == a.only_part]
     if a.skip:
