@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-வெற்றி முழக்கம் | slug=vetri-muzhakkam | title=வெற்றி முழக்கம் | author=நா. பார்த்தசாரதி | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=உதயணன் கதையை எளிய தமிழ் உரைநடையில் சொல்லும் நூல்.
 உத்தரகாண்டம் | slug=uthara-kandam | title=உத்தரகாண்டம் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=ராஜம் கிருஷ்ணனின் சமூகப் புதினம்.
 சுழலில் மிதக்கும் தீபங்கள் | slug=suzhalil-mithakkum-deepangal | title=சுழலில் மிதக்கும் தீபங்கள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=ராஜம் கிருஷ்ணனின் சமூகப் புதினம்.
 ரோஜா இதழ்கள் | slug=roja-idhazhgal | title=ரோஜா இதழ்கள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=ராஜம் கிருஷ்ணனின் சமூகப் புதினம்.
