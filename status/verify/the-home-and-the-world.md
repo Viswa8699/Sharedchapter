@@ -19,9 +19,9 @@
 | chapter 11 | Bimala’s Story | பிமலா கதை | The story of Bimala | 0.95 |
 | chapter 12 | Nikhil’s Story | நிகிலின் கதை | The story of Nikhil | 0.97 |
 
-## சந்தேகமான பத்திகள்: 19
+## சந்தேகமான பத்திகள்: 15
 
-சோதித்த பத்திகள் 1452, சந்தேகம் 39, bot தானே சரிசெய்தது 22, இன்னும் சந்தேகம் 19.
+சோதித்த பத்திகள் 1452, சந்தேகம் 19, bot தானே சரிசெய்தது 5, இன்னும் சந்தேகம் 15.
 
 ### அத்தியாயம் 1, பத்தி 69 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.22)
 
@@ -55,13 +55,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Let justice die, that cannot bring destruction and disorder with a smiling face."
 
-### அத்தியாயம் 3, பத்தி 12 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
+### அத்தியாயம் 3, பத்தி 12 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
 
 **English:** I can see that something has gone wrong. I got an inkling of it the other day.
 
-**தமிழ்:** ஏதோ தப்பு நடந்துடுச்சுன்னு எனக்கு தோணுது. அதுக்கு முன்னாடியே எனக்கு ஒரு சந்தேகம் வந்துச்சு.
+**தமிழ்:** ஏதோ தப்பு நடந்திருக்குன்னு எனக்கு தோணுது. முன்னாடியே எனக்கு அதுல ஒரு சந்தேகம் வந்துச்சு.
 
-**தமிழ் சொல்வது (back-translation):** I feel something is wrong. Before that, I had my doubts.
+**தமிழ் சொல்வது (back-translation):** I feel something is wrong. I had doubts about it.
 
 ### அத்தியாயம் 3, பத்தி 61 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
@@ -70,14 +70,6 @@
 **தமிழ்:** "உங்கள் புத்தகத்திற்கும் சுதேசிக்கும் என்ன சம்பந்தம்?"
 
 **தமிழ் சொல்வது (back-translation):** What does your book have to do with the country?
-
-### அத்தியாயம் 3, பத்தி 95 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.16)
-
-**English:** “What do you mean?”
-
-**தமிழ்:** "என்ன சொல்கிறாய்?"
-
-**தமிழ் சொல்வது (back-translation):** What are you saying?
 
 ### அத்தியாயம் 6, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
@@ -95,14 +87,6 @@
 
 **தமிழ் சொல்வது (back-translation):** Is it only a fact that is happening?
 
-### அத்தியாயம் 6, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
-
-**English:** “And so⁠—”
-
-**தமிழ்:** "அப்படியானால்—"
-
-**தமிழ் சொல்வது (back-translation):** "If so...
-
 ### அத்தியாயம் 6, பத்தி 32 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
 
 **English:** “And his fine?”
@@ -110,14 +94,6 @@
 **தமிழ்:** "அவருடைய உடல்நிலை எப்படி இருக்கிறது?"
 
 **தமிழ் சொல்வது (back-translation):** How is his health?
-
-### அத்தியாயம் 6, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “It is much more theirs who use it for trade.”
-
-**தமிழ்:** "வர்த்தகத்திற்காக அதைப் பயன்படுத்துபவர்களுக்கே அது அதிகம் சொந்தமானது."
-
-**தமிழ் சொல்வது (back-translation):** It belongs more to those who use it for business.
 
 ### அத்தியாயம் 6, பத்தி 95 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 
@@ -150,14 +126,6 @@
 **தமிழ்:** "நான் சந்தையை கொள்ளையடிக்க முடியும்," என்று அவர் எந்தவித தயக்கமும் இல்லாமல் வெடித்துச் சிதறினார்.
 
 **தமிழ் சொல்வது (back-translation):** "I can rob the market," he said, bursting out without hesitation.
-
-### அத்தியாயம் 10, பத்தி 39 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** “But I cannot bring myself to believe it. He is such a trusted servant.”
-
-**தமிழ்:** "என்னால் இதை நம்பவே முடியவில்லை. அவர் மிகவும் நம்பகமான ஊழியர்."
-
-**தமிழ் சொல்வது (back-translation):** "I couldn't believe this. He is a very reliable employee.
 
 ### அத்தியாயம் 11, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
 

@@ -1,11 +1,11 @@
 {
  "chapter": 6,
  "paras": 113,
- "suspect_before": 9,
- "fixed": 4,
- "suspect_after": 7,
- "median_ratio": 1.17,
- "mean_sim": 0.789,
+ "suspect_before": 7,
+ "fixed": 2,
+ "suspect_after": 5,
+ "median_ratio": 1.18,
+ "mean_sim": 0.793,
  "paras_detail": {
   "1": {
    "sim": 0.782,
@@ -131,13 +131,17 @@
    "back": "\"Things to do! The truth we need to build will require a lot of lying in the process. Those who have made their way in the world have made the truth, not followed it blindly."
   },
   "18": {
-   "sim": 0.378,
-   "chrf": 5.9,
-   "ratio": 1.5,
-   "why": [
+   "sim": 0.696,
+   "chrf": 13.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"And -\"",
+   "old_ta": "\"அப்படியானால்—\"",
+   "old_sim": 0.378,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"If so..."
+   "fixed": true
   },
   "19": {
    "sim": 0.883,
@@ -237,13 +241,7 @@
    "why": [
     "meaning"
    ],
-   "back": "How is his health?",
-   "old_ta": "\"அவருக்கு உடல்நிலை சரியில்லையா?\"",
-   "old_sim": 0.273,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "How is his health?"
   },
   "33": {
    "sim": 0.971,
@@ -414,13 +412,17 @@
    "back": "Isn't this market yours?"
   },
   "57": {
-   "sim": 0.531,
-   "chrf": 37.2,
-   "ratio": 1.52,
-   "why": [
+   "sim": 0.743,
+   "chrf": 36.0,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"The ones who use it for business are the ones who actually use it the most.\"",
+   "old_ta": "\"வர்த்தகத்திற்காக அதைப் பயன்படுத்துபவர்களுக்கே அது அதிகம் சொந்தமானது.\"",
+   "old_sim": 0.531,
+   "old_why": [
     "meaning"
    ],
-   "back": "It belongs more to those who use it for business."
+   "fixed": true
   },
   "58": {
    "sim": 0.81,
@@ -441,13 +443,7 @@
    "chrf": 25.8,
    "ratio": 1.18,
    "why": [],
-   "back": "\"What nonsense! Could you be that brave? What are you...?",
-   "old_ta": "\"என்ன! இவ்வளவு துணிச்சலா எப்படி இருக்க முடியுது? நீங்க...\"",
-   "old_sim": 0.415,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What nonsense! Could you be that brave? What are you...?"
   },
   "61": {
    "sim": 0.802,
@@ -694,13 +690,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"How did you feel all of a sudden?\" I laughed derisively.",
-   "old_ta": "\"திடீர்னு உனக்கு எப்படி தெரிஞ்சது?\"னு நான் கேலியா கேட்டேன்.",
-   "old_sim": 0.435,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"How did you feel all of a sudden?\" I laughed derisively."
   },
   "96": {
    "sim": 0.914,
@@ -735,13 +725,7 @@
    "chrf": 29.2,
    "ratio": 0.97,
    "why": [],
-   "back": "\"Not so much, but somehow we have to get it!\"",
-   "old_ta": "\"அவ்வளவு இல்லை, ஆனால் எப்படியாவது நாம் அதை அடைந்தே தீர வேண்டும்!\"",
-   "old_sim": 0.525,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Not so much, but somehow we have to get it!\""
   },
   "101": {
    "sim": 0.843,

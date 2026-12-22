@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **வியாழக்கிழமை மனிதன்** (the-man-who-was-thursday) published: 1252 paragraphs, 20 still suspect
+- ✅ **செவ்வாய் கிரக இளவரசி** (a-princess-of-mars) published: 1031 paragraphs, 6 still suspect
+- ✅ **இளவரசனும் ஏழையும்** (the-prince-and-the-pauper) published: 1344 paragraphs, 40 still suspect
+- ✅ **களரிப்பு கடிதம்** (the-scarlet-letter) published: 692 paragraphs, 4 still suspect
+
+## 2026-12-22
 - ✅ **ஹெய்டி** (heidi) published: 1251 paragraphs, 4 still suspect
 - ✅ **ஆண்டர்சனின் தேவதைக் கதைகள்** (andersens-fairy-tales) published: 954 paragraphs, 9 still suspect
 - ✅ **அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள்** (arsene-lupin) published: 1965 paragraphs, 43 still suspect

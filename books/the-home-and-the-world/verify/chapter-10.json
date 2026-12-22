@@ -1,11 +1,11 @@
 {
  "chapter": 10,
  "paras": 132,
- "suspect_before": 2,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
- "mean_sim": 0.81,
+ "mean_sim": 0.812,
  "paras_detail": {
   "1": {
    "sim": 0.837,
@@ -274,13 +274,17 @@
    "back": "\"It was a minor injury. A small wound on the leg. Perhaps it was spontaneous."
   },
   "39": {
-   "sim": 0.521,
-   "chrf": 21.5,
-   "ratio": 0.88,
-   "why": [
+   "sim": 0.855,
+   "chrf": 27.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"I can't believe this. What a faithful servant he is.",
+   "old_ta": "\"என்னால் இதை நம்பவே முடியவில்லை. அவர் மிகவும் நம்பகமான ஊழியர்.\"",
+   "old_sim": 0.521,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"I couldn't believe this. He is a very reliable employee."
+   "fixed": true
   },
   "40": {
    "sim": 0.941,
@@ -651,13 +655,7 @@
    "chrf": 10.2,
    "ratio": 1.06,
    "why": [],
-   "back": "\"That's my box!\" \"\"",
-   "old_ta": "\"அது என்னுடைய பெட்டி!\"",
-   "old_sim": 0.345,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"That's my box!\" \"\""
   },
   "93": {
    "sim": 0.687,

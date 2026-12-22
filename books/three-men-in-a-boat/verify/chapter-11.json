@@ -1,11 +1,11 @@
 {
  "chapter": 11,
  "paras": 65,
- "suspect_before": 2,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
- "mean_sim": 0.821,
+ "mean_sim": 0.825,
  "paras_detail": {
   "1": {
    "sim": 0.875,
@@ -281,13 +281,17 @@
    "back": "\"This is not my shirt - this is yours!\""
   },
   "40": {
-   "sim": 0.476,
-   "chrf": 30.0,
-   "ratio": 1.07,
-   "why": [
+   "sim": 0.761,
+   "chrf": 30.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I have never seen such a huge change in a person's face so soon in my life.",
+   "old_ta": "ஒருவண்ணம் ஜாலியான ஒருத்தர் திடீர்னு கடுமையா மாறிடுறத நான் என் லைஃப்ல இதுவரைக்கும் பாத்ததே இல்ல",
+   "old_sim": 0.476,
+   "old_why": [
     "meaning"
    ],
-   "back": "I have never seen in my life a jolly person suddenly become serious."
+   "fixed": true
   },
   "41": {
    "sim": 0.711,
@@ -427,14 +431,7 @@
    "chrf": 57.3,
    "ratio": 1.24,
    "why": [],
-   "back": "Friends, friends, friends, it is noon. For hours, we and others have waited patiently. It is rumoured that the slippery John has once again escaped from the clutches of the nobles, has escaped with his mercenaries from Duncroft Hall, and will soon be doing other work than signing charters for the freedom of his people.",
-   "old_ta": "நண்பர்களே, நண்பர்களே!",
-   "old_sim": 0.115,
-   "old_why": [
-    "meaning",
-    "too-short"
-   ],
-   "fixed": true
+   "back": "Friends, friends, friends, it is noon. For hours, we and others have waited patiently. It is rumoured that the slippery John has once again escaped from the clutches of the nobles, has escaped with his mercenaries from Duncroft Hall, and will soon be doing other work than signing charters for the freedom of his people."
   },
   "61": {
    "sim": 0.762,

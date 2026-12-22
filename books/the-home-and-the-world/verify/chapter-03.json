@@ -1,11 +1,11 @@
 {
  "chapter": 3,
  "paras": 121,
- "suspect_before": 7,
- "fixed": 4,
- "suspect_after": 3,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 2,
  "median_ratio": 1.2,
- "mean_sim": 0.789,
+ "mean_sim": 0.793,
  "paras_detail": {
   "1": {
    "sim": 0.857,
@@ -85,13 +85,19 @@
    "back": "Nature's pharmacy contains a wide variety of gases. When important relationships are secretly cut off, she pays for them indirectly. It is not known how big the injury is until a person wakes up so that no one knows about the operation. When the knife cut the most intimate nerve of my life, I did not quite realize what a terrible thing was happening, as my mind was enveloped by the fumes of the gas that was drenching me. Maybe this is the nature of the woman. When her emotion is aroused, she loses her sense of everything around it. Like the river, when we women are on our banks, feeding on everything we have; when they overflow, we destroy ourselves."
   },
   "12": {
-   "sim": 0.362,
-   "chrf": 28.2,
-   "ratio": 1.17,
+   "sim": 0.412,
+   "chrf": 26.5,
+   "ratio": 1.13,
    "why": [
     "meaning"
    ],
-   "back": "I feel something is wrong. Before that, I had my doubts."
+   "back": "I feel something is wrong. I had doubts about it.",
+   "old_ta": "ஏதோ தப்பு நடந்துடுச்சுன்னு எனக்கு தோணுது. அதுக்கு முன்னாடியே எனக்கு ஒரு சந்தேகம் வந்துச்சு.",
+   "old_sim": 0.362,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "13": {
    "sim": 0.73,
@@ -308,13 +314,7 @@
    "chrf": 35.7,
    "ratio": 1.19,
    "why": [],
-   "back": "I love capturing how this storm could have spread and caused havoc. All I can say is that Nikhil is a strange, unconventional creature.",
-   "old_ta": "இந்த புயல் எப்படித்தான் அடிக்கும்னு எனக்கு ஒரு தெளிவா தெரியல. ஆனால் நிஷில் ரொம்ப வித்தியாசமான ஆளுங்கனு மட்டும் என்னால சொல்ல முடியும்.",
-   "old_sim": 0.372,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "I love capturing how this storm could have spread and caused havoc. All I can say is that Nikhil is a strange, unconventional creature."
   },
   "44": {
    "sim": 0.834,
@@ -673,22 +673,20 @@
    "chrf": 54.2,
    "ratio": 1.42,
    "why": [],
-   "back": "This is a very good thing for those who really want to think, but it is like poison for those who want to avoid thinking.",
-   "old_ta": "\"உண்மையிலேயே சிந்திக்க விரும்புகிறவர்களுக்கு இது மிகவும் நல்லது, ஆனால் சிந்தனையைத் தவிர்க்க விரும்புவோருக்கு இது விஷம் போன்றது.\"",
-   "old_sim": 0.531,
+   "back": "This is a very good thing for those who really want to think, but it is like poison for those who want to avoid thinking."
+  },
+  "95": {
+   "sim": 0.584,
+   "chrf": 21.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"What are you going to say?\"",
+   "old_ta": "\"என்ன சொல்கிறாய்?\"",
+   "old_sim": 0.161,
    "old_why": [
     "meaning"
    ],
    "fixed": true
-  },
-  "95": {
-   "sim": 0.161,
-   "chrf": 21.6,
-   "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "What are you saying?"
   },
   "96": {
    "sim": 0.893,
@@ -702,13 +700,7 @@
    "chrf": 58.6,
    "ratio": 1.44,
    "why": [],
-   "back": "I replied, \"Fashion is the street light that guides us.\" To say that it is false is as hopeless as to expect to see worse than if we pluck out our natural eyes.",
-   "old_ta": "\"பேஷன் என்பது நமக்கு வழிகாட்டும் தெரு விளக்கு\" என்று நான் பதிலளித்தேன். \"அது பொய்யானது என்று கூறுவது, நம்முடைய இயல்பான கண்களைப் பிடுங்கி எறிவதன் மூலம் சிறந்ததைப் பார்ப்பது போல் நம்பமுடியாதது.\"",
-   "old_sim": 0.547,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "I replied, \"Fashion is the street light that guides us.\" To say that it is false is as hopeless as to expect to see worse than if we pluck out our natural eyes."
   },
   "98": {
    "sim": 0.822,
@@ -771,13 +763,7 @@
    "chrf": 24.7,
    "ratio": 1.14,
    "why": [],
-   "back": "\"Where did you get all this?\"",
-   "old_ta": "\"இவை எல்லாம் எங்கே பார்த்தாய்?\"",
-   "old_sim": 0.503,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Where did you get all this?\""
   },
   "107": {
    "sim": 0.664,

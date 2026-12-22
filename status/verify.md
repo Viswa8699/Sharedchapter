@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
 | [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 4 | 0.84 |
+| [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 56 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
@@ -61,14 +62,17 @@
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
-| [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 39 | 22 | 19 | 0.81 |
+| [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
+| [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
+| [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
 | [ஷெர்லக் ஹோம்ஸின் மறு வருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
+| [களரிப்பு கடிதம்](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 36 | 19 | 19 | 0.82 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 38 | 28 | 12 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
@@ -77,7 +81,7 @@
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [விண்ட் இன் தி வில்லோஸ்](verify/the-wind-in-the-willows.md) | 918 | 39 | 15 | 28 | 0.74 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 8 | 0.86 |
-| [படகு ஒன்றில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 29 | 21 | 10 | 0.83 |
+| [படகு ஒன்றில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
@@ -86,4 +90,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 77214 | 1833 | 869 | 921 | |
+| **மொத்தம்** | 81533 | 1908 | 885 | 986 | |

@@ -1,0 +1,514 @@
+{
+ "chapter": 2,
+ "paras": 69,
+ "suspect_before": 3,
+ "fixed": 3,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.817,
+ "paras_detail": {
+  "1": {
+   "sim": 0.847,
+   "chrf": 49.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The taxi pulled up in front of a dull and greasy beer shop. Gregory hurriedly took his friend inside. They sat in the close and dingy bar-parlor. There was a wooden leg on a wooden table. The room was so small and dark that nothing was known of the attendant who had been called, only a vague and dark impression, as of a large and bearded figure."
+  },
+  "2": {
+   "sim": 0.704,
+   "chrf": 57.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Do you want some dinner?\" asked Gregory politely. \"The pathe de foi grasse is not good here, but I can recommend the animals I hunted.\""
+  },
+  "3": {
+   "sim": 0.859,
+   "chrf": 41.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Syme thought of the remark as a joke, and thought of it as a joke, and took it as a joke, and, adopting the vein of comedy, said with well-nurtured indifference -"
+  },
+  "4": {
+   "sim": 0.996,
+   "chrf": 93.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Oh, bring me some lobster mayonnaise.\""
+  },
+  "5": {
+   "sim": 0.765,
+   "chrf": 30.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "To his inexplicable surprise, the man simply said, \"Of course, sir!\" and went to pick it up."
+  },
+  "6": {
+   "sim": 0.811,
+   "chrf": 38.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"What are you drinking?\" continued Gregory, in the same indifferent but apologetic tone. \"I only had one creme de menthe; I ate it. But Champagne is really reliable. At least start a bottle of Palmieri?"
+  },
+  "7": {
+   "sim": 0.668,
+   "chrf": 52.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Thank you!\" said the immobile Saim. \"You are very good.\""
+  },
+  "8": {
+   "sim": 0.673,
+   "chrf": 43.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "When he tried to converse further, it was a bit disorganized, but as soon as the shrimp arrived, his conversation was interrupted, as if by lightning. Saim tasted it and found it to be very good. Then he suddenly began to eat with great haste and hunger."
+  },
+  "9": {
+   "sim": 0.783,
+   "chrf": 43.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Excuse me if I am obviously happy!\" he said to Gregory, laughing. \"I don't get lucky often to have such a dream. It's new to me to have a dream lead to a crab. It is usually the reverse."
+  },
+  "10": {
+   "sim": 0.896,
+   "chrf": 53.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You haven't slept, I assure you,\" Gregory said. \"Instead, you are near the most important and inspiring moment of your life. Here comes your Champagne! I agree that there may be a slight proportional difference between the interior settings of this fine hotel and its modest and unglamorous exterior. But it is our calling. We are the most modest people who have ever lived on earth. \""
+  },
+  "11": {
+   "sim": 0.821,
+   "chrf": 76.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"And who are we?\" asked Chaim, emptying his champagne glass."
+  },
+  "12": {
+   "sim": 0.883,
+   "chrf": 42.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's very simple,\" Gregory replied. We are radical anarchists, and you wont believe us."
+  },
+  "13": {
+   "sim": 0.58,
+   "chrf": 23.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh!\" said Sim soon. You drink wine well.",
+   "old_ta": "\"ஓ!\" என்று சைம் சீக்கிரமே சொன்னார். \"நீங்கள் மது அருந்துவதில் திறமையானவர்கள்.\"",
+   "old_sim": 0.549,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.942,
+   "chrf": 74.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Yes, we are serious about everything,\" Gregory replied."
+  },
+  "15": {
+   "sim": 0.949,
+   "chrf": 91.5,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Then after a pause he added:"
+  },
+  "16": {
+   "sim": 0.86,
+   "chrf": 42.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"If the table starts to spin a little bit in a few minutes, don't put it down with champagne. I do not want you to be unjust to yourselves. \""
+  },
+  "17": {
+   "sim": 0.773,
+   "chrf": 39.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I am mad if I am drunk, but I hope I can behave like a good man in any situation. Can I smoke? \"Saim replied calmly."
+  },
+  "18": {
+   "sim": 0.828,
+   "chrf": 43.5,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Of course!\" said Gregory, and he opened the cigar box. Try one of mine."
+  },
+  "19": {
+   "sim": 0.769,
+   "chrf": 47.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Chaim took the cigar, cut off the tip of the cigar from his luggage, put it in his mouth, and slowly ignited it, releasing a long puff of smoke. It was no small feat for his skill that he performed these rituals with such composure, as the table on which he was seated began to spin like a madman's ritual, first slowly and then rapidly."
+  },
+  "20": {
+   "sim": 0.91,
+   "chrf": 50.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"You don't worry about it,\" said Gregory; \"it's a kind of screw.\""
+  },
+  "21": {
+   "sim": 0.89,
+   "chrf": 54.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes,\" said Syme, quietly, \"a kind of screw. How simple it is!"
+  },
+  "22": {
+   "sim": 0.797,
+   "chrf": 57.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The next moment, the smoke from his cigar, curling like a snake around the room, went straight up as if from the factory chimney. The two of them fell to the ground, their chairs and table together, as if the earth had swallowed them. They went down a chimney as fast as the elevator, with a kind of noise, and they came down with a sudden shock. But when Gregory opened a pair of doors and let in a red underground light, Chaim was still smoking, putting one foot on the other, and his hair had not changed a single hairline."
+  },
+  "23": {
+   "sim": 0.928,
+   "chrf": 65.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Gregory led him down a low, winding path, with a red light at the end. It was a large dark red lamp, almost the size of a fireplace, mounted above a small but heavy iron door. There was some kind of key or sieve on the door, on which Gregory struck five times. A heavy voice with a foreign accent asked who he was. To which he gave an almost unexpected reply, \"Mr. Joseph Chamberlain. \"The heavy hinges began to move; it was obviously some sort of password."
+  },
+  "24": {
+   "sim": 0.567,
+   "chrf": 26.9,
+   "ratio": 0.92,
+   "why": [],
+   "back": "The path inside the gate was lit up like a steel network. On a second look, Chaim saw that the bright structure was actually a row of guns and pistols."
+  },
+  "25": {
+   "sim": 0.805,
+   "chrf": 45.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You must excuse all these practices,\" said Gregory; \"and we must be very strict here.\""
+  },
+  "26": {
+   "sim": 0.772,
+   "chrf": 56.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh, don't apologize,\" said Saim. \"I know your passion for law and order,\" he said, entering the lane lined with steel weapons. With his long, white hair and slightly pretentious skirt-coat, he looked a very frail and grotesque figure as he walked down that bright death street."
+  },
+  "27": {
+   "sim": 0.864,
+   "chrf": 56.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "They passed through several passages and finally came to a curious steel room with curved walls. It was almost spherical in shape, but its rows of seats looked like a science lecture theatre. There were no guns or pistols in the room, but very suspicious and terrible shapes hung around its walls, like the bulbs of iron plants or the eggs of iron birds. They were bombs, and the room itself looked like the inside of a bomb. Chaim tapped his coir ash on the wall and went inside."
+  },
+  "28": {
+   "sim": 0.813,
+   "chrf": 58.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now, my dear Mr. Chime, \"said Gregory, sitting elaborately on the bench under the huge bomb,\" now we are more comfortable, so we can talk properly. No human word can give you any idea of why I brought you here. It is one of those spontaneous emotions like jumping off a cliff or falling in love. Suffice it to say that you are an inexplicably annoying colleague, and to do you justice, you still are. Twice I'll swear in secret for the pleasure of dropping you in a ball. The way you light the cigar will break the seal of a priest's confession. Well, you said you knew for sure that I was not a serious anarchist. Do you find this place serious?"
+  },
+  "29": {
+   "sim": 0.76,
+   "chrf": 56.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"There seems to be a moral beneath the merriment,\" admitted Syme; \"but may I ask you two questions? You need not be afraid to give me information because, as you may recall, you very wisely took a promise from me that I would not tell the police and I would definitely keep that promise. So I just ask my questions with curiosity. First, what is it really about? What are you objecting to? Do you want to overthrow the government?"
+  },
+  "30": {
+   "sim": 0.885,
+   "chrf": 61.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Abolish God!\" said Gregory, opening the eyes of a fanatic. \"We do not want to disrupt only some dictatorships and police regulations; that kind of anarchy also exists, but it is only a branch of the non-conventional. We dig deep and take you even higher. We want to deny the mere rebels all the arbitrary distinctions that they base themselves on, such as evil and good, honor and treachery. The stupid zealots of the French Revolution talked about human rights! We hate rights as much as we hate wrongs. We have abolished right and wrong."
+  },
+  "31": {
+   "sim": 0.874,
+   "chrf": 55.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Right and left,\" said Syme with simple curiosity, \"I hope you will abolish them too. They are very disturbing to me."
+  },
+  "32": {
+   "sim": 0.855,
+   "chrf": 46.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"You talked about the second question,\" Gregory said irritably."
+  },
+  "33": {
+   "sim": 0.771,
+   "chrf": 58.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Happy,\" Saim resumed. \"In all your present actions and circumstances, there is a scientific attempt to preserve the secret. I have an aunt who lived above a shop, but this is the first time I am seeing people living on a whim under a public hostel. You have a heavy iron door. You are Mr. You can't get through it without being subjected to the indignity of calling yourself a Chamberlain. You surround yourself with steel tools that make the place, I might say, more attractive than the house. After having worked so hard to keep you confined to the depths of the earth, may I ask why you are revealing your secret to every stupid girl in the Saffron Park by talking about anarchy?"
+  },
+  "34": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Gregory smiled."
+  },
+  "35": {
+   "sim": 0.907,
+   "chrf": 56.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The answer is simple,\" he said. \"I told you I was a radical anarchist, and you didn't believe me. They didn't believe me. They won't believe me if I don't take them to this hell room. \""
+  },
+  "36": {
+   "sim": 0.607,
+   "chrf": 82.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Chaim smiled thoughtfully and looked at him with interest. Gregory went on.",
+   "old_ta": "சைம் சிந்தனையுடன் புகைபிடித்தார், மேலும் அவரை ஆர்வத்துடன் பார்த்தார். கிரிகோரி தொடர்ந்து பேசினார்.",
+   "old_sim": 0.535,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "37": {
+   "sim": 0.911,
+   "chrf": 62.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The history of this thing may amuse you,\" he said. \"When I first became one of the new anarchists, I tried all sorts of respectable disguises. I dressed up as a bishop. I read all about bishops in our anarchist brochures, the priests of superstition, vampires and hunters. I certainly understood that the bishops were strange and terrible old men, and that they were keeping a terrible secret from mankind. I was misguided. When I first appeared at a reception dressed as a bishop, I was greeted with the words,'Down! ' Down! Brave human reason! ' They somehow found out that I was not a bishop. I was immediately arrested. Then I played the fool as a millionaire; but I defended the capital so wisely that even a fool could see that I was very poor. Then I tried to be a major. Now I am a humanitarian, but I hope I have enough knowledge to understand the position of those who enjoy violence like Nietzsche - you know the proud, fanatical nature of war and all that. I committed myself to the major. I drew my sword and continued to shake it. I cried out briefly, as if calling for wine,'Blood! ' I often say,'Let the weak perish; that is the destiny. ' Well, it seems the majors don't do this. I was caught again. Finally, I went to the head of the Central Anarchist Council, the greatest man in Europe, with a feeling of despair."
+  },
+  "38": {
+   "sim": 0.639,
+   "chrf": 50.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What's his name?\" asked Saim."
+  },
+  "39": {
+   "sim": 0.925,
+   "chrf": 62.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You don't know that,\" Gregory replied. \"That is his greatness. Caesar and Napoleon made their genius known to all, and they were heard by all. But he lets his genius go unnoticed and is not heard. But you cannot be in that room with him for five minutes without feeling that Caesar and Napoleon must have been children in his arms."
+  },
+  "40": {
+   "sim": 0.746,
+   "chrf": 31.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He was silent for a while, faded away, then spoke again -"
+  },
+  "41": {
+   "sim": 0.898,
+   "chrf": 59.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"But whenever he gives advice, it is always as stunning as a proverb and at the same time as practical as the Bank of England. I asked him,'What disguise will hide me from the world? ' Can I pretend to be more honorable than the bishops and majors? ' He looked at me with his big but unintelligible face. \"Do you want a protective suit?\" \"\" Do you want a dress that won't hurt you; a dress that nobody thinks is likely to be bombed? ' I nodded. He suddenly raised his majestic voice. 'Why are you dressed as an anarchist then, you idiot!'he roared, and the room shook. 'Then no one will expect you to do anything dangerous,'he shouted. He turned his big back against me without saying a word. I took his advice and I have never regretted it. I preached day and night about blood and murder to those women, God! They let me pull their carts."
+  },
+  "42": {
+   "sim": 0.562,
+   "chrf": 33.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Chaim looked at him respectfully with his big blue eyes."
+  },
+  "43": {
+   "sim": 0.675,
+   "chrf": 25.4,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"You've got me in,\" he said. \"It's a very clever trick.\""
+  },
+  "44": {
+   "sim": 0.949,
+   "chrf": 91.5,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Then after a pause he added:"
+  },
+  "45": {
+   "sim": 0.931,
+   "chrf": 67.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What do you call this great president of yours?\""
+  },
+  "46": {
+   "sim": 0.917,
+   "chrf": 58.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "We usually call him Sunday, Gregory replied simply. \"Look, there are seven members of the Central Anarchist Committee, who are named after the days of the week. He is known as Sunday, also known as Bloody Sunday by some of his admirers. It is surprising that you mention this matter, for the night you arrived (shall I say so) our London branch was to meet in this chamber and elect its own representative to fill a vacancy in the board. The gentleman, who had for some time played the hardest part of Thursday's day, with merit and general admiration, died suddenly. As a result, we have convened a meeting this evening to elect a successor."
+  },
+  "47": {
+   "sim": 0.857,
+   "chrf": 51.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "He got up and walked around the room with a sort of laugh-filled embarrassment."
+  },
+  "48": {
+   "sim": 0.8,
+   "chrf": 53.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Sim, it seems to me in some way that you are my mother,\" he continued casually. \"I think I can tell you anything, because you have promised not to tell anyone. In fact, I'm going to tell you something I didn't tell the anarchists who are coming to the room in ten minutes. We will certainly adopt an electoral system; but I do not hesitate to tell you that what will be the result will be practically certain. \"He looked down for a moment with humility. I am almost certain to arrive on Thursday."
+  },
+  "49": {
+   "sim": 0.722,
+   "chrf": 45.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Dear friend,\" said Saim, heartily, \"I greet you. A great career!"
+  },
+  "50": {
+   "sim": 0.829,
+   "chrf": 61.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Gregory walked across the room, smiling contemptuously and talking rapidly."
+  },
+  "51": {
+   "sim": 0.922,
+   "chrf": 45.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"In fact, I have everything ready on this table,\" \"he said,\" \"and the ceremony will be very short.\" \"\""
+  },
+  "52": {
+   "sim": 0.727,
+   "chrf": 51.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Chaim walked towards the table and saw a machete lying across the table, which on examination turned out to be a sword-post, a large gold revolver, a sandwich box and a dreaded bottle of brandy. Above the chair, near the table, was a heavy-looking robe or robe."
+  },
+  "53": {
+   "sim": 0.875,
+   "chrf": 49.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I have only to fill out the election form,\" Gregory continued excitedly, \"and then take this coat and hatchet, put the other things in my pocket, open the door of this cave that opens onto the river and come out, where there is already a steam-drawn ship waiting for me, and then - oh, what a joy it is to be Thursday!\""
+  },
+  "54": {
+   "sim": 0.411,
+   "chrf": 25.9,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "Sim, who was sitting casually with his indifference, stood up unusually reluctantly.",
+   "old_ta": "தனது வழக்கமான அலட்சியத்துடன் மீண்டும் அமர்ந்திருந்த சைம், அசாதாரணமான தயக்கத்துடன் எழுந்தார்.",
+   "old_sim": 0.361,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "55": {
+   "sim": 0.835,
+   "chrf": 44.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, I think I like you better, Gregory?\" he asked, vaguely. \"Why do you like me so much?\" he paused for a moment, then asked with a new curiosity, \"Is it because you are an idiot?\""
+  },
+  "56": {
+   "sim": 0.986,
+   "chrf": 96.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "There was a thoughtful silence again, and then he cried out -"
+  },
+  "57": {
+   "sim": 0.874,
+   "chrf": 59.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well, what to do! It's the funniest situation I've ever been in in my life, and I'm going to act accordingly. Gregory, I made a promise to you before I came to this place. I will keep that promise in a close grip. Would you make me a similar small promise for my own safety?"
+  },
+  "58": {
+   "sim": 0.982,
+   "chrf": 66.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"A promise?\" asked Gregory, who wondered."
+  },
+  "59": {
+   "sim": 0.973,
+   "chrf": 79.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Yes,\" said Syme very seriously, \"a promise. I swore in the presence of God that I would not tell your secret to the police. Will you swear by mankind or by any beastly thing you believe in, that you will not tell my secret to the Anarchists?"
+  },
+  "60": {
+   "sim": 0.882,
+   "chrf": 43.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"What is your secret?\" asked Gregory, looking around. Do you have a secret?"
+  },
+  "61": {
+   "sim": 0.809,
+   "chrf": 63.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Yes,\" said Chaim, \"I have a secret.\" Then after a pause, he said, \"Will you swear?\""
+  },
+  "62": {
+   "sim": 0.799,
+   "chrf": 50.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Gregory stared at him for a few moments, then suddenly said,"
+  },
+  "63": {
+   "sim": 0.708,
+   "chrf": 45.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You have seduced me, but I feel a burning passion for you. Yes, I swear I won't tell anarchists what you tell me. But be sharp, because they'll be here in a few minutes."
+  },
+  "64": {
+   "sim": 0.702,
+   "chrf": 61.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Chaim slowly got up, and thrust his long, white hands into the pockets of his long, grey trousers. Immediately after he did so, five plates arrived on the outer grating, announcing that the first of the conspirators had arrived."
+  },
+  "65": {
+   "sim": 0.799,
+   "chrf": 56.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Well,\" said Syme, slowly, \"I don't know how to tell you the truth, but I have no choice but to tell you that your becoming an aimless poet is not yours or your president's alone. We have known this trick for some time at Scotland Yard."
+  },
+  "66": {
+   "sim": 0.702,
+   "chrf": 59.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Gregory tried to get up straight, but he tripped."
+  },
+  "67": {
+   "sim": 0.911,
+   "chrf": 76.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"What do you mean?\" he asked in an inhuman voice."
+  },
+  "68": {
+   "sim": 0.792,
+   "chrf": 79.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes,\" said Chaim simply, \"I am a police detective. But I think I hear your friends coming."
+  },
+  "69": {
+   "sim": 0.943,
+   "chrf": 60.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "A murmur went up from the door, \"Mr. Joseph Chamberlain.\" It was repeated two or three times, then thirty times, when Joseph could hear the crowd of chamberlains (a serious thought) trudging down the corridor."
+  }
+ }
+}
