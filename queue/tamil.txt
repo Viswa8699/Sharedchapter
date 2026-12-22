@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-ஹெர்க்குலிஸ் | slug=hercules | title=ஹெர்க்குலிஸ் | author=ப. ராமசாமி | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=கிரேக்க வீரன் ஹெர்க்குலிஸின் கதை.
 அமுத இலக்கியக் கதைகள் | slug=amutha-ilakkiya-kathaigal | title=அமுத இலக்கியக் கதைகள் | author=கி. வா. ஜகந்நாதன் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=தமிழ் இலக்கியங்களை அடிப்படையாகக் கொண்ட கதைகள்.
 எழு பெரு வள்ளல்கள் | slug=ezhu-peru-vallalgal | title=எழு பெரு வள்ளல்கள் | author=கி. வா. ஜகந்நாதன் | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=சங்க காலத்தின் ஏழு பெரும் வள்ளல்களின் வரலாறு.
 கரிகால் வளவன் | slug=karikal-valavan | title=கரிகால் வளவன் | author=கி. வா. ஜகந்நாதன் | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை | about=சோழ மன்னன் கரிகாலனின் வரலாறு.
