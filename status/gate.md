@@ -1,7 +1,7 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
-- ✅ **செங்காலிப் பம்பர்னெல்** (the-scarlet-pimpernel) published: 2063 paragraphs, 19 still suspect
+- ✅ **வீடும் உலகமும்** (the-home-and-the-world) published: 1452 paragraphs, 19 still suspect
 
 ## 2026-12-22
 - ✅ **செண்டாவின் சிறைவாசி** (the-prisoner-of-zenda) published: 1694 paragraphs, 29 still suspect
