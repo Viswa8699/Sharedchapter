@@ -1,7 +1,7 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
-- ⏸️ **விண்ட் இன் தி வில்லோஸ்** (the-wind-in-the-willows) held back: 39 of 918 paragraphs still suspect (4.2%)
+- ✅ **செங்காலிப் பம்பர்னெல்** (the-scarlet-pimpernel) published: 2063 paragraphs, 19 still suspect
 
 ## 2026-12-22
 - ✅ **செண்டாவின் சிறைவாசி** (the-prisoner-of-zenda) published: 1694 paragraphs, 29 still suspect
