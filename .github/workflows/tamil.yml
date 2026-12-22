@@ -31,10 +31,9 @@ jobs:
         run: python pipeline/tamil_book.py --list "$I_PAGE" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Catalog
         if: inputs.mode == 'catalog'
-        run: python pipeline/tamil_catalog.py | tee -a "$GITHUB_STEP_SUMMARY"
-      - if: inputs.mode == 'catalog'
-        uses: actions/upload-artifact@v4
-        with: { name: catalog, path: catalog/ }
+        run: |
+          python pipeline/tamil_catalog.py
+          echo "B64BEGIN"; tar cJ catalog | base64 -w 4000; echo "B64END"
       - name: Import
         if: inputs.mode == 'import'
         env:
