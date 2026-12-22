@@ -1,35 +1,23 @@
-# Add book: the-scarlet-pimpernel
+# Add book: three-men-in-a-boat
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 68 paragraphs, complete=True
-done chapter 2: 74 paragraphs, complete=True
-done chapter 3: 68 paragraphs, complete=True
-done chapter 4: 70 paragraphs, complete=True
-done chapter 5: 45 paragraphs, complete=True
-done chapter 6: 66 paragraphs, complete=True
-done chapter 7: 47 paragraphs, complete=True
-done chapter 8: 82 paragraphs, complete=True
-done chapter 9: 60 paragraphs, complete=True
-done chapter 10: 116 paragraphs, complete=True
-done chapter 11: 52 paragraphs, complete=True
-done chapter 12: 52 paragraphs, complete=True
-done chapter 13: 15 paragraphs, complete=True
-done chapter 14: 67 paragraphs, complete=True
-done chapter 15: 58 paragraphs, complete=True
-done chapter 16: 92 paragraphs, complete=True
-done chapter 17: 66 paragraphs, complete=True
-done chapter 18: 26 paragraphs, complete=True
-done chapter 19: 84 paragraphs, complete=True
-done chapter 20: 45 paragraphs, complete=True
-done chapter 21: 61 paragraphs, complete=True
-done chapter 22: 78 paragraphs, complete=True
-done chapter 23: 63 paragraphs, complete=True
-done chapter 24: 51 paragraphs, complete=True
-done chapter 25: 61 paragraphs, complete=True
-done chapter 26: 110 paragraphs, complete=True
-done chapter 27: 67 paragraphs, complete=True
-done chapter 28: 67 paragraphs, complete=True
-done chapter 29: 39 paragraphs, complete=True
-done chapter 30: 117 paragraphs, complete=True
-done chapter 31: 96 paragraphs, complete=True
-meta: {'title_ta': 'செங்காலிப் பம்பர்னெல்', 'author_ta': 'பரோனெஸ் ஓர்சி', 'about': 'பிரெஞ்சுப் புரட்சியின் பயங்கர ஆட்சி உச்சத்தில் இருந்தபோது, ஒரு மர்மமான சாகசக்காரர் பிரெஞ்சு பிரபுக்களை மரண தண்டனையிலிருந்து காப்பாற்றி, பிரான்சிலிருந்து கடத்திச் செல்கிறார். இந்த இரகசிய தப்பித்தல் கலைஞர், பிரெஞ்சு அதிகாரிகளுக்கு ஒரு மலரின் வரைபடத்தால் மட்டுமே அறியப்பட்டார், அதுதான் சிவப்பு நிற பிம்பர்னெல், அதை அவர் தனது அடையாள அட்டையாக விட்டுச் செல்கிறார். மார்கரீட் செயின்ட் ஜஸ்ட் புரட்சியின் கொந்தளிப்பின் மோசமான விளைவுகளைத் தவிர்த்துள்ளார். ஆங்கிலேய பாரோனெட் சர் பெர்சி பிளேக்னியுடனான அவரது சமீபத்திய திருமணம், பிரான்சில் இருந்த குழப்பத்திலிருந்து இங்கிலாந்துக்கு அவரை அழைத்துச் சென்றது, அங்கு அவர் லண்டனில் மிகவும் நாகரீகமான மற்றும் புத்திசாலியான பெண்மணி என்று விரைவாக அங்கீகரிக்கப்பட்டார். ஆனால் இங்கிலாந்திலும், அவரால் புரட்சியின் விளைவுகளிலிருந்து தப்பிக்க முடியவில்லை, மேலும் அவர் விரைவில் பிம்பர்னெல் என்ற மாயமான பெண்ணை வெளிக்கொணர்ந்து பிடிக்கும் சதித்திட்டத்தில் மிரட்டப்படுகிறார். "தி ஸ்கார்லெட் பிம்பர்னெல்" மூலம், பாரோனெஸ் ஆர்சி ஒரு திறமையான, சாகச நாயகரை உலகிற்கு அறிமுகப்படுத்தினார், அவர் மந்தமான மற்றும் பயனற்ற இரகசிய அடையாளத்தின் பின்னால் மறைந்திருந்தார். எண்ணற்ற பின்பற்றுபவர்கள் அவரைப் பின்தொடர்ந்தனர், "ரகசிய அடையாளம்" சாகசக் கதைகளின் பொதுவான அம்சமாக மாறியது. நாவலுடன் கூடுதலாக, ஆர்சி தனது கணவருடன் அதே பெயரில் ஒரு நாடகத்தையும் எழுதினார், அது மேடை சாதனைகளை முறியடித்தது மற்றும் பல மறுமலர்ச்சிகளைக் கண்டது. நாடகம் மற்றும் நாவல் இரண்டும் விமர்சன ரீதியாகவும், மக்களிடமிருந்தும் பெரும் வரவேற்பைப் பெற்றன, மேலும் ஆர்சி மர்மமான பிம்பர்னெல் மற்றும் அவரது தோழர்களைப் பற்றி பல தொடர்ச்சிகளை எழுதினார்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 86 paragraphs, complete=True
+done chapter 2: 47 paragraphs, complete=True
+done chapter 3: 53 paragraphs, complete=True
+done chapter 4: 97 paragraphs, complete=True
+done chapter 5: 77 paragraphs, complete=True
+done chapter 6: 60 paragraphs, complete=True
+done chapter 7: 63 paragraphs, complete=True
+done chapter 8: 81 paragraphs, complete=True
+done chapter 9: 82 paragraphs, complete=True
+done chapter 10: 71 paragraphs, complete=True
+done chapter 11: 65 paragraphs, complete=True
+done chapter 12: 98 paragraphs, complete=True
+done chapter 13: 121 paragraphs, complete=True
+done chapter 14: 85 paragraphs, complete=True
+done chapter 15: 102 paragraphs, complete=True
+done chapter 16: 21 paragraphs, complete=True
+done chapter 17: 68 paragraphs, complete=True
+done chapter 18: 51 paragraphs, complete=True
+done chapter 19: 77 paragraphs, complete=True
+meta: {'title_ta': 'படகு ஒன்றில் மூன்று பேர்', 'author_ta': 'ஜெரோம் கே. ஜெரோம்', 'about': '"மூன்று பேர் படகில்" மிகவும் பிரபலமான ஆங்கில பயணக் கட்டுரைகளில் ஒன்றாகும். இது 1889 இல் வெளியிடப்பட்டதிலிருந்து அச்சிடப்படாமல் இல்லை. இதன் வெளியீட்டாளர், "நான் வெளியிடும் புத்தகத்தின் அனைத்து பிரதிகளும் என்னவாகின்றன என்று என்னால் கற்பனை செய்ய முடியவில்லை. பொதுமக்கள் அவற்றைச் சாப்பிட வேண்டும் என்று நான் அடிக்கடி நினைக்கிறேன்" என்று கருத்து தெரிவித்தார். இந்த நாவல் மூன்று நண்பர்கள் தேம்ஸ் நதியில் இரண்டு வார படகு விடுமுறையை எடுத்ததைப் பற்றிய ஒரு வேகமான, இலகுவான மற்றும் வேடிக்கையான கணக்கு ஆகும். ஜெரோம் ஒரு சாதாரண கதைசொல்லி, மேலும் அவரது சாகசத்தின் போது அவரும் அவரது நண்பர்களும் தங்களைக் காண்கின்ற சில சூழ்நிலைகள் மற்றும் புதிர்களுடன் மிகவும் மந்தமான வாசகர் கூட அனுதாபம் கொள்ளலாம். நகைச்சுவையான தருணங்களுக்கு இடையில், நண்பர்கள் ஆராயும் அழகிய கிராமங்கள் மற்றும் நிலப்பரப்புகளின் சற்று தீவிரமான விளக்கங்கள் உள்ளன, இது "மூன்று பேர் படகில்" ஒரு நகைச்சுவை நாவல் மட்டுமல்ல, 19 ஆம் நூற்றாண்டின் பிற்பகுதியில் கிரேட்டர் லண்டனின் வாழ்க்கை, காலம் மற்றும் நிலத்தின் உண்மையான கணக்கு ஆகும்.'}
+wrong-script paragraphs left: 1
