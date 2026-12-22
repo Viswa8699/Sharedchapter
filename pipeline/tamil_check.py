@@ -2,6 +2,7 @@
   python pipeline/tamil_check.py [--publish slug,slug]"""
 import argparse, glob, json, os, re
 ap = argparse.ArgumentParser(); ap.add_argument("--publish", default=""); a = ap.parse_args()
+DROP = {"diwan-lodabada-singh-bahadur": [1, 2, 3, 4], "kollimalai-kullan": [1], "aval-oru-mohanam": [1], "thaai-gorky": [1, 2, 3], "samuthira-kathaigal": [14, 15], "tamil-thatha-uvesa": [64]}   # essays by other hands, blurbs, imprint pages
 pub = {x for x in a.publish.split(",") if x}
 ZW = re.compile("[\ufeff\u200b\u200e\u200f\u00ad]")
 word = "அத்தியாயம்"
@@ -10,15 +11,42 @@ def tidy(t, n):
     t = re.sub(r"^\s*\d+\s*\.\s*", "", t).strip() or t.strip()
     if re.fullmatch(r"[\d.\s]+", t): t = f"{word} {int(re.search(r'[0-9]+', t).group())}"
     return re.sub(r"\s+", " ", t)
+# a drop capital leaves "சு யம்பு": join a one-letter first word to the next, unless it can be a word by itself
+CL = "[\u0b85-\u0bb9][\u0bbe-\u0bcd\u0bd7]*"
+ALONE = {"மே", "நீ", "பூ", "கை", "தீ", "ஈ", "ஓ", "ஆ", "ஏ", "வா", "போ", "மா", "தா", "பை", "மை", "தை", "நா", "ஐ", "கோ", "சீ", "சே", "பா", "வை", "ஊ", "ஹா", "ஹூ"}
+def dropcap(p):
+    m = re.match(rf"([‘“'\"(]*)({CL}) (?=[\u0b95-\u0bb9])((?:{CL})+)", p)
+    if m and (m.group(2) not in ALONE or re.match("[டணனழளறலரங]|[\u0b95-\u0bb9]\u0bcd", m.group(3))) and not m.group(2).endswith("\u0bcd"):
+        return m.group(1) + m.group(2) + p[m.end(2) + 1:]
+    return p
+def heading(p): return not p.startswith("'") and not p.endswith("_") and (len(p) < 60 and "\n" not in p and not p.rstrip().endswith((".", "?", "”", '"', ",", ";", ":")) or re.match(r"\d+\. ", p) and len(p) < 60)
+def renumber(d, T, drop):
+    keep = [n for n in sorted(map(int, T)) if n not in drop]
+    for i, n in enumerate(keep, 1):
+        s = open(f"{d}/ta/chapter-{n:02d}.md", encoding="utf-8").read()
+        open(f"{d}/ta/chapter-{i:02d}.md", "w", encoding="utf-8").write(re.sub(r"(?m)^chapter: \d+$", f"chapter: {i}", s, count=1))
+    for n in range(len(keep) + 1, max(map(int, T)) + 1): os.remove(f"{d}/ta/chapter-{n:02d}.md")
+    return {str(i): T[str(n)] for i, n in enumerate(keep, 1)}
 for f in sorted(glob.glob("books/*/book.json")):
     b = json.load(open(f, encoding="utf-8"))
     if not (b.get("original_ta") and b.get("hidden")): continue
     d = os.path.dirname(f); T = json.load(open(d + "/titles.json", encoding="utf-8")); warn = []; tot = 0; word = "பகுதி" if any(re.match(r"பகுதி \d", x) for x in T.values()) else "அத்தியாயம்"
+    if b["slug"] in DROP and not b.get("tidied"): T = renumber(d, T, DROP[b["slug"]])
+    b["tidied"] = 1; joins = []; w0 = word
     for p in sorted(glob.glob(d + "/ta/chapter-*.md")):
         s = open(p, encoding="utf-8").read(); n = str(int(re.search(r"(\d+)\.md", p).group(1)))
         new = tidy(T[n], n)
         head, body = re.match(r"(---\n.*?\n---\n\n)# [^\n]*\n\n?(.*)", s, re.S).groups()
-        body = ZW.sub("", body)
+        ps = [x.strip() for x in ZW.sub("", body).split("\n\n") if x.strip()]
+        if "→" in new or re.search(r"/\d+", new) or re.fullmatch(r"[\d\-]+", new):   # no real title on the contents page: the text may start with it
+            new = f"{word} {int(n)}"
+            while ps and (re.sub(r"\s+", " ", ps[0]).strip(" .") in (b["title_ta"], "Subisena") or ps[0].startswith("ரூ. 5,000")): ps.pop(0)
+            mark = bool(re.match(r"அத்தியாயம்\s*—", ps[0])) and bool(ps.pop(0))
+            if (mark or not ps[0].startswith(("“", '"', "‘"))) and (mark or heading(ps[0])): new = tidy(ps.pop(0).strip("‘’"), n)
+        for i in range(min(4, len(ps))):
+            q = dropcap(ps[i])
+            if q != ps[i]: joins.append(ps[i][:14]); ps[i] = q
+        body = "\n\n".join(ps) + "\n"
         body = re.sub(r"(?m)^\s*(?:\d+\s*[.]?\s*)?" + re.escape(new) + r"\s*$\n*", "", body, count=1) if len(body.split("\n\n")[0]) < 90 else body
         head = re.sub(r"(?m)^title_ta: .*$", lambda m: "title_ta: " + json.dumps(new, ensure_ascii=False), head)
         T[n] = new; open(p, "w", encoding="utf-8").write(head + f"# {new}\n\n{body}"); tot += len(body)
@@ -29,4 +57,5 @@ for f in sorted(glob.glob("books/*/book.json")):
     if b["slug"] in pub: b["hidden"] = False; b.pop("hidden")
     json.dump(b, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     t = list(T.values()); dup = len(t) - len(set(t))
-    print(f"{b['slug']}: {len(t)} ch, {tot//1000}k chars, dup {dup}, cover {os.path.exists(d+'/cover.jpg')}, {warn[:6]} | {t[0][:25]} / {t[1][:30] if len(t)>1 else ''} / {t[-1][:30]}")
+    print(f"{b['slug']}: {len(t)} ch, {tot//1000}k chars, dup {dup}, cover {os.path.exists(d+'/cover.jpg')}, {warn[:6]} joins {len(joins)} {joins[:5]} | {t[0][:25]} / {t[1][:30] if len(t)>1 else ''} / {t[-1][:30]}")
+    if "→" in str(t) or re.search(r"/\d", str(t)): print("   BAD TITLES", t[:5])

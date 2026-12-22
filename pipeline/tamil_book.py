@@ -99,6 +99,11 @@ def main():
     ap.add_argument("--motif", default="moon")
     ap.add_argument("--skip", default="", help="regex: leave out chapters whose label matches (e.g. a modern editor's notes)")
     a = ap.parse_args()
+    if a.list and a.list.startswith("all:"):   # every sub-page there is with its size, linked from the contents or not
+        for book in a.list[4:].split(";"):
+            j = api(action="query", generator="allpages", gapprefix=book.strip() + "/", gaplimit=300, prop="info")
+            print("ALL", book.strip(), " ; ".join(f"{p['title'].split('/', 1)[1]}={p.get('length')}{'R' if p.get('redirect') else ''}" for p in sorted(j["query"]["pages"], key=lambda p: p["title"])))
+        return
     if a.list and ";" in a.list:   # quick check of several books: chapter count and parts
         for page in [x.strip() for x in a.list.split(";") if x.strip()]:
             try:
