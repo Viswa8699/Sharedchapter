@@ -1,3 +1,3 @@
 # Review list: kidnapped
 
-0 sentences flagged in 0 chapters. Fix one by adding it to books/kidnapped/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
+0 sentences flagged in 30 chapters. Fix one by adding it to books/kidnapped/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.

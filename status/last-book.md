@@ -1,40 +1,34 @@
-# Add book: the-adventures-of-tom-sawyer
+# Add book: kidnapped
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 109 paragraphs, complete=True
-done chapter 3: 47 paragraphs, complete=True
-done chapter 4: 28 paragraphs, complete=True
-done chapter 5: 58 paragraphs, complete=True
-done chapter 6: 12 paragraphs, complete=True
-done chapter 7: 158 paragraphs, complete=True
-done chapter 8: 78 paragraphs, complete=True
-done chapter 9: 35 paragraphs, complete=True
-done chapter 10: 68 paragraphs, complete=True
-done chapter 11: 76 paragraphs, complete=True
-done chapter 12: 37 paragraphs, complete=True
-done chapter 13: 32 paragraphs, complete=True
-done chapter 14: 62 paragraphs, complete=True
-done chapter 15: 29 paragraphs, complete=True
-done chapter 16: 23 paragraphs, complete=True
-done chapter 17: 65 paragraphs, complete=True
-done chapter 18: 19 paragraphs, complete=True
-done chapter 19: 87 paragraphs, complete=True
-done chapter 20: 30 paragraphs, complete=True
-done chapter 21: 32 paragraphs, complete=True
-done chapter 22: 26 paragraphs, complete=True
-done chapter 23: 16 paragraphs, complete=True
-done chapter 24: 73 paragraphs, complete=True
-done chapter 25: 7 paragraphs, complete=True
-done chapter 26: 109 paragraphs, complete=True
-done chapter 27: 94 paragraphs, complete=True
-done chapter 28: 32 paragraphs, complete=True
-done chapter 29: 32 paragraphs, complete=True
-done chapter 30: 46 paragraphs, complete=True
-done chapter 31: 81 paragraphs, complete=True
-done chapter 32: 67 paragraphs, complete=True
-done chapter 33: 17 paragraphs, complete=True
-done chapter 34: 105 paragraphs, complete=True
-done chapter 35: 29 paragraphs, complete=True
-done chapter 36: 34 paragraphs, complete=True
-meta: {'title_ta': 'டாம் சாயரின் சாகசங்கள்', 'author_ta': 'மார்க் ட்வைன்', 'about': 'அடக்க முடியாத டாம் சாயர், அவரது அத்தை பாலியின் கவனத்தை சிதறடிக்கிறார்; அவரது சேட்டைகளுக்கு அவர் அழுவதா சிரிப்பதா என்று தீர்மானிக்க முடியவில்லை. அவர் சண்டையிடுகிறார், காதல் வயப்படுகிறார், மேலும் அவரது இரண்டு நண்பர்களுடன் சாகசத்தை நாடுகிறார், அவர்களில் ஒருவர் பின்னர் தனக்கென ஒரு புகழ்பெற்றவராக மாறுவார். வழியில் அவர் தனது சொந்த இறுதிச் சடங்கில் கலந்து கொள்கிறார், அவள் செய்த ஒரு விஷயத்தை பொய்யாக ஒப்புக்கொள்வதன் மூலம் அந்தப் பெண்ணை வெல்கிறார், மேலும், மிகவும் பிரபலமாக, நகரத்தில் உள்ள பெரும்பாலான சிறுவர்களை அவரது அத்தையின் வேலியை வரைவதற்கு பணம் கொடுக்க வைக்கிறார். டாம் சாயரின் சாகசங்கள் மார்க் ட்வைனால் எழுதப்பட்ட முதல் நாவல், இது அவரால் மட்டுமே எழுதப்பட்டது. அவர் ஏற்கனவே ஒரு பிரபலமான எழுத்தாளராக இருந்தபோதிலும், இது சுயசரிதை ஓவியங்கள் (தி இன்னொசென்ட்ஸ் அப்ரோட்) மற்றும் மற்றவர்களுடன் இணைந்து எழுதிய நாவல்களுக்காக (தி கில்டட் ஏஜ்) அறியப்பட்டார். டாம்மைப் பற்றி எழுதும் போது, ட்வைன் தனது குழந்தை பருவத்தை மிசௌரியின் ஹன்னிபலில் கழித்ததை அடிப்படையாகக் கொண்டு, தனது வழக்கமான நையாண்டி மற்றும் சமூக விமர்சனத்துடன் கதையை நிரப்பினார். டாம் சாயர் மற்றும் அவரது நண்பர்கள் நாவலில், ட்வைன் அவரை விட நீண்ட காலம் வாழும் இளைஞர்களை உருவாக்கினார். அதன் மொழி மற்றும் ஒரு பூர்வீக அமெரிக்கரை எதிர்மறையாக சித்தரித்ததால் பல ஆண்டுகளாக சர்ச்சைகள் இருந்தபோதிலும், டாம் சாயரின் சாகசங்கள் ட்வைனின் மிகவும் பிரியமான மற்றும் நீடித்த படைப்பாகும்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 22 paragraphs, complete=True
+done chapter 2: 42 paragraphs, complete=True
+done chapter 3: 58 paragraphs, complete=True
+done chapter 4: 50 paragraphs, complete=True
+done chapter 5: 42 paragraphs, complete=True
+done chapter 6: 35 paragraphs, complete=True
+done chapter 7: 41 paragraphs, complete=True
+done chapter 8: 28 paragraphs, complete=True
+done chapter 9: 85 paragraphs, complete=True
+done chapter 10: 46 paragraphs, complete=True
+done chapter 11: 40 paragraphs, complete=True
+done chapter 12: 56 paragraphs, complete=True
+done chapter 13: 47 paragraphs, complete=True
+done chapter 14: 43 paragraphs, complete=True
+done chapter 15: 51 paragraphs, complete=True
+done chapter 16: 43 paragraphs, complete=True
+done chapter 17: 48 paragraphs, complete=True
+done chapter 18: 60 paragraphs, complete=True
+done chapter 19: 43 paragraphs, complete=True
+done chapter 20: 49 paragraphs, complete=True
+done chapter 21: 47 paragraphs, complete=True
+done chapter 22: 46 paragraphs, complete=True
+done chapter 23: 59 paragraphs, complete=True
+done chapter 24: 72 paragraphs, complete=True
+done chapter 25: 49 paragraphs, complete=True
+done chapter 26: 92 paragraphs, complete=True
+done chapter 27: 48 paragraphs, complete=True
+done chapter 28: 38 paragraphs, complete=True
+done chapter 29: 66 paragraphs, complete=True
+done chapter 30: 17 paragraphs, complete=True
+meta: {'title_ta': 'கடத்தப்பட்ட', 'author_ta': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன்', 'about': '1886 ஆம் ஆண்டில் எழுதப்பட்ட "கிட்க்னாப்" நாவல், 1700 களின் நடுப்பகுதியில் ஸ்காட்லாந்தில் நடக்கும் ஒரு சாகச நாவல் ஆகும். இது ஹைலேண்ட்ஸில் ஜேக்கபைட் கிளர்ச்சிக்குப் பிறகு வெகு விரைவில் நடக்கிறது. இந்த கிளர்ச்சி, போனி இளவரசர் சார்லியை அரியணையில் அமரவைக்க முயன்றது. அந்த கிளர்ச்சி கொடூரமாக ஒடுக்கப்பட்டது. பின்னர் அரசாங்கம் ஹைலேண்ட்ஸ் மக்களிடம் கடுமையான கட்டுப்பாடுகளை விதித்தது, மேலும் பல குலத் தலைவர்களை சட்டவிரோதமாக அறிவித்தது. ஸ்டீவன்சனின் நாவலின் கதாநாயகன் இளம் டேவிட் பால்ஃபர், அவர் தனது பதின்ம வயதின் இறுதியில் இருக்கிறார். டேவிட் தனது பெற்றோர்கள் இருவரின் மரணத்திற்குப் பிறகு, தனது ஒரே உறவினரான தனது மாமா எபனேசரைத் தேடி தனது சொந்த ஊரை விட்டுப் புறப்படுகிறார். வரவேற்கப்படுவார் என்று எதிர்பார்த்த அவர், வயதானவரின் விரோதமான வரவேற்பால் அதிர்ச்சியடைகிறார். அந்த வயதானவர் ஒரு துறவி, அவர் தனது அண்டை வீட்டாரால் மிகவும் வெறுக்கப்படுகிறார். எபனேசர் இளம் டேவிட்டை ஏமாற்றி, அவரைக் கடத்தி அடிமைத்தனத்தில் விற்க ஏற்பாடு செய்கிறார். இருப்பினும், எதிர்பாராத நிகழ்வுகள் தொடர்ச்சியாக நடக்கின்றன, டேவிட் ஹைலேண்ட்ஸில் தஞ்சம் புகுந்து, சட்டவிரோதியான ஆலன் பிரெக் ஸ்டீவர்ட்டின் உதவியை நாடுகிறார், அவர் டேவிட்டை மேலும் சிக்கல்களில் ஆழ்த்துகிறார். "கிட்க்னாப்" ஸ்டீவன்சனின் இளைஞர்களுக்கான மிகவும் பிரபலமான நாவல்களில் ஒன்றாகும், மேலும் இது பல முறை திரைப்படங்கள் மற்றும் தொலைக்காட்சிக்கு தழுவி எடுக்கப்பட்டுள்ளது.'}
+wrong-script paragraphs left: 1
