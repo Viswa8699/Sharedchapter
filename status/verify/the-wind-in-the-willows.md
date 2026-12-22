@@ -19,25 +19,9 @@
 | chapter 11 | “Like Summer Tempests Came His Tears” | "கோடைப் புயல் போல் வந்த அவனது கண்ணீர்" | "His tears came like a summer storm" | 0.81 |
 | chapter 12 | The Return of Ulysses | யுலிசஸின் மறு வருகை | The return of Ulysses | 1.00 |
 
-## சந்தேகமான பத்திகள்: 39
+## சந்தேகமான பத்திகள்: 28
 
-சோதித்த பத்திகள் 918, சந்தேகம் 82, bot தானே சரிசெய்தது 51, இன்னும் சந்தேகம் 39.
-
-### அத்தியாயம் 1, பத்தி 34 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
-
-**English:** “I beg your pardon,” said the Mole, pulling himself together with an effort. “You must think me very rude; but all this is so new to me. So⁠—this⁠—is⁠—a⁠—River!”
-
-**தமிழ்:** "மன்னிக்கவும்," என்று முயன்றது அந்த எலி. "நான் மிகவும் முரட்டுத்தனமாக இருப்பதாக நீங்கள் நினைக்கலாம்; ஆனால் எனக்கு இது எல்லாம் புதிது. இது ஒரு நதி!"
-
-**தமிழ் சொல்வது (back-translation):** "Excuse me," the mouse tried. "You may think I am very rude; but to me it is all new. It's a river!
-
-### அத்தியாயம் 1, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** “Why, who should interfere with him?” asked the Mole.
-
-**தமிழ்:** "ஏன், யார் அவருக்கு இடையூறு செய்ய வேண்டும்?" என்று மூஞ்சூறு கேட்டது.
-
-**தமிழ் சொல்வது (back-translation):** "Why, who should disturb him?" asked the mute.
+சோதித்த பத்திகள் 918, சந்தேகம் 39, bot தானே சரிசெய்தது 15, இன்னும் சந்தேகம் 28.
 
 ### அத்தியாயம் 1, பத்தி 71 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
 
@@ -55,14 +39,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "So be it," said the mute heart.
 
-### அத்தியாயம் 2, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** “Well then, it isn’t, it isn’t,” replied the Mole soothingly. “But what I wanted to ask you was, won’t you take me to call on Mr. Toad? I’ve heard so much about him, and I do so want to make his acquaintance.”
-
-**தமிழ்:** "சரி, அப்படியில்லை, அப்படியில்லை," என்று அந்த மூஞ்சூறு அமைதியாக பதிலளித்தது. "ஆனால் நான் உங்களிடம் கேட்க விரும்புவது என்னவென்றால், நீங்கள் என்னை திரு. டோடை அழைக்க அழைத்துச் செல்ல மாட்டீர்களா?" அவரைப் பற்றி நான் நிறைய கேள்விப்பட்டிருக்கிறேன், அவரைப் பற்றி தெரிந்து கொள்ள நான் மிகவும் விரும்புகிறேன்.
-
-**தமிழ் சொல்வது (back-translation):** "Well, no, no," the mute replied. "But what I want to ask you is, you call me Mr. Won't you take Dodd to call? "I've heard a lot about him and I'd love to get to know him.
-
 ### அத்தியாயம் 2, பத்தி 45 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** The end was indeed nearer than even the Rat suspected.
@@ -71,29 +47,21 @@
 
 **தமிழ் சொல்வது (back-translation):** The end was much closer than Eli had suspected.
 
-### அத்தியாயம் 2, பத்தி 51 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
+### அத்தியாயம் 2, பத்தி 51 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** Toad sat straight down in the middle of the dusty road, his legs stretched out before him, and stared fixedly in the direction of the disappearing motorcar. He breathed short, his face wore a placid, satisfied expression, and at intervals he faintly murmured “Poop-poop!”
 
-**தமிழ்:** தூசியான சாலையின் நடுவே தேரை உட்கார்ந்தான். அவனுடைய கால்கள் அவனுக்கு முன்னால் நீண்டு இருந்தன. மறைந்துபோகும் மோட்டார் வாகனத்தை அவன் வெறித்துப் பார்த்தான். அவன் மூச்சை சீராக விட்டான். அவனுடைய முகத்தில் அமைதியான, திருப்தியான உணர்வு தெரிந்தது. அவ்வப்போது "பூப்-பூப்!" என்று மெல்லிய குரலில் முணுமுணுத்தான்.
+**தமிழ்:** தூசியான சாலையின் நடுவே தேரை உட்கார்ந்தான், அவனுடைய கால்கள் அவனுக்கு முன்னால் நீண்டு இருந்தன, மறைந்துபோகும் மோட்டார் வாகனத்தை நோக்கி அவன் வெறித்துப் பார்த்தான். அவன் குறுகிய மூச்சு விட்டான், அவனுடைய முகத்தில் அமைதியான, திருப்தியான உணர்வு இருந்தது, அவ்வப்போது அவன் "பூப்-பூப்!" என்று மெதுவாக முணுமுணுத்தான்.
 
-**தமிழ் சொல்வது (back-translation):** He sat in the middle of the dusty road. His legs were stretched out in front of him. He looked at the vanishing motorcade. He exhaled steadily. A calm, contented expression appeared on his face. "Boop-boop!" he murmured in a low voice from time to time.
+**தமிழ் சொல்வது (back-translation):** He sat in the middle of the dusty road, his legs stretched out in front of him, staring at the vanishing motorcade. He took a short breath, a calm, contented expression on his face, and from time to time he muttered slowly, "Boop-boop!"
 
-### அத்தியாயம் 2, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
+### அத்தியாயம் 2, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
 **English:** “O stop being an ass, Toad!” cried the Mole despairingly.
 
-**தமிழ்:** "அடடா! முட்டாள்தனமாக நடந்துக்காதே, தேரை!" என்று அந்த மூஞ்சூறு கவலையுடன் கூறியது.
+**தமிழ்:** "ஏ முட்டாளே, முட்டாளாக இருப்பதை நிறுத்து!" என்று எலி விரக்தியுடன் கூறியது.
 
-**தமிழ் சொல்வது (back-translation):** 'Oh damn! Don't be silly, you thief! "said the mooch.
-
-### அத்தியாயம் 2, பத்தி 63 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** “But what about Toad?” asked the Mole anxiously, as they set off together. “We can’t leave him here, sitting in the middle of the road by himself, in the distracted state he’s in! It’s not safe. Supposing another Thing were to come along?”
-
-**தமிழ்:** "ஆனால் தேரை என்ன செய்வது?" என்று மூஞ்சூறு கவலையுடன் கேட்டது. அவர்கள் இருவரும் ஒன்றாகப் புறப்பட்டபோது, "அவனை இங்கே தனியாக விட்டுவிட்டுப் போக முடியாது. அவன் இருக்கும் கவனக்குறைவான நிலையில், அது பாதுகாப்பானது அல்ல. வேறு ஏதாவது வந்துவிட்டால் என்ன செய்வது?"
-
-**தமிழ் சொல்வது (back-translation):** "But what will you do?" asked the mute. When they left together, he said, "You can't leave him here alone. In his carefree state, it is not safe. What if something else comes up?
+**தமிழ் சொல்வது (back-translation):** "Stop being stupid, you fool!" said the mouse, in frustration.
 
 ### அத்தியாயம் 3, பத்தி 2 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
@@ -151,38 +119,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "Of course," said the mouse, with a slight tremor.
 
-### அத்தியாயம் 6, பத்தி 19 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
-
-**English:** “Shan’t!” replied Toad, with great spirit. “What is the meaning of this gross outrage? I demand an instant explanation.”
-
-**தமிழ்:** "வேண்டாம்!" என்று டோடு உற்சாகத்துடன் பதிலளித்தார். "இந்தக் கொடூரமான தாக்குதலின் அர்த்தம் என்ன?" உடனடியாக விளக்கம் வேண்டும்.
-
-**தமிழ் சொல்வது (back-translation):** "No!" replied Dodd enthusiastically. "What is the meaning of this horrific attack?" needs immediate explanation.
-
-### அத்தியாயம் 6, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
-
-**English:** “No more of those regrettable incidents with the police, Toad,” said the Rat, as they thrust him into his bedroom.
-
-**தமிழ்:** "போலீஸுடன் இனிமேல் இதுபோன்ற வருத்தமான சம்பவங்கள் நடக்கக் கூடாது, டோட்," என்று எலி கூறியது, அவர்கள் அவனை அவனது படுக்கையறைக்குள் தள்ளியபோது.
-
-**தமிழ் சொல்வது (back-translation):** "Such sad things should never happen to the police again, Todd," said Eli, as they shoved him into his bedroom.
-
-### அத்தியாயம் 6, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “And no more weeks in hospital, being ordered about by female nurses, Toad,” added the Mole, turning the key on him.
-
-**தமிழ்:** "இனி மருத்துவமனையில் வாரக்கணக்கில் இருக்க வேண்டியதில்லை, பெண் செவிலியர்கள் உனக்கு கட்டளைகளை இட்டுக் கொண்டிருக்க மாட்டார்கள், டோட்," என்று மூஞ்சூறு அவனிடம் சாவியைத் திருப்பிக் கொடுத்துச் சொன்னது.
-
-**தமிழ் சொல்வது (back-translation):** "You don't have to stay in the hospital for weeks anymore, and the female nurses won't be giving you orders, Todd," said the monsieur, handing him back the key.
-
-### அத்தியாயம் 7, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** Mole rubbed his eyes and stared at Rat, who was looking about him in a puzzled sort of way. “I beg your pardon; what did you say, Rat?” he asked.
-
-**தமிழ்:** மூலம்பட்டி தன் கண்களைத் தேய்த்துவிட்டு, குழப்பத்துடன் தன்னைப் பார்த்துக் கொண்டிருந்த எலியைப் பார்த்தது. "மன்னிக்கவும்; என்ன சொன்னீர்கள், எலி?" என்று கேட்டது.
-
-**தமிழ் சொல்வது (back-translation):** Mulampatti rubbed his eyes and looked at the mouse, which was staring at him in confusion. "Excuse me, what did you say, Eli?" it asked.
-
 ### அத்தியாயம் 8, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “Toad Hall,” said the Toad proudly, “is an eligible, self-contained gentleman’s residence, very unique; dating in part from the fourteenth century, but replete with every modern convenience. Up-to-date sanitation. Five minutes from church, post-office, and golf-links. Suitable for⁠—”
@@ -191,29 +127,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Tod Hall," said Tod proudly, "a worthy, self-contained gentleman's residence, is very unique; it dates from the fourteenth century, but has every modern amenity. Modern health care. Five minutes from the church, post office and golf course. This is appropriate. "
 
-### அத்தியாயம் 8, பத்தி 12 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** They had many interesting talks together, after that, as the dreary days went on; and the gaoler’s daughter grew very sorry for Toad, and thought it a great shame that a poor little animal should be locked up in prison for what seemed to her a very trivial offence. Toad, of course, in his vanity, thought that her interest in him proceeded from a growing tenderness; and he could not help half-regretting that the social gulf between them was so very wide, for she was a comely lass, and evidently admired him very much.
-
-**தமிழ்:** அவர்கள் நிறைய சுவாரஸ்யமான விஷயங்களைப் பற்றி ஒன்றாகப் பேசினார்கள். அதன்பிறகு, அந்த வெறுப்பான நாட்கள் செல்லச் செல்ல, சிறைக்கூடத்து அதிகாரியின் மகள் டோடை நினைத்து மிகவும் வருத்தப்பட்டாள். ஒரு சிறிய, ஏழை விலங்கு ஒரு அற்பமான குற்றத்திற்காக சிறையில் அடைக்கப்படுவது அவளுக்கு மிகவும் வெட்கமாக இருந்தது. டோட், தன்னுடைய வீண் பெருமையில், அவளுக்குத் தன்னில் இருந்த ஆர்வம் வளர்ந்து வரும் மென்மையாக இருந்ததால்தான் என்று நினைத்தான். அவர்களுக்கிடையேயான சமூக இடைவெளி மிகவும் அதிகமாக இருந்ததை நினைத்து அவன் வருத்தப்பட்டான், ஏனென்றால் அவள் அழகிய பெண், மேலும் அவளை மிகவும் விரும்பினாள்.
-
-**தமிழ் சொல்வது (back-translation):** They talked about a lot of interesting things together. Thereafter, as the days of hatred passed, the jailer's daughter became very upset with Dodd. It was very shameful for her that a small, poor animal was imprisoned for a trivial crime. Todd, in his vanity, thought that it was because her interest in him was growing softer. He was upset that the social distance between them was so great, because she was beautiful and he liked her very much.
-
-### அத்தியாயம் 8, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 8, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
 
 **English:** “Then you can stop here as a Toad,” replied the girl with much spirit. “I suppose you want to go off in a coach-and-four!”
 
-**தமிழ்:** "அப்படியானால் நீங்கள் இங்கே ஒரு தேரை ஓட்டிச் செல்லலாம்," என்று அந்தப் பெண் உற்சாகத்துடன் பதிலளித்தாள். "நீங்கள் குதிரை வண்டியில் செல்ல விரும்புகிறீர்கள் என்று நினைக்கிறேன்!"
+**தமிழ்:** "அப்படியானால் நீங்கள் இங்கே ஒரு தேரோடாவாக நிறுத்தலாம்," என்று அந்தப் பெண் உற்சாகத்துடன் பதிலளித்தாள். "நீங்கள் ஒரு குதிரை வண்டியில் செல்ல விரும்புகிறீர்கள் என்று நினைக்கிறேன்!"
 
-**தமிழ் சொல்வது (back-translation):** "Then you can drive a chariot here," the woman replied excitedly. "I think you want to go on a horseback!"
-
-### அத்தியாயம் 8, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** The miserable Toad, crouching in the coal-dust, tried hard to think of something to do, with dismal want of success.
-
-**தமிழ்:** நிலக்கரித் தூசியில் குனிந்திருந்த பரிதாபகரமான தேரை, செய்வதற்கென்று எதையாவது யோசிக்க மிகவும் முயற்சி செய்தும், அது பலனளிக்கவில்லை.
-
-**தமிழ் சொல்வது (back-translation):** The pitiful chariot, bent over the coal dust, tried hard to think of something to do, but to no avail.
+**தமிழ் சொல்வது (back-translation):** "Then you can stop here as a charioteer," the woman replied excitedly. "I think you want to go on a horseback!"
 
 ### அத்தியாயம் 10, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -222,14 +142,6 @@
 **தமிழ்:** அந்த கோடை காலத்தின் அதிகாலையில், உலகம் முழுவதும் அவனுக்கே சொந்தமாக இருந்தது. பனி படர்ந்திருந்த அந்த காடு, அவன் கண்ணால் பார்த்தபோது, தனிமையாகவும் அமைதியாகவும் இருந்தது: மரங்களுக்குப் பின்னால் இருந்த பசுமையான வயல்கள், அவன் விரும்பியபடி செய்வதற்குக் கைகொடுக்கும் அவனுடையதாக இருந்தது; அவன் அந்தச் சாலையை அடைந்தபோது, எங்கும் நிறைந்திருந்த அந்தத் தனிமையில், அது ஒரு தெரு நாய் போல, கவலையுடன் யாராவது கூட வருவார்களா என்று தேடிக்கொண்டிருந்தது. ஆனால் தேரோடு, பேசக்கூடிய, தான் எந்த வழியில் செல்ல வேண்டும் என்று தெளிவாகச் சொல்லக்கூடிய ஒன்றைத் தேடிக்கொண்டிருந்தது. இதெல்லாம் நன்றாகத்தான் இருக்கிறது, ஏனென்றால் உனக்கு ஒரு இலகுவான மனமும், தெளிவான மனசாட்சியும், கையில் பணமும் இருக்கும்போது, உன்னை மீண்டும் சிறைக்கு இழுத்துச் செல்ல யாரும் தேடிக் கொண்டிருக்க மாட்டார்கள், சாலை எங்கு அழைத்தாலும், எங்கு சுட்டிக்காட்டினாலும், எதைப் பற்றியும் கவலைப்படாமல் போகலாம். ஆனால் நடைமுறை தேரோடு மிகவும் அக்கறை கொண்டது, ஒவ்வொரு நிமிடமும் முக்கியத்துவம் வாய்ந்ததாக இருந்தபோது, அந்த சாலையின் உதவியற்ற அமைதிக்காக அதை எட்டி உதைத்திருக்க முடியும்.
 
 **தமிழ் சொல்வது (back-translation):** Early that summer, the whole world belonged to him. The snow-clad forest, he saw with his own eyes, was lonely and quiet: the green fields behind the trees were his own, giving him a hand to do as he pleased; and when he reached the road, in the ubiquitous solitude, it was like a stray dog, anxiously searching for anyone to come. But with the chariot, she was looking for something that could speak, that could clearly tell her which way to go. All this is well and good, for when you have a light heart, a clear conscience, and money in hand, no one will be looking to drag you back to jail, no matter where the road may call, no matter what the point may be. But practicality was so concerned with the chariot that it could have been towed for the helpless silence of the road when every minute mattered.
-
-### அத்தியாயம் 10, பத்தி 48 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “A shilling a leg?” cried Toad. “If you please, I must take a little time to work that out, and see just what it comes to.”
-
-**தமிழ்:** "ஒரு காசுக்கு ஒரு கால்?" என்று டோட் கத்தினான். "தயவுசெய்து, நான் அதைச் செய்து முடிக்க சிறிது நேரம் எடுத்துக்கொள்ள வேண்டும், அது என்னவாக இருக்கும் என்று பார்க்க வேண்டும்."
-
-**தமிழ் சொல்வது (back-translation):** "A foot for a penny?" shouted Dodd. "Please, I need to take some time to get it done and see what it will be."
 
 ### அத்தியாயம் 10, பத்தி 73 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
@@ -303,13 +215,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "Then it'll be all over," the chariot cried on the sofa's cushions. "I'll go and join as a fighter and never see my beloved Todd Hall again!"
 
-### அத்தியாயம் 11, பத்தி 94 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 11, பத்தி 94 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** Presently the Mole came tumbling into the room, evidently very pleased with himself. “I’ve been having such fun!” he began at once; “I’ve been getting a rise out of the stoats!”
 
-**தமிழ்:** அப்போது அந்த எலி அறைக்குள் குதித்து வந்தது. அது தன்னைப்பற்றி மிகவும் பெருமைப்பட்டுக் கொண்டிருந்தது. "நான் மிகவும் மகிழ்ச்சியாக இருந்தேன்!" என்று அது ஆரம்பித்தது; "நான் குதிரை எருதுகளை வைத்து விளையாடி மகிழ்ந்தேன்!"
+**தமிழ்:** அப்போது அந்த எலி அறைக்குள் குதித்து வந்தது. அது தன்னைப்பற்றி மிகவும் பெருமைப்பட்டதாகத் தெரிந்தது. "நான் மிகவும் மகிழ்ச்சியாக இருந்தேன்!" என்று அது ஆரம்பித்தது; "நான் எலிகளை வைத்து மிகவும் வேடிக்கை பார்த்தேன்!"
 
-**தமிழ் சொல்வது (back-translation):** Then the rat jumped into the room. She was very proud of herself. "I was so happy!" it began; "I enjoyed playing with the horsemen!"
+**தமிழ் சொல்வது (back-translation):** Then the rat jumped into the room. It seemed to be very proud of itself. "I was so happy!" it began; "I had so much fun with the rats!"
 
 ### அத்தியாயம் 11, பத்தி 105 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 

@@ -22,9 +22,9 @@
 | chapter 14 | The Trapping of Birdy Edwards | பறவை எட்வர்ட்ஸ் பிடிபடுதல் | Bird Edwards capture | 0.75 |
 | chapter 15 | Epilogue | பொருளுரை | subject | 0.28 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 35
+## சந்தேகமான பத்திகள்: 31
 
-சோதித்த பத்திகள் 1517, சந்தேகம் 50, bot தானே சரிசெய்தது 20, இன்னும் சந்தேகம் 35.
+சோதித்த பத்திகள் 1517, சந்தேகம் 35, bot தானே சரிசெய்தது 7, இன்னும் சந்தேகம் 31.
 
 ### அத்தியாயம் 1, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
@@ -66,14 +66,6 @@
 
 **தமிழ் சொல்வது (back-translation):** On the contrary, I have never met anyone as honest as him in my life.
 
-### அத்தியாயம் 5, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** “But you have seen a good deal of her since.”
-
-**தமிழ்:** "ஆனால் நீங்கள் அவளைப் பலமுறை பார்த்திருக்கிறீர்கள்."
-
-**தமிழ் சொல்வது (back-translation):** But you have seen her many times.
-
 ### அத்தியாயம் 5, பத்தி 109 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “He had no rival?”
@@ -98,14 +90,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "You are making fools of us, Mr. Hommes!
 
-### அத்தியாயம் 7, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
-
-**English:** “That sounds more like sanity.”
-
-**தமிழ்:** "அதுதான் மனநலம் சார்ந்ததாகத் தெரிகிறது."
-
-**தமிழ் சொல்வது (back-translation):** That seems to be the mental aspect.
-
 ### அத்தியாயம் 7, பத்தி 50 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “Tut, tut! My dear sir, please do what I ask you.”
@@ -122,14 +106,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "Hello, friend!" he said. You seem to be healed and ready.
 
-### அத்தியாயம் 8, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
-
-**English:** “And where may that be?”
-
-**தமிழ்:** "அது எங்கே இருக்கக்கூடும்?"
-
-**தமிழ் சொல்வது (back-translation):** Where could it be?
-
 ### அத்தியாயம் 8, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
 
 **English:** “A stranger in these parts?”
@@ -138,13 +114,13 @@
 
 **தமிழ் சொல்வது (back-translation):** New to this place?
 
-### அத்தியாயம் 8, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
+### அத்தியாயம் 8, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 
 **English:** “I heard there was always work for a willing man.”
 
-**தமிழ்:** "முயற்சி செய்பவருக்கு எப்போதும் வேலை இருக்கும் என்று கேள்விப்பட்டேன்."
+**தமிழ்:** "மனம் இருந்தால் எப்போதும் வேலை கிடைக்கும்" என்று கேள்விப்பட்டேன்.
 
-**தமிழ் சொல்வது (back-translation):** I have heard that there is always work for the one who tries.
+**தமிழ் சொல்வது (back-translation):** I have heard that "if you have a heart, you will always find a job."
 
 ### அத்தியாயம் 8, பத்தி 78 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.21)
 
@@ -186,14 +162,6 @@
 
 **தமிழ் சொல்வது (back-translation):** "O you who seek revenge! I have heard of these before. Here and there are avengers, and there and there are avengers, always in whisper! What are you all afraid of? Who are these avengers?
 
-### அத்தியாயம் 9, பத்தி 84 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** “Thank you, I am in no humour for a walk.”
-
-**தமிழ்:** "நன்றி, எனக்கு உலா போகணும்னு மனசுல இல்ல."
-
-**தமிழ் சொல்வது (back-translation):** "Thanks, I don't want to go."
-
 ### அத்தியாயம் 9, பத்தி 94 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
 
 **English:** “I neither know nor care!”
@@ -210,13 +178,13 @@
 
 **தமிழ் சொல்வது (back-translation):** "You wouldn't complain about a colleague, would you?" he said.
 
-### அத்தியாயம் 9, பத்தி 163 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
+### அத்தியாயம் 9, பத்தி 163 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
 **English:** “ ’Cause I’d read in the papers that they weren’t too particular in those parts.”
 
-**தமிழ்:** "ஏனென்றால் அந்தப் பகுதிகளில் அவர்கள் அவ்வளவு கண்டிப்பானவர்கள் அல்ல என்று நான் செய்தித்தாள்களில் படித்திருந்தேன்."
+**தமிழ்:** "ஏனென்றால் அந்தப் பகுதிகளில் அவர்கள் அவ்வளவு கண்டிப்பானவர்கள் அல்ல என்று நான் பத்திரிகைகளில் படித்திருந்தேன்."
 
-**தமிழ் சொல்வது (back-translation):** Because I had read in the newspapers that they were not so strict in those areas.
+**தமிழ் சொல்வது (back-translation):** Because I had read in the press that they were not so strict in those areas.
 
 ### அத்தியாயம் 9, பத்தி 187 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
@@ -258,13 +226,13 @@
 
 **தமிழ் சொல்வது (back-translation):** Check him out!
 
-### அத்தியாயம் 10, பத்தி 94 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
+### அத்தியாயம் 10, பத்தி 94 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.41)
 
 **English:** “I will wait for something that is worth while.”
 
-**தமிழ்:** "நான் பயனுள்ள ஒன்றை எதிர்பார்த்துக் காத்திருப்பேன்."
+**தமிழ்:** "நான் பயனுள்ள ஒன்றை எதிர்பார்த்து காத்திருப்பேன்".
 
-**தமிழ் சொல்வது (back-translation):** I will look forward to something useful.
+**தமிழ் சொல்வது (back-translation):** I will wait and see something useful.
 
 ### அத்தியாயம் 10, பத்தி 121 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
 

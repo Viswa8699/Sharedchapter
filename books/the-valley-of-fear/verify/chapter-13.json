@@ -1,10 +1,10 @@
 {
  "chapter": 13,
  "paras": 100,
- "suspect_before": 4,
- "fixed": 2,
+ "suspect_before": 3,
+ "fixed": 0,
  "suspect_after": 3,
- "median_ratio": 1.28,
+ "median_ratio": 1.27,
  "mean_sim": 0.808,
  "paras_detail": {
   "1": {
@@ -89,13 +89,7 @@
    "chrf": 42.6,
    "ratio": 1.24,
    "why": [],
-   "back": "\"There are some folk tales about that name\"",
-   "old_ta": "\"அந்தப் பெயரில் சில மக்களைப் பற்றி நான் படித்திருக்கிறேன்.\"",
-   "old_sim": 0.514,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"There are some folk tales about that name\""
   },
   "13": {
    "sim": 0.638,
@@ -225,13 +219,7 @@
    "why": [
     "meaning"
    ],
-   "back": "Is it a hotel?",
-   "old_ta": "\"தங்கும் விடுதியைப் பற்றி?\"",
-   "old_sim": 0.323,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Is it a hotel?"
   },
   "31": {
    "sim": 0.81,

@@ -1,11 +1,11 @@
 {
  "chapter": 5,
  "paras": 133,
- "suspect_before": 5,
- "fixed": 2,
- "suspect_after": 3,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
  "median_ratio": 1.27,
- "mean_sim": 0.802,
+ "mean_sim": 0.804,
  "paras_detail": {
   "1": {
    "sim": 0.811,
@@ -138,13 +138,7 @@
    "chrf": 9.5,
    "ratio": 1.24,
    "why": [],
-   "back": "\"He's an unmarried man, right?\"",
-   "old_ta": "\"அவர் திருமணமாகாதவர் என்று சொல்கிறீர்களா?\"",
-   "old_sim": 0.315,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"He's an unmarried man, right?\""
   },
   "20": {
    "sim": 0.528,
@@ -352,13 +346,17 @@
    "back": "\"No, I didn't. I had been out of England for ten years."
   },
   "49": {
-   "sim": 0.487,
-   "chrf": 42.0,
-   "ratio": 1.16,
-   "why": [
+   "sim": 0.768,
+   "chrf": 35.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But you've seen her many times since.\"",
+   "old_ta": "\"ஆனால் நீங்கள் அவளைப் பலமுறை பார்த்திருக்கிறீர்கள்.\"",
+   "old_sim": 0.487,
+   "old_why": [
     "meaning"
    ],
-   "back": "But you have seen her many times."
+   "fixed": true
   },
   "50": {
    "sim": 0.602,
@@ -899,13 +897,7 @@
    "chrf": 40.7,
    "ratio": 1.19,
    "why": [],
-   "back": "\"It's normal, given the condition of the room.\" Very good, AIIMS. We'll call you if you need us.",
-   "old_ta": "\"அந்த அறையின் நிலையைப் பார்த்தால் அது இயல்பானதே. மிகச் சிறப்பாக உள்ளது, ஏம்ஸ். உங்களுக்குத் தேவைப்பட்டால் நாங்கள் உங்களைத் தொடர்புகொள்வோம்.\"",
-   "old_sim": 0.477,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"It's normal, given the condition of the room.\" Very good, AIIMS. We'll call you if you need us."
   },
   "127": {
    "sim": 0.868,

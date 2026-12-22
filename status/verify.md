@@ -10,11 +10,14 @@
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 56 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
+| [ஆண்டர்சனின் தேவதைக் கதைகள்](verify/andersens-fairy-tales.md) | 954 | 18 | 11 | 9 | 0.83 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
+| [அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 43 | 0.79 |
 | [பணம் பெறுதல் கலை](verify/art-of-money-getting.md) | 135 | 3 | 2 | 2 | 0.84 |
 | [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 46 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
+| [கருப்பு அழகு](verify/black-beauty.md) | 905 | 12 | 2 | 10 | 0.84 |
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
@@ -27,6 +30,7 @@
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
 | [பச்சை போர்வை](verify/greenmantle.md) | 1701 | 37 | 27 | 12 | 0.82 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
+| [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
@@ -68,10 +72,10 @@
 | [செங்காலிப் பம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 36 | 19 | 19 | 0.82 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 38 | 28 | 12 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
-| [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 50 | 20 | 35 | 0.81 |
+| [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
-| [விண்ட் இன் தி வில்லோஸ்](verify/the-wind-in-the-willows.md) | 918 | 82 | 51 | 39 | 0.74 |
+| [விண்ட் இன் தி வில்லோஸ்](verify/the-wind-in-the-willows.md) | 918 | 39 | 15 | 28 | 0.74 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 8 | 0.86 |
 | [படகு ஒன்றில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 29 | 21 | 10 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
@@ -82,4 +86,4 @@
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| **மொத்தம்** | 72139 | 1783 | 872 | 870 | |
+| **மொத்தம்** | 77214 | 1833 | 869 | 921 | |

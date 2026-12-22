@@ -1,11 +1,11 @@
 {
  "chapter": 7,
  "paras": 120,
- "suspect_before": 4,
- "fixed": 2,
- "suspect_after": 3,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
  "median_ratio": 1.18,
- "mean_sim": 0.812,
+ "mean_sim": 0.813,
  "paras_detail": {
   "1": {
    "sim": 0.864,
@@ -304,15 +304,13 @@
    "back": "\"Well, well, spend the day as you please,\" Holmes said, patting him on the shoulder in delight. \"Do what you like, go wherever you want, but meet me here before Antti regularly - regularly, Mr. Mac. \""
   },
   "43": {
-   "sim": 0.337,
-   "chrf": 16.3,
-   "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "That seems to be the mental aspect.",
-   "old_ta": "\"அதுதான் புத்திசாலித்தனமாகத் தெரிகிறது.\"",
-   "old_sim": 0.245,
+   "sim": 0.443,
+   "chrf": 12.4,
+   "ratio": 0.61,
+   "why": [],
+   "back": "\"That's possible.",
+   "old_ta": "\"அதுதான் மனநலம் சார்ந்ததாகத் தெரிகிறது.\"",
+   "old_sim": 0.337,
    "old_why": [
     "meaning"
    ],
@@ -514,13 +512,7 @@
    "chrf": 31.4,
    "ratio": 1.3,
    "why": [],
-   "back": "\"What does all this mean?\" he shouted. Anyway, what are you heading for?",
-   "old_ta": "\"இதெல்லாம் எதற்காக?\" என்று அவர் கேட்டார். \"உங்களுக்கு என்ன வேண்டும்?\"",
-   "old_sim": 0.526,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What does all this mean?\" he shouted. Anyway, what are you heading for?"
   },
   "72": {
    "sim": 0.774,

@@ -1,7 +1,7 @@
 {
  "chapter": 10,
  "paras": 139,
- "suspect_before": 7,
+ "suspect_before": 6,
  "fixed": 1,
  "suspect_after": 6,
  "median_ratio": 1.19,
@@ -317,13 +317,7 @@
    "chrf": 64.4,
    "ratio": 1.59,
    "why": [],
-   "back": "There was a general murmur that everyone had agreed to it.",
-   "old_ta": "அனைவரும் சம்மதம் தெரிவித்தார்கள்.",
-   "old_sim": 0.227,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "There was a general murmur that everyone had agreed to it."
   },
   "45": {
    "sim": 0.833,
@@ -673,13 +667,19 @@
    "back": "\"Brother, your time will come,\" said the chief. \"We have rated you as a man of choice and we hope you will do a good job in these areas. There's a little thing tonight that you can get your hands on if you want. \""
   },
   "94": {
-   "sim": 0.298,
-   "chrf": 31.3,
-   "ratio": 1.08,
+   "sim": 0.407,
+   "chrf": 38.7,
+   "ratio": 1.04,
    "why": [
     "meaning"
    ],
-   "back": "I will look forward to something useful."
+   "back": "I will wait and see something useful.",
+   "old_ta": "\"நான் பயனுள்ள ஒன்றை எதிர்பார்த்துக் காத்திருப்பேன்.\"",
+   "old_sim": 0.298,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "95": {
    "sim": 0.907,

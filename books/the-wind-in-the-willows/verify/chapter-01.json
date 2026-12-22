@@ -1,11 +1,11 @@
 {
  "chapter": 1,
  "paras": 92,
- "suspect_before": 5,
+ "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 1,
  "median_ratio": 1.14,
- "mean_sim": 0.735,
+ "mean_sim": 0.736,
  "paras_detail": {
   "1": {
    "sim": 0.69,
@@ -201,13 +201,7 @@
    "chrf": 15.0,
    "ratio": 0.84,
    "why": [],
-   "back": "\"What's in it?\" he asked.",
-   "old_ta": "\"அதற்குள் என்ன இருக்கிறது?\" என்று ஆர்வத்துடன் கேட்டது அந்த மூஞ்சூறு.",
-   "old_sim": 0.479,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What's in it?\" he asked."
   },
   "29": {
    "sim": 0.682,
@@ -245,13 +239,17 @@
    "back": "\"I like your clothes, my friend,\" he said after half an hour. \"I'll buy myself a black velvet smoking suit someday, and if I have the money, I'll buy it right away.\""
   },
   "34": {
-   "sim": 0.485,
-   "chrf": 22.8,
-   "ratio": 0.91,
-   "why": [
+   "sim": 0.586,
+   "chrf": 37.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Excuse me,\" said the mouse, looking a little at himself. \"You may think I am very rude; but all this is new to me. It's a river!",
+   "old_ta": "\"மன்னிக்கவும்,\" என்று முயன்றது அந்த எலி. \"நான் மிகவும் முரட்டுத்தனமாக இருப்பதாக நீங்கள் நினைக்கலாம்; ஆனால் எனக்கு இது எல்லாம் புதிது. இது ஒரு நதி!\"",
+   "old_sim": 0.485,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"Excuse me,\" the mouse tried. \"You may think I am very rude; but to me it is all new. It's a river!"
+   "fixed": true
   },
   "35": {
    "sim": 0.483,
@@ -317,13 +315,17 @@
    "back": "\"Well,\" replied the mouse, \"I see. All the cats are doing well. Rabbits - some, but rabbits are mixed. Then there's Badger, of course. He lives in the heart; if you give him money, he will not live anywhere else. Dear old badger! No one is stopping him. They should not, \"it said."
   },
   "44": {
-   "sim": 0.493,
-   "chrf": 45.8,
+   "sim": 0.557,
+   "chrf": 53.5,
    "ratio": 1.28,
-   "why": [
+   "why": [],
+   "back": "\"Why, who should intervene in this matter?\" asked the mute.",
+   "old_ta": "\"ஏன், யார் அவருக்கு இடையூறு செய்ய வேண்டும்?\" என்று மூஞ்சூறு கேட்டது.",
+   "old_sim": 0.493,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"Why, who should disturb him?\" asked the mute."
+   "fixed": true
   },
   "45": {
    "sim": 0.764,
@@ -505,13 +507,7 @@
    "chrf": 34.3,
    "ratio": 0.95,
    "why": [],
-   "back": "A fly that had misfired, stumbled across the stream, intoxicated by the young life-sustaining flies. A trickle of water and the \"Cloop!\" sound disappeared, leaving the Mayfly out of sight.",
-   "old_ta": "தவறிப் போன ஒரு தும்பி, மயக்க நிலையில் இருந்தவாறு, இளம்போதின் உயிரைப் பார்க்கும் தும்பிக்குள்ளிருந்த இளநீரால் ஈர்க்கப்பட்டு, நீரோட்டத்திற்கு குறுக்கே தடுமாறிச் சென்றது. ஒரு சுழற்சி நீர் மற்றும் ஒரு \"கிளூப்!\" என்று சத்தம் கேட்டது, அதன் பிறகு அந்த தும்பி கண்ணுக்குத் தெரியவில்லை.",
-   "old_sim": 0.472,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "A fly that had misfired, stumbled across the stream, intoxicated by the young life-sustaining flies. A trickle of water and the \"Cloop!\" sound disappeared, leaving the Mayfly out of sight."
   },
   "71": {
    "sim": 0.337,

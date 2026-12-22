@@ -1,11 +1,11 @@
 {
  "chapter": 7,
  "paras": 55,
- "suspect_before": 4,
- "fixed": 3,
- "suspect_after": 1,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
- "mean_sim": 0.758,
+ "mean_sim": 0.759,
  "paras_detail": {
   "1": {
    "sim": 0.733,
@@ -19,26 +19,14 @@
    "chrf": 38.0,
    "ratio": 0.93,
    "why": [],
-   "back": "The sound of a mouse's soft footsteps was heard on the dry grassland. \"Oh, blessed coolness!\" he said, sitting quietly and thoughtfully overlooking the river.",
-   "old_ta": "வறண்ட புல்வெளியின் மீது எலியின் மெல்லிய காலடிச் சத்தம் கேட்டது. \"அட, எவ்வளவு குளிர்ச்சியாக இருக்கிறது!\" என்று கூறிய எலி, அமைதியாகவும், சிந்தனையுடனும் ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக ஆழமாக",
-   "old_sim": 0.586,
-   "old_why": [
-    "too-long"
-   ],
-   "fixed": true
+   "back": "The sound of a mouse's soft footsteps was heard on the dry grassland. \"Oh, blessed coolness!\" he said, sitting quietly and thoughtfully overlooking the river."
   },
   "3": {
    "sim": 0.579,
    "chrf": 25.3,
    "ratio": 1.19,
    "why": [],
-   "back": "\"You stayed until dinner, didn't you?\" the mouse asked.",
-   "old_ta": "\"நீங்கள் இரவு உணவுக்காகத் தங்கினீர்களா?\" என்று அந்த மூஞ்சூறு கேட்டது.",
-   "old_sim": 0.48,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"You stayed until dinner, didn't you?\" the mouse asked."
   },
   "4": {
    "sim": 0.651,
@@ -258,13 +246,17 @@
    "back": "As they stared blankly, they slowly began to understand what they had seen and lost. Then their misery increased. A slight breeze came from the surface of the water, shook the aspen trees, shook the frosted roses, and blew gently and affectionately on their faces; with that gentle touch came instant forgetfulness. For this is the last great gift that the angel of mercy gives to those who have manifested themselves by helping: the gift of forgetfulness. The amnesia is so that those terrible memories grow up, hide the joy and pleasure, and distort the lives of the little animals rescued from suffering so that they will not be as happy and bustling as before."
   },
   "35": {
-   "sim": 0.532,
-   "chrf": 40.4,
-   "ratio": 1.08,
-   "why": [
+   "sim": 0.597,
+   "chrf": 38.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Moonshot rubbed his eyes and looked at the mouse, which was staring at itself in confusion. \"What did you say?\" he asked.",
+   "old_ta": "மூலம்பட்டி தன் கண்களைத் தேய்த்துவிட்டு, குழப்பத்துடன் தன்னைப் பார்த்துக் கொண்டிருந்த எலியைப் பார்த்தது. \"மன்னிக்கவும்; என்ன சொன்னீர்கள், எலி?\" என்று கேட்டது.",
+   "old_sim": 0.532,
+   "old_why": [
     "meaning"
    ],
-   "back": "Mulampatti rubbed his eyes and looked at the mouse, which was staring at him in confusion. \"Excuse me, what did you say, Eli?\" it asked."
+   "fixed": true
   },
   "36": {
    "sim": 0.787,
@@ -355,13 +347,7 @@
    "chrf": 56.1,
    "ratio": 1.81,
    "why": [],
-   "back": "\"You hear better than I do,\" said the mute. I cannot hold back the words.",
-   "old_ta": "\"நான் கேட்பதை விட நீங்கள் நன்றாகக் கேட்கிறீர்கள்,\" என்று மூஞ்சூறு வருத்தத்துடன் கூறியது. \"என்னால் வார்த்தைகளைப் பிடிக்க முடியவில்லை.\"",
-   "old_sim": 0.549,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"You hear better than I do,\" said the mute. I cannot hold back the words."
   },
   "49": {
    "sim": 0.857,

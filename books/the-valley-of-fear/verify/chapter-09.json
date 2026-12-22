@@ -1,11 +1,11 @@
 {
  "chapter": 9,
  "paras": 205,
- "suspect_before": 11,
- "fixed": 3,
- "suspect_after": 9,
+ "suspect_before": 9,
+ "fixed": 2,
+ "suspect_after": 8,
  "median_ratio": 1.23,
- "mean_sim": 0.796,
+ "mean_sim": 0.797,
  "paras_detail": {
   "1": {
    "sim": 0.919,
@@ -198,13 +198,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"Well, I want to tell you right away that this is not going to help in any way.\" Someone has entered in front of you.",
-   "old_ta": "\"வேல், இது எந்த விதத்திலும் பயன் தராது என்பதை நான் இப்போதே உங்களுக்குச் சொல்ல விரும்புகிறேன். உங்களுக்கு முன்பே யாரோ உள்ளே நுழைந்துவிட்டார்கள்.\"",
-   "old_sim": 0.487,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Well, I want to tell you right away that this is not going to help in any way.\" Someone has entered in front of you."
   },
   "28": {
    "sim": 0.664,
@@ -232,13 +226,7 @@
    "chrf": 31.0,
    "ratio": 1.08,
    "why": [],
-   "back": "\"I dare not say, that little load!\" Perhaps she does not want to scare you.",
-   "old_ta": "\"இல்லை என்று நான் உறுதியாகக் கூறுகிறேன், அந்தச் சிறு குழந்தை! ஒருவேளை அவள் உங்களை பயமுறுத்த விரும்பவில்லை.\"",
-   "old_sim": 0.54,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I dare not say, that little load!\" Perhaps she does not want to scare you."
   },
   "32": {
    "sim": 0.881,
@@ -609,13 +597,17 @@
    "back": "\"Don't you understand? Well, now you understand. Take this young lady from me, she is mine, and you will have a great evening. \""
   },
   "84": {
-   "sim": 0.514,
-   "chrf": 14.8,
-   "ratio": 0.98,
-   "why": [
+   "sim": 0.64,
+   "chrf": 31.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Thank you, I'm not laughing.\"",
+   "old_ta": "\"நன்றி, எனக்கு உலா போகணும்னு மனசுல இல்ல.\"",
+   "old_sim": 0.514,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"Thanks, I don't want to go.\""
+   "fixed": true
   },
   "85": {
    "sim": 0.684,
@@ -995,13 +987,7 @@
    "chrf": 23.8,
    "ratio": 2.15,
    "why": [],
-   "back": "\"You don't know how to answer,\" he said, and then turned back.",
-   "old_ta": "\"உங்களுக்கு பதில் சொல்லத் தயக்கம் இருக்கிறதா?\"",
-   "old_sim": 0.337,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"You don't know how to answer,\" he said, and then turned back."
   },
   "139": {
    "sim": 0.871,
@@ -1174,13 +1160,19 @@
    "back": "Why a coal country?"
   },
   "163": {
-   "sim": 0.339,
-   "chrf": 53.0,
-   "ratio": 1.4,
+   "sim": 0.422,
+   "chrf": 48.0,
+   "ratio": 1.36,
    "why": [
     "meaning"
    ],
-   "back": "Because I had read in the newspapers that they were not so strict in those areas."
+   "back": "Because I had read in the press that they were not so strict in those areas.",
+   "old_ta": "\"ஏனென்றால் அந்தப் பகுதிகளில் அவர்கள் அவ்வளவு கண்டிப்பானவர்கள் அல்ல என்று நான் செய்தித்தாள்களில் படித்திருந்தேன்.\"",
+   "old_sim": 0.339,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
   },
   "164": {
    "sim": 0.863,

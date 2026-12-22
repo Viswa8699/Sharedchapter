@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-22
+- ✅ **ஹெய்டி** (heidi) published: 1251 paragraphs, 4 still suspect
+- ✅ **ஆண்டர்சனின் தேவதைக் கதைகள்** (andersens-fairy-tales) published: 954 paragraphs, 9 still suspect
+- ✅ **அர்சென் லுபின், ஜென்டில்மேன்-கொள்ளையர் அசாதாரண சாகசங்கள்** (arsene-lupin) published: 1965 paragraphs, 43 still suspect
+- ⏸️ **விண்ட் இன் தி வில்லோஸ்** (the-wind-in-the-willows) held back: 28 of 918 paragraphs still suspect (3.1%)
+- ✅ **கருப்பு அழகு** (black-beauty) published: 905 paragraphs, 10 still suspect
+
+## 2026-12-22
 - ✅ **சாதனை: வாழ்வின் உணர்தல்** (sadhana) published: 308 paragraphs, 0 still suspect
 - ✅ **அதிசய ஓஸ் மந்திரவாதி** (the-wonderful-wizard-of-oz) published: 1104 paragraphs, 8 still suspect
 - ✅ **ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு** (narrative-of-the-life-of-frederick-douglass) published: 205 paragraphs, 1 still suspect

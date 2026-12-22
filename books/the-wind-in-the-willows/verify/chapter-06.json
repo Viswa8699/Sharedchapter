@@ -1,11 +1,11 @@
 {
  "chapter": 6,
  "paras": 82,
- "suspect_before": 9,
- "fixed": 7,
- "suspect_after": 3,
- "median_ratio": 1.16,
- "mean_sim": 0.733,
+ "suspect_before": 3,
+ "fixed": 3,
+ "suspect_after": 0,
+ "median_ratio": 1.15,
+ "mean_sim": 0.739,
  "paras_detail": {
   "1": {
    "sim": 0.892,
@@ -134,15 +134,13 @@
    "back": "\"Well!\" he said to Thera, \"First of all, take away the ridiculous things!\""
   },
   "19": {
-   "sim": 0.455,
-   "chrf": 41.3,
-   "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"No!\" replied Dodd enthusiastically. \"What is the meaning of this horrific attack?\" needs immediate explanation.",
-   "old_ta": "\"வேண்டாம்!\" என்று டோட் மிகுந்த உற்சாகத்துடன் பதிலளித்தார். \"இந்த அக்கிரமத்தின் அர்த்தம் என்ன? உடனடியாக விளக்கம் வேண்டும்.\"",
-   "old_sim": 0.39,
+   "sim": 0.641,
+   "chrf": 34.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Don't be silly!\" the toad replied with great enthusiasm. \"What does this mean? There must be an immediate explanation. \"",
+   "old_ta": "\"வேண்டாம்!\" என்று டோடு உற்சாகத்துடன் பதிலளித்தார். \"இந்தக் கொடூரமான தாக்குதலின் அர்த்தம் என்ன?\" உடனடியாக விளக்கம் வேண்டும்.",
+   "old_sim": 0.455,
    "old_why": [
     "meaning"
    ],
@@ -272,13 +270,7 @@
    "chrf": 31.6,
    "ratio": 0.97,
    "why": [],
-   "back": "\"Of course not!\" replied Dodd firmly. \"Instead, I promise to get in the first motorcar I see and drive off!\"",
-   "old_ta": "\"நிச்சயமாக இல்லை!\" என்று டோட் உறுதியாக பதிலளித்தார். \"மாறாக, நான் பார்க்கும் முதல் மோட்டார் காரை, பூப்-பூப்! ஓட்டிச் செல்வேன் என்று உறுதியாகக் கூறுகிறேன்!\"",
-   "old_sim": 0.546,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Of course not!\" replied Dodd firmly. \"Instead, I promise to get in the first motorcar I see and drive off!\""
   },
   "38": {
    "sim": 0.592,
@@ -306,31 +298,33 @@
    "chrf": 31.7,
    "ratio": 0.89,
    "why": [],
-   "back": "\"We'll take care of you until you get better, Todd,\" said the mouse; \"and we'll make sure your money doesn't go to waste.\"",
-   "old_ta": "\"நீ குணமடையும் வரை நாங்கள் உன்னைப் பார்த்துக்கொள்வோம், டோட்,\" என்று மூஞ்சூறு கூறியது; \"உன் பணம் வீணாகாமல் பார்த்துக்கொள்வோம், அதுவரை நாங்கள் உன்னைப் பார்த்துக்கொள்வோம்.\"",
-   "old_sim": 0.524,
+   "back": "\"We'll take care of you until you get better, Todd,\" said the mouse; \"and we'll make sure your money doesn't go to waste.\""
+  },
+  "42": {
+   "sim": 0.69,
+   "chrf": 40.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Those sad things that happened to the police shouldn't happen anymore, Todd,\" the rat said, pushing him into his bedroom.",
+   "old_ta": "\"போலீஸுடன் இனிமேல் இதுபோன்ற வருத்தமான சம்பவங்கள் நடக்கக் கூடாது, டோட்,\" என்று எலி கூறியது, அவர்கள் அவனை அவனது படுக்கையறைக்குள் தள்ளியபோது.",
+   "old_sim": 0.442,
    "old_why": [
     "meaning"
    ],
    "fixed": true
   },
-  "42": {
-   "sim": 0.442,
-   "chrf": 39.4,
-   "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Such sad things should never happen to the police again, Todd,\" said Eli, as they shoved him into his bedroom."
-  },
   "43": {
-   "sim": 0.527,
-   "chrf": 38.3,
-   "ratio": 1.67,
-   "why": [
+   "sim": 0.61,
+   "chrf": 49.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"No more weeks in the hospital, no more being dictated to by female nurses, Todd,\" said the mouse, handing him back the key.",
+   "old_ta": "\"இனி மருத்துவமனையில் வாரக்கணக்கில் இருக்க வேண்டியதில்லை, பெண் செவிலியர்கள் உனக்கு கட்டளைகளை இட்டுக் கொண்டிருக்க மாட்டார்கள், டோட்,\" என்று மூஞ்சூறு அவனிடம் சாவியைத் திருப்பிக் கொடுத்துச் சொன்னது.",
+   "old_sim": 0.527,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"You don't have to stay in the hospital for weeks anymore, and the female nurses won't be giving you orders, Todd,\" said the monsieur, handing him back the key."
+   "fixed": true
   },
   "44": {
    "sim": 0.637,
@@ -372,13 +366,7 @@
    "chrf": 52.3,
    "ratio": 1.28,
    "why": [],
-   "back": "He had to wait a few minutes for a response. Finally, a feeble voice replied, \"Thank you, dear!\" Thank you for the good inquiry! But first tell me how you are, and what a great mole you are. \"",
-   "old_ta": "பதிலுக்காக சில நிமிடங்கள் காத்திருக்க வேண்டியிருந்தது. கடைசியில் ஒரு பலவீனமான குரல் பதிலளித்தது, \"நன்றி, அன்பான ராட்டி! விசாரித்ததற்கு மிக்க நன்றி! ஆனால் முதலில் நீங்களும், அந்த சிறந்த மூலையும் எப்படி இருக்கிறீர்கள் என்று சொல்லுங்கள்?\"",
-   "old_sim": 0.449,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "He had to wait a few minutes for a response. Finally, a feeble voice replied, \"Thank you, dear!\" Thank you for the good inquiry! But first tell me how you are, and what a great mole you are. \""
   },
   "50": {
    "sim": 0.712,
@@ -469,13 +457,7 @@
    "chrf": 43.2,
    "ratio": 1.17,
    "why": [],
-   "back": "\"It's always good to be safe,\" he said after thinking it over. \"I know Todd has made himself look really bad before for no reason; but I've never heard him tell me to hire a lawyer!\" If there really is no problem, the doctor will call him an idiot and cheer him up; that will be a big deal. I will pacify him and leave; it will not take long. \"So he ran to the village with a kind heart.",
-   "old_ta": "\"எந்த ஆபத்தும் வராமல் இருப்பது நல்லது,\" என்று அவர் யோசனையுடன் கூறினார். \"முன்பு டோட் எந்த காரணமும் இல்லாமல் தன்னை மிகவும் மோசமாக நினைத்துக் கொண்டிருப்பதை நான் அறிந்திருக்கிறேன்; ஆனால் அவர் ஒரு வழக்கறிஞரை அணுகுவது போல் நான் கேட்டதே இல்லை! உண்மையில் எந்த பிரச்சனையும் இல்லையென்றால், டாக்டர் அவர் வயதான முட்டாள் என்று சொல்லி அவரை உற்சாகப்படுத்துவார்; அதுவே ஒரு பெரிய விஷயமாக இருக்கும். நான் அவரை சமாதானப்படுத்திவிட்டுப் போகலாம்; அதிக நேரம் எடுக்காது.\" எனவே அவர் கருணை உள்ளத்துடன் கிராமத்திற்கு ஓடினார்.",
-   "old_sim": 0.527,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"It's always good to be safe,\" he said after thinking it over. \"I know Todd has made himself look really bad before for no reason; but I've never heard him tell me to hire a lawyer!\" If there really is no problem, the doctor will call him an idiot and cheer him up; that will be a big deal. I will pacify him and leave; it will not take long. \"So he ran to the village with a kind heart."
   },
   "63": {
    "sim": 0.576,
@@ -489,13 +471,7 @@
    "chrf": 41.1,
    "ratio": 1.11,
    "why": [],
-   "back": "When Badger and Mole returned after a long time, Rod had a sad lunch. They had to be met at the table with a pathetic and unbelievable story. Badger's fake, cruel ideas may be imaginative, and so pass muster; but the mole takes his friend's side as best he can, saying, \"You're a little clown this time, Ratty!\" Add the chariot to all the animals! \"Rod was sad that he could not help saying.",
-   "old_ta": "நீண்ட நேரம் கழித்து, பேட்ஜரும், மூஞ்சோடும் திரும்பி வந்தபோது, ராட்டுக்கு அது ஒரு சோகமான மதிய உணவு வேளையாக இருந்தது. பரிதாபகரமான மற்றும் நம்பமுடியாத கதையுடன் அவர்களை மேஜையில் எதிர்கொள்ள வேண்டியிருந்தது. பேட்ஜரின் நக்கலான, கொடூரமான கருத்துக்கள் கற்பனையாக இருக்கலாம், எனவே அவற்றைப் புறக்கணிக்கலாம்; ஆனால் மூஞ்சோடும் தன்னுடைய நண்பனின் பக்கம் முடிந்தவரை எடுத்துக்கொண்டாலும், \"இந்த முறை நீ கொஞ்சம் முட்டாள்தனமாக நடந்து கொண்டாய், ராட்டி! எல்லா விலங்குகளிலும் தேரையும் சேர்த்து!\" என்று சொல்லாமல் இருக்க முடியவில்லை என்பது ராட்டுக்கு வேதனையாக இருந்தது.",
-   "old_sim": 0.514,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "When Badger and Mole returned after a long time, Rod had a sad lunch. They had to be met at the table with a pathetic and unbelievable story. Badger's fake, cruel ideas may be imaginative, and so pass muster; but the mole takes his friend's side as best he can, saying, \"You're a little clown this time, Ratty!\" Add the chariot to all the animals! \"Rod was sad that he could not help saying."
   },
   "65": {
    "sim": 0.778,
@@ -551,13 +527,7 @@
    "chrf": 56.9,
    "ratio": 1.21,
    "why": [],
-   "back": "The car stood unattended in the middle of the yard, while the stables attendants and other servants were having dinner. The frog walked slowly around it, examining it, criticizing it, and thinking deeply.",
-   "old_ta": "அந்த கார் முற்றத்தின் நடுவில் கவனிக்கப்படாமல் நின்றுகொண்டிருந்தது. குதிரை லாய உதவியாளர்களும் மற்ற வேலைக்காரர்களும் இரவு உணவு சாப்பிட்டுக் கொண்டிருந்தார்கள். தேரை மெதுவாக சுற்றி வந்து, பார்வையிட்டான், விமர்சித்தான், ஆழ்ந்து யோசித்தான்.",
-   "old_sim": 0.539,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "The car stood unattended in the middle of the yard, while the stables attendants and other servants were having dinner. The frog walked slowly around it, examining it, criticizing it, and thinking deeply."
   },
   "73": {
    "sim": 0.911,
