@@ -36,8 +36,14 @@ jobs:
               slugs = [s for s in (x.strip() for x in want.split(",")) if s in slugs]
           jobs = []
           for s in slugs:
-              jobs.append({"slug": s, "ch": 0})
-              jobs += [{"slug": s, "ch": int(f[-7:-5])} for f in sorted(glob.glob(f"books/{s}/llm/chapter-*.json"))]
+              # several chapters share one machine (about 12 minutes of work), so the 3-minute set-up is not paid per chapter
+              part, size = ["0"], 0
+              for f in sorted(glob.glob(f"books/{s}/llm/chapter-*.json")):
+                  n = os.path.getsize(f) // 3
+                  if part != ["0"] and size + n > 90000:
+                      jobs.append({"slug": s, "ch": "_".join(part)}); part, size = [], 0
+                  part.append(str(int(f[-7:-5]))); size += n
+              jobs.append({"slug": s, "ch": "_".join(part)})
           print("jobs=" + json.dumps(jobs))
           EOF
 
@@ -47,7 +53,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      max-parallel: 16
+      max-parallel: 17
       matrix:
         job: ${{ fromJson(needs.plan.outputs.jobs) }}
     env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
@@ -66,18 +72,21 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q "transformers==4.46.3" sentencepiece sacremoses sacrebleu sentence-transformers huggingface_hub
           pip install -q IndicTransToolkit || pip install -q git+https://github.com/VarunGumma/IndicTransToolkit
-          if [ "${{ inputs.fix }}" = true ] && [ "${{ matrix.job.ch }}" != 0 ]; then
+          if [ "${{ inputs.fix }}" = true ] && [ "${{ matrix.job.ch }}" != "0" ]; then
             pip install -q llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
           fi
       - name: Check ${{ matrix.job.slug }} ${{ matrix.job.ch }}
         run: |
           mkdir -p logs
-          S="${{ matrix.job.slug }}"; C="${{ matrix.job.ch }}"
+          S="${{ matrix.job.slug }}"; bad=0
+          for C in $(echo "${{ matrix.job.ch }}" | tr _ ' '); do
           if [ "$C" = 0 ]; then python pipeline/verify.py --slug "$S" --meta 2>&1 | tee logs/meta.log
           else
             F=""; [ "${{ inputs.fix }}" = true ] && F="--fix"
             python pipeline/verify.py --slug "$S" --chapter "$C" --limit "${{ inputs.limit }}" --force-flag "${{ inputs.force }}" $F 2>&1 | tee logs/ch$C.log
-          fi
+          fi || bad=1   # keep going: one bad chapter must not lose the others
+          done
+          exit $bad
       - if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -100,8 +109,9 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           for d in art/v-*; do
-            n="${d#art/v-}"; ch="${n##*-}"; slug="${n%-*}"
+            n="${d#art/v-}"; slug="${n%-*}"
             mkdir -p "books/$slug/verify"
+            for ch in $(echo "${n##*-}" | tr _ ' '); do
             if [ "$ch" = 0 ]; then cp "$d/books/$slug/verify/meta.json" "books/$slug/verify/" 2>/dev/null || true
             else
               c=$(printf %02d "$ch")
@@ -111,6 +121,7 @@ jobs:
                 cp "$d/books/$slug/llm/chapter-$c.json" "books/$slug/llm/"
               fi
             fi
+            done
           done
           python pipeline/verify_report.py
           python pipeline/assemble.py
