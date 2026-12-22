@@ -1,38 +1,29 @@
-# Add book: wuthering-heights
+# Add book: the-scarlet-letter
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 26 paragraphs, complete=True
-done chapter 2: 91 paragraphs, complete=True
-done chapter 3: 44 paragraphs, complete=True
-done chapter 4: 43 paragraphs, complete=True
-done chapter 5: 8 paragraphs, complete=True
-done chapter 6: 14 paragraphs, complete=True
-done chapter 7: 59 paragraphs, complete=True
-done chapter 8: 69 paragraphs, complete=True
-done chapter 9: 125 paragraphs, complete=True
-done chapter 10: 101 paragraphs, complete=True
-done chapter 11: 71 paragraphs, complete=True
-done chapter 12: 83 paragraphs, complete=True
-done chapter 13: 66 paragraphs, complete=True
-done chapter 14: 35 paragraphs, complete=True
-done chapter 15: 49 paragraphs, complete=True
-done chapter 16: 20 paragraphs, complete=True
-done chapter 17: 92 paragraphs, complete=True
-done chapter 18: 55 paragraphs, complete=True
-done chapter 19: 31 paragraphs, complete=True
-done chapter 20: 50 paragraphs, complete=True
-done chapter 21: 118 paragraphs, complete=True
-done chapter 22: 32 paragraphs, complete=True
-done chapter 23: 78 paragraphs, complete=True
-done chapter 24: 51 paragraphs, complete=True
+done chapter 1: 3 paragraphs, complete=True
+done chapter 2: 3 paragraphs, complete=True
+done chapter 3: 23 paragraphs, complete=True
+done chapter 4: 34 paragraphs, complete=True
+done chapter 5: 34 paragraphs, complete=True
+done chapter 6: 12 paragraphs, complete=True
+done chapter 7: 26 paragraphs, complete=True
+done chapter 8: 25 paragraphs, complete=True
+done chapter 9: 42 paragraphs, complete=True
+done chapter 10: 19 paragraphs, complete=True
+done chapter 11: 45 paragraphs, complete=True
+done chapter 12: 10 paragraphs, complete=True
+done chapter 13: 52 paragraphs, complete=True
+done chapter 14: 12 paragraphs, complete=True
+done chapter 15: 33 paragraphs, complete=True
+done chapter 16: 32 paragraphs, complete=True
+done chapter 17: 36 paragraphs, complete=True
+done chapter 18: 57 paragraphs, complete=True
+done chapter 19: 22 paragraphs, complete=True
+done chapter 20: 38 paragraphs, complete=True
+done chapter 21: 28 paragraphs, complete=True
+done chapter 22: 26 paragraphs, complete=True
+done chapter 23: 30 paragraphs, complete=True
+done chapter 24: 37 paragraphs, complete=True
 done chapter 25: 13 paragraphs, complete=True
-done chapter 26: 35 paragraphs, complete=True
-done chapter 27: 79 paragraphs, complete=True
-done chapter 28: 37 paragraphs, complete=True
-done chapter 29: 23 paragraphs, complete=True
-done chapter 30: 40 paragraphs, complete=True
-done chapter 31: 40 paragraphs, complete=True
-done chapter 32: 87 paragraphs, complete=True
-done chapter 33: 54 paragraphs, complete=True
-done chapter 34: 85 paragraphs, complete=True
-meta: {'title_ta': 'உத்தரிங் ஹைட்ஸ்', 'author_ta': 'எமிலி பிரான்டே', 'about': 'லிவர்பூலிலிருந்து திரும்பும் திரு. ஏர்ன்ஷா, ஹீத்கிளிஃப் என்ற அழுக்கான, கந்தலான, கருப்பு முடி கொண்ட குழந்தையை தன்னுடன் அழைத்து வருகிறார், மேலும் அழிவுகரமான உணர்ச்சிகளின் கதையைத் தொடங்குகிறார். புத்தகத்தின் இரண்டு இடங்களான ஜென்டில் த்ரஷ்கிராஸ் கிரேன்ஜ் மற்றும் காட்டுத்தனமான வூதரிங் ஹைட்ஸ் ஆகியவை, அங்கு வசிப்பவர்களின் கதாபாத்திரங்களுக்குப் பொருத்தமான பின்னணியாகச் செயல்படுகின்றன, ஏனெனில் அவர்கள் திருமணம் மற்றும் அதிகாரத்தில் மேலோங்கி இருக்க போராடுகிறார்கள். அதே நேரத்தில், கடந்த காலத்தின் பேய்கள் மன்னிப்பை ஊக்குவிப்பதை விட பழிவாங்கலைத் தூண்டுவதாகத் தோன்றுகிறது. எமிலி பிரான்டே தனது 30 வயதில் இறப்பதற்கு முன்பு வெளியிட்ட ஒரே நாவல் வூதரிங் ஹைட்ஸ் ஆகும். எல்லிஸ் பெல் என்ற புனைப்பெயரில் வெளியிடப்பட்டது, இது அவரது சகோதரிகளின் புனைப்பெயர்களுடன் பகிரப்பட்ட குடும்பப் பெயர், இத்தகைய புத்தகம் ஒரு ஆணால் மட்டுமே எழுதப்பட்டிருக்க முடியும் என்று பலர் கருதினர். அக்கால விமர்சகர்கள் அதன் உணர்ச்சிப்பூர்வமான சக்தியைப் பாராட்டினர், ஆனால் அதன் கதாபாத்திரங்களின் செயல்களால் அதிர்ச்சியடைந்தனர், மேலும் பெரும்பாலானோர் அதை கீழே வைக்க முடியாது என்று ஒப்புக்கொண்டனர். 1847 இல் நாவல் முதலில் வெளியிடப்பட்ட பின்னர், அது 1850 இல் ஒரு தொகுப்பாக திருத்தப்பட்டது, மேலும் காலப்போக்கில் ஆங்கில இலக்கியத்தின் ஒரு உன்னதமான படைப்பாக மாறியது. இந்த கதை நாடகங்கள், இசை நாடகங்கள், திரைப்படங்கள், தொலைக்காட்சி நாடகங்கள் மற்றும் ஒரு பாலே நடனமாடல்களாக மாற்றியமைக்கப்பட்டுள்ளது, மேலும் பல கலை, இசை மற்றும் இலக்கியப் படைப்புகளுக்கு ஊக்கமளித்துள்ளது.'}
+meta: {'title_ta': 'களரிப்பு கடிதம்', 'author_ta': 'நாதனியேல் ஹாவ்தோர்ன்', 'about': '1850 ஆம் ஆண்டில் "தி ஸ்கார்லெட் லெட்டர்" வெளியிடப்பட்டது; அமெரிக்காவில் அதிக அளவில் உற்பத்தி செய்யப்பட்ட முதல் புத்தகங்களில் இதுவும் ஒன்று. இது உடனடியாக பிரபலமடையவும், சமகால அலமாரிகளில் எங்கும் நிறைந்திருக்கவும் உதவியது. இதன் முதல் பதிப்பான 2,500 புத்தகங்கள் பத்து நாட்களில் விற்றுத் தீர்ந்தன. இந்த நாவல் 1642 மற்றும் 1649 ஆம் ஆண்டுகளுக்கு இடைப்பட்ட பியூரிட்டன் மாசசூசெட்ஸ் விரிகுடா காலனியில் நடக்கிறது. ஹெஸ்டர் பிரின் திருமணம் ஆகாமல் ஒரு குழந்தையைப் பெற்றிருக்கிறார், அதன் தந்தை யார் என்பது மர்மம். அவளுடைய பாவத்திற்காக, அவள் தனது ஆடைகளில் எம்பிராய்டரி செய்யப்பட்ட சிவப்பு நிற "A" ஐ அணிய வைக்கப்படுகிறாள் - "விபச்சாரி" என்பதற்காக. அவள் இப்போது கடுமையான மற்றும் மத பியூரிட்டன் காலனியில் முடிவில்லாத அவமானகரமான வாழ்க்கையை எதிர்கொள்கிறாள், உலகில் வேறு யாரும் இருக்காத ஒரு பகுதியில் இருக்கிறாள். கதை எளிமையானதாக இருந்தாலும், இந்த நாவல் மிகவும் உருவகமானது. இது பாவம், குற்ற உணர்வு, மனந்திரும்புதல், மன்னிப்பு, அந்நியமாதல் மற்றும் சட்டவாதம் போன்ற கருப்பொருள்களை ஆராய்கிறது. கதாபாத்திரங்களுக்கு அடையாளப் பெயர்களும் தோற்றங்களும் உள்ளன, மேலும் கதையின் பல அம்சங்களை ஒரு குறியீட்டு கண்ணோட்டத்தில் பார்க்கலாம். ஹாவ்தோர்ன் ஆரம்பத்தில் இந்த நாவல் தனியாக வெளியிடுவதற்கு மிகவும் சிறியது என்று நினைத்தார்; நீளத்தை அதிகரிக்க, அவர் "கஸ்டம்ஹவுஸ்" அறிமுகத்தை சேர்த்தார். இந்த அறிமுகம் சேலம் குடியிருப்பாளர்களை கோபப்படுத்தியது, ஏனெனில் அறிமுகம் அவர்களை கேலி செய்வதாக அவர்கள் நினைத்தார்கள். இது ஹாவ்தோர்னை "ஒரு வார்த்தை மாற்றமின்றி" புத்தகத்தை மறுபிரசுரம் செய்யத் தூண்டியது, ஆனால் அறிமுகம் நல்ல மனநிலையில் இருந்தது என்று உறுதியளித்தார். இந்த நாவல் வெளியானதிலிருந்து தொடர்ந்து பிரபலமாக உள்ளது, மேலும் இது பல அமெரிக்க உயர்நிலைப் பள்ளிகளில் கட்டாய வாசிப்பாக உள்ளது. டி. எச். லாரன்ஸ் இதை "அமெரிக்க கற்பனையின் சரியான படைப்பு" என்று அழைத்தார்.'}
 wrong-script paragraphs left: 0
