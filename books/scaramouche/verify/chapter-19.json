@@ -1,0 +1,682 @@
+{
+ "chapter": 19,
+ "paras": 91,
+ "suspect_before": 7,
+ "fixed": 5,
+ "suspect_after": 2,
+ "median_ratio": 1.21,
+ "mean_sim": 0.755,
+ "paras_detail": {
+  "1": {
+   "sim": 0.801,
+   "chrf": 67.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "On a Sunday in March, Miley. De Kercadio walked with his aunt on the vast terrace of the Château de Chaudron in the bright morning sunshine."
+  },
+  "2": {
+   "sim": 0.663,
+   "chrf": 51.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Although naturally of a pleasant disposition, lately he had been in a peculiar irritable temper, exhibiting signs of a debauched worldliness, which convinced Mrs. de Soudran that her brother Quintin had improperly educated the child. She seemed to be knowledgeable in all the things a woman did not know, and ignorant in all the things a woman should know. At least that was the view of MTE Soudron.",
+   "old_ta": "இயல்பாகவே இனிமையான குணமுடையவராக இருந்தும், சமீப காலமாக அவர் வினோதமான எரிச்சலுடன் காணப்பட்டார். ஒரு கவலையற்ற உலகியல் மனப்பான்மையின் அறிகுறிகளை வெளிப்படுத்தினார். ஒரு பெண் அறியாத விஷயங்கள் அனைத்தையும் அவர் அறிந்திருப்பதாக திருமதி. டி சௌட்ரான் நம்பினார். ஒரு பெண் தெரிந்து கொள்ள வேண்டிய விஷயங்கள் அனைத்தையும் அவர் அறியாதவராகவே தோன்றினார். அதுவே திருமதி. டி சௌட்ரான் அவர்களின் கருத்தாக இருந்தது.",
+   "old_sim": 0.506,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "3": {
+   "sim": 0.739,
+   "chrf": 42.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Tell me, mother,\" said Aline, \"are all men animals?\""
+  },
+  "4": {
+   "sim": 0.853,
+   "chrf": 50.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Unlike her brother, Madame La Comtesse was tall and imposing. M. Before her marriage to de Soudran, she was described by the worst of people as having no one in her family except herself. She now looked at her little niece from her lofty height with shocked eyes."
+  },
+  "5": {
+   "sim": 0.797,
+   "chrf": 51.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Honestly, Alin, you have a knack for asking the most confusing and inappropriate questions.\""
+  },
+  "6": {
+   "sim": 0.465,
+   "chrf": 61.1,
+   "ratio": 1.59,
+   "why": [
+    "meaning"
+   ],
+   "back": "Perhaps it is because I find life confusing and irrelevant."
+  },
+  "7": {
+   "sim": 0.889,
+   "chrf": 48.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Is this life? A young woman should not talk about life."
+  },
+  "8": {
+   "sim": 0.776,
+   "chrf": 39.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Why not when I am alive? You're not saying it's wrong to be alive? '"
+  },
+  "9": {
+   "sim": 0.886,
+   "chrf": 58.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It is an improper act for a young unmarried woman to try to know too much about life. When I remind you of your absurd question about men, that man is God's supreme creation, you will probably think you have the answer."
+  },
+  "10": {
+   "sim": 0.644,
+   "chrf": 34.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "எம்.எம்.இ. De Sautron did not call for the matter to be pursued. But the M.L. De Kercadio's poor upbringing made her stubborn.",
+   "old_ta": "எம்.எம்.இ. டி சௌட்ரான் இந்த விஷயத்தை மேலும் தொடரவில்லை. ஆனால் எம்.எல்.எல்.இ. டி கெர்காடியோவின் கோபமூட்டும் வளர்ப்பு அவளை முரட்டுத்தனமாக மாற்றியது.",
+   "old_sim": 0.418,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.856,
+   "chrf": 35.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If so,\" she said, \"can you tell me why they are so attracted to people of our sex?\""
+  },
+  "12": {
+   "sim": 0.811,
+   "chrf": 39.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The madam stood motionless, raising her hands in shock. Then he looked up at his beautiful, high-set nose."
+  },
+  "13": {
+   "sim": 0.92,
+   "chrf": 42.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Sometimes - indeed, my dear Aline, - you go through everything that you understand. I will write to Quintin, saying that it is well with everyone that you should marry soon."
+  },
+  "14": {
+   "sim": 0.742,
+   "chrf": 64.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Uncle Quentin left the matter to my own decision,\" Aline reminded her."
+  },
+  "15": {
+   "sim": 0.651,
+   "chrf": 51.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That,\" said the mother with full confidence, \"is the last and the worst of his faults.\" Who would have heard of a woman being left to decide her own marriage? This is... It is almost uncivil to make her think of such things. \"Mother de Soudran shuddered. \"Quentin is a rogue. His behaviour was not unheard of. M. He must put you forward to decide if you are the person he deserves de la Tour d'Asir! \"he shuddered again. \"It's a rude, almost... A feeling of love... Oh God! When I married your uncle, all this was arranged between our parents. I first saw him when he came to sign the contract. If it had been otherwise, I would have died in shame. This is how these matters should be handled."
+  },
+  "16": {
+   "sim": 0.813,
+   "chrf": 42.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You are absolutely right. But since my case did not go like this, if I handle it without the others, you will forgive me. M. De la tour d'Asir wants to marry me. He has been allowed to pay his court. I have to inform him to stop doing it."
+  },
+  "17": {
+   "sim": 0.651,
+   "chrf": 54.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Miss. De Soudran stood motionless with embarrassment. His long face turned white; he seemed to be breathing with difficulty."
+  },
+  "18": {
+   "sim": 0.814,
+   "chrf": 43.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"But... But... What are you saying? \"she said."
+  },
+  "19": {
+   "sim": 0.672,
+   "chrf": 62.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Quietly, Alain repeated his statement."
+  },
+  "20": {
+   "sim": 0.754,
+   "chrf": 26.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"But it's really bad! M. You can't let a nice guy like Le Marquis play like this! It's only a week since you let him know you'll be his wife!"
+  },
+  "21": {
+   "sim": 0.785,
+   "chrf": 34.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I was... I did it in a hurry. Since then, M. Le Marquis's own conduct made me realise my mistake. '"
+  },
+  "22": {
+   "sim": 0.893,
+   "chrf": 51.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But - oh my God!\" cried the Countess. \"Do you not see this great honor that is coming to you?\" The Marquis is going to make you the First Lady of Brittany. Yet, you are a little fool, and Quintin is a greater fool, and you are ignoring this extraordinary good fortune! I warn you. \"She raised her index finger in warning. \"If you persist in this stupid joke, he may certainly withdraw the offer of the Marquis de la Tour d'Asir and depart in just shame.\""
+  },
+  "23": {
+   "sim": 0.733,
+   "chrf": 25.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Madam, this is what I am trying to tell you, this is what I really want.\""
+  },
+  "24": {
+   "sim": 0.625,
+   "chrf": 31.8,
+   "ratio": 2.06,
+   "why": [],
+   "back": "\"Oh, you're crazy."
+  },
+  "25": {
+   "sim": 0.74,
+   "chrf": 39.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Madam, I may be wise in wishing that I were guided by my instincts. Perhaps it is also fair that I hate that the man I want to be my husband is at the same time so respectfully courting a desolate theatre actress in Faida."
+  },
+  "26": {
+   "sim": 0.609,
+   "chrf": 15.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Alain!\""
+  },
+  "27": {
+   "sim": 0.731,
+   "chrf": 34.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Isn't this true? or M. Isn't it strange for you that de la Tour d'Asir behaves in such a way at such a time? '"
+  },
+  "28": {
+   "sim": 0.607,
+   "chrf": 54.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Alain, you are an extraordinary combination. Sometimes you shock me with the immorality of your expressions; at other times you amaze me with your lack of modesty. I think you have been brought up like a small bourgeoisie. Yes, that's what it is - a small bourgeoisie. Quentin is always like a shopkeeper."
+  },
+  "29": {
+   "sim": 0.762,
+   "chrf": 29.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"M. I asked for your opinion about the behavior of de la Tour d'Asir, Mama. I did not ask myself."
+  },
+  "30": {
+   "sim": 0.612,
+   "chrf": 62.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But it is an uncivilized act for you to observe such things. You must be ignorant of them, and I cannot think of anyone who is so insensitive as to inform you. But since you have been informed, you should at least be modestly blind to things happening outside the circle of a properly treated woman. \""
+  },
+  "31": {
+   "sim": 0.914,
+   "chrf": 52.6,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"They'll still be out of my orbit when I get married, won't they?\""
+  },
+  "32": {
+   "sim": 0.669,
+   "chrf": 41.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"If you are intelligent, you should not be ignorant of them. It will spoil your ignorance. M. I do not want you to know that de la Tour d'Asir has taught you so many extraordinary instructions. If you had been brought up in a nunnery, this would not have happened to you."
+  },
+  "33": {
+   "sim": 0.805,
+   "chrf": 43.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But you didn't answer me, Mom!\" cried Aline, in a poor voice. \"My chastity is not in question. The chastity of de la Tour d'Asier is in question. '"
+  },
+  "34": {
+   "sim": 0.771,
+   "chrf": 48.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Chastity!\" The maid's lips trembled in horror. The horror spread to his face. Where did you learn that horrible, that inappropriate word?"
+  },
+  "35": {
+   "sim": 0.739,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Later, Maître de Soudran committed violence against her feelings. He realized that great calm and prudence were required here. \"My child, knowing many things you should not know, there is no harm in my saying that a good man should have these little distractions.\""
+  },
+  "36": {
+   "sim": 0.595,
+   "chrf": 33.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"But why? Why is this?"
+  },
+  "37": {
+   "sim": 0.766,
+   "chrf": 51.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, God, you are asking me the riddles of nature. Because that's what it is. Because that's how humans are."
+  },
+  "38": {
+   "sim": 0.802,
+   "chrf": 39.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Since men are animals, what do you mean - that's what I started asking you.\""
+  },
+  "39": {
+   "sim": 0.663,
+   "chrf": 28.9,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Alain, you are very stupid.\""
+  },
+  "40": {
+   "sim": 0.823,
+   "chrf": 45.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You mean I don't see things the way you think I do, Mom? I don't expect much, as you might think; but M. While de la Tour d'Asir fascinates me, I have a right to expect him not to fascinate a theatre stage. I feel that I have a subtle connection to that indescribable being that corrupts and humiliates me. The Marquis is a dullard whose charm at best earns him artificial plaudits, both silly and extraordinary. They get nothing when they fall from the lips, which are still warm from the filth of the woman's kisses. '"
+  },
+  "41": {
+   "sim": 0.573,
+   "chrf": 27.9,
+   "ratio": 0.81,
+   "why": [],
+   "back": "She was so shocked that she did not speak for a moment. Then -"
+  },
+  "42": {
+   "sim": 0.736,
+   "chrf": 42.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Oh my God!\" she exclaimed. I should not have doubted your imagination."
+  },
+  "43": {
+   "sim": 0.752,
+   "chrf": 62.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I couldn't avoid it, Mom. Every time his lips touch my fingers, I think of the last thing they touched. I immediately go to wash my hands. Next time, Mom, if you're not talented enough to convey my message to him, I'll call for water and wash them in his presence."
+  },
+  "44": {
+   "sim": 0.62,
+   "chrf": 53.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"But what can I say? How... In what words can I convey such a message? \"Amma was stunned."
+  },
+  "45": {
+   "sim": 0.678,
+   "chrf": 47.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Talk to him openly, mom. It will be easier in the end. Tell him that no matter how unclean his life has been in the past, no matter how much he wishes it to be in the future, at least he should study purity with a view to marrying a virgin who is pure and spotless. \""
+  },
+  "46": {
+   "sim": 0.789,
+   "chrf": 38.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The madam turned back, and putting her hands over her ears, the horror was visible on her beautiful face. His large breast was shaking."
+  },
+  "47": {
+   "sim": 0.77,
+   "chrf": 33.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh, how could you?\" she sighed. \"How can you use such words? Where did you learn?"
+  },
+  "48": {
+   "sim": 0.921,
+   "chrf": 55.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"In the church,\" said Alin."
+  },
+  "49": {
+   "sim": 0.891,
+   "chrf": 49.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Ah, but in the church many things are said... Things I don't think I can say about the world. My dear child, how can I Can you say the same for Le Marquis? How can I say that?"
+  },
+  "50": {
+   "sim": 0.544,
+   "chrf": 5.3,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Tell me?"
+  },
+  "51": {
+   "sim": 0.609,
+   "chrf": 15.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Alain!\""
+  },
+  "52": {
+   "sim": 0.778,
+   "chrf": 42.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, here it is,\" said Aline. \"I need to do something to save myself from embarrassment. M. I hate Le Marquis - a disgusting man. However great it may be to become Marquis de la Tour d'Asir, I would rather marry a disciplined carpenter."
+  },
+  "53": {
+   "sim": 0.724,
+   "chrf": 41.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Such was her passion and determination that Mrs. De Soudran recovered from his frustration and tried to convince the others. Alina is his sister's daughter, and such a marriage would be the family's pride. It should not be stopped at any cost."
+  },
+  "54": {
+   "sim": 0.856,
+   "chrf": 62.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Listen, my dear,\" she said. \"We will discuss. The Marquis is not here today, and he will not be back until tomorrow. '"
+  },
+  "55": {
+   "sim": 0.724,
+   "chrf": 52.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"That's true. I know where he's gone - or at least who he's gone with. God, the dull girl has a father and a stupid man who wants to make her his wife, and they both want nothing to do. I think they agree with you that a great gentleman should have little distractions, ma'am. \"Her contempt burned like fire. \"However, madam, what is the point of your statement?\""
+  },
+  "56": {
+   "sim": 0.733,
+   "chrf": 35.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You will be back from Kavrilak the day after tomorrow. M. De la Tour d'Asir will follow suit. \""
+  },
+  "57": {
+   "sim": 0.966,
+   "chrf": 57.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"You mean after this dirty candle has burned out?\""
+  },
+  "58": {
+   "sim": 0.698,
+   "chrf": 53.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You can call it whatever you want.\" Madam, now you are frustrated that you cannot control your sister's daughter's expressions. \"There will be no MLE in Gavrilak. Bina. This will be in the past. It was unfortunate that he met her at such a moment. Anyway, the slip is very attractive. And you can't deny that. And you have to make offers.",
+   "old_ta": "\"அதை நீங்கள் எப்படி வேண்டுமானாலும் அழைக்கலாம்.\" அம்மா, இப்போது நீங்கள் உங்கள் சகோதரியின் மகளின் தவறான வெளிப்பாடுகளைக் கட்டுப்படுத்த முடியாமல் விரக்தியடைந்துவிட்டீர்கள். \"காவ்ரிலாக்கில் இனிமேல் திருமதி. பினே இருக்க மாட்டார். இந்த விஷயம் கடந்த காலத்தின் ஒரு பகுதியாகிவிடும். அவர் அந்த நேரத்தில் அவளைச் சந்தித்தது துரதிர்ஷ்டவசமானது. அந்தப் பெண் மிகவும் கவர்ச்சியாக இருக்கிறாள். அதை நீங்கள் மறுக்க முடியாது. நீங்கள் கொஞ்சம் சலுகை காட்ட வேண்டும்.\"",
+   "old_sim": 0.506,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "59": {
+   "sim": 0.919,
+   "chrf": 44.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"M. Le Marquis had a formal marriage proposal for me a week ago. And to fulfill the wish of the family, and more... \"He said, hesitating for a moment, and with a thin pain, he began to speak again,\" I agreed to him, because I thought that whoever I marry would not make a big difference. I must now withdraw that consent, Madam, for the reasons I have given you."
+  },
+  "60": {
+   "sim": 0.573,
+   "chrf": 41.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The lady was very upset. \"Alain, I will not forgive you! Your Uncle Quentin will be very sad. You don't know what you're talking about, what a wonderful thing you're denying. Don't you have any sense of your situation or your birth? '"
+  },
+  "61": {
+   "sim": 0.814,
+   "chrf": 53.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"If I hadn't done that, Mom, I would have ended up somewhere. Though I tolerated the case for a moment, it was only because I realized the importance of a universally appropriate marriage. But I ask for something more than marriage; and Uncle Quintin has entrusted that decision to me. \""
+  },
+  "62": {
+   "sim": 0.911,
+   "chrf": 60.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"May God forgive him!\" said the mother. Then she hurriedly continued: \"Leave this to me now, Aline. Guide me - Oh, lead me! \"her voice was pleading. \"I will consult your uncle Charles. But don't make a definitive decision until this unfortunate affair is over. Charles will know how to arrange it. M. Le Marquis will pardon, child, for thy tyranny demands it; but not in sackcloth and ashes. You wouldn't listen to that, would you?"
+  },
+  "63": {
+   "sim": 0.717,
+   "chrf": 41.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Alain shrugged his shoulders. \"I did not ask for anything,\" she said, and it was neither in agreement nor in opposition."
+  },
+  "64": {
+   "sim": 0.878,
+   "chrf": 52.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Therefore, Smt. De Sautron interviewed her husband. He is a small, middle-aged man, very aristocratic in appearance and with a certain sharp sense of humour. He took the same tone to her that Aline took to him, and found her very confusingly unfashionable in Aline. He also borrowed many of Alleyn's phrases."
+  },
+  "65": {
+   "sim": 0.676,
+   "chrf": 45.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Monday afternoon, M. On de la Tour d'Acier's return to Berlin, when he reached Masto, he was greeted by the Master le Comte de Soudran, who wanted to have a word with him before he changed."
+  },
+  "66": {
+   "sim": 0.838,
+   "chrf": 33.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Gervais, you're an idiot,\" is M. Le Comte's was the best start."
+  },
+  "67": {
+   "sim": 0.795,
+   "chrf": 36.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You have no message for me, Charles,\" said M. Le Marquis answered. What nonsense are you struggling to complain about?"
+  },
+  "68": {
+   "sim": 0.902,
+   "chrf": 54.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He leaned tiredly on a sofa, his long beautiful body spread out there, and looked at his friend with a tired smile on the majestic, beautiful pale face that had withstood the onslaught of age."
+  },
+  "69": {
+   "sim": 0.699,
+   "chrf": 43.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's your last one. This is the girl. \""
+  },
+  "70": {
+   "sim": 0.819,
+   "chrf": 45.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh! Go! An incident; it is not a folly. \""
+  },
+  "71": {
+   "sim": 0.698,
+   "chrf": 50.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"It's such a folly at a time like this,\" Sautron insisted. Markus looked at a question. The Count answered. \"Alain,\" she said, pregnant. \"She knows it. How could she know I couldn't tell, but she knew, she was so hurt."
+  },
+  "72": {
+   "sim": 0.58,
+   "chrf": 35.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "The smile on Mark's face was gone. He controlled himself."
+  },
+  "73": {
+   "sim": 0.589,
+   "chrf": 23.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Are you sorry?\" he asked, his voice choking with concern."
+  },
+  "74": {
+   "sim": 0.806,
+   "chrf": 52.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"But yes. You know what she is. You know the goals she has set. It hurts her that you have to continue this affair with the binet while you are here for the purpose of making love to her. \""
+  },
+  "75": {
+   "sim": 0.802,
+   "chrf": 67.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"How do you know?\" asked La Tour d'Asir."
+  },
+  "76": {
+   "sim": 0.751,
+   "chrf": 57.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She has told her secret to her aunt. It seems that the child who committed the sin had some reason. \"When you come to kiss her hand, she says she won't tolerate it with her still unclean lips... Oh, you understand. You appreciate that such an impression is made of a pure, sensitive woman like Aline. She said - I'll tell you what - the next time you kiss her hand, she'll take the water and wash it out in front of your eyes."
+  },
+  "77": {
+   "sim": 0.76,
+   "chrf": 54.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Mark's face was red. He got up. Aware of his violent and intolerant temper, M. De Soudran expected that he might explode. But there was no explosion. The Marquis turned away from him and walked slowly towards the window, his head bowed, his hands behind his back. He stood there, speaking without turning, his voice at once sullen and longing."
+  },
+  "78": {
+   "sim": 0.829,
+   "chrf": 46.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "You're right Charles, I'm an idiot - a damned idiot! I have enough knowledge to realize it. I think that's how I lived. I never had to refuse anything I wanted. \" Then he suddenly changed and burst into flames. \"But, my God, I love Aline as if I had never wanted anything! If I had lost her because of my stupidity, I think I should have committed suicide in anger. \"He hit his forehead with his hand. \"I am an animal!\" he said. \"If the sweet saint knew of these petty evil deeds, I should know that she would hate me; I tell you, Charles, I will go to the fire to regain her honour.\""
+  },
+  "79": {
+   "sim": 0.787,
+   "chrf": 48.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I hope I can get it back by easy means,\" said Charles; and then, to ease the situation which had troubled him, he made a feeble joke. \"You are asked to avoid going through some fires that are not accounted for by a woman of a more pure nature.\""
+  },
+  "80": {
+   "sim": 0.509,
+   "chrf": 31.3,
+   "ratio": 1.35,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"In the case of that B'nai B'rith girl, it's over - it's over,\" said Marquis."
+  },
+  "81": {
+   "sim": 0.964,
+   "chrf": 95.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I congratulate you. When did you make that decision?"
+  },
+  "82": {
+   "sim": 0.871,
+   "chrf": 53.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"This is the moment. I pray to God that this could have been done twenty-four hours ago. So,... \" \"Why, her twenty-four hours are enough for me. That would have been enough for any man. She is selfish, and a burden with the soul of a mercenary. Shhh! \"he said, shaking with disgust at himself and her."
+  },
+  "83": {
+   "sim": 0.769,
+   "chrf": 40.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Aha! It will be easier for you, \"M. De Sautron said in jest."
+  },
+  "84": {
+   "sim": 0.796,
+   "chrf": 39.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Charles, don't say that. It's not like that. If you were a little more ignorant, you would have warned earlier."
+  },
+  "85": {
+   "sim": 0.677,
+   "chrf": 41.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "If you benefit from the warning, I will soon prove that I warned you."
+  },
+  "86": {
+   "sim": 0.676,
+   "chrf": 36.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I have done no wrong. I will fall at her feet and worship her. I'll put her down in front of me. With proper contrition I will ask for forgiveness, and if Heaven will help me, I will fulfill my purpose to be cleansed for her. \"He was truly in sorrow."
+  },
+  "87": {
+   "sim": 0.822,
+   "chrf": 46.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "M., who was seen only as self-sufficient, lofty, and ridiculous. This was a surprising revelation for de Sautron. He turned away from it; it made him feel like he was peering through a keyhole. He slapped his friend's shoulder.",
+   "old_ta": "தன்னிறைவு, மேட்டிமை, கேலி ஆகியவற்றைத் தவிர வேறு எதையும் பார்த்திராத எம். டி சௌட்ரனுக்கு இது ஒரு ஆச்சரியமான வெளிப்பாடு. அவர் அதிலிருந்து கிட்டத்தட்ட சுருங்கிவிட்டார்; அது அவருக்கு ஒரு முக்கியத்துவமான, எட்டிப் பார்க்கும் உணர்வை அளித்தது. அவர் தனது நண்பரின் தோளைத் தட்டினார்.",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "88": {
+   "sim": 0.888,
+   "chrf": 56.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"My dear Gervais, there is a wonderful romantic mood here. This is enough. Stay tuned, I promise you that things will get better soon. I will be your ambassador, and you will have no cause for complaint."
+  },
+  "89": {
+   "sim": 0.64,
+   "chrf": 55.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "But shouldnt I go to her myself?",
+   "old_ta": "\"ஆனால் நான் அவளிடம் போகக் கூடாதா?\"",
+   "old_sim": 0.535,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "90": {
+   "sim": 0.8,
+   "chrf": 60.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"If you are clever, you will destroy yourself immediately. Write to her if you want to - express your sadness through a letter. Let me explain why you didn't see her. I will tell her that you did so on my advice, and I will do it tactfully. I'm a good diplomat, Gervais. Believe in me. \""
+  },
+  "91": {
+   "sim": 0.942,
+   "chrf": 58.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "M. Le Marquis raised his head and showed a face writhing in pain. He extended his hand. \"Okay, Charles. Serve me in this, and in everything consider me your friend."
+  }
+ }
+}

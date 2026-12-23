@@ -1,0 +1,538 @@
+{
+ "chapter": 11,
+ "paras": 75,
+ "suspect_before": 1,
+ "fixed": 0,
+ "suspect_after": 1,
+ "median_ratio": 1.2,
+ "mean_sim": 0.783,
+ "paras_detail": {
+  "1": {
+   "sim": 0.788,
+   "chrf": 57.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "That November morning, in the bright sunshine, they sat behind the makeshift house and ate breakfast, and André-Louis thought they were a curious, yet charming group. Their bustling atmosphere surrounded them. They acted as if they had no worries and were happy to think of the trials and tribulations of their nomadic life. They were eager, but cold and artificial; they were dramatic in their performance of the most ordinary acts; they were exaggerated in their gestures; they were tight-lipped and pretentious in their speech. They seemed to belong to a separate world, a non-real world, which only became real in the boards of their stage, in the light of their lamps. Good company bound them to each other; and André-Louis scoffed that this harmony between them might be the cause of their apparent unreality. In the real world, following greed and attachment prevents the likes of friendship here."
+  },
+  "2": {
+   "sim": 0.889,
+   "chrf": 59.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They were exactly eleven people, three women and eight men; and they called each other by their stage names: names that denoted their variety, and which never change - or only vary to a very small extent - no matter what play they did."
+  },
+  "3": {
+   "sim": 0.796,
+   "chrf": 51.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"We,\" Pantaloon informed him, \"are one of the few firm groups of true artists, upholding the traditions of the old Italian art of comedy. We are not to have our memories distressed and our knowledge blurred by artificial phrases that result from the cunning of a bad writer. Each one is his own author, to the extent that he cultivates the area assigned to him. We are improvers - improvers of the old and noble Italian school. \""
+  },
+  "4": {
+   "sim": 0.909,
+   "chrf": 42.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"When I saw you practicing your improvisation, I guessed it,\" Andre-Louis said."
+  },
+  "5": {
+   "sim": 0.548,
+   "chrf": 50.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "Pantaloon shrugged."
+  },
+  "6": {
+   "sim": 0.849,
+   "chrf": 54.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Sir, I have noticed that your humour is sharp, not harsh. And it's very good. I think there should be humour with such a face. But it can also lead you astray, as in this case. That rehearsal - the most unusual thing we had - was required because of the theatricality of our Leandre. We are trying to instill in him through practice an art which nature itself has failed to impart, and which is against his present needs. If he continues to fail to do justice to our school... But we shall not disturb our present harmony with the unpleasant prospect of misfortunes which we still wish to avoid. We love our Leandre for all her faults. Let me introduce you to our team."
+  },
+  "7": {
+   "sim": 0.777,
+   "chrf": 60.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "And he introduced himself in detail. He pointed to the long and loving Rodomont, who already knew André-Louis."
+  },
+  "8": {
+   "sim": 0.87,
+   "chrf": 60.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"His long body and crooked nose were superficial qualifications for playing roaring captains,\" Pantaloon explained. \"His lung-burst has justified our selection. You should hear him roar. At first we called him Spavento or Ebuande. But it's not what a great artist deserves. Since the great Mondor amazed the world, there has never been a more monstrous man on stage. So we gave him the name Rodomont, which Mondor made famous; and I assure you, as an actor and a gentleman - I am, or was, a gentleman, mensier - he has vindicated us."
+  },
+  "9": {
+   "sim": 0.778,
+   "chrf": 56.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "His small eyes shone brightly on his large swollen face, and he turned their gaze upon the object of his admiration. The terrible Rodomont, bewildered by such fame, was ashamed like a schoolgirl at the sight of André-Louis's fierce gaze."
+  },
+  "10": {
+   "sim": 0.819,
+   "chrf": 51.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Here is Scaramouche, you already know him. Sometimes he's Scabin, sometimes Coviello, but mainly Scaramouche, and I want to tell him, I think he's very - very relevant sometimes. Because he is Scaramouche not only on stage, but in the world. He has a cunning sense of trickery, an art of deceiving people, and sometimes a daring aggression when he thinks he has escaped retribution. He is the Scaramouche, the little brawler, present in every aspect of life. And I can tell you more. But I am naturally kind and loving toward all mankind."
+  },
+  "11": {
+   "sim": 0.833,
+   "chrf": 59.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Just like the priest said when he kissed the servants,\" Scaramouche shouted and continued eating."
+  },
+  "12": {
+   "sim": 0.676,
+   "chrf": 37.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Pantaloon said, \"His humour, if you notice it, is as sharp as yours.\" He moved. \"Well, then, the man with that rude nose and that grinning, rustic face is definitely Pierrot. Who else could it be?"
+  },
+  "13": {
+   "sim": 0.648,
+   "chrf": 31.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I can do better in playing lovers,\" said the village fairy."
+  },
+  "14": {
+   "sim": 0.695,
+   "chrf": 38.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"That is the Brahman of Pierrot,\" said Pantaloon, scornfully. \"Polikinel is this heavy, curly-browed rascal who grows old in sin and hungers for old age. As you can imagine, each one is designed by nature for his or her role. This dashing, spotty jackknaps Harlequin; modern immorality is not replaced in your glossy Harlequin, but the real original clown, ripped and sewn, the brave, cowardly, cunning clown. \""
+  },
+  "15": {
+   "sim": 0.792,
+   "chrf": 55.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Each of us, as you can sense, was designed by nature for the role he played,\" said Harlequin, like the leader of the group."
+  },
+  "16": {
+   "sim": 0.855,
+   "chrf": 62.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Physically, my friend, only physically, otherwise we should not have so much difficulty in teaching this beautiful Leandre to become a lover. Then here is Pascarell, who is sometimes a pharmacist, sometimes a notary, sometimes an Edubid - a kind, affable colleague. He is also a great cook and being a child of Italy, it is a land of fat goons. Finally, I am myself, and I play the father of the company, the father figure Pantaloon, very properly. Sometimes, true enough, I am a drowsy husband, sometimes an ignorant, self-centered doctor. But I rarely have to call myself someone else, other than Pantaloon. Otherwise, I only have one name - a real name. It is Binet, Mencieur."
+  },
+  "17": {
+   "sim": 0.759,
+   "chrf": 46.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Now let's look at the women... The first in the senior line is the madam. \"He waved one of his large hands at a woman forty-five years old, with a puffed-up chest and smiling blonde hair. The woman was sitting at the very bottom of the steps of the cruise ship. \"She is our ducne, or mother, or nurse as the case may be. She is known as Madame, very simple and royal. If he had a name in the world that he'd ever forgotten, that's probably fine. Then there is this beautiful young woman with a slanting nose and a wide mouth, who is definitely our soubrette Colombine, and finally, my daughter Climene, a talented sweetheart who can only perform in French comedy, and who has the bad idea of becoming a member."
+  },
+  "18": {
+   "sim": 0.84,
+   "chrf": 35.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The beautiful Climen - she was actually beautiful - shed her brown curly hair and smiled at André-Louis. He now realized that her eyes were brown, not blue."
+  },
+  "19": {
+   "sim": 0.95,
+   "chrf": 53.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Don't believe him, Your Majesty. I am queen here, and I would rather be queen here than slave in Paris. \""
+  },
+  "20": {
+   "sim": 0.907,
+   "chrf": 58.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Mademoiselle,\" said André-Louis, very respectfully, \"wherever she wishes to reign, she will be queen.\""
+  },
+  "21": {
+   "sim": 0.846,
+   "chrf": 45.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Her only response was a shy, yet charming, look from beneath the drooping eyelids. Meanwhile her father was crying out at the beautiful young man whose lovers were playing - \"Heard Leandre! This is the speech you need to practice."
+  },
+  "22": {
+   "sim": 0.726,
+   "chrf": 30.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Lendre raised tired eyebrows. \"Is that so?\" he said, shaking his shoulders. \"Very normal.\""
+  },
+  "23": {
+   "sim": 0.79,
+   "chrf": 34.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Andre-Louis laughed. \"More than you think. Leandre is clever. எம்.எல்.ஈ. The trick lies in saying that it is a normal thing to call Clem the queen."
+  },
+  "24": {
+   "sim": 0.841,
+   "chrf": 29.0,
+   "ratio": 0.83,
+   "why": [],
+   "back": "M. Some, including Bine, laughed in good humour."
+  },
+  "25": {
+   "sim": 0.633,
+   "chrf": 39.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Do you think he knows what that means when he says that?\" Oh yes! All his subtleties are in ignorance."
+  },
+  "26": {
+   "sim": 0.72,
+   "chrf": 54.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "As the discussion became more general, André-Louis soon learned what more there was to learn about the surfing group. They were on their way to the city of Guesne, where they hoped to prosper at the fair that was to open the following Monday. They would enter the city at noon in a victory procession, set up their stage in the Old Market, and march into the city on the same Saturday night. The Binevs will present their first performance on their own new tapestry - or display - that will amaze the rural population. Then M. Pinney sighed, and gave himself to Poliquinelle, who sat to his left, old and dark, with conical eyebrows."
+  },
+  "27": {
+   "sim": 0.783,
+   "chrf": 45.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But we will lose Felicien,\" he said. I dont know what we would do without him."
+  },
+  "28": {
+   "sim": 0.423,
+   "chrf": 19.0,
+   "ratio": 1.33,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh, we'll plan,\" said the policeman, eating a lot."
+  },
+  "29": {
+   "sim": 0.823,
+   "chrf": 52.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"So you always, no matter what happens, know that whatever you plan in any case will not fall on you.\""
+  },
+  "30": {
+   "sim": 0.88,
+   "chrf": 41.4,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"It wouldn't be hard to replace him with someone else,\" Harlequin said."
+  },
+  "31": {
+   "sim": 0.723,
+   "chrf": 66.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"True, if we were in a civilized country. But where can we find even one of his poorest qualities among the rural population of Brittany? \" Pene returned to André-Louis. He was our property manager, our machinist, our stage carpenter, our affairs man, and occasionally he acted."
+  },
+  "32": {
+   "sim": 0.912,
+   "chrf": 51.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I think part of Figaro,\" said Andre-Louis, which caused laughter."
+  },
+  "33": {
+   "sim": 0.73,
+   "chrf": 49.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"So you know Beaumarchais!\" said Pinnett, looking at the young man with a new interest."
+  },
+  "34": {
+   "sim": 0.576,
+   "chrf": 40.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I think he is somewhat well known."
+  },
+  "35": {
+   "sim": 0.95,
+   "chrf": 53.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Of course, it's in Paris. But I never dreamed that his fame would reach the wilds of Brittany. \""
+  },
+  "36": {
+   "sim": 0.851,
+   "chrf": 33.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But I was in Paris for a few years - at Louis Le Grand's lycée. That is where I got to know about his works."
+  },
+  "37": {
+   "sim": 0.65,
+   "chrf": 45.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"A dangerous man,\" the Policenel said emotionally."
+  },
+  "38": {
+   "sim": 0.77,
+   "chrf": 47.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Of course, you're right,\" Pantaloon agreed. \"Smart - I don't deny it, but writers don't really work for me. But there is a deadly intelligence responsible for spreading these disruptive new ideas. I think such writers should be suppressed."
+  },
+  "39": {
+   "sim": 0.817,
+   "chrf": 52.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"M. De la Tour d'Asir would probably agree with you - the great man who, by the simple act of his will, makes this common land his own property. \"And André-Louis emptied his trophy, which contained the poor Vin Kris, the drink of the players."
+  },
+  "40": {
+   "sim": 0.69,
+   "chrf": 38.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "M. explained the conditions in which they were encamped and that it had been more than half an hour. Had Pinette not been reminded, the comment would have sparked an argument. In an instant he stood up, jumped with astonishing speed to such a fat man, and issued orders like a general on the battlefield."
+  },
+  "41": {
+   "sim": 0.563,
+   "chrf": 42.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Buy it! Are you sitting here eating? Time goes on, and if you enter Quizen in the afternoon, make a deal. Go get your clothes. We'll be camping in twenty minutes. Hurry up, ladies! Get in your chassis car and try to be nice. Soon the eyes of the quisling will be upon you, and what is with your exterior today will determine your interior tomorrow. Go! Go! \"he said."
+  },
+  "42": {
+   "sim": 0.774,
+   "chrf": 52.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The dictator's implicit obedience to the dictator had them in a loop. Baskets and boxes were hauled in to get their pallets and leftovers of the meagre feast. In a second the floor was cleared, and the three women got into the wheelbarrow that had been assigned to them. The men were already climbing inside the wheelhouse when Binney turned to face André-Louis."
+  },
+  "43": {
+   "sim": 0.824,
+   "chrf": 57.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"We are parting here, sir,\" he said dramatically, \"and we have become rich by your acquaintance; your creditors and your friends too.\" He extended his thick hand."
+  },
+  "44": {
+   "sim": 0.82,
+   "chrf": 50.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Slowly, André-Louis took control of it. He had been thinking fast in the last few minutes. When he recalled the protection he had received from his pursuers from the company's lair, it seemed to him that he could not be better hidden anywhere for the time being, so long as the search for him included."
+  },
+  "45": {
+   "sim": 0.769,
+   "chrf": 50.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Sir,\" he said, \"indebtedness is on my side. Not everyone has the opportunity to sit with such a distinguished and engaged group."
+  },
+  "46": {
+   "sim": 0.644,
+   "chrf": 45.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Pene's small eyes looked at the young man suspiciously, searching for any contradiction. But he got nothing but apparent honesty and simple goodwill."
+  },
+  "47": {
+   "sim": 0.892,
+   "chrf": 45.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I leave you reluctantly,\" Andre-Louis continued. I still reluctantly separate, as I do not consider it necessary."
+  },
+  "48": {
+   "sim": 0.727,
+   "chrf": 37.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"How?\" he said, slowly withdrawing the hand that the other had held for so long."
+  },
+  "49": {
+   "sim": 0.794,
+   "chrf": 49.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Thus,\" André-Louis explained himself. \"You may think of me as some kind of sad-faced hero, looking for adventures, with no fixed purpose in life at present. You will not be surprised that I saw you and your illustrious team and felt a desire to get to know you better. You tell me that in your team, you need someone to replace your Figaro - I think you called your Felician. It may be brave of me to believe that I can fulfill a position so varied and difficult... \""
+  },
+  "50": {
+   "sim": 0.619,
+   "chrf": 32.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You must be getting into your own dirty joke again, my friend,\" said Binney, interrupting him. \"Besides,\" he said, slowly and deeply, narrowing his small eyes, \"we can talk about this idea you have come to tell us.\""
+  },
+  "51": {
+   "sim": 0.791,
+   "chrf": 50.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Oh! We cannot avoid anything. If you take me, take me as I am. What else is possible? You can turn this joke you're condemning into a profitable account, whatever it is."
+  },
+  "52": {
+   "sim": 0.741,
+   "chrf": 20.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"How?"
+  },
+  "53": {
+   "sim": 0.938,
+   "chrf": 53.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"In many ways. For example, I might teach Leandre to make love."
+  },
+  "54": {
+   "sim": 0.731,
+   "chrf": 25.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Pantaloon laughed and said, \"You have not lost faith in your abilities. You have no shame. \""
+  },
+  "55": {
+   "sim": 0.891,
+   "chrf": 41.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"So I am expressing the first quality that an actor needs.\""
+  },
+  "56": {
+   "sim": 0.736,
+   "chrf": 81.8,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Can you act?"
+  },
+  "57": {
+   "sim": 0.862,
+   "chrf": 57.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Sometimes, I think,\" said André-Louis of his performances in Rennes and Nantes, wondering when in his acting career Pantaloon's improvisations had broken the hearts of the crowd."
+  },
+  "58": {
+   "sim": 0.742,
+   "chrf": 43.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "M. Ben was thinking. \"Do you know much about theatre?\" he asked."
+  },
+  "59": {
+   "sim": 0.993,
+   "chrf": 68.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Everything,\" said Andre-Louis."
+  },
+  "60": {
+   "sim": 0.722,
+   "chrf": 43.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I made sure that modesty would not be a barrier to your career."
+  },
+  "61": {
+   "sim": 0.918,
+   "chrf": 65.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But think about it. I know many works by Beaumarchais, Eglantine, Mercier, Senier and many others of our contemporaries. I have also read the works of Molière, Racine, Corneille, and many other minor French writers. Among foreign writers, I am familiar with the works of Cozzi, Goldoni, Guarini, Bibienna, Machiavelli, Cecchi, Tasso, Aristo, and Fedini. Of the ancient writers, I am most familiar with the works of Euripides, Aristophanes, Terence, and Plautus... \""
+  },
+  "62": {
+   "sim": 0.957,
+   "chrf": 57.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Enough!\" the pantaloon roared."
+  },
+  "63": {
+   "sim": 0.829,
+   "chrf": 28.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I haven't completely finished my list yet,\" Andre-Louis said."
+  },
+  "64": {
+   "sim": 0.74,
+   "chrf": 35.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You can read the rest another day. What inspired you to study so many playwrights in the name of God?"
+  },
+  "65": {
+   "sim": 0.705,
+   "chrf": 45.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I was a student, and a few years ago I discovered that the most intimate things about man are in the reflections he gets in the theatre."
+  },
+  "66": {
+   "sim": 0.806,
+   "chrf": 58.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It is a very novel and profound discovery,\" said Pantaloon, quite seriously. \"And I never saw it coming. But is this true? Sir, this is a fact that elevates our art. It is clear to me that you are talented. This has been evident since I first met you. I can read a man. I knew you from the moment you said'good morning '. Now tell me: Do you think you could ever help me prepare for a situation? My mind, being fully engaged with a thousand details, is not always as clear as I think it is for such work. Do you think you can help me there?"
+  },
+  "67": {
+   "sim": 0.665,
+   "chrf": 9.3,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"I know I can do it.\""
+  },
+  "68": {
+   "sim": 0.787,
+   "chrf": 47.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Hmm, yes. I was sure you would come. You will soon learn the other duties Felician had. Well, if you're ready, you can come with us. I think you need a salary. \""
+  },
+  "69": {
+   "sim": 0.831,
+   "chrf": 43.7,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"If it's routine,\" said Andre-Louis."
+  },
+  "70": {
+   "sim": 0.696,
+   "chrf": 51.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "What do you mean by ten livres a month?"
+  },
+  "71": {
+   "sim": 0.938,
+   "chrf": 43.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I can't say that this is exactly the wealth of Peru.\""
+  },
+  "72": {
+   "sim": 0.805,
+   "chrf": 61.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I might go up to fifteen,\" said Pinnett, reluctantly. But times are bad."
+  },
+  "73": {
+   "sim": 0.631,
+   "chrf": 84.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "I will make them better for you."
+  },
+  "74": {
+   "sim": 0.862,
+   "chrf": 56.6,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"I have no doubt that you believe this. Then we will understand one another, will we not?"
+  },
+  "75": {
+   "sim": 0.887,
+   "chrf": 54.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Exactly,\" said André-Louis, dryly, and thus he promised to be in Thespis'service."
+  }
+ }
+}

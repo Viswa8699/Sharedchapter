@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **கேப்டன் பிளட்** (captain-blood) published: 2652 paragraphs, 51 still suspect
+- ✅ **ஸ்காரமூஷ்** (scaramouche) published: 3217 paragraphs, 61 still suspect
+- ✅ **மார்ட்டின் ஈடன்** (martin-eden) published: 2226 paragraphs, 23 still suspect
+
+## 2026-12-23
 - ✅ **தீவின் அன்னே** (anne-of-the-island) published: 1769 paragraphs, 21 still suspect
 - ✅ **இணக்கம்** (persuasion) published: 1009 paragraphs, 6 still suspect
 - ✅ **டார்சன் திரும்புகிறான்** (the-return-of-tarzan) published: 1720 paragraphs, 13 still suspect
