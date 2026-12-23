@@ -1,18 +1,12 @@
-# Add book: the-secret-agent
+# Add book: arsene-lupin-versus-herlock-sholmes
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 17 paragraphs, complete=True
-done chapter 2: 16 paragraphs, complete=True
-done chapter 3: 137 paragraphs, complete=True
-done chapter 4: 91 paragraphs, complete=True
-done chapter 5: 125 paragraphs, complete=True
-done chapter 6: 86 paragraphs, complete=True
-done chapter 7: 126 paragraphs, complete=True
-done chapter 8: 103 paragraphs, complete=True
-done chapter 9: 148 paragraphs, complete=True
-done chapter 10: 267 paragraphs, complete=True
-done chapter 11: 119 paragraphs, complete=True
-done chapter 12: 131 paragraphs, complete=True
-done chapter 13: 204 paragraphs, complete=True
-done chapter 14: 57 paragraphs, complete=True
-meta: {'title_ta': 'ரகசிய உளவாளி', 'author_ta': 'ஜோசப் கான்ராட்', 'about': 'இடம் லண்டன், காலம் 1800களின் பிற்பகுதி. திரு. வெர்லாக் ஒரு சாதாரணமான அலங்காரப் பொருட்கள் கடையின் உரிமையாளராகத் தோன்றுகிறார், ஆனால் உண்மையில் அவர் பெயரிடப்படாத ஒரு நாட்டிற்கான உளவாளி. ஆங்கில அரசியல் மற்றும் சமூகத்தில் அமைதியின்மையை ஏற்படுத்த ஒரு வெடிகுண்டை வைக்க அவரது மேலதிகாரிகளால் அவர் அழைக்கப்பட்டதும், அவர் மிகவும் சங்கடமான சூழ்நிலையில் சிக்கிக் கொள்கிறார். கான்ராடின் நாவல் கிரீன்விச் ஆய்வக குண்டுவெடிப்பின் பின்னணியில் அமைக்கப்பட்டுள்ளது, இதில் ஒரு அராஜகவாதி கட்டிடத்திற்கு அருகில் ஒரு வெடிகுண்டை வெடிக்க முயற்சி செய்து தோல்வியடைந்தார். பயங்கரவாத செயல்பாடு அதிகரித்துக்கொண்டிருந்தது, கான்ராட் அக்காலத்தின் பயம் மற்றும் நிச்சயமற்ற தன்மையைப் பயன்படுத்தி கடமை மற்றும் தீமையின் அர்த்தங்களை ஆராய்கிறார், அத்துடன் அரசியல் மற்றும் அரசியல் இயக்கங்கள் பயங்கரவாத வன்முறையில் ஏற்படுத்தும் செல்வாக்கையும் ஆராய்கிறார். "தி சீக்ரெட் ஏஜென்ட்" கான்ராடின் சிறந்த நாவல்களில் ஒன்றாக பரவலாகக் கருதப்படுகிறது, நவீன விமர்சகர்கள் 20 ஆம் நூற்றாண்டின் அரசியல் மற்றும் சமூகத்தைப் பற்றிய அவரது தொலைநோக்கு கணிப்பை பாராட்டுகிறார்கள்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 355 paragraphs, complete=True
+done chapter 2: 292 paragraphs, complete=True
+done chapter 3: 311 paragraphs, complete=True
+done chapter 4: 259 paragraphs, complete=True
+done chapter 5: 304 paragraphs, complete=True
+done chapter 6: 384 paragraphs, complete=True
+done chapter 7: 416 paragraphs, complete=True
+done chapter 8: 339 paragraphs, complete=True
+meta: {'title_ta': 'ஆர்சன் லுபின் வெர்சஸ் ஹெர்லாக் ஷோல்ம்ஸ்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'ஆர்சென் லுபின் தனது கொள்ளை சாகசங்களின் இரண்டாவது தொகுப்பில் இதுவரை இல்லாத அளவுக்கு மிகவும் பயங்கரமான எதிரியை எதிர்கொள்கிறார். இது ஒரு நேரடியான நகலாக இல்லாமல், ஒரு அன்பான அஞ்சலியாக உள்ளது. ஹெர்லாக் ஷோம்ஸ் (கோனன் டாயிலின் பதிப்புரிமை உரிமைகோரலில் இருந்து தப்பிக்க போதுமான மாற்றங்கள் செய்யப்பட்டுள்ளன) மற்றும் அவரது நண்பர் வில்சன் ஆகியோர் பிரான்சுக்கு அழைக்கப்படுகிறார்கள். முதலில் ஒரு பொன்னிறப் பெண்ணின் வழக்கிற்கு வெளிச்சம் போட அவர்கள் அங்கு செல்கிறார்கள். இதற்கு முன்பு ஆர்சென் லுபினை சந்தித்த ஷோம்ஸ், பழிவாங்கும் வாய்ப்பு கிடைத்ததில் மிகவும் மகிழ்ச்சியடைகிறார். இரண்டு கதைகள் அடங்கிய இந்தத் தொகுப்பு முதலில் 1906 முதல் 1907 வரை ஜீ சாய்ஸ் டூட் இதழில் தொடராக வெளியிடப்பட்டது, பின்னர் 1910 இல் ஆங்கிலத்தில் மொழிபெயர்க்கப்பட்டது. அங்கீகரிக்கப்படாத ஷெர்லாக் ஹோம்ஸ் இடம்பெற்ற ஒரு முந்தைய கதையைத் தொடர்ந்து, மாரிஸ் லெபிளாங்க் இந்த கதைகளுக்கான தனது எதிரியின் பெயரை மாற்ற வேண்டிய கட்டாயம் ஏற்பட்டது.'}
+wrong-script paragraphs left: 1
