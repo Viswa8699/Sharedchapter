@@ -1,0 +1,809 @@
+{
+ "chapter": 43,
+ "paras": 102,
+ "suspect_before": 17,
+ "fixed": 11,
+ "suspect_after": 9,
+ "median_ratio": 1.18,
+ "mean_sim": 0.727,
+ "paras_detail": {
+  "1": {
+   "sim": 0.699,
+   "chrf": 39.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"So you were your friend, were you?\" said Mr. Claypole, in turn, asked Boulder when they moved into Fay's house the next day, due to the deal he had made with them. \"\" \"Cod, that's what I thought last night!\" \"\""
+  },
+  "2": {
+   "sim": 0.841,
+   "chrf": 40.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Every man has a friend who is his friend,\" replied Fagin with his cunning smile. He has no friend like him anywhere."
+  },
+  "3": {
+   "sim": 0.771,
+   "chrf": 50.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Except for a few times,\" replied Morris Boulder, with the appearance of a worldly man. Some people are not anyone's enemy, but their own enemies, you know."
+  },
+  "4": {
+   "sim": 0.823,
+   "chrf": 40.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Don't believe it,\" Fagin said. \"When a man is an enemy to himself, it is because he is a friend to himself; not because he is concerned only with himself and not with others. Go! Go! There is nothing like it in nature."
+  },
+  "5": {
+   "sim": 0.354,
+   "chrf": 20.3,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If it is, it should not be,\" replied திரு.போல்டர்."
+  },
+  "6": {
+   "sim": 0.819,
+   "chrf": 49.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"That's fair. Some magicians refer to the number three as a magic number, while some refer to the number seven. It's neither, my friend, nor both. That's the only thing. \""
+  },
+  "7": {
+   "sim": 0.471,
+   "chrf": 10.6,
+   "ratio": 1.29,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Ha! Ha! \"he shouted. \"Always first place.\""
+  },
+  "8": {
+   "sim": 0.885,
+   "chrf": 65.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "In a small community like ours, my dear, said Fagin, he felt it necessary to qualify this position, \"we have a common first person, not considering myself in the same position, but including all the other young people.\""
+  },
+  "9": {
+   "sim": 0.668,
+   "chrf": 15.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "'Oh damn! Devil! \"he said."
+  },
+  "10": {
+   "sim": 0.582,
+   "chrf": 49.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Look,\" continued Fagin, as if not to mind the interruption, \"we are very much mixed up and identified in our interests, and that is as it should be. For example, your first objective is to take care of yourself."
+  },
+  "11": {
+   "sim": 0.361,
+   "chrf": 31.5,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Of course,\" replied திரு.போல்டர். \"You're right there.\"",
+   "old_ta": "\"நிச்சயமாக,\" திரு.போல்டர் பதிலளித்தார். \"நீங்கள் சொல்வது சரிதான்.\"",
+   "old_sim": 0.306,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.972,
+   "chrf": 70.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Okay! You can't take care of yourself without taking care of me, number one. \""
+  },
+  "13": {
+   "sim": 0.383,
+   "chrf": 23.9,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Second, what do you mean,\" said திரு.போல்டர், who was often self-centered."
+  },
+  "14": {
+   "sim": 0.836,
+   "chrf": 34.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"No, I don't think so!\" replied Fagin. \"You are as important to me as I am to you.\""
+  },
+  "15": {
+   "sim": 0.565,
+   "chrf": 41.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I say,\" Mr. Boulder interrupted, \"You're a very nice man, and I like you very much; but we're not that close, when it all comes down to it.\""
+  },
+  "16": {
+   "sim": 0.618,
+   "chrf": 50.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yossi,\" said Fagin, shaking his shoulders and stretching out his hands; \"think of it.\" You have done a very beautiful thing, and I love you for doing it; but at the same time I cannot tie a necklace around your neck, which is very easy to tie, and at the same time very difficult to untie - simply put, it is a catch-all rope! \"",
+   "old_ta": "\"யோசி,\" என்று ஃபேஜின் தோள்களைக் குலுக்கி கைகளை நீட்டினான்; \"யோசி. நீ மிகவும் அழகான ஒரு காரியத்தைச் செய்திருக்கிறாய், அதைச் செய்ததற்காக நான் உன்னை நேசிக்கிறேன்; ஆனால் அதே நேரத்தில் உன் கழுத்தில் என்ன கட்டும், அது மிகவும் எளிதாகக் கட்டக்கூடியது, அதே நேரத்தில் அவிழ்ப்பது மிகவும் கடினம் - சாதாரண ஆங்கிலத்தில், கழுத்தை நெரிக்கும் கயிறு!\"",
+   "old_sim": 0.529,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.573,
+   "chrf": 30.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Mr. Boulter held his handkerchief tightly around his neck; it felt uncomfortable; and although he agreed, it was just talk and not really meaning.",
+   "old_ta": "திரு. போல்டர் தனது கைக்குட்டையை கழுத்தில் இறுக்கமாகப் போட்டுக்கொண்டார்; அது சங்கடமாக இருப்பது போல் உணர்ந்தார்; மேலும் சம்மதம் தெரிவித்தாலும், அது வெறும் பேச்சாகவே இருந்தது, உண்மையில் இல்லை.",
+   "old_sim": 0.517,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.817,
+   "chrf": 48.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The gallows,\" continued Fagin, \"is a poor pointer, my dear, to the gallows, and it points to a short and sharp turn, which has stopped the lives of many brave men on the highway. You have a primary goal with you, to stay on the easy path and keep it far away."
+  },
+  "19": {
+   "sim": 0.343,
+   "chrf": 46.1,
+   "ratio": 1.45,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Of course,\" replied திரு.போல்டர். Why do you talk about such things?"
+  },
+  "20": {
+   "sim": 0.698,
+   "chrf": 54.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"To make my point clear to you,\" said the Jew, raising his eyebrows. \"If you want to do that, you depend on me. To keep my small business safe, I depend on you. The first is first for you, and the second is first for me. The more you value your primacy, the more carefully you should be mine; so we come finally to what I told you at the beginning - that respect for primacy keeps us all together, and it should do so, or else we will all dissolve in the company."
+  },
+  "21": {
+   "sim": 0.318,
+   "chrf": 23.4,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"That's true,\" he repeated with திரு.போல்டர் thought. \"Oh! You are a crafty old man!"
+  },
+  "22": {
+   "sim": 0.712,
+   "chrf": 40.6,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Mr. Fagin was delighted to see that this tribute to his talent was not just a compliment, but that he had demonstrated his cunning genius to his new employee. It is very important to reveal it at the very beginning of their introduction. To reinforce a more desirable and useful impression, he elaborated on the scale and scope of his activities, mixing fact and fiction together, to suit his purpose. Mr. Boulder's respect grew visibly, while a feeling of healthy fear accompanied it, which was more desirable to provoke."
+  },
+  "23": {
+   "sim": 0.924,
+   "chrf": 63.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It is the mutual trust that we have in each other that comforts me in the face of great loss,\" Fagin said. My best hand was taken from me yesterday morning."
+  },
+  "24": {
+   "sim": 0.748,
+   "chrf": 33.7,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"You don't want to say he's dead?\" he cried.",
+   "old_ta": "\"அவர் இறந்துவிட்டார் என்று நீங்கள் சொல்லவில்லை அல்லவா?\" என்று திரு.போல்டர் கூறினார்.",
+   "old_sim": 0.473,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "25": {
+   "sim": 0.939,
+   "chrf": 51.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"No, no,\" replied Fagin, \"not so bad. Not so bad."
+  },
+  "26": {
+   "sim": 0.731,
+   "chrf": 15.6,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I think he was -\""
+  },
+  "27": {
+   "sim": 0.685,
+   "chrf": 42.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"The one in need,\" interrupted Fagin. \"Yes, he was searched.\""
+  },
+  "28": {
+   "sim": 0.386,
+   "chrf": 11.3,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Very special?\" asked திரு.போல்டர்."
+  },
+  "29": {
+   "sim": 0.82,
+   "chrf": 49.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"No,\" replied Fagin, \"not much. He was accused of trying to steal someone's pocket, and they found a silver nipple box in his - it was his, my dear, it was his, because he himself used a nipple and he was very fond of it. Thinking they knew who the owner was, they locked him up in court until today. Aha! He is worth fifty boxes, and I will pay that price to get him back. You must know Dodger, my dear; you must know Dodger. \""
+  },
+  "30": {
+   "sim": 0.565,
+   "chrf": 36.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Well, but I hope I know him, don't you think?\" திரு.போல்டர் said.",
+   "old_ta": "\"சரி, ஆனால் நான் அவரை அறிவேன் என்று நம்புகிறேன்; அப்படி நினைக்கவில்லையா?\" என்று திரு.போல்டர் கூறினார்.",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "31": {
+   "sim": 0.797,
+   "chrf": 46.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I doubt it,\" replied Fagin, with a sigh. \"If they find no new evidence, it will be a summary conviction and we will have him back in six weeks; but if they find evidence, it will be delayed. They know how smart he is; he will get a life sentence. They will not make the trickster any less deserving of a life sentence."
+  },
+  "32": {
+   "sim": 0.535,
+   "chrf": 41.1,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What do you mean by delay and life sentence?\" திரு.போல்டர் asked. \"What is the use of talking to me like this? Why don't you speak in a way that I can understand? '",
+   "old_ta": "\"தாமதப்படுத்துவது மற்றும் வாழ்நாள் முழுவதும் சிறைத்தண்டனை என்பதால் நீங்கள் என்ன சொல்கிறீர்கள்?\" என்று திரு.போல்டர் கேட்டார். \"என்னிடம் அப்படிப் பேசுவதில் என்ன பயன்; நான் புரிந்துகொள்ளும் வகையில் ஏன் பேசக்கூடாது?\"",
+   "old_sim": 0.43,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "33": {
+   "sim": 0.854,
+   "chrf": 43.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Fagin was ready to translate these mysterious phrases into speech; and, Mr. When Boulder explains it, he would know that it refers to a combination of those words. The conversation was cut off when Master Bates entered with his hands in his trouser pocket, half-joking misery, as the words meant \"transport for life.\""
+  },
+  "34": {
+   "sim": 0.834,
+   "chrf": 48.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It's all over, Fagin,\" Charlie said, as he and his new companion introduced each other."
+  },
+  "35": {
+   "sim": 0.268,
+   "chrf": 21.2,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you trying to say?",
+   "old_ta": "\"என்ன சொல்கிறாய்?\"",
+   "old_sim": 0.161,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.86,
+   "chrf": 52.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"They have found out who the box belongs to; two or three more are to come to identify him; and the trickster is arranged to go out,\" replied Master Bates. \"I must have a full mourning suit, faggin ', and a hat-strap, and see him off before he sets sail. Jack Dawkins - the stupid Jack - the dodger - the cunning dodger - I think of going abroad for a simple twenty-pence-and-a-half cine box! I never thought he would have done it under at least a gold watch, chain and stamps. Oh, why did he not go out as a gentleman, a simple rascal, without any honor or glory, having robbed a rich old gentleman of all his possessions!"
+  },
+  "37": {
+   "sim": 0.871,
+   "chrf": 53.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Seeing this expression of emotion for his unfortunate friend, Master Bates sat down on a nearby chair, sad and depressed."
+  },
+  "38": {
+   "sim": 0.647,
+   "chrf": 36.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"What are you talking about?\" asked Fagin, looking angrily at his student. \"Wasn't he always the best carpenter you all had! Can any of you touch him or approach him with any scent? What? \"he said."
+  },
+  "39": {
+   "sim": 0.926,
+   "chrf": 49.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Not one,\" replied Master Bates, with regret; \"not one.\""
+  },
+  "40": {
+   "sim": 0.806,
+   "chrf": 50.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Then what are you talking about?\" replied Fagin, angrily; \"Why are you crying so much?\""
+  },
+  "41": {
+   "sim": 0.802,
+   "chrf": 53.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Because it is not on the record, is it?\" said Charlie, in the swiftness of his regret, completely contradicting his valued friend; \"because it cannot come out'on the table'; for no one knows even half of what he was.\" How will he stand on the Newgate calendar? Maybe it won't be there. Oh, my eye, my eye, what a blow that was!"
+  },
+  "42": {
+   "sim": 0.63,
+   "chrf": 39.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Ha! Ha! \"shouted Fagin, stretching out his right hand, and smiling, as if shaken by a stroke, at திரு.போல்டரை,\" Look how proud they are of their profession, my dear. Isn't that so beautiful? \"he said."
+  },
+  "43": {
+   "sim": 0.625,
+   "chrf": 53.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "திரு.போல்டர் nodded, Fagin, observing Charlie Bates's distress for a few seconds with deep thought and apparent satisfaction, approached the young gentleman and patted him on the shoulder."
+  },
+  "44": {
+   "sim": 0.697,
+   "chrf": 45.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"It's all right, Charlie,\" said Fagin, comfortingly; \"it will come out, it will come out for sure. Everyone knows how smart he is; he will show it himself and not bring shame to his old friends and teachers. Think of how young he is! What a thing Charlie is to be abandoned at this age of his life!"
+  },
+  "45": {
+   "sim": 0.56,
+   "chrf": 26.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Well, it's a privilege!\" Charlie said, somewhat relieved."
+  },
+  "46": {
+   "sim": 0.862,
+   "chrf": 40.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"He will have everything he needs,\" the Jew continued. \"He'll be put in a stone jar like a gentleman, Charlie. Like a gentleman! If you can't spend every day drinking beer, you can play with money."
+  },
+  "47": {
+   "sim": 0.763,
+   "chrf": 28.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"No, he won't?\" said Charlie Bates."
+  },
+  "48": {
+   "sim": 0.688,
+   "chrf": 33.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, he will,\" replied Fagin, \"Charlie will be a great man: great in eloquence: he must continue his defence; he can make a speech for himself if he wants to; we read it in the press -'Skilled fugitive - giggles - court disturbed here'- hey, Charlie, hey?\""
+  },
+  "49": {
+   "sim": 0.75,
+   "chrf": 37.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Ha! Ha! \"laughed Master Bates,\" how much fun that would be, eh? I mean, how could the artist disturb them, right?"
+  },
+  "50": {
+   "sim": 0.74,
+   "chrf": 35.8,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"It can!\" shouted Fagin. \"He will - he will!\""
+  },
+  "51": {
+   "sim": 0.829,
+   "chrf": 55.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Yes, of course he will,\" Charlie repeated, rubbing his hands."
+  },
+  "52": {
+   "sim": 0.861,
+   "chrf": 44.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Now I think I see him,\" said one of the Jews, turning his eyes to his iris."
+  },
+  "53": {
+   "sim": 0.789,
+   "chrf": 46.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"So am I,\" cried Charlie Bates. \"Ha! Ha! Ha! I'm also like that. Everything is visible before my eyes, and I do it on my soul, Fagin. What a game! What a game! The big men all try to be classy and are approached by Jack Dawkins, who is as close and comfortable as the judge's own son addressing the after-dinner - ha! Ha! Ha! \""
+  },
+  "54": {
+   "sim": 0.907,
+   "chrf": 50.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "In fact, Mr. Master Bates, who had so well understood the curious disposition of his young friend Fagin, and had originally regarded the imprisoned Dodger as a victim, now regarded him as the principal actor of a most unusual and elegant comedy, and was very impatient for the time when his old friend would have a favourable opportunity of exhibiting his talents."
+  },
+  "55": {
+   "sim": 0.78,
+   "chrf": 35.9,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"We need to know how he is today, either through some easy way or another way,\" Fagin said. \"I think.\""
+  },
+  "56": {
+   "sim": 0.876,
+   "chrf": 65.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Shall I go?\" asked Charlie."
+  },
+  "57": {
+   "sim": 0.788,
+   "chrf": 55.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Not for the world,\" replied Fagin. \"Are you crazy, my dear, absolutely crazy, you'll walk into that place - no, Charlie, no. One thing at a time is enough to lose."
+  },
+  "58": {
+   "sim": 0.817,
+   "chrf": 32.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I guess you don't want to go yourself, do you?\" Charlie joked."
+  },
+  "59": {
+   "sim": 0.942,
+   "chrf": 51.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That doesn't fit,\" Fagin replied, shaking his head."
+  },
+  "60": {
+   "sim": 0.796,
+   "chrf": 53.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Then why not send for this new kite?\" asked Master Bates, putting his hand on Noah's. \"No one knows him.\""
+  },
+  "61": {
+   "sim": 0.876,
+   "chrf": 43.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why, if he doesn't mind,\" said Fagin."
+  },
+  "62": {
+   "sim": 0.559,
+   "chrf": 39.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Watch out!\" Charlie interrupted. What should he bear in mind?"
+  },
+  "63": {
+   "sim": 0.623,
+   "chrf": 55.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Nothing really, my dear,\" said Fagin, turning to திரு.போல்டரை, \"nothing really.\""
+  },
+  "64": {
+   "sim": 0.695,
+   "chrf": 34.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Oh, I'll paraphrase that, you know,\" Noah said, turning back toward the door and nodding his head in a kind of relaxed caution. \"No, no, no. That's not in my field.\""
+  },
+  "65": {
+   "sim": 0.701,
+   "chrf": 36.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"What skill does he have, Fagin?\" said Master Bates, looking at Noah's lean body with disgust. \"He cuts off whatever is wrong, and if everything is right, he eats everything; is this his talent?\""
+  },
+  "66": {
+   "sim": 0.565,
+   "chrf": 23.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It's all right,\" he replied; \"don't dare speak to your superiors, boy, or you'll be wrong.\"",
+   "old_ta": "\"பரவாயில்லை,\" என்று திரு.போல்டர் பதிலளித்தார்; \"உன் மேலதிகாரிகளிடம் சுதந்திரமாக நடந்து கொள்ளாதே, குட்டிப் பையனே, இல்லையென்றால் நீ தவறான இடத்தில் இருப்பாய்.\"",
+   "old_sim": 0.395,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "67": {
+   "sim": 0.901,
+   "chrf": 46.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Master Bates laughed so hard at the wonderful threat that Fagin intervened, and Mr. It took some time for Boulter to explain that he was in no danger of going to the police station; for no account of the little matter in which he was engaged, and no description of his figure, had yet been sent to the borough, and it was unlikely that he could be suspected of using the place for his lodging; and, if he had been properly disguised, it would have been a safer place than any place in London, for it would have been the last place he could go of his own accord."
+  },
+  "68": {
+   "sim": 0.734,
+   "chrf": 42.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Partly spurred by these claims, but much more by his fear of Fagin, Mr. Boulder, with a nasty reluctance, eventually agreed to make the trip. At Fagin's direction, she immediately changed into her own costume, wearing a cab driver's skirt, velvet trousers, and leather leggings: all items that were Jewish. He was also given a field hat and a cab driver's hat decorated with turnpike tickets. Thus adorned, he was about to go into the office as if a country man from Covent Garden market was going to solicit his interest; however uncomfortable, flat, and rude he was, Mr. Fagin was afraid that he would take the role completely."
+  },
+  "69": {
+   "sim": 0.817,
+   "chrf": 44.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Once these preparations were complete, he was informed of the markings and clues needed to track down the cunning fugitive. Master Bates led him through the dark and winding lanes to the very narrowest part of Bow Street. Charlie Bates told him to rush off alone, explaining the exact position of the office, how he should go straight down the lane, opening the door on the stairs on the right upon entering the courtyard, and with plenty of instructions to take off his hat when entering the room, and assured him that he would return to where they had separated."
+  },
+  "70": {
+   "sim": 0.574,
+   "chrf": 48.3,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Morris Boulder, as desired by Noah Claypole or the reader, followed precisely the instructions he received, and Master Bates, being well acquainted with the place, was able to obtain the presence of the judge without any question being asked or any obstruction in the way."
+  },
+  "71": {
+   "sim": 0.735,
+   "chrf": 52.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He was found slapping himself in a crowd of people, especially women, gathered close together in a filthy, squalid room. At the upper end of the room, there was a stage separated from the others. Against the wall on the left was a cell for prisoners, in the middle a box for witnesses, and on the right a desk for judges; the last of the notorious space was concealed by a barricade which hid the court from public view, and left the commoners to imagine (if they could) the full majesty of justice."
+  },
+  "72": {
+   "sim": 0.777,
+   "chrf": 56.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "There were only a few women at the scene of the crime. They were nodding at their friends. At the same time the clerk read some confessions to some guards and a man in plain clothes leaning on a table. A jailer was leaning against the handle wall of the crime scene, frantically poking his nose with a large key. But to avoid unnecessary conversation among the idlers, he was only clapping his keys when he was told to keep quiet or when he sternly told a woman to \"take the baby out.\" When the weight of justice was disturbed by the feeble cry of a child suffocated in his mother's shawl, he did so. The room was stinking and unhealthy; the walls were discoloured with dirt; and the ceiling was blackened. There was an old smoldering statue on the mantel-shelf, and a dusty clock above the place of the accusation - the only one that seemed to work; for the habitual familiarity with immorality, or poverty, or both, had left a stain on inanimate objects that was somewhat less unpleasant than the thick oily glue that was found on countless creatures."
+  },
+  "73": {
+   "sim": 0.949,
+   "chrf": 55.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Noah looked around him eagerly for Dodger; but there were many women who could have done better for the mother or sister of the famous character, and more than one man who could have had a strong resemblance to his father, but Mr. Dodger was not. No one was found to respond to the description given to him of Dawkins. He waited in great suspense and uncertainty until the women went out to investigate; then he was quickly relieved by the appearance of a prisoner who could have arrived immediately."
+  },
+  "74": {
+   "sim": 0.712,
+   "chrf": 41.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Mr. Singh, who entered the office with inexplicable speed, ahead of the jail officer, with his left hand in his pocket and a cap on his right hand, folded his large coat shirt as usual. Dawkins sat in the convict cell and asked loudly why he was being held in that disgraceful place."
+  },
+  "75": {
+   "sim": 0.655,
+   "chrf": 27.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Shut up, don't talk,\" the jailer said."
+  },
+  "76": {
+   "sim": 0.758,
+   "chrf": 38.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I am an Englishman, am I not?\" asked Dodger again. What privileges do I have?"
+  },
+  "77": {
+   "sim": 0.822,
+   "chrf": 35.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You will soon have concessions,\" replied the jailer, \"and pepper them.\""
+  },
+  "78": {
+   "sim": 0.654,
+   "chrf": 44.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Let us see what the Home Minister has to say, if I do not,\" said Mr. Dawkins answered. \"Now then! What is this work? I must thank the judges for having this little matter wrapped up, and not keeping me until they read the newspaper, for I have an appointment with a gentleman in town, and as I am true to my word, I will be very punctual in business matters, and if I do not arrive on time he will be gone, and perhaps no action will be taken against them for putting me off. Of course not!"
+  },
+  "79": {
+   "sim": 0.779,
+   "chrf": 40.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "At this point, Dodger wanted the prison officer to \"name both of them as they were in court,\" with an appearance that was more specific about the proceedings to follow. If Master Bates had heard the appeal, the audience would have laughed as heartily as he did."
+  },
+  "80": {
+   "sim": 0.593,
+   "chrf": 21.8,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Be quiet there!\" the guard shouted."
+  },
+  "81": {
+   "sim": 0.733,
+   "chrf": 28.3,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"What is this?\" asked a judge."
+  },
+  "82": {
+   "sim": 0.441,
+   "chrf": 10.9,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"A case of theft, sir.\"",
+   "old_ta": "\"ஒரு திருட்டு வழக்கு, உங்கள் வணக்கத்திற்கு.\"",
+   "old_sim": 0.399,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "83": {
+   "sim": 0.798,
+   "chrf": 55.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Has this guy been here before?\""
+  },
+  "84": {
+   "sim": 0.803,
+   "chrf": 50.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He must have been several times,\" the jailer replied. \"He was good everywhere else. I know him well, to your credit."
+  },
+  "85": {
+   "sim": 0.619,
+   "chrf": 38.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh! Do you know me? \"the artist asked, pointing to the word. \"Very good. It is a case of character assassination anyway. \"",
+   "old_ta": "\"ஓ! உங்களுக்கு என்னை தெரியுமா?\" என்று அந்த கலைஞர் கூப்பிட்டார். \"நல்லது. இது ஒரு வகையான குணச்சிதைவுதான்.\"",
+   "old_sim": 0.528,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "86": {
+   "sim": 0.916,
+   "chrf": 70.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Here was another laugh, and another silent cry."
+  },
+  "87": {
+   "sim": 0.982,
+   "chrf": 68.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Where are the witnesses now?\" said the clerk."
+  },
+  "88": {
+   "sim": 0.896,
+   "chrf": 41.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Aha! That's right, \"Dodger said. \"Where are they? I want to see them. \""
+  },
+  "89": {
+   "sim": 0.781,
+   "chrf": 42.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "This wish was fulfilled immediately, as a guard came forward. He saw an unfamiliar gentleman in a crowd trying to pick his pocket with a handcuff. It was so old that he tried putting it on his face and then deliberately put it back. This is why he grabbed the handcuff as close as he could. The handcuff had a silver nozzle with the owner's name engraved on the lid. The gentleman was found by the court guide and, as he was there, he swore that the noose was his and that he had missed it the day before when he had relieved himself of the aforementioned meeting. Furthermore, he noticed a young man in the crowd who was particularly active, and that young man was the handcuff piece in front of him."
+  },
+  "90": {
+   "sim": 0.869,
+   "chrf": 46.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Do you want to ask anything of this witness, boy?\" the judge asked."
+  },
+  "91": {
+   "sim": 0.842,
+   "chrf": 49.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I wouldn't put myself down by not having any conversation with him,\" Dodger replied."
+  },
+  "92": {
+   "sim": 0.9,
+   "chrf": 50.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Do you have anything to say?\""
+  },
+  "93": {
+   "sim": 0.701,
+   "chrf": 23.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Do you want to say something?\" the guard asked, tapping Dodger on the shoulder."
+  },
+  "94": {
+   "sim": 0.691,
+   "chrf": 25.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Excuse me,\" said the Dodger, with a certain nonchalance, \"did you call me?\""
+  },
+  "95": {
+   "sim": 0.63,
+   "chrf": 30.7,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"I have never seen such a rude young man,\" said the officer, laughing. \"Do you want to say something?\""
+  },
+  "96": {
+   "sim": 0.726,
+   "chrf": 44.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"No,\" replied Dodger, \"not here, for this is not the place for justice: besides, my lawyer is having breakfast with the Deputy Speaker of the House of Commons this morning; but I shall have to say somewhere else, he will say, and so will a group of very able and respectable friends, who either think they are not born, or hang up their guards before they come to see me dressed this morning.\" I am- \""
+  },
+  "97": {
+   "sim": 0.79,
+   "chrf": 28.8,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Look at that! \"He is acting with all his heart!\" said the clerk. \"Take him out.\"",
+   "old_ta": "\"அதோ! அவர் முழு மனதுடன் இருக்கிறார்!\" என்று கிளார்க் கூறினார். \"அவரை வெளியே அழைத்துச் செல்லுங்கள்.\"",
+   "old_sim": 0.515,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "98": {
+   "sim": 0.647,
+   "chrf": 45.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Come on,\" said the guard."
+  },
+  "99": {
+   "sim": 0.685,
+   "chrf": 37.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh! Okay! I'm coming, \"replied Tzad, wiping his hat with his palm. \"Ah! There is no use in you looking scared (to the bench); I will not show you a single iota of mercy. You will pay the price for this, my great players. I will not be like you! If you were to knock and ask me, I would not be free now. Here, take me to jail! Take me away!"
+  },
+  "100": {
+   "sim": 0.817,
+   "chrf": 54.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "With these last words, Dodger allowed himself to be dragged by the neck; threatened until he entered the courtyard, making it a parliamentary affair; and then the officer smiled in the face, and was in great joy and self-approval."
+  },
+  "101": {
+   "sim": 0.836,
+   "chrf": 43.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Seeing him confined to the small room, Noah had masterminded his way back to where he had left Master Bat. After waiting here for some time, the young man joined him. He looked carefully out of a vantage point and kept himself out of the scene until he could make sure no one was bothering his new friend."
+  },
+  "102": {
+   "sim": 0.786,
+   "chrf": 54.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Mr. Dodger gave the enthusiastic news that Dodger had done full justice to his upbringing and had established a distinguished reputation for himself. The two hurried back together to inform Fagin."
+  }
+ }
+}

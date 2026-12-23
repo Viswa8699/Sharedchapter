@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **டர்பர்வில் குடும்பத்து டெஸ்** (tess-of-the-durbervilles) published: 3223 paragraphs, 40 still suspect
+- ✅ **ஆலிவர் ட்விஸ்ட்** (oliver-twist) published: 3830 paragraphs, 56 still suspect
+
+## 2026-12-23
 - ✅ **ரகசிய உளவாளி** (the-secret-agent) published: 1627 paragraphs, 20 still suspect
 - ✅ **ஆலன் குவாட்டர்மெயின்** (allan-quatermain) published: 1101 paragraphs, 10 still suspect
 - ✅ **கடின காலங்கள்** (hard-times) published: 2215 paragraphs, 50 still suspect

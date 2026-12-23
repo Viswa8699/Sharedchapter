@@ -1,0 +1,468 @@
+{
+ "chapter": 7,
+ "paras": 63,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.25,
+ "mean_sim": 0.784,
+ "paras_detail": {
+  "1": {
+   "sim": 0.784,
+   "chrf": 57.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She descended from Mount Tess to Trondridge Cross. She waited in vain for her seat in the van returning from Chesborough to Shawston. She did not know what the others said to her when she entered, but she answered them; and when they resumed their journey, she went inwardly, not outwardly."
+  },
+  "2": {
+   "sim": 0.741,
+   "chrf": 32.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "One of the men traveling with her spoke to her with a sharpness that no one had ever spoken to before: \"Why, you fool! Such roses at the beginning of June!"
+  },
+  "3": {
+   "sim": 0.941,
+   "chrf": 59.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Then, she realized the sight that had appeared to their amazed eyes: roses on her chest; roses on her hat; roses and strawberries up to the rim of her basket. She blushed and said with confusion that the flowers had been given to her. When the passengers did not look, she stole the delicate flowers from her hat, put them in a basket, and covered them with her handkerchief. Then she began to think again, and looking down, the rose-prick on her chest accidentally pierced her jaw. Like all the slum-dwellers of Blackmoor Vale, Tess was steeped in fantasies and metaphysical superstitions; she thought it was a bad omen - the first bad omen she had noticed that day."
+  },
+  "4": {
+   "sim": 0.844,
+   "chrf": 49.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The van only went as far as Shawston, and pedestrians had to descend several miles from the hill town to the Marlott Valley. Her mother had advised her to stay the night at the house of a slum girl they knew if she felt too tired to come; accordingly, she did not leave the house until noon the next day."
+  },
+  "5": {
+   "sim": 0.942,
+   "chrf": 62.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "When she entered the house, she realized in an instant through her mother's triumphant demeanor that something had happened in the interim."
+  },
+  "6": {
+   "sim": 0.775,
+   "chrf": 26.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh yes, I know everything! I said everything would be fine, now it's proven!"
+  },
+  "7": {
+   "sim": 0.81,
+   "chrf": 27.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Since I've been out?\" asked Tess, tired of \"What?\"",
+   "old_ta": "\"நான் வெளியே சென்றிருந்ததிலிருந்து? என்ன நடந்திருக்கிறது?\" என்று சோர்வுடன் கேட்டாள் டெஸ்.",
+   "old_sim": 0.45,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.625,
+   "chrf": 28.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Her mother looked at the woman with complete approval and said, \"Then you have convinced them!\"",
+   "old_ta": "அவளுடைய தாய் அந்தப் பெண்ணை முழுமையாகப் பார்த்துவிட்டு, \"அப்படியானால் நீ அவர்களைச் சமாதானப்படுத்திவிட்டாய்!\" என்று நகைச்சுவையாகக் கூறினார்.",
+   "old_sim": 0.545,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.962,
+   "chrf": 57.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"How do you know, Mom?\""
+  },
+  "10": {
+   "sim": 0.67,
+   "chrf": 48.4,
+   "ratio": 1.75,
+   "why": [],
+   "back": "I have received a letter."
+  },
+  "11": {
+   "sim": 0.987,
+   "chrf": 88.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Tess remembered that there would have been time for this."
+  },
+  "12": {
+   "sim": 0.647,
+   "chrf": 46.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Mrs. D'Urberville says he wants to take care of a small poultry farm, which is his hobby. But this is his cunning way of getting you there without raising your hopes. He will treat you as a relative - that's what it means."
+  },
+  "13": {
+   "sim": 0.955,
+   "chrf": 66.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"But I didn't see her."
+  },
+  "14": {
+   "sim": 0.189,
+   "chrf": 7.4,
+   "ratio": 0.87,
+   "why": [
+    "meaning"
+   ],
+   "back": "Have you fucked anyone?"
+  },
+  "15": {
+   "sim": 0.807,
+   "chrf": 83.7,
+   "ratio": 1.75,
+   "why": [],
+   "back": "I saw her son."
+  },
+  "16": {
+   "sim": 0.522,
+   "chrf": 34.3,
+   "ratio": 1.76,
+   "why": [],
+   "back": "Did he own her?"
+  },
+  "17": {
+   "sim": 0.692,
+   "chrf": 47.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Well - he called me Goss.\""
+  },
+  "18": {
+   "sim": 0.627,
+   "chrf": 56.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I know! Jackie - he called her a cousin! \"cried Joan to her husband. \"Well, he talked to his mother, and of course, she wants to see you there.\""
+  },
+  "19": {
+   "sim": 0.7,
+   "chrf": 20.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I don't know if I'm good at keeping chickens,\" Tess doubted."
+  },
+  "20": {
+   "sim": 0.602,
+   "chrf": 42.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't know who is more deserving. You were born into the profession and have grown up in it. People born into a profession will always know more about it than any one practitioner. Moreover, it's just a scene that you have to do something so that you don't feel obligated. \""
+  },
+  "21": {
+   "sim": 0.923,
+   "chrf": 45.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I don't think I should go,\" said Tess thoughtfully. \"Who wrote this letter? Shall I see it?"
+  },
+  "22": {
+   "sim": 0.683,
+   "chrf": 61.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Mrs. d'Arborelle wrote it. Here it is \""
+  },
+  "23": {
+   "sim": 0.758,
+   "chrf": 56.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The letter was written on behalf of a person, in which Smt. Turbyfield was briefly informed that his daughter's services would be useful to the woman in managing her poultry farm, that she would be given a comfortable room if she came, and that they would be paid a generous wage if they wanted her."
+  },
+  "24": {
+   "sim": 0.922,
+   "chrf": 39.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, that's it!\" said Tess."
+  },
+  "25": {
+   "sim": 0.725,
+   "chrf": 43.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You can't expect her to throw her arms around you, kiss you, and hug you at the same time.\""
+  },
+  "26": {
+   "sim": 0.993,
+   "chrf": 80.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Tess looked out the window."
+  },
+  "27": {
+   "sim": 0.897,
+   "chrf": 42.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I want to stay here with you and Dad,\" she said."
+  },
+  "28": {
+   "sim": 0.725,
+   "chrf": 16.1,
+   "ratio": 0.6,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "29": {
+   "sim": 0.868,
+   "chrf": 31.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I don't want to tell you why, Mom; in fact, I don't know exactly why.\""
+  },
+  "30": {
+   "sim": 0.724,
+   "chrf": 29.6,
+   "ratio": 0.86,
+   "why": [],
+   "back": "A week later, one evening, she came back from a fruitless search, looking for some work next door. I could have earned enough money in the summer to buy another horse. As she walked past the door, a child jumped up and said, \"Sir, come and go!\""
+  },
+  "31": {
+   "sim": 0.898,
+   "chrf": 42.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Her mother explained in a hurry, her whole body failing to smile. Mrs. D'Urberville's son had arrived on horseback, accidentally riding in the direction of Marlotte. Tess finally wanted to know, under her mother's name, if she could actually manage the old grandmother's poultry farm; the young man had so far proved to be a hopeless bird watcher. \"Mr. D'Urberville says if you're a good girl to look up to, you should be a good girl; he knows you should be worth gold. To be honest, he cares a lot about you."
+  },
+  "32": {
+   "sim": 0.904,
+   "chrf": 54.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Tess seemed really happy when she heard that she had received such a high opinion from a stranger, and in her own estimation, she was very low."
+  },
+  "33": {
+   "sim": 0.866,
+   "chrf": 40.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"It is very well that he thinks so,\" she murmured; \"if I knew what it was like to live there, I would go there at any time.\""
+  },
+  "34": {
+   "sim": 0.533,
+   "chrf": 13.3,
+   "ratio": 0.8,
+   "why": [],
+   "back": "He is so beautiful!"
+  },
+  "35": {
+   "sim": 0.864,
+   "chrf": 50.1,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"I don't think so,\" said Tess sternly."
+  },
+  "36": {
+   "sim": 0.931,
+   "chrf": 54.1,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"Well, you have a chance, and it's up to you whether you get it or not; I'm sure he'll be wearing a beautiful diamond ring!\""
+  },
+  "37": {
+   "sim": 0.795,
+   "chrf": 42.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Yes,\" said the boy Abraham, sitting on the bench by the window, brightly; \"I have sown it!\" It flashed when he placed his hand on hers. Mom, why did our great-uncle keep putting his hand on hers?"
+  },
+  "38": {
+   "sim": 0.645,
+   "chrf": 23.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Look at that baby!\" said Mrs. Turbyfield applauded."
+  },
+  "39": {
+   "sim": 0.975,
+   "chrf": 72.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Perhaps to show his diamond ring,\" Sir John murmured from his chair in a dreamy state."
+  },
+  "40": {
+   "sim": 0.921,
+   "chrf": 37.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I'll think about it,\" Tess said as she left the room."
+  },
+  "41": {
+   "sim": 0.661,
+   "chrf": 46.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Well, she has directly won over the youngest branch of us,\" the mistress continued to her husband, \"and if she does not continue, she is a fool.\""
+  },
+  "42": {
+   "sim": 0.741,
+   "chrf": 39.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I don't want my kids to leave the house,\" the bargainer said. As the head of the family, others should come to me."
+  },
+  "43": {
+   "sim": 0.493,
+   "chrf": 39.3,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"But let her go, Jackie,\" his ignorant wife pleaded. \"He has joined her - you know that. She called him'Gosh '! He will marry her and, most likely, make her a great woman; then she will be just as her ancestors were. \""
+  },
+  "44": {
+   "sim": 0.683,
+   "chrf": 49.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "John Turffield had more pride than energy and health, and this assumption pleased him."
+  },
+  "45": {
+   "sim": 0.762,
+   "chrf": 49.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, perhaps the young Mr. D'Arberille might have said so, \"he admitted;\" he might certainly have been seriously thinking of improving his blood by contact with the old line. Tess, you little bastard! Did she really bring them to such a conclusion?"
+  },
+  "46": {
+   "sim": 0.766,
+   "chrf": 66.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Meanwhile, Des was walking thoughtfully among the gooseberry bushes in the garden, while over the prince's grave. Her mother tried to make her purpose when she came in."
+  },
+  "47": {
+   "sim": 0.989,
+   "chrf": 74.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, what are you going to do?\" she asked."
+  },
+  "48": {
+   "sim": 0.789,
+   "chrf": 44.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I should have seen Mrs. D'Arberille,\" said Tess."
+  },
+  "49": {
+   "sim": 0.738,
+   "chrf": 48.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I think you'll be able to figure it out. Then you will see her soon."
+  },
+  "50": {
+   "sim": 0.968,
+   "chrf": 68.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "Her father coughed as he sat in the chair."
+  },
+  "51": {
+   "sim": 0.889,
+   "chrf": 46.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I don't know what to say!\" the woman replied calmly. \"You decide for yourself. I've killed the horse, and I think I'll have to do something to get you a new one. But - but - Mr. I don't want D'Urberville there!"
+  },
+  "52": {
+   "sim": 0.865,
+   "chrf": 46.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The children capitalized on the idea that after the horse died, their wealthy relatives (who they imagined were the rest of the family) would use Tess as a kind of painkiller, and they began to cry at Tess's reluctance and chide her for being reluctant."
+  },
+  "53": {
+   "sim": 0.773,
+   "chrf": 36.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Tess won't go - oh, you can't make her a good girl! - no, she says no!\" they shouted. \"And we won't have a nice new horse, and we won't be able to buy beautiful children with a lot of gold!\" Tess will no longer be beautiful in her best clothes!"
+  },
+  "54": {
+   "sim": 0.766,
+   "chrf": 31.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Her mother spoke in the same style: she had a habit of stretching things endlessly, making them seem difficult to do at home. Her father remained neutral, not taking sides."
+  },
+  "55": {
+   "sim": 0.945,
+   "chrf": 28.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I'll go,\" Tess said finally."
+  },
+  "56": {
+   "sim": 0.596,
+   "chrf": 33.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Her mother could not contain her emotion at the consensual wedding scene."
+  },
+  "57": {
+   "sim": 0.81,
+   "chrf": 35.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"That's right! Being such a lovely maid, this is a great opportunity!"
+  },
+  "58": {
+   "sim": 0.871,
+   "chrf": 53.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Tess smiled irritably."
+  },
+  "59": {
+   "sim": 0.726,
+   "chrf": 35.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I hope this will be an opportunity to earn money. This is not any other kind of opportunity. You don't say anything about the church about those stupid things. \""
+  },
+  "60": {
+   "sim": 0.786,
+   "chrf": 39.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Mrs. Turbyfield did not promise. After the guest's comments, he wasn't sure he was proud enough."
+  },
+  "61": {
+   "sim": 0.842,
+   "chrf": 51.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "So it was arranged; the young woman wrote to him that she was ready to leave whenever she was needed. Mrs. She was formally informed that d'Urberville was happy with her decision and that a horse-drawn carriage was to be sent to meet her and her possessions at the top of the Vale on the day she was to be ready to leave. Mrs. D'Arbarville's handwriting seemed to be slightly masculine."
+  },
+  "62": {
+   "sim": 0.744,
+   "chrf": 42.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"A carriage?\" murmured Joan Turpfield, doubtful. This could have been her own family car!"
+  },
+  "63": {
+   "sim": 0.814,
+   "chrf": 55.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Finally, having completed her training, Tess went about her work with confidence, without the restlessness and care that had previously been her father's, hoping to obtain another horse for a less strenuous occupation. She hoped to become a teacher at the school, but fate seemed to decide otherwise. Being mentally older than her mother, Smt. She did not take Turbyfield's marital hopes seriously for a moment. The light-hearted woman had been looking for good gifts for her daughter since the year she was born."
+  }
+ }
+}
