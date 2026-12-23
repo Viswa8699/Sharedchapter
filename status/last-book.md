@@ -1,30 +1,19 @@
-# Add book: allan-quatermain
+# Add book: little-lord-fauntleroy
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 15 paragraphs, complete=True
-done chapter 2: 71 paragraphs, complete=True
-done chapter 3: 19 paragraphs, complete=True
-done chapter 4: 42 paragraphs, complete=True
-done chapter 5: 36 paragraphs, complete=True
-done chapter 6: 93 paragraphs, complete=True
-done chapter 7: 27 paragraphs, complete=True
-done chapter 8: 38 paragraphs, complete=True
-done chapter 9: 39 paragraphs, complete=True
-done chapter 10: 19 paragraphs, complete=True
-done chapter 11: 31 paragraphs, complete=True
-done chapter 12: 34 paragraphs, complete=True
-done chapter 13: 36 paragraphs, complete=True
-done chapter 14: 20 paragraphs, complete=True
-done chapter 15: 51 paragraphs, complete=True
-done chapter 16: 58 paragraphs, complete=True
-done chapter 17: 42 paragraphs, complete=True
-done chapter 18: 70 paragraphs, complete=True
-done chapter 19: 67 paragraphs, complete=True
-done chapter 20: 38 paragraphs, complete=True
-done chapter 21: 68 paragraphs, complete=True
-done chapter 22: 57 paragraphs, complete=True
-done chapter 23: 65 paragraphs, complete=True
-done chapter 24: 36 paragraphs, complete=True
-done chapter 25: 25 paragraphs, complete=True
-done chapter 26: 4 paragraphs, complete=True
-meta: {'title_ta': 'அலன் குவாட்டர்மெயின்', 'author_ta': 'ஹெச். ரைடர் ஹாகார்ட்', 'about': 'கிங் சாலமன் மைன்ஸ் திரைப்படத்தின் தொடர்ச்சியான ஆலன் குவாட்டர்மெயின், முதலில் இங்கிலாந்தில் லாங்மேன் இதழில் தொடராக வெளிவந்தது, பின்னர் 1887 இல் நாவலாக வெளியிடப்பட்டது. அதில், கதாநாயகன் குவாட்டர்மெயின், வெள்ளை நிறத் தோலைக் கொண்ட ஜூ-வெண்டி பழங்குடியினரைக் கண்டுபிடிப்பதற்காக ஆபத்தான மற்றும் சாகசமான பயணத்தில் ஆப்பிரிக்காவுக்குச் செல்ல தனது நண்பர்களுடன் மீண்டும் இணைவதைக் காண்கிறோம். தொலைதூர மற்றும் தனிமைப்படுத்தப்பட்ட அவர்களின் நாட்டை கண்டுபிடித்த குவாட்டர்மெய்னும் அவரது குழுவினரும் அதன் உள் விவகாரங்களில் சிக்கி, இறுதியில் கசப்பான மற்றும் வன்முறையான உள்நாட்டுப் போரில் முடிவடைகிறது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 44 paragraphs, complete=True
+done chapter 2: 184 paragraphs, complete=True
+done chapter 3: 35 paragraphs, complete=True
+done chapter 4: 94 paragraphs, complete=True
+done chapter 5: 158 paragraphs, complete=True
+done chapter 6: 191 paragraphs, complete=True
+done chapter 7: 48 paragraphs, complete=True
+done chapter 8: 50 paragraphs, complete=True
+done chapter 9: 35 paragraphs, complete=True
+done chapter 10: 124 paragraphs, complete=True
+done chapter 11: 77 paragraphs, complete=True
+done chapter 12: 73 paragraphs, complete=True
+done chapter 13: 43 paragraphs, complete=True
+done chapter 14: 42 paragraphs, complete=True
+done chapter 15: 35 paragraphs, complete=True
+meta: {'title_ta': 'சின்ன பிரபு ஃபான்ட்லரோய்', 'author_ta': 'ஃபிரான்சஸ் ஹாட்ஜ்சன் பர்னெட்', 'about': 'லிட்டில் லார்ட் ஃபான்ட்லிராய் என்ற புத்தகத்தில், செட்ரிக் என்ற அமெரிக்க சிறுவன் நியூயார்க் நகரத்தின் வறுமையான தெருக்களிலிருந்து தனது மூதாதையர் வீடான டொரின் கோர்ட் கோட்டைக்கு அழைத்துச் செல்லப்படுகிறான். அங்கு அவன் டொரின் கோர்ட் பிரபுவிடமிருந்து, அதாவது அவனுடைய குளிர்ந்த மற்றும் இழிவான தாத்தாவிடமிருந்து, ஒரு ஆங்கில பிரபு எப்படி ஆவது என்பதை கற்றுக்கொள்கிறான். பிரான்சஸ் ஹாட்ஜ்சன் பர்னெட் இதை, அவருடைய முதல் குழந்தைகளுக்கான கதையாக, 1885 ஆம் ஆண்டில் செயின்ட் நிக்கோலஸ் இதழில் வெளியிட்டார். கதையின் புகழ் காரணமாக, ஒரு வருடம் கழித்து, இது ஒரு விளக்கப்பட நாவலாக வெளியிடப்பட்டு உலகம் முழுவதும் விற்கப்பட்டது மற்றும் 20 வெவ்வேறு மொழிகளில் மொழிபெயர்க்கப்பட்டது.'}
+wrong-script paragraphs left: 1
