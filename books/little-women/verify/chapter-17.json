@@ -1,0 +1,636 @@
+{
+ "chapter": 17,
+ "paras": 87,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.27,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.83,
+   "chrf": 40.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The virtues that were in the old house for a week were enough for the neighborhood. Everyone was unconscious, as if in heaven. Once the initial worry about the father was gone, the girls relaxed their laudable efforts a bit and started returning to their old habits. They didn't forget their goal, but it seemed easier to stay confidently active; after so much hard work, they felt they needed a vacation to try, and so took a lot of time off."
+  },
+  "2": {
+   "sim": 0.867,
+   "chrf": 53.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Joow's hair was not cut properly, and she caught a cold. Therefore, she was ordered to stay at home until she was well. Because Uncle March doesn't like to hear about people who study with the cold. Joe liked it. Mama Marceau's active roaming from the rooftop to the basement, sitting on the sofa and reading arsenic and books cured her cold. Amy realized that housekeeping and painting didn't go together. So, she again got involved in making clay bread. Meg went to visit her students every day. She sewed at home, or thought she sewed. But she spent much of her time writing long letters to her mother or reading the Washington Post over and over again. Beth continued to work without being lazy or sad. All the small duties were faithfully performed every day. Many of her sisters were forgetful, so they did too. The house was like a clock, its pendulum had disappeared. While longing for her mother and fearing her father, she became heavy-hearted and went to a certain cupboard, hid her face in the folds of an old gown, and prayed a small prayer alone with a thin moustache. No one knows what excited her once she fainted. But everyone felt how sweet and helpful Beth was. So, it is customary to go to her for comfort or advice on their small matters."
+  },
+  "3": {
+   "sim": 0.73,
+   "chrf": 68.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Not everyone was aware that the experience was a test of character; and, after the first flurry, they felt that they had done well and deserved the credit. So, they did; but their mistake was to stop doing well; and they learned this lesson through much anxiety and regret."
+  },
+  "4": {
+   "sim": 0.812,
+   "chrf": 53.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You know, Mac,\" said Beth, ten days after Mrs. March left, \"that your mother said,'You better go see the Hummels, don't forget them.'\""
+  },
+  "5": {
+   "sim": 0.814,
+   "chrf": 49.8,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"I'm tired of going this afternoon,\" she replied, nodding her head comfortably as Meg was sewing."
+  },
+  "6": {
+   "sim": 0.854,
+   "chrf": 59.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Can't you, Joe?\" asked Beth."
+  },
+  "7": {
+   "sim": 0.744,
+   "chrf": 21.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"The storm is heavy because I have a cold.\""
+  },
+  "8": {
+   "sim": 0.908,
+   "chrf": 69.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"I thought it was almost as good.\""
+  },
+  "9": {
+   "sim": 0.699,
+   "chrf": 47.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's enough for me to go out with Larry, but it's not enough to go to the Hummels'house,\" Jo laughed, but was a little embarrassed by her contradiction."
+  },
+  "10": {
+   "sim": 0.661,
+   "chrf": 63.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Why don't you go yourself?\" asked Mac."
+  },
+  "11": {
+   "sim": 0.883,
+   "chrf": 67.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I used to go every day, but the baby is sick and I don't know what to do for it. Mrs. Hummel goes to work, and Lautzen takes care of it; but it is getting worse and worse, and I think you or Hannah should go. \""
+  },
+  "12": {
+   "sim": 0.951,
+   "chrf": 66.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Beth spoke eagerly, and Meg promised to go tomorrow."
+  },
+  "13": {
+   "sim": 0.898,
+   "chrf": 57.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Tell Hannah to get a little cleaner, and go round it, Beth; the wind will do you good,\" Jo said apologetically, \"I may go, but I want to finish my writing.\""
+  },
+  "14": {
+   "sim": 0.919,
+   "chrf": 63.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I have a headache and I'm tired, so I thought some of you would go,\" Beth said."
+  },
+  "15": {
+   "sim": 0.89,
+   "chrf": 30.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Amy will come in now, she will come running towards us,\" said Meg."
+  },
+  "16": {
+   "sim": 0.804,
+   "chrf": 49.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Well, I'll take a break and wait for her.\""
+  },
+  "17": {
+   "sim": 0.963,
+   "chrf": 63.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Beth lay down on the sofa, the others went back to their jobs, and the Hummels were forgotten. An hour passed: Amy did not come; Meg went to her room to try on a new dress; Joe was engrossed in his story, and Hannah was fast asleep before the kitchen fire, and Beth calmly put on her headdress, stuffed her basket with the necessities of poor children, and went out into the cool air with a heavy head and a sad look. When she returned, time had passed and no one had seen her go upstairs and lock herself in her mother's room. Jo went to \"Mom's closet\" for something and found Beth sitting there in the medicine box, very serious, red-eyed, with a bottle of camphor in her hand."
+  },
+  "18": {
+   "sim": 0.939,
+   "chrf": 60.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Christopher Columbus! What's the matter? \"shouted Jo, stretching out her hand as Beth warned her, and quickly asked -"
+  },
+  "19": {
+   "sim": 0.916,
+   "chrf": 43.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"You had scarlet fever, didn't you?\""
+  },
+  "20": {
+   "sim": 0.949,
+   "chrf": 85.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Many years ago, when Meg did. Why?"
+  },
+  "21": {
+   "sim": 0.738,
+   "chrf": 52.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"And I'll tell you what it is. Oh, Joe, the baby is dead!"
+  },
+  "22": {
+   "sim": 0.516,
+   "chrf": 18.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "What child?"
+  },
+  "23": {
+   "sim": 0.849,
+   "chrf": 52.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Hummel, Mom; it died in my lap before he got home,\" Beth said, crying."
+  },
+  "24": {
+   "sim": 0.945,
+   "chrf": 57.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"My dear, how terrible you are! I should have gone, \"said Jo, holding her sister in her arms, as she sat down in her mother's large chair, with a sad face."
+  },
+  "25": {
+   "sim": 0.827,
+   "chrf": 58.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"It wasn't terrible, Joe, it was just a little sad! I saw in a minute that it was very sick, but Lautzen told her that her mother had gone to the doctor, so I took the baby and started to rest Lati. It was like sleeping, but suddenly it cried a little, trembled, and then remained motionless. I tried to warm its legs, and Lottie gave it some milk, but it didn't move, and I knew it was dead."
+  },
+  "26": {
+   "sim": 0.894,
+   "chrf": 30.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Don't cry! What have you done?"
+  },
+  "27": {
+   "sim": 0.841,
+   "chrf": 60.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I simply sat down and held it slowly until Mrs. Hummel arrived with the doctor. He said it was dead, and looked at Heinrich and Minna, who were suffering from a sore throat. \"Red fever, mother. I should have been called earlier, \"he said irritably. Mrs. Hummel said that she was poor and had tried to cure the child herself, but that it was now too late and that she could only ask him to help others and rely on charity for his wages. He smiled, and was kind; but it was so sad that I cried with them until he went back, and suddenly, he told me to go home and get a belladonna immediately, or I would catch a fever."
+  },
+  "28": {
+   "sim": 0.904,
+   "chrf": 38.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"No, you won't!\" said Jo, hugging her closely with fear. \"Oh, Beth, I can't forgive you if you get sick! What are we to do?"
+  },
+  "29": {
+   "sim": 0.878,
+   "chrf": 52.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Don't worry, I don't think I'll have anything bad. I saw in Mom's book that it starts with a headache, a sore throat, and strange feelings like I had, so I took some belladonna and now I feel better, \"said Beth, putting her cold hands on her hot forehead and trying to pretend she was okay."
+  },
+  "30": {
+   "sim": 0.927,
+   "chrf": 57.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"How nice it would be if only Mom was home!\" said Jo, clutching the book. She realized how far Washington was. She read a page, looked at Beth, touched her head, and looked down at her throat, then said with concern; \"You've been looking after the baby every day for over a week, and you're with the others who are going to have it; so I'm afraid you're going to have a baby, Beth. I'll call Hannah, she knows everything about the health."
+  },
+  "31": {
+   "sim": 0.936,
+   "chrf": 60.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Don't let Amy come; she never had it, and I don't want to give it to her. Can't you and Meg take it back? \"asked Beth nervously."
+  },
+  "32": {
+   "sim": 0.887,
+   "chrf": 46.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I don't care what I do; leave you alone and let me write rubbish to you, selfish pig, give you the right punishment!\" said Jo, grumbling, and she went to consult Hannah."
+  },
+  "33": {
+   "sim": 0.62,
+   "chrf": 56.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The good mind woke up in a minute, immediately took over the leadership, and assured Joe that there was no need to worry; everyone had contracted scarlet fever and no one would die if given the right treatment - all of which Joe believed and felt very relieved when he went to call Mac."
+  },
+  "34": {
+   "sim": 0.845,
+   "chrf": 49.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Now I'll tell you what we're going to do,\" Hannah said after checking on Beth; \"Dr. Banks will have a look at you and see if we're starting out right; then we'll send Amy to Aunt March's house for a while, keep her out of danger, and maybe one of you can stay home and entertain Beth for a day or two.\""
+  },
+  "35": {
+   "sim": 0.852,
+   "chrf": 41.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I will stay, of course; I am the eldest,\" said Meg, worried and self-deprecating."
+  },
+  "36": {
+   "sim": 0.661,
+   "chrf": 27.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I'm the reason, she's sick; I told Mom I'd do the chores, but I didn't,\" Joe said firmly."
+  },
+  "37": {
+   "sim": 0.854,
+   "chrf": 30.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"What do you want, Beth? One is enough, \"said Hannah."
+  },
+  "38": {
+   "sim": 0.923,
+   "chrf": 55.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Jo, please;\" said Beth, and tilted her head towards her sister, with a contented look, which brought the matter to an end."
+  },
+  "39": {
+   "sim": 0.877,
+   "chrf": 39.6,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"I'll go tell Amy,\" said Meg, who was a little upset but overall relieved because she didn't like the weaning, but Jo did."
+  },
+  "40": {
+   "sim": 0.911,
+   "chrf": 54.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Amy is visibly shaken and emotionally declares that it is okay if Aunt March has a fever rather than going home. Meg gave the reason, pleaded, and commanded: All in vain. Amy refused, saying she would not go; Meg left her in despair and went to ask Hannah what to do. Before she returned, Amy was crying her head off on the sofa's cushions when Laurie entered the salon. She told her story and hoped to be comforted; but Laurie walked slowly whistling around the room with her hands in her pockets, her eyebrows curled in deep thought. After a while he sat down beside her and said in a very pleading tone, \"Now be a wise woman and listen to them. No, don't cry, but ask what a happy plan I have. You go to Aunt March's house, I will take you by car or walk everyday, we will spend time happily. Wouldn't it be better than sitting here? \"he asked."
+  },
+  "41": {
+   "sim": 0.725,
+   "chrf": 21.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Don't send me out thinking I've come across,\" Amy said in a wounded voice."
+  },
+  "42": {
+   "sim": 0.882,
+   "chrf": 59.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Baby, I bless your mind, we are doing this to keep you well. You don't want to get sick, do you? '"
+  },
+  "43": {
+   "sim": 0.901,
+   "chrf": 48.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"No, I certainly don't; but I can say for certain that I will, because I have been with Beth all the time.\""
+  },
+  "44": {
+   "sim": 0.827,
+   "chrf": 41.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You better get out of here. Only then can you escape from it. I can say with certainty that changing the air and watching will keep you well; if not, you will have a mild fever. I advise you to leave as soon as possible, because scarlet fever is not uncommon, Mom."
+  },
+  "45": {
+   "sim": 0.677,
+   "chrf": 30.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"But Aunt Marchin's not interesting at home, and she's very angry,\" Amy said timidly."
+  },
+  "46": {
+   "sim": 0.816,
+   "chrf": 41.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I won't be bored with coming in every day and telling you how Beth is doing and then taking you out. That old mother likes me, so I will be nice to her, so she won't cheat on us no matter what we do."
+  },
+  "47": {
+   "sim": 0.616,
+   "chrf": 37.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Will you take me in your horse-drawn carriage with Buck?\""
+  },
+  "48": {
+   "sim": 0.349,
+   "chrf": 15.6,
+   "ratio": 1.52,
+   "why": [
+    "meaning"
+   ],
+   "back": "I swear to be a good man."
+  },
+  "49": {
+   "sim": 0.618,
+   "chrf": 37.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Do you want to come every day?"
+  },
+  "50": {
+   "sim": 0.983,
+   "chrf": 59.2,
+   "ratio": 2.35,
+   "why": [],
+   "back": "\"See if I don't.\""
+  },
+  "51": {
+   "sim": 0.924,
+   "chrf": 48.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Bring me back immediately when Beth is well.\""
+  },
+  "52": {
+   "sim": 0.896,
+   "chrf": 29.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Exactly the same minute.\""
+  },
+  "53": {
+   "sim": 0.866,
+   "chrf": 38.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Are you really going to the theater?\""
+  },
+  "54": {
+   "sim": 0.786,
+   "chrf": 71.3,
+   "ratio": 1.77,
+   "why": [],
+   "back": "A dozen theatres, if we are allowed."
+  },
+  "55": {
+   "sim": 0.881,
+   "chrf": 34.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well - I do,\" said Amy, slowly."
+  },
+  "56": {
+   "sim": 0.683,
+   "chrf": 38.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Good girl!\" \"Call Mac and tell her you'll surrender,\" said Laurie, who nodded in recognition, much to Amy's annoyance rather than \"surrender.\" \"\"",
+   "old_ta": "\"நல்ல பெண்! மேக்-ஐ அழைத்து, நீ சரணடைவதாக அவளிடம் சொல்,\" என்று லாரியால் பாராட்டப்பட்ட ஒரு தட்டுதலுடன் கூறப்பட்டார், இது \"சரணடைவதை\" விட ஏமியை அதிகம் கோபப்படுத்தியது.",
+   "old_sim": 0.513,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "57": {
+   "sim": 0.811,
+   "chrf": 58.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mac and Joe ran to see the miracle; and Amy, feeling herself to be too precious and self-sacrificing, promised to go if the doctor said Beth would be sick."
+  },
+  "58": {
+   "sim": 0.877,
+   "chrf": 49.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"How's the little one?\" asked Laurie, as Beth was her pet and he was more concerned about her than he wanted to show."
+  },
+  "59": {
+   "sim": 0.908,
+   "chrf": 49.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"She was lying on her mother's bed and now she is feeling better. The death of the baby saddened her greatly, but I think she may have caught a cold. Hannah says she thinks so; but she is anxious and that makes me restless, \"Meg replied."
+  },
+  "60": {
+   "sim": 0.773,
+   "chrf": 33.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"What a world this is!\" said Jo, pulling her hair back. \"As soon as you recover from one problem, another problem comes up. After Mom is gone, there's nothing to hold on to, so I'm at a loss as to what to do. \""
+  },
+  "61": {
+   "sim": 0.776,
+   "chrf": 39.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well, don't fool yourself, it's not going to be pretty. Fix your hair, Joe, tell your mother if I can send a message or do something else, \"asked Laurie, who never accepted that she had lost her friend's charm."
+  },
+  "62": {
+   "sim": 0.771,
+   "chrf": 41.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"That's what worries me,\" said Mac. \"If Beth is really sick, I think we should tell her, but Anna says no, because Mom can't leave Dad, and that will only make them more worried. Beth will be fine soon, Anna knows what to do, and Mom said she needs to take care of her, so I guess we should, but it didn't feel right to me."
+  },
+  "63": {
+   "sim": 0.888,
+   "chrf": 40.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Hmm, well, I can't tell you; ask Grandpa after the doctor leaves.\""
+  },
+  "64": {
+   "sim": 0.633,
+   "chrf": 37.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"We will do it. Joe, call Dr. Bangs at once, \"Mac ordered;\" nothing can be decided until he is called. \""
+  },
+  "65": {
+   "sim": 0.449,
+   "chrf": 35.5,
+   "ratio": 1.2,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Joe, stay where you are; I'm a worker for this company,\" Larry said, taking off his hat."
+  },
+  "66": {
+   "sim": 0.899,
+   "chrf": 32.8,
+   "ratio": 2.22,
+   "why": [],
+   "back": "\"I think you're busy,\" Meg began."
+  },
+  "67": {
+   "sim": 0.871,
+   "chrf": 32.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No, I finished the lessons that day.\""
+  },
+  "68": {
+   "sim": 0.867,
+   "chrf": 43.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Do you study during the holidays?\" asked Jo."
+  },
+  "69": {
+   "sim": 0.874,
+   "chrf": 48.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I follow the good example I was given by my neighbor,\" Laurie replied, and he left the room."
+  },
+  "70": {
+   "sim": 0.637,
+   "chrf": 31.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I have a lot of confidence in my son,\" Joe said with a smile as he looked up at him, to hoist him over the fence."
+  },
+  "71": {
+   "sim": 0.878,
+   "chrf": 43.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"He does a good job for a boy,\" was Meg's somewhat condescending response, as she had no interest in the subject."
+  },
+  "72": {
+   "sim": 0.761,
+   "chrf": 43.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Dr. Banks arrives and tells Beth that she has flu symptoms but thought it would be mild, although she was relaxed about the Hummel story. Amy was immediately evacuated, given something that would avert the danger, and she set out with Joe and Laurie in great pomp."
+  },
+  "73": {
+   "sim": 0.879,
+   "chrf": 80.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Aunt March welcomed them with her usual hospitality."
+  },
+  "74": {
+   "sim": 0.911,
+   "chrf": 62.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What do you want?\" she said, looking sharply over her nose-glass. Then a parrot sitting on the back of her chair called out:"
+  },
+  "75": {
+   "sim": 0.699,
+   "chrf": 41.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Go. Children are not allowed here."
+  },
+  "76": {
+   "sim": 0.807,
+   "chrf": 65.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Laurie rested by the window, and Joe told her his story.",
+   "old_ta": "லாரி ஜன்னலுக்கு அருகில் சென்று அமர்ந்தார், ஜோ அவரிடம் தனது கதையைச் சொன்னார்.",
+   "old_sim": 0.443,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "77": {
+   "sim": 0.89,
+   "chrf": 42.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"If you go to the poor and do some work, it will not be more than I expected. If Amy gets sick, she can stay here and be of use to herself. I have no doubt she will get sick - and it seems so now. Don't cry, baby, the sound of people sniffing is bothering me."
+  },
+  "78": {
+   "sim": 0.809,
+   "chrf": 37.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Amy was about to cry, but Luri had cunningly pulled the parrot's tail, so Polly screamed in surprise, calling out -"
+  },
+  "79": {
+   "sim": 0.774,
+   "chrf": 29.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "She smiled instead, as she jokingly said, \"Bless my feet!\""
+  },
+  "80": {
+   "sim": 0.826,
+   "chrf": 41.3,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"What did your mother say?\" asked the old man."
+  },
+  "81": {
+   "sim": 0.691,
+   "chrf": 38.2,
+   "ratio": 1.98,
+   "why": [],
+   "back": "\"Daddy's better than ever,\" Joe replied, trying to stop drinking."
+  },
+  "82": {
+   "sim": 0.742,
+   "chrf": 41.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Oh, is that so? It won't be long, I know; March never had the courage, \"he replied cheerfully."
+  },
+  "83": {
+   "sim": 0.681,
+   "chrf": 44.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Ha, ha! Never give up, take a pinch of nasal decoction, goodbye, goodbye! \"cried Polly, dancing on the spot as she pulled the old grandmother's hat from behind as the truck corrected her."
+  },
+  "84": {
+   "sim": 0.561,
+   "chrf": 23.5,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Shut up, you old rascal! Joe, go at once; after all this time, it is not right to wander with a boy who has bitterness in his mouth. \""
+  },
+  "85": {
+   "sim": 0.694,
+   "chrf": 27.0,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Shut up, you old rascal!\" cried Polly, who fell from her chair, and looked at the boy who was smiling and trembling, and shouted, \"No noise!\""
+  },
+  "86": {
+   "sim": 0.879,
+   "chrf": 63.1,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I can't stand it, I guess, but I'm trying,\" thought Amy, as she was left alone with Aunt March."
+  },
+  "87": {
+   "sim": 0.761,
+   "chrf": 32.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Go, you horrible one!\" cried Polly; Amy could not help but snort at the rude talk."
+  }
+ }
+}

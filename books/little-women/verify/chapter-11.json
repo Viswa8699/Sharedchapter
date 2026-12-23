@@ -1,0 +1,591 @@
+{
+ "chapter": 11,
+ "paras": 82,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.812,
+ "paras_detail": {
+  "1": {
+   "sim": 0.913,
+   "chrf": 47.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The first of June! The kings go to the beach tomorrow, and I shall be free. Three months off - how will I enjoy it! \"said Meg, arriving home on a hot day. Joe was lying on the couch, unusually tired, Beth was taking off her dusty boots, and Amy was preparing freshly squeezed lemonade for all the guests."
+  },
+  "2": {
+   "sim": 0.811,
+   "chrf": 50.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Aunt March is gone today, and be happy about that! said Jo. \"I was very much afraid that she would ask me to go with her; if she had called, I would have thought I should go too; but Blumfield is so quiet as a church, you know, that I wish I could be forgiven. We had a rush of transporting the old grandmother and I was afraid every time she spoke to me, because I was in a hurry until I finished, I was extraordinarily helpful and sweet, and I was afraid she would not be pleased with me. I was shaking until she got into the carriage, and finally there was a panic, for as it was leaving, she stretched out her head and said,'Josephine, won't you come -? ' I didn't ask for anything more, because I was embarrassed and turned around and ran away; I actually ran and rushed around the corner, where I felt safe. \""
+  },
+  "3": {
+   "sim": 0.803,
+   "chrf": 37.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Poor Joe! She came in like bears chasing, \"said Beth, hugging her sister's feet like a mother."
+  },
+  "4": {
+   "sim": 0.717,
+   "chrf": 43.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Aunty March is a regular sage, isn't she?\" Amy said, giving her composition a critical taste."
+  },
+  "5": {
+   "sim": 0.683,
+   "chrf": 41.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"She's talking about vampires, not sponges; but that doesn't matter; it's too hot to be specific about parts of someone's word,\" Joe murmured."
+  },
+  "6": {
+   "sim": 0.815,
+   "chrf": 46.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What are you going to do on your vacation?\" asked Amy, changing her tone."
+  },
+  "7": {
+   "sim": 0.622,
+   "chrf": 35.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Mack replied from the chair, \"I'll lie down for a while and do nothing. I spent the whole winter getting up early and working for others, so now I can rest well and be happy. \""
+  },
+  "8": {
+   "sim": 0.731,
+   "chrf": 46.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"No,\" said Jo; \"that seductive way does not suit me. I have a lot of books stacked up, and I'm going to improve my hours of book reading from my spot in the old apple tree, when I'm not sleeping... \""
+  },
+  "9": {
+   "sim": 0.846,
+   "chrf": 36.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Amy begged not to say \"larks,\" as the correction \"samphire\" was given in return."
+  },
+  "10": {
+   "sim": 0.75,
+   "chrf": 44.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Then I'll say'Nightingales'to Larry, which is both correct and appropriate, because he's a warbler.\""
+  },
+  "11": {
+   "sim": 0.831,
+   "chrf": 52.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Beth, we don't want any lessons for a while, but play all the time and relax like the girls think,\" Amy said."
+  },
+  "12": {
+   "sim": 0.912,
+   "chrf": 59.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Well, if Mama doesn't mind, I will. I want to learn some new songs, and my children need clothes for the summer; they are in a very bad condition and are suffering very much without clothes. \""
+  },
+  "13": {
+   "sim": 0.942,
+   "chrf": 59.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Mom, can we go?\" said Meg, turning to Mrs. March, who was sewing in what they called \"Marmee's Corner.\""
+  },
+  "14": {
+   "sim": 0.759,
+   "chrf": 44.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You do your test for a week and see how it looks for you. I think you'll find that not working through Saturday night is as bad as not playing through work."
+  },
+  "15": {
+   "sim": 0.949,
+   "chrf": 45.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Oh, no! It'll be delicious, I'm sure, \"said Meg proudly."
+  },
+  "16": {
+   "sim": 0.559,
+   "chrf": 29.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"As my friend and colleague Sairi Kham says, I now offer a greeting. Be happy always, and don't let anyone suffer! \"she shouted, swirling the lemonade in her hand."
+  },
+  "17": {
+   "sim": 0.888,
+   "chrf": 56.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They all drank it with pleasure, rested for the day and began the experiment. The next morning, Meg didn't arrive until ten o'clock; her solitary breakfast was not good, and the room was lonely and disorganized; for Joe didn't fill the mugs, Beth didn't dust, and Amy's books were scattered. Nothing was neat and pleasant except \"Marmee's Corner,\" which was as usual; Meg sat there \"relaxing and studying,\" that is, yawning, and imagining how many beautiful summer dresses she would get for her paycheck. Jo spent the morning with Laurie by the river, and was reading \"Wide, Wide World\" on the apple tree and crying. Beth started by picking up everything from the large cupboard where her family lived and exploring; but, exhausted before she was halfway through, she left her place upside down and went to the music, happy that there was nothing to wash the dish. Amy put her shed in order, dressed in her best white dress, straightened her curly hair, and sat down to paint under the honeybee trees, hoping that someone would see and investigate the young artist. No one came except a large man of interest, who eagerly investigated her work, and she went for a walk, got stuck in the rain, and returned home dripping."
+  },
+  "18": {
+   "sim": 0.799,
+   "chrf": 59.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They compared notes at tea time and all agreed that it had been a happy, but unusually long day. After visiting the store in the afternoon, Meg bought a \"sweet blue muslin cloth\" and cut it wide open, only to find that it was not washable, an accident that angered her mildly. Jo burned her nose skin while boating and developed a severe headache from studying too long. Beth was concerned about the mess in her closet and the difficulty of learning three or four songs at once; and Amy was very upset about the damage to her skirt, as Katie Brown's party was to be the next day; now, like Flora McFlimsey, she had \"nothing to wear.\" But these were just trifles; and they assured their mother that the experiment was working well. She smiled, said nothing, and with Hannah's help, did the work they had overlooked, keeping the house pleasant and the chores consistent. It was amazing what a strange and uncomfortable state the \"relaxing\" process had caused. The days went on and on; the weather was unusually changeable, and so was the fury; a sense of unease took over, and Satan got plenty of candy to do with lazy hands. As a high point of the extravaganza, Meg completed some of her sewing work, then was so overwhelmed by time that she cut and damaged her clothes trying to polish them in the style of Moffat. Jo read until her eyes grew tired, and she developed a dislike for books; even Laurie, who was in a good mood, fought with her, and longed for her to go with Andy March. Beth coped well, for she constantly forgot that it was only for sport, not work, and returned to her old ways from time to time; but something in the air affected her, and more than once, her peace was greatly disturbed; on one occasion, she literally shook poor Joanna, and said she was \"a terrible one.\" Amy was worse than everyone else, for her resources were small; and while her sisters were left to entertain and care for her, she found the talented and important little self to be a great burden. She did not like toys, fairy tales were childish, and one could not draw all the time; tea parties were not as important, as were picnics, unless they were well-conducted. \"If one has a nice house full of beautiful women or goes travelling, the summer is a happy time; but staying at home with three selfish sisters and a grown-up boy is enough to test a boas'patience,\" complained Miss Malaprab, after devoting several days to pleasure, distress and boredom."
+  },
+  "19": {
+   "sim": 0.868,
+   "chrf": 47.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "No one would admit to being bored with the experiment; but by Friday night, everyone admitted to themselves that they were glad the week was over. Mrs., who wanted to delve deeper into the subject. March, who was a comic spirit, decided to end the ordeal in a fitting way; so he gave Hannah a holiday and allowed the women to experience the full effect of the theatrical system."
+  },
+  "20": {
+   "sim": 0.968,
+   "chrf": 83.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "When they woke up on Saturday morning, there was no fire in the kitchen, no breakfast in the dining room, and no mother to be found anywhere."
+  },
+  "21": {
+   "sim": 0.891,
+   "chrf": 35.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Have mercy on us! What happened? \"Jo looked at her, stunned."
+  },
+  "22": {
+   "sim": 0.621,
+   "chrf": 34.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mac ran upstairs and soon found herself relaxed, confused and a little shy at the same time."
+  },
+  "23": {
+   "sim": 0.748,
+   "chrf": 31.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"My mother is very sick. He says he'll be quiet in his room all day. We will do whatever we can. It's very strange that he's behaving like this. It is not at all like the usual. But this week has been very difficult for them. So let us not complain, but let us look after ourselves."
+  },
+  "24": {
+   "sim": 0.697,
+   "chrf": 45.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It's very easy, I like the idea; I'm looking forward to doing something - I mean, some new hobby, you know,\" Joe added quickly."
+  },
+  "25": {
+   "sim": 0.817,
+   "chrf": 48.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "In fact, it was a great relief for them when they got some work. They started the work with determination. But they soon realized the truth of Hannah's words: \"Homework is not a game.\" There was a lot of food in the store. While Beth and Amy fixed the dining table, Meg and Joe prepared breakfast. They wondered why the servants were talking about hard work."
+  },
+  "26": {
+   "sim": 0.773,
+   "chrf": 41.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I'm taking some to mom, but she said we shouldn't think about him because he'll take care of himself,\" said Meg, who was the lead, feeling very motherly behind the tea basket."
+  },
+  "27": {
+   "sim": 0.845,
+   "chrf": 56.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A plate was prepared before anyone started and was taken with the chef's compliments. The tea was very bitter, the omelette was crumbly, and the biscuits were sprinkled with baking soda; but Mrs. March accepted her feast with gratitude, and after Joe had gone, she laughed heartily about it."
+  },
+  "28": {
+   "sim": 0.782,
+   "chrf": 47.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Sin,\" she said, \"those little souls, they will suffer, and I will fear; but let them not suffer, and it will be well with them.\" She prepared the good food she needed and discarded the bad breakfast. She did so so that their hearts would not be hurt. They were grateful for her small act of deception as a mother."
+  },
+  "29": {
+   "sim": 0.857,
+   "chrf": 49.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "There were a lot of complaints downstairs, and the head chef was very upset by her failures. \"It's okay, I'll get dinner and be the maid; you be the headmistress, keep your hands nice, watch the guests, give orders,\" said Jo, adding that she knew even less about cooking than Meg."
+  },
+  "30": {
+   "sim": 0.856,
+   "chrf": 48.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Margaret gladly accepted the hospitality offer. To avoid the hassle of disposing of dust, she quickly put the room in order by taking out the trash under the sofa, fixing the window screens. Jo, having full confidence in her own abilities and wanting to end the fight, immediately put a note in the office and invited Laurie to dinner."
+  },
+  "31": {
+   "sim": 0.589,
+   "chrf": 18.7,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Think about inviting a guest after you know who's been to you,\" said Meg."
+  },
+  "32": {
+   "sim": 0.814,
+   "chrf": 53.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh, there's processed beef and lots of potatoes; and I'm buying some asparagus and a prawn,'for taste,'as Hannah would say. We eat spinach and make a salad. I don't know how, but the book says it. For dessert, I'll eat white meat and strawberries; if you want to be elegant, I'll drink coffee."
+  },
+  "33": {
+   "sim": 0.664,
+   "chrf": 48.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Joe, don't try too hard, you can't do anything but gingerbread and jaggery candy, it'll be good for eating. I have washed my hands; and you have asked Larry to take care of him, since you have asked for him on your own. \"",
+   "old_ta": "\"ஜோ, நீ நிறைய குழப்பங்களை ஏற்படுத்த முயற்சிக்காதே, ஏனென்றால் உன்னால் ஜிஞ்சர்பிரெட் மற்றும் வெல்ல மிட்டாயைத் தவிர வேறு எதையும் செய்ய முடியாது, அது சாப்பிட ஏற்றது. நான் இரவு விருந்துக்கு என் கைகளை கழுவுகிறேன்; மேலும், நீ லாரியை உன் சொந்த பொறுப்பில் கேட்டிருப்பதால், நீ அவனை கவனித்துக் கொள்ளலாம்.\"",
+   "old_sim": 0.525,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "34": {
+   "sim": 0.815,
+   "chrf": 39.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You do nothing but treat him well, and help him with the pudding. If I get into some trouble, you'll advise me, won't you? \"asked Jo, a little sad."
+  },
+  "35": {
+   "sim": 0.894,
+   "chrf": 40.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes; but I do not know much except bread and some trifles. Ask Mom to let you go before you buy anything, \"Meg replied wisely."
+  },
+  "36": {
+   "sim": 0.782,
+   "chrf": 34.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Of course I will; I'm not stupid,\" said Jo, who left in anger at the doubts raised about her abilities."
+  },
+  "37": {
+   "sim": 0.779,
+   "chrf": 53.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "When Joe spoke to her, Mrs. March said, \"Take whatever you like, and don't bother me; I'm going out to dinner and can't worry about things at home.\" I dont like doing housework, today I am going to take a vacation, read a book, write, go out and be happy."
+  },
+  "38": {
+   "sim": 0.755,
+   "chrf": 55.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Early in the morning, the strange sight of his busy mother comfortably crouching and reading seemed to Joe like something out of the ordinary, as an eclipse, an earthquake, or even a volcanic eruption would not have seemed strange."
+  },
+  "39": {
+   "sim": 0.906,
+   "chrf": 52.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Everything is not right,\" she said to herself, and went down. \"Beth is crying; it's a sure sign that something is not right in the family. If Amy is disturbed, I will shake her."
+  },
+  "40": {
+   "sim": 0.729,
+   "chrf": 37.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "When Joe hurried into the saloon, he found himself in poor health, in the cage of a dead canary bird named Beth, Pip, writhing in agony with his little claws, begging for food for his dead."
+  },
+  "41": {
+   "sim": 0.587,
+   "chrf": 48.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It was all my fault - I had forgotten him - not a seed or a drop remained. Oh bhai! Oh bhai! How could I be so cruel to you? \"she cried, and she took the sinner in her arms and tried to restore him."
+  },
+  "42": {
+   "sim": 0.824,
+   "chrf": 53.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "She reached out to his half-open eye, felt his small heart, and realized he was tight and cold, shook his head, and handed his domino box to the coffin."
+  },
+  "43": {
+   "sim": 0.855,
+   "chrf": 42.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Put him in the oven, maybe he'll warm up and come back to life,\" Amy said confidently."
+  },
+  "44": {
+   "sim": 0.861,
+   "chrf": 52.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"He is famished, and he must not be shot because he is dead. I will make him a garment, and he will be buried in the garden; I will have no more bird, nor ever, my Pip! Because I'm too bad to even have a bird, \"said Beth, sitting on the floor with her pet in her arms."
+  },
+  "45": {
+   "sim": 0.909,
+   "chrf": 63.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The funeral will be held this afternoon and we will all go. Don't cry now, Bethy; it's sad, but nothing went right this week, and Pip has had the worst part of the experiment. Make the coffin, and put him in my box; and when the feast is over, we'll have a nice little funeral, \"said Jo, and she began to feel as if she had done a good thing."
+  },
+  "46": {
+   "sim": 0.867,
+   "chrf": 39.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "She went to the kitchen, leaving the others to search for Beth. The room was very messy and depressing. She put on a large coat and started working. She was ready to wash the dishes when she realized the fire was out."
+  },
+  "47": {
+   "sim": 0.734,
+   "chrf": 25.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Here's a good chance!\" murmured Jo, opening the oven door wide and tapping on the ashes."
+  },
+  "48": {
+   "sim": 0.833,
+   "chrf": 52.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "After re-igniting the fire, she thought she could go to the market until the water was warm. The walk renewed her enthusiasm; and, flattering herself with good bargains, she bought a young prawn, some old asparagus, and two boxes of acid strawberries, and walked home again. By the time she was ready, dinner had arrived and the oven was red. Hannah had left a jar of bread to ferment, and Meg had quickly prepared it, put it in a second fermenter and forgotten about it. While Meg was hosting Sally Gardiner at the reception, the door opened and a visage of flour, dried, red and dissolved came up in anger."
+  },
+  "49": {
+   "sim": 0.764,
+   "chrf": 25.8,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"What I mean is, wouldn't it be enough if I could just shout'ris'while pouring into the bread pans?\""
+  },
+  "50": {
+   "sim": 0.801,
+   "chrf": 59.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Sally began to laugh; but Meg nodded, and raised her eyebrows, so that the figure disappeared, and without delay put the leavened bread into the oven. Mrs. March went out and saw how things were going, and gave a word of comfort to Beth, who was working on wrapping the coffin around her. The dearly departed Domino was lying in the box. When the grey hat turned the corner and disappeared, the women felt a strange impotence; and when Miss Cragger came in a few minutes later, telling them to come to dinner, they were dismayed. Now, this woman was a slender, yellow maiden, with a sharp nose and curious eyes, who saw everything, and whispered about everything she saw. They hated her, but she was old and poor, and they were taught to be kind to her, as she had few friends. So Meg gave her the slant chair, and when she asked questions, criticized everything, tried to entertain her, and told stories about people she knew."
+  },
+  "51": {
+   "sim": 0.882,
+   "chrf": 54.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The worries, experiences, and trials that Jo experienced that morning cannot be described in words; the dinner she served turned out to be a joke. Afraid to ask for further advice, she did her best alone, realizing that energy and goodwill alone were not enough to become a chef. She boiled the asparagus for an hour, but was upset to find that its heads were blown off and the stalks were harder than before. The bread turned brown and black; the salad sauce irritated her so much that she gave up everything else until she convinced herself that she could not eat it. The shrimp was a red mystery to her, but she broke it, stabbed it, and removed the shells, small quantities of which were hidden in the test of spinach leaves. The potatoes had to be boiled in a hurry, so as not to let the asparagus wait, and in the end it did not boil at all. The plankmanch was bulky, and the strawberries were not ripe to look at, they were skilfully \"cut.\""
+  },
+  "52": {
+   "sim": 0.867,
+   "chrf": 38.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Well, if you're hungry, you can eat beef, bread, butter, but it's all in the morning, and it's going to be hard,\" Jo said, thinking about the hour. She stood warm, tired, and full of heart, going to the banquet where Laurie was accustomed to all manner of luxuries, and Miss Croker, who pointed out all failures with eager eyes and a tongue twisted with tongue."
+  },
+  "53": {
+   "sim": 0.717,
+   "chrf": 52.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Sin Joe would have gone down to the table and been happy, as several items were left after being tasted; while Amy was laughing, Meg was sad, Miss Cragger was lip-smacking, and Laurie was laughing and laughing with all her might, giving the scene a happy tone. Fruits are life for Zoe, because she ate fruits with a good deal of sugar, and had a jar of cream to go with it. Her hot cheeks turned a little cold, she took a long breath as the beautiful glass plates came around and everyone admired the little rose-coloured islands floating in the creamy sea. Miss Cracker tasted first, made a frown, and drank some water in a hurry. Jo, thinking that there would not be enough fruit, refused to eat, because after plucking the fruits they were sadly exhausted, and looked at Laurie, but he was eating bravely, and although there was a slight wrinkle in his mouth, he fixed his gaze on the plate. Amy, who loves soft foods, took a large spoon, gasped, covered her face in a cloth, and hurriedly left the table."
+  },
+  "54": {
+   "sim": 0.73,
+   "chrf": 49.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, what is that?\" asked Joe, trembling."
+  },
+  "55": {
+   "sim": 0.94,
+   "chrf": 51.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Instead of sugar, salt, cream is sour,\" replied Meg with a sad expression."
+  },
+  "56": {
+   "sim": 0.887,
+   "chrf": 56.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Jo leaned back in the chair with a frown; she remembered hurrying the berries from one of the two boxes on the kitchen table and forgetting to put the milk in the fridge. She was reddened and on the verge of crying, when she met Laurie's eyes, who seemed happy despite his heroic efforts; the humorous side of the matter suddenly struck her, and tears rolled down her cheeks. So did the others, and the old grandmother was called \"Croker\" by the ladies; and the fateful dinner ended happily with bread and butter, olives and fun."
+  },
+  "57": {
+   "sim": 0.715,
+   "chrf": 50.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I am not at all determined to recover from this now, so let us clear ourselves with a funeral,\" said Joe as they rose; and Miss Cragger, eager to tell another friend's new story at his banquet table, prepared to leave."
+  },
+  "58": {
+   "sim": 0.741,
+   "chrf": 47.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "They quieted their minds in memory of Beth; Laurie dug a grave beneath the potatoes in the grove, Little Pip was buried with many tears by his kind mistress, and a wreath of violets and ciquette flowers was hung on his tombstone, while Jo struggled to prepare dinner:"
+  },
+  "59": {
+   "sim": 0.73,
+   "chrf": 39.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Here lies the burial of Bib March, who died on 7 June; he was much loved, much regretted, and will not soon be forgotten.\""
+  },
+  "60": {
+   "sim": 0.932,
+   "chrf": 58.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "When the rites were over, Beth went to her room feeling overwhelmed with emotion and crabs; but as the beds were not ready, she had no place to rest, and her sorrow was considerably lessened by the beating of the pillows and the putting things in order. Meg helped Joe remove the remnants of the party, which took half the afternoon, and they admitted that they were so tired that they were having tea and toast for dinner. Laurie drove Amy to the car, which was an act of charity, as the sour cream seemed to have a bad effect on her mood. When Mrs. March returned home, the three older girls were working hard in the middle of the afternoon; and looking at the cupboard, she realized that part of the experiment had succeeded."
+  },
+  "61": {
+   "sim": 0.791,
+   "chrf": 46.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Before the women of the kitchen could rest, many received phone calls. They had to prepare in a hurry to see them; then prepare tea, finish the work; and one or two important tailoring jobs had to be put off until the last minute. As dusk fell, one by one, they gathered in the corridor, the snow-clad and serene, the roses of June beautifully cascading. Everyone nodded or sighed as they sat down, looking tired or anxious."
+  },
+  "62": {
+   "sim": 0.578,
+   "chrf": 23.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"What a bad day!\" began the usually upfront Joe."
+  },
+  "63": {
+   "sim": 0.966,
+   "chrf": 75.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"It seemed shorter than usual, but very uncomfortable,\" said Meg."
+  },
+  "64": {
+   "sim": 0.823,
+   "chrf": 35.1,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"It's not like home at all,\" Amy said."
+  },
+  "65": {
+   "sim": 0.917,
+   "chrf": 58.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"It wouldn't be possible without Marmee and little Pip,\" Beth sighed, looking at the empty cage above her head, her eyes wide open."
+  },
+  "66": {
+   "sim": 0.902,
+   "chrf": 53.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Here, Mom, you'll have another bird tomorrow if you want.\""
+  },
+  "67": {
+   "sim": 0.871,
+   "chrf": 53.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "While she was talking, Mrs. March came up and took her place between them, her holiday not seeming any happier than theirs."
+  },
+  "68": {
+   "sim": 0.892,
+   "chrf": 59.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Does your experiment satisfy you, little girls, or do you want to do it another week?\" she asked, and Beth drew near to her, while the others turned to her with bright faces, as if flowers were turning towards the sun."
+  },
+  "69": {
+   "sim": 0.714,
+   "chrf": 18.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I don't want to!\" said Jo, firmly."
+  },
+  "70": {
+   "sim": 0.821,
+   "chrf": 66.1,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Neither do I,\" echoed the others."
+  },
+  "71": {
+   "sim": 0.861,
+   "chrf": 40.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"So, do you think it's better to do some duty and live for others for a while?\""
+  },
+  "72": {
+   "sim": 0.71,
+   "chrf": 33.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"There's no use in just sitting around,\" said Jo, shaking her head. \"I hate it, and I'm going to work soon.\""
+  },
+  "73": {
+   "sim": 0.845,
+   "chrf": 47.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Let's say we learn ordinary cooking; it's a worthwhile achievement, and no woman should be without it,\" said Mrs. March, laughing softly at Joe's memories of the party; for she had met Mrs. Cragger, and had heard the details of it."
+  },
+  "74": {
+   "sim": 0.891,
+   "chrf": 48.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Mom, did you leave anything out to see how we were going to cope?\" cried Meg, who had been suspicious all day."
+  },
+  "75": {
+   "sim": 0.861,
+   "chrf": 56.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes, I wanted you to see that everyone's comfort lies in their faithfulness to their part. When Hannah and I did your work, you did well, though I don't think you were happy or kind; so, I thought I might show you a little lesson in what happens when everyone thinks only of themselves. Don't you realize how pleasant it is to help one another, to do the daily duties that make it pleasant when you have a break, to tolerate and give in, to be comfortable at home and beautiful to all of us? \""
+  },
+  "76": {
+   "sim": 0.846,
+   "chrf": 41.2,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"We do, Mom, we do!\" the girls shouted."
+  },
+  "77": {
+   "sim": 0.791,
+   "chrf": 63.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I advise you, then, to take back your small loads; though they may seem heavy at times, they are good for us and become lighter as we learn to carry them. Work is healthy, and there is plenty for everyone; it protects us from boredom and harm, is good for health and mind, and gives us a sense of power and freedom that is better than money or fashion."
+  },
+  "78": {
+   "sim": 0.944,
+   "chrf": 44.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"We'll work like bees, and we'll love it; see?\" said Jo. \"I'll learn to cook at the holiday job; the next party will be a success.\""
+  },
+  "79": {
+   "sim": 0.838,
+   "chrf": 38.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Instead of giving you a shirt to sew, I'm sewing for Dad, Marmee. Even though I don't like sewing, I can, and I will; it's more than just struggling with my own things, they're a lot better, \"said Meg."
+  },
+  "80": {
+   "sim": 0.897,
+   "chrf": 57.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I would do my lessons daily and not spend much time with my music and toys. I'm an idiot, I should read without playing, \"was Beth's resolution; while Amy followed their example and declared heroically,\" I'll learn to do button holes and pay attention to my speech parts. \""
+  },
+  "81": {
+   "sim": 0.951,
+   "chrf": 63.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Very good! I am very satisfied with this experiment, then, and think that we need not repeat it; but do not go to the other extreme and labour like slaves. Make time for work and play; make each day useful and pleasant, and demonstrate that you understand the value of time by using it well. Then youth will be joyful, old age will bring only some sorrow, and life will be a beautiful success despite poverty."
+  },
+  "82": {
+   "sim": 0.933,
+   "chrf": 37.8,
+   "ratio": 2.05,
+   "why": [],
+   "back": "\"We will remember, Mom!\" they remembered."
+  }
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "chapter": 33,
+ "paras": 81,
+ "suspect_before": 5,
+ "fixed": 5,
+ "suspect_after": 0,
+ "median_ratio": 1.27,
+ "mean_sim": 0.763,
+ "paras_detail": {
+  "1": {
+   "sim": 0.987,
+   "chrf": 93.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"New York, November."
+  },
+  "2": {
+   "sim": 0.941,
+   "chrf": 84.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Dear Marmee and Beth-"
+  },
+  "3": {
+   "sim": 0.647,
+   "chrf": 59.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I'm going to write you a regular column because I have a lot to say, even though I'm not a great young woman traveling the continent. When I lost Dad's dear old face, I was a little sad, and perhaps shed a tear or two, if only an Irish lady with four little children, all crying more or less, had not distracted my mind; for every time they opened their mouths and roared, I had poured gingerbread nuts on the seat and made myself merry."
+  },
+  "4": {
+   "sim": 0.748,
+   "chrf": 58.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Soon the sun came out, and considering it a good omen, I prepared myself accordingly and enjoyed my journey wholeheartedly."
+  },
+  "5": {
+   "sim": 0.774,
+   "chrf": 56.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Mrs. Kirke received me so warmly that I immediately felt at home in my own home, even in that large house full of strangers. He gave me a funny little loft - that was all he had; but it had a stove and a lovely desk by the sunny window, so I could sit here and write whenever I wanted. A great view and a church tower in front make up for the many stairs, and I really liked the location on the spot. The nursery room, where I had to teach and sew, was a pleasant room next to Mrs. Kirke's private salon, and the two girls were lovely children - a little spoiled, I think, but they liked me after I told them the story of the'seven bad pigs'; I have no doubt that I would make a great teacher."
+  },
+  "6": {
+   "sim": 0.67,
+   "chrf": 38.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I prefer to eat with the kids rather than at the big table, and I eat the same way now because I'm shy, but no one will believe it.",
+   "old_ta": "\"நான் பெரிய மேஜையில் சாப்பிடுவதை விட குழந்தைகளுடன் சாப்பிடுவதையே விரும்புகிறேன், தற்போது நான் சாப்பிடுகிறேன், ஏனெனில் நான் கூச்சப்படுகிறேன், ஆனால் யாரும் அதை நம்ப மாட்டார்கள்.\"",
+   "old_sim": 0.529,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.816,
+   "chrf": 56.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Now, my dear, think of yourself as if you were in your own house,\" said Mrs. K., in his motherly style, said; \"In such a family, you may think that I will be in the carriage from morning till night; but if the children are safe with you, the great worry of my mind will be removed. My rooms are always open to you and yours is as comfortable as I can make it. If you like to socialize, there are some nice people in the house, and you'll always have a happy evening. If something goes wrong, come to me and be as happy as you can. Here's tea time; I must go and change my hat. \""
+  },
+  "8": {
+   "sim": 0.752,
+   "chrf": 49.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "As I walked down, I saw something I liked. The flights are so long in this tall house that while I waited for a maid on the third floor to arrive, a large man came up behind her, took the heavy coal jug in her hand, lifted it up, put it in a nearby doorway, and walked up with a kind nod and a foreign accent."
+  },
+  "9": {
+   "sim": 0.601,
+   "chrf": 34.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It's good to do that. The small back is too young to carry that much weight."
+  },
+  "10": {
+   "sim": 0.702,
+   "chrf": 41.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Isn't he doing a good job? I like things like this because, as Dad says, little things show healing. When I told Mrs. K about it that evening, she laughed and said -"
+  },
+  "11": {
+   "sim": 0.603,
+   "chrf": 44.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"It must be Professor Pierre; he is always doing things like this.\""
+  },
+  "12": {
+   "sim": 0.881,
+   "chrf": 60.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Mrs. K. He told me that he was from Berlin; very learned, good, but simple. He is as poor as a rat. He takes lessons at the wish of his sister, who is married to the American, in order to save himself and the two small orphaned nephews he is educating here. It was not a love story, but it interested me; Mrs. K. I was glad to hear that he was offering his salon to some of his scholars. There is a glass door between it and the baby room, and I am going to reach out and see him, then tell him how he is. He's almost forty years old, so no harm, Marmee."
+  },
+  "13": {
+   "sim": 0.571,
+   "chrf": 50.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "After tea, playing games with the girls, and hopping around the big workroom, I spent a quiet evening with my new girlfriend. I write a diary and send it out once a week; so, good night, see you tomorrow."
+  },
+  "14": {
+   "sim": 0.814,
+   "chrf": 45.1,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Tuesday night."
+  },
+  "15": {
+   "sim": 0.715,
+   "chrf": 54.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "This morning was very bustling in my Gurudev College as the children acted like Sancho; at one point I thought I should shake them around. A good angel inspired me to exercise and I continued until they sat down and were silent. After lunch, the girl took them for a walk and I went to my injection work,'willingly ', like little Mabel. While I was thanking my luck for learning to do good button holes, the salon door opened and closed, and someone started to murmur -"
+  },
+  "16": {
+   "sim": 0.87,
+   "chrf": 23.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "'Kenst to Das Land, '"
+  },
+  "17": {
+   "sim": 0.791,
+   "chrf": 61.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "It was like a big beehive. I knew it was very inappropriate, but I could not suppress the desire; I lifted one end of the curtain in front of the glass door and peered inside. Professor Pierre was there; as he was stacking his books, I got a good look at him. He was a typical German - slightly plump, with brown hair scattered all over his head, a thick beard, a good nose, kind eyes I had never seen, and a wonderful big voice, pleasant to the ears, after all our sharp or indifferent American speech. His clothes were rusty, his hands were large, and there was nothing beautiful about his face, except his beautiful teeth; yet I liked him, because he had a good head; his linen was very fine, and he looked like a gentleman, though he had two buttons loose on his coat, and a patch on one of his shoes. He murmured, but went to the window and patted the cat until it turned the blue conch bulbs towards the sun, which greeted him like an old friend. Then he smiled; and when he heard the door being knocked, he called out in a loud, rapid tone -"
+  },
+  "18": {
+   "sim": 0.443,
+   "chrf": 1.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Look!\""
+  },
+  "19": {
+   "sim": 0.675,
+   "chrf": 51.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "While I was going for a run, I saw a child carrying a large book and I stopped to see what was going on."
+  },
+  "20": {
+   "sim": 0.582,
+   "chrf": 44.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I want my cheese,\" the insect said, throwing down her book and running towards him."
+  },
+  "21": {
+   "sim": 0.745,
+   "chrf": 41.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You hold your brother; come, take a big hug for him, my Tina,\" the professor said, smiling, lifting her up and lifting her above his head so that she could bend over and kiss his little face."
+  },
+  "22": {
+   "sim": 0.679,
+   "chrf": 50.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Now I must read my lessons,\" said the funny little thing; so he made her sit down at the table, opened the large dictionary she had brought, and handed her a piece of paper and a pencil. She turned a page now and then, and as if to find a word, she moved her plump finger down the page and wrote. Mr. Pierre combed her beautiful hair in a fatherly fashion. Although she was more French than German, he thought of her as his own daughter. I smiled and showed myself."
+  },
+  "23": {
+   "sim": 0.855,
+   "chrf": 44.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Another knock, and two young women came, and I had to go back to work. I was careful there despite the noise and commotion in the next door. One of the women smiled deliberately and said,'Now Professor'in a low tone. The other one spoke German with a kind of accent that must have made it difficult for him not to drink a bit."
+  },
+  "24": {
+   "sim": 0.748,
+   "chrf": 46.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Both seemed to severely test his patience; for I had heard him insist several times,'No, no, it is not so; I did not pay attention to what he was saying'; once he heard a loud thud as if he had hit the table with his book, followed by a cry of'Oh! Everything is going to be bad today. '"
+  },
+  "25": {
+   "sim": 0.69,
+   "chrf": 54.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Damn, I felt sorry for him; when the girls were gone, I just looked around to see if he was alive. He leaned back in his chair, closed his eyes, and when he had rung the bell, he got up, put the books in his pocket, and as if ready to read another lesson, he carried the little girl Tina, who had fallen asleep on the sofa, in his arms and carried her quietly. I think his life is difficult."
+  },
+  "26": {
+   "sim": 0.774,
+   "chrf": 55.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Mrs. Kirke asked me if I was going to have dinner at five o'clock; I was feeling a little homesick and wanted to see what kind of people were under one roof with me. So I changed myself to dignity and tried to enter behind Mrs. Kirke; but as she was dwarf and I was tall, my attempts to hide failed. He gave me a seat next to him, and after the tightness in my face had subsided, I summoned up courage and looked around me. There was a lot of long table, and everyone was busy getting their food - especially the adults, it was as if they were eating on time, because they were going fast in every sense of the word and vanished as soon as they finished eating. The typical youth was absorbed in themselves; young couples were oblivious to each other; married women were with their children, and older adults were in politics. I don't think I want to get too involved with them, except for one sweet-faced virgin among them who looks like she has something."
+  },
+  "27": {
+   "sim": 0.802,
+   "chrf": 50.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "A professor was sitting at the bottom of the table. He was answering questions from a deaf and mute, curious old gentleman on the one hand, and talking philosophy with the Frenchman on the other. If Amy had been here, she would have ignored him forever. Because, sad to say, he was hungry. The'madar'would have been shocked to see the way he was eating. I have no regrets about it, because'I love watching people eat with gusto,'says Hannah. After giving the fools a lesson all day, the poor man would have needed a lot of food."
+  },
+  "28": {
+   "sim": 0.814,
+   "chrf": 58.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "When I went upstairs after dinner, two young men were fixing their hats in front of the hall-glass, when I heard one say to the other,'Who is that new guest? '"
+  },
+  "29": {
+   "sim": 0.43,
+   "chrf": 37.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"'Woman teacher, or something like that '.",
+   "old_ta": "\" 'பெண் ஆசிரியை அல்லது அது போன்ற ஏதாவது ஒன்று.'",
+   "old_sim": 0.39,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.646,
+   "chrf": 41.1,
+   "ratio": 0.91,
+   "why": [],
+   "back": "What is she doing at our table?"
+  },
+  "31": {
+   "sim": 0.771,
+   "chrf": 22.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"'That old grandmother's friend '."
+  },
+  "32": {
+   "sim": 0.895,
+   "chrf": 56.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "'Beautiful head, but no style. '"
+  },
+  "33": {
+   "sim": 0.789,
+   "chrf": 45.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Not even a little bit. Give us a lamp and come. '"
+  },
+  "34": {
+   "sim": 0.789,
+   "chrf": 42.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"At first I was angry, then not at all, because a teacher is like a clerk, I have knowledge, but no style, and more than some people have, I hate ordinary people, when I think of elegant people who smoke like bad chimneys!\""
+  },
+  "35": {
+   "sim": 0.919,
+   "chrf": 83.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Thursday.\""
+  },
+  "36": {
+   "sim": 0.809,
+   "chrf": 62.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Yesterday was a quiet day. In my little room, with light and fire, I spent time teaching, sewing, and writing. It is very convenient. I got some messages and the professor introduced them to me. Tina seems to be the child of the Frenchman who does the laundry here. The little girl, Mr. He has lost his heart to Pierre, who follows him around the house like a dog whenever he is home, which makes him happy because he loves children very much, although he is a'virgin '. Kitty and Minnie Kirke also watch him with fondness, telling all sorts of stories about the plays he invents, the gifts he brings, and the amazing stories he tells. Young people make fun of him, calling him Old Fritz, Lager Peer, Ursa Major, and making all sorts of jokes in his name. But he enjoys it like a kid, says Mrs. K. says, and takes it very kindly that though he may have foreign ways, they will all like him."
+  },
+  "37": {
+   "sim": 0.721,
+   "chrf": 56.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The woman was the Norton aristocrat - rich, noble, and kind. He spoke to me at dinner tonight (because I went back to the table and it was so much fun to see people), and asked to come and see his room. He has great books and pictures, knows interesting people, and seems friendly; so I'll make myself compatible, because I want to get into good society, but it's not the same kind of thing Amy wants."
+  },
+  "38": {
+   "sim": 0.775,
+   "chrf": 59.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I was at our reception last evening when Mr. Pierre Mrs. He came with some newspapers for Kirke. He wasn't there, but Minnie, a little old lady, introduced me very nicely :'This is Mom's friend, Miss March. '"
+  },
+  "39": {
+   "sim": 0.701,
+   "chrf": 35.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes; she is happy and we like her very much,\" said Kitty, and she is a cruel child."
+  },
+  "40": {
+   "sim": 0.801,
+   "chrf": 56.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "We both bowed and then smiled, for that elegant introduction and the obvious addition were a humorous contrast."
+  },
+  "41": {
+   "sim": 0.56,
+   "chrf": 39.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes, Miss Marsh, I have heard that these scoundrels are going to disturb you. If it happens again, call me and I will come, \"he said with a threatening face."
+  },
+  "42": {
+   "sim": 0.673,
+   "chrf": 55.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I had voted for him, and he had gone; but it seems that I shall see him often, for today when I passed his door on the way out, I accidentally knocked on the door with my umbrella. It opened, and he stood in his changing shirt, with a large blue stocking in one hand and a sewing needle in the other; he was not the least ashamed of it, for when I had hurried to explain, he waved his hand with the stocking, and said in his loud, cheerful way -"
+  },
+  "43": {
+   "sim": 0.691,
+   "chrf": 38.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You have a good day to surf.\" \"Phone Voyage, Mademoiselle.\" \"\"",
+   "old_ta": "\"உங்களுக்கு ஒரு நல்ல நாள் அமையட்டும். உங்கள் பயணம் இனிதாக இருக்கட்டும், இளம் பெண்.\"",
+   "old_sim": 0.5,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "44": {
+   "sim": 0.6,
+   "chrf": 52.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I laughed all the way down, but it was sad to think that the poor man had to sew his own clothes. I know that German gentlemen do embroidery; but sewing stockings is another matter, and it may not be so beautiful."
+  },
+  "45": {
+   "sim": 0.967,
+   "chrf": 85.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Saturday."
+  },
+  "46": {
+   "sim": 0.874,
+   "chrf": 64.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Nothing happened to write, but Mrs. Norton got a call. He had a room full of lots of beautiful things, and he was very charming, because he showed me all his treasures and asked if I could sometimes go with him to lectures and concerts, as his assistant - if I enjoyed them. He said it as a favor, but I believe Mrs. Kirke told him about us, and she was doing it to be kind to me. I am as proud as Lucifer, but such favours from such people would not burden me, and I accepted with gratitude."
+  },
+  "47": {
+   "sim": 0.737,
+   "chrf": 42.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"When I came back to the nursery, it was the only one in the reception. I looked inside. Mr. Pierre was seated on his knees, with his feet on the ground. Tina was sitting on his back. Kitty pulled him with the rope. Mini was giving seed cakes to two boys. They were roaring and wandering in cages made of chairs."
+  },
+  "48": {
+   "sim": 0.906,
+   "chrf": 55.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We're playing with Nargeri,\" Kitty explained."
+  },
+  "49": {
+   "sim": 0.79,
+   "chrf": 35.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"This is my effluent!\" said Tina, clutching the professor's hair."
+  },
+  "50": {
+   "sim": 0.761,
+   "chrf": 55.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Minnie said, \"Mom always lets us do what we want when Franz and Emil come over on Saturday afternoons, don't she, Mr. Pierre?\""
+  },
+  "51": {
+   "sim": 0.733,
+   "chrf": 44.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "'Effalant'sat up, looked as seriously as any of them, and said to me, calmly -",
+   "old_ta": "\"எஃப்ஃபாலண்ட்' எழுந்து உட்கார்ந்து, அவர்களில் யாரையும் போல தீவிரமாகப் பார்த்து, என்னிடம் நிதானமாகச் சொன்னார்-",
+   "old_sim": 0.472,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "52": {
+   "sim": 0.656,
+   "chrf": 33.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I give you my word. If we make too much noise, you say, \"Just be quiet!\" and we slow down."
+  },
+  "53": {
+   "sim": 0.848,
+   "chrf": 56.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I promised to do so, but I was just as much amused as they were, leaving the door open - I had never seen a more wonderful party. They snuggled, played pawn, danced and sang, and as darkness fell they all climbed onto the sofa where the professor was, who told them beautiful fairy tales about the storks on the chimney and the little'cobalts'that ride on the snowflakes as they fall. I wish Americans were as simple and natural as Germans, right?"
+  },
+  "54": {
+   "sim": 0.908,
+   "chrf": 55.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I am so fond of writing that if frugal reasons do not stop me, I shall always be engrossed in writing. Although it was written well using thin paper, I shudder to think how many stamps this long letter would require. Send Amy your best wishes as soon as you can. After hearing her grand greetings, my little message will seem very ordinary, but I know you will like it. Is Teddy studying so hard that he doesn't have time to write to his friends? Beth, take good care of him for me, and tell me all about the kids, and give everyone a lot of love."
+  },
+  "55": {
+   "sim": 0.748,
+   "chrf": 88.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"From your faithful Joe."
+  },
+  "56": {
+   "sim": 0.631,
+   "chrf": 40.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Later reference. It seems very sad upon reading my letter; but I shall always be curious about strange men, and have nothing else to write to myself, really. \"Good luck to you!\" \"\"",
+   "old_ta": "\"பி.எஸ். எனது கடிதத்தை மீண்டும் படித்தபோது அது மிகவும் சோகமாக இருந்தது; ஆனால் நான் எப்போதும் விசித்திரமான மனிதர்களைப் பற்றி ஆர்வமாக இருப்பேன், மேலும் எனக்கு வேறு எதுவும் எழுதவில்லை. உங்களை ஆசீர்வதிக்கிறேன்!\"",
+   "old_sim": 0.49,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "57": {
+   "sim": 0.967,
+   "chrf": 85.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"December."
+  },
+  "58": {
+   "sim": 0.837,
+   "chrf": 25.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"My golden Betsey -"
+  },
+  "59": {
+   "sim": 0.821,
+   "chrf": 54.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Since this is a crutch-worded piece of writing, I am sending this to you because it may be of fun to you and may give you some idea of my efforts; though silent, they are very funny, and for that, oh, be happy! In the way of mental and moral cultivation that Amy calls Herculaneum endeavors, my young thoughts begin to prick and my little branches bend as I please. They're not as interesting to me as Tina and the boys, but I do my duty to them and they like me. France and Emile are happy boys, as is my mind; for the mixture of German and American feeling in them creates a constant excitement. Saturday afternoons are bustling hours, whether spent at home or out; for on pleasant days they all walk like a schoolboy to establish order, Professor and I; and then what fun!"
+  },
+  "60": {
+   "sim": 0.671,
+   "chrf": 41.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"We are great friends now and I have started taking lessons. I couldn't really avoid it, it happened in a very funny way and I have to tell you that. Starting from the beginning, Smt. One day, Mr. He called me as he walked past the men's room, where he was looking for something."
+  },
+  "61": {
+   "sim": 0.857,
+   "chrf": 59.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"My dear, have you ever seen such chaos? Come help me fix these books, because I've turned everything upside down, and I'm trying to figure out what he's done with the six new handkerchiefs I gave him."
+  },
+  "62": {
+   "sim": 0.82,
+   "chrf": 58.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I went inside and looked around me as we worked, because it was definitely like'a cave '. Everywhere were books and sheets; a broken mirsha, and an old flute, as if they had done something on the fireplace; a ragged bird without a tail, screeching on a window seat, and a box full of white rats, decorated on the other; half-finished boats and fragments of books lay among the manuscripts; dirty little boots were drying before the fire; and traces of the dear boys, whom he was enslaving, were seen all over the room. After a massive search three missing items were found - one above the bird cage, covered with ink, and the third dark brown, used as a bearer."
+  },
+  "63": {
+   "sim": 0.798,
+   "chrf": 45.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Such a man!\" said the kind Mrs. K. He put his clothes on the rags and smiled. \"I think the others will be the cloths used to fix ships, to fasten severed fingers, and to make tails for the girdle. It's terrible, but I can't condemn him: he's so forgetful and kind that he lets those boys ride without sandals on their feet. I agreed to wash and sew his clothes, but he forgets to give me his things and I forget to look at them, so he sometimes gets into a miserable state."
+  },
+  "64": {
+   "sim": 0.749,
+   "chrf": 42.4,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"I'll fix them,\" I said. \"I don't have any objection to it, he doesn't need to know. He is very kind to me in bringing my letters and lending me books, so I want to do this. '"
+  },
+  "65": {
+   "sim": 0.843,
+   "chrf": 58.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"So I sorted his things out and pinned the heels to two pairs of stockings - because they were disheveled by his bizarre tarns. Nothing was said, and I hoped he wouldn't find it, but one day last week he caught me looking at it. Listening to the lessons she gives others made me more curious and fun, so I wanted to learn; because Tina runs in and out, leaving the door open, so I could listen. I was sitting in this doorway, finishing the last stocking, trying to understand what he said to a new scholar, who was as stupid as I was. The woman was gone, and I thought she was gone too, it was so quiet, I was talking about a verb, and was swinging back and forth in a very ridiculous way, when a little crow made me look up, Mr. Pierre was smiling silently, while gesturing not to betray Tina."
+  },
+  "66": {
+   "sim": 0.777,
+   "chrf": 35.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"'Well then!'he said, and I stood like a duck and stared,'You're reaching for me, I'm reaching for you, that's not wrong; but look, I'm not pleasing you when I ask you if you want German.'\""
+  },
+  "67": {
+   "sim": 0.783,
+   "chrf": 54.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Yes; but you are very busy. I am too stupid to learn, \"I said, red-faced and startled."
+  },
+  "68": {
+   "sim": 0.799,
+   "chrf": 46.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Bro! We take time and don't fail to find meaning. Today I will give a little lesson with great pleasure; for, see me, Mr. Marsh, I must repay this debt,'he said, pointing to my work. \"Yes,\" the kind women say to each other, \"he is a stupid old man; he does not see what we are doing; he does not notice that his socks-heels no longer go into the holes, he thinks that the buttons grow new when they fall, and hopes that the threads will develop on their own.\" But I have one eye, and I see a lot. I have a heart and I feel grateful for this. Come, now, a little lesson, or I and my men will have no good fairy-tale jobs."
+  },
+  "69": {
+   "sim": 0.645,
+   "chrf": 52.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Of course, I couldn't say anything after that. Since it was a wonderful opportunity, I made the deal and we started. I took four lessons, but got stuck in the grammar mud. The professor was very patient with me, but it must have been painful for him. From time to time he looked at me with a soft look of despair. I don't know whether to laugh or cry. I tried both ways; when utter humiliation and distress came, he threw the grammar on the floor and left the room. I felt myself forever humiliated and abandoned, but never blamed him one iota. I piled my papers together and thought of rushing upstairs to shake myself up nicely, when he came in as excited and bright as I was covered in pride."
+  },
+  "70": {
+   "sim": 0.784,
+   "chrf": 48.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Now we can try a new way. Together, you and I will read this sweet little morsel, and we will no longer dig up that dry book, which has been placed in the corner to disturb us."
+  },
+  "71": {
+   "sim": 0.852,
+   "chrf": 56.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He spoke very kindly, and opened Hans Andersen's fairy tales to me so charmingly that I was more embarrassed than ever, and did my lesson in a neck-or-nothing style, as if it pleased him very much. I forgot my shyness, and using all my strength (no other word expresses it), I tapped out long words, uttered them according to the spur of the moment, and did as best I could. When I finished reading the first page and stopped for breath, he clapped his hands and said,'Toss ist kutte! ' Everything is going to be fine now! My turn. I do it in German; give me your ear. ' He kept on muttering the words in his strong voice, which was good to see and hear. Luckily the story was'Custant Tin Soldier ', it was humorous, you know, so I could laugh - I laughed - even though I didn't understand half of what he read, I couldn't avoid it, he was very curious, I was very excited, everything was very funny."
+  },
+  "72": {
+   "sim": 0.883,
+   "chrf": 47.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"We got along well after that, and now I study my subjects well; I am okay with this way of studying, and I see that grammar is injected into stories and poems like a jelly-pill. I like it a lot, and he's not tired yet - that's great for him, right? I think of giving him something for Christmas, because I don't have the courage to give money. Tell me something nice, Marmee."
+  },
+  "73": {
+   "sim": 0.562,
+   "chrf": 50.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I am glad that Larry is very happy and active. He has quit smoking and is letting his hair grow. Beth manages him better than I do. I'm not jealous, darling; do your best, but don't make him a saint. I don't think I could have caught him without his human-like mischief. Read to him some of my letters. I don't have much time to write, and that's enough. Thank God Beth is still comfortable."
+  },
+  "74": {
+   "sim": 0.966,
+   "chrf": 83.4,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"January."
+  },
+  "75": {
+   "sim": 0.873,
+   "chrf": 58.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Happy New Year to all my dear family. It was Mr. Also included are a young man named L and Teddy. I can't tell you how much I enjoyed your Christmas gift pack because I got it the night before and I gave up hope. Your letter arrived in the morning, but you didn't say anything about the parcel, which means it was a surprise; so I was disappointed, because I had a'sort of feeling'that you wouldn't forget me. After tea, as I sat in my room, I felt a little sad; when the large, muddy, battered gift package was brought to me, I hugged it and gulped. It was so homey and refreshing that I sat on the floor and read, watched, ate, laughed, and cried, in my usual ridiculous way. The items were what I wanted and were even better because they were made instead of bought. Beth's new'ink-vase'was great; and Hannah's box of hard gingerbread would be a treasure. I will definitely wear the beautiful clothes you sent me, Marmee, and read the books on Dad carefully. A big thank you to all of you!"
+  },
+  "76": {
+   "sim": 0.707,
+   "chrf": 60.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Talking about books reminds me that I am getting rich in that field. On New Year's Day, Mr. Paiyar gifted me a fine Shakespeare. It is a work of which he greatly values. Along with the German Bible, Plato, Homer, and Milton, it was placed in a place of honor. I have often admired it. So, you can imagine how I felt when he took it down without the card and saw that my name was on it,'From my friend Friedrich Bauer '."
+  },
+  "77": {
+   "sim": 0.805,
+   "chrf": 58.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"You often say you want a library: here I give one to you, for there are many books between these covers (he meant the covers). Read him well, and he will be of great help to you; for by reading the characteristics of this book, you will be able to read it out into the world and draw it with your pen."
+  },
+  "78": {
+   "sim": 0.819,
+   "chrf": 60.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "I thanked him as much as I could, and now I speak of'my library ', as if I had a hundred books. I don't know how much of Shakespeare was there before; but I never had a fear of explaining it. Now don't laugh at his bad name; it's not pronounced beer or beer, as people say, but something in between the two that only Germans can give. I'm glad you like what I'm saying about him, and I hope you get to know him one day. Mom will appreciate his kind heart, and Dad will appreciate his wise head. I admire both, and I feel rich in my new'friend'Friedrich Pauer."
+  },
+  "79": {
+   "sim": 0.764,
+   "chrf": 55.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Not having much money and not knowing what he would like, I bought some small things and put them in the room for him to find unexpectedly. They were useful, cute, or fun - a new stand on his desk, a little mug for his flower - he always had one, or he says he had a glass of green to keep him fresh - and a holder for his mouthpiece so he didn't have to burn what Amy called'mouchers '. I made it exactly as Beth had invented it - a huge butterfly, plump body, black and yellow wings, bad feelings, and bead-like eyes. It appealed to his imagination, and he placed it on his mantelpiece as a good thing; it was therefore a failure. Though he was poor, he did not forget the servant or the child at home; no one here forgot him, from the French laundress to Miss Norton. And that made me very happy."
+  },
+  "80": {
+   "sim": 0.774,
+   "chrf": 54.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "They went to a disguised party on New Year's Eve and spent it happily. I was undressed, and did not wish to go down; but at the last moment, Mrs. Kirke remembered some old brocades, and Miss Norton gave me lace and feathers; so I went to Mrs. I dressed up as a Malaprab and wore a mask. No one recognized me, as I changed my voice, and no one dreamed that the quiet, proud Miss March could dance and dress (because most of them think I'm too strict; they think I'm rude). I expressed'the good-for-nothing Samasis, like a figure on the Nile. ' I enjoyed it a lot; when we took off the mask, it was fun for them to see me. I heard one young man tell another that he knew I had been an actress; in fact, I thought I had seen one in one of the little theatres. Meg will enjoy the joke. Mr. Baer Nick Bottom, and Tina Titania - a little angel in his hands. Watching them dance is, if a teddy-talks are used,'the most beautiful sight '."
+  },
+  "81": {
+   "sim": 0.8,
+   "chrf": 42.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I had a very happy New Year anyway; when I thought about it in my room, I felt that despite my many failures, I was making some progress; because I was now always happy, working with determination, and caring more about others than before, and that was satisfying. All my best to you! Your ever loving Joe. \""
+  }
+ }
+}

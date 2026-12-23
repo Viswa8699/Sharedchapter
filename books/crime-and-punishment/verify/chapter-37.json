@@ -1,0 +1,919 @@
+{
+ "chapter": 37,
+ "paras": 128,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.2,
+ "mean_sim": 0.796,
+ "paras_detail": {
+  "1": {
+   "sim": 0.884,
+   "chrf": 47.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Raskolnikov followed him."
+  },
+  "2": {
+   "sim": 0.859,
+   "chrf": 43.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"What is this?\" shouted Svidrigailov, looking back, \"I thought I said it...\""
+  },
+  "3": {
+   "sim": 0.73,
+   "chrf": 21.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "It means \"I will not stay away from you anymore.\""
+  },
+  "4": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "5": {
+   "sim": 0.819,
+   "chrf": 34.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The two were motionless, looking at each other as if to gauge their strength."
+  },
+  "6": {
+   "sim": 0.767,
+   "chrf": 53.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Of all your half-delirious stories,\" Raskolnikov observed sternly, \"I know you have not abandoned your thoughts of my sister, but you are pursuing them more vigorously than ever. I learned that my sister received a letter this morning. You can't sit still for that long. ... You may have found a wife along the way, but it's nothing. I want to make sure of that."
+  },
+  "7": {
+   "sim": 0.89,
+   "chrf": 48.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Raskolnikov himself could not say what he wanted and what he wanted to confirm."
+  },
+  "8": {
+   "sim": 0.764,
+   "chrf": 51.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"My truth! I'll call the police!"
+  },
+  "9": {
+   "sim": 0.447,
+   "chrf": 3.0,
+   "ratio": 0.67,
+   "why": [],
+   "back": "\"Go!\" he said."
+  },
+  "10": {
+   "sim": 0.809,
+   "chrf": 48.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "They looked at each other again for a minute. At last, the face of Zvyatryagailov changed. He made a cheerful and friendly appearance, making sure that Raskolnikov was not afraid of his threat."
+  },
+  "11": {
+   "sim": 0.906,
+   "chrf": 49.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What a man! I was deliberately silent about your affair, but I am more interested in it. It's a wonderful thing. I have put it off until another time, but you are enough to raise the dead. ... Okay, let's go, I'll warn you in advance that I'm only going home for a minute, I need to get some money; then I'll lock up the house, take a taxi, and spend the evening on the islands. Now, now you're following me? '"
+  },
+  "12": {
+   "sim": 0.818,
+   "chrf": 51.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I am coming to your place of residence, not to see you, but to see Sofia Semyonovna, to express my regret for not attending the funeral.\""
+  },
+  "13": {
+   "sim": 0.766,
+   "chrf": 56.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You can do as you please, but Sofia Semyonovna is not at home. He has taken the three children to an aristocratic lady. He is the patron of some orphanages, and I knew him many years ago. I impressed the lady by paying for Katerina Ivanovna's three children and becoming a member of the company. I told her the story about Sofia Semyonova in full detail, without hiding anything. It had an indescribable effect on her. That is why Sofia Semyonova has been invited to the X Hotel where the woman is staying today."
+  },
+  "14": {
+   "sim": 0.584,
+   "chrf": 21.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It's okay, I'll come anyway.\""
+  },
+  "15": {
+   "sim": 0.566,
+   "chrf": 44.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"As you wish, I have no part in this, but I will not come with you; we are at home. For one thing, I'm sure you're looking at me with suspicion because I've been so gentle and haven't bothered you with questions so far... Vous comprenez? That seemed unusual to you; I wouldn't hesitate to bet that it was the reason. Well, it teaches one to be gentle!"
+  },
+  "16": {
+   "sim": 0.419,
+   "chrf": 20.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "You have to go to the doors and ask!"
+  },
+  "17": {
+   "sim": 0.851,
+   "chrf": 59.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Ah, is that so?\" said Svidrigailov, laughing. \"Yes, I should have been surprised if you had left it at that after all that had happened. Ha ha! Although I understand a little about the pranks you did and the things you said to Sofia Semyonovna, what does that mean? Perhaps I was behind the times, or something, I could not understand. Please explain it, my dear boy. Explain the latest theories!"
+  },
+  "18": {
+   "sim": 0.673,
+   "chrf": 34.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You can't hear anything. You are imagining everything!"
+  },
+  "19": {
+   "sim": 0.777,
+   "chrf": 48.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But I did not speak of it (even if I heard something). No, I'm just talking about you sighing now. The shiller inside you is agitating every second, and now you're telling yourself not to ask near the doors. If you feel that way, report the mistake to the police: there is a small error in your theory. But if you believe that you should not be asked near the doors, but that one can murder old women at will, then you should rush to America. Run, young man! There might be more time. I'm telling the truth. Don't you have money? I'll pay you. \""
+  },
+  "20": {
+   "sim": 0.822,
+   "chrf": 49.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I don't think so,\" Ruskolnikov interrupted in disgust."
+  },
+  "21": {
+   "sim": 0.853,
+   "chrf": 55.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I understand (but don't bother yourself, don't discuss this if you don't want to). I understand the questions you're concerned about - they're moral questions, right? Duties of the citizen and the human being? Put them all away. They're nothing to you now, haha! You will still say you are a human being and a citizen. Then you should not be in this problem. It's not worth doing a job you're not qualified for. Well, you can shoot yourself, or you don't want to? '"
+  },
+  "22": {
+   "sim": 0.735,
+   "chrf": 52.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"You're trying to make me angry and make me leave you\""
+  },
+  "23": {
+   "sim": 0.712,
+   "chrf": 53.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What a strange man! But here we are, and here we are. Welcome to the stairs. This is the home of Sofia Semyonova. Look, there's no one at home. Don't believe me? Ask Cabernumo. He gives him the key. Here is Madame de Cabernumov. What is this He is deaf. Did you go out? Where is did you hear? He is not at home and will not be until this evening. Well, come to my room; you wanted to come see me, didn't you? Here we are. Madame Reslicht is not at home. She is a woman who is always busy with work and I am sure, she is a great woman. If you were a little smarter, he might be able to help you. Look at it now! I'm picking up this five percent bond from the office - see how much I still have - which will be converted into cash today. I don't want to waste any more time. The office is locked, the house is locked, and here we are again on the stairs. Can I rent a car? I'm going to the islands. Do you want an elevator? I'm going in this car. Oh, you refuse? You're bored! Come for a visit! I think it's going to rain. It's okay, let's close the lid... \""
+  },
+  "24": {
+   "sim": 0.883,
+   "chrf": 55.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Svidrigailov was already in the carriage. Raskolnikov decided that his suspicion was unjustified for the moment. Without a word of reply, he turned and walked towards Haymarket. Had he turned back on the road, he might have seen Svyatryagilov step out of the carriage a hundred paces away, stop the carriage, and walk down the aisle. But nothing was known as he turned the corner. Extreme hatred pulled him away from Zvyatryagil."
+  },
+  "25": {
+   "sim": 0.637,
+   "chrf": 28.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I thought I could get a second's help from that rascal, or the immoral, or the counterfeit!\" he cried."
+  },
+  "26": {
+   "sim": 0.925,
+   "chrf": 60.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Raskolnikov's verdict was stated very lightly and hastily: there was something about Svidrigailov that gave him a unique, mysterious quality. As for his sister, Raskolnikov hoped that Svidrigailov would not leave her in peace. But it was so exhausting and unbearable to keep thinking about it."
+  },
+  "27": {
+   "sim": 0.875,
+   "chrf": 58.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "When he was alone, he did not walk twenty steps before he was as deep in thought as usual. On the bridge he stood on the retaining wall and began to look at the water. His sister was standing next to him."
+  },
+  "28": {
+   "sim": 0.646,
+   "chrf": 67.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He met her at the entrance of the bridge, but passed by without seeing her. Taunya had never met him like this on the street before, and she was stunned. She stood motionless, not knowing whether to call her or not. Suddenly she saw Svitrykhailov speeding away from the direction of Haymarket."
+  },
+  "29": {
+   "sim": 0.886,
+   "chrf": 58.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He seemed to be approaching very carefully. He did not climb over the bridge, but stood aside on the pavement, doing his best to avoid Raskolnikov seeing him. He watched Tounia for a while and kept making gestures at her. She thought he was gesturing to her brother to not talk to him and to come to himself."
+  },
+  "30": {
+   "sim": 0.597,
+   "chrf": 46.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "That's what Dunia did. He passed his brother and went to Svitrigailo."
+  },
+  "31": {
+   "sim": 0.854,
+   "chrf": 49.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Let's go soon,\" Svitrygalov whispered to her, \"don't let Rodion Romanovich know about our meeting. I must tell him that I was sitting in the adjacent restaurant where he came looking for me and I had a tough time chasing him away. He somehow hears about my letter to you and suspects something. You didn't tell him, but if you didn't, who else did? '"
+  },
+  "32": {
+   "sim": 0.784,
+   "chrf": 55.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, we have now passed a critical stage,\" interrupted Tounia, \"and my brother will not see us. I have to tell you that I will not be coming with you anymore. Talk to me here. You can say everything on the street."
+  },
+  "33": {
+   "sim": 0.771,
+   "chrf": 59.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"First, I cannot say this on the street; second, you must ask Sofia Semyonova too; and third, I will show you some documents. ... Well, if you don't agree to come with me, I'll refuse to give any explanation and leave immediately. But I beg you not to forget that I have your dear brother's most curious secret entirely to myself. \""
+  },
+  "34": {
+   "sim": 0.597,
+   "chrf": 29.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Tounia reluctantly stood motionless and looked intently at Svitrykhailo."
+  },
+  "35": {
+   "sim": 0.874,
+   "chrf": 43.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What are you afraid of?\" he asked quietly. \"It's not a city, it's a village. You have done more harm to me than I have done even in the village. \""
+  },
+  "36": {
+   "sim": 0.671,
+   "chrf": 51.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Did you prepare Sofia Semyonova?\""
+  },
+  "37": {
+   "sim": 0.888,
+   "chrf": 53.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No, I haven't said a word to her, and I'm not sure if she's home now. But it's mostly her. She has buried her stepmother today: she is unlikely to come to visit on such a day. Now I don't want to talk about this to anyone, and I'm half sorry for talking to you. Even the slightest carelessness in such a matter is tantamount to betrayal. I live in that house, and we come there. He is our house porter - he knows me well; look, he bows down; he sees me coming with a woman, no doubt he has already noticed your face, and you will be glad if you are afraid and suspicious of me. I'm sorry for being so rude. I don't own a house; Sofia Semyonovna's room is next to mine - she stays in the apartment next door. The entire site has been left as shelters. Why are you scared like a child? Am I really that terrible?"
+  },
+  "38": {
+   "sim": 0.777,
+   "chrf": 66.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Svitrygalov's lips were twisted into a contemptuous smile; but he was in no mood to smile. His heart was pounding and he couldn't breathe. He spoke loudly to hide his growing excitement. But Tounia did not notice this strange excitement, and she was so irritated by his remark that she was afraid of him like a child, and he was very terrible to her."
+  },
+  "39": {
+   "sim": 0.843,
+   "chrf": 51.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I am not afraid of you at all, though I know you are not a decent man. You show the way, \"she said quietly, but her face was very pale."
+  },
+  "40": {
+   "sim": 0.831,
+   "chrf": 49.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Svidrigailov stood in Sonia's room."
+  },
+  "41": {
+   "sim": 0.852,
+   "chrf": 58.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Are you sure she's at home? No. How unfortunate! But I know she will be back soon. If she had gone out, it would have been to see a woman for orphans. Their mother died. I am taking care of them and making arrangements for them. If Sofia Semyonovna does not return in ten minutes, I will send her to you, if you wish today. This is my house. These are my two rooms. My landlady, Madame Reslich, is in the next room. Now, look at this way. Let me show you my main source: this door from my bedroom leads to two rooms that are to be rented. Here they are... You look at them a little more carefully."
+  },
+  "42": {
+   "sim": 0.892,
+   "chrf": 56.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Svidrigailov occupied two large rooms. Daunia looked at her suspiciously, but saw no difference in the furniture or layout of the rooms. However, there was something to note, for example, that Svitrykailo's room was in the middle of two sets of apartments that were almost not residential. His rooms cannot be entered directly from the corridor, but can only be entered through the nearly empty two rooms of the house owner. Opening the door leading out of his bedroom, Svidrigailov showed Tounia two empty rooms that had been rented out to him. Tounia stood near the door, not knowing what to look for, but Svidrigailov rushed to explain."
+  },
+  "43": {
+   "sim": 0.852,
+   "chrf": 56.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Look here, look at this second big room. Look at that door, it's locked. There is a chair by the door, the same in both rooms. I picked it up from my rooms so I could listen to it comfortably. On the other side of the door is Sofia Semyonova's desk; she was talking to Rodion Romanovich there. I sat here for two consecutive evenings, two hours each, and asked - Surely I could learn something, what do you think?"
+  },
+  "44": {
+   "sim": 0.755,
+   "chrf": 8.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Did you hear?\""
+  },
+  "45": {
+   "sim": 0.791,
+   "chrf": 38.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Yes, I am coming. Come to my room now; we cannot sit here. \""
+  },
+  "46": {
+   "sim": 0.861,
+   "chrf": 50.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He brought Avdotya Romanovna back to his salon and gave her a chair. He sat on the opposite side of the table, at least seven feet away from her, but the same light was in his eyes that had once so terrified Tounia. She shivered and looked at him with a look that once again made her incredulous. It was a spontaneous act; it was clear that she did not want to express her embarrassment. But Svidrigailo's shelter was lonely, and it suddenly attacked her. She wanted to ask if his landlord was at home, but Garvam wouldn't let her. And she had a problem incomparably greater than her fear of herself. She was very nervous."
+  },
+  "47": {
+   "sim": 0.909,
+   "chrf": 61.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Here is your letter,\" she said, placing it on the table. \"Are you writing this? You are referring to a crime committed by my brother. You state it very clearly; now you do not have the courage to deny it. I must tell you that I have heard this stupid story before you wrote it, and I do not believe a word of it. This is an absurd and absurd doubt. I know the story, why and how it was discovered. You can't have any proof. You promised to prove it. Speak! But I warn you that I do not trust you! I don't believe you!"
+  },
+  "48": {
+   "sim": 0.716,
+   "chrf": 34.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "When Daunia said this in a hurry, her face turned red for a moment."
+  },
+  "49": {
+   "sim": 0.844,
+   "chrf": 44.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"If you don't believe me, how dare you come to my room alone?\" Why did you come? Just out of curiosity?"
+  },
+  "50": {
+   "sim": 0.729,
+   "chrf": 57.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Don't hurt me. Speak, speak!"
+  },
+  "51": {
+   "sim": 0.843,
+   "chrf": 48.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You are a brave woman, no doubt. When I said that, I thought you had asked Rasumi to bring you sir. But he is not with you, nor is he around you. I was looking for you. This proves that you are brave and thought of leaving Rodion Romanovitch. But everything is divine in you. ... What can I say about your brother? You saw him. What did you think of him?"
+  },
+  "52": {
+   "sim": 0.609,
+   "chrf": 41.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Surely that's all you're building?",
+   "old_ta": "\"நிச்சயமாக நீங்கள் அதை மட்டும் தான் கட்டுகிறீர்கள் என்று அர்த்தம் இல்லை.\"",
+   "old_sim": 0.491,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "53": {
+   "sim": 0.795,
+   "chrf": 60.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"No, not about that, but trust his own words. He came here on two consecutive evenings to visit Sofia Semyonova. I have shown you where they sit. She agreed completely. He is a murderer. He killed an old woman, a pawnbroker, to whom he had pawned his possessions. He also killed her sister, a street vendor named Lisaveda, who was there when he murdered her sister. He killed them with the axe he had brought with him. He killed them for plunder, and he plundered. He took the money and many things. ... He told all this word for word to Sofia Semyonova, the only person who knew his secret. But she had no part in the killing, either in word or deed; she had as much horror as you do now. Don't worry, she won't betray him."
+  },
+  "54": {
+   "sim": 0.602,
+   "chrf": 29.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"It's not possible,\" Taunya murmured, his lips pursed. She gasped, \"It's not possible. There is no reason, no basis. . . This is a lie, a lie!"
+  },
+  "55": {
+   "sim": 0.916,
+   "chrf": 50.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"He robbed her, that's the reason, he took the money and the things. True, he did not use the money or the items, as he admitted, but hid them under a rock, where they now lie. But he did so because he did not dare to use them."
+  },
+  "56": {
+   "sim": 0.915,
+   "chrf": 59.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"But how can he steal and rob? How could he dream about it? \"screamed Tounia, who jumped out of her chair. \"Why, you know him, you've seen him, and he could be a thief?\""
+  },
+  "57": {
+   "sim": 0.82,
+   "chrf": 58.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She seemed to be pleading with Svitrikailo; she had completely forgotten her fear."
+  },
+  "58": {
+   "sim": 0.833,
+   "chrf": 67.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"There are thousands and millions of combinations and possibilities, Avdodya Romanovna. A thief steals, he knows he is a rascal, but I have heard of a gentleman who broke and stole the postage. Who knows, maybe he thought I was a gentleman! If I had been told as you say, I would not have believed it, but I believe my own ears. He explained all the reasons to Sofia Semyonova, but she did not believe her ears at first, but finally believed her eyes."
+  },
+  "59": {
+   "sim": 0.782,
+   "chrf": 32.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What... What were the reasons?"
+  },
+  "60": {
+   "sim": 0.855,
+   "chrf": 53.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's a long story, Avdotya Romanovna. Here... How can I tell you? - A kind of theory, for example, I assume that one individual wrongful act is allowed, if the main motive is right, one individual wrong and hundreds of good deeds! If a talented and proud young man, for example, had only three thousand rupees, his whole life and his future would have been shaped differently, but it would be annoying for him not to have received those three thousand rupees. Add to that the nervous irritation caused by hunger, staying in a hole, ragged clothes, his social status and the seductive feeling of his sister and mother's status. After all, the good knows that he may have pride, pride, and vanity, but he also has good qualities. . . I am not blaming him, please don't think so; that is not my job. There even came a little theory - a kind of theory - of the division of mankind into material and higher persons, that is, persons to whom the law does not apply because of the superiority of the law, and they make laws for the rest of humanity, material, that is. This is correct as a theory, one theory is the same as the other. Napoleon was very impressed with him, that is, he was very impressed by the fact that many geniuses did not hesitate to commit misdeeds, but break the law. He seems to have thought he was a genius - that is, he believed it for a while. He suffered greatly and is still suffering from the thought that he could form a theory but could not bravely break the law, and therefore was not a genius. This is a shame for any proud young man, especially in today's time."
+  },
+  "61": {
+   "sim": 0.679,
+   "chrf": 49.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"But is it? Do you deny him any sense of morality? Is he like that?"
+  },
+  "62": {
+   "sim": 0.904,
+   "chrf": 59.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Ah, Avdotya Romanovna, everything is now in chaos; it has not always been in good order. Russians are generally broad in their views, Avdotya Romanovna, as broad as their land, and very much inclined to strange, confusing things. But it is a misfortune to be broad without a special genius. Do you remember sitting on the floor after dinner and we talked a lot about this subject? Why, you'll complain to me that you're wide! Who knows, maybe we were talking while he was lying here thinking about his plan. Avdotya Romanovna, especially among the educated class, there are no sacred traditions among us. Someone will somehow make them out of books or old chronicles. But they are mostly for the learned and all the aged and old, so it would be almost uncharacteristic for a social man. However, you will generally know my views. I won't blame anyone. I do nothing, I just persevere. But we have talked about this more than once before. I was so happy to be able to impress you with my comments. ... You are very pale, Avdotya Romanovna. \""
+  },
+  "63": {
+   "sim": 0.783,
+   "chrf": 59.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I know his theory. I read his article about men letting it all out. Rasumihin brought it to me."
+  },
+  "64": {
+   "sim": 0.772,
+   "chrf": 72.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Mr. Rasumi? Your brother's article? In a newspaper? Is there such an article? I don't know. And it should be interesting. But where are you going, Avdotya Romanovna?"
+  },
+  "65": {
+   "sim": 0.668,
+   "chrf": 36.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I need to see Sofia Semyonova,\" said Tounia in a low voice. \"How can I go to her? She could have come in. I need to see her right away. Maybe she is..."
+  },
+  "66": {
+   "sim": 0.842,
+   "chrf": 45.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Avdotya Romanovna was unable to finish. His breathing had stopped."
+  },
+  "67": {
+   "sim": 0.796,
+   "chrf": 39.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Sofia Semyonovna will not return until the night, at least I hope so. She should have come right back, but if she didn't, she would be too late. '"
+  },
+  "68": {
+   "sim": 0.868,
+   "chrf": 55.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Oh, you are lying! I see... You were lying... You've been lying all along. I don't believe you! I don't believe you! \"cried Tounia, completely emotional."
+  },
+  "69": {
+   "sim": 0.926,
+   "chrf": 40.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Fainting, she sat down on the chair that Svidrigailov had hurriedly given her."
+  },
+  "70": {
+   "sim": 0.83,
+   "chrf": 57.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Avdodya Romanovna, what is the matter? Have a little patience! Here's some water. Drink a little."
+  },
+  "71": {
+   "sim": 0.762,
+   "chrf": 48.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He sprinkled some water on her. Daunia trembled and regained consciousness."
+  },
+  "72": {
+   "sim": 0.652,
+   "chrf": 49.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"He was violent,\" Svitrykhailov muttered to himself, his face contorted. \"Awdotya Romanovna, be quiet! Trust me, he has friends. We will save him. Should I take him abroad? I have money and can buy tickets in three days. He will do many more good deeds for killing. Stay calm He could be a great man. कैसा हैं? How do you feel?"
+  },
+  "73": {
+   "sim": 0.556,
+   "chrf": 25.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"O horrible man! Can you see that? Let me go..."
+  },
+  "74": {
+   "sim": 0.931,
+   "chrf": 85.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Where are you going?\" \"\""
+  },
+  "75": {
+   "sim": 0.949,
+   "chrf": 70.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"To him. Where is he? Do you know Why is this door closed? We came in through that door and now it's locked. When did you lock up?"
+  },
+  "76": {
+   "sim": 0.769,
+   "chrf": 41.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"We cannot keep silent on this issue. I am not being sarcastic; I am tired of talking like this. But how can you go about doing this? Do you want to hold him? If he is caught, he will burst into anger. I mean, they're already taking care of him; they've already gone looking for him. You'll betray him. Wait a minute; I just saw him; I was talking to him. He can still be saved. Sit down, think about it, and think about it. I asked you to come to talk and think with me alone. But sit down!"
+  },
+  "77": {
+   "sim": 0.91,
+   "chrf": 56.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"How can we save him? Can you save him?"
+  },
+  "78": {
+   "sim": 0.772,
+   "chrf": 59.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Tanya sat down. Svidrigailov sat down next to her."
+  },
+  "79": {
+   "sim": 0.874,
+   "chrf": 52.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"It all depends on you, depends on you, depends on you,\" he said, his eyes brightening, almost in a whisper, and he began to utter no emotional words."
+  },
+  "80": {
+   "sim": 0.601,
+   "chrf": 39.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Daunia turned away from him in fear. He was also shivering all over his body.",
+   "old_ta": "டௌனியா பயத்தில் அவனை நெருங்காமல் விலகினார். அவரும் உடல் முழுவதும் நடுங்கினார்.",
+   "old_sim": 0.533,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "81": {
+   "sim": 0.778,
+   "chrf": 57.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You... One word from you, I will save him. I am... I'll save him. I have money and friends. I'll send him right away. I'm buying a passport. I'm buying two passports. One for him and one for me. I have friends... There are talented people. ... I'll buy you a passport if you want... For your mother. ... What do you want Rasumi? I love you too. ... And I love you more than anything. ... Let the hem of your garment be kissed, kissed, kissed. ... It's a lot of fun for me. Say'do it'and I will do it. I will do everything. I will do the impossible. I believe what you believe. I will do anything... I'll do anything! Don't look at me like that. Do you know that you are killing me?... \""
+  },
+  "82": {
+   "sim": 0.679,
+   "chrf": 42.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He began to speak almost hysterically. Suddenly, something seemed to lift him up. Daunia suddenly got up and ran towards the door."
+  },
+  "83": {
+   "sim": 0.898,
+   "chrf": 60.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Open! Open! \"she shouted, shaking the door. \"Open! Is there no one there?"
+  },
+  "84": {
+   "sim": 0.822,
+   "chrf": 47.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Svidrigailov got up and relaxed. His lips were still quivering, and they slowly turned into an angry giggling smile."
+  },
+  "85": {
+   "sim": 0.756,
+   "chrf": 56.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No one is at home,\" he said quietly and sternly. \"The owner of the house has gone out, and it is a waste of time to shout like that. You also are grieving yourself in vain."
+  },
+  "86": {
+   "sim": 0.692,
+   "chrf": 51.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Where is the key? Open the door, open it, you little fellow! \""
+  },
+  "87": {
+   "sim": 0.962,
+   "chrf": 49.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I lost the key, and I can't find it.\""
+  },
+  "88": {
+   "sim": 0.837,
+   "chrf": 52.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"This is an iniquity,\" cried Dounia, and she became pale as death. She rushed to the far corner, where she placed a small table and locked herself in."
+  },
+  "89": {
+   "sim": 0.973,
+   "chrf": 65.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "She didn't scream, but she watched her tormentor closely and watched every move he made."
+  },
+  "90": {
+   "sim": 0.907,
+   "chrf": 67.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Svidrigailov was standing at the other end of the room, opposite her. He was positively calm, at least in appearance, but his face was as pale as ever. The smile on his face didn't leave him."
+  },
+  "91": {
+   "sim": 0.918,
+   "chrf": 60.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Avdotya Romanovna, a little while ago you spoke about anger. Then you can be sure that I have taken action. Sofia Semyonovna is not at home. The Kabernoumovs are far apart - there are five locked rooms between them. I am twice as strong as you, and I have nothing to fear. Because you can't complain later. Surely you wouldn't want to betray your brother? And no one will believe you. How could a woman have come alone to meet a lonely man in his dormitory? So even if you sacrifice your brother, you cannot prove anything. It is very difficult to prove the attack, Avdotya Romanovna. \""
+  },
+  "92": {
+   "sim": 0.698,
+   "chrf": 26.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Foolish!\" said Daunia, whispering angrily."
+  },
+  "93": {
+   "sim": 0.892,
+   "chrf": 49.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Do as you please, but note that I have only made a general point. My personal belief is that you are absolutely right - violence is abhorrent. I spoke to show you that you need not be sorry, even if you volunteered to save your brother... What I am telling you is that you will succumb to circumstances and succumb to violence. Think about that. The fate of your brother and your mother is in your hands. I will be your slave... All my life... I will wait here. \""
+  },
+  "94": {
+   "sim": 0.934,
+   "chrf": 49.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Svidrigailov sat on the sofa, eight feet from Dounia. She now had little doubt of his unwavering commitment. Besides, he knew her. Suddenly she took a pistol out of her pocket, turned it over and placed it on the table. Svidrigailov was startled and stood up."
+  },
+  "95": {
+   "sim": 0.688,
+   "chrf": 46.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Aha! Is it? \"he said, smiling curiously but mischievously. \"Well, it has changed the nature of the matter. You've made things so much easier for me, Avdotya Romanovna. But where did this weapon come from? This is Mr. Was it given by Rasumi? This is my pistol, an old friend! How much I hunted for this! The shooting lessons I gave you in the country are not in vain."
+  },
+  "96": {
+   "sim": 0.873,
+   "chrf": 57.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"This is not your pistol, it belongs to Marfa Petrovna, whom you killed, damn it! You have nothing in your house. I took it when I started to doubt what you were capable of. I swear if you dare take a step, I will kill you. \"She was getting mad."
+  },
+  "97": {
+   "sim": 0.941,
+   "chrf": 59.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"But your brother? I ask eagerly, \"Svidrigailov said, standing where he was."
+  },
+  "98": {
+   "sim": 0.792,
+   "chrf": 50.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"If you want to know, tell me! Don't move! Don't come near! I'll shoot you! You have killed your wife, I know; you are a murderer! \"she said, and kept her gun ready."
+  },
+  "99": {
+   "sim": 0.948,
+   "chrf": 69.4,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Are you sure I poisoned Marfa Petrovna?\""
+  },
+  "100": {
+   "sim": 0.715,
+   "chrf": 38.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You did it! You yourself pointed it out; you spoke to me of poison. . . I know you went to buy it. . . You had it ready. . . That's the work you did. . . That's what you should have done. . . Rogue!"
+  },
+  "101": {
+   "sim": 0.785,
+   "chrf": 51.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Even if it were true, it would have been for your own good... You were the reason. \""
+  },
+  "102": {
+   "sim": 0.958,
+   "chrf": 53.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"You're lying! I have always hated you, and I have always hated... \""
+  },
+  "103": {
+   "sim": 0.701,
+   "chrf": 51.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh, Oh, Oh! Like you forgot how you were gentle with me in the campaign suit. I saw it in your eyes. Do you remember that moonlit night, when the nightingale sang?"
+  },
+  "104": {
+   "sim": 0.767,
+   "chrf": 33.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"It was a lie,\" said the angry look in Tounia's eyes, \"it was a lie and a slander!\""
+  },
+  "105": {
+   "sim": 0.908,
+   "chrf": 53.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Is that a lie? Well, if you want to, that's a lie. I created it. Women should not be reminded of such things, \"she smiled. \"I know you'll shoot, you're a beautiful wild animal. Okay, shoot!"
+  },
+  "106": {
+   "sim": 0.711,
+   "chrf": 61.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Taunya raised the revolver, scared to death, and looked at him pale, measuring the distance, waiting for her first move. Her lower lip quivered white, and her large black eyes glowed like fire. He had never seen her so beautiful. The fire in her eyes seemed to stir him as she raised the revolver, and a pang of pain rose in his heart. He took a step and a shot rang out. The bullet grazed his hair and landed on a wall behind him. He stood motionless and smiled slowly."
+  },
+  "107": {
+   "sim": 0.754,
+   "chrf": 41.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The gunshot hit me. She hit me on the head. What is this Blood? \"he said, taking out his handkerchief to wipe the thin blood from under his right eye. The bomb appeared to hit the skin lightly."
+  },
+  "108": {
+   "sim": 0.758,
+   "chrf": 64.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tounia lowered the revolver and looked at Svitrykailo with a sort of wild surprise, not looking at him in fear. She seemed to not understand what she was doing and what was happening."
+  },
+  "109": {
+   "sim": 0.688,
+   "chrf": 54.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, you're wrong! Shoot again, I'm waiting, \"Svidrigailov said slowly, still smiling, but sad. \"If you go on like this, I'll have time to catch you before you shoot again.\""
+  },
+  "110": {
+   "sim": 0.735,
+   "chrf": 40.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Tounia quickly raised the gun and raised it again."
+  },
+  "111": {
+   "sim": 0.948,
+   "chrf": 63.7,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Let me go,\" she cried in despair. \"I swear I will shoot again. I am... I will kill you. \""
+  },
+  "112": {
+   "sim": 0.71,
+   "chrf": 42.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Okay... It cannot be avoided by taking three steps. But if you don't... \"His eyes lit up, and he took two steps. Taunya fired again: it missed."
+  },
+  "113": {
+   "sim": 0.699,
+   "chrf": 35.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You didn't do it right. It's okay, you have another charge. Prepare, I am waiting."
+  },
+  "114": {
+   "sim": 0.831,
+   "chrf": 42.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He stood two steps away from her, looking at her with lustful, stubborn, and obsessive eyes. Tounia felt that it was better to die than leave her. \"Now, of course, she will kill him, two steps away!\" she said, and suddenly threw away the revolver."
+  },
+  "115": {
+   "sim": 0.87,
+   "chrf": 52.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"She's put it down!\" said Svidrigailov, surprised, and he took a deep breath. It was as if a weight had been lifted from his heart - perhaps not just the fear of death; in fact he had not felt it at the time. It was freedom from another feeling, dark and bitter, which he could not define."
+  },
+  "116": {
+   "sim": 0.875,
+   "chrf": 64.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He went to Daunia and slowly put his hand around her waist. She did not resist, but looked at him with her eyes quivering and pleading like a leaf. He tried to say something, but his lips moved, he couldn't say a word."
+  },
+  "117": {
+   "sim": 0.907,
+   "chrf": 47.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Let me go,\" pleaded Dounia. Svidrigailov was shaken. Her voice was very different now."
+  },
+  "118": {
+   "sim": 0.931,
+   "chrf": 77.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Then you don't love me?\" he asked softly. Tounia shook her head."
+  },
+  "119": {
+   "sim": 0.8,
+   "chrf": 35.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Can't you? Can't you ever? \"he whispered in frustration."
+  },
+  "120": {
+   "sim": 0.587,
+   "chrf": 64.7,
+   "ratio": 2.25,
+   "why": [],
+   "back": "Never!"
+  },
+  "121": {
+   "sim": 0.869,
+   "chrf": 68.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "A moment of ferocious, silent struggle occurred in Svitrigailo's heart. He looked at her with an indescribable look. Suddenly he withdrew his hand, turned quickly to the window, and stood facing it. Another moment passed."
+  },
+  "122": {
+   "sim": 0.984,
+   "chrf": 54.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Here's the key.\""
+  },
+  "123": {
+   "sim": 0.886,
+   "chrf": 82.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He took it from the left pocket of his coat and placed it on the table behind him, without turning or looking at Tounia."
+  },
+  "124": {
+   "sim": 0.786,
+   "chrf": 28.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Take it! Hurry up!"
+  },
+  "125": {
+   "sim": 0.819,
+   "chrf": 61.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He looked out of the window. Tounia went to the table to get the key."
+  },
+  "126": {
+   "sim": 0.647,
+   "chrf": 53.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Quick! Quick! \"said Svidrigailov, without turning or moving. But the tone of the word \"soon\" seemed to have a terrible significance."
+  },
+  "127": {
+   "sim": 0.847,
+   "chrf": 56.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tounia understood, grabbed the key, flew to the door, quickly opened it, and left the room. A minute later, unable to control herself, she ran to the X: bridge on the bank of the canal."
+  },
+  "128": {
+   "sim": 0.805,
+   "chrf": 53.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "For three minutes, Savitrigailov stood by the window. At last he turned slowly, looked around, and touched his forehead. A strange smile crossed his face. A sad, sad, weak smile, a frustrated smile. Blood was already dripping from his hand. He looked at it with anger. Then he wiped a towel and wiped his forehead. The revolver that Daunia had thrown away was lying near the door. He suddenly saw it. He took it. It was a small pocket three-barreled revolver made in the old style. It contained two more rounds of ammunition and a capsule. You can shoot it again. After thinking a bit, he put the revolver in his pocket, took off his hat and went out."
+  }
+ }
+}

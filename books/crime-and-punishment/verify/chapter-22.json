@@ -1,0 +1,937 @@
+{
+ "chapter": 22,
+ "paras": 130,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.22,
+ "mean_sim": 0.802,
+ "paras_detail": {
+  "1": {
+   "sim": 0.955,
+   "chrf": 51.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Could this still be a dream?\" asked Raskolnikov once more."
+  },
+  "2": {
+   "sim": 0.857,
+   "chrf": 76.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He looked at the unexpected guest carefully and suspiciously."
+  },
+  "3": {
+   "sim": 0.577,
+   "chrf": 29.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Swastikhelo! What nonsense! This is not possible! \"he said, his voice cracking with confusion."
+  },
+  "4": {
+   "sim": 0.701,
+   "chrf": 37.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "His audience was not at all surprised to hear this statement."
+  },
+  "5": {
+   "sim": 0.901,
+   "chrf": 62.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I have come here for two reasons. First, because I have already heard a lot of interesting and flattering things about you, I wanted to get to know you personally; and secondly, I cherish the hope that you will not refuse to help me in a matter concerning the welfare of your sister Avdotya Romanova. Because without your support she will not let me get close to her now because she is prejudiced against me, but with your help I hope... \""
+  },
+  "6": {
+   "sim": 0.843,
+   "chrf": 48.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"You are mistaken,\" Raskolnikov interrupted."
+  },
+  "7": {
+   "sim": 0.876,
+   "chrf": 43.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"They just came yesterday, can I ask you?\""
+  },
+  "8": {
+   "sim": 0.917,
+   "chrf": 46.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Raskolnikov did not respond."
+  },
+  "9": {
+   "sim": 0.725,
+   "chrf": 50.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I know, it just happened yesterday. I was there the day before. Well, I'll tell you something, Rodion Romanovich, I don't think I need to justify myself, but please tell me my guilt in this matter, without prejudice, with common sense."
+  },
+  "10": {
+   "sim": 0.841,
+   "chrf": 31.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Raskolnikov was watching him quietly."
+  },
+  "11": {
+   "sim": 0.832,
+   "chrf": 47.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "In my own house I harassed an insecure woman and'humiliated her with my scandalous schemes'- that's it? (I'm waiting for you.) But if you think I'm a man, and worthy of being a man, then you're right. In short, I am worthy of being attracted and loved (it does not depend on our will) and can explain everything in a very natural way. The question is, am I a monster, or am I a victim myself? What if I am a victim? When I ask the girl I love to run away with me to the US or Switzerland, I may have a deep respect for her and thought we should both be happy! You know that reason is the slave of lust; perhaps, I have hurt myself more than others!"
+  },
+  "12": {
+   "sim": 0.881,
+   "chrf": 49.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"But that's not important,\" Raskolnikov interrupted in disgust. \"It doesn't matter if you're right or wrong, it's just that we hate you. We have no contact with you. We'll show you the way out. Get out!"
+  },
+  "13": {
+   "sim": 0.783,
+   "chrf": 37.4,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Svidrigailov suddenly smiled."
+  },
+  "14": {
+   "sim": 0.613,
+   "chrf": 36.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But you... But there is nothing around you, \"he said, smiling very openly. \"I thought I'd run you over, but you've just hit the right line!\"",
+   "old_ta": "“ஆனா நீங்க... ஆனா உங்கள விட்டு தப்பிக்கவே முடியாது,” என்று அவர் மிகவும் வெளிப்படையாக சிரித்துக்கொண்டே சொன்னார். “உங்கள விட்டு தப்பிக்கலாம்னு நினைச்சேன், ஆனா நீங்க உடனே சரியான வழியையே தேர்ந்தெடுத்துட்டீங்க!”",
+   "old_sim": 0.477,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.703,
+   "chrf": 45.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But you're trying to walk me around!\""
+  },
+  "16": {
+   "sim": 0.849,
+   "chrf": 61.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"So what? So what? \"shouted Svidrigailov, smiling openly. \"But this is what the French call war, and it is the most innocent form of deception! ... But you have interrupted me; in any case, I repeat: there would have been no unpleasant incident except what happened in the garden. Marfa Petrovna..."
+  },
+  "17": {
+   "sim": 0.923,
+   "chrf": 56.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"You left Marfa Petrovna too, right?\" Raskolnikov interrupted, rudely."
+  },
+  "18": {
+   "sim": 0.67,
+   "chrf": 50.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Oh, you heard that too? You've probably heard of it. But I don't know what to say to your question, although my conscience is silent about it. Don't think I'm not worried about anything. Everything was in order; the medical investigation found that the blood flow to the brain was interrupted by an overdose of dinner and a bath immediately after drinking a bottle of wine, and in fact it could not prove anything else. But let me just say what I was thinking on my way here on the train recently: Did I not contribute to the disaster, in a way, out of irritation or something like that? But I came to the conclusion that it was not possible. \""
+  },
+  "19": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Raskolnikov laughed."
+  },
+  "20": {
+   "sim": 0.645,
+   "chrf": 28.9,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"I wonder why you are so worried about this!\""
+  },
+  "21": {
+   "sim": 0.877,
+   "chrf": 54.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But why are you laughing? Come to think of it, I only hit her twice with a switch - no marks... Please don't think of me as a faultfinder; I know very well how badly I did; but I know for sure that Marfa Petrovna could have been very happy for my love. Your sister's story was dragged out to the last drop; Marfa Petrovna had been forced to stay at home for the past three days; she had nothing to show for herself in the city. Not only that, she made them very bored with the letter (you heard about her reading the letter). Suddenly, the two switches fell out of the sky! The first thing she did was order the cart to be brought out. Needless to say, there are occasions when women are very, very happy to be humiliated, despite the fact that they have expressed their anger. There are instances like this with everyone; human beings in general, they love to be humiliated a lot, have you noticed that? But it's especially true for women. It may even be their only hobby."
+  },
+  "22": {
+   "sim": 0.913,
+   "chrf": 53.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "At one point Raskolnikov thought he could get up and walk out and end the interview. But some curiosity and some discernment kept him there for a while."
+  },
+  "23": {
+   "sim": 0.838,
+   "chrf": 29.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Do you like to fight?\" he asked indifferently."
+  },
+  "24": {
+   "sim": 0.908,
+   "chrf": 61.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, not so much,\" replied Svidrigailov calmly. \"Me and Marfa Petrovna have never fought. We lived very harmoniously and she was always happy with me. I've only used the whip twice in our seven years together (the third time was more obscure). The first time, two months after our wedding, right after we arrived in the country, was the last time we spoke. Did you think I was a monster, a reactionary, a slave-worker? Ha, ha! By the way, Rodion Romanovitch, do you remember that a few years ago, during those benevolent advertisements, a nobleman, whose name I have forgotten, was humiliated everywhere and in all the press for beating a German woman on a train? Do you remember? In those days, it was in that year that the'disgraceful act of the times'took place (you know, the'Egyptian Nights ', that public reading, remember?). Those dark eyes, you know! Ah, the golden days of our youth, where are they?). Well, if I have to say about the gentleman who beat Germany, I have no sympathy for him, because what is there to sympathize with? But sometimes some'Germans'make me so angry that I do not believe a progressive can justify himself by looking at them. No one at the time saw the matter from that point of view, but that is the true humanitarian view, I assure you."
+  },
+  "25": {
+   "sim": 0.908,
+   "chrf": 76.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "After saying this, Svidrigailov suddenly smiled again. Raskolnikov saw clearly that this was a man with a firm purpose in mind and who could keep it to himself."
+  },
+  "26": {
+   "sim": 0.874,
+   "chrf": 33.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I think you haven't spoken to anyone in a few days,\" he asked."
+  },
+  "27": {
+   "sim": 0.757,
+   "chrf": 29.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"What's that? I think you're surprised that I'm such an adaptable person. \""
+  },
+  "28": {
+   "sim": 0.806,
+   "chrf": 33.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"No, I'm only surprised that you're a very adaptable person.\""
+  },
+  "29": {
+   "sim": 0.805,
+   "chrf": 50.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Is it because I do not regret the rudeness of your questions? That's it? But why regret? I replied as you asked, \"he replied with a surprisingly simple face. \"You know, I'm not interested in anything,\" he continued dreamily, \"especially now, I have no work to do. ... You can imagine that I was convincing you with a purpose, especially since I told your sister that she needed to see you about something. But I admit frankly, I'm pretty bored. I have been happy to see you, especially for the last three days. ... Don't be angry, Rodion Romanovitch, but you are very strange in some way. Say whatever you want, something's not right with you, even now... Not this minute, I say, but now, generally. ... Okay, okay, I won't say, I won't say, don't complain! I am not a bear as you think."
+  },
+  "30": {
+   "sim": 0.786,
+   "chrf": 59.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Raskolnikov looked at him with concern."
+  },
+  "31": {
+   "sim": 0.821,
+   "chrf": 32.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Maybe you're not a bear,\" he said. \"I think you're very good, or at least you know how to act once.\""
+  },
+  "32": {
+   "sim": 0.673,
+   "chrf": 42.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I am not interested in anyone's opinion,\" replied Svidrigailov, in a dry voice, with a certain arrogance, \"so if indecency is a convenient blanket for our climate, why not be indecent sometimes... Especially if one wants to be that way naturally, \"he smiled again."
+  },
+  "33": {
+   "sim": 0.868,
+   "chrf": 50.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But I hear you have many friends here. As they say, you're'not without connections '. Unless you have a special need, what do I need?"
+  },
+  "34": {
+   "sim": 0.778,
+   "chrf": 54.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It's true that I have friends here,\" Svidrigailov admitted, without answering the crucial question. \"I have met some of them. I have just wandered around and seen them for the last three days, or they have seen me. That's a natural thing. I think I was not well dressed and poor; the emancipation of the slaves did not affect me; my possessions were mostly forests and water platforms. The revenue is not decreasing, but... I'm not going to see them, it's been a long time since I've seen them. I have been here for three days and have not met anyone. ... And what a town it is! Tell us how it came into being? The city of officials and students of all kinds. Yes, there are a lot of things I didn't notice when I was here eight years ago. ... The only hope I have now is in the body, God!"
+  },
+  "35": {
+   "sim": 0.45,
+   "chrf": 21.6,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Anathema?\""
+  },
+  "36": {
+   "sim": 0.755,
+   "chrf": 42.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But about these associations, dassads, parades or progress, in fact, maybe, all this can happen even without me,\" he continued, without asking again. \"And who wants to cheat on a game of cards?\""
+  },
+  "37": {
+   "sim": 0.705,
+   "chrf": 22.9,
+   "ratio": 2.1,
+   "why": [],
+   "back": "\"Why, you've been playing card games all day?\""
+  },
+  "38": {
+   "sim": 0.878,
+   "chrf": 55.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"How can I be? Eight years ago, we were a group of men from the best society; we were happy. And, men of virtue, poets, men of property. In fact, have you noticed that in Russian society, the best customs come from the beaten ones? I have been ruined in the country. But I went to prison for debt, by a Greek from Neshin. Then Marfa Petrovna came; she bargained with him and bought me for thirty thousand silver coins (I was seventy thousand in debt). We got into a legal marriage and he took me to the country like a treasure. You know he's five years older than me. He was very fond of me. I haven't left the country in seven years. And remember, he had a document on me for the rest of my life, thirty thousand rubles in debt, so if I wanted to be restless about anything, I would be immediately trapped! He would have done it! There is no contradiction for women."
+  },
+  "39": {
+   "sim": 0.607,
+   "chrf": 25.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"If it wasn't, would you stay away from her?\""
+  },
+  "40": {
+   "sim": 0.85,
+   "chrf": 55.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I don't know what to say. That document is not what controlled me. And I don't want to go anywhere else. Marga Petrovna herself invited me to go abroad when she saw that I was bored, but I had been abroad before and had always felt unwell. Not without reason, the sunrise, the Bay of Naples, the sea - it makes you sad when you see them. It is so terrible that one is truly sorry! No, it's better to stay at home. Here at least one person is justifying himself, blaming everything on others. I should probably have gone on a trip to the North Pole, because I have an aversion to alcohol and nothing but alcohol. And I tried it out. But I was told that Berg would take off in a large balloon from the Yusupov estate the following Sunday, paying for and carrying passengers. \"Is it true?"
+  },
+  "41": {
+   "sim": 0.638,
+   "chrf": 29.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Why, are you going up?"
+  },
+  "42": {
+   "sim": 0.93,
+   "chrf": 41.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"No, oh, no,\" said Svidrigailov, who seemed to be in a very deep thought."
+  },
+  "43": {
+   "sim": 0.839,
+   "chrf": 49.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"What is he saying? Does he really think so? Raskolnikov wondered."
+  },
+  "44": {
+   "sim": 0.906,
+   "chrf": 50.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No, the document does not restrict me,\" Svidrigailov continued, thinking deeply. \"It was my fault, not having left the country, and almost a year ago Marfa Petrovna returned the document to me on the day of my christening, and also gifted a considerable amount of money. He had a lot of property, you know. 'Look how much I trust you, Arkady Ivanovich'- those were his words, actually. Don't you believe he used it? But you know I managed the estate very properly, and people in the circle know me. I bought books as well. Marfa Petrovna agreed at first, but then she became afraid of my reading too much."
+  },
+  "45": {
+   "sim": 0.952,
+   "chrf": 49.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You seem to miss Marfa Petrovna a lot?\""
+  },
+  "46": {
+   "sim": 0.937,
+   "chrf": 49.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You miss her? Perhaps. In fact, I might be missing out. And do you believe in ghosts?"
+  },
+  "47": {
+   "sim": 0.455,
+   "chrf": 19.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "What demons?"
+  },
+  "48": {
+   "sim": 0.98,
+   "chrf": 89.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Why, ordinary ghosts.\""
+  },
+  "49": {
+   "sim": 0.45,
+   "chrf": 27.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Do you trust them?"
+  },
+  "50": {
+   "sim": 0.449,
+   "chrf": 27.2,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Maybe not, pour the Bose flare. . . I won't say no outright."
+  },
+  "51": {
+   "sim": 0.768,
+   "chrf": 50.6,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"So you see them?\" \"\""
+  },
+  "52": {
+   "sim": 0.973,
+   "chrf": 57.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Svidrigailov looked at him strangely."
+  },
+  "53": {
+   "sim": 0.922,
+   "chrf": 48.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I am glad that Marfa Petrovna has come to see me,\" he said, and with a strange smile, he opened his mouth."
+  },
+  "54": {
+   "sim": 0.488,
+   "chrf": 29.1,
+   "ratio": 1.58,
+   "why": [
+    "meaning"
+   ],
+   "back": "How do you say \"she wants to meet you \"?"
+  },
+  "55": {
+   "sim": 0.87,
+   "chrf": 55.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"I have been here three times. The first time I saw him was an hour after his burial, on the day of the funeral. It was the day before I came here. The second time, yesterday, in the early morning of the Malaya Vishera station journey, the third time, two hours earlier, in my room. I was alone. \""
+  },
+  "56": {
+   "sim": 0.696,
+   "chrf": 86.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Were you awake?"
+  },
+  "57": {
+   "sim": 0.785,
+   "chrf": 62.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I was fully alert. I was fully alert every time. She comes, talks to me for a minute, walks to the door and leaves - always at the door. I can almost hear her."
+  },
+  "58": {
+   "sim": 0.899,
+   "chrf": 57.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"How could I think that something was happening to you?\" asked Raskolnikov suddenly."
+  },
+  "59": {
+   "sim": 0.899,
+   "chrf": 62.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "At the same time, he was surprised for having said it. He was very enthusiastic."
+  },
+  "60": {
+   "sim": 0.893,
+   "chrf": 46.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"What! Did you think so? \"asked Svidrigailov, surprised. \"Is that true? Did I not say that we have something in common?"
+  },
+  "61": {
+   "sim": 0.807,
+   "chrf": 33.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"You didn't say that!\" said Raskolnikov, sternly and emotionally."
+  },
+  "62": {
+   "sim": 0.522,
+   "chrf": 18.2,
+   "ratio": 1.91,
+   "why": [],
+   "back": "Did I not?"
+  },
+  "63": {
+   "sim": 0.789,
+   "chrf": 21.4,
+   "ratio": 2.2,
+   "why": [],
+   "back": "\"No!\" he said."
+  },
+  "64": {
+   "sim": 0.865,
+   "chrf": 44.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I thought. When I saw you lying down with your eyes closed, I immediately thought to myself,'This is the man. '"
+  },
+  "65": {
+   "sim": 0.847,
+   "chrf": 72.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "What do you mean by \"that man \"? What are you talking about? \"shouted Raskolnikov."
+  },
+  "66": {
+   "sim": 0.902,
+   "chrf": 37.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What am I saying? I really don't know... \"Svidrigailov, as if he were confused, muttered honestly."
+  },
+  "67": {
+   "sim": 0.948,
+   "chrf": 53.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They were silent for a minute. They looked at each other."
+  },
+  "68": {
+   "sim": 0.837,
+   "chrf": 56.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"They are all stupid!\" shouted Raskolnikov angrily. What does she say when she comes to you?"
+  },
+  "69": {
+   "sim": 0.912,
+   "chrf": 53.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, she! Believe me, he talks about very trivial things. Man is a strange creature. All of this makes me angry. First, his comeuppance (I can't sleep, you know: funeral, mourning, then lunch. I was alone in my study room at the end. I started thinking about a cigar), and he came across the door. \"\" \"You were so busy today, Arkady Ivanovich,\" \"I said,\" \"that you forgot to turn on the dining room clock.\" \"\" For seven years I turned the clock back every week, and I will always remember it. I came here the next day. I got off at the station early in the morning; I was asleep, tired, and half-open and drinking coffee. I looked up and suddenly Marfa Petrovna was sitting next to me with a slip in her hand. \"\" \"Would you tell me your travel pair, Arkady Ivanovich?\" \"\" I won't forgive myself for not listening to them. I was scared and ran, and the bell rang. I was very heavy today, from a bad meal in a pantry; I was smoking a cigarette, and suddenly Marfa Petrovna was back. She was dressed in a new green silk dress and a long gown. \"Good day, Arkady Ivanovich! How's my dress? Aniska cannot do this.'( Aniska is a dressmaker in the village, one of our former slave girls who has been trained as a maskola, and is a beautiful bride) She turned to face me. I looked at the dress, and then I looked at her face, very carefully. 'You have been hard on me for such trifles, Marfa Petrovna.'' God, you will not let anything bother you!'I said to her,'Marfa Petrovna, marry me.'' That's just like you, Arkady Ivanovich; you are not proud to come looking for a piece of your treasure. And even if you were looking for a good girl, I know it wouldn't be for your happiness or her happiness, you'd be the laughing stock of all good things.'Then he went out and his voice was like a buzzing sound. Isn't that stupid, what? '"
+  },
+  "70": {
+   "sim": 0.903,
+   "chrf": 33.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Maybe you are lying?\" said Raskolnikov."
+  },
+  "71": {
+   "sim": 0.874,
+   "chrf": 62.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I rarely lie,\" answered Svidrigailov thoughtfully, and it was clear that he had not noticed the irony of the question."
+  },
+  "72": {
+   "sim": 0.699,
+   "chrf": 72.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "In the past, have you ever seen ghosts?"
+  },
+  "73": {
+   "sim": 0.881,
+   "chrf": 59.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Yes, I have seen them, but only once in my life, six years ago. I had a slave named Filka; and as soon as I buried him, I forgot to call out,'Filka, my pipe! ' He came in and walked over to the shelf where my bag was. I sat motionless and thought,'He is doing this out of revenge,'because just before he died, we had a serious fight. 'How dare you come in with a hole in your elbow?'I asked. 'Go, dog!'I said. He went out again and did not return. I didn't tell Marfa Petrovna at the time. I wanted to sing a song for him, but I was shy."
+  },
+  "74": {
+   "sim": 0.982,
+   "chrf": 90.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"You should go to a doctor.\""
+  },
+  "75": {
+   "sim": 0.922,
+   "chrf": 46.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I know I am not well, even if you do not tell me, and do not know what is wrong with me; I believe I am five times stronger than you. I didn't ask you if you believe ghosts exist, but if you do. \""
+  },
+  "76": {
+   "sim": 0.852,
+   "chrf": 44.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No, I won't believe it!\" shouted Raskolnikov furiously."
+  },
+  "77": {
+   "sim": 0.947,
+   "chrf": 57.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What do people say in general?\" murmured Svidrigailov, who looked aside and nodded, as if he were talking to himself. \"They say,'You are sick, so what you see is just a fantasy.'\" But it's not entirely logical. I agree that ghosts only appear to the sick, but that proves that they can only appear to the sick, not that they do not exist."
+  },
+  "78": {
+   "sim": 0.862,
+   "chrf": 65.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"There is no such thing,\" Raskolnikov insisted irritably."
+  },
+  "79": {
+   "sim": 0.889,
+   "chrf": 66.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Isn't? Don't you think so? \"continued Svidrigailov, looking at him deliberately. \"But what do you mean by this argument (help me with this): ghosts, the crumbs and fragments of other worlds, are their beginning. A healthy man, of course, has no reason to look at them, because he is above all a man of this earth, and is bound to live only in this life for perfection and order. But once one is sick, and the natural earthly order of the organism is broken, one begins to feel the possibility of another world; and the more seriously one is sick, the more closely one comes into contact with that other world, so that the man enters that world directly upon death. I thought about it a long time ago. If you believe in the future life, you can believe in that too."
+  },
+  "80": {
+   "sim": 0.802,
+   "chrf": 37.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I have no hope for the future,\" Raskolnikov said."
+  },
+  "81": {
+   "sim": 0.863,
+   "chrf": 53.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Svidrigailov was deep in thought."
+  },
+  "82": {
+   "sim": 0.925,
+   "chrf": 50.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"What if there were only spiders or something like that?\" he said abruptly."
+  },
+  "83": {
+   "sim": 0.983,
+   "chrf": 65.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"He's a madman,\" Raskolnikov thought."
+  },
+  "84": {
+   "sim": 0.857,
+   "chrf": 55.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"We have always thought that eternity is something beyond our imagination, something vast! But why should it be broad? Instead, what if it was like a small room, like a bathroom in the village, black and dirty, with spiders in every corner, is that eternal? Sometimes I feel that way."
+  },
+  "85": {
+   "sim": 0.907,
+   "chrf": 52.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Can it be more real and comforting that you can't imagine anything more?\" said Raskolnikov, with a look of anguish."
+  },
+  "86": {
+   "sim": 0.55,
+   "chrf": 41.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Jazbaa? How can we say, maybe it's fair, and you know that's what I would have done? \"replied Svidrigailov with a vague smile.",
+   "old_ta": "\"ஜஸ்டர்? அதை நாம் எப்படிச் சொல்ல முடியும், ஒருவேளை அது நியாயமாக இருக்கலாம், அதுவே நான் செய்திருப்பேன் என்று உங்களுக்குத் தெரியுமா?\" என்று ஸ்விட்ரிகைலோவ் ஒரு தெளிவற்ற புன்னகையுடன் பதிலளித்தார்.",
+   "old_sim": 0.549,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "87": {
+   "sim": 0.9,
+   "chrf": 52.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "This cruel response froze Raskolnikov. Svidrigailov raised his head and suddenly began to laugh at him."
+  },
+  "88": {
+   "sim": 0.701,
+   "chrf": 53.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Think of it,\" he cried, \"half an hour ago we never saw each other, we thought of each other as enemies; there is one thing that remains unresolved between us; we have thrown it away and gone into obscurity! Am I wrong to say that we are birds of the same species?"
+  },
+  "89": {
+   "sim": 0.935,
+   "chrf": 60.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Please allow me and ask me to explain why you have honored me with your visit...\" said Raskolnikov, irritated, \"I am in a hurry and I have no time. I want to go out. \""
+  },
+  "90": {
+   "sim": 0.784,
+   "chrf": 49.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Of course, of course. Your sister Avdotya Romanovna, Mr. Is Lucien going to marry Pyotr Petrovitch?"
+  },
+  "91": {
+   "sim": 0.806,
+   "chrf": 53.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Can you not ask me any question about my sister and not tell me her name?\" If you are really Svitrykailo, I do not understand how you could dare to say his name in my presence."
+  },
+  "92": {
+   "sim": 0.924,
+   "chrf": 46.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Why, I am here to talk about her; how can I not mention her?\""
+  },
+  "93": {
+   "sim": 0.764,
+   "chrf": 18.8,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Very well, talk, but do it quickly.\""
+  },
+  "94": {
+   "sim": 0.66,
+   "chrf": 55.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I was introduced to him by my wife, Mr. If you had only seen half an hour of Lucien or heard any facts about him, I am sure you would have formed your own opinion. He will not be replaced by Avdotya Romanovna. I believe that Avdotya Romanovna generously and senselessly sacrifices... for her family. I thought since I heard about you that you would be very happy if this marriage could break up without the sacrifice of worldly gains. Now I know you personally, and I believe it."
+  },
+  "95": {
+   "sim": 0.658,
+   "chrf": 56.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"All this is very innocent... Sorry, I should have said brave on your part, \"Raskolnikov said."
+  },
+  "96": {
+   "sim": 0.847,
+   "chrf": 54.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You mean to say that I am acting in my own interests? Rodion Romanovitch, if I had worked for my own gain, I would not have spoken so openly. And I'm not stupid. I will admit one thing that is psychologically curious: just now, justifying my love for Avdotya Romanovna, I said that I myself was the victim. Well, now let me tell you that I have no romantic feeling, not a little, so I'm really surprised, because I really felt something... \""
+  },
+  "97": {
+   "sim": 0.638,
+   "chrf": 37.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"By laziness and immorality,\" said Raskolnikov."
+  },
+  "98": {
+   "sim": 0.754,
+   "chrf": 59.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I am of course lazy and immodest, but your sister has such qualities that even I could not help being impressed. But when I look at myself now, it's all bullshit."
+  },
+  "99": {
+   "sim": 0.546,
+   "chrf": 52.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Have you seen it for a long time?"
+  },
+  "100": {
+   "sim": 0.781,
+   "chrf": 54.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I began to feel it before, but I was fully convinced of it only yesterday, almost at the moment when I arrived in Petersburg. However, when I was in Moscow, I was able to get the hand of Avdotya Romanova and meet Mr. I thought he was coming to cut Lucien down. \""
+  },
+  "101": {
+   "sim": 0.868,
+   "chrf": 45.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Sorry to interrupt you; please come briefly to the purpose of your visit. I'm in a hurry, I just want to get out... \""
+  },
+  "102": {
+   "sim": 0.765,
+   "chrf": 53.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Very happy. Once I arrive here and decide on a particular trip, I want to make some necessary preliminary arrangements. I left my children with an aunt; they are fine; they don't need me personally. And I want to be a good father too! I didn't take anything except what Marfa Petrovna gave me a year ago. That's enough for me. Sorry, I'll get to the point. Before the visit, Mr. I want to pacify Lushin. I didn't hate him that much, but I fought with him when I found out that it was through him that Marfa Petrovna broke off this marriage. Now I would like to see Avdotya Romanova through your mediation, and if you are willing to have your presence, he will first meet Mr. I want to explain to her that she will not get anything from Lushin except harm. Later, he apologizes to her for the unpleasant past incidents and gifts ten thousand rubles to her. I hope she will have the will to help break up with Lushin, if she finds a way. \""
+  },
+  "103": {
+   "sim": 0.852,
+   "chrf": 38.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You must be mad,\" Ruskolnikov shouted in surprise, not anger. How dare you speak like that!"
+  },
+  "104": {
+   "sim": 0.95,
+   "chrf": 62.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I know you are going to propose to me; but first of all, if I am not rich, this ten thousand rubles is free for me; I do not need it. If Avdotya Romanovna does not accept this, I will waste this even more foolishly. That's the first thing. Secondly, my conscience is pure and clear; I am making this offer without any ulterior motive. You may not believe it, but eventually Avdotya Romanovna and you will know. The point is, I actually caused your sister, someone I respect very much, some annoyance and unpleasant things, so I want to show that, with a heart of regret, I don't want to compensate her, I don't want to pay her back for that unpleasant thing, but I want to do something positive for her, and I'm not entitled to do anything but harm. If there had been a million shares of self-interest in my offer, I would not have made it openly; and when I offered her more five weeks ago, I would not have offered her ten thousand alone. In addition, I may soon marry a young woman, and that alone should make me suspect that Avdotya Romanovna has no ulterior motive. Finally, Mr. I want to say that by marrying Lushin, she is taking money from a different man. Don't be angry, Rodion Romanovitch, just think it over calmly and calmly."
+  },
+  "105": {
+   "sim": 0.818,
+   "chrf": 26.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Svidrigailov was very calm and relaxed when he said this."
+  },
+  "106": {
+   "sim": 0.768,
+   "chrf": 38.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Don't say anything more,\" Raskolnikov said. In any case, this is an unforgivable act of bravery."
+  },
+  "107": {
+   "sim": 0.832,
+   "chrf": 47.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Not much. A man can do nothing in this world but harm his neighbor. He is prevented from doing any good by trivial formalities. It's awful. For example, if I die and leave the money in my will to your sister, won't she refuse it? '"
+  },
+  "108": {
+   "sim": 0.43,
+   "chrf": 12.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She could do that."
+  },
+  "109": {
+   "sim": 0.737,
+   "chrf": 58.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Oh, no, really. However, if you refuse it, let it be so, although ten thousand rubles is a great thing to have ever. Either way, I ask you to repeat what I told Avdotya Romanovna."
+  },
+  "110": {
+   "sim": 0.978,
+   "chrf": 49.9,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"No, I won't.\""
+  },
+  "111": {
+   "sim": 0.633,
+   "chrf": 47.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "In that case, Rodion Romanovich, I would have to meet her in person and make her feel anxious by doing so."
+  },
+  "112": {
+   "sim": 0.947,
+   "chrf": 49.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"If I tell her, won't you try to see her?\""
+  },
+  "113": {
+   "sim": 0.874,
+   "chrf": 39.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I don't know what to say. I really want to see her again."
+  },
+  "114": {
+   "sim": 0.602,
+   "chrf": 14.4,
+   "ratio": 0.7,
+   "why": [],
+   "back": "\"Don't believe it."
+  },
+  "115": {
+   "sim": 0.813,
+   "chrf": 45.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Excuse me. But I don't know you. Perhaps we can become best friends."
+  },
+  "116": {
+   "sim": 0.906,
+   "chrf": 53.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Do you think we could be friends?\""
+  },
+  "117": {
+   "sim": 0.853,
+   "chrf": 52.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Why not?\" said Svidrigailov, laughing. He stood up and took off his hat. \"I don't want to disturb you, I came here without any account... However, I was very impressed with your face this morning."
+  },
+  "118": {
+   "sim": 0.925,
+   "chrf": 71.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Where did you see me this morning?\" asked Raskolnikov, reluctantly."
+  },
+  "119": {
+   "sim": 0.811,
+   "chrf": 49.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I saw you. I thought you had something similar. But don't worry. I don't want to disturb you; I got on well with the ragpickers, and I never bored the great man Prince Zwirbey, my distant cousin, and I wrote about the Madonna of Raphael in Madame Brillougo's album, and I haven't left Marfa Petrovna for seven years, and I stayed the night at Viasemsky's house in the Haymarket in the old days, and maybe I could go up in the balloon with Berg. \""
+  },
+  "120": {
+   "sim": 0.883,
+   "chrf": 44.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Okay, okay. Are you starting your trip soon, I might ask?"
+  },
+  "121": {
+   "sim": 0.61,
+   "chrf": 17.0,
+   "ratio": 0.87,
+   "why": [],
+   "back": "What journey?"
+  },
+  "122": {
+   "sim": 0.761,
+   "chrf": 46.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why, on that trip; you talked about it yourself.\""
+  },
+  "123": {
+   "sim": 0.692,
+   "chrf": 41.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Travelling? Yes. I was just talking about a trip. And that's a big thing... If you know what you're asking, \"he added, suddenly displaying a loud, short laugh. \"Maybe I'll get married instead of traveling. They are looking for a suitable pair for me."
+  },
+  "124": {
+   "sim": 0.873,
+   "chrf": 48.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Here?"
+  },
+  "125": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "126": {
+   "sim": 0.452,
+   "chrf": 30.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "How did you find the time for all of this?"
+  },
+  "127": {
+   "sim": 0.952,
+   "chrf": 72.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But I am very much looking forward to seeing Avdotya Romanovna once. I am very much asking for it. Okay, I'll say goodbye for now. Oh, yes. I forgot something. Tell your sister Rodion Romanovich that Marfa Petrovna remembered her in her will and left three thousand rubles. It is absolutely certain. Marfa Petrovna arranged it a week before she died, and it was done in my presence. Avdotya Romanovna can receive the money in two or three weeks."
+  },
+  "128": {
+   "sim": 0.597,
+   "chrf": 68.0,
+   "ratio": 0.82,
+   "why": [],
+   "back": "You're telling the truth?"
+  },
+  "129": {
+   "sim": 0.921,
+   "chrf": 52.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Yes, tell her. I am your servant. I am very close to you. \""
+  },
+  "130": {
+   "sim": 0.744,
+   "chrf": 59.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When he went out, Svyatryukailov ran up against Rasumihin near the door."
+  }
+ }
+}

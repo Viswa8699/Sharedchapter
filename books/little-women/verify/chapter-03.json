@@ -1,0 +1,936 @@
+{
+ "chapter": 3,
+ "paras": 129,
+ "suspect_before": 5,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.29,
+ "mean_sim": 0.78,
+ "paras_detail": {
+  "1": {
+   "sim": 0.628,
+   "chrf": 38.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Joe! Joe! Where are you? \"she cried, standing under the stairs of the Mac loft.",
+   "old_ta": "\"ஜோ! ஜோ! நீ எங்கே இருக்கிறாய்?\" என்று மேக் மாடிப்படிகளின் அடிவாரத்தில் இருந்து கத்தினாள்.",
+   "old_sim": 0.531,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.892,
+   "chrf": 52.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Here!\" replied a hoarse voice from above; and as Meg ran up, her younger sister was eating an apple, and was sitting in the sun on the old three-legged sofa by the window, covered with a blanket, and crying over the Red Cliff heiress. It was Joe's favourite haven; here she liked to relax with a good book, with half a dozen russet loaves, and enjoy the peace and the friendship of a mouse who lived nearby, which did not bother her one bit. When Meg arrived, Scrabble entered his lair. Jo wiped away the tears from her cheeks and waited to hear what the news was."
+  },
+  "3": {
+   "sim": 0.772,
+   "chrf": 54.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"How happy I am! Look at this! The invitation for tomorrow night has come from Mrs. Gardiner! \"said Mac, waving the precious paper, and began to read it with the little girl's delight."
+  },
+  "4": {
+   "sim": 0.945,
+   "chrf": 48.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Mrs. Gardiner will be glad to see Miss March and Miss Josephine for the New Year's Eve dance. Marmee wants us to go; what are we going to wear now? '"
+  },
+  "5": {
+   "sim": 0.825,
+   "chrf": 42.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You know we wear our poplin cloth because we don't have anything else, so what's the point of asking?\" replied Jo Wai, holding a lot of food."
+  },
+  "6": {
+   "sim": 0.751,
+   "chrf": 43.5,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"How nice it would be if I had a silk!\" exclaimed Mac. Mom says I might buy it when I'm eighteen, but two years is a long time that I can't wait."
+  },
+  "7": {
+   "sim": 0.617,
+   "chrf": 53.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I hope our bobs will be like silk, and they will be good enough for us. Yours is new, but I forgot about the burn and rust on mine. What should I do The burn looks bad, and I couldn't take anything."
+  },
+  "8": {
+   "sim": 0.765,
+   "chrf": 48.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Sit as still as you can, and cover your back so that it is not visible; the front is perfect. I'll get a new piece of tape for my hair, and Marmee will give me her little pearl blouse, and my new sandals are beautiful, and my gloves are good enough, even if they're not as good as I like."
+  },
+  "9": {
+   "sim": 0.83,
+   "chrf": 35.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Mine was spoiled with lemon juice, and I had nothing new, so I had to stay away from eating,\" said Jo, who didn't seem too concerned about her dress."
+  },
+  "10": {
+   "sim": 0.877,
+   "chrf": 50.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"You'll have gloves, or I won't come,\" Meg shouted firmly. \"Gloves are more important than anything; without them you cannot dance, or I shall be very ashamed.\""
+  },
+  "11": {
+   "sim": 0.744,
+   "chrf": 25.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"So I will not be silent. I don't like dancing; I don't like sailing; I just love flying and jumping around. \""
+  },
+  "12": {
+   "sim": 0.84,
+   "chrf": 44.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You can't ask mom for new ones, they're too expensive, and you're too careless. Mom said you've spoiled the rest, so don't buy more for yourself this winter. Can't you? \"she asked worriedly."
+  },
+  "13": {
+   "sim": 0.849,
+   "chrf": 59.6,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I can keep them curled up in my hand so no one knows how stained they are: that's all I can do. No no! I'll tell you how we can deal - each one put on a good suit and carry a bad one; don't you understand? \""
+  },
+  "14": {
+   "sim": 0.93,
+   "chrf": 55.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Your hands are bigger than mine, and you'll stretch my glove horribly,\" Meg began, her gloves so sensitive to her."
+  },
+  "15": {
+   "sim": 0.633,
+   "chrf": 55.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I'll eat it. I don't care what people say! \"she shouted, picking up her book."
+  },
+  "16": {
+   "sim": 0.766,
+   "chrf": 50.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"You can take it, you can take it! But don't be a jerk, be nice. Don't put your hands behind your back, or stare, or say,'Christopher Columbus!'OK?"
+  },
+  "17": {
+   "sim": 0.617,
+   "chrf": 44.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Don't worry about me; I'll be as orderly as I can be and won't get into any problems if I can. Now go write a reply to your letter and I will finish this wonderful story."
+  },
+  "18": {
+   "sim": 0.861,
+   "chrf": 47.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Meg went \"thanks and acknowledgements,\" checked her dress, and was happily sewing her only lace cloth; while Jo finished her story, talked about the four apples, and enjoyed playing Scrabble."
+  },
+  "19": {
+   "sim": 0.782,
+   "chrf": 50.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The reception was packed on New Year's Day. The two younger girls were playing with makeup, and the two older girls were busy with the important work of \"getting ready for the party.\" Although the toilets were simple, there was a lot of running, laughing, and talking. At one point, the smell of blackened hair was all over the house. Meg wanted some curly hair on her face, and Joe started pinching the hair that was sticking to the paper with a hot hook."
+  },
+  "20": {
+   "sim": 0.736,
+   "chrf": 41.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Do they have to smoke like this?\" asked Bet, sitting on the couch."
+  },
+  "21": {
+   "sim": 0.678,
+   "chrf": 27.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"The moisture is starting to dry out,\" Joe replied."
+  },
+  "22": {
+   "sim": 0.774,
+   "chrf": 30.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What a strange smell! Look like coiffed feathers, \"Amy said in a high mood, combing her beautiful curly hair."
+  },
+  "23": {
+   "sim": 0.725,
+   "chrf": 62.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"There, now I'll take the papers and you'll see a cloud of little rings,\" Joe said, putting the lid down."
+  },
+  "24": {
+   "sim": 0.772,
+   "chrf": 53.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "She took out the papers, but no curly hair appeared, as the hair came with the papers, and the frightened hairdresser placed a row of small coiled beams on the table in front of the victim."
+  },
+  "25": {
+   "sim": 0.896,
+   "chrf": 61.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh, oh, oh! What have you done? I'm spoiled! I can't go! My hair, oh my hair! \"said Meg, looking longingly at the uneven curly hair on her forehead."
+  },
+  "26": {
+   "sim": 0.698,
+   "chrf": 51.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"My luck is on the line! You shouldn't have told me to do this; I'd always spoil everything. I'm very sad, but Idukki is very hot, so I made a mess, \"Joe cried, looking at the black pancakes, with tears of regret."
+  },
+  "27": {
+   "sim": 0.766,
+   "chrf": 51.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It's not going to go bad; just roll it up and tie your ribbon around your forehead a little bit, and it'll be like the last fashion. I have seen many women do this, \"said Amy, comfortingly."
+  },
+  "28": {
+   "sim": 0.76,
+   "chrf": 32.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"This is my punishment because I tried to be nice. Maybe I left my hair alone, \"said Meg angrily."
+  },
+  "29": {
+   "sim": 0.826,
+   "chrf": 38.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It was so beautiful and soft. But soon it will grow again, \"said Beth, kissing and comforting the lamb."
+  },
+  "30": {
+   "sim": 0.915,
+   "chrf": 59.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "After several minor mishaps, Meg finally finished and Joe's hair was combed and dressed by the combined efforts of the family. They looked very pretty in simple clothes - Meg in a silver drape, with a blue velvet snout, lace fingernails, and pearl pin; Joe in maroon, with a strict, gentlemanly linen collar, and one or two white croissantim flowers, which were her only ornament. Each wore a nice light glove and carried a dirty one, and all claimed to be \"very easy and neat.\" Meg's high-heeled sandals were too tight and hurt her, though she wouldn't admit it, and it looked like all of Jo's nineteen hairpins were stuck straight to her head, which wasn't exactly comfortable; but, dear, we'll be fine or die!"
+  },
+  "31": {
+   "sim": 0.884,
+   "chrf": 55.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Have a good time, sweetheart!\" said Mrs. March, as the sisters walked slowly down the aisle. \"Don't eat too much dinner, come at eleven when I send Hannah for you.\" A voice shouted from the window as they heard the door slam behind them."
+  },
+  "32": {
+   "sim": 0.794,
+   "chrf": 36.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Ladies and gentlemen! Do you have a nice pack of handkerchiefs?"
+  },
+  "33": {
+   "sim": 0.852,
+   "chrf": 41.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yeah, yeah, it's really cute, and Meg's wearing her perfume,\" Joe said, laughing, as they continued, \"I'm sure Marmee would listen to that if we all ran away from the earthquake.\""
+  },
+  "34": {
+   "sim": 0.876,
+   "chrf": 61.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"It was one of her aristocratic habits, and a true lady is always known by elegant shoes, gloves, and handkerchief,\" replied Meg, who had many aristocratic habits of her own."
+  },
+  "35": {
+   "sim": 0.755,
+   "chrf": 29.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Now shut up, Joe. Are my pants okay? Is my hair really bad? \"said Meg, looking longingly out of the mirror in Mrs. Gardiner's changing room."
+  },
+  "36": {
+   "sim": 0.749,
+   "chrf": 26.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"I know I will be forgotten. If I do something wrong, remind me with a wink, okay? \"replied Zoe."
+  },
+  "37": {
+   "sim": 0.716,
+   "chrf": 50.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No, it is not feminine to blink; if something is wrong, I raise my eyebrows, and if you are well, I nod. Now keep your shoulders straight, take small steps, and don't shake hands when someone introduces you: that's not right."
+  },
+  "38": {
+   "sim": 0.918,
+   "chrf": 54.2,
+   "ratio": 1.95,
+   "why": [],
+   "back": "\"How do you learn all the right ways? I could never learn. Isn't that a gay musical? '"
+  },
+  "39": {
+   "sim": 0.851,
+   "chrf": 57.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "They got down with some reluctance, as they rarely go to parties. Although the small gathering was an informal event, it was an important one for them. The stately old Mrs. Gardiner received them warmly and entrusted them to the eldest of her six daughters. Meg knew Sally, so she soon became comfortable; but Jo had little interest in women or feminine gossip, and she felt herself alienated, with her back to the wall, as if in a horseshoe garden. In another part of the room were half a dozen bustling young men talking about skating, and she liked to skate along with them, as skating was one of the joys of her life. She telegraphed her wish to Meg, but her eyebrows were so high that she did not dare to move. No one came to speak to her, and the group that was near her was reduced to one, and she was left alone. She could not go around and amuse herself, because her pale appearance was visible, so she looked at the people with disappointment until the dance began. Meg was heard immediately, the tight sandals sliding so fast that no one knew how much the wearer was hurting as he laughed. Jo saw a young man with big red hair approaching her corner, and fearing that he was approaching her, she entered the hiding place with a curtain, and thought to look up quietly and be glad. Unfortunately, another shy person had chosen the same haven; for, when the curtain fell behind her, she came face to face with \"Lawrence Boy.\""
+  },
+  "40": {
+   "sim": 0.858,
+   "chrf": 37.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, I didn't know anyone was here!\" said Jo, and she was ready to retreat as soon as she entered."
+  },
+  "41": {
+   "sim": 0.833,
+   "chrf": 53.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "But the boy smiled, and though he seemed a little startled, he said sweetly -"
+  },
+  "42": {
+   "sim": 0.94,
+   "chrf": 49.1,
+   "ratio": 2.14,
+   "why": [],
+   "back": "\"Don't mind me; stay if you want.\""
+  },
+  "43": {
+   "sim": 0.772,
+   "chrf": 56.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"May I disturb you?\""
+  },
+  "44": {
+   "sim": 0.926,
+   "chrf": 63.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Not a bit; I came here because I don't know many people here, and it was a little different at first, you know.\""
+  },
+  "45": {
+   "sim": 0.606,
+   "chrf": 28.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's me. Please don't go unless you want to. \""
+  },
+  "46": {
+   "sim": 0.942,
+   "chrf": 73.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The boy sat down again and looked at his pumps, and Jo tried to be polite and easy-going."
+  },
+  "47": {
+   "sim": 0.857,
+   "chrf": 54.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I think I've seen you before; you live near us, don't you?\""
+  },
+  "48": {
+   "sim": 0.807,
+   "chrf": 48.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The next-door fellow,\" he said, looking up and smiling, for Joe's orderly behaviour was the most amusing when he remembered that they had talked cricket when he brought the cat home."
+  },
+  "49": {
+   "sim": 0.845,
+   "chrf": 43.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "It lightened Jo's heart; she laughed too, and she said heartily -"
+  },
+  "50": {
+   "sim": 0.602,
+   "chrf": 40.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "We were very happy with your Christmas present."
+  },
+  "51": {
+   "sim": 0.927,
+   "chrf": 66.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Grandpa sent.\""
+  },
+  "52": {
+   "sim": 0.766,
+   "chrf": 27.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"But now you've got it in your head, haven't you?\""
+  },
+  "53": {
+   "sim": 0.883,
+   "chrf": 51.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"How's your cat, Miss March?\" asked the boy, who pretended to be relaxed, but his black eyes gleamed amusingly."
+  },
+  "54": {
+   "sim": 0.712,
+   "chrf": 58.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Well said, thank you, Mr. Lawrence; but I am not Mus March, I am only Joe, \"replied the young woman."
+  },
+  "55": {
+   "sim": 0.572,
+   "chrf": 26.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"I'm not Lawrence, I'm just Larry.\""
+  },
+  "56": {
+   "sim": 0.51,
+   "chrf": 30.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Larry Lawrence - what a strange name!"
+  },
+  "57": {
+   "sim": 0.96,
+   "chrf": 53.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"My first name was Theodore, but I didn't like it because co-workers called me Dora, so I told them Laurie.\""
+  },
+  "58": {
+   "sim": 0.882,
+   "chrf": 57.4,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I don't like my name either, it's too sentimental! I want everyone to say Joe, not Josephine. How did you get the guys to stop calling you Dora?"
+  },
+  "59": {
+   "sim": 0.49,
+   "chrf": 13.0,
+   "ratio": 2.12,
+   "why": [],
+   "back": "I beat them up."
+  },
+  "60": {
+   "sim": 0.65,
+   "chrf": 33.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I can't hit Aunt March, so I guess I'll have to put up with it,\" Joe sighed."
+  },
+  "61": {
+   "sim": 0.983,
+   "chrf": 60.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Don't you like to dance, Miss Jo?\" asked Laurie, who seemed to think the name suited him."
+  },
+  "62": {
+   "sim": 0.869,
+   "chrf": 41.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I like it when there's a lot of space and everyone's excited. I'll do something wrong in a place like this, maybe make other people angry or do something bad, so I'll let Meg go alone without causing any trouble. Won't you dance? '"
+  },
+  "63": {
+   "sim": 0.681,
+   "chrf": 40.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Sometimes, you see that I have been abroad for years and I still dont have enough experience of how you do here."
+  },
+  "64": {
+   "sim": 0.583,
+   "chrf": 30.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Foreigner!\" shouted Joe. If so, I really like people describing their trips."
+  },
+  "65": {
+   "sim": 0.585,
+   "chrf": 50.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Larry was startled, not knowing where to begin; but Joe's curious questions had roused him. He told her how he was at school in Vevey, where boys did not wear caps, there were boats on the lake, and he went on a walk with his teachers to Switzerland during the holidays."
+  },
+  "66": {
+   "sim": 0.86,
+   "chrf": 56.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I could have been there!\" cried Jo. Did you go to Paris?"
+  },
+  "67": {
+   "sim": 0.79,
+   "chrf": 92.7,
+   "ratio": 1.59,
+   "why": [],
+   "back": "We spent last winter there."
+  },
+  "68": {
+   "sim": 0.696,
+   "chrf": 39.9,
+   "ratio": 1.68,
+   "why": [],
+   "back": "Do you speak French?"
+  },
+  "69": {
+   "sim": 0.604,
+   "chrf": 72.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"We are not allowed to speak anything else on the web.",
+   "old_ta": "\"வெவாயில் வேறு எதையும் பேச எங்களுக்கு அனுமதி இல்லை.\"",
+   "old_sim": 0.361,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "70": {
+   "sim": 0.577,
+   "chrf": 29.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Tell me something!\" I could read it, but not spell it.",
+   "old_ta": "\"கொஞ்சம் சொல்லுங்கள்! என்னால் அதைப் படிக்க முடியும், ஆனால் உச்சரிக்க முடியாது.\"",
+   "old_sim": 0.498,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "71": {
+   "sim": 0.456,
+   "chrf": 20.0,
+   "ratio": 1.16,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What is her name, this young lady wearing beautiful trousers?\" asked Laurie, politely."
+  },
+  "72": {
+   "sim": 0.727,
+   "chrf": 36.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"How beautifully you are doing! I see - you asked,'Who is the young lady in the beautiful sandals? '"
+  },
+  "73": {
+   "sim": 0.43,
+   "chrf": 8.3,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Oh, young lady.\""
+  },
+  "74": {
+   "sim": 0.86,
+   "chrf": 56.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"This is my sister Margaret, you know that! Do you think she is beautiful?"
+  },
+  "75": {
+   "sim": 0.939,
+   "chrf": 50.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Yes; she reminds me of German girls, she is very fresh and calm, and dances like a girl.\""
+  },
+  "76": {
+   "sim": 0.739,
+   "chrf": 53.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Joe was thrilled to hear the boy's praise of his sister, and he planned to tell Meg again. The two of them were glaring, criticizing, and talking, and they felt like old friends. Laurie's shyness soon disappeared; Joe's polite demeanor amused him and made him feel lighter, and Joe was happy again because her dress was forgotten and no one raised an eyebrow at her. She liked the \"Lawrence boy\" more than ever, and often looked at him well enough to describe him to the girls; for they had no brothers, very few male relatives, and the boys were almost unfamiliar creatures to them."
+  },
+  "77": {
+   "sim": 0.819,
+   "chrf": 44.9,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Dark hair, brown skin, big, black eyes, a beautiful nose, beautiful teeth, small hands and feet, taller than me; very respectful and happy for a boy.\" How old do I think he is?"
+  },
+  "78": {
+   "sim": 0.37,
+   "chrf": 25.9,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "She thought she could hear; but she paused in time, trying to listen directly to the subject without being cornered."
+  },
+  "79": {
+   "sim": 0.656,
+   "chrf": 37.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Are you going to college soon?\" You're looking at your books, no. Keep reading, \"she said, and Joe was embarrassed to hear the dreaded\" pecking \"word she couldn't say."
+  },
+  "80": {
+   "sim": 0.919,
+   "chrf": 60.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Laurie smiled, but didn't seem shocked, and responded by shrugging her shoulders -"
+  },
+  "81": {
+   "sim": 0.975,
+   "chrf": 74.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Not for a year or two; I won't go before I'm seventeen anyway.\""
+  },
+  "82": {
+   "sim": 0.957,
+   "chrf": 58.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You're only fifteen?\" asked Jo, looking at the tall young man, who she imagined was already seventeen."
+  },
+  "83": {
+   "sim": 0.733,
+   "chrf": 90.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Sixteen, next month."
+  },
+  "84": {
+   "sim": 0.734,
+   "chrf": 25.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I should have gone to college, but you don't seem to have been interested.\""
+  },
+  "85": {
+   "sim": 0.567,
+   "chrf": 39.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I hate this! It is just labour or looking up at the sky. I also don't like the way colleagues do things in this country. '"
+  },
+  "86": {
+   "sim": 0.572,
+   "chrf": 87.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "What do you like?"
+  },
+  "87": {
+   "sim": 0.805,
+   "chrf": 68.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "To live in Italy and to please myself in my own way."
+  },
+  "88": {
+   "sim": 0.838,
+   "chrf": 37.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Jo was very much wanting to ask what her own way was; but when she had shortened her eyebrows, her black eyebrows were menacing; so she took her step and said, \"That is a wonderful polka!\" Could you please try it? \""
+  },
+  "89": {
+   "sim": 0.734,
+   "chrf": 29.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If you come too,\" he replied with a small mischievous salute."
+  },
+  "90": {
+   "sim": 0.829,
+   "chrf": 39.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I can't, because I told Meg I wouldn't, because -\" Joe paused, not knowing whether to say it or laugh."
+  },
+  "91": {
+   "sim": 0.931,
+   "chrf": 60.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What's the reason?\" asked Laurie curiously."
+  },
+  "92": {
+   "sim": 0.899,
+   "chrf": 43.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"You won't tell me?\" \"\""
+  },
+  "93": {
+   "sim": 0.587,
+   "chrf": 64.7,
+   "ratio": 2.25,
+   "why": [],
+   "back": "Never!"
+  },
+  "94": {
+   "sim": 0.84,
+   "chrf": 48.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Well, I have a bad habit of standing in front of the fire, so I've burnt my cloaks, and I've blacked this one too; it's fine, but it's coming out, and Meg told me to be quiet so no one could see it. You can laugh if you want; it's fun, I know."
+  },
+  "95": {
+   "sim": 0.661,
+   "chrf": 49.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "But Larry didn't laugh; he just looked down for a minute, and his expression confused Joe when he said it very softly -"
+  },
+  "96": {
+   "sim": 0.862,
+   "chrf": 67.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Let that be aside; let me tell you how we can cope: there is a long hall outside, we can dance grandly, and no one will see us. Please come?"
+  },
+  "97": {
+   "sim": 0.951,
+   "chrf": 60.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Jo thanked her and went away happy. Looking at the beautiful, pearly gloves her companion was wearing, she wished she had two clean ones too. The hall was empty, and they had a big polka dance; Laurie danced well and even taught her the German dance step, which was a delight for Jo, because she was full of bounce and spring. When the music stopped, they sat on the stairs to catch their breath; Laurie was describing a student festival in Heidelberg when Meg came looking for her sister. She gestured, and Joe reluctantly followed her into a side room, where she was found pale, clutching her leg on a sofa."
+  },
+  "98": {
+   "sim": 0.873,
+   "chrf": 38.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I have a knee injury. The stupid high heel curled up, giving me a huge pain. It hurts so much, I can't walk, I don't know how I'm going to get home, \"she said, writhing in pain."
+  },
+  "99": {
+   "sim": 0.893,
+   "chrf": 40.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I know your feet are going to hurt from those stupid shoes. Excuse me. But I don't know what else I can do but buy a cab or stay here all night, \"Jo replied, rubbing her miserable ankle gently."
+  },
+  "100": {
+   "sim": 0.83,
+   "chrf": 41.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I can't afford a horse-drawn carriage, and that would be too expensive. Perhaps not a horse carriage, because most people will come in their own carriage, too far from the stable, and no one can be sent."
+  },
+  "101": {
+   "sim": 0.865,
+   "chrf": 9.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I'm going.\""
+  },
+  "102": {
+   "sim": 0.892,
+   "chrf": 42.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, really! It is past nine o'clock and it is dark as Egypt. I can't stand here because there's so much house. Sally has some women staying. I will rest until Hannah arrives, then I will do my best."
+  },
+  "103": {
+   "sim": 0.574,
+   "chrf": 31.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I'll ask Larry, he'll go,\" said Joe, relieved at the thought."
+  },
+  "104": {
+   "sim": 0.86,
+   "chrf": 54.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh! Please don't ask or tell anyone about this. Come get me my sandals, and leave these sandals with our things. I can't dance anymore; but when dinner is over, look at Hannah and tell me the minute she arrives. \""
+  },
+  "105": {
+   "sim": 0.783,
+   "chrf": 50.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"They are going out to dinner now. I will be with you; that is my desire."
+  },
+  "106": {
+   "sim": 0.774,
+   "chrf": 43.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, sweetheart, you go, get me some coffee. I'm so tired, I can't move!"
+  },
+  "107": {
+   "sim": 0.858,
+   "chrf": 44.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Meg leaned over, hiding the rubber bags well. Joe enters a china cupboard and finds an elderly Mr. She opened the door to a room where Gardiner was snacking alone and slipped into the dining room. She rushed to the table, grabbed her coffee, and immediately thought it over. This made the front of her dress as bad as the back."
+  },
+  "108": {
+   "sim": 0.766,
+   "chrf": 39.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Damn, what an idiot I am!\" said Joe, finishing by rubbing Meg's glove against her gown."
+  },
+  "109": {
+   "sim": 0.951,
+   "chrf": 80.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Can I help you?\" asked a friendly voice; there was Laurie, with a full cup in one hand and a plateful of ice cubes in the other."
+  },
+  "110": {
+   "sim": 0.864,
+   "chrf": 65.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I was trying to buy something for Meg, who was very tired, and someone shook me; now I'm in good shape,\" Joe replied, looking miserably from the stained skirt to the coffee-colored glove."
+  },
+  "111": {
+   "sim": 0.815,
+   "chrf": 72.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Very sad! I was looking for someone to give it to. Would you give this to your sister?"
+  },
+  "112": {
+   "sim": 0.768,
+   "chrf": 55.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Oh, thank you! I'll show you where she is. I didn't come forward to take it because if I took it, I would get into another problem. \""
+  },
+  "113": {
+   "sim": 0.695,
+   "chrf": 45.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Joe led the way; and, as if waiting for the ladies, Larry set up a small table and brought Joe coffee and ice a second time, and he was so hospitable that even Meg praised him as \"the good guy.\" They spent their time happily putting up phone phones and goals, and were in the middle of a quiet game of \"Buzz\" with two or three young men, when Hannah showed up. Meg forgot her leg and got up so fast that she had to hold Joe's hand in pain."
+  },
+  "114": {
+   "sim": 0.8,
+   "chrf": 48.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Just be still! Don't say anything, \"she whispered, and in a loud voice,\" Nothing. I turned my foot a little, and that was it. \""
+  },
+  "115": {
+   "sim": 0.911,
+   "chrf": 62.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Hannah scolded, Meg cried, and Jo was baffled at not knowing what to do, so she decided to take matters into her own hands. Sliding out, she ran downstairs, found a servant, and asked if she could arrange a carriage for him. It was a hired waiter who knew nothing about the neighborhood; Joe was looking around for help when Larry heard her and said he would get his grandfather's cart, which had just arrived for him."
+  },
+  "116": {
+   "sim": 0.667,
+   "chrf": 9.3,
+   "ratio": 0.63,
+   "why": [],
+   "back": "\"So soon! Shall we go now? \"said Jo, thoughtfully."
+  },
+  "117": {
+   "sim": 0.901,
+   "chrf": 58.3,
+   "ratio": 2.12,
+   "why": [],
+   "back": "\"I always leave early - that's what I really do! Please let me take you home? Everything is on my way, you know, and they say it's going to rain."
+  },
+  "118": {
+   "sim": 0.927,
+   "chrf": 48.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "That's it; after Meg told him about the ordeal, Joe gratefully agreed and rushed to take down the others. Hannah hated the rain as much as the cat; so she made no fuss, and they went very merrily and neatly in the fancy covered carriage. Laurie went over the box so Meg could keep her foot up and the women talked freely about their party."
+  },
+  "119": {
+   "sim": 0.65,
+   "chrf": 26.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I was very happy. Were you there too? \"Jo parted her hair and sat comfortably."
+  },
+  "120": {
+   "sim": 0.772,
+   "chrf": 45.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, until I get hurt. Sally's friend, Annie Moffat, kept an eye on me. When Sally wanted to stay with her for a week, she asked me to come too. She's going to the opera when it comes in the spring; if Mom just lets me go, that'll be great, \"Mac replied excitedly at the thought."
+  },
+  "121": {
+   "sim": 0.827,
+   "chrf": 61.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I saw you dancing with the red-haired man I ran away with. Is he good?"
+  },
+  "122": {
+   "sim": 0.778,
+   "chrf": 59.0,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Oh, it's great! His hair is reddish brown, not reddish; he was very respectful, and I had a delicious redova with him."
+  },
+  "123": {
+   "sim": 0.582,
+   "chrf": 51.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When the new step was made, he looked like a locust. Larry and I couldn't stop laughing. Did you hear what we said?"
+  },
+  "124": {
+   "sim": 0.826,
+   "chrf": 47.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No; but it was very rude. Where have you been hiding all this time?"
+  },
+  "125": {
+   "sim": 0.932,
+   "chrf": 52.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Jo told her of her adventures and when she was done, they were at home. With much thanks, they said \"Good night\" and entered without disturbing anyone; but as their door opened, two small night-hats rose up and two sleepy but curious voices cried out -"
+  },
+  "126": {
+   "sim": 0.955,
+   "chrf": 70.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Tell me about the party! Tell me about the party!"
+  },
+  "127": {
+   "sim": 0.729,
+   "chrf": 49.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Meg noted \"a great deal of practicality\" and Joe saved some phone calls for the girls; they soon calmed down after hearing the most sensational events of the evening."
+  },
+  "128": {
+   "sim": 0.687,
+   "chrf": 42.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I declare,\" said Mac, \"that it is very nice, as a good young lady, to sit in my changing-room with a maid, in a carriage, when the party comes to the house,\" as Joe ties Arnica to his feet and combes her hair."
+  },
+  "129": {
+   "sim": 0.82,
+   "chrf": 49.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I don't believe that the best young women will enjoy themselves a bit more than we do, even if our hair is grey, if we wear old gowns, if we wear gloves, if we wear tight sandals, even if we are stupid enough that they break our ankles.\" And I think Joe is absolutely right."
+  }
+ }
+}

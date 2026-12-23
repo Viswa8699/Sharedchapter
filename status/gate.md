@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **லிட்டில் விமன்** (little-women) published: 3947 paragraphs, 67 still suspect
+- ✅ **குற்றமும் தண்டனையும்** (crime-and-punishment) published: 3907 paragraphs, 54 still suspect
+
+## 2026-12-23
 - ✅ **இந்திய சுயராஜ்யம்** (hind-swaraj) published: 361 paragraphs, 8 still suspect
 - ✅ **மகிழ்ச்சி தரும் வாழ்க்கை சக்தி** (cheerfulness-as-a-life-power) published: 341 paragraphs, 5 still suspect
 - ✅ **மாஷி, பிற கதைகள்** (mashi-and-other-stories) published: 784 paragraphs, 3 still suspect
