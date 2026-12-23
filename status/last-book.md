@@ -1,34 +1,11 @@
-# Add book: autobiography-of-andrew-carnegie
+# Add book: his-last-bow
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 56 paragraphs, complete=True
-done chapter 3: 34 paragraphs, complete=True
-done chapter 4: 33 paragraphs, complete=True
-done chapter 5: 25 paragraphs, complete=True
-done chapter 6: 32 paragraphs, complete=True
-done chapter 7: 55 paragraphs, complete=True
-done chapter 8: 44 paragraphs, complete=True
-done chapter 9: 53 paragraphs, complete=True
-done chapter 10: 51 paragraphs, complete=True
-done chapter 11: 64 paragraphs, complete=True
-done chapter 12: 56 paragraphs, complete=True
-done chapter 13: 43 paragraphs, complete=True
-done chapter 14: 43 paragraphs, complete=True
-done chapter 15: 47 paragraphs, complete=True
-done chapter 16: 38 paragraphs, complete=True
-done chapter 17: 22 paragraphs, complete=True
-done chapter 18: 39 paragraphs, complete=True
-done chapter 19: 76 paragraphs, complete=True
-done chapter 20: 58 paragraphs, complete=True
-done chapter 21: 42 paragraphs, complete=True
-done chapter 22: 50 paragraphs, complete=True
-done chapter 23: 61 paragraphs, complete=True
-done chapter 24: 34 paragraphs, complete=True
-done chapter 25: 88 paragraphs, complete=True
-done chapter 26: 29 paragraphs, complete=True
-done chapter 27: 44 paragraphs, complete=True
-done chapter 28: 46 paragraphs, complete=True
-done chapter 29: 31 paragraphs, complete=True
-done chapter 30: 42 paragraphs, complete=True
-meta: {'title_ta': 'ஆண்ட்ரூ கார்னகியின் சுயசரிதை', 'author_ta': 'ஆண்ட்ரூ கார்னகி', 'about': 'கார்னிகி, ஆண்ட்ரூ 1835-1919'}
+done chapter 1: 252 paragraphs, complete=True
+done chapter 2: 170 paragraphs, complete=True
+done chapter 3: 318 paragraphs, complete=True
+done chapter 4: 186 paragraphs, complete=True
+done chapter 5: 171 paragraphs, complete=True
+done chapter 6: 167 paragraphs, complete=True
+done chapter 7: 166 paragraphs, complete=True
+meta: {'title_ta': 'அவரது கடைசிப் பணி', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': 'ஆர்தர் கோனன் டாயில் வெளியிட்ட ஷெர்லாக் ஹோம்ஸ் கதைகளின் நான்காவது தொகுப்பு "ஹிஸ் லாஸ்ட் போ: சம் ரெமினிசன்ஸ் ஆஃப் ஷெர்லாக் ஹோம்ஸ்" ஆகும். இது டாக்டர் ஜான் வாட்சனின் முன்னுரையுடன் தொடங்குகிறது. இது 1917 ஆம் ஆண்டில் எழுதப்பட்டதாகக் கூறப்படுகிறது. ஹோம்ஸ் இன்னும் உயிருடன் இருக்கிறார், ஆனால் சசெக்ஸில் அமைதியான ஓய்வில் இருக்கிறார் என்று வாசகர்களுக்கு உறுதியளிக்கிறது. இந்தத் தொகுப்பில் "தி அட்வென்ச்சர் ஆஃப் தி புரூஸ்-பார்ட்டிங்டன் பிளான்ஸ்" என்ற பிரபலமான கதை உள்ளது. இதில் ஹோம்ஸ் ஒரு புதிய வகை நீர்மூழ்கிக் கப்பலுக்கான திருடப்பட்ட திட்டங்களைக் கண்டுபிடிக்க வேண்டும். மேலும் "தி அட்வென்ச்சர் ஆஃப் தி டெவில்ஸ் ஃபுட்" என்ற கதையில் ஒரு கார்னிஷ் குடும்பம் ஒரு நாள் காலையில் பைத்தியம் பிடித்தவர்களாகவோ அல்லது இறந்தவர்களாகவோ, அவர்களின் முகத்தில் திகில் உணர்ச்சிகளுடன் காணப்படுகிறார்கள். "ஹிஸ் லாஸ்ட் போ" என்ற தலைப்பு கதை முதலாம் உலகப் போர் வெடிப்பதற்கு முந்தைய நாள் நடக்கிறது. இதில் ஹோம்ஸ் மற்றும் வாட்சன் ஓய்வில் இருந்து வெளியே வந்து ஒரு ஜெர்மன் உளவாளியை தோற்கடிக்கிறார்கள்.'}
 wrong-script paragraphs left: 0
