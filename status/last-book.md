@@ -1,32 +1,15 @@
-# Add book: fathers-and-children
+# Add book: five-children-and-it
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 11 paragraphs, complete=True
-done chapter 2: 21 paragraphs, complete=True
-done chapter 3: 69 paragraphs, complete=True
-done chapter 4: 35 paragraphs, complete=True
-done chapter 5: 74 paragraphs, complete=True
-done chapter 6: 44 paragraphs, complete=True
-done chapter 7: 23 paragraphs, complete=True
-done chapter 8: 56 paragraphs, complete=True
-done chapter 9: 60 paragraphs, complete=True
-done chapter 10: 121 paragraphs, complete=True
-done chapter 11: 22 paragraphs, complete=True
-done chapter 12: 48 paragraphs, complete=True
-done chapter 13: 70 paragraphs, complete=True
-done chapter 14: 33 paragraphs, complete=True
-done chapter 15: 24 paragraphs, complete=True
-done chapter 16: 87 paragraphs, complete=True
-done chapter 17: 111 paragraphs, complete=True
-done chapter 18: 53 paragraphs, complete=True
-done chapter 19: 76 paragraphs, complete=True
-done chapter 20: 68 paragraphs, complete=True
-done chapter 21: 184 paragraphs, complete=True
-done chapter 22: 20 paragraphs, complete=True
-done chapter 23: 77 paragraphs, complete=True
-done chapter 24: 188 paragraphs, complete=True
-done chapter 25: 136 paragraphs, complete=True
-done chapter 26: 53 paragraphs, complete=True
-done chapter 27: 143 paragraphs, complete=True
-done chapter 28: 13 paragraphs, complete=True
-meta: {'title_ta': 'தந்தையும் பிள்ளையும்', 'author_ta': 'இவான் துர்கனேவ்', 'about': 'புனித பீட்டர்ஸ்பர்க்கில் இருந்து பல்கலைக்கழகத்தில் பட்டம் பெற்ற அர்காடி, தனது வழிகாட்டியான பஜாரோவுடன் தனது தந்தையின் எஸ்டேட்டுக்குத் திரும்புகிறார் - பஜாரோவ் ஒரு வெறுமைவாதி. தந்தையும் பிள்ளைகளும் (தந்தையரும் மகன்களும் என்றும் அழைக்கப்படுகிறது) என்பது ரஷ்ய எழுத்தாளர் இவான் துர்கெனேவ் 1862 இல் எழுதிய நாவல் ஆகும், இது மாஸ்கோவில் தி ரஷ்யன் மெசஞ்சர் மூலம் வெளியிடப்பட்டது. நாவலின் முக்கிய கருப்பொருள் இரண்டு தலைமுறைகளுக்கு இடையிலான மோதல் - "தந்தையர்கள்", தாராளமய அடிமை உரிமையாளர்கள், மற்றும் "பிள்ளைகள்", தங்கள் அதிகாரத்தையும் மரபுகளையும் நிராகரிக்கும் வெறுமைவாதிகள். துர்கெனேவின் நாவல் "வெறுமைவாதம்" என்ற வார்த்தையை பிரபலப்படுத்த உதவியது, குறிப்பாக 1860 களில் ஒரு செல்வாக்கு மிக்க ரஷ்ய வெறுமைவாத இயக்கத்தால் இந்த வார்த்தை பயன்படுத்தப்பட்ட பின்னர். ரஷ்யாவில் கடுமையாக விமர்சிக்கப்பட்ட போதிலும், இந்த நாவல் ஐரோப்பாவில் மிகவும் நல்ல வரவேற்பைப் பெற்றது, குஸ்டாவ் ஃபிளேபர்ட் மற்றும் கை டி மௌபாசண்ட் போன்ற செல்வாக்கு மிக்க நாவலாசிரியர்களால் பாராட்டப்பட்டது, இது மேற்கத்திய இலக்கிய உலகில் அங்கீகாரம் பெற்ற முதல் ரஷ்ய நாவலாக மாறியது.'}
-wrong-script paragraphs left: 1
+done chapter 1: 180 paragraphs, complete=True
+done chapter 2: 157 paragraphs, complete=True
+done chapter 3: 167 paragraphs, complete=True
+done chapter 4: 124 paragraphs, complete=True
+done chapter 5: 120 paragraphs, complete=True
+done chapter 6: 105 paragraphs, complete=True
+done chapter 7: 101 paragraphs, complete=True
+done chapter 8: 140 paragraphs, complete=True
+done chapter 9: 98 paragraphs, complete=True
+done chapter 10: 108 paragraphs, complete=True
+done chapter 11: 137 paragraphs, complete=True
+meta: {'title_ta': 'ஐந்து குழந்தைகளும் அதுவும்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'முதலில் "தி ஸ்ட்ராண்ட்" இதழில் வெளியிடப்பட்ட "ஃபைவ் சில்ட்ரன் அண்ட் இட்" என்ற கதை, அதன் தொடர் இயல்பை விளக்குகிறது. பின்னர் இது ஒரு புத்தகமாகத் தொகுக்கப்பட்டது. ஈ. நெஸ்பிட்டின் பல படைப்புகளைப் போலவே, இது இன்றும் குழந்தைகள் மற்றும் பெரியவர்களிடையே பிரபலமாக உள்ளது. இது ஒரு தொலைக்காட்சித் தொடராகவும், இசை நாடகமாகவும், திரைப்படமாகவும், ஏன் அனிமேஷன் தொடராகவும் கூட மாற்றியமைக்கப்பட்டுள்ளது. இந்த கதையில், ஐந்து உடன்பிறப்புகள் ஒரு கூழாங்கல் குழியில் ஒரு பழங்கால மாயாஜால உயிரினத்தை சந்திக்கிறார்கள். அது தன்னை "சாம்மேட்" என்று அழைத்துக் கொள்கிறது. ஒவ்வொரு நாளும் ஒவ்வொருவருக்கு ஒரு வரம் வழங்குகிறது, ஆனால் அது சூரிய அஸ்தமனத்தில் முடிவடையும் என்ற கட்டுப்பாடு விதிக்கப்படுகிறது. எதிர்பார்த்தபடி, குழந்தைகளின் எல்லா வரங்களும் வேடிக்கையாக தவறாகின்றன, அவர்கள் உருவாக்கிய பிரச்சினைகளைத் தீர்க்க வேண்டியது அவர்கள்தான். ஈ. நெஸ்பிட்டின் நீடித்த புகழ், அவர் குழந்தைகளை அணுகும் விதத்தின் காரணமாகவே பெரும்பாலும் உள்ளது. லூயிஸ் கரோல் மற்றும் கென்னத் கிரஹேம் போல, அவர் குழந்தைகளை தீவிரமாக ஈடுபடுத்துகிறார், எந்தவிதமான தாழ்வு மனப்பான்மையும் இல்லாமல் அவர்களின் கற்பனையைத் தூண்டுகிறார். சி.எஸ். லூயிஸ் அவரைப் பாராட்டினார், மேலும் ஜே. ஆர். ஆர். டோல்கீன் தனது சொந்த குழந்தைகளுக்காக எழுதிய "ரோவரண்டம்" கதையில் உள்ள எரிச்சலான (ஆனால் கனிவான) மணல்-சூனியக்காரர் சாம்மாதோஸ், சாம்மேட்டைப் போலவே இருக்கிறார் - உண்மையில், கதையின் ஆரம்ப பதிப்பில் அந்த உயிரினமே இடம்பெற்றிருந்தது!'}
+wrong-script paragraphs left: 0
