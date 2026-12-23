@@ -14,6 +14,7 @@ on:
       titles: { description: "Chapter titles in order, separated by | (optional)", default: "" }
       source_url: { description: "Plain-text source only: where the text came from", default: "" }
       genre: { description: "Genre for Gutenberg books (optional, e.g. Self-Help, Philosophy)", default: "" }
+      check: { description: "Start the checker bot when done (false: a batch checks its books in groups later)", default: "true" }
 permissions:
   contents: write
   actions: write
@@ -177,5 +178,5 @@ jobs:
           git add books status
           git commit -m "Publish book: $S" || exit 0
           for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
-          if [ "$NEW" = 1 ]; then gh workflow run verify.yml --repo ${{ github.repository }} -f books="$S" -f fix=true -f gate=true || true
+          if [ "$NEW" = 1 ] && [ "${{ inputs.check }}" = false ]; then echo "check later"; elif [ "$NEW" = 1 ]; then gh workflow run verify.yml --repo ${{ github.repository }} -f books="$S" -f fix=true -f gate=true || true
           else gh workflow run deploy.yml --repo ${{ github.repository }} || true; fi
