@@ -1,0 +1,906 @@
+{
+ "chapter": 1,
+ "paras": 125,
+ "suspect_before": 6,
+ "fixed": 2,
+ "suspect_after": 4,
+ "median_ratio": 1.25,
+ "mean_sim": 0.76,
+ "paras_detail": {
+  "1": {
+   "sim": 0.912,
+   "chrf": 55.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On a certain afternoon, late in the spring, the bell of the Tunstall Moat House rang at an unusual time. Far and near, in the forests and fields by the river, people left their jobs and rushed to hear the sound; in the village of Tunstall a group of poor country folk stood in awe of the call."
+  },
+  "2": {
+   "sim": 0.653,
+   "chrf": 53.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "At that time, during the reign of the old King Henry VI, Dunstall was a village of similar appearance to today. About twenty houses built of oak were scattered in the long green valley leading up from the river. At the foot, a road crossed the bridge, rose on the other side, hid on the edges of the forest, and led to the Mod House, and then to the Hollywood Monastery. Halfway through the village, the church was in the middle of yew trees. The slopes on all sides were covered with lush green elm trees and the forest with lush green oak trees."
+  },
+  "3": {
+   "sim": 0.631,
+   "chrf": 49.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Near the bridge, there was a stone cross on a hillock. There were gathered about half a dozen women and a tall man in a scarlet top. They were discussing what the bell was about. Half an hour earlier, an express train passed through the village. One of the men, who had not dared to dismount because of his urgent work, was sitting on a horse and drinking a glass of wine. But he doesn't know what lies ahead. He was carrying only sealed letters from Sir Daniel Brackley to a priest named Sir Oliver Oates. Sir Oliver Oates looked after the Moat House when the Master was absent."
+  },
+  "4": {
+   "sim": 0.788,
+   "chrf": 53.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But now a horse was heard; and soon, on the bridge echoing from the edge of the forest, came Sir Daniel's watchman, the young Master Richard Sheldon. At least he should have known, so they greeted him and asked him to explain. He was ready to run the gauntlet - a young man not yet eighteen, sun-dried brown and grey eyes, a deer-skin coat, a black velvet collar, a green cap on his head, and a steel crossbow on his back. The Quick Service Man seemed to bring a great message. A war is near. Sir Daniel had sent every man who knew how to bend a bow or carry a staff to rush to Ketley, or else he would be in a great rage; but Dick knew nothing of whom they were going to fight for, or where the battle was expected to take place. Sir Oliver would soon arrive, and Bennett Hatch was carrying arms at the time, as he was to lead the group."
+  },
+  "5": {
+   "sim": 0.741,
+   "chrf": 38.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"This is the destruction of this land,\" said one woman. If the nobles live in war, the peasants must eat the roots."
+  },
+  "6": {
+   "sim": 0.828,
+   "chrf": 47.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"No,\" said Dick, \"each of the followers will be paid sixpence a day, the archers twelvepence.\""
+  },
+  "7": {
+   "sim": 0.804,
+   "chrf": 46.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"If they survive, that would be very well; but if they die, my lord?\" replied the woman."
+  },
+  "8": {
+   "sim": 0.868,
+   "chrf": 43.2,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"They can't do anything more than die apart from their natural God,\" Dick said."
+  },
+  "9": {
+   "sim": 0.915,
+   "chrf": 61.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I have no natural lord,\" said the man in the smock. \"I used to follow the Walsings, so we all went through Brierley to Candlemas, two years ago. Now I have to be with Brackley! The law itself did it; can it be said to be natural? But now, with Sir Daniel and Sir Oliver - who knew the law better than honesty - I had no other natural lord but poor King Harry the Sixt, God bless him! - Poor innocent, unable to distinguish his right hand from his left. \""
+  },
+  "10": {
+   "sim": 0.76,
+   "chrf": 42.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You speak the wrong words, my friend,\" replied Dick, \"and it is wrong to accuse your good master and my chief king of the same blasphemy. But King Harry - the saints will adore him! - Will again get clarity and calmly order everything. Not to mention Sir Daniel, he's very brave from the back. But I will not speak in parables; that is enough. \""
+  },
+  "11": {
+   "sim": 0.896,
+   "chrf": 50.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"No harm will come to you, Richard Master,\" the farmer replied. \"You are young; but when you come to the height of a man, you will feel your pocket empty. I say no more: the saints help Sir Daniel their neighbour, and the Blessed Virgin protects his guards!"
+  },
+  "12": {
+   "sim": 0.929,
+   "chrf": 60.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Clipsby,\" said Richard, \"you speak of what I cannot respectfully hear. Sir Daniel is my good master and my protector."
+  },
+  "13": {
+   "sim": 0.781,
+   "chrf": 38.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Come now,\" asked Clisby, \"can you play me a puzzle?\" Whose side is Sir Daniel on?"
+  },
+  "14": {
+   "sim": 0.864,
+   "chrf": 56.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't know,\" said Dick, with a little red face; for his guardian was constantly changing sides in the troubles of the period, and every change increased his fortune."
+  },
+  "15": {
+   "sim": 0.623,
+   "chrf": 42.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Clisby said, \"Yes, neither you nor anyone. For, indeed, he was the one who went to bed at Lancaster and got up at York. \""
+  },
+  "16": {
+   "sim": 0.743,
+   "chrf": 56.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Just then the iron bars of the bridge sounded under the horse-load, and the crowd turned to see Bennett on his horse, Hatch, brown and pale, strong in his arms and stern in his face, armed with sword and spear, steel mask on his head and leather armour on his body. He was a great man in the area; Sir Daniel was their right hand in peace and war, and at that time, by reason of his master's will, was surety for a hundred men."
+  },
+  "17": {
+   "sim": 0.779,
+   "chrf": 49.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Clipsby,\" he shouted, \"go to the Mod House, and all the others go to the same gate. The bauer will give you a jog and a salad. We have to leave before the curfew. Watch out: Sir Daniel rewards the last man in the lysgate. Watch out! I know you are an irresponsible person. Nance, \"he said to one of the women,\" is the old appleyard up town? \""
+  },
+  "18": {
+   "sim": 0.873,
+   "chrf": 46.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I guarantee you,\" the woman replied. \"In his field, of course.\""
+  },
+  "19": {
+   "sim": 0.829,
+   "chrf": 74.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "So the group dispersed, and while Clisby walked slowly over the bridge, Bennett and young Sheldon passed the church through the village and went together on the road."
+  },
+  "20": {
+   "sim": 0.699,
+   "chrf": 57.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"You'll see that old curl,\" said Bennett. \"He wastes more time grumbling and ranting about Harry the Fifth than he does enough time for a man who sews sandals for a horse. That is because he has been to the French wars!"
+  },
+  "21": {
+   "sim": 0.743,
+   "chrf": 56.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The house they were to move into was the last of the village, standing out; on three sides of it was an open meadow rising to the borders of the forest."
+  },
+  "22": {
+   "sim": 0.722,
+   "chrf": 57.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Hutch got off the horse, threw his bridle over the fence, and walked across the field. Dick followed him closely. In the field, the old soldier was digging for cabbages knee-deep. Occasionally, he would sing a portion of a song in a hoarse voice. He was all dressed in leather, but his turban and neckband were black, and they were bandaged in red; his face was like a walnut shell, both in colour and wrinkles; but his old grey eyes were still clear, and his vision was not diminished. Perhaps he was deaf; perhaps he thought an old archer of Akin Court unworthy of attention for such disturbances; but neither the rude sound of the alarm bell nor the near arrival of Bennett and the young man moved him a little; he dug himself stubbornly, and spoke in a very thin and trembling voice:"
+  },
+  "23": {
+   "sim": 0.808,
+   "chrf": 50.7,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Now, dear lady, if you wish, I pray you will feel sorry for me.\""
+  },
+  "24": {
+   "sim": 0.751,
+   "chrf": 54.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Nick Ableyard,\" said Hatch, \"Sir Oliver recommends him to you, and says you must come to the Mod House within this hour and give the order.\""
+  },
+  "25": {
+   "sim": 0.915,
+   "chrf": 54.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "The old man looked up."
+  },
+  "26": {
+   "sim": 0.832,
+   "chrf": 42.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I save you, my lords!\" he said, laughing. Where is Master Hatch going?"
+  },
+  "27": {
+   "sim": 0.757,
+   "chrf": 52.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"The master goes to the hatch kettle, and we put every one on the horse as best we can,\" replied Bennett. \"There is a fight going on, it seems, and my lord is a reinforcement.\""
+  },
+  "28": {
+   "sim": 0.692,
+   "chrf": 38.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" replied the Appleyard. \"And what will you leave with me for the guard?\""
+  },
+  "29": {
+   "sim": 0.953,
+   "chrf": 69.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I leave you six good men, and Sir Oliver,\" replied Hatch."
+  },
+  "30": {
+   "sim": 0.665,
+   "chrf": 35.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"It is impossible to keep up with this,\" said Appleyard; \"the number is not sufficient. Sixty would be needed to do it right."
+  },
+  "31": {
+   "sim": 0.655,
+   "chrf": 45.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Why, that's why we came to you, old mouse!\" the other replied. \"Who else but you can do anything in a house with such a large army?\""
+  },
+  "32": {
+   "sim": 0.869,
+   "chrf": 42.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh! When the crisis comes, do you remember the old shoe, \"Nick replied. \"Not one of you can stop a horse or hold a sheet; not to mention archery - St. Michael! If Harry, the fiftieth, comes back, he will stand and you will let him shoot for a second!"
+  },
+  "33": {
+   "sim": 0.79,
+   "chrf": 40.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No, Nick, some people will learn to bend a good bow,\" said Bennett."
+  },
+  "34": {
+   "sim": 0.767,
+   "chrf": 53.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Take a good bow!\" cried the Appleyard. \"Yes! But who will give me a good bow? The eye's gaze will be there, with the head between your shoulders. Now, what do you want me to say, Bennett Hatch?"
+  },
+  "35": {
+   "sim": 0.658,
+   "chrf": 50.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Well,\" said Bennett, looking around him, \"it is a very difficult venture to go into the forest from here.\""
+  },
+  "36": {
+   "sim": 0.77,
+   "chrf": 49.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes, it will go a long way,\" said the old man, looking back over his shoulder; then he put his hand over his eyes and kept looking."
+  },
+  "37": {
+   "sim": 0.741,
+   "chrf": 61.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Why, what are you looking at?\" asked Bennett, laughing. \"Do you watch Harry the Fifth?\""
+  },
+  "38": {
+   "sim": 0.785,
+   "chrf": 52.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The soldier continued to watch the mountain in silence. The sun shone brightly over the vast meadows; some white sheep were grazing; all was quiet, but the bell was heard in the distance."
+  },
+  "39": {
+   "sim": 0.451,
+   "chrf": 43.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What is the appeal?\" asked Dick."
+  },
+  "40": {
+   "sim": 0.975,
+   "chrf": 63.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Why, birds,\" said Appleyard."
+  },
+  "41": {
+   "sim": 0.802,
+   "chrf": 45.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The birds were flying here and there in a disorderly fashion, running from the top of the forest, on a tongue between the meadows, and a bow far from the field where they stood, a little farther than the good green elm trees."
+  },
+  "42": {
+   "sim": 0.75,
+   "chrf": 49.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What about the birds?\" asked Bennett."
+  },
+  "43": {
+   "sim": 0.752,
+   "chrf": 48.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes!\" replied Ableyard, \"it is a wise thing to go to war, Master Bennett. Birds are a good watchdog; in the wild they are the first line of battle. Now look, if we were here in the camp, the archers might be hiding out to get to know us; if so, you wouldn't know anything! \""
+  },
+  "44": {
+   "sim": 0.768,
+   "chrf": 50.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Why, old man,\" said Hatch, \"there is no one nearer to us than Sir Daniel at Kedgley; you are as safe as at the Tower of London; and you scare a man for some sparrows and sparrows!\""
+  },
+  "45": {
+   "sim": 0.743,
+   "chrf": 47.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Listen to him!\" said Ableyard, laughing. \"How many traitors would give their two rays to shoot any of us? St. Michael, my friend! They hate us like two cats!"
+  },
+  "46": {
+   "sim": 0.804,
+   "chrf": 40.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Well, it is true that they have a grudge against Sir Daniel,\" replied Hatch, somewhat calmly."
+  },
+  "47": {
+   "sim": 0.836,
+   "chrf": 52.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes, they hate Sir Daniel, and every man who works with him,\" said Ableyard; \"in the first order of hatred, they hate Bennett Hatch, and Nicholas the archer. Look here: if there is a plump man by the tree, and you and I are nice to him - I swear by St. George, as we stand! Who do you think he will choose?"
+  },
+  "48": {
+   "sim": 0.751,
+   "chrf": 33.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You're in for a good race,\" Hatch replied."
+  },
+  "49": {
+   "sim": 0.804,
+   "chrf": 51.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"My coat will be up to the leather belt, and you will be it!\" cried the old archer. \"Burnt Grimstone, Bennett - they will not forgive you, my lord. As for me, God willing, I shall soon be in a better place, and shall be away from all their evils - yes, away from the cannon shot. I am an old man, and I am soon on my way home, and the bed is ready. But for your sake, Bennett, you must stay here at your own peril, and if you do not get hanged at my age, the old spirit of true Englishmen will die out. \""
+  },
+  "50": {
+   "sim": 0.62,
+   "chrf": 45.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"The elder rogue in the forest of Dunstall,\" replied Hutch, who was very disturbed by these threats. \"Before Sir Oliver comes, tie your hands and keep your mouth shut for a while. If you had talked to Harry Fifte more, his ears would be richer than his pocket."
+  },
+  "51": {
+   "sim": 0.938,
+   "chrf": 58.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "An arrow sang like a great gulp in the wind; it flew between the shoulder bones of the old appleyard, piercing him, and he fell face down into the midst of the cabbages. Hatch, with a broken scream, leapt into the air; then, bending over twice, ran for the house's cover. Meanwhile Dick Shelton had descended behind a lilac tree, arched his cross and stood on his shoulder, hiding at the edge of the forest."
+  },
+  "52": {
+   "sim": 0.816,
+   "chrf": 53.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Not a leaf moved. The sheep were grazing patiently; the birds were sitting quietly. But the old man was standing with a clothes-yard arrow at his back; Hatch was holding the roof, and Dick was ready to bend down behind the pink bush."
+  },
+  "53": {
+   "sim": 0.503,
+   "chrf": 28.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Do you know anything?\" asked Hatch."
+  },
+  "54": {
+   "sim": 0.511,
+   "chrf": 39.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Not a single stick moved,\" said Dick."
+  },
+  "55": {
+   "sim": 0.584,
+   "chrf": 37.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I think it's a shame to leave him alone,\" Bennett said, with a reluctant face, once again offering to step forward. \"Look carefully at Master Sheldon - look clearly at the tree. May the saints bless us! There was a nice shower!"
+  },
+  "56": {
+   "sim": 0.79,
+   "chrf": 60.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Bennett lifted the elderly archer onto his lap. He was not yet dead; his face worked, his eyes closed and opened like a machine, and he was in pain with a very terrible, ugly look."
+  },
+  "57": {
+   "sim": 0.901,
+   "chrf": 56.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Are you listening, old Nick?\" asked Hatch. \"Do you have any last wish before you die, old brother?\""
+  },
+  "58": {
+   "sim": 0.842,
+   "chrf": 36.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Take off that cord and let me go, Mary's name!\" said Appleyard, gasping. \"I left Old England. Take it off!"
+  },
+  "59": {
+   "sim": 0.82,
+   "chrf": 43.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Master Dick,\" said Bennett, \"come here, and let that poor sinner draw the arrow well. He wants to pass. '"
+  },
+  "60": {
+   "sim": 0.919,
+   "chrf": 52.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Dick put down his crossbow, pulled the arrow hard and pulled it out. Blood gushed out; the old archer stumbled to his knees, uttered the name of the god once, and died. Hatch knelt among the cabbages and prayed fervently for the departed soul. But while he was praying, it became clear that his mind was still divided, and he continued to watch the corner of the tree from where the arrow came. When he was finished, he got up again, took off one of his armored gloves, and wiped his pale face, which was soaked with fear."
+  },
+  "61": {
+   "sim": 0.813,
+   "chrf": 46.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes,\" he said, \"it's my turn next.\""
+  },
+  "62": {
+   "sim": 0.807,
+   "chrf": 54.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Who did this, Bennett?\" asked Richard, holding an arrow in his hand."
+  },
+  "63": {
+   "sim": 0.838,
+   "chrf": 42.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, the Saints know,\" Hatch said. \"Here are twenty Christian souls who were hunted from their homes, and we have him and me. The poor rat has given his share, and it may not be long before I give mine. Sir Daniel drives very fast."
+  },
+  "64": {
+   "sim": 0.73,
+   "chrf": 64.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"It's a strange stick,\" the boy said, looking at the arrow in his hand."
+  },
+  "65": {
+   "sim": 0.697,
+   "chrf": 43.7,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Yes, according to my belief!\" cried Bennett. \"Black, and with black feathers. Here's a bad cord, in my opinion! The black colour indicates that they are buried. And here are the words written. Wipe away the blood. What are you studying?"
+  },
+  "66": {
+   "sim": 0.337,
+   "chrf": 22.7,
+   "ratio": 0.87,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"John Ament-all,\" said Sheldon. What does this mean?"
+  },
+  "67": {
+   "sim": 0.678,
+   "chrf": 57.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, I don't like it,\" the attendant replied, shaking his head. \"John Ament - All! Here is the name of a traitor to refer to those who are high in the world! But why do we stand here to make a mark? Good Master Sheldon, take him by the knee, and I will lift him up on my shoulder and lay him down in his house. This would be a rare tragedy for poor Sir Oliver; he would change the colour of the paper; he would pray like a windmill. \""
+  },
+  "68": {
+   "sim": 0.913,
+   "chrf": 49.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "They picked up the old archer and took him into his house, where he lived alone. There they laid him on the ground and laid him on a mattress. Also, they tried to straighten and straighten his body as much as he could."
+  },
+  "69": {
+   "sim": 0.756,
+   "chrf": 54.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Ableyard's house was clean and empty. There was a bed, with a blue blanket over it, a wardrobe, a large box, two joint-chairs, a hinged table in the corner of the chimney, and on the wall hung an arsenal of old soldier's bows and shields. Hogg began to look around curiously."
+  },
+  "70": {
+   "sim": 0.894,
+   "chrf": 53.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Nick had money,\" he said. \"He may have saved up to sixty pounds. I'll find it somehow! When you lose an old friend, Master Richard, the best consolation is to have an heir. Look at this box. I'm pretty sure there will be a bushel of gold in it. He had a strong hand to gain and a hard hand to keep, and Appleyard was the archer. May God rest his soul in peace now! For nearly eighty years he walked and walked and always earned something; but now he has been reduced to a poor rat on his back, and he is no more; and if his possessions come to a good friend, I think he will be happier in heaven. \""
+  },
+  "71": {
+   "sim": 0.894,
+   "chrf": 51.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Come on, Hatch,\" said Dick, \"respect his stone-blind eyes. Rob him in front of his body? No, he will!"
+  },
+  "72": {
+   "sim": 0.839,
+   "chrf": 50.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Hatch made some crucifix marks; but by this time his natural colour had returned and he could not easily be driven away from any objective. If the door had not been banged, it would have been hard on the chest, then the door of the house was opened and a man of about fifty years of age, fat, red, black-eyed, wearing a robe and a black robe entered."
+  },
+  "73": {
+   "sim": 0.822,
+   "chrf": 61.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Apple orchard,\" the newcomer was saying as he entered, but he stopped short. \"Oh, Maria!\" he cried. \"Saints, be our shield! What is this?"
+  },
+  "74": {
+   "sim": 0.801,
+   "chrf": 44.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Cool excitement with Appleyard, Sir Parson,\" replied Hatch, with right enthusiasm. \"Shot at his own door, and even now descending on the threshold of hell. Aaah! If the stories are true, he may run out of coal or candles."
+  },
+  "75": {
+   "sim": 0.645,
+   "chrf": 41.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Sir Oliver went in search of a joint-necklace, and sat down on it, exhausted and pale."
+  },
+  "76": {
+   "sim": 0.754,
+   "chrf": 31.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"This is a verdict! Oh, a big blow! \"he cried, and continued the line of prayers."
+  },
+  "77": {
+   "sim": 0.816,
+   "chrf": 53.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Hatch meanwhile knelt down with his chalet down in reverence."
+  },
+  "78": {
+   "sim": 0.581,
+   "chrf": 34.3,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Ah, Bennett,\" said the master, speaking a little more calmly, \"what is this?\" What enemy did this?"
+  },
+  "79": {
+   "sim": 0.974,
+   "chrf": 59.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Here, Sir Oliver, the arrow. Look at this, it's written with words, \"Dick said."
+  },
+  "80": {
+   "sim": 0.701,
+   "chrf": 46.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No,\" cried the priest, \"it is a bad omen! John Ament - All! A perfect Lollardy word. And black is a bad omen! Sirs, this nomadic arrow does not like me. But it does say that advice should be sought. And who should that be? Think of Ben. Of all the black opponents, who is it that beats us so hard? Simnel? I have a lot of doubts about this. Is it wazla? No, they are not that weak yet; they still think of winning us over as times change. Simon Malmesbury was also there. Bennett, what do you think?"
+  },
+  "81": {
+   "sim": 0.902,
+   "chrf": 51.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"What do you think of Ellis Duckworth, sir?\" replied Hatch."
+  },
+  "82": {
+   "sim": 0.694,
+   "chrf": 51.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No, Bennett, never. No, he is not, \"the priest said. \"No uprising comes from below, Bennett, all prudent historians agree in their opinion; but rebellion always travels from top to bottom; and when Dick, Tom, and Harry take them to their lands, look closely to see which lord has profited by it. Now, Sir Daniel, having once again joined the Queen's party, has earned a bad reputation with the Lords of York. From there, Bennett, the blow comes - I'm still looking for the reason; but it has the courage of this dilemma."
+  },
+  "83": {
+   "sim": 0.844,
+   "chrf": 51.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You cannot be amused, Sir Oliver,\" said Bennett, \"because the moulds are so hot in this country, and I have been observing the fire for a long time. So did the sinner Abilaird. With your permission, the minds of men are so badly inclined towards all of us that it takes neither anyone nor Lancaster to rouse them. Let me tell you my thoughts: You are a clerk, Sir Daniel, who travels by any wind, and you have taken away the possessions of many, and have beaten some to death. You are called to this; in the end, I do not know how you have prevailed in the law, and you think you have made everything right. But allow me, Sir Oliver: whatever you have removed and struck, the man is still angry, and one day, when the black devil comes near, he will rise up with his bow and shoot an arrow a yard into your entrails."
+  },
+  "84": {
+   "sim": 0.69,
+   "chrf": 58.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No, Bennett, you are mistaken. Bennett, you should be glad you were corrected, \"said Sir Oliver. \"You are a mischievous fellow, Bennett, a talker, a jester; your mouth is wider than your two ears. Fix it, Bennett, fix it."
+  },
+  "85": {
+   "sim": 0.524,
+   "chrf": 22.4,
+   "ratio": 1.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"No, I won't say anything more. Do as you please, \"the employee said."
+  },
+  "86": {
+   "sim": 0.833,
+   "chrf": 44.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The priest now rose from the step and took wax and a matchstick, a firestone and steel from the writing box hanging around his neck and with them covered the box and the shelf with Sir Daniel's handwriting. Hatch watched in horror; then the whole group left the house, a little frightened, and rode off on their horses."
+  },
+  "87": {
+   "sim": 0.779,
+   "chrf": 45.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Sir Oliver, it is time for us to set sail,\" said Hatch, who clutched the priest's girdle as he mounted his horse."
+  },
+  "88": {
+   "sim": 0.658,
+   "chrf": 45.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes; but, Bennett, things have changed,\" replied the priest. \"Now there is no apple orchard - may his soul rest in peace! - Keep the guard. I'll keep you, Bennett. I need a good man in these dark arrow-throwing times. \"\" \"The arrow flies by day,\" \"says the Gospel;\" \"I know nothing of the environment; no, I am a lazy priest, and I am too much occupied with human affairs.\" \"\" All right, let's go, Master Hatch. Repairers should be in the church now."
+  },
+  "89": {
+   "sim": 0.842,
+   "chrf": 60.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "They advanced on the road, and the wind chased them, and swept away the tail of the priest's cloak; and as they went on, the clouds began to rise behind them, and the sun began to set. They had passed three of the scattered houses that make up the village of Tunstall, and at one turn, they saw the church in front of them. There were ten or twelve houses around it; but the back of the church was near the meadows. At the entrance, about twenty people were gathered, some in saddles, some standing near the heads of their horses. They were mounted on horses, with various weapons; some with spears, some with sickles, some with bows, and some on plough horses, and were drenched in the mud of the field; for these were the low-lying people of the country, and the best men and the handsomest clothes were already in the field with Sir Daniel."
+  },
+  "90": {
+   "sim": 0.669,
+   "chrf": 44.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"We did nothing wrong, thanks to the cross of Hollywood! Sir Daniel will be very satisfied, \"the priest said in his inner voice, observing the crowd."
+  },
+  "91": {
+   "sim": 0.532,
+   "chrf": 27.2,
+   "ratio": 1.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Who are you going to? Stop! If you're real! \"cried Bennett."
+  },
+  "92": {
+   "sim": 0.895,
+   "chrf": 52.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "They saw a man slipping among the yew trees in the churchyard; and when he heard the call, he left his hiding places and ran to his head into the woods. Those at the gate, who had not yet known the stranger's presence, woke up and ran. Those who had dismounted began to climb back into the saddle; others gave chase; but they had to circle the Holy Land so that it was clear that the person they were looking for would escape. Hatch, roaring a truth, set his horse against the fence, to stop him; but the beast refused, and rolled his rider into the dust. Though he rose again in a second and caught the bridle, time had passed and the fugitive was too far away to have any hope of being caught."
+  },
+  "93": {
+   "sim": 0.777,
+   "chrf": 48.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Dick Shelton is the smartest of them all. Rather than engage in futile pursuit, he swung his crossbow from his back, bent it, and gave it a twirl in the cord; when the others hesitated, he asked Bennett if he could shoot."
+  },
+  "94": {
+   "sim": 0.721,
+   "chrf": 38.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Shoot! Shoot! \"cried the Guru, with a violent blood-letting."
+  },
+  "95": {
+   "sim": 0.78,
+   "chrf": 65.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Shut him up, Master Dick,\" said Bennett. \"Bring him down like a ripe apple.\""
+  },
+  "96": {
+   "sim": 0.872,
+   "chrf": 48.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The fugitive now had a few more steps to go to safety; but the last of the lawn went up steeply; so the man ran slowly. Due to the grey of the night of the fall and the random movements of the runner, the target was not easy; when Dick raised his bow, he felt a kind of pity and a half-will to miss. The battle was swift."
+  },
+  "97": {
+   "sim": 0.842,
+   "chrf": 60.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The man stumbled and fell, prompting a huge cheer from Hutch and those chasing him. But they were thinking about what they had harvested before the harvest. The man fell lightly; he walked lightly again, turned and waved his hat valiantly, and the next moment he disappeared out of sight on the edge of the forest."
+  },
+  "98": {
+   "sim": 0.638,
+   "chrf": 47.2,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"May he be cursed!\" cried Bennett. \"He has a stealthy nature; I swear by St. Banbury, he is a runaway!\" But you've touched him, Master Sheldon; he's stolen your fight, and he's never good enough! I hate him less!"
+  },
+  "99": {
+   "sim": 0.835,
+   "chrf": 52.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, but what did he do inside the church?\" asked Sir Oliver. \"I fear something is amiss here. Clisby, good friend, get off your horse and search thoroughly among the yew trees."
+  },
+  "100": {
+   "sim": 0.915,
+   "chrf": 31.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Clipsby went out, but after a while he came back with a piece of paper."
+  },
+  "101": {
+   "sim": 0.733,
+   "chrf": 46.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"The writing was on the door of the church,\" he said, handing it to the priest. \"Nothing else is available, Pastor.\""
+  },
+  "102": {
+   "sim": 0.789,
+   "chrf": 46.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Now, by the power of the Church,\" said Sir Oliver, loudly, \"but this goes very near to blasphemy! For the king's wish, or for the master of the farm - OK! But every fence in a green jerkin that has to be papered over at the church door goes very near to blasphemy; no, it goes very near to blasphemy; and men are burned for things of no less importance. But here, what is there? The light is fading fast. Good Master Richard, you have young eyes. Please read this blasphemy to me."
+  },
+  "103": {
+   "sim": 0.852,
+   "chrf": 41.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Dick Shelton picked up the paper and read it aloud. It had some lines written in coarse doggy style, none of which fit well, and was in poor spelling. After the spelling mistakes were partially corrected, they were as follows:"
+  },
+  "104": {
+   "sim": 0.431,
+   "chrf": 33.1,
+   "ratio": 0.98,
+   "why": [
+    "meaning"
+   ],
+   "back": "I have suffered four hardships, four for the suffering I felt, four for the number of patients who oppressed me from time to time."
+  },
+  "105": {
+   "sim": 0.572,
+   "chrf": 49.2,
+   "ratio": 1.69,
+   "why": [],
+   "back": "One is gone; one is quickly welcomed; the old Abulliard is dead."
+  },
+  "106": {
+   "sim": 0.805,
+   "chrf": 63.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "One was for Maister Bennett Hatch, who burned the Grimstone, walls, and haystack."
+  },
+  "107": {
+   "sim": 0.797,
+   "chrf": 69.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "For Sir Oliver Oates, it cut Sir Harry Sheldon's throat."
+  },
+  "108": {
+   "sim": 0.612,
+   "chrf": 27.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Sir Daniel, you go in search of four; we consider it a good game."
+  },
+  "109": {
+   "sim": 0.681,
+   "chrf": 34.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Each one has his part, and in every black heart there is a black arrow. You bend on your knee and pray: You are thieves, yes and no!"
+  },
+  "110": {
+   "sim": 0.564,
+   "chrf": 19.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"John Ament - all green trees, his happy companions."
+  },
+  "111": {
+   "sim": 0.609,
+   "chrf": 24.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You don't have any arrows, item, and you have a nice jute rope for the others who come with you.\""
+  },
+  "112": {
+   "sim": 0.797,
+   "chrf": 46.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Now, then, a good day for charity and Christian kindness!\" cried Sir Oliver, pitifully. \"Sirs, it is a bad world, and it is getting worse day by day. I swear on the cross of Hollywood, I am innocent of the injury of that good soldier, whether it be in action or in intent, like an unbaptized child. His throat was not cut; they are wrong again because more reliable witnesses are showing."
+  },
+  "113": {
+   "sim": 0.786,
+   "chrf": 36.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It won't boot, Sir Parson,\" said Bennett. \"This is inappropriate talk.\"",
+   "old_ta": "\"இது பொருத்தமற்ற பேச்சு, பாதிரியார்,\" என்று பென்னட் கூறினார். \"இது பொருத்தமற்ற பேச்சு.\"",
+   "old_sim": 0.388,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "114": {
+   "sim": 0.701,
+   "chrf": 51.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, Master Bennett, it is not. Please be in your place, good Bennett, \"the priest replied. \"I will prove my innocence. Without any consideration, I would be losing my poor life to a mistake. I call everyone as a witness that I am innocent in this matter. I'm not even in the basement. I was sent away because of a job before the clock struck nine. \""
+  },
+  "115": {
+   "sim": 0.829,
+   "chrf": 52.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Sir Oliver,\" interrupted Hatch, \"if you are not willing to stop this sermon, I will use other means. Kofe, make the horse howl."
+  },
+  "116": {
+   "sim": 0.614,
+   "chrf": 51.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "As the tucket began to sound, Bennett approached the startled priest and whispered violently in his ear.",
+   "old_ta": "அந்த டிக்கெட் ஒலிக்கத் தொடங்கியதும், பென்னட் குழப்பமடைந்த பாதிரியாரை நெருங்கி, அவரது காதில் வன்முறையாக கிசுகிசுத்தார்.",
+   "old_sim": 0.448,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "117": {
+   "sim": 0.842,
+   "chrf": 49.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Dick Shelton saw the priest's gaze suddenly return to him in a moment. He had some reason to think; for this Sir Harry Sheldon was his own father. But he did not say a word and kept his face motionless."
+  },
+  "118": {
+   "sim": 0.88,
+   "chrf": 62.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Hatch and Sir Oliver discussed their changed situation for a while; it was decided that ten men would be kept between them, not only for guarding the motte house, but also for escorting the priest into the woods. Meanwhile, with Bennett having to stay behind, command of the additional force was given to Master Sheldon. In reality, there was no other option; the men were rude, dull and incompetent in battle, while Dick was not only popular but also determined and intense despite his age. Although his youth was spent in these rugged, rural locations, the young man had been well taught in letters by Sir Oliver, and Hatch showed him the basic principles of arms management and command. Bennett had always been kind and helpful; cruel as a grave to those they called enemies, but one of those who were steadfastly faithful and good-hearted to their friends; and now, as Sir Oliver was going into the next house and writing a memorandum in his fast, elegant handwriting of the events that had happened to his master, Sir Daniel Brackley, Bennett came to his pupil to wish him that God would be with him in his endeavour."
+  },
+  "119": {
+   "sim": 0.631,
+   "chrf": 52.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Master Sheldon, you have a long way to go,\" he said; \"go over the bridge, and save your life!\" Put a determined man fifty feet in front of you and tell him to shoot; slow down until you have crossed the forest. If the robbers fall on you, run away; you can't do anything standing still. Always go forward, Master Sheldon; never look back to save your life; there is no help in Dunstall, mind that. Now, that you are going to great battles about the king, and that I live here at the risk of my life, and that only the saints can testify that we shall meet again below, I now give my last counsels on your journey. Keep an eye on Sir Daniel; he's not sure. Don't trust the jack-priest; he doesn't make mistakes and acts on the wishes of others; it's a pistol Sir Daniel! Reach for your good leadership wherever you go; make strong friends for yourself; and watch out for it. Always remember a button when the bonnet is on the hatch. There are worse robbers than Bennett. So, God bless you!"
+  },
+  "120": {
+   "sim": 0.649,
+   "chrf": 36.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Have a good time, Bennett!\" replied Dick. \"You were a good friend of mine, so I will always tell you about myself.\""
+  },
+  "121": {
+   "sim": 0.739,
+   "chrf": 45.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"And, behold, master,\" added Hatch, with a certain embarrassment, \"if all this mending-all makes a hole in me, perhaps you can put a gold coin or a pound for my sinful soul; for that would be like going down to hell with me.\""
+  },
+  "122": {
+   "sim": 0.575,
+   "chrf": 32.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Take what you want, Bennett,\" Dick replied. \"But what a joy! We'll meet again, where you'll need more poisons than wine. '"
+  },
+  "123": {
+   "sim": 0.897,
+   "chrf": 47.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The Saints offer it, Master Dick!\" replied the other. \"But here comes Sir Oliver. If he is as fast as a longbow and as sharp as a pen, he will be a brave fighter. \""
+  },
+  "124": {
+   "sim": 0.833,
+   "chrf": 51.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Sir Oliver gave Dick a sealed package with the caption \"To my good and useful master, Sir Daniel Brackley, Knight, be quick to deliver.\""
+  },
+  "125": {
+   "sim": 0.739,
+   "chrf": 44.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Dick put it on the breast of his jacket, gestured and left for the west side of the village."
+  }
+ }
+}

@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **ஃபாதர் பிரவுனின் ஞானம்** (the-wisdom-of-father-brown) published: 1151 paragraphs, 12 still suspect
+- ✅ **தந்தையரும் பிள்ளைகளும்** (fathers-and-children) published: 1920 paragraphs, 39 still suspect
+- ✅ **நார்தாங்கர் அபே** (northanger-abbey) published: 1025 paragraphs, 19 still suspect
+- ✅ **செவ்வாய் கிரகத்தின் கடவுள்கள்** (the-gods-of-mars) published: 1797 paragraphs, 29 still suspect
+- ✅ **கருப்பு அம்பு** (the-black-arrow) published: 1936 paragraphs, 38 still suspect
+
+## 2026-12-23
 - ✅ **ரயில்வே குழந்தைகள்** (the-railway-children) published: 2145 paragraphs, 18 still suspect
 - ✅ **ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்** (arsene-lupin-versus-herlock-sholmes) published: 2660 paragraphs, 57 still suspect
 - ✅ **பீனிக்ஸும் கம்பளமும்** (the-phoenix-and-the-carpet) published: 1946 paragraphs, 23 still suspect

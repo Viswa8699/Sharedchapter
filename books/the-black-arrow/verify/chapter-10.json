@@ -1,0 +1,511 @@
+{
+ "chapter": 10,
+ "paras": 69,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.28,
+ "mean_sim": 0.765,
+ "paras_detail": {
+  "1": {
+   "sim": 0.899,
+   "chrf": 51.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Sir Daniel was in the hall; there he was, walking furiously here and there before the fire for Dick's visit. No one was near except Sir Oliver, who sat quietly behind him, moving his booklet and muttering."
+  },
+  "2": {
+   "sim": 0.549,
+   "chrf": 38.9,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Why did you call me, Sir Daniel?\" asked Sheldon."
+  },
+  "3": {
+   "sim": 0.556,
+   "chrf": 38.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I have indeed summoned you,\" replied the player. \"What was the message that came to my ears? Was I such a great protector of yours that you mistook me for one? Or is it that seeing me now, someone is a bad person and you want to leave my team? In fact, your father is not! The people who were near him, who stood by him, no matter what the wind or the weather. But you, Dick, seem to be a good friend, and now you're thinking of losing your loyalty."
+  },
+  "4": {
+   "sim": 0.844,
+   "chrf": 58.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"You cannot be entertained, Sir Daniel,\" replied Dick, firmly. \"I am thankful and faithful, and where gratitude and faithfulness are due, there I am. Before I say more, I thank you, and I thank Sir Oliver; you both have great rights over me - and no one can have more; and I shall be a hunting dog if I forget them."
+  },
+  "5": {
+   "sim": 0.842,
+   "chrf": 59.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Good,\" said Sir Daniel; then, rising in anger, \"gratitude and hope are but words, Dick Sheldon,\" he continued; \"but I see deeds. What is gratitude in this hour of my peril, when my name is tarnished, when my lands are confiscated, when this forest is full of men hungry and thirsty for my destruction? What is faith? I have no crowd; will it be grateful or hopeful to poison my hearts with your sly whispers? Save me from such gratitude! But, come on now, what do you want? Tell me; we're here to answer. If you have anything against me, come out and tell me. \""
+  },
+  "6": {
+   "sim": 0.81,
+   "chrf": 40.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Sir,\" replied Dick, \"my father fell down when I was a little child. I have heard that he was treated badly. It has come to my ears that you have a share in his ruin - I will not lie. Until these doubts are resolved, I will have no peace of mind, and I cannot help but be clear. \""
+  },
+  "7": {
+   "sim": 0.9,
+   "chrf": 61.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Sir Daniel sat down in a deep pit. He held his jaw in his hand and looked intently at Dick."
+  },
+  "8": {
+   "sim": 0.92,
+   "chrf": 39.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Do you think I will be the guardian of the son of the man I killed?\" he asked."
+  },
+  "9": {
+   "sim": 0.61,
+   "chrf": 43.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"No,\" said Dick, \"I am sorry if I answer rudely; but you know very well that a watchman is very useful.\" Have you not enjoyed my revenue all these years, and led my men? You haven't arranged my marriage yet? I don't know what it's worth - it's worth something. Sorry, but if you are so low that you have killed someone worthy of your trust, perhaps that is reason enough to drive you even lower.",
+   "old_ta": "\"இல்லை,\" என்று டிக் கூறினார், \"நான் முரட்டுத்தனமாக பதிலளித்தால் மன்னிக்கவும்; ஆனால் ஒரு காவலாளி வேலை மிகவும் லாபகரமானது என்பது உங்களுக்கு நன்றாகத் தெரியும். இத்தனை வருடங்களாக நீங்கள் எனது வருவாயை அனுபவிக்கவில்லை, என் ஆட்களை வழிநடத்தவில்லை? இன்னும் என் திருமணம் நடக்கவில்லையா? அது எவ்வளவு மதிப்புள்ளது என்று எனக்குத் தெரியாது - அது ஏதோ மதிப்புள்ளது. மீண்டும் என்னை மன்னியுங்கள்; ஆனால் நம்பிக்கையின் பேரில் ஒரு மனிதனைக் கொல்லும் அளவுக்கு நீங்கள் கீழ்த்தரமாக இருந்தால், உங்களை அந்த கீழ்த்தரமான செயலுக்குத் தூண்ட போதுமான காரணங்கள் இங்கே இருக்கலாம்.\"",
+   "old_sim": 0.497,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.911,
+   "chrf": 58.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"When I was your age,\" Sir Daniel replied sternly, \"my mind did not turn to doubts. And Sir Oliver here, \"he added,\" why should he, a priest, be guilty of this act? \""
+  },
+  "11": {
+   "sim": 0.681,
+   "chrf": 46.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No, Sir Daniel,\" said Dick, \"the dog will go wherever the master commands. Everyone knows that this Guru is a tool for you. I speak very freely; this is not the time for hospitality. I will get an answer when I speak. But I didn't get any response! You still ask questions. Sir Daniel, you must be careful; for in this way you will not develop and satisfy my doubts."
+  },
+  "12": {
+   "sim": 0.777,
+   "chrf": 56.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I will answer you fairly, Master Richard,\" said the player. \"If you think I am not provoking my anger, I cannot be an honest man. But I'll be fair in anger too. Come to me with these words when you have grown up and come to the human condition, when I am no longer your guardian and cannot hate them. Then when you are worthy, I will answer you, with a feast in my mouth. Until then, you have two options: either swallow these insults, be a silent tongue, and fight in the interim for the man who fed and fought your childhood; or - the door is open, the woods are full of my enemies - get out."
+  },
+  "13": {
+   "sim": 0.674,
+   "chrf": 42.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The mood and the look with which these words were spoken startled Dick, but he could not help noticing that he had not received a reply."
+  },
+  "14": {
+   "sim": 0.873,
+   "chrf": 55.1,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I seriously want nothing more than to believe you, Sir Daniel,\" he replied. \"Assure me you're out of this.\""
+  },
+  "15": {
+   "sim": 0.521,
+   "chrf": 16.6,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Dick, will you believe me?\" the player asked."
+  },
+  "16": {
+   "sim": 0.476,
+   "chrf": 14.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I want it,\" the boy replied."
+  },
+  "17": {
+   "sim": 0.913,
+   "chrf": 47.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I'll give it to you,\" Sir Daniel replied. \"I have no part in the death of your father, as I answer for my actions hereafter, for my honor and the eternal welfare of my soul.\""
+  },
+  "18": {
+   "sim": 0.858,
+   "chrf": 49.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He extended his hand, and Dick eagerly took it. They did not notice the priest, who, upon uttering that solemn and false truth, was half up from his seat, and was in a panic and in a trance."
+  },
+  "19": {
+   "sim": 0.75,
+   "chrf": 36.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Ah,\" cried Dick, \"you must be so generous as to forgive me!\" I'm an idiot for doubting you. But you have put my hand upon me; I shall not be doubted any more. \""
+  },
+  "20": {
+   "sim": 0.913,
+   "chrf": 63.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No, Dick,\" replied Sir Daniel, \"you are forgiven. You do not know the world and its scandalous nature."
+  },
+  "21": {
+   "sim": 0.649,
+   "chrf": 36.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I am the more guilty one,\" said Dick, \"because those scammers did not charge you directly, but Sir Oliver.\""
+  },
+  "22": {
+   "sim": 0.746,
+   "chrf": 57.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "As he spoke, he turned to the priest and stopped in the middle of the last word. The tall, red, fat, high-walking man, you might say, fell to pieces; his complexion was gone, his body was loose, his lips were choking on prayers; and now, as Dix's eyes suddenly fell upon him, he screamed loudly like a wild animal, burying his face in his hands."
+  },
+  "23": {
+   "sim": 0.947,
+   "chrf": 58.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Sir Daniel came near him in two steps and shook him hard on the shoulder. At the same time Dick's suspicions resurfaced."
+  },
+  "24": {
+   "sim": 0.801,
+   "chrf": 35.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"No,\" he said, \"Sir Oliver may have sworn. They blamed him."
+  },
+  "25": {
+   "sim": 0.655,
+   "chrf": 40.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"He will swear,\" said the player."
+  },
+  "26": {
+   "sim": 0.807,
+   "chrf": 47.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Sir Oliver spoke and waved his hands."
+  },
+  "27": {
+   "sim": 0.773,
+   "chrf": 44.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes, true! But swear to yourself, \"Sir Daniel said, bursting into anger. \"Look, swear by this book,\" he continued, picking up the booklet that had fallen to the floor. \"What! You doubt me? Swear, I say; swear!"
+  },
+  "28": {
+   "sim": 0.865,
+   "chrf": 46.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "But the priest was still unable to speak. His fear of Sir Daniel, his fear of falsehood, rose to a height almost equal to that of the truth, and choked him."
+  },
+  "29": {
+   "sim": 0.87,
+   "chrf": 58.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Then, through the tall, stained-glass window of the hall, a black arrow exploded and bounced, shaking the middle of the long table.",
+   "old_ta": "அப்போது, மண்டபத்தின் உயரமான, கறை படிந்த கண்ணாடி ஜன்னல் வழியாக, ஒரு கருப்பு அம்பு பாய்ந்து, நீண்ட மேசையின் நடுவில் குலுங்கி, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதித்து, குதி",
+   "old_sim": 0.542,
+   "old_why": [
+    "meaning",
+    "too-long"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.839,
+   "chrf": 49.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Sir Oliver fell unconscious with a loud scream and fell to the lawn; while the knight, accompanied by Dick, galloped into the courtyard, climbing the nearby spiral staircase to the castle walls. All the guards were on their toes. The sun shone silently on the lush green meadows and the wooded hills that surrounded the scene. There is no indication of the presence of a besieger."
+  },
+  "31": {
+   "sim": 0.703,
+   "chrf": 33.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Where did that shot come from?\" the player asked."
+  },
+  "32": {
+   "sim": 0.582,
+   "chrf": 31.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"From the pile, Sir Daniel,\" replied a watchman."
+  },
+  "33": {
+   "sim": 0.793,
+   "chrf": 52.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "The player stood for a moment with the idea. Then Dick turned around and said, \"Dick,\" and said, \"Take care of these men; I'll put you in charge here. As for the priest, he must acquit himself, or I shall know the reason. I am beginning to share in your doubts. Let him swear, believe me, or we will prove him guilty. \""
+  },
+  "34": {
+   "sim": 0.75,
+   "chrf": 45.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Dick responded rather slyly, and hurried back to the hall as the player looked to penetrate him. He saw the bear first. This was the first of the missiles he had seen, and as he turned it back and forth, its dark color struck him with some fear. Something was written again: a word - \"Earth.\""
+  },
+  "35": {
+   "sim": 0.653,
+   "chrf": 45.8,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Yes,\" he said plainly, \"they know I am at home. They don't have the guts to take me down. Yes, but there is not a dog fit to dig them out."
+  },
+  "36": {
+   "sim": 0.742,
+   "chrf": 28.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Sir Oliver regained consciousness and now got up in a hurry."
+  },
+  "37": {
+   "sim": 0.776,
+   "chrf": 36.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Alas, Sir Daniel!\" he exclaimed, \"you have made a terrible vow; you will perish at the end of time.\""
+  },
+  "38": {
+   "sim": 0.641,
+   "chrf": 34.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes,\" replied the player, \"I have made an oath, and, of course, you are a fool; but you must make a greater oath.\" It will be at the Holy Cross in Hollywood. Look at it; prepare the words. That will be true tonight."
+  },
+  "39": {
+   "sim": 0.818,
+   "chrf": 51.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Now, the Lord will make you light!\" replied the priest; \"May the Lord turn your heart away from this iniquity!\""
+  },
+  "40": {
+   "sim": 0.762,
+   "chrf": 48.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Look, my good father,\" said Sir Daniel, \"if you are pious, I am not going to say anything; you are starting late, that is all. But if you are in any way convinced of wisdom, listen to me. This young man begins to irritate me like a sponge. I need him because I want to sell his marriage. But I tell you, I tell you plainly, if he continues to provoke me, he will join his father. I now order him to be transferred to the room above the church. If you can assert your innocence with a good, firm truth, that is fine; the young man will be at peace, and I will let him go. If you falter or are ashamed or are in some way startled by the truth, he will not believe you; he will surely die. You have nothing to think about."
+  },
+  "41": {
+   "sim": 0.808,
+   "chrf": 48.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"The room above the church!\" exclaimed the priest."
+  },
+  "42": {
+   "sim": 0.71,
+   "chrf": 42.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes,\" the player replied. \"So if you want to save him, save him; if you don't want to, please, let me be quiet! If I had been in a hurry, I would have put my sword on you for your insufferable cowardice and stupidity. Did you choose? Tell me!"
+  },
+  "43": {
+   "sim": 0.907,
+   "chrf": 52.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I have chosen,\" said the priest. \"Forgive me, God, for I will do evil for good. I swear by the boy."
+  },
+  "44": {
+   "sim": 0.768,
+   "chrf": 42.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Is that better, then?\" said Sir Daniel. \"Call him and send him away quickly. You will see him alone. But I will watch you. I'll be here in the boardroom."
+  },
+  "45": {
+   "sim": 0.555,
+   "chrf": 37.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The player lifted the plates and made them fall back on him. Then I heard a fountain opening, followed by the sound of stairs."
+  },
+  "46": {
+   "sim": 0.837,
+   "chrf": 52.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Sir Oliver, who had been left alone, looked up at the arras-covered wall once in terror, and then expressed every appearance of fear and regret."
+  },
+  "47": {
+   "sim": 0.939,
+   "chrf": 61.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No, if he is in the chapel, at the cost of my soul, I must save him,\" the priest murmured."
+  },
+  "48": {
+   "sim": 0.855,
+   "chrf": 60.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Three minutes later, Dick, who had arrived at the invitation of another messenger, saw Sir Oliver Hall standing at the table, stout and pale."
+  },
+  "49": {
+   "sim": 0.795,
+   "chrf": 58.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Richard Shelton,\" he said, \"you asked me for an oath. I may complain, I may deny you; but my heart goes out to you for the past, and I will satisfy you the way you want. By the true cross of Hollywood, I did not kill your father."
+  },
+  "50": {
+   "sim": 0.699,
+   "chrf": 34.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Sir Oliver,\" replied Dick, \"when we first read the article by John Ament, I believed a great deal. But can I ask you two questions? You didn't kill him; I agree. But you have no part in it?"
+  },
+  "51": {
+   "sim": 0.832,
+   "chrf": 57.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No,\" said Sir Oliver. At the same time he began to bend his face and to gesture with his mouth and eyebrows, like one who wishes to warn but dares not make a sound."
+  },
+  "52": {
+   "sim": 0.874,
+   "chrf": 57.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Dick looked at him in amazement; then he turned and looked around the empty hall."
+  },
+  "53": {
+   "sim": 0.642,
+   "chrf": 22.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What are you doing?\" he asked."
+  },
+  "54": {
+   "sim": 0.633,
+   "chrf": 45.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Why, nothing,\" the priest replied, straightening his face in a hurry. \"I do nothing; I suffer; I am sick. I-I-Preeti, Dick, I have to go. On the true cross of Hollywood, I am completely innocent of both violence or infidelity. Be content, good young man. Goodbye!"
+  },
+  "55": {
+   "sim": 0.644,
+   "chrf": 41.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He ran out of the apartment with an unusual shudder."
+  },
+  "56": {
+   "sim": 0.889,
+   "chrf": 60.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Dick was standing there. His eyes wandered around the room. His face was a shifting picture of various emotions, of surprise, suspicion, suspicion and amusement. Gradually, as his mind became clearer, doubt prevailed, followed by a firm impression of the worst. He raised his head, and as he did so, began to walk faster. Above the wall was a figure of a wild hunter, woven into the curtain. With one hand he held a horn to his mouth, and with the other he hurled a large spear. His face was black because he had to represent an African."
+  },
+  "57": {
+   "sim": 0.819,
+   "chrf": 52.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Now, this is what made Richard Sheldon freak out. The sun had gone away from the windows of the hall, while the fire in the vast hearth was rising and burning, and casting a varying light on the ceiling and the hung articles. In this light, the figure of the black hunter looked at him with a white eye and blinked."
+  },
+  "58": {
+   "sim": 0.928,
+   "chrf": 55.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He looked into her eyes. The light shone on it like a gem; it was liquid, and it was alive. Once again, the white eyelid closed over it, and the next second, it disappeared."
+  },
+  "59": {
+   "sim": 0.811,
+   "chrf": 62.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "There can be no mistake about it. The lively eye that had been watching him through a hole in the curtain disappeared. The fire is not glowing on the surface where the light is reflected."
+  },
+  "60": {
+   "sim": 0.747,
+   "chrf": 48.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Suddenly Dick realized the horror of his situation. Hotch's warning, the priest's mute signals, and this eye watching him from the wall, all converged in his mind. He realizes that he has once again betrayed his suspicions and is reduced to the point where he can only escape if a miracle happens."
+  },
+  "61": {
+   "sim": 0.706,
+   "chrf": 40.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"If I cannot get out of this house, I shall die! This sin and this match too - what a stupid nest I have tied him in! \"he thought."
+  },
+  "62": {
+   "sim": 0.74,
+   "chrf": 40.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "While he was still thinking, someone came in a hurry and asked him to help him move his weapons, clothes, and two or three books to the new room."
+  },
+  "63": {
+   "sim": 0.63,
+   "chrf": 14.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"New room?\" he asked again. \"Why? What room?"
+  },
+  "64": {
+   "sim": 0.775,
+   "chrf": 45.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"It is above the church,\" the messenger replied."
+  },
+  "65": {
+   "sim": 0.799,
+   "chrf": 31.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's been empty for a long time,\" Dick said thoughtfully. \"What kind of room is this?\""
+  },
+  "66": {
+   "sim": 0.787,
+   "chrf": 53.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, a brave room,\" the man replied. \"But,\" he said, lowering his voice, \"they call it a haunted room.\""
+  },
+  "67": {
+   "sim": 0.551,
+   "chrf": 28.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Are you crazy?\" asked Dick again with a shudder. \"And I've never heard of that. If so, by whom did it occur?"
+  },
+  "68": {
+   "sim": 0.781,
+   "chrf": 52.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The angel looked around him; then, in a low voice, he said, \"By the Holy Box of St. John's Church.\" \"They put him to sleep for a night, and in the morning - surprise! \"He's gone. They said the devil had taken him away; he had been drinking late the night before, so he disappeared."
+  },
+  "69": {
+   "sim": 0.891,
+   "chrf": 73.6,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Dick followed the man with a black forewarning."
+  }
+ }
+}

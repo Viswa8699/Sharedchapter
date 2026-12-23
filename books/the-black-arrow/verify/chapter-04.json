@@ -1,0 +1,522 @@
+{
+ "chapter": 4,
+ "paras": 71,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.27,
+ "mean_sim": 0.767,
+ "paras_detail": {
+  "1": {
+   "sim": 0.873,
+   "chrf": 56.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The Till River was a broad, sluggish, clayey watercourse that seeped from the marsh and strained between some willow-covered, marshy islands along this part of its course."
+  },
+  "2": {
+   "sim": 0.896,
+   "chrf": 71.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "It was a dirty stream; but on this bright, lively morning everything had become beautiful. The wind and martens broke it into innumerable pits; the reflection of the sky was scattered across the surface in fragments of smiling blue."
+  },
+  "3": {
+   "sim": 0.795,
+   "chrf": 43.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "A creek ran along the track, and the boatman's cottage was conveniently located near the riverbank. It was made of clay, and grass grew green on the roof."
+  },
+  "4": {
+   "sim": 0.708,
+   "chrf": 47.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The ship's steward went to the door and opened it. Inside, on top of a dirty old scarlet cloak, the boatman was shivering; a large human figure, but lean and shivering from the rustic fever, was seen."
+  },
+  "5": {
+   "sim": 0.627,
+   "chrf": 50.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Hey, Master Sheldon,\" he said, \"are you going to the boat?\" Bad times, bad times! Look after yourself. There is a company out there. You turn on both your heels and try the bridge."
+  },
+  "6": {
+   "sim": 0.852,
+   "chrf": 49.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No; the time is ripe,\" replied Dick. \"Time will ride, Hugh Ferryman. I am in a hurry. \""
+  },
+  "7": {
+   "sim": 0.66,
+   "chrf": 33.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"A stubborn man!\" the boatman replied. \"You have arrived safely at the Mod House, and you are lucky; but I will say no more.\" Then he looked at the match and asked, \"Who is this?\" He stood at the door of his room, winking."
+  },
+  "8": {
+   "sim": 0.732,
+   "chrf": 42.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"He is my cousin, Master Macham,\" replied Dick."
+  },
+  "9": {
+   "sim": 0.713,
+   "chrf": 28.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Good day, good oar,\" said the mare, coming off her horse, \"give me your boat, I'm coming quickly; we're in a hurry.\""
+  },
+  "10": {
+   "sim": 0.519,
+   "chrf": 29.2,
+   "ratio": 1.86,
+   "why": [],
+   "back": "The sailor, whose body was looking down, continued."
+  },
+  "11": {
+   "sim": 0.745,
+   "chrf": 40.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Oh my God!\" he cried for a long time, and smiled with an open throat."
+  },
+  "12": {
+   "sim": 0.704,
+   "chrf": 48.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "His face was ashen as the matchstick was up to his neck; and Dick put his hand on the rude man's shoulder with an angry face."
+  },
+  "13": {
+   "sim": 0.524,
+   "chrf": 20.2,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What is this!\" he shouted. \"Stop getting caught up in your work and making fun of people who are better than you.\"",
+   "old_ta": "\"என்னடா, முட்டாளே!\" என்று அவர் கத்தினார். \"உன் வேலையைச் செய், உனக்கு மேலானவர்களைப் பற்றிக் கேலி செய்வதை நிறுத்து.\"",
+   "old_sim": 0.467,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.936,
+   "chrf": 51.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Hugh Ferryman unbuckled his boat and pushed it a short distance into the deep water. Dick then pulled the horse in, followed by Matcham."
+  },
+  "15": {
+   "sim": 0.617,
+   "chrf": 37.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Sir, I am a simple man,\" said Hugh with a big smile; \"perhaps I am the wrong model. No, Master Sheldon, I am for you, \"he said, and began to take off his oars. \"A cat can see a king. I saw the Master's eye once and that was it. \""
+  },
+  "16": {
+   "sim": 0.877,
+   "chrf": 41.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Sir, don't speak any more,\" said Dick. \"Bend your back.\""
+  },
+  "17": {
+   "sim": 0.829,
+   "chrf": 49.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "They were at the mouth of the stream at the time, and the view stretched out on both sides of the river. Everywhere it looked was surrounded by islands. Clay banks collapsed, willow trees swayed, reeds swayed, martens sank and mumbled. There is no sign of a human in the waterhole."
+  },
+  "18": {
+   "sim": 0.867,
+   "chrf": 43.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "The boatman held the boat steady with a paddle and said, \"My lord.\" \"I think with an instinct that John-a-Fenney is on the island. I have a bitter hatred for Sir Daniel, for all of him. What if I go against the current of the river and shoot an arrow at you on the track? You better not meddle with John Fenn."
+  },
+  "19": {
+   "sim": 0.906,
+   "chrf": 51.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"So how does he belong to this company?\" asked Dick."
+  },
+  "20": {
+   "sim": 0.745,
+   "chrf": 36.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No, mother, don't open your mouth,\" said Huey. \"But I'll go in the water, Dick. What if the master match comes with an arrow? \"he smiled again."
+  },
+  "21": {
+   "sim": 0.886,
+   "chrf": 36.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Let it be, Hugh,\" replied Dick."
+  },
+  "22": {
+   "sim": 0.709,
+   "chrf": 29.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"If so, look,\" continued Hugh. \"Take me down with your crossbow. Prepare it. Give me a challenge. Just keep it that way and look at me. \""
+  },
+  "23": {
+   "sim": 0.853,
+   "chrf": 52.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What does that mean?\" asked Dick."
+  },
+  "24": {
+   "sim": 0.78,
+   "chrf": 46.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Why, my lord, if I should steal past you, it must be out of compulsion or fear,\" replied the boatman; \"otherwise, if John Fenney knew it, he would prove to be like my most miserable neighbour.\""
+  },
+  "25": {
+   "sim": 0.808,
+   "chrf": 33.3,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Do these short-haired people ride so badly?\" asked Dick. \"Are they driving Sir Daniel's own boat?\""
+  },
+  "26": {
+   "sim": 0.788,
+   "chrf": 34.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"No,\" said the boatman, blinking his eyes. \"Remember me! Sir Daniel will be gone. His time is up. He will go down. Mother! \"he said, lowering the boatman."
+  },
+  "27": {
+   "sim": 0.799,
+   "chrf": 59.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They dragged themselves a long way up the river, turned the tail of an island, and slowly descended into a narrow channel near the opposite shore. He then stored the water in the middle of the river Hue."
+  },
+  "28": {
+   "sim": 0.878,
+   "chrf": 60.4,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I have to drop you here among the willow trees,\" he said."
+  },
+  "29": {
+   "sim": 0.778,
+   "chrf": 46.5,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"There is no other way here but to go to the willow swamps and muddy places,\" replied Dick."
+  },
+  "30": {
+   "sim": 0.613,
+   "chrf": 48.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Chairman Sheldon,\" Huey replied, \"I dare not take you down any further, now for your own good. He is lying at the front of the boat, watching me. All the men who have good intentions for Sir Daniel pass by, and he shoots them down like rabbits. I heard him swear it on a pole. I did not know you before - yes, from such a height - I would have let you go; but for old memories and because you had this toy that was not fit for wounds or war, I risked my two ears to save you completely. Satisfy yourself; I can't anymore, for the life of me!"
+  },
+  "31": {
+   "sim": 0.697,
+   "chrf": 52.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "While Hue was lying on his oars and talking, a loud noise came from among the willow trees on the island, and sounds like a strong man speeding through the tree were heard."
+  },
+  "32": {
+   "sim": 0.789,
+   "chrf": 55.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"A contradiction!\" cried Hugh. \"He's been on the island so long!\" he pulled straight up to shore. \"Don't threaten me with your bow, good Dick; threaten me with it,\" he added. \"I tried to save your skins, save my skins!\""
+  },
+  "33": {
+   "sim": 0.83,
+   "chrf": 39.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The boat crashed into a large thorn bush. Mutcham, pale in complexion, but determined and alert, at Dick's gesture, ran alongside the boat and jumped ashore; Dicko tried to follow, grabbing the horse's bridle, but due to the horse's large body and the proximity of the bush, the two became trapped. The horse galloped and trotted; the boat came to a halt, galloping on a whirlpool."
+  },
+  "34": {
+   "sim": 0.724,
+   "chrf": 36.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It is impossible, Hugh, there is no place to land here,\" cried Dick; but he fought on with the stubborn bushes and the beast of burden."
+  },
+  "35": {
+   "sim": 0.926,
+   "chrf": 65.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A tall man appeared on the shore of the island, holding a long bow in his hand. Dick looked at him for a second, the corner of his eye, and with a great effort bent over, his face turned red with urgency."
+  },
+  "36": {
+   "sim": 0.742,
+   "chrf": 32.5,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Who is going?\" he shouted. \"Who's going?"
+  },
+  "37": {
+   "sim": 0.601,
+   "chrf": 52.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I am Master Sheldon, John,\" replied the rower."
+  },
+  "38": {
+   "sim": 0.81,
+   "chrf": 47.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Dick Shelton, stop!\" shouted the man on the island. \"You will not be hurt, during the punishment! Stop! Back off, Hugh Ferryman. \""
+  },
+  "39": {
+   "sim": 0.593,
+   "chrf": 17.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Dick responded with a laugh."
+  },
+  "40": {
+   "sim": 0.749,
+   "chrf": 25.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Then you must walk,\" the man replied; he shot an arrow."
+  },
+  "41": {
+   "sim": 0.889,
+   "chrf": 59.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The horse, struck by the shaft, groaned in pain and fear; the boat capsized, and the next second all were stranded in the river's rapids."
+  },
+  "42": {
+   "sim": 0.921,
+   "chrf": 59.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "When Dick came up, he was but a yard short of the shore; and before he could get any clarity before his eyes, his hand reached for something firm and strong, and it immediately began to pull him forward. It was the riding rod, and Matcham, crawling over the hanging willow tree, accidentally stepped into his grasp."
+  },
+  "43": {
+   "sim": 0.884,
+   "chrf": 52.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"God!\" cried Dick, as he was carried ashore, \"it makes a life that I owe. I am swimming like a cannonball. \"He immediately turned back to the island."
+  },
+  "44": {
+   "sim": 0.834,
+   "chrf": 61.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Midway through, Hugh Ferryman was swimming with his boat upside down, while John-a-Fane, angered by the misfortune of his shot, shouted at him to hurry up."
+  },
+  "45": {
+   "sim": 0.602,
+   "chrf": 31.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Sheldon said, \"Come on Jack, run! We may be saved before Hugh can row his boat over or they can repair it. \""
+  },
+  "46": {
+   "sim": 0.837,
+   "chrf": 58.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "And as an example of his words, he began to run, slipping between willow trees and jumping from meadows to meadows in the swamps. He had no time to look for his direction; all he could do was turn his back on the river and devote his whole mind to running."
+  },
+  "47": {
+   "sim": 0.878,
+   "chrf": 46.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "However, now the land was beginning to rise, and it showed him that he was still on the right track, and soon they were on the slope of the solid grassland, where the elm trees had begun to intermix with the willow trees."
+  },
+  "48": {
+   "sim": 0.629,
+   "chrf": 36.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "But Macham, who was far behind, threw himself down here."
+  },
+  "49": {
+   "sim": 0.778,
+   "chrf": 34.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Let me go, Dick!\" he cried out, choking up; \"I can't anymore.\""
+  },
+  "50": {
+   "sim": 0.899,
+   "chrf": 68.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Dick turned and went back to where his companion was lying."
+  },
+  "51": {
+   "sim": 0.864,
+   "chrf": 40.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"No, Jack, leave me!\" he shouted. \"Why, it was a foolish thing to risk drowning, to fall into a pit, and shoot with a gun to save my life. It is true that the drowning took place; only the saints know why I did not take you in with me! \""
+  },
+  "52": {
+   "sim": 0.646,
+   "chrf": 38.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"No,\" said Mitchum, \"since I can swim, good Dick, I'd have saved you both.\""
+  },
+  "53": {
+   "sim": 0.778,
+   "chrf": 37.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Can you?\" asked Dick, opening his eyes. It was a manly feat he could not have accomplished. Next in the line of things he valued was swimming, after killing a man in a duel. \"Well,\" he said, \"this is a lesson in not respecting any human being. I promised to take care of you until Hollywood, and you can take care of me, Jack."
+  },
+  "54": {
+   "sim": 0.663,
+   "chrf": 51.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Well, Dick, now we're friends,\" said Mitchum."
+  },
+  "55": {
+   "sim": 0.681,
+   "chrf": 36.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, I'm not the one who never had a friend,\" Dick replied. \"You are a brave boy, but a little stupid. I've never met anyone like you before. But, be patient, take a deep breath, and let's go inside. There is no room for chatting here."
+  },
+  "56": {
+   "sim": 0.675,
+   "chrf": 31.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"My leg hurts,\" said Macham."
+  },
+  "57": {
+   "sim": 0.739,
+   "chrf": 44.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"No, I forgot about your morning,\" Dick replied. \"Well, we have to go more slowly. I wish I knew where we were. I have certainly lost my way, but it may well be so. They are taking care of the boat, taking care of the route, maybe. Sir Daniel must have returned with sixty men; he would sweep me away with these scourges, as the wind scatters the leaves. Come on, Jack, lean on my shoulder, poor witch. No, you're not tall enough. How old are you to bet? Twelve?"
+  },
+  "58": {
+   "sim": 0.725,
+   "chrf": 58.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No, I am sixteen,\" said Macham."
+  },
+  "59": {
+   "sim": 0.874,
+   "chrf": 49.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Well, then, you are badly grown up to the height,\" replied Dick. \"But hold my hand. We will go slowly, don't be afraid. I owe you a life; I'm a good payer, Jack, for good or evil. \""
+  },
+  "60": {
+   "sim": 0.897,
+   "chrf": 56.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "They began to advance towards the top of the slope."
+  },
+  "61": {
+   "sim": 0.87,
+   "chrf": 46.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We must start the journey early or late,\" continued Dick; \"and then a new beginning.\" Truth be told! But you have a weak hand, Jack. If I had such a hand, I would have been ashamed. I tell you, \"he said, suddenly laughing,\" by God, I believe that Hugh Ferryman thought you were a maid. \""
+  },
+  "62": {
+   "sim": 0.56,
+   "chrf": 37.4,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"No, never!\" the other man shouted, drinking heavily."
+  },
+  "63": {
+   "sim": 0.611,
+   "chrf": 26.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"But,\" cried Dick, \"A bet is made!\" \"I can't blame him. You're more like a maid than a man; in other words, you're a different model to a boy; but to a prostitute, Jack, you're so beautiful - you are. You are a good match for a price. \""
+  },
+  "64": {
+   "sim": 0.709,
+   "chrf": 46.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Well,\" said Macham, \"you know very well that I am not.\""
+  },
+  "65": {
+   "sim": 0.683,
+   "chrf": 40.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"No, I know that; I'm just playing,\" said Dick. \"Jack, you'll be a hero in your mother's presence. What courage, my rascal! You will make clever attacks. Now, I wonder which of you or which of me will be the first to receive the gallantry award, Jack? I will get the gallantry award or die for it. 'Sir Richard Shelton, the player': It is brave. But it would not be wrong to call him'Sir John Matcham '.",
+   "old_ta": "\"இல்லை, அது எனக்குத் தெரியும்; நான் சும்மா விளையாடுகிறேன்,\" என்று டிக் சொன்னான். \"ஜாக், நீ உன் அம்மாவிடம் ஒரு மனிதனாக இருப்பாய். என்ன தைரியம், என் குண்டானவனே! நீ சாதுரியமான தாக்குதல்களை நடத்துவாய். இப்போது, உன்னில் யார் அல்லது என்னில் யார் முதலில் வீரத்திருத்தணி அணிவது என்று நான் ஆச்சரியப்படுகிறேன், ஜாக்? நான் வீரத்திருத்தணி அணிவேன், அல்லது அதற்காக இறப்பேன். 'சர் ரிச்சர்ட் ஷெல்டன், வீரத்திருத்தணி': இது தைரியமாக ஒலிக்கிறது. ஆனால் 'சர் ஜான் மேட்சம்' தவறாக ஒலிக்கவில்லை.\"",
+   "old_sim": 0.541,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "66": {
+   "sim": 0.888,
+   "chrf": 53.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Prithi, Dick, wait till I drink,\" said the other. He stood where a small clear spring had poured down the slope into a basin of gravel no larger than the size of a pocket. \"Dick, it would be nice if I could get something to eat! My heart aches with hunger."
+  },
+  "67": {
+   "sim": 0.855,
+   "chrf": 41.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Why, you idiot, didn't you eat at the kettle?\" asked Dick."
+  },
+  "68": {
+   "sim": 0.847,
+   "chrf": 55.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I had made a vow - it was a sin I was led to commit,\" said Macham, stammering; \"but now, if it were just dry bread, I would eat it with eagerness.\""
+  },
+  "69": {
+   "sim": 0.605,
+   "chrf": 38.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well then, you sit down and eat,\" said Dick, \"and I'll go ahead a little and look for the road.\" He took the purse from his waistband, which contained bread and dried pork chops. When the mole fell in earnest, he went farther between the trees."
+  },
+  "70": {
+   "sim": 0.841,
+   "chrf": 60.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "A little farther on, there was a ditch on the ground, in which a creek was drenched among the dried leaves; beyond that, the trees grew well and stood wide, and oak and beech began to replace willow and elm trees. The sound of his footsteps was sufficiently concealed in the mast of the ship, as the wind continued to blow between the leaves; it was like a moonless night to the eye; but even for that, Dick carefully slipped from one large tree to another, and looked around sharply as he went. Suddenly a female deer passed in the bush in front of him like a shadow, and he hesitated, disgusted at the prospect. This wooded area was certainly unmanned, but now that the poor deer had run, it was as if he had a messenger to send before he came; and instead of going any farther, he turned himself back to the well-grown tree and began to climb faster."
+  },
+  "71": {
+   "sim": 0.826,
+   "chrf": 50.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Luck was on his side. The oak he had climbed was one of the tallest trees in the forest, and easily surpassed its neighbours by a foot and a half; the tick had climbed to the top of the tree, clung to it, and played its fangs in the strong wind, and he saw the Fenny Plain as far as Ketley, the River Till meandering among the wooded islands, and the white line of the highway passing through the forest before him. The boat was straight - it was now in the middle of the boat. Beyond that there was no sign of man, and nothing moved but the wind. As he was about to descend, he caught sight of a line of dots moving in the middle of the fen, when he looked up for the last time. A small group of people were speeding along the footpath; this worried him a bit, and he quickly went through the trunk of the tree and returned to the forest for his friend."
+  }
+ }
+}
