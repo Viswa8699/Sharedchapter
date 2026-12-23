@@ -1,18 +1,30 @@
-# Add book: the-railway-children
+# Add book: allan-quatermain
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 155 paragraphs, complete=True
-done chapter 2: 191 paragraphs, complete=True
-done chapter 3: 158 paragraphs, complete=True
-done chapter 4: 153 paragraphs, complete=True
-done chapter 5: 116 paragraphs, complete=True
-done chapter 6: 140 paragraphs, complete=True
-done chapter 7: 159 paragraphs, complete=True
-done chapter 8: 147 paragraphs, complete=True
-done chapter 9: 158 paragraphs, complete=True
-done chapter 10: 148 paragraphs, complete=True
-done chapter 11: 180 paragraphs, complete=True
-done chapter 12: 159 paragraphs, complete=True
-done chapter 13: 174 paragraphs, complete=True
-done chapter 14: 107 paragraphs, complete=True
-meta: {'title_ta': 'ரயில்வே குழந்தைகள்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'எடித் நெஸ்பிட்டின் மிகவும் பிரபலமான மற்றும் இளம் வாசகர்களிடையே பெரிதும் விரும்பப்பட்ட புத்தகம் "தி ரெயில்வே சில்ட்ரன்". 1906-ல் இதன் முதல் புத்தகம் வெளியானதிலிருந்து, இது பலமுறை திரைப்படங்கள், வானொலி நாடகங்கள் மற்றும் தொலைக்காட்சித் தொடர்களாக உருவாக்கப்பட்டுள்ளது, நாடக அரங்குகளில் நாடகமாக்கப்பட்டுள்ளது, உண்மையான ரயில் நிலையங்களில் நிகழ்த்தப்பட்டுள்ளது, மேலும் ஒரு இசை நாடகமாகவும் மாற்றப்பட்டுள்ளது. இது மூன்று குழந்தைகளின் கதையைச் சொல்கிறது: ராபர்டா, பீட்டர் மற்றும் ஃபிலிஸ், அவர்கள் தங்கள் தாயுடன் வசதியான புறநகர் வீட்டிலிருந்து வெளியேறி, நாட்டில் ஒரு சிறிய குடிசையில் வாழ வேண்டிய கட்டாயத்தில் உள்ளனர், ஏனெனில் அவர்களின் தந்தை முதலில் விவரிக்க முடியாத காரணங்களுக்காக அவர்களிடமிருந்து பிரிக்கப்படுகிறார். அவர்கள் அங்கு மிகவும் அமைதியாக வாழ்கிறார்கள், பள்ளிக்குச் செல்வதில்லை, அதே நேரத்தில் அவர்களின் தாய் ஒரு சிறிய வருமானம் ஈட்ட கதைகள் மற்றும் கவிதைகள் எழுதுகிறார். இருப்பினும், குழந்தைகளின் வாழ்க்கை அருகிலுள்ள ரயில் பாதை மற்றும் நிலையத்திற்கு அருகாமையால் பெரிதும் உயிர்ப்பிக்கப்படுகிறது, அதில் அவர்கள் அதிக ஆர்வம் காட்டுகிறார்கள். அவர்கள் ரயில்வே ஊழியர்களுடன் நட்பு கொள்கிறார்கள் மற்றும் அவர்கள் கணிசமான முயற்சி மற்றும் தைரியத்தை நிரூபிக்கும் பல சாகசங்களைச் செய்கிறார்கள். புத்தகத்தில் தொட்ட ஒரு அசாதாரண தலைப்பு, அப்போதைய ரஷ்யா-ஜப்பான் போர், இது இங்கிலாந்தில் கருத்தை பிரித்தது. நெஸ்பிட் ரஷ்யாவின் ஜாரிஸ்ட் அரசாங்கத்தின் நடவடிக்கைகளை வெளிப்படையாக எதிர்த்தார், மேலும் அவர் சைபீரியாவில் உள்ள ஒரு சிறை முகாமிலிருந்து தப்பி வந்த டால்ஸ்டாய் போன்ற ரஷ்ய எழுத்தாளரை கதையில் அறிமுகப்படுத்துகிறார், அவர் தனது தாராளவாத கருத்துக்களை ஆதரிக்கும் ஒரு புத்தகத்தை வெளியிட்டதற்காக தண்டிக்கப்பட்டார்.'}
+done chapter 1: 15 paragraphs, complete=True
+done chapter 2: 71 paragraphs, complete=True
+done chapter 3: 19 paragraphs, complete=True
+done chapter 4: 42 paragraphs, complete=True
+done chapter 5: 36 paragraphs, complete=True
+done chapter 6: 93 paragraphs, complete=True
+done chapter 7: 27 paragraphs, complete=True
+done chapter 8: 38 paragraphs, complete=True
+done chapter 9: 39 paragraphs, complete=True
+done chapter 10: 19 paragraphs, complete=True
+done chapter 11: 31 paragraphs, complete=True
+done chapter 12: 34 paragraphs, complete=True
+done chapter 13: 36 paragraphs, complete=True
+done chapter 14: 20 paragraphs, complete=True
+done chapter 15: 51 paragraphs, complete=True
+done chapter 16: 58 paragraphs, complete=True
+done chapter 17: 42 paragraphs, complete=True
+done chapter 18: 70 paragraphs, complete=True
+done chapter 19: 67 paragraphs, complete=True
+done chapter 20: 38 paragraphs, complete=True
+done chapter 21: 68 paragraphs, complete=True
+done chapter 22: 57 paragraphs, complete=True
+done chapter 23: 65 paragraphs, complete=True
+done chapter 24: 36 paragraphs, complete=True
+done chapter 25: 25 paragraphs, complete=True
+done chapter 26: 4 paragraphs, complete=True
+meta: {'title_ta': 'அலன் குவாட்டர்மெயின்', 'author_ta': 'ஹெச். ரைடர் ஹாகார்ட்', 'about': 'கிங் சாலமன் மைன்ஸ் திரைப்படத்தின் தொடர்ச்சியான ஆலன் குவாட்டர்மெயின், முதலில் இங்கிலாந்தில் லாங்மேன் இதழில் தொடராக வெளிவந்தது, பின்னர் 1887 இல் நாவலாக வெளியிடப்பட்டது. அதில், கதாநாயகன் குவாட்டர்மெயின், வெள்ளை நிறத் தோலைக் கொண்ட ஜூ-வெண்டி பழங்குடியினரைக் கண்டுபிடிப்பதற்காக ஆபத்தான மற்றும் சாகசமான பயணத்தில் ஆப்பிரிக்காவுக்குச் செல்ல தனது நண்பர்களுடன் மீண்டும் இணைவதைக் காண்கிறோம். தொலைதூர மற்றும் தனிமைப்படுத்தப்பட்ட அவர்களின் நாட்டை கண்டுபிடித்த குவாட்டர்மெய்னும் அவரது குழுவினரும் அதன் உள் விவகாரங்களில் சிக்கி, இறுதியில் கசப்பான மற்றும் வன்முறையான உள்நாட்டுப் போரில் முடிவடைகிறது.'}
 wrong-script paragraphs left: 0
