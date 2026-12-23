@@ -26,6 +26,7 @@
 | [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 46 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
+| [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
 | [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
 | [பிளாக் பியூட்டி](verify/black-beauty.md) | 905 | 12 | 2 | 10 | 0.84 |
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
@@ -48,6 +49,7 @@
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
 | [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 61 | 0.80 |
 | [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 12 | 0.82 |
+| [கிரிம் சகோதரர்களின் தேவதைக் கதைகள்](verify/grimms-fairy-tales.md) | 810 | 4 | 3 | 1 | 0.87 |
 | [கல்லிவரின் பயணங்கள்](verify/gullivers-travels.md) | 632 | 8 | 5 | 3 | 0.83 |
 | [கடின காலங்கள்](verify/hard-times.md) | 2215 | 90 | 47 | 50 | 0.78 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
@@ -158,4 +160,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 204337 | 5170 | 2471 | 2873 | |
+| **மொத்தம்** | 208698 | 5228 | 2507 | 2899 | |

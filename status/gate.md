@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **கிரிம் சகோதரர்களின் தேவதைக் கதைகள்** (grimms-fairy-tales) published: 810 paragraphs, 1 still suspect
+- ✅ **ஒரு யோகியின் சுயசரிதை** (autobiography-of-a-yogi) published: 3551 paragraphs, 25 still suspect
+
+## 2026-12-23
 - ✅ **லிட்டில் விமன்** (little-women) published: 3947 paragraphs, 67 still suspect
 - ✅ **குற்றமும் தண்டனையும்** (crime-and-punishment) published: 3907 paragraphs, 54 still suspect
 
