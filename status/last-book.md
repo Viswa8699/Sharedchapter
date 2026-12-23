@@ -1,28 +1,50 @@
-# Add book: persuasion
+# Add book: martin-eden
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 23 paragraphs, complete=True
-done chapter 2: 17 paragraphs, complete=True
-done chapter 3: 38 paragraphs, complete=True
+done chapter 1: 54 paragraphs, complete=True
+done chapter 2: 37 paragraphs, complete=True
+done chapter 3: 56 paragraphs, complete=True
 done chapter 4: 12 paragraphs, complete=True
 done chapter 5: 46 paragraphs, complete=True
-done chapter 6: 34 paragraphs, complete=True
-done chapter 7: 41 paragraphs, complete=True
-done chapter 8: 60 paragraphs, complete=True
-done chapter 9: 34 paragraphs, complete=True
-done chapter 10: 48 paragraphs, complete=True
-done chapter 11: 26 paragraphs, complete=True
-done chapter 12: 76 paragraphs, complete=True
-done chapter 13: 32 paragraphs, complete=True
-done chapter 14: 37 paragraphs, complete=True
-done chapter 15: 24 paragraphs, complete=True
-done chapter 16: 22 paragraphs, complete=True
-done chapter 17: 30 paragraphs, complete=True
-done chapter 18: 53 paragraphs, complete=True
-done chapter 19: 36 paragraphs, complete=True
-done chapter 20: 51 paragraphs, complete=True
-done chapter 21: 104 paragraphs, complete=True
-done chapter 22: 70 paragraphs, complete=True
-done chapter 23: 83 paragraphs, complete=True
-done chapter 24: 12 paragraphs, complete=True
-meta: {'title_ta': 'சம்மதித்தல்', 'author_ta': 'ஜேன் ஆஸ்டின்', 'about': 'ஆன் எலியட், வீண் பெருமை கொண்ட மற்றும் பொறுப்பற்ற ஆங்கிலேய பிரபுவான சர் வால்டர் எலியட்டின் குறைத்து மதிப்பிடப்பட்ட மகள். சில வருடங்களுக்கு முன்பு, குடும்ப நண்பர் ஒருவரின் வற்புறுத்தலின் பேரில், ஆன் ஒரு இளம் வயதான ஆனால் ஏழ்மையான கடற்படை கேப்டனிடமிருந்து வந்த திருமண முன்மொழிவை நிராகரித்திருந்தார். எதிர்பாராத விதமாக அவர் மீண்டும் அவரை சந்திக்கும்போது, \u200b\u200bஅவள் வருத்தத்தில் மூழ்கினாள். பெர்சுவேஷன் நாவல் 1817 ஆம் ஆண்டில் ஜேன் ஆஸ்டனின் மரணத்திற்கு ஆறு மாதங்களுக்குப் பிறகு வெளியிடப்பட்டது, மேலும் இது அவர் முழுமையாக முடித்த கடைசி நாவல் ஆகும். இது வெளியானதும் நல்ல வரவேற்பைப் பெற்றது, மேலும் பல தொலைக்காட்சித் தொடர்களாகவும் திரைப்படங்களாகவும் மாற்றப்பட்டுள்ளது.'}
-wrong-script paragraphs left: 0
+done chapter 6: 44 paragraphs, complete=True
+done chapter 7: 76 paragraphs, complete=True
+done chapter 8: 32 paragraphs, complete=True
+done chapter 9: 33 paragraphs, complete=True
+done chapter 10: 39 paragraphs, complete=True
+done chapter 11: 32 paragraphs, complete=True
+done chapter 12: 28 paragraphs, complete=True
+done chapter 13: 56 paragraphs, complete=True
+done chapter 14: 60 paragraphs, complete=True
+done chapter 15: 53 paragraphs, complete=True
+done chapter 16: 71 paragraphs, complete=True
+done chapter 17: 42 paragraphs, complete=True
+done chapter 18: 47 paragraphs, complete=True
+done chapter 19: 57 paragraphs, complete=True
+done chapter 20: 22 paragraphs, complete=True
+done chapter 21: 54 paragraphs, complete=True
+done chapter 22: 58 paragraphs, complete=True
+done chapter 23: 11 paragraphs, complete=True
+done chapter 24: 47 paragraphs, complete=True
+done chapter 25: 41 paragraphs, complete=True
+done chapter 26: 81 paragraphs, complete=True
+done chapter 27: 68 paragraphs, complete=True
+done chapter 28: 20 paragraphs, complete=True
+done chapter 29: 65 paragraphs, complete=True
+done chapter 30: 67 paragraphs, complete=True
+done chapter 31: 89 paragraphs, complete=True
+done chapter 32: 47 paragraphs, complete=True
+done chapter 33: 56 paragraphs, complete=True
+done chapter 34: 49 paragraphs, complete=True
+done chapter 35: 26 paragraphs, complete=True
+done chapter 36: 39 paragraphs, complete=True
+done chapter 37: 47 paragraphs, complete=True
+done chapter 38: 16 paragraphs, complete=True
+done chapter 39: 57 paragraphs, complete=True
+done chapter 40: 45 paragraphs, complete=True
+done chapter 41: 33 paragraphs, complete=True
+done chapter 42: 64 paragraphs, complete=True
+done chapter 43: 33 paragraphs, complete=True
+done chapter 44: 47 paragraphs, complete=True
+done chapter 45: 116 paragraphs, complete=True
+done chapter 46: 53 paragraphs, complete=True
+meta: {'title_ta': 'மார்ட்டின் ஈடன்', 'author_ta': 'ஜாக் லண்டன்', 'about': 'மார்ட்டின் ஈடன் ஒரு இளம், கடின உழைப்பாளி தொழிலாள வர்க்கத்தைச் சேர்ந்தவர். முதலாளித்துவ வர்க்கத்தைச் சேர்ந்த ஒரு அழகான பெண்ணை தற்செயலாகச் சந்தித்த பிறகு, அவர் காதல் வயப்படுகிறார். அந்தப் பெண்ணின் ஒப்புதலைப் பெறுவதற்காக, அவர் தன்னைத்தானே கல்வி கற்றுக் கொள்ள முடிவு செய்கிறார்: அவர் தனது பேச்சைக் கவனித்து, சரியான பழக்கவழக்கங்களைக் கற்றுக்கொள்கிறார், மேலும் இலக்கியம், தத்துவம் மற்றும் அறிவியல் ஆகியவற்றின் உன்னதமான படைப்புகளைப் படிக்கிறார். இறுதியில் அவர்கள் நிச்சயதார்த்தம் செய்து கொள்கிறார்கள், மேலும் அவர் ஒரு எழுத்தாளராக மாற முடிவு செய்கிறார். ஆனால் அவரது படைப்புகளைப் புரிந்து கொள்ள முடியாத பேராசை மற்றும் அறிவில்லாத ஆசிரியர்களாலும், பணத்தை வெற்றியின் உச்சமாக மதிக்கும் ஒரு சமூகத்தாலும் அவர் தொடர்ந்து குழப்பமடைகிறார். மார்ட்டின் ஈடனில், ஜாக் லண்டன் தனது சொந்த வாழ்க்கை மற்றும் ஆரம்பகால எழுத்தாளராக இருந்த அனுபவத்திலிருந்து பல விவரங்களை பின்னிப்பிணைந்துள்ளார். இருப்பினும், தலைப்பு கதாபாத்திரத்தைப் போலல்லாமல், தன்னை "தனிமனிதவாதி" மற்றும் "நீட்சே மனிதன்" என்று வர்ணித்துக் கொண்ட லண்டன் உண்மையில் ஒரு வெளிப்படையான சோசலிஸ்ட், மேலும் மார்ட்டின் ஈடனை வர்க்கத்தை மேம்படுத்துவதற்குப் பதிலாக சுய முன்னேற்றத்தை மட்டுமே நாடும் ஒரு மனிதனின் விரும்பத்தகாத கேலிச்சித்திரமாக இருக்க வேண்டும் என்று விரும்பினார். முரண்பாடாக இது சமகால விமர்சனங்களில் கவனிக்கப்படவில்லை. அப்டன் சின்க்ளேருக்கு வழங்கப்பட்ட நாவலின் நகலில் அவர் பொறித்தபடி, "இந்த புத்தகத்தில் எனது நோக்கங்களில் ஒன்று தனிமனிதவாதத்தின் மீதான தாக்குதல். நான் அதைச் சொதப்பிவிட்டேன், ஏனெனில் ஒரு விமர்சகர் கூட அதைக் கண்டுபிடிக்கவில்லை."'}
+wrong-script paragraphs left: 3
