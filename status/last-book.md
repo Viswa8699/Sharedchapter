@@ -1,20 +1,52 @@
-# Add book: mashi-and-other-stories
+# Add book: autobiography-of-a-yogi
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 32 paragraphs, complete=True
-done chapter 2: 47 paragraphs, complete=True
-done chapter 3: 28 paragraphs, complete=True
-done chapter 4: 91 paragraphs, complete=True
-done chapter 5: 165 paragraphs, complete=True
-done chapter 6: 15 paragraphs, complete=True
-done chapter 7: 15 paragraphs, complete=True
+done chapter 1: 96 paragraphs, complete=True
+done chapter 2: 48 paragraphs, complete=True
+done chapter 3: 67 paragraphs, complete=True
+done chapter 4: 117 paragraphs, complete=True
+done chapter 5: 83 paragraphs, complete=True
+done chapter 6: 80 paragraphs, complete=True
+done chapter 7: 47 paragraphs, complete=True
 done chapter 8: 53 paragraphs, complete=True
-done chapter 9: 8 paragraphs, complete=True
-done chapter 10: 11 paragraphs, complete=True
-done chapter 11: 7 paragraphs, complete=True
-done chapter 12: 20 paragraphs, complete=True
-done chapter 13: 13 paragraphs, complete=True
-done chapter 14: 14 paragraphs, complete=True
-done chapter 15: 24 paragraphs, complete=True
-done chapter 16: 243 paragraphs, complete=True
-meta: {'title_ta': 'மாசியும் பிற கதைகளும்', 'author_ta': 'ரவீந்திரநாத் தாகூர்', 'about': 'இந்தியா -- சமூக வாழ்க்கை மற்றும் பழக்கவழக்கங்கள் -- புனைவு'}
-wrong-script paragraphs left: 0
+done chapter 9: 57 paragraphs, complete=True
+done chapter 10: 101 paragraphs, complete=True
+done chapter 11: 98 paragraphs, complete=True
+done chapter 12: 253 paragraphs, complete=True
+done chapter 13: 65 paragraphs, complete=True
+done chapter 14: 44 paragraphs, complete=True
+done chapter 15: 79 paragraphs, complete=True
+done chapter 16: 81 paragraphs, complete=True
+done chapter 17: 61 paragraphs, complete=True
+done chapter 18: 57 paragraphs, complete=True
+done chapter 19: 34 paragraphs, complete=True
+done chapter 20: 51 paragraphs, complete=True
+done chapter 21: 66 paragraphs, complete=True
+done chapter 22: 52 paragraphs, complete=True
+done chapter 23: 64 paragraphs, complete=True
+done chapter 24: 46 paragraphs, complete=True
+done chapter 25: 54 paragraphs, complete=True
+done chapter 26: 51 paragraphs, complete=True
+done chapter 27: 71 paragraphs, complete=True
+done chapter 28: 39 paragraphs, complete=True
+done chapter 29: 30 paragraphs, complete=True
+done chapter 30: 72 paragraphs, complete=True
+done chapter 31: 89 paragraphs, complete=True
+done chapter 32: 64 paragraphs, complete=True
+done chapter 33: 61 paragraphs, complete=True
+done chapter 34: 99 paragraphs, complete=True
+done chapter 35: 84 paragraphs, complete=True
+done chapter 36: 99 paragraphs, complete=True
+done chapter 37: 77 paragraphs, complete=True
+done chapter 38: 45 paragraphs, complete=True
+done chapter 39: 74 paragraphs, complete=True
+done chapter 40: 53 paragraphs, complete=True
+done chapter 41: 82 paragraphs, complete=True
+done chapter 42: 122 paragraphs, complete=True
+done chapter 43: 123 paragraphs, complete=True
+done chapter 44: 128 paragraphs, complete=True
+done chapter 45: 48 paragraphs, complete=True
+done chapter 46: 104 paragraphs, complete=True
+done chapter 47: 30 paragraphs, complete=True
+done chapter 48: 52 paragraphs, complete=True
+meta: {'title_ta': 'யோகியின் சுயசரிதை', 'author_ta': 'பரமஹம்ஸ யோகானந்தர்', 'about': 'யோகானந்தர், பரமஹம்சர் 1893-1952'}
+wrong-script paragraphs left: 1
