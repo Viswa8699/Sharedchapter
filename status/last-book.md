@@ -1,51 +1,10 @@
-# Add book: my-reminiscences-tagore
+# Add book: cheerfulness-as-a-life-power
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 6 paragraphs, complete=True
-done chapter 2: 8 paragraphs, complete=True
-done chapter 3: 11 paragraphs, complete=True
-done chapter 4: 23 paragraphs, complete=True
-done chapter 5: 12 paragraphs, complete=True
-done chapter 6: 13 paragraphs, complete=True
-done chapter 7: 9 paragraphs, complete=True
-done chapter 8: 16 paragraphs, complete=True
-done chapter 9: 8 paragraphs, complete=True
-done chapter 10: 6 paragraphs, complete=True
-done chapter 11: 8 paragraphs, complete=True
-done chapter 12: 5 paragraphs, complete=True
-done chapter 13: 19 paragraphs, complete=True
-done chapter 14: 24 paragraphs, complete=True
-done chapter 15: 46 paragraphs, complete=True
-done chapter 16: 22 paragraphs, complete=True
-done chapter 17: 25 paragraphs, complete=True
-done chapter 18: 13 paragraphs, complete=True
-done chapter 19: 14 paragraphs, complete=True
-done chapter 20: 16 paragraphs, complete=True
-done chapter 21: 5 paragraphs, complete=True
-done chapter 22: 7 paragraphs, complete=True
-done chapter 23: 15 paragraphs, complete=True
-done chapter 24: 9 paragraphs, complete=True
-done chapter 25: 7 paragraphs, complete=True
-done chapter 26: 34 paragraphs, complete=True
-done chapter 27: 7 paragraphs, complete=True
-done chapter 28: 23 paragraphs, complete=True
-done chapter 29: 7 paragraphs, complete=True
-done chapter 30: 17 paragraphs, complete=True
-done chapter 31: 11 paragraphs, complete=True
-done chapter 32: 13 paragraphs, complete=True
-done chapter 33: 8 paragraphs, complete=True
-done chapter 34: 8 paragraphs, complete=True
-done chapter 35: 39 paragraphs, complete=True
-done chapter 36: 11 paragraphs, complete=True
-done chapter 37: 5 paragraphs, complete=True
-done chapter 38: 7 paragraphs, complete=True
-done chapter 39: 6 paragraphs, complete=True
-done chapter 40: 7 paragraphs, complete=True
-done chapter 41: 11 paragraphs, complete=True
-done chapter 42: 6 paragraphs, complete=True
-done chapter 43: 16 paragraphs, complete=True
-done chapter 44: 9 paragraphs, complete=True
-done chapter 45: 78 paragraphs, complete=True
-done chapter 46: 4 paragraphs, complete=True
-done chapter 47: 26 paragraphs, complete=True
-meta: {'title_ta': 'என் நினைவுக் குறிப்புகள்', 'author_ta': 'ரவீந்திரநாத் தாகூர்', 'about': 'தாகூர், ரவீந்திரநாத் 1861-1941'}
-wrong-script paragraphs left: 2
+done chapter 1: 40 paragraphs, complete=True
+done chapter 2: 82 paragraphs, complete=True
+done chapter 3: 55 paragraphs, complete=True
+done chapter 4: 43 paragraphs, complete=True
+done chapter 5: 46 paragraphs, complete=True
+done chapter 6: 75 paragraphs, complete=True
+meta: {'title_ta': 'உற்சாகம் ஒரு உயிர்சக்தி', 'author_ta': 'ஓரிசன் ஸ்வெட் மார்டன்', 'about': 'மகிழ்ச்சி'}
+wrong-script paragraphs left: 1
