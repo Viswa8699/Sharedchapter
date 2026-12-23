@@ -30,6 +30,7 @@
 | [டோரியன் கிரேவின் சித்திரம்](verify/dorian-gray.md) | 1499 | 23 | 6 | 18 | 0.85 |
 | [டிராகுலா](verify/dracula.md) | 1968 | 35 | 19 | 0 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
+| [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
@@ -56,6 +57,7 @@
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 1 | 0.86 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
+| [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 15 | 0.82 |
 | [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
 | [ஓபரா மாளிகையின் பேய்](verify/phantom-of-the-opera.md) | 2328 | 72 | 34 | 42 | 0.80 |
 | [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
@@ -65,8 +67,8 @@
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
 | [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
-| [சுய உதவி; நடத்தை மற்றும் விடாமுயற்சியின் எடுத்துக்காட்டுடன்](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
-| [உணர்வும் உணர்திறனும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
+| [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
+| [அறிவும் உணர்ச்சியும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
 | [அவள்](verify/she.md) | 1251 | 45 | 22 | 29 | 0.80 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
@@ -74,16 +76,20 @@
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 8 | 0.81 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
+| [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
+| [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
+| [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
+| [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
@@ -94,6 +100,7 @@
 | [ஸ்கார்லெட் பிம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
+| [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
@@ -107,7 +114,7 @@
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
 | [அடிமைத்தனத்திலிருந்து விடுதலை](verify/up-from-slavery.md) | 604 | 10 | 4 | 6 | 0.87 |
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
-| [ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்"](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
-| [வெள்ளைப் பல்லி](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
-| [உத்தரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 118730 | 2857 | 1298 | 1591 | |
+| [செல்வத்திற்கான வழி](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
+| [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
+| [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
+| **மொத்தம்** | 124830 | 3036 | 1399 | 1681 | |

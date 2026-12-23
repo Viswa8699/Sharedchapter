@@ -1,5 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-23
+- ✅ **பைத்தியக்காரன்** (the-madman) published: 245 paragraphs, 1 still suspect
+- ✅ **மகிழ்ச்சியான இளவரசன், பிற கதைகள்** (the-happy-prince) published: 398 paragraphs, 4 still suspect
+- ✅ **டாக்டர் டூலிட்டிலின் கதை** (the-story-of-doctor-dolittle) published: 729 paragraphs, 10 still suspect
+- ✅ **ஈதன் ஃப்ரோம்** (ethan-frome) published: 733 paragraphs, 6 still suspect
+- ✅ **ஓஸ் தேசத்து ஓஸ்மா** (ozma-of-oz) published: 1231 paragraphs, 15 still suspect
+- ✅ **அதிசய ஓஸ் தேசம்** (the-marvelous-land-of-oz) published: 1406 paragraphs, 23 still suspect
+- ✅ **கனவான் திருடன் ராஃபிள்ஸ்** (the-amateur-cracksman) published: 1358 paragraphs, 31 still suspect
+
 ## 2026-12-22
 - ✅ **உணர்வும் உணர்திறனும்** (sense-and-sensibility) published: 1811 paragraphs, 42 still suspect
 - ✅ **உத்தரிங் ஹைட்ஸ்** (wuthering-heights) published: 1904 paragraphs, 36 still suspect

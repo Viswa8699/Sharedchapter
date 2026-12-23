@@ -1,0 +1,775 @@
+{
+ "chapter": 18,
+ "paras": 106,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.2,
+ "mean_sim": 0.786,
+ "paras_detail": {
+  "1": {
+   "sim": 0.757,
+   "chrf": 51.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"This,\" said the bumb, in a low voice not quite up to his large body, \"is the most novel experience I have ever heard.\" The last thing I remember clearly was walking through the forest when I heard a loud noise. Something must have killed me, and it must have made me die. But here I am, alive again, with four terrible wings, and a body that would make any respectable animal or bird weep in shame. What does this mean? Am I a gumppa, or a giant? \"The creature said, and played its jaws in a very funny way."
+  },
+  "2": {
+   "sim": 0.853,
+   "chrf": 37.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You are just an object,\" replied Tip, \"and we have fitted you with a gum head. We created you and give you life so that we can be carried by the wind to wherever we want."
+  },
+  "3": {
+   "sim": 0.741,
+   "chrf": 52.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Very good!\" said the subject. \"I cannot have the pride or the free spirit of a gang because I am not a gang. So it is better that I be your servant than anything else. My only satisfaction is that I do not have a very strong physique, and there is no possibility of living long in slavery."
+  },
+  "4": {
+   "sim": 0.79,
+   "chrf": 47.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Don't say that, I beg you!\" said the tin-lumberman. His good heart was deeply affected by this sad talk. Are you feeling unwell today?"
+  },
+  "5": {
+   "sim": 0.723,
+   "chrf": 27.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Oh, to tell you about it,\" replied Gump, \"this is my first day; so I can't decide if I'm fine or not.\" And it was waving its napkin.",
+   "old_ta": "\"ஓ, அதைப் பற்றிச் சொல்லவேண்டாம்,\" என்று அந்த குப்பைத் தொட்டி பதிலளித்தது, \"எனக்கு இன்றுதான் முதல் நாள்; அதனால் நான் நன்றாக இருக்கிறேனா அல்லது நன்றாக இல்லையா என்று என்னால் கூற முடியாது.\" அது தனது துடைப்பத்தை அங்கும் இங்கும் அசைத்துக்கொண்டே யோசனையில் ஆழ்ந்தது.",
+   "old_sim": 0.513,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.62,
+   "chrf": 46.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Come, come!\" said the axe-man, in a frown; \"try to be happier.\" Look at life the way you see it. We will be good masters. Let's try to make your life as pleasant as possible. Are you ready to carry us through the air to where we want to go? '"
+  },
+  "7": {
+   "sim": 0.748,
+   "chrf": 30.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Of course,\" replied Gump. \"I love travelling. Because if I travel the earth and meet someone of my own race, it will be very uncomfortable for me!"
+  },
+  "8": {
+   "sim": 0.959,
+   "chrf": 68.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I appreciate that,\" said Tin Woodman sympathetically."
+  },
+  "9": {
+   "sim": 0.882,
+   "chrf": 46.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Still,\" the subject continued, \"none of you seems more artistic than I am, if I look at you carefully, my masters.\""
+  },
+  "10": {
+   "sim": 0.69,
+   "chrf": 37.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The appearances are deceptive,\" said the Vogue-Pug enthusiastically. I am very proud and fully educated."
+  },
+  "11": {
+   "sim": 0.926,
+   "chrf": 61.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Of course!\" murmured Gump, indifferently."
+  },
+  "12": {
+   "sim": 0.872,
+   "chrf": 41.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"My brain is supposed to be a very rare specimen,\" Scarecrow said proudly."
+  },
+  "13": {
+   "sim": 0.958,
+   "chrf": 44.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"How strange!\" said Gump."
+  },
+  "14": {
+   "sim": 0.772,
+   "chrf": 41.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The woodworker said, \"Although I am made of tin, I have the most loving and admirable heart in the world.\""
+  },
+  "15": {
+   "sim": 0.904,
+   "chrf": 50.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Nice to hear that,\" Gump replied with a slight cough."
+  },
+  "16": {
+   "sim": 0.934,
+   "chrf": 65.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"My smile deserves your best attention. It's always going to be the same, \"said Jack Pumpkinhead."
+  },
+  "17": {
+   "sim": 0.604,
+   "chrf": 29.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"It's always been this way,\" Vogt-Bug explained proudly; Gump stared at him."
+  },
+  "18": {
+   "sim": 0.76,
+   "chrf": 42.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"And I,\" said the wooden horse, filling an uncomfortable gap, \"am remarkable only because I cannot avoid it.\""
+  },
+  "19": {
+   "sim": 0.746,
+   "chrf": 39.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I am honoured to meet such great teachers,\" said Gump nonchalantly. \"If I could get such a thorough introduction about myself, I would be very satisfied.\""
+  },
+  "20": {
+   "sim": 0.828,
+   "chrf": 49.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"That will come in time,\" Scarecrow said. \"Knowing yourself is considered a great achievement, and it took your elders months to perfect it. But now, \"he said, turning to the others,\" let's start the journey. \""
+  },
+  "21": {
+   "sim": 0.924,
+   "chrf": 50.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Where are we going?\" asked Tip, who climbed into a seat on the sofa and helped Pumpkinhead follow him."
+  },
+  "22": {
+   "sim": 0.822,
+   "chrf": 41.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The South is ruled by a very beautiful queen named Kulinda the Good, and I hope she will receive us with joy,\" said Scarecrow, knocking on the door. Let us go to him and ask his advice."
+  },
+  "23": {
+   "sim": 0.603,
+   "chrf": 45.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It's been very cleverly thought out,\" said Nick Sapper, encouraging the vocal-side and then pushing Chahars to the back of the cushioned seats. \"I know Glinda the Good and hope she proves to be a true friend.\""
+  },
+  "24": {
+   "sim": 0.985,
+   "chrf": 68.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Are we all ready?\" the boy asked."
+  },
+  "25": {
+   "sim": 0.909,
+   "chrf": 41.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes,\" declared Tin Woodman, who sat down next to the Scarecrow."
+  },
+  "26": {
+   "sim": 0.775,
+   "chrf": 45.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Then,\" said Tip, \"come with us to fly south; don't fly as high as you can to escape the houses and trees, for flying so high makes me dizzy.\""
+  },
+  "27": {
+   "sim": 0.754,
+   "chrf": 39.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Well,\" replied Gump, briefly."
+  },
+  "28": {
+   "sim": 0.827,
+   "chrf": 66.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "It flapped its four large wings and rose slowly into the air; then, as our little adventurer clung to the back and sides of the sofa for support, the gum turned south and flew swiftly and majestically."
+  },
+  "29": {
+   "sim": 0.514,
+   "chrf": 26.7,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The scenery is spectacular from this height,\" said Vogel-Buck, who studied it while they were travelling.",
+   "old_ta": "\"இந்த உயரத்திலிருந்து பார்க்கும்போது இயற்கை எழில் மிக அற்புதமாக இருக்கிறது,\" என்று அவர்கள் பயணித்துக் கொண்டிருந்தபோது படித்த வோக்-பக் கூறியது.",
+   "old_sim": 0.314,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.807,
+   "chrf": 41.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Don't worry about the scene,\" Scarecrow said. \"Hold on tight, or you could fall. That thing is playing badly. \""
+  },
+  "31": {
+   "sim": 0.96,
+   "chrf": 67.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It'll be dark soon,\" said Tip, who noticed that the sun was low on the horizon. \"Perhaps we should wait until morning. I wonder if Gump can fly at night."
+  },
+  "32": {
+   "sim": 0.782,
+   "chrf": 36.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I was thinking the same thing,\" replied Gump, quietly. \"It was a new experience for me. Earlier my feet carried me on the ground faster. But now I feel like my feet are sleeping."
+  },
+  "33": {
+   "sim": 0.716,
+   "chrf": 29.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"That's them,\" said Tip. We did not revive them."
+  },
+  "34": {
+   "sim": 0.731,
+   "chrf": 32.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"You must fly, not walk,\" explained the dreaded clown."
+  },
+  "35": {
+   "sim": 0.733,
+   "chrf": 66.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"We can walk ourselves,\" said the Wok-Buk."
+  },
+  "36": {
+   "sim": 0.934,
+   "chrf": 63.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I am beginning to understand what is required of me,\" said Gump; \"so I will do my best to please you,\" he said, and flew away in silence for a while."
+  },
+  "37": {
+   "sim": 0.827,
+   "chrf": 49.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Now Jack Pumpkinhead had become restless."
+  },
+  "38": {
+   "sim": 0.875,
+   "chrf": 33.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I doubt if pumpkins get spoiled when they are airborne,\" he said."
+  },
+  "39": {
+   "sim": 0.757,
+   "chrf": 42.5,
+   "ratio": 0.83,
+   "why": [],
+   "back": "The Vogue-Pug replied, \"If you don't tilt your head carefully to the side, your head will no longer be a pumpkin and will become a squash.\""
+  },
+  "40": {
+   "sim": 0.772,
+   "chrf": 33.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Didn't you tell me to stop these insensitive jokes?\" asked Tip, looking at the wok-bug."
+  },
+  "41": {
+   "sim": 0.702,
+   "chrf": 61.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You have them; and I have controlled many of them,\" replied the insect. But there are opportunities for many great phrases in our language, and for an educated person like me, the desire to express them is almost inevitable."
+  },
+  "42": {
+   "sim": 0.585,
+   "chrf": 47.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"People with little or no education invented these jokes centuries ago,\" said Dibb."
+  },
+  "43": {
+   "sim": 0.553,
+   "chrf": 30.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Are you sure?\" asked Vogel-Pugh, surprised."
+  },
+  "44": {
+   "sim": 0.708,
+   "chrf": 48.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Of course I am,\" the boy replied. \"The educated vogel bug may be a new thing; but if you look at the way it is exhibited, the vogel bug education is as old as the mountains.\"",
+   "old_ta": "\"நிச்சயமாக நான் இருக்கிறேன்,\" என்று அந்த சிறுவன் பதிலளித்தான். \"கல்வி கற்ற வோகல் பூச்சி என்பது ஒரு புதிய விஷயமாக இருக்கலாம்; ஆனால் நீங்கள் அதை வெளிப்படுத்தும் விதத்தைப் பார்த்தால், வோகல் பூச்சி கல்வி என்பது மலைகள் போல பழமையானது.\"",
+   "old_sim": 0.496,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "45": {
+   "sim": 0.47,
+   "chrf": 32.8,
+   "ratio": 0.97,
+   "why": [
+    "meaning"
+   ],
+   "back": "E seemed very impressed by the idea and was silent for a while."
+  },
+  "46": {
+   "sim": 0.854,
+   "chrf": 44.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "While changing his seat, The Scarecrow saw the box of peppers that Tip had tossed over the bar and began to explore it."
+  },
+  "47": {
+   "sim": 0.827,
+   "chrf": 48.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Throw it into the sea,\" said the boy; \"it is now completely empty, and there is no use in keeping it.\""
+  },
+  "48": {
+   "sim": 0.823,
+   "chrf": 47.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Is it really empty?\" he asked, looking at the box."
+  },
+  "49": {
+   "sim": 0.806,
+   "chrf": 40.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Of course,\" replied Tip. I shook off all the powder."
+  },
+  "50": {
+   "sim": 0.92,
+   "chrf": 60.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The box, then, has two bottoms,\" Scarecrow declared, \"because the bottom is completely an inch away from the bottom on the outside.\""
+  },
+  "51": {
+   "sim": 0.712,
+   "chrf": 43.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I see,\" said the woodworker, receiving the box from his friend. \"Yes,\" he declared after taking a good look at it, \"of course the bottom of the box is wrong. Now, I don't know what it's used for. \""
+  },
+  "52": {
+   "sim": 0.755,
+   "chrf": 46.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Can't you just split it up?\" asked Tip, and he was now more interested in the mystery."
+  },
+  "53": {
+   "sim": 0.697,
+   "chrf": 58.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Why, yes; the bottom is opening,\" said the ironworker. \"My fingers are a little stiff; please see if you can open it.\""
+  },
+  "54": {
+   "sim": 0.895,
+   "chrf": 48.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He handed the pepper box to Tip, who opened it with ease. Below it were three silver tablets, and beneath them was a carefully folded sheet of paper."
+  },
+  "55": {
+   "sim": 0.775,
+   "chrf": 41.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The boy spread the sheet and looked at the tablets without spilling them, and he saw some lines clearly written in red ink on it."
+  },
+  "56": {
+   "sim": 0.702,
+   "chrf": 51.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Read this aloud,\" said the dreaded axe; so Tip read as follows:"
+  },
+  "57": {
+   "sim": 0.489,
+   "chrf": 19.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Dr. Nicotine's famous choice of pills."
+  },
+  "58": {
+   "sim": 0.816,
+   "chrf": 47.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Method of application: Swallow a tablet; count to two seventeen; then make a wish. That wish will be fulfilled immediately."
+  },
+  "59": {
+   "sim": 0.937,
+   "chrf": 38.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Warning: Keep in a dry and dark place.\""
+  },
+  "60": {
+   "sim": 0.709,
+   "chrf": 63.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Wow! This is a very valuable discovery! \"the crow cried."
+  },
+  "61": {
+   "sim": 0.884,
+   "chrf": 57.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Of course,\" replied Tip, worried. \"These pills may be very useful to us. I wonder if old Mombi knew that these were at the bottom of the pepper box. I remember him saying that he got the life powder from this Nikitik."
+  },
+  "62": {
+   "sim": 0.744,
+   "chrf": 38.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He must be a mighty magician!\" said the iron-worker; \"and since the powder has been successful, we must trust the pills.\""
+  },
+  "63": {
+   "sim": 0.83,
+   "chrf": 70.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"But how,\" asked the terrible chicken, \"how can anyone count seventeen by two?\" Seventeen is an odd number. \""
+  },
+  "64": {
+   "sim": 0.838,
+   "chrf": 57.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That is true,\" replied Tip, with great disappointment. No one can multiply seventeen by two."
+  },
+  "65": {
+   "sim": 0.893,
+   "chrf": 38.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Then these pills will be of no use to us,\" said Pumpkin, shaking his head; \"this fact makes me very sad. Because I wanted my head to never be damaged."
+  },
+  "66": {
+   "sim": 0.653,
+   "chrf": 28.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Stupid!\" said the coward. If you can use pills, you can say better wishes."
+  },
+  "67": {
+   "sim": 0.846,
+   "chrf": 43.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I don't know how it could be any better,\" said poor Jack. \"If you are in a position to be spoiled at any time, you will understand my concern.\""
+  },
+  "68": {
+   "sim": 0.765,
+   "chrf": 53.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"As for me,\" said the iron-worker, \"I sympathize with you in every way. But since we can't count seventeen by two, you can only have sympathy. \""
+  },
+  "69": {
+   "sim": 0.794,
+   "chrf": 53.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "It was so dark at this time that the sky above the travelers was cloudy and the rays of the moon could not penetrate through it."
+  },
+  "70": {
+   "sim": 0.586,
+   "chrf": 74.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Kumb's plane flew steadily, and for some reason the huge sofa-body shook more and more dizzyly every hour."
+  },
+  "71": {
+   "sim": 0.706,
+   "chrf": 44.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Wok-buk declared that he was ill from the voyage; and Tip was pale and slightly upset. But the others were clinging to the back of the sofa and didn't seem to be bothered by the movement until they fell."
+  },
+  "72": {
+   "sim": 0.749,
+   "chrf": 54.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "The night grew darker and darker, and the rump moved faster in the black sky. The passengers could not even see each other, and a repressive silence settled over them."
+  },
+  "73": {
+   "sim": 0.882,
+   "chrf": 52.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "After a long time, a deep-thinking Tip spoke."
+  },
+  "74": {
+   "sim": 0.799,
+   "chrf": 51.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"How do we know when we are coming to the palace of the good Kulanta?\" he asked."
+  },
+  "75": {
+   "sim": 0.926,
+   "chrf": 46.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"There is a long way to go to Glinda's palace,\" replied Woodman; \"I have passed through it.\""
+  },
+  "76": {
+   "sim": 0.846,
+   "chrf": 44.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"But how do we know how fast the gum flies?\" the boy asked, stoically. We cannot see anything on Earth, and we may be far from where we want to be by morning."
+  },
+  "77": {
+   "sim": 0.847,
+   "chrf": 47.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's absolutely true,\" replied Scarecrow, a little hesitantly. \"But I don't know how we can stop now; because we can go down a river or go down to the top of a tower; it would be a great disaster.\""
+  },
+  "78": {
+   "sim": 0.827,
+   "chrf": 47.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "So they let the gum fly, and as its huge wings continued to flap, they waited patiently for morning."
+  },
+  "79": {
+   "sim": 0.909,
+   "chrf": 47.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Tipp's fear was later proved to be justified; for as they looked from the sides of the sofa with the first strips of grey dawn, they saw plains full of quaint villages. Houses in the Oz country were not domed, but had steeply sloping roofs that rose sharply in the center. Strange animals also roamed the open plains. The country was new to Tin Woodman and Scarecrow, who had previously been familiar with the reign of Glinda the Good."
+  },
+  "80": {
+   "sim": 0.723,
+   "chrf": 56.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"We are lost!\" said the dreaded clown, sadly. The Lamb must have brought us out of the land of Oz and led us through the sandy deserts to the terrible world that Dorothy told us about."
+  },
+  "81": {
+   "sim": 0.9,
+   "chrf": 55.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We must go back,\" said Tin Woodman, excitedly; \"we must go back as soon as possible!\""
+  },
+  "82": {
+   "sim": 0.596,
+   "chrf": 25.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Go back!\" shouted Tip Kamp; \"go back as soon as you can!\""
+  },
+  "83": {
+   "sim": 0.82,
+   "chrf": 37.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I'll be sorry if I do,\" replied Gump. \"I'm not used to flying, and the best plan is that I get off somewhere and then go back and start fresh.\""
+  },
+  "84": {
+   "sim": 0.627,
+   "chrf": 51.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "But there did not seem to be any accommodation then that would suit their purpose. The Vok-Buk flew over a village large enough to be declared a city. Later, many deep gorges and steep cliffs came down to a line of high mountains that were clearly visible."
+  },
+  "85": {
+   "sim": 0.796,
+   "chrf": 53.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It's time to stop,\" said the boy. He realized that they were very close to the top of the mountain. Then he turned to the trash and ordered, \"Stop on the first floor you see!\""
+  },
+  "86": {
+   "sim": 0.829,
+   "chrf": 42.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Very well,\" replied Gump, and sat down at a table on a rock between two hills."
+  },
+  "87": {
+   "sim": 0.929,
+   "chrf": 50.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "But lacking experience in such matters, Gump did not judge his speed well; and without stopping on an even rock, he broke both his right wings on the sharp edge of the rock, went halfway across the width of the rock, and then collapsed into a heap."
+  },
+  "88": {
+   "sim": 0.746,
+   "chrf": 47.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Our friends were holding onto the sofas as best they could, but when the pump hit a rock, the thing suddenly fell down - and then everyone was immediately thrown out."
+  },
+  "89": {
+   "sim": 0.732,
+   "chrf": 49.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Fortunately, they fell only a few feet away, for beneath them was a giant nest, built by a flock of emerald crows on a hollow rock; so that none of them - not even the head crow for the pumpkin - was hurt. For Jack had placed his precious head on the gentle bosom of the clown, which was a fine pillow; and the dip fell on the leaves and papers, which saved him from injury. The Vogel bug bumped its round head into the wooden surgeon, but there was no more than a second of difficulty."
+  },
+  "90": {
+   "sim": 0.764,
+   "chrf": 42.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "At first the tin worker was very shocked; but when he saw that his beautiful nickel-plate had escaped without a scratch, he immediately returned to his companions, having his usual joy."
+  },
+  "91": {
+   "sim": 0.625,
+   "chrf": 42.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Our journey has ended abruptly,\" he said; \"our friend Kump cannot justly be blamed for our accident, for he did his best to adapt to the situation. But I'll have to leave it to someone with better knowledge than that of how we get out of this huddle. \""
+  },
+  "92": {
+   "sim": 0.713,
+   "chrf": 53.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "There he saw the gull, and it crawled to the edge of the nest. Below them was a steep rock several hundred feet deep. Above them was the soft cliff, with no break except for the tip of the rock where the mangled body of the litter was still hanging from the end of a sofa. There seemed to be no escape, and when they realized their helplessness, the small group of adventurers went into a panic."
+  },
+  "93": {
+   "sim": 0.875,
+   "chrf": 42.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"It is a worse prison than a palace,\" said the wok-bug, with a heavy heart."
+  },
+  "94": {
+   "sim": 0.669,
+   "chrf": 39.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"We could have stayed there,\" Jack lamented."
+  },
+  "95": {
+   "sim": 0.85,
+   "chrf": 53.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The mountain air is not conducive for pumpkins,\" he said."
+  },
+  "96": {
+   "sim": 0.854,
+   "chrf": 41.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"That won't happen when the jackdaws come back,\" Saoirse roared. It was trying to get back on its feet and was shaking its legs. Jackdaws love pumpkins."
+  },
+  "97": {
+   "sim": 0.938,
+   "chrf": 68.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Do you think the birds will come here?\" asked Jack, very sad."
+  },
+  "98": {
+   "sim": 0.867,
+   "chrf": 56.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Surely they will come,\" said Tip; \"for this is their nest. And they must be in the hundreds, \"he continued,\" because look at the amount of stuff they've brought here! \""
+  },
+  "99": {
+   "sim": 0.796,
+   "chrf": 40.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "In fact, half the nest was empty of birds, but the thief-crows had been pilfering strange little things from human homes for years. This lost property will never be recovered, as it was safely hidden in a place no human could reach."
+  },
+  "100": {
+   "sim": 0.714,
+   "chrf": 49.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Vogel, searching through the debris, discovered that the jackdaws had stolen valuables as well as useless items. Then the insect got a beautiful diamond necklace. Tin Woodman was very appreciative of that. Vogel Pochi gifted it to him with a beautiful speech. Woodman then wore it around his neck with great pride. He was very happy when those huge diamonds shone in the rays of the sun."
+  },
+  "101": {
+   "sim": 0.843,
+   "chrf": 49.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "But now they heard a great murmur and a clatter of wings, and when the sound came near them, Tip said:"
+  },
+  "102": {
+   "sim": 0.935,
+   "chrf": 72.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Jackdaws are coming! They will surely kill us in anger if they find us here."
+  },
+  "103": {
+   "sim": 0.85,
+   "chrf": 44.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I was scared!\" said Pumpkin, shaking his head. My time has come!"
+  },
+  "104": {
+   "sim": 0.746,
+   "chrf": 54.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Mine too!\" said the Wok-bug; \"for the woodpeckers are the greatest enemies of my race.\""
+  },
+  "105": {
+   "sim": 0.732,
+   "chrf": 54.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The others were not afraid; but the terrible axe immediately decided to save those who might be hurt by the angry birds. So, Tip was ordered to cut off Jackie's head and place it at the bottom of the nest. When it was over, Vogel told Tip to put the insect to bed. Nick Sapper, who knew from past experience what to do with this, cut the dreaded donkey into pieces (except for the head) and threw the hay dip and the Vogel on the bug, completely covering their bodies."
+  },
+  "106": {
+   "sim": 0.684,
+   "chrf": 36.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "While they were doing that, a flock of crows arrived. When they saw those who had entered their nest, the birds flew at them, screaming in anger."
+  }
+ }
+}

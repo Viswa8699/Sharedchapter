@@ -1,4 +1,4 @@
-# சோதனை அறிக்கை: சுய உதவி; நடத்தை மற்றும் விடாமுயற்சியின் எடுத்துக்காட்டுடன் (Self Help; with Illustrations of Conduct and Perseverance)
+# சோதனை அறிக்கை: சுய உதவி (Self Help; with Illustrations of Conduct and Perseverance)
 
 ## பெயர்கள் (ஒரு நிமிடம் பார்த்து சரியா என்று சொல்லுங்கள்)
 

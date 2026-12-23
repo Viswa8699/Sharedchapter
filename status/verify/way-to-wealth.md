@@ -1,4 +1,4 @@
-# சோதனை அறிக்கை: ஃபிராங்க்ளின் செல்வம் தேடும் வழி; அல்லது, "ஏழை ரிச்சர்ட் முன்னேறினார்" (Franklin's Way to Wealth; or, "Poor Richard Improved")
+# சோதனை அறிக்கை: செல்வத்திற்கான வழி (Franklin's Way to Wealth; or, "Poor Richard Improved")
 
 ## பெயர்கள் (ஒரு நிமிடம் பார்த்து சரியா என்று சொல்லுங்கள்)
 

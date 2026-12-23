@@ -1,0 +1,907 @@
+{
+ "chapter": 8,
+ "paras": 128,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.22,
+ "mean_sim": 0.798,
+ "paras_detail": {
+  "1": {
+   "sim": 0.924,
+   "chrf": 53.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Ethan went out to the hallway to dry his wet clothes. In order to hear Zeena's foot-tapping, he called her name and called her upstairs as she was not listening. She did not answer, and after hesitating for a while, he went upstairs and opened the door. The room was almost dark, but in the darkness he saw her sitting upright near the window. He saw the stiffness of her figure visible in the window and knew that she was not wearing a travel dress."
+  },
+  "2": {
+   "sim": 0.625,
+   "chrf": 19.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, Jeanna,\" he said, coming out of the door."
+  },
+  "3": {
+   "sim": 0.834,
+   "chrf": 54.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She didn't move, and he continued, \"Dinner is ready. Are you not coming? \""
+  },
+  "4": {
+   "sim": 0.756,
+   "chrf": 35.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "She replied, \"I cannot eat a morsel.\""
+  },
+  "5": {
+   "sim": 0.802,
+   "chrf": 49.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "It was a sacred formula, and he expected her to follow it before she got up and went to dinner, as was the custom. But she sat down and he could think of nothing more delightful than, \"I think you'll be tired after a long journey.\""
+  },
+  "6": {
+   "sim": 0.68,
+   "chrf": 38.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "She turned her head at this and replied, \"I am much worse than you think.\""
+  },
+  "7": {
+   "sim": 0.849,
+   "chrf": 42.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "His words were a strange surprise to her. He has heard her utter them often - what if they were true?"
+  },
+  "8": {
+   "sim": 0.849,
+   "chrf": 54.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "He took a step or two into the dim room. \"I hope it's not, Jeanna,\" he said."
+  },
+  "9": {
+   "sim": 0.679,
+   "chrf": 39.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She continued to stare at him with a faint authority, feeling herself to be set apart by a great destiny in the twilight. \"I have problems,\" she said."
+  },
+  "10": {
+   "sim": 0.818,
+   "chrf": 51.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Ethan knew the word for an exceptional import. Almost everyone in the circle had \"problems,\" which were, to put it bluntly, local and limited; but only the chosen ones had \"problems.\" Their presence was a unique one, though it was also a death warrant in most cases. People struggled with \"problems\" for years, but they almost always got into \"problems.\""
+  },
+  "11": {
+   "sim": 0.907,
+   "chrf": 50.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Ethan's heart was pounding back and forth between the two polar senses, but at that moment, kindness prevailed. His wife sat in the dark with such thoughts and looked very hard and lonely."
+  },
+  "12": {
+   "sim": 0.911,
+   "chrf": 42.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Did the new doctor tell you that?\" he asked, his voice softening."
+  },
+  "13": {
+   "sim": 0.875,
+   "chrf": 71.0,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Yes. He says any regular doctor would want to operate on me."
+  },
+  "14": {
+   "sim": 0.694,
+   "chrf": 38.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Ethan knew that the surrounding women had a different view on the crucial question of therapeutic intervention. Some were proud of the fame that surgeries could bring, while others looked down on them as unfashionable. For thrift purposes, Ethan was always happy that Jeanna belonged to the latter category."
+  },
+  "15": {
+   "sim": 0.853,
+   "chrf": 62.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "In the turmoil caused by the severity of her announcement, he looked for a comforting shortcut. \"What do you know about this doctor? No one has ever told you that before."
+  },
+  "16": {
+   "sim": 0.821,
+   "chrf": 62.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He realized his mistake before she could take it: she wanted sympathy, not comfort."
+  },
+  "17": {
+   "sim": 0.823,
+   "chrf": 49.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't need someone to tell me I'm falling behind every day. Everyone else saw it except you. Everyone in Bedsbridge knows Dr. Buck. His office is in Worcester, and he comes to Shotts Falls and Bettwidge biweekly for advice. Elisa Spears was thin with kidney problems before she went to him, and now she is active and singing in the choir."
+  },
+  "18": {
+   "sim": 0.914,
+   "chrf": 40.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well, that makes me happy. You have to do what he says, \"Ethan replied sympathetically."
+  },
+  "19": {
+   "sim": 0.672,
+   "chrf": 46.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "She was still looking at him. \"I'll tell you,\" she said. A new sound came into her head. It was neither lamenting nor stern, but dry and firm."
+  },
+  "20": {
+   "sim": 0.891,
+   "chrf": 51.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "With the idea of new expenses mounting, he asked, \"What does he want you to do?\""
+  },
+  "21": {
+   "sim": 0.696,
+   "chrf": 37.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"He wants me to have a servant girl. He says I dont have to do any work at home."
+  },
+  "22": {
+   "sim": 0.834,
+   "chrf": 24.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"A hired woman?\" asked Ethan."
+  },
+  "23": {
+   "sim": 0.844,
+   "chrf": 59.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes. Aunt Martha found me a girl right away. Everyone said I was lucky to have a girl here. So I agreed to give her a dollar more to make sure. Will he come tomorrow afternoon?"
+  },
+  "24": {
+   "sim": 0.639,
+   "chrf": 44.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Ethan was in a state of rage and horror. He expected to need the money immediately, but did not expect to lose his meager possessions permanently. He did not believe the seriousness with which Jeanna had told him of her condition: he saw that her visit to Bedsbridge was a conspiracy between her and her Pearse relatives to impose the expenses of a servant on him; at that moment, anger was prevailing."
+  },
+  "25": {
+   "sim": 0.793,
+   "chrf": 57.9,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"If you want to marry a girl, you should have told me before you started,\" he said."
+  },
+  "26": {
+   "sim": 0.927,
+   "chrf": 55.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"How can I tell you before I begin? How do I know what Dr. Buck will say?"
+  },
+  "27": {
+   "sim": 0.903,
+   "chrf": 50.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Oh, Dr. Buck -\" Ethan said incredulously with a small laugh. \"Did Dr. Buck tell you how I should pay her?\""
+  },
+  "28": {
+   "sim": 0.888,
+   "chrf": 45.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Her voice rose in excitement, along with his. \"No, he didn't. Because when I became ill while nursing your mother, I was ashamed to tell her that you refused to pay me to take it back!"
+  },
+  "29": {
+   "sim": 0.955,
+   "chrf": 79.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Have you lost your health, nursing mother?\""
+  },
+  "30": {
+   "sim": 0.794,
+   "chrf": 30.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Yes, all my parents told me at that time that you cannot live without marrying me.\""
+  },
+  "31": {
+   "sim": 0.501,
+   "chrf": 10.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Jeanne!\""
+  },
+  "32": {
+   "sim": 0.93,
+   "chrf": 54.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Their thoughts seemed to flow into each other like snakes spewing venom, as darkness enveloped their faces. Ethan was horrified by the scene and ashamed of his part in it. It was pointless and barbaric, like a fight between two enemies in the dark."
+  },
+  "33": {
+   "sim": 0.782,
+   "chrf": 64.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "He looked back up at the shelf above the chimney, looked for the matchbox, and lit the only candle in the room. At first its weak flame had no effect on the shadows; then Jeena's face became sharply visible against the curtainless window, which had turned from grey to black."
+  },
+  "34": {
+   "sim": 0.881,
+   "chrf": 56.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "It was the first scene in a tragic seven-year career in which there was open resentment between the couple. Ethan felt as if he had lost an irreversible advantage as he descended into revenge. But there was a practical problem, which had to be tackled."
+  },
+  "35": {
+   "sim": 0.918,
+   "chrf": 49.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You know, I don't have money to pay a woman, Zeena. You must send her back: I cannot do that."
+  },
+  "36": {
+   "sim": 0.714,
+   "chrf": 38.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"The doctor says I will die if I continue to work as I have been working for so long. He did not understand how I had endured so long."
+  },
+  "37": {
+   "sim": 0.615,
+   "chrf": 45.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I won't work!\" he interrupted himself again. \"If he says, you should not raise a hand. I will do everything myself inside the house. \""
+  },
+  "38": {
+   "sim": 0.675,
+   "chrf": 46.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "She entered: \"You are already quite enough neglecting the farm,\" and this being true, he got no answer, and she gave her time to add in jest: \"It is enough to send me to the house of the poor... Now I think Fromms was there."
+  },
+  "39": {
+   "sim": 0.628,
+   "chrf": 38.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The ridicule annoyed him, but he let it go. \"I don't have money. This is it. \""
+  },
+  "40": {
+   "sim": 0.722,
+   "chrf": 62.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "There was a moment of silence in the protest, as if the fighters were testing their weapons. Jeanna then said in a steady voice, \"I thought you were going to get fifty dollars from Andrew Hale for that tree.\""
+  },
+  "41": {
+   "sim": 0.784,
+   "chrf": 42.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Andrew Hale had not paid in less than three months. When he recalled the reason he had not been at the police station with his wife the day before, he barely spoke; his forehead was bleeding."
+  },
+  "42": {
+   "sim": 0.624,
+   "chrf": 38.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Why, you said it yourself yesterday, you talked to him, paid him and fixed it. That's why you said you couldn't show me. '"
+  },
+  "43": {
+   "sim": 0.895,
+   "chrf": 50.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Ethan has no talent for deception. He had never been punished for lying before, and all escape routes had failed him. \"I think that was a misunderstanding,\" he said, stammering."
+  },
+  "44": {
+   "sim": 0.458,
+   "chrf": 27.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "You dont have any money?"
+  },
+  "45": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "46": {
+   "sim": 0.552,
+   "chrf": 53.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "You're not going to get it?"
+  },
+  "47": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "48": {
+   "sim": 0.783,
+   "chrf": 40.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well, I don't know that when I marry that girl, do I?\""
+  },
+  "49": {
+   "sim": 0.902,
+   "chrf": 56.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"No.\" He paused for a moment to control his voice. \"But now you know that. Sorry, but it cannot be avoided. You are the poor man's wife, Zeena; but I will do my best for you. \""
+  },
+  "50": {
+   "sim": 0.715,
+   "chrf": 40.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "She sat motionless for a while, thinking, hands stretched out on the handlebars of the chair, eyes staring blankly. \"Oh, I think we can get along,\" she said softly."
+  },
+  "51": {
+   "sim": 0.862,
+   "chrf": 37.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The change in her voice was heartbreaking. \"We certainly will! I can do more for you, Mattie. \""
+  },
+  "52": {
+   "sim": 0.729,
+   "chrf": 58.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Jeena, as he spoke, seemed to be following some elaborate mental calculation. She came out of it and said: \"Anyway, Mattie's board will be less -\""
+  },
+  "53": {
+   "sim": 0.681,
+   "chrf": 38.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Ethan, thinking the discussion was over, went to dinner. He was puzzled as to what he had heard. \"Isn't there a board of muttis?\" he began."
+  },
+  "54": {
+   "sim": 0.7,
+   "chrf": 52.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Jeanne laughed. It was a strange, unfamiliar sound - he didn't remember hearing her laugh before. \"You don't think I'm going to have two girls, do you? No wonder you are afraid of the cost!"
+  },
+  "55": {
+   "sim": 0.801,
+   "chrf": 47.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He was still confused about what she was saying. From the beginning of the debate, he looked natural to avoid mentioning Matty's name. He is not sure if it is criticism, complaints, or a vague hint that she is getting married. But the thought of a big break-up never occurred to him and he was not in his mind even now."
+  },
+  "56": {
+   "sim": 0.875,
+   "chrf": 63.0,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I don't know what you mean,\" he said. \"Mattie Silver is not a hired hand. She is your relative."
+  },
+  "57": {
+   "sim": 0.748,
+   "chrf": 35.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"She is a poor girl. Even after her father did everything he could to destroy us, she clung to us. I kept her here for a year: now it's someone else's turn."
+  },
+  "58": {
+   "sim": 0.796,
+   "chrf": 34.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "There was a knock on the door as the harsh words came out, and Ethan, who had closed the door, closed the door as he came back from the door."
+  },
+  "59": {
+   "sim": 0.872,
+   "chrf": 48.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Ethan-Zeena!\" said Mattie cheerfully from the stage, \"Do you know what time it is? Dinner is ready in half an hour."
+  },
+  "60": {
+   "sim": 0.759,
+   "chrf": 46.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "There was a moment of silence in the room; then Jeena said from her seat, \"I will not come down for dinner.\""
+  },
+  "61": {
+   "sim": 0.615,
+   "chrf": 37.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, sorry! Are you unwell? Can I get you something to eat?"
+  },
+  "62": {
+   "sim": 0.752,
+   "chrf": 38.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Ethan opened the door with difficulty and said, \"Madam, you go. Jeanne is a little tired. I am coming, \"he said."
+  },
+  "63": {
+   "sim": 0.842,
+   "chrf": 45.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He heard her say, \"Okay!\" and she walked briskly upstairs; then he closed the door and went back into the room. His wife's mood did not change, her face was merciless, and he was frustrated by his sense of impotence."
+  },
+  "64": {
+   "sim": 0.707,
+   "chrf": 38.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You're not going to do that, are you, Jeanna?\""
+  },
+  "65": {
+   "sim": 0.748,
+   "chrf": 16.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"What to do?\" she asked, her lips curling."
+  },
+  "66": {
+   "sim": 0.483,
+   "chrf": 33.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Would you send the cat like this?\""
+  },
+  "67": {
+   "sim": 0.957,
+   "chrf": 75.4,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"I would never bargain to take her for life!\""
+  },
+  "68": {
+   "sim": 0.71,
+   "chrf": 58.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "He continued more furiously: \"She cannot be thrown out of the house like a thief - a poor girl with no friends or money. She has done her best for you and she has nowhere else to go. You may forget that she is your cousin, but others will remember it. If you did something like that, what do you think others would say about you?"
+  },
+  "69": {
+   "sim": 0.62,
+   "chrf": 57.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Jeena waited for a moment, as if to give him time to feel the full force of the difference between her excitement and her calm. Then she replied in the same soft voice: I know exactly what they are saying about my being here for so long."
+  },
+  "70": {
+   "sim": 0.862,
+   "chrf": 48.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Ethan had been holding the door handle tightly since Mattie closed the door. He slipped his hand out of the door handle. His wife's response was like a knife stabbed into his veins. He suddenly felt weak and powerless. He thought to humble himself and argue that Mattie's house wasn't worth much. After all, he had bought a stove and thought he could fix a place upstairs for the hired woman. But Jeena's words revealed the danger of such arguments."
+  },
+  "71": {
+   "sim": 0.794,
+   "chrf": 36.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Are you going to tell her she has to leave immediately?\" he hesitated, afraid of his wife finishing her sentence."
+  },
+  "72": {
+   "sim": 0.763,
+   "chrf": 48.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "In an attempt to make him understand fairly, he replied in a neutral manner: \"The girl will be coming from Bedsbridge tomorrow, I think she must be somewhere to sleep.\""
+  },
+  "73": {
+   "sim": 0.922,
+   "chrf": 53.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Ethan looked at her in disgust. She was no longer the lazy, self-forgetful, and self-absorbed creature she had been; rather, a mysterious alien, an evil force that had been quietly pondering for years. It was his sense of impotence that aggravated his hatred. There was nothing attractive about her; but he was as indifferent as he could be to her and to command. Now she had taken him in, and he hated her. Matty is his cousin, not her cousin: he has no way of forcing her to let him house the girl under her roof. The long suffering of his past, the youth of failure, the hardship and vain striving, all rose bitterly in his soul, and seemed to take a form before the woman who at every turn blocked his way. She had taken everything from him; now she thought of taking a thing that would compensate for everything else. For a moment a flame of hatred rose up in his heart, and it descended on his hand and tightened his hand against her. He took a wild step and then stopped."
+  },
+  "74": {
+   "sim": 0.828,
+   "chrf": 27.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Won't you come down?\" he asked in a confused voice."
+  },
+  "75": {
+   "sim": 0.85,
+   "chrf": 32.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No. I'll lie in bed for a while, \"she replied softly; he turned and left the room."
+  },
+  "76": {
+   "sim": 0.905,
+   "chrf": 66.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "In the kitchen, Mattie was sitting by the stove, the cat curled up on her knees. She woke up suddenly when Ethan entered and came to the table with a plate full of meatloaf."
+  },
+  "77": {
+   "sim": 0.706,
+   "chrf": 46.4,
+   "ratio": 2.19,
+   "why": [],
+   "back": "\"I hope Jeena is not unwell,\" she asked."
+  },
+  "78": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "79": {
+   "sim": 0.829,
+   "chrf": 47.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "She looked up at him, looking at him from across the table. \"Okay, sit down. You'll be hungry. \"She took the bread and gave it to him. So it was as if her happy eyes told her that they were going to spend one more evening together!"
+  },
+  "80": {
+   "sim": 0.765,
+   "chrf": 36.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He began to eat on his own; then hatred overtook him, and he put down his fork."
+  },
+  "81": {
+   "sim": 0.86,
+   "chrf": 40.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Mattie had a soft glance at him, and he noted the gesture."
+  },
+  "82": {
+   "sim": 0.624,
+   "chrf": 39.0,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Why, what is the matter? Is it not tasty?"
+  },
+  "83": {
+   "sim": 0.814,
+   "chrf": 59.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes - it's first-class. I just - \"He said, and, putting away his plate, rose from his chair and went round the table to her side. She woke up with frightened eyes."
+  },
+  "84": {
+   "sim": 0.899,
+   "chrf": 43.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Ethan, something is wrong! I know!"
+  },
+  "85": {
+   "sim": 0.88,
+   "chrf": 45.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "She melted and fell towards him in fear, and he took her in his arms, holding her there tightly, and he saw the movements of her lips hitting his cheek like those of a distressed butterfly."
+  },
+  "86": {
+   "sim": 0.879,
+   "chrf": 42.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What is it?\" she stammered; but he finally saw her lips, and drank, feeling nothing but the pleasure they gave her."
+  },
+  "87": {
+   "sim": 0.766,
+   "chrf": 55.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She was for a moment caught in the same swift current; then she slipped from his grasp, became pale, and, in a tizzy, withdrew a step or two. Her gaze made him feel guilty, and he cried out as if he were watching her drowning in a dream: \"You must not go, Ma'am! I will never let you go!"
+  },
+  "88": {
+   "sim": 0.855,
+   "chrf": 17.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Go, go?\" she asked. \"Do I have to go?\""
+  },
+  "89": {
+   "sim": 0.812,
+   "chrf": 39.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The words kept ringing within them like a warning fireball flying from one hand to the other in the black landscape."
+  },
+  "90": {
+   "sim": 0.95,
+   "chrf": 49.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Ethan was frozen in shame for telling her the news so cruelly. His head was turned around, he had to lean on the table and support himself. All that time, he felt like kissing her, but he was dying of thirst for her lips."
+  },
+  "91": {
+   "sim": 0.842,
+   "chrf": 42.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What happened, Ethan? Is Jeanna angry with me?"
+  },
+  "92": {
+   "sim": 0.864,
+   "chrf": 54.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "While her cry comforted him, it only increased his anger and compassion. \"No, no,\" he assured her, \"it is not. But this new doctor had scared her about him. You know she'll believe everything they say the first time. And this doctor has told her that she will not get better - for months - unless she is bedridden and does nothing about the house. \""
+  },
+  "93": {
+   "sim": 0.805,
+   "chrf": 64.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He paused, his eyes wandering, not looking at her. She was silent for a moment, leaning against him like a broken branch. It pierced his heart, for she was so small and weak; but suddenly she lifted her head and looked straight at him. \"Do you think I should have someone in my place?\" Is that all?"
+  },
+  "94": {
+   "sim": 0.643,
+   "chrf": 43.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "She says the same thing tonight."
+  },
+  "95": {
+   "sim": 0.917,
+   "chrf": 79.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "If she says it tonight, she will say it tomorrow."
+  },
+  "96": {
+   "sim": 0.788,
+   "chrf": 47.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Both accepted the inevitable: they knew that Zeena would not change her mind, and that in her case, a decision was the same as an action."
+  },
+  "97": {
+   "sim": 0.943,
+   "chrf": 81.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "There was a long silence between them; then Mattie said in a low voice, \"Don't be too sad, Ethan.\""
+  },
+  "98": {
+   "sim": 0.877,
+   "chrf": 46.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, God,\" he said. The lust for her had turned into a painful tenderness. He saw her eyes beat fast as she burst into tears, and he wanted to take her in his arms and calm her down."
+  },
+  "99": {
+   "sim": 0.682,
+   "chrf": 21.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Your dinner is cold,\" she warned him, with a faint smile."
+  },
+  "100": {
+   "sim": 0.548,
+   "chrf": 22.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Oh, mate, mate, where are you going?\""
+  },
+  "101": {
+   "sim": 0.8,
+   "chrf": 47.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "She closed her eyes, and a look of shock came over her face. He saw for the first time that the idea of the future seemed clear to her. \"Maybe get a job in Stamford,\" she stammered, as if he knew she had no hope."
+  },
+  "102": {
+   "sim": 0.912,
+   "chrf": 63.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He sat back in his seat and covered his face with his hands. He was also frustrated at the thought of her setting out alone to renew her exhausting journey in search of work. In the only place where she was known, she was surrounded by indifference or hatred; and what chance did she have of being found, lacking experience and training, among the millions of food-seekers of the cities? He remembered the miserable stories he had heard in Worcester and the faces of women who had begun as confidently as Matty's life. ... It is impossible to think of such things without a stirring in his whole mind. He suddenly jumped."
+  },
+  "103": {
+   "sim": 0.716,
+   "chrf": 37.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"You can't go, Ma'am! I won't leave you! She will always get what she wants, but I will do my own thing. \""
+  },
+  "104": {
+   "sim": 0.85,
+   "chrf": 49.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Matty raised his hand quickly, and he heard his wife coming up behind him."
+  },
+  "105": {
+   "sim": 0.742,
+   "chrf": 41.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Jeena entered the room with her heels pressed to the floor and sat quietly between them in her usual seat."
+  },
+  "106": {
+   "sim": 0.924,
+   "chrf": 51.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I was feeling a little sick, and Dr. Buck told me that I should eat as much as I could to keep my energy up, even if I wasn't hungry,\" she said in a low voice, extending her hand to give Mattie a cup of tea. Her \"good\" dress was replaced by a black calico and brown woolen shawl, which remained her daily attire, and with it she changed her usual face and mannerisms. She poured tea, added a lot of milk, ate a lot of pie and pickles, and made the familiar gesture of fixing her artificial teeth before she started eating. The cat rubbed itself affectionately, and she said, \"Good cat,\" and bowed to touch it, and gave it a piece of meat from her plate."
+  },
+  "107": {
+   "sim": 0.856,
+   "chrf": 61.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Ethan sat speechless and did not eat, but Mattie bravely chewed her food and Jenna asked a question or two about going to Bedsbridge. Jena responded in his everyday tone and became interested in the subject and told them many vivid descriptions of the intestinal troubles among his friends and relatives. She looked straight at Matty as she spoke, a thin smile deepening the vertical lines between her nose and jaw."
+  },
+  "108": {
+   "sim": 0.621,
+   "chrf": 41.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "After dinner, she rose from her seat and pressed her hand to her chest. \"That bread of yours is always a little heavy, Ma'am,\" she said, not grudgingly. She would rarely say the woman's name briefly, and it always meant kindness."
+  },
+  "109": {
+   "sim": 0.756,
+   "chrf": 50.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I have a good heart to look into powders for stomach ulcers that I bought from Springfield last year, she continued. I haven't tried them in a long time, and maybe they can help with heartburn."
+  },
+  "110": {
+   "sim": 0.682,
+   "chrf": 37.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "The mother raised her eyes. \"Can't I buy them for you, Jeanna?\" she asked."
+  },
+  "111": {
+   "sim": 0.854,
+   "chrf": 46.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"No. They are somewhere you don't know, \"Zeena replied in a dark voice with one of her secret glances."
+  },
+  "112": {
+   "sim": 0.969,
+   "chrf": 58.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "She came out of the kitchen, and Mattie got up and began removing the dishes from the table. Their eyes met as she passed Ethan's chair, glued to each other in solitude. The warm quiet kitchen was as quiet as the night before. The cat climbed onto Zeena's swinging chair and the heat of the fire began to draw out the thin, sharp scent of the geranium plants. Ethan pulled himself up, exhausted."
+  },
+  "113": {
+   "sim": 0.772,
+   "chrf": 48.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I'll go out and look around,\" he said, heading down the lane to get his lamp."
+  },
+  "114": {
+   "sim": 0.79,
+   "chrf": 44.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "When he reached the door, he met Jeena, who had returned to the room. Her lips quivered in anger, and her pale face was full of excitement. The shawl on her shoulders fell off and pulled at her feet, pieces of a red glass pickle plate in her hands."
+  },
+  "115": {
+   "sim": 0.904,
+   "chrf": 45.1,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I want to know who did this,\" she said, looking at both Ethan and Matty."
+  },
+  "116": {
+   "sim": 0.869,
+   "chrf": 50.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "No answer came, and she continued in a trembling voice: \"I went to get the powder I had stored in Dad's old glass case, on top of the ceramic shelf. I'll keep all my things there so no one can touch them - \"Her voice broke, and two small tears rolled down her cheeks, hanging over her unkempt eyes. \"We need a ladder to reach the top shelf, and we deliberately put Aunt Philura Maple's pickle tray there when we got married, and it never fell down, except for spring cleaning, and I still lifted it with my hands so it wouldn't break.\" She placed the pieces on the table respectfully. \"I want to know who did this,\" she said, trembling."
+  },
+  "117": {
+   "sim": 0.951,
+   "chrf": 60.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Challenged, Ethan turned back into the room and confronted her. \"I'll tell you that. The cat did it. '"
+  },
+  "118": {
+   "sim": 0.873,
+   "chrf": 16.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Cat?"
+  },
+  "119": {
+   "sim": 0.959,
+   "chrf": 64.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"That's what I said.\""
+  },
+  "120": {
+   "sim": 0.925,
+   "chrf": 75.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "She looked at him, then turned her gaze to Mattie, who was carrying the dishes to the table."
+  },
+  "121": {
+   "sim": 0.902,
+   "chrf": 64.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I want to know how the cat got into my china cupboard,\" she said."
+  },
+  "122": {
+   "sim": 0.752,
+   "chrf": 45.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Like you're chasing rats,\" Ethan asked again. There was a rat around the kitchen all evening yesterday."
+  },
+  "123": {
+   "sim": 0.808,
+   "chrf": 44.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Jeena kept looking at each other; then she let out a curious laugh. \"I know the cat is a smart cat,\" she said in a loud voice, \"but I didn't know it would be smart enough to pick up my pickle tray and stack it on the shelf where it was knocked over with the edge.\""
+  },
+  "124": {
+   "sim": 0.777,
+   "chrf": 34.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Suddenly, Matty took her hands out of the water flying in the spirit. \"It's not his fault, Jeanna! The cat broke the plate; but I took it from Chyna's cupboard, and I am the reason it broke. \""
+  },
+  "125": {
+   "sim": 0.688,
+   "chrf": 42.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Jeena stood near the ruins of her treasure, a stone figure of fury, and said, \"You have put down my pickle plate - for what?\""
+  },
+  "126": {
+   "sim": 0.798,
+   "chrf": 47.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He saw a bright red on Mattie's cheeks. \"I wanted to make the dining table beautiful,\" she said."
+  },
+  "127": {
+   "sim": 0.787,
+   "chrf": 42.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"You thought of beautifying the dining table; you waited for me to turn around and take anything I had that I valued. I would never use it, not even when the pastor came to dinner and Uncle Martha Pierce came from Bedsbridge - \"Jeana gasped, as if she were frightened by her own words. \"You're a bad girl, Maddie Silver, and I've always known that. That's how your dad started, and when I picked you up, he warned me, and I tried to put my luggage where you couldn't take it - and now I've taken what I cared about so much - \"She stopped with a small cry that made her more like a stone."
+  },
+  "128": {
+   "sim": 0.774,
+   "chrf": 48.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If I had listened to the people, you would have gone earlier, and this would not have happened,\" she said; and gathering up the broken pieces of glass, she left the room as if carrying a luggage..."
+  }
+ }
+}
