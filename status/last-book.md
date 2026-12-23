@@ -1,16 +1,20 @@
-# Add book: the-phoenix-and-the-carpet
+# Add book: the-warlord-of-mars
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 164 paragraphs, complete=True
-done chapter 2: 178 paragraphs, complete=True
-done chapter 3: 186 paragraphs, complete=True
-done chapter 4: 184 paragraphs, complete=True
-done chapter 5: 210 paragraphs, complete=True
-done chapter 6: 142 paragraphs, complete=True
-done chapter 7: 140 paragraphs, complete=True
-done chapter 8: 124 paragraphs, complete=True
-done chapter 9: 136 paragraphs, complete=True
-done chapter 10: 171 paragraphs, complete=True
-done chapter 11: 135 paragraphs, complete=True
-done chapter 12: 176 paragraphs, complete=True
-meta: {'title_ta': 'பீனிக்ஸும் கம்பளமும்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'மற்ற ஈ. நெஸ்பிட் கதைகளைப் போலவே, தி ஃபீனிக்ஸ் அண்ட் தி கார்பெட் முதலில் தி ஸ்ட்ராண்ட் இதழில் வெளியிடப்பட்டது. தி ரெயில்வே சில்ட்ரன் அல்லது ஃபைவ் சில்ட்ரன் அண்ட் இட் மிகவும் பிரபலமாக இருந்தபோதிலும், ஃபீனிக்ஸ் இன்னும் மூன்று பிபிசி தொலைக்காட்சித் தொடர்களாகவும் ஒரு திரைப்படமாகவும் தழுவி எடுக்கப்பட்டுள்ளது. இந்த கதை ஃபைவ் சில்ட்ரன் அண்ட் இட் நிகழ்வுகளுக்குப் பிறகு சில காலம் கழித்து நடக்கிறது. குழந்தைகள் லண்டனுக்குத் திரும்பி வந்து மற்றொரு பழமையான, மாயாஜால உயிரினத்தை எதிர்கொள்கிறார்கள்: இந்த முறை ஒரு கம்பீரமான, அழகான, ஆணவம் நிறைந்த மற்றும் வீணான ஃபீனிக்ஸ். அவர் ஒரு மாயாஜால கம்பளத்துடன் வருகிறார், அதை அந்த குழு உலகெங்கிலும் சாகசங்களுக்குப் பயன்படுத்துகிறது. சில விஷயங்கள் திட்டமிட்டபடி நடக்கவில்லை, ஆனால் மற்றவர்களை மகிழ்ச்சியடையச் செய்ய இன்னும் வாய்ப்புகள் உள்ளன. குழந்தைக் கதைகளின் பெண் பிரிட்டிஷ் எழுத்தாளரான ஈ. நெஸ்பிட் 20 ஆம் நூற்றாண்டின் முற்பகுதியில் இருந்த ஒரு வழக்கமான பெண் அல்ல. சிறுவயதில் டாம் பாய் என்று வர்ணிக்கப்பட்ட அவர், வறுமையின் கீழ் பலர் நசுக்கப்பட்ட காலத்தில் ஜனநாயக சோசலிசத்தின் தீவிர ஆதரவாளராக வளர்ந்தார். அவர் ஃபேபியன் சொசைட்டியின் நிறுவன உறுப்பினராக இருந்தார், மேலும் தொண்டுப் பணிக்காக தன்னை அர்ப்பணித்தார், அதனால் அவர் கிட்டத்தட்ட வறுமையில் வாடினார். நெஸ்பிட்டின் கதைகள் தொடர்ந்து வாசகர்களைக் கவர்ந்து வருகின்றன. அவரது உலர் நகைச்சுவை மற்றும் குழந்தைகளுடன் அவர் ஈடுபடும் மரியாதை ஆகியவை பெரியவர்களும் அவரது கதைகளை அனுபவிக்க முடியும் என்பதை உறுதி செய்கிறது. அவர் மந்திரத்தை சித்தரிக்கும் விதம் - அது கற்பிக்கப்பட வேண்டிய அல்லது கற்றுக்கொள்ளப்பட வேண்டிய விதிகளைப் பின்பற்றுகிறது, மேலும் அவை மறக்கப்பட்டால் ஏற்படும் வேதனையான விளைவுகள் - பி. எல். டிராவர்ஸ், சி. எஸ். லூயிஸ் மற்றும் ஜே. கே. ரௌலிங் போன்ற பிற எழுத்தாளர்களின் படைப்புகளை பாதித்துள்ளது.'}
+done chapter 1: 85 paragraphs, complete=True
+done chapter 2: 97 paragraphs, complete=True
+done chapter 3: 71 paragraphs, complete=True
+done chapter 4: 94 paragraphs, complete=True
+done chapter 5: 100 paragraphs, complete=True
+done chapter 6: 66 paragraphs, complete=True
+done chapter 7: 90 paragraphs, complete=True
+done chapter 8: 96 paragraphs, complete=True
+done chapter 9: 71 paragraphs, complete=True
+done chapter 10: 75 paragraphs, complete=True
+done chapter 11: 85 paragraphs, complete=True
+done chapter 12: 89 paragraphs, complete=True
+done chapter 13: 88 paragraphs, complete=True
+done chapter 14: 63 paragraphs, complete=True
+done chapter 15: 74 paragraphs, complete=True
+done chapter 16: 74 paragraphs, complete=True
+meta: {'title_ta': 'செவ்வாய் போர்வீரன்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'செவ்வாய் கிரகத்தின் போர்வீரர் (The Warlord of Mars) கதை, செவ்வாய் கிரகத் தொடரின் முந்தைய பாகம் திடீரென முடிவடைந்த பிறகு தொடங்குகிறது: ஜான் கார்ட்டரின் அன்புக்குரிய இளவரசி டெஜா தோரிஸ் சூரியக் கோயிலில் சிறை வைக்கப்பட்டுள்ளார். அந்த அறைகள் ஒவ்வொரு பர்சூமிய வருடத்திலும் நுழைவாயிலுக்குத் திரும்பும். இப்போது, இளவரசியை மரணத்திலிருந்து காப்பாற்ற கார்ட்டர் ஒரு மீட்பு நடவடிக்கையை மேற்கொள்ள வேண்டும். இந்த நாவல், வேகமான மற்றும் நேரடியான சாகசக் கதையாகும். இது பர்ரோஸின் "வாள்-மற்றும்-கிரகங்கள்" தொகுப்பில் மற்றொரு உறுதியான படைப்பாகும். இது முதலில் ஆல்-ஸ்டோரி இதழில் நான்கு பகுதிகளாகத் தொடராக வெளியிடப்பட்டது, பின்னர் 1919 இல் ஒரு நாவலாக வெளியிடப்பட்டது.'}
 wrong-script paragraphs left: 0
