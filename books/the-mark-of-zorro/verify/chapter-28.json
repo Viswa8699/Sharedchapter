@@ -1,0 +1,607 @@
+{
+ "chapter": 28,
+ "paras": 82,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.19,
+ "mean_sim": 0.811,
+ "paras_detail": {
+  "1": {
+   "sim": 0.836,
+   "chrf": 37.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "As Don Diego's carriage pulled up in front of his house, a platoon of soldiers approached it with dust. He did not identify any of those he saw near the bar."
+  },
+  "2": {
+   "sim": 0.653,
+   "chrf": 45.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Ha! Are there new players in Senor Soros path? \"he asked a man standing nearby."
+  },
+  "3": {
+   "sim": 0.814,
+   "chrf": 57.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"They are part of the governor's security team, Caballero.\""
+  },
+  "4": {
+   "sim": 0.776,
+   "chrf": 57.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Is the governor here?"
+  },
+  "5": {
+   "sim": 0.858,
+   "chrf": 50.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He had just arrived, Caballero, and he had gone to the Presidio."
+  },
+  "6": {
+   "sim": 0.725,
+   "chrf": 48.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I think they must have got new news about this highway robber, that's why they went mad in the dust and sun. He seems to be a rascal who does not give a damn. Oh God! If I had been here when the governor came, he would have undoubtedly stayed at my house. Now someone else will have the honor of hosting him. This is very regrettable. \""
+  },
+  "7": {
+   "sim": 0.948,
+   "chrf": 85.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Don Diego then went into the house, and the man who had heard him speak was at a loss to know whether to doubt the sincerity of that last remark."
+  },
+  "8": {
+   "sim": 0.87,
+   "chrf": 43.3,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Led by a courier who knew the way, the soldiers quickly poured onto the highway, heading for Don Carlos's house. They went as fast as they would go to catch a brave man. When they arrived at the door, they scattered left and right, destroying Dona Catalina's gardens, chasing the chickens out, and almost immediately surrounding the house."
+  },
+  "9": {
+   "sim": 0.831,
+   "chrf": 42.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Don Carlos was sitting half asleep on the veranda as usual. He did not notice the advancing soldiers until he heard the horses'chirping. He awoke, terrified that Senor Zoro was near again and that soldiers were following him."
+  },
+  "10": {
+   "sim": 0.753,
+   "chrf": 47.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The three men descended into the dust before climbing the stairs, and the sergeant who led them knocked the dust off his uniform and advanced."
+  },
+  "11": {
+   "sim": 0.981,
+   "chrf": 76.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Are you Don Carlos Pulido?\" he asked in a loud voice."
+  },
+  "12": {
+   "sim": 0.763,
+   "chrf": 18.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I'm proud of that, Senor.\""
+  },
+  "13": {
+   "sim": 0.785,
+   "chrf": 48.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "There is an order to subject you to military arrest."
+  },
+  "14": {
+   "sim": 0.911,
+   "chrf": 53.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Arrest!\" shouted Don Carlos. Who gave you these orders?"
+  },
+  "15": {
+   "sim": 0.972,
+   "chrf": 57.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Your Excellency, Governor, he is now in Reina de Los Angeles, Senor.\""
+  },
+  "16": {
+   "sim": 0.355,
+   "chrf": 16.6,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "And, the accusation?",
+   "old_ta": "\"மேலும் குற்றச்சாட்டு?\"",
+   "old_sim": 0.211,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.603,
+   "chrf": 20.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Sedition, aid to anti-state actors!"
+  },
+  "18": {
+   "sim": 0.734,
+   "chrf": 49.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Ridiculous!\" shouted Don Carlos. \"I am accused of sedition, but even if I am subjected to cruelty, I do not raise my hand against those in power? What are the details of the charges?"
+  },
+  "19": {
+   "sim": 0.632,
+   "chrf": 40.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You'll have to ask the judge, Senor. I don't know anything about this except that you should be arrested. \""
+  },
+  "20": {
+   "sim": 0.696,
+   "chrf": 25.6,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Do you want me to come with you?\""
+  },
+  "21": {
+   "sim": 0.678,
+   "chrf": 11.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I hear you, Senor.\""
+  },
+  "22": {
+   "sim": 0.593,
+   "chrf": 21.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I am a bloody man, a knight-\"",
+   "old_ta": "\"நான் ஒரு வீரன், ஒரு வீரர்—\"",
+   "old_sim": 0.389,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "23": {
+   "sim": 0.517,
+   "chrf": 32.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "I have received the order!"
+  },
+  "24": {
+   "sim": 0.679,
+   "chrf": 44.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"So, I cannot be trusted when I come to my inquiry? But perhaps the investigation can be conducted immediately. That's even better, because I can free myself quickly. Can we go to the Presidio?"
+  },
+  "25": {
+   "sim": 0.776,
+   "chrf": 60.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"When this work is finished, I will go to the Presidio. You go to jail, \"the sergeant said."
+  },
+  "26": {
+   "sim": 0.705,
+   "chrf": 31.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Send me to jail?\" shouted Don Carlos. \"How dare you? How dare you put a knight in an unclean prison? How dare you lock him up in a place that keeps disobedient natives and common criminals? '"
+  },
+  "27": {
+   "sim": 0.848,
+   "chrf": 23.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I have orders, Senor. Get ready to join us right away!"
+  },
+  "28": {
+   "sim": 0.963,
+   "chrf": 57.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I have to give instructions to my superintendent about managing the hacienda.\""
+  },
+  "29": {
+   "sim": 0.888,
+   "chrf": 30.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I'll come with you, Senor.\""
+  },
+  "30": {
+   "sim": 0.956,
+   "chrf": 70.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Don Carlos's face burned purple. His hands clenched as he looked at the sergeant."
+  },
+  "31": {
+   "sim": 0.967,
+   "chrf": 64.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Shall I be insulted at every word?\" he cried. \"Do you think I'll run away like a criminal?\""
+  },
+  "32": {
+   "sim": 0.984,
+   "chrf": 51.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I have orders, Senor!\" said the sergeant."
+  },
+  "33": {
+   "sim": 0.848,
+   "chrf": 55.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"At least I can tell my wife and daughter this without any outsiders on my shoulder?\""
+  },
+  "34": {
+   "sim": 0.866,
+   "chrf": 65.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Is your wife Dona Catalina Pulido?"
+  },
+  "35": {
+   "sim": 0.807,
+   "chrf": 4.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "36": {
+   "sim": 0.779,
+   "chrf": 54.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "I have been ordered to arrest her too, Senor."
+  },
+  "37": {
+   "sim": 0.806,
+   "chrf": 27.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh! Would you touch a woman like that? Will you throw her out of the house? \"shouted Don Carlos."
+  },
+  "38": {
+   "sim": 0.727,
+   "chrf": 38.8,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"This is my order. He has also been charged with sedition and is also accused of aiding and abetting anti-state actors."
+  },
+  "39": {
+   "sim": 0.856,
+   "chrf": 82.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Honest to the saints! This is too much! I will fight against you and your men as long as there is breath in my body!"
+  },
+  "40": {
+   "sim": 0.92,
+   "chrf": 38.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"If you try to fight, it won't last long, Don Carlos, I'll carry out my orders.\""
+  },
+  "41": {
+   "sim": 0.816,
+   "chrf": 40.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"My dear wife was arrested like a local sex worker! That's a charge! Sergeant, what are you going to do with her?"
+  },
+  "42": {
+   "sim": 0.318,
+   "chrf": 16.3,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "She is going to jail!"
+  },
+  "43": {
+   "sim": 0.829,
+   "chrf": 59.6,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"My wife in that awful place? Is there no justice in this country? She is a noble lady. \""
+  },
+  "44": {
+   "sim": 0.914,
+   "chrf": 82.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Enough, you bastard! My orders are my orders, and I carry them out as instructed. I am a soldier, and I obey."
+  },
+  "45": {
+   "sim": 0.956,
+   "chrf": 58.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Now Dona Catalina came running and stood on the veranda. Because she was listening to the conversation that was happening inside the door. Her face was pale, but there was a sense of pride. She was afraid that Don Carlos might attack the soldier, and that he might be injured or killed if he did. But she knew that it would double the attack against him."
+  },
+  "46": {
+   "sim": 0.941,
+   "chrf": 43.0,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Did you hear?\" asked Don Carlos."
+  },
+  "47": {
+   "sim": 0.739,
+   "chrf": 38.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I heard, my husband. This is more of a torture. I will not argue with these ordinary soldiers, they are acting on their orders. A bulido would be a bulido, even in a poor prison, my husband.",
+   "old_ta": "\"நான் கேள்விப்பட்டிருக்கிறேன், என் கணவரே. இது மேலும் துன்புறுத்தல்தான். இந்த சாதாரண சிப்பாய்களுடன் இந்த விஷயத்தைப் பற்றி விவாதிக்க நான் மிகவும் பெருமைப்படுகிறேன், அவர்கள் கட்டளையிடப்பட்டதைப் போலவே செய்கிறார்கள். ஒரு புலிடோ ஒரு புலிடோவாக இருக்கலாம், என் கணவரே, ஒரு மோசமான சிறைச்சாலையில் கூட.\"",
+   "old_sim": 0.539,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "48": {
+   "sim": 0.903,
+   "chrf": 61.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But how shameful is this!\" cried Don Carlos. \"Why is this all? Where will this go? Our daughter would be here alone with the servants. We have no relatives, no friends."
+  },
+  "49": {
+   "sim": 0.928,
+   "chrf": 60.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Is your daughter Senorita Lolita Pulido?\" asked the sergeant. \"Then do not grieve, for you will not be divided. I have orders to arrest your daughter as well."
+  },
+  "50": {
+   "sim": 0.539,
+   "chrf": 7.0,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"Is it a fee?\" \"\""
+  },
+  "51": {
+   "sim": 0.794,
+   "chrf": 13.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"That's right, Senor.\""
+  },
+  "52": {
+   "sim": 0.807,
+   "chrf": 27.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You'll take her -\""
+  },
+  "53": {
+   "sim": 0.536,
+   "chrf": 11.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"To jail!\""
+  },
+  "54": {
+   "sim": 0.727,
+   "chrf": 45.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "An innocent, noble, gentle woman?"
+  },
+  "55": {
+   "sim": 0.995,
+   "chrf": 68.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"My orders, Senor,\" said the sergeant."
+  },
+  "56": {
+   "sim": 0.877,
+   "chrf": 59.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Saints, punish the man who has freed them!\" cried Don Carlos. \"They took away my wealth and lands. They have brought shame to me and my people. But thanks to the saints, they cannot break our pride!"
+  },
+  "57": {
+   "sim": 0.962,
+   "chrf": 52.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Then Don Carlos's head rose, his eyes twinkled, and he turned to enter the house, holding his wife's hand, and the sergeant was at his heels. He told the news to Senorita Lolita, who stood in silence for a moment, then ran away in tears. Then came the glory of Pulidos to her, and she wiped her eyes, and curled her beautiful lips in insult to the great sergeant, and pulled off her skirt when he came near."
+  },
+  "58": {
+   "sim": 0.904,
+   "chrf": 76.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The servants brought the carreta before the door, Don Carlos and his wife and daughter boarded it, and then the journey of shame began to the people's area."
+  },
+  "59": {
+   "sim": 0.861,
+   "chrf": 63.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Their hearts may be bursting with grief, but not one of the bulidos displays it. Their heads were raised, they looked straight, they acted as if they were not listening to the low mockery of the soldiers."
+  },
+  "60": {
+   "sim": 0.898,
+   "chrf": 56.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "They passed the others. The soldiers kept them off the road. They looked at the people in the carreta with surprise, but they did not speak. Some watched with sorrow, some laughed at their position, depending on whether those who passed were the governor's party or honest people who hated injustice."
+  },
+  "61": {
+   "sim": 0.882,
+   "chrf": 64.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Finally, they came to the territory of Reina de los Ángeles, where they met with new shame. For his highness had determined that the pulitos should be trampled in the dust; and he sent some of his soldiers, who told him to spread the news of what was happening, and to give coins to the natives and the guards, if they mocked the prisoners on their arrival. Because the governor wanted to teach a lesson that would prevent other aristocratic families from turning against him, and wanted the Pulidos to appear to be hated by all classes."
+  },
+  "62": {
+   "sim": 0.923,
+   "chrf": 64.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They were met by the mob on the side of the square. There were cruel jeers and banter, some of which no innocent Senorita should have heard. Don Carlos's face was red with anger, Dona Catalina had tears in her eyes, and Senorita Lolita's lips were quivering, but they showed no other sign of having listened."
+  },
+  "63": {
+   "sim": 0.567,
+   "chrf": 39.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The road to the prison was deliberately slow around the square. The crowd of drunken barbers at the governor's expense was sitting at the gate of the inn, which added to the noise."
+  },
+  "64": {
+   "sim": 0.901,
+   "chrf": 71.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When one threw mud, it splashed on Don Carlos'chest, but he did not care. He had his wife bound with one arm and the other around his daughter, as if to give them the protection they could, and he was looking straight ahead."
+  },
+  "65": {
+   "sim": 0.815,
+   "chrf": 60.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "There were some bloodied men who witnessed the scene, but they did not participate in the riot. Some of them were as old as Don Carlos, and the matter had put a new hatred in their hearts for the governor, but it was ineffectual."
+  },
+  "66": {
+   "sim": 0.959,
+   "chrf": 58.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Some were young and blood was boiling in their veins, they saw the suffering face of Doña Catalina and thought of her as their own mother, and saw the beautiful face of Senorita and thought of her as their sister or betrothed."
+  },
+  "67": {
+   "sim": 0.805,
+   "chrf": 50.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Some of these people looked at each other, and though they did not speak, they were thinking the same thing - would Senor Zoro hear of it, and would he send word to gather the new League members."
+  },
+  "68": {
+   "sim": 0.749,
+   "chrf": 64.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Before the car cell finally stopped, Caretta stood, surrounded by a crowd of mocking natives and guards. The soldiers pretended to stop them, and the sergeant dismounted from his horse and forced Don Carlos and his wife and daughter to the ground."
+  },
+  "69": {
+   "sim": 0.889,
+   "chrf": 51.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "As they climbed the steps up to the door, they were pushed and shoved by the unruly, drunken men. Further mud was also thrown, some of which hit Dona Catalina's gown. But if the mob had expected a blast from the old horseman, it was disappointing. Don Carlos held his head high and led his wives to the door, ignoring those who tried to molest him."
+  },
+  "70": {
+   "sim": 0.737,
+   "chrf": 47.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The police officer struck it with the heavy handle of his sword. A hole was opened, in which the cruel, smiling face of the jailer was visible."
+  },
+  "71": {
+   "sim": 0.716,
+   "chrf": 23.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What is there?\" he asked."
+  },
+  "72": {
+   "sim": 0.983,
+   "chrf": 83.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Three prisoners have been charged with treason,\" the sergeant replied."
+  },
+  "73": {
+   "sim": 0.834,
+   "chrf": 52.2,
+   "ratio": 0.85,
+   "why": [],
+   "back": "The door opened. A last scream of derision came from the mob; then the prisoners went in and the door was closed and lowered again."
+  },
+  "74": {
+   "sim": 0.906,
+   "chrf": 55.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The jailer led the way through a stinking hallway and opened another door."
+  },
+  "75": {
+   "sim": 0.651,
+   "chrf": 9.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Come in!\" he said."
+  },
+  "76": {
+   "sim": 0.918,
+   "chrf": 70.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The three prisoners were forced inside, and this door was closed and locked. They blinked their eyes at the dim light. Gradually they found two windows, some benches, and some human waste leaning against the walls."
+  },
+  "77": {
+   "sim": 0.881,
+   "chrf": 45.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "They were not even given a clean room. Don Carlos, his wife and daughter were thrown into the town's squalor, along with drunkards, thieves, humiliated women, and humiliated natives."
+  },
+  "78": {
+   "sim": 0.92,
+   "chrf": 64.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "They sat on a bench in a corner of the room, as far away from the others as possible. Dona Catalina and her daughter were in tears, and the elderly don had tears streaming down his face as he tried to calm them down."
+  },
+  "79": {
+   "sim": 0.87,
+   "chrf": 49.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I will tell the saints that Don Diego Vega is now only my nephew!\" the don sighed."
+  },
+  "80": {
+   "sim": 0.816,
+   "chrf": 49.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "His daughter squeezed his hand."
+  },
+  "81": {
+   "sim": 0.955,
+   "chrf": 71.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Maybe my father will come with a friend,\" she whispered. \"Perhaps the evil person who caused this suffering will be punished!\""
+  },
+  "82": {
+   "sim": 0.925,
+   "chrf": 53.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "For the Senorita seemed to have a vision of the Senor Zorro, and had great confidence in the man to whom she had given her love."
+  }
+ }
+}

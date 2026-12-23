@@ -1,0 +1,2208 @@
+{
+ "chapter": 3,
+ "paras": 311,
+ "suspect_before": 6,
+ "fixed": 2,
+ "suspect_after": 4,
+ "median_ratio": 1.17,
+ "mean_sim": 0.817,
+ "paras_detail": {
+  "1": {
+   "sim": 0.596,
+   "chrf": 23.3,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"What do you want, sir?\" \"\""
+  },
+  "2": {
+   "sim": 0.849,
+   "chrf": 60.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Anything,\" replied Arsène Lubin, like a man who never bothers about the details of a dish; \"it can be anything you want, but no meat or wine.\""
+  },
+  "3": {
+   "sim": 0.638,
+   "chrf": 29.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The waiter left in disgrace."
+  },
+  "4": {
+   "sim": 0.878,
+   "chrf": 54.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"What! Are you still a vegetarian?"
+  },
+  "5": {
+   "sim": 0.79,
+   "chrf": 49.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"More than ever,\" Lubin replied."
+  },
+  "6": {
+   "sim": 0.766,
+   "chrf": 40.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "By taste, belief, or habit?"
+  },
+  "7": {
+   "sim": 0.614,
+   "chrf": 5.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Health.\""
+  },
+  "8": {
+   "sim": 0.194,
+   "chrf": 26.4,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "Have you never been a victim of abuse?"
+  },
+  "9": {
+   "sim": 0.723,
+   "chrf": 27.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh! Yes... When I eat out... I want to avoid being perceived as strange."
+  },
+  "10": {
+   "sim": 0.875,
+   "chrf": 46.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "We were eating at a small restaurant near the North Railway Station. Arsène Lubin had invited me there. He would often send me a telegram. In it, he would have said that he could come and have a quiet dinner at a mysterious restaurant, where he would narrate some adventures that I had not known about so far, and make it interesting."
+  },
+  "11": {
+   "sim": 0.887,
+   "chrf": 50.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "That evening he seemed to be in a more stirring mood than usual. He laughed and joked with indifferent enthusiasm, and he also had the usual gentle sarcasm - a light and spontaneous satire devoid of any pretensions. It was nice to see him in that happy mood, and I couldn't control my desire to tell him that."
+  },
+  "12": {
+   "sim": 0.744,
+   "chrf": 46.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Aha! Yes, \"he said,\" some days I find my life as bright and joyous as a spring morning; then life seems to me an endless treasure that I never run out of. But God knows I'm living a carefree life!"
+  },
+  "13": {
+   "sim": 0.748,
+   "chrf": 5.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Maybe more.\""
+  },
+  "14": {
+   "sim": 0.902,
+   "chrf": 55.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Aha! But I tell you, the treasure is infinite. I can afford to spend it. I can throw my youth and strength in all four directions of the sky, and it will be replaced by an even younger and greater power. Besides, my life is so sweet! ... If I want to do that, what do I say? ... One can become a great speaker, a producer, a politician. ... But I promise you, I will never have that desire. I am Arsène Lupin; I shall remain Arsène Lupin. I have searched for a life in history that is similar to my own, and better or more serious; but it has been useless. ... Napoleon? Yes, maybe. ... But Napoleon, at the end of his life, when all Europe was trying to crush him, asked himself at the beginning of every war whether it would be his last."
+  },
+  "15": {
+   "sim": 0.598,
+   "chrf": 26.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Did he say it? Or was he just being funny? He was further encouraged when he continued:",
+   "old_ta": "அவர் சீரியஸா பேசினாரா? இல்ல ஜோக் பண்ணினாரா? பேச பேச அவர் இன்னும் உற்சாகமாக பேச ஆரம்பிச்சுட்டார்.",
+   "old_sim": 0.528,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.772,
+   "chrf": 46.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"That's all, understand, danger! A constant sense of danger! Breathing air as it is breathed, sniffing it at every wind, detecting it at every unusual sound... And, keeping calm in the midst of the storm... Don't stop! Otherwise, you'll be lost. The only equivalent is the feeling: that of a driver in a motor race. But the race will last only a few hours; my race will go on until death! \""
+  },
+  "17": {
+   "sim": 0.789,
+   "chrf": 46.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"What a fantasy!\" I exclaimed. \"You want me to believe that you have no intention of changing your life this way?\""
+  },
+  "18": {
+   "sim": 0.92,
+   "chrf": 51.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Come on,\" he said with a smile, \"you are a brilliant psychologist. Do it yourself. \""
+  },
+  "19": {
+   "sim": 0.948,
+   "chrf": 74.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He poured himself a glass of water and drank it."
+  },
+  "20": {
+   "sim": 0.412,
+   "chrf": 50.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Have you read Le Dames today?"
+  },
+  "21": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "22": {
+   "sim": 0.871,
+   "chrf": 69.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Herlock Sholmes crossed the English Channel this afternoon and reached Paris at about six o'clock."
+  },
+  "23": {
+   "sim": 0.489,
+   "chrf": 35.7,
+   "ratio": 0.89,
+   "why": [],
+   "back": "'Oh damn! Why is he coming?"
+  },
+  "24": {
+   "sim": 0.728,
+   "chrf": 60.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He made a short journey at the request of the Count and Countess of Crozon, Monsieur Jervois, and the nephew of the Baron d'Houdrec. They meet him at the North railway station and take him to meet Kanimozhi, who is currently in a six-person consultation."
+  },
+  "25": {
+   "sim": 0.795,
+   "chrf": 48.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Despite a strong desire to do so, I did not dare question Arsen Lubin about any of his actions in his personal life until he first told me about the matter. Until that moment his name had not been associated, at least officially, with the blue diamond. So, I patiently enjoyed my passion. He continued:"
+  },
+  "26": {
+   "sim": 0.758,
+   "chrf": 72.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"There is also an interview in Le Dames of my old friend Minyard, who according to me is a certain blonde woman who must be my friend, who must have murdered the Baron d'Houdrec and tried to rob Madame de Grosjean of her famous ring. And what do you think? - He accuses me of being the instigator of those crimes."
+  },
+  "27": {
+   "sim": 0.888,
+   "chrf": 57.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I couldn't resist a little bit of excitement. Is this true? Am I to believe that his life of theft, his way of life, and the logical consequence of such a life, has drawn the man into more serious crimes, including murder? I saw him. He was so calm, and there was such a clear expression in his eyes! I saw his hands: they were made from a model of the highest technique, long and thin; harmless, indeed; and the hands of an artist."
+  },
+  "28": {
+   "sim": 0.568,
+   "chrf": 31.7,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Kanimozhi has a dream world,\" I said."
+  },
+  "29": {
+   "sim": 0.651,
+   "chrf": 56.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, no!\" protested Lubin. \"Kanimart has some genius; sometimes, almost inspiration.\""
+  },
+  "30": {
+   "sim": 0.979,
+   "chrf": 82.2,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"Inspiration!\""
+  },
+  "31": {
+   "sim": 0.801,
+   "chrf": 52.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Yes. For example, that interview was a masterstroke. First, he makes his task more difficult by making me wary by announcing the arrival of his English rival. Secondly, Sholmes notes the place where he conducted the affair, without taking credit for the work that Kanimart had already done. That is a good war tactic."
+  },
+  "32": {
+   "sim": 0.784,
+   "chrf": 36.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Whatever, there are two enemies you can deal with, and that's such an enemy!\""
+  },
+  "33": {
+   "sim": 0.784,
+   "chrf": 40.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh! One of them is not accounted for."
+  },
+  "34": {
+   "sim": 0.669,
+   "chrf": 25.6,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Another one?\" \"\""
+  },
+  "35": {
+   "sim": 0.648,
+   "chrf": 48.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Shyama? Oh! I agree that he is a worthy opponent; that is the reason for my present good mood. First, it is a matter of self-respect; I am glad to know that they regard me as a person worthy of the attention of the eminent English detective. Secondly, imagine how happy a man like me would be when he thought of a duel with Herlock Shomes. But I will have to tighten every muscle; he is a smart man and will fight every inch of ground. \""
+  },
+  "36": {
+   "sim": 0.777,
+   "chrf": 57.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"So you consider him a strong competitor?\""
+  },
+  "37": {
+   "sim": 0.888,
+   "chrf": 61.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I believe that. As a detective, I believe there has never been anyone like him. But I have one advantage over him; he attacks and I defend myself. My role is simple. Besides, I know his methods of warfare, and he does not know mine. I am willing to show him some new tricks to get him thinking."
+  },
+  "38": {
+   "sim": 0.754,
+   "chrf": 58.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "He knocked the table with his fingers and said the following sentences with great joy:"
+  },
+  "39": {
+   "sim": 0.809,
+   "chrf": 33.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Herlock Scholes vs. Arsene Lubin. . . England vs France. . . Trafalgar will be avenged. . . Aaah! Take that. . . He didn't doubt that I was ready. . . And a Lubin is warned."
+  },
+  "40": {
+   "sim": 0.887,
+   "chrf": 61.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Suddenly he stopped, coughing, and hiding his face in a handkerchief as if something had been stuck in his throat."
+  },
+  "41": {
+   "sim": 0.881,
+   "chrf": 45.3,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Do you want some bread?\" I asked. Drink some water."
+  },
+  "42": {
+   "sim": 0.787,
+   "chrf": 52.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No, it is not,\" he replied in a muffled voice."
+  },
+  "43": {
+   "sim": 0.682,
+   "chrf": 54.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"So, what is it?\" \"\""
+  },
+  "44": {
+   "sim": 0.729,
+   "chrf": 29.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Lack of air.\""
+  },
+  "45": {
+   "sim": 0.898,
+   "chrf": 52.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Do you want a window to be opened?\""
+  },
+  "46": {
+   "sim": 0.825,
+   "chrf": 40.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"No, I'm leaving. Give me my hat and coat soon! I have to get out. \""
+  },
+  "47": {
+   "sim": 0.957,
+   "chrf": 64.9,
+   "ratio": 0.7,
+   "why": [],
+   "back": "\"What's the matter?"
+  },
+  "48": {
+   "sim": 0.835,
+   "chrf": 40.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now the two elders who had come in...\" Look at the tall man... When we go out, go to my left so he won't see me."
+  },
+  "49": {
+   "sim": 0.447,
+   "chrf": 32.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Who will be behind you?"
+  },
+  "50": {
+   "sim": 0.917,
+   "chrf": 59.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Yes. Let me explain it to you outside."
+  },
+  "51": {
+   "sim": 0.513,
+   "chrf": 76.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Who is it?"
+  },
+  "52": {
+   "sim": 0.979,
+   "chrf": 86.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Herlock Sholmes.\""
+  },
+  "53": {
+   "sim": 0.93,
+   "chrf": 66.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He made a serious effort to control himself, as if ashamed of his emotion, changed his handkerchief, drank a glass of water, and, very recovered, said to me with a smile:"
+  },
+  "54": {
+   "sim": 0.701,
+   "chrf": 47.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's strange that I'm so easily influenced, but that unexpected scene -\""
+  },
+  "55": {
+   "sim": 0.93,
+   "chrf": 53.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What are you afraid of? No one will be able to recognize you because of your many transformations. Every time I look at you, your face seems to change; it is not familiar to me. I don't know why. \""
+  },
+  "56": {
+   "sim": 0.874,
+   "chrf": 48.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But he will recognize me,\" Lupin said. \"He has seen me only once; but, in that moment, he took a photograph of me in my mind - not of my outward appearance, but of my soul - not of what I am, but of what I am. Vous comprenez? Then... Then... I didn't expect to meet him here. ... Such a strange coincidence! ... In this small restaurant..."
+  },
+  "57": {
+   "sim": 0.852,
+   "chrf": 33.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Okay, can we go out?\""
+  },
+  "58": {
+   "sim": 0.825,
+   "chrf": 60.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"No, not now,\" said Lubin."
+  },
+  "59": {
+   "sim": 0.712,
+   "chrf": 91.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What are you going to do?"
+  },
+  "60": {
+   "sim": 0.882,
+   "chrf": 38.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"The best way is to trust him and act openly with confidence...\""
+  },
+  "61": {
+   "sim": 0.843,
+   "chrf": 32.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"You won't talk to him?\" \"\""
+  },
+  "62": {
+   "sim": 0.931,
+   "chrf": 54.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Why not? It would be in my best interest to do so, and find out what he knows and perhaps what he thinks. I feel his gaze now on my neck and shoulders, and he tries to recall where he saw them before."
+  },
+  "63": {
+   "sim": 0.832,
+   "chrf": 43.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He thought for a moment. I noticed a mischievous smile on his lips; then, obediently, I suppose, he gave in to the mood of agitation, not to the exigencies of the situation, and, rising, turned, with a salutation and a look of delight, he said:"
+  },
+  "64": {
+   "sim": 0.861,
+   "chrf": 53.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What luck? Aha! Nice to see you. Allow me to introduce a friend of mine."
+  },
+  "65": {
+   "sim": 0.837,
+   "chrf": 55.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "For a moment the Englishman was taken aback; then he made a motion as if to seize Arsène Lupin. Lubin nodded his head,"
+  },
+  "66": {
+   "sim": 0.878,
+   "chrf": 51.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That would not be fair; moreover, the motion would be an embarrassment, and... It would be very useless. \""
+  },
+  "67": {
+   "sim": 0.889,
+   "chrf": 44.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The Englishman looked around him as if he were looking for help."
+  },
+  "68": {
+   "sim": 0.892,
+   "chrf": 58.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"It's no use,\" said Lubin. \"Besides, are you sure you can lay hands on me?\" Come on, now show me that you are a real Englishman and that you are a good sportsman. \""
+  },
+  "69": {
+   "sim": 0.893,
+   "chrf": 61.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "This advice was like recommending himself to the detective, as he somewhat rose and said very formally:"
+  },
+  "70": {
+   "sim": 0.721,
+   "chrf": 53.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Mr. Wilson, my friend and assistant, Mr. Arsene Lubin."
+  },
+  "71": {
+   "sim": 0.948,
+   "chrf": 57.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Wilson's surprise brought laughter. With wide eyes and a wide mouth, unable to comprehend the situation, they looked at each other. Herlock Sholmes laughed and said:"
+  },
+  "72": {
+   "sim": 0.853,
+   "chrf": 34.3,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Wilson, you must hide your surprise at the most unusual thing in the world.\""
+  },
+  "73": {
+   "sim": 0.958,
+   "chrf": 55.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Why didn't you arrest him?\" Wilson stammered."
+  },
+  "74": {
+   "sim": 0.863,
+   "chrf": 48.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Wilson, didn't you notice that the big man was between me and the door?\" He was just a few steps away from the door. He'll be out by the time I move my index finger."
+  },
+  "75": {
+   "sim": 0.843,
+   "chrf": 74.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Let it make no difference,\" said Lubin, who now walked round the table and seated himself so that the Englishman was between him and the door - thus putting himself at the mercy of the stranger."
+  },
+  "76": {
+   "sim": 0.858,
+   "chrf": 47.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Wilson saw to it that Sholmes had a right to enjoy his act of bravery. The Englishman's face could not be penetrated; but, after a moment, he called out:"
+  },
+  "77": {
+   "sim": 0.982,
+   "chrf": 66.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Waiter!\""
+  },
+  "78": {
+   "sim": 0.966,
+   "chrf": 55.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When the waiter arrived, he ordered soda, beer, and whiskey. The peace treaty was signed - until further orders. Within seconds, the four men were talking amicably."
+  },
+  "79": {
+   "sim": 0.989,
+   "chrf": 68.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Herlock Sholmes is a man you meet every day in the business world. He was about thirty-five years old. He may have spent his life assembling programs of dull figures in an office or writing formal reports of business accounts. There is nothing to distinguish him from the average citizen of London, except the look in his eyes, his terribly sharp and penetrating eyes."
+  },
+  "80": {
+   "sim": 0.897,
+   "chrf": 61.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "But he is Herlock Shomes - that is, he is a wonderful combination of intuition, keen observation, foresight, and intelligence. One can easily believe that nature chose the two most extraordinary detectives that man's imagination had ever conceived, Edgar Allan Poe's Dupin and Emily Caporio's Lecocq, and with that ingredient, created a new detective more extraordinary and supernatural than them. Furthermore, as one reads the history of his adventures that made him famous throughout the world, Herlock asks himself whether or not Schomms is a mythical figure, a fictional hero born in the brain of a great novelist - for example, Conan Doyle."
+  },
+  "81": {
+   "sim": 0.751,
+   "chrf": 52.8,
+   "ratio": 0.87,
+   "why": [],
+   "back": "When Arsène Lubin questioned him about his stay in France, he turned the conversation in the right direction:"
+  },
+  "82": {
+   "sim": 0.509,
+   "chrf": 19.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"That's up to you, Menzie.\""
+  },
+  "83": {
+   "sim": 0.945,
+   "chrf": 68.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Oh!\" said Lupin, laughing, \"if it depends on me, you may return to England tonight.\""
+  },
+  "84": {
+   "sim": 0.576,
+   "chrf": 32.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "It's a little early, but I hope to be back in eight or nine days - ten days at most.",
+   "old_ta": "\"அது கொஞ்சம் சீக்கிரமாக இருக்கிறது, ஆனால் நான் எட்டு அல்லது ஒன்பது நாட்களில் திரும்பி வருவேன் என்று எதிர்பார்க்கிறேன்-அதிகபட்சம் பத்து நாட்களில்.\"",
+   "old_sim": 0.539,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "85": {
+   "sim": 0.689,
+   "chrf": 91.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Are you in such a hurry?"
+  },
+  "86": {
+   "sim": 0.906,
+   "chrf": 42.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"I have several cases of Anglo-Chinese bank robbery, kidnapping of Lady Eccleston, etc. But don't you think I can finish my work in Paris in a week, Lupin? \""
+  },
+  "87": {
+   "sim": 0.848,
+   "chrf": 45.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Of course, if you limit your efforts in the matter of the blue diamond, and if the resolution of the matter gives you some dangerous advantage over me, this is the time I need to make arrangements for my safety.\""
+  },
+  "88": {
+   "sim": 0.858,
+   "chrf": 68.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Still,\" said the Englishman, \"I expect to have the business done in eight or ten days.\""
+  },
+  "89": {
+   "sim": 0.898,
+   "chrf": 45.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Maybe I can be arrested on the eleventh?\""
+  },
+  "90": {
+   "sim": 0.99,
+   "chrf": 90.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"No, the tenth is my limit.\""
+  },
+  "91": {
+   "sim": 0.733,
+   "chrf": 48.4,
+   "ratio": 0.78,
+   "why": [],
+   "back": "As Lupin thoughtfully nodded his head,"
+  },
+  "92": {
+   "sim": 0.94,
+   "chrf": 73.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It will be difficult - very difficult.\""
+  },
+  "93": {
+   "sim": 0.768,
+   "chrf": 40.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Perhaps it is difficult, but it is possible, so be sure -\""
+  },
+  "94": {
+   "sim": 0.869,
+   "chrf": 58.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Absolutely sure,\" said Wilson, as if he had clearly dealt with a long series of operations that would take his partner to the desired conclusion."
+  },
+  "95": {
+   "sim": 0.666,
+   "chrf": 71.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course,\" said Herlock Sholmes, \"I do not have all the vital information, as these cases are already several months old, and I do not have some of the information and clues I am accustomed to base my investigations on.\""
+  },
+  "96": {
+   "sim": 0.733,
+   "chrf": 39.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Stains like clay and cigarette ash,\" Wilson said with a look of significance."
+  },
+  "97": {
+   "sim": 0.585,
+   "chrf": 57.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I have received all the articles written on the subject, along with the remarkable conclusions that Kanimart has produced, and I have also made some assumptions of my own.\""
+  },
+  "98": {
+   "sim": 0.865,
+   "chrf": 66.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Some ideas were suggested to us by analysis or hypothesis,\" Wilson said emotionally."
+  },
+  "99": {
+   "sim": 0.784,
+   "chrf": 55.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I want to investigate,\" said Arsène Lubin, in the respectful tone he used when speaking to Sholmes, \"and would I be imprudent if I asked you what opinion you have formed about this case?\""
+  },
+  "100": {
+   "sim": 0.883,
+   "chrf": 65.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Indeed, it was a very exciting atmosphere to watch the two men face each other across the table, engaged in a heated discussion as if they were forced to solve some complicated problem or come to an agreement on some disputed fact. Wilson was in ecstasy in the seventh heaven. Herlock Shomes slowly filled his smoke, ignited it, and said:"
+  },
+  "101": {
+   "sim": 0.577,
+   "chrf": 57.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The matter is much simpler than it seems at first sight."
+  },
+  "102": {
+   "sim": 0.856,
+   "chrf": 34.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Very simple,\" Wilson said, as a genuine echo."
+  },
+  "103": {
+   "sim": 0.756,
+   "chrf": 58.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I say'this affair'because, in my view, there is only one,\" Shomes said. \"The death of the Baron d'Houdrec, the story of the ring, and what we must not forget, the mystery of the lottery ticket number 514, are all different stages of the mystery of the blonde woman. Now, in my view, the question is to find the tie that unites those three events into a single story - the truth that proves the unity of the three events. Kanimard's judgment is superficial, but he sees the similarity in the ability to disappear; that is, to come and go without being seen or heard. That theory did not satisfy me."
+  },
+  "104": {
+   "sim": 0.851,
+   "chrf": 63.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Well, what's your idea?\" asked Lubin."
+  },
+  "105": {
+   "sim": 0.582,
+   "chrf": 64.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"In my opinion,\" said Sholmes, \"the characteristic feature of the three events is your design and intention to direct the affair along a particular path which you have already chosen. This, on your part, is more than a plan; it is a necessity, an essential condition of success."
+  },
+  "106": {
+   "sim": 0.663,
+   "chrf": 61.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Can you provide details of your theory?"
+  },
+  "107": {
+   "sim": 0.806,
+   "chrf": 70.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Of course. For example, from the beginning of your encounter with Monsieur Jervois, was it not clear that Monsieur Dedinen's apartment was the place you had chosen? Isn't that the inevitable place where all parties must meet? In your opinion, it was the only safe place, and you arranged a meeting there, publicly, one might say, for the blonde lady and Mademoiselle Jervois."
+  },
+  "108": {
+   "sim": 0.982,
+   "chrf": 66.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The professor's daughter,\" Wilson added."
+  },
+  "109": {
+   "sim": 0.952,
+   "chrf": 67.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Now, let us consider the case of the blue diamond. When the Baron d'Houdrec had it, did you try to usurp it? No. But the baron takes his brother's house. Six months later there is an intervention and first attempt by Antoinette Brehaut. The diamond escapes you and is widely advertised as being on sale in the Trout Auction Rooms. Will it be a free and open sale? Will the rich amateur definitely take the jewel? No. When the banker Herschmann is ready to buy the ring, a lady sends him a letter of warning, and the Countess de Croisson, who is also prepared and influenced by the same lady, becomes the buyer of the diamond. Will the ring disappear immediately? No, you don't have a chance. So, you have to wait. Finally the Countess goes to her mansion. That's what you've been waiting for. The ring disappears. '"
+  },
+  "110": {
+   "sim": 0.623,
+   "chrf": 17.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Herr Pleissen's toothbrush should be resurfaced,\" Lubin said."
+  },
+  "111": {
+   "sim": 0.808,
+   "chrf": 37.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Oh! What nonsense! \"said Sholmes, slamming the table with his hand,\" Don't tell a lie like that. I am an old fox, and I will not be deceived by a bad smell."
+  },
+  "112": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "113": {
+   "sim": 0.931,
+   "chrf": 66.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"What am I saying?\" said Sholmes, then paused for a moment as if he wanted to arrange his effect. Finally, he said:"
+  },
+  "114": {
+   "sim": 0.92,
+   "chrf": 59.2,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"The blue diamond in the tooth powder was fake. You kept the real stone for yourself."
+  },
+  "115": {
+   "sim": 0.843,
+   "chrf": 48.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Arsène Lubin was silent for a while; then, setting his sights on the English, he replied calmly:"
+  },
+  "116": {
+   "sim": 0.458,
+   "chrf": 24.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You are brave, menceur.\""
+  },
+  "117": {
+   "sim": 0.668,
+   "chrf": 26.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Truly brave!\" repeated Wilson."
+  },
+  "118": {
+   "sim": 0.859,
+   "chrf": 52.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes,\" said Lupin, \"but still, to your credit, you have shone a strong light on a very mysterious subject. A judge involved in the case, a special rapporteur, has never seen the truth so closely. It is a wonderful expression of intuition and logic."
+  },
+  "119": {
+   "sim": 0.891,
+   "chrf": 45.8,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Oh! A person has to use his brain, \"said Herlock Sholmes, courtesy of Expert Offender."
+  },
+  "120": {
+   "sim": 0.722,
+   "chrf": 43.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Some people have brains that can be used,\" Lupin replied. \"Now, the field of speculation has been narrowed and the debris has been cleared -\""
+  },
+  "121": {
+   "sim": 0.822,
+   "chrf": 52.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Well, now, my task is done if I find out why the three episodes were performed within the walls of 25 rue Clafron, 134 avenue Henri-Martin and the Château de Grosjean. The rest is child's play. Is that what you think?"
+  },
+  "122": {
+   "sim": 0.992,
+   "chrf": 90.6,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"Yes, I think you are right.\""
+  },
+  "123": {
+   "sim": 0.836,
+   "chrf": 49.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"So, Lupin uncle, am I wrong to say that my business will be over in ten days?\""
+  },
+  "124": {
+   "sim": 0.843,
+   "chrf": 83.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "In ten days you will know the whole truth, said Lubin."
+  },
+  "125": {
+   "sim": 0.991,
+   "chrf": 90.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"And you will be arrested.\""
+  },
+  "126": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "127": {
+   "sim": 0.891,
+   "chrf": 37.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No?"
+  },
+  "128": {
+   "sim": 0.91,
+   "chrf": 49.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"If I am to be arrested, impossible and unforeseen misfortunes must follow, and only then can I admit the possibility of such an event.\""
+  },
+  "129": {
+   "sim": 0.937,
+   "chrf": 78.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "There is a saying in England that \"the unexpected always happens.\""
+  },
+  "130": {
+   "sim": 0.757,
+   "chrf": 52.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "They looked at each other for a moment in silence, without fear, without showing any display of chivalry or guile. They met equally in a contest of comedy and skill. This meeting is the precursor to the sword fight, officially the stabbing of the dagger."
+  },
+  "131": {
+   "sim": 0.736,
+   "chrf": 32.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Ah!\" said Lupin, \"I have at last found an enemy who will be the proudest success I have had in my life.\""
+  },
+  "132": {
+   "sim": 0.975,
+   "chrf": 54.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Aren't you afraid?\" asked Wilson."
+  },
+  "133": {
+   "sim": 0.875,
+   "chrf": 56.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Almost, Mr. Wilson,\" replied Lubin, rising from his chair, \"the proof is that I am going to retreat in a hurry.\" Then, can we say ten days, Mr. Sholmes?"
+  },
+  "134": {
+   "sim": 0.95,
+   "chrf": 53.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Yes, ten days. It's Sunday. It will be over by eight o'clock at night, a week from next Wednesday. \""
+  },
+  "135": {
+   "sim": 0.755,
+   "chrf": 18.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"So I should be in jail?\""
+  },
+  "136": {
+   "sim": 0.605,
+   "chrf": 6.3,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "137": {
+   "sim": 0.834,
+   "chrf": 59.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Ha! This cannot be a pleasant outlook for a man who finds so much joy in life as I do. No worries, a lively interest in world affairs, a legitimate dislike of the police, the comforting sympathy of numerous friends and admirers. Now, look, all of this is about to change! This is the other side of the coin. After the sun comes the rain. This is no longer a laughing matter. Goodbye!"
+  },
+  "138": {
+   "sim": 0.863,
+   "chrf": 40.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Hurry!\" said Wilson, who was worried about a man whom Herlock Sholmes had made a great admirer of, \"Don't waste a minute.\""
+  },
+  "139": {
+   "sim": 0.853,
+   "chrf": 60.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Not for a minute, Mrs. Wilson; but I want to express that I am glad to have met you, and to tell you how much I envy the chief who has such a valuable assistant as you.\""
+  },
+  "140": {
+   "sim": 0.786,
+   "chrf": 42.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Then, after they had bowed respectfully to each other, like enemies in a duel, without any feeling of hostility, and were forced to fight because of the situation, Lubin took my hand and pulled me out."
+  },
+  "141": {
+   "sim": 0.955,
+   "chrf": 85.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Dear boy, what do you think of this? The strange events of this evening will make an interesting chapter in the memoirs you are now preparing for me."
+  },
+  "142": {
+   "sim": 0.948,
+   "chrf": 70.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "He closed the door of the restaurant behind us, took a few steps, and stood and said:"
+  },
+  "143": {
+   "sim": 0.625,
+   "chrf": 60.8,
+   "ratio": 1.87,
+   "why": [],
+   "back": "Will you smoke?"
+  },
+  "144": {
+   "sim": 0.821,
+   "chrf": 27.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"No. It seems you don't either. \""
+  },
+  "145": {
+   "sim": 0.242,
+   "chrf": 71.2,
+   "ratio": 2.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "You are right, I dont think so."
+  },
+  "146": {
+   "sim": 0.919,
+   "chrf": 54.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "He lit a cigarette with a candle. He shook it several times to turn it off. But he quickly threw away his cigarette, ran across the street, and joined the two men who had come from the darkness as a gesture. He returned to me after chatting with them for a few minutes on the sidewalk in front of him."
+  },
+  "147": {
+   "sim": 0.802,
+   "chrf": 58.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I'm sorry, but I'm afraid that the accursed Sholmes is going to disturb me. But, I can assure you that he is not done with Arsene Lubin yet. He'll figure out what kind of fuel I'm using to warm my blood. Now - Oh Revoir! The kind Wilson is right; there is not a moment to lose."
+  },
+  "148": {
+   "sim": 0.761,
+   "chrf": 38.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He walked quickly."
+  },
+  "149": {
+   "sim": 0.807,
+   "chrf": 51.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Thus ended the events of that exciting evening, or at least, the part in which I had participated. Later that evening, other thrilling events occurred that I know of, using the members of that unique party."
+  },
+  "150": {
+   "sim": 0.975,
+   "chrf": 81.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "At the same moment that Lupin left me, Herlock Sholmes rose from the table, and looked at his watch."
+  },
+  "151": {
+   "sim": 0.962,
+   "chrf": 72.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Twenty minutes for nine hours. At nine o'clock I must meet the Count and the Countess at the railway station. \""
+  },
+  "152": {
+   "sim": 0.834,
+   "chrf": 43.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Then, we must leave!\" said Wilson, after drinking two glasses of whiskey."
+  },
+  "153": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "They left the restaurant."
+  },
+  "154": {
+   "sim": 0.882,
+   "chrf": 41.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Wilson, don't look back. Someone is following us, and if so, we can pretend not to care. Wilson, let me hear your point: Why was Lubin at the restaurant?"
+  },
+  "155": {
+   "sim": 0.935,
+   "chrf": 70.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I need to get something to eat,\" Wilson replied quickly."
+  },
+  "156": {
+   "sim": 0.811,
+   "chrf": 52.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I congratulate you, Wilson, on your accurate assumption. I couldn't have done any better. \""
+  },
+  "157": {
+   "sim": 0.689,
+   "chrf": 61.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Wilson was red with joy, and Sholmes continued:"
+  },
+  "158": {
+   "sim": 0.823,
+   "chrf": 45.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I need to buy something to eat. Well, after that, perhaps, as Miniart declared in his interview, I should make sure I go to the Château de Crozon. I have to go there to not disappoint him. But I won't go there, which will take more time than he will. \""
+  },
+  "159": {
+   "sim": 0.816,
+   "chrf": 43.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Ah!\" said Wilson, startled."
+  },
+  "160": {
+   "sim": 0.796,
+   "chrf": 44.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You, my friend, will walk this street, you will take two or three carts. Then come back, pick up the carts we left at the train station, and rush to the Elysee Palace."
+  },
+  "161": {
+   "sim": 0.741,
+   "chrf": 42.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "What if I reach the Elysee Palace?"
+  },
+  "162": {
+   "sim": 0.914,
+   "chrf": 63.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Sit in a room, go to sleep, and wait for my orders.\""
+  },
+  "163": {
+   "sim": 0.823,
+   "chrf": 58.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Wilson was very proud of the important assignment he had been given and set about doing his work. Herlock went to the Schoms railway station, bought a ticket and boarded the Amiens Express train where the Count and the Countess de Grosjean were already seated. He saluted them, lit his tobacco, and quietly smoked in the corridor. The train left. Ten minutes later he sat down on a seat beside the Countess and said to her:"
+  },
+  "164": {
+   "sim": 0.764,
+   "chrf": 17.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Do you have a ring, Mom?\""
+  },
+  "165": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "166": {
+   "sim": 0.891,
+   "chrf": 51.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Will you let me see it, please?\""
+  },
+  "167": {
+   "sim": 0.722,
+   "chrf": 42.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He picked it up and looked at it closely."
+  },
+  "168": {
+   "sim": 0.915,
+   "chrf": 63.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Just as I suspected: it is an artificial diamond.\""
+  },
+  "169": {
+   "sim": 0.709,
+   "chrf": 27.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Is it a diamond that has been produced?"
+  },
+  "170": {
+   "sim": 0.885,
+   "chrf": 49.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Yes; there is a new process of heating diamond powder until it melts and then shaping it into a single stone.\""
+  },
+  "171": {
+   "sim": 0.893,
+   "chrf": 56.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"But my diamond is real.\""
+  },
+  "172": {
+   "sim": 0.588,
+   "chrf": 39.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes, it is your enemy, but it is not yours.\""
+  },
+  "173": {
+   "sim": 0.706,
+   "chrf": 85.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Where is mine?"
+  },
+  "174": {
+   "sim": 0.617,
+   "chrf": 21.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "It is in the possession of Arsen Lubin."
+  },
+  "175": {
+   "sim": 0.564,
+   "chrf": 16.3,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Is this a rock?\" \"\""
+  },
+  "176": {
+   "sim": 0.527,
+   "chrf": 29.3,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "It was used instead of your toothpaste and entered Herr Pleissen's toothpaste, which was later found."
+  },
+  "177": {
+   "sim": 0.758,
+   "chrf": 53.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"So you think this is a lie?\""
+  },
+  "178": {
+   "sim": 0.897,
+   "chrf": 38.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Totally false.\""
+  },
+  "179": {
+   "sim": 0.885,
+   "chrf": 72.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The Countess was overwhelmed with surprise and sorrow, while her husband gazed at the diamond with an incredulous look. Finally, he stopped:"
+  },
+  "180": {
+   "sim": 0.852,
+   "chrf": 52.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Is this possible? Why didn't they steal it and end up with it? How did they steal it?"
+  },
+  "181": {
+   "sim": 0.869,
+   "chrf": 53.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"That's what I'm going to find out.\""
+  },
+  "182": {
+   "sim": 0.733,
+   "chrf": 74.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Is the Château de Crozon there?"
+  },
+  "183": {
+   "sim": 0.864,
+   "chrf": 56.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No. I leave the train station and go to Grail and return to Paris. That's where the game between me and Arsene Lubin should be. In fact, the game has already started and Lubin thinks I'm going to the castle. \""
+  },
+  "184": {
+   "sim": 0.697,
+   "chrf": 15.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But...\""
+  },
+  "185": {
+   "sim": 0.583,
+   "chrf": 21.4,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"What do you want, ma? Your own enmity is important, isn't it? '"
+  },
+  "186": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "187": {
+   "sim": 0.895,
+   "chrf": 50.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"It's okay, don't worry. I have a more difficult task. I promise to return the real diamond to you within ten days."
+  },
+  "188": {
+   "sim": 0.938,
+   "chrf": 66.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The train slowed down. He took the fake diamond from his pocket and opened the door. The Count cried out:"
+  },
+  "189": {
+   "sim": 0.691,
+   "chrf": 30.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"It is not the train that is going to go. You're going down the aisle. '"
+  },
+  "190": {
+   "sim": 0.657,
+   "chrf": 26.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"That's my thought. If Lubin found anyone in my path, he would now be missing me. I say goodbye. \""
+  },
+  "191": {
+   "sim": 0.894,
+   "chrf": 61.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "One employee fought in vain. After the train departed, the Englishman went to the station desk. Forty minutes later, he jumped on a train that had just landed in Paris before midnight. He crossed the platform, entered the dining room, exited through another door, and jumped into a rental car."
+  },
+  "192": {
+   "sim": 0.516,
+   "chrf": 23.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The driver - Ryu Klabron.\""
+  },
+  "193": {
+   "sim": 0.842,
+   "chrf": 55.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Concluding that no one was following him, he stopped the carriage at the end of the street and began a careful inspection of Monsieur Dedinen's house and two houses nearby. He measured some distances and recorded those measurements in his notebook."
+  },
+  "194": {
+   "sim": 0.976,
+   "chrf": 71.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Driver - Avenue Henri-Martin.\""
+  },
+  "195": {
+   "sim": 0.891,
+   "chrf": 58.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He stopped the carriage at the corner of that street and the Rue de la Pompe, and went down the street in front of house No. 134, the house of the late Baron d'Houdrec, and two houses nearby. He measured the width of the facades of the respective houses and calculated the depth of the small gardens in front of them."
+  },
+  "196": {
+   "sim": 0.845,
+   "chrf": 62.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The street was deserted, and it was very dark under its four rows of trees. With a considerable gap between them, some gas lamps struggled in vain to illuminate the deep shadows. One of them threw dim light on a part of the house and Shomes saw the \"Rent-On\" sign pasted on the gate, the unattended walkways around the small lawn and the large open windows of the vacant house."
+  },
+  "197": {
+   "sim": 0.91,
+   "chrf": 48.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I think,\" he said to himself, \"that the house has been vacant since the baron's death. . . Aaah! How much better if I could go in and see the murder scene!"
+  },
+  "198": {
+   "sim": 0.834,
+   "chrf": 64.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "As soon as he got the idea, he tried to implement it. But how to do that? He could not cross the gate; it was too high. So he took a flashlight from his pocket and a skeleton key that he always carried. Later, he discovered, to his great surprise, that the gate was not locked; in fact, it was open three or four inches. He entered the garden, careful to leave Kate as she saw him - half-open. But he did not walk far from the gate, and that is when he stopped. He saw a light pass through one of the windows on the second floor."
+  },
+  "199": {
+   "sim": 0.942,
+   "chrf": 67.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He saw light passing through the second window and the third window, but he could see nothing but a shadowy figure outlined on the walls of the rooms. The light descended to the first floor and went from room to room for a long time."
+  },
+  "200": {
+   "sim": 0.739,
+   "chrf": 46.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Who walks at one o'clock in the morning to the house where Baron d'Houdrec was killed?\" asked Herlock Scholms himself with deep curiosity."
+  },
+  "201": {
+   "sim": 0.907,
+   "chrf": 60.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The only way to find out was to enter the house himself. He left the house without hesitating. But when the gas from the street lamp passed through the beacon, the man must have seen him, for the light inside the house had suddenly gone out and Herlock Sholmes never saw it again. Slowly, he knocked on the door. It was also open. As no sound was heard, he advanced through the corridor, reached the foot of the stairs, and climbed to the first floor. There is the same silence, the same darkness."
+  },
+  "202": {
+   "sim": 0.928,
+   "chrf": 58.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He entered a room and approached a window that was dimly lit from outside. Looking through the window, he saw beyond doubt that the man had gone down another staircase and escaped through another door. The man was walking through the bushes along the wall that separated the two gardens."
+  },
+  "203": {
+   "sim": 0.574,
+   "chrf": 32.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Duce!\" said Sholmes, \"he will escape.\""
+  },
+  "204": {
+   "sim": 0.9,
+   "chrf": 55.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He rushed down the stairs and jumped over the steps, eager to stop the man from retreating. But he could not see anyone, and due to the darkness, it took him a few seconds to recognize a large figure moving through the bushes. This gave the Englishman a chance to think. Why didn't the man escape, and how easily could he have? Or was he there to observe the movements of the intruder who had disturbed him in the mysterious work?"
+  },
+  "205": {
+   "sim": 0.679,
+   "chrf": 54.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"In any case,\" concluded Sholmes, \"it is not Lubin; he will be very competent. It could be one of his men."
+  },
+  "206": {
+   "sim": 0.903,
+   "chrf": 47.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "For several minutes Herlock Shomes stood motionless, his gaze fixed on the enemy, the detective staring at him. But since the enemy was passive and the Englishman would not waste time idly waiting, he saw to it that his pistol was in good condition, took the knife out of the casing, and then walked towards the enemy, displaying a degree of indifference and skill to danger for which he was renowned."
+  },
+  "207": {
+   "sim": 0.882,
+   "chrf": 60.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He heard a tapping sound; it was his opponent preparing his pistol. Herlock Shomes dared to leap into the bush and wrestled with his opponent. There was a sharp, intense struggle, during which Shomes suspected the man was trying to take a knife. But the Englishman, believing that his opponent was an associate of Arsène Lupin, fought with extraordinary strength and determination, eager to win the first trick in the game with that formidable opponent. He pushed his opponent to the ground, held him there by the weight of his body, grabbed his throat with one hand, took the light bulb with his other hand, pressed the button, and shone a light into the prisoner's face."
+  },
+  "208": {
+   "sim": 0.954,
+   "chrf": 46.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Wilson!\" he exclaimed."
+  },
+  "209": {
+   "sim": 0.877,
+   "chrf": 54.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Herlock Sholmes!\" cried a weak, suffocating voice."
+  },
+  "210": {
+   "sim": 0.911,
+   "chrf": 60.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "For a long time they were silent, bewildered, and stupid. The scream of a car tore the air. A slight breeze shook the leaves. Suddenly, Herlock Sholmes grabbed his friend by the shoulders, and shook him severely, and he shouted:"
+  },
+  "211": {
+   "sim": 0.871,
+   "chrf": 62.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What are youse doing here? The word. . . What is . . . Did I tell you to hide in the bushes and watch me? '"
+  },
+  "212": {
+   "sim": 0.918,
+   "chrf": 41.1,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"I'm spying on you!\" murmured Wilson, \"Why, I don't know if it's you.\""
+  },
+  "213": {
+   "sim": 0.943,
+   "chrf": 73.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"But what are you doing here? You should be in bed. \""
+  },
+  "214": {
+   "sim": 0.991,
+   "chrf": 78.2,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"I was in bed.\""
+  },
+  "215": {
+   "sim": 0.874,
+   "chrf": 24.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You should be sleeping.\""
+  },
+  "216": {
+   "sim": 0.958,
+   "chrf": 35.7,
+   "ratio": 2.07,
+   "why": [],
+   "back": "\"I was sleeping.\""
+  },
+  "217": {
+   "sim": 0.995,
+   "chrf": 87.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, what brought you here?\" asked Sholmes."
+  },
+  "218": {
+   "sim": 0.973,
+   "chrf": 80.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Your letter.\""
+  },
+  "219": {
+   "sim": 0.939,
+   "chrf": 70.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Is this my letter? I don't understand. \""
+  },
+  "220": {
+   "sim": 0.994,
+   "chrf": 94.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, a messenger brought it to me at the hotel.\""
+  },
+  "221": {
+   "sim": 0.677,
+   "chrf": 18.8,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Did I have it? What is crazy about you?"
+  },
+  "222": {
+   "sim": 0.894,
+   "chrf": 43.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"That is true - I swear.\""
+  },
+  "223": {
+   "sim": 0.809,
+   "chrf": 90.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Where is the letter?"
+  },
+  "224": {
+   "sim": 0.885,
+   "chrf": 65.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Wilson gave him a piece of paper, which he read under the light of his lamp. It was as follows:"
+  },
+  "225": {
+   "sim": 0.902,
+   "chrf": 58.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Wilson, come immediately to Henry-Martin Avenue. The house is empty. Visit the entire place and make a proper plan. Then return to the hotel. - Herlock Shomes. \""
+  },
+  "226": {
+   "sim": 0.94,
+   "chrf": 77.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"As I was measuring the rooms, I saw a shadow in the garden. I had only one idea, \"Wilson said."
+  },
+  "227": {
+   "sim": 0.911,
+   "chrf": 50.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"It was to capture the shadow. . . And that idea is great. . . But remember this, Wilson, when you receive a letter from me, it must be signed by me, not forged."
+  },
+  "228": {
+   "sim": 0.954,
+   "chrf": 54.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Ah!\" exclaimed Wilson, \"then the letter was not from you,\" he was sure."
+  },
+  "229": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "230": {
+   "sim": 0.864,
+   "chrf": 39.7,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"So who sent it?\""
+  },
+  "231": {
+   "sim": 0.774,
+   "chrf": 21.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Arsen Lubin.\""
+  },
+  "232": {
+   "sim": 0.668,
+   "chrf": 17.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Why? Why? \"he asked."
+  },
+  "233": {
+   "sim": 0.727,
+   "chrf": 52.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't know, that's what worries me. I don't understand why he had such a hard time bothering you. I wouldn't be surprised if he sent me on such a stupid mission; but what was his purpose in bothering you? \""
+  },
+  "234": {
+   "sim": 0.887,
+   "chrf": 40.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I have to rush to the hotel.\""
+  },
+  "235": {
+   "sim": 0.878,
+   "chrf": 43.2,
+   "ratio": 2.7,
+   "why": [],
+   "back": "\"Then I must do the same, Wilson.\""
+  },
+  "236": {
+   "sim": 0.89,
+   "chrf": 53.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "They reached the gate. Wilson, who was in front, grabbed it and pulled it away."
+  },
+  "237": {
+   "sim": 0.933,
+   "chrf": 53.8,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Ah! Did you close it? \"he said."
+  },
+  "238": {
+   "sim": 0.866,
+   "chrf": 42.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"No, I left it open to some extent.\""
+  },
+  "239": {
+   "sim": 0.828,
+   "chrf": 46.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "Sholmes tried the door; then, shocked, he looked at the lock. A truth appeared to him:"
+  },
+  "240": {
+   "sim": 0.945,
+   "chrf": 48.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"O God! It's locked! Locked up with a key!"
+  },
+  "241": {
+   "sim": 0.692,
+   "chrf": 54.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He shook the door with all his might; then, realizing the futility of his efforts, he hung up his hands in despair, and murmured in a stammer:"
+  },
+  "242": {
+   "sim": 0.828,
+   "chrf": 60.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Now I understand everything - it's lupine. He had already predicted that I would leave the train at the Grail station, and if I were to begin my investigation this evening, he would have prepared this neat little trap for me. And he was kind enough to send a companion to share my captivity. All this was done to make me miss a day and perhaps to teach me to look after my work."
+  },
+  "243": {
+   "sim": 0.756,
+   "chrf": 59.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "You mean we are prisoners?"
+  },
+  "244": {
+   "sim": 0.798,
+   "chrf": 54.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Right. Herlach Scholms and Wilson are prisoners of the Arsène Loup. It is a bad beginning; but the one who laughs at the end is the best. \""
+  },
+  "245": {
+   "sim": 0.801,
+   "chrf": 29.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Wilson took Sholmes'hand and said the following:"
+  },
+  "246": {
+   "sim": 0.915,
+   "chrf": 31.1,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Look! ... Look up! ... A light!"
+  },
+  "247": {
+   "sim": 0.897,
+   "chrf": 55.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The light came through a window on the first floor. The two men ran, climbed the stairs they had used when they had come out a short time before, and entered the room, which was lit up again. A small candle was burning in the center of the room. There was a basket near it. It contained a bottle, fried chicken and a loaf of bread."
+  },
+  "248": {
+   "sim": 0.926,
+   "chrf": 62.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Sholmes was very happy and laughed heartily."
+  },
+  "249": {
+   "sim": 0.927,
+   "chrf": 50.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Wonderful! You've been invited to dinner. It is a very beautiful place, a real fairy world. Come on Wilson, get excited! This is not a funeral. It's very funny. \""
+  },
+  "250": {
+   "sim": 0.911,
+   "chrf": 42.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Are you sure this is really funny?\" asked Wilson, in a sad voice."
+  },
+  "251": {
+   "sim": 0.684,
+   "chrf": 39.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Am I sure?\" asked Sholmes, excited, the excitement too much to be natural. \"To be honest, it was the funniest thing I've ever seen. And it's a great joke! What a clever satire of this Arsène Loubon! He fools you in the most elegant and subtle ways. I won't miss this party no matter how much money is in the UK bank. Come on Wilson, you're making me sad. You must manifest a quality higher than misfortune. I don't think you have any reason to complain, not really."
+  },
+  "252": {
+   "sim": 0.925,
+   "chrf": 54.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "After a while he restored Wilson to normal through good humour and satire and made him drink a piece of chicken and a glass of wine. But when the candle was extinguished and they prepared to stay there that night with only the carpet as a cushion and the hard wall as a pillow, they saw the grim, farcical side of the situation. That incident does not make for a pleasant page in the memoirs of the legendary detective."
+  },
+  "253": {
+   "sim": 0.904,
+   "chrf": 60.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The next morning, Wilson woke up stiff and cold. A small noise caught his attention: Herlock Shomes was kneeling on the floor, watching some sand particles, and reading some chalk marks, now almost extinct. The marks formed some figures and numbers, which he marked in his notebook."
+  },
+  "254": {
+   "sim": 0.914,
+   "chrf": 68.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "While Wilson was with him, who was deeply interested in the work, he explored each room and found similar chalk marks in two others. He also noticed two circles on oak boards, an arrow on a wooden frame, and four figures on four steps in the staircase. At the end of an hour, Wilson said:"
+  },
+  "255": {
+   "sim": 0.659,
+   "chrf": 22.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Are those numbers correct?\""
+  },
+  "256": {
+   "sim": 0.84,
+   "chrf": 57.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I don't know; but, in any case, they mean something,\" replied Sholmes, who in his delight at his new discoveries forgot the inconveniences of the night."
+  },
+  "257": {
+   "sim": 0.845,
+   "chrf": 58.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It's very obvious,\" Wilson said, \"that they represent the number of pieces on the ground.\""
+  },
+  "258": {
+   "sim": 0.781,
+   "chrf": 12.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Aha!\" he said."
+  },
+  "259": {
+   "sim": 0.741,
+   "chrf": 49.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Yes. Also, the two circles are so that you can easily detect that the boards are wrong, and the arrow points in the direction the boards are moving."
+  },
+  "260": {
+   "sim": 0.964,
+   "chrf": 71.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Herlock Sholmes looked at Wilson in amazement."
+  },
+  "261": {
+   "sim": 0.594,
+   "chrf": 37.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Aha! My dear friend, how do you know so much? Your intuition shows that I am very incompetent in that area."
+  },
+  "262": {
+   "sim": 0.805,
+   "chrf": 43.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Oh! It's very simple, \"Wilson said proudly,\" I saw the signs last night, either on your instructions, or on the instructions of Arsene Lubin, because you wrote me a letter. \""
+  },
+  "263": {
+   "sim": 0.901,
+   "chrf": 54.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "At that time, Wilson faced more danger than he had when he fought Herlock Sholmes on the plantation. Then he wanted to strangle him. But, suppressing his feelings, Sholmes made a face, intended to convey a smile, and said the following:"
+  },
+  "264": {
+   "sim": 0.803,
+   "chrf": 66.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes, Wilson, you have done well, and your work shows commendable progress. But, tell me, have you applied your observation and analytical skills to any other subjects? I may benefit from your assumptions."
+  },
+  "265": {
+   "sim": 0.774,
+   "chrf": 16.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Oh! No, I did not go beyond that."
+  },
+  "266": {
+   "sim": 0.706,
+   "chrf": 36.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"That's sad. Your introduction was very promising. But since that is enough, we can go."
+  },
+  "267": {
+   "sim": 0.861,
+   "chrf": 42.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Go! But how can we leave?"
+  },
+  "268": {
+   "sim": 0.75,
+   "chrf": 56.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The way out is for all the honest: through the gate."
+  },
+  "269": {
+   "sim": 0.974,
+   "chrf": 56.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"But it's locked.\""
+  },
+  "270": {
+   "sim": 0.986,
+   "chrf": 86.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It will be opened.\""
+  },
+  "271": {
+   "sim": 0.967,
+   "chrf": 69.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"By whom?"
+  },
+  "272": {
+   "sim": 0.655,
+   "chrf": 48.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Please call the two guards who are walking down that road."
+  },
+  "273": {
+   "sim": 0.697,
+   "chrf": 15.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But...\""
+  },
+  "274": {
+   "sim": 0.617,
+   "chrf": 13.0,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"What is?"
+  },
+  "275": {
+   "sim": 0.733,
+   "chrf": 51.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"This is very shameful. What will be said when it is revealed that Herlach Scholms and Wilson are prisoners of the Arsène Loup?"
+  },
+  "276": {
+   "sim": 0.831,
+   "chrf": 55.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Of course, I understand that they will laugh,\" replied Herlock Sholmes, dryly, with a forehead wrinkled, \"but we cannot set up house in this place.\""
+  },
+  "277": {
+   "sim": 0.582,
+   "chrf": 64.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Would you not try to find another way?"
+  },
+  "278": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "279": {
+   "sim": 0.824,
+   "chrf": 45.5,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"But the one who brought us food did not pass through the garden. There has to be another way. Let's go look for it, don't bother the police. '"
+  },
+  "280": {
+   "sim": 0.859,
+   "chrf": 66.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You are right, but you have forgotten that all the detectives in Paris have been trying to find it for the last six months, and that I searched the house from top to bottom while you slept. Aha! We are not used to chasing people like my dear Wilson, Arsene Lubin. He leaves no trace."
+  },
+  "281": {
+   "sim": 0.838,
+   "chrf": 63.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "At eleven o'clock Herlock Sholmes and Wilson were released, and they were taken to the nearest police station, where the commissary, after subjecting them to a severe trial, released them in good faith, which was very annoying."
+  },
+  "282": {
+   "sim": 0.855,
+   "chrf": 43.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Sorry, sir, this unfortunate incident has happened. You'll have a bad impression of French hospitality. Oh God! And what a night it was! Aaah! That wicked Lupin does not discriminate against anyone."
+  },
+  "283": {
+   "sim": 0.894,
+   "chrf": 63.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "They went to their hotel in a car. Wilson asked for the key to his room in the office."
+  },
+  "284": {
+   "sim": 0.88,
+   "chrf": 46.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "After some searching, the clerk answered with great surprise:"
+  },
+  "285": {
+   "sim": 0.761,
+   "chrf": 34.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"But, sir, you have left that room.\""
+  },
+  "286": {
+   "sim": 0.61,
+   "chrf": 39.6,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Did I leave it? When?"
+  },
+  "287": {
+   "sim": 0.958,
+   "chrf": 71.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"This morning, by letter, your friend brought me here.\""
+  },
+  "288": {
+   "sim": 0.98,
+   "chrf": 80.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"What friend?\""
+  },
+  "289": {
+   "sim": 0.931,
+   "chrf": 79.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"The great man who brought your letter... Aaah! Your card is still attached to the letter. Here they are. \""
+  },
+  "290": {
+   "sim": 0.992,
+   "chrf": 85.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Wilson looked at them. Of course, it was one of his cards, and the letter was in his handwriting."
+  },
+  "291": {
+   "sim": 0.881,
+   "chrf": 48.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"God!\" he murmured, \"This is another trick of his,\" he said, and said aloud: \"Where is my luggage?\""
+  },
+  "292": {
+   "sim": 0.744,
+   "chrf": 90.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Your friend took it."
+  },
+  "293": {
+   "sim": 0.874,
+   "chrf": 44.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Aha! . . . Did you give it to him?"
+  },
+  "294": {
+   "sim": 0.849,
+   "chrf": 42.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Of course; based on your letter and card.\""
+  },
+  "295": {
+   "sim": 0.971,
+   "chrf": 55.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Of course... Of course. \""
+  },
+  "296": {
+   "sim": 0.874,
+   "chrf": 67.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They left the hotel and walked slowly and carefully through the Champselizées. The street was bright and cheerful in the clear autumn sunshine; the air was pleasant and pleasant."
+  },
+  "297": {
+   "sim": 0.883,
+   "chrf": 69.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "At Rond-Point, Herlock Sholmes ignited his tobacco pipe. Wilson then spoke:"
+  },
+  "298": {
+   "sim": 0.917,
+   "chrf": 64.8,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Sholmes, I cannot understand you. You are very calm and without any anger. They play with you like a cat plays with a mouse, yet you don't say a word. \""
+  },
+  "299": {
+   "sim": 0.883,
+   "chrf": 34.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Sholmes paused as he answered:"
+  },
+  "300": {
+   "sim": 0.987,
+   "chrf": 76.5,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Wilson, I was thinking about your card.\""
+  },
+  "301": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "302": {
+   "sim": 0.829,
+   "chrf": 50.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"The important thing is that here is a man who, thinking that a fight might break out with us, gets our handwriting samples and he has one or more of your cards. Now, have you considered how much of that fact suggests caution and skill?"
+  },
+  "303": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "304": {
+   "sim": 0.863,
+   "chrf": 38.7,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Well, Wilson, it takes the skill of someone like Herlock Shomes to beat a well-prepared opponent. But, as you can see, Wilson, I lost in the first round."
+  },
+  "305": {
+   "sim": 0.811,
+   "chrf": 86.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "At six o'clock the École de France published the following article in its evening edition:"
+  },
+  "306": {
+   "sim": 0.902,
+   "chrf": 62.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"This morning on Monday, the police commissioner of the sixteenth district, Thenaert, released both Herlock Sholmes and his friend Wilson. They were both confined in the house of the late Baron d'Houdrec. They had a very pleasant night there, thanks to the care and concern of Arsène Lubin."
+  },
+  "307": {
+   "sim": 0.652,
+   "chrf": 39.8,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Along with other problems they face, their property was also robbed, and as a result, they have filed a formal complaint against Arsene Lubin."
+  },
+  "308": {
+   "sim": 0.621,
+   "chrf": 43.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Arsen Lubin, satisfied that he had given them a small rebuke, hoped that these bigwigs would not push him to more drastic measures."
+  },
+  "309": {
+   "sim": 0.791,
+   "chrf": 42.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Bah!\" said Herlock, crushing the paper in Sholmes's hand, \"it is just child's play!\" The only criticism I can say of Arsen Lubin is this: he acts to please the audience. There is so much devotion in it."
+  },
+  "310": {
+   "sim": 0.859,
+   "chrf": 54.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Aha! Sholmes, you are a wonderful man! You are capable of controlling your anger. Nothing will disturb you. \""
+  },
+  "311": {
+   "sim": 0.82,
+   "chrf": 55.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No, nothing is troubling me,\" replied Sholmes, in a voice trembling with indignation; \"and what is the use of losing my temper?\" ... I am very confident about the final result; I will be the last one to say it. \""
+  }
+ }
+}

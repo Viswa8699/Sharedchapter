@@ -25,7 +25,7 @@
 
 **English:** “He’s bin favoured,” said Disko, dryly.
 
-**தமிழ்:** "அவருக்குச் சலுகை வழங்கப்பட்டுள்ளது" என்று டிஸ்கோ காய்ந்த குரலில் கூறினார்.
+**தமிழ்:** "அவன் அதிர்ஷ்டசாலிதான்," என்று டிஸ்கோ வறட்சியான குரலில் சொன்னார்.
 
 **தமிழ் சொல்வது (back-translation):** "He's been offered," Disco said in a dry voice.
 
@@ -33,7 +33,7 @@
 
 **English:** “Right an’ jest; jest an’ right. No one asks you to do nothin’. There’s a heap as you can do, for Otto he went overboard on Le Have. I mistrust he lost his grip in a gale we f’und there. Anyways, he never come back to deny it. You’ve turned up, plain, plumb providential for all concerned. I mistrust, though, there’s ruther few things you kin do. Ain’t thet so?”
 
-**தமிழ்:** சரியானதும் நகைச்சுவையும்; நகைச்சுவையும் சரியானது. யாரும் உங்களை எதுவும் செய்யச் சொல்லவில்லை. உங்களால் முடிந்தவரை நிறைய இருக்கிறது, ஏனென்றால் ஓட்டோ லே ஹேவ் விஷயத்தில் கொஞ்சம் அதிகமாகவே போய்விட்டார். நாங்கள் அங்கு கண்ட புயலில் அவர் தனது பிடியை இழந்தார் என்று நான் நம்பவில்லை. எப்படியிருந்தாலும், அதை மறுக்க அவர் திரும்பி வரவில்லை. நீங்கள் வந்திருப்பது, சம்பந்தப்பட்ட அனைவருக்கும் வெளிப்படையான, திட்டவட்டமான தெய்வீக ஏற்பாடு. இருப்பினும், நீங்கள் செய்யக்கூடிய விஷயங்கள் சிலவே என்று நான் நம்புகிறேன். அப்படித்தானே?
+**தமிழ்:** "நியாயம்தான், சரிதான். யாரும் உன்னைச் சும்மா இருக்கச் சொல்லவில்லை. நீ செய்ய நிறைய வேலை இருக்கிறது; ஏனென்றால் ஓட்டோ லே ஹேவ் அருகே கடலில் விழுந்துவிட்டான். அங்கே அடித்த புயலில் அவன் பிடி நழுவியிருக்கும் என்று நினைக்கிறேன். எப்படியோ, அதை மறுத்துச் சொல்ல அவன் திரும்பி வரவில்லை. எல்லோருக்கும் கடவுள் அனுப்பியது போல நீ வந்து சேர்ந்திருக்கிறாய். ஆனால் உன்னால் செய்ய முடிந்தவை கொஞ்சம்தான் இருக்கும் என்று நினைக்கிறேன். அப்படித்தானே?"
 
 **தமிழ் சொல்வது (back-translation):** Correct and humorous; the joke is correct. No one asked you to do anything. There's a lot you can do, because Otto Le Havre is a little too much into it. I don't believe he lost his grip in the storm we saw there. He did not return to deny it, however. What you have come to is a clear, definite divine provision for all concerned. However, I believe there are only a few things you can do. Is that so?
 
@@ -41,7 +41,7 @@
 
 **English:** “Haow? Lobster-car?”
 
-**தமிழ்:** "என்ன? லாப்ஸ்டர்-காரா?"
+**தமிழ்:** "எப்படி? இறால் கூண்டா?"
 
 **தமிழ் சொல்வது (back-translation):** "What the? Lopster - Kara?
 
@@ -49,7 +49,7 @@
 
 **English:** “Lay a-holt o’ that tackle, then. Behind ye!”
 
-**தமிழ்:** "அப்படியானால், அந்தப் பிடியை விட்டுவிடுங்கள்." "பின்னால் வாருங்கள்!"
+**தமிழ்:** "அப்படியானால் அந்தக் கயிற்றைப் பிடி. உனக்குப் பின்னால் இருக்கிறது!"
 
 **தமிழ் சொல்வது (back-translation):** "If so, release the grip." "Come on back!"
 
@@ -57,7 +57,7 @@
 
 **English:** “Penn reads a heap. Most of what he says is so⁠—’cep’ when it comes to a caount o’ fish⁠—eh?”
 
-**தமிழ்:** "பென் நிறைய படிக்கிறார். மீன்களைப் பற்றி அவர் சொல்வது எல்லாம் - 'செப்' என்று இருக்கிறது - ஏ?"
+**தமிழ்:** "பென் நிறையப் படிப்பார். அவர் சொல்வதில் பெரும்பாலானவை உண்மைதான், மீன்களை எண்ணும் விஷயத்தைத் தவிர, என்ன?"
 
 **தமிழ் சொல்வது (back-translation):** "Ben reads a lot. All he says about fish is,'Sep'- eh?
 
@@ -65,7 +65,7 @@
 
 **English:** “A matter o’ seven seasons,” returned Tom Platt coolly. “Good stowin’s good stowin’ all the same, an’ there’s a right an’ a wrong way o’ stowin’ ballast even. If you’d ever seen four hundred ton o’ iron set into the⁠—”
 
-**தமிழ்:** "ஏழு பருவங்கள் சம்பந்தப்பட்ட விஷயம்," என்று டாம் பிளாட் அமைதியாக பதிலளித்தார். "எப்படியிருந்தாலும், நல்ல சேமிப்பு நல்ல சேமிப்புதான், மேலும் பாரத்தை சேமிப்பதில் சரியான மற்றும் தவறான வழிகள் உள்ளன. நீங்கள் எப்போதாவது நானூறு டன் இரும்பை அமைத்ததைப் பார்த்திருந்தால்—"
+**தமிழ்:** "ஏழு பருவங்கள் ஆகிவிட்டன," என்று டாம் பிளாட் அமைதியாகப் பதிலளித்தார். "இருந்தாலும், நன்றாக அடுக்குவது என்றால் நன்றாக அடுக்குவதுதான். கப்பலின் அடிப்பாரத்தை அடுக்குவதற்குக்கூட சரியான வழியும் தவறான வழியும் உண்டு. நானூறு டன் இரும்பை அடுக்குவதை நீ பார்த்திருந்தால்—"
 
 **தமிழ் சொல்வது (back-translation):** "The matter concerns seven seasons," replied Tom Platt calmly. "Anyway, good savings is good savings, and there are right and wrong ways to save weight. If you ever saw four hundred tons of iron laid down - "
 
@@ -73,7 +73,7 @@
 
 **English:** “Dad ain’t mistook this time. Penn’s a sure ’nuff loony.”
 
-**தமிழ்:** "அப்பா இந்த முறை தவறாக நினைக்கவில்லை. பென் ஒரு முட்டாள் தான்."
+**தமிழ்:** "அப்பா இந்த முறை தவறாக நினைக்கவில்லை. பென் உண்மையிலேயே மனம் குழம்பியவர்தான்."
 
 **தமிழ் சொல்வது (back-translation):** "Daddy didn't think anything wrong this time. Ben is an idiot. "
 
@@ -81,7 +81,7 @@
 
 **English:** “Quiet! He’s larnin’, an’ has not the names good yet. Go on, Harve.”
 
-**தமிழ்:** "அமைதியாக இரு! அவன் கற்றுக் கொண்டிருக்கிறான், அவனுக்கு இன்னும் நல்ல பெயர்கள் தெரியாது. தொடர்ந்து படி, ஹார்வே."
+**தமிழ்:** "சும்மா இரு! அவன் கற்றுக்கொண்டிருக்கிறான், பெயர்கள் இன்னும் சரியாகத் தெரியாது. நீ சொல்லு, ஹார்வே."
 
 **தமிழ் சொல்வது (back-translation):** "Be calm! He is learning, and he still doesn't know good names. Keep going, Harvey. "
 
@@ -89,7 +89,7 @@
 
 **English:** “Don’t doubt it. Ye wun’t, though. Dress daown! Dress daown! Penn’ll pitch while you two bait up.”
 
-**தமிழ்:** "சந்தேகப்பட வேண்டாம். நீங்கள் செய்ய மாட்டீர்கள். உடை கழட்டுங்கள்! உடை கழட்டுங்கள்! நீங்கள் இருவரும் தூண்டில் போடும்போது பென்ல் சுழற்சி செய்வார்."
+**தமிழ்:** "சந்தேகமே இல்லை. ஆனால் நீங்கள் செய்ய மாட்டீர்கள். மீனைச் சுத்தம் செய்ய வாருங்கள்! சுத்தம் செய்ய வாருங்கள்! நீங்கள் இருவரும் தூண்டிலில் இரை மாட்டும்போது பென் மீனை எடுத்துப் போடுவார்."
 
 **தமிழ் சொல்வது (back-translation):** "Don't be suspicious. You won't do it. Take off your clothes! Take off your clothes! When you both put the bait, the pen will spin.
 
@@ -97,7 +97,7 @@
 
 **English:** “Pshaw! This is just one o’ Dad’s blame experiments. He don’t trawl ’less there’s mighty good reason fer it. Dad knows. Thet’s why he’s baitin’ ez he is. We’ll hev her saggin’ full when we take her up er we won’t see a fin.”
 
-**தமிழ்:** "ச்சே!" இது அப்பா செய்த ஒரு பிளேம் பரிசோதனை மட்டுமே. அதற்கு மிகச் சிறந்த காரணம் இல்லையென்றால் அவர் இழுக்க மாட்டார். அப்பாவுக்குத் தெரியும். அதனால்தான் அவர் தூண்டப்படுகிறார். அவளை மேலே தூக்கும்போது அவள் தொய்வடைந்துவிடுவாள், இல்லையென்றால் அவளது துடுப்பைக் காண முடியாது.
+**தமிழ்:** "ச்சே! இது அப்பாவின் பரிசோதனைகளில் ஒன்றுதான். மிக நல்ல காரணம் இல்லாமல் அவர் நீண்ட தூண்டில் கயிற்றைப் போட மாட்டார். அப்பாவுக்குத் தெரியும். அதனால்தான் இப்படி இரை மாட்டுகிறார். கயிற்றை மேலே இழுக்கும்போது ஒன்று மீன்களால் நிறைந்து தொங்கும், இல்லையென்றால் ஒரு மீனைக்கூடப் பார்க்க மாட்டோம்."
 
 **தமிழ் சொல்வது (back-translation):** "Ssay!" It was just a flame test Dad did. He won't pull over unless there's a very good reason for it. My father knows. That's why he's motivated. She will sag when she is lifted up, otherwise her fin will not be visible.
 
@@ -105,7 +105,7 @@
 
 **English:** (Chorus.)
 
-**தமிழ்:** (கூட்டுப்பாடி.)
+**தமிழ்:** (எல்லோரும் சேர்ந்து.)
 
 **தமிழ் சொல்வது (back-translation):** (Collaborative.)
 
@@ -113,7 +113,7 @@
 
 **English:** “It’s six an’ twenty Sundays sence las’ we saw the land, With fifteen hunder quintal, An’ fifteen hunder quintal, ‘Teen hunder toppin’ quintal, ‘Twix’ old ’Queereau an’ Grand!”
 
-**தமிழ்:** "நாங்கள் நிலத்தை கடைசியாகப் பார்த்ததிலிருந்து அறுபது வருடங்கள் ஆகிவிட்டன, பதினைந்து ஆயிரம் குவிண்டால், பதினைந்து ஆயிரம் குவிண்டால், 'மூன்று ஆயிரம் டாப்' குவிண்டால், 'இரண்டு' பழைய 'குயிரோ' மற்றும் கிராண்ட்!"
+**தமிழ்:** "கடைசியாக நாங்கள் கரையைப் பார்த்து இருபத்தாறு ஞாயிறுகள் ஆகிவிட்டன; ஆயிரத்து ஐந்நூறு குவிண்டால், ஆயிரத்து ஐந்நூறு குவிண்டால் மீனோடு, பழைய குவேரோவுக்கும் கிராண்டுக்கும் நடுவே!"
 
 **தமிழ் சொல்வது (back-translation):** Sixty years have passed since we last saw the land, fifteen thousand quintals, fifteen thousand quintals,'three thousand top'quintals,'two'old'quieros'and the Grand!
 
@@ -121,7 +121,7 @@
 
 **English:** A mutter of dissent ran round the bunks. “Outboard, yes; inboard, things can happen,” said Disko. “Don’t you go makin’ a mock of Jonahs, young feller.”
 
-**தமிழ்:** படுக்கையருகில் இருந்தவர்கள் மத்தியில் அதிருப்தி ஓங்கியது. "படகு வெளியே இருந்தாலும், உள்ளே இருந்தாலும் ஏதேனும் நடக்கலாம்," என்று டிஸ்கோ சொன்னார். "யோனாவை ஏளனம் செய்யாதே, இளைஞனே."
+**தமிழ்:** படுக்கைகளில் இருந்தவர்களிடையே எதிர்ப்பு முணுமுணுப்பு எழுந்தது. "கப்பலுக்கு வெளியே சரி; ஆனால் கப்பலுக்குள்ளே ஏதாவது நடக்கலாம்," என்று டிஸ்கோ சொன்னார். "யோனாக்களைக் கேலி செய்யாதே, தம்பி."
 
 **தமிழ் சொல்வது (back-translation):** There was a murmur of discontent among those at the bedside. "Anything can happen, whether the boat is out or in," said Disco. Dont make fun of Jonah, young man.
 
@@ -153,7 +153,7 @@
 
 **English:** “Sim’on Peter Ca’houn he said, an’ he was jest right, abaout Lorin’, ‘Ha’af on the taown,’ he said, ‘an’ t’other ha’af blame fool; an’ they told me she’s married a ’ich man.’ Sim’on Peter Ca’houn he hedn’t no roof to his mouth, an’ talked that way.”
 
-**தமிழ்:** "சிமோன் பீட்டர் காஹூன் சொன்னார், அவர் சொன்னது முற்றிலும் சரி, லோரினைப் பற்றி, 'ஹாஃப் ஆன் தி டவுன்,' அவர் சொன்னார், 'மற்றொரு ஹாப் பிளேம் ஃபூல்; அவள் ஒரு 'இச்' மனிதனை மணந்து கொண்டாள் என்று அவர்கள் என்னிடம் சொன்னார்கள்.' சிமோன் பீட்டர் காஹூனுக்கு ஒரு கூரை கூட இல்லை, அதனால் அப்படி பேசினார்."
+**தமிழ்:** "லோரினைப் பற்றி சைமன் பீட்டர் காஹூன் சொன்னது சரிதான். 'பாதி ஊர் தயவில் வாழ்பவன், மீதி முழு முட்டாள்; அவளோ ஒரு பணக்காரனைத் திருமணம் செய்துகொண்டதாகச் சொன்னார்கள்' என்றார். சைமன் பீட்டர் காஹூனுக்கு வாயின் மேலண்ணம் இல்லை, அதனால் அப்படித்தான் பேசுவார்."
 
 **தமிழ் சொல்வது (back-translation):** Simone Peter Cahoon said, he was absolutely right, about Lorraine,'Half on the town,'he said,'another hop flame fool; they told me she married an'itch'man.'Simone Peter Cahoon didn't even have a roof, so he spoke like that. '
 
@@ -161,7 +161,7 @@
 
 **English:** Disko held his tongue, and wrought over the logbook that he kept in a hatchet-faced, square hand; this was the kind of thing that ran on, page after soiled page:
 
-**தமிழ்:** டிஸ்கோ தன் பேச்சைக் கட்டுப்படுத்திக் கொண்டு, ஒரு கோடாரி முகம் கொண்ட, சதுரமான கையால் வைத்திருந்த நாட்குறிப்பில் எழுதிக் கொண்டிருந்தான்; இது இப்படித்தான், அழுக்கான பக்கத்திற்குப் பின் பக்கம் ஓடிக்கொண்டிருந்தது:
+**தமிழ்:** டிஸ்கோ எதுவும் பேசாமல், தன் கூர்மையான சதுர எழுத்துகளில் நாட்குறிப்பை எழுதிக்கொண்டிருந்தார். அழுக்கான பக்கம் பக்கமாக அது இப்படித்தான் போனது:
 
 **தமிழ் சொல்வது (back-translation):** Disco was controlling his speech and writing in a diary held in an axe-faced, square hand; this is how it was, running from dirty page to dirty page:
 
@@ -169,7 +169,7 @@
 
 **English:** “Par derrière chez ma tante, Il’y a un bois joli, Et le rossignol y chante Et le jour et la nuit⁠ ⁠…
 
-**தமிழ்:** என் மாமியார் வீட்டுக்கு பின்னால், ஒரு அழகான மரம் இருக்கிறது, அதில் ஒரு செவ்வரிப்புப் பனிப்பாறை பாடுகிறது, அது பகலும் இரவும் பாடுகிறது...
+**தமிழ்:** "என் அத்தை வீட்டுக்குப் பின்னால் ஓர் அழகான சோலை இருக்கிறது; அங்கே வானம்பாடி பகலும் இரவும் பாடுகிறது...
 
 **தமிழ் சொல்வது (back-translation):** Behind my in-laws'house, there is a beautiful tree with a rectangular glacier singing, it sings day and night...
 
@@ -177,7 +177,7 @@
 
 **English:** Que donneriez vous, belle, Qui l’amènerait ici? Je donnerai Québec, Sorel et Saint Denis.”
 
-**தமிழ்:** "அழகே, நீங்கள் யாருக்குக் கொடுப்பீர்கள், யார் இதை இங்கே கொண்டு வருவார்கள்? நான் கியூபெக், சோரல் மற்றும் செயின்ட் டெனிஸைக் கொடுக்கிறேன்."
+**தமிழ்:** அழகியே, அவரை இங்கே அழைத்து வருபவருக்கு நீ என்ன கொடுப்பாய்? கியூபெக்கையும், சோரலையும், செயின்ட் டெனிஸையும் கொடுப்பேன்."
 
 **தமிழ் சொல்வது (back-translation):** "Beautiful, to whom will you give it, and who will bring it here?" I give Quebec, Soral and St. Denis.
 
@@ -193,7 +193,7 @@
 
 **English:** “Dunno but that’s so,” said Disko, who saw his way to an honourable retreat from a fit of the dignities.
 
-**தமிழ்:** "தெரியாது, ஆனால் அதுதான் உண்மை" என்று டிஸ்கோ கூறினார், அவர் அந்தப் பிரமுகர்களிடமிருந்து கௌரவமான முறையில் விலகிக் கொள்ளும் வழியைக் கண்டார்.
+**தமிழ்:** "அப்படியும் இருக்கலாம்," என்று டிஸ்கோ சொன்னார். தன் கௌரவக் கோபத்திலிருந்து மரியாதையோடு பின்வாங்க அவருக்கு ஒரு வழி கிடைத்தது.
 
 **தமிழ் சொல்வது (back-translation):** "Don't know, but that's the truth," said Disco, who found a way to get away from the dignitaries in a dignified way.
 
@@ -225,7 +225,7 @@
 
 **English:** “Why don’t he git out, then? Who’s hinderin’?” said the other.
 
-**தமிழ்:** "அவர் ஏன் வெளியே வரவில்லை? யார் தடுக்கிறார்கள்?" என்று மற்றவர் கூறினார்.
+**தமிழ்:** "அப்படியானால் அவர் ஏன் வெளியே போகவில்லை? யார் தடுக்கிறார்கள்?" என்று மற்றவர் கேட்டார்.
 
 **தமிழ் சொல்வது (back-translation):** "Why didn't he come out? Who is stopping them? "said another.
 
@@ -233,7 +233,7 @@
 
 **English:** “What did you pick me up for?” the stranger groaned. “Disko, what did you pick me up for?”
 
-**தமிழ்:** "என்னை எதற்காக அழைத்து வந்தாய்?" என்று அந்த அந்நியர் முனகினார். "டிஸ்கோ, என்னை எதற்காக அழைத்து வந்தாய்?"
+**தமிழ்:** "என்னை எதற்காகக் கடலிலிருந்து தூக்கினீர்கள்?" என்று அந்த அந்நியர் முனகினார். "டிஸ்கோ, என்னை எதற்காகத் தூக்கினீர்கள்?"
 
 **தமிழ் சொல்வது (back-translation):** "Why did you bring me here?" the stranger asked. "Disco, why did you bring me here?"
 
@@ -241,7 +241,7 @@
 
 **English:** “We don’t feel like guyin’ any now,” said Disko.
 
-**தமிழ்:** "இப்போது எதையும் முயற்சி செய்ய எங்களுக்கு விருப்பமில்லை," என்று டிஸ்கோ கூறினார்.
+**தமிழ்:** "இப்போது யாரையும் கேலி செய்யும் மனநிலையில் நாங்கள் இல்லை," என்று டிஸ்கோ கூறினார்.
 
 **தமிழ் சொல்வது (back-translation):** "We don't want to try anything now," Disco said.
 
@@ -257,7 +257,7 @@
 
 **English:** Said Harvey to Dan, as they turned in after watch:
 
-**தமிழ்:** காவலுக்குப் பிறகு அவர்கள் திரும்பியபோது ஹார்வி டானிடம் கூறினார்:
+**தமிழ்:** காவல் முடிந்து படுக்கப் போகும்போது ஹார்வே டானிடம் சொன்னான்:
 
 **தமிழ் சொல்வது (back-translation):** When they returned after the detention, Harvey told Don:
 
@@ -265,7 +265,7 @@
 
 **English:** Disko was smoking in all his shore dignity and a pair of beautiful carpet-slippers. “You’re gettin’ ez crazy as poor Harve. You two go araound gigglin’ an’ squinchin’ an’ kickin’ each other under the table till there’s no peace in the haouse,” said he.
 
-**தமிழ்:** டிஸ்கோ தனது கரையில் இருந்த கம்பீரத்துடன் புகைபிடித்துக் கொண்டு ஒரு ஜோடி அழகான கம்பள செருப்புகளை அணிந்திருந்தார். "ஏழை ஹார்வேவைப் போலவே நீங்களும் பைத்தியம் பிடிக்கிறீர்கள்." நீங்கள் இருவரும் சிரித்துக்கொண்டும், முகம் சுளித்தபடியும், ஒருவரையொருவர் மேஜைக்கு அடியில் உதைத்தும் வீட்டில் அமைதி நிலவும் வரை விளையாடுங்கள்," என்று அவர் கூறினார்.
+**தமிழ்:** டிஸ்கோ கரையில் இருக்கும்போது காட்டும் முழுக் கம்பீரத்தோடு, அழகான கம்பளச் செருப்புகளை அணிந்து புகைபிடித்துக்கொண்டிருந்தார். "நீயும் பாவம் ஹார்வேயைப் போலவே பைத்தியமாகிக்கொண்டு வருகிறாய். நீங்கள் இருவரும் சிரிப்பதும், முகம் சுளிப்பதும், மேஜைக்கு அடியில் ஒருவரையொருவர் உதைப்பதுமாக இருக்கிறீர்கள்; வீட்டில் நிம்மதியே இல்லை," என்றார்.
 
 **தமிழ் சொல்வது (back-translation):** Disco was smoking with the majesty on his banks and was wearing a pair of beautiful carpet sandals. You're mad, like poor Harvey.'You two laugh, you frown, you kick each other under the table, and play until the house is quiet,'he said.
 
@@ -289,7 +289,7 @@
 
 **English:** The woman who could not lift her head a week ago scrambled down the ladder, and stood aghast amid the mess and tangle aft.
 
-**தமிழ்:** ஒரு வாரத்துக்கு முன்னாடி தலையை தூக்க முடியாதவ, இப்ப ஏணியில் இருந்து கீழே இறங்கி வந்து, பின்னாடி இருந்த குழப்பத்தையும், சிக்கலையும் பார்த்து அப்படியே அசந்து போயிட்டா.
+**தமிழ்:** ஒரு வாரத்துக்கு முன் தலையைத் தூக்கவே முடியாதிருந்த அந்தப் பெண், ஏணியில் வேகமாக இறங்கி வந்து, கப்பலின் பின்பகுதியில் இருந்த குப்பையையும் சிக்கலையும் பார்த்துத் திகைத்து நின்றார்.
 
 **தமிழ் சொல்வது (back-translation):** Unable to lift his head a week ago, he came down the ladder and was stunned to see the chaos and trouble behind.
 
@@ -305,7 +305,7 @@
 
 **English:** “I hevn’t done anything to your boy or fer your boy excep’ make him work a piece an’ learn him how to handle the hog-yoke,” said Disko. “He has twice my boy’s head for figgers.”
 
-**தமிழ்:** "நான் உங்கள் மகனுக்கு அல்லது உங்கள் மகனின் தந்தைக்கு எதிராக எந்தத் தவறும் செய்யவில்லை, அவனை வேலைக்கு அமர்த்தி, மாட்டுக்கலப்பையை எப்படிப் பயன்படுத்துவது என்று கற்றுக்கொடுத்ததைத் தவிர," என்று டிஸ்கோ கூறினார். "அவன் என் மகனின் தலையை விட இரண்டு மடங்கு பெரியவன்."
+**தமிழ்:** "உங்கள் மகனை நான் கொஞ்சம் வேலை செய்ய வைத்தேன், கடல் அளவுக்கருவியைப் பயன்படுத்தக் கற்றுக்கொடுத்தேன். அதைத் தவிர வேறு எதுவும் செய்யவில்லை," என்று டிஸ்கோ கூறினார். "கணக்கில் அவனுக்கு என் மகனை விட இரண்டு மடங்கு மூளை."
 
 **தமிழ் சொல்வது (back-translation):** "I have done nothing wrong against your son or your son's father, except hire him and teach him how to use a cow-calf," said Disco. He is twice the size of my sons head.
 
@@ -313,7 +313,7 @@
 
 **English:** “Don’t make me out much of a fellow, does it?”
 
-**தமிழ்:** "நான் உனக்கு ஒரு நண்பனாகவே இல்லை என்று நினைக்கிறாயா?"
+**தமிழ்:** "அப்படியென்றால் நான் பெரிய ஆள் ஒன்றும் இல்லை என்றுதானே ஆகிறது?"
 
 **தமிழ் சொல்வது (back-translation):** "You think I'm not a friend?"
 
@@ -337,7 +337,7 @@
 
 **English:** “Oh, that’s it, is it,” said Cheyne. “I’m only a poor summer boarder, and you’re⁠—”
 
-**தமிழ்:** "ஓ, அப்படியா," என்று சேய்ன் கூறினார். "நான் ஒரு ஏழை கோடைக்கால உறைவிடத்தில் தங்கியிருப்பவன், நீங்கள்—"
+**தமிழ்:** "ஓ, அப்படியா," என்று சேய்ன் கூறினார். "நான் கோடையில் வந்து தங்கும் ஒரு ஏழை விருந்தாளி, நீங்களோ—"
 
 **தமிழ் சொல்வது (back-translation):** "Oh, yes," said the Cheyenne. "I am a poor summer lodger, and you -"
 
@@ -345,7 +345,7 @@
 
 **English:** “Dispepsy? Pshaw⁠—too bad. We’ll wait for the readin’, an’ then we’ll quit, an’ catch the tide.”
 
-**தமிழ்:** "டிஸ்பெப்சியா?" ச்சே! நாங்கள் வாசிப்புக்காக காத்திருப்போம், பின்னர் நாங்கள் வெளியேறி, அலைகளைப் பிடிப்போம்.
+**தமிழ்:** "அஜீரணமா? அடடா, பாவம். பெயர்களை வாசிக்கும் வரை காத்திருப்போம், பிறகு கிளம்பி அலை ஏற்றத்தைப் பிடிப்போம்."
 
 **தமிழ் சொல்வது (back-translation):** "Dyspepsia?" "Shhh! We'll wait for the reading, then we'll leave, and catch the waves.
 
@@ -361,7 +361,7 @@
 
 **English:** “Guess ’twould be ’baout’s well to git daown to the wharf,” said Disko. “It’s close in along with them Dagoes, an’ the fresh air will fresh Mrs. Cheyne up.”
 
-**தமிழ்:** "அவர்கள் படகுத் துறையில் இறங்குவது நல்லது என்று நினைக்கிறேன்," என்று டிஸ்கோ கூறினார். "அவர்கள் டகோக்களுடன் நெருக்கமாக இருப்பார்கள், மேலும் புதிய காற்று திருமதி. சைனை புத்துணர்ச்சியடையச் செய்யும்."
+**தமிழ்:** "கப்பல் துறைக்கு இறங்கிப் போவது நல்லது என்று நினைக்கிறேன்," என்று டிஸ்கோ கூறினார். "இங்கே கூட்ட நெரிசலில் மூச்சு முட்டுகிறது; புதிய காற்று திருமதி சேய்னுக்குத் தெம்பு தரும்."
 
 **தமிழ் சொல்வது (back-translation):** "I think it's good for them to get into the boating industry," Disco said. "They will be closer to the tacos, and the fresh air will be more like Mrs. It will rejuvenate the sinew. "
 
@@ -369,6 +369,6 @@
 
 **English:** “Up jib and fores’l!” shouted Disko, getting to the wheel, as the wind took her. “See you later, Harve. Dunno but I come near thinkin’ a heap o’ you an’ your folks.”
 
-**தமிழ்:** "கப்பலின் மேல் பாய்ந்து முன்னே வா!" என்று டிஸ்கோ கத்தினாள். காற்று அவளை இழுத்துச் சென்றதும், அவள் சக்கரத்தை நோக்கிச் சென்றாள். "அப்புறம் பார்ப்போம், ஹார்வே. உன்னையும் உன் குடும்பத்தையும் நினைத்து நான் வந்திருக்கிறேன் என்று நினைக்கிறேன்."
+**தமிழ்:** "முன்பாய்களை ஏற்றுங்கள்!" என்று டிஸ்கோ கத்தினார். காற்று கப்பலை இழுக்கத் தொடங்கியதும் அவர் சுக்கானைப் பிடித்தார். "பிறகு பார்ப்போம், ஹார்வே. உன்னையும் உன் குடும்பத்தையும் எனக்கு ரொம்பவே பிடித்துவிட்டது என்று நினைக்கிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** "Come on overboard!" shouted Disco. As the wind pulled her away, she went towards the wheel. "Then we'll see, Harvey. I think I have come thinking of you and your family.

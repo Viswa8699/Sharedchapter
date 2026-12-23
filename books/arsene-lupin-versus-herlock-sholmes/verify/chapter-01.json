@@ -1,0 +1,2608 @@
+{
+ "chapter": 1,
+ "paras": 355,
+ "suspect_before": 22,
+ "fixed": 17,
+ "suspect_after": 5,
+ "median_ratio": 1.16,
+ "mean_sim": 0.779,
+ "paras_detail": {
+  "1": {
+   "sim": 0.686,
+   "chrf": 45.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "On Monday, the eighth day of December last, Man Jervois, a mathematics professor at Versailles College, was searching through an old curio shop when he found a small mahogany writing desk, very happy with its many shelves."
+  },
+  "2": {
+   "sim": 0.801,
+   "chrf": 56.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"That's the perfect thing for Susan's birthday present,\" he thought. He always tried to give his daughter some simple joys, according to his simple income. After inquiring into the price, and after some hard bargaining, he bought it for sixty-five francs. While he was giving his address to the shopkeeper, a young man in fine and tasteful clothes, who was checking the availability of traditional goods, saw the writing table and immediately inquired about its price."
+  },
+  "3": {
+   "sim": 0.884,
+   "chrf": 54.9,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"It's on sale,\" the shopkeeper replied."
+  },
+  "4": {
+   "sim": 0.51,
+   "chrf": 15.7,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Aha! Is this the big man?"
+  },
+  "5": {
+   "sim": 0.634,
+   "chrf": 47.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Jervois nodded politely and left the store. He had the distinction of being the owner of an item that attracted the attention of a great man. But he had not taken a dozen steps down the street, when a young man with a hat approached him with a kindly greeting, addressing him as follows:"
+  },
+  "6": {
+   "sim": 0.704,
+   "chrf": 44.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Excuse me, sir; I am going to ask you a question which may seem irrelevant to you. That is, did you have a goal in mind when you bought that desk?"
+  },
+  "7": {
+   "sim": 0.752,
+   "chrf": 31.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No, I saw it by chance, and it blew my mind.\""
+  },
+  "8": {
+   "sim": 0.289,
+   "chrf": 18.5,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "But arent you very concerned about that?"
+  },
+  "9": {
+   "sim": 0.899,
+   "chrf": 42.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh! I'll keep it - that's all. \""
+  },
+  "10": {
+   "sim": 0.944,
+   "chrf": 50.2,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Because it could be an antique, right?\""
+  },
+  "11": {
+   "sim": 0.601,
+   "chrf": 50.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, because it's convenient,\" said Mann. The jerbois.",
+   "old_ta": "\"இல்லை; ஏனெனில் அது வசதியாக இருக்கிறது,\" என்று ஜெர்போயிஸ் கூறினார்.",
+   "old_sim": 0.529,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.661,
+   "chrf": 40.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"If so, would you agree to move it to a different table, one that would be more comfortable and in better condition?\""
+  },
+  "13": {
+   "sim": 0.574,
+   "chrf": 52.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh! It is in good condition, and I see no point in changing it."
+  },
+  "14": {
+   "sim": 0.697,
+   "chrf": 15.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But...\""
+  },
+  "15": {
+   "sim": 0.685,
+   "chrf": 42.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Monday Zerbois has an irritable temper and a sense of urgency. So he replied with irritation:"
+  },
+  "16": {
+   "sim": 0.835,
+   "chrf": 44.9,
+   "ratio": 2.15,
+   "why": [],
+   "back": "\"Sir, I beg you, do not insist any longer.\""
+  },
+  "17": {
+   "sim": 0.746,
+   "chrf": 46.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "But the young man was firm in his stance."
+  },
+  "18": {
+   "sim": 0.886,
+   "chrf": 55.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I don't know how much you paid for this, but I'll pay you double.\""
+  },
+  "19": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "20": {
+   "sim": 0.985,
+   "chrf": 89.7,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Three times the amount.\""
+  },
+  "21": {
+   "sim": 0.88,
+   "chrf": 52.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Oh! That's enough, \"said the professor, impatiently;\" I don't want to sell it. \""
+  },
+  "22": {
+   "sim": 0.718,
+   "chrf": 63.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The young man stared at him for a moment, not knowing it. Jervois would not easily forget, and then turned and walked away quickly."
+  },
+  "23": {
+   "sim": 0.933,
+   "chrf": 63.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "An hour later, the desk was brought to the professor's house on Viroflay Road. She called her daughter on the phone and said:"
+  },
+  "24": {
+   "sim": 0.898,
+   "chrf": 44.6,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"If you like it, here's one for you, Suzanne.\""
+  },
+  "25": {
+   "sim": 0.916,
+   "chrf": 58.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Suzanne was a beautiful woman who was both homosexual and affectionate. She put her arms around her father's neck and kissed him eagerly. To her, the table looked like a royal gift. That evening, with the help of the maid Hortense, she put the table in her room; then dusting it, cleaning the shelves and cupboards, she secretly placed in it her papers, stationery, correspondence, a collection of postcards, and some souvenirs of her cousin Philip.",
+   "old_ta": "சுசேன் அழகான பெண், கலகலப்பான மற்றும் பாசமான குணம் கொண்டவள். அவள் தன் தந்தையின் கழுத்தைச் சுற்றி கைகளை வைத்து, அவரை ஆவலுடன் முத்தமிட்டாள். அவளுக்கு, அந்த மேசை ஒரு அரச பரிசைப் போல இருந்தது. அன்று மாலை, வேலைக்காரியான ஹார்டென்ஸின் உதவியுடன், அவள் அந்த மேசையை தன் அறையில் வைத்தாள்; பின்னர் அதை தூசி தட்டி, அலமாரிகள் மற்றும் புறா கூடுகளை சுத்தம் செய்து, அதில் தனது ஆவணங்கள், எழுதும் பொருட்கள், கடிதப் போக்குவரத்து, அஞ்சல் அட்டைகளின் தொகுப்பு மற்றும் தனது உறவினர் பிலிப்பின் சில நினைவுப் பொருட்களை ரகசியமாக வைத்தாள்.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "26": {
+   "sim": 0.695,
+   "chrf": 66.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The next morning, at seven-thirty, Jervois went to the college. At ten o'clock, Suzanne went to meet him as usual. It was a great joy for him to see his slender figure and childish smile waiting for him at the college gate. Both of them returned home."
+  },
+  "27": {
+   "sim": 0.811,
+   "chrf": 61.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "How's your writing desk this morning?"
+  },
+  "28": {
+   "sim": 0.876,
+   "chrf": 63.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Wonderful! Hortense and I have polished the brass fittings to look like gold."
+  },
+  "29": {
+   "sim": 0.714,
+   "chrf": 20.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"So you like this?\""
+  },
+  "30": {
+   "sim": 0.68,
+   "chrf": 38.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"So happy! I don't know how I managed without it for so long! '"
+  },
+  "31": {
+   "sim": 0.554,
+   "chrf": 51.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "As they walk the path to the house, the deer. Jarbois said the following:",
+   "old_ta": "அவர்கள் வீட்டிற்கு செல்லும் பாதையில் நடந்து செல்லும்போது, மான். ஜெர்போயிஸ் கூறினார்:",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "32": {
+   "sim": 0.887,
+   "chrf": 46.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Can we go see it before breakfast?\""
+  },
+  "33": {
+   "sim": 0.892,
+   "chrf": 34.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Oh! Yes, that is a wonderful idea!"
+  },
+  "34": {
+   "sim": 0.849,
+   "chrf": 55.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She went up the stairs in front of her father, but when she reached the door of her room, she let out a scream of surprise and horror."
+  },
+  "35": {
+   "sim": 0.55,
+   "chrf": 40.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"What's the matter?\" asked Jarbois."
+  },
+  "36": {
+   "sim": 0.849,
+   "chrf": 52.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The writing desk is missing!"
+  },
+  "37": {
+   "sim": 0.751,
+   "chrf": 50.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "When the police were called, they were amazed at the simple methods used by the thief. When Susanne was not there, the servant had gone to the market. When the house was unsafe, a pushcart driver wearing an ID stopped the car in front of the house and rang the bell twice. The neighbors were not suspicious, as they did not know Hortense was at home; the man went about his business quietly and peacefully."
+  },
+  "38": {
+   "sim": 0.884,
+   "chrf": 59.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Apart from the table, no other object in the house was disturbed. Even Susan's purse, which she had left on the writing desk, had its contents intact on the adjacent desk. It was evident that the thief had come with a well-planned motive, which made the crime even more mysterious; for why did he take such a big risk for such a trivial item?"
+  },
+  "39": {
+   "sim": 0.895,
+   "chrf": 69.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The only clue the professor can provide is the strange incident that happened the previous evening. He declared:"
+  },
+  "40": {
+   "sim": 0.805,
+   "chrf": 46.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The young man was so angry at my refusal that I thought he had threatened me and left."
+  },
+  "41": {
+   "sim": 0.803,
+   "chrf": 57.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But the clue was unclear. The shopkeeper could not shed any light on the matter. He didn't know the two great men. As for the table, he bought it at an executor's sale at Sèvres for forty francs and believed he resold it at its fair price. Nothing more is known about the police investigation."
+  },
+  "42": {
+   "sim": 0.619,
+   "chrf": 36.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But Jervois considered himself to have suffered a great loss. A huge fortune must be hidden in a secret closet, which is why the young man has turned to crime."
+  },
+  "43": {
+   "sim": 0.699,
+   "chrf": 64.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"My sin, my father, what would we have done with that great wealth?\" asked Susanne."
+  },
+  "44": {
+   "sim": 0.807,
+   "chrf": 29.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"My baby! With such great wealth, you can have a very favorable marriage."
+  },
+  "45": {
+   "sim": 0.729,
+   "chrf": 50.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Susan sighed bitterly. Her ambitions do not rise higher than those of her cousin Philip, who is actually quite miserly. Life in the small house at Versailles was not as happy and content as before."
+  },
+  "46": {
+   "sim": 0.694,
+   "chrf": 35.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Two months passed. Then a strange combination of luck and bad luck followed!"
+  },
+  "47": {
+   "sim": 0.627,
+   "chrf": 62.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "On the first day of February, at five and a half, Man. Jervois entered the house with an evening newspaper, sat down on a chair, put on his nose-glass, and began to read. Since politics did not interest him, he turned to the interior of the press. Immediately his attention was drawn to an article. The title of the article:"
+  },
+  "48": {
+   "sim": 0.63,
+   "chrf": 24.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Third shake for the Press Club prize."
+  },
+  "49": {
+   "sim": 0.602,
+   "chrf": 43.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The number 514, serial 23, brings up to a million."
+  },
+  "50": {
+   "sim": 0.9,
+   "chrf": 65.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The newspaper slipped from his fingers. The walls floated before his eyes, and his heart stopped beating. He is the No. 514, holding Series 23. He bought it from a friend, and without thinking of any success, for what he owed him, behold, it was a lucky number!"
+  },
+  "51": {
+   "sim": 0.696,
+   "chrf": 59.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Quickly, he took out his notebook. Yes, he was very right. No. 514, serial 23, was written there, inside the card. But tickets?"
+  },
+  "52": {
+   "sim": 0.968,
+   "chrf": 69.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He rushed to his desk and searched the envelope in which he had the precious ticket; but he suddenly realized that the box was not there, that it had not been there for weeks. The sound of footsteps was heard on the gravel walkway coming from the street."
+  },
+  "53": {
+   "sim": 0.811,
+   "chrf": 77.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "He called out:"
+  },
+  "54": {
+   "sim": 0.636,
+   "chrf": 27.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Susan! Sussanne!"
+  },
+  "55": {
+   "sim": 0.802,
+   "chrf": 40.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She was returning after a walk. She hurried inside. In a low voice he said:"
+  },
+  "56": {
+   "sim": 0.785,
+   "chrf": 39.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Sussanne... The box... Box full of envelopes?"
+  },
+  "57": {
+   "sim": 0.747,
+   "chrf": 76.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "What box?"
+  },
+  "58": {
+   "sim": 0.895,
+   "chrf": 59.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"The painting I bought at the Louvre... It is a Saturday... It was at the end of the table."
+  },
+  "59": {
+   "sim": 0.822,
+   "chrf": 52.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Daddy, don't you remember that we used to take all those things together?\""
+  },
+  "60": {
+   "sim": 0.924,
+   "chrf": 48.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"When?"
+  },
+  "61": {
+   "sim": 0.636,
+   "chrf": 14.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"That night... You know... That night..."
+  },
+  "62": {
+   "sim": 0.893,
+   "chrf": 50.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But where? ... Tell me quick! ... Where?"
+  },
+  "63": {
+   "sim": 0.831,
+   "chrf": 55.5,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Where? Why, at the writing table."
+  },
+  "64": {
+   "sim": 0.801,
+   "chrf": 35.7,
+   "ratio": 0.82,
+   "why": [],
+   "back": "On a stolen writing desk?"
+  },
+  "65": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "66": {
+   "sim": 0.675,
+   "chrf": 32.5,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Oh, God! On the stolen table!"
+  },
+  "67": {
+   "sim": 0.891,
+   "chrf": 61.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He said the last sentence in a low voice, in a sort of daze. Then he took her hand and said in a still more low voice:"
+  },
+  "68": {
+   "sim": 0.554,
+   "chrf": 35.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "My child, there were a million of them."
+  },
+  "69": {
+   "sim": 0.853,
+   "chrf": 50.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Daddy, why didn't you tell me?\" she murmured innocently."
+  },
+  "70": {
+   "sim": 0.934,
+   "chrf": 64.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"A million!\" he repeated. It contained a ticket that had won the grand prize in the magazine lottery."
+  },
+  "71": {
+   "sim": 0.854,
+   "chrf": 72.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The colossal proportions of the disaster shocked them, and for a long time they maintained a silence which they were afraid to break. Finally, Sussanne said:"
+  },
+  "72": {
+   "sim": 0.826,
+   "chrf": 30.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But, Dad, they'll give you the same amount.\""
+  },
+  "73": {
+   "sim": 0.673,
+   "chrf": 49.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"How? On what basis?"
+  },
+  "74": {
+   "sim": 0.656,
+   "chrf": 50.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Do you want to have proof?"
+  },
+  "75": {
+   "sim": 0.966,
+   "chrf": 75.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "76": {
+   "sim": 0.759,
+   "chrf": 20.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You don't have anything?\" \"\""
+  },
+  "77": {
+   "sim": 0.937,
+   "chrf": 60.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"It was inside the box.\""
+  },
+  "78": {
+   "sim": 0.752,
+   "chrf": 73.9,
+   "ratio": 0.71,
+   "why": [],
+   "back": "In the box that disappeared."
+  },
+  "79": {
+   "sim": 0.991,
+   "chrf": 79.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes; now the thief will get the money.\""
+  },
+  "80": {
+   "sim": 0.884,
+   "chrf": 35.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Father! And that would be very bad. You have to stop it. \""
+  },
+  "81": {
+   "sim": 0.843,
+   "chrf": 52.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He was silent for a moment; then, with a surge of energy, he jumped up, stepped on the ground, and said:"
+  },
+  "82": {
+   "sim": 0.815,
+   "chrf": 51.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No, no, he will not get that one million; he will not get that! Why should he get it? Aha! He is intelligent, but he cannot do anything. If he goes to ask for money, they will arrest him. Aha! Let's see now, my dear friend!"
+  },
+  "83": {
+   "sim": 0.882,
+   "chrf": 20.4,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"What are you going to do, Dad?\""
+  },
+  "84": {
+   "sim": 0.898,
+   "chrf": 40.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No matter what happens, let's defend our legitimate rights! We will win. I own the million francs and I will get them."
+  },
+  "85": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "A few minutes later, he sent this telegram:"
+  },
+  "86": {
+   "sim": 0.82,
+   "chrf": 48.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Gouverneur crédit fancier\" rue Capucinus, Paris."
+  },
+  "87": {
+   "sim": 0.712,
+   "chrf": 44.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I have number 514, serial 23. I oppose any other owner using all legal means."
+  },
+  "88": {
+   "sim": 0.463,
+   "chrf": 43.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Jarbois.\""
+  },
+  "89": {
+   "sim": 0.956,
+   "chrf": 59.9,
+   "ratio": 0.79,
+   "why": [],
+   "back": "At the same time, the following telegram arrived at Crédit Foncier:"
+  },
+  "90": {
+   "sim": 0.639,
+   "chrf": 23.9,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Number 514, serial 23, I have."
+  },
+  "91": {
+   "sim": 0.774,
+   "chrf": 21.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Arsen Lubin.\""
+  },
+  "92": {
+   "sim": 0.87,
+   "chrf": 48.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Whenever I rush to recount one of the many extraordinary adventures in Arsène Lubin's life, I get an uneasy feeling. For it seems to me that even the most ordinary of those adventures are already familiar to my readers. In fact, none of the actions of our aptly described \"national thief\" has gone without widespread publicity. No single exploit is unexplored in all its stages. No single act is without controversy, with the distinction usually reserved for describing heroic acts."
+  },
+  "93": {
+   "sim": 0.927,
+   "chrf": 58.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "For example, who does not know the curious history of \"The Blonde Lady \"? Those curious incidents were reported in the newspapers as black headlines: \"Lottery Ticket No. 514! \" \"The crime on Henri-Martin Avenue!...\" \"Blue diamond! The interest was sparked by the intervention of the famous English detective Herlock Shomes! The excitement caused by the various ups and downs that symbolize the struggle between those famous artists! And what a sensation that day was in the streets when the newspaper reporters announced, \"Arsene Lupin arrested!\""
+  },
+  "94": {
+   "sim": 0.872,
+   "chrf": 60.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The reason I am now telling these stories over and over again is that I am creating the key to the puzzle. Those adventures were always shrouded in a certain amount of ambiguity, which I will now dispel. I reproduce old newspaper articles, I narrate old-time interviews, I deliver old-fashioned letters; but I have arranged and classified all that material, and reduced it to the bare truth. Those who assisted me in this work were Arsène Lubin, and Wilson, a friend and confidant of Herlock Shomes."
+  },
+  "95": {
+   "sim": 0.912,
+   "chrf": 54.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Everyone will remember the huge roar of laughter that greeted the release of those two telegrams. The name \"Arsène Lubin\" was evocative and promised fun for the gallery. In this case, the gallery means the whole world."
+  },
+  "96": {
+   "sim": 0.775,
+   "chrf": 55.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Credit Fancier immediately launched an investigation. Some of it turned out to be true: The lottery's Versailles branch office sold ticket number 514, Series 23, to an artillery officer named Bessie. He later fell from his horse and died. Shortly before his death, he told his companions that he had transferred his ticket to a friend."
+  },
+  "97": {
+   "sim": 0.739,
+   "chrf": 62.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I am that friend,\" affirmed Mann. The jerbois.",
+   "old_ta": "\"நான்தான் அந்த நண்பன்\" என்று மோன். ஜெர்போயிஸ் உறுதிப்படுத்தினார்.",
+   "old_sim": 0.516,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "98": {
+   "sim": 0.91,
+   "chrf": 65.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Prove it,\" replied the governor of Credit Fancier."
+  },
+  "99": {
+   "sim": 0.952,
+   "chrf": 54.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I can definitely prove it. Twenty people can say that I was a close friend of Monsieur Bessy and that we often met at the Café de la Place-d'Armes. One day, I bought him a ticket for twenty francs - just to make him feel comfortable."
+  },
+  "100": {
+   "sim": 0.747,
+   "chrf": 68.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Do you have any witnesses to the transaction?"
+  },
+  "101": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "102": {
+   "sim": 0.911,
+   "chrf": 49.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Well, how are you going to prove it?\""
+  },
+  "103": {
+   "sim": 0.956,
+   "chrf": 58.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"By the letter he wrote me.\""
+  },
+  "104": {
+   "sim": 0.756,
+   "chrf": 83.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What letter?"
+  },
+  "105": {
+   "sim": 0.818,
+   "chrf": 73.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "A letter that was affixed to the ticket."
+  },
+  "106": {
+   "sim": 0.589,
+   "chrf": 10.6,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Bring it.\""
+  },
+  "107": {
+   "sim": 0.821,
+   "chrf": 89.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "It was stolen at the same time as the ticket purchase."
+  },
+  "108": {
+   "sim": 0.839,
+   "chrf": 42.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Well, you should have found it.\""
+  },
+  "109": {
+   "sim": 0.798,
+   "chrf": 49.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "It was soon revealed that Arsène Lubin had the letter in his hand. A short column appeared in his official journal, École de France. He is also said to be one of its major shareholders. In that passage, Arsène Lubin had declared to his lawyer and legal advisor Monsieur Dettinan that Monsieur Bessy had personally handed him the letter."
+  },
+  "110": {
+   "sim": 0.901,
+   "chrf": 63.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The announcement prompted laughter. Arsène Lubin had hired a lawyer! Arsène Lubin had appointed a well-known member of the Bar Association of Paris as his legal representative, in accordance with the norms and customs of modern society!"
+  },
+  "111": {
+   "sim": 0.592,
+   "chrf": 47.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Officer Tettinan was unhappy to meet Arsene Lubin on Monday - he was very upset about that - but he was actually hired by the mysterious gentleman and was very proud of the choice. He was willing to protect his client's interests as much as he could. He was happy to reveal Officer Bessie's letter on Monday and couldn't say why he was proud, but while it proved the transfer of the ticket, it didn't name the buyer. It was simply addressed \"My Dear Friend.\""
+  },
+  "112": {
+   "sim": 0.656,
+   "chrf": 45.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"My dear fellow! That's me, \"Arsene Lubin added in a note attached to Mann's letter. The best evidence I have of that fact is the letter itself."
+  },
+  "113": {
+   "sim": 0.721,
+   "chrf": 62.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The crowd of reporters immediately rushed to see Mon, who was able to repeat:"
+  },
+  "114": {
+   "sim": 0.879,
+   "chrf": 58.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"My dear fellow! That's me. . . Arsène Lubin stole the letter along with the lottery ticket."
+  },
+  "115": {
+   "sim": 0.875,
+   "chrf": 53.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Let him prove it!\" Lubin replied to reporters."
+  },
+  "116": {
+   "sim": 0.736,
+   "chrf": 65.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"He must have done it, because he stole the writing desk!\" said Man Jervois before the same press."
+  },
+  "117": {
+   "sim": 0.877,
+   "chrf": 70.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Let him prove it!\" replied Lubin."
+  },
+  "118": {
+   "sim": 0.78,
+   "chrf": 52.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The comedy of the two ticket holders, 514, was very interesting; the way Arsène Lubin kept quiet with the nervous mood of poor Mon Jervois was strange. The newspapers were full of the lamentations of the wretched man. He announced his misfortune with pathetic candour."
+  },
+  "119": {
+   "sim": 0.785,
+   "chrf": 45.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Understand, sir, that the thief stole Susan's dowry! Personally, I don't care one bit... But about Susan! Think of a million! Ten times a million francs! Aha! I know very well that there is a treasure on that table!"
+  },
+  "120": {
+   "sim": 0.783,
+   "chrf": 46.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "It is futile to tell him that when his desk is stolen, he does not know that the lottery ticket was in it and that, anyway, he cannot predict that the ticket will take the big prize. He will answer."
+  },
+  "121": {
+   "sim": 0.739,
+   "chrf": 45.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"That's not all! Of course he knows that... Otherwise, why would he steal a poor, miserable table?"
+  },
+  "122": {
+   "sim": 0.963,
+   "chrf": 77.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"For some reason; but certainly not for a small piece of paper, which was then worth only twenty francs.\""
+  },
+  "123": {
+   "sim": 0.873,
+   "chrf": 52.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"One million francs! He knows that... He knows everything! Aaah! He doesn't know you - he's irresponsible! ... He didn't rob you of a million francs!"
+  },
+  "124": {
+   "sim": 0.671,
+   "chrf": 48.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The dispute would have lasted much longer, but on Monday the twelfth, Arsène Lubin sent a letter to Jervois marked \"confidential,\" which read:"
+  },
+  "125": {
+   "sim": 0.898,
+   "chrf": 59.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Sir, the gallery is happy with our expense. Don't you think it's time we got serious? The situation is this: I have a ticket that I don't have a legal right to, and you have a ticket that I don't have a legal right to. None of us can do anything. You will not give up your rights to me; I will not hand over the ticket to you. Now what to do?"
+  },
+  "126": {
+   "sim": 0.847,
+   "chrf": 59.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I see only one way out of the difficulty: share the spoils. Half a million for you; half a million for me. Isn't that a fair distribution? In my view, this is an equitable solution, and that too readily available. I'll give you three days to consider this idea. On the private page of the École de France magazine on Thursday morning, M. ஆர்.எஸ். I expect to read an important message sent to them by Lupe. You would have approved of my offer. By doing so, you can get the ticket immediately; then you can collect the money and send me half a million in the manner I will describe later."
+  },
+  "127": {
+   "sim": 0.903,
+   "chrf": 53.3,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"If you refuse, I will take other steps to achieve the same result. But, apart from the serious trouble your obstinacy will cause you, the extra expenses will cost you twenty-five thousand francs."
+  },
+  "128": {
+   "sim": 0.785,
+   "chrf": 44.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Trust me, Missier, I will remain your faithful servant, Arsène Lubin.\""
+  },
+  "129": {
+   "sim": 0.655,
+   "chrf": 43.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Monday in a sudden flare-up. Gervois made a grave mistake by showing the letter and allowing a copy to be taken. His anger had spread beyond his understanding.",
+   "old_ta": "திங்கட்கிழமை அன்று, கோபத்தின் உக்கிரம் காரணமாக, ஜெர்போயிஸ் அந்தக் கடிதத்தைக் காட்டி, அதன் நகல் எடுக்க அனுமதித்ததன் மூலம் ஒரு பெரிய தவறைச் செய்தார். அவரது கோபம் அவரது விவேகத்தை மீறிவிட்டது.",
+   "old_sim": 0.488,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "130": {
+   "sim": 0.77,
+   "chrf": 48.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Nothing! He will get nothing! \"he said before a press conference. \"Will you share my property with him? It never can! Let him rip the ticket if he wants!"
+  },
+  "131": {
+   "sim": 0.846,
+   "chrf": 73.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Still, five hundred thousand francs is more than nothing."
+  },
+  "132": {
+   "sim": 0.946,
+   "chrf": 81.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"That is not the question. It is a question of my legitimate right, and I will establish that right before the courts. '"
+  },
+  "133": {
+   "sim": 0.811,
+   "chrf": 25.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What! Arsene to attack Lubin? It'll be fun. \""
+  },
+  "134": {
+   "sim": 0.927,
+   "chrf": 48.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No; but credit fancier. They have to give me a million francs. \""
+  },
+  "135": {
+   "sim": 0.939,
+   "chrf": 54.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Without showing the ticket or at least proving you bought it?\""
+  },
+  "136": {
+   "sim": 0.854,
+   "chrf": 39.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The proof is there, as Arsène Lubin confesses to stealing the writing desk."
+  },
+  "137": {
+   "sim": 0.724,
+   "chrf": 23.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "But will Arsene Lubin's words in court have any value? '"
+  },
+  "138": {
+   "sim": 0.767,
+   "chrf": 24.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's okay; I'll fight and win.\""
+  },
+  "139": {
+   "sim": 0.68,
+   "chrf": 46.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The fair was filled with joy; and races were built in the hope that Lupin would win. The following Thursday, the eagerly awaited private column in the École de France was read by the public, but it was not published by M. ஆர்.எஸ். Lupin has no answer. Jervois Arsène did not respond to Lupin's letter. That is the declaration of war."
+  },
+  "140": {
+   "sim": 0.757,
+   "chrf": 40.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "That evening newspapers reported that MLE Suzanne Jervois had been kidnapped."
+  },
+  "141": {
+   "sim": 0.796,
+   "chrf": 58.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The most entertaining aspect of Arsène Lubin's plays is the humorous attitude of the Paris police. Arsène Lubin speaks, plans, writes, commands, intimidates, and acts as if the police were absent. They never figure in his calculations."
+  },
+  "142": {
+   "sim": 0.853,
+   "chrf": 57.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "The police are doing their best. But what can they do against an enemy that insults and ignores them?"
+  },
+  "143": {
+   "sim": 0.888,
+   "chrf": 54.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Suzanne had left the house ten minutes before ten o'clock; this is the servant's testimony. When she left college, at ten minutes past five, her father did not find her where she usually waited for him. So, something must have happened on the way Sussanne walked from home to college. Two neighbours had met her near the house, about three hundred yards away. A lady had seen her on the avenue as a young woman who resembled her appearance. No one else had seen her."
+  },
+  "144": {
+   "sim": 0.859,
+   "chrf": 62.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Investigations were made in all directions; the staff of the railway and street railway lines were questioned, but none of them saw anything about the missing girl. However, in Ville-d'Avray, they found a shopkeeper who had provided petrol for a vehicle that had arrived from Paris on the day of the kidnapping. There was a blonde-haired woman at the scene - she was very blonde, as the witness said. An hour later, the vehicle passed through Ville-d'Avray again on its way from Versailles to Paris. The shopkeeper said that there is now a second woman in the vehicle, who is very veiled. Without a doubt, she is Suzanne Jervois."
+  },
+  "145": {
+   "sim": 0.663,
+   "chrf": 61.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The abduction must have taken place in broad daylight, in a busy street in the heart of the city. कैसा हैं? Where is it No cries were heard; no suspicious activity was observed. The shopkeeper described the vehicle as a twenty-four horsepower royal-blue limousine manufactured by Peugeot & Co. Later, investigations were conducted at the Grand-Garage, managed by Madame Bob-Walthour, who specialized in smuggling by automobiles. He rented a Peugeot limousine that day for a blond woman, who he had never seen before or since.",
+   "old_ta": "நகரின் மையப்பகுதியில், அடிக்கடி மக்கள் நடமாட்டம் உள்ள ஒரு தெருவில், பட்டப்பகலில் தான் இந்த கடத்தல் நடந்திருக்க வேண்டும். எப்படி? எந்த இடத்தில்? எந்த சத்தமும் கேட்கவில்லை; சந்தேகப்படும்படியான எந்த செயலும் காணப்படவில்லை. கடைக்காரர் அந்த வாகனத்தை பியூஜியன் & கோ நிறுவனத்தால் தயாரிக்கப்பட்ட இருபத்தி நான்கு குதிரைத்திறன் கொண்ட அரச நீல நிற லிமோசின் என்று விவரித்தார். பின்னர், மாடம் பாப்-வால்த்தூர் நடத்தி வந்த கிராண்ட்-கேரேஜில் விசாரணைகள் நடத்தப்பட்டன. அவர் வாகனங்கள் மூலம் கடத்தல்களில் நிபுணத்துவம் பெற்றவர். அவர் அன்று ஒரு பியூஜியன் லிமோசினை ஒரு பொன்னிற முடி கொண்ட பெண்ணுக்கு வாடகைக்கு கொடுத்தார். அந்த பெண்ணை அவர் இதற்கு முன்பும் பார்த்ததில்லை, அதற்குப் பிறகும் பார்த்ததில்லை என்று தெரியவந்தது.",
+   "old_sim": 0.509,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "146": {
+   "sim": 0.391,
+   "chrf": 39.9,
+   "ratio": 0.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "Who was the driver?"
+  },
+  "147": {
+   "sim": 0.788,
+   "chrf": 46.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The day before, a young man I had been engaged to, Ernest, had come with good recommendations."
+  },
+  "148": {
+   "sim": 0.764,
+   "chrf": 85.2,
+   "ratio": 1.94,
+   "why": [],
+   "back": "Is he here now?"
+  },
+  "149": {
+   "sim": 0.985,
+   "chrf": 78.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"No. He brought the machine back, but I haven't seen him since, \"said Madame Bob-Walthour."
+  },
+  "150": {
+   "sim": 0.968,
+   "chrf": 74.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Do you know where you can find him?\""
+  },
+  "151": {
+   "sim": 0.941,
+   "chrf": 85.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You can see the people who recommended him to me. Here are the names."
+  },
+  "152": {
+   "sim": 0.929,
+   "chrf": 70.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Upon investigation, it was revealed that none of these men knew the man named Ernest. The recommendations were forged."
+  },
+  "153": {
+   "sim": 0.899,
+   "chrf": 56.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The police tried to wipe out every clue, but it did not go anywhere. The mystery remained unsolved."
+  },
+  "154": {
+   "sim": 0.622,
+   "chrf": 66.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "On Monday, Jervois lacked the strength or courage to wage such an unequal battle. The demise of his daughter shattered him; he surrendered to the enemy. A short notice at the École de France announced his unconditional surrender."
+  },
+  "155": {
+   "sim": 0.683,
+   "chrf": 66.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Two days later, Mann. Jervois went to the office of Crédit Foncier and gave the lottery ticket number 514, serial 23, to the governor, who exclaimed:"
+  },
+  "156": {
+   "sim": 0.822,
+   "chrf": 30.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Aha! You've got it! He gave it back to you!"
+  },
+  "157": {
+   "sim": 0.601,
+   "chrf": 47.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"It was misplaced. \"That's all,\" Mann replied. The jerbois.",
+   "old_ta": "\"அது தவறாக வைக்கப்பட்டது. அவ்வளவுதான்,\" என்று மான். ஜெர்போயிஸ் பதிலளித்தார்.",
+   "old_sim": 0.499,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "158": {
+   "sim": 0.979,
+   "chrf": 53.2,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"But you pretended it was stolen.\""
+  },
+  "159": {
+   "sim": 0.829,
+   "chrf": 67.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"At first, I thought it was... But here it is. \""
+  },
+  "160": {
+   "sim": 0.896,
+   "chrf": 37.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"We'll need some evidence to make sure you got a ticket.\""
+  },
+  "161": {
+   "sim": 0.684,
+   "chrf": 41.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Will the buyer's letter be sufficient, Mr. Bessie?\""
+  },
+  "162": {
+   "sim": 0.712,
+   "chrf": 38.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes, that's enough.\""
+  },
+  "163": {
+   "sim": 0.628,
+   "chrf": 49.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Here it is,\" said Mon. Jervois showed the letter."
+  },
+  "164": {
+   "sim": 0.874,
+   "chrf": 56.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Okay. Leave these documents with us. According to the rules of the lottery, we have fifteen days to investigate your claim. I'll let you know when I need to get your money. I am sure you would like this matter to end as I would like it to end without further publicity."
+  },
+  "165": {
+   "sim": 0.616,
+   "chrf": 8.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "166": {
+   "sim": 0.831,
+   "chrf": 70.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Monday. Jervois and the governor henceforth maintained a discreet silence. But somehow the secret was revealed. Because it was soon publicly known that Arsène Lubin had returned the lottery ticket to Mon. The jerbois. The public received the news with surprise and admiration. Of course, he is a brave sportsman. He thus threw an important trump card, such as a precious ticket, on the table. But, it is true, he still retained the trump card of equal importance. However, what if the young woman escapes? What if the hostage held by Arsène Lubin is rescued?"
+  },
+  "167": {
+   "sim": 0.81,
+   "chrf": 61.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The police thought they had found the enemy's weak spot, and now they redoubled their efforts. Arsène Lubin removed the weapons by his own act, crushed by the wheels of his own intrigue, stripped of every drop of the millions of pennies desired... Now public interest is concentrated in his opponent's camp."
+  },
+  "168": {
+   "sim": 0.736,
+   "chrf": 51.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "But it was necessary to find Susan. She was not found, nor did she escape. Arsène Lubin was, therefore, admittedly the first to win. But the game is not over yet. The most difficult thing was left. Miley. Jervois is at his disposal. He will hold her until he has received five hundred thousand francs. But how and where does such a transfer take place? A meeting should be arranged for this. That's when Mann. Will Jervois be able to warn the police and save his daughter, but not his money? The professor was interviewed. But he was very reluctant. His answer:"
+  },
+  "169": {
+   "sim": 0.871,
+   "chrf": 30.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I don't need to say anything.\""
+  },
+  "170": {
+   "sim": 0.614,
+   "chrf": 34.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"And the jerbois?\" \"\""
+  },
+  "171": {
+   "sim": 0.728,
+   "chrf": 42.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The search is ongoing."
+  },
+  "172": {
+   "sim": 0.75,
+   "chrf": 52.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "But has Arsene Lubin written to you?"
+  },
+  "173": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "174": {
+   "sim": 0.65,
+   "chrf": 48.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Will you swear to it?"
+  },
+  "175": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "176": {
+   "sim": 0.917,
+   "chrf": 73.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"That is true, indeed. What are his instructions?"
+  },
+  "177": {
+   "sim": 0.871,
+   "chrf": 30.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I don't need to say anything.\""
+  },
+  "178": {
+   "sim": 0.62,
+   "chrf": 47.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Then the interviewers are the deer. They attacked Dedinan, finding him to be just as prudish."
+  },
+  "179": {
+   "sim": 0.77,
+   "chrf": 44.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Lupin sir is my client and I cannot talk about his affairs,\" he replied with a sort of heavy look."
+  },
+  "180": {
+   "sim": 0.851,
+   "chrf": 62.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "These mysteries irritated the gallery. Apparently, some secret negotiations were going on. Arsène Lubin had his net's traps trimmed and tightened, while the police were on the prowl. The Zerbois were under constant surveillance day and night. Three other possible outcomes - arrest, victory, or a ridiculous and pitiful miscarriage - were freely discussed; but the public interest was only partially satisfied, and it was reserved for these pages to reveal the truth of the matter."
+  },
+  "181": {
+   "sim": 0.585,
+   "chrf": 49.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "On Monday, March 12, Jervois received a notice from Credit Fancier. On Wednesday, he caught an hour's train to Paris. At two o'clock, he was given a thousand-rupee note with a thousand francs. As he counted them one by one in a nervous mood, the money, representing Susan's pawn, stood on the sidewalk a short distance from a carriage bank where two people were. One of the men had grey hair and an unusually sharp gaze in contrast to his poor make-up. He is Detective Kanemart, the ruthless nemesis of Arsene Lubin. Kanimart told his friend Follenfant:"
+  },
+  "182": {
+   "sim": 0.848,
+   "chrf": 78.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"In five minutes, we will see our wise friend Lubin. Is everything ready?"
+  },
+  "183": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "184": {
+   "sim": 0.789,
+   "chrf": 58.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "How many men do we have?"
+  },
+  "185": {
+   "sim": 0.777,
+   "chrf": 73.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Eight people - two of them on bicycles."
+  },
+  "186": {
+   "sim": 0.828,
+   "chrf": 70.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Enough, but not too much. Kerbois must not escape us for any reason; if he does, it is all over. He will meet Lubin at the designated place, and give him half a million in exchange for the girl, and then the game will be over. \""
+  },
+  "187": {
+   "sim": 0.764,
+   "chrf": 49.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But why didn't Gervais work with us? That's the best option, and he can keep all the money."
+  },
+  "188": {
+   "sim": 0.903,
+   "chrf": 76.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, but he is afraid that if he cheats on the other person, he will not get his daughter.\""
+  },
+  "189": {
+   "sim": 0.777,
+   "chrf": 17.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"What else?\" \"\""
+  },
+  "190": {
+   "sim": 0.978,
+   "chrf": 59.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Lupin.\""
+  },
+  "191": {
+   "sim": 0.763,
+   "chrf": 64.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Kanimart pronounced the word in a serious tone, somewhat hesitantly, as if he were speaking of a supernatural being who had already felt his claws."
+  },
+  "192": {
+   "sim": 0.828,
+   "chrf": 40.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It is very strange,\" said Follenfant, discreetly, \"that he should be forced to defend this gentleman against his will.\""
+  },
+  "193": {
+   "sim": 0.729,
+   "chrf": 69.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes, but Lubin always turns the world upside down,\" Kanimart said ruefully."
+  },
+  "194": {
+   "sim": 0.683,
+   "chrf": 46.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "A little later, Mann. Jervois appeared and began to walk down the street. At the end of the Rue de Capucin, he walked slowly, often looking out of the shop windows, and entering the main roads."
+  },
+  "195": {
+   "sim": 0.658,
+   "chrf": 40.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"More peace, more self-confidence,\" said Kanimart. A man with a million bucks would not have that calm character."
+  },
+  "196": {
+   "sim": 0.711,
+   "chrf": 87.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "What is he doing?"
+  },
+  "197": {
+   "sim": 0.701,
+   "chrf": 39.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh! Nothing, apparently. . . But I have a hunch that it was Lubin - yes, Lubin!"
+  },
+  "198": {
+   "sim": 0.564,
+   "chrf": 41.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "At that time, Man. Jervois went to a news outlet, bought a newspaper, spread it out, and began reading it as he walked slowly. After some time, he suddenly got into a vehicle that was standing by the roadside. The machine apparently was waiting for him, as it took off at speed and hid back in Medellín.",
+   "old_ta": "அந்த நேரத்தில், ஜெர்போயிஸ் ஒரு செய்தி விற்பனை நிலையத்தில் நின்றார், ஒரு செய்தித்தாள் வாங்கி, அதை விரித்து மெதுவாக நடக்க ஆரம்பித்ததும் படிக்கத் தொடங்கினார். சிறிது நேரத்திற்குப் பிறகு, அவர் திடீரென ஒரு வாகனத்தில் ஏறினார், அது நடைபாதையில் நின்றுகொண்டிருந்தது. அந்த வாகனம் அவருக்காகக் காத்திருந்தது போல், அது வேகமாக புறப்பட்டு, மெடலின் மீது திரும்பி மறைந்துவிட்டது.",
+   "old_sim": 0.534,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "199": {
+   "sim": 0.771,
+   "chrf": 56.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Nom de nom!\" shouted Kanimart, \"this is one of his old tricks!\""
+  },
+  "200": {
+   "sim": 0.561,
+   "chrf": 41.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Kanimart sped the vehicle around Maddalena. Then he smiled. At the entrance to Boulevard Malesherbes, Mon stopped the vehicle. Jarbois came down.",
+   "old_ta": "கனிமார்ட் மெடலினைச் சுற்றி வாகனத்தைத் துரத்திச் சென்றார். பின்னர், அவர் சிரித்தார். மாலெஷெர்பெஸ் பவுல்வர்டின் நுழைவாயிலில், அந்த வாகனம் நின்றது, மோன். ஜெர்போயிஸ் இறங்கினார்.",
+   "old_sim": 0.48,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "201": {
+   "sim": 0.789,
+   "chrf": 29.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Hurry, Follenfant, driver! He could be Ernest. '"
+  },
+  "202": {
+   "sim": 0.741,
+   "chrf": 58.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Follenfant interviewed the driver. His name is Gaston; he is an employee of a car rental company; ten minutes ago, an adult called him and told him to wait by the newsletter for another adult."
+  },
+  "203": {
+   "sim": 0.913,
+   "chrf": 66.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What address did the second man give?\" asked Follenfant."
+  },
+  "204": {
+   "sim": 0.731,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"There is no address. 'Boulevard Malesherpes... Avenue de Machine... Double Warrior.'That's it. '"
+  },
+  "205": {
+   "sim": 0.395,
+   "chrf": 53.2,
+   "ratio": 0.92,
+   "why": [
+    "meaning"
+   ],
+   "back": "But, this time, Mann. Jervois jumped into the first passing garage."
+  },
+  "206": {
+   "sim": 0.978,
+   "chrf": 74.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"To Concord Station, Metropolitan,\" he said to the driver."
+  },
+  "207": {
+   "sim": 0.84,
+   "chrf": 61.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He left the underground train station at Place du Palais-Royal and ordered another train to board and proceed to Place de la Bourse. Then a second journey by underground train, up Avenue de Villiers, and a third by carriage up 25 Rue Clafron."
+  },
+  "208": {
+   "sim": 0.663,
+   "chrf": 58.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "No. 25 Rue Clabron, separated from the Boulevard des Pâtinhols, has a house at an angle formed by two streets. He climbed up to the first floor and rang the bell. A large man opened the door."
+  },
+  "209": {
+   "sim": 0.619,
+   "chrf": 38.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Does the Dedinan master live here?\""
+  },
+  "210": {
+   "sim": 0.621,
+   "chrf": 50.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, that's my name. Are you the nobleman Jervois?"
+  },
+  "211": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "212": {
+   "sim": 0.627,
+   "chrf": 24.4,
+   "ratio": 2.19,
+   "why": [],
+   "back": "\"I was waiting for you. Come in. \""
+  },
+  "213": {
+   "sim": 0.686,
+   "chrf": 66.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "When Jervois entered the prosecutor's office on Monday, the clock struck three. He said:"
+  },
+  "214": {
+   "sim": 0.569,
+   "chrf": 18.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I will come at the right time. Has he come?"
+  },
+  "215": {
+   "sim": 0.972,
+   "chrf": 66.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Not yet.\""
+  },
+  "216": {
+   "sim": 0.583,
+   "chrf": 72.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Monday. Jervois sat down on a seat, wiped his forehead, and looking at his watch as if he did not know the time, inquired anxiously:",
+   "old_ta": "திங்க. ஜெர்போயிஸ் ஒரு இருக்கையில் அமர்ந்து, நெற்றியைத் துடைத்து, நேரம் தெரியாததுபோல் கடிகாரத்தைப் பார்த்து, கவலையுடன் விசாரித்தார்:",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "217": {
+   "sim": 0.736,
+   "chrf": 83.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Will he come?"
+  },
+  "218": {
+   "sim": 0.894,
+   "chrf": 61.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, sir,\" replied the lawyer, \"I don't know, but I am as much anxious and impatient to find out as you are. If he comes, he will face a big risk as the house has been under close watch for the last two weeks. They didn't believe me. \""
+  },
+  "219": {
+   "sim": 0.875,
+   "chrf": 31.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"They are suspicious of me. I don't know what the detectives found when I got here. \""
+  },
+  "220": {
+   "sim": 0.532,
+   "chrf": 30.9,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"But you..."
+  },
+  "221": {
+   "sim": 0.826,
+   "chrf": 41.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"It's not my fault,\" the professor shouted quickly. \"You can't blame me. I promised to obey his commands, and I did so. I took the money at the time he said, and I came here the way he said. I did my part sincerely - let him do what he wants!"
+  },
+  "222": {
+   "sim": 0.963,
+   "chrf": 67.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "After a moment of silence, he asked anxiously:"
+  },
+  "223": {
+   "sim": 0.985,
+   "chrf": 70.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"He'll bring my daughter, won't he?\""
+  },
+  "224": {
+   "sim": 0.844,
+   "chrf": 41.6,
+   "ratio": 2.5,
+   "why": [],
+   "back": "\"That's what I expect.\""
+  },
+  "225": {
+   "sim": 0.92,
+   "chrf": 40.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"But... Have you seen him?"
+  },
+  "226": {
+   "sim": 0.825,
+   "chrf": 50.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Me? No, not yet. He confirmed the meeting by letter. He said you two will be here, and that he would have my servants dismissed by three o'clock, and that he would not allow anyone to enter while you were there. If I do not agree to the arrangement, I shall notify him by some words in the Éco de France. But I'm a man. I was very happy to help Lubin, so I agreed."
+  },
+  "227": {
+   "sim": 0.645,
+   "chrf": 25.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Ah! How can this be? \"he asked. The jerbois.",
+   "old_ta": "\"ஆ! இது எப்படி முடியும்?\" என்று ஜெர்போயிஸ் முனகினார்.",
+   "old_sim": 0.387,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "228": {
+   "sim": 0.616,
+   "chrf": 62.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He took the notes out of his pocket and placed them on the table, dividing them into two equal parts. The two men then sat down in silence. Sometimes, man. Jarbois was listening. Did someone ring the bell?... His nervousness increased with every minute, and the deer. Tettinen also expressed considerable concern. Finally, the lawyer lost his patience. He suddenly stood up and said:"
+  },
+  "229": {
+   "sim": 0.762,
+   "chrf": 40.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"He's not coming. . . We should not expect it. That would be his stupidity. He will face greater danger."
+  },
+  "230": {
+   "sim": 0.606,
+   "chrf": 34.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "And on Monday. Gervois, distraught, stumbled over the notes with his hands on them:",
+   "old_ta": "மேலும், மனமுடைந்த ஜெர்போயிஸ், பணத்தாள்களில் கைகளை வைத்தபடி தடுமாறினார்:",
+   "old_sim": 0.408,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "231": {
+   "sim": 0.888,
+   "chrf": 57.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh! Oh God! I hope he will come. I will give all that money so that I can see my daughter again."
+  },
+  "232": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "The door opened."
+  },
+  "233": {
+   "sim": 0.621,
+   "chrf": 18.8,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Half of that is enough, Jervois.\""
+  },
+  "234": {
+   "sim": 0.922,
+   "chrf": 84.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "These words were spoken by a well-decorated young man, who now entered the room and was immediately recognized by Mon Gerbois as the person who wished to buy the table from him at Versailles. He rushed towards her."
+  },
+  "235": {
+   "sim": 0.872,
+   "chrf": 78.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Where is my daughter - my Suzanne?"
+  },
+  "236": {
+   "sim": 0.873,
+   "chrf": 50.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Arsene Lubin carefully closed the door, slowly took off his gloves and told the prosecutor:"
+  },
+  "237": {
+   "sim": 0.688,
+   "chrf": 40.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"My dear Mayor, I am deeply obliged to you for agreeing to protect my interests. I will not forget it. \""
+  },
+  "238": {
+   "sim": 0.527,
+   "chrf": 67.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Monday. Dedinan murmured:"
+  },
+  "239": {
+   "sim": 0.839,
+   "chrf": 69.1,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"But you did not ring the bell. I didn't hear the door open."
+  },
+  "240": {
+   "sim": 0.835,
+   "chrf": 52.9,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Doors and bells should work without sound. I am here, and that is what matters."
+  },
+  "241": {
+   "sim": 0.862,
+   "chrf": 76.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"My daughter! Sussanne! Where is she! \"the professor repeated."
+  },
+  "242": {
+   "sim": 0.802,
+   "chrf": 57.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"God, sir,\" said Lubin, \"what is your hurry? Your daughter will be here in a minute. \""
+  },
+  "243": {
+   "sim": 0.783,
+   "chrf": 62.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Lupin walked back and forth for a minute, then with the pompous look of a speaker, he said:"
+  },
+  "244": {
+   "sim": 0.569,
+   "chrf": 35.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Congratulations, Mr. Jervois, on your brilliant work on your way to this place.\"",
+   "old_ta": "\"கியர்போய்ஸ் அவர்களே, நீங்கள் இந்த இடத்திற்கு வந்த பயணத்தை மிகவும் புத்திசாலித்தனமாக மேற்கொண்டதற்கு எனது வாழ்த்துகள்.\"",
+   "old_sim": 0.541,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "245": {
+   "sim": 0.776,
+   "chrf": 41.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Then, upon seeing two piles of currency notes, he said:"
+  },
+  "246": {
+   "sim": 0.754,
+   "chrf": 33.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Aha! I get it! There are a million here. We must not waste time. Let me. \""
+  },
+  "247": {
+   "sim": 0.629,
+   "chrf": 38.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Just a minute,\" the lawyer said, sitting down in front of the desk. Mrs. Jervois has not yet arrived."
+  },
+  "248": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "249": {
+   "sim": 0.42,
+   "chrf": 10.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Can't you live without her?"
+  },
+  "250": {
+   "sim": 0.871,
+   "chrf": 50.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I get it! Understand! Arsène Lubin evokes only a certain optimism. He may take half a million and not rescue the hostage. Aha! People don't understand me. Because I was forced to do some extraordinary things... My goodwill is being questioned... I have always exercised great care and tact in business affairs. And, my dear sir, if you have any fears, open the window and call. There are at least a dozen detectives on the street."
+  },
+  "251": {
+   "sim": 0.846,
+   "chrf": 59.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You think so?\" \"\""
+  },
+  "252": {
+   "sim": 0.892,
+   "chrf": 85.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Arsène Lubin raised the curtain."
+  },
+  "253": {
+   "sim": 0.652,
+   "chrf": 42.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I think Gerbois cannot have been able to make out that Kanimard was a detective. What did I tell you? Here he is. \""
+  },
+  "254": {
+   "sim": 0.888,
+   "chrf": 56.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Is this possible!\" exclaimed the professor. \"But I promise you -\""
+  },
+  "255": {
+   "sim": 0.81,
+   "chrf": 51.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I hope you did not betray me... I don't doubt you, but those people are sometimes clever. Aha! I see Follenfant, Creme, and Duce - all of them are good friends of mine!"
+  },
+  "256": {
+   "sim": 0.716,
+   "chrf": 50.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Monday. Dedinon looked at Lupin in amazement. What a guarantee! He smiled as if he was in no danger, as if the child was engaged in the game. This apathy gave the prosecutor more reassurance than the presence of detectives. He left the table where the bills were. Arsène Lupin took a series of piles of notes, each containing twenty-five pieces, and gave them to Mon. Dedinan,"
+  },
+  "257": {
+   "sim": 0.825,
+   "chrf": 56.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"This is a reward for your services to Gervois and Arsène Lubin. You deserve it. \""
+  },
+  "258": {
+   "sim": 0.777,
+   "chrf": 48.8,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"You don't need to give me anything,\" the lawyer replied."
+  },
+  "259": {
+   "sim": 0.839,
+   "chrf": 67.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"What! Are you still doing this after all the trouble we've caused you? \""
+  },
+  "260": {
+   "sim": 0.557,
+   "chrf": 50.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "All the joy you have given me!"
+  },
+  "261": {
+   "sim": 0.754,
+   "chrf": 49.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"That means, dear sir, that you do not want to accept anything from Arsen Lubin. Look what a bad name means."
+  },
+  "262": {
+   "sim": 0.701,
+   "chrf": 60.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Then he paid fifty thousand francs. offered to deliver to Jervois, saying:"
+  },
+  "263": {
+   "sim": 0.634,
+   "chrf": 43.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Sir, in remembrance of our pleasant meeting, Smt. Allow me to return this to you as a wedding gift for Jervois."
+  },
+  "264": {
+   "sim": 0.458,
+   "chrf": 75.0,
+   "ratio": 1.95,
+   "why": [],
+   "back": "On Monday, Jervois took the money, but said:"
+  },
+  "265": {
+   "sim": 0.741,
+   "chrf": 72.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "My daughter will not get married."
+  },
+  "266": {
+   "sim": 0.986,
+   "chrf": 85.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"She will not marry if you refuse your consent; but she wants to marry.\""
+  },
+  "267": {
+   "sim": 0.612,
+   "chrf": 92.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "What do you know about it?"
+  },
+  "268": {
+   "sim": 0.912,
+   "chrf": 66.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I know that young girls often dream about things that their parents do not know. Fortunately, sometimes there are good spirits like Arsène Lubin who find their little secrets on the shelves of their writing desks."
+  },
+  "269": {
+   "sim": 0.717,
+   "chrf": 44.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Did you get anything else?\" the lawyer asked. \"I'm curious to know why you went to such lengths to buy that table.\""
+  },
+  "270": {
+   "sim": 0.905,
+   "chrf": 56.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"My friend, because of its historical importance, contrary to Monsieur Jervois's opinion, the table contained no treasure except a lottery ticket - which I did not know - and yet I had been looking for it for a long time. The wooden writing desk was found in the small house where Marie Walewska once lived in Boulogne, and one of its shelves is inscribed with the words :'Dedicated to the French Emperor Napoleon I, by his faithful servant, Monsieur.'And above it, at the tip of the knife, are the words :'To you, Marie.'Later, Napoleon made a similar desk for Empress Josephine; the desk, which was so much admired in Malmaison, was only a defective copy of the desk that will henceforth be part of my collection. '"
+  },
+  "271": {
+   "sim": 0.915,
+   "chrf": 54.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Aha! If I had known when I came to the store, I would have given this to you, \"said the professor."
+  },
+  "272": {
+   "sim": 0.83,
+   "chrf": 54.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Arsène Lubin smiled and replied as follows:"
+  },
+  "273": {
+   "sim": 0.826,
+   "chrf": 54.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"And you'll have the option to keep lottery ticket number 514 for your own use.\""
+  },
+  "274": {
+   "sim": 0.662,
+   "chrf": 44.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "You would not have needed to kidnap my daughter."
+  },
+  "275": {
+   "sim": 0.681,
+   "chrf": 56.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Kidnapping your daughter?"
+  },
+  "276": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "277": {
+   "sim": 0.575,
+   "chrf": 64.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"My dear sir, you are mistaken. Miley. Jervois was not abducted.",
+   "old_ta": "\"அன்புள்ள ஐயா, நீங்கள் தவறாக நினைக்கிறீர்கள். மில். ஜெர்போயிஸ் கடத்தப்படவில்லை.\"",
+   "old_sim": 0.536,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "278": {
+   "sim": 0.891,
+   "chrf": 37.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No?"
+  },
+  "279": {
+   "sim": 0.787,
+   "chrf": 50.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Definitely not. Kidnapping is violence or force. And I can assure you that he was a hostage of his own free will. \""
+  },
+  "280": {
+   "sim": 0.703,
+   "chrf": 35.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"On her wish!\" repeated Mon. Jerbois, with surprise.",
+   "old_ta": "\"அவள் விருப்பத்தின் பேரில்!\" என்று ஜெர்போயிஸ் ஆச்சரியத்துடன் மீண்டும் கூறினார்.",
+   "old_sim": 0.468,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "281": {
+   "sim": 0.754,
+   "chrf": 56.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"In fact, she almost asked to be picked up. Why, எம்.எல்.இ. Do you think that a clever young woman like Jervois, who develops an unacknowledged passion for more, would hesitate to do what is necessary to obtain her dowry? Aha! I promise you it won't be hard to make her understand that this is the only way to overcome your stubbornness."
+  },
+  "282": {
+   "sim": 0.499,
+   "chrf": 49.0,
+   "ratio": 1.32,
+   "why": [
+    "meaning"
+   ],
+   "back": "On Monday, Dedinan was overjoyed. He replied to Lubin:"
+  },
+  "283": {
+   "sim": 0.907,
+   "chrf": 67.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But I think it will be very difficult for her to listen to you. How did you approach her?"
+  },
+  "284": {
+   "sim": 0.824,
+   "chrf": 33.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Oh! I didn't approach her. I am not proud to be associated with her. A woman my friend was negotiating with."
+  },
+  "285": {
+   "sim": 0.771,
+   "chrf": 43.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "The woman with the blonde hair who was driving the car was, no doubt."
+  },
+  "286": {
+   "sim": 0.701,
+   "chrf": 63.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You're right. All arrangements were made for the first interview, which was held near the college. Since then, Smt. Jervois and his new girlfriend are traveling in Belgium and Holland in a way that will be very gratifying and instructive for a young girl. He will tell you all about it. \""
+  },
+  "287": {
+   "sim": 0.776,
+   "chrf": 61.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The bell of the front tent door rang, three times in succession, followed by two separate rings."
+  },
+  "288": {
+   "sim": 0.801,
+   "chrf": 40.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It was her,\" Lupin said. \"Monsieur Dedinan, if you please,"
+  },
+  "289": {
+   "sim": 0.903,
+   "chrf": 67.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The lawyer rushed to the door."
+  },
+  "290": {
+   "sim": 0.756,
+   "chrf": 63.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Two young women entered. One of them is Mon himself. handed over to the hands of Jervois. The other approached Lubin. She was a tall woman of good physique, very pale complexioned, and blonde hair, parted into a wave on her forehead, that shone like the setting sun. She was dressed in black and wore no jewelry; but, on the contrary, her appearance was marked by good taste and elegant beauty. Arsène Lubin spoke a few words to her; then, Mlle. Bowing to Jervois, he said:"
+  },
+  "291": {
+   "sim": 0.711,
+   "chrf": 35.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I apologize for all the hurt you have caused, but I hope you are not too sad -\""
+  },
+  "292": {
+   "sim": 0.759,
+   "chrf": 36.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Sad! If I had not left my sinful father, I would have been very happy."
+  },
+  "293": {
+   "sim": 0.817,
+   "chrf": 43.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"And then everything will be fine.\" Kiss him again, and take this great opportunity to talk to him about your relative."
+  },
+  "294": {
+   "sim": 0.581,
+   "chrf": 41.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"My dear fellow! What u say? I don't understand. \""
+  },
+  "295": {
+   "sim": 0.81,
+   "chrf": 56.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Of course, you will understand. Your cousin Philip. You were very careful with the letters he wrote."
+  },
+  "296": {
+   "sim": 0.802,
+   "chrf": 59.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Suzanne was ashamed; but, following Lubin's advice, she again gave herself into her father's hands. Lubin looked at them with a gentle look."
+  },
+  "297": {
+   "sim": 0.851,
+   "chrf": 58.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Aha! This is my reward for a good deed! And what a fun movie! A happy father and a happy daughter! Knowing that their happiness is your job, Lubin! From now on these people will bless you and reverently convey your name to their descendants, even to the fourth generation. What a wonderful reward for a good deed, Lubin!"
+  },
+  "298": {
+   "sim": 0.957,
+   "chrf": 80.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He walked towards the window."
+  },
+  "299": {
+   "sim": 0.636,
+   "chrf": 41.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Is dear Kanimart still waiting? He is so much looking forward to being in this beautiful home environment! Aha! He's not there. There's no one else. I didn't see anyone. The situation is turning worse. I think they are already under the Porte-Cochere... Maybe they're talking to the guard... Or they're climbing stairs!"
+  },
+  "300": {
+   "sim": 0.612,
+   "chrf": 61.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Jervois made a surprise move on Monday. Now, that his daughter was back with him, he saw the situation differently. For him, the arrest of his opponent meant half a million francs. Intuitively, he took a step forward. By chance, Lubin stood in his way."
+  },
+  "301": {
+   "sim": 0.855,
+   "chrf": 49.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Where are you going, Gerbois? Will you stop me? That's a favor to you, but I promise it's not necessary. They are more concerned than I am."
+  },
+  "302": {
+   "sim": 0.75,
+   "chrf": 42.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Then he continued with a calm thought:"
+  },
+  "303": {
+   "sim": 0.653,
+   "chrf": 63.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"But, in fact, what do they know? You are here, perhaps, Mrs. They may think that Jervois is here, because they may have seen him coming with an unfamiliar woman. But they don't think I'm here. How is it possible that I could be in a house that they ransacked from basement to attic this morning? They think the unfamiliar woman has been sent by me for exchange, and they will be ready to arrest her when she goes out - \""
+  },
+  "304": {
+   "sim": 0.778,
+   "chrf": 47.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "At that moment, the bell rang. With a defiant gesture, Lupin held Mon and said in a commanding tone to Gervois:"
+  },
+  "305": {
+   "sim": 0.891,
+   "chrf": 60.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Don't move! Remember your daughter, and be discreet - or else - as for you, Monsieur Dedinan, I have promised you."
+  },
+  "306": {
+   "sim": 0.655,
+   "chrf": 37.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Jervois stood at the scene on Monday. The lawyer did not move. With no sign of urgency, Lubin took off his hat and removed its dust with his shirt."
+  },
+  "307": {
+   "sim": 0.866,
+   "chrf": 65.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"My dear Monsieur Dedinan, may I ever be able to serve you? . . My best wishes, Mademoiselle Suzanne, and my warmest salutations to Monsieur Philippe."
+  },
+  "308": {
+   "sim": 0.935,
+   "chrf": 82.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "He took a heavy gold watch from his pocket."
+  },
+  "309": {
+   "sim": 0.787,
+   "chrf": 56.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Mr. Jervois, it is forty-two minutes past three. Forty-six minutes after three o'clock, I grant you leave this room. Not a minute earlier than forty-six minutes. \""
+  },
+  "310": {
+   "sim": 0.633,
+   "chrf": 52.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"But they will force an entry,\" said Mann. Dedinan said."
+  },
+  "311": {
+   "sim": 0.69,
+   "chrf": 50.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You have forgotten the law, my dear mensur! Miniard would never dare infringe on the personal rights of a French citizen. But I'm sorry, time has flown, and you're all a little nervous."
+  },
+  "312": {
+   "sim": 0.932,
+   "chrf": 65.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He set his watch on the table, opened the door of the room, and looked at the blonde woman and said:"
+  },
+  "313": {
+   "sim": 0.86,
+   "chrf": 51.7,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Are you ready, my love?\""
+  },
+  "314": {
+   "sim": 0.617,
+   "chrf": 50.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He stepped back for her to pass, Miley. He bowed respectfully to Jervois and closed the door and went out. Then they heard him in the hallway, speaking loudly: \"Hello, Kanimart, how are you? Remember me to Madame Minyard. One day I invite him to breakfast. Oh Revoir, Miniard. \""
+  },
+  "315": {
+   "sim": 0.828,
+   "chrf": 70.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The bell rang loudly, followed by repeated chimes, and voices sounded on the landing site."
+  },
+  "316": {
+   "sim": 0.798,
+   "chrf": 56.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Forty-five minutes, Zerbois murmured."
+  },
+  "317": {
+   "sim": 0.85,
+   "chrf": 58.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "After a few seconds, he left the room and entered the corridor. Arsene Lubin and the blonde girl are gone."
+  },
+  "318": {
+   "sim": 0.57,
+   "chrf": 22.6,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Father! ... You shouldn't do that! Wait! \"shouted Susan."
+  },
+  "319": {
+   "sim": 0.687,
+   "chrf": 24.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Stop! You're stupid! Don't give the man a cent! For that half a million?"
+  },
+  "320": {
+   "sim": 0.777,
+   "chrf": 76.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "He opened the outer door. Kanimart rushed inside."
+  },
+  "321": {
+   "sim": 0.758,
+   "chrf": 29.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Where is that girl? And Lubin?"
+  },
+  "322": {
+   "sim": 0.963,
+   "chrf": 57.5,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"He was here... He is here. \""
+  },
+  "323": {
+   "sim": 0.478,
+   "chrf": 16.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Kanimozhi shouted the victory slogan."
+  },
+  "324": {
+   "sim": 0.939,
+   "chrf": 64.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"He is with us. The house is surrounded. '"
+  },
+  "325": {
+   "sim": 0.654,
+   "chrf": 39.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"But the servant's staircase?\" said the deer. Dedinan said."
+  },
+  "326": {
+   "sim": 0.84,
+   "chrf": 60.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It will go to court,\" said Kanimozhi. \"There is only one way out - the street-door. Ten men are guarding it."
+  },
+  "327": {
+   "sim": 0.804,
+   "chrf": 61.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "But he did not come in through the street-door, nor would he go out that way."
+  },
+  "328": {
+   "sim": 0.612,
+   "chrf": 43.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"What is the way out then?\" asked Kanimart. Through the wind?"
+  },
+  "329": {
+   "sim": 0.808,
+   "chrf": 70.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He pulled away a curtain and revealed the long corridor leading to the kitchen. Minyard ran through it and tried the servant's staircase door. It was locked. From the window he called one of his assistants:"
+  },
+  "330": {
+   "sim": 0.626,
+   "chrf": 42.9,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Did you see anyone?"
+  },
+  "331": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "332": {
+   "sim": 0.907,
+   "chrf": 52.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"So they're still inside the house!\" he said. \"They are hiding in a room! They couldn't have escaped. Aaah! Lubin, you have deceived me before, but this time I will take revenge."
+  },
+  "333": {
+   "sim": 0.708,
+   "chrf": 56.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Mann, the head of the detective department, at seven o'clock in the evening. Dudonis was surprised to receive no news and went to Clafron Street. He questioned the detectives who were guarding the house. Then the deer. He went to Dettinen's room. The lawyer took him to his room. There is the deer. Dudonis saw a man. Or two legs were kicking in the air. Their bodies were hidden in the depths of the chimney."
+  },
+  "334": {
+   "sim": 0.683,
+   "chrf": 30.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh! ... Oh! \"a choking voice called out. And a voice from on high answered:"
+  },
+  "335": {
+   "sim": 0.728,
+   "chrf": 9.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Ohh! . . . Oh! \"he said."
+  },
+  "336": {
+   "sim": 0.652,
+   "chrf": 49.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Monday. Dudonis laughed and said the following:"
+  },
+  "337": {
+   "sim": 0.783,
+   "chrf": 48.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Here! Kanimart, have you become a chimney sweep?"
+  },
+  "338": {
+   "sim": 0.906,
+   "chrf": 55.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The detective crawled out of the chimney. He was very difficult to identify, with a black face, black clothes, and feverish eyes."
+  },
+  "339": {
+   "sim": 0.988,
+   "chrf": 75.5,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"I'm looking for him,\" he growled."
+  },
+  "340": {
+   "sim": 0.883,
+   "chrf": 44.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Who?"
+  },
+  "341": {
+   "sim": 0.866,
+   "chrf": 50.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Arsene Lubin... and his friend. \""
+  },
+  "342": {
+   "sim": 0.952,
+   "chrf": 62.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Well, do you think they'll be hiding in the chimney?\""
+  },
+  "343": {
+   "sim": 0.718,
+   "chrf": 44.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Kanimart rose and placed his black hand on the coat of arms of his superior, and said angrily:"
+  },
+  "344": {
+   "sim": 0.869,
+   "chrf": 78.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Where do you think they are, sir? They must be somewhere! They are flesh and blood, like you and me, and cannot vanish like smoke."
+  },
+  "345": {
+   "sim": 0.358,
+   "chrf": 34.8,
+   "ratio": 0.93,
+   "why": [
+    "meaning"
+   ],
+   "back": "No, but they just disappeared."
+  },
+  "346": {
+   "sim": 0.9,
+   "chrf": 41.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"But how?\" How? Our men are all around this house - they are on the roof.",
+   "old_ta": "\"ஆனால் எப்படி? எப்படி? வீட்டைச் சுற்றி நம் ஆட்கள் இருக்கிறார்கள்-கூரைக்குமே அவர்கள் இருக்கிறார்கள்.\"",
+   "old_sim": 0.544,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "347": {
+   "sim": 0.548,
+   "chrf": 25.3,
+   "ratio": 0.76,
+   "why": [],
+   "back": "What's next for the house?",
+   "old_ta": "\"பக்கத்து வீடு என்ன ஆனது?\"",
+   "old_sim": 0.308,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "348": {
+   "sim": 0.476,
+   "chrf": 16.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"It has nothing to do with that.\""
+  },
+  "349": {
+   "sim": 0.511,
+   "chrf": 39.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Apartments on other sites?"
+  },
+  "350": {
+   "sim": 0.935,
+   "chrf": 59.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I know all the tenants. They saw no one."
+  },
+  "351": {
+   "sim": 0.994,
+   "chrf": 92.4,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Are you sure you know all of them?\""
+  },
+  "352": {
+   "sim": 0.786,
+   "chrf": 60.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Yes. The host will respond to them. In addition, as an extra precaution, I have assigned one person to each apartment. They cannot escape. If I don't catch them tonight, I'll catch them tomorrow. I will sleep here. \""
+  },
+  "353": {
+   "sim": 0.696,
+   "chrf": 50.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He slept there that night and the next two nights. Three days and nights passed without any trace of the unruly Lupin or his lady friend; moreover, Minyard could find no clue to establish the reason for their escape. For that reason, he stuck to his first point."
+  },
+  "354": {
+   "sim": 0.993,
+   "chrf": 96.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"There is no trace of their escape; therefore, they are here.\""
+  },
+  "355": {
+   "sim": 0.825,
+   "chrf": 60.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He may have been less certain in the bottom of his heart, but he wouldn't admit it. No, not a thousand times! A man and a woman cannot disappear like evil spirits in a fairy tale. And, not losing his courage, he continued his quest, hoping to find the fugitives hiding in some impenetrable retreat or forming in the stone walls of the house."
+  }
+ }
+}

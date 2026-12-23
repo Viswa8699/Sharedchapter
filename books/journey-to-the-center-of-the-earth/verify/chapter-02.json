@@ -1,0 +1,327 @@
+{
+ "chapter": 2,
+ "paras": 44,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.1,
+ "mean_sim": 0.813,
+ "paras_detail": {
+  "1": {
+   "sim": 0.904,
+   "chrf": 62.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "His study was a museum, nothing more. There were specimens of everything known in mineralogy, in the correct order, with the correct names, divided into combustible, metallic, and lithoid minerals."
+  },
+  "2": {
+   "sim": 0.845,
+   "chrf": 60.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "How well I know all these scientific things! I have often preferred dusting graphites, anthracites, coal, lignites, and peat to spending time with friends my own age! Moreover, the bituminins, resins, and organic salts were to be preserved from dust; metals from iron to gold, whose present value had completely disappeared in the presence of the Republican equality of scientific models; there were also stones, which were sufficient to rebuild the house in Königstraße completely, even with a beautiful additional room, which would have been more suitable for me."
+  },
+  "3": {
+   "sim": 0.92,
+   "chrf": 40.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "But when I entered this study, none of these wonders came to my mind; only my uncle filled my thoughts. He was sitting on a velvet chair, holding a book with both hands, and reading it with deep interest."
+  },
+  "4": {
+   "sim": 0.846,
+   "chrf": 50.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "'Oh damn! And it's a great book! What a wonderful book! \"he exclaimed."
+  },
+  "5": {
+   "sim": 0.865,
+   "chrf": 36.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "These ejaculations reminded me that my uncle would get book-crazy from time to time; but old books were valued in his eyes only when they were a good book that could not be found or read anywhere else."
+  },
+  "6": {
+   "sim": 0.878,
+   "chrf": 35.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Now, you still don't understand? This morning, I searched the Jew's store in Old Hevelius and found a precious treasure."
+  },
+  "7": {
+   "sim": 0.764,
+   "chrf": 16.4,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"Wonderful!\" I replied excitedly."
+  },
+  "8": {
+   "sim": 0.659,
+   "chrf": 31.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "What good is it to be so concerned about a ragged seal in an old book, made of calf's hair, faded to yellow?",
+   "old_ta": "கன்றுக்குட்டியின் தோலால் கட்டப்பட்ட, மஞ்சள் நிறத்தில் மங்கிப்போன, ஒரு பழைய குவாரோ புத்தகத்தை வைத்து இவ்வளவு களேபரம் செய்வதில் என்ன பயன்? அதில் ஒரு பழைய முத்திரை ஒட்டப்பட்டிருந்தது.",
+   "old_sim": 0.513,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.473,
+   "chrf": 23.9,
+   "ratio": 0.76,
+   "why": [
+    "meaning"
+   ],
+   "back": "However, the professor's celebration was not yet over."
+  },
+  "10": {
+   "sim": 0.634,
+   "chrf": 50.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Look,\" he continued, asking questions and giving answers. \"How beautiful is this, is it not? Yes, it's wonderful! Have you ever seen a bond like this? Isn't the book easy to open? Yes, it will open anywhere. But how well does it close? Yes; because the bond and the sides are in the same straight line, equal, there are no gaps or openings anywhere. And look at the back of it, seven hundred years later. Why, people like Pozarian, Klaus, or Berghold would have been proud of such a bond!"
+  },
+  "11": {
+   "sim": 0.782,
+   "chrf": 54.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "My uncle kept opening and closing the old book while making these comments in a hurry. I couldn't help but ask a question about its contents, even if I wasn't the least bit interested."
+  },
+  "12": {
+   "sim": 0.658,
+   "chrf": 34.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"What is the title of this wonderful work?\" I asked curiously, and he must not have understood it."
+  },
+  "13": {
+   "sim": 0.949,
+   "chrf": 74.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"This work,\" replied my uncle with renewed enthusiasm, \"is the most famous Icelandic work of the twelfth century, the Heims Kringla by Snorre Þórleason!\" This is the chronicle of the Norwegian princes who ruled in Iceland."
+  },
+  "14": {
+   "sim": 0.861,
+   "chrf": 42.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Of course;\" I continued, crying out in a surprised manner, \"surely this is a German translation?\""
+  },
+  "15": {
+   "sim": 0.873,
+   "chrf": 48.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"What!\" replied the professor, sternly, \"Translator! What do I need to do with the translation? It is the original language of Iceland, in a wonderful orthodox language, which is rich and simple, and allows for innumerable grammatical combinations and verb inflections. \""
+  },
+  "16": {
+   "sim": 0.765,
+   "chrf": 38.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Like German,\" I said cheerfully."
+  },
+  "17": {
+   "sim": 0.94,
+   "chrf": 65.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes,\" replied my uncle, shrugging his shoulders; \"but besides all this, Icelandic has three numbers, like Greek, and irregular inflections of nouns, like Latin.\""
+  },
+  "18": {
+   "sim": 0.861,
+   "chrf": 42.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Ah!\" I said, moving a little from my indifference, \"Is that kind of good?\""
+  },
+  "19": {
+   "sim": 0.67,
+   "chrf": 58.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Shape! What is it to speak of form, the ruined Axel? The shape! Think it's a printed book, you ignorant fool? It is a manuscript, a runic manuscript. \""
+  },
+  "20": {
+   "sim": 0.98,
+   "chrf": 59.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Runic?\""
+  },
+  "21": {
+   "sim": 0.93,
+   "chrf": 80.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Yes. Do you want me to explain what it is?"
+  },
+  "22": {
+   "sim": 0.86,
+   "chrf": 61.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Of course not,\" I replied, in the tone of a wounded man. But my uncle stubbornly told me, against my will, about many things I did not want."
+  },
+  "23": {
+   "sim": 0.894,
+   "chrf": 56.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Icelandic had runic characters in use in earlier times. They were reportedly found running. Look there, marvel, and praise these letters, the invention of the Scandinavian god, you godless youth!"
+  },
+  "24": {
+   "sim": 0.741,
+   "chrf": 53.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "A small incident occurred and the conversation turned in another direction when I said that I was going to kneel before this wonderful book, which, without knowing what, what, what, was equally pleasing to the gods and kings, and which would not cause them any embarrassment."
+  },
+  "25": {
+   "sim": 0.55,
+   "chrf": 35.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "It was like a piece of dirty paper that slipped out of the package and fell to the ground."
+  },
+  "26": {
+   "sim": 0.623,
+   "chrf": 40.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "My uncle gushed over the piece of paper with great interest. The old document had been hidden for a long time in the folds of this old book and was of infinite value to him."
+  },
+  "27": {
+   "sim": 0.754,
+   "chrf": 34.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What is this?\" he asked."
+  },
+  "28": {
+   "sim": 0.86,
+   "chrf": 46.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He spread a sheet of parchment five inches by three inches on the table, on which some mysterious letters were written."
+  },
+  "29": {
+   "sim": 0.858,
+   "chrf": 71.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The exact copy is here. I think it is important to make these strange signs known in public, for they led Professor Leidenbrock and his nephew to undertake the most wonderful expedition of the nineteenth century."
+  },
+  "30": {
+   "sim": 0.675,
+   "chrf": 46.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The professor thought for a few minutes about the order of these characters; then raising his nose-glass, he said:"
+  },
+  "31": {
+   "sim": 0.821,
+   "chrf": 42.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"These are runic characters; they are the same as in the Snorre Turrelson manuscript. But what will they mean?"
+  },
+  "32": {
+   "sim": 0.702,
+   "chrf": 53.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The runic writings, which seem to me to be the invention of scholars to mystify this poor world, I do not regret to see my uncle suffer the agony of mysticism. At least, that's what it seemed to me, as his fingers began to work with terrific energy."
+  },
+  "33": {
+   "sim": 0.973,
+   "chrf": 63.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's definitely old Icelandic,\" he murmured between his teeth."
+  },
+  "34": {
+   "sim": 0.79,
+   "chrf": 61.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Professor Leidenbrock must have known, for he was multi-lingual. He was not fluent in the two thousand languages and twelve thousand dialects spoken on earth, but he knew at least some of them."
+  },
+  "35": {
+   "sim": 0.794,
+   "chrf": 60.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "So, in the presence of this difficulty, he was going to give way to all the momentum of his healing, and I was preparing for a violent explosion when the small clock on the fireplace struck at two o'clock."
+  },
+  "36": {
+   "sim": 0.938,
+   "chrf": 58.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Martha, our good housekeeper at the time, opened the door to the study and said:"
+  },
+  "37": {
+   "sim": 0.808,
+   "chrf": 87.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Dinner is ready!"
+  },
+  "38": {
+   "sim": 0.912,
+   "chrf": 44.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Fearing that the soup would boil over and melt wherever he went, Martha retreated to safety. I followed her, sitting in the usual spot, not knowing how I got there."
+  },
+  "39": {
+   "sim": 0.853,
+   "chrf": 53.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I waited a few minutes. No teacher came. He never missed the important dinner ritual as far as I remember. But it was a good dinner! It included parsley soup, a ham omelette garnished with spicy sorrel, a piece of veal with dried fruit juice; and, for dessert, crystallized fruit; all of which were served with sweet mussels."
+  },
+  "40": {
+   "sim": 0.861,
+   "chrf": 56.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "My uncle was going to sacrifice everything for an old leather strap. As an affectionate and caring son-in-law, I felt it my duty to eat for him as much as for myself, which I did willingly."
+  },
+  "41": {
+   "sim": 0.807,
+   "chrf": 52.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I've never heard of anything like this,\" said Martha. \"M. Leidenbrock is not at the table!"
+  },
+  "42": {
+   "sim": 0.807,
+   "chrf": 52.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Who would have believed this?\" I said, putting food in my mouth."
+  },
+  "43": {
+   "sim": 0.967,
+   "chrf": 77.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Something serious is going to happen,\" the servant said, shaking his head."
+  },
+  "44": {
+   "sim": 0.854,
+   "chrf": 38.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I think there could be no worse scene than my uncle finding out that his dinner has been swallowed whole. When I had reached the end of the fruits, a loud voice lifted me from the joy of sweets. I jumped out of the dining room and ran into the study."
+  }
+ }
+}

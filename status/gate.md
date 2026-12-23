@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **ரயில்வே குழந்தைகள்** (the-railway-children) published: 2145 paragraphs, 18 still suspect
+- ✅ **ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்** (arsene-lupin-versus-herlock-sholmes) published: 2660 paragraphs, 57 still suspect
+- ✅ **பீனிக்ஸும் கம்பளமும்** (the-phoenix-and-the-carpet) published: 1946 paragraphs, 23 still suspect
+- ✅ **சைலஸ் மார்னர்** (silas-marner) published: 813 paragraphs, 12 still suspect
+- ✅ **சோரோவின் முத்திரை** (the-mark-of-zorro) published: 2252 paragraphs, 23 still suspect
+- ✅ **பூமியின் மையத்தை நோக்கிப் பயணம்** (journey-to-the-center-of-the-earth) published: 2161 paragraphs, 34 still suspect
+
+## 2026-12-23
 - ✅ **ஐந்து குழந்தைகளும் அதுவும்** (five-children-and-it) published: 1437 paragraphs, 26 still suspect
 - ✅ **செவ்வாய் கிரகத்தின் போர்த்தலைவன்** (the-warlord-of-mars) published: 1318 paragraphs, 22 still suspect
 - ⏸️ **துணிச்சலான கேப்டன்கள்** (captains-courageous) held back: 44 of 1309 paragraphs still suspect (3.4%)

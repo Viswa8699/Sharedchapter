@@ -1,0 +1,2432 @@
+{
+ "chapter": 8,
+ "paras": 339,
+ "suspect_before": 13,
+ "fixed": 5,
+ "suspect_after": 9,
+ "median_ratio": 1.16,
+ "mean_sim": 0.803,
+ "paras_detail": {
+  "1": {
+   "sim": 0.92,
+   "chrf": 59.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"That is what I do not like, Wilson,\" said Herlock Shomes, after reading Arsène Lubin's message; \"that is what annoys me about this matter - the man's sly, sneering look seems to follow me everywhere. He sees everything; he knows everything; he reads the deepest thoughts of my mind; he foresees even my smallest movements. Aha! He has a wonderful instinct, which is far superior to the instinct of the most natural woman, and to that of Herlock Shomes. Nothing was taken away from him. I am like an actor, whose every step and movement is directed by a stage manager; he says this, does that in obedience to a higher will. That's my position. Do you understand, Wilson?"
+  },
+  "2": {
+   "sim": 0.871,
+   "chrf": 62.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Wilson would certainly have understood if his senses had not been obscured by the deep sleep of a man whose temperature varies from one hundred to one hundred and three degrees. But whether he listened or not didn't matter to Herlock Scholms, who went on to say:"
+  },
+  "3": {
+   "sim": 0.905,
+   "chrf": 61.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "In order to make some progress, I must concentrate all my energy and put all my resources into action. Fortunately, those little annoyances only make me more like a needle prick. As the heat of the wound subsides and my pride subsides, I say to myself :'Rejoice in yourself, my dear friend, but remember that the best one is the one who laughs last. ' Sooner or later you will betray yourself.'Because you know, Wilson, it was Lupin who, through his first information and the note it gave Henriette, revealed to me the secret of his correspondence with Alice Haymun. Have you forgotten that incident, dear boy?"
+  },
+  "4": {
+   "sim": 0.928,
+   "chrf": 64.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "But Wilson was asleep; and Sholmes walked on and on, and continued his speech:"
+  },
+  "5": {
+   "sim": 0.889,
+   "chrf": 53.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The situation is not bad now; it may be a little unclear, but the light is slowly coming on. First, I must get to know Monsieur Bresson thoroughly. Kanyamart and I will visit the riverbank where Bresson threw the package, and I will get to know the gentleman's specific role. Then there's the game between me and Alice Demun. A little weak competitor, isn't Wilson? And don't you think I shall soon know the phrase represented by the letters cut out of the alphabet book and what the isolated letters - C and H - stand for? That's what I want to know, Wilson."
+  },
+  "6": {
+   "sim": 0.712,
+   "chrf": 51.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "At that moment a young woman entered, and noticing Sholmes gesturing, she said in her sweet way:"
+  },
+  "7": {
+   "sim": 0.855,
+   "chrf": 50.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Mr. Sholmes, I will punish you if you disturb my patient. It's not good to disturb him. The doctor has advised him to take complete rest."
+  },
+  "8": {
+   "sim": 0.715,
+   "chrf": 33.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "When they first met, he looked at her calmly, amazed at her amazing self-confidence."
+  },
+  "9": {
+   "sim": 0.522,
+   "chrf": 51.0,
+   "ratio": 1.4,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Why do you look at me like that, Mrs. Scholms?... It seems you are trying to read my thoughts. . . Isn't? . . . So what is it?",
+   "old_ta": "\"ஏன் என்னை இப்படிப் பார்க்கிறீர்கள், ஷோல்ம்ஸ் மாஸ்டர்? ... நீங்கள் என் எண்ணங்களைப் படிக்க முயற்சிக்கிறீர்கள் என்று தோன்றுகிறது. ... இல்லையா? ... அப்படியானால் அது என்ன?\"",
+   "old_sim": 0.462,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.863,
+   "chrf": 54.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She asked him with a very innocent expression on her pretty face and blue eyes. A smile crossed her lips; the Englishman could not help but frown, for she was without pretensions. He approached her and said in a low voice:"
+  },
+  "11": {
+   "sim": 0.803,
+   "chrf": 44.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Bresson committed suicide last night."
+  },
+  "12": {
+   "sim": 0.862,
+   "chrf": 47.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "She did not understand him; so he said again:"
+  },
+  "13": {
+   "sim": 0.798,
+   "chrf": 40.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Bresson committed suicide yesterday..."
+  },
+  "14": {
+   "sim": 0.946,
+   "chrf": 66.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "She did not express any emotion; she acted as if the matter did not affect her in any way or that she was not interested in it."
+  },
+  "15": {
+   "sim": 0.825,
+   "chrf": 51.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"You've been told,\" Sholmes said, expressing his annoyance. \"If not, this message will get you started. Aha! You are stronger than I expected. But what is the use of trying to hide anything from me?"
+  },
+  "16": {
+   "sim": 0.788,
+   "chrf": 28.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He took the writing book he had on a comfortable table, opened it on the side where it was cut, and said:"
+  },
+  "17": {
+   "sim": 0.963,
+   "chrf": 71.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Will you tell me in what order the missing letters should be sorted, to reveal the exact wording of the message you sent to Bresson four days before the Jewish lamp was stolen?\""
+  },
+  "18": {
+   "sim": 0.734,
+   "chrf": 32.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Is this a warrant? ... Brezona? ... Stolen the Jewish lamp?"
+  },
+  "19": {
+   "sim": 0.979,
+   "chrf": 87.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "She repeated the words slowly, as if trying to understand their meaning. He continued:"
+  },
+  "20": {
+   "sim": 0.847,
+   "chrf": 55.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes. Here are the characters used in this paper... What did you say to Bresson?"
+  },
+  "21": {
+   "sim": 0.684,
+   "chrf": 41.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Those letters were used... What did I say?"
+  },
+  "22": {
+   "sim": 0.862,
+   "chrf": 36.6,
+   "ratio": 0.73,
+   "why": [],
+   "back": "Suddenly, she laughed:"
+  },
+  "23": {
+   "sim": 0.929,
+   "chrf": 52.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Aha! That's it! I get it! I was complicit in the crime! One Monsieur Bresson, who stole the Jewish lamp, committed suicide. I am the gentleman's friend. Aha! How ridiculous you are!"
+  },
+  "24": {
+   "sim": 0.918,
+   "chrf": 66.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Who did you go to see on the second floor of a house on Avenue Ternes last night?\""
+  },
+  "25": {
+   "sim": 0.817,
+   "chrf": 63.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Who's it? My Modest, Mademoiselle Lange. Do you think my friend Monsieur Bresson and my matriste are the same person?"
+  },
+  "26": {
+   "sim": 0.902,
+   "chrf": 55.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Though he knew, Sholmes was now in doubt. A person can fake all emotions, fear, joy, and worry; but a person cannot fake total indifference or a light, carefree laugh. But he kept asking her:"
+  },
+  "27": {
+   "sim": 0.954,
+   "chrf": 67.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Why did you approach me at the North Railway Station the previous evening? Why did you ask me to leave Paris immediately without investigating this theft?"
+  },
+  "28": {
+   "sim": 0.77,
+   "chrf": 47.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Ah! You are very curious, Mr. Scholms, \"she replied, smiling in a more natural way. \"I will not tell you anything to punish you, and you will have to take care of the patient until I go to the pharmacy with an urgent message. All Revoir. \""
+  },
+  "29": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "She left the room."
+  },
+  "30": {
+   "sim": 0.768,
+   "chrf": 28.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I was defeated by a woman...,\" Sholmes murmured. \"I didn't get anything from her, but I did reveal my hand and warn her.\""
+  },
+  "31": {
+   "sim": 0.88,
+   "chrf": 70.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He recalled the affair of the blue diamond and his first interview with Clotilde Destange. Had the blonde woman not answered his question with the same calm disposition, would she not have met face to face again with one of those creatures who remain calm, without showing any emotion, under Arsène Lubin's protection and influence, even in the face of a terrible danger?"
+  },
+  "32": {
+   "sim": 0.726,
+   "chrf": 18.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Sholams... Sholay..."
+  },
+  "33": {
+   "sim": 0.889,
+   "chrf": 58.0,
+   "ratio": 0.8,
+   "why": [],
+   "back": "Wilson called him. Sholmes approached the bed, bowed,"
+  },
+  "34": {
+   "sim": 0.965,
+   "chrf": 60.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What's the matter, Wilson? Is there pain in your wound?"
+  },
+  "35": {
+   "sim": 0.923,
+   "chrf": 68.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Wilson's lips moved, but he could not speak. Finally, with great effort, he stumbled:"
+  },
+  "36": {
+   "sim": 0.652,
+   "chrf": 12.1,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"No... Sholams... She can't do that. \""
+  },
+  "37": {
+   "sim": 0.83,
+   "chrf": 53.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Come on Wilson, what do you know about this?\" I tell you, it was her! When Lubin meets a creature that was prepared and instructed by him, I lose my mind and make a fool of myself. ... I can assure you that Lubin knew all about our interview within an hour. In an hour's time? What do I say? ... He probably already knew why. Went to the pharmacy... The emergency message. It's all bullshit! ... She has telephoned Lubin."
+  },
+  "38": {
+   "sim": 0.876,
+   "chrf": 54.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Shomes left the house in a hurry and went through the Avenue de Messines. It was then that she saw Mademoiselle enter a drugstore. Ten minutes later, she emerged from the store with some small packets and a bottle wrapped in white paper. But she didn't go far, when a man with a humble face, holding a hat, asked for help. She stopped, gave him something, and went on her way."
+  },
+  "39": {
+   "sim": 0.988,
+   "chrf": 78.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"She spoke to him,\" the Englishman said to himself."
+  },
+  "40": {
+   "sim": 0.819,
+   "chrf": 59.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It was an instinct, if not a sure thing, that was enough to change his tactics. He followed the suspected beggar, leaving the woman to go her own way. He walked slowly up Avenue Ternes and stood for a long time around the house where Bresson lived, sometimes raising his eyes to the windows of the second floor and looking at those who entered the house."
+  },
+  "41": {
+   "sim": 0.849,
+   "chrf": 70.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "At the end of an hour, he climbed to the top of a tram heading in the direction of Neuilly. Shomes followed him and took a seat behind the man, and sat next to a gentleman who was hiding behind the pages of a newspaper. The gentleman in the forts lowered the newspaper sheet, and Shomes recognized Minard, who immediately, pointing to the man in front, whispered:"
+  },
+  "42": {
+   "sim": 0.953,
+   "chrf": 76.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"He was the one who was following Bresson last night. He has been watching the house for an hour."
+  },
+  "43": {
+   "sim": 0.926,
+   "chrf": 46.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Do you have any new information about Bresson?\" asked Sholmes."
+  },
+  "44": {
+   "sim": 0.862,
+   "chrf": 73.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Yes, a letter arrived at his address this morning."
+  },
+  "45": {
+   "sim": 0.893,
+   "chrf": 64.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Is this morning? If so, it was published yesterday before the sender knew of Bresson's death."
+  },
+  "46": {
+   "sim": 0.758,
+   "chrf": 52.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You're right. It is now in the hands of the investigating judge. But I read it anyway. \"He will not accept any compromise. He wants everything - the first thing, and the second thing. If not, he will continue to take action. '"
+  },
+  "47": {
+   "sim": 0.774,
+   "chrf": 64.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"There was no signature,\" Kanimart said. It seems to me that those few lines dont help us much."
+  },
+  "48": {
+   "sim": 0.629,
+   "chrf": 52.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I don't agree with you, Messier Kanemart. I find some of those lines very interesting."
+  },
+  "49": {
+   "sim": 0.661,
+   "chrf": 13.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Why? I don't know that. \""
+  },
+  "50": {
+   "sim": 0.969,
+   "chrf": 61.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"For reasons personal to me,\" replied Sholmes, with the indifference he often showed to his colleague."
+  },
+  "51": {
+   "sim": 0.822,
+   "chrf": 52.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The tram stopped at a terminal called Rue de Chateau. The man got down and walked away quietly. Kanimart protested, as Sholmes had followed him at a very short distance."
+  },
+  "52": {
+   "sim": 0.478,
+   "chrf": 18.1,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "He will doubt us if he looks back."
+  },
+  "53": {
+   "sim": 0.721,
+   "chrf": 35.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"He will not look back.\""
+  },
+  "54": {
+   "sim": 0.421,
+   "chrf": 86.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "How do you know?"
+  },
+  "55": {
+   "sim": 0.824,
+   "chrf": 53.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He is an associate of Arsen Lubin, and his walking in that manner with his hands in his pockets proves firstly that he is being followed, and secondly that he is not afraid."
+  },
+  "56": {
+   "sim": 0.632,
+   "chrf": 60.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "But I think we are very close to him."
+  },
+  "57": {
+   "sim": 0.838,
+   "chrf": 40.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He is not too close so that he does not slip between our fingers. He is self - confident."
+  },
+  "58": {
+   "sim": 0.796,
+   "chrf": 42.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh! Look there! There are two bicycle guards in front of the cafe. If I call them for help, how can the man deceive us?"
+  },
+  "59": {
+   "sim": 0.857,
+   "chrf": 47.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Well, our friend doesn't seem to be bothered by that. In fact, they themselves ask for their help."
+  },
+  "60": {
+   "sim": 0.32,
+   "chrf": 14.0,
+   "ratio": 1.57,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh my God!\" said Minyard, \"how brave he is!\""
+  },
+  "61": {
+   "sim": 0.862,
+   "chrf": 58.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "The man approached the two guards as they were riding their bicycles. After a few words with them, he got on the third bicycle leaning against the wall of the cafe and sped away with the two guards."
+  },
+  "62": {
+   "sim": 0.756,
+   "chrf": 42.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Hey! One, two, three, run! \"cried Sholmes. \"By whom, Monsieur Kanimart? Two of your co-workers. Aha! But Arsene Lubin has a wonderful system! Bicycle guards at his service! I told you that our man is very calm and confident."
+  },
+  "63": {
+   "sim": 0.73,
+   "chrf": 44.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, then,\" said Minicort, very indignantly, \"what shall we do now? It's so easy to laugh! Anyone can do it. \""
+  },
+  "64": {
+   "sim": 0.659,
+   "chrf": 32.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Come, come, do not be angry! We are going to retaliate. But until then, we need more troops."
+  },
+  "65": {
+   "sim": 0.813,
+   "chrf": 82.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Follenfant is waiting for me at the end of Avenue de Neuilly."
+  },
+  "66": {
+   "sim": 0.8,
+   "chrf": 35.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, you go and get him, and then come with me. I will go after the one who ran away from us. \""
+  },
+  "67": {
+   "sim": 0.887,
+   "chrf": 53.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Shomes followed the bicycle tracks, which were clearly visible in the dust of the road. Both engines had striped tires. He soon confirmed that the routes would take him to the banks of the Seine. The three had turned in the direction Bresson had gone the previous evening. Thus he reached the entrance, where he and Kanimozhi were hiding themselves. A little further, he found that the cycle tracks were mixed. It showed that the men were standing in that place. A small strip of land directly opposite it extended into the river. At the end of it was an old boat."
+  },
+  "68": {
+   "sim": 0.878,
+   "chrf": 54.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "That's where Bresson tossed the package, or rather, dropped it. Sholmes went down the riverbank, and he saw that the slope was not steep and the water was very shallow, so if the three men had not overtaken him, it would have been much easier to retrieve the package."
+  },
+  "69": {
+   "sim": 0.822,
+   "chrf": 39.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No, it is not possible,\" he thought, \"they do not get time. Maximum of 4 hours. But why did they come this way?"
+  },
+  "70": {
+   "sim": 0.972,
+   "chrf": 73.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "A fisherman was sitting in an old boat. Sholmes asked him:"
+  },
+  "71": {
+   "sim": 0.943,
+   "chrf": 80.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Did you see three people on bicycles a few minutes ago?\""
+  },
+  "72": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The fisherman made a negative gesture. But Sholmes insisted:"
+  },
+  "73": {
+   "sim": 0.84,
+   "chrf": 34.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Were there three people in the car that were standing on the road, on the bank?\"",
+   "old_ta": "\"வண்டியை சாலையின் மேலே நிறுத்திய மூன்று பேர்?\"",
+   "old_sim": 0.545,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "74": {
+   "sim": 0.912,
+   "chrf": 62.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The fisherman rested his rod under his arm, took a note book from his pocket, wrote on it on one side, tore it up and gave it to Sholmes. The Englishman was surprised. In the middle of the paper he held in his hand, he saw a row of letters, cut out of a book of letters:"
+  },
+  "75": {
+   "sim": 0.629,
+   "chrf": 10.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Sedhnoprzew - 237."
+  },
+  "76": {
+   "sim": 0.903,
+   "chrf": 58.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The man started fishing, protected from the sun by a large straw hat. The coat and the mantle were lying nearby. He was closely watching the cork tied to his bait float on the surface of the water."
+  },
+  "77": {
+   "sim": 0.786,
+   "chrf": 64.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "There was a moment of silence - it was intense and terrifying."
+  },
+  "78": {
+   "sim": 0.729,
+   "chrf": 46.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Is it him?\" cried Solmes, his anxiety almost pitiful. Then the truth came to him."
+  },
+  "79": {
+   "sim": 0.931,
+   "chrf": 59.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"It's him! He is! No one else can be there quietly, without the slightest worry and fear of what might happen. Who else knows the story of those mysterious letters? Alice had warned him through her messenger."
+  },
+  "80": {
+   "sim": 0.843,
+   "chrf": 46.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Suddenly the Englishman felt his own hand, his own hand, automatically grasping the handle of his pistol, and his eyes fixed on the man's back, which was slightly below his neck. One movement and the play is over; the fairy-tale adventurer's life is tragically over."
+  },
+  "81": {
+   "sim": 0.871,
+   "chrf": 76.2,
+   "ratio": 0.67,
+   "why": [],
+   "back": "The fisherman did not move."
+  },
+  "82": {
+   "sim": 0.894,
+   "chrf": 53.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Sholmes nervously played with his pistol, and wished to finish it off by shooting it; but the horror of such an act was contrary to his nature. Death is certain, and it will end everything."
+  },
+  "83": {
+   "sim": 0.837,
+   "chrf": 53.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Ah!\" he thought, \"let him get up and defend himself. If he doesn't, it will be very bad for him. One more moment... I have to shoot... \""
+  },
+  "84": {
+   "sim": 0.775,
+   "chrf": 62.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "But he turned his head when he heard footsteps behind him. It was Kanimart who was coming with some assistants."
+  },
+  "85": {
+   "sim": 0.921,
+   "chrf": 66.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Then, quickly changing his plans, Sholmes jumped overboard, and his sudden action caused the boat to break away from its moorings; he struck the man and seized his body. They both rolled to the bottom of the boat."
+  },
+  "86": {
+   "sim": 0.83,
+   "chrf": 52.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well, now!\" said Lupin, struggling to free himself, \"what does this mean? If one of us wins over the other, what good is that? You don't know what I can do, and I don't know what you can do. We'll both be here like idiots. '"
+  },
+  "87": {
+   "sim": 0.625,
+   "chrf": 33.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Both boats sank in the water. The boat sank."
+  },
+  "88": {
+   "sim": 0.823,
+   "chrf": 37.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Oh my god, what a noise! A man your age shouldn't act like this! Act like a child!"
+  },
+  "89": {
+   "sim": 0.926,
+   "chrf": 55.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Lubin succeeded in freeing himself from the detective's grasp. The detective was very angry and put his hand in his pocket, ready to kill. He made a vow: Lupin took out his pistol. He then knelt down and tried to catch one of the lost oars to return to shore, while Lubin tried to catch another oar to propel the boat into the river."
+  },
+  "90": {
+   "sim": 0.752,
+   "chrf": 53.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It's gone! I couldn't get it, \"Lupin said. \"But it's not a matter of one thing. If you take your paddle, I can stop you from using it. You can do that for me too. But, see, this is the way of this world, we act without any intention or reason, because fate decides everything and our efforts go waste. Now, don't you know, destiny is on the side of his friend Lupin. This game is mine! The present situation is favorable to me!"
+  },
+  "91": {
+   "sim": 0.931,
+   "chrf": 57.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "The boat moved slowly down the river."
+  },
+  "92": {
+   "sim": 0.78,
+   "chrf": 37.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Watch out!\" Lupin shouted quickly."
+  },
+  "93": {
+   "sim": 0.786,
+   "chrf": 43.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "A man on the shore brandished a revolver. Lubin bent over, and a shot rang out; it landed in the water beyond the boat. Lubin laughed."
+  },
+  "94": {
+   "sim": 0.802,
+   "chrf": 52.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"God bless me! This is my friend Kanimart! But you were so wrong, Kanimart. You can only shoot in self-defense. Does poor Lupin worry you too much? Have you forgotten yourself? Be good no more, don't shoot anymore! ... if you shoot, you will shoot our English friend. \""
+  },
+  "95": {
+   "sim": 0.781,
+   "chrf": 64.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "He stood behind Sholmes and faced Kanimard, saying:"
+  },
+  "96": {
+   "sim": 0.752,
+   "chrf": 39.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Now, Kanimart, I'm ready! He's got his heart! ... Even higher! ... A little to the left. ... Aaah! That method failed. Bad step. ... Try again. ... Your hand is trembling, Kanimart. ... Now, once again... One, two, three, shoot! ... Missed! ... Barley! You will be given toy pistols by the officers."
+  },
+  "97": {
+   "sim": 0.68,
+   "chrf": 38.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Lupin took out a long pistol and fired it without a trace. Kanemart touched his hat and saw: the bomb had gone through it."
+  },
+  "98": {
+   "sim": 0.796,
+   "chrf": 63.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Kanhaiya! What do you think on it? Aha! This is a real revolver! This is a real English bulldog. It belonged to my friend Herlock Sholmes."
+  },
+  "99": {
+   "sim": 0.756,
+   "chrf": 45.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Laughing, he threw the revolver on the beach, which landed at Minyard's feet."
+  },
+  "100": {
+   "sim": 0.905,
+   "chrf": 50.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Sholmes could not contain his admiration. The flood of youth! And he seemed to enjoy it! The sense of danger seemed to make him physically happy; and this extraordinary man had no other purpose in life, only to seek dangers for the fun of avoiding them."
+  },
+  "101": {
+   "sim": 0.819,
+   "chrf": 70.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Many people had now gathered on the riverbank and Kanimozhi and her men followed the boat as it slowly drifted down the stream. Lubin's capture was mathematically certain."
+  },
+  "102": {
+   "sim": 0.875,
+   "chrf": 55.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Tell the truth, old man,\" said Lubin, turning to the Englishman, \"that you will not give up your present position, having given away all the gold in the Transvaal!\" You're now in the first row of band chairs! But first, we need to have the preamble... After that, we can go in one leap to the fifth part of the play, which depicts the capture or escape of Arsen Lupin. So, I am going to ask you a simple question, and it should have a simple answer - a simple yes or no. Are you going to give up on this? Now I can undo the damage you've done; then it will be beyond my power. Is this a bargain?"
+  },
+  "103": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "104": {
+   "sim": 0.95,
+   "chrf": 54.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Lupin's face was full of disappointment and irritation. He continued:"
+  },
+  "105": {
+   "sim": 0.774,
+   "chrf": 50.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I insist. I insist on your welfare above mine, for I am sure that you will be the first to regret your interference. Finally, yes or no?"
+  },
+  "106": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "107": {
+   "sim": 0.827,
+   "chrf": 54.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Lubin bent down and removed one of the boards at the bottom of the boat, engaging in a task that Sholms could not understand for a few minutes. Then he rose, sat down beside the Englishman, and said the following:"
+  },
+  "108": {
+   "sim": 0.827,
+   "chrf": 46.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Sir, I believe that we have come to this river today to retrieve the object thrown by Bresson. Some of my friends had invited me to join them. They announced your arrival while I was exploring the riverbank. I admit that this news does not surprise me, as I am kept informed every hour of the progress of your investigation. And that's an easy thing. If something interesting happens to me on Murillo Road, I'll be notified as soon as I get a call on the phone."
+  },
+  "109": {
+   "sim": 0.806,
+   "chrf": 48.4,
+   "ratio": 0.87,
+   "why": [],
+   "back": "He stood. The board he had removed at the bottom of the boat rose, and water flooded the boat around it."
+  },
+  "110": {
+   "sim": 0.693,
+   "chrf": 61.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "'Oh damn! And I don't know how to fix it. I was afraid that this old boat would leak. You're not scared, are you?"
+  },
+  "111": {
+   "sim": 0.922,
+   "chrf": 91.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Sholmes shrugged his shoulders. Lubin continued:"
+  },
+  "112": {
+   "sim": 0.715,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Then you will understand the situation, and knowing beforehand that you will be more interested in seeking it than in avoiding the battle, I assure you that I am not completely dissatisfied with a match, because the result of that match is absolutely certain, because all the troika are in my hands. Furthermore, I wished that our meeting might be given more publicity, so that your defeat might be universally known, so that neither another Countess de Grosjean nor another Baron d'Impalveld might be induced to seek your assistance against me. And, my dear mensur - \""
+  },
+  "113": {
+   "sim": 0.688,
+   "chrf": 54.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He stood again, using his half-closed hands as a prop, and looked closely at the river banks."
+  },
+  "114": {
+   "sim": 0.753,
+   "chrf": 46.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Oh bhai! They have hired a wonderful boat, it is a real warship, see how they sail the boat. In five minutes they'll be close, and I'm lost. Mr. Sholmes, one piece of advice; you catch me, tie me up, and hand me over to the law officers. Do you like the program?... If, in the interim, we do shipwreck, there is little we can do but prepare our options in the event. What do you think?"
+  },
+  "115": {
+   "sim": 0.886,
+   "chrf": 69.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "They looked at each other. Sholmes now understood Lubin's plan: he had sunk the boat. The water level was rising. It reached the bottom of their boots. Then it covered their feet; but they did not move. It was half the distance to their knees. The Englishman took his tobacco, rolled a cigarette, and lit it. Lubin went on to say:"
+  },
+  "116": {
+   "sim": 0.888,
+   "chrf": 54.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But don't take that opportunity as an admission of my weakness. I surrender to you in a battle in which I can win. I do this to avoid a fight in a field I didn't choose. In doing so, I realize that Shoms is the only enemy I fear, and I declare my concern that Shoms will not deviate from my path. I have had the opportunity to interact with you because of destiny. I take this opportunity to tell you these things. I have only one regret; it is that this conversation must have taken place while we were bathing our feet... It's an undignified situation, I must admit... What did I say? Do you have a foot bath? It's worse than that. \""
+  },
+  "117": {
+   "sim": 0.931,
+   "chrf": 72.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "The water surrounded the board on which they were sitting, and the boat gradually sank."
+  },
+  "118": {
+   "sim": 0.758,
+   "chrf": 51.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Scholms, who was holding a cigarette, seemed to be enjoying the scene in silence. Threatened by danger, surrounded by crowds, and pursued by a police force, Sholmes, who maintained his composure and good humour even when confronted by the man, would not display the slightest nervousness for anything in the world."
+  },
+  "119": {
+   "sim": 0.94,
+   "chrf": 67.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Each one, it seemed, he could say: Should a person be disturbed by such trifles? Don't people drown in the river every day? Is this an unusual occurrence that deserves a special attention? One chatted, the other dreamed; both hid their wounded pride under the mask of indifference."
+  },
+  "120": {
+   "sim": 0.773,
+   "chrf": 61.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "A minute more and the boat sinks. Lubin continued his speech:"
+  },
+  "121": {
+   "sim": 0.823,
+   "chrf": 60.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The important thing to know is whether we will sink before or after the Guardians of the Law arrive. That's the main question. Needless to say, our shipwreck was already decided. Now, sir, the time has come for us to fulfill our desires. I give, design and bequeath all my property to Herlock Shomes, a citizen of England, for his own use and benefit. But, God, how fast the guardians of the law are drawing near! Aha! Brave friends! It's nice to see them. Watch the accuracy of the oars! Aha! Are you Brigadier Follenfanta? Excellent! The idea of a warship is a great idea. I will hand you over to your superiors, Brigadier Follenfant. ... Do you want a medal? You will get it. Where is your friend Duce? ... Aha! Yes, I think he is at the head of a hundred natives on the left bank of the river. So, if I survived the shipwreck, I would be captured on the left by Ducey and his natives, or on the right, by Minyard and the crowd of Newley people. This is an embarrassing predicament!"
+  },
+  "122": {
+   "sim": 0.714,
+   "chrf": 45.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The boat entered a swirling current; it swung, and Scholms grabbed the boat's wings. Lubin said to him:"
+  },
+  "123": {
+   "sim": 0.893,
+   "chrf": 49.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Sir, you must take off your coat. It's easier when you swim without a coat. Isn't? Do you refuse? Then I will put on my coat."
+  },
+  "124": {
+   "sim": 0.87,
+   "chrf": 40.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "He put on his coat and buttoned it up as tightly as Sholmes had worn it, saying:"
+  },
+  "125": {
+   "sim": 0.552,
+   "chrf": 40.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What a stupid man you are! How pitiful it is that you are so obstinate in this matter, in which you show your strength, but, oh! How wasteful! In fact, you are ruining your talent - \""
+  },
+  "126": {
+   "sim": 0.893,
+   "chrf": 61.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Monsieur Lubin, \"interrupted Sholmes, emerging from his silence,\" you talk too much, and often err by your overconfidence and your pettiness. \""
+  },
+  "127": {
+   "sim": 0.399,
+   "chrf": 51.0,
+   "ratio": 0.96,
+   "why": [
+    "meaning"
+   ],
+   "back": "That is a severe condemnation."
+  },
+  "128": {
+   "sim": 0.752,
+   "chrf": 31.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"So, you unknowingly gave me the information I needed, a second ago.\""
+  },
+  "129": {
+   "sim": 0.883,
+   "chrf": 49.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"What! Didn't you tell me you wanted some information? '"
+  },
+  "130": {
+   "sim": 0.792,
+   "chrf": 40.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I never had a chance to ask you that - you offered yourself. I could give the key to the secret to Monsieur d'Imbilvelle within three hours. That's the only answer..."
+  },
+  "131": {
+   "sim": 0.943,
+   "chrf": 59.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He didn't finish the sentence. The boat sank suddenly, taking the two men with it. It immediately rose up, its bottom floating in the air. Shouting was heard on both banks, followed by a worried silence. Then the shouting resumed: one of the shipwrecked men had come to the surface."
+  },
+  "132": {
+   "sim": 0.944,
+   "chrf": 52.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "It was Herlock Sholmes. He was a great swimmer, swimming powerfully towards Follenfant's boat."
+  },
+  "133": {
+   "sim": 0.715,
+   "chrf": 45.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Courage, Mr. Scholms,\" cried Follenfant; \"we are here. Keep trying... We will catch you... A little more, Mr. Sholmes... Grab the rope. \""
+  },
+  "134": {
+   "sim": 0.908,
+   "chrf": 54.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The Englishman grabbed the rope they threw at him. But as they were dragging him into the boat, a voice came from behind him:"
+  },
+  "135": {
+   "sim": 0.901,
+   "chrf": 56.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The key to the mystery, sir, yes, you will have it. I wonder why you haven't received it yet. So what if? And what good will it do you? At that time you will have lost the battle... \""
+  },
+  "136": {
+   "sim": 0.773,
+   "chrf": 50.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Lubin, now sitting comfortably at the bottom of the boat, continued his speech with serious gestures, confident that he could convince his opponent."
+  },
+  "137": {
+   "sim": 0.844,
+   "chrf": 53.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"My dear Sholmes, you must understand, nothing can be done, absolutely nothing can be done. You are at a gentleman's worst - \""
+  },
+  "138": {
+   "sim": 0.793,
+   "chrf": 55.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Surrender, Lubin!\" cried Follenfant."
+  },
+  "139": {
+   "sim": 0.57,
+   "chrf": 64.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Bolenfant, you are an immoral man, interrupting me in the middle of a sentence. I was saying, \"",
+   "old_ta": "\"ஒரு வாக்கியத்தின் நடுவில் குறுக்கிட்டு பேசுவது ஒரு கீழ்த்தரமான செயல் ஃபோலென்ஃபான்ட். நான் சொல்லிக்கொண்டிருந்தது—\"",
+   "old_sim": 0.465,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "140": {
+   "sim": 0.896,
+   "chrf": 89.3,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Surrender, Lupin!"
+  },
+  "141": {
+   "sim": 0.837,
+   "chrf": 51.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Oh! Parablo! Brigadier Follenfant would only surrender when in danger. Of course, you are not saying that I am in any danger."
+  },
+  "142": {
+   "sim": 0.782,
+   "chrf": 40.8,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Finally, Lubin, I invite you to surrender.\""
+  },
+  "143": {
+   "sim": 0.838,
+   "chrf": 54.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Brigadier Follenfant, you have no intention of killing me; you may wish to injure me, for you fear that I shall escape. But what if the injury results in death? Consider your own frustration! It will make your old age bitter."
+  },
+  "144": {
+   "sim": 0.619,
+   "chrf": 13.9,
+   "ratio": 1.68,
+   "why": [],
+   "back": "A gunfight ensued."
+  },
+  "145": {
+   "sim": 0.899,
+   "chrf": 63.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Lupin stumbled, clutching the bottom of the boat for a while, then let go and disappeared."
+  },
+  "146": {
+   "sim": 0.722,
+   "chrf": 48.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "It was exactly three hours. It was exactly six hours. As he had predicted, Herlach Scholms, dressed in short trousers and a very short coat, and wearing a hat and a shirt, bought the nightgown from an innkeeper in the town of Neuilly, and after sending word to Monsieur and Madame d'Imbalvelle that he wanted an interview, entered a separate room in the Rue Murillo."
+  },
+  "147": {
+   "sim": 0.821,
+   "chrf": 45.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "They saw him walk back and forth through the room. They could not help laughing, as he looked so ridiculous in his bizarre costume. Deep in thought and with his bent shoulders, he moved like a toy from window to door and door to window. He took the same number of steps each time and returned the same way."
+  },
+  "148": {
+   "sim": 0.879,
+   "chrf": 72.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He stood up, picked up a small ornament, examined it mechanically, and began to walk again. Finally, placing himself before them, he asked:"
+  },
+  "149": {
+   "sim": 0.993,
+   "chrf": 89.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Is Mademoiselle here?\""
+  },
+  "150": {
+   "sim": 0.993,
+   "chrf": 94.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes, she is in the garden with the children.\""
+  },
+  "151": {
+   "sim": 0.924,
+   "chrf": 57.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I would like Mademoiselle to attend this interview.\""
+  },
+  "152": {
+   "sim": 0.843,
+   "chrf": 49.0,
+   "ratio": 0.74,
+   "why": [],
+   "back": "\"Is this necessary?"
+  },
+  "153": {
+   "sim": 0.682,
+   "chrf": 49.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Be patient, sir. With the facts I am going to give you, you will see the necessity of his being here."
+  },
+  "154": {
+   "sim": 0.922,
+   "chrf": 65.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Very well. Suzanne, are you calling her?"
+  },
+  "155": {
+   "sim": 0.807,
+   "chrf": 44.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Madame d'Impivelle got up and went out, and Alice returned at once with Demun. Mademoiselle, a little paler than usual, was leaning against a table. He didn't even ask why. Sholmes did not see him, but suddenly said to Monsieur d'Impivelle, in an unanswerable tone:"
+  },
+  "156": {
+   "sim": 0.893,
+   "chrf": 70.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "After several days of investigation, sir, I must repeat what I told you when I first arrived here: The Jewish lamp was stolen by a resident of the house."
+  },
+  "157": {
+   "sim": 0.4,
+   "chrf": 39.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "What is the name of the offender?"
+  },
+  "158": {
+   "sim": 0.882,
+   "chrf": 32.8,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I know.\""
+  },
+  "159": {
+   "sim": 0.529,
+   "chrf": 36.8,
+   "ratio": 2.08,
+   "why": [],
+   "back": "Do you have proof?",
+   "old_ta": "\"உன் ஆதாரமா?\"",
+   "old_sim": 0.216,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "160": {
+   "sim": 0.601,
+   "chrf": 57.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I have sufficient evidence to support that fact."
+  },
+  "161": {
+   "sim": 0.721,
+   "chrf": 37.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But it's more than that. We want the stolen items back."
+  },
+  "162": {
+   "sim": 0.899,
+   "chrf": 25.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"The Jews'lamp? I have it. \""
+  },
+  "163": {
+   "sim": 0.785,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Is that a necklace? That snuffbox?"
+  },
+  "164": {
+   "sim": 0.903,
+   "chrf": 64.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I have the opal necklace, snuffbox, and all the items that were stolen on the second occasion.\""
+  },
+  "165": {
+   "sim": 0.9,
+   "chrf": 63.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Sholmes was delighted with these theatrical dialogues and was happy to announce his successes in that succinct manner. The nobleman and his wife were surprised and looked at Sholmes with silent curiosity, which was the highest compliment."
+  },
+  "166": {
+   "sim": 0.81,
+   "chrf": 66.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He told them in great detail what he had done during those three days. He told of his discovery of the Book of Letters, writing the sentence formed by the missing letters on a piece of paper, then of Bresson's journey to the riverbank and the adventurer's suicide, and finally, of his struggle with Lubin, the shipwreck, and Lubin's disappearance. When he had finished, the lord said in a low voice:"
+  },
+  "167": {
+   "sim": 0.689,
+   "chrf": 66.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Now, you have told us everything except the name of the culprit. Who are you blaming?"
+  },
+  "168": {
+   "sim": 0.68,
+   "chrf": 68.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I charge the person who cut the letters out of the alphabet book and communicated with Arsen Lubin through those letters."
+  },
+  "169": {
+   "sim": 0.861,
+   "chrf": 64.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"How do you know that such correspondence took place with Arsen Lubin?\""
+  },
+  "170": {
+   "sim": 0.51,
+   "chrf": 31.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The information I received was through Lubin."
+  },
+  "171": {
+   "sim": 0.868,
+   "chrf": 61.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "He prepared a paper that was wet and crumpled. It was the page Lubin ripped from his notebook, on which he had written the phrase."
+  },
+  "172": {
+   "sim": 0.657,
+   "chrf": 45.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"And you will notice that he was not obliged to give me the sheet, nor was he required to reveal who he was by it,\" said Scholms, contentedly, \"his childish act, but it gave me the information I needed.\""
+  },
+  "173": {
+   "sim": 0.67,
+   "chrf": 41.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What is that?\" he asked. \"I don't understand."
+  },
+  "174": {
+   "sim": 0.981,
+   "chrf": 87.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Sholmes took a pencil and made a new copy of the letters and figures."
+  },
+  "175": {
+   "sim": 0.953,
+   "chrf": 61.0,
+   "ratio": 0.95,
+   "why": [
+    "letters"
+   ],
+   "back": "\"CDEHNOPRZEO-237.\""
+  },
+  "176": {
+   "sim": 0.871,
+   "chrf": 56.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Well?\" said the lord; \"it is the formula you yourself have shown me.\""
+  },
+  "177": {
+   "sim": 0.914,
+   "chrf": 63.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No. If you had returned the formula in every way as I did, you would have seen at first sight that this formula is not the same as the first. \""
+  },
+  "178": {
+   "sim": 0.448,
+   "chrf": 46.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "In what way are they different?"
+  },
+  "179": {
+   "sim": 0.955,
+   "chrf": 52.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"It has two more letters - an e and an o.\""
+  },
+  "180": {
+   "sim": 0.538,
+   "chrf": 20.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Really, I don't care."
+  },
+  "181": {
+   "sim": 0.886,
+   "chrf": 53.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Combine these two letters with the two letters C and H that remained after the word respondes was created, and you will agree that only one word, echo, is possible.\""
+  },
+  "182": {
+   "sim": 0.309,
+   "chrf": 90.0,
+   "ratio": 1.09,
+   "why": [
+    "meaning"
+   ],
+   "back": "What does that mean?"
+  },
+  "183": {
+   "sim": 0.763,
+   "chrf": 65.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"This refers to the Éco de France, Lubin's magazine, which is his official journal, in which he publishes his communications. At Eco de France, the answer is under number 237, in individual advertisements. That was the key to the mystery, and Arsène Lubin was kind enough to give it to me. I went to the press office."
+  },
+  "184": {
+   "sim": 0.671,
+   "chrf": 91.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What did you find there?"
+  },
+  "185": {
+   "sim": 0.687,
+   "chrf": 40.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I found out the whole story about the relationship of Arsen Lubin and his partner."
+  },
+  "186": {
+   "sim": 0.93,
+   "chrf": 71.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Sholmes produced seven newspapers, opening them on the fourth page and stating the following lines:"
+  },
+  "187": {
+   "sim": 0.549,
+   "chrf": 46.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "R. L. B. The lady pleads for protection. 540."
+  },
+  "188": {
+   "sim": 0.882,
+   "chrf": 26.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "540. Details are awaited. A. L."
+  },
+  "189": {
+   "sim": 0.75,
+   "chrf": 48.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "A. L. down. The enemy. Lost."
+  },
+  "190": {
+   "sim": 0.82,
+   "chrf": 42.2,
+   "ratio": 0.77,
+   "why": [],
+   "back": "540. Write down the address. I will inquire."
+  },
+  "191": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "A. L. Murillo."
+  },
+  "192": {
+   "sim": 0.862,
+   "chrf": 54.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "540. Stop at three o'clock. Violet flowers."
+  },
+  "193": {
+   "sim": 0.753,
+   "chrf": 54.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "237. Understand. Saturday. Sunday. Morning. The park."
+  },
+  "194": {
+   "sim": 0.555,
+   "chrf": 42.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Is this the whole story?\" exclaimed Prabhu."
+  },
+  "195": {
+   "sim": 0.808,
+   "chrf": 60.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "If you will listen to me for a while, I think I can convince you. First, a woman signing 540 pleads for Arsène Lubin's protection, to which he asks for details. The woman replies that she is under the sway of an enemy - no doubt Bresson - and that she will be saved if anyone comes to her aid. Lubin is suspicious and does not dare to interview the unidentified woman, asks for the address, and proposes to investigate. The woman hesitates for four days - look at the dates - and finally, due to the pressure of the situation and prompted by Bresson's threats, she says the name of the street - Murillo. The next day, Arsène Lubin announces that he will be at Parc Monceau at three o'clock and asks his unidentified reporter to wear a violet bouquet for identification. Then there is a break of eight days in the correspondence. Arsen Lubin and the woman now do not need to communicate through the newspaper, as they see each other or write directly. The plan is set up this way: In order to fulfill Bresson's demands, the woman must carry a Jewish lamp. A date has not yet been set. Through letters cut out of a book, out of prudence, the woman decides on Saturday and adds: Reply Echo 237. Lubin replies that it was understood and that he will be at the park on Sunday morning. The robbery takes place on Sunday morning."
+  },
+  "196": {
+   "sim": 0.839,
+   "chrf": 63.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"In fact, it is a series of excellent circumstantial evidence and every link is complete,\" Prabhu said."
+  },
+  "197": {
+   "sim": 0.884,
+   "chrf": 66.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The robbery has taken place,\" continued Sholmes. \"The woman goes out on Sunday morning, tells Lubin what she did, and takes the Jewish lamp to Bresson. Everything is going as Lubin had hoped. The law officers, deceived by the open window, four holes in the floor, and two scratches on the balcony handle, immediately present the idea that the theft was committed by a burglar. The woman is safe."
+  },
+  "198": {
+   "sim": 0.788,
+   "chrf": 43.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Yes, I agree that theory is logical,\" said Prabhu. \"But the second theft -\""
+  },
+  "199": {
+   "sim": 0.863,
+   "chrf": 52.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"The first theft is the reason for the second theft. Seeing the news in the newspapers about how the Jewish lamp had disappeared, he thought that someone might commit the same crime and take away what was left. This time, it was not a robbery that was faked, it was real theft, real robbery. It was equipped with ladders and other equipment. \""
+  },
+  "200": {
+   "sim": 0.951,
+   "chrf": 74.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Lupin, of course -\""
+  },
+  "201": {
+   "sim": 0.732,
+   "chrf": 47.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"No. Lubin wouldn't act so foolishly. He doesn't shoot people for trivial reasons. '"
+  },
+  "202": {
+   "sim": 0.605,
+   "chrf": 19.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"So who is it?\" \"\""
+  },
+  "203": {
+   "sim": 0.897,
+   "chrf": 50.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Bressan is, without a doubt, unknown to the woman he threatened. It was Bressan who got in here; it was Bressan who I chased; it was Bressan who hurt poor Wilson. \""
+  },
+  "204": {
+   "sim": 0.876,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Are you sure?\""
+  },
+  "205": {
+   "sim": 0.784,
+   "chrf": 57.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Of course. One of Brézon's associates wrote him a letter yesterday, before he committed suicide. The letter proves that negotiations were pending between this associate and Lubin to get back all the stolen items from your house. Lubin asked for everything, saying,'I want the first thing (i.e., the Jewish lamp) and the items of the second affair. ' Furthermore, he was taking care of Brayson. When he returned from the river last night, some of Lubin's men were following him and us."
+  },
+  "206": {
+   "sim": 0.862,
+   "chrf": 74.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "What was Bresson doing on the riverbank?"
+  },
+  "207": {
+   "sim": 0.877,
+   "chrf": 81.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I had been warned of the progress of my investigations -"
+  },
+  "208": {
+   "sim": 0.913,
+   "chrf": 36.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Warning! By whom?"
+  },
+  "209": {
+   "sim": 0.825,
+   "chrf": 44.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"It was the same woman who had warned Bresson that if the Jewish lamp was found, it would bring his adventure to light. After that, Bresson put everything he could compromise himself into a package and threw it where he thought he could get them back when the danger was over. After Kanimart and I chased him, he lost his mind and committed suicide."
+  },
+  "210": {
+   "sim": 0.745,
+   "chrf": 48.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "But what was in the package?"
+  },
+  "211": {
+   "sim": 0.897,
+   "chrf": 95.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The Jewish lamp and your other ornaments."
+  },
+  "212": {
+   "sim": 0.742,
+   "chrf": 11.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"So you don't have them?\""
+  },
+  "213": {
+   "sim": 0.878,
+   "chrf": 56.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Immediately after Lupin's disappearance, I profited by his bathing me and went to the place chosen by Bresson, where some of the stolen goods were wrapped in dirty cloth. They are on the table. '"
+  },
+  "214": {
+   "sim": 0.893,
+   "chrf": 48.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Without saying a word, the lord cut the rope, tore the wet cloth, took out the lamp, screwed a screw into his foot, and then split the lamp into two, and found the golden chimera studded with gems and emeralds."
+  },
+  "215": {
+   "sim": 0.289,
+   "chrf": 19.8,
+   "ratio": 1.57,
+   "why": [
+    "meaning"
+   ],
+   "back": "That's how it was."
+  },
+  "216": {
+   "sim": 0.821,
+   "chrf": 56.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The scene, which had something very natural in its appearance and a simple interpretation of the facts, made it very tragic - Scholms made a formal, direct, irrefutable accusation against Mademoiselle at every word. And there was the impressive silence of Alice Demun."
+  },
+  "217": {
+   "sim": 0.87,
+   "chrf": 51.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Not a muscle moved in her face, not a hint of agitation or fear against the stillness of her clear eyes. What were her thoughts during that long, gruesome pileup of accusatory situations? What is she going to say, especially in that moment of grief when she is forced to break the chain of evidence that Herlock Sholmes has so cleverly woven around her?"
+  },
+  "218": {
+   "sim": 0.827,
+   "chrf": 45.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The moment came, but the woman remained silent."
+  },
+  "219": {
+   "sim": 0.716,
+   "chrf": 33.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Speak up! Speak up! \"cried the Man d'Impivelle."
+  },
+  "220": {
+   "sim": 0.978,
+   "chrf": 62.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She didn't speak. He therefore insisted:"
+  },
+  "221": {
+   "sim": 0.736,
+   "chrf": 64.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Only one word will set you free. Just one word of denial, and I'll believe you."
+  },
+  "222": {
+   "sim": 0.864,
+   "chrf": 35.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She wouldn't say the word."
+  },
+  "223": {
+   "sim": 0.836,
+   "chrf": 58.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The Baron walked back and forth in his excitement; then, towards Sholmes, he said:"
+  },
+  "224": {
+   "sim": 0.836,
+   "chrf": 57.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No, sir, I cannot believe this, I cannot believe this. These are impossible crimes! This is in contrast to everything I know and everything I've seen in the past year. No, I can't believe it."
+  },
+  "225": {
+   "sim": 0.984,
+   "chrf": 79.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He placed his hand on the Englishman's shoulder and said the following:"
+  },
+  "226": {
+   "sim": 0.721,
+   "chrf": 56.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But you yourself, Menzie, are you sure that what you are saying is absolutely correct?\""
+  },
+  "227": {
+   "sim": 0.898,
+   "chrf": 54.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Sholmes hesitated like a man who was suddenly asked for a favor and could not answer immediately. Then he smiled and said:"
+  },
+  "228": {
+   "sim": 0.922,
+   "chrf": 59.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Only the person I am accusing of the situation in your house could have known that the Jewish lamp contained that wonderful gem.\""
+  },
+  "229": {
+   "sim": 0.703,
+   "chrf": 35.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I can't believe it,\" he said."
+  },
+  "230": {
+   "sim": 0.968,
+   "chrf": 69.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Ask her."
+  },
+  "231": {
+   "sim": 0.744,
+   "chrf": 34.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Blinded by the trust she had instilled in him, he did the unthinkable. But he couldn't do it without her. He came close to her and looked into her eyes."
+  },
+  "232": {
+   "sim": 0.847,
+   "chrf": 35.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Are you, Madam? Did you take the jewel? Did you communicate with Arsen Lubin and commit the theft?"
+  },
+  "233": {
+   "sim": 0.626,
+   "chrf": 37.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"That's me, Menzie,\" she replied."
+  },
+  "234": {
+   "sim": 0.886,
+   "chrf": 48.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "She did not lower her head. There was no shame or fear on her face."
+  },
+  "235": {
+   "sim": 0.842,
+   "chrf": 52.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Is it possible?\" murmured Mon d'Impleville. \"I wouldn't have believed it. . . You were the last person I doubted. How did you do this?"
+  },
+  "236": {
+   "sim": 0.814,
+   "chrf": 49.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I did it as Monsieur Scholms said. I came into the bedroom on Saturday night, picked up the lamp, and in the morning I took it to the man."
+  },
+  "237": {
+   "sim": 0.696,
+   "chrf": 45.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No,\" said the Lord; \"it is impossible for you to claim to have done.\""
+  },
+  "238": {
+   "sim": 0.515,
+   "chrf": 12.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"No - why?"
+  },
+  "239": {
+   "sim": 0.743,
+   "chrf": 41.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Because the door was locked when I entered that room in the morning.\""
+  },
+  "240": {
+   "sim": 0.948,
+   "chrf": 61.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She was embarrassed and looked at Sholmes as if she was seeking his advice. Sholmes was surprised by her embarrassment. And she has nothing to say? Do the confessions, which corroborate the statement that Sholmes allegedly made about the theft of the Jewish lamp, serve only to cover up a lie? Does she mislead them with a false confession?"
+  },
+  "241": {
+   "sim": 0.411,
+   "chrf": 71.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Barron continued:"
+  },
+  "242": {
+   "sim": 0.878,
+   "chrf": 57.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"The door was locked. The door was the same as the night before. If you entered through that door as you thought you would, someone must have opened it from the inside - that is, from that bedroom or our room. Now, there is no one inside these two rooms... There is no one else but my wife and I."
+  },
+  "243": {
+   "sim": 0.94,
+   "chrf": 60.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Sholmes bowed his head and covered his face with his hands to hide his feelings. Suddenly a light entered his mind, which startled him and made him very uncomfortable. Everything appeared to him as if a sudden mist was coming down from the morning landscape. He was irritated and embarrassed because his assumptions were wrong and his whole theory was wrong."
+  },
+  "244": {
+   "sim": 0.963,
+   "chrf": 76.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Alice Demun is innocent!"
+  },
+  "245": {
+   "sim": 0.766,
+   "chrf": 61.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Alys Demun is innocent. The proposal illustrated the embarrassment he had experienced from the start in pressing a serious charge against the young woman. Now, he realized the truth; he knew it. After a few seconds, he raised his head and looked at Madame d'Impleville as naturally as he could. She was pale - with that extraordinary pale colour that occupies us in the incessant moments of our lives. Her hands, which she tried to hide, trembled as if they had suffered a stroke."
+  },
+  "246": {
+   "sim": 0.638,
+   "chrf": 57.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "One more minute, Scholms thought, and she would betray herself."
+  },
+  "247": {
+   "sim": 0.807,
+   "chrf": 57.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He placed himself between her and her husband. He did so out of a desire to avoid the terrible danger that the man and woman were now threatened by his mistake. But, on seeing the lord, he was shocked to the core of his soul. The same terrible thought entered Monsieur d'Impaléval's mind. The same thought worked in her husband's mind. He understood! He knew the truth!"
+  },
+  "248": {
+   "sim": 0.665,
+   "chrf": 32.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Alis Demun, in despair, railed against the truth and said:"
+  },
+  "249": {
+   "sim": 0.825,
+   "chrf": 57.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You're right, sir. I've made a mistake. I didn't come through this door. I came in through the garden and through the corridor with the help of a ladder."
+  },
+  "250": {
+   "sim": 0.845,
+   "chrf": 60.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A noble effort of true devotion. But in vain! The words sounded false. There was no confidence in the voice, and the poor girl no longer exhibited those clear, fearless eyes and natural air of innocence that helped her so much. Now, she bowed her head - defeated."
+  },
+  "251": {
+   "sim": 0.77,
+   "chrf": 73.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The silence was painful. Madame d'Impivelle was waiting for her husband's next move and she was overwhelmed with worry and fear. The lord appeared to be fighting against the dreaded suspicion, as if he would not submit to the throwing away of his happiness. Finally, he said to his wife:",
+   "old_ta": "அமைதி வேதனை தருவதாக மாறியது. மாடேம் டி இம்பேலேல் தனது கணவரின் அடுத்த நகர்வுக்காகக் காத்திருந்தார். கவலையும் பயமும் அவரை ஆட்கொண்டன. அந்தப் பயங்கரமான சந்தேகத்திற்கு எதிராக பிரபு போராடுவது போல் தோன்றியது. தனது மகிழ்ச்சியை அவர் இழக்க மாட்டார் என்பது போல இருந்தது. இறுதியாக அவர் தன் மனைவியிடம் கூறினார்:",
+   "old_sim": 0.506,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "252": {
+   "sim": 0.579,
+   "chrf": 21.6,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Speak up! Light!"
+  },
+  "253": {
+   "sim": 0.891,
+   "chrf": 53.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I have nothing to say to you,\" she replied in a very low voice, a look of anguish on her face."
+  },
+  "254": {
+   "sim": 0.381,
+   "chrf": 16.7,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If that's so... Madam Voisel..."
+  },
+  "255": {
+   "sim": 0.758,
+   "chrf": 43.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Madamoiselle saved me... Through devotion... Through love... And he blamed himself... \""
+  },
+  "256": {
+   "sim": 0.918,
+   "chrf": 53.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"What did I save you from? From whom?"
+  },
+  "257": {
+   "sim": 0.98,
+   "chrf": 82.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"From that man.\""
+  },
+  "258": {
+   "sim": 0.763,
+   "chrf": 17.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Brezona?\""
+  },
+  "259": {
+   "sim": 0.699,
+   "chrf": 44.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Yes, I was scared. . . I met one of my friends. . . I was stupid enough to listen to what he said. Oh! There is nothing to forgive. But I wrote him two letters. . . You'll see those letters. . . I had to buy them back. . . And you know how that goes. . . Oh! Have mercy on me! . . . I was so hurt!"
+  },
+  "260": {
+   "sim": 0.615,
+   "chrf": 62.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"You! You! Sussanne!"
+  },
+  "261": {
+   "sim": 0.91,
+   "chrf": 61.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He raised his hands, ready to strike her, to kill her. But he lowered his hands and murmured:"
+  },
+  "262": {
+   "sim": 0.789,
+   "chrf": 38.4,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"You, Susan... You! Is this possible?"
+  },
+  "263": {
+   "sim": 0.868,
+   "chrf": 54.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "She related in short, separate sentences the heart-rending story, her awake horror at the man's humiliation, her sorrow and fear, and Alice's devotion; how the young woman, realizing her mistress's distress, obtained a confession from her, wrote to Lubin, and devised a plan of theft to save her from Bresson."
+  },
+  "264": {
+   "sim": 0.841,
+   "chrf": 66.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You, Suzanne, you,\" repeated Monsieur d'Impaule, bowing with grief and shame. How could you do this?"
+  },
+  "265": {
+   "sim": 0.884,
+   "chrf": 61.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "That same evening, the City of London, a steam ship sailing between Calais and Dover, was moving slowly over calm seas. The night was dark; the wind was weaker than a thin breeze. Most of the passengers had gone to their cabins; but some, still brave, were strolling on the upper deck of the ship or sleeping in the large swinging chairs, which covered their travel rugs. There was a flash of a coil here and there, and the soft sound of carefully subdued voices mixed with the murmur of a gentle breeze, was heard, so as to harmonize with the deep silence of the night."
+  },
+  "266": {
+   "sim": 0.853,
+   "chrf": 60.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "One of the passengers, who was wandering back and forth on the upper deck of the ship, stood before a woman lying on a bench, and looking at her, when she had moved a little, he said:"
+  },
+  "267": {
+   "sim": 0.982,
+   "chrf": 78.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I thought you were sleeping, Mademoiselle Alice.\""
+  },
+  "268": {
+   "sim": 0.602,
+   "chrf": 49.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"No, Scholms Master, I am not asleep. I was thinking."
+  },
+  "269": {
+   "sim": 0.714,
+   "chrf": 29.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"About what? Can I be so bold?"
+  },
+  "270": {
+   "sim": 0.866,
+   "chrf": 64.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I was thinking of Madame d'Impivelle. He will be very unhappy. His life is ruined."
+  },
+  "271": {
+   "sim": 0.841,
+   "chrf": 60.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh! No, no, \"he replied quickly. \"It was not a big mistake. Monsieur d'Impaule would forgive and forget it. Why, even before we left, his behavior toward her was mild."
+  },
+  "272": {
+   "sim": 0.912,
+   "chrf": 67.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Perhaps... But he will remember it for a long time... And she will suffer greatly. \""
+  },
+  "273": {
+   "sim": 0.628,
+   "chrf": 70.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "Do you love her?"
+  },
+  "274": {
+   "sim": 0.958,
+   "chrf": 72.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Very much. It was my love for her that gave me the strength to smile when I was trembling with fear and the courage to look at your face when I wanted to disappear from your sight."
+  },
+  "275": {
+   "sim": 0.509,
+   "chrf": 22.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Do you regret leaving her?"
+  },
+  "276": {
+   "sim": 0.963,
+   "chrf": 76.1,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes, I am very sorry. I have no relatives, no friends - but only her."
+  },
+  "277": {
+   "sim": 0.944,
+   "chrf": 72.6,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You will have friends,\" said the Englishman, who was touched by her grief. \"I have assured you of that. I have relatives... And there is some influence. I assure you that you will have no reason to regret coming to England."
+  },
+  "278": {
+   "sim": 0.783,
+   "chrf": 55.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It may be, Menzie, but Madame d'Impivelle will not be there.\""
+  },
+  "279": {
+   "sim": 0.834,
+   "chrf": 48.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Herlock Sholmes once again walked on top of the ship. A few minutes later, he sat down on a seat next to his traveling companion, filled a bag of tobacco, and lit four matchsticks to ignite it. Then, because he had no matchsticks, he got up and said to an elder sitting nearby:"
+  },
+  "280": {
+   "sim": 0.287,
+   "chrf": 23.6,
+   "ratio": 1.16,
+   "why": [
+    "meaning"
+   ],
+   "back": "Do you want a matchbox?"
+  },
+  "281": {
+   "sim": 0.833,
+   "chrf": 59.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The big man opened the matchbox and lit a match. The flame lit up his face. Sholmes recognized him - it was Arsène Lubin."
+  },
+  "282": {
+   "sim": 0.767,
+   "chrf": 53.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Had the Englishman not expressed almost imperceptible surprise, Lubin would have thought that Scholms would have been aware of his presence on board, as he controlled his emotions well and it was only natural that he extended his hand to his opponent with ease."
+  },
+  "283": {
+   "sim": 0.468,
+   "chrf": 12.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "How are you, Ms. Lubin?"
+  },
+  "284": {
+   "sim": 0.662,
+   "chrf": 28.8,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Bravo!\" said Lubin, admiring the Englishman's bravery."
+  },
+  "285": {
+   "sim": 0.567,
+   "chrf": 15.1,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Bro? Why?"
+  },
+  "286": {
+   "sim": 0.828,
+   "chrf": 49.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Why? I seem to you like a spirit, and I appear to you only a few hours after you have seen me drowned in the Seine; and, because of the vanity - which is basically the quality of the English - you are not surprised in the least. You welcome me as a normal thing. Aha! I repeat: Bravo! Commendable!"
+  },
+  "287": {
+   "sim": 0.913,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There is nothing remarkable about it. The way you fell off the boat, I know for sure that you fell on your own and the bullet did not hit you."
+  },
+  "288": {
+   "sim": 0.713,
+   "chrf": 24.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"You didn't know what happened to me, did you?\""
+  },
+  "289": {
+   "sim": 0.893,
+   "chrf": 58.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"What happened to you? I do know that. There were at least five hundred people within a half-mile of each other on both banks of the river. If you have escaped death, you are sure to be caught."
+  },
+  "290": {
+   "sim": 0.806,
+   "chrf": 27.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"But I am still here.\""
+  },
+  "291": {
+   "sim": 0.756,
+   "chrf": 43.2,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Mr. Lubin, there are two people in the world I have never been surprised by: first, me - and then, Arsène Lubin."
+  },
+  "292": {
+   "sim": 0.987,
+   "chrf": 69.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The peace treaty was concluded."
+  },
+  "293": {
+   "sim": 0.908,
+   "chrf": 61.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "If Sholmes had not won the contests with Arsène Lubin; if Lubin had been the only enemy he could not conquer; if he had not always displayed superiority in the course of their struggles, the Englishman would have succeeded in recovering the lamp and the blue diamond of the Jews through his extraordinary intuition and perseverance."
+  },
+  "294": {
+   "sim": 0.872,
+   "chrf": 55.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "This time, perhaps, the outcome would not have been so good, especially from the point of view of a general audience, as Shoms had to maintain a discreet silence regarding the circumstances in which the Jewish lamp was recovered and declare that he did not know the name of the thief. But as an inter-human match, Herlock Shomes versus Arsène Lupin, the thief versus the detective, there is no winner or loser. Each had their own successes."
+  },
+  "295": {
+   "sim": 0.853,
+   "chrf": 62.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "So they could now lay down their arms and converse as respectful enemies who held each other in high regard."
+  },
+  "296": {
+   "sim": 0.78,
+   "chrf": 64.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "At Scholms'request, Arsène narrated the strange story of Lubin's escape."
+  },
+  "297": {
+   "sim": 0.88,
+   "chrf": 58.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"If I dignify it by calling it an escape,\" he said. \"It's very simple! My friends were waiting for me, as they had asked me to meet them there to retrieve the Jewish lamp. So, after half an hour under the capsized boat, I took the opportunity to climb on top of the boat while Follenfant and his men searched for my body on the riverbank. Then my friends lifted me easily as they went on their motorboat, and we set sail amidst the watchful eyes of the astonished crowd, including Kanimart and Follenfant."
+  },
+  "298": {
+   "sim": 0.804,
+   "chrf": 45.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You played very well,\" said Sholmes, \"and now you have some work in England?\""
+  },
+  "299": {
+   "sim": 0.792,
+   "chrf": 54.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes, some accounts are correct. . . But I forgot. . . What about Monsieur d'Impivelle?"
+  },
+  "300": {
+   "sim": 0.989,
+   "chrf": 88.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"He knows everything.\""
+  },
+  "301": {
+   "sim": 0.863,
+   "chrf": 61.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Everyone! My dear Sholmes, what have I told you? The mistake that has been made now cannot be undone. Would it have been better if I had allowed the matter to pass in my own way? In a day or two, I shall have recovered the stolen goods from Bresson, and returned them to Monsieur d'Impelevelle, and the two honest citizens will have lived in peace and happiness forever. Instead,... \""
+  },
+  "302": {
+   "sim": 0.643,
+   "chrf": 63.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Instead, Scholms joked, \"I've mixed the cards and planted the seeds of division in the bosom of a family that was under your protection.\""
+  },
+  "303": {
+   "sim": 0.737,
+   "chrf": 25.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh! I saved them. Should one always steal, cheat, and harass others?"
+  },
+  "304": {
+   "sim": 0.736,
+   "chrf": 19.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Will you do well, too?\""
+  },
+  "305": {
+   "sim": 0.759,
+   "chrf": 39.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"When I get time. Besides, it's just fun for me. For example, in our last adventure, I had a lot of fun being a good smart fellow to save and help unfortunate people, while you were just an evil smart fellow who was hopeless and shedding tears."
+  },
+  "306": {
+   "sim": 0.991,
+   "chrf": 83.8,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Tears! Tears! \"protested Sholmes."
+  },
+  "307": {
+   "sim": 0.841,
+   "chrf": 43.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Of course! The d'Impivelle family is destroyed, and Alice Demun weeps."
+  },
+  "308": {
+   "sim": 0.797,
+   "chrf": 41.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"She couldn't stay there anymore. Minaret would have found her one day, and thereby reached Madame d'Impivelle."
+  },
+  "309": {
+   "sim": 0.669,
+   "chrf": 41.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Very well, Menzies; but whose fault is this?\""
+  },
+  "310": {
+   "sim": 0.842,
+   "chrf": 57.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Two men passed by. Sholmes told Lubin with friendliness:"
+  },
+  "311": {
+   "sim": 0.572,
+   "chrf": 62.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Do you know those great men?"
+  },
+  "312": {
+   "sim": 0.655,
+   "chrf": 84.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I thought I recognized one of them as the captain of the ship."
+  },
+  "313": {
+   "sim": 0.669,
+   "chrf": 25.6,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Another one?\" \"\""
+  },
+  "314": {
+   "sim": 0.978,
+   "chrf": 45.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I don't know.\""
+  },
+  "315": {
+   "sim": 0.652,
+   "chrf": 44.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "In London, Austin Gillett holds the position held by Monsieur Dutois in Paris."
+  },
+  "316": {
+   "sim": 0.828,
+   "chrf": 58.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Aha! How fortunate! Could you introduce me? Monsieur Dutois is one of my best friends, and I would say with great pleasure that Monsieur Austin Gillet is as well."
+  },
+  "317": {
+   "sim": 0.724,
+   "chrf": 43.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "The two elders passed by again."
+  },
+  "318": {
+   "sim": 0.773,
+   "chrf": 42.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"If I believe you, Miss Lubin?\" said Sholmes, rising, and grasping Lubin's wrist with an iron hand."
+  },
+  "319": {
+   "sim": 0.786,
+   "chrf": 40.5,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Why are you holding me so tight, sir? I am fully prepared to follow you."
+  },
+  "320": {
+   "sim": 0.751,
+   "chrf": 61.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "In fact, he allowed himself to be dragged along without the slightest resistance. The two adults were hiding out of sight. Scholms increased his pace. Even his fingernails landed on Lubbins'flesh."
+  },
+  "321": {
+   "sim": 0.799,
+   "chrf": 38.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Come on! Come on! \"he said with a kind of feverish pace, in keeping with his action. \"Come on! Come faster. \""
+  },
+  "322": {
+   "sim": 0.964,
+   "chrf": 59.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "But he stopped abruptly. Alice Demun followed them."
+  },
+  "323": {
+   "sim": 0.71,
+   "chrf": 46.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"What are you doing, madam? You don't have to come. You shouldn't come!"
+  },
+  "324": {
+   "sim": 0.772,
+   "chrf": 80.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "It was Lubin who replied:"
+  },
+  "325": {
+   "sim": 0.844,
+   "chrf": 53.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"You will notice that she did not come of her own free will, Mencie. I am holding her wrist as tightly as you are holding mine."
+  },
+  "326": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "327": {
+   "sim": 0.851,
+   "chrf": 53.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Because I want to introduce her too. Her role in the Jewish lamp issue was more important than mine. An associate of Arsène Lubin and Bresson, she is entitled to tell her adventure with the baroness d'Imbalvelle - much to the fascination of Monsieur Gillet, the law officer. By introducing her too, you will be taking your kind intervention to the limit, my dear Scholms."
+  },
+  "328": {
+   "sim": 0.895,
+   "chrf": 66.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The Englishman loosened the grip on his prisoner's wrist. Lubin released Mademoiselle."
+  },
+  "329": {
+   "sim": 0.862,
+   "chrf": 62.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "For a few seconds they stared at each other in silence and motionless. Sholmes then returned to the bench and sat down, followed by Lubin and the woman. After a long silence, Lubin said: \"Look, sir, whatever we do, we can never be on the same page. You are on one side of the fence; I am on the other. We can exchange greetings, shake hands, talk for a minute, but the fence is always there. You will be Herlach Scholms, the detective, and I, Arsène Lubin, the gentleman-robber. Herlock Sholmes always, almost automatically, and almost with aptness, obeys his instinct as a detective, which is to chase the robber and, if possible, to attack him. Arsène Lubin, in obedience to his predatory instincts, was always engaged in evading the detective's grasp and, if possible, in mocking the detective. This time, he can do it. Ha-ha-ha!"
+  },
+  "330": {
+   "sim": 0.792,
+   "chrf": 41.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "He laughed loudly, cunningly, cruelly, and disgustingly."
+  },
+  "331": {
+   "sim": 0.937,
+   "chrf": 77.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Then, suddenly becoming serious, he spoke to Alice Demun:"
+  },
+  "332": {
+   "sim": 0.847,
+   "chrf": 62.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You may be sure, young lady, that even if you are reduced to the last frontier, I will not betray you. Arsène Lubin never betrays anyone - especially people he loves and admires. And, I might be permitted to say, you have proved to be a brave, loving woman, and I love and admire you."
+  },
+  "333": {
+   "sim": 0.904,
+   "chrf": 56.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He took a visiting card from his pocket, tore it in two, and gave half of it to the woman, and said in an emotional and trembling voice:"
+  },
+  "334": {
+   "sim": 0.882,
+   "chrf": 63.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"If Lord Sholmes's plans for you do not succeed, go to Lady Strongborough, Mother - you can easily find her address, give her half of the card, and at the same time tell her,'True friend.'\" Lady Strongborough would show a sister's true devotion."
+  },
+  "335": {
+   "sim": 0.799,
+   "chrf": 61.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Thank you,\" said the woman; \"I shall see her to-morrow.\""
+  },
+  "336": {
+   "sim": 0.784,
+   "chrf": 45.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Now, Monsieur Scholms,\" said Lupin, with the contented disposition of a gentleman who had done his duty, \"I say good-night. We won't be landing for another hour, so I'm going to rest up for that."
+  },
+  "337": {
+   "sim": 0.871,
+   "chrf": 59.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He was lying on the bench with his hands below his head."
+  },
+  "338": {
+   "sim": 0.831,
+   "chrf": 62.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "In a short time, the high cliffs of the English coast rose in the rising light of the new-born day. Passengers rushed out of the cabins and crowded onto the deck, eagerly watching the approaching shore. Austin Gillett passed by with two men that Sholmes identified as detectives from Scotland Yard."
+  },
+  "339": {
+   "sim": 0.946,
+   "chrf": 68.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Lupin was sleeping on his bench."
+  }
+ }
+}
