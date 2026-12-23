@@ -1,11 +1,49 @@
-# Add book: his-last-bow
+# Add book: journey-to-the-center-of-the-earth
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 252 paragraphs, complete=True
-done chapter 2: 170 paragraphs, complete=True
-done chapter 3: 318 paragraphs, complete=True
-done chapter 4: 186 paragraphs, complete=True
-done chapter 5: 171 paragraphs, complete=True
-done chapter 6: 167 paragraphs, complete=True
-done chapter 7: 166 paragraphs, complete=True
-meta: {'title_ta': 'அவரது கடைசிப் பணி', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': 'ஆர்தர் கோனன் டாயில் வெளியிட்ட ஷெர்லாக் ஹோம்ஸ் கதைகளின் நான்காவது தொகுப்பு "ஹிஸ் லாஸ்ட் போ: சம் ரெமினிசன்ஸ் ஆஃப் ஷெர்லாக் ஹோம்ஸ்" ஆகும். இது டாக்டர் ஜான் வாட்சனின் முன்னுரையுடன் தொடங்குகிறது. இது 1917 ஆம் ஆண்டில் எழுதப்பட்டதாகக் கூறப்படுகிறது. ஹோம்ஸ் இன்னும் உயிருடன் இருக்கிறார், ஆனால் சசெக்ஸில் அமைதியான ஓய்வில் இருக்கிறார் என்று வாசகர்களுக்கு உறுதியளிக்கிறது. இந்தத் தொகுப்பில் "தி அட்வென்ச்சர் ஆஃப் தி புரூஸ்-பார்ட்டிங்டன் பிளான்ஸ்" என்ற பிரபலமான கதை உள்ளது. இதில் ஹோம்ஸ் ஒரு புதிய வகை நீர்மூழ்கிக் கப்பலுக்கான திருடப்பட்ட திட்டங்களைக் கண்டுபிடிக்க வேண்டும். மேலும் "தி அட்வென்ச்சர் ஆஃப் தி டெவில்ஸ் ஃபுட்" என்ற கதையில் ஒரு கார்னிஷ் குடும்பம் ஒரு நாள் காலையில் பைத்தியம் பிடித்தவர்களாகவோ அல்லது இறந்தவர்களாகவோ, அவர்களின் முகத்தில் திகில் உணர்ச்சிகளுடன் காணப்படுகிறார்கள். "ஹிஸ் லாஸ்ட் போ" என்ற தலைப்பு கதை முதலாம் உலகப் போர் வெடிப்பதற்கு முந்தைய நாள் நடக்கிறது. இதில் ஹோம்ஸ் மற்றும் வாட்சன் ஓய்வில் இருந்து வெளியே வந்து ஒரு ஜெர்மன் உளவாளியை தோற்கடிக்கிறார்கள்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 31 paragraphs, complete=True
+done chapter 2: 44 paragraphs, complete=True
+done chapter 3: 63 paragraphs, complete=True
+done chapter 4: 29 paragraphs, complete=True
+done chapter 5: 57 paragraphs, complete=True
+done chapter 6: 74 paragraphs, complete=True
+done chapter 7: 76 paragraphs, complete=True
+done chapter 8: 53 paragraphs, complete=True
+done chapter 9: 52 paragraphs, complete=True
+done chapter 10: 68 paragraphs, complete=True
+done chapter 11: 41 paragraphs, complete=True
+done chapter 12: 41 paragraphs, complete=True
+done chapter 13: 34 paragraphs, complete=True
+done chapter 14: 44 paragraphs, complete=True
+done chapter 15: 34 paragraphs, complete=True
+done chapter 16: 48 paragraphs, complete=True
+done chapter 17: 42 paragraphs, complete=True
+done chapter 18: 59 paragraphs, complete=True
+done chapter 19: 49 paragraphs, complete=True
+done chapter 20: 36 paragraphs, complete=True
+done chapter 21: 49 paragraphs, complete=True
+done chapter 22: 24 paragraphs, complete=True
+done chapter 23: 58 paragraphs, complete=True
+done chapter 24: 29 paragraphs, complete=True
+done chapter 25: 65 paragraphs, complete=True
+done chapter 26: 20 paragraphs, complete=True
+done chapter 27: 25 paragraphs, complete=True
+done chapter 28: 93 paragraphs, complete=True
+done chapter 29: 52 paragraphs, complete=True
+done chapter 30: 49 paragraphs, complete=True
+done chapter 31: 56 paragraphs, complete=True
+done chapter 32: 46 paragraphs, complete=True
+done chapter 33: 60 paragraphs, complete=True
+done chapter 34: 49 paragraphs, complete=True
+done chapter 35: 43 paragraphs, complete=True
+done chapter 36: 62 paragraphs, complete=True
+done chapter 37: 29 paragraphs, complete=True
+done chapter 38: 29 paragraphs, complete=True
+done chapter 39: 49 paragraphs, complete=True
+done chapter 40: 46 paragraphs, complete=True
+done chapter 41: 37 paragraphs, complete=True
+done chapter 42: 67 paragraphs, complete=True
+done chapter 43: 52 paragraphs, complete=True
+done chapter 44: 62 paragraphs, complete=True
+done chapter 45: 35 paragraphs, complete=True
+meta: {'title_ta': 'பூமியின் மையத்தை நோக்கிப் பயணம்', 'author_ta': 'ஜூல்ஸ் வெர்ன்', 'about': 'பிரெஞ்சு எழுத்தாளர் ஜூல்ஸ் வெர்னின் ஒரு உன்னதமான அறிவியல் புனைகதை நாவல் இது. இன்றுவரை அறியப்பட்ட நிலத்தடி புனைகதைகளில் இதுவும் ஒன்றாகும். இது பல ஒத்த படைப்புகள் மற்றும் தழுவல்களுக்கு ஊக்கமளித்தது. முதலில் 1864 இல் பிரெஞ்சு மொழியில் Voyage au centre de la Terre என்ற பெயரில் வெளியிடப்பட்டது, இது 1870 களில் பல வெவ்வேறு வெளியீட்டாளர்களால் ஆங்கிலத்தில் விரைவாக மொழிபெயர்க்கப்பட்டது. தற்போதைய பதிப்பு 1877 இல் Ward Lock & Co Ltd வெளியிட்ட Frederick Amadeus Malleson இன் மொழிபெயர்ப்பை அடிப்படையாகக் கொண்டது. நமது கதாநாயகன் ஆக்சல், அவனது அதிக எச்சரிக்கையான மற்றும் சாகசமில்லாத மனப்பான்மை, புவியியல் பேராசிரியரான அவனது மாமா பேராசிரியர் Otto Lidenbrock இன் மனப்பான்மையுடன் வேறுபடுகிறது. பேராசிரியர் Lidenbrock ஒரு ஐஸ்லாந்திய காவியத்தின் கையெழுத்துப் பிரதியில் ஒரு மர்மமான ரুনিক குறியீட்டு குறிப்பைப் பெறும்போது, அதை டிகோட் செய்ய அவர் உறுதியாக இருந்தார். ஆக்சல் தற்செயலாக குறியீட்டைத் தீர்க்கிறார், மேலும் தனது வருத்தத்திற்கு, ஸ்னேஃபெல்ஜோக்குல் எரிமலை வழியாக பூமியின் மையத்தை அடைய பதினாறாம் நூற்றாண்டைச் சேர்ந்த ஐஸ்லாந்திய இரசவாதி விட்டுச் சென்ற திசைகளின் தொகுப்பு இது என்பதை அவர் கண்டுபிடித்தார். தயக்கத்துடன், ஆக்சல் தனது மாமாவுடன் ஐஸ்லாந்துக்கு ஒரு பயணத்தில் சேர்கிறார், மேலும் உள்ளூர் வழிகாட்டியான ஹான்ஸின் உதவியுடன், பூமியின் மையத்தை நோக்கி ஒரு சாகசத்தை தொடங்குகிறார், அங்கு அவர்கள் ராட்சத காளான்கள் மற்றும் பூச்சிகள், ஒரு பெரிய கீசர் கொண்ட ஒரு தீவு மற்றும் வரலாற்றுக்கு முந்தைய ஊர்வனவற்றோடு சண்டையிடுவார்கள். வெர்னின் மிகவும் பிரபலமான படைப்புகளில் ஒன்றான இந்த நாவல், புவியியல், அறிவியல் மற்றும் மறைகுறியீட்டியல் மீதான வெர்னின் அன்புக்கு ஒரு சான்றாகும்.'}
+wrong-script paragraphs left: 1
