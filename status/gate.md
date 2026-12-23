@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **இந்திய சுயராஜ்யம்** (hind-swaraj) published: 361 paragraphs, 8 still suspect
+- ✅ **மகிழ்ச்சி தரும் வாழ்க்கை சக்தி** (cheerfulness-as-a-life-power) published: 341 paragraphs, 5 still suspect
+- ✅ **மாஷி, பிற கதைகள்** (mashi-and-other-stories) published: 784 paragraphs, 3 still suspect
+- ✅ **என் நினைவுகள்** (my-reminiscences-tagore) published: 670 paragraphs, 3 still suspect
+
+## 2026-12-23
 - ✅ **பெரிய எதிர்பார்ப்புகள்** (great-expectations) published: 3834 paragraphs, 61 still suspect
 - ✅ **நிலவுக்கல்** (the-moonstone) published: 3597 paragraphs, 51 still suspect
 

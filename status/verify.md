@@ -32,6 +32,7 @@
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
 | [துணிச்சலான கேப்டன்கள்](verify/captains-courageous.md) | 1309 | 14 | 3 | 11 | 0.75 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
+| [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
 | [உரைகள்](verify/discourses-george-long.md) | 459 | 12 | 6 | 6 | 0.82 |
 | [டோரியன் கிரேவின் சித்திரம்](verify/dorian-gray.md) | 1499 | 23 | 6 | 18 | 0.85 |
@@ -51,6 +52,7 @@
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
+| [இந்திய சுயராஜ்யம்](verify/hind-swaraj.md) | 361 | 11 | 3 | 8 | 0.84 |
 | [அவரது கடைசி வணக்கம்](verify/his-last-bow.md) | 1430 | 50 | 21 | 31 | 0.81 |
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
@@ -66,11 +68,13 @@
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
+| [மாஷி, பிற கதைகள்](verify/mashi-and-other-stories.md) | 784 | 8 | 5 | 3 | 0.82 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
 | [தியானங்கள்](verify/meditations.md) | 525 | 51 | 28 | 0 | 0.74 |
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
+| [என் நினைவுகள்](verify/my-reminiscences-tagore.md) | 670 | 5 | 4 | 3 | 0.84 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 1 | 0.86 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
@@ -152,4 +156,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 194327 | 4912 | 2344 | 2733 | |
+| **மொத்தம்** | 196483 | 4942 | 2357 | 2752 | |
