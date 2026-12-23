@@ -2,13 +2,13 @@
 book: "grimms-fairy-tales"
 chapter: 53
 title_en: "THE WEDDING OF MRS FOX"
-title_ta: "திருமதி ஃபாக்ஸின் திருமணம்"
+title_ta: "நரித் திருமதியின் திருமணம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திருமதி ஃபாக்ஸின் திருமணம்
+# நரித் திருமதியின் திருமணம்
 
 முதல் கதை
 

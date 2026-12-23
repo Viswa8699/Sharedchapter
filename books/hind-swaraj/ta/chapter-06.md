@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 6
 title_en: "CHAPTER VI"
-title_ta: "அத்தியாயம் 6"
+title_ta: "நாகரிகம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 6
+# நாகரிகம்
 
 நாகரிகம்
 

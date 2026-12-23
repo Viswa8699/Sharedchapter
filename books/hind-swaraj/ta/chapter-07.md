@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 7
 title_en: "CHAPTER VII"
-title_ta: "அத்தியாயம் 7"
+title_ta: "இந்தியா ஏன் அடிமையானது?"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 7
+# இந்தியா ஏன் அடிமையானது?
 
 இந்தியாவை ஏன் இழந்தார்கள்?
 

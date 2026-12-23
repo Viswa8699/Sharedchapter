@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 15
 title_en: "CHAPTER XV"
-title_ta: "அத்தியாயம் 15"
+title_ta: "இத்தாலியும் இந்தியாவும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 15
+# இத்தாலியும் இந்தியாவும்
 
 இத்தாலியும் இந்தியாவும்
 

@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 8
 title_en: "CHAPTER VIII"
-title_ta: "அத்தியாயம் 8"
+title_ta: "இந்தியாவின் நிலை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 8
+# இந்தியாவின் நிலை
 
 இந்திய நிலவரம்
 

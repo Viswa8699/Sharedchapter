@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 21
 title_en: "APPENDICES:"
-title_ta: "இணைப்புகள்:"
+title_ta: "பின்னிணைப்புகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இணைப்புகள்:
+# பின்னிணைப்புகள்
 
 சில அதிகாரங்கள்.
 

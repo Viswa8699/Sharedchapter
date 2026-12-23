@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 3
 title_en: "CHAPTER III"
-title_ta: "அத்தியாயம் 3"
+title_ta: "அதிருப்தியும் அமைதியின்மையும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 3
+# அதிருப்தியும் அமைதியின்மையும்
 
 மனக்குறைவும் அமைதியின்மையும்
 

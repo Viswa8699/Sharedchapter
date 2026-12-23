@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 11
 title_en: "CHAPTER XI"
-title_ta: "அத்தியாயம் 11"
+title_ta: "இந்தியாவின் நிலை: வழக்கறிஞர்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 11
+# இந்தியாவின் நிலை: வழக்கறிஞர்கள்
 
 இந்தியாவின் நிலை (தொடர்ச்சி)
 

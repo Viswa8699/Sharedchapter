@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 14
 title_en: "CHAPTER XIV"
-title_ta: "அத்தியாயம் 14"
+title_ta: "இந்தியா எப்படி விடுதலை பெறும்?"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 14
+# இந்தியா எப்படி விடுதலை பெறும்?
 
 இந்தியாவே எப்படி விடுதலை பெற முடியும்?
 

@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 19
 title_en: "CHAPTER XIX"
-title_ta: "அத்தியாயம் 19"
+title_ta: "இயந்திரங்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 19
+# இயந்திரங்கள்
 
 இயந்திரங்கள்
 

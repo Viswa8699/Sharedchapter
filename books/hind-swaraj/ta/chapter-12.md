@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 12
 title_en: "CHAPTER XII"
-title_ta: "அத்தியாயம் 12"
+title_ta: "இந்தியாவின் நிலை: மருத்துவர்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 12
+# இந்தியாவின் நிலை: மருத்துவர்கள்
 
 இந்தியாவின் நிலை (தொடர்ச்சி)
 

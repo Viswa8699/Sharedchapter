@@ -2,13 +2,13 @@
 book: "autobiography-of-a-yogi"
 chapter: 6
 title_en: "CHAPTER: 6"
-title_ta: "அதிகாரம்: 6"
+title_ta: "புலிச் சுவாமி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அதிகாரம்: 6
+# புலிச் சுவாமி
 
 "புலி சுவாமியின் முகவரியை நான் கண்டுபிடித்துவிட்டேன். நாளை அவரைப் பார்க்கப் போகலாம்."
 

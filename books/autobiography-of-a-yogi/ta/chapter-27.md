@@ -2,13 +2,13 @@
 book: "autobiography-of-a-yogi"
 chapter: 27
 title_en: "CHAPTER: 27"
-title_ta: "அதிகாரம்: 27"
+title_ta: "ராஞ்சியில் யோகப் பள்ளி தொடங்குதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அதிகாரம்: 27
+# ராஞ்சியில் யோகப் பள்ளி தொடங்குதல்
 
 "ஏன் நீங்கள் நிறுவனப் பணிகளை வெறுக்கிறீர்கள்?"
 

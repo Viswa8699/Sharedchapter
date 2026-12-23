@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 4
 title_en: "CHAPTER IV"
-title_ta: "அத்தியாயம் 4"
+title_ta: "சுயராஜ்யம் என்றால் என்ன?"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 4
+# சுயராஜ்யம் என்றால் என்ன?
 
 சுயராஜ்ஜியம் என்றால் என்ன?
 

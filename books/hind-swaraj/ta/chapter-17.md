@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 17
 title_en: "CHAPTER XVII"
-title_ta: "அத்தியாயம் 17"
+title_ta: "சாத்வீக எதிர்ப்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 17
+# சாத்வீக எதிர்ப்பு
 
 மௌன எதிர்ப்பு
 

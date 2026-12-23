@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 2
 title_en: "CHAPTER II"
-title_ta: "அத்தியாயம் 2"
+title_ta: "வங்கப் பிரிவினை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 2
+# வங்கப் பிரிவினை
 
 வங்காளப் பிரிவினை
 

@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 1
 title_en: "CHAPTER I"
-title_ta: "அத்தியாயம் 1"
+title_ta: "காங்கிரசும் அதன் தலைவர்களும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 1
+# காங்கிரசும் அதன் தலைவர்களும்
 
 காங்கிரசும் அதன் அதிகாரிகளும்
 

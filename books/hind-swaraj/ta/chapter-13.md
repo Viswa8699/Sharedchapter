@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 13
 title_en: "CHAPTER XIII"
-title_ta: "அத்தியாயம் 13"
+title_ta: "உண்மையான நாகரிகம் எது?"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 13
+# உண்மையான நாகரிகம் எது?
 
 உண்மையான நாகரிகம் என்றால் என்ன?
 

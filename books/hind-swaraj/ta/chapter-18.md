@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 18
 title_en: "CHAPTER XVIII"
-title_ta: "அத்தியாயம் 18"
+title_ta: "கல்வி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 18
+# கல்வி
 
 கல்வி
 

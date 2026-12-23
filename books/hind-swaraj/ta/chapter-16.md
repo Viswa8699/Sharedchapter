@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 16
 title_en: "CHAPTER XVI"
-title_ta: "அத்தியாயம் 16"
+title_ta: "முரட்டு பலம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 16
+# முரட்டு பலம்
 
 கடுங்கோன்மை
 

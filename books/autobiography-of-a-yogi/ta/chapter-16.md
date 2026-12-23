@@ -2,13 +2,13 @@
 book: "autobiography-of-a-yogi"
 chapter: 16
 title_en: "CHAPTER: 16"
-title_ta: "அதிகாரம்: 16"
+title_ta: "நட்சத்திரங்களை வெல்லுதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அதிகாரம்: 16
+# நட்சத்திரங்களை வெல்லுதல்
 
 "முகுந்தா, நீ ஏன் ஒரு ஜோதிடக் கையை அலங்கரிக்கவில்லை?"
 

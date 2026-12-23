@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 20
 title_en: "CHAPTER XX"
-title_ta: "அத்தியாயம் 20"
+title_ta: "முடிவுரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 20
+# முடிவுரை
 
 முடிவுரை
 

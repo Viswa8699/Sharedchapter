@@ -2,13 +2,13 @@
 book: "hind-swaraj"
 chapter: 5
 title_en: "CHAPTER V"
-title_ta: "அத்தியாயம் 5"
+title_ta: "இங்கிலாந்தின் நிலை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 5
+# இங்கிலாந்தின் நிலை
 
 இங்கிலாந்தின் நிலை
 
