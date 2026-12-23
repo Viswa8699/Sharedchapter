@@ -1,26 +1,25 @@
-# Add book: the-red-house-mystery
+# Add book: the-story-of-doctor-dolittle
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 81 paragraphs, complete=True
-done chapter 2: 81 paragraphs, complete=True
-done chapter 3: 99 paragraphs, complete=True
-done chapter 4: 138 paragraphs, complete=True
-done chapter 5: 66 paragraphs, complete=True
-done chapter 6: 96 paragraphs, complete=True
-done chapter 7: 92 paragraphs, complete=True
-done chapter 8: 130 paragraphs, complete=True
-done chapter 9: 123 paragraphs, complete=True
-done chapter 10: 111 paragraphs, complete=True
-done chapter 11: 113 paragraphs, complete=True
-done chapter 12: 98 paragraphs, complete=True
-done chapter 13: 86 paragraphs, complete=True
-done chapter 14: 130 paragraphs, complete=True
-done chapter 15: 113 paragraphs, complete=True
-done chapter 16: 119 paragraphs, complete=True
-done chapter 17: 175 paragraphs, complete=True
-done chapter 18: 106 paragraphs, complete=True
-done chapter 19: 106 paragraphs, complete=True
-done chapter 20: 94 paragraphs, complete=True
-done chapter 21: 65 paragraphs, complete=True
-done chapter 22: 71 paragraphs, complete=True
-meta: {'title_ta': 'சிவப்புக் கட்டட மர்மம்', 'author_ta': 'ஏ. ஏ. மில்னே', 'about': 'சிவப்பு மாளிகை மர்மம் என்பது ஏ. ஏ. மில்னே எழுதிய துப்பறியும் நாவல் ஆகும். அவர் குழந்தைகளுக்கான எழுத்துக்களுக்காக மிகவும் பிரபலமானவர். இந்த புத்தகத்தை அவர் 1922 ஆம் ஆண்டில் தனது தந்தைக்கு எழுதினார். இது அவரது ஒரே மர்ம நாவல், மேலும் அக்காலத்தில் மிகவும் பிரபலமாக இருந்தது. மார்க் ஏபிளெட் ஒரு கிராமப்புற வீட்டு விருந்தின் அன்பான தொகுப்பாளராக இருக்கிறார், அங்கு அவரது பிரிந்த சகோதரர் ராபர்ட் ஆஸ்திரேலியாவிலிருந்து வருகிறார். ராபர்ட் குடும்பத்தின் கறுப்பு ஆடு, அவர் கடந்த காலத்தில் பணம் கடன் வாங்கி தனது வருகையைப் பற்றி எச்சரித்து கடிதம் எழுதியதாகக் கூறப்படுகிறது. ஒரு நாள் மதியம் துப்பாக்கிச் சூடு சத்தம் கேட்கிறது, ராபர்ட் நூலகத்தில் பூட்டப்பட்ட நிலையில் தலையில் சுடப்பட்டு இறந்து கிடக்கிறார், அதே நேரத்தில் அவரது சகோதரர் மார்க் காணாமல் போகிறார். வீட்டு விருந்தில் விருந்தினர்களில் ஒருவரான பில் பெவர்லியைப் பார்க்க வந்த டோனி கில்லிங்ஹாம், மரணத்தை விசாரிக்க முன்வருகிறார். டோனியும் பில்லும் சேர்ந்து ஹோம்ஸ் மற்றும் வாட்சன் கூட்டாண்மையை உருவாக்கி, ஒரு தட்டையான போலீஸ் படையிலிருந்து பொறுப்பேற்று, வழக்கத்திற்கு மாறான முறையில் மர்மத்தை தீர்க்க முயல்கிறார்கள். சிவப்பு மாளிகை மர்மம் அதன் இலக்கியத் தகுதி குறித்து மாறுபட்ட கருத்துக்களைக் கொண்டுள்ளது, இருப்பினும் இது ஒரு பொழுதுபோக்கு மற்றும் ஆர்வத்தைத் தூண்டும் வாசிப்பாக உள்ளது.'}
+done chapter 1: 15 paragraphs, complete=True
+done chapter 2: 51 paragraphs, complete=True
+done chapter 3: 25 paragraphs, complete=True
+done chapter 4: 38 paragraphs, complete=True
+done chapter 5: 40 paragraphs, complete=True
+done chapter 6: 35 paragraphs, complete=True
+done chapter 7: 40 paragraphs, complete=True
+done chapter 8: 26 paragraphs, complete=True
+done chapter 9: 36 paragraphs, complete=True
+done chapter 10: 36 paragraphs, complete=True
+done chapter 11: 34 paragraphs, complete=True
+done chapter 12: 45 paragraphs, complete=True
+done chapter 13: 25 paragraphs, complete=True
+done chapter 14: 28 paragraphs, complete=True
+done chapter 15: 43 paragraphs, complete=True
+done chapter 16: 29 paragraphs, complete=True
+done chapter 17: 36 paragraphs, complete=True
+done chapter 18: 50 paragraphs, complete=True
+done chapter 19: 44 paragraphs, complete=True
+done chapter 20: 32 paragraphs, complete=True
+done chapter 21: 21 paragraphs, complete=True
+meta: {'title_ta': 'டாக்டர் டூலிட்டிலின் கதை', 'author_ta': 'ஹியூ லோஃப்டிங்', 'about': 'ஹியூ லாஃப்டிங்கின் புகழ்பெற்ற டாக்டர் டோலிட்டில் தொடரின் முதல் பாகமான டாக்டர் டோலிட்டில் கதையானது, ஜான் டோலிட்டில் என்ற ஒரு கனிவான பிரிட்டிஷ் மருத்துவரின் கதையை மையமாகக் கொண்டுள்ளது. அவருக்கு விலங்குகளுடன் பேசும் அசாதாரண திறமை உள்ளது. 20 ஆம் நூற்றாண்டின் முற்பகுதியில் இங்கிலாந்தில் நடக்கும் கதை இது. டோலிட்டில் அமைதியான ஊரான புட்டில்பி-ஆன்-தி-மார்ஷில் தனது வாழ்க்கையைத் தொடங்குகிறார். அங்கு அவரது வழக்கத்திற்கு மாறான முறைகளும், விலங்கு உலகத்தின் மீதான அவரது வளர்ந்து வரும் ஈடுபாடும் அவரது சக ஊழியர்களிடையே ஆர்வத்தையும் சந்தேகத்தையும் தூண்டுகின்றன. உயிரினங்களின் மொழியில் அவர்களுடன் பேசவும், புரிந்து கொள்ளவும் முடியும் என்பதை அவர் கண்டுபிடித்ததும், அவர் ஆப்பிரிக்காவுக்கு ஒரு சாகசப் பயணத்தைத் தொடங்குகிறார். அங்கு அவர் திவால்நிலையை எதிர்கொள்ளும் அதே நேரத்தில் ஒரு குரங்கு கொள்ளை நோயைக் குணப்படுத்த முயல்கிறார். இந்த புத்தகம் மனிதர்கள் இயற்கை உலகிற்குச் செய்ய வேண்டிய தார்மீகப் பொறுப்புகள், இனங்களுக்கிடையேயான இரக்கத்தின் மதிப்பு மற்றும் கலாச்சார மற்றும் மொழி வேறுபாடுகளைக் குறைப்பதில் உள்ள சவால்கள் பற்றிய கருத்தியல் கேள்விகளை எழுப்புகிறது. இதன் வினோதமான தொனி மற்றும் கற்பனையான கதைக்களம், வாசகர்களைத் தொடர்பு கொள்ளும் சாத்தியக்கூறுகள், அனைத்து உயிரினங்களின் ஒன்றோடொன்று இணைந்திருத்தல் மற்றும் கருணையின் மாற்றும் சக்தி ஆகியவற்றைக் கருத்தில் கொள்ள அழைக்கிறது. லாஃப்டிங்கின் இந்தத் தொடருக்கான உத்வேகம், அவர் சிறுவயதில் விலங்குகளின் மீது கொண்டிருந்த ஈடுபாடு மற்றும் ஒரு மருத்துவராக அவர் பெற்ற அனுபவங்கள் ஆகியவற்றில் இருந்து உருவானது. இருப்பினும், டாக்டர் டோலிட்டில் கதாபாத்திரம் அந்த நேரத்தில் விலங்குகளின் நடத்தை மற்றும் தொடர்பாடல் பற்றிய வளர்ந்து வரும் அறிவியல் ஆர்வத்தாலும் பாதிக்கப்பட்டது. இந்த புத்தகத்தின் வெற்றி தொடர்ச்சியான திரைப்படங்கள், நாடகங்கள் மற்றும் வானொலி நாடகங்களாக மாற்றப்பட்டது, மேலும் இது பிரபலமான கலாச்சாரத்தில் தனது இடத்தைப் பிடித்துள்ளது.'}
 wrong-script paragraphs left: 0
