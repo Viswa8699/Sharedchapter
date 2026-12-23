@@ -1,3 +1,2 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-தமிழ் வளர்த்த நகரங்கள் | slug=tamil-valartha-nagarangal | title=தமிழ் வளர்த்த நகரங்கள் | author=அ. க. நவநீதகிருட்டிணன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள் | about=மதுரை, தில்லை, நெல்லை ஆகிய நகரங்கள் தமிழை வளர்த்த வரலாற்றைச் சொல்லும் நூல்.
