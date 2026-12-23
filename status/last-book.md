@@ -1,14 +1,26 @@
-# Add book: captains-courageous
+# Add book: the-red-house-mystery
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 107 paragraphs, complete=True
-done chapter 2: 180 paragraphs, complete=True
-done chapter 3: 173 paragraphs, complete=True
-done chapter 4: 137 paragraphs, complete=True
-done chapter 5: 65 paragraphs, complete=True
-done chapter 6: 71 paragraphs, complete=True
-done chapter 7: 67 paragraphs, complete=True
+done chapter 1: 81 paragraphs, complete=True
+done chapter 2: 81 paragraphs, complete=True
+done chapter 3: 99 paragraphs, complete=True
+done chapter 4: 138 paragraphs, complete=True
+done chapter 5: 66 paragraphs, complete=True
+done chapter 6: 96 paragraphs, complete=True
+done chapter 7: 92 paragraphs, complete=True
 done chapter 8: 130 paragraphs, complete=True
-done chapter 9: 197 paragraphs, complete=True
-done chapter 10: 182 paragraphs, complete=True
-meta: {'title_ta': 'கேப்டன்ஸ் கரேஜியஸ்', 'author_ta': 'ருட்யார்ட் கிப்ளிங்', 'about': 'பதினைந்து வயது ஹார்வி செய்ன் ஒரு பெரிய சொத்துக்கு வாரிசாக உள்ளார். அவர் ஒரு கெட்டுப்போன, வெறுக்கத்தக்க சிறுவனாகவும் இருக்கிறார், மேலும் கெட்டுப்போன, வெறுக்கத்தக்க பெரியவனாகவும் மாறிக் கொண்டிருக்கிறார். ஆனால் ஹார்வியின் விதி, அவரது பெற்றோருடன் ஒரு டிரான்ஸ்-அட்லாண்டிக் கடல் பயணத்தின்போது மாறுகிறது. அப்போது அவர் கடலில் விழுந்து, எல்லா தடைகளையும் மீறி, கிராண்ட் பேங்க்ஸில் ஒரு மீன்பிடி படகால் காப்பாற்றப்படுகிறார். "நாங்கள் இங்கே க்ளோசெஸ்டர், மாசசூசெட்ஸிலிருந்து வருகிறோம்" என்று திட்டவட்டமாகச் சொல்லப்பட்ட படகு பல மாதங்களுக்கு கரைக்குத் திரும்பாது என்றும், அவர் குழுவினருடன் சேர்ந்து வேலை செய்ய வேண்டும் என்றும் எதிர்பார்க்கப்படுகிறது. ஹார்வி முதலில் தனது விதியை எதிர்த்து கிளர்ச்சி செய்கிறான், பின்னர் இறுதியில் அதில் மகிழ்ச்சியடைகிறான். அவர் இறுதியில் கரைக்குத் திரும்பும்போது, அவர் என்றென்றும் மாறிவிடுகிறார். கேப்டன்ஸ் கரேஜியஸ் இலக்கியத்தின் சிறந்த வயது வந்த சாகசங்களில் ஒன்றாகும், மேலும் 19 மற்றும் 20 ஆம் நூற்றாண்டுகளின் முற்பகுதியில் இருந்த மீன் பிடிக்கும் தொழிலின் சிறந்த காட்சியாகும். இந்த கதை பல திரைப்படங்கள் மற்றும் இசை நாடகங்களாக மாற்றப்பட்டுள்ளது, குறிப்பாக அதே பெயரில் 1937 இல் வெளியான திரைப்படம் நான்கு அகாடமி விருதுகளுக்கு பரிந்துரைக்கப்பட்டது மற்றும் ஸ்பென்சர் ட்ரேசிக்கு சிறந்த நடிகருக்கான அகாடமி விருதை வென்றது.'}
-wrong-script paragraphs left: 1
+done chapter 9: 123 paragraphs, complete=True
+done chapter 10: 111 paragraphs, complete=True
+done chapter 11: 113 paragraphs, complete=True
+done chapter 12: 98 paragraphs, complete=True
+done chapter 13: 86 paragraphs, complete=True
+done chapter 14: 130 paragraphs, complete=True
+done chapter 15: 113 paragraphs, complete=True
+done chapter 16: 119 paragraphs, complete=True
+done chapter 17: 175 paragraphs, complete=True
+done chapter 18: 106 paragraphs, complete=True
+done chapter 19: 106 paragraphs, complete=True
+done chapter 20: 94 paragraphs, complete=True
+done chapter 21: 65 paragraphs, complete=True
+done chapter 22: 71 paragraphs, complete=True
+meta: {'title_ta': 'சிவப்புக் கட்டட மர்மம்', 'author_ta': 'ஏ. ஏ. மில்னே', 'about': 'சிவப்பு மாளிகை மர்மம் என்பது ஏ. ஏ. மில்னே எழுதிய துப்பறியும் நாவல் ஆகும். அவர் குழந்தைகளுக்கான எழுத்துக்களுக்காக மிகவும் பிரபலமானவர். இந்த புத்தகத்தை அவர் 1922 ஆம் ஆண்டில் தனது தந்தைக்கு எழுதினார். இது அவரது ஒரே மர்ம நாவல், மேலும் அக்காலத்தில் மிகவும் பிரபலமாக இருந்தது. மார்க் ஏபிளெட் ஒரு கிராமப்புற வீட்டு விருந்தின் அன்பான தொகுப்பாளராக இருக்கிறார், அங்கு அவரது பிரிந்த சகோதரர் ராபர்ட் ஆஸ்திரேலியாவிலிருந்து வருகிறார். ராபர்ட் குடும்பத்தின் கறுப்பு ஆடு, அவர் கடந்த காலத்தில் பணம் கடன் வாங்கி தனது வருகையைப் பற்றி எச்சரித்து கடிதம் எழுதியதாகக் கூறப்படுகிறது. ஒரு நாள் மதியம் துப்பாக்கிச் சூடு சத்தம் கேட்கிறது, ராபர்ட் நூலகத்தில் பூட்டப்பட்ட நிலையில் தலையில் சுடப்பட்டு இறந்து கிடக்கிறார், அதே நேரத்தில் அவரது சகோதரர் மார்க் காணாமல் போகிறார். வீட்டு விருந்தில் விருந்தினர்களில் ஒருவரான பில் பெவர்லியைப் பார்க்க வந்த டோனி கில்லிங்ஹாம், மரணத்தை விசாரிக்க முன்வருகிறார். டோனியும் பில்லும் சேர்ந்து ஹோம்ஸ் மற்றும் வாட்சன் கூட்டாண்மையை உருவாக்கி, ஒரு தட்டையான போலீஸ் படையிலிருந்து பொறுப்பேற்று, வழக்கத்திற்கு மாறான முறையில் மர்மத்தை தீர்க்க முயல்கிறார்கள். சிவப்பு மாளிகை மர்மம் அதன் இலக்கியத் தகுதி குறித்து மாறுபட்ட கருத்துக்களைக் கொண்டுள்ளது, இருப்பினும் இது ஒரு பொழுதுபோக்கு மற்றும் ஆர்வத்தைத் தூண்டும் வாசிப்பாக உள்ளது.'}
+wrong-script paragraphs left: 0
