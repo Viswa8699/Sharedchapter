@@ -6,12 +6,14 @@
 |---|---|---|---|---|---|
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
 | [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 4 | 0.84 |
+| [ஆர்தர் மன்னரின் அரசவையில் ஒரு அமெரிக்கன்](verify/a-connecticut-yankee-in-king-arthurs-court.md) | 1900 | 77 | 38 | 47 | 0.78 |
 | [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
 | [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
 | [இரு நகரங்களின் கதை](verify/a-tale-of-two-cities.md) | 3258 | 151 | 65 | 95 | 0.78 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 56 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
+| [ஆலன் குவாட்டர்மெயின்](verify/allan-quatermain.md) | 1101 | 20 | 10 | 10 | 0.82 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
 | [ஆண்டர்சனின் தேவதைக் கதைகள்](verify/andersens-fairy-tales.md) | 954 | 18 | 11 | 9 | 0.83 |
 | [அவான்லியாவின் அன்னே](verify/anne-of-avonlea.md) | 1727 | 36 | 20 | 17 | 0.81 |
@@ -44,6 +46,7 @@
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
 | [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 12 | 0.82 |
 | [கல்லிவரின் பயணங்கள்](verify/gullivers-travels.md) | 632 | 8 | 5 | 3 | 0.83 |
+| [கடின காலங்கள்](verify/hard-times.md) | 2215 | 90 | 47 | 50 | 0.78 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
@@ -123,6 +126,7 @@
 | [கருஞ்சிவப்பு எழுத்து](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [ஸ்கார்லெட் பிம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
+| [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
@@ -144,4 +148,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 173000 | 4296 | 2014 | 2398 | |
+| **மொத்தம்** | 179843 | 4531 | 2142 | 2525 | |

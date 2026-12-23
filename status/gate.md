@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **ரகசிய உளவாளி** (the-secret-agent) published: 1627 paragraphs, 20 still suspect
+- ✅ **ஆலன் குவாட்டர்மெயின்** (allan-quatermain) published: 1101 paragraphs, 10 still suspect
+- ✅ **கடின காலங்கள்** (hard-times) published: 2215 paragraphs, 50 still suspect
+- ✅ **ஆர்தர் மன்னரின் அரசவையில் ஒரு அமெரிக்கன்** (a-connecticut-yankee-in-king-arthurs-court) published: 1900 paragraphs, 47 still suspect
+
+## 2026-12-23
 - ✅ **கேப்டன் பிளட்** (captain-blood) published: 2652 paragraphs, 51 still suspect
 - ✅ **ஸ்காரமூஷ்** (scaramouche) published: 3217 paragraphs, 61 still suspect
 - ✅ **மார்ட்டின் ஈடன்** (martin-eden) published: 2226 paragraphs, 23 still suspect

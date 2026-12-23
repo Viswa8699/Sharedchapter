@@ -1,0 +1,376 @@
+{
+ "chapter": 13,
+ "paras": 49,
+ "suspect_before": 5,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.23,
+ "mean_sim": 0.734,
+ "paras_detail": {
+  "1": {
+   "sim": 0.846,
+   "chrf": 56.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The fugitive liars had no such country; they were bisexual. Not a month goes by without a vagabond coming; usually with a story about some princess. She is held captive in a remote castle by an outlaw, usually a giant. After hearing such a short note from a complete stranger, you'd think the first thing the king would do would be to ask for ID cards - yes, a note or two about the location of the fort and the best way to get there. But no one has ever thought of something so simple and common sense. No, everyone just swallowed these people's lies and didn't ask any questions of any kind. Well, one day when I was not there, one of these people came - this time a woman - and told the usual story. Her mistress was in a vast and dark castle, in captivity with forty-four young and beautiful women, almost all of them princesses; they had been in that cruel prison for twenty-six years; the masters of the castle were three gigantic brothers, each with four arms and an eye - the eye was in the middle of the forehead, and was as large as a fruit. No mention is made of the fruit; their usual negligence in statistics."
+  },
+  "2": {
+   "sim": 0.806,
+   "chrf": 44.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Can u believe it? The king and the soldiers of the Round Table were ecstatic at this absurd prospect of adventure. Every soldier begged to have this opportunity, but to their disappointment and regret the king gave it to me without my asking for it."
+  },
+  "3": {
+   "sim": 0.921,
+   "chrf": 54.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "When Clarence brought me the news, I suppressed my joy with an effort. But he couldn't stop it. His mouth poured forth joy and gratitude in a steady stream - joy at my good fortune, and thanks to the king for this wonderful favour he had bestowed on me. He could not keep his legs or body still, but moved around the place in an air of happiness."
+  },
+  "4": {
+   "sim": 0.683,
+   "chrf": 40.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "On my part, I may scold the kindness that helped me this way, but for principle's sake I suppressed my irritation within and did my best to pretend to be happy. Actually, I said I was happy. In a way, it was true; I was as happy as a person would be when he was beheaded."
+  },
+  "5": {
+   "sim": 0.554,
+   "chrf": 48.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Well, one should take advantage of the situation, not waste time with useless worries, but get down to work and see what one can do. All lies contain wheat; in this case I must seize the wheat: so I summoned the woman, and she came. She was beautiful to look at, gentle and modest, but, judging by the signs, she knew nothing more than a lady's watch. I said:"
+  },
+  "6": {
+   "sim": 0.714,
+   "chrf": 44.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"My dear, have you been asked about the details?\""
+  },
+  "7": {
+   "sim": 0.825,
+   "chrf": 57.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "She said she didn't."
+  },
+  "8": {
+   "sim": 0.8,
+   "chrf": 46.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Well, I don't expect you to think so, but I asked you to let me know once and I was brought up like that.\" We don't know you, so don't take it wrong if I tell you to slow down a bit. You may be right, and we hope it must be true; but it is not business to take it for granted. You understand that. I have a few questions for you; please be honest and don't be afraid. Where do you live when you're at home?",
+   "old_ta": "சரி, உங்களிடம் இருக்கும் என்று நான் எதிர்பார்க்கவில்லை, ஆனால் ஒருமுறை கேட்டு உறுதிப்படுத்திக்கொள்ளலாம் என்று நினைத்தேன்; நான் அப்படித்தான் வளர்க்கப்பட்டேன். நாங்கள் உங்களை அறியாததால், கொஞ்சம் மெதுவாகப் போக வேண்டும் என்பதை நீங்கள் புண்படாமல் எடுத்துக் கொள்ள வேண்டும். நீங்கள் சரியாக இருக்கலாம், நிச்சயமாக, நீங்கள் நன்றாக இருப்பீர்கள் என்று நம்புகிறோம்; ஆனால் அதை சாதாரணமாக எடுத்துக்கொள்வது வியாபாரம் அல்ல. அது உங்களுக்குப் புரியும். நான் உங்களிடம் சில கேள்விகள் கேட்க கடமைப்பட்டுள்ளேன்; தயவுசெய்து நேர்மையாகப் பதிலளியுங்கள், பயப்பட வேண்டாம். நீங்கள் எங்கே வசிக்கிறீர்கள், நீங்கள் வீட்டில் இருக்கும்போது எங்கே இருக்கிறீர்கள்?\"",
+   "old_sim": 0.51,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.701,
+   "chrf": 55.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"In the land of Modar, honest sir.\""
+  },
+  "10": {
+   "sim": 0.629,
+   "chrf": 47.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"The land of moderation.\" I don't remember hearing this paragraph before. Are the parents alive?",
+   "old_ta": "\"மிதவாத நாடு. இதற்கு முன்பு நான் அதைப் பற்றி கேள்விப்பட்டதாக நினைவில்லை. பெற்றோர்கள் வாழ்கிறார்களா?\"",
+   "old_sim": 0.497,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.586,
+   "chrf": 25.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"About them, I don't know if they are still alive, but it has been years since I reached the fort.\"",
+   "old_ta": "\"அவர்களைப் பற்றி எனக்குத் தெரியாது, அவர்கள் இன்னும் உயிருடன் இருக்கிறார்களா என்று, நான் பல ஆண்டுகளாக கோட்டையில் அடைந்து கிடந்தேன்.\"",
+   "old_sim": 0.411,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.507,
+   "chrf": 33.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What is your name?"
+  },
+  "13": {
+   "sim": 0.691,
+   "chrf": 33.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I'm lifting Demoiselle Alicante La Cordelois, do you like it?\""
+  },
+  "14": {
+   "sim": 0.665,
+   "chrf": 31.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Do you know someone who might recognize you?"
+  },
+  "15": {
+   "sim": 0.636,
+   "chrf": 37.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"That is not possible, sir, I have just come here for the first time.\""
+  },
+  "16": {
+   "sim": 0.692,
+   "chrf": 66.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Have you brought any letters, documents, or evidence that you are trustworthy and faithful?"
+  },
+  "17": {
+   "sim": 0.787,
+   "chrf": 32.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Of course not; why should I do that? Don't I have a tongue, and I can't say everything? '"
+  },
+  "18": {
+   "sim": 0.87,
+   "chrf": 34.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"But it's different when you say it and someone else says it.\""
+  },
+  "19": {
+   "sim": 0.885,
+   "chrf": 53.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Is it different? How can that be? I don't think I understand. \""
+  },
+  "20": {
+   "sim": 0.848,
+   "chrf": 51.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Don't you understand? Land - why, do you understand - do you understand - why, Scott, you cannot understand even such a small thing? Can you not see the difference between your - why you look so naive and stupid!"
+  },
+  "21": {
+   "sim": 0.791,
+   "chrf": 20.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Me? I really don't know, but if it is God's will. \""
+  },
+  "22": {
+   "sim": 0.795,
+   "chrf": 47.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes, yes, that's the amount. Don't be upset if I seem excited; I'm not. We will change the conversation. Now about this fort, it has forty-five princesses, and its title has three monsters, tell me - where is this harem? \""
+  },
+  "23": {
+   "sim": 0.384,
+   "chrf": 20.9,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Haare?"
+  },
+  "24": {
+   "sim": 0.697,
+   "chrf": 56.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Fortress, do you understand; where is the fort?\""
+  },
+  "25": {
+   "sim": 0.773,
+   "chrf": 49.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, to speak of it, it is large, strong, well-settled, and in a distant country. Yes, it is many leagues away."
+  },
+  "26": {
+   "sim": 0.935,
+   "chrf": 73.9,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"How many?"
+  },
+  "27": {
+   "sim": 0.618,
+   "chrf": 43.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Ah, sir, it is very difficult to say, there are so many of them, one is spread over the other, and they are all of the same shape and the same colour, that one cannot distinguish one from the other, nor know how to count them unless you separate them apart, and you know very well that it is God's work to do it, for it is beyond man's capacity; for you will not notice -\""
+  },
+  "28": {
+   "sim": 0.632,
+   "chrf": 37.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Wait a little, wait a little, don't worry about the distance; where is the fort? Which way to go from here?"
+  },
+  "29": {
+   "sim": 0.769,
+   "chrf": 45.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Sir, please note, there is no direction from here; for the road is not straight, but always turns; so that the direction of its place is not fixed, but sometimes under one sky and sometimes under another. If you think it is in the east and go towards it, you will see the road's path again turning back on itself at the interval of a semicircle. It would be a pity if you thought in vain of the will of the one who did not give a direction to a fort from a place, even if this miracle happened again and again, and thought to prevent it. If he does not like it, all the forts and directions will disappear from the earth, leaving their places desolate and empty. He warns his creatures that he will do what he wants and not what he does not want."
+  },
+  "30": {
+   "sim": 0.834,
+   "chrf": 47.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It's okay, it's okay, just calm us down a little bit; don't worry about the direction, just hang on to the direction - sorry, a thousand sorry, today I'm not feeling well; don't pay attention when I talk to myself, it's an old habit, an old, bad habit, and if one's digestion is disturbed by eating food that has been produced forever before one's birth, it's difficult to eradicate it; good land! A human being cannot keep his functions in order in a thousand three hundred year old chickens. But come on - don't worry about it; do you have any map of the area? Now a good map - \""
+  },
+  "31": {
+   "sim": 0.694,
+   "chrf": 38.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"If an article, which the apostates have recently brought from the oceans, is boiled in oil and an onion and salt are added to it, it is...\""
+  },
+  "32": {
+   "sim": 0.768,
+   "chrf": 42.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "What's the map? What are u talking about Don't know what a map is? Don't do it, don't explain it, I don't like explanations; there are a lot of things that are not clear, so I can't paraphrase it. Go ahead, Clarence."
+  },
+  "33": {
+   "sim": 0.716,
+   "chrf": 52.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Well, that was obvious enough, and now, why don't these assholes investigate these liars for details. Perhaps the truth is somewhere within the woman, but I do not believe that it could have been expelled by hydraulics; or even obtained by previous methods of gunpowder; that is the case for dynamite. Why, she was a perfect donkey; yet the king and his soldiers asked her for a leaf of good news. It measures the entire party. Think of the simple ways of this court: this wandering prostitute had no difficulty in approaching the king in his palace, than in entering the house of the poor in my time and country. In fact, he was happy to see her and happy to hear her story; to give her adventure, she was welcomed as a corpse to a corpse."
+  },
+  "34": {
+   "sim": 0.764,
+   "chrf": 48.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "As I was finishing these thoughts, Clarence came back. I mentioned to the woman the futility of my efforts; I had not found a single thing that would help me find the fort. The young man was a little surprised, or confused, or something, and he felt himself wondering why I wanted to ask the woman so many questions."
+  },
+  "35": {
+   "sim": 0.686,
+   "chrf": 36.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Why, big guns,\" I said, \"don't you want me to find the fort? How else could I do that?"
+  },
+  "36": {
+   "sim": 0.562,
+   "chrf": 41.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh, dear, if you listen to me, you can easily answer that I will cry. She will go with you. They will always go. She will travel with you."
+  },
+  "37": {
+   "sim": 0.468,
+   "chrf": 30.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Will you come with me? Stupid!"
+  },
+  "38": {
+   "sim": 0.581,
+   "chrf": 31.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But he will come. She will travel with you. You'll see. \""
+  },
+  "39": {
+   "sim": 0.719,
+   "chrf": 35.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What the? She wandered around the mountains, wandered around the forests, and wandered alone with me, and I was about to get married? This is a shameful thing. Think about what that would look like."
+  },
+  "40": {
+   "sim": 0.865,
+   "chrf": 58.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "My beloved face appeared before my eyes! The boy was curious to know everything about this delicate subject. I swore to keep it a secret from him, then whispered her name - \"Buzz Flanagan.\" To his disappointment, the Countess said she didn't remember me. How natural it was for the little courtier to offer her a position. He asked me where she lived."
+  },
+  "41": {
+   "sim": 0.874,
+   "chrf": 54.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"East Har-\" I came to my senses and stood a little perplexed; then I said, \"Not now; I will tell you sometime.\""
+  },
+  "42": {
+   "sim": 0.93,
+   "chrf": 51.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Maybe he could see her? Will I let him see her one day?"
+  },
+  "43": {
+   "sim": 0.845,
+   "chrf": 47.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "It was a small promise - about three hundred years - and he was so eager; so I said yes. But I was sobbing; I couldn't stop it. But there is no point in sighing, because she is not yet born. But that is how we are made: wherever we feel, we do not look into causal things; we simply feel."
+  },
+  "44": {
+   "sim": 0.65,
+   "chrf": 38.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The whole night was about my adventure. The boys were very nice to me and praised me a lot. They forgot their hatred and deception and were eager to hunt down those monsters and free the virgins. They were good kids - but just kids. They told me a lot of things about how to hunt giants and how to get rid of them. They told me all sorts of tricks against the mantras. They also gave medicines and other garbage to be applied on the wounds. It never occurred to any of them that I needed medicines or instructions or spells, although I pretended to be a wonderful magician. They thought that weapons and armor were not necessary for any attack - even fire-breathing dragons and devils from the realm of destruction, rather than these ordinary monsters that I had thought to chase."
+  },
+  "45": {
+   "sim": 0.818,
+   "chrf": 57.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I had to eat breakfast early and leave at dawn, which was the usual way; but I had the devil's time with my armor, which delayed me a bit. Getting in is hassle, and there are a lot of details. First wrap a blanket or two around your body, like some kind of cushion, and keep it away from cold iron; then put on your shoes - these are bound with small steel ties and make a woven cloth, which is so flexible that if you throw your shirt on the ground, it will collapse in heaps like a bunch of soaked fish net; this is very heavy and the most uncomfortable thing in the world for a night shirt, yet a lot of people have used it - tax collectors, reformers, a horse kings with a defective title and people of that kind; then put on your shoes - flat boats covered with steel straps - and screw your plump heels on your heels. Next tie your greaves to your feet, your quizzies to your thighs; then comes your backplate and chestplate, and you begin to feel the crunch; then the breastplate has semi-petticoat, wide overlapping bands of steel, which hangs forward but is scalloped back so you can sit, and this is no improvement on a reverse coal ship, for appearance or for wear or for sweeping your arms; next belt your sword; then wear your stovepipe joints on your hands, your iron gloves on your hands, your iron rod strap on your head, and hang the steel net cloth on the back of your neck - there you are as comfortable as a candle on a candle mold. This is not the time to dance. Well, a man so confined is a nut not fit to burst, and there is very little meat compared to the shell."
+  },
+  "46": {
+   "sim": 0.86,
+   "chrf": 55.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The boys helped me, otherwise I wouldn't have come in. When we finished, Sir Bedivere came in, and I saw, as if I had not chosen the most comfortable suit for the long journey. How majestic he was; tall, wide, and grand. He wore a conical steel helmet on his head, which was only up to the ears, and the mask had only a short steel band that extended to the upper lip and protected the nose; from the neck to the heels, his entire body was flexible chain armor, trousers, and all. But his whole body was concealed under his outer garment, and it was chain-shell, as I said, hanging straight from the shoulders to the ankles; and his mid-section to the lower part, separated before and behind, so that he could ride and hang the skirts on either side. He was riding a horse, and the dress suited him. I would have given a lot to that Ulster, but now it's too late to have fun. The sun had just risen, and the king and the court had come to greet me on my way; so it would not be civil for me to delay. You can't get on your horse by yourself; no, you'll be disappointed if you try it. They take you out, like a sun-dried man to the drugstore, lift you up, help you get your feet into a proper position, fix your feet in the harness; and at the same time you feel very strange, like you're stuck, like someone - like suddenly married, or struck by lightning, or something like that, like not fully recovered yet, kind of numb, directionless. Then they set the pole, which was called a spear, and it was in the grip of my left foot, and I held it with my hand; and at last they hung my shield around my neck, and I was complete, and ready to go out to sea with the anchor raised. Everyone was as nice as I could be, and one maid gave me a saddle cup for herself. Now there was nothing more to do, the woman had to climb a billion behind me, she climbed, and she put a hand or two to hold me."
+  },
+  "47": {
+   "sim": 0.91,
+   "chrf": 56.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "So we left, and everyone said goodbye to us and waved their handkerchiefs or helmets. On our way down the hill and through the village, we were greeted with respect by everyone we met, except for a few boys who were in the suburbs. They said:"
+  },
+  "48": {
+   "sim": 0.533,
+   "chrf": 31.7,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh, what a man!\" he said, frowning at us."
+  },
+  "49": {
+   "sim": 0.842,
+   "chrf": 61.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "In my experience, boys are the same at all ages. They don't value anything, care about anything, or anyone. \"Go up, you bunny,\" says the prophet, as he goes on his faultless way through the grey of old age; they mock me in the holy darkness of the Middle Ages; I have seen them act in the same way in Buchanan's administration; I remember being there, and I helped. The prophet settled down with his beards and his boys; I also wanted to get down and settle down with mine, but it did not respond, because I could not get up again. I hate a country without a well."
+  }
+ }
+}
