@@ -2,12 +2,12 @@
 book: "pallavar-varalaru"
 chapter: 20
 title_en: ""
-title_ta: "20. சமயநிலை"
+title_ta: "சமயநிலை"
 source_page: "பல்லவர் வரலாறு/20. சமயநிலை"
 part: ""
 ---
 
-# 20. சமயநிலை
+# சமயநிலை
 
 சமண வீழ்ச்சிக்குக்காரணம்
 

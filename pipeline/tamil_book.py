@@ -123,7 +123,8 @@ def main():
     chs = outline(a.page)
     if a.extra:
         have = {c[0] for c in chs}
-        chs = sorted(chs + [(f"{a.page}/{x}", f"{a.page}/{x}", "") for x in a.extra.split(",") if f"{a.page}/{x}" not in have], key=lambda c: c[0])
+        chs = sorted(chs + [(f"{a.page}/{x}", f"{a.page}/{x}", "") for x in a.extra.split(",") if f"{a.page}/{x}" not in have],
+                     key=lambda c: [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"(\d+)", c[0]) if x])   # 2 before 10
     if a.only_part:
         chs = [c for c in chs if c[2] == a.only_part]
     if a.skip:

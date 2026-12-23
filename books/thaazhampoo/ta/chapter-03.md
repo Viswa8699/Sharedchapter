@@ -2,12 +2,12 @@
 book: "thaazhampoo"
 chapter: 3
 title_en: ""
-title_ta: "தாழம்பூ/003"
+title_ta: "அத்தியாயம் 3"
 source_page: "தாழம்பூ/003"
 part: ""
 ---
 
-# தாழம்பூ/003
+# அத்தியாயம் 3
 
 “அவள் எப்படி இருப்பாள்?”
 

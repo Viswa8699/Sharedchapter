@@ -2,12 +2,12 @@
 book: "pallavar-varalaru"
 chapter: 24
 title_en: ""
-title_ta: "24. இலக்கியம்"
+title_ta: "இலக்கியம்"
 source_page: "பல்லவர் வரலாறு/24. இலக்கியம்"
 part: ""
 ---
 
-# 24. இலக்கியம்
+# இலக்கியம்
 
 முன்னுரை
 
