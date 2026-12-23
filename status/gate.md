@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **தீவின் அன்னே** (anne-of-the-island) published: 1769 paragraphs, 21 still suspect
+- ✅ **இணக்கம்** (persuasion) published: 1009 paragraphs, 6 still suspect
+- ✅ **டார்சன் திரும்புகிறான்** (the-return-of-tarzan) published: 1720 paragraphs, 13 still suspect
+- ✅ **பலூனில் ஐந்து வாரங்கள்** (five-weeks-in-a-balloon) published: 2691 paragraphs, 35 still suspect
+- ✅ **அவான்லியாவின் அன்னே** (anne-of-avonlea) published: 1727 paragraphs, 17 still suspect
+
+## 2026-12-23
 - ✅ **துணிச்சலான கேப்டன்கள்** (captains-courageous) published: 1309 paragraphs, 11 still suspect
 - ✅ **மனிதர்கள் எதனால் வாழ்கிறார்கள்?** (what-men-live-by) published: 410 paragraphs, 3 still suspect
 

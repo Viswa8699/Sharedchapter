@@ -14,7 +14,9 @@
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
 | [ஆண்டர்சனின் தேவதைக் கதைகள்](verify/andersens-fairy-tales.md) | 954 | 18 | 11 | 9 | 0.83 |
+| [அவான்லியாவின் அன்னே](verify/anne-of-avonlea.md) | 1727 | 36 | 20 | 17 | 0.81 |
 | [கிரீன் கேபிள்ஸின் அன்னே](verify/anne-of-green-gables.md) | 1802 | 19 | 13 | 6 | 0.83 |
+| [தீவின் அன்னே](verify/anne-of-the-island.md) | 1769 | 37 | 18 | 21 | 0.81 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
 | [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 43 | 0.79 |
@@ -35,6 +37,7 @@
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [தந்தையரும் பிள்ளைகளும்](verify/fathers-and-children.md) | 1920 | 62 | 25 | 39 | 0.79 |
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
+| [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
@@ -66,6 +69,7 @@
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 15 | 0.82 |
+| [இணக்கம்](verify/persuasion.md) | 1009 | 8 | 5 | 6 | 0.85 |
 | [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
 | [ஓபரா மாளிகையின் பேய்](verify/phantom-of-the-opera.md) | 2328 | 72 | 34 | 42 | 0.80 |
 | [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
@@ -112,6 +116,7 @@
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
+| [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
 | [கருஞ்சிவப்பு எழுத்து](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [ஸ்கார்லெட் பிம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
@@ -136,4 +141,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 155989 | 3890 | 1809 | 2171 | |
+| **மொத்தம்** | 164905 | 4045 | 1881 | 2263 | |

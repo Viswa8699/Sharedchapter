@@ -1,0 +1,833 @@
+{
+ "chapter": 13,
+ "paras": 114,
+ "suspect_before": 8,
+ "fixed": 2,
+ "suspect_after": 6,
+ "median_ratio": 1.15,
+ "mean_sim": 0.797,
+ "paras_detail": {
+  "1": {
+   "sim": 0.866,
+   "chrf": 52.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The next morning, by breakfast time, Tarzan's house was empty. Miss Strong was a little curious, for Mr. Caldwell always waited to have breakfast with him and his mother. Then as he sat on the deck, Monsieur Duran paused for a moment to exchange six pleasant words with him. He seemed very excited - his attitude was very kind. As he passed, Miss Strong thought what a happy man Monsieur Duran was."
+  },
+  "2": {
+   "sim": 0.918,
+   "chrf": 55.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The day went very slowly. Mr. She missed Caldwell's quiet companionship - there was something about him that made the girl like him from day one; he spoke with much amusement of the places he saw - the people and their habits - the wild animals; and he always made a humorous comparison between wild animals and civilized men that showed considerable knowledge of the former and a sharp but somewhat contemptuous assessment of the latter."
+  },
+  "3": {
+   "sim": 0.813,
+   "chrf": 45.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "In the afternoon, Mr. When Duran began to speak to her again, she welcomed his release from the monotony of the monotonous day. But Mr. She had begun to worry seriously about Caldwell's continued absence; somehow, she related it to an incident the previous night when a dark object fell into the sea through the door on the left side of the ship. She is now Mr. She spoke to Duran about the matter. Today, he is Mr. Have you seen Caldwell? He didn't see it. Why?"
+  },
+  "4": {
+   "sim": 0.869,
+   "chrf": 67.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He didnt come to breakfast as usual, and I havent seen him once since yesterday, the girl explained."
+  },
+  "5": {
+   "sim": 0.276,
+   "chrf": 19.6,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. Duran was very concerned."
+  },
+  "6": {
+   "sim": 0.825,
+   "chrf": 42.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Mr. I don't have a close acquaintance with Caldwell, \"he said. \"However, he seemed to be a very respectable and good man. Could he be mentally ill and stay in his room? That would not be strange."
+  },
+  "7": {
+   "sim": 0.88,
+   "chrf": 53.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No,\" replied the woman, \"of course it would not be strange; but for some inexplicable reason, Mr. I have that stupid female instinct that something is not right with Caldwell. It was a very strange feeling - like I knew he wasn't on board. \""
+  },
+  "8": {
+   "sim": 0.613,
+   "chrf": 38.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Mr. Duran smiled happily. \"Dear, my dear Miss Strong,\" said he; \"where could she be? We have not seen the land for many days."
+  },
+  "9": {
+   "sim": 0.866,
+   "chrf": 57.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Of course, this is ridiculous for me,\" she admitted. Then: \"But I am not going to worry about that anymore; Mr. I'm going to find out where Caldwell is, \"she said, gesturing to a staff member."
+  },
+  "10": {
+   "sim": 0.612,
+   "chrf": 32.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It may be harder than you think, my dear lady,\" said Mr. Duran thought, but he said out loud: Of course."
+  },
+  "11": {
+   "sim": 0.775,
+   "chrf": 46.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Mr. Find Caldwell and tell him that his friends are very worried about him because he doesn't keep coming, \"she told the waitress."
+  },
+  "12": {
+   "sim": 0.733,
+   "chrf": 26.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Mr. Is there a great admiration for Caldwell? \"said Mr. Duran asked."
+  },
+  "13": {
+   "sim": 0.607,
+   "chrf": 26.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I think he's the best,\" the woman replied. \"My mother is very fond of him. Mr. There is no mistrust of Caldwell - he is someone who can make one feel safe."
+  },
+  "14": {
+   "sim": 0.799,
+   "chrf": 46.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Shortly after, Mr. The employee returned and said that Caldwell was not in his room. \"I don't see him, Miss Strong,\" he said, and - he hesitated - \"I know his bed was empty last night. I think I should report this to the captain."
+  },
+  "15": {
+   "sim": 0.841,
+   "chrf": 45.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Of course,\" said Miss Strong. \"I will go with you to the captain. This is so terrible! I know something terrible has happened. I thought it was not a lie."
+  },
+  "16": {
+   "sim": 0.885,
+   "chrf": 54.7,
+   "ratio": 0.75,
+   "why": [],
+   "back": "A very frightened young woman and an excited attendant appeared before the captain within seconds. He listened to their stories in silence - and when the helper assured him that she had searched every part of the ship for the missing passenger, concern was visible on his face."
+  },
+  "17": {
+   "sim": 0.865,
+   "chrf": 59.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Are you sure you saw a body fall into the sea last night, Miss Strong?\" he asked."
+  },
+  "18": {
+   "sim": 0.832,
+   "chrf": 36.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No doubt about it,\" she replied. \"I cannot say it was a human body - there was no shouting. It was probably a garbage can, as I thought. But Mr. If Caldwell wasn't on board, I'm pretty sure he was the one who saw me fall on my left side. '"
+  },
+  "19": {
+   "sim": 0.956,
+   "chrf": 61.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The captain ordered that the entire ship be searched immediately and thoroughly from bottom to stern - no corners and scuttles to be left. Miss Strong remained in her room, awaiting the end of the search. The captain asked her many questions, but she could not tell him anything about the missing man, except what she had seen during the short time they had met on board. Mr. She realized for the first time that Caldwell had said very little about herself or her past life. She only knew that he was born in Africa and educated in Paris, and it was a surprise to her that an Englishman spoke English with such a French accent, and this was the information she got from it."
+  },
+  "20": {
+   "sim": 0.831,
+   "chrf": 43.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Did he ever talk about the opponents?\" the captain asked."
+  },
+  "21": {
+   "sim": 0.959,
+   "chrf": 59.4,
+   "ratio": 2.25,
+   "why": [],
+   "back": "\"Never.\""
+  },
+  "22": {
+   "sim": 0.914,
+   "chrf": 55.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Did he know any of the other passengers?\""
+  },
+  "23": {
+   "sim": 0.589,
+   "chrf": 38.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "He was as much a fellow sailor as he was with me in the circumstances of the chance encounter."
+  },
+  "24": {
+   "sim": 0.805,
+   "chrf": 50.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Hey - in your opinion, is that Miss Strong who drank too much?\""
+  },
+  "25": {
+   "sim": 0.809,
+   "chrf": 36.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I don't know if he was drunk - he wasn't until half an hour before I saw the body fall into the sea,\" she replied, \"because I was upstairs with him until that point.\""
+  },
+  "26": {
+   "sim": 0.816,
+   "chrf": 57.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"It's very strange,\" said the captain. \"I don't see him as a man who has had a seizure or anything like that. It is unbelievable that he would have fallen completely while leaning on the railing, even if he had been suffering from delirium - he would have fallen inside, onto the platform. If he was not on board, Miss Strong, he was thrown overboard - the fact that you heard no screams would lead you to assume that he was dead before he left the ship's deck - murdered."
+  },
+  "27": {
+   "sim": 0.362,
+   "chrf": 14.9,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "The woman was shocked."
+  },
+  "28": {
+   "sim": 0.949,
+   "chrf": 60.6,
+   "ratio": 0.85,
+   "why": [],
+   "back": "An hour later the first officer returned and reported the end of the search."
+  },
+  "29": {
+   "sim": 0.825,
+   "chrf": 64.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Mr. Caldwell is not on the plane, sir, \"he said."
+  },
+  "30": {
+   "sim": 0.851,
+   "chrf": 53.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Mr. Brantly, I fear there is something more serious than accident here, \"said the captain. \"Mr. I want you to personally examine Caldwell very carefully to see if there is any suicide or homicide in his condition - examine everything from the bottom up."
+  },
+  "31": {
+   "sim": 0.712,
+   "chrf": 42.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes, yes, sir!\" replied Mr. Brantly, began his investigation."
+  },
+  "32": {
+   "sim": 0.923,
+   "chrf": 47.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Hazel Strong was very tired. She had not left her room for two days, and when she arrived at the upper deck one day, she was very tired and pale, with large, dark circles under her eyes. Whether she was awake or asleep, it was as if she were constantly watching the black body fall swiftly and silently into the cold, terrible sea."
+  },
+  "33": {
+   "sim": 0.612,
+   "chrf": 62.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Shortly after appearing on deck for the first time since the tragedy, Monsieur Duran joined her with several expressions of kind concern.",
+   "old_ta": "இந்தத் துயர சம்பவத்தைத் தொடர்ந்து அவர் முதல் முறையாக டெக்கில் தோன்றிய சிறிது நேரத்திலேயே, மான்சியூர் துரான் கனிவான அக்கறையுடன் அவரது அருகில் வந்து சேர்ந்தார்.",
+   "old_sim": 0.468,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "34": {
+   "sim": 0.887,
+   "chrf": 44.1,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Oh, but it's really bad, Miss Strong,\" he said. I couldnt get it out of my mind."
+  },
+  "35": {
+   "sim": 0.813,
+   "chrf": 37.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Neither do I,\" said the woman, wearily. \"I think he would have been saved if I had warned him.\""
+  },
+  "36": {
+   "sim": 0.839,
+   "chrf": 54.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You must not blame yourself, my dear Miss Strong,\" said Mr. Duran insisted. \"It's not your fault. Someone else would have done what you did. Who would think that something fell into the sea from a ship and it must be a man? Even if you had warned, the result would not have been different. For a while they would have doubted your story, thinking it was a delusion caused by a woman's nervous breakdown - if you had insisted, you could not have stopped the ship, unloaded the boats, chased them for miles and found the place where the tragedy occurred. No, you shouldn't blame yourself. The poor Mr. You have done for Caldwell what none of us have done - you have begun to seek him out. You are the one who started the search."
+  },
+  "37": {
+   "sim": 0.79,
+   "chrf": 59.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The woman could not help but be grateful to him for his kind and encouraging words. He was often with her - almost constantly for the rest of the journey - and she liked him very much. Monsieur Duran knew that the beautiful Miss Strong of Baltimore City was an American heiress - a great fortune in her own right, and future prospects were so breathtaking that he thought of them, and was surprised that she breathed, as he spent his time in that delicious hobby."
+  },
+  "38": {
+   "sim": 0.725,
+   "chrf": 45.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "After Tarzan disappears, they must leave the ship at the port they first touched. It was Duran's idea. What he is going to achieve by sailing in this boat, is it not in his coat pocket? There is nothing to stop him here. He was to return to Europe soon and board the first express train to St. Petersburg."
+  },
+  "39": {
+   "sim": 0.832,
+   "chrf": 49.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "But now another thought manifested itself, and it rapidly set back his original intentions. That American fortune is not to be overlooked, and its owner is no less charismatic."
+  },
+  "40": {
+   "sim": 0.717,
+   "chrf": 48.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Sabyasachi! But she would make a sensation in St. Petersburg. \"He would do the same with the help of her property."
+  },
+  "41": {
+   "sim": 0.511,
+   "chrf": 36.4,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. After Duran had spent a few million dollars, he learned that the industry was his favorite and went to Cape Town, where he had some urgent work and decided to stay for a while."
+  },
+  "42": {
+   "sim": 0.947,
+   "chrf": 64.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Miss Strong had told him that she and her mother were to meet his brother there and had not decided on a duration of their stay, which would last several months."
+  },
+  "43": {
+   "sim": 0.446,
+   "chrf": 26.5,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. She was happy to know that Duran would be there."
+  },
+  "44": {
+   "sim": 0.603,
+   "chrf": 27.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I hope we keep getting used to it,\" she said. \"You'll have to make a phone call to Mom and me when we settle down.\""
+  },
+  "45": {
+   "sim": 0.629,
+   "chrf": 40.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Mr. Durán was delighted at the opportunity and did not delay in informing it. Mrs. Strong did not think of him as favourably as his daughter did."
+  },
+  "46": {
+   "sim": 0.878,
+   "chrf": 51.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I don't know why I shouldn't trust him,\" she told Hazel one day. \"He seems a great man in every way, but sometimes there is something in his eyes - a momentary expression that I cannot describe, but gives me a strange feeling when I look at it.\""
+  },
+  "47": {
+   "sim": 0.668,
+   "chrf": 33.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The woman laughed. \"You're an idiot,\" she said."
+  },
+  "48": {
+   "sim": 0.852,
+   "chrf": 33.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I think so, but instead the poor Mr. It is sad that Caldwell is no longer with us."
+  },
+  "49": {
+   "sim": 0.88,
+   "chrf": 50.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Me too,\" replied his daughter."
+  },
+  "50": {
+   "sim": 0.574,
+   "chrf": 50.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Mr. Duran was a frequent visitor to Hazel Strong's uncle's house in Cape Town. His visit was very noticeable, but he had arranged very carefully to satisfy the girl's every desire, so she came to trust him more. Whether she, her mother, or a relative needed a security - he was the kind and ubiquitous Mr. Always Available. Do Duran need to do a little friendly service? Her uncle and his family began to like her because of her unfailing hospitality and willingness to serve. Mr. Durán was becoming indispensable. As a way out, he felt the time was opportune and proposed marriage. Mrs. Strong was shocked. He was not sure what to say."
+  },
+  "51": {
+   "sim": 0.918,
+   "chrf": 54.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I never thought you would care for me in this way,\" she told him. \"I have always seen you as a close friend. I won't tell you my answer now. Forget that you asked me to be your wife. We'll continue like this - then I'll be able to see you from a completely different perspective for a while. I may find that my feeling for you is greater than friendship. I never thought for a moment that I loved you."
+  },
+  "52": {
+   "sim": 0.7,
+   "chrf": 47.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mr. This arrangement was very satisfactory to Durran. He was very sorry that he had hurried, but he thought it must be known to all, for he had loved her long and with great devotion.",
+   "old_ta": "இந்த ஏற்பாடு திரு. துரானுக்கு மிகவும் திருப்தியளித்தது. அவசரப்பட்டதற்காக அவர் மிகவும் வருத்தப்பட்டார், ஆனால் அவர் அவளை இவ்வளவு நீண்ட காலமாக, மிகவும் பக்தியுடன் நேசித்ததால், எல்லோரும் அதை அறிந்திருக்க வேண்டும் என்று அவர் நினைத்தார்.",
+   "old_sim": 0.423,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "53": {
+   "sim": 0.898,
+   "chrf": 58.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Hazel, I have loved you since the first time I saw you. I am willing to wait, for I am sure that a love as great and pure as mine will bear fruit. I just want you to know that you're not in love with anyone else. Could you tell me? \"he asked."
+  },
+  "54": {
+   "sim": 0.804,
+   "chrf": 62.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I have never been romantically involved in my life,\" she replied, and he was very satisfied. On his way home that night he bought a steamboat and built a mansion on the Black Sea worth a million dollars."
+  },
+  "55": {
+   "sim": 0.957,
+   "chrf": 77.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The next day Hazel Strong experienced one of the happiest surprises of her life - she ran head-on into Jane Porter as she was coming out of a jeweler's shop."
+  },
+  "56": {
+   "sim": 0.816,
+   "chrf": 32.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What a Jane Porter!\" she asked, surprised. \"Where did you fall? I can't believe it!"
+  },
+  "57": {
+   "sim": 0.826,
+   "chrf": 37.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"What a surprise!\" exclaimed Jane, surprised. \"Here I was in Baltimore, wasting my imagination imagining you - what an idea!\" she said, hugging her friend once more and kissing him a dozen times."
+  },
+  "58": {
+   "sim": 0.852,
+   "chrf": 56.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "After mutual explanations, Hazel learned that Lord Dennington's yacht had been in Cape Town for at least a week, and that at the end of that time it was to continue its journey - this time via the west coast - back to England. \"Where am I going to get married,\" Jane concluded."
+  },
+  "59": {
+   "sim": 0.974,
+   "chrf": 67.0,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"So you're not married yet?\" asked Hazel."
+  },
+  "60": {
+   "sim": 0.956,
+   "chrf": 69.3,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Not yet,\" replied Jane, and then, in an inappropriate manner, \"I wish England were a million miles from here.\""
+  },
+  "61": {
+   "sim": 0.728,
+   "chrf": 58.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Meetings between the boat and Hazel's relatives took place. Dinner was arranged to entertain the guests, and trips to the surrounding villages were also planned. Mr. Durran was a welcome guest at every function. He himself gave dinner to the men who came to the party, and by many small acts of hospitality was able to gain the favour of Lord Dennington."
+  },
+  "62": {
+   "sim": 0.679,
+   "chrf": 57.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Mr. Durán had heard some hint about something that might happen with the unexpected arrival of Lord Dennington's boat, and he wanted to include himself in it. Once he was alone with the Englishman, he made it clear that his engagement to Miss Strong was to be announced immediately on their return to America. But don't say a word about it, my dear Dennington - don't say a word."
+  },
+  "63": {
+   "sim": 0.684,
+   "chrf": 44.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Of course, I understand better, my dear fellow,\" replied Dennington. \"But you are to be commended - brave woman, don't you know - for being matter-of-fact.\""
+  },
+  "64": {
+   "sim": 0.837,
+   "chrf": 53.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The next day came. Mrs. Strong, Hazel, and Monsieur Duran were guests of Lord Dennington on his yacht. Mrs. Strong was telling them how happy he was to be in Cape Town and regretting having to cut his trip short earlier than they had intended due to a letter from his lawyers in Baltimore."
+  },
+  "65": {
+   "sim": 0.693,
+   "chrf": 42.3,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"When are you traveling?\" asked Dennington."
+  },
+  "66": {
+   "sim": 0.911,
+   "chrf": 64.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I think it's the first day of the week,\" she replied."
+  },
+  "67": {
+   "sim": 0.66,
+   "chrf": 27.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Really?\" said Mr. Duran said in amazement. \"I'm very lucky. I knew I had to go back immediately. Now I will have the honor of serving with you."
+  },
+  "68": {
+   "sim": 0.568,
+   "chrf": 38.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I am glad to see you, sir. Duran, \"said Smt. Strang answered. \"I am sure we would be happy to be under your protection.\" But deep in his heart was the desire that they should escape from him. He couldn't say why."
+  },
+  "69": {
+   "sim": 0.576,
+   "chrf": 33.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh my God!\" said Lord Dennington, after a moment. Wonderful idea, God!"
+  },
+  "70": {
+   "sim": 0.845,
+   "chrf": 52.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Yes, Dennington, of course,\" said Clayton, daring; \"if you have it, it must be a stupid idea, but what is it? Are you going to steam to China through the South Pole? '"
+  },
+  "71": {
+   "sim": 0.772,
+   "chrf": 47.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Oh, I say now, Clayton,\" replied Dennington, \"you need not be so severe to a fellow man that you do not recommend the voyage yourself - you have been acting with a regular restraint since we sailed."
+  },
+  "72": {
+   "sim": 0.657,
+   "chrf": 47.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No sir,\" he continued, \"it is a wild idea, and you will all say it. Mrs. Strong and Miss Strong, and if Duran arrives, he will take them to England by boat. Now, isn't that a wonderful idea?"
+  },
+  "73": {
+   "sim": 0.626,
+   "chrf": 34.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Excuse me, Denny, old friend,\" cried Clayton. \"Of course it's a cool idea - I never thought you'd do this. Are you sure this is original?"
+  },
+  "74": {
+   "sim": 0.623,
+   "chrf": 47.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"We'll leave on the first day of the week or any other time convenient to you, Mrs. Strong, \"the great, heartbroken Englishman concluded. Everything seemed to be ready except the departure date."
+  },
+  "75": {
+   "sim": 0.803,
+   "chrf": 63.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Please, Lord Dennington, you have not even given us a chance to thank you, let alone decide whether we can accept your generous invitation,\" said Mrs. Strang said."
+  },
+  "76": {
+   "sim": 0.857,
+   "chrf": 47.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Why, you must come,\" replied Dennington. \"We'll make the time better than any passenger boat, and you'll be perfectly comfortable; anyway, we all like you and won't answer no.\""
+  },
+  "77": {
+   "sim": 0.653,
+   "chrf": 62.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "It was therefore decided that they should leave the following Monday."
+  },
+  "78": {
+   "sim": 0.819,
+   "chrf": 50.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Two days later, the women were sitting in Hazel's room, looking at some photos she had completed in Cape Town. They reflected all the pictures she had taken since leaving the United States. Both women were in it. Jane asked a lot of questions, and Hazel kept giving accurate descriptions and comments about each scene and person."
+  },
+  "79": {
+   "sim": 0.894,
+   "chrf": 46.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Here,\" she said suddenly, \"is a man you know. Damn, I've always wanted to ask you about him, but I can't even imagine it when we were together. \"She was holding up the little photo so Jane wouldn't see the man's face."
+  },
+  "80": {
+   "sim": 0.974,
+   "chrf": 62.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"His name is John Caldwell,\" Hazel continued. \"Do you remember him? He said he met you in the US. He is an Englishman. \""
+  },
+  "81": {
+   "sim": 0.677,
+   "chrf": 31.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I don't remember the name,\" Jane replied, \"I'll watch the movie.\""
+  },
+  "82": {
+   "sim": 0.825,
+   "chrf": 35.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She gave the photo to Jane, saying, \"The poor fellow got lost at sea while we were sailing along the coast.\""
+  },
+  "83": {
+   "sim": 0.91,
+   "chrf": 47.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Why, Hazel, Hazel - don't tell me she's dead - drowned in the sea! Hazel! Don't tell me why you're joking! \"Jane Porter fell to the ground unconscious before a surprised Miss Strong could catch her."
+  },
+  "84": {
+   "sim": 0.839,
+   "chrf": 52.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "After Hazel had regained consciousness, she stared at her friend for a long time until they both spoke."
+  },
+  "85": {
+   "sim": 0.928,
+   "chrf": 49.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I don't know, Jane,\" Hazel said in a restrained voice, \"Mr. I don't know that you know Caldwell very closely, and his death will come as a shock to you. \""
+  },
+  "86": {
+   "sim": 0.967,
+   "chrf": 52.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"John Caldwell?\" asked Miss Porter. \"Don't you want to say you don't know who this man is, Hazel?\""
+  },
+  "87": {
+   "sim": 0.962,
+   "chrf": 62.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Why, yes, Jane; I know who he is very well - his name is John Caldwell; he is from London.\""
+  },
+  "88": {
+   "sim": 0.885,
+   "chrf": 50.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Oh, Hazel, how good it would be if I could believe it,\" the woman murmured. How nice it would be if I could believe it, but those features are so deeply embedded in my memory and in my heart that I have to identify them with thousands of others who look like them, whoever they are except me, in any corner of the world."
+  },
+  "89": {
+   "sim": 0.895,
+   "chrf": 64.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"What do you mean, Jane?\" cried Hazel, now she was very much afraid. Who do you think it is?"
+  },
+  "90": {
+   "sim": 0.891,
+   "chrf": 36.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I don't think so, Hazel. I know it's a Tarzan movie of monkeys. \""
+  },
+  "91": {
+   "sim": 0.979,
+   "chrf": 46.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Jane!\""
+  },
+  "92": {
+   "sim": 0.917,
+   "chrf": 54.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I can't be wrong. Oh, Hazel, are you sure he's dead? There can be no mistake about it, can there?"
+  },
+  "93": {
+   "sim": 0.943,
+   "chrf": 46.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, dear, I am afraid,\" Hazel replied sadly. \"I should be glad if I thought you were mistaken, but I am now reminded of a small number of sources, which I knew nothing of when I thought they were John Caldwell of London. He claimed to have been born in Africa and educated in France."
+  },
+  "94": {
+   "sim": 0.808,
+   "chrf": 53.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Yes, it will be true,\" murmured Jane Porter, bored."
+  },
+  "95": {
+   "sim": 0.95,
+   "chrf": 53.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The first officer, on examining his belongings, found nothing to identify John Caldwell of London. All of his possessions were made or bought in Paris. If everything had an initial, it would be either a'T'or a'J. ' C. It was T. He was known by his first two names -'J. ', which refers to John Caldwell. We thought that C. was travelling in disguise, under the name '."
+  },
+  "96": {
+   "sim": 0.921,
+   "chrf": 50.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Tarzan of the Apes by Jean C. He said the name Tarzan, \"Jane said in the same lifeless voice. \"He's dead! Oh! Hazel, how cruel this is! He died alone in this terrible sea! It was unbelievable that the brave heart stopped beating - those strong muscles are forever calm and cool! The symbol of life, health, and manhood, she fell prey to the creeping creatures, which were slippery, \"but she could not speak any further, and with a slight frown buried her head in her hands, and fell to the ground, weeping and wailing."
+  },
+  "97": {
+   "sim": 0.904,
+   "chrf": 54.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Miss Porter had been ill for several days and had seen no one but Hazel and the faithful Esmeralda. When he finally reached the top floor, everyone was shocked to see the tragic transformation in him. She is not the conscious, vibrant American beauty who previously charmed and amused everyone she came in contact with. Instead, she was a very quiet and sad little girl - seen with a hopeless longing that no one but Hazel Strong could understand."
+  },
+  "98": {
+   "sim": 0.75,
+   "chrf": 46.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The entire guests tried their best to cheer her up but to no avail. Occasionally the bustling Lord Dennington would invite a faint smile to her, but more often she would sit with her eyes wide open staring out to sea."
+  },
+  "99": {
+   "sim": 0.884,
+   "chrf": 55.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "With Jane Porter's health failing, it was as if one misfortune after another was hitting the boat. First an engine broke down and they were stranded for two days until temporary repairs could be made. Then unexpectedly a storm hit them, which threw all the carry-on items on the upper deck of the ship into the sea. Two sailors then fought on the foredeck, resulting in one of them being fatally wounded by a knife, while the other had to be restrained. Finally, during the night, a colleague fell into the sea and drowned before help could reach him. The boat remained in place for about ten hours, but no sign was seen after he disappeared into the sea from the ship's upper deck."
+  },
+  "100": {
+   "sim": 0.882,
+   "chrf": 46.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The crew and guests were all sad and stressed after a series of misfortunes. Everyone was afraid that worse was to come. In particular, the sailors who had remembered all the bad omens and warnings early in the voyage were now able to clearly understand them as harbingers of the deadly and terrible tragedy to come."
+  },
+  "101": {
+   "sim": 0.756,
+   "chrf": 54.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The crew did not have to wait long. On the second night after the sinking of the Companion, the small boat suddenly shook from front to rear. At about one o'clock in the morning there was a terrible shock that threw the sleeping guests and crew out of bed. There was a great trembling in the feeble boat; it was leaning too far to the right; the engines stopped. For a moment it stood still with its decks at an angle of forty-five degrees - then, with a sad, tearing sound, it entered the sea again and straightened up."
+  },
+  "102": {
+   "sim": 0.865,
+   "chrf": 57.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Immediately the men rushed to the top deck of the ship, followed by the women. Although the night was cloudy, there was little wind or sea, and it was not very dark, but a black swarm was seen floating in the water near the pier's sail."
+  },
+  "103": {
+   "sim": 0.504,
+   "chrf": 21.1,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "The police officer's brief was, \"Abandoned.\""
+  },
+  "104": {
+   "sim": 0.925,
+   "chrf": 71.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Now the engineer rushed on deck in search of the captain."
+  },
+  "105": {
+   "sim": 0.67,
+   "chrf": 47.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"The bar we put on the cylinder head has gone, sir,\" he reported, \"and she is making fast water over Port Bow.\""
+  },
+  "106": {
+   "sim": 0.472,
+   "chrf": 33.8,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "Immediately a Malumi came rushing from below."
+  },
+  "107": {
+   "sim": 0.769,
+   "chrf": 37.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Oh!\" he shouted. \"She was completely bleeding. She can't even float for twenty minutes. \""
+  },
+  "108": {
+   "sim": 0.819,
+   "chrf": 46.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Shut up!\" roared Dennington. \"Ladies, go down and put your things in order. Even if it's not that bad, we might have to go by boats. It is safe to be prepared. Please go immediately. Also, Captain Gerold, please send someone competent down and ask them to confirm the exact extent of the damage. Until then, I recommend taking the necessary supplies in boats."
+  },
+  "109": {
+   "sim": 0.877,
+   "chrf": 44.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The calm, low voice of the boat owner made the whole group very confident. After a while, everyone got involved in the work he suggested. When the women arrived back at the base, the task of quickly getting the boats ready was almost complete. After a while, the officer who went down returned and reported. But his comment was not needed to reassure the group of men and women that Lady Alice's boat was soon to be finished."
+  },
+  "110": {
+   "sim": 0.995,
+   "chrf": 81.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Well, sir?\" said the captain, and his officer hesitated."
+  },
+  "111": {
+   "sim": 0.882,
+   "chrf": 50.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I have no desire to frighten the ladies, sir,\" he said, \"but in my opinion, she cannot float for even a dozen minutes. She has a shell, and she can drive a big cow into it, sir. \""
+  },
+  "112": {
+   "sim": 0.861,
+   "chrf": 49.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "For five minutes Lady Alice was moving rapidly towards the front of the ship. Already the rear of the ship was seen rising into the sky, and it was very dangerous to hold ground on top of the ship. She took on board four boats and landed them safely. As they pulled away rapidly from the damaged small boat, Jane Porter turned to take one last look at the ship. Then there was a great noise and a bad noise from the centre of the ship - the engines of the ship broke down, and were coming rapidly towards the front of the ship, tearing down the walls of the hold and the bulk - the rear of the ship rose rapidly; for a moment it seemed to stand there - a vertical shaft protruding from the sea-bottom, and then immediately it sank beneath the waves upside down."
+  },
+  "113": {
+   "sim": 0.842,
+   "chrf": 42.7,
+   "ratio": 0.86,
+   "why": [],
+   "back": "On a boat, the player Tennington is in tears - he did not see a large amount of money fall into the sea and perish, but a dear, beautiful friend he loved."
+  },
+  "114": {
+   "sim": 0.929,
+   "chrf": 53.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The long night came to an end, and the tropical sun blew over the rippling waters. Jane Porter was deep in a sleep disturbance - she was awakened by the harsh light of the sun falling on her upside-down face. She looked around. She was accompanied by three sailors on board, Clayton and Monsieur Duran. She then looked for other boats, but there was nothing to break the terrible boredom of the empty water as far as the eye could see - they were alone in a small boat in the vast Atlantic."
+  }
+ }
+}
