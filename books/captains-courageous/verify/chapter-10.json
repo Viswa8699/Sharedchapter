@@ -1,11 +1,11 @@
 {
  "chapter": 10,
  "paras": 182,
- "suspect_before": 14,
- "fixed": 9,
- "suspect_after": 8,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
  "median_ratio": 1.22,
- "mean_sim": 0.743,
+ "mean_sim": 0.746,
  "paras_detail": {
   "1": {
    "sim": 0.91,
@@ -134,13 +134,12 @@
    "back": "His father turned from where he was sitting, and extended a hand. \"You know that you can achieve anything only if I treat you honestly, otherwise you cannot. If you are alone I can deal with you alone, but I cannot deal with you and Mom. Life is too short."
   },
   "19": {
-   "sim": 0.533,
-   "chrf": 9.3,
-   "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You think I'm not a friend?\""
+   "sim": 0.551,
+   "chrf": 8.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"So, you mean I'm not a big guy?\"",
+   "reviewed": true
   },
   "20": {
    "sim": 0.69,
@@ -199,13 +198,17 @@
    "back": "Dan has gotten more than that from Disco since he was ten years old; and Dan is halfway through school."
   },
   "28": {
-   "sim": 0.345,
-   "chrf": 30.3,
-   "ratio": 0.97,
-   "why": [
+   "sim": 0.751,
+   "chrf": 38.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, that's what you want, right?\"",
+   "old_ta": "\"ஓ, நீங்கள் அதைத்தான் தேடுகிறீர்களா?\"",
+   "old_sim": 0.345,
+   "old_why": [
     "meaning"
    ],
-   "back": "Oh, is that what you're looking for?"
+   "fixed": true
   },
   "29": {
    "sim": 0.708,
@@ -345,13 +348,7 @@
    "chrf": 66.7,
    "ratio": 1.49,
    "why": [],
-   "back": "\"I know; we all feel that way. But I think we can hire any sweeper we need. I made the same mistake, and I started too soon.",
-   "old_ta": "\"எனக்கு அது தெரியும்; நாங்கள் அனைவரும் அப்படி உணர்கிறோம். ஆனால் எங்களுக்குத் தேவையான எந்த துடைப்பத்தையும் நாங்கள் வாடகைக்கு எடுக்கலாம் என்று நினைக்கிறேன். நானும் மிக விரைவில் தொடங்கி அதே தவறை செய்தேன்.\"",
-   "old_sim": 0.545,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I know; we all feel that way. But I think we can hire any sweeper we need. I made the same mistake, and I started too soon."
   },
   "49": {
    "sim": 0.674,
@@ -545,19 +542,12 @@
    "back": "\"I think I should go to the disco and call his crowd before they leave. I must stand with them, of course."
   },
   "76": {
-   "sim": 0.522,
-   "chrf": 35.1,
-   "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Oh, yes,\" said the Cheyenne. \"I am a poor summer lodger, and you -\"",
-   "old_ta": "\"ஓ, அப்படியா,\" என்று கெய்ன் கூறினார். \"நான் ஒரு ஏழை கோடைக்கால போர்ட்டர் மட்டுமே, நீங்கள்—\"",
-   "old_sim": 0.424,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.532,
+   "chrf": 30.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, yes,\" said the Cheyenne. \"I am a poor guest who comes and stays in the summer, and you -\"",
+   "reviewed": true
   },
   "77": {
    "sim": 0.732,
@@ -578,13 +568,7 @@
    "chrf": 48.9,
    "ratio": 1.17,
    "why": [],
-   "back": "Zayn knows what will happen in the old experience; but he'll be very fond of anything like a public conversation. On a sunny, foggy morning, he saw cabs of women in light summer clothes, men in straw hats with white faces fresh out of Boston desks, hurrying west; a stack of bicycles outside the post office; busy officials greeting each other; flags fluttering gently in the heavy wind; and a prominent man cleaning a brick sidewalk with a hose.",
-   "old_ta": "செய்னுக்கு பழைய அனுபவத்தின் மூலம் என்ன நடக்கும் என்று தெரியும்; ஆனால் ஒரு பொது உரையாடல் போன்ற எந்தவொரு விஷயமும் அந்த மனிதனின் ஆன்மாவுக்கு இறைச்சி மற்றும் பானம் போன்றது. வெப்பமான, மூடுபனி நிறைந்த காலையில், இலகுவான கோடை உடைகளில் பெண்கள் நிறைந்தும், பாஸ்டன் மேசைகளிலிருந்து புதிதாக வந்த வெள்ளை முகத்துடன் வைக்கோல் தொப்பி அணிந்த ஆண்களும், தள்ளுவண்டிகள் மேற்கு நோக்கி விரைந்து செல்வதையும்; தபால் நிலையத்திற்கு வெளியே சைக்கிள்களின் குவியலையும்; பரபரப்பான அதிகாரிகள் ஒருவரையொருவர் வரவேற்று வருவதையும்; கனமான காற்றில் கொடி பறக்கும் மெதுவான அசைவையும்; செங்கல் நடைபாதையை ஒரு குழாயால் சுத்தம் செய்யும் முக்கியமான மனிதனையும் அவன் பார்த்தான்.",
-   "old_sim": 0.515,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Zayn knows what will happen in the old experience; but he'll be very fond of anything like a public conversation. On a sunny, foggy morning, he saw cabs of women in light summer clothes, men in straw hats with white faces fresh out of Boston desks, hurrying west; a stack of bicycles outside the post office; busy officials greeting each other; flags fluttering gently in the heavy wind; and a prominent man cleaning a brick sidewalk with a hose."
   },
   "80": {
    "sim": 0.91,
@@ -738,13 +722,7 @@
    "chrf": 27.6,
    "ratio": 1.4,
    "why": [],
-   "back": "\"I hate these opening scenes,\" Tisco growled. This does not give people a fair idea of us.",
-   "old_ta": "\"அதில் உள்ள ஆரம்பக் கட்டத் துண்டுகளை நான் வெறுக்கிறேன்,\" என்று டிஸ்கோ உறுமினார். \"இது நம்மைப் பற்றி மக்களுக்கு நியாயமான எண்ணத்தைக் கொடுக்கவில்லை.\"",
-   "old_sim": 0.497,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I hate these opening scenes,\" Tisco growled. This does not give people a fair idea of us."
   },
   "102": {
    "sim": 0.553,
@@ -814,13 +792,7 @@
    "chrf": 41.7,
    "ratio": 1.24,
    "why": [],
-   "back": "They do not know whether they were lighting a fire or for a funeral.",
-   "old_ta": "\"அவர்கள் நெருப்பு மூட்டுகிறார்களா அல்லது ஒரு இறுதிச் சடங்கிற்காக வைத்துள்ள நெருப்பு மூட்டுகிறார்களா என்று அவர்களுக்குத் தெரியவில்லை.\"",
-   "old_sim": 0.543,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "They do not know whether they were lighting a fire or for a funeral."
   },
   "112": {
    "sim": 0.867,
@@ -900,19 +872,12 @@
    "back": "\"I don't know what the problem is,\" Harvey said. \"If the things inside me are bigger than the things outside of me, I feel so close and so cool.\""
   },
   "123": {
-   "sim": 0.478,
-   "chrf": 40.4,
-   "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Dyspepsia?\" \"Shhh! We'll wait for the reading, then we'll leave, and catch the waves.",
-   "old_ta": "\"செரிமானக் கோளாறா? ஷ்ஷா—மிகவும் மோசமானது. வாசிப்புக்காக காத்திருப்போம், பின்னர் விட்டுவிடுவோம், அலைகளைப் பிடிப்போம்.\"",
-   "old_sim": 0.415,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.416,
+   "chrf": 25.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Is it a cough? Oh, damn, damn. Let's wait until we read the names, then we'll go and catch the wave. '",
+   "reviewed": true
   },
   "124": {
    "sim": 0.867,
@@ -1101,13 +1066,7 @@
    "chrf": 56.9,
    "ratio": 1.28,
    "why": [],
-   "back": "Once again, a soft cry was heard from somewhere in the back of the hall.",
-   "old_ta": "மீண்டும் ஒருமுறை, அரங்கத்தின் பின்புறத்தில் எங்கிருந்தோ ஒரு மெல்லிய அழுகுரல் கேட்டது.",
-   "old_sim": 0.525,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Once again, a soft cry was heard from somewhere in the back of the hall."
   },
   "151": {
    "sim": 0.782,
@@ -1165,13 +1124,7 @@
    "chrf": 37.2,
    "ratio": 1.12,
    "why": [],
-   "back": "\"How could he bear it?\" she asked him angrily, and he said nothing. \"That's terrible - terrible!\" We shouldn't have come. This is wrong, and bad! This is - this is not right! Why were they unable to publish these things in the press? \"Are you okay, sweetie?\"",
-   "old_ta": "\"அவன் எப்படி இதையெல்லாம் தாங்கிக்கிறான் என்று நினைக்கிறாய்?\" என்று அவள் கோபமாக சேனிடம் கேட்டாள், அவன் எதுவுமே சொல்லவில்லை. \"அது பயங்கரம்—பயங்கரம்! நாம் வந்திருக்கக் கூடாது. அது தப்பு, கெட்டது! அது—அது சரியில்லை! ஏன்—ஏன் இதையெல்லாம் பத்திரிகைகளில் போடக் கூடாதா, அது இருக்க வேண்டிய இடத்தில்? நீ நல்லா இருக்கிறாயா, செல்லம்?\"",
-   "old_sim": 0.508,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"How could he bear it?\" she asked him angrily, and he said nothing. \"That's terrible - terrible!\" We shouldn't have come. This is wrong, and bad! This is - this is not right! Why were they unable to publish these things in the press? \"Are you okay, sweetie?\""
   },
   "159": {
    "sim": 0.797,
@@ -1188,13 +1141,12 @@
    "back": "\"Coffee,\" said Cain, his face full of hard lines as if he had been cut with bronze. We will not be going back."
   },
   "161": {
-   "sim": 0.441,
-   "chrf": 30.9,
-   "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I think it's good for them to get into the boating industry,\" Disco said. \"They will be closer to the tacos, and the fresh air will be more like Mrs. It will rejuvenate the sinew. \""
+   "sim": 0.528,
+   "chrf": 26.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I think it's better to go down to the shipping department,\" Disco said. \"It's a rush here; the fresh air is refreshing to Mrs. Sayne.\"",
+   "reviewed": true
   },
   "162": {
    "sim": 0.729,
@@ -1211,19 +1163,12 @@
    "back": "Just like that, Harvey felt like the old crowd - the oldest sailors on the old ship, landing among the wrecked boats. At the same time Harvey lifted the fast pad wire from the rear of the ship, and they moved the ship to the side of the harbor with their hands. Everyone wanted to say a lot, so no one said anything in particular. Harvey asked Don to take care of Uncle Salters'sea boots and Ben's boat anchor, and Long Jack begged Harvey to remember the nautical lessons; but the jokes did not work in the presence of the two women, and it was hard to be funny as the lush harbor waters expanded between the good friends."
   },
   "164": {
-   "sim": 0.465,
-   "chrf": 34.0,
-   "ratio": 1.44,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Come on overboard!\" shouted Disco. As the wind pulled her away, she went towards the wheel. \"Then we'll see, Harvey. I think I have come thinking of you and your family.",
-   "old_ta": "\"கப்பலின் மேல் பாய்ந்து முன்னேறி வா!\" என்று டிஸ்கோ கத்தினாள், காற்றை நோக்கிச் சக்கரத்தை அடைந்தாள். \"பிறகு பார்ப்போம், ஹார்வே. உன்னையும் உன் குடும்பத்தினரையும் நினைத்து நான் வந்திருக்கிறேன் என்று நினைக்கிறேன்.\"",
-   "old_sim": 0.382,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.381,
+   "chrf": 30.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Accept the advances!\" shouted Disco. He caught the rudder as the wind began to pull the ship. \"Then we'll see, Harvey. I think I really like you and your family.",
+   "reviewed": true
   },
   "165": {
    "sim": 0.743,

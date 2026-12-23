@@ -1,10 +1,10 @@
 {
  "chapter": 2,
  "paras": 180,
- "suspect_before": 10,
- "fixed": 8,
- "suspect_after": 4,
- "median_ratio": 1.26,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.27,
  "mean_sim": 0.771,
  "paras_detail": {
   "1": {
@@ -64,13 +64,12 @@
    "back": "\"You're an idiot!\" said Harvey, laughing. \"My father did not need horses. If he wanted to ride a horse, he would take his car."
   },
   "9": {
-   "sim": 0.388,
-   "chrf": 23.3,
+   "sim": 0.396,
+   "chrf": 11.7,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What the? Lopster - Kara?"
+   "why": [],
+   "back": "\"How? Is it a chicken?",
+   "reviewed": true
   },
   "10": {
    "sim": 0.94,
@@ -112,13 +111,7 @@
    "chrf": 29.9,
    "ratio": 1.48,
    "why": [],
-   "back": "\"Aain't Niff. Say,'I hope to die if I don't tell the truth. '",
-   "old_ta": "\"அவன் வாயில் துளி இல்லை. 'நான் உண்மையை பேசாமல் இருந்தால் இறந்துவிடுவேன் என்று நம்புகிறேன்' என்று சொல்.\"",
-   "old_sim": 0.511,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Aain't Niff. Say,'I hope to die if I don't tell the truth. '"
   },
   "16": {
    "sim": 0.876,
@@ -454,13 +447,7 @@
    "chrf": 37.6,
    "ratio": 1.4,
    "why": [],
-   "back": "\"What is it Manuel?\" I don't understand how you can tell them, \"Go away.\"",
-   "old_ta": "\"எவர் மானுவேல்? நீங்கள் எப்படி அவர்களைத் தட்டிக் கொடுத்துச் சமாளிக்கிறீர்கள் என்று எனக்குப் புரியவில்லை.\"",
-   "old_sim": 0.443,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What is it Manuel?\" I don't understand how you can tell them, \"Go away.\""
   },
   "64": {
    "sim": 0.834,
@@ -495,13 +482,7 @@
    "chrf": 52.5,
    "ratio": 0.86,
    "why": [],
-   "back": "The roar continued:",
-   "old_ta": "கீச்சலிடுதல் தொடர்ந்தது:",
-   "old_sim": 0.391,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "The roar continued:"
   },
   "69": {
    "sim": 0.681,
@@ -539,19 +520,12 @@
    "back": "\"I'll try to work anyway,\" Harvey replied firmly. But this will be something completely new."
   },
   "74": {
-   "sim": 0.288,
-   "chrf": 11.3,
-   "ratio": 1.51,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"If so, release the grip.\" \"Come on back!\"",
-   "old_ta": "\"அப்படியானால், அந்தப் பிடியை விடுங்கள். பின்னால் செல்லுங்கள்!\"",
-   "old_sim": 0.238,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.39,
+   "chrf": 21.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"So, hold on to that rope. It's behind you!",
+   "reviewed": true
   },
   "75": {
    "sim": 0.916,
@@ -887,13 +861,7 @@
    "chrf": 37.2,
    "ratio": 1.35,
    "why": [],
-   "back": "\"You have not been fair,\" he said, stumbling out of the pen; \"I am very sorry.\"",
-   "old_ta": "\"நீ நியாயமாக நடந்து கொள்ளவில்லை,\" என்று பேனாவிலிருந்து தடுமாறியபடி அவர் கூறினார்; \"நான் மிகவும் வருத்தப்படுகிறேன்.\"",
-   "old_sim": 0.445,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"You have not been fair,\" he said, stumbling out of the pen; \"I am very sorry.\""
   },
   "123": {
    "sim": 0.705,
@@ -1008,19 +976,12 @@
    "back": "\"That's not Scotch,\" said the \"Pennsylvania.\" \"It's ridiculous. I read that in a book."
   },
   "139": {
-   "sim": 0.545,
-   "chrf": 19.8,
-   "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Ben reads a lot. All he says about fish is,'Sep'- eh?",
-   "old_ta": "\"பென் நிறையப் படிப்பார். மீன்களைப் பற்றி அவர் சொல்வது பெரும்பாலும் 'செப்' என்றுதான் இருக்கும், அப்படித்தானே?\"",
-   "old_sim": 0.473,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.528,
+   "chrf": 35.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Ben will learn a lot. Most of what he says is true, except for the matter of counting the fish. What?",
+   "reviewed": true
   },
   "140": {
    "sim": 0.949,
@@ -1034,13 +995,7 @@
    "chrf": 29.5,
    "ratio": 1.43,
    "why": [],
-   "back": "\"Why, yes. What does it mean for a man to lie for some old fish?",
-   "old_ta": "\"ஏன், ஆமாம். ஒரு மனிதன் சில வயதானவர்களின் பொருட்டு பொய் சொல்வதில் என்ன அர்த்தம் இருக்கிறது?\"",
-   "old_sim": 0.449,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Why, yes. What does it mean for a man to lie for some old fish?"
   },
   "142": {
    "sim": 0.716,
@@ -1218,13 +1173,12 @@
    "back": "\"These are fish,\" Disco said. \"These are not tamarisk figs, nor are they tom blot and silver ingots. I have told you every time since we traveled together."
   },
   "167": {
-   "sim": 0.528,
-   "chrf": 41.2,
+   "sim": 0.544,
+   "chrf": 39.2,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"The matter concerns seven seasons,\" replied Tom Platt calmly. \"Anyway, good savings is good savings, and there are right and wrong ways to save weight. If you ever saw four hundred tons of iron laid down - \""
+   "why": [],
+   "back": "It's been seven seasons, Tom Platt replied calmly. \"However, to lay well is to lay well. There is a right way and a wrong way to even lay the bottom of the ship. If you had seen four hundred tons of iron piled up - \"",
+   "reviewed": true
   },
   "168": {
    "sim": 0.889,
@@ -1294,13 +1248,7 @@
    "chrf": 41.5,
    "ratio": 1.32,
    "why": [],
-   "back": "\"Sigh!\" What is there to hurt us? Brights Day. \"Snore!\"",
-   "old_ta": "\"ச்சே! எங்களை என்ன காயப்படுத்தும்? நல்ல நாள். கொற, கொற!\"",
-   "old_sim": 0.429,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Sigh!\" What is there to hurt us? Brights Day. \"Snore!\""
   },
   "178": {
    "sim": 0.726,

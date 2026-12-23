@@ -1,11 +1,11 @@
 {
  "chapter": 9,
  "paras": 197,
- "suspect_before": 13,
- "fixed": 9,
- "suspect_after": 5,
- "median_ratio": 1.26,
- "mean_sim": 0.74,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.25,
+ "mean_sim": 0.741,
  "paras_detail": {
   "1": {
    "sim": 0.829,
@@ -252,13 +252,7 @@
    "why": [
     "meaning"
    ],
-   "back": "\"Yes, but this is not Chanzy. This is the Seine-Light. It's going.",
-   "old_ta": "\"ஆமாம், ஆனால் இது சான்சி அல்ல. இது சேய்ன்- மின்னல். அது போகிறது.\"",
-   "old_sim": 0.408,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Yes, but this is not Chanzy. This is the Seine-Light. It's going."
   },
   "36": {
    "sim": 0.725,
@@ -426,13 +420,7 @@
    "chrf": 60.6,
    "ratio": 1.19,
    "why": [],
-   "back": "It is not true that when they changed engines at Fort Madison, Sayne made a donation to the Amalgamated Fraternity of Locomotive Engineers, enough to fight with him and his friends in an equal manner forever. He did his duties for engineers and firefighters because he believed they were worthy, and only his bank knew what he gave to groups that sympathized with him. It is on record that the last crew took full responsibility for the switch operations on Sixteenth Street, as \"she\" was the last to sleep, and Heaven is going to help whoever pushes her.",
-   "old_ta": "ஃபோர்ட் மேடிசனில் அவர்கள் என்ஜின்களை மாற்றியபோது, கெய்ன் அவர்கள் அவருடனும், அவரது சக ஊழியர்களுடனும் சமமான அடிப்படையில் என்றென்றும் போராட போதுமான ஒரு நன்கொடையை லோகோமோடிவ் இன்ஜினியர்ஸ் கூட்டமைப்பிற்கு வழங்கினார் என்பது உண்மையல்ல. பொறியாளர்களுக்கும் தீயணைப்பு வீரர்களுக்கும் அவர்கள் தகுதியானவர்கள் என்று அவர் நம்பியதைச் செய்தார், மேலும் அவருடன் அனுதாபம் காட்டிய குழுக்களுக்கு அவர் என்ன கொடுத்தார் என்பது அவரது வங்கிக்கு மட்டுமே தெரியும். \"அவள்\" கடைசியில் தூக்கத்தில் இருந்ததால், பதினாறாவது தெருவில் முழுமையாக சுவிட்ச் செயல்படுத்துவதற்கான பொறுப்பை கடைசி குழுவினர் ஏற்றுக் கொண்டனர், மேலும் அவளை இடித்துத் தள்ளும் எவருக்கும் கடவுள் உதவப் போகிறார் என்பது பதிவு செய்யப்பட்டுள்ளது.",
-   "old_sim": 0.484,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "It is not true that when they changed engines at Fort Madison, Sayne made a donation to the Amalgamated Fraternity of Locomotive Engineers, enough to fight with him and his friends in an equal manner forever. He did his duties for engineers and firefighters because he believed they were worthy, and only his bank knew what he gave to groups that sympathized with him. It is on record that the last crew took full responsibility for the switch operations on Sixteenth Street, as \"she\" was the last to sleep, and Heaven is going to help whoever pushes her."
   },
   "60": {
    "sim": 0.889,
@@ -519,7 +507,7 @@
    "back": "\"That's the reason. I'm not blaming the Troop. I said I wouldn't work - even in a bank - and of course he hit me on the nose, ah! I bled like a bee."
   },
   "72": {
-   "sim": 0.788,
+   "sim": 0.789,
    "chrf": 47.6,
    "ratio": 1.17,
    "why": [],
@@ -635,26 +623,14 @@
    "chrf": 41.4,
    "ratio": 1.65,
    "why": [],
-   "back": "To see what Harvey was going to say, Sein suggested \"hiring a replacement.\"",
-   "old_ta": "ஹார்வி என்ன சொல்வார் என்பதைப் பார்க்க, \"ஒரு மாற்று வீரரை நியமித்து பாருங்கள்\" என்று கெய்ன் பரிந்துரைத்தார்.",
-   "old_sim": 0.548,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "To see what Harvey was going to say, Sein suggested \"hiring a replacement.\""
   },
   "89": {
    "sim": 0.577,
    "chrf": 35.6,
    "ratio": 1.35,
    "why": [],
-   "back": "\"No sir. I am the ship's accountant. Troop says I have a better grasp of accounts than Dane. Troup was a strong man of justice.",
-   "old_ta": "\"முடியாது ஐயா. நான் கப்பலின் கணக்காளர். டானை விட எனக்கு கணக்குகளில் சிறந்தது தெரியும் என்று படை சொல்கிறது. ட்ரூப் ஒரு மாபெரும் நீதிபதி.\"",
-   "old_sim": 0.476,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"No sir. I am the ship's accountant. Troop says I have a better grasp of accounts than Dane. Troup was a strong man of justice."
   },
   "90": {
    "sim": 0.924,
@@ -755,13 +731,17 @@
    "back": "When the last of the fish was also knocked down, Harvey jumped six feet from the rope and jumped onto the rat-flow, the shortest way to score points for Disco, yelling \"Twenty-nine, and empty catch!\""
   },
   "104": {
-   "sim": 0.386,
-   "chrf": 23.7,
+   "sim": 0.421,
+   "chrf": 26.6,
    "ratio": 1.29,
-   "why": [
+   "why": [],
+   "back": "\"How much is Harvey in total?\" asked Disco.",
+   "old_ta": "\"மொத்தம் எவ்வளவு, ஹார்வே?\" என்று டிஸ்கோ கேட்டார்.",
+   "old_sim": 0.386,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"How much is it, Harvey?\" asked Disco."
+   "fixed": true
   },
   "105": {
    "sim": 0.888,
@@ -813,13 +793,12 @@
    "back": "\"Of course I will. You won't feel any pain, Mom, you'll see for yourself."
   },
   "112": {
-   "sim": 0.51,
-   "chrf": 38.2,
-   "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "Unable to lift his head a week ago, he came down the ladder and was stunned to see the chaos and trouble behind."
+   "sim": 0.668,
+   "chrf": 46.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "The woman, who had barely been able to lift her head a week earlier, rushed down the ladder, stunned by the debris and the mess in the back of the ship.",
+   "reviewed": true
   },
   "113": {
    "sim": 0.693,
@@ -980,26 +959,14 @@
    "chrf": 50.5,
    "ratio": 1.24,
    "why": [],
-   "back": "\"Oh, yes,\" Shane replied. \"I must say he must have done it more than anything else in the world.\"",
-   "old_ta": "\"ஓ, ஆமாம்,\" என்று கெய்ன் பதிலளித்தார். \"அவர் உலகில் வேறு எதைச் செய்திருந்தாலும் அதைவிட இது அவருக்கு மிகவும் நல்லது செய்திருக்கும் என்று நான் சொல்ல வேண்டும்.\"",
-   "old_sim": 0.535,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Oh, yes,\" Shane replied. \"I must say he must have done it more than anything else in the world.\""
   },
   "136": {
    "sim": 0.564,
    "chrf": 49.9,
    "ratio": 1.74,
    "why": [],
-   "back": "\"I felt two things were necessary, otherwise I wouldn't have done it. I don't want you to think we're misusing our boys on this set. \"",
-   "old_ta": "\"இரண்டு விஷயங்கள் அவசியமானவை என்று நான் உணர்ந்தேன், இல்லையென்றால் நான் அதைச் செய்திருக்க மாட்டேன். எங்கள் சிறுவர்களை நாங்கள் தவறாக நடத்துகிறோம் என்று நீங்கள் நினைக்க நான் விரும்பவில்லை.\"",
-   "old_sim": 0.544,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I felt two things were necessary, otherwise I wouldn't have done it. I don't want you to think we're misusing our boys on this set. \""
   },
   "137": {
    "sim": 0.505,
@@ -1127,13 +1094,7 @@
    "chrf": 38.6,
    "ratio": 1.17,
    "why": [],
-   "back": "\"Yes; I have simply forgotten,\" he said, and counted the dollars that remained. \"Harvey, you've done everything you were contracted to do; you've done it just as you were raised to do -\" here Disco exalted himself. He didn't know where this sentence would end.",
-   "old_ta": "\"ஆமாம்; நான் சுத்தமா மறந்துட்டேன்\"; என்று சொல்லி மீதி டாலர்களை எண்ணினார். \"நீ செய்த வேலை எல்லாம் முடிச்சிட்ட, ஹார்வே; நீ நல்லா செஞ்சிருக்க, உன்னை வளர்த்து ஆளாக்கிட்ட மாதிரி—\" என்று டிஸ்கோ தன்னை உயர்த்திக் கொண்டார். அந்த வாக்கியம் எங்கே போய் முடியுமென்று அவருக்குத் தெரியவில்லை.",
-   "old_sim": 0.491,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Yes; I have simply forgotten,\" he said, and counted the dollars that remained. \"Harvey, you've done everything you were contracted to do; you've done it just as you were raised to do -\" here Disco exalted himself. He didn't know where this sentence would end."
   },
   "155": {
    "sim": 0.858,
@@ -1178,26 +1139,19 @@
    "back": "In the room \"Here we are,\" the fathers held cigarettes and respected each other. Zain knew how to deal with a man who couldn't pay him; he also knew that no amount of money could compensate Disco for what he did. He was waiting for an opportunity with his own idea in mind."
   },
   "161": {
-   "sim": 0.44,
-   "chrf": 29.9,
-   "ratio": 1.46,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I have done nothing wrong against your son or your son's father, except hire him and teach him how to use a cow-calf,\" said Disco. He is twice the size of my sons head."
+   "sim": 0.313,
+   "chrf": 22.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I put your son to work a little, and taught him to use the sea scale. Nothing else did, \"Disco said. He has twice the brain of my son.",
+   "reviewed": true
   },
   "162": {
    "sim": 0.551,
    "chrf": 30.9,
    "ratio": 1.2,
    "why": [],
-   "back": "\"By chance,\" replied the Cheyenne casually, \"what do you think of your son?\"",
-   "old_ta": "\"சந்தர்ப்பவசமாக,\" என்று சியேன் சாதாரணமாக பதிலளித்தார், \"உங்கள் மகனைப் பற்றி நீங்கள் என்ன நினைக்கிறீர்கள்?\"",
-   "old_sim": 0.526,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"By chance,\" replied the Cheyenne casually, \"what do you think of your son?\""
   },
   "163": {
    "sim": 0.643,
@@ -1421,13 +1375,7 @@
    "chrf": 40.2,
    "ratio": 1.26,
    "why": [],
-   "back": "When Dan arrived and told him to accept it with more joy than he had ever expressed, Cheyne was relieved. In fact, the opportunity presented itself as a clear and sure road to all that was desirable; but Don was more interested in conducting reconnaissance at broad bases and in observing distant ports.",
-   "old_ta": "டான் வந்ததும், அதைச் சொல்ல முடியாத அளவுக்கு மகிழ்ச்சியுடன் ஏற்றுக்கொண்டபோது, செய்னே நிம்மதி அடைந்தான். உண்மையில், அந்த வாய்ப்பு எல்லா விரும்பத்தக்க விஷயங்களுக்கும் ஒரு தெளிவான மற்றும் உறுதியான பாதையைக் குறித்தது; ஆனால் டான் பெரும்பாலும் விசாலமான தளங்களில் கண்காணிப்புப் பணியை மேற்கொள்வதையும், தொலைதூரத் துறைமுகங்களை உற்று நோக்குவதையுமே விரும்பினான்.",
-   "old_sim": 0.459,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "When Dan arrived and told him to accept it with more joy than he had ever expressed, Cheyne was relieved. In fact, the opportunity presented itself as a clear and sure road to all that was desirable; but Don was more interested in conducting reconnaissance at broad bases and in observing distant ports."
   },
   "195": {
    "sim": 0.601,

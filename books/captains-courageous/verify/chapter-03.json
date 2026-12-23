@@ -1,11 +1,11 @@
 {
  "chapter": 3,
  "paras": 173,
- "suspect_before": 14,
- "fixed": 12,
- "suspect_after": 4,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
  "median_ratio": 1.28,
- "mean_sim": 0.751,
+ "mean_sim": 0.75,
  "paras_detail": {
   "1": {
    "sim": 0.729,
@@ -138,26 +138,14 @@
    "chrf": 31.3,
    "ratio": 1.04,
    "why": [],
-   "back": "\"Don't be surprised. This will be the only thing I have ever given him.",
-   "old_ta": "\"ஆச்சரியப்பட வேண்டாம். அது 'நான் இன்னும் அவருக்கு குத்தாத ஒரே விஷயமாக இருக்கும்.\"",
-   "old_sim": 0.547,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Don't be surprised. This will be the only thing I have ever given him."
   },
   "20": {
    "sim": 0.554,
    "chrf": 34.7,
    "ratio": 1.15,
    "why": [],
-   "back": "\"There must be an expensive baby in the house.\" Harvey, don't be that way. The shortest way is the shortest, for no sea is ever dead, nor the waves. \"",
-   "old_ta": "\"வீட்டுக்கு ஒரு விலை உயர்ந்த குழந்தை இருக்கணும். ஹார்வே, அப்படி வழுக்காதே. சீக்கிரமா போ, ஏன்னா கடல் எப்போதும் சாகாது, அலைகள்—\"",
-   "old_sim": 0.516,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"There must be an expensive baby in the house.\" Harvey, don't be that way. The shortest way is the shortest, for no sea is ever dead, nor the waves. \""
   },
   "21": {
    "sim": 0.579,
@@ -332,13 +320,7 @@
    "chrf": 45.4,
    "ratio": 0.98,
    "why": [],
-   "back": "\"What did I say, what?\" This is the call to the whole assembly. Dad is doing something, he won't be fishing at this time. Reel up, Harvey, and we'll back off.",
-   "old_ta": "நான் என்ன சொன்னேன், என்ன? இது எல்லாருக்கும் அழைப்பு. அப்பா ஏதோ ஒரு வேலையில் இருக்கார், இல்லையென்றால் இந்த நேரத்தில் மீன் பிடிக்க மாட்டார். ஹார்வே, சுருட்டி விடு, பிறகு நாம் பின்வாங்கலாம்.",
-   "old_sim": 0.538,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"What did I say, what?\" This is the call to the whole assembly. Dad is doing something, he won't be fishing at this time. Reel up, Harvey, and we'll back off."
   },
   "46": {
    "sim": 0.702,
@@ -429,13 +411,7 @@
    "chrf": 35.6,
    "ratio": 1.32,
    "why": [],
-   "back": "\"Oh, tell me, when I remember, Harv,\" said Dan, where they had not heard, \"Ben's brain is not quite working yet. He is not dangerous, but his mind has become weak. Did you see?",
-   "old_ta": "\"ஓ, சொல்லுங்க, நான் யோசிச்சுட்டு இருக்கும்போதே, ஹார்வே,\" என்று டான் அவர்கள் காது கேட்காத தூரத்தில் இருந்தபோது சொன்னான், \"பென்னின் மூளை இன்னும் முழுமையாக வேலை செய்யவில்லை. அவன் ஆபத்தானவன் இல்லை, ஆனால் அவனுடைய மனம் பலவீனமாகிவிட்டது. பார்த்தீங்களா?\"",
-   "old_sim": 0.543,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Oh, tell me, when I remember, Harv,\" said Dan, where they had not heard, \"Ben's brain is not quite working yet. He is not dangerous, but his mind has become weak. Did you see?"
   },
   "59": {
    "sim": 0.993,
@@ -452,19 +428,12 @@
    "back": "Harvey felt that when he used his oars, he was learning to handle it with ease."
   },
   "61": {
-   "sim": 0.49,
-   "chrf": 24.5,
-   "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Daddy didn't think anything wrong this time. Ben is an idiot. \"",
-   "old_ta": "\"அப்பா இந்த முறை தவறாக நினைக்கவில்லை. பென் நிச்சயமாக ஒரு பைத்தியக்காரன்.\"",
-   "old_sim": 0.41,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.43,
+   "chrf": 25.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Daddy didn't think anything wrong this time. Ben is really upset.",
+   "reviewed": true
   },
   "62": {
    "sim": 0.604,
@@ -751,13 +720,7 @@
    "chrf": 41.1,
    "ratio": 1.65,
    "why": [],
-   "back": "\"I do know that. He would die talking to him. Just two Tom Flatts! Now, after everything I've said, how did you fix the front sail, Harvey? Take your time to respond.",
-   "old_ta": "\"எனக்குத் தெரியும். நீ அவனை சும்மா பேசிக்கொண்டே கொன்றுவிடுவாய். அமைதியாக இரு டாம் பிளாட்! நான் இவ்வளவு சொன்ன பிறகும், நீ எப்படி முன் பாயை சரி செய்தாய், ஹார்வே? பதில் சொல்ல நேரம் எடுத்துக்கொள்.\"",
-   "old_sim": 0.536,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"I do know that. He would die talking to him. Just two Tom Flatts! Now, after everything I've said, how did you fix the front sail, Harvey? Take your time to respond."
   },
   "103": {
    "sim": 0.616,
@@ -788,13 +751,12 @@
    "back": "\"That's not right,\" Tom Platt said."
   },
   "107": {
-   "sim": 0.547,
-   "chrf": 27.7,
-   "ratio": 1.62,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Be calm! He is learning, and he still doesn't know good names. Keep going, Harvey. \""
+   "sim": 0.476,
+   "chrf": 30.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Just be still! He is learning, and the names are not yet known exactly. You tell me, Harvey. \"",
+   "reviewed": true
   },
   "108": {
    "sim": 0.656,
@@ -913,14 +875,7 @@
    "chrf": 31.7,
    "ratio": 1.14,
    "why": [],
-   "back": "\"One trick of the Sound is when your tipsy gets all your attention for a week,\" said Dan. \"Daddy, what can we do?\"",
-   "old_ta": "\"சவுண்டின் ஒரு தந்திரம்,\" என்று டான் சொன்னான், \"உன் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்கித் தள்ளும் மூழ்க",
-   "old_sim": 0.43,
-   "old_why": [
-    "meaning",
-    "too-long"
-   ],
-   "fixed": true
+   "back": "\"One trick of the Sound is when your tipsy gets all your attention for a week,\" said Dan. \"Daddy, what can we do?\""
   },
   "125": {
    "sim": 0.632,
@@ -1018,13 +973,7 @@
    "chrf": 48.0,
    "ratio": 1.43,
    "why": [],
-   "back": "\"Of course. When they are bad, it is a sign that they are all grazing together in their thousands, and when they get caught in the bait that way they are hungry. Don't worry about how the bait is laid. They will simply get caught in the act.",
-   "old_ta": "நிச்சயமாக. அவை மோசமாக இருக்கும்போது, அவை ஆயிரக்கணக்கில் ஒன்றாக மேய்கின்றன என்பதற்கான அறிகுறியாகும், மேலும் அவை அந்த வழியில் தூண்டிலில் சிக்கும்போது பசியுடன் இருக்கும். தூண்டில் எப்படி அமைகிறது என்பதைப் பற்றி கவலைப்பட வேண்டாம். அவை வெறுமனே கொக்கிக்குத்தான் கடிப்பார்கள்.",
-   "old_sim": 0.539,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Of course. When they are bad, it is a sign that they are all grazing together in their thousands, and when they get caught in the bait that way they are hungry. Don't worry about how the bait is laid. They will simply get caught in the act."
   },
   "139": {
    "sim": 0.874,
@@ -1038,13 +987,7 @@
    "chrf": 37.1,
    "ratio": 1.25,
    "why": [],
-   "back": "\"We can allus until we start to descend. After that, the fish will be scared if they see the head and limbs. Boating is not considered a progressive thing, unless you know as much as Dad does. I think our engine will be empty tonight. \"It's hard enough to make your neck hurt, isn't it?\"",
-   "old_ta": "\"ஆலுக்காயை மீன் பிடிக்கலாம், ஆனால் மீன்களைப் பிடிக்க ஆரம்பிக்கும் வரை. அது முடிந்ததும், மீன்களின் தலை மற்றும் உடல் பாகங்களை வெளியே எடுத்தால், மீன்கள் பயந்து நடுங்கும். அப்பாவுக்குத் தெரிந்த அளவுக்கு உங்களுக்குத் தெரியாவிட்டால், படகு மீன்பிடித்தல் ஒரு முன்னேற்றமான விஷயமாகக் கருதப்படாது. இன்று இரவு நாம் தூண்டில் போடுவோம் என்று நினைக்கிறேன். இது, படகிலிருந்து செல்வதை விட கடினமாக இருக்கும், இல்லையா?\"",
-   "old_sim": 0.434,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"We can allus until we start to descend. After that, the fish will be scared if they see the head and limbs. Boating is not considered a progressive thing, unless you know as much as Dad does. I think our engine will be empty tonight. \"It's hard enough to make your neck hurt, isn't it?\""
   },
   "141": {
    "sim": 0.628,
@@ -1093,13 +1036,7 @@
    "chrf": 36.0,
    "ratio": 1.32,
    "why": [],
-   "back": "Little Ben's jaw dropped. \"There's nothing wrong with him,\" Uncle Salters said bitterly. \"Ben's Deaf.\"",
-   "old_ta": "சின்ன பென்னின் தாடை தொங்கியது. \"அவன் தப்பு இல்ல,\" என்று சாம்பாத்தியர் சால்டர்ஸ் கத்தினார். \"பென்னுக்கு மூளை கெட்டு போச்சு.\"",
-   "old_sim": 0.538,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Little Ben's jaw dropped. \"There's nothing wrong with him,\" Uncle Salters said bitterly. \"Ben's Deaf.\""
   },
   "148": {
    "sim": 0.842,
@@ -1123,13 +1060,12 @@
    "back": "\"Hmmm! Dad, I love cleaning."
   },
   "151": {
-   "sim": 0.469,
-   "chrf": 20.0,
-   "ratio": 1.48,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Don't be suspicious. You won't do it. Take off your clothes! Take off your clothes! When you both put the bait, the pen will spin."
+   "sim": 0.527,
+   "chrf": 18.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"There's no doubt. But you won't. Come clean the fish! Come on clean up! Ben will take the fish when you both are not on the hook. \"",
+   "reviewed": true
   },
   "152": {
    "sim": 0.764,
@@ -1171,13 +1107,7 @@
    "chrf": 47.7,
    "ratio": 1.25,
    "why": [],
-   "back": "\"Each tank will be three hundred feet deep,\" Don explained; \"there's enough to keep it afloat tonight.\" \"Oh! \"I'm wrong there,\" he said, putting his finger in his mouth. \"I tell you, Harvey, there's no money in Gloucester, you can't pay to have me on a regular tugboat.\" This may be progress, but aside from that, it's the best, most small business on earth.",
-   "old_ta": "\"ஒவ்வொரு தொட்டியிலும் முந்நூறு அடி ஆழம் இருக்கு,\" என்று டான் விளக்கினான்; \"இன்றிரவு வேலை செய்ய இது போதும். ஐயோ! தவறு நடந்துடுச்சு.\" அவன் தன் விரலை வாயில் வைத்தான். \"உனக்கு சொல்றேன், ஹார்வே, க்ளோசெஸ்டரில் பணம் இல்ல. ஒரு சாதாரண இழுவைப் படகில் என்னை வேலைக்கு அமர்த்த முடியாது. இது முன்னேற்றமாக இருக்கலாம், ஆனால் அதைத் தவிர, இதுதான் பூமியில் மிகவும் எளிமையான, மெல்லிய வேலை.\"",
-   "old_sim": 0.521,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Each tank will be three hundred feet deep,\" Don explained; \"there's enough to keep it afloat tonight.\" \"Oh! \"I'm wrong there,\" he said, putting his finger in his mouth. \"I tell you, Harvey, there's no money in Gloucester, you can't pay to have me on a regular tugboat.\" This may be progress, but aside from that, it's the best, most small business on earth."
   },
   "158": {
    "sim": 0.694,
@@ -1187,19 +1117,12 @@
    "back": "\"I guess it's not typical trawl fishing,\" Harvey said angrily. All my fingers are cut off."
   },
   "159": {
-   "sim": 0.531,
-   "chrf": 32.9,
-   "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Ssay!\" It was just a flame test Dad did. He won't pull over unless there's a very good reason for it. My father knows. That's why he's motivated. She will sag when she is lifted up, otherwise her fin will not be visible.",
-   "old_ta": "\"ச்சே! இது அப்பாவின் பழிக்கிற சோதனைகளில் ஒன்றுதான். ஒரு நல்ல காரணம் இருந்தால்தான் அவர் இப்படி செய்வார். அப்பாவுக்குத் தெரியும். அதனால்தான் அவர் இப்படி தூண்டுகிறார். அவளை மேலே தூக்கும்போது அவள் முழுவதுமாக தொய்ந்துவிடுவாள், இல்லையென்றால் அவளைப் பார்க்க முடியாது.\"",
-   "old_sim": 0.435,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.44,
+   "chrf": 36.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "'Shhh! This was just one of Dad's experiments. He wouldn't put a rope on a long cord without a very good reason. My father knows. That's why he is doing this. When the rope is pulled up, one hangs full of fish, otherwise we won't see a single fish. '",
+   "reviewed": true
   },
   "160": {
    "sim": 0.791,

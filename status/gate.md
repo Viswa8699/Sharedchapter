@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **துணிச்சலான கேப்டன்கள்** (captains-courageous) published: 1309 paragraphs, 11 still suspect
+- ✅ **மனிதர்கள் எதனால் வாழ்கிறார்கள்?** (what-men-live-by) published: 410 paragraphs, 3 still suspect
+
+## 2026-12-23
 - ✅ **ஃபாதர் பிரவுனின் ஞானம்** (the-wisdom-of-father-brown) published: 1151 paragraphs, 12 still suspect
 - ✅ **தந்தையரும் பிள்ளைகளும்** (fathers-and-children) published: 1920 paragraphs, 39 still suspect
 - ✅ **நார்தாங்கர் அபே** (northanger-abbey) published: 1025 paragraphs, 19 still suspect

@@ -1,11 +1,11 @@
 {
  "chapter": 5,
  "paras": 65,
- "suspect_before": 5,
+ "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 5,
- "median_ratio": 1.26,
- "mean_sim": 0.73,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.728,
  "paras_detail": {
   "1": {
    "sim": 0.854,
@@ -99,13 +99,17 @@
    "back": "\"That's how we all start,\" Tom Platt said. \"The boys are always cheating - acting, acting - until they become men, that is, until they die. I've done it in old Ohio, I know. My first duty - guarding the harbor - felt better than Farragut. Dan has similar thoughts. Now look at them, acting like Genuine Masbaks - hair like rope and blood like Stockholm tar. \"He spoke up on the cabin stairs. \"I think you were mistaken once, Disco. How dare you tell all of us here that the boy is crazy?"
   },
   "14": {
-   "sim": 0.537,
-   "chrf": 26.4,
-   "ratio": 1.09,
-   "why": [
+   "sim": 0.567,
+   "chrf": 28.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"He was,\" Disco replied. \"He was like crazy when he got on the ship, but I'd say he's got a lot of clarity. I healed him.",
+   "old_ta": "\"அவன் வந்தப்போ பைத்தியக்காரத்தனமா இருந்தான்,\" என்று டிஸ்கோ பதிலளித்தார். \"இப்போ கொஞ்சம் தெளிவா இருக்கான். நான் அவனை குணப்படுத்தினேன்.\"",
+   "old_sim": 0.537,
+   "old_why": [
     "meaning"
    ],
-   "back": "\"He was crazy when he came,\" Disco replied. \"Now it's a little bit clearer. I healed him."
+   "fixed": true
   },
   "15": {
    "sim": 0.646,
@@ -136,13 +140,12 @@
    "back": "Tom Platt smoked his pipe silently with derision: he was from Cape Cod and had not known the story for over twenty years. Uncle Salters continued with a hoarse voice:"
   },
   "19": {
-   "sim": 0.499,
-   "chrf": 39.7,
-   "ratio": 1.16,
-   "why": [
-    "meaning"
-   ],
-   "back": "Simone Peter Cahoon said, he was absolutely right, about Lorraine,'Half on the town,'he said,'another hop flame fool; they told me she married an'itch'man.'Simone Peter Cahoon didn't even have a roof, so he spoke like that. '"
+   "sim": 0.449,
+   "chrf": 31.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Simon Peter Cahoon was right about Lorin. \"\" \"Half the town is kind, the rest is stupid; they said she married a rich man.\" \"\" Simon Peter Cahoon has no mouthpiece, so that's how he talks.",
+   "reviewed": true
   },
   "20": {
    "sim": 0.809,
@@ -173,13 +176,12 @@
    "back": "A little laughter arose at Salters'expense."
   },
   "24": {
-   "sim": 0.493,
-   "chrf": 32.8,
-   "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "Disco was controlling his speech and writing in a diary held in an axe-faced, square hand; this is how it was, running from dirty page to dirty page:"
+   "sim": 0.371,
+   "chrf": 21.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Disco was writing the diary in his sharp square letters, without saying anything. This is how it went from the dirty side to the side:",
+   "reviewed": true
   },
   "25": {
    "sim": 0.853,
@@ -427,28 +429,20 @@
    "back": "The shock and confusion when he and Harvey were dragged to the black side of the tree bar was indescribable. Her room was plastered with brightly coloured prints of the Virgin Mary - they called her the Virgin Mary of Newfoundland. The French language Harvey knew showed no banknote, and his speech was limited to nods and laughs. But Tom Platt swam with ease, waving his arms. The captain gave him an inexplicable drink of gin, and the opera-comique crew, with their hairy throats, red hats, and long blades, welcomed him as a brother. Then the business started. They had tobacco, lots of it - American tobacco, which never paid taxes to France. They needed chocolates and crackers. Harvey took the boat back to make arrangements with the cook and the disco, who were the owners of the stalls, and upon his return was counted by the Frenchman's wheel as a tin of cocoa and bags of fireworks. It was like a pirate wing of a robbery; but Tom Platt came out, knitted in black, and filled with chewing and smoking tobacco cakes. Then the happy sailors flew away into the mist, and the last thing Harvey heard was a rousing chorus:"
   },
   "60": {
-   "sim": 0.043,
-   "chrf": 16.5,
-   "ratio": 1.36,
-   "why": [
-    "meaning"
-   ],
-   "back": "Behind my in-laws'house, there is a beautiful tree with a rectangular glacier singing, it sings day and night...",
-   "old_ta": "என் அத்தையின் வீட்டிற்குப் பின்னால், ஒரு அழகான மரம் உள்ளது, அதில் ஒரு செவ்வந்திப் பறந்து பாடுகிறது, அது பகலிலும் இரவிலும் பாடுகிறது...",
-   "old_sim": -0.031,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "sim": 0.118,
+   "chrf": 13.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Behind my aunt's house is a beautiful oasis; the windmill there sings day and night...",
+   "reviewed": true
   },
   "61": {
-   "sim": 0.451,
-   "chrf": 23.1,
-   "ratio": 1.51,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Beautiful, to whom will you give it, and who will bring it here?\" I give Quebec, Soral and St. Denis."
+   "sim": 0.348,
+   "chrf": 23.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "What will you give to the one who brings him here, my dear? I will give Quebec, Soral, and St. Denis.",
+   "reviewed": true
   },
   "62": {
    "sim": 0.831,

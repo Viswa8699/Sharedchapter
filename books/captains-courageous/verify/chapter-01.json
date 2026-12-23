@@ -1,11 +1,11 @@
 {
  "chapter": 1,
  "paras": 107,
- "suspect_before": 3,
- "fixed": 1,
- "suspect_after": 2,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
  "median_ratio": 1.27,
- "mean_sim": 0.777,
+ "mean_sim": 0.778,
  "paras_detail": {
   "1": {
    "sim": 0.916,
@@ -484,13 +484,12 @@
    "back": "\"Dollars and cents,\" Harvey was happy to think he was making an impression. \"Cool dollars and cents.\" He put a hand in his pocket and stretched his belly out a bit, his way of being grand. \"You did the best job you've ever done in your life when you pulled me in. I am Harvey Cheyne's son. '"
   },
   "69": {
-   "sim": 0.351,
-   "chrf": 23.3,
-   "ratio": 1.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"He's been offered,\" Disco said in a dry voice."
+   "sim": 0.317,
+   "chrf": 20.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"He's lucky,\" Disco said in a dry voice.",
+   "reviewed": true
   },
   "70": {
    "sim": 0.74,
@@ -511,13 +510,7 @@
    "chrf": 25.0,
    "ratio": 1.5,
    "why": [],
-   "back": "\"Maybe I will, maybe I won't. Young woodcutter, take a coral reef in your gut. \"This is a lot of my stomach.\"",
-   "old_ta": "\"ஒருவேளை செய்வேன், ஒருவேளை செய்யமாட்டேன். உன் வயிறுல ஒரு மீனைப் பிடி, இளைஞனே. அது என் குடலில் நிறைய இருக்கிறது.\"",
-   "old_sim": 0.429,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Maybe I will, maybe I won't. Young woodcutter, take a coral reef in your gut. \"This is a lot of my stomach.\""
   },
   "73": {
    "sim": 0.827,
@@ -618,13 +611,12 @@
    "back": "\"But - but now in May, I can't just sit here and watch you fish. I can't, I tell you!"
   },
   "87": {
-   "sim": 0.405,
-   "chrf": 40.4,
-   "ratio": 1.4,
-   "why": [
-    "meaning"
-   ],
-   "back": "Correct and humorous; the joke is correct. No one asked you to do anything. There's a lot you can do, because Otto Le Havre is a little too much into it. I don't believe he lost his grip in the storm we saw there. He did not return to deny it, however. What you have come to is a clear, definite divine provision for all concerned. However, I believe there are only a few things you can do. Is that so?"
+   "sim": 0.549,
+   "chrf": 32.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"That's right, that's right. No one told you to be quiet. You have a lot of work to do, because Otto has fallen into the sea near Le Havre. I think he might have slipped in the storm that hit there. He never came back to deny it. You have come as God sent to all. But I think there's a lot you can do. Is that so?",
+   "reviewed": true
   },
   "88": {
    "sim": 0.834,

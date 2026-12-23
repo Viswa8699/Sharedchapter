@@ -1,11 +1,11 @@
 {
  "chapter": 4,
  "paras": 137,
- "suspect_before": 12,
- "fixed": 7,
- "suspect_after": 5,
- "median_ratio": 1.24,
- "mean_sim": 0.75,
+ "suspect_before": 2,
+ "fixed": 0,
+ "suspect_after": 2,
+ "median_ratio": 1.25,
+ "mean_sim": 0.753,
  "paras_detail": {
   "1": {
    "sim": 0.825,
@@ -215,26 +215,14 @@
    "chrf": 51.2,
    "ratio": 1.1,
    "why": [],
-   "back": "The spray exploded as the door opened, and Disco, in yellow oilskins, stepped down.",
-   "old_ta": "கதவு திறக்கப்பட்டதும் ஒரு வெடிப்புச் சத்தம் கேட்டது, மஞ்சள் நிற ஆடை அணிந்திருந்த டிஸ்கோ கீழே இறங்கினார்.",
-   "old_sim": 0.343,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "The spray exploded as the door opened, and Disco, in yellow oilskins, stepped down."
   },
   "31": {
    "sim": 0.649,
    "chrf": 41.5,
    "ratio": 1.49,
    "why": [],
-   "back": "\"You've come at the right time, Disco. What is she doing outside?",
-   "old_ta": "\"சரியான நேரத்துக்கு வந்துட்டீங்க டிஸ்கோ. என்னவெல்லாம் வெளியில பண்ணிட்டு இருக்கா?\"",
-   "old_sim": 0.494,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"You've come at the right time, Disco. What is she doing outside?"
   },
   "32": {
    "sim": 0.665,
@@ -283,13 +271,7 @@
    "chrf": 5.8,
    "ratio": 0.78,
    "why": [],
-   "back": "(Voice)",
-   "old_ta": "(கூட்டுப்பாடி.)",
-   "old_sim": 0.315,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "(Voice)"
   },
   "39": {
    "sim": 0.833,
@@ -306,13 +288,12 @@
    "back": "Now the dreadnought is sailing past the shores of Newfoundland, where the water is shallow and the ground is all sand. There are all sorts of small fish that swim there:"
   },
   "41": {
-   "sim": 0.315,
-   "chrf": 14.9,
-   "ratio": 1.67,
-   "why": [
-    "meaning"
-   ],
-   "back": "(Collaborative.)"
+   "sim": 0.476,
+   "chrf": 11.9,
+   "ratio": 2.33,
+   "why": [],
+   "back": "(All together.)",
+   "reviewed": true
   },
   "42": {
    "sim": 0.785,
@@ -347,13 +328,7 @@
    "chrf": 47.3,
    "ratio": 1.28,
    "why": [],
-   "back": "\"Everything you're going to say,\" Disco said. \"Everything was wrong from start to finish, and Whittier was responsible.\" I have no special calling to judge any Marblehead man, but it wasn't Ireson's fault. My father would keep repeating this story, saying that this was the norm.",
-   "old_ta": "\"நீ சொல்லப் போறது எல்லாம்,\" என்று டிஸ்கோ சொன்னான். \"துவங்கல இருந்து துவங்க வரைக்கும் எல்லாமே தப்பு, இதற்கெல்லாம் விட்டர் தான் காரணம். எந்த மார்பிள்ஹெட் ஆளை ஆதரிக்க எனக்கு எந்த தனிப்பட்ட காரணமும் இல்ல, ஆனா ரிசனர் தப்பு இல்ல. என் அப்பா அந்த கதையை திரும்பத் திரும்ப சொல்லிட்டாரு, அதுதான் வழக்கம்.\"",
-   "old_sim": 0.454,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Everything you're going to say,\" Disco said. \"Everything was wrong from start to finish, and Whittier was responsible.\" I have no special calling to judge any Marblehead man, but it wasn't Ireson's fault. My father would keep repeating this story, saying that this was the norm."
   },
   "47": {
    "sim": 0.782,
@@ -440,13 +415,12 @@
    "back": "\"Don't fight for anything anymore,\" said Dan; then the accordion played a stirring, heart-rending tune, and it was over:"
   },
   "59": {
-   "sim": 0.438,
-   "chrf": 34.9,
-   "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "Sixty years have passed since we last saw the land, fifteen thousand quintals, fifteen thousand quintals,'three thousand top'quintals,'two'old'quieros'and the Grand!"
+   "sim": 0.566,
+   "chrf": 31.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"It has been twenty-six Sundays since we last saw the shore; one thousand five hundred quintals, with one thousand five hundred quintals of fish, between Old Quero and Grande!\"",
+   "reviewed": true
   },
   "60": {
    "sim": 0.855,
@@ -484,13 +458,12 @@
    "back": "\"Do you believe that?\" asked Harvey. He recalled Tom Platt telling him about candles and models. \"Are we to accept what we are given?\""
   },
   "65": {
-   "sim": 0.506,
-   "chrf": 33.8,
-   "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "There was a murmur of discontent among those at the bedside. \"Anything can happen, whether the boat is out or in,\" said Disco. Dont make fun of Jonah, young man."
+   "sim": 0.552,
+   "chrf": 27.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "There were murmurs of protest among those in the beds. \"It's okay outside the ship, but something can happen inside the ship,\" Disco said. \"Don't make fun of Jonah, bro.\"",
+   "reviewed": true
   },
   "66": {
    "sim": 0.663,
@@ -613,13 +586,7 @@
    "chrf": 28.2,
    "ratio": 1.39,
    "why": [],
-   "back": "\"Anyway, we've come away from the fleet,\" Disco said. \"Everyone, including Gary Pittman.\" A knock sounded on the deck.",
-   "old_ta": "\"எப்படியும், நாங்கள் கப்பற்படையை விட்டு வெகு தொலைவில் இருக்கிறோம்,\" என்று டிஸ்கோ கூறினார். \"கேரி பிட்மேன் உட்பட அனைவரும்.\" கப்பலின் மேல் தளத்தில் ஒரு தட்டும் சத்தம் கேட்டது.",
-   "old_sim": 0.484,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"Anyway, we've come away from the fleet,\" Disco said. \"Everyone, including Gary Pittman.\" A knock sounded on the deck."
   },
   "83": {
    "sim": 0.706,
@@ -724,13 +691,7 @@
    "chrf": 27.5,
    "ratio": 1.36,
    "why": [],
-   "back": "\"He's Abhishai,\" Salters said. \"He was a complete alcoholic and a judge. The judgments of God were towards him. He never gave a good verdict. He got caught in the trap on the way to Miguel.",
-   "old_ta": "\"அவர் அபிஷாய்,\" என்று சால்டர்ஸ் கூறினார். \"அவர் முழுமையான விவேகமும், நீதிமான்களும் நிறைந்தவர். இறைவனின் நியாயத்தீர்ப்புகள் அவருக்காக காத்திருக்கின்றன. அவர் ஒருபோதும் நல்ல முடிவை எடுக்கவில்லை. அவர் சிக்கித் தவித்தார், மிகெலான் வழியில்.\"",
-   "old_sim": 0.488,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "\"He's Abhishai,\" Salters said. \"He was a complete alcoholic and a judge. The judgments of God were towards him. He never gave a good verdict. He got caught in the trap on the way to Miguel."
   },
   "98": {
    "sim": 0.85,
@@ -891,13 +852,7 @@
    "chrf": 43.9,
    "ratio": 1.15,
    "why": [],
-   "back": "Blowing a tow is like pulling it to one side of the torrent, extracting the fish, re-inducing the bait, and sending them back to sea - it's like poking the cloth into a washing rod. This is a long business and can be very dangerous, as the long hanging rope can cause a boat to rock at lightning speed. But when they heard a roaring voice from the fog, \"Now for you, Captain,\" the crew relented. With a well-loaded dory boat, Tom Platt yelled at Manuel to act as a relief boat.",
-   "old_ta": "ஒரு வலைப்பொறையைத் தள்ளி இழுப்பது என்பது, படகின் ஒரு பக்கத்தில் வலைப்பொறியை இழுத்து, மீன்களைப் பிடித்து, தூண்டில்களை மீண்டும் தூண்டில்களில் மாட்டி, அவற்றை மீண்டும் கடலுக்குள் விடுவது போன்றது - இது துணி துவைக்கும் கயிற்றில் துணியை குத்தி எடுப்பது போன்றது. இது ஒரு நீண்ட வேலை மற்றும் மிகவும் ஆபத்தானது, ஏனெனில் நீண்ட, தொங்கும் கயிறு படகை ஒரு நொடியில் அசைக்கக்கூடும். ஆனால், \"இப்போது உனக்கு, கேப்டன்,\" என்று மூடுபனியிலிருந்து கர்ஜிக்கும் சத்தம் கேட்டதும், 'வீர் ஹியர்' குழுவினர் தைரியம் கொண்டனர். நன்கு ஏற்றப்பட்ட படகு ஓரமாகச் சுழன்றது, டாம் பிளாட் மானுவேலை நிவாரணப் படகாக செயல்படக் கூச்சலிட்டார்.",
-   "old_sim": 0.548,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "Blowing a tow is like pulling it to one side of the torrent, extracting the fish, re-inducing the bait, and sending them back to sea - it's like poking the cloth into a washing rod. This is a long business and can be very dangerous, as the long hanging rope can cause a boat to rock at lightning speed. But when they heard a roaring voice from the fog, \"Now for you, Captain,\" the crew relented. With a well-loaded dory boat, Tom Platt yelled at Manuel to act as a relief boat."
   },
   "121": {
    "sim": 0.871,
