@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **பெரிய எதிர்பார்ப்புகள்** (great-expectations) published: 3834 paragraphs, 61 still suspect
+- ✅ **நிலவுக்கல்** (the-moonstone) published: 3597 paragraphs, 51 still suspect
+
+## 2026-12-23
 - ✅ **டர்பர்வில் குடும்பத்து டெஸ்** (tess-of-the-durbervilles) published: 3223 paragraphs, 40 still suspect
 - ✅ **ஆலிவர் ட்விஸ்ட்** (oliver-twist) published: 3830 paragraphs, 56 still suspect
 

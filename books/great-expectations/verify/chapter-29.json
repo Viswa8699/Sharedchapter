@@ -1,0 +1,860 @@
+{
+ "chapter": 29,
+ "paras": 119,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.23,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.773,
+   "chrf": 42.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "One morning I woke up early and went out. As it was still early to go to Miss Havisham's place, I went to the town where Miss Havisham was - it was not Joe's place; I might go there to-morrow - thinking of my patron and drawing wonderful sketches of the plans he had for me."
+  },
+  "2": {
+   "sim": 0.829,
+   "chrf": 59.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "She adopted Estella, and she adopted me too. It could not have been her idea to bring us together. She had reserved for me all the bright activities of a romantic hero, in short, marrying a princess - repairing a ruined house, letting sunlight into dark rooms, keeping the clocks on, lighting cold stoves, removing spider webs, and destroying insects. As I passed the house, I saw its dark red brick walls, barred windows, and strong green flag, held up by the branches and muscular cords of the chimneys, like old muscle-flexes, forming a richly attractive mystery, of which I was the hero. Estella was the inspiration for it, and the heart of it, of course. But, though she possessed me much, and though my imagination and my faith were fixed in her, and though her influence on my youth and character was more powerful than anything else, even on that romantic morning, I offered her nothing but the characteristics she possessed. I mention this here with a fixed purpose, for this is the clue I need to get into my poor maze. According to my experience, the usual perception of a lover cannot always be true. The unconditional truth is that when I loved Estella with the love of a man, I loved her only because I found her irresistible. Once; I know that I have loved her, though not always, but often, against reason, against promise, against peace, against hope, against joy, against all melancholy. Once; I loved her even more because I knew it, and if I was devoutly convinced that she was humanly perfect, it had no influence on controlling me."
+  },
+  "3": {
+   "sim": 0.882,
+   "chrf": 50.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I planned my walk and reached the gate at the usual time. After striking the bell with a staggered hand, I tried to keep my heart rate steady, not holding my breath, with my back to the gate. I heard the side door open, as if someone were walking in the yard; but even when the door opened on the rusty hinges, I pretended not to hear it."
+  },
+  "4": {
+   "sim": 0.804,
+   "chrf": 41.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When I touched the last of the shoulders, I turned around in shock. I was then confronted by a very natural, grey-clothed man. He was the last man I thought I'd see at the porter's place at Miss Havisham's door."
+  },
+  "5": {
+   "sim": 0.437,
+   "chrf": 11.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Arleek!\""
+  },
+  "6": {
+   "sim": 0.887,
+   "chrf": 64.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Ah, young master, there are many more changes than yours. But come in, come in. This is against my order to keep the door open."
+  },
+  "7": {
+   "sim": 0.872,
+   "chrf": 45.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "When I entered, he opened it, locked it, and took out the key. \"Yes!\" said he, walking steadily towards the house, a few paces ahead of me, and turning to me. \"Here I come!\""
+  },
+  "8": {
+   "sim": 0.664,
+   "chrf": 52.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "How did you get here?"
+  },
+  "9": {
+   "sim": 0.753,
+   "chrf": 29.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I came here on foot,\" he replied, \"and I brought my box with me in a cart.\""
+  },
+  "10": {
+   "sim": 0.289,
+   "chrf": 43.0,
+   "ratio": 1.5,
+   "why": [
+    "meaning"
+   ],
+   "back": "Are you here permanently?"
+  },
+  "11": {
+   "sim": 0.898,
+   "chrf": 47.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I'm not here to harm, young master, is that so?\""
+  },
+  "12": {
+   "sim": 0.684,
+   "chrf": 51.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I'm not so sure. As he slowly lifted his heavy gaze from the corridor, up to my legs and arms, to my face, a response appeared in my mind to that response."
+  },
+  "13": {
+   "sim": 0.593,
+   "chrf": 29.5,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"So you left the furnace?\" I asked.",
+   "old_ta": "\"அப்படியானால் நீங்கள் கொல்லுப்பட்டறைக்குச் செல்லாமல் வெளியே வந்துவிட்டீர்களா?\" என்று நான் கேட்டேன்.",
+   "old_sim": 0.507,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.614,
+   "chrf": 43.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Does this look like a collar workshop?\" replied Orlik, who sent a look of hurt around his gaze. Now, does it look like that?"
+  },
+  "15": {
+   "sim": 0.572,
+   "chrf": 53.3,
+   "ratio": 1.76,
+   "why": [],
+   "back": "I asked him how long he had been to Karkeri's workshop.",
+   "old_ta": "கார்ஜெரியின் கொல்லுப்பட்டறைக்குச் சென்று எவ்வளவு நேரம் ஆகிவிட்டது என்று நான் அவரிடம் கேட்டேன்.",
+   "old_sim": 0.522,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.801,
+   "chrf": 37.2,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Here one day and another day will be the same, so I don't know unless I lift it. However, I am coming here shortly after you have left, \"he replied."
+  },
+  "17": {
+   "sim": 0.755,
+   "chrf": 84.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I could have told you that, Orlik.\""
+  },
+  "18": {
+   "sim": 0.872,
+   "chrf": 34.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Oh!\" he said. \"But you have to be a scholar for that.\""
+  },
+  "19": {
+   "sim": 0.844,
+   "chrf": 41.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "We were at home at the time. There, his room was right next door. From it was a small window overlooking the courtyard. The small room was similar to the one reserved for a doorman in Paris. A few keys were hanging on the wall. He now attached the key to the gatekeeper. His glue-coated bed was in a small inner room. The place itself had a haphazard, narrow and dull appearance, like a human pillowcase. He was standing in a corner near the window, in a dark and heavy shade. He looked like the human pillar for whom the room was set up - indeed, he was."
+  },
+  "20": {
+   "sim": 0.951,
+   "chrf": 57.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I have never seen this room before,\" I remarked; \"but there was no porter here before.\""
+  },
+  "21": {
+   "sim": 0.61,
+   "chrf": 39.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No,\" he said; \"the place is not safe, and it is not until it is considered dangerous that criminals, such as Tag, Rock, and Bobtail, frequent it.\" Then, I was suggested to the place that whatever I could give to others, I could give to others, and I accepted it. It is easier than screaming and hammering. That is the burden. \""
+  },
+  "22": {
+   "sim": 0.725,
+   "chrf": 31.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A pistol with a projectile pierced my eye on the chimney, and his eye saw me."
+  },
+  "23": {
+   "sim": 0.924,
+   "chrf": 57.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well,\" I said, not wanting any more conversation, \"shall I go to Miss Havisham?\""
+  },
+  "24": {
+   "sim": 0.921,
+   "chrf": 57.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Burn me, if I know!\" he replied, stretching himself first, and then shaking himself; \"my order ends here, young master.\" Hit this bell with this hammer and keep on going until you meet someone."
+  },
+  "25": {
+   "sim": 0.777,
+   "chrf": 34.5,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I guess I'm expected?\" \"\""
+  },
+  "26": {
+   "sim": 0.923,
+   "chrf": 39.8,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"If I can, burn me twice!\" he said."
+  },
+  "27": {
+   "sim": 0.887,
+   "chrf": 64.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On top of that, I turned down the long route I had originally trodden in my thick boots, and he rang his bell. At the end of the track, while the bell was still echoing, I found Sarah's pocket, which now seemed to me to have become constitutionally green and yellow."
+  },
+  "28": {
+   "sim": 0.948,
+   "chrf": 32.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh!\" she said. \"You are Mr. Pip?"
+  },
+  "29": {
+   "sim": 0.933,
+   "chrf": 64.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Yes, Miss Pocket. Mr. I am happy to tell you that Pocket and his family are all doing well."
+  },
+  "30": {
+   "sim": 0.958,
+   "chrf": 52.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Are they any wiser?\" asked Sarah, shaking her head sadly; \"they better be wiser.\" Oh, Matthew, Matthew! Do you know the way, sir?"
+  },
+  "31": {
+   "sim": 0.813,
+   "chrf": 38.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I have climbed the stairs in the dark many times, tolerably. I climbed now, with lighter shoes than before, and knocked on Miss Havisham's room door in my old fashion. \"Come on, Pip,\" she said at once; \"come on in, Pip.\""
+  },
+  "32": {
+   "sim": 0.855,
+   "chrf": 43.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She was sitting on a chair next to an old table with an old dress on. She had both hands tied with a stick and placed them on the stick. Her hands were on her hips. Her eyes were on the fire. Nearby was a white shoe. It has not been worn yet. She looked down at him. The one next to her was a majestic woman I had never seen before."
+  },
+  "33": {
+   "sim": 0.952,
+   "chrf": 50.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Come in, Pip,\" continued Miss Havisham, who did not look around or look up; \"come in, Pip, how are you, Pip?\" You kiss my hand like I'm a queen, right? \"Okay?"
+  },
+  "34": {
+   "sim": 0.885,
+   "chrf": 63.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Suddenly she looked up at me, only to roll her eyes, and in a cruelly playful manner repeated -"
+  },
+  "35": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "36": {
+   "sim": 0.878,
+   "chrf": 47.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I heard, Miss Havisham, \"I said, a little startled,\" that you wanted to come and see me, and I came straight. \""
+  },
+  "37": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "38": {
+   "sim": 0.91,
+   "chrf": 50.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The woman, whom I had never seen before, raised her eyes and looked at me in derision, and I saw that those eyes were Estella's eyes. But she was so changed, so beautiful, so feminine, so won praise in all things, so wonderfully advanced, that I seemed to make no progress. When I saw her, I thought I had become a rough and mean boy again. Oh, the sense of distance and difference came into me, and it was impossible to reach her!"
+  },
+  "39": {
+   "sim": 0.894,
+   "chrf": 60.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "She gave me her hand. I stumbled over and said something about my joy at seeing her again, and how I had been looking forward to it for a long time."
+  },
+  "40": {
+   "sim": 0.939,
+   "chrf": 58.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Do you think she has changed much, Pip?\" asked Miss Havisham, with her greedy look, and she struck her stick at a chair between them, as if to indicate that I should sit there."
+  },
+  "41": {
+   "sim": 0.721,
+   "chrf": 53.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"When I came in, I thought there was nothing in Estella's face or figure, but now it all becomes very curious and old -\""
+  },
+  "42": {
+   "sim": 0.839,
+   "chrf": 59.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What the? Aren't you going to tell old Estella? \"Hawisham interrupted. \"She was proud and humiliated and you wanted to get away from her. Don't you remember?"
+  },
+  "43": {
+   "sim": 0.716,
+   "chrf": 35.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Confused, I said it was a long time ago and I didn't know anything about it. Estella laughed without hesitation and said that she had no doubt that what I said was absolutely correct and that she was very rude."
+  },
+  "44": {
+   "sim": 0.955,
+   "chrf": 63.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Has he changed?\" asked Miss Havisham."
+  },
+  "45": {
+   "sim": 0.924,
+   "chrf": 46.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Estella looked at me and said, \"Very much.\""
+  },
+  "46": {
+   "sim": 0.975,
+   "chrf": 82.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Less coarse and common?\" asked Miss Havisham, playing with Estella's hair."
+  },
+  "47": {
+   "sim": 0.899,
+   "chrf": 68.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Estella laughed, and she laughed again at the shoe in her hand, and looked at me and put the shoe down. She saw me as still a child, but she provoked me."
+  },
+  "48": {
+   "sim": 0.843,
+   "chrf": 51.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I was sitting in the dream room. The strange old impressions in the room had a profound effect on me. I learned that she had just returned home from France and was on her way to London. She was as arrogant and stubborn as ever, and she kept those qualities in subjection to her beauty. I also thought it impossible, unnatural, to separate them from that beauty. In fact, her existence cannot be separated from her tragic longings for money and the aristocratic life. It disturbed my childhood. She cannot be separated from the erratic aspirations that made me ashamed of the house and of Jo, from the visions that flew by, lifting her face into the bright fire, striking it out of the iron, taking it out of the darkness of the night, and looking into the wooden window of the workshop. In a word, neither in the past nor in the present, can she be separated from the inner life of my life."
+  },
+  "49": {
+   "sim": 0.885,
+   "chrf": 57.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It was decided that I would stay there all day, return to the hotel for the night, and then leave for London tomorrow. While we were talking for some time, Miss Havisham sent us out to walk in the neglected garden: when we came in, she said she would have to take me a little distance, as she had done in former times."
+  },
+  "50": {
+   "sim": 0.835,
+   "chrf": 41.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "So, Estella and I went to the garden. I met the young man who had just emerged through the gate; now he was Herbert. I was mentally shaken and was bowing to the hem of his robe. But he was very quiet and did not bow down to the hem of my dress. As we neared the place where we were to meet, he stopped and said,"
+  },
+  "51": {
+   "sim": 0.886,
+   "chrf": 66.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I must have been a unique little creature to have watched and enjoyed the fight that day; but I saw and I enjoyed it very much.\""
+  },
+  "52": {
+   "sim": 0.576,
+   "chrf": 43.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "You have greatly rewarded me."
+  },
+  "53": {
+   "sim": 0.754,
+   "chrf": 45.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Did I do that?\" she replied in a casual and forgetful way. \"I remember that I strongly objected to your opponent, because I mistakenly thought that he was brought here to disturb me by his association.\""
+  },
+  "54": {
+   "sim": 0.681,
+   "chrf": 54.6,
+   "ratio": 1.64,
+   "why": [],
+   "back": "He and I are now best friends."
+  },
+  "55": {
+   "sim": 0.713,
+   "chrf": 37.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Are you? I remember you studying with his father."
+  },
+  "56": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "57": {
+   "sim": 0.633,
+   "chrf": 32.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "I reluctantly agreed, because it was like a boy, and she had already made me a boy."
+  },
+  "58": {
+   "sim": 0.844,
+   "chrf": 49.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Since your fortunes and opportunities have changed, you've changed your mates,\" Estella said."
+  },
+  "59": {
+   "sim": 0.577,
+   "chrf": 15.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Of course,\" I said."
+  },
+  "60": {
+   "sim": 0.746,
+   "chrf": 32.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"And,\" she added in a haughty tone; \"those who were once your fittest will now be your misfits.\""
+  },
+  "61": {
+   "sim": 0.876,
+   "chrf": 50.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "My conscience made me doubt whether I had any intention of going to see Joe; but if there was any such intention, this event drove it away."
+  },
+  "62": {
+   "sim": 0.86,
+   "chrf": 43.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You don't know the good fortune that will come to you in those times,\" said Estella, shaking her hand lightly, and feeling it in times of war."
+  },
+  "63": {
+   "sim": 0.833,
+   "chrf": 27.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"At least not.\""
+  },
+  "64": {
+   "sim": 0.833,
+   "chrf": 47.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "In the air of perfection and nobility with which she walked by my side, in the air of youth and submission with which I walked by hers, there was a contrast that I felt very much. If I didn't consider it revealing because I was so reserved for her and reserved for her, it would have overwhelmed me."
+  },
+  "65": {
+   "sim": 0.919,
+   "chrf": 46.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The garden was very bushy and could not be easily walked. After walking around two or three times, we came back to the brewery. From that day on, I took her to a nice place where I saw that she walked on barrels. She asked with a nonchalant, slouching look in that direction, \"Did I see it?\" I told her that I remember her coming out of the house and giving me food and drink. She said, \"I don't remember. \"I don't remember you making me cry?\" I asked. \"No,\" she said, shaking her head and looking around. I'm pretty sure that she didn't remember, didn't care, and made me cry again - that was the sharpest cry of all."
+  },
+  "66": {
+   "sim": 0.884,
+   "chrf": 43.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You have to respect me as a smart and beautiful woman, you have to know, I don't have any heart - if it has to do with my memory,\" Estella said."
+  },
+  "67": {
+   "sim": 0.766,
+   "chrf": 26.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I understood some of the words so I was free to doubt it. I know it well. Without it, there can be no beauty."
+  },
+  "68": {
+   "sim": 0.871,
+   "chrf": 47.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Oh! My heart is ready to be stabbed or shot, I have no doubt about that, \"said Estella,\" If it stops beating, I will be gone. But I know you know what I mean. I have no tenderness there, no compassion - no emotion - no stupidity."
+  },
+  "69": {
+   "sim": 0.933,
+   "chrf": 46.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "What was going through my mind when she stood still and stared at me? Was there anything I saw at Miss Havisham's? No. There was a tinge of Miss Havisham in some of her looks and movements. Children may have received them from adults who were close and lonely to them. After the end of infancy, a striking resemblance appears between the completely different faces. However, I could not find it on Miss Havisham. I looked again, and though she was still looking at me, the tinge had disappeared."
+  },
+  "70": {
+   "sim": 0.415,
+   "chrf": 31.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "What is it"
+  },
+  "71": {
+   "sim": 0.749,
+   "chrf": 38.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"I mean seriously,\" said Estella. Her face was contorted, but her forehead was not. \"If we're going to live together, believe it right away. No! \"she ordered as I opened my lips. \"I have not shed my softness anywhere. I had nothing like that. \""
+  },
+  "72": {
+   "sim": 0.812,
+   "chrf": 47.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A little while later, we visited the brewery, which had not been in use for a long time. She pointed to the high hallway where I had seen her the first day out, and she remembered that I was there and that I was standing there, trembling with fear below. As my eyes followed her white hand, the same hazy thought came back to me. I couldn't understand it. She put her hand on my arm, as I was accidentally startled. Immediately the spirit disappeared again."
+  },
+  "73": {
+   "sim": 0.415,
+   "chrf": 31.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "What is it"
+  },
+  "74": {
+   "sim": 0.949,
+   "chrf": 60.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What's the matter?\" asked Estella. Are you afraid again?"
+  },
+  "75": {
+   "sim": 0.924,
+   "chrf": 63.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"If I believed what you just said, I should have,\" I replied to turn it off."
+  },
+  "76": {
+   "sim": 0.832,
+   "chrf": 55.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"So you're not coming? Okay. Anyway, that is what is being said. Miss Havisham will soon be waiting for you at your old place, though I think it may be put aside now, along with other old possessions. We will take one more round around the garden and then go inside. Come on! Today, you must not shed tears for my cruelty; you must be my sidekick and lend me your shoulder."
+  },
+  "77": {
+   "sim": 0.881,
+   "chrf": 55.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Her beautiful dress was hanging on the floor. Now holding it in one hand, she touched my shoulder lightly while we walked. We walked around the ruined garden two or three times, and it seemed to me to be in bloom. The growth of green and yellow weeds in the recesses of the old wall could not have been more than what I remember, if it had been the most expensive flowers ever to bloom."
+  },
+  "78": {
+   "sim": 0.783,
+   "chrf": 62.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "There was no age difference between us to keep her away from me; we were almost the same age, though in her case age was said to outweigh mine; but the inaccessibility which her beauty and her manner gave her, tormented me in the midst of my happiness, and I felt that, at the height of confidence, our patron had chosen us for each other. Sad boy!"
+  },
+  "79": {
+   "sim": 0.884,
+   "chrf": 52.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Finally we went inside the house, when I heard with surprise that my guardian had come to visit Havisham uncle on some work and would return for dinner. While we were out, the old winter chandeliers in the room with the fungible table spread were lit up, and Havisham's mother-in-law was waiting for me in her chair."
+  },
+  "80": {
+   "sim": 0.871,
+   "chrf": 52.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When we started the old slow circuit around the ashes of the wedding feast, it was as if the chair itself had been thrust into the past. But, as the figure of the tomb fell backwards on the chair and stared at her, Estella looked brighter and more beautiful than before, and I became more and more dazed."
+  },
+  "81": {
+   "sim": 0.855,
+   "chrf": 44.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "As time passed and dinner approached, Estella left us to prepare herself. We were standing in the center of the long table. Miss Havisham stretched her hand out from the chair and placed it on the yellow cloth. Miss Havisham kissed the hand as Estella turned before going to the door. The kiss was very scary."
+  },
+  "82": {
+   "sim": 0.95,
+   "chrf": 69.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Then, when Estella was gone and we were both left alone, she turned to me and said in a whisper -"
+  },
+  "83": {
+   "sim": 0.854,
+   "chrf": 67.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Is she beautiful, elegant, well-groomed? Do you admire her?"
+  },
+  "84": {
+   "sim": 0.921,
+   "chrf": 49.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"All who see her, Miss Havisham\""
+  },
+  "85": {
+   "sim": 0.87,
+   "chrf": 61.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "She was sitting on the bench. She put a hand around my neck and pulled my head close to hers. \"Love her, love her, love her! How does she use you?"
+  },
+  "86": {
+   "sim": 0.896,
+   "chrf": 70.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Before I could answer (if I could answer such a difficult question), she repeated, \"Love her, love her, love her! If she's nice to you, love her. If she hurts you, love her. If she rips your heart to shreds - and it will tear even deeper as it grows older and stronger - love her, love her, love her!"
+  },
+  "87": {
+   "sim": 0.79,
+   "chrf": 48.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When she uttered these words, I had never before seen the passion in her speech. I could feel the muscles of the thin arm around her neck swelling up from her obsession."
+  },
+  "88": {
+   "sim": 0.803,
+   "chrf": 69.5,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Listen, Bebo! I adopted her, to be loved. I bred her and educated her so that she could be loved. I created her so that she might be loved. Love her!"
+  },
+  "89": {
+   "sim": 0.946,
+   "chrf": 64.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She said the word often, and no doubt she meant to say it; but if the word so often repeated had been hatred instead of love - despair - revenge - deadly death - it could not have sounded as a curse from her lips."
+  },
+  "90": {
+   "sim": 0.799,
+   "chrf": 66.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I will tell you what true love is,\" she said in the same fast-paced, passionate whisper, \"it is blind devotion, unquestioning self-shame, complete submission, faith and loyalty against yourself and against the whole world, giving your whole heart and soul to the one who is being beaten - just as I did!\""
+  },
+  "91": {
+   "sim": 0.825,
+   "chrf": 41.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "When she reached that point, and a frenzied scream followed, I grabbed her around the waist. Because she rose up in her chair, and beat the air on the dead cloth of her garment, and on the wall, as if she were dead."
+  },
+  "92": {
+   "sim": 0.833,
+   "chrf": 39.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "All of this happened in a matter of seconds. When I made her sit on the chair, I felt a familiar smell and when I looked back, there was my guardian in the room."
+  },
+  "93": {
+   "sim": 0.852,
+   "chrf": 58.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He always had a rich silk and a handkerchief of stately appearance (I think I have not yet mentioned that), which was very valuable to him in his profession. I have seen him so intimidate a client or witness that he would ceremoniously spread this handkerchief as if he were going to blow his nose immediately and then stop as if he knew he would not have time to do it before that client or witness committed himself, and that commitment went on directly and naturally. When he was in that room, he was holding this emotional handkerchief in both hands and was looking at us. As soon as I caught my eye, I stopped for a moment in that posture and said, \"Really? Amazing! \"he said, and then applied the handkerchief perfectly with amazing effect."
+  },
+  "94": {
+   "sim": 0.836,
+   "chrf": 46.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Miss Havisham saw him as soon as I saw him, and (like the others) she was afraid of him. He made a strong effort to calm himself down and stumbled that he would always come on time."
+  },
+  "95": {
+   "sim": 0.817,
+   "chrf": 33.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You came on time, as always,\" he said, returning to us. \"(How are you, Bibi? May I put you in the carriage, Miss Havisham? Can you take a tour?) So you're here, Pip? \""
+  },
+  "96": {
+   "sim": 0.951,
+   "chrf": 58.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I told him when I arrived and how Havisham wanted me to come to see Estella. He said, \"Oh! The best young lady! \"he replied. He then pushed Havisham into his chair with one of his large hands, holding the other in his trouser pocket as if it were full of secrets."
+  },
+  "97": {
+   "sim": 0.743,
+   "chrf": 38.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Okay, baba! How many times have you seen Estella before? \"he asked as he stood."
+  },
+  "98": {
+   "sim": 0.615,
+   "chrf": 15.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "How many times?"
+  },
+  "99": {
+   "sim": 0.947,
+   "chrf": 89.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Aha! How many times? Ten thousand times?"
+  },
+  "100": {
+   "sim": 0.775,
+   "chrf": 59.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Oh! Certainly not that much."
+  },
+  "101": {
+   "sim": 0.636,
+   "chrf": 64.7,
+   "ratio": 2.0,
+   "why": [],
+   "back": "Twice?"
+  },
+  "102": {
+   "sim": 0.924,
+   "chrf": 62.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Jaggers,\" Miss Havisham interrupted, and it was a great relief to me, \"leave my pippin alone, and go with him to your dinner.\""
+  },
+  "103": {
+   "sim": 0.916,
+   "chrf": 55.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He agreed, and we walked down one of the darkened stairs. While we were still going to the houses on the sidewalk behind, he asked me how often I had seen Miss Havisham eat and drink; and as usual, he gave me a wide choice between a hundred times and once."
+  },
+  "104": {
+   "sim": 0.89,
+   "chrf": 36.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "I thought and said, \"Never.\""
+  },
+  "105": {
+   "sim": 0.861,
+   "chrf": 45.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Never again, Pip,\" he replied, his eyebrow curled. \"Since she lived this life, she has never allowed herself to be exposed to anything. She wanders around at night, then puts her hands on the food she picks up."
+  },
+  "106": {
+   "sim": 0.85,
+   "chrf": 59.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Please, sir,\" I said, \"may I ask you a question?\""
+  },
+  "107": {
+   "sim": 0.833,
+   "chrf": 47.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"You may ask, and I may refuse to answer. Ask your question, \"he said."
+  },
+  "108": {
+   "sim": 0.687,
+   "chrf": 35.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"The name of Estella. Is that a poison or -? \"I have nothing to say."
+  },
+  "109": {
+   "sim": 0.886,
+   "chrf": 39.0,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"Or what?\" he asked."
+  },
+  "110": {
+   "sim": 0.465,
+   "chrf": 11.3,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"Is this a ghost?\""
+  },
+  "111": {
+   "sim": 0.357,
+   "chrf": 10.3,
+   "ratio": 0.82,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"This is a joke.\""
+  },
+  "112": {
+   "sim": 0.888,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "This led us to the dining table, where she and Sarah were waiting for us. Mr. Jaggers took the lead, Estella sat opposite him, and I faced my green and yellow friend. We ate well and a maid served us, whom I had never seen before, but to my knowledge, she was probably in that mysterious house. After dinner, a bottle of old port wine was placed in front of my guardian (who was well aware of the wine's habit), and the two women left us."
+  },
+  "113": {
+   "sim": 0.683,
+   "chrf": 52.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Under the roof of Mr. I've never seen anything else that would compensate the Jaguars for their determined silence, even to him. He kept his gaze to himself, and never once did he see Estella's face at dinner. When she spoke to him, he listened, responded in time, but never saw her until I saw her. On the other hand, she often looked at him with curiosity and interest, though not disbelief, but his face showed little emotion. Throughout the dinner, he had a dry delight in turning Sarah's packet green and yellow, often mentioning my expectations in conversation with me; but here, too, he showed no emotion, and he even seemed to snatch those notes from my naive self - and snatch, but I don't know how."
+  },
+  "114": {
+   "sim": 0.923,
+   "chrf": 61.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He was sitting with some kind of arrogance because of the information he had, when he and I were alone. And that was too much for me. When there was nothing else, he even tried his wine. Holding it between himself and the candle, Port tasted the wine, rolled it into his mouth, swallowed it, looked at the glass again, smelled the Port scent, tasted it, drank it, refilled it, and examined the glass again. I was nervous as if I knew that the wine was saying something against him. Three or four times I thought I might begin the conversation weakly; but whenever he saw that I was about to ask him something, he looked at me with a glass in his hand, and was rolling his wine in his mouth, as if to request that I should notice that it was of no avail, for he could not answer."
+  },
+  "115": {
+   "sim": 0.916,
+   "chrf": 40.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I think Miss Pocket realized that the scene I was watching put her in danger of going insane. Perhaps, he took off his hat - an obnoxious piece of muslin cloth - and tossed his hair to the floor. It certainly didn't grow on his head. When we went to Miss Havisham's room later she did not come and the four of us played whist. During the break, Miss Havisham, in a wonderful manner, dropped some beautiful jewels from his table on Estella's hair, chest, and hands; and as she gazed at his beauty, I saw her eyebrows raised slightly from beneath his thick brows, with the radiance of those brilliant colors."
+  },
+  "116": {
+   "sim": 0.895,
+   "chrf": 59.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I have nothing to say about the manner in which he took our forks, and the extent to which he came out with the hideous little cards at the end of his hands, and thereby utterly debased the glory of our kings and queens; nor about the feeling that he looked upon us personally in the light of three very obvious and sinister riddles which he had discovered long ago. What I experienced was a mismatch between his cold presence and my feelings for Estella. It's not that I never knew I couldn't bear to talk to him about her, it's that I never knew I could never bear to listen when he looked at her and squeezed his boots, it's that I never knew I could never bear to watch him leave her; my admirer had to be a foot or two away from him - my feelings had to be in the same place with his - and that was the painful situation."
+  },
+  "117": {
+   "sim": 0.937,
+   "chrf": 60.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "We played until nine o'clock, then when Estella arrived in London, it was arranged that I should have been forewarned of her arrival, and should meet her on the bus; then I said goodbye to her, touched her, and left."
+  },
+  "118": {
+   "sim": 0.885,
+   "chrf": 56.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "My guardian was lying next to the pig in the room next to my room. Much later, Miss Havisham's words, \"Love her, love her, love her!\" rang in my ears. I adapted them to my own response and said to my pillow, \"I love her, I love her, I love her!\" hundreds of times. Then, I was surrounded by gratitude that she was destined for me, as I had once been a boy of Kollen. If she was still not ecstatically grateful for the fate as I feared, I wondered when she would start to take an interest in me? When shall I awaken the heart that is now in her, which is asleep?"
+  },
+  "119": {
+   "sim": 0.909,
+   "chrf": 57.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Oh shit! I thought they were high and noble emotions. But I didn't think there was anything low and petty about being away from Joe because I knew she would be disrespectful to him. It was just one day, Joe brought tears to my eyes; they soon dried up, and God forgive me! It dries up quickly."
+  }
+ }
+}
