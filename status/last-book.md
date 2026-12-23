@@ -1,25 +1,63 @@
-# Add book: hind-swaraj
+# Add book: grimms-fairy-tales
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 21 paragraphs, complete=True
-done chapter 2: 7 paragraphs, complete=True
-done chapter 3: 5 paragraphs, complete=True
-done chapter 4: 15 paragraphs, complete=True
-done chapter 5: 15 paragraphs, complete=True
-done chapter 6: 9 paragraphs, complete=True
-done chapter 7: 7 paragraphs, complete=True
-done chapter 8: 13 paragraphs, complete=True
-done chapter 9: 17 paragraphs, complete=True
-done chapter 10: 23 paragraphs, complete=True
-done chapter 11: 10 paragraphs, complete=True
-done chapter 12: 10 paragraphs, complete=True
-done chapter 13: 9 paragraphs, complete=True
-done chapter 14: 12 paragraphs, complete=True
-done chapter 15: 7 paragraphs, complete=True
-done chapter 16: 10 paragraphs, complete=True
-done chapter 17: 31 paragraphs, complete=True
-done chapter 18: 21 paragraphs, complete=True
-done chapter 19: 15 paragraphs, complete=True
-done chapter 20: 46 paragraphs, complete=True
-done chapter 21: 58 paragraphs, complete=True
-meta: {'title_ta': 'இந்திய உள்நாட்டு ஆட்சி', 'author_ta': 'மகாத்மா காந்தி', 'about': 'இந்தியா -- அரசியல் மற்றும் அரசு -- 1919-1947'}
-wrong-script paragraphs left: 1
+done chapter 1: 19 paragraphs, complete=True
+done chapter 2: 19 paragraphs, complete=True
+done chapter 3: 13 paragraphs, complete=True
+done chapter 4: 8 paragraphs, complete=True
+done chapter 5: 5 paragraphs, complete=True
+done chapter 6: 4 paragraphs, complete=True
+done chapter 7: 10 paragraphs, complete=True
+done chapter 8: 12 paragraphs, complete=True
+done chapter 9: 19 paragraphs, complete=True
+done chapter 10: 4 paragraphs, complete=True
+done chapter 11: 11 paragraphs, complete=True
+done chapter 12: 4 paragraphs, complete=True
+done chapter 13: 24 paragraphs, complete=True
+done chapter 14: 18 paragraphs, complete=True
+done chapter 15: 9 paragraphs, complete=True
+done chapter 16: 6 paragraphs, complete=True
+done chapter 17: 10 paragraphs, complete=True
+done chapter 18: 18 paragraphs, complete=True
+done chapter 19: 7 paragraphs, complete=True
+done chapter 20: 20 paragraphs, complete=True
+done chapter 21: 33 paragraphs, complete=True
+done chapter 22: 23 paragraphs, complete=True
+done chapter 23: 22 paragraphs, complete=True
+done chapter 24: 12 paragraphs, complete=True
+done chapter 25: 4 paragraphs, complete=True
+done chapter 26: 3 paragraphs, complete=True
+done chapter 27: 8 paragraphs, complete=True
+done chapter 28: 15 paragraphs, complete=True
+done chapter 29: 7 paragraphs, complete=True
+done chapter 30: 22 paragraphs, complete=True
+done chapter 31: 5 paragraphs, complete=True
+done chapter 32: 3 paragraphs, complete=True
+done chapter 33: 8 paragraphs, complete=True
+done chapter 34: 25 paragraphs, complete=True
+done chapter 35: 13 paragraphs, complete=True
+done chapter 36: 6 paragraphs, complete=True
+done chapter 37: 11 paragraphs, complete=True
+done chapter 38: 10 paragraphs, complete=True
+done chapter 39: 75 paragraphs, complete=True
+done chapter 40: 13 paragraphs, complete=True
+done chapter 41: 12 paragraphs, complete=True
+done chapter 42: 3 paragraphs, complete=True
+done chapter 43: 12 paragraphs, complete=True
+done chapter 44: 16 paragraphs, complete=True
+done chapter 45: 5 paragraphs, complete=True
+done chapter 46: 6 paragraphs, complete=True
+done chapter 47: 21 paragraphs, complete=True
+done chapter 48: 20 paragraphs, complete=True
+done chapter 49: 19 paragraphs, complete=True
+done chapter 50: 7 paragraphs, complete=True
+done chapter 51: 17 paragraphs, complete=True
+done chapter 52: 8 paragraphs, complete=True
+done chapter 53: 17 paragraphs, complete=True
+done chapter 54: 11 paragraphs, complete=True
+done chapter 55: 17 paragraphs, complete=True
+done chapter 56: 12 paragraphs, complete=True
+done chapter 57: 13 paragraphs, complete=True
+done chapter 58: 11 paragraphs, complete=True
+done chapter 59: 25 paragraphs, complete=True
+meta: {'title_ta': 'கிரிம்ஸின் தேவதைக் கதைகள்', 'author_ta': 'ஜேக்கப் கிரிம்', 'about': 'தேவதைக் கதைகள் -- ஜெர்மனி'}
+wrong-script paragraphs left: 0
