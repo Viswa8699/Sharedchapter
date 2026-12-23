@@ -1,0 +1,462 @@
+{
+ "chapter": 23,
+ "paras": 63,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.2,
+ "mean_sim": 0.831,
+ "paras_detail": {
+  "1": {
+   "sim": 0.954,
+   "chrf": 71.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "At Mrs. Snow's request, Pollyanna went to Dr. Chilton's office to get the name of the drug that Mrs. Snow had forgotten one day. Incidentally, Pollyanna had never seen the inside of Dr. Chilton's office before."
+  },
+  "2": {
+   "sim": 0.882,
+   "chrf": 45.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"I have never been to your house before! Is this your house? \"she asked, looking curious."
+  },
+  "3": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "The doctor smiled a little sadly."
+  },
+  "4": {
+   "sim": 0.815,
+   "chrf": 48.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Yes,\" he replied, writing something on the paper in his hand; \"but that is not forgiveness enough for a house, Pollyanna. They are just rooms, that's all - not a house."
+  },
+  "5": {
+   "sim": 0.712,
+   "chrf": 61.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Polliana nodded her head wisely. Her eyes sparkled with sympathy."
+  },
+  "6": {
+   "sim": 0.906,
+   "chrf": 59.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I know it. It takes a woman's hand and heart or the presence of a child to build a home, \"she said."
+  },
+  "7": {
+   "sim": 0.701,
+   "chrf": 23.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"What?\" the doctor asked."
+  },
+  "8": {
+   "sim": 0.935,
+   "chrf": 65.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Mr. Pendleton said to me, \"said Pollyanna, nodding again;\" you know about the woman's hand and heart, or the baby's. Why don't you get a woman's hand and heart, Doctor. Chilton? Or maybe you can take Jimmy Bean - Mr. If Pendleton doesn't want him. '"
+  },
+  "9": {
+   "sim": 0.927,
+   "chrf": 65.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Dr. Chilton laughed a little."
+  },
+  "10": {
+   "sim": 0.863,
+   "chrf": 54.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Then it takes a woman's hand and heart to build a house,\" Mr. Pendleton says, is that so? he asked, indirectly."
+  },
+  "11": {
+   "sim": 0.896,
+   "chrf": 43.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Yes. He says it is also a house. Dr. Why didn't you accept it, Chilton?"
+  },
+  "12": {
+   "sim": 0.849,
+   "chrf": 55.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Why me?\" said the doctor, and turned back to his desk."
+  },
+  "13": {
+   "sim": 0.797,
+   "chrf": 42.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Get a woman's hand and mind. Oh, I forgot. A look of sudden pain came over Pollyanna's face. \"I think I should tell you. Mr. Pendleton didn't like Grandma's Bolly long ago; so we--we're not going to live there. See, I told you - but I was wrong. I hope you haven't told anyone, \"she concluded nervously."
+  },
+  "14": {
+   "sim": 0.623,
+   "chrf": 41.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No - I haven't told anyone, Balayana,\" the doctor replied, a little strangely."
+  },
+  "15": {
+   "sim": 0.777,
+   "chrf": 35.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, it's okay,\" said Polliana, sighing calmly. \"I only told you, and I thought Mr. Pendleton was a little different when he said that I did.\""
+  },
+  "16": {
+   "sim": 0.911,
+   "chrf": 42.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Did he?\" the doctor's lips quivered."
+  },
+  "17": {
+   "sim": 0.933,
+   "chrf": 58.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes. When it's not true, he won't want many people to know. But why don't you get a woman's hand and heart, Doctor. Chilton?"
+  },
+  "18": {
+   "sim": 0.944,
+   "chrf": 67.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "There was a moment of silence; then the doctor said very seriously:"
+  },
+  "19": {
+   "sim": 0.727,
+   "chrf": 32.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"They're not always available - if you ask, girl.\""
+  },
+  "20": {
+   "sim": 0.359,
+   "chrf": 47.3,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "Polliana thoughtfully shrugged.",
+   "old_ta": "பொல்லியானா ஆழ்ந்த சிந்தனையுடன் நெற்றி சுருக்கினார்.",
+   "old_sim": 0.278,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "21": {
+   "sim": 0.655,
+   "chrf": 39.9,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"But I think you can get them,\" she argued. The pressure of that praise was undeniable."
+  },
+  "22": {
+   "sim": 0.914,
+   "chrf": 44.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Thank you,\" the doctor said, raising his eyebrows and smiling. Then, again with concern: \"I think some of your older sisters may not be so confident. At least, they don't seem to be that hospitable, \"he said."
+  },
+  "23": {
+   "sim": 0.767,
+   "chrf": 84.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Pollyanna shrugged again. Then her eyes widened in surprise."
+  },
+  "24": {
+   "sim": 0.829,
+   "chrf": 42.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Why? Chilton, you once touched someone's hand and heart with Mr. You don't try to get it, like Pendleton, thinking you have it. \""
+  },
+  "25": {
+   "sim": 0.753,
+   "chrf": 26.3,
+   "ratio": 0.78,
+   "why": [],
+   "back": "The doctor suddenly stood up."
+  },
+  "26": {
+   "sim": 0.902,
+   "chrf": 61.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"There, there, Pollyanna, don't worry about it now. Don't worry about other people's problems in your little head. Suppose you go back to Mrs. Snow now. I have written down the name of the medicine and how to take it. Do you want anything else?"
+  },
+  "27": {
+   "sim": 0.79,
+   "chrf": 60.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Pollyanna nodded her head."
+  },
+  "28": {
+   "sim": 0.939,
+   "chrf": 52.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No sir, thank you sir,\" she murmured softly, as she turned to the door. She called from the small hallway, and suddenly her face brightened: \"Anyway, Dr. Chilton, I'm glad you didn't like my mother's hand and heart, you couldn't get it. Goodbye!"
+  },
+  "29": {
+   "sim": 0.958,
+   "chrf": 67.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The accident occurred on the last day of October. Pollyanna was hurrying home from school and was crossing the road at a safe distance in front of a speeding motor car."
+  },
+  "30": {
+   "sim": 0.763,
+   "chrf": 52.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "No one could tell what had happened. No one could find out why it happened or who was responsible for it. However, at five o'clock, Baliana was brought, in a dazed, unconscious state, into the small room she loved so much. There, the white-faced Aunt Pollyanna and the weeping Nancy gently undressed her and laid her on the bed. At the same time, Dr. Warren, who had been hurriedly called from the village, was speeding away at a speed that another motor car could bring."
+  },
+  "31": {
+   "sim": 0.755,
+   "chrf": 40.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"It is enough that she has seen her aunt's face,\" said Nancy, crying to Old Tom in the garden, after the doctor had come and gone into the quiet room; \"it is enough to see her aunt's face to see that she has no duty to devour her.\" Your hands are not trembling, your eyes are not as though they are restraining the angel of death, and when you do your duty, you are not as Mr. Tom they didn't, they didn't!"
+  },
+  "32": {
+   "sim": 0.878,
+   "chrf": 35.5,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Did she get hurt? Is that bad? \"the old man's voice trembled."
+  },
+  "33": {
+   "sim": 0.818,
+   "chrf": 44.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Nothing to say,\" cried Nancy. \"She lay still, and though she was white, she might have died; but Miss Polly said she was not dead - Miss Polly must know, if anyone wanted to know - she heard and felt her heartbeat and her breath so carefully!\""
+  },
+  "34": {
+   "sim": 0.834,
+   "chrf": 32.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Couldn't you tell me what happened? - That - that - \"and Old Tom's face became convulsive."
+  },
+  "35": {
+   "sim": 0.856,
+   "chrf": 28.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Nancy's lips were slightly loosened."
+  },
+  "36": {
+   "sim": 0.85,
+   "chrf": 39.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Mr. Tom, tell me that's something good, something strong. Hate to think that it was running for our little girl! We always hated - hated - hated the stinkers!"
+  },
+  "37": {
+   "sim": 0.724,
+   "chrf": 49.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "But where did she get hurt?"
+  },
+  "38": {
+   "sim": 0.817,
+   "chrf": 34.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I don't know, I don't know,\" Nancy said. \"She has a small cut on her head, but it's nothing bad,\" says Polly Amma. But she is afraid, because she thinks something bad has happened to her."
+  },
+  "39": {
+   "sim": 0.892,
+   "chrf": 39.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "A faint light flashed in Old Tom's eyes."
+  },
+  "40": {
+   "sim": 0.685,
+   "chrf": 33.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Nancy, I understand what you're thinking,\" he said dryly. \"She must have been very hard, yes - the automobile was hard! - but I don't think Miss Polly would have used that word.\""
+  },
+  "41": {
+   "sim": 0.792,
+   "chrf": 29.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"What is? I don't know, I don't know, \"Nancy nodded and turned away. \"I can't wait for the doctor to come out. I need a wash - I see the big wash, I want it, I want it! \"she cried, clasping her hands."
+  },
+  "42": {
+   "sim": 0.956,
+   "chrf": 54.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Even after the doctor leaves, Nancy finds Mr. Tom didn't seem to have much to say. There was no fracture, the cut was only a minor injury; but the doctor seemed very serious, and he shook his head slowly, and said that time would tell. After he left, Miss Polly showed a whiter and more sombre face than before. The patient had not yet fully regained consciousness, but now seemed to be resting comfortably. A trained nurse was called and she would come that night. That's just it. Nancy turned sadly, and went back to the kitchen."
+  },
+  "43": {
+   "sim": 0.544,
+   "chrf": 37.4,
+   "ratio": 0.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "The next afternoon, Polliana awoke and realized where she was."
+  },
+  "44": {
+   "sim": 0.871,
+   "chrf": 52.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Why, what is the matter? No time for the day? Why can't I get up? \"she cried. \"Why, Auntie, I can't get up,\" she said, leaning back on the pillow after a futile attempt to lift herself."
+  },
+  "45": {
+   "sim": 0.772,
+   "chrf": 35.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, dear, I won't try - for now,\" her aunt said, quickly but calmly consoling her."
+  },
+  "46": {
+   "sim": 0.951,
+   "chrf": 57.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What's the matter? Why couldn't I get up? '"
+  },
+  "47": {
+   "sim": 0.825,
+   "chrf": 47.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Polly asked the young woman in the white hat standing outside the window, a painful question with her eyes, unknown to Pollyanna's."
+  },
+  "48": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The young woman nodded."
+  },
+  "49": {
+   "sim": 0.977,
+   "chrf": 58.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Tell her,\" said the lips."
+  },
+  "50": {
+   "sim": 0.788,
+   "chrf": 44.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Miss Polly tried to swallow the impediment by plugging her throat and not speaking."
+  },
+  "51": {
+   "sim": 0.914,
+   "chrf": 47.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You were injured last night in a car crash, dear. Don't worry about it now. Auntie wants you to rest and sleep. \""
+  },
+  "52": {
+   "sim": 0.693,
+   "chrf": 44.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Does it hurt? Yes, I ran away. \"Polliana's eyes were confused. She raised her hand to her forehead. Why, it's over, it hurts!"
+  },
+  "53": {
+   "sim": 0.643,
+   "chrf": 40.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Yes, dear; but don't worry about it. Just relax."
+  },
+  "54": {
+   "sim": 0.811,
+   "chrf": 49.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"But, Grandma Polly, I feel so funny and so bad! My legs feel very strange - but they don't!"
+  },
+  "55": {
+   "sim": 0.894,
+   "chrf": 50.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Miss Polly stood up and turned away, as there was a pleading look on the nurse's face. The nurse quickly stepped forward."
+  },
+  "56": {
+   "sim": 0.901,
+   "chrf": 49.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Now,\" she said cheerfully, \"I want you to talk to me.\" \"I think it's time for us to introduce ourselves. I'll call myself Miss Huntoo. I came to help your aunt take care of you. The first thing I'm going to do is tell you to swallow these little white pills."
+  },
+  "57": {
+   "sim": 0.825,
+   "chrf": 39.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Pollyanna's eyes were a little puffy."
+  },
+  "58": {
+   "sim": 0.919,
+   "chrf": 81.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"But I do not want to be taken care of - that is, not for long! I want to wake up. You know I go to school. Can't I go to school tomorrow? '"
+  },
+  "59": {
+   "sim": 0.895,
+   "chrf": 51.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "A half-breathing cry was heard from the window where Aunt Polly was now standing."
+  },
+  "60": {
+   "sim": 0.937,
+   "chrf": 50.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Tomorrow?\" the nurse smiled."
+  },
+  "61": {
+   "sim": 0.906,
+   "chrf": 48.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Well, I won't let you out so soon, Polly Anna. But please swallow these pills for me and let's see what they do. \""
+  },
+  "62": {
+   "sim": 0.755,
+   "chrf": 57.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Well,\" said Polliana, somewhat doubtfully; \"but I have to go to school the day after tomorrow - there are exams, you know.\""
+  },
+  "63": {
+   "sim": 0.924,
+   "chrf": 48.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "After a moment, she spoke again. She talked about school, her car, her headaches, but soon her voice became quieter under the blessing of the white pills she had swallowed."
+  }
+ }
+}

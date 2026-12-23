@@ -1,0 +1,890 @@
+{
+ "chapter": 9,
+ "paras": 123,
+ "suspect_before": 3,
+ "fixed": 3,
+ "suspect_after": 0,
+ "median_ratio": 1.2,
+ "mean_sim": 0.793,
+ "paras_detail": {
+  "1": {
+   "sim": 0.836,
+   "chrf": 43.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's the matter?\" asked Bill, sternly."
+  },
+  "2": {
+   "sim": 0.745,
+   "chrf": 47.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Anthony raised his eyebrows and looked around him."
+  },
+  "3": {
+   "sim": 0.829,
+   "chrf": 39.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You've got something on your mind,\" said Bill. \"What is that?\" he asked."
+  },
+  "4": {
+   "sim": 0.711,
+   "chrf": 79.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Anthony laughed."
+  },
+  "5": {
+   "sim": 0.968,
+   "chrf": 39.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"My dear Watson,\" he said, \"you must not be so clever.\""
+  },
+  "6": {
+   "sim": 0.88,
+   "chrf": 47.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Oh, you can't let me in!\""
+  },
+  "7": {
+   "sim": 0.867,
+   "chrf": 38.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No. . . Well, I was thinking about your ghost, Bill. I think... \""
+  },
+  "8": {
+   "sim": 0.93,
+   "chrf": 48.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Oh, that's right!\" Bill was very disappointed. \"What does this have to do with the ghost?\""
+  },
+  "9": {
+   "sim": 0.734,
+   "chrf": 40.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I don't know,\" Anthony apologized. \"I don't know what that has to do with it. And I was just thinking. If you hadn't brought me here, I wouldn't have thought of that ghost. He just came here, didn't he? '"
+  },
+  "10": {
+   "sim": 0.779,
+   "chrf": 18.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Yes.\" Bill did not say it clearly."
+  },
+  "11": {
+   "sim": 0.855,
+   "chrf": 44.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"How?"
+  },
+  "12": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "13": {
+   "sim": 0.69,
+   "chrf": 17.9,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"How?\" I asked."
+  },
+  "14": {
+   "sim": 0.88,
+   "chrf": 69.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"How? How do ghosts appear? I don't know. They will appear automatically."
+  },
+  "15": {
+   "sim": 0.956,
+   "chrf": 60.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"An open park of more than four hundred or five hundred yards?\""
+  },
+  "16": {
+   "sim": 0.861,
+   "chrf": 71.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, but he had to appear here, because that's where the original lady - Lady Anne, you know - was supposed to take place.\""
+  },
+  "17": {
+   "sim": 0.916,
+   "chrf": 64.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, don't worry about it, Lady Anne! A real ghost can do anything. But how could Miss Norris suddenly appear five hundred yards away?"
+  },
+  "18": {
+   "sim": 0.747,
+   "chrf": 52.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Bill opened his mouth and looked at Anthony."
+  },
+  "19": {
+   "sim": 0.853,
+   "chrf": 41.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't know,\" he said. We never thought about it."
+  },
+  "20": {
+   "sim": 0.929,
+   "chrf": 59.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"If she had come the way we came, you would have seen her earlier, right?\""
+  },
+  "21": {
+   "sim": 0.818,
+   "chrf": 59.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Of course it should.\""
+  },
+  "22": {
+   "sim": 0.624,
+   "chrf": 27.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"That would ruin it. You will have time to identify her gait."
+  },
+  "23": {
+   "sim": 0.988,
+   "chrf": 69.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Bill was now interested."
+  },
+  "24": {
+   "sim": 0.947,
+   "chrf": 58.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"That's funny, you know, Tony. None of us thought about it."
+  },
+  "25": {
+   "sim": 0.853,
+   "chrf": 47.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Are you sure he didn't come across the park when you didn't see anyone?\""
+  },
+  "26": {
+   "sim": 0.869,
+   "chrf": 39.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Yes. Because Betty and I were waiting for her, and we were looking around to see if we could see her, so we all had to play behind her."
+  },
+  "27": {
+   "sim": 0.761,
+   "chrf": 70.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You and Miss Gallatin were playing together?\""
+  },
+  "28": {
+   "sim": 0.668,
+   "chrf": 33.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I don't know, how do you know?\""
+  },
+  "29": {
+   "sim": 0.821,
+   "chrf": 50.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Excellent inference reasoning. So you suddenly saw her?"
+  },
+  "30": {
+   "sim": 0.926,
+   "chrf": 55.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, she walked on the lawn next door.\" He pointed to the opposite side of the house."
+  },
+  "31": {
+   "sim": 0.701,
+   "chrf": 48.1,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Couldn't she have been hiding in the ditch? Is that called a ditch?"
+  },
+  "32": {
+   "sim": 0.836,
+   "chrf": 71.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Mark knows. We don't know. No, she couldn't see. Betty and I were here before the others and walked around a bit. We should have seen her."
+  },
+  "33": {
+   "sim": 0.915,
+   "chrf": 74.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Then she must be hiding in the shed. Or do you call it a summer house?"
+  },
+  "34": {
+   "sim": 0.624,
+   "chrf": 45.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"We went there to buy some clothes. She could not have been there."
+  },
+  "35": {
+   "sim": 0.83,
+   "chrf": 21.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "36": {
+   "sim": 0.677,
+   "chrf": 37.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"That'll be a lot of fun,\" Bill said, thinking for a moment. \"But don't you think you need to worry about that?\" It has nothing to do with Robert. '"
+  },
+  "37": {
+   "sim": 0.506,
+   "chrf": 2.6,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"No?"
+  },
+  "38": {
+   "sim": 0.81,
+   "chrf": 33.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Is it?\" asked Bill, again with excitement."
+  },
+  "39": {
+   "sim": 0.863,
+   "chrf": 44.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't know. We don't know what is or isn't. But it is related to Miss Norris. And Miss Norris - \"he stopped abruptly."
+  },
+  "40": {
+   "sim": 0.628,
+   "chrf": 86.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "What about her?"
+  },
+  "41": {
+   "sim": 0.588,
+   "chrf": 44.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Well, in a way you are in this too. If something out of the ordinary happens to one or both of you a day or two before something major happens at home, one is - well, caring. \"That's reason enough, but it's not a reason he was willing to give."
+  },
+  "42": {
+   "sim": 0.67,
+   "chrf": 18.5,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Well, I understand.\""
+  },
+  "43": {
+   "sim": 0.803,
+   "chrf": 46.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Anthony pushed down his pipe and slowly got up."
+  },
+  "44": {
+   "sim": 0.966,
+   "chrf": 52.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, then, let's find our way through the house where Miss Norris came from.\""
+  },
+  "45": {
+   "sim": 0.883,
+   "chrf": 53.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Bill jumped up in excitement."
+  },
+  "46": {
+   "sim": 0.583,
+   "chrf": 27.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Oh! Do you have a secret way?",
+   "old_ta": "\"கடவுளே! உங்களுக்கு ஒரு ரகசிய வழி இருப்பதாக அர்த்தமா?\"",
+   "old_sim": 0.542,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "47": {
+   "sim": 0.554,
+   "chrf": 17.2,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"There has to be a way."
+  },
+  "48": {
+   "sim": 0.933,
+   "chrf": 66.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"What fun! I love the secret passages. God, I was playing golf like a normal business man this afternoon! What a life! Secret passages!"
+  },
+  "49": {
+   "sim": 0.887,
+   "chrf": 50.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "They went down into the ditch. If there is any way to get home, it is often near the lawn, outside the house. The most obvious place to start the search is the shed where the bowls were kept. It's a neat place - whatever happens to Mark's place. There were two boxes of croquet toys, one of which was open with a lid, and contained balls, sawdust and rings (although correctly placed) as if they had been used recently; a box of bowls, a small grass-cutting machine, a cylinder, and so on. It had a seat at the back that could seat the players in the bowl when it rained."
+  },
+  "50": {
+   "sim": 0.963,
+   "chrf": 65.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Antony tapped the wall behind."
+  },
+  "51": {
+   "sim": 0.606,
+   "chrf": 33.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"This is where the story begins. It's not very empty, is it?"
+  },
+  "52": {
+   "sim": 0.898,
+   "chrf": 49.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It doesn't have to start here, okay?\" said Bill, bobbing his head and tapping the other walls. He was too tall to stand in the shed."
+  },
+  "53": {
+   "sim": 0.878,
+   "chrf": 66.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"There is only one reason why it should exist, and that is that it will save us the trouble of wandering elsewhere. Surely Mark wouldn't let you play croquet on his bowling court, would he? \"he said, pointing to the croquet toys."
+  },
+  "54": {
+   "sim": 0.848,
+   "chrf": 45.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"He didn't promote it at one time, but this year he was very interested in it. There is no other place to play. I personally don't like this game. He was not so much interested in Bowles'game, but he liked to call it Bowling-Green and to surprise the audience. '"
+  },
+  "55": {
+   "sim": 0.711,
+   "chrf": 79.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Anthony laughed."
+  },
+  "56": {
+   "sim": 0.744,
+   "chrf": 40.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Mark, I love you,\" he said. \"You are precious.\""
+  },
+  "57": {
+   "sim": 0.854,
+   "chrf": 50.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He began to search his pockets for cigarettes and tobacco, then abruptly stopped and sat up attentively. For a moment he tilted his head to one side, raising a finger to listen to Bill."
+  },
+  "58": {
+   "sim": 0.529,
+   "chrf": 22.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "59": {
+   "sim": 0.912,
+   "chrf": 55.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Antony was listening to the conversation, gesturing to him to be quiet. Very quietly, he sat down on his knees and listened again. Then he asked, putting his ear to the ground. Then, quickly knocking the dust off, Bill walked over and whispered in his ear:"
+  },
+  "60": {
+   "sim": 0.701,
+   "chrf": 40.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"The sound. Somebody is coming. When I start speaking, I have to back up what I say."
+  },
+  "61": {
+   "sim": 0.933,
+   "chrf": 47.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Bill nodded. Antony patted him on the back in a encouraging manner, went firmly to where the bowls were, and blew a loud whistle within himself. He took out the bowls, knocked one hard on the ground, and said, \"O God!\" and continued:"
+  },
+  "62": {
+   "sim": 0.756,
+   "chrf": 34.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"I guess I don't want to play ball, Bill.\""
+  },
+  "63": {
+   "sim": 0.937,
+   "chrf": 72.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Well, why did you say you did?\" murmured Bill."
+  },
+  "64": {
+   "sim": 0.625,
+   "chrf": 25.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Anthony looked at him and smiled."
+  },
+  "65": {
+   "sim": 0.916,
+   "chrf": 68.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, I wanted to do it when I said I did, and I don't want to do it now.\""
+  },
+  "66": {
+   "sim": 0.674,
+   "chrf": 68.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "What do you want to do then?"
+  },
+  "67": {
+   "sim": 0.968,
+   "chrf": 46.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Talk.\""
+  },
+  "68": {
+   "sim": 0.846,
+   "chrf": 45.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh, right!\" said Bill, excitedly."
+  },
+  "69": {
+   "sim": 0.922,
+   "chrf": 50.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"There is a seat on the lawn - I saw it. If we want to play, we'll take these things."
+  },
+  "70": {
+   "sim": 0.791,
+   "chrf": 53.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Well!\" said Bill again. It was safe for him and he didn't want to involve himself until he knew what he wanted to say."
+  },
+  "71": {
+   "sim": 0.651,
+   "chrf": 65.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "As they walked across the lawn, Anthony dropped the bowls and picked up his tobacco bag."
+  },
+  "72": {
+   "sim": 0.761,
+   "chrf": 40.3,
+   "ratio": 2.13,
+   "why": [],
+   "back": "\"Do you have a matchbox?\" he asked loudly."
+  },
+  "73": {
+   "sim": 0.826,
+   "chrf": 41.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He leaned over, looking at the matchbox, and said, \"Someone watch over us. You look at it with a funny look, \"he whispered. Then he casually said, \"I don't like the matches with you that much, Bill,\" and pulled out another match. They went to the seat and sat down."
+  },
+  "74": {
+   "sim": 0.911,
+   "chrf": 49.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"What a wonderful night!\" said Antony."
+  },
+  "75": {
+   "sim": 0.743,
+   "chrf": 18.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Tearing.\""
+  },
+  "76": {
+   "sim": 0.591,
+   "chrf": 50.2,
+   "ratio": 1.93,
+   "why": [],
+   "back": "I wonder where Mark is now, the man who committed that sin."
+  },
+  "77": {
+   "sim": 0.958,
+   "chrf": 57.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"This is rum business.\""
+  },
+  "78": {
+   "sim": 0.557,
+   "chrf": 67.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Do you agree with Kelly that it was an accident?\""
+  },
+  "79": {
+   "sim": 0.946,
+   "chrf": 62.5,
+   "ratio": 2.04,
+   "why": [],
+   "back": "\"Yes. You know, I know Mark."
+  },
+  "80": {
+   "sim": 0.699,
+   "chrf": 64.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"M.\" Anthony took a pencil and a piece of paper and began to write on his knees, but he spoke as he wrote. He said that he thought Mark had shot his brother in a fit of rage, which Kelly knew or somehow guessed, and tried to give his cousin a chance to escape."
+  },
+  "81": {
+   "sim": 0.915,
+   "chrf": 45.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Look, I think he's right. I think that's what any of us would do. I won't tell anyone, but something or two makes Mark think he shot his brother - that it wasn't accidental. \""
+  },
+  "82": {
+   "sim": 0.54,
+   "chrf": 15.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Did you kill him?"
+  },
+  "83": {
+   "sim": 0.686,
+   "chrf": 43.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well, he killed him anyway. And I might be wrong. Anyway, that's not my job."
+  },
+  "84": {
+   "sim": 0.881,
+   "chrf": 53.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"But why do you think that is? Are the keys the reason?"
+  },
+  "85": {
+   "sim": 0.83,
+   "chrf": 57.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh, the keys are all washed away. But, it was a brilliant idea of mine, wasn't it? If they were all out there, it would have been a big hit for me."
+  },
+  "86": {
+   "sim": 0.922,
+   "chrf": 57.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He finished writing and now handed the sheet to Bill. Carefully printed letters could be easily read in clear moonlight:"
+  },
+  "87": {
+   "sim": 0.805,
+   "chrf": 64.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Keep talking like I'm here. After a couple of minutes, turn around and talk as if I were sitting on the grass behind you, but keep talking."
+  },
+  "88": {
+   "sim": 0.759,
+   "chrf": 47.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I know you disagree with me,\" Bill began, \"but you'll see that I'm right.\""
+  },
+  "89": {
+   "sim": 0.852,
+   "chrf": 42.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Bill nodded and nodded. He forgot about golf, the box, and everything else that had been around him lately. This is truth. This is life. \"Well,\" he began, deliberately, \"it means everything that I know about Mark. Now, Mark - \""
+  },
+  "90": {
+   "sim": 0.803,
+   "chrf": 52.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But Anthony was getting off the seat, slowly descending into the ditch. His idea was to crawl around the shed until he could see it. The sound of his footsteps seemed to be from under the shed; perhaps there was some kind of trap door on the floor. Whoever came would have heard their voices and thought it was worth listening to what they were saying. It is enough for him to open the door lightly without showing himself, and Anthony will have the entrance to the passage without difficulty. But when Bill turns his head and talks to the back of the seat, the listener will have to ask his head out, only then will they be able to figure out who Anthony is. And if he comes out of his hiding place and looks over the edge at them, the fact that Bill is talking behind the seat will mislead anyone who sees that Anthony is still sitting there on the lawn, unquestioningly behind the seat, talking with his legs crossed."
+  },
+  "91": {
+   "sim": 0.912,
+   "chrf": 63.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He walked very slowly and quietly for half the length of the bowling court. On reaching the first corner, he turned carefully around and then more carefully went wide of it towards the second corner. Bill argued that this, that and the rest must have happened, from the knowledge of Mark's character, which he could hear, and he laughed admiringly to himself. Bill is a big schemer worth a hundred Watsons. As he approached the second corner, he walked slowly, doing the last few yards with his hands and feet. Then, lying at full length, his head went around the corner, inch by inch."
+  },
+  "92": {
+   "sim": 0.853,
+   "chrf": 42.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Two or three yards to his left was the shed opposite the channel. From his position, he could see the entire interior of the shed. Everything was as it had been. A bowl, a mower, a cylinder, an open crockery, a"
+  },
+  "93": {
+   "sim": 0.554,
+   "chrf": 41.2,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"Oh my God!\" said Anthony to himself, \"it is very good.\"",
+   "old_ta": "\"கடவுளே!\" என்று அந்தோனி தனக்குள்ளேயே சொல்லிக்கொண்டார், \"இது மிகவும் அருமையாக இருக்கிறது.\"",
+   "old_sim": 0.542,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "94": {
+   "sim": 0.73,
+   "chrf": 40.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The lid of another croquet box was also open. Bill looked back now; his voice was hard to hear. \"Do you understand what I'm saying?\" he kept saying. \"Kelly-\""
+  },
+  "95": {
+   "sim": 0.653,
+   "chrf": 50.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Kelly's black head emerged from the second croquet box."
+  },
+  "96": {
+   "sim": 0.685,
+   "chrf": 54.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Anthony wanted to say his handshake out loud. It was elegant and satanic. For a moment he stared at the wonderful new kind of croquet ball that emerged so dramatically from the box, then hesitated and turned away. There was no gain in staying there and a lot to lose, as Bill showed signs of running low. He moved around the ant as quickly as he could and took his place at the back of the seat. Then he yawned, stretched himself out, and said, \"Well, don't worry about it, Bill, old man. And I think you're right. You know Mark, I don't; that's the difference. Can we play or go to bed? \"he asked."
+  },
+  "97": {
+   "sim": 0.896,
+   "chrf": 49.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Bill looked at him for inspiration, got it, and said, \"Oh, let's just play a game, okay?\""
+  },
+  "98": {
+   "sim": 0.642,
+   "chrf": 37.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"You're right,\" said Anthony."
+  },
+  "99": {
+   "sim": 0.886,
+   "chrf": 52.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "But Bill was enthusiastic enough to take the game very seriously. On the other hand, Antony Bowles thinks of nothing but the game. He played very carefully for ten minutes and said he was going to sleep. Bill looked at him in concern."
+  },
+  "100": {
+   "sim": 0.685,
+   "chrf": 27.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's okay,\" Anthony said. \"If you want to talk, talk. But let's get them out first."
+  },
+  "101": {
+   "sim": 0.956,
+   "chrf": 63.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "They went to the shed and while Bill was picking up the bowls, Antony tried to open the lid of the croquet box that was closed. As he had expected, it was locked."
+  },
+  "102": {
+   "sim": 0.814,
+   "chrf": 35.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Now,\" said Bill, walking back home, \"I'm very curious to know. Who is that?"
+  },
+  "103": {
+   "sim": 0.459,
+   "chrf": 5.9,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Funny.\""
+  },
+  "104": {
+   "sim": 0.747,
+   "chrf": 44.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"O God! Where?"
+  },
+  "105": {
+   "sim": 0.818,
+   "chrf": 81.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Inside one of the croquet boxes."
+  },
+  "106": {
+   "sim": 0.57,
+   "chrf": 13.6,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Don't act like a donkey.\""
+  },
+  "107": {
+   "sim": 0.924,
+   "chrf": 50.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"That's absolutely true, Bill,\" he said to the other man, telling him what he had seen."
+  },
+  "108": {
+   "sim": 0.826,
+   "chrf": 47.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"But aren't we going to see it?\" asked Bill, sounding very disappointed. \"I'm looking forward to exploring that. Aren't you too?"
+  },
+  "109": {
+   "sim": 0.641,
+   "chrf": 51.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Tomorrow, tomorrow, tomorrow. We can see that Kaylee is coming straight this way. Besides, if possible, I want to come in from the other end. I doubt we can do that without betraying ourselves from this end. Look, Kaylee has arrived."
+  },
+  "110": {
+   "sim": 0.675,
+   "chrf": 39.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "They saw him approaching in a carriage. When they got a little closer, they looked at him and shook hands, and he also looked at them and shook hands."
+  },
+  "111": {
+   "sim": 0.858,
+   "chrf": 60.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I wondered where you were,\" he said as he approached them. \"I thought you might be this way. What do you think about going to bed?"
+  },
+  "112": {
+   "sim": 0.736,
+   "chrf": 35.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"It's the bed,\" said Anthony."
+  },
+  "113": {
+   "sim": 0.834,
+   "chrf": 45.9,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"We were playing bowls,\" Bill added, \"talking, and we were playing bowls again. Playing bowls at night, right?"
+  },
+  "114": {
+   "sim": 0.625,
+   "chrf": 58.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "But as they walked towards the house, he left the rest of the conversation and went to Anthony. He wanted to think. There now seemed to be no doubt that Kelly was a villain. Bill had never seen a villain before. It was as if the mocking was something unfair; he was misusing his friends. There were a lot of funny people in the world - funny people with secrets. Look at Tony, when he met him for the first time at a tobacco shop. Someone would have thought he was a tobacco shop assistant. And the joke. Someone would have thought Kelly was just a normal nice guy. Mark as well. Oh God! No one can be sure. Now, Robert is different. Everyone was always saying that Robert was a suspicious person."
+  },
+  "115": {
+   "sim": 0.888,
+   "chrf": 53.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "But what did Norris have to do with it? What did Norris have to do with it? Antony asked himself this question at dusk, and now he seemed to have found the answer. As he lay in bed that night, he regrouped his thoughts and watched the events of that evening in the new light that swept over the darkest corners of his brain."
+  },
+  "116": {
+   "sim": 0.69,
+   "chrf": 40.9,
+   "ratio": 0.91,
+   "why": [],
+   "back": "It was only natural that Kaylee thought of somehow getting her guests out as soon as the incident came to light. He may have thought that it was not just for him, but for their benefit. But he was a little too hasty to say it and act on it. They were hurriedly evacuated as soon as they packed up. They are in his hands, and he may leave the idea of going or staying if he wishes, safe in their hands. But they have no other option. Miss Norris, who had thought she might take a train after dinner, was persuaded to take an earlier train with the others, hoping to face cross-examination by a sharp detective. Antony thought that Kaylee, in her sudden misery at home, must have been equal whether she came or not. But he wasn't; Antony thought that Kaylee had realized how important her visit was."
+  },
+  "117": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Why?"
+  },
+  "118": {
+   "sim": 0.801,
+   "chrf": 52.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Well, that question can't be answered right away. But it was the way it was that got Anthony interested in her, and that's why he was so careful when Bill casually referred to her in the decorating business. He wanted to know a little more about Miss Norris and her role in the Red House circuit. Fortunately, he found the answer to his question, as it seemed to him."
+  },
+  "119": {
+   "sim": 0.835,
+   "chrf": 50.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Miss Norris was hurriedly evacuated as she learned of the secret route."
+  },
+  "120": {
+   "sim": 0.824,
+   "chrf": 55.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The route had a connection to the mystery of Robert's death. Miss Norris used the track to bring out her dramatic look as a ghost. Perhaps he had discovered it himself; perhaps Mark had revealed it to her secretly one day, but he had not thought that she would afterwards use it so ruthlessly; perhaps the mockery, being allowed in disguised comedy, had shown her how she could make her appearance on the bowling court more mysterious and supernatural. Anyway, she knows about the secret route. She must therefore be removed urgently."
+  },
+  "121": {
+   "sim": 0.599,
+   "chrf": 63.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Why? Because if she stayed and talked, she might mention something wrong about it. And Kelly didn't want to mention any of it.",
+   "old_ta": "ஏன்? ஏனென்றால் அவள் அங்கேயே தங்கி பேசினால், அது பற்றி ஏதேனும் அப்பாவித்தனமாக ஏதாவது சொல்லக்கூடும். மேலும் கேலி அதைப் பற்றி எதுவும் குறிப்பிட விரும்பவில்லை.",
+   "old_sim": 0.549,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "122": {
+   "sim": 0.931,
+   "chrf": 58.6,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Why again? Because the passage or knowledge of its existence can provide a clue."
+  },
+  "123": {
+   "sim": 0.963,
+   "chrf": 61.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Mark thought he might be hiding there,\" thought Antony; and then went to sleep."
+  }
+ }
+}

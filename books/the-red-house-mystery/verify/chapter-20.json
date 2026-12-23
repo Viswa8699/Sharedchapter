@@ -1,0 +1,683 @@
+{
+ "chapter": 20,
+ "paras": 94,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.29,
+ "mean_sim": 0.806,
+ "paras_detail": {
+  "1": {
+   "sim": 0.821,
+   "chrf": 63.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The inquest was held at The Lamb in Stanton; Robert Ablett was to be buried the next day in Stanton. Bill was waiting outside for his friend, wondering where he had gone. Later, realizing that Kelly would be coming directly to his car and that a farewell talk with Kelly would be a little uncomfortable, he wandered around the back yard of the inn, lighting a cigarette and looking at a poster torn down on the horse stable wall and suffering from the bad weather. The Grand Theatrical Enter announced that it would be held on \"Wednesday, December.\" Bill smiled to himself as he watched, as Joe's character, a negotiating postman, was called \"William B. Beverle \"was acting, and the poster's remnants were still maintaining, and he spoke much less than the author had intended, completely forgetting his words, but it was all very funny.\" Then he stopped laughing, because now there would be no more fun in the Red House."
+  },
+  "2": {
+   "sim": 0.975,
+   "chrf": 73.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Sorry for keeping you waiting,\" said Antony's voice behind him. My old friends Amos and Parsons insisted on giving me a drink."
+  },
+  "3": {
+   "sim": 0.97,
+   "chrf": 77.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He inserted his hand into the crook of Bill's arm and smiled happily at him."
+  },
+  "4": {
+   "sim": 0.841,
+   "chrf": 32.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why were you so interested in them?\" asked Bill, somewhat displeased. I can't remember where you went."
+  },
+  "5": {
+   "sim": 0.76,
+   "chrf": 72.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Anthony didn't say anything. He was looking at the poster."
+  },
+  "6": {
+   "sim": 0.996,
+   "chrf": 81.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"When did this happen?\" he asked."
+  },
+  "7": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "8": {
+   "sim": 0.789,
+   "chrf": 67.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Anthony waved at the poster."
+  },
+  "9": {
+   "sim": 0.892,
+   "chrf": 46.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh, is that so? It's Christmas. It was so much fun. \""
+  },
+  "10": {
+   "sim": 0.778,
+   "chrf": 91.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Anthony began to laugh to himself."
+  },
+  "11": {
+   "sim": 0.413,
+   "chrf": 22.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Was it good?"
+  },
+  "12": {
+   "sim": 0.674,
+   "chrf": 23.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"It was crying. I wouldnt say I am an actor."
+  },
+  "13": {
+   "sim": 0.83,
+   "chrf": 19.1,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"Is Mark okay?\""
+  },
+  "14": {
+   "sim": 0.743,
+   "chrf": 21.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Oh, yes. He liked it."
+  },
+  "15": {
+   "sim": 0.926,
+   "chrf": 65.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Rev. Henry Stutters - Mr. Mathew K, \"read Antony."
+  },
+  "16": {
+   "sim": 0.486,
+   "chrf": 55.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Is that our friend Kelly?\"",
+   "old_ta": "\"அது நம்ம நண்பர் கேலிதானா?\"",
+   "old_sim": 0.354,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "18": {
+   "sim": 0.568,
+   "chrf": 8.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Are you okay?\" he said."
+  },
+  "19": {
+   "sim": 0.869,
+   "chrf": 64.1,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Well, it was much better than I expected. He wasn't interested, but Mark convinced him."
+  },
+  "20": {
+   "sim": 0.816,
+   "chrf": 48.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I think Miss Norris is not playing."
+  },
+  "21": {
+   "sim": 0.787,
+   "chrf": 39.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"My dear Tony, he is an expert. Of course he is not. \""
+  },
+  "22": {
+   "sim": 0.739,
+   "chrf": 86.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Anthony laughed again."
+  },
+  "23": {
+   "sim": 0.627,
+   "chrf": 26.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Very successful?",
+   "old_ta": "\"மிகப்பெரிய வெற்றிதானே?\"",
+   "old_sim": 0.39,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "24": {
+   "sim": 0.683,
+   "chrf": 12.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh, yes!"
+  },
+  "25": {
+   "sim": 0.842,
+   "chrf": 43.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I am a fool, a satanic fool, Antony declared sadly. \"A satanic fool,\" he said to himself again, and he pulled Bill away from the poster and led him out of the yard into the street. \"Satan is a fool. Even now - \"he paused, then asked abruptly,\" Has Mark ever had any dental problems? \""
+  },
+  "26": {
+   "sim": 0.805,
+   "chrf": 34.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"He went to the dentist often. But I don't know what..."
+  },
+  "27": {
+   "sim": 0.769,
+   "chrf": 89.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Anthony laughed a third time."
+  },
+  "28": {
+   "sim": 0.939,
+   "chrf": 48.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What luck!\" he laughed. How do you know?"
+  },
+  "29": {
+   "sim": 0.909,
+   "chrf": 87.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We go to the same man; Mark recommended him to me. Cartwright in Winpole Street."
+  },
+  "30": {
+   "sim": 0.82,
+   "chrf": 63.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Cartwright in Wimpole Street,\" Antony repeated thoughtfully. \"Yes, I remember it. Cartwright on Wimpole Street. Did Kaylee go to him on occasion?"
+  },
+  "31": {
+   "sim": 0.802,
+   "chrf": 64.7,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"That's what I expect. Oh, yes, I know he did. But what is..."
+  },
+  "32": {
+   "sim": 0.959,
+   "chrf": 66.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"What was Mark's general health like? Did he visit the doctor often?"
+  },
+  "33": {
+   "sim": 0.835,
+   "chrf": 42.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't think that's the case. He did a lot of exercise early in the morning. They thought it would keep him sane and happy at breakfast. But it didn't happen, but it seemed to keep him very healthy. Tony, you..."
+  },
+  "34": {
+   "sim": 0.693,
+   "chrf": 30.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Anthony raised a hand and told him to be quiet."
+  },
+  "35": {
+   "sim": 0.823,
+   "chrf": 45.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"One more question,\" he said. \"Does Mark like swimming?\""
+  },
+  "36": {
+   "sim": 0.9,
+   "chrf": 52.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"No, he didn't like it. I didn't think he could swim. Are you crazy, Tony, or am I crazy? Or is this a new game?"
+  },
+  "37": {
+   "sim": 0.558,
+   "chrf": 18.6,
+   "ratio": 1.83,
+   "why": [],
+   "back": "Anthony held out his hand."
+  },
+  "38": {
+   "sim": 0.952,
+   "chrf": 67.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Dear Bill,\" he said. \"It's a game. What a game! Cartwright in Wimpole Street is the answer."
+  },
+  "39": {
+   "sim": 0.75,
+   "chrf": 53.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "They walked quietly for half a mile along the road to Woodham. Bill tried two or three times to get his friend to talk, but Anthony simply gave in. As he was about to try again, Anthony suddenly stopped and looked back at him worried."
+  },
+  "40": {
+   "sim": 0.872,
+   "chrf": 65.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I wonder if you will do something for me,\" he said, looking at him suspiciously."
+  },
+  "41": {
+   "sim": 0.567,
+   "chrf": 45.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "What kind of thing?"
+  },
+  "42": {
+   "sim": 0.722,
+   "chrf": 29.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Well, this is very important. That is all I need now."
+  },
+  "43": {
+   "sim": 0.915,
+   "chrf": 58.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Bill was suddenly excited again."
+  },
+  "44": {
+   "sim": 0.803,
+   "chrf": 39.0,
+   "ratio": 1.98,
+   "why": [],
+   "back": "\"You really found everything?\" I ask."
+  },
+  "45": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Antony nodded."
+  },
+  "46": {
+   "sim": 0.899,
+   "chrf": 60.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"At least, I'm almost there, Bill. Now I just need one thing. That's you going back to Stanton. Well, we haven't come far; it won't take you long. Do you have any objection?"
+  },
+  "47": {
+   "sim": 0.824,
+   "chrf": 47.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Dear Holmes, I am ready to serve you.\""
+  },
+  "48": {
+   "sim": 0.687,
+   "chrf": 25.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Anthony smiled at him and thought quietly for a while."
+  },
+  "49": {
+   "sim": 0.794,
+   "chrf": 40.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Are there other inns in Stanton - that are near this station?"
+  },
+  "50": {
+   "sim": 0.698,
+   "chrf": 37.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You mean the place called\" \"The Blow and Horses\" \"where the train station is located across the street from the road?\""
+  },
+  "51": {
+   "sim": 0.706,
+   "chrf": 19.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"That's it. I think you'll need a drink, right?"
+  },
+  "52": {
+   "sim": 0.557,
+   "chrf": 21.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Is it?\" asked Bill, laughing."
+  },
+  "53": {
+   "sim": 0.793,
+   "chrf": 51.8,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Good. Then you can have a drink at The Blow and Horses. You can have two drinks if you want. Also, you can talk to the landlord or homeowner or people who serve you there. You'll have to find out if anyone stayed there Monday night."
+  },
+  "54": {
+   "sim": 0.867,
+   "chrf": 33.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Robert?\" asked Bill, with interest."
+  },
+  "55": {
+   "sim": 0.708,
+   "chrf": 38.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I didn't say Robert,\" said Antony, laughing. \"I said,'You should find out if anyone was there on Monday night.'\" A foreigner. If someone came, if you got any information, without the knowledge of the householder - \""
+  },
+  "56": {
+   "sim": 0.906,
+   "chrf": 52.1,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Leave it to me,\" Bill interrupted. \"I know what you want.\""
+  },
+  "57": {
+   "sim": 0.875,
+   "chrf": 38.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Don't think it's Robert - or anyone else. Let them tell you about the man. Don't make them talk to themselves about whether he was short or tall or something like that. Talk to them. If it's the homeowner, you might have a drink or two."
+  },
+  "58": {
+   "sim": 0.922,
+   "chrf": 43.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You're right,\" Bill said confidently. \"Where should I meet you?\""
+  },
+  "59": {
+   "sim": 0.921,
+   "chrf": 53.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Maybe George is in the hotel. If you go there before me, you can order food at eight. We'll meet at eight o'clock anyway, or we'll meet before then. '"
+  },
+  "60": {
+   "sim": 0.945,
+   "chrf": 40.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Good,\" he said, nodding at Antony, and walked back to Stanton."
+  },
+  "61": {
+   "sim": 0.643,
+   "chrf": 51.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Anthony looked at him with a small smile as he saw his excitement. Then he slowly turned around, as if searching for something. Suddenly he saw what he wanted. A path led to the left for twenty yards, with a gate slightly higher on its right side. Anthony walked up to the door, filling his tobacco on his way in. He then lit his tobacco, sat down at the door, and held his head in his hands."
+  },
+  "62": {
+   "sim": 0.929,
+   "chrf": 55.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Well,\" he said to himself, \"let's start at the beginning.\""
+  },
+  "63": {
+   "sim": 0.649,
+   "chrf": 49.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "It had been nearly eight hours since the famous detective dog William Beverly had reached The George, tired and dusty, waiting for him at the door with a fanfare and no clothes on."
+  },
+  "64": {
+   "sim": 0.978,
+   "chrf": 60.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Dinner's ready?\" were Bill's first words."
+  },
+  "65": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "66": {
+   "sim": 0.74,
+   "chrf": 31.8,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I'm going to take a shower. Lord, I am tired."
+  },
+  "67": {
+   "sim": 0.802,
+   "chrf": 39.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I shouldn't have asked you,\" Antony said sadly."
+  },
+  "68": {
+   "sim": 0.825,
+   "chrf": 46.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"It's okay. I'll be there in a minute. \"He turned around when he was halfway up the stairs and asked,\" Have I come to your room? \""
+  },
+  "69": {
+   "sim": 0.963,
+   "chrf": 90.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes. Do you know the way?"
+  },
+  "70": {
+   "sim": 0.814,
+   "chrf": 33.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Yes. Start drawing. Order a lot of beer. \"He hid in the stairwell. Anthony slowly walked in."
+  },
+  "71": {
+   "sim": 0.683,
+   "chrf": 36.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Once the initial feeling of hunger subsided, he had some time to eat after each mouthful. Bill then described the adventures he had. The owner of the horse stable'The Blow and Horses'was adamant and very adamant. At first Bill could not get anything out of him. But Bill was very cunning; sorry, how cunning he was."
+  },
+  "72": {
+   "sim": 0.775,
+   "chrf": 35.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"He kept talking about the inquest and how bizarre it was. He once said that there was a death inquiry in his wife's family and he was proud of it. I said,'Is it too much work for now? ' He said,'Mittlin ', and began to speak of Susan. She was the one who was put to death. He thought of it as a disease. I asked again,'Is it too much work? ' He said'Mittlin '. Then it was time to give him another drink. It wasn't easy for me to get close to him. But I somehow managed to get close to him. I asked if you knew John Borden. He was the one who said he saw Mark at the station. He knows everything about Borden. After telling the family of Borden's wife and how one of them died in the fire, I said,'Thank you for the beer. ' I said nonchalantly,'How hard it is to not be able to recognize someone after seeing them once. ' To which he admitted that'Mittlin'was difficult. Then - \""
+  },
+  "73": {
+   "sim": 0.963,
+   "chrf": 61.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Tell me three guesses,\" Antony interrupted. \"Did you ask him if he remembered everyone who came to the inn where he stayed?\""
+  },
+  "74": {
+   "sim": 0.869,
+   "chrf": 44.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"That's it. Bright, right?"
+  },
+  "75": {
+   "sim": 0.78,
+   "chrf": 37.1,
+   "ratio": 0.7,
+   "why": [],
+   "back": "\"Great. What is the result?"
+  },
+  "76": {
+   "sim": 0.839,
+   "chrf": 57.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"The result was a girl.\""
+  },
+  "77": {
+   "sim": 0.955,
+   "chrf": 58.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"A woman?\" asked Antony, eagerly."
+  },
+  "78": {
+   "sim": 0.934,
+   "chrf": 50.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"A woman,\" said Bill, surprised. \"Of course I thought it was Robert - you thought it too, didn't you? But it wasn't him. It's a woman. She was very late in a car on Monday night - driving by herself - and left early the next morning."
+  },
+  "79": {
+   "sim": 0.824,
+   "chrf": 90.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Did he describe her?"
+  },
+  "80": {
+   "sim": 0.741,
+   "chrf": 43.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes. She is middle class. He was of medium height, middle age, and medium complexion. That didn't help much, did it? But a woman. Does that ruin your theory?"
+  },
+  "81": {
+   "sim": 0.521,
+   "chrf": 45.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Anthony nodded his head."
+  },
+  "82": {
+   "sim": 0.806,
+   "chrf": 54.6,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"No, Bill, there's no room for that at all,\" he said."
+  },
+  "83": {
+   "sim": 0.876,
+   "chrf": 81.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"You know all the time? At least, you guessed it?"
+  },
+  "84": {
+   "sim": 0.874,
+   "chrf": 52.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Wait for tomorrow. I will tell you all about it tomorrow."
+  },
+  "85": {
+   "sim": 0.983,
+   "chrf": 75.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Tomorrow!\" said Bill, with great disappointment."
+  },
+  "86": {
+   "sim": 0.96,
+   "chrf": 82.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Well, I'll tell you one thing tonight, if you promise not to ask any more questions. But you probably already know that."
+  },
+  "87": {
+   "sim": 0.733,
+   "chrf": 39.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"What is that?\" \"\""
+  },
+  "88": {
+   "sim": 0.869,
+   "chrf": 77.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The only truth is that \"Mark Ablett did not kill his brother.\""
+  },
+  "89": {
+   "sim": 0.123,
+   "chrf": 8.6,
+   "ratio": 0.94,
+   "why": [
+    "meaning"
+   ],
+   "back": "Did you make fun of it?"
+  },
+  "90": {
+   "sim": 0.659,
+   "chrf": 61.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"That's another question, Bill. However, the answer is no. The answer is no. \""
+  },
+  "91": {
+   "sim": 0.817,
+   "chrf": 42.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Who on earth is that?"
+  },
+  "92": {
+   "sim": 0.946,
+   "chrf": 71.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Have some more beer,\" said Antony, laughing. Bill had to be content with that."
+  },
+  "93": {
+   "sim": 0.893,
+   "chrf": 60.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "That evening, both of them were tired and went to bed early. Bill protested loudly, but Antony was awake and thinking. What's happening at the Red House now? Perhaps he will hear in the morning; perhaps he will receive a letter. He repeated the whole story from the beginning - is there any chance of anything going wrong? What will the police do? Will they ever find out? Could he have told them? Well, let them find out; that's their job. He certainly couldn't have been more wrong this time. There is no use in thinking now; he will know for sure in the morning."
+  },
+  "94": {
+   "sim": 0.914,
+   "chrf": 45.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "He received a letter in the morning."
+  }
+ }
+}

@@ -1,0 +1,1233 @@
+{
+ "chapter": 2,
+ "paras": 170,
+ "suspect_before": 10,
+ "fixed": 3,
+ "suspect_after": 7,
+ "median_ratio": 1.2,
+ "mean_sim": 0.784,
+ "paras_detail": {
+  "1": {
+   "sim": 0.827,
+   "chrf": 48.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, Mrs. Warren, I don't know that you have any cause for concern, and I don't see why I should interfere in the matter, since my time is valuable. I actually have other things to do. \"Sherlock Holmes said, turning to the large scrapbook, which was sorting and tabulating the latest."
+  },
+  "2": {
+   "sim": 0.687,
+   "chrf": 56.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "But the landlord had the stubbornness and the cunning of his sex. She firmly held her ground.",
+   "old_ta": "ஆனால் அந்த வீட்டு உரிமையாளருக்கு பிடிவாதமும், தனது பாலினத்தின் தந்திரமும் இருந்தது. அவர் தனது நிலைப்பாட்டில் உறுதியாக இருந்தார்.",
+   "old_sim": 0.543,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "3": {
+   "sim": 0.842,
+   "chrf": 45.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Last year, Mr. You had arranged a relationship for Fairdale Hobbs, \"she said."
+  },
+  "4": {
+   "sim": 0.566,
+   "chrf": 11.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes, it is a normal thing.\""
+  },
+  "5": {
+   "sim": 0.934,
+   "chrf": 68.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But he would keep talking about it - your kindness, sir, the way you brought light into the darkness. I remembered his words when I was in doubt and darkness. I know you can if you think you can."
+  },
+  "6": {
+   "sim": 0.852,
+   "chrf": 43.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Holmes was easy to praise, and had a kindly attitude to do him justice. These two qualities made him put down his toothpaste brush with a sigh and push back the chair."
+  },
+  "7": {
+   "sim": 0.642,
+   "chrf": 48.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Okay, okay, Mrs. Warren, so tell me about it. Don't you like tobacco? Thank you, Watson - matchsticks! I think you're embarrassed because you can't see your new tenant because he's in his room. Why, bless you, Mrs. Warren, if I were your tenant, I should not have been able to see you for weeks."
+  },
+  "8": {
+   "sim": 0.711,
+   "chrf": 44.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course sir, but this is different. This scares me, Mr. The Homes. I couldn't sleep in fear. I hear the sound of his swift walk moving here and there from morning till night, but I cannot see him even once - I cannot bear this. My husband is worried about this as much as I am, but he is at work all day and I have no respite from this. Why is he hiding? What did he do? I am the only one in the house with him, apart from the girl, and I cannot bear this."
+  },
+  "9": {
+   "sim": 0.954,
+   "chrf": 48.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Holmes leaned forward and placed his thin fingers on the woman's shoulder. He had a kind of seductive power that calmed him down if he thought. Fear disappeared from her eyes, and her restless facial expressions returned to normal. She sat down on the chair he pointed to."
+  },
+  "10": {
+   "sim": 0.778,
+   "chrf": 52.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"If I take it, I have to understand every detail,\" he said. \"Take time to think. The smallest thing can be the most important. You mean that person came ten days ago and paid for two weeks of lodging and food?"
+  },
+  "11": {
+   "sim": 0.913,
+   "chrf": 65.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He asked for my terms, sir. I said fifty shillings a week. At the top of the house is a small salon and bedroom, all fully furnished."
+  },
+  "12": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "13": {
+   "sim": 0.798,
+   "chrf": 44.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"He said,'If I do my will, I will give you five pounds a week.'\" I am a poor woman, sir, and Warne sir has a small salary, and I really needed the money. He took the ten pound bill, and held it out to me. 'If you follow the rules, you can continue to receive this same amount every fortnight for a longer period of time. ' \"If not, I won't see you again.\" \"\""
+  },
+  "14": {
+   "sim": 0.105,
+   "chrf": 26.5,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are the conditions?"
+  },
+  "15": {
+   "sim": 0.67,
+   "chrf": 41.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Well, sir, they said he must have the key to the house. That's correct. The residents of the dormitory often have the key. And they said that he should be left alone, and that they should not disturb him for any reason."
+  },
+  "16": {
+   "sim": 0.199,
+   "chrf": 31.5,
+   "ratio": 1.61,
+   "why": [
+    "meaning"
+   ],
+   "back": "Surely there is nothing surprising about that, is there?"
+  },
+  "17": {
+   "sim": 0.773,
+   "chrf": 47.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"No sir. But it's completely unnecessary. He's been there for ten days, and neither Warren nor I, nor the woman, have seen him once. We can hear him walking briskly around all the time, night, morning, and afternoon, but he never left the house once except that first night."
+  },
+  "18": {
+   "sim": 0.944,
+   "chrf": 74.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, he went out the first night?\""
+  },
+  "19": {
+   "sim": 0.942,
+   "chrf": 66.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes sir, he returned very late after we were all in bed. After he went to the rooms, he told me that he would do so and not block the door. I heard him coming up the stairs after midnight."
+  },
+  "20": {
+   "sim": 0.62,
+   "chrf": 5.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "His food?"
+  },
+  "21": {
+   "sim": 0.735,
+   "chrf": 43.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It is his personal custom that whenever he calls, his food is placed on a chair outside his door. He will call back after he finishes eating and we will take it from the same chair. If he needs anything else, he will write it down on a piece of paper."
+  },
+  "22": {
+   "sim": 0.894,
+   "chrf": 31.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Print?\""
+  },
+  "23": {
+   "sim": 0.888,
+   "chrf": 55.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes sir, I will print it in pencil. That's the only word, nothing more. Here is what I have brought to show you -'Soap '. Here's another one -'Match '. This he left behind on the morning of the first day -'Daily Gazette '. I put that magazine with his breakfast every morning."
+  },
+  "24": {
+   "sim": 0.849,
+   "chrf": 57.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Dear Watson,\" said Holmes, looking with great interest at the stupid notes the landlord had given him, \"this is certainly a little unusual. I understand the isolation, but why print? Printing is a difficult process. Why don't you write? What would that say, Watson?"
+  },
+  "25": {
+   "sim": 0.578,
+   "chrf": 18.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He wanted to hide his signature."
+  },
+  "26": {
+   "sim": 0.566,
+   "chrf": 39.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"But why? What would happen to him if his landlord said a word about what he wrote? However, it may be what you say. Then why such brief reports?"
+  },
+  "27": {
+   "sim": 0.538,
+   "chrf": 61.0,
+   "ratio": 2.32,
+   "why": [],
+   "back": "I could not imagine."
+  },
+  "28": {
+   "sim": 0.9,
+   "chrf": 55.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"This opens up a pleasant field for intellectual speculation. The words are written with a wide-edged, violet-colored pencil, which is not an uncommon pattern. After the printing is done you will see that the paper is torn here on the side, so the s part of'soap'is missing. It's a reference, Watson, right?"
+  },
+  "29": {
+   "sim": 0.761,
+   "chrf": 5.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Warning?\""
+  },
+  "30": {
+   "sim": 0.886,
+   "chrf": 57.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Right. There was a sign, a thumbprint, something that could give a clue to the person's identity. Now, Ms. Warren, you say that the man was medium-sized, black in color, and had a beard. What age is he?"
+  },
+  "31": {
+   "sim": 0.918,
+   "chrf": 35.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Young man, sir - not more than thirty.\""
+  },
+  "32": {
+   "sim": 0.718,
+   "chrf": 41.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Well, can't you give me any other symptoms?\""
+  },
+  "33": {
+   "sim": 0.914,
+   "chrf": 45.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"He speaks good English, sir, but his accent seems foreign.\""
+  },
+  "34": {
+   "sim": 0.762,
+   "chrf": 57.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Was he well dressed?"
+  },
+  "35": {
+   "sim": 0.807,
+   "chrf": 34.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Very well dressed, sir - a very nice man. Black clothes - you won't notice."
+  },
+  "36": {
+   "sim": 0.642,
+   "chrf": 23.9,
+   "ratio": 1.94,
+   "why": [],
+   "back": "Did he not say anything by name?"
+  },
+  "37": {
+   "sim": 0.888,
+   "chrf": 28.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir."
+  },
+  "38": {
+   "sim": 0.553,
+   "chrf": 44.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Did he not receive any letters or calls?"
+  },
+  "39": {
+   "sim": 0.715,
+   "chrf": 11.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Nothing.\""
+  },
+  "40": {
+   "sim": 0.844,
+   "chrf": 51.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But will you or the lady enter his room in the morning?\""
+  },
+  "41": {
+   "sim": 0.796,
+   "chrf": 29.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No sir, he takes care of himself completely.\""
+  },
+  "42": {
+   "sim": 0.579,
+   "chrf": 26.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "'Oh damn! It is certainly surprising. \"What to do with his possessions?\"",
+   "old_ta": "\"அடடா! இது மிகவும் ஆச்சரியமாக இருக்கிறதே. அவருடைய சாமான்களை என்ன செய்வது?\"",
+   "old_sim": 0.484,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "43": {
+   "sim": 0.941,
+   "chrf": 54.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He had a big brown bag - nothing else.\""
+  },
+  "44": {
+   "sim": 0.882,
+   "chrf": 58.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well, we don't have any materials that can help us. Are you saying that nothing came out of that room - absolutely nothing?"
+  },
+  "45": {
+   "sim": 0.633,
+   "chrf": 49.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The owner of the house took an envelope from his bag; from it he dropped two lit matchsticks and the tip of a cigarette on the table."
+  },
+  "46": {
+   "sim": 0.855,
+   "chrf": 60.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"They were on his plate this morning. I brought them because I heard that I could read big things from small things."
+  },
+  "47": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Holmes shrugged his shoulders."
+  },
+  "48": {
+   "sim": 0.818,
+   "chrf": 49.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There's nothing here,\" he said. \"It is obvious that matchsticks have been used to light cigarettes. This can be determined by the small size of the burnt tip. Half of the matchstick will go to ignite a pipe or a cigar. But, oh dear! This cigarette stick is definitely worth mentioning. You mean the big one had a beard and a moustache? '"
+  },
+  "49": {
+   "sim": 0.909,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "50": {
+   "sim": 0.949,
+   "chrf": 68.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I don't understand that. I must say that only a clean shaven person could have smoked it. Why, Watson, even your humble moustache would have been burned."
+  },
+  "51": {
+   "sim": 0.883,
+   "chrf": 37.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"A holder?\" I asked."
+  },
+  "52": {
+   "sim": 0.872,
+   "chrf": 68.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, no; there is trouble at the end. I suppose you can't have two people in your rooms, Mrs. Warren?"
+  },
+  "53": {
+   "sim": 0.777,
+   "chrf": 50.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"No, sir. He eats very little, so I often wonder if he is alive."
+  },
+  "54": {
+   "sim": 0.714,
+   "chrf": 44.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Well, I guess we'll just have to wait until we get some more details. After all, you have nothing to complain about. You've got rent, he's not a troublesome drunk, though he's certainly an eccentric. He pays you well, and it's not your direct thing if he wants to hide and lie. There is no reason to intrude into his personal life as long as we think there is a criminal reason. I have taken this matter in hand and I will not miss it. Let me know if anything new happens and count on my help if needed."
+  },
+  "55": {
+   "sim": 0.58,
+   "chrf": 55.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Watson, there are certainly some interesting things on this subject,\" he said, when the landlord left us. \"It may be a casual matter - a personal quirk; or it may be something much deeper than it seems superficially. The first thing that strikes one is that the person now in the rooms is likely to be completely different from the person who hired them."
+  },
+  "56": {
+   "sim": 0.32,
+   "chrf": 52.6,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "Why do you think so?"
+  },
+  "57": {
+   "sim": 0.782,
+   "chrf": 57.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, is it a clue that the tenant went out as soon as he came into the room, except for the tip of this cigarette?\" He came back - or someone came back - after all the witnesses had left. We have no evidence that the one who went out is the one who came back. Also, the person who bought the rooms spoke English well. However, the other one prints'Match'where'Matches'should be printed. I can imagine that the word might have been taken from a dictionary, which would give the noun but not the plural. This abstract style can be used to hide a lack of knowledge of the English language. Yes Watson, there are good reasons to suspect that the temporary occupants may have been replaced."
+  },
+  "58": {
+   "sim": 0.687,
+   "chrf": 69.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "But to what possible end?"
+  },
+  "59": {
+   "sim": 0.894,
+   "chrf": 61.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Aha! And herein lies our problem. There is a clear line of inquiry. \"He took down the large book he had been saving every day, with painful articles from the London press. \"Oh!\" he said, turning the pages, \"what a morsel of moaning, weeping, and dull sounds! What a unique collection of events! But surely this is the most valuable hunting ground ever given to an extraordinary student! This person is alone and cannot be reached by letter without violating that absolute secrecy which is sought. How can any message or any message reach him from outside? By advertising through a newspaper, obviously. There seems to be no other option, fortunately we have only one newspaper to worry about. Here are excerpts from the Daily Gazette over the past two weeks. 'The girl in the black boa at the Prince's Skating Club'- we can pass that on. 'Of course Jimmy won't break his mother's heart'- that seems inappropriate. 'The woman who fainted on the Preston bus'- she's not interested in me. 'Every day my heart yearns'- the dull sounds, Watson - the dull sounds without diminution! Ah, that's a little more possible. Listen to this :'Be patient. Let's find some concrete ways to communicate. Meanwhile, this article. G.'That was two days after Mrs. Warren's lodger arrived. It's believable, isn't it? The English can be understood by the mysterious person, even if he cannot print it. Let's see if we can pick up that clue again. Yes, here we are - three days later. \"I am making successful arrangements. Patience and prudence. The clouds will be gone. G.'Nothing for a week after that. Then comes the most definitive one :'The path becomes clear. If I get any signal message, remember the agreed code - one A, two B, and so on. You'll hear soon. G.'It was in yesterday's newspapers, and nothing is in today's newspapers. It was well suited to Mrs. Warren's lodger. If we wait a little longer, Watson, I have no doubt that this matter will grow more intelligent."
+  },
+  "60": {
+   "sim": 0.836,
+   "chrf": 50.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "So it was proved; because in the morning my friend was standing near the fire behind the fire, and he had a smile on his face full of satisfaction."
+  },
+  "61": {
+   "sim": 0.947,
+   "chrf": 60.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What Watson?\" he shouted, taking the paper off the table. \"A tall red house with white stone facades. The third floor. Second window on the left. After the end. G. \"That is sufficiently certain. I think we should do a little reconnaissance of Mrs. Warren's neighborhood after breakfast. Ah, Mrs. Warren! What news have you brought this morning?"
+  },
+  "62": {
+   "sim": 0.627,
+   "chrf": 44.3,
+   "ratio": 0.8,
+   "why": [],
+   "back": "Our client suddenly came into the room with a new development column and jumped up.",
+   "old_ta": "எங்க கிளைண்ட்டோட கிளைண்ட் திடீர்னு ரூமுக்குள்ள வந்து ஒரு புது விஷயத்த பத்தி சொன்னாரு, அது ரொம்ப முக்கியமான விஷயம்னு தெரிஞ்சது.",
+   "old_sim": 0.279,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "63": {
+   "sim": 0.809,
+   "chrf": 43.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It's a police matter, Mr. Holmes!\" she shouted. \"I don't want this anymore! Let him leave with his possessions. I would have gone straight to him, but I thought it was reasonable to get your point first. But my patience has run out, and about my pushing my dad... \""
+  },
+  "64": {
+   "sim": 0.46,
+   "chrf": 30.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "What should I talk to Warren Ayer about?"
+  },
+  "65": {
+   "sim": 0.423,
+   "chrf": 49.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Using him harshly anyway."
+  },
+  "66": {
+   "sim": 0.572,
+   "chrf": 60.4,
+   "ratio": 1.63,
+   "why": [],
+   "back": "But who used him harshly?"
+  },
+  "67": {
+   "sim": 0.942,
+   "chrf": 60.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Aha! And that's what we want to hear! That happened this morning, sir. Mr. Warren is a timekeeper at Morton and Waleeds on Tottenham Court Road. He must leave the house by seven o'clock. Well, he hadn't even gone ten feet this morning when two men came up behind him, put a coat on his head, and bundled him into a taxi on the side of the road. They drove him for an hour, unlocked the door and shot him outside. He collapsed on the road and he did not know what happened to the taxi. When he woke up, he realized he was in Hampstead Heath; so he took the bus home, and now he's lying on his couch, and I came straight to tell you what happened."
+  },
+  "68": {
+   "sim": 0.94,
+   "chrf": 51.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Very interesting,\" Holmes said. \"Did he notice the look of these men - did he hear them talking?\""
+  },
+  "69": {
+   "sim": 0.768,
+   "chrf": 43.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"No; he is completely bewildered. He knows that something has been lifted by magic and something has been lowered by magic. There were at least two of them, maybe even three."
+  },
+  "70": {
+   "sim": 0.664,
+   "chrf": 41.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Is this attack connected to your shelter?\""
+  },
+  "71": {
+   "sim": 0.889,
+   "chrf": 58.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Well, we lived there for fifteen years, and nothing like this had ever happened before. I hate him. Money is not everything. I will send him out of my house before this day is out. \""
+  },
+  "72": {
+   "sim": 0.834,
+   "chrf": 53.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Wait a minute, Mrs. Warren. Don't make any hasty decisions. I am beginning to think that this issue may be more important than it first appears. It is now clear that there is something at stake for the occupant of your accommodation. It is also clear that her enemies, waiting at your doorstep, have mistaken your husband for her in the foggy morning light. When they found out they had made a mistake, they released him. We can only guess what they would have done if it wasn't so wrong. \""
+  },
+  "73": {
+   "sim": 0.433,
+   "chrf": 37.8,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Well, what should I do, sir? Hommes?"
+  },
+  "74": {
+   "sim": 0.713,
+   "chrf": 39.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I'd love to see that person staying at your house, Mrs. Warren.\""
+  },
+  "75": {
+   "sim": 0.765,
+   "chrf": 35.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I don't know how to manage it if I just break the door and walk in. I always hear him open the plate after I step off it."
+  },
+  "76": {
+   "sim": 0.683,
+   "chrf": 34.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"He has to take the plate inside. We can hide and watch him do it. \""
+  },
+  "77": {
+   "sim": 0.653,
+   "chrf": 63.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "The owner thought for a moment."
+  },
+  "78": {
+   "sim": 0.821,
+   "chrf": 40.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Well, sir, there is a box room in front. You can put a mirror, maybe, if you're behind the door - \""
+  },
+  "79": {
+   "sim": 0.839,
+   "chrf": 52.9,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Special!\" said Holmes. When does he eat lunch?"
+  },
+  "80": {
+   "sim": 0.988,
+   "chrf": 83.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"About one, sir.\""
+  },
+  "81": {
+   "sim": 0.955,
+   "chrf": 69.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then Dr. Watson and I will come in due time. For now, Mrs. Warren, goodbye."
+  },
+  "82": {
+   "sim": 0.867,
+   "chrf": 48.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "At twelve-thirty we were on the stairs of Mrs. Warren's house. It was a tall, thin, yellow brick building on Great Ohm Street. It was a narrow street on the northeast side of the British Museum. Being on the corner of the street, it showed the luxurious houses down Howe Street. Holmes laughed and pointed to one of them. It is a residential block. It was protruding outward, attracting everyone's eye."
+  },
+  "83": {
+   "sim": 0.727,
+   "chrf": 56.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Look, Watson!\" he said. 'The red house with the stones high.'The signal station is right. We know the location and we know the code for it; so our task should definitely be simple. The window has a card that says'For Rent '. It is clear that it is an empty flat with access to the partner. Well, Mrs. Warren, what now?"
+  },
+  "84": {
+   "sim": 0.896,
+   "chrf": 61.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I have everything ready for you. If you both come up and leave your shoes on the landing, I'll put them there now."
+  },
+  "85": {
+   "sim": 0.864,
+   "chrf": 55.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It was the best hideaway she had ever organized. The mirror was placed so that we could see the front door very clearly while sitting in the dark. As soon as we were seated, Mrs. Warren left us. Then a bell rang in the distance, and our mysterious neighbor rang the bell. Immediately the landlord came with the plate, placed it on the chair near the closed door, and then, she was trampled by force. We leaned together against the corner of the door and fixed our eyes on the mirror. Suddenly, the sound of the landlord's footsteps stopped, and an opening was heard, the handle swung, and two thin hands came out and picked up the tray on the chair. A second later it was hastily moved, and I saw a dark, beautiful, horrified face peering into the narrow opening of the box room. Then the door opened forcefully, the handle was turned once more, and all was quiet. Holmes took off my shirt, and we both went down the stairs together."
+  },
+  "86": {
+   "sim": 0.851,
+   "chrf": 53.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I'll call back in the evening,\" he told the expectant homeowner. \"Watson, I think we'd better discuss this business in our own apartment.\""
+  },
+  "87": {
+   "sim": 0.73,
+   "chrf": 43.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"As you can see, my guess is correct,\" he said, speaking from the depths of his easy chair. \"Some others have come in lieu of shelter. We need to find a woman, not a normal woman, Watson, I didn't expect this."
+  },
+  "88": {
+   "sim": 0.99,
+   "chrf": 75.4,
+   "ratio": 2.08,
+   "why": [],
+   "back": "\"She saw us.\""
+  },
+  "89": {
+   "sim": 0.842,
+   "chrf": 66.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Well, she saw something that worried her. That's certain. The general sequence of events is pretty clear, isn't it? A couple are seeking refuge from a far worse and imminent danger in London. The magnitude of that risk is the severity of their precautions. The man, who has some work to do, wants to leave the woman in complete safety while he does it. It was not an easy problem, but he solved it in an original way and so effectively that the landlord who was feeding her did not even know of her existence. As is now clear, the printed messages were intended to prevent her gender from being discovered through her writing. The man cannot come near the woman, and if he does, he will direct their enemies towards her. Unable to communicate with her directly, he seeks out a newspaper's seizure program. So far, everything is clear."
+  },
+  "90": {
+   "sim": 0.638,
+   "chrf": 72.9,
+   "ratio": 0.72,
+   "why": [],
+   "back": "But what is the root of it?"
+  },
+  "91": {
+   "sim": 0.92,
+   "chrf": 52.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes, Watson - as usual very practical! What is its root? Mrs. Warren's bizarre problem gets a little bigger and takes on a sinister aspect as we go along. All I can say is: this is no ordinary romantic adventure. You saw the woman's face as a sign of danger. We also heard of an attack on the landlord, which was undoubtedly made for the lodger. These warnings and the urgent need for secrecy argue that this is a matter of life and death. Mr. The attack on Warren shows that no matter who the enemy is, they are unaware that the male tenant has been replaced by a female tenant. It's a very strange and complicated thing, Watson."
+  },
+  "92": {
+   "sim": 0.801,
+   "chrf": 39.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Why do you want to go further into it? What do you want to get out of it?"
+  },
+  "93": {
+   "sim": 0.889,
+   "chrf": 36.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Really? It's art for art's sake, Watson. I think you read about cases when you saw medicine, not thinking about the fees."
+  },
+  "94": {
+   "sim": 0.988,
+   "chrf": 90.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"For my education, Holmes.\""
+  },
+  "95": {
+   "sim": 0.897,
+   "chrf": 46.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Watson, education is endless. It is a series of lessons, the last of which is the best. This is an instructive event. There is no money or fame in it, but one wants to make it right. By dusk, we will have taken a step forward in our investigation."
+  },
+  "96": {
+   "sim": 0.925,
+   "chrf": 63.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "When we returned to Mrs. Warren's room, the gloom of a London winter evening had thickened into a grey curtain, a dead monotony, broken only by the sharp yellow squares of the windows and the dim glow of the gas lights. As we looked out of the dark saloon of the hostel, a dim light shone up from the darkened area."
+  },
+  "97": {
+   "sim": 0.828,
+   "chrf": 56.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Someone is moving in that room,\" whispered Holmes, his lean and eager face stretched out towards the windowpane. \"Yes, I can see his shadow.\" Look, he's back! He holds a candle in his hand. Now he's looking around. He wants to make sure she is alert. Now he starts to lighten up. Watson, carry the message that we need to check on each other. There is only one light source - and that is certainly one. Well, if that's the case. How many people did you create? Twenty. Same for me. That's D. At means - that is sufficiently understandable. Another t. Of course this will be the beginning of the second word. Now, if that's the case - TENDA. Stop. That can't be all, Watson? The Atenta did not give any meaning. A person's initials are DA. Unless it is, it is not the best of the three words, at, den, and da. Well, here it is again! What is it That's it - why, it's the same news again. Curious, Watson, very curious. Now he's out again! Why does he repeat it a third time. Watch out three times! How often does he repeat it? No, that seems to be the end. He stepped away from the window. What do you think of this, Watson?"
+  },
+  "98": {
+   "sim": 0.722,
+   "chrf": 60.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "A symbolic message, Holmes."
+  },
+  "99": {
+   "sim": 0.791,
+   "chrf": 30.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "My friend suddenly grinned and understood. \"That's not such a vague code, Watson,\" he said. \"Because it is Italian! The'a'means to call a girl. 'Aware! Warning! Warning! How are you, Watson?"
+  },
+  "100": {
+   "sim": 0.311,
+   "chrf": 33.3,
+   "ratio": 2.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "I hope you have done it right."
+  },
+  "101": {
+   "sim": 0.933,
+   "chrf": 55.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Don't have any doubt. This is a very urgent message, and it has been said three times to make it more urgent. But beware of what? Wait a moment, he comes back to the window."
+  },
+  "102": {
+   "sim": 0.851,
+   "chrf": 65.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Again we saw the faint image of a reclining man and the motion of the small flame across the window as the signals were renewed. They came faster than before - it was difficult to follow them."
+  },
+  "103": {
+   "sim": 0.835,
+   "chrf": 41.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Pericolo - Pericolo - hey, what's that Watson? Isn't it'dangerous '? Yes, God, that is a danger signal. Here he is again! 'Beri.'Hello, what is this?"
+  },
+  "104": {
+   "sim": 0.9,
+   "chrf": 56.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Suddenly the light went out, the glittering square of the window disappeared, and the bright windows on the third floor seemed like a dark band around the tall building with layers of glitter. The last warning cry was suddenly stopped. How and by whom? The same thought occurred to both of us at that moment. Holmes, leaning against the window, stood up."
+  },
+  "105": {
+   "sim": 0.846,
+   "chrf": 46.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"This is serious, Watson,\" he growled. \"Something is wrong! Why should such a message be stopped? I need to contact Scotland Yard about this - but it is too urgent for us to leave."
+  },
+  "106": {
+   "sim": 0.734,
+   "chrf": 42.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"May I call the police?\""
+  },
+  "107": {
+   "sim": 0.896,
+   "chrf": 63.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"We need to define the situation a little more clearly. It may have some more naive explanations. Let's go through ourselves and see what we can make of it, Watson."
+  },
+  "108": {
+   "sim": 0.91,
+   "chrf": 57.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "As we walked briskly down Howe Street, I looked back at the building we had left. There, a shadow of a head faintly appeared in the upper window, and a woman's head, tense and tight, stared out into the night, waiting breathlessly for the update of that interrupted message. At the door of the apartments on Howe Street, a man with a neckband around his neck and a cloak was leaning against the handlebar. He was startled when the hall light fell on our faces."
+  },
+  "109": {
+   "sim": 0.852,
+   "chrf": 38.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Holmes!\" he shouted."
+  },
+  "110": {
+   "sim": 0.929,
+   "chrf": 65.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Why Gregson!\" said my friend as he shook hands with the Scotland Yard detective. \"Trips end with meetings of lovers. What brought you here?"
+  },
+  "111": {
+   "sim": 0.886,
+   "chrf": 55.0,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"I expect the same reasons that brought you in,\" Gregson said. \"I can't imagine how you got into this.\""
+  },
+  "112": {
+   "sim": 0.572,
+   "chrf": 51.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Different strands, but leads to the same problem. I'm picking up the signals."
+  },
+  "113": {
+   "sim": 0.726,
+   "chrf": 49.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Signal?"
+  },
+  "114": {
+   "sim": 0.932,
+   "chrf": 59.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, from that window. They are broken in the middle. We came to see the cause. But it doesn't seem to make any sense to me to continue in this business because it's safe in your hands. \""
+  },
+  "115": {
+   "sim": 0.859,
+   "chrf": 47.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Wait a minute!\" cried Gregson eagerly. \"I do you a favour, Mr. Holmes, I have never been in a case where I felt strong enough to have you by my side. There is only one exit to these apartments, so he is safe."
+  },
+  "116": {
+   "sim": 0.567,
+   "chrf": 76.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Who is he?"
+  },
+  "117": {
+   "sim": 0.784,
+   "chrf": 52.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, we've won you over at least once, Mr. The Homes. You must beat us this time at least. \"He said, striking his stick hard into the ground. On the ledge, a cab driver, whip in hand, walked from a four-wheeler parked on the other side of the street. \"I am your father. Will you introduce me to Sherlock Holmes? \"he said to the cab driver. \"This is Mr. Finkerton from the American Agency for Human Rights. Laverton. \""
+  },
+  "118": {
+   "sim": 0.965,
+   "chrf": 62.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Is he the hero of the Long Island Cave mystery?\" asked Holmes. \"Sir, it was a pleasure to meet you.\""
+  },
+  "119": {
+   "sim": 0.892,
+   "chrf": 53.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The American, a quiet, professional young man, with a clean shaven, axe-like face, was embarrassed to hear words of praise. \"I am now on the path of my life, Mr. Holmes, \"he said. \"If I can get Gorgiano -\""
+  },
+  "120": {
+   "sim": 0.762,
+   "chrf": 56.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"What! Is the Red Circle Gorgias?"
+  },
+  "121": {
+   "sim": 0.803,
+   "chrf": 49.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Oh, does he have a European reputation? Well, we found out all about him in the US. We know he's down to fifty kills, yet we don't have any positive thing that can hit him. I have chased him out of New York, been close to him in London for a week, and am waiting to catch him on some pretext. Mr. Gregson and I found him in the big rented house, which has only one door, so he could not slip away from us. Three people have come out since he moved in, but I can tell you for sure he can't be one of them."
+  },
+  "122": {
+   "sim": 0.887,
+   "chrf": 49.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Mr. Holmes is talking about signals,\" Gregson said. As usual, I expect he knows a lot of things we dont."
+  },
+  "123": {
+   "sim": 0.852,
+   "chrf": 56.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Holmes explained the situation in some clear terms, as it seemed to us. The American clapped his hands in frustration."
+  },
+  "124": {
+   "sim": 0.704,
+   "chrf": 19.2,
+   "ratio": 2.23,
+   "why": [],
+   "back": "\"He's watching us!\" he shouted."
+  },
+  "125": {
+   "sim": 0.366,
+   "chrf": 89.3,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "Why do you think so?"
+  },
+  "126": {
+   "sim": 0.651,
+   "chrf": 55.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, that's how it finds itself, isn't it? Here he is, sending messages to an associate - there are many in his gang in London. Then suddenly, when he was telling them that they were in danger according to your account, he stopped it. He could have suddenly seen us in the street from the window, or understood in some way how close the danger was, and what could be the sense except that he had to act immediately to escape it? What do you say, Mr. Hommes?"
+  },
+  "127": {
+   "sim": 0.536,
+   "chrf": 47.0,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "We need to go up immediately and see it for ourselves."
+  },
+  "128": {
+   "sim": 0.719,
+   "chrf": 64.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "But we have no orders for his arrest."
+  },
+  "129": {
+   "sim": 0.893,
+   "chrf": 43.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"He is in a suspicious situation where there is no movement of people,\" Gregson said. \"That is enough now. If we catch him, we'll see if New York can save us from having to detain him. I now take responsibility for arresting him."
+  },
+  "130": {
+   "sim": 0.936,
+   "chrf": 56.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Our official detectives may err on the side of intelligence, but never in courage. Gregson climbed the official stairs of Scotland Yard with the same calm and professional appearance as he did to arrest this hopeless killer. The Pinkerton man tried to push him away, but Gregson firmly pushed him back. The London Dangers are the speciality of the London Force."
+  },
+  "131": {
+   "sim": 0.81,
+   "chrf": 53.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The door of the apartment on the left of the third floor was open. Gregson pushed it open. Inside, everything was quiet and dark. I picked up a matchstick and lit the detective's lamp. When I did, and the light turned into a flame, we all gasped in surprise. The carpetless room had freshly spilled blood on its contract boards. The red lines were pointing at us and went out of an inner room, the door of which was closed. Gregson opened it and placed his lamp in full light before him, and we all looked eagerly over his shoulders."
+  },
+  "132": {
+   "sim": 0.857,
+   "chrf": 52.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "In the middle of the deserted room, a large figure of a man was leaning. His clean-shaven, contorted face was grotesquely hideous in its curves, and his head was encircled in a terrible red blood circle, lying in a wide wet circle on the white woodwork. His knees were raised, his hands were thrown out in pain, and the white grip of a dagger was stabbed deep into his body from the center of his wide, brown, upward-raised throat. However big he was, he must have fallen like a cow on a ledge before that terrible blow. A two-pronged blade with a horn handle was lying on the ground near his right hand, and a black glove was beside it."
+  },
+  "133": {
+   "sim": 0.735,
+   "chrf": 47.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh! This is Black Corgiano! \"shouted the American detective. This time someone has overtaken us."
+  },
+  "134": {
+   "sim": 0.947,
+   "chrf": 66.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"There's a candle in the window, Mr. Holmes, \"said Gregson. What, what are you doing?"
+  },
+  "135": {
+   "sim": 0.948,
+   "chrf": 64.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Holmes walked across, lit the candle, and threw it back and forth through the window panes. Then he peered into the darkness, blew out the candle, and threw it on the ground."
+  },
+  "136": {
+   "sim": 0.822,
+   "chrf": 58.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I think that will help you,\" he said. He came closer and stood in deep thought as the two experts examined the body. \"You say three people came out of the apartment while you were waiting downstairs,\" he said finally. Have you observed them closely?"
+  },
+  "137": {
+   "sim": 0.989,
+   "chrf": 75.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Yes, I did.\""
+  },
+  "138": {
+   "sim": 0.896,
+   "chrf": 59.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Was there a man about thirty years old, black-bearded, dark-skinned, middle-aged?\""
+  },
+  "139": {
+   "sim": 0.953,
+   "chrf": 62.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Yes, he was the last one to pass me by.\""
+  },
+  "140": {
+   "sim": 0.703,
+   "chrf": 45.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"He is your master, and I want to know about him. I will describe him, and we have a very good summary of his footprint. That will be enough for you."
+  },
+  "141": {
+   "sim": 0.697,
+   "chrf": 48.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Not many of the millions of people in London, Mr. Homes. \""
+  },
+  "142": {
+   "sim": 0.781,
+   "chrf": 57.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Maybe not. That's why I thought it best to call this woman to your aid."
+  },
+  "143": {
+   "sim": 0.805,
+   "chrf": 46.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "We all looked back at those words. At the doorstep, a tall, beautiful woman stood - she was the mysterious tenant staying at the Bloomsbury house. Slowly she came forward, her face pale with fear, her eyes sharp, and with a terrible look, staring at the dark figure on the ground."
+  },
+  "144": {
+   "sim": 0.92,
+   "chrf": 59.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You killed him!\" she murmured. \"Oh, Tio Mio, you have killed him!\" I heard the rapid pace of her breath, and she jumped into the air screaming in joy. She danced around the room, her hands clapping, her irises twinkling with delightful surprise, and a thousand beautiful Italian screams emanating from her lips. It was both terrifying and amazing to see such a woman so happy to witness such a spectacle. Suddenly she stopped and looked at us all with a question mark."
+  },
+  "145": {
+   "sim": 0.802,
+   "chrf": 45.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But you! You're a cop? You were the one who killed Giuseppe Corgiano. Isn't that true?"
+  },
+  "146": {
+   "sim": 0.804,
+   "chrf": 45.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"We are the police, Mom.\""
+  },
+  "147": {
+   "sim": 0.778,
+   "chrf": 44.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "She looked around the room."
+  },
+  "148": {
+   "sim": 0.837,
+   "chrf": 66.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"But where is Genaro?\" she asked. \"This is my husband, Genaro Luca. I'm Emilia Lucca and we're both from New York. Where is Jenaro? He phoned me from this window at this time, and I ran with all my speed."
+  },
+  "149": {
+   "sim": 0.949,
+   "chrf": 51.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I was the one who called,\" Holmes said."
+  },
+  "150": {
+   "sim": 0.56,
+   "chrf": 32.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"You! How did you get on?"
+  },
+  "151": {
+   "sim": 0.623,
+   "chrf": 40.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Your gesture is not difficult, mother. It is desirable that you stay here. I just said'Viennese'and I knew you would come. \""
+  },
+  "152": {
+   "sim": 0.789,
+   "chrf": 24.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The handsome Italian was surprised at my presence."
+  },
+  "153": {
+   "sim": 0.811,
+   "chrf": 55.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I don't know how you know all this,\" she said. \"Giuseppe Corgiano - how could he...\" she paused, her face suddenly bright with pride and joy. \"Now you know! My genie! My wonderful, beautiful Genaro, who had kept me safe from all harm, he did it, and with his own mighty hand slew the demon! Oh, Genaro, how wonderful you are! What woman could be worthy of such a man?"
+  },
+  "154": {
+   "sim": 0.644,
+   "chrf": 35.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Okay, ma'am. Laca, \"said a bored Gregson, putting his hand on the woman's shirt, and she, as unemotional as a Notting Hill rowdy,\" I am not yet clear who or what you are; but you have spoken to the extent of saying that you must see us in court. \""
+  },
+  "155": {
+   "sim": 0.851,
+   "chrf": 57.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"One minute, Gregson,\" said Holmes. \"I think this lady is as eager to get the information as she is to give it to us. Do you understand or not, Mom, that your husband will be arrested and tried for the death of the man in front of us? What you say can be used as evidence. But if you think he was not acting for criminal purposes and he wanted to know that, you couldn't serve him better than to tell us the whole story. \""
+  },
+  "156": {
+   "sim": 0.937,
+   "chrf": 66.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now that Gorgiano is dead, we will fear nothing,\" the woman said. \"He is a devil and a demon, and there can be no judge in the world who can punish my husband for killing him.\""
+  },
+  "157": {
+   "sim": 0.723,
+   "chrf": 54.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"If so,\" said Holz, \"my suggestion is that we lock this door and leave things as we see them, and go to this lady in her room and listen to what she has to say to us and then we can come to a conclusion.\""
+  },
+  "158": {
+   "sim": 0.759,
+   "chrf": 43.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Half an hour later, the four of us were sitting in Signora Luca's small salon. He was describing those terrible events. We saw the end of it by accident. He spoke in fast and fluent but unconventional English. To make it clearer, I write without grammatical errors."
+  },
+  "159": {
+   "sim": 0.879,
+   "chrf": 61.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I was born in Poslipo, near Naples,\" she said, \"and I am the daughter of Augusto Barelli. He was the chief prosecutor of the area and at one time a deputy. Genaro was in my father's service, and I loved him as any woman would. She had neither money nor position - only her beauty, strength and energy - so my father was against this marriage. We both ran away together, got married in Bari, and sold my jewellery because I needed money to go to America. This happened four years ago, and we have been in New York ever since."
+  },
+  "160": {
+   "sim": 0.805,
+   "chrf": 59.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"We were very lucky in the beginning. Genaro did an Italian gentleman a favor - he saved him from some rowdies in the place that was called Bouvary, thereby making a powerful friend. His name is Tito Castelot, and he is the senior partner in a large company called Castelot and Zampa, which are major fruit importers in New York. Signor Zampa is unwell, and our new friend Castelot holds all the power within the company, which employs over three hundred men. She took my husband in her service, made him the head of a department, and was kind to him in every way. Signor Castelot was an unmarried man, and I believe he felt that Genaro was his son, and my husband and I loved him as our father. We bought a small house in Brooklyn and decorated it, and our future was assured when that black cloud appeared, soon to cover our skies."
+  },
+  "161": {
+   "sim": 0.831,
+   "chrf": 64.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "One night, when Genaro returned from his work, he brought a countryman with him. His name was Gorgiano, who also came from Poslipo. You are the witness, he is a great man, because you have seen his corpse. His body was not only that of a giant, but everything about him was strange, gigantic, and terrible. His voice sounded like thunder in our little house. There is no room for even the rotation of his big hands when he speaks. His thoughts, emotions, and passions were all exaggerated and monstrous. He spoke, or roared, and the others could only sit and listen, terrified and shaken by the flow of those mighty words. His eyes burned towards you and kept you in his mercy. He is a terrible and wonderful man. I thank God that he is dead!"
+  },
+  "162": {
+   "sim": 0.722,
+   "chrf": 56.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He came back. But I knew that Genaro was not as happy as I was when I saw him. My sinful husband sat pale and tired, listening to endless ramblings about political and social questions. Genaro didn't say anything, but since I knew him well, I could read some emotion in his face that I had never seen before. At first I thought it was a joke. Then, gradually, I understood that it was more than just hatred. It is fear - deep, secret, shrinking fear. That night - the night I read his horror - I put my arms around him, with all the love he had for me and all that he held high, and begged him not to hide anything from me, and to tell me why this great man was hiding him."
+  },
+  "163": {
+   "sim": 0.771,
+   "chrf": 61.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He told me, my heart was as hard as ice when I heard it. My sin Genaro, in his cruel and fiery days, when the whole world seemed to be against him and his mind was half mad with the injustices of life, joined the Red Circle, a Napoli association that was an ally of the old Carbonari. The vows and secrets of this brotherhood are terrible, but once inside its rule there is no escape. When we fled to the United States, Genaro thought he had given up everything permanently. The horror he felt when he met the same man who had committed himself in Naples one evening in the streets was the giant Gorgiano, who had earned the name of'Death'in the south of Italy because he was red in killing! He had come to New York to escape the Italian police, and he had already planted a branch of this dreaded guild in his new home. Genaro told me all this, and showed me an invitation he had received that day, which stated that a meeting would be held on a certain date, and that he was to attend."
+  },
+  "164": {
+   "sim": 0.868,
+   "chrf": 59.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That was not enough, but worse was to come. I had noticed for some time that when Gorgiano visited us, he spoke to me, as usual, much in the evening; and though his words were dictated to my husband, his terrible, wild, wild eyes were always upon me. One night, his secret was revealed. I awakened in him what he called'love'- the love of an animal - a savage love. Genaro had not yet returned, when he arrived. He entered, took me in his strong arms, hugged me like a bear, covered me with kisses, and begged me to come with him. I was screaming and fighting when Genaro walked in and attacked him. He knocked Genaro unconscious and ran away from the house, never to enter it again. We met a deadly enemy that night."
+  },
+  "165": {
+   "sim": 0.782,
+   "chrf": 54.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A few days later, the meeting came. Genaro returned from the meeting with a face that suggested something terrible had happened. And it was worse than we thought. The funds of the Society were raised by threatening rich Italians with violence if they refused the money. Our dear friend and patron, Castelot, seems to have been approached. He refused to give in to the threats and gave the notices to the police. It was decided to make them an example so that no more victims would revolt. The meeting was arranged so that he and his house would be blown up by a dynamite bomb. Who will do the work? When Genaro dipped his hand into the bag, he saw the enemy's hideous face laughing. It was undoubtedly premeditated in some way, for it was the order of the murder, the deadly circle with the red circle in his palm. He must kill his best friend, or he will reveal himself and make me his comrades'revenge. Not only were they not allowed to hurt themselves by hurting those they feared or hated, but they were also punished by hurting those they loved, and the knowledge of this was a terrible fear in my poor Genaro's head and nearly drove him mad."
+  },
+  "166": {
+   "sim": 0.884,
+   "chrf": 54.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"We sat together all that night, our hands clasped around each other, each one adding strength to the other for the adversities that lay ahead of us. It was decided to try the next evening. My husband and I left for London by noon, but before that he had given our host a full warning of the danger and had also left information with the police that could have saved his life in the future."
+  },
+  "167": {
+   "sim": 0.916,
+   "chrf": 58.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The others, gentlemen, you know. We were sure that our enemies would follow us like a shadow. Gorgiano had personal reasons for seeking revenge, but we know how ruthless, cunning, and incorrigible he was anyway. There are plenty of stories about his terrifying powers in both Italy and the United States. If they ever used it, it would be now. My beloved, taking advantage of the few clear days available when we set out, arranged for me to have a shelter so that no danger could reach me. He wanted to be free so that he could communicate with the American and Italian police. I don't know where he lived or how he lived. All I know is from newspaper articles. But once I looked out the window, I saw two Italians looking after the house, and I understood that Gorgiano had somehow found our hiding place. Finally Gennaro said through the message that he was giving me a signal from a certain window, but when the signals came they were only warnings, and they stopped abruptly. It is now clear to me that he knew that Gorgiano was nearby, thank God! He was ready for her when she arrived. Now, gentlemen, I want to ask you, is there anything we should fear from the law, or will any judge on earth convict my son-in-law for what he has done?"
+  },
+  "168": {
+   "sim": 0.782,
+   "chrf": 61.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Well, Mr. Gregson,\" said the American, looking at the officer, \"I don't know what your British viewpoint will be, but I think this mother's husband in New York will have a general vote of thanks.\""
+  },
+  "169": {
+   "sim": 0.685,
+   "chrf": 40.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"She should come with me and see the chief,\" replied Gregson. \"If what she says is true, I think neither she nor her husband need be afraid. But I don't understand how you got into this, Mr. Homes. \""
+  },
+  "170": {
+   "sim": 0.918,
+   "chrf": 70.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Education, Gregson, education. Still looking for knowledge at the old university. Well, Watson, you still have a sad and strange specimen to add to your collection. It's not eight o'clock, it's a Wagner night at Covent Garden! If we hurry, we can be on time for the second play."
+  }
+ }
+}

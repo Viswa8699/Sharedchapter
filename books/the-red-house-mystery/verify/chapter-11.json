@@ -1,0 +1,810 @@
+{
+ "chapter": 11,
+ "paras": 113,
+ "suspect_before": 4,
+ "fixed": 0,
+ "suspect_after": 4,
+ "median_ratio": 1.21,
+ "mean_sim": 0.793,
+ "paras_detail": {
+  "1": {
+   "sim": 0.832,
+   "chrf": 48.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"There is one thing we must realize immediately,\" said Anthony, \"and if we do not find it easily, we cannot find it at all.\""
+  },
+  "2": {
+   "sim": 0.858,
+   "chrf": 33.2,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"So you're saying we don't have time?\""
+  },
+  "3": {
+   "sim": 0.796,
+   "chrf": 37.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"There is no time, no opportunity. This would be a comforting thought for someone as lazy as I am."
+  },
+  "4": {
+   "sim": 0.538,
+   "chrf": 40.3,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "But if we can't see properly, it makes it very difficult."
+  },
+  "5": {
+   "sim": 0.648,
+   "chrf": 38.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It will be hard to find, but it will be very easy to see. For example, this paragraph could begin in Kelly's bedroom. Well, now we know it is not."
+  },
+  "6": {
+   "sim": 0.674,
+   "chrf": 27.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We don't know of any such thing,\" Bill said."
+  },
+  "7": {
+   "sim": 0.722,
+   "chrf": 50.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"We know for the purposes of our search. Obviously we can't go into Kaylee's bedroom and knock on her closet; so, if we're going to look for it, we have to assume it didn't start there. \""
+  },
+  "8": {
+   "sim": 0.848,
+   "chrf": 29.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Oh, I see.\" Bill thought, chewing on a grasshopper. \"Anyway, it doesn't start at the floor level, does it?\""
+  },
+  "9": {
+   "sim": 0.722,
+   "chrf": 35.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Maybe not. Well, we're moving forward."
+  },
+  "10": {
+   "sim": 0.942,
+   "chrf": 54.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You can wash the kitchen and all the parts of the house,\" Bill said after thinking it over. \"We can't go there.\""
+  },
+  "11": {
+   "sim": 0.682,
+   "chrf": 17.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Okay. And basement rooms, if any."
+  },
+  "12": {
+   "sim": 0.959,
+   "chrf": 68.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Well, that doesn't leave us with much.\""
+  },
+  "13": {
+   "sim": 0.805,
+   "chrf": 52.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No. Of course, the chance of us finding it is only one hundred percent, but we should consider which is the most likely location among the few places we can safely see it."
+  },
+  "14": {
+   "sim": 0.744,
+   "chrf": 45.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"The only rooms on the ground floor are the living rooms, the dining room, the library, the hallway, the billiard room, and the office rooms,\" Bill said."
+  },
+  "15": {
+   "sim": 0.707,
+   "chrf": 43.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes, that's it."
+  },
+  "16": {
+   "sim": 0.885,
+   "chrf": 40.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well, it's more likely to be in the office, right?\""
+  },
+  "17": {
+   "sim": 0.896,
+   "chrf": 42.6,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Yes. Except one. \""
+  },
+  "18": {
+   "sim": 0.806,
+   "chrf": 39.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "19": {
+   "sim": 0.848,
+   "chrf": 50.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Well, it's on the side of the house. The path should go from the point where it is closest to where it is supposed to go. Why make it longer when it goes under the house first?"
+  },
+  "20": {
+   "sim": 0.931,
+   "chrf": 60.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Yes, that's true. So, what do you think is the dining room or the library?"
+  },
+  "21": {
+   "sim": 0.954,
+   "chrf": 58.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes. And, a library to choose from. That is, for our selection. The servants would always be going to the dining rooms. We should not have much chance to look around properly. Besides, there is another thing to be taken into account. Mark has been keeping this a secret for a year. Can you keep it a secret in the dining room? Could Miss Norris have entered the dining room and left immediately after dinner, using the secret door without anyone looking? It would have been very dangerous."
+  },
+  "22": {
+   "sim": 0.871,
+   "chrf": 53.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Bill got up excited."
+  },
+  "23": {
+   "sim": 0.771,
+   "chrf": 45.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Come,\" he said, \"let's go to the library. If Kaylee comes in, we can pretend to pick a book."
+  },
+  "24": {
+   "sim": 0.736,
+   "chrf": 42.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Anthony slowly got up, took his hand, and returned home with him."
+  },
+  "25": {
+   "sim": 0.95,
+   "chrf": 56.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It was worth it to get into the library, ways or not. Antony could not help but look at the bookshelves of others. Once he entered the room, he wandered around to see what books the owner had read, or (more) had kept for the air the books gave the house. Mark was proud of his library. It was a collection of mixed books. The books he inherited from both his father and his patron; the books he bought for the editors he wished to support, either because he was interested or not interested; the books he ordered in beautifully constructed editions, partly because they were good on his shelves, and partly because they gave his rooms a noble colour, so that no man of quality could be without them; the old editions, the new editions, the expensive books, the cheap books - everyone, whatever their preference, could find something suitable for themselves in the library."
+  },
+  "26": {
+   "sim": 0.937,
+   "chrf": 56.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What do you like, Bill?\" asked Antony, looking from one shelf to another. \"Or do you always play billiards?\""
+  },
+  "27": {
+   "sim": 0.913,
+   "chrf": 49.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I would watch badminton sometimes,\" said Bill. \"It's in that corner.\" He waved."
+  },
+  "28": {
+   "sim": 0.854,
+   "chrf": 44.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Here?\" said Antony, walking towards it."
+  },
+  "29": {
+   "sim": 0.817,
+   "chrf": 43.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" he said immediately. \"Oh, no, it's not. It is on the right side. Mark did a major renovation of his library about a year ago. It's been over a week, he told us. He has a lot of scary things, doesn't he? '"
+  },
+  "30": {
+   "sim": 0.802,
+   "chrf": 64.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"This is very interesting,\" said Antony, as he sat down again and filled his tobacco."
+  },
+  "31": {
+   "sim": 0.844,
+   "chrf": 51.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "In fact, there were a lot of books. The four walls of the library were filled with books from floor to ceiling, the door and two windows alone were meant to live their own lives, even if they were unreadable. It seemed too hopeless a room for Bill to search for the secret opening."
+  },
+  "32": {
+   "sim": 0.803,
+   "chrf": 36.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"We have to take down every holy book,\" he said, \"before we make sure we don't miss it.\""
+  },
+  "33": {
+   "sim": 0.824,
+   "chrf": 60.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"In any case,\" said Antony, \"if we take them one by one, no one can doubt us of evil intentions. After all, what does one go into a library for, except to take books?"
+  },
+  "34": {
+   "sim": 0.285,
+   "chrf": 25.4,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "But there are terrible people."
+  },
+  "35": {
+   "sim": 0.678,
+   "chrf": 71.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Anthony's chimney now began to work satisfactorily, and he got up and walked slowly to the end of the wall opposite the door."
+  },
+  "36": {
+   "sim": 0.847,
+   "chrf": 43.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Well, let's see,\" he said. \"Let's see if they are very scary. Hello, here's your badminton. You read about it often, right?"
+  },
+  "37": {
+   "sim": 0.946,
+   "chrf": 49.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"If I read something.\""
+  },
+  "38": {
+   "sim": 0.886,
+   "chrf": 44.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Yes.\" He looked up and down the shelf. \"Sports and travel books are important. I love travel books, don't you?"
+  },
+  "39": {
+   "sim": 0.581,
+   "chrf": 24.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "They are usually very dull."
+  },
+  "40": {
+   "sim": 0.928,
+   "chrf": 65.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, anyway, some people like them very much,\" said Antony, in a condescending tone. He moved on to the next row of shelves. \"Drama. Restorationist playwrights. You can take most of them. However, as you well point out, many people seem to love them. Shaw, Wilde, Robertson - I love to read plays, Bill. There aren't many people who read that way, but readers are usually very curious. We will pass. \""
+  },
+  "41": {
+   "sim": 0.89,
+   "chrf": 45.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"We don't have much time,\" said Bill, sounding restless."
+  },
+  "42": {
+   "sim": 0.89,
+   "chrf": 47.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"We didn't do it. That's why we didn't lose anything. Poetry. Who are the readers of poetry now? When was the last time you read Paradise Lost, Bill?"
+  },
+  "43": {
+   "sim": 0.959,
+   "chrf": 59.4,
+   "ratio": 2.25,
+   "why": [],
+   "back": "\"Never.\""
+  },
+  "44": {
+   "sim": 0.732,
+   "chrf": 51.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I don't think so. When was the last time Miss Gallatin read The Excursion aloud to you?"
+  },
+  "45": {
+   "sim": 0.769,
+   "chrf": 27.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Actually, Betty - Miss Gallatin - is very curious - what is the name of the beggar?\""
+  },
+  "46": {
+   "sim": 0.712,
+   "chrf": 49.0,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Don't worry about his name. You have said enough. We are moving on to the next stage."
+  },
+  "47": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He moved on to the next shelf."
+  },
+  "48": {
+   "sim": 0.724,
+   "chrf": 53.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"History. Oh, there's a lot. I like the stories. Are you a member of the Johnson Club? I think Mark will be there. Memoirs of many courts - Smt. I hope that Caledin will read it. Anyway, biographies are as interesting as most novels, so why delay? Let's go through. \"He walked over to the next shelf and whistled suddenly. \"Hello, hello!"
+  },
+  "49": {
+   "sim": 0.804,
+   "chrf": 37.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"What's the matter?\" asked Bill, irritated."
+  },
+  "50": {
+   "sim": 0.829,
+   "chrf": 36.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Stay back. Put the crowd behind you, Bill. We're getting closer. Lectures, I gave my life. Lectures. Is Mark's father a priest, or is Mark naturally following them?"
+  },
+  "51": {
+   "sim": 0.62,
+   "chrf": 60.8,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"I believe his father was a priest. Oh, yes, I know he is the priest."
+  },
+  "52": {
+   "sim": 0.873,
+   "chrf": 55.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Ah, so these are Dad's books. Half an hour with infinity - I'll have to buy it from the library when I get back. The lost sheep, Jones on the Trinity, and the epistles of St. Paul are illustrated. Oh, Bill, we're in the middle of it. The shortest way, Rev. Sermons of Theodore Ussher - Hello!"
+  },
+  "53": {
+   "sim": 0.939,
+   "chrf": 64.9,
+   "ratio": 0.67,
+   "why": [],
+   "back": "\"What's the matter?"
+  },
+  "54": {
+   "sim": 0.77,
+   "chrf": 53.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"William, I am inspired. Be with me. \" Theodore took Usher's masterpiece, looked at it with a moment of happy smile, and then handed it to Bill."
+  },
+  "55": {
+   "sim": 0.62,
+   "chrf": 38.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Here, hold the mouse for a moment.\""
+  },
+  "56": {
+   "sim": 0.763,
+   "chrf": 34.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Bill obeyed and carried the book."
+  },
+  "57": {
+   "sim": 0.574,
+   "chrf": 39.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No, give it back to me. Go out to the hallway and see if Kaylee is listening somewhere. Say'hello'out loud if she asks."
+  },
+  "58": {
+   "sim": 0.963,
+   "chrf": 79.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Bill quickly went out, listened, and came back."
+  },
+  "59": {
+   "sim": 0.718,
+   "chrf": 7.1,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"It's okay.\""
+  },
+  "60": {
+   "sim": 0.756,
+   "chrf": 49.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Good.\" He picked up the book from the shelf again. \"Now, you can catch Usher. Hold him in your left hand - like this. With the right or right hand, hold this shelf firmly - like this. Now, when I say'pull ', pull slowly. Do you understand?"
+  },
+  "61": {
+   "sim": 0.948,
+   "chrf": 87.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Bill nodded, his face bright with excitement."
+  },
+  "62": {
+   "sim": 0.855,
+   "chrf": 41.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Good.\" Antony put his hand where the fat man had left it, and touched the back of the cupboard, \"Pull.\""
+  },
+  "63": {
+   "sim": 0.867,
+   "chrf": 53.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "The bill was pulled."
+  },
+  "64": {
+   "sim": 0.729,
+   "chrf": 31.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now keep on pushing. I'll just grab it straight away. Not hard, but that's all the pressure is."
+  },
+  "65": {
+   "sim": 0.731,
+   "chrf": 41.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "His fingers began to work again."
+  },
+  "66": {
+   "sim": 0.827,
+   "chrf": 55.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Suddenly, a row of shelves from top to bottom slowly opened and moved towards them."
+  },
+  "67": {
+   "sim": 0.798,
+   "chrf": 28.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Oh my God!\" said Bill, leaving the cupboard in surprise."
+  },
+  "68": {
+   "sim": 0.701,
+   "chrf": 52.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Anthony pushed the shelves, pulled Usher out of Bill's fingers, shifted him, then grabbed Bill's hand, led him to the sofa and made him lie down on it. Standing in front of him, he stood with deep adoration."
+  },
+  "69": {
+   "sim": 0.967,
+   "chrf": 48.6,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Watson, this is child's play,\" he said; \"child's play.\""
+  },
+  "70": {
+   "sim": 0.324,
+   "chrf": 7.8,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What is this ugliness?"
+  },
+  "71": {
+   "sim": 0.918,
+   "chrf": 67.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Antony smiled happily and sat down on the sofa next to him."
+  },
+  "72": {
+   "sim": 0.828,
+   "chrf": 36.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You don't need to explain,\" he said, tapping his knee; \"you look like Watson.\" It's a good thing you do, and I appreciate it."
+  },
+  "73": {
+   "sim": 0.993,
+   "chrf": 88.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, but really, Tony.\""
+  },
+  "74": {
+   "sim": 0.913,
+   "chrf": 51.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, my dear Bill!\" he said, and smoked quietly for a while, and then continued, \"that is what I have just come to say - a secret is a secret until you find it, and when you find it, you will wonder why others have not found it, and how it could have been a secret. This place has been here for many years, open to the library at one end and the shed at the other. Then Mark found it, and he immediately thought that others must have found it too. So he put the croquet box at the end of the shed and made it more difficult, and this end... \"He stopped, looked at the other man, and said,\" What's the bill? \""
+  },
+  "75": {
+   "sim": 0.768,
+   "chrf": 33.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "But he was like Bill Watson."
+  },
+  "76": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "77": {
+   "sim": 0.857,
+   "chrf": 56.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Of course, by the way, he rearranged his books. He picked up Nelson's life or three men in the boat or whatever, and accidentally discovered the secret. He instinctively thought that everyone else would pick up the book, Nelson's Life or Three Men in a Boat. He naturally thought that the secret would be safe if no one interfered with the wardrobe. When you said the books were rearranged a year ago - the time the croquet box appeared - of course, I guessed why. So I looked for the dullest books I could find, the ones that no one had read. Obviously, the wardrobe we wanted was a collection of instructional books by a middle Victorian priest."
+  },
+  "78": {
+   "sim": 0.877,
+   "chrf": 59.4,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Yes, I understand. But why were you so sure about that particular place?"
+  },
+  "79": {
+   "sim": 0.806,
+   "chrf": 52.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well, he had to mark that particular place in some book. I thought he would like to write'The Narrow Way'just above the entrance to that narrow lane. It was like he liked it."
+  },
+  "80": {
+   "sim": 0.79,
+   "chrf": 46.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Bill nodded to himself, thinking several times. \"Yes, it's very good,\" he said. You're a bad guy, Tony."
+  },
+  "81": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Tony laughed."
+  },
+  "82": {
+   "sim": 0.656,
+   "chrf": 23.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"You make me think so, and it makes me very happy, even if it hurts me.\""
+  },
+  "83": {
+   "sim": 0.925,
+   "chrf": 60.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Well, come on,\" said Bill, and he got up and extended a hand."
+  },
+  "84": {
+   "sim": 0.597,
+   "chrf": 24.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Where to come?"
+  },
+  "85": {
+   "sim": 0.7,
+   "chrf": 35.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Of course, he was just exploring the area.\""
+  },
+  "86": {
+   "sim": 0.521,
+   "chrf": 45.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Anthony nodded his head."
+  },
+  "87": {
+   "sim": 0.353,
+   "chrf": 24.6,
+   "ratio": 0.87,
+   "why": [
+    "meaning"
+   ],
+   "back": "Why not?"
+  },
+  "88": {
+   "sim": 0.813,
+   "chrf": 53.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, what are you expecting there?\""
+  },
+  "89": {
+   "sim": 0.864,
+   "chrf": 58.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I don't know. But you seem to think we might find something."
+  },
+  "90": {
+   "sim": 0.997,
+   "chrf": 87.1,
+   "ratio": 2.09,
+   "why": [],
+   "back": "\"Suppose we find Mark?\" said Antony quietly."
+  },
+  "91": {
+   "sim": 0.664,
+   "chrf": 69.9,
+   "ratio": 1.9,
+   "why": [],
+   "back": "I mean, do you really think he's there?"
+  },
+  "92": {
+   "sim": 0.421,
+   "chrf": 7.3,
+   "ratio": 1.81,
+   "why": [],
+   "back": "What if he were?"
+  },
+  "93": {
+   "sim": 0.917,
+   "chrf": 73.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Well, then, here we are.\""
+  },
+  "94": {
+   "sim": 0.812,
+   "chrf": 50.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Anthony went near the fireplace, threw out his smoke pipe ashes, and turned to Bill. He looked at her sternly, not speaking."
+  },
+  "95": {
+   "sim": 0.866,
+   "chrf": 52.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What are you going to tell him?\" he said finally."
+  },
+  "96": {
+   "sim": 0.708,
+   "chrf": 46.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"How do you say?"
+  },
+  "97": {
+   "sim": 0.991,
+   "chrf": 76.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Are you going to arrest him or help him escape?\""
+  },
+  "98": {
+   "sim": 0.839,
+   "chrf": 35.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I-I-I-Okay, of course, I-\" Bill began to stumble, then finished weakly, \"Well, I don't know.\""
+  },
+  "99": {
+   "sim": 0.666,
+   "chrf": 24.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Right. We need to change our minds, right?"
+  },
+  "100": {
+   "sim": 0.837,
+   "chrf": 46.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Bill did not answer. He walked restlessly through the room, looking around, his face in his own, as if he were standing periodically looking for the newly found door and trying to figure out what was behind it. Which side does he choose, the side of Mark or the side of justice?"
+  },
+  "101": {
+   "sim": 0.638,
+   "chrf": 30.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You know, you can't say'oh-air-hello'to him,\" Antony said, fittingly, as he broke down."
+  },
+  "102": {
+   "sim": 0.745,
+   "chrf": 42.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Bill looked at him in surprise."
+  },
+  "103": {
+   "sim": 0.71,
+   "chrf": 43.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"No,\" continued Anthony, \"you cannot say that my friend who is staying with you is Gillingham. We're going to play bowls. '"
+  },
+  "104": {
+   "sim": 0.819,
+   "chrf": 50.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Yes, it is very difficult. I don't know what to say. I forgot to mention Mark. \"He went to the window and looked out at the lawn. A gardener was cutting the grass skirts. Why does the lawn have to be unkempt because the homeowner is missing? It's still going to be sunny. What to do, he forgot Mark. Everything is going the way it was yesterday, and the sun is shining the way it was yesterday when everyone went golfing, and how can anyone in that room think of him as a fugitive killer, a fugitive from justice? How could he not think that this was no real tragedy, but a funny detective game that he and Anthony were playing together?"
+  },
+  "105": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He turned back to his friend."
+  },
+  "106": {
+   "sim": 0.587,
+   "chrf": 43.6,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Anyway,\" he said, \"you wanted to search the area, and now you've found it. Are you not going to do anything about it?"
+  },
+  "107": {
+   "sim": 0.599,
+   "chrf": 44.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "Anthony took her hand."
+  },
+  "108": {
+   "sim": 0.663,
+   "chrf": 36.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Let's go out again,\" he said. \"We cannot go in now. It is very dangerous when it is funny. Bill, I think you're a little scared. But I don't know what I'm afraid of. Anyway, you want to go, don't you? '"
+  },
+  "109": {
+   "sim": 0.904,
+   "chrf": 35.2,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Yes,\" Bill said firmly. \"We have to do it.\""
+  },
+  "110": {
+   "sim": 0.824,
+   "chrf": 48.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If so, if we have a chance this afternoon, we will explore that route. If we don't get that chance, we'll try tonight."
+  },
+  "111": {
+   "sim": 0.918,
+   "chrf": 73.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "They walked across the hall again and came out into the sunshine."
+  },
+  "112": {
+   "sim": 0.967,
+   "chrf": 63.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Do you really think Mark would be hiding there?\" asked Bill."
+  },
+  "113": {
+   "sim": 0.815,
+   "chrf": 41.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes,\" said Antony. \"Mark or -\" He suddenly raised himself. \"No,\" he muttered to himself, \"I won't let myself think that - not yet. It's very scary. \""
+  }
+ }
+}

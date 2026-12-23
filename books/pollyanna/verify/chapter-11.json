@@ -1,0 +1,669 @@
+{
+ "chapter": 11,
+ "paras": 92,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.26,
+ "mean_sim": 0.804,
+ "paras_detail": {
+  "1": {
+   "sim": 0.933,
+   "chrf": 58.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "It came in August. The month of August brought many surprises and some changes - but none of these came as a surprise to Nancy. After Pollyanna's visit, Nancy had begun to look for surprises and changes."
+  },
+  "2": {
+   "sim": 0.867,
+   "chrf": 69.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "First there was the cat."
+  },
+  "3": {
+   "sim": 0.713,
+   "chrf": 44.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "A feline was howling in a pitifully low voice in the distance by the side of the road. When she could not find out whose it was despite making a proper inquiry with the neighbours, Pollyanna brought it home immediately."
+  },
+  "4": {
+   "sim": 0.755,
+   "chrf": 40.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I was glad I didn't find out whose it was,\" she said cheerfully to her aunt; \"because I always wanted to bring it home. And I love cats. I know you would be happier living it here."
+  },
+  "5": {
+   "sim": 0.821,
+   "chrf": 38.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Miss Polly was shaken to see the pitiful, neglected little grey cub that Polly Anna had: Miss Polly had no interest in cats - even if they were beautiful, healthy, or clean."
+  },
+  "6": {
+   "sim": 0.534,
+   "chrf": 27.2,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh! Bad! What a dirty animal! It would also have become sick, very dry, and skinned. \""
+  },
+  "7": {
+   "sim": 0.742,
+   "chrf": 46.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I know, sin,\" Pollyanna cried softly, looking into the little creature's frightened eyes. \"It's very scary and very scary. Still don't know, we're going to keep it, but it doesn't know. '"
+  },
+  "8": {
+   "sim": 0.776,
+   "chrf": 36.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No - no one else,\" replied Miss Polly, with a sense of pressure."
+  },
+  "9": {
+   "sim": 0.759,
+   "chrf": 48.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Yes, they will,\" said Polliana, nodding, completely misunderstanding her aunt's words. \"I told everyone that if I didn't find where to keep it, I should keep it. I know it will make you happy - sin, little loneliness!"
+  },
+  "10": {
+   "sim": 0.769,
+   "chrf": 40.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Miss Polly tried to speak with her lips open, but to no avail. The curiosity and sense of helplessness that had often followed Baliana's visits now took hold of him."
+  },
+  "11": {
+   "sim": 0.877,
+   "chrf": 51.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Of course I know,\" said Pollyanna, hurriedly and gratefully, \"that after you have taken me away, you will not let a dear, little, lonely cat go hunting; which I told Mrs. Ford, when she asked if she would let me have it.\" Why, I had the Ladies'Aid, you know, the cat had none. I know you think so, \"she nodded happily, and ran out of the room."
+  },
+  "12": {
+   "sim": 0.882,
+   "chrf": 63.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"But, Pollyanna, Pollyanna,\" rebuked Miss Polly. \"I -\" But Pollyanna had already gone halfway to the kitchen, and called out:",
+   "old_ta": "\"ஆனால், பொல்லியானா, பொல்லியானா,\" என்று மிஸ் பொல்லி கண்டித்தார். \"நான்—\" ஆனால் பொல்லியானா ஏற்கனவே சமையலறைக்கு பாதி தூரம் சென்று கொண்டிருந்தாள், கூப்பிட்டுக் கொண்டிருந்தாள்:",
+   "old_sim": 0.509,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "13": {
+   "sim": 0.692,
+   "chrf": 38.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Nancy, Nancy, just look at this cute little cat that Grandma Bolli is going to bring with me!\" Grandma Bolli, who hated cats, leaned tiredly in her chair at the reception and was baffled, not knowing what to do."
+  },
+  "14": {
+   "sim": 0.919,
+   "chrf": 45.8,
+   "ratio": 0.8,
+   "why": [],
+   "back": "The next day it was a dog, dirtier and more pitiful than a cat; and again Miss Polly, bewildered, found herself a kind guardian and an angel of mercy - a role Pollyanna had unhesitatingly given her, and the woman, who hated dogs more than cats, was as powerless to resist as before."
+  },
+  "15": {
+   "sim": 0.857,
+   "chrf": 58.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Within a week, when Pollyanna brought home a boy and a girl and firmly stated that she would provide the same protection for him, Miss Pollyanna had something to say. This happened after this enlightenment.",
+   "old_ta": "ஒரு வாரத்திற்குள், பாலியானா ஒரு சிறுவன் மற்றும் ஒரு சிறுவனை வீட்டிற்கு கொண்டு வந்தாள், மேலும் அவனுக்கும் அதே பாதுகாப்பை உறுதியாகக் கோரியபோது, பாலியானாவுக்கு ஏதோ சொல்ல வேண்டியிருந்தது.",
+   "old_sim": 0.481,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.687,
+   "chrf": 49.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "One fine Thursday morning, Polliana went back to Mrs. Snow's to buy bullock jelly. Mrs. Snow and Polliana were now best friends. Their friendship began when Polliana told Mrs. Snow about the game and she visited a third time. Mrs. Snow was also now playing that game with Polliana. Of course, he didn't play it that well - it wasn't easy to be happy for anything now, as he had been regretting everything for so long. But with Bolliana's stirring instructions and her laughing at mistakes, she learned fast. Today, to Polliana's delight, Polliana said she was glad she brought the bull jelly because that was what she wanted - she didn't know that Millial, the minister's wife, had sent the same kind of jelly in a big bowl the day before, at the front door."
+  },
+  "17": {
+   "sim": 0.991,
+   "chrf": 68.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Pollyanna was now thinking about this when she suddenly saw the boy."
+  },
+  "18": {
+   "sim": 0.834,
+   "chrf": 56.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The boy was sitting on a small pile by the roadside, cutting a small stick half-heartedly."
+  },
+  "19": {
+   "sim": 0.709,
+   "chrf": 41.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Hello,\" said Pollyanna, smiling uproariously."
+  },
+  "20": {
+   "sim": 0.831,
+   "chrf": 35.6,
+   "ratio": 1.67,
+   "why": [],
+   "back": "The boy looked up, but immediately turned his gaze back."
+  },
+  "21": {
+   "sim": 0.68,
+   "chrf": 39.5,
+   "ratio": 2.28,
+   "why": [],
+   "back": "\"Welcome yourself,\" he murmured."
+  },
+  "22": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Pollyanna laughed."
+  },
+  "23": {
+   "sim": 0.602,
+   "chrf": 23.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Now you don't even seem to be happy with the jelly on the canal,\" he said, smiling."
+  },
+  "24": {
+   "sim": 0.795,
+   "chrf": 48.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The boy shook uneasily, looked at her in surprise, and began to scratch his stick again with the blunt, broken knife in his hand."
+  },
+  "25": {
+   "sim": 0.643,
+   "chrf": 39.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Polliana hesitated, then sat down comfortably beside him on the lawn. Although Polliana bravely said that she was \"used to women's helpers\" and that \"nothing was okay,\" she sometimes longed for a companion her own age. So, she decided to have this one and enjoy life to the fullest."
+  },
+  "26": {
+   "sim": 0.927,
+   "chrf": 56.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"My name is Pollyanna Whittier,\" she began cheerfully. What is yours?"
+  },
+  "27": {
+   "sim": 0.652,
+   "chrf": 31.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Again the boy was silent. He almost stood up. But he was sitting up again."
+  },
+  "28": {
+   "sim": 0.913,
+   "chrf": 48.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Jimmy Bean,\" he said, with a thankless indifference."
+  },
+  "29": {
+   "sim": 0.933,
+   "chrf": 63.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Good! Now we are introduced. Glad you made your contribution - some people don't, you know. I live in Miss Polly Harrington's house. Where do you live?"
+  },
+  "30": {
+   "sim": 0.964,
+   "chrf": 71.8,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Nowhere.\""
+  },
+  "31": {
+   "sim": 0.9,
+   "chrf": 55.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Nowhere! Why, you can't do that - everyone would be living somewhere, \"Pollyanna scolded."
+  },
+  "32": {
+   "sim": 0.691,
+   "chrf": 34.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well, I am not there now. I am looking for a new place."
+  },
+  "33": {
+   "sim": 0.966,
+   "chrf": 85.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Oh! Where is it?"
+  },
+  "34": {
+   "sim": 0.718,
+   "chrf": 31.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The boy looked at her with contempt."
+  },
+  "35": {
+   "sim": 0.719,
+   "chrf": 15.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Oh! Like I'm going to hunt it down! If only I had known!"
+  },
+  "36": {
+   "sim": 0.607,
+   "chrf": 33.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Polliana shook her head slightly. He is not a nice guy and she does not like him calling her \"stupid.\" But he is someone other than the elderly. \"Where have you lived before?\" she asked."
+  },
+  "37": {
+   "sim": 0.783,
+   "chrf": 54.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Well, if you're not better than them at asking questions!\" the boy sighed impatiently."
+  },
+  "38": {
+   "sim": 0.877,
+   "chrf": 42.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I must be,\" Pollyanna replied quietly, \"otherwise I cannot find anything about you. If you talk too much, I won't talk much. '"
+  },
+  "39": {
+   "sim": 0.817,
+   "chrf": 41.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The boy grinned. It was a shy laugh, not a full-throated one; but this time his face was a little happier as he spoke."
+  },
+  "40": {
+   "sim": 0.758,
+   "chrf": 41.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Well, here I begin! I'm Jimmy Bean, I'm ten years old, going to be eleven. Last year I came to stay at the orphanage; but there are so many children there, I don't have much space, and I believe I don't need it anyway. So I quit my job and moved somewhere else - but I still can't find a place. I want a house - just a normal house, you know, with a mother, instead of a big mother. If you had a house, you would have people; I don't have people - Dad died. That's why I'm looking for it. I searched four houses, but - even if they didn't want me - I'd go to work. Is that all you need to know? \"The boy's voice broke a little in the last two sentences."
+  },
+  "41": {
+   "sim": 0.903,
+   "chrf": 48.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Why, what a shame!\" said Pollyanna, sadly. \"Don't you want any? Oh darling! I know how you feel, because after my dad died, I had no one but the Ladies Aid, until Aunt Polly said - \"Pollyanna stopped abruptly. A startling thought began to appear on her face."
+  },
+  "42": {
+   "sim": 0.954,
+   "chrf": 59.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Oh, I know the place for you,\" she cried. \"Aunt Polly will pick you up - I know! She didn't take me? And, when there was no one to love them and no place to go, she didn't take Fluffy and Buffy with her? They're just cats and dogs. Oh, come on, I know Aunt Polly will take you! You have no idea how good and kind she is!"
+  },
+  "43": {
+   "sim": 0.917,
+   "chrf": 59.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Jimmy Bean's thin little face lit up."
+  },
+  "44": {
+   "sim": 0.781,
+   "chrf": 37.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Honestly? Now? I'll work, you know, I'm so strong! \"he said, revealing a small, bony hand."
+  },
+  "45": {
+   "sim": 0.723,
+   "chrf": 51.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Of course she will! Why, my Aunt Polly is the nicest woman in the world - now my mother has become an angel in heaven. There are more rooms - more, \"she continued, and suddenly got up, and pulled his hand. \"It's a big house. Maybe, you need to sleep in the loft room, \"she said, a little worried, and when they hurried away,\" I slept first. But now there are curtains so it won't be so hot and the flies can't get in, so they can't get the germs on their feet in. You do know that? And it's so beautiful! She'll let you read the book if you're good - I mean, if you're bad. You have moles too, \"she said with a critical look -\" so you will have pleasure in glass; and the outside picture is more beautiful than any wall picture, so you will have no regrets about sleeping in that room, I am sure, \"said Pollyanna, taking a breath, and suddenly realizing that she needed her breath for other things than talking."
+  },
+  "46": {
+   "sim": 0.705,
+   "chrf": 38.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Gary!\" shouted Jimmy Bean, briefly, but appreciatively. Then he added: \"I don't think anyone who can talk while running needs to ask questions for the time being!\""
+  },
+  "47": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Pollyanna laughed."
+  },
+  "48": {
+   "sim": 0.879,
+   "chrf": 37.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Well, anyway, you may be glad of it,\" she replied; \"you don't have to speak when I do!\""
+  },
+  "49": {
+   "sim": 0.67,
+   "chrf": 30.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "On reaching home, Balianna reluctantly took her companion in front of her surprised aunt."
+  },
+  "50": {
+   "sim": 0.816,
+   "chrf": 41.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Oh, Aunt Polly,\" she said triumphantly, \"look here! I have something more beautiful than Fluffy and Buffy for you. It's a real boy. He says he won't mind sleeping on the floor first, and will work; but I think I should play him."
+  },
+  "51": {
+   "sim": 0.842,
+   "chrf": 47.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Miss Polly was first pale, then red. He didn't understand, but he thought he understood."
+  },
+  "52": {
+   "sim": 0.784,
+   "chrf": 55.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What does that mean? Who is this dirty boy? Where did you see him? \"she asked sharply."
+  },
+  "53": {
+   "sim": 0.929,
+   "chrf": 53.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The \"dirty boy\" took a step back and looked at the door. Pollyanna laughed with joy."
+  },
+  "54": {
+   "sim": 0.872,
+   "chrf": 40.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, I forgot to tell you his name! I'm as bad as that guy. He's pretty dirty, isn't he? - I mean, the guy - it's just the way you raised Fully and Buffy. But he'll be washed and clean, just as he washed, but - oh, I forgot again, \"she said, laughing. \"This is Jimmy Bean, Grandma Polly.\""
+  },
+  "55": {
+   "sim": 0.994,
+   "chrf": 91.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, what is he doing here?\""
+  },
+  "56": {
+   "sim": 0.95,
+   "chrf": 55.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Why, Aunt Polly, I just told you!\" Pollyanna's eyes widened in surprise. \"He is for you. I brought him home - he lives here. He wants a house and a family. I told Fluffy and Buffy how good you were to me, and I knew you were good to him too, because he was a cat and a dog. \""
+  },
+  "57": {
+   "sim": 0.745,
+   "chrf": 42.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Miss Polly leaned back in the chair and patted her throat with a trembling hand. The old disability threatened to overtake him again. However, with a struggle, Miss Pauly suddenly sat up."
+  },
+  "58": {
+   "sim": 0.741,
+   "chrf": 41.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Enough, dude. This is the most ridiculous thing you've ever done. You must bring home the dirty beggars from the street, so that the dirty cats and garbage dogs on the street are not enough. \""
+  },
+  "59": {
+   "sim": 0.823,
+   "chrf": 43.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "A frown came from the boy. His eyes lit up, and his jaw was raised. Taking two steps with his mighty little feet, he stood fearlessly against Miss Polly."
+  },
+  "60": {
+   "sim": 0.648,
+   "chrf": 33.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I'm not a pauper. I don't want to give you anything. I worked for my food and my life. If this girl had not brought me to your house and told me how good and kind you are, I would not have come to your house. That's all! \"he said, and left the room with a grand expression. If his behavior was not pathetic, it would have been absurd."
+  },
+  "61": {
+   "sim": 0.923,
+   "chrf": 47.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, Aunt Polly,\" Pollyanna said, choking up. \"Why, I thought you'd be glad he was here! I thought you would be happy - \""
+  },
+  "62": {
+   "sim": 0.853,
+   "chrf": 44.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Miss Polly raised her hand as if to command and told him to be quiet. The boy's \"good and kind\" words were still ringing in her ears, and she knew that the old disability had come close to her. However, she consoled herself with her last will."
+  },
+  "63": {
+   "sim": 0.656,
+   "chrf": 36.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Poor fellow,\" she cried bitterly, \"will you stop using that word'happiness '! I think I'll be wild from morning to night,'happy'-'happy'-'happy '!"
+  },
+  "64": {
+   "sim": 0.556,
+   "chrf": 35.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "In shock, Polliana's jaw dropped."
+  },
+  "65": {
+   "sim": 0.817,
+   "chrf": 45.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Why, Aunt Polly,\" she said, breathing, \"I think I should make you happy - oh!\" she stopped, clasped her hand to her lips, and rushed blindly out of the room."
+  },
+  "66": {
+   "sim": 0.908,
+   "chrf": 67.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Before the boy could reach the end of the parking lot, Pollyanna overtook him."
+  },
+  "67": {
+   "sim": 0.842,
+   "chrf": 47.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Boy! Boy! Jimmy Bean, you should know how sorry I am, \"she said, holding him back and extending her hand."
+  },
+  "68": {
+   "sim": 0.597,
+   "chrf": 31.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Well, I'm not blaming you! I don't blame you, \"the boy sadly replied. \"But I am not a beggar!\" he said, suddenly excited."
+  },
+  "69": {
+   "sim": 0.847,
+   "chrf": 43.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Of course not! But you should not blame the aunt, \"Pollyanna pleaded. \"Maybe I didn't do well in the introduction; I don't think I told her much about who you are. She was nice, kind, and really - she always was; but I don't think I explained it well. I wish I could find you someplace, though!"
+  },
+  "70": {
+   "sim": 0.784,
+   "chrf": 73.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The boy shrugged his shoulders and turned to look."
+  },
+  "71": {
+   "sim": 0.859,
+   "chrf": 27.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"It's okay. I think I might be able to find one. You know I am not a beggar."
+  },
+  "72": {
+   "sim": 0.593,
+   "chrf": 40.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Polliana was narrowing her face with deep thought. Suddenly she turned around, and her face brightened."
+  },
+  "73": {
+   "sim": 0.775,
+   "chrf": 55.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I'll tell you what I'm going to do! The Women's Aid Committee is meeting this afternoon. I heard Aunt Polly say that. I'll put your case to them. That's what Dad always does, if he needs anything - pagan education and new carpets, you know."
+  },
+  "74": {
+   "sim": 0.627,
+   "chrf": 55.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "The boy turned away."
+  },
+  "75": {
+   "sim": 0.851,
+   "chrf": 55.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, I'm not an atheist or a new carpet. Besides, what is Ladies Aid?"
+  },
+  "76": {
+   "sim": 0.886,
+   "chrf": 42.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Pollyanna looked on in shock and dismay."
+  },
+  "77": {
+   "sim": 0.922,
+   "chrf": 48.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Why Jimmy Bean, where did you grow up? - You don't know what a Ladies Aid is!"
+  },
+  "78": {
+   "sim": 0.795,
+   "chrf": 28.3,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Well, well, if you don't say it,\" the boy murmured, and began to walk away."
+  },
+  "79": {
+   "sim": 0.448,
+   "chrf": 15.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Immediately, Bolliana jumped near him."
+  },
+  "80": {
+   "sim": 0.778,
+   "chrf": 41.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"That's-why, a lot of women meet and talk, working on tailoring, partying, raising money; that's Ladies Aid. They were very kind - that is, most of the people in my house. I don't see this here, but I think they're always good. I am going to tell you about them this afternoon."
+  },
+  "81": {
+   "sim": 0.831,
+   "chrf": 46.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "The boy turned again."
+  },
+  "82": {
+   "sim": 0.838,
+   "chrf": 42.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You don't think much! Maybe you think I'm going to hear women call me a beggar, but I'm not! Not much!"
+  },
+  "83": {
+   "sim": 0.891,
+   "chrf": 63.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, but you won't be there,\" Pollyanna argued quickly. I will go alone, of course, I will tell them."
+  },
+  "84": {
+   "sim": 0.677,
+   "chrf": 7.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Will you?\""
+  },
+  "85": {
+   "sim": 0.751,
+   "chrf": 44.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes; I will say it better this time,\" said Polliana, hurrying to see the signs of compliance on the boy's face. \"I know some people would be happy to give you a house.\""
+  },
+  "86": {
+   "sim": 0.78,
+   "chrf": 34.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I'll work - don't forget to tell me that,\" the boy warned."
+  },
+  "87": {
+   "sim": 0.882,
+   "chrf": 42.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Of course not,\" Pollyanna assured cheerfully, now realizing that her opinion was accepted. \"Then I will tell you tomorrow.\""
+  },
+  "88": {
+   "sim": 0.897,
+   "chrf": 61.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "89": {
+   "sim": 0.967,
+   "chrf": 69.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"On the road where I found you today, near Mrs. Snow's house.\""
+  },
+  "90": {
+   "sim": 0.842,
+   "chrf": 42.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Okay. I'm there. \"The boy paused for a moment before starting slowly:\" Maybe I'd better go back, twenty nights, to the house. I have nowhere else to stay; and - I have not left here till this morning. I slipped. I didn't tell them I wouldn't be coming back, otherwise they'd pretend I wouldn't - I guess they wouldn't care if I never came. They're not like humans, you know. They don't care!"
+  },
+  "91": {
+   "sim": 0.872,
+   "chrf": 57.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I know,\" said Polliana, nodding with understanding eyes. \"But I am sure that when I see you tomorrow, you will have a normal home and a caring family ready for you. Goodbye! \"she said brightly, and turned back to the house."
+  },
+  "92": {
+   "sim": 0.879,
+   "chrf": 50.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Miss Polly, who was watching the two children at the window of the salon at the time, followed the boy with deep eyes until a curve came up, which obscured him from view. Then she sighed, turned around, and walked upstairs tired - Miss Polly doesn't usually move tired. The boy's insulting words, \"You were so nice and kind,\" were still ringing in her ears. There was a strange hatred in her heart, as if something had been lost."
+  }
+ }
+}

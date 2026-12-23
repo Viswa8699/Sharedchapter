@@ -1,0 +1,996 @@
+{
+ "chapter": 11,
+ "paras": 137,
+ "suspect_before": 5,
+ "fixed": 4,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.806,
+ "paras_detail": {
+  "1": {
+   "sim": 0.911,
+   "chrf": 60.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Of course, it is you who sees above that this is the eleventh (and last) chapter, and you know very well that the day this chapter is about, should be the last chance for Cyril, Anthea, Robert and Jane to get something from Sammyed or the Sand Fairy."
+  },
+  "2": {
+   "sim": 0.918,
+   "chrf": 57.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "But children don't know that. They were full of dreams of pink. Other days it was very difficult for them to think of something good and want it. But now their brains were full of more beautiful and sensible ideas. \"That's always the way,\" Jane said later. That morning everyone was up early and it was hoped that the plans would be discussed in the garden before breakfast. The old idea of a hundred pounds was still the first option in modern florins, but there were other ideas that were closer to it - the main one being the idea of \"one horse for each.\" This was a huge advantage. You can wish for a horse for each of them in the morning, ride it all day, have it disappear at sunset, and wish for it again the next day. This will be economical for garbage and shed. But two things happened at breakfast. First, a letter arrived from Mom. Grandma was fine, and Mom and Dad hoped to be home that day. A happy voice called out. Of course this news immediately shattered all pre-breakfast wishful thinking. Because everyone saw clearly that the day's wish should be to please the mother rather than to please herself."
+  },
+  "3": {
+   "sim": 0.889,
+   "chrf": 44.5,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I wonder what she likes,\" Cyril thought."
+  },
+  "4": {
+   "sim": 0.813,
+   "chrf": 46.0,
+   "ratio": 2.06,
+   "why": [],
+   "back": "\"She wants us all to be good,\" Jane said politely."
+  },
+  "5": {
+   "sim": 0.819,
+   "chrf": 42.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, but it will be very boring for us,\" repeated Cyril; \"and I hope we can do without the Sand Fairies to help us. No; it must be something wonderful, and we cannot get it without wanting it. \""
+  },
+  "6": {
+   "sim": 0.792,
+   "chrf": 48.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Be careful,\" said Anthea, in a warning voice; \"do not forget yesterday. Remember, when we say,'I desire,'our desires will be fulfilled wherever we are. We must not involve ourselves in foolish things just for now."
+  },
+  "7": {
+   "sim": 0.5,
+   "chrf": 15.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Okay,\" said Caryl. \"You must not speak with your mouth shut.\""
+  },
+  "8": {
+   "sim": 0.88,
+   "chrf": 52.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Just then Martha came in with a cup of hot water in a tea pot - and a big facial expression among the children."
+  },
+  "9": {
+   "sim": 0.68,
+   "chrf": 48.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"It's a blessing that we're all alive enough to eat breakfast!\" she said in a dark voice."
+  },
+  "10": {
+   "sim": 0.843,
+   "chrf": 43.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Why, what happened?\" they all asked."
+  },
+  "11": {
+   "sim": 0.965,
+   "chrf": 63.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Oh, nothing,\" said Martha, \"it seems as if no one is safe from being murdered in bed nowadays.\""
+  },
+  "12": {
+   "sim": 0.928,
+   "chrf": 48.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Why,\" asked Jane, a look of ecstatic horror spread through her back and legs to her toes, \"has anyone been murdered in bed?\""
+  },
+  "13": {
+   "sim": 0.841,
+   "chrf": 48.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Not quite,\" said Martha; \"but they might have. The thieves have arrived at Peasmarsh Place - Beals just told me - and they have taken away all Lady Chittenden's diamonds, jewels and things, and she is barely out of time to say,'Oh, my diamonds!'as she recovers from her stupor. And Lord Chittenden is in London."
+  },
+  "14": {
+   "sim": 0.926,
+   "chrf": 56.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Lady Chittenden,\" said Anthea; \"we have seen her. She is dressed in red and white, has no children of her own, and cannot tolerate others."
+  },
+  "15": {
+   "sim": 0.885,
+   "chrf": 49.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"It is,\" said Martha. \"She has put all her trust in wealth, and look how we have served her. Diamonds and other objects are said to be worth thousands of pounds. There was a necklace, there was a river - whatever it was - there were lots of bracelets; there was a darer and lots of rings. But I don't want to keep talking, and I want to clean up the whole place before your mother gets home. \""
+  },
+  "16": {
+   "sim": 0.92,
+   "chrf": 46.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I don't understand why she has so many diamonds,\" said Anthea, as Martha left angrily. \"I thought she was a little bad girl. Mom had no diamonds, not even jewels - Topaz's necklace, and the sapphire ring Daddy gave when he got engaged, and the cornet star, and the little pearl bomb that Grandpa's hair was on - that was it."
+  },
+  "17": {
+   "sim": 0.876,
+   "chrf": 48.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I will buy my mother lots of diamonds when I grow up, said Robert. \"If she wants diamonds, I will buy them. I would not know what to do with a lot of money in Africa."
+  },
+  "18": {
+   "sim": 0.809,
+   "chrf": 46.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"How nice it would be if Mom could find all those beautiful things, necklaces, diamond rivers, and torrents,\" Jane said in a dreamy state."
+  },
+  "19": {
+   "sim": 0.59,
+   "chrf": 25.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"T-Ross,\" Cyril said."
+  },
+  "20": {
+   "sim": 0.623,
+   "chrf": 53.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"When she came home, I saw the bells, rings and everything in her room. She..."
+  },
+  "21": {
+   "sim": 0.941,
+   "chrf": 77.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The others looked at her in horror."
+  },
+  "22": {
+   "sim": 0.795,
+   "chrf": 52.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, she will,\" said Robert; \"you will, my good Jane - and our only chance now is to find Sammead, and if it is in a good mood, to take that desire back and give us another. If not - well, you know what we're sorry for! - Of course, the police, and - do not cry, you fool! We will be supporting you. Dad says that if we do nothing wrong, we should not be afraid to speak the truth."
+  },
+  "23": {
+   "sim": 0.864,
+   "chrf": 66.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But Cyril and Anthea exchanged sad glances. When the police were told, they remembered how convincing the truth about Sammead was."
+  },
+  "24": {
+   "sim": 0.692,
+   "chrf": 46.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "It was a day of misfortune. Of course, SamMed is not available. Despite repeated searches of the mother's room by each child, the jewellery was not found."
+  },
+  "25": {
+   "sim": 0.874,
+   "chrf": 47.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Of course,\" said Robert, \"we cannot find them. My mother will do it. Perhaps they have been in the house for years and do not know they were stolen."
+  },
+  "26": {
+   "sim": 0.907,
+   "chrf": 49.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh yes!\" said Cyril, very contemptuously; \"then Mother will be the receiver of stolen goods, and you will know better than what it is.\""
+  },
+  "27": {
+   "sim": 0.694,
+   "chrf": 40.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The children returned home slowly and sadly, as they could not find Sammed once again after a thorough search in the sand pit."
+  },
+  "28": {
+   "sim": 0.754,
+   "chrf": 40.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I don't care,\" said Anthea firmly, \"we will tell Amma the truth, she will return the jewellery and set things right.\""
+  },
+  "29": {
+   "sim": 0.714,
+   "chrf": 40.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Do you think so?\" asked Cyril, slowly. \"Do you think she will believe us? She only believes in Samyad, doesn't she? She thinks we're acting. Otherwise, they will send us to the platform thinking we are going crazy. How will that look to you? \"he said, turning to the miserly Jane. \"Locked in an iron cage with iron frame and cushioned walls, you have to spend the day poking hay in your hair and listening to the shouts and groans of other fanatics. You all decide to do it. It's no use telling Mom."
+  },
+  "30": {
+   "sim": 0.99,
+   "chrf": 59.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"But it's true,\" said Jane."
+  },
+  "31": {
+   "sim": 0.936,
+   "chrf": 57.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Of course it is, but it is not as true as adults would like to believe,\" said Anthea. \"That's right, Sir. You can put flowers in all the vases and try not to think about diamonds. After all, in all other ways, things have worked out in the end."
+  },
+  "32": {
+   "sim": 0.839,
+   "chrf": 67.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "So they filled all the pots they could find with flowers - asters and ginnias, and red roses with loose leaves from the shed wall, until the house was a perfect bastion."
+  },
+  "33": {
+   "sim": 0.713,
+   "chrf": 43.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mom came over right after dinner. He was embraced by eight loving arms. It was hard not to tell him everything. Because they are addicted to telling him everything. But they succeeded in not telling."
+  },
+  "34": {
+   "sim": 0.784,
+   "chrf": 52.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Mama had a lot to tell - everything about Grandma, Grandma's pigeons, Aunt Emma's crippled donkey. Mother was so happy with the beauty of the house, full of flowers and plants; and when she came home again, everything seemed so natural and pleasant that the children almost thought they had had a dream."
+  },
+  "35": {
+   "sim": 0.936,
+   "chrf": 63.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "But when the mother went to her bedroom and moved towards the stairs to remove her hat, eight arms clasped around her, as if she had only two children, one a lamb and the other an octopus."
+  },
+  "36": {
+   "sim": 0.765,
+   "chrf": 39.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Don't go up, mother,\" said Antya; \"I'll take your things.\""
+  },
+  "37": {
+   "sim": 0.929,
+   "chrf": 58.9,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"If not, I will,\" said Cyril."
+  },
+  "38": {
+   "sim": 0.968,
+   "chrf": 65.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"We want you to come and see the rose tree,\" said Robert."
+  },
+  "39": {
+   "sim": 0.991,
+   "chrf": 65.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, don't go up!\" said Jane, helplessly."
+  },
+  "40": {
+   "sim": 0.695,
+   "chrf": 32.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Not at all,\" said the mother, rapidly, \"I am not yet old enough to take my hat in the right place. In addition, I must wash the stain from my hands."
+  },
+  "41": {
+   "sim": 0.799,
+   "chrf": 48.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "So she went up, and the children followed her, looking at each other with a dark sense of foreboding."
+  },
+  "42": {
+   "sim": 0.904,
+   "chrf": 42.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mom took off her hat - it was a very beautiful hat, in fact, it had white roses - and after taking it off, she went to the makeup table to decorate her beautiful hair."
+  },
+  "43": {
+   "sim": 0.815,
+   "chrf": 69.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "On the table between the ring platform and the stick was a green leather case. My mother opened it."
+  },
+  "44": {
+   "sim": 0.94,
+   "chrf": 60.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, how beautiful!\" she cried. It was a ring, a large pearl encrusted with multicolored diamonds that glittered around it. \"Where did this come from?\" asked the mother, looking at her wearing it on her wedding finger, which fitted beautifully. How did you get here?"
+  },
+  "45": {
+   "sim": 0.933,
+   "chrf": 46.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I don't know,\" each child said truthfully."
+  },
+  "46": {
+   "sim": 0.754,
+   "chrf": 38.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Daddy should have told you to put this here,\" said Mom. \"I'll go down and ask her.\""
+  },
+  "47": {
+   "sim": 0.81,
+   "chrf": 51.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I see,\" said Anantaiah. She knew that Martha could not see the ring. But when Martha was asked, she denied having put the ring there. Elisha and the cook denied it."
+  },
+  "48": {
+   "sim": 0.907,
+   "chrf": 62.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Mom came back to her bedroom, very curious and happy about the ring. But, when she opened the drawer of the makeup table and found a long box containing a precious diamond necklace, she was even more interested, but not so happy. In the cupboard, when she went to take her \"bonnet,\" she found a crown and several brooches, and the remaining jewels were found in various parts of the room over the next half hour. The children were getting more and more uncomfortable, and Jane was now beginning to choke."
+  },
+  "49": {
+   "sim": 0.797,
+   "chrf": 63.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Her mother looked at her anxiously."
+  },
+  "50": {
+   "sim": 0.96,
+   "chrf": 73.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Jane,\" she said, \"I know you know something about this. Now think before you speak, and speak the truth."
+  },
+  "51": {
+   "sim": 0.714,
+   "chrf": 56.1,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"We have found an angel,\" said Jane, obediently."
+  },
+  "52": {
+   "sim": 0.755,
+   "chrf": 32.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No,\" said her mother."
+  },
+  "53": {
+   "sim": 0.894,
+   "chrf": 63.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Don't be silly, Jane,\" Cyril interrupted. Then he continued with much confidence. \"Look here, Mum, we've never seen anything like this before, but Lady Chittenden at Peasmarsh Place lost all her jewellery to deadly robbers last night. Will this be it?"
+  },
+  "54": {
+   "sim": 0.891,
+   "chrf": 75.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Everyone took a deep breath. They were saved."
+  },
+  "55": {
+   "sim": 0.616,
+   "chrf": 40.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But how can they keep it here? Why should I keep it? \"asked Amma. \"Wouldn't it have been easier and safer to take it?\""
+  },
+  "56": {
+   "sim": 0.878,
+   "chrf": 43.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Suppose they thought it was better to wait until sunset - the night before they left with it,\" Cyril said. \"Nobody knows you'll be back today except us.\""
+  },
+  "57": {
+   "sim": 0.786,
+   "chrf": 32.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I need to call the police right away,\" Mom said, distracting herself. \"Daddy shouldn't be here!\""
+  },
+  "58": {
+   "sim": 0.977,
+   "chrf": 64.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Wouldn't it be better to wait until he comes?\" asked Robert, as he knew his father wouldn't be home before sunset."
+  },
+  "59": {
+   "sim": 0.823,
+   "chrf": 52.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No, no; I cannot wait a minute when I have so many things on my mind,\" cried Mother. \"All of this\" is a pile of jewelry boxes on the bed. She put them all in the cupboard and locked it. Then she called her mother."
+  },
+  "60": {
+   "sim": 0.933,
+   "chrf": 53.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Martha,\" she said, \"has any stranger entered my room since I went out?\" Now, answer me honestly."
+  },
+  "61": {
+   "sim": 0.896,
+   "chrf": 46.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"No, mother,\" replied Martha; \"at least, that is what I mean to say -\""
+  },
+  "62": {
+   "sim": 0.642,
+   "chrf": 45.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "She stood."
+  },
+  "63": {
+   "sim": 0.847,
+   "chrf": 44.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Come,\" said her mistress, with a kindly expression, \"someone has come. You should tell me right away. Don't be afraid. I hope you did nothing wrong."
+  },
+  "64": {
+   "sim": 0.814,
+   "chrf": 28.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Martha began to cry loudly."
+  },
+  "65": {
+   "sim": 0.627,
+   "chrf": 37.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Mother, I wanted to give you a warning this very day. I'm leaving at the end of this month. Anna, I'm going to make a good man happy. I'm a sportsperson. I won't disappoint you. My name is Bill. I'm telling the truth. It's true what I'm saying here. When you came home in a hurry, without any warning, he said,'Martha, my beauty ', without hesitation. I was not, and I will not be. But you know how to handle that. \"I can't see you working hard. You can't help it. I have a strong hand. That's for you, Martha, my dear. ' So he helped me clean all the windows. But, Mom, he was out there all the time. I was in. If I say nothing more, it is the truth."
+  },
+  "66": {
+   "sim": 0.958,
+   "chrf": 70.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Were you with him all the time?\" asked her mistress."
+  },
+  "67": {
+   "sim": 0.756,
+   "chrf": 40.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"He was out, I was in, I was in,\" said Martha; \"except for getting a new bucket and picking up the skin that the sinner, Eliza, had hidden behind the washing machine.\""
+  },
+  "68": {
+   "sim": 0.838,
+   "chrf": 48.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Enough,\" said the mother of the children. \"I'm not happy with you, Martha, but you told the truth, and that's enough.\""
+  },
+  "69": {
+   "sim": 0.868,
+   "chrf": 63.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "When Martha left, the children surrounded their mother."
+  },
+  "70": {
+   "sim": 0.607,
+   "chrf": 46.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Mother, my dear,\" cried Anthea, \"it is not Peel's fault, indeed it is not Peel's fault!\" He is a great darling; he is true, honourable, and honest as daylight. Don't let the police take him away, Mom! Oh, no, no, no!",
+   "old_ta": "\"அம்மா, என் செல்லமே,\" என்று கதறினாள் அந்தியா, \"பீல் செய்த தவறு இல்லை, உண்மையில் இல்லை! அவன் ஒரு சிறந்த அன்பானவன்; அவன் உண்மையாகவும், கண்ணியமாகவும், பகல் வெளிச்சம் போல நேர்மையாகவும் இருக்கிறான். அவனை போலீஸ் எடுத்துச் செல்ல அனுமதிக்காதீர்கள், அம்மா! அம்மா, வேண்டாம், வேண்டாம், வேண்டாம்!\"",
+   "old_sim": 0.528,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "71": {
+   "sim": 0.881,
+   "chrf": 49.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "And it was really, really awful. Jane's foolish desire caused an innocent man to be charged with robbery, and it was utterly useless to tell the truth. Everyone wanted to do it, but they couldn't do it thinking of the straw in their hair and the screams of other fanatics."
+  },
+  "72": {
+   "sim": 0.663,
+   "chrf": 44.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Is there a car here?\" asked the mother, worried. \"Is there something wrong? I need to drive to Rochester right away and tell the police."
+  },
+  "73": {
+   "sim": 0.861,
+   "chrf": 48.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "All the children said, \"There is a cart on the farm, but, oh, don't go! Don't go! Oh, don't go! Wait till your father comes! \"they shouted."
+  },
+  "74": {
+   "sim": 0.789,
+   "chrf": 32.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "My mother didn't notice it. If she sets her mind to something, she will somehow make it happen; in this case she was like Anthea.",
+   "old_ta": "அம்மாவுக்கு கொஞ்சமும் கவனமில்லை. எதைச் செய்ய நினைத்தாலும், அதைச் செய்து முடித்துவிடுவார்; இந்த விஷயத்தில் அவர் அந்தியா மாதிரி.",
+   "old_sim": 0.459,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.87,
+   "chrf": 58.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Look here, Cyril,\" she said, sticking her hat in with long, sharp purple needles, \"I'll leave you in charge. Stay in the changing room. You can pretend to swim boats in the bathroom, or you can do something else. Tell him I gave you permission. But stay there, and let the door to the landing be open; I have locked the other door. Don't let anyone in my room. Remember that only you and the deadly thieves who own the jewels know that there are jewels there, except for me. Robert, you look out the window at the garden. If someone tries to break in, you run and tell two farmhands that I am sending men to wait in the kitchen. Tell them there are dangerous people out there - and it's true. Now remember, I believe in you. But I think they only try after dark, so you're pretty safe. Goodbye, dear. \""
+  },
+  "76": {
+   "sim": 0.927,
+   "chrf": 57.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "She locked her bedroom door, took the key from her pocket and left."
+  },
+  "77": {
+   "sim": 0.798,
+   "chrf": 47.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The children could not help but admire her courageous and determined manner. They thought how useful she would have been to escape from some place they had recently been trapped in as a result of their ill-will."
+  },
+  "78": {
+   "sim": 0.694,
+   "chrf": 40.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"She is a born hero,\" said Cyril - \"but we don't know what is going to happen. Even if the girls hunt down the cruel Sammy and make him steal the jewels, they will think that Amma did not notice us properly and that the thieves broke in and stole the jewels - or that the police thought that we had caught them - or that she had tricked them. Oh, this time it's a good mean cruel mess, there's nothing wrong with that!"
+  },
+  "79": {
+   "sim": 0.881,
+   "chrf": 64.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "He had cruelly made a paper boat and floated it in the bathtub, which he had been told to do."
+  },
+  "80": {
+   "sim": 0.866,
+   "chrf": 71.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Robert went into the garden, and, with his miserly head between his unarmed hands, sat down on the worn-out yellow grass."
+  },
+  "81": {
+   "sim": 0.861,
+   "chrf": 42.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Anthea and Jane were on the stairs, whispering, where the coconut leaf was. It had a shell, which would trap the foot if care was not taken. Martha's voice was heard murmuring loudly in the kitchen."
+  },
+  "82": {
+   "sim": 0.807,
+   "chrf": 42.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It's very scary,\" said Anthea. \"How do you know all the diamonds are there? Otherwise, the police will think that Mom and Dad have them. Also, they will think that they have given up some diamonds due to some sort of pessimistic view. They will be put behind bars and we, as children of criminals, will be thrown out of the country. It won't be good for daddy or mommy either, \"she thought, frankly."
+  },
+  "83": {
+   "sim": 0.995,
+   "chrf": 81.1,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"But what can we do?\" asked Jane."
+  },
+  "84": {
+   "sim": 0.624,
+   "chrf": 56.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Nothing - at least we can look for Sammy again. It is very, very hot today. He may have come out to warm his mustache."
+  },
+  "85": {
+   "sim": 0.761,
+   "chrf": 48.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Today, she will grant us no wildest desires, Jane said categorically. \"He gets more and more angry every time we see him. I believe that he hates having to grant wishes."
+  },
+  "86": {
+   "sim": 0.66,
+   "chrf": 35.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Andhya was nodding sadly - now that she had suddenly stopped nodding her head, it was as if she were sharpening her ears."
+  },
+  "87": {
+   "sim": 0.914,
+   "chrf": 44.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What is it?\" asked Jane. Oh, did you think of anything?"
+  },
+  "88": {
+   "sim": 0.798,
+   "chrf": 45.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"We have only one chance,\" cried Anthea, emotionally; \"this is the last solitude, the loneliness, the lonely hope. Come on. \""
+  },
+  "89": {
+   "sim": 0.594,
+   "chrf": 43.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "She gave way to a sand pit in a brisk walk. Aha! - The Sammyed was happily combing his mustache in the sunshine in the golden sand dunes. It began to spin and burrow when it saw them - it preferred its own company to others. But Ananda was faster than that. She held its furry shoulders slowly but firmly."
+  },
+  "90": {
+   "sim": 0.576,
+   "chrf": 22.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Here - nothing!\" said the Sammyed. \"Let me go, okay?\" \"\""
+  },
+  "91": {
+   "sim": 0.477,
+   "chrf": 49.5,
+   "ratio": 2.0,
+   "why": [],
+   "back": "But Anitha held him firmly."
+  },
+  "92": {
+   "sim": 0.806,
+   "chrf": 33.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Dear darling Sammy,\" she sighed."
+  },
+  "93": {
+   "sim": 0.69,
+   "chrf": 41.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes, that is fine,\" it said; \"I think you want another. But I cannot keep on fulfilling people's desires from morning to night. I need some time alone."
+  },
+  "94": {
+   "sim": 0.695,
+   "chrf": 46.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Don't you like to be greeted?\" asked Anthea, her voice quivering with excitement."
+  },
+  "95": {
+   "sim": 0.747,
+   "chrf": 39.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Of course I do,\" it said. \"Leave me alone, or I will bite you! - I'll really bite - I'm telling the truth. Well, if you want to, just be yourself. \""
+  },
+  "96": {
+   "sim": 0.509,
+   "chrf": 42.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Andhia faced the danger and held on.",
+   "old_ta": "ஆந்தியா அதை எதிர்கொண்டு பிடித்துக் கொண்டார்.",
+   "old_sim": 0.397,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "97": {
+   "sim": 0.91,
+   "chrf": 56.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Look here,\" she said, \"don't bite me - just listen to me. If you do what we say today, we will not ask you for any other wish as long as we are alive. \""
+  },
+  "98": {
+   "sim": 0.262,
+   "chrf": 12.1,
+   "ratio": 1.36,
+   "why": [
+    "meaning"
+   ],
+   "back": "Sam was very upset."
+  },
+  "99": {
+   "sim": 0.771,
+   "chrf": 45.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I will do anything,\" it said through tears. \"If you don't tell me to do it after today, I'm going to burst out with a series of wishes for you, no matter how long I hold out.\" You know how I love to be blown away by other people's desires and how scared I am that I will always have a muscle spasm. If I wake up every morning knowing I have to do it, you don't know what it is - you don't know what it is, you don't know! \"His voice broke into emotion, and the last\" no \"was a whisper."
+  },
+  "100": {
+   "sim": 0.941,
+   "chrf": 62.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Anthea placed it gently on the sand."
+  },
+  "101": {
+   "sim": 0.824,
+   "chrf": 44.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"It's all over,\" she said, relieved. We promise that after today we will never ask for any other option."
+  },
+  "102": {
+   "sim": 0.578,
+   "chrf": 27.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Well, go on,\" said the Sammyte; \"let's finish this.\""
+  },
+  "103": {
+   "sim": 0.574,
+   "chrf": 52.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "How much can you do?"
+  },
+  "104": {
+   "sim": 0.872,
+   "chrf": 48.6,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I don't know how long I can hold out.\""
+  },
+  "105": {
+   "sim": 0.957,
+   "chrf": 63.0,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Well, first of all, I want Lady Chittenden to find out that she never lost her jewels.\""
+  },
+  "106": {
+   "sim": 0.616,
+   "chrf": 31.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Samet blew himself up and collapsed, saying, \"Okay.\""
+  },
+  "107": {
+   "sim": 0.64,
+   "chrf": 34.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Mama, don't go to the police,\" said Andhya slowly."
+  },
+  "108": {
+   "sim": 0.926,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "After a proper interval, the creature said \"done.\""
+  },
+  "109": {
+   "sim": 0.894,
+   "chrf": 41.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I want Mom to forget about the diamonds,\" Jane said abruptly."
+  },
+  "110": {
+   "sim": 0.658,
+   "chrf": 56.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It is done,\" said the chameleon; but its voice was weak."
+  },
+  "111": {
+   "sim": 0.914,
+   "chrf": 35.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Do you want to rest a bit?\" asked Anthea thoughtfully."
+  },
+  "112": {
+   "sim": 0.631,
+   "chrf": 49.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes, please,\" said the champ; \"before going any further, would you like anything for me?\""
+  },
+  "113": {
+   "sim": 0.76,
+   "chrf": 30.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Can't you make your own wishes?",
+   "old_ta": "\"உனக்கு நீயே வாழ்த்துக்களை சொல்ல முடியாதா?\"",
+   "old_sim": 0.394,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "114": {
+   "sim": 0.844,
+   "chrf": 52.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Certainly not,\" it said; \"we were always expected to grant each other our wishes - and in the good old Megatherium days we had nothing to say. Do you want any of you to be unable to say a word about me to anyone? \""
+  },
+  "115": {
+   "sim": 0.992,
+   "chrf": 66.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why?\" asked Jane."
+  },
+  "116": {
+   "sim": 0.778,
+   "chrf": 44.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Why, do you not understand, what happens if I tell the elders that I should be without peace in my life? They will take me, they will not like things as stupid as you, but they will like things that are real, serious; and they will find a way in which scientists can persist after the sun has set; and they will ask for gradual income taxes, old age pensions, suffrage for men, free higher education, and such dull things; and get them, and defend them, and the world will be turned upside down. Quick!"
+  },
+  "117": {
+   "sim": 0.671,
+   "chrf": 39.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Anthea repeated the wish of the champ, which reached a size larger than anything they had ever seen."
+  },
+  "118": {
+   "sim": 0.838,
+   "chrf": 44.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "When it collapsed, it asked, \"Now, can I do something else for you?\""
+  },
+  "119": {
+   "sim": 0.932,
+   "chrf": 51.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Only one thing; I think that will make it all clear, won't it, Jane?\" I want Martha to forget the diamond ring, and Mom to forget the janitor who cleans the windows."
+  },
+  "120": {
+   "sim": 0.963,
+   "chrf": 36.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"It's like a brass bottle,\" Jane said."
+  },
+  "121": {
+   "sim": 0.91,
+   "chrf": 57.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes, we are glad we read it, otherwise I should not have thought of it.\""
+  },
+  "122": {
+   "sim": 0.604,
+   "chrf": 49.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Now,\" said the Sammyed, slowly, \"I am almost exhausted. Is there anything else?"
+  },
+  "123": {
+   "sim": 0.907,
+   "chrf": 65.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No; thank you for all you have done for us, I hope you have a good long sleep, and I hope to see you again some day.\""
+  },
+  "124": {
+   "sim": 0.553,
+   "chrf": 34.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Is that an option?\" it asked in a feeble voice."
+  },
+  "125": {
+   "sim": 0.992,
+   "chrf": 86.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Yes, please,\" said the two girls together."
+  },
+  "126": {
+   "sim": 0.739,
+   "chrf": 45.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Last in the story, they saw the Sammyte explode and collapse on its own. It nodded at them, blinked its long, snail-like eyes, buried itself, and was scratching hard until the end, the sand covering it."
+  },
+  "127": {
+   "sim": 0.959,
+   "chrf": 48.9,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"I hope we did right,\" said Jane."
+  },
+  "128": {
+   "sim": 0.835,
+   "chrf": 51.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Of course we will have,\" said Anthea. Come home and tell the kids."
+  },
+  "129": {
+   "sim": 0.918,
+   "chrf": 56.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Anthea found Cyril staring at his paper boats and told him. Jane said to Robert. Before the two stories were over, Mother came in hot and dusty. While driving into Rochester to buy autumn school clothes for the girls, he explained that the mold had broken and that he would have been thrown out if it had not been for the narrowness of the alleys and the tall soft fences. Somehow, he didn't get hurt, but he had to walk home. \"Dear children,\" he said, \"I want to have a cup of tea! Run and see if the kettle is boiling!"
+  },
+  "130": {
+   "sim": 0.879,
+   "chrf": 51.2,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"So you think it's all right, don't you?\" Jane whispered. She remembered nothing."
+  },
+  "131": {
+   "sim": 0.903,
+   "chrf": 38.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Martha is no more,\" said Anthea, who had come to inquire about Kettle's condition."
+  },
+  "132": {
+   "sim": 0.859,
+   "chrf": 52.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "While the servants were having tea, the caretaker of the play, Peel, came in. He brought the good news that Lady Chittenden's diamonds were not lost. Lord Chittenden repaired and took them away to be cleaned, and the maid who had learned of it had gone on holiday. So everything is fine."
+  },
+  "133": {
+   "sim": 0.736,
+   "chrf": 29.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I wonder if we'll ever see Sam again,\" Jane said longingly, as Mother laid the lamb on the bed."
+  },
+  "134": {
+   "sim": 0.79,
+   "chrf": 33.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"If you really want to, we'll do it,\" Cyril said."
+  },
+  "135": {
+   "sim": 0.716,
+   "chrf": 51.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"We have promised never to hear it again,\" said Anthea."
+  },
+  "136": {
+   "sim": 0.759,
+   "chrf": 45.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"I never wanted to,\" Robert said, excitedly."
+  },
+  "137": {
+   "sim": 0.906,
+   "chrf": 61.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Of course they saw it again, but not in this story. It was not in any sand pit, but in a very, very, very different place. That's one - but I shouldn't say anything else."
+  }
+ }
+}

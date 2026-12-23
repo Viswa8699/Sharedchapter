@@ -1,0 +1,782 @@
+{
+ "chapter": 6,
+ "paras": 105,
+ "suspect_before": 11,
+ "fixed": 3,
+ "suspect_after": 9,
+ "median_ratio": 1.24,
+ "mean_sim": 0.765,
+ "paras_detail": {
+  "1": {
+   "sim": 0.895,
+   "chrf": 61.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Others should be held as punishment for misfortunes that happened the day before. Of course, Martha thought it was sadistic, not unfortunate - so you shouldn't blame her. She just thought she was doing her duty. You know, adults often say that they don't want to punish you, that they do it for your own good, and that it hurts them as much as it hurts you - which is actually mostly true."
+  },
+  "2": {
+   "sim": 0.954,
+   "chrf": 57.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Martha certainly hated being punished, just as she hated children being punished. Because she knows what noise will be in the house all day. And she had other reasons."
+  },
+  "3": {
+   "sim": 0.877,
+   "chrf": 46.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "She said to the cook, \"I tell you,\" said she, \"it is almost a shame to keep them indoors on this beautiful day; but they are so brave that if I do not restrain them, they will break their heads in a few days. Have a cake for them for tea tomorrow, my dear. When we are done with some of our work, we will take the baby with us. Then they can let him go and play well. Now, Eliza, come on, go and fix the beds. It's ten o'clock, and no rabbits have been caught!"
+  },
+  "4": {
+   "sim": 0.854,
+   "chrf": 35.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The people of Kent mean the same thing when they say \"not working.\""
+  },
+  "5": {
+   "sim": 0.866,
+   "chrf": 60.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "So everyone else was kept inside, but Robert, as I said, was allowed to go out for half an hour to buy something they all wanted. That was the intention."
+  },
+  "6": {
+   "sim": 0.807,
+   "chrf": 57.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "He had no difficulty in finding the sand angel, for it was so hot that day that it actually came out of itself for the first time, and sat down in something like a soft pool of sand, stretching itself out and trimming its moustache and hair, and looking around with its snail-like eyes."
+  },
+  "7": {
+   "sim": 0.809,
+   "chrf": 48.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When it saw Robert, its left eye said, \"Ha!\"; \"I was looking for you. Where are the others? I hope you weren't beaten by those wings."
+  },
+  "8": {
+   "sim": 0.775,
+   "chrf": 50.2,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"No,\" said Robert; \"but the wings have caused strife among us, as all the options always do. So others stay indoors and I was allowed to go out only for half an hour to fulfil the wish. So please allow me to make my will as soon as I can. \""
+  },
+  "9": {
+   "sim": 0.732,
+   "chrf": 49.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The chammet rolled on the sand and said, \"Drive away the desired.\" But Robert couldn't pull away. He had forgotten all that he had thought. From now on he remembered nothing but small things like sweets, a foreign postage stamp album, three knives, and a knife with a screwdriver. He sat down to think better, but it was useless. He could only think of things that others didn't like - a football, a pair of leg-guards, or Simpkins wanting to have a good lick on him when he returned to school."
+  },
+  "10": {
+   "sim": 0.66,
+   "chrf": 33.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well,\" said the summit at last, \"hasten to do your will. Time flies by quickly."
+  },
+  "11": {
+   "sim": 0.767,
+   "chrf": 46.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I know,\" said Robert. \"I don't know what I want. It would be nice if you could give one of the other people's wishes without them having to come and ask you. Oh, no!"
+  },
+  "12": {
+   "sim": 0.52,
+   "chrf": 43.5,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "But it's too late for that. The chammette became three times its proper size and exploded like a bubble. Now it leaned, with a deep sigh, on the side of the sand pit, and was very weak from the effort.",
+   "old_ta": "ஆனால் அது மிகவும் தாமதமாகிவிட்டது. சாம்மேட் பலூன் அதன் சரியான அளவை விட மூன்று மடங்கு பெரிதாகி, இப்போது ஒரு குமிழியைப் போல வெடித்துச் சிதறியது. அந்த ஆழமான பெருமூச்சுடன், மணல் குட்டையின் ஓரத்தில் சாய்ந்தது, அந்த முயற்சியால் மிகவும் பலவீனமாக இருந்தது.",
+   "old_sim": 0.453,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "13": {
+   "sim": 0.759,
+   "chrf": 44.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Look at that!\" it said in a feeble voice; \"it was very hard - but I did it. Run home early, or they'll be upset about something stupid before you get home."
+  },
+  "14": {
+   "sim": 0.816,
+   "chrf": 53.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "They were sure; Robert realized it, and as he ran home, the thought of what they might have wanted in his absence was deep in his mind. They might want rabbits, white mice, chocolate, or a nice day tomorrow, or - it's very possible - someone might say, \"I wish Robert would come sooner.\" Well, he came in a hurry, so that what they wanted would have been accomplished, and the day would have been wasted. Then he thought about what they might like - something fun to do indoors. That was his problem from the start. When the sun is shining outside and you can't go outside no matter how much you want to, there are very few things that are fun to do indoors."
+  },
+  "15": {
+   "sim": 0.94,
+   "chrf": 60.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Robert was running as fast as he could, but when he turned the corner to look at the decorative ironwork on top of the architect's dream house, he opened his eyes too wide, so he fell down unable to walk, because he could not run with his eyes wide open. Then suddenly he stopped, for there was no house. Even the front garden handles were missing, and Robert rubbed his eyes and looked again - where the house was. Yes, others wished - no doubt - that they had lived in a castle; for there the castle was black and majestic, very high and wide, with bastions and Landes windows, and eight great towers; and, where there was a garden and an orchard, there were things as white as mushrooms. Robert walked slowly, and as he got closer, he saw that they were tents and that the men in armor were walking into the tents - the crowds were crowded."
+  },
+  "16": {
+   "sim": 0.6,
+   "chrf": 29.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh!\" said Robert, exasperated. \"They wanted a fort, which is under siege! It's like that sand angel! We should not have seen that horrible thing!"
+  },
+  "17": {
+   "sim": 0.91,
+   "chrf": 61.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "In the small window above the great entrance, beyond the moat where the garden now stood half an hour ago, someone was waving something light powdery. Robert thought it was one of Cyril's handkerchiefs. They had not been white since the day he rolled the \"Combined Toning and Fixing Solution\" bottle out of the drawer they were in. Robert turned and waved, immediately realizing that he was not being clever. Because his gesture was noticed by the besieging troops, and two men in steel hats were approaching him. They were wearing tall brown boots on their long legs, and they came so fast that Robert did not run away remembering the shortness of his own legs. He knew it was useless to him, and he was afraid it might be annoying to the enemy. So he stood motionless - and the two men seemed very pleased to see him."
+  },
+  "18": {
+   "sim": 0.67,
+   "chrf": 34.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"In my lifetime,\" said one, \"it was a brave warlet!\""
+  },
+  "19": {
+   "sim": 0.945,
+   "chrf": 54.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Robert was happy to be called brave, which somehow made him feel brave. He passed the \"Varlet.\" He knows that's the way people talk in historical romances for young people, and it's obviously not for the squeamish. He hoped that he could understand what they said to him. He could not always understand the dialogues in historical romances for young people."
+  },
+  "20": {
+   "sim": 0.483,
+   "chrf": 40.6,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"His dress is strange,\" said the other. \"It's like some strange betrayal.\""
+  },
+  "21": {
+   "sim": 0.57,
+   "chrf": 24.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Tell me, boy, what brought you here?\""
+  },
+  "22": {
+   "sim": 0.848,
+   "chrf": 47.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Robert knew that this meant, \"Now, young man, what are you doing here?\""
+  },
+  "23": {
+   "sim": 0.961,
+   "chrf": 71.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Please, I want to go home.\""
+  },
+  "24": {
+   "sim": 0.692,
+   "chrf": 49.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Go, then!\" said the man in the long shoes; \"no one stopped, no one allowed him to follow anything. You fools! \"he added in a cautious tone,\" I doubt it, but he is telling the news to the besieged. \""
+  },
+  "25": {
+   "sim": 0.626,
+   "chrf": 30.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Young mischievous fellow, where do you live?\" asked the man in the huge steel hat."
+  },
+  "26": {
+   "sim": 0.685,
+   "chrf": 47.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"There,\" said Robert; though he had said it directly, it seemed to him that he should have said \"there.\""
+  },
+  "27": {
+   "sim": 0.575,
+   "chrf": 50.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Ha! Is that so? \"replied the long-haired man. \"Come here, boy. This is a matter for our leader."
+  },
+  "28": {
+   "sim": 0.788,
+   "chrf": 34.7,
+   "ratio": 0.83,
+   "why": [],
+   "back": "And the leader, Robert, was immediately dragged away."
+  },
+  "29": {
+   "sim": 0.85,
+   "chrf": 58.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The chief is the most amazing creature Robert has ever seen. He was similar to the images Robert often admired in historical novels. He had armor, a helmet, a horse, a staff, feathers, a shield, a spear, and a sword. I am sure his armour and weapons are from different eras. The shield dates to the thirteenth century, while the sword had a design used in Peninsular warfare. The horseshoe dates from the time of Charles I, and the helmet from the time of the Second Crusade. The symbols on the shield were very grand - three red lions running on a blue background. The tents had a recent design and the appearance of the camp, the army, and the chieftain may have been shocking to some. But Robert was in a daze, and like the talented artists who painted pictures for historical novels, he knew nothing of heraldry or archaeology, and everything seemed to be in order. The scene was literally \"like a movie.\" He appreciated everything so much that he felt more courageous than ever."
+  },
+  "30": {
+   "sim": 0.778,
+   "chrf": 48.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Come here, young man,\" said the famous chief. The soldiers, wearing Cromwellian steel hats, said some low, curious words. He took off his helmet because he could not see properly if he was wearing it. He had a kind face and a long white beard. \"Do not be afraid; you will not receive any punishment,\" he said."
+  },
+  "31": {
+   "sim": 0.928,
+   "chrf": 52.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Robert was happy to hear that. He wondered what \"scath\" meant, and whether it was worse than the senna tea he sometimes had to drink."
+  },
+  "32": {
+   "sim": 0.52,
+   "chrf": 31.8,
+   "ratio": 1.02,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Tell your story without fear,\" the leader said politely. Where are you from, and what is your purpose?"
+  },
+  "33": {
+   "sim": 0.881,
+   "chrf": 41.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"What?\" asked Robert."
+  },
+  "34": {
+   "sim": 0.58,
+   "chrf": 37.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"What do you want to achieve? What business is it of you to wander alone among these coarse men armed with weapons? Poor child, your mother's heart yearns for you still, I guarantee you."
+  },
+  "35": {
+   "sim": 0.978,
+   "chrf": 52.5,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I don't think so,\" said Robert; \"she doesn't know I'm out.\""
+  },
+  "36": {
+   "sim": 0.904,
+   "chrf": 62.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Just as a leader in a historical romance would do, the leader wiped away the tears showing his manhood and said the following -"
+  },
+  "37": {
+   "sim": 0.848,
+   "chrf": 62.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Do not be afraid to speak the truth, my child; you have nothing to fear from Ulfric de Talbot.\""
+  },
+  "38": {
+   "sim": 0.815,
+   "chrf": 57.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Robert had a strange idea. The legendary leader of the besieging party - being part of a will - can understand the true story of the wills and of Sammet better than Martha, or the nomads, or the sentinel at Rochester, or yesterday's priest. The only difficulty is that he knows he will never be able to remember things like \"Quothas\" and \"Peshru Mees\" enough to make his speech sound like a boy's speech in a historical romance. However, he started boldly, with a sentence straight from Ralph de Bury; or, The Boy Crusader. He said -"
+  },
+  "39": {
+   "sim": 0.552,
+   "chrf": 30.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Thank you for your polite behaviour, gentleman. In fact, this is how it is - I hope you don't rush it, because the story moves a bit too slowly. Dad and mom had gone out and we were playing sand pit and got a roommate.",
+   "old_ta": "\"உங்களுடைய உபசரிப்புக்கு நன்றி, பிரபு. விஷயம் என்னவென்றால், இது இப்படித்தான் இருக்கிறது - நீங்கள் அவசரப்பட மாட்டீர்கள் என்று நம்புகிறேன், ஏனென்றால் கதை கொஞ்சம் மெதுவாக நகரும். அப்பா அம்மாவும் வெளியூர் போயிருக்கிறார்கள், நாங்கள் மணல் குழி விளையாடிக் கொண்டிருந்தபோது ஒரு சாமியாரைக் கண்டுபிடித்தோம்.\"",
+   "old_sim": 0.525,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "40": {
+   "sim": 0.571,
+   "chrf": 30.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I beg your mercy!\" said the soldier. \"A Samiyat?\"",
+   "old_ta": "\"நான் உன்னிடம் இரக்கம் காட்டுகிறேன்! ஒரு சாமியாட்?\" என்று அந்த வீரர் கூறினார்.",
+   "old_sim": 0.519,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "41": {
+   "sim": 0.771,
+   "chrf": 54.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, a kind - angel or sorcerer - yes, that is, a magician; and he said that we could have a wish every day, and we wanted to be beautiful first.\""
+  },
+  "42": {
+   "sim": 0.888,
+   "chrf": 50.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Your wish was seldom granted,\" murmured one of the armed men to Robert, who spoke as if he had not heard it, but thought the remark rather rude."
+  },
+  "43": {
+   "sim": 0.878,
+   "chrf": 43.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Then we wanted money - treasure; but we could not spend it. Yesterday we wanted wings, we got them, we had a wonderful time at the start - \""
+  },
+  "44": {
+   "sim": 0.77,
+   "chrf": 55.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Your speech is strange and rude, said Sir Wulfric de Talbot. Repeat your words - what did you say?"
+  },
+  "45": {
+   "sim": 0.482,
+   "chrf": 35.7,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"A bustle - that is, a joy - we were content with our life - that is what I came to say; but after that we were in a bad trouble.\""
+  },
+  "46": {
+   "sim": 0.34,
+   "chrf": 28.3,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What is right? A fight, maybe?"
+  },
+  "47": {
+   "sim": 0.471,
+   "chrf": 19.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"No, not a fight. One-on-one tight spot."
+  },
+  "48": {
+   "sim": 0.568,
+   "chrf": 34.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"The cave? How bad for your youthful body! \"said the player, with humble sympathy."
+  },
+  "49": {
+   "sim": 0.772,
+   "chrf": 55.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"This is not a dungeon. We suffered misfortunes we didn't deserve, \"Robert explained,\" Today we are being punished because we are not allowed to go out. That's where I live, \"he said, pointing to the fort. \"Others are inside and they are not allowed to go out. It was all the fault of the Sammy - that is, the wizard. I wish we had never seen him."
+  },
+  "50": {
+   "sim": 0.376,
+   "chrf": 12.4,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "Is he a powerful magician?"
+  },
+  "51": {
+   "sim": 0.465,
+   "chrf": 20.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Oh yes - strength and vitality. That too!"
+  },
+  "52": {
+   "sim": 0.731,
+   "chrf": 52.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"You think that the magic of the magician whom you have angered has given strength to the besieging party,\" said the brave chief; \"but you know that Wulfric de Talbot does not need the help of any magician to lead his followers to victory.\""
+  },
+  "53": {
+   "sim": 0.835,
+   "chrf": 50.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, you won't,\" said Robert, hurrying; \"you won't, of course - you know. But, anyway, part of it is his fault, but we are the ones who are most to blame. You could not have done anything without us. \""
+  },
+  "54": {
+   "sim": 0.691,
+   "chrf": 40.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"What brave boy?\" asked Sir Wulfric, arrogantly. \"Your speech is dark, and that is not respectful. Release this puzzle to me!"
+  },
+  "55": {
+   "sim": 0.905,
+   "chrf": 42.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Oh,\" said Robert, longingly, \"it is true that you do not know it, but you are not real. You are here because others were foolish enough to want a castle - you will disappear when the sun goes down, and everything will be fine. \""
+  },
+  "56": {
+   "sim": 0.65,
+   "chrf": 37.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The chief and the armed men looked at each other. First, compassion, then sternness prevailed. A soldier, who had been armed for a long time, said, \"Beware, my lord! The boy pretends to be crazy to escape from our clutches. Can we hold him? \"he asked."
+  },
+  "57": {
+   "sim": 0.908,
+   "chrf": 49.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I'm not madder than you,\" said Robert, angrily, \"and maybe not so mad - I was foolish to think you understood anything. Let me go - I didn't do anything to you. '"
+  },
+  "58": {
+   "sim": 0.419,
+   "chrf": 23.5,
+   "ratio": 1.08,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Where?\" asked the player, who was completely relying on the witch's story, but not until he got to her. Where do you want to go?"
+  },
+  "59": {
+   "sim": 0.994,
+   "chrf": 88.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Home, of course.\" Robert pointed to the castle."
+  },
+  "60": {
+   "sim": 0.383,
+   "chrf": 9.9,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Do you want to take a message? No! \"he said."
+  },
+  "61": {
+   "sim": 0.862,
+   "chrf": 60.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well,\" said Robert, suddenly struck by a thought; \"then let me go somewhere else.\" His mind searched anxiously for memories of historical romance."
+  },
+  "62": {
+   "sim": 0.763,
+   "chrf": 51.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Sir Wulfric de Talbot,\" he said slowly, \"must think it wrong to insult someone - that is, someone who has done him no harm - when he wants to leave peacefully - that is, without violence.\""
+  },
+  "63": {
+   "sim": 0.707,
+   "chrf": 43.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Right in front of my face! I will call you a fool! \"replied Sir Wulfric. But the request seemed to have paid off. \"But you are right,\" he said thoughtfully. \"Go wherever you want,\" he said majestically, \"and you are free. Wulfric de Talbot will not fight with children, and Jaquin will be your helper."
+  },
+  "64": {
+   "sim": 0.673,
+   "chrf": 38.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well,\" said Robert, exasperated. \"I think Zakhin will be happy. Come on, Jack. Hello, Sir Wulfric."
+  },
+  "65": {
+   "sim": 0.79,
+   "chrf": 44.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He saluted in modern military fashion and ran to the sand pit, with Zakin's long shoes easily following him."
+  },
+  "66": {
+   "sim": 0.753,
+   "chrf": 37.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He found the angel. He dug it up and woke up, begging him to grant him another wish."
+  },
+  "67": {
+   "sim": 0.818,
+   "chrf": 37.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I've already done two today,\" it murmured, \"and one was the hardest of the jobs I've ever done.\""
+  },
+  "68": {
+   "sim": 0.861,
+   "chrf": 56.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Oh, do, do, do, do, do!\" said Robert, while Zakin opened his mouth in horror at the strange beast that was speaking, and looked at him with his snail-like eyes."
+  },
+  "69": {
+   "sim": 0.58,
+   "chrf": 29.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Well, what's the matter?\" asked Sammet, sleepily."
+  },
+  "70": {
+   "sim": 0.732,
+   "chrf": 53.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I wished I could have been with others, Robert said. Then the swelling started. Robert never intended to relieve the castle and the siege. Of course, he knew they were all out of a will, but the swords, knives, spears, and spears seemed too real to be repelled. Robert lost consciousness for a moment. When he opened his eyes, others were pressing around him."
+  },
+  "71": {
+   "sim": 0.892,
+   "chrf": 48.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"We never heard you come in,\" they said. \"Glad you came to fulfill our wish!\""
+  },
+  "72": {
+   "sim": 0.61,
+   "chrf": 45.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "We understood that you would certainly have done the same."
+  },
+  "73": {
+   "sim": 0.798,
+   "chrf": 45.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"But you should have told us. If we wanted something stupid... \""
+  },
+  "74": {
+   "sim": 0.637,
+   "chrf": 31.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"What nonsense?\" asked Robert. \"I want to know how could it have been more stupid? You almost knocked me out - I can tell you that."
+  },
+  "75": {
+   "sim": 0.901,
+   "chrf": 50.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He then told his story, which others agreed was definitely difficult for him. But they admired his courage and intelligence so much that he now regained his lost temper and felt more courageous than ever, and agreed to head the besieged force."
+  },
+  "76": {
+   "sim": 0.941,
+   "chrf": 59.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"We have done nothing yet,\" said Anthea, comfortably; \"we have been waiting for you. We're going to shoot bows and arrows at them through these little holes that Uncle gave you, shoot yourself first. \""
+  },
+  "77": {
+   "sim": 0.69,
+   "chrf": 52.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I think I shall not go,\" said Robert, cautiously; \"you do not know how they will get near. They have real bows and arrows - a terrible length - and swords, spears and knives, and all sorts of sharp things. All of them are very, very real. It's not a movie, or a vision, or anything else; they can hurt us - or even kill us, I shouldn't be surprised. My ears are still hurting. Look here - have you explored the fort? Because I think we should leave them as long as they are left to us. I heard that Zakhin man said that they are not going to attack until the sun sets. We can prepare for an attack. Are there any soldiers to guard the fort?"
+  },
+  "78": {
+   "sim": 0.796,
+   "chrf": 66.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"We don't know,\" Cyril said. \"Look, I directly wished we were in the besieged fort, everything seemed to go upside down, and when it came straight we looked out the window, camp and things and you - of course we kept looking at everything. Isn't this room delightful? It looks real!"
+  },
+  "79": {
+   "sim": 0.864,
+   "chrf": 63.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It was. It was square, with stone walls four feet thick, and the roof had large beams. A low door in the corner led to stairs up and down. The children went down; they were at a large arched entry gate - the grand doors were closed and hinged. At the bottom of the round tower leading up the stairway was a window in a small room, slightly larger than the other windows, through which they saw the suspension bridge was up and the low gates were down; the moat was very wide and deep. Opposite the great door leading to the moat was another great door, which had a smaller opening. The children passed through it, and were in a large paved courtyard, the great grey walls of the fort rising black and heavy on all sides."
+  },
+  "80": {
+   "sim": 0.914,
+   "chrf": 57.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Martha stood in the middle of the courtyard, waving her right hand back and forth in the air. The cook was also bending over and waving his hands. But, the strangest of all, and at the same time the most terrible, was the lamb sitting on nothing at about three feet above the ground, smiling cheerfully."
+  },
+  "81": {
+   "sim": 0.952,
+   "chrf": 56.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The children ran towards him. As Anthea stretched out her arms to hold him, Martha said, \"Leave him alone - do it when he's good.\""
+  },
+  "82": {
+   "sim": 0.671,
+   "chrf": 47.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"But what is he doing?\" asked Anantaiah."
+  },
+  "83": {
+   "sim": 0.83,
+   "chrf": 41.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"What are doing you doing? Why, he sits on a chair as high as gold and watches me rubbing my clothes in a precious way. Deal with me, my iron has become cold again."
+  },
+  "84": {
+   "sim": 0.835,
+   "chrf": 45.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "She walked towards the cook, as if stirring the invisible fire with an invisible stick - as if the cook were placing an invisible plate on an invisible stove."
+  },
+  "85": {
+   "sim": 0.834,
+   "chrf": 26.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You run, run,\" she said; \"I'm already behind. If you interrupt this, you will not get dinner. Hurry up, or I'll stab a cloth in your tail."
+  },
+  "86": {
+   "sim": 0.915,
+   "chrf": 36.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Isn't the lamb all right?\" asked Jane, worried."
+  },
+  "87": {
+   "sim": 0.635,
+   "chrf": 28.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Well, I thought I'd let him go today, if you wouldn't disturb him; but if you want to, please take him.\""
+  },
+  "88": {
+   "sim": 0.862,
+   "chrf": 51.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"No, no,\" they said and hurried away. They now had to defend the fort, the lamb being safer in the invisible kitchen suspended in the air, than in the garrison of the besieged fort. They crossed the first door they came to, and sat helplessly on the wooden bench inside the room."
+  },
+  "89": {
+   "sim": 0.936,
+   "chrf": 58.7,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"How awful!\" said Anthea and Jane together; and Jane said, \"I feel like I'm in a mad psychiatric hospital.\""
+  },
+  "90": {
+   "sim": 0.671,
+   "chrf": 45.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What does that mean?\" asked Anantaiah. \"It's terrible; I don't like it. We might have wanted something - a horse, or a donkey, or something else."
+  },
+  "91": {
+   "sim": 0.778,
+   "chrf": 55.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Now it is no use,\" said Robert bitterly; Cyril said -"
+  },
+  "92": {
+   "sim": 0.616,
+   "chrf": 27.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Wait a minute; I have to think.\""
+  },
+  "93": {
+   "sim": 0.904,
+   "chrf": 53.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He covered his face with his hands. The others looked around. They were in a long room with a vaulted ceiling. It had wooden tables on its sides. There was a stage at the other end of the room. The room was very dark and dark. Dry items like sticks were strewn on the floor. They do not give off a good smell."
+  },
+  "94": {
+   "sim": 0.978,
+   "chrf": 63.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Cyril suddenly sat up and said,"
+  },
+  "95": {
+   "sim": 0.933,
+   "chrf": 51.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Look here - everything is fine. And I think that's what this is going to be. You know, if we wanted something for the servants, we wanted them to notice no difference. Anything can happen to the lamb only if we are particularly willing. So they don't notice the castle or anything. But the castle is in the same place as our house - I'm here to tell you that - the servants must stay inside the house, otherwise they will take care of it. But the castle cannot be mixed with our house - so that when we look at the castle we cannot see the house; and since they are looking at the house, we cannot see the castle; so - \""
+  },
+  "96": {
+   "sim": 0.903,
+   "chrf": 51.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh, no!\" said Jane; \"you make my head spin, as if on a roundabout. And it doesn't matter! But I hope we can see the dinner, that's all - because if we can't see it, we can't feel it, and then we can't eat it! I knew it was, because I was trying to feel if I could feel the lamb's chair, and there was nothing but air beneath him. We can't eat air, and I feel like I haven't had breakfast in years. \""
+  },
+  "97": {
+   "sim": 0.822,
+   "chrf": 48.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"There's no point in thinking about it,\" said Anthea. \"We will continue to investigate. Maybe we can find something to eat."
+  },
+  "98": {
+   "sim": 0.513,
+   "chrf": 46.6,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "This instilled confidence in everyone's mind and they started exploring the fort. But it was the most perfect and beautiful fortress you could imagine, and the most complete and beautifully decorated, yet it had no food or weapons."
+  },
+  "99": {
+   "sim": 0.867,
+   "chrf": 43.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Jane said sternly, \"How much better off you would be if you were besieged in a castle and provided with a full garrison and provisions!\""
+  },
+  "100": {
+   "sim": 0.887,
+   "chrf": 50.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You can't remember everything, you know,\" said Anthea. \"I think it's almost dinner time.\""
+  },
+  "101": {
+   "sim": 0.855,
+   "chrf": 63.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "It was not so; but they were watching the curious movements of the servants in the middle of the courtyard, for they could not tell where the dining-room of the hidden house was. It was then that they saw Martha carrying a hidden plate across the courtyard, for, fortunately, the dining room of the house and the banquet hall of the castle seemed to be in the same place. But when they realized that the plate was hidden, how deep their hearts sank!"
+  },
+  "102": {
+   "sim": 0.896,
+   "chrf": 64.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "They waited in pitiful silence as Martha cut the invisible lamb and served the invisible greens and potatoes with a spoon that no one could see. As she left the room, the children looked at the empty table, then at each other."
+  },
+  "103": {
+   "sim": 0.926,
+   "chrf": 52.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It's worse than anything,\" said Robert, who has so far shown little interest in his dinner."
+  },
+  "104": {
+   "sim": 0.903,
+   "chrf": 50.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I'm not that hungry,\" said Anthea, trying to turn things around as usual."
+  },
+  "105": {
+   "sim": 0.947,
+   "chrf": 48.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Cyril hastily tightened his belt. Jane was in tears."
+  }
+ }
+}

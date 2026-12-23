@@ -1,6 +1,15 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-23
+- ✅ **ஐந்து குழந்தைகளும் அதுவும்** (five-children-and-it) published: 1437 paragraphs, 26 still suspect
+- ✅ **செவ்வாய் கிரகத்தின் போர்த்தலைவன்** (the-warlord-of-mars) published: 1318 paragraphs, 22 still suspect
+- ⏸️ **துணிச்சலான கேப்டன்கள்** (captains-courageous) held back: 44 of 1309 paragraphs still suspect (3.4%)
+- ✅ **குட்டிப் பிரபு ஃபாண்ட்லராய்** (little-lord-fauntleroy) published: 1233 paragraphs, 11 still suspect
+- ✅ **பாலியானா** (pollyanna) published: 1923 paragraphs, 32 still suspect
+- ✅ **அவரது கடைசி வணக்கம்** (his-last-bow) published: 1430 paragraphs, 31 still suspect
+- ✅ **சிவப்பு மாளிகை மர்மம்** (the-red-house-mystery) published: 2293 paragraphs, 50 still suspect
+
+## 2026-12-23
 - ✅ **பைத்தியக்காரன்** (the-madman) published: 245 paragraphs, 1 still suspect
 - ✅ **மகிழ்ச்சியான இளவரசன், பிற கதைகள்** (the-happy-prince) published: 398 paragraphs, 4 still suspect
 - ✅ **டாக்டர் டூலிட்டிலின் கதை** (the-story-of-doctor-dolittle) published: 729 paragraphs, 10 still suspect
