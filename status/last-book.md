@@ -1,45 +1,34 @@
-# Add book: anne-of-the-island
+# Add book: anne-of-avonlea
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 61 paragraphs, complete=True
+done chapter 1: 59 paragraphs, complete=True
 done chapter 2: 45 paragraphs, complete=True
-done chapter 3: 26 paragraphs, complete=True
-done chapter 4: 71 paragraphs, complete=True
-done chapter 5: 19 paragraphs, complete=True
-done chapter 6: 41 paragraphs, complete=True
-done chapter 7: 61 paragraphs, complete=True
-done chapter 8: 29 paragraphs, complete=True
-done chapter 9: 32 paragraphs, complete=True
-done chapter 10: 66 paragraphs, complete=True
-done chapter 11: 59 paragraphs, complete=True
-done chapter 12: 78 paragraphs, complete=True
-done chapter 13: 128 paragraphs, complete=True
-done chapter 14: 47 paragraphs, complete=True
-done chapter 15: 43 paragraphs, complete=True
-done chapter 16: 74 paragraphs, complete=True
-done chapter 17: 21 paragraphs, complete=True
-done chapter 18: 36 paragraphs, complete=True
-done chapter 19: 43 paragraphs, complete=True
-done chapter 20: 54 paragraphs, complete=True
-done chapter 21: 23 paragraphs, complete=True
-done chapter 22: 43 paragraphs, complete=True
-done chapter 23: 31 paragraphs, complete=True
-done chapter 24: 25 paragraphs, complete=True
-done chapter 25: 49 paragraphs, complete=True
-done chapter 26: 22 paragraphs, complete=True
-done chapter 27: 37 paragraphs, complete=True
-done chapter 28: 26 paragraphs, complete=True
-done chapter 29: 22 paragraphs, complete=True
-done chapter 30: 19 paragraphs, complete=True
-done chapter 31: 11 paragraphs, complete=True
-done chapter 32: 35 paragraphs, complete=True
-done chapter 33: 34 paragraphs, complete=True
-done chapter 34: 52 paragraphs, complete=True
-done chapter 35: 46 paragraphs, complete=True
-done chapter 36: 39 paragraphs, complete=True
-done chapter 37: 42 paragraphs, complete=True
-done chapter 38: 53 paragraphs, complete=True
-done chapter 39: 55 paragraphs, complete=True
-done chapter 40: 31 paragraphs, complete=True
-done chapter 41: 40 paragraphs, complete=True
-meta: {'title_ta': 'தீவின் அன்னே', 'author_ta': 'எல். எம். மாண்ட்கோமெரி', 'about': 'ஆன் ஷெர்லி ரெட்மண்ட் கல்லூரியில் சேர்ந்து பட்டம் பெறுவதற்காக வீட்டை விட்டு வெளியேறுகிறாள். அவளுடைய பால்யகால எதிரியாக இருந்து நண்பரான கில்பர்ட் பிளைத் உட்பட சில வகுப்புத் தோழர்கள் அவளுடன் செல்கிறார்கள். மற்ற பால்யகால நண்பர்கள் வேலை செய்ய, திருமணம் செய்து குடும்பம் தொடங்க ஏவோன்லியாவில் தங்கிவிடுகிறார்கள். அவளும் தன் நண்பர்கள் மற்றும் குடும்பத்தினரை விட்டுப் பிரிகிறாள், ஆனால் கடிதங்கள் மூலமாகவும், குளிர்கால விடுமுறைகள் மற்றும் கோடை விடுமுறைகளின்போது வீட்டிற்குச் சென்று சந்திப்பதன் மூலமும் அவர்களுடன் தொடர்பில் இருப்பாள். இந்தக் கதை ஆன் மற்றும் அவளுடைய நண்பர்களின் கல்லூரி வாழ்க்கையின் சாகசங்களை, குறிப்பாக பெண்களின் உறவுகள் மற்றும் கதாபாத்திரங்களின் உணர்ச்சிப்பூர்வமான வளர்ச்சியைப் பற்றி கூறுகிறது. "ஆன் ஆஃப் தி ஐலேண்ட்" என்பது "ஆன் ஆஃப் கிரீன் கேபிள்ஸ்" தொடரின் மூன்றாவது நாவல், ஆனால் வெளியிடப்பட்ட நான்காவது நாவல் இது. இது எல். எம். மாண்ட்கோமரியின் நகைச்சுவை, இலக்கியக் குறிப்புகள், மனித இயல்பின் கூர்மையான அவதானிப்புகள் மற்றும் இயற்கை உலகின் மயக்கும் வர்ணனைகள் ஆகியவற்றின் தனித்துவமான கலவையுடன் எழுதப்பட்டுள்ளது.'}
+done chapter 3: 55 paragraphs, complete=True
+done chapter 4: 44 paragraphs, complete=True
+done chapter 5: 30 paragraphs, complete=True
+done chapter 6: 63 paragraphs, complete=True
+done chapter 7: 35 paragraphs, complete=True
+done chapter 8: 64 paragraphs, complete=True
+done chapter 9: 44 paragraphs, complete=True
+done chapter 10: 91 paragraphs, complete=True
+done chapter 11: 55 paragraphs, complete=True
+done chapter 12: 56 paragraphs, complete=True
+done chapter 13: 78 paragraphs, complete=True
+done chapter 14: 76 paragraphs, complete=True
+done chapter 15: 50 paragraphs, complete=True
+done chapter 16: 39 paragraphs, complete=True
+done chapter 17: 80 paragraphs, complete=True
+done chapter 18: 68 paragraphs, complete=True
+done chapter 19: 65 paragraphs, complete=True
+done chapter 20: 49 paragraphs, complete=True
+done chapter 21: 93 paragraphs, complete=True
+done chapter 22: 29 paragraphs, complete=True
+done chapter 23: 37 paragraphs, complete=True
+done chapter 24: 57 paragraphs, complete=True
+done chapter 25: 75 paragraphs, complete=True
+done chapter 26: 63 paragraphs, complete=True
+done chapter 27: 70 paragraphs, complete=True
+done chapter 28: 79 paragraphs, complete=True
+done chapter 29: 32 paragraphs, complete=True
+done chapter 30: 46 paragraphs, complete=True
+meta: {'title_ta': 'அவான்லியாவின் அன்னே', 'author_ta': 'எல். எம். மாண்ட்கோமெரி', 'about': '16 வயதான அன்னே ஷெர்லி, குழந்தை பருவத்திலிருந்து வயது வந்த பருவத்திற்கு மாறுகிறார். அவோன்லியா பள்ளியில் கற்பிக்கத் தொடங்கும் அவர், குழந்தைகளைத் தான் எப்படி நடத்தப்பட வேண்டும் என்று விரும்பினாரோ, அதே போல் நடத்த வேண்டும் என்று உறுதியாக இருக்கிறார். அதை எப்படிச் செய்வது என்பது குறித்து அவருக்குப் பல கருத்துக்கள் உள்ளன. வழக்கமான அன்னே பாணியில், அவோன்லியாவின் வளர்ந்த உலகத்திற்குள் நுழைந்து, நிலப்பரப்பை அழகுபடுத்தவும், அவோன்லியா கிராம மேம்பாட்டு சங்கத்தை உருவாக்கவும் உதவுகிறார். பழைய நண்பர்களுடன் புதிய நண்பர்களும் இணைகிறார்கள், அவர்களில் ஒரு முரட்டுத்தனமான கிளியுடன் கூடிய வெளிப்படையான அண்டை வீட்டுக்காரரும், உண்மையான தோழியாக நிரூபிக்கப்படும் இளமையான திருமாதையும் அடங்குவர். 1909 இல் முதலில் வெளியிடப்பட்ட "ஆனே ஆஃப் அவோன்லியா", "ஆனே ஆஃப் கிரீன் கேபிள்ஸ்" என்ற புத்தகத்தின் தொடர்ச்சியாகும், மேலும் அன்னே ஷெர்லி தனது அடுத்த இரண்டு வருடங்களில் என்ன செய்கிறார் என்பதைப் பின்தொடர்கிறது. இது முந்தைய புத்தகத்தை விட விமர்சன ரீதியாக குறைவான வரவேற்பைப் பெற்றிருந்தாலும், இது நீடித்த புகழைப் பெற்றுள்ளது, மேலும் தொலைக்காட்சி, திரைப்படம் மற்றும் நாடகமாக மாற்றப்பட்டுள்ளது.'}
 wrong-script paragraphs left: 1
