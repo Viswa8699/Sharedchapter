@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 3
 title_en: ""
-title_ta: "பக்கம் 27-45"
+title_ta: "பகுதி 3"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/003-010"
 part: ""
 ---
 
-# பக்கம் 27-45
+# பகுதி 3
 
 26. மாண்புமிகு அய்யா
 

@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 10
 title_en: ""
-title_ta: "பக்கம் 111-125"
+title_ta: "பகுதி 10"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/010-010"
 part: ""
 ---
 
-# பக்கம் 111-125
+# பகுதி 10
 
 102. பணம் பெறுதல்
 

@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 9
 title_en: ""
-title_ta: "பக்கம் 96-110"
+title_ta: "பகுதி 9"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/009-010"
 part: ""
 ---
 
-# பக்கம் 96-110
+# பகுதி 9
 
 92. மறதி
 

@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 8
 title_en: ""
-title_ta: "பக்கம் 86-95"
+title_ta: "பகுதி 8"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/008-010"
 part: ""
 ---
 
-# பக்கம் 86-95
+# பகுதி 8
 
 79. அழகற்ற நிலவு
 

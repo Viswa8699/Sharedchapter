@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 6
 title_en: ""
-title_ta: "பக்கம் 66-75"
+title_ta: "பகுதி 6"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/006-010"
 part: ""
 ---
 
-# பக்கம் 66-75
+# பகுதி 6
 
 61. நினைவுக்கல்
 

@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 1
 title_en: ""
-title_ta: "பக்கம் 7-16"
+title_ta: "பகுதி 1"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/001-010"
 part: ""
 ---
 
-# பக்கம் 7-16
+# பகுதி 1
 
 1. தீர்மானம்
 

@@ -2,12 +2,12 @@
 book: "sirikka-sindhikka"
 chapter: 2
 title_en: ""
-title_ta: "பக்கம் 17-26"
+title_ta: "பகுதி 2"
 source_page: "சிரிக்க சிந்திக்க சிறுவர் கதைகள்/002-010"
 part: ""
 ---
 
-# பக்கம் 17-26
+# பகுதி 2
 
 13. அருமகள்
 

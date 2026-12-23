@@ -56,6 +56,10 @@ def coins(r): return "".join(f'<ellipse cx="{x}" cy="{480 - i * 26}" rx="70" ry=
 def bridge(r): return rect(0, 400, 800, 22) + "".join(rect(x, 170, 26, 400) for x in (220, 560)) + line("M0 330Q120 330 233 175Q403 480 573 175Q690 330 800 330", D, 8) + "".join(line(f"M{x} {400 - 210 * ((x - 403) / 170) ** 2:.0f}V400" , D, 3) for x in range(260, 560, 28))
 def puppet(r): return line("M330 60V250M470 60V250M400 40V150", "#e8e2d2", 3) + circ(400, 205, 60, "#e3b27a") + poly("340,170 460,170 400,80", "#d8453c") + poly("400,200 400,222 520,212", "#c98a4c") + circ(382, 192, 7, D) + rect(355, 265, 90, 120, "#3a7ca5") + line("M355 285L300 350M445 285L500 350M380 385V480M420 385V480", "#e3b27a", 16)
 def lotus(r): return "".join(f'<ellipse cx="400" cy="300" rx="40" ry="125" fill="{c}" transform="rotate({a} 400 420)"/>' for a, c in ((-72, "#c65c86"), (72, "#c65c86"), (-48, "#db7a9f"), (48, "#db7a9f"), (-24, "#ee9dbb"), (24, "#ee9dbb"), (0, "#f9c4d6"))) + "".join(line(f"M80 {y}H720", "#dff3f5", 3) for y in (440, 470, 505))
+def masks(r):   # a stage: curtains, one laughing and one weeping mask
+    m = lambda x, c, k, a: f'<g transform="rotate({a} {x} 300)"><path fill="{c}" d="M{x - 95} 190Q{x} 150 {x + 95} 190Q{x + 100} 390 {x} 430Q{x - 100} 390 {x - 95} 190Z"/>' + "".join(f'<path fill="{D}" d="M{x + d - 26} 262Q{x + d} {232 if k > 0 else 246} {x + d + 26} 262Q{x + d} {258 if k > 0 else 282} {x + d - 26} 262Z"/>' for d in (-42, 42)) + f'<path fill="{D}" d="M{x - 50} {330 if k > 0 else 372}Q{x} {345 if k > 0 else 325} {x + 50} {330 if k > 0 else 372}Q{x} {345 + 55 * k if k > 0 else 345} {x - 50} {330 if k > 0 else 372}Z"/></g>'
+    c = "".join(f'<path fill="{"#a82a2f" if i % 2 else "#7d1a22"}" d="M{x} 0h44Q{x + 50} 400 {x + 22 + s * 26} 640h-44Q{x - 6} 400 {x} 0Z"/>' for s, xs in ((-1, (0, 40, 80, 120)), (1, (636, 676, 716, 756))) for i, x in enumerate(xs))
+    return c + m(490, "#d9a441", -1, 9) + m(310, "#f4e6c6", 1, -9)
 def climb(r): return "".join(rect(140 + i * 90, 470 - i * 55, 92, 400, "#141a26") for i in range(6)) + circ(640, 120, 9, D) + line("M640 130V165M640 140L672 112M640 140L612 150M640 165L622 192M640 165L656 192", D, 9)
 ART = {k: v.split() for k, v in (l.split("=") for l in """aadarangu=veena dusk
 amutha-ilakkiya-kathaigal=scroll gold
@@ -148,7 +152,7 @@ bharathiyar-kathaigal=book gold
 chandrikaiyin-kathai=lotus sea
 pazhaya-kanakku=clock wine
 navakaali-yaathirai=climb dusk
-character-saavi=puppet dusk
+character-saavi=masks dusk
 paarkadal=boat sea
 kaattu-vazhithanile=tree dusk
 iraivar-thirumagan=mountain gold
@@ -156,7 +160,7 @@ kadalveeran-columbus=boat green
 appam-thindra-muyal=village dawn
 paasamulla-naaikutti=house green
 yettil-illaadha-mahabharatham=swords rose
-sirikka-sindhikka=puppet green
+sirikka-sindhikka=cat green
 chozhar-varalaru=temple gold
 pallavar-varalaru=temple sea
 sethupathi-mannar-varalaru=fort dusk
@@ -166,8 +170,8 @@ kambaramayanam-urainadai=swords dawn
 tamil-valartha-nagarangal=temple dawn
 seevaka-chintamani=horse rose
 thiruvilaiyadal-puranam=temple violet
-naadaga-medai-ninaivugal=puppet wine
-enadhu-naadaga-vaazhkai=puppet violet
+naadaga-medai-ninaivugal=masks wine
+enadhu-naadaga-vaazhkai=masks violet
 kappalottiya-thamizhan=boat night
 kovur-kizhar=scroll dusk
 pandiyan-nedunchezhiyan=lion wine
@@ -182,7 +186,7 @@ def draw(slug, scene, sky):
         x = r.choice((190, 610)); s += circ(x, 150, 90, "#fff3c9", 'opacity=".18"') + circ(x, 150, 55, "#fdeebb" if dark else "#ffe2a0")
     if scene in ("fort", "temple", "village", "house", "bungalow", "mill"): s += hill(470, 34, "#182030", r)
     s += globals()[scene](r)
-    if scene not in ("boat", "island", "lotus", "bolt", "crown", "swords", "lamp", "book", "scroll", "anklet", "veena", "lion", "horse", "clock", "coins", "puppet"): s += hill(585, 16, "#0a0c13", r)
+    if scene not in ("boat", "island", "lotus", "bolt", "crown", "swords", "lamp", "book", "scroll", "anklet", "veena", "lion", "horse", "clock", "coins", "puppet", "masks"): s += hill(585, 16, "#0a0c13", r)
     return s + "</svg>"
 if __name__ == "__main__":
     for slug, (scene, sky) in ART.items():

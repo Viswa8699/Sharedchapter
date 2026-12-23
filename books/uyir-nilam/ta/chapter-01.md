@@ -2,12 +2,12 @@
 book: "uyir-nilam"
 chapter: 1
 title_en: ""
-title_ta: "1 உயிர் நிலம்"
+title_ta: "அத்தியாயம் 1"
 source_page: "உயிர் நிலம்/001"
 part: ""
 ---
 
-# 1 உயிர் நிலம்
+# அத்தியாயம் 1
 
 மேலாண்மை. பொன்னுச்சாமி
 
