@@ -2,12 +2,12 @@
 book: "maanaavaaripoo"
 chapter: 34
 title_en: ""
-title_ta: "மானாவாரிப்பூ/034"
+title_ta: "விவசாயி"
 source_page: "மானாவாரிப்பூ/034"
 part: ""
 ---
 
-# மானாவாரிப்பூ/034
+# விவசாயி
 
 விவசாயி
 ப

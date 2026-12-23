@@ -3,7 +3,7 @@
 import argparse, glob, json, os, re
 ap = argparse.ArgumentParser(); ap.add_argument("--publish", default=""); a = ap.parse_args()
 DROP = {"diwan-lodabada-singh-bahadur": [1, 2, 3, 4], "kollimalai-kullan": [1], "aval-oru-mohanam": [1], "thaai-gorky": [1, 2, 3], "samuthira-kathaigal": [14, 15], "tamil-thatha-uvesa": [65],
-    "romapuri-pandian": [3, 4, 5], "andaman-kaidhi": [1, 2], "nizhal-mugangal": [38, 39], "othai-veedu": [1, 36, 37], "sethupathi-mannar-varalaru": [45], "sivagangai-seemai": [1, 16], "navakaali-yaathirai": [1], "enadhu-naadaga-vaazhkai": [1]}   # essays by other hands, blurbs, imprint pages
+    "romapuri-pandian": [3, 4, 5], "andaman-kaidhi": [1, 2], "nizhal-mugangal": [38, 39], "othai-veedu": [1, 36, 37], "sethupathi-mannar-varalaru": [45], "sivagangai-seemai": [1, 16], "maanaavaaripoo": [35], "navakaali-yaathirai": [1], "enadhu-naadaga-vaazhkai": [1]}   # essays by other hands, blurbs, imprint pages
 pub = {x for x in a.publish.split(",") if x}
 ZW = re.compile("[\ufeff\u200b\u200e\u200f\u00ad]")
 word = "அத்தியாயம்"
