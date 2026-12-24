@@ -1,47 +1,17 @@
-# Add book: the-wonderful-adventures-of-nils
+# Add book: the-four-just-men
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 125 paragraphs, complete=True
-done chapter 2: 127 paragraphs, complete=True
-done chapter 3: 108 paragraphs, complete=True
-done chapter 4: 65 paragraphs, complete=True
-done chapter 5: 36 paragraphs, complete=True
-done chapter 6: 36 paragraphs, complete=True
-done chapter 7: 18 paragraphs, complete=True
-done chapter 8: 48 paragraphs, complete=True
-done chapter 9: 57 paragraphs, complete=True
-done chapter 10: 32 paragraphs, complete=True
-done chapter 11: 47 paragraphs, complete=True
-done chapter 12: 21 paragraphs, complete=True
-done chapter 13: 74 paragraphs, complete=True
-done chapter 14: 81 paragraphs, complete=True
-done chapter 15: 31 paragraphs, complete=True
-done chapter 16: 110 paragraphs, complete=True
-done chapter 17: 70 paragraphs, complete=True
-done chapter 18: 29 paragraphs, complete=True
-done chapter 19: 82 paragraphs, complete=True
-done chapter 20: 47 paragraphs, complete=True
-done chapter 21: 26 paragraphs, complete=True
-done chapter 22: 325 paragraphs, complete=True
-done chapter 23: 128 paragraphs, complete=True
-done chapter 24: 33 paragraphs, complete=True
-done chapter 25: 121 paragraphs, complete=True
-done chapter 26: 110 paragraphs, complete=True
-done chapter 27: 93 paragraphs, complete=True
-done chapter 28: 82 paragraphs, complete=True
-done chapter 29: 85 paragraphs, complete=True
-done chapter 30: 56 paragraphs, complete=True
-done chapter 31: 83 paragraphs, complete=True
-done chapter 32: 46 paragraphs, complete=True
-done chapter 33: 48 paragraphs, complete=True
-done chapter 34: 110 paragraphs, complete=True
-done chapter 35: 52 paragraphs, complete=True
-done chapter 36: 96 paragraphs, complete=True
-done chapter 37: 40 paragraphs, complete=True
-done chapter 38: 104 paragraphs, complete=True
-done chapter 39: 64 paragraphs, complete=True
-done chapter 40: 62 paragraphs, complete=True
-done chapter 41: 23 paragraphs, complete=True
-done chapter 42: 117 paragraphs, complete=True
-done chapter 43: 23 paragraphs, complete=True
-meta: {'title_ta': 'நீல்ஸின் அற்புத சாகசங்கள்', 'author_ta': 'செல்மா லாகர்லோஃப்', 'about': 'நில்ஸின் அற்புதமான சாகசங்கள் கதையில், செல்மா லாகர்லோஃப், சில தவறான செயல்களுக்குப் பிறகு ஒரு குட்டிப் பையனாக இருந்து ஒரு தேவதை போல மாறும் நில்ஸ் ஹோல்கர்சன் என்ற சிறுவனின் கதையைச் சொல்கிறார். தனது குடும்பத்தின் பண்ணை வாத்துகளுடன் தப்பித்து, காட்டு வாத்துகளின் கூட்டத்துடன் சேர்ந்து, அவர்கள் லாப்லாந்தில் உள்ள தங்கள் வருடாந்திர கூடு கட்டும் இடங்களுக்குத் திரும்பும்போது ஸ்வீடன் முழுவதும் அவர்களுடன் பயணிக்கிறார். இந்த கதை முதலில் ஸ்வீடிஷ் தேசிய ஆசிரியர்கள் சங்கத்திற்காக குழந்தைகளுக்கான புவியியல் புத்தகத்தை எழுதுவதற்காக எழுதப்பட்டது, மேலும் இது நாட்டில் மிகவும் பிடித்தமான ஒன்றாக மாறியுள்ளது. இது பல முறை திரைப்படமாக எடுக்கப்பட்டுள்ளது, 30 க்கும் மேற்பட்ட மொழிகளில் மொழிபெயர்க்கப்பட்டுள்ளது, மேலும் சமீப காலம் வரை, 20 குரோனா நோட்டின் கலைப்படைப்பாகவும் இருந்தது. முதலில் ஆங்கிலத்தில் இரண்டு தொகுதிகளாக வெளியிடப்பட்டாலும் - இரண்டாவது "கார் மற்றும் கிரேஸ்கின் கதை" என்று தொடங்குகிறது - இங்கே அவை ஒரு ஒருங்கிணைந்த கதையாக வழங்கப்படுகின்றன.'}
-wrong-script paragraphs left: 0
+done chapter 1: 43 paragraphs, complete=True
+done chapter 2: 52 paragraphs, complete=True
+done chapter 3: 79 paragraphs, complete=True
+done chapter 4: 85 paragraphs, complete=True
+done chapter 5: 96 paragraphs, complete=True
+done chapter 6: 180 paragraphs, complete=True
+done chapter 7: 91 paragraphs, complete=True
+done chapter 8: 153 paragraphs, complete=True
+done chapter 9: 134 paragraphs, complete=True
+done chapter 10: 152 paragraphs, complete=True
+done chapter 11: 122 paragraphs, complete=True
+done chapter 12: 118 paragraphs, complete=True
+done chapter 13: 78 paragraphs, complete=True
+meta: {'title_ta': 'நான்கு நீதிமான்கள்', 'author_ta': 'எட்கர் வாலஸ்', 'about': 'அரசியல் அகதிகளை அவர்களின் சொந்த நாட்டிற்கு கட்டாயமாக திருப்பி அனுப்ப அனுமதிக்கும் சர்ச்சைக்குரிய அரசாங்க மசோதாவை நிறைவேற்ற வேண்டும் என்ற உறுதியுடன், பிரிட்டிஷ் வெளியுறவுத்துறை செயலாளர் "நான்கு நீதிமான்கள்" என்ற குழுவின் இலக்காகிவிட்டார். இந்த குழு பாரம்பரிய சட்டத்தின் மூலம் அணுக முடியாதவர்களைக் கொலை செய்வதில் பிரபலமானது. அரசாங்கம் மசோதாவை திரும்பப் பெறவில்லை என்றால், வெளியுறவுத்துறை செயலாளருக்கு மரண தண்டனை விடுத்து எச்சரிக்கை கடிதங்களை அந்த நால்வர் அனுப்பியுள்ளனர். இதனால், அவரது உயிரைப் பாதுகாக்கும் பொறுப்பு காவல்துறையினருக்கு வழங்கப்பட்டுள்ளது. ஆனால், ஏராளமான முன்னெச்சரிக்கை நடவடிக்கைகள் மற்றும் அந்த நால்வரில் ஒருவரை அடையாளம் காண வழிவகுக்கும் பல தடயங்கள் இருந்தபோதிலும், கெடு நெருங்கி வருவதால், அந்த கொடிய குழு தங்கள் இலக்கை அடைவதற்கு தொடர்ந்து நெருங்கி வருகிறது. விற்பனையை அதிகரிக்கும் முயற்சியில், வாலஸ் "நான்கு நீதிமான்கள்" என்ற புத்தகத்தை எந்த முடிவும் இல்லாமல் தானே வெளியிட்டார். மேலும், மர்மம் எப்படி முடிகிறது என்று யூகிக்க முடிந்த எந்த வாசகருக்கும் £500 பரிசு வழங்குவதாக ஒரு போட்டியை நடத்தினார். துரதிர்ஷ்டவசமாக, வாலஸ் போட்டியில் வரம்புகள் பற்றிய ஒரு உட்பிரிவை சேர்க்கத் தவறிவிட்டார்; எனவே, அதிகம் விற்பனையான அந்த புத்தகம் போட்டியில் அதிக எண்ணிக்கையிலான சரியான பதில்களைப் பெற்றபோது, ஒவ்வொரு பதிலளித்தவருக்கும் பரிசுத் தொகையைச் செலுத்த அவர் சட்டப்படி கடமைப்பட்டார், இது அவரை திவால் நிலைக்குத் தள்ளியது. பின்னர் அவர் புத்தகத்தின் உரிமையை வெறும் £75க்கு விற்க வேண்டிய கட்டாயம் ஏற்பட்டது. இந்த பதிப்பில் வாலஸின் வங்கியை திவாலாக்கும் முடிவு உள்ளது. "நான்கு நீதிமான்கள்" 1921 மற்றும் 1939 ஆம் ஆண்டுகளில் திரைப்படமாகவும், 1959 இல் தொலைக்காட்சியாகவும் தழுவி எடுக்கப்பட்டது.'}
+wrong-script paragraphs left: 1
