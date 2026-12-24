@@ -1,17 +1,26 @@
-# Add book: the-master-of-ballantrae
+# Add book: mr-standfast
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 28 paragraphs, complete=True
+done chapter 1: 105 paragraphs, complete=True
 done chapter 2: 52 paragraphs, complete=True
-done chapter 3: 72 paragraphs, complete=True
-done chapter 4: 114 paragraphs, complete=True
-done chapter 5: 200 paragraphs, complete=True
-done chapter 6: 180 paragraphs, complete=True
-done chapter 7: 96 paragraphs, complete=True
-done chapter 8: 23 paragraphs, complete=True
-done chapter 9: 148 paragraphs, complete=True
-done chapter 10: 60 paragraphs, complete=True
-done chapter 11: 101 paragraphs, complete=True
-done chapter 12: 83 paragraphs, complete=True
-done chapter 13: 87 paragraphs, complete=True
-meta: {'title_ta': 'பல்லந்தரே மாஸ்டர்', 'author_ta': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன்', 'about': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன் 18-ஆம் நூற்றாண்டின் நடுப்பகுதியில் ஸ்காட்லாந்தில் நடந்த ஜேக்கபைட் கிளர்ச்சியால் ஈர்க்கப்பட்டு, அவரது புகழ்பெற்ற "கிட்னாப்" (Kidnapped) நாவலை உருவாக்கினார். அதைத் தொடர்ந்து "கேட்ரியோனா" (Catriona) என்ற தொடர் நாவலையும் எழுதினார். "கிட்னாப்" நாவலுக்கு சில வருடங்களுக்குப் பிறகு எழுதப்பட்ட "மாஸ்டர் ஆஃப் பல்லன்ட்ரே" (Master of Ballantrae) அதே வரலாற்றுப் பின்னணியைப் பகிர்ந்து கொள்கிறது. இந்த கதை டர்ரிஸ்டீரின் பிரபுவின் இரு மகன்களான மூத்தவரும் இரட்டை வேடம் போடுபவருமான ஜேம்ஸ் மற்றும் முட்டாளான இளைய சகோதரர் ஹென்றி ஆகியோரின் பிளவுபட்ட உறவைச் சுற்றி வருகிறது. 1745 ஆம் ஆண்டு ஜேக்கபைட் எழுச்சியில் இரு வேறு பக்கங்களில் பிரிந்த ஜேம்ஸ், குலோடன் போர்க்களத்தில் இறந்துவிட்டதாகத் தெரிகிறது. ஹென்றி ஜேம்ஸின் வாழ்க்கையின் காதலை மணமகளாக வெல்வது மட்டுமல்லாமல், பட்டத்தையும் எஸ்டேட்டையும் பெற தயாராக இருக்கிறார். இருப்பினும், ஜேம்ஸ் பார்ப்பதற்கு கடினமானவராகவும், அதே நேரத்தில் மோசமானவராகவும் நிரூபிக்கிறார், இது துன்பம் மற்றும் சோகத்திற்கான களமாக அமைகிறது. கதையின் கதைசொல்லியான எஃப்ராயிம் மெக்கல்லர், எஸ்டேட்டின் விசுவாசமான காப்பாளர், மற்ற கதாபாத்திரங்களின் ஆவண ஆதாரங்களைப் பயன்படுத்தி நிகழ்வுகளை விவரிக்கிறார். ஸ்டீவன்சனின் முன்னுரையில், அவர் எப்படி இந்தக் கதையை (எண்ணிக்கையாக) கண்டுபிடித்தார் என்பதைப் பற்றிய விளக்கம் உள்ளது. இதனுடன், யார் கதையைச் சொல்கிறார்கள், அவர்களின் கணக்கை எவ்வளவு தூரம் நம்பலாம் என்பது போன்ற கேள்விகளையும் எழுப்புகிறது. இதற்கிடையில், சாகசம், காதல் மற்றும் பழிவாங்குதல் ஆகியவற்றின் இந்த கதை காலத்தால் அழியாத கவர்ச்சியை கொண்டுள்ளது, இது வானொலி, திரை மற்றும் மேடைக்கான பல தழுவல்களுக்கு வழிவகுக்கிறது.'}
-wrong-script paragraphs left: 1
+done chapter 3: 63 paragraphs, complete=True
+done chapter 4: 90 paragraphs, complete=True
+done chapter 5: 127 paragraphs, complete=True
+done chapter 6: 71 paragraphs, complete=True
+done chapter 7: 85 paragraphs, complete=True
+done chapter 8: 105 paragraphs, complete=True
+done chapter 9: 74 paragraphs, complete=True
+done chapter 10: 72 paragraphs, complete=True
+done chapter 11: 76 paragraphs, complete=True
+done chapter 12: 88 paragraphs, complete=True
+done chapter 13: 98 paragraphs, complete=True
+done chapter 14: 140 paragraphs, complete=True
+done chapter 15: 75 paragraphs, complete=True
+done chapter 16: 72 paragraphs, complete=True
+done chapter 17: 118 paragraphs, complete=True
+done chapter 18: 65 paragraphs, complete=True
+done chapter 19: 72 paragraphs, complete=True
+done chapter 20: 102 paragraphs, complete=True
+done chapter 21: 120 paragraphs, complete=True
+done chapter 22: 70 paragraphs, complete=True
+meta: {'title_ta': 'திரு. ஸ்டாண்ட்ஃபாஸ்ட்', 'author_ta': 'ஜான் புச்சான்', 'about': '1919-ல் வெளியிடப்பட்ட மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட், முதலாம் உலகப் போரின் பிற்பகுதியில் நடக்கும் ஒரு திரில்லர் கதை. ஜான் புக்கனின் புத்தகங்களில் ரிச்சர்ட் ஹன்னே இடம்பெறும் மூன்றாவது புத்தகம் இது. ரிச்சர்ட் ஹன்னே பிரான்சில் பணியாற்றிவிட்டு, ஒரு இரகசியப் பணியில் ஈடுபட அழைக்கப்படுகிறார்: ஜெர்மன் உளவாளியைத் தேடுவது. ஹன்னே ஒரு அமைதிவாதியாக மாறுவேடமிட்டு, போர் திட்டங்களைப் பற்றிய தகவல்களை கசியவிடும் ஜெர்மன் உளவாளிகளின் வலையின் மையத்தில் இருக்கும் உளவாளியைக் கண்டுபிடிக்க இங்கிலாந்து மற்றும் ஸ்காட்லாந்து வழியாகப் பயணிக்கிறார். ஜெர்மனிக்கு தவறான தகவல்களை ஊடுருவி அனுப்ப அவர் நம்புகிறார். அவரது பயணம் கிளாஸ்கோவிலிருந்து ஸ்கை வரை, பின்னர் சுவிஸ் ஆல்ப்ஸ் மலைகளுக்குள், மேற்கத்திய போர்முனைக்கு அவரை அழைத்துச் செல்கிறது. அவர் வேலை செய்யும் போது, கிரீன்மாண்டில் தோன்றும் பீட்டர் பியானார் மற்றும் ஜான் பிளென்கிரான் ஆகியோருடனும், தி முப்பத்தொன்பது படிகளில் இருந்து அவரது வெளியுறவு அலுவலகத் தொடர்பாளரான சர் வால்டர் புல்லிவண்ட் ஆகியோருடனும் மீண்டும் இணைகிறார். நாவலின் தலைப்பு ஜான் பன்யனின் பில்கிரிம்ஸ் ப்ரோக்ரஸ் என்ற புத்தகத்தில் உள்ள ஒரு கதாபாத்திரத்திலிருந்து வந்தது. ஹன்னே தனது கூட்டாளிகளிடமிருந்து வரும் செய்திகளைப் புரிந்துகொள்ளப் பயன்படுத்தும் ஒரு குறியீட்டுப் புத்தகமாக இது உள்ளது. கிழக்கு பிரான்சில் பிரிட்டனுக்கும் ஜெர்மனிக்கும் இடையே நடந்த முதலாம் உலகப் போரின் இறுதிப் போர்களின் வசீகரிக்கும் விளக்கத்துடன் புத்தகம் முடிவடைகிறது.'}
+wrong-script paragraphs left: 0
