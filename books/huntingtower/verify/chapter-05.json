@@ -1,0 +1,742 @@
+{
+ "chapter": 5,
+ "paras": 96,
+ "suspect_before": 14,
+ "fixed": 7,
+ "suspect_after": 8,
+ "median_ratio": 1.22,
+ "mean_sim": 0.703,
+ "paras_detail": {
+  "1": {
+   "sim": 0.625,
+   "chrf": 32.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You won't do anything,\" said Dixon. \"You're coming home for dinner. It's going to be at nine o'clock at night. \""
+  },
+  "2": {
+   "sim": 0.73,
+   "chrf": 85.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "I am going back to that place."
+  },
+  "3": {
+   "sim": 0.683,
+   "chrf": 40.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "It was clear that the man was mentally unstable, so he had to be pacified. \"Well, you'll have to wait until morning. It's dark, and two terrifying customers are roaming in the distance. You better sleep tonight. \""
+  },
+  "4": {
+   "sim": 0.908,
+   "chrf": 64.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. Heritage seemed to agree. He led himself up the now dark slopes to the gate where the road from the village ended. He walked wearily, like a man engaged in a painful thought. Only once did he break the silence."
+  },
+  "5": {
+   "sim": 0.846,
+   "chrf": 44.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Did you hear the song?\" he asked."
+  },
+  "6": {
+   "sim": 0.538,
+   "chrf": 37.5,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "Dixon is a bad liar. \"I asked for something,\" he admitted.",
+   "old_ta": "டிட்சன் பொய் சொல்வதில் மிகவும் மோசமானவர். \"நான் ஏதோ கேட்டேன்,\" என்று அவர் ஒப்புக்கொண்டார்.",
+   "old_sim": 0.474,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.863,
+   "chrf": 54.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Did you hear a woman's voice singing?\""
+  },
+  "8": {
+   "sim": 0.789,
+   "chrf": 49.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It sounded like that,\" he admitted. \"But I think it could have been a seabird.\""
+  },
+  "9": {
+   "sim": 0.916,
+   "chrf": 43.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You are a fool,\" said the poet, sternly."
+  },
+  "10": {
+   "sim": 0.76,
+   "chrf": 54.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The return was a sad thing, compared to the bright pace of the journey that had gone out. Dixon's mind was a mess of unpleasant feelings. He hated something so strongly, so blindly, that he didn't know why. It was utterly absurd why an ugly house, some overgrown trees, and some unpleasant servants were affecting him so badly. But this is the truth; he has moved away from Arkady and entered a realm filled with rebellion and fear of the Nameless. In his experience he had never felt like this, and this stupid childish panic had taken away all the colour and passion of life. He tried to laugh at himself, but he couldn't. Legacy, stumbling alone and standing by his side, effectively crushed his attempt to find humor in the situation. Some breathless gasps from the inferno drove the poet mad. And then there was the music! A seagull, he had said. Like a nightingale, he thought - a bird he had not met physically."
+  },
+  "11": {
+   "sim": 0.586,
+   "chrf": 37.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Mrs. Moran lit the lamp and lit the fire in his happy kitchen. The scene itself somewhat restored Dixon's composure. Surprisingly, he was hungry for dinner. The new milk and cream were thick. There was also a variety of food that came up at tea time. Also served was a fine dish of glittering \"pot-head.\" The landlord did not eat their food as he was busy with some work in the small room called kitchen."
+  },
+  "12": {
+   "sim": 0.967,
+   "chrf": 73.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Heritage drank a glass of milk, but did not touch the food."
+  },
+  "13": {
+   "sim": 0.698,
+   "chrf": 41.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I told him four hours ago that this place was heaven, he said. \"Yes, it is, but to me it seems like hell. Something bad is happening inside that park wall, and you know what the truth is."
+  },
+  "14": {
+   "sim": 0.623,
+   "chrf": 34.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Oh! Stupid! \"replied Dixon cheerfully. \"Tomorrow you and I will go to Auchenloch. We don't need to worry about a shabby old house and rude hoteliers. \""
+  },
+  "15": {
+   "sim": 0.834,
+   "chrf": 42.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I will go there tomorrow. Come if you want to, but there's no point arguing with me. My mind is made up. '"
+  },
+  "16": {
+   "sim": 0.82,
+   "chrf": 63.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Heritage vacated a spot on the table and spread out a portion of a large-scale weapons map."
+  },
+  "17": {
+   "sim": 0.858,
+   "chrf": 53.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I have to clear my mind about the terrain, which is similar to what it would be like if it were a battlefield. Look here, Tokson... The road behind the inn we went to tonight runs north and south. \"He tore a page out of a notebook and began to draw a rough map. \"We know that one end is in the Laver Valley, the other ends in South Lodge. Within the wall that follows the road is a long garden strip - mostly beech and ash trees - then a sort of park to the west, beyond which are the lawns of the house. The garden strip runs north and south along paths along the park's sides. The house has horse stables and a walled garden on the seaward side, and beyond them is an old dovecote marked open land and the ruins of Huntingdower Castle. Beyond that is still open land, until you come to the Cape Hills. Did you get it? ... From the layout of the terrain it seems that the sea can follow the Lawar to the dunes, since the whole side is broken up into valleys. ... But look at the other side - the Garble Valley. It is a deep gorge, and opens up as a small harbour at its bottom. There is deep water, you notice. Now the house on the southern side - the corbelled side - is built very close to the edge of the cliffs. Are you clear in your mind? We cannot spy without a good idea of the composition of the land. \""
+  },
+  "18": {
+   "sim": 0.66,
+   "chrf": 57.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A commotion broke out in the back kitchen when Dickson was about to protest that he had no ulterior motive. Mrs. Moran's voice was heard with sharp resistance.",
+   "old_ta": "டிட்சன், தனக்கு மறு ஆய்வு செய்யும் எண்ணம் இல்லை என்று எதிர்ப்பு தெரிவிக்க இருந்தபோது, சமையலறையின் பின்புறத்தில் ஒரு கூச்சல் எழுந்தது. திருமதி. மொரானின் குரல் கடுமையான எதிர்ப்புடன் கேட்டது.",
+   "old_sim": 0.494,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "19": {
+   "sim": 0.591,
+   "chrf": 30.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Oh, you naughty boy! You're ruining my door with your dirty feet! Contrary to what I told you in the morning, I will not sell you scones until I have paid for the last one. You are a thief and a hungry man. If there was a policeman here, I would have arrested you. What u say? You don't need meat? Want to talk to the big guys who are bidding here? Do you know the big guy? I think he's a muggy lee, but you have a great man to answer to."
+  },
+  "20": {
+   "sim": 0.692,
+   "chrf": 33.5,
+   "ratio": 0.79,
+   "why": [],
+   "back": "Mrs. Moran, waving the dishes, opened the door and pushed a unique figure into the kitchen."
+  },
+  "21": {
+   "sim": 0.863,
+   "chrf": 54.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He's a bad boy. Although the face looked fifteen years old, the body was the height of a twelve-year-old boy. Above the pale, speckled face was a hairline that was red like fire. His nose was small, his eyes sad grey-green, and his wide mouth revealed large and damaged teeth. Although his appearance was remarkable, his clothes were still strange. He had the usual Boy Scout cap on his head, but it was a few sizes larger, as it was tucked into his large red ears. He wore an antique khaki shirt that once belonged to a full-grown player, and broad arms curled at the shoulders and tied with rope, revealing slim arms. A kilt hung in the middle of his - it was a locally made kilt, which may have once been a tablecloth, as its bold design does not indicate any known clan tartan. He had a large belt with a broken blade attached to it, and the remains of what had once been a piece of silk were knotted around his neck. His feet and paws were bare, blue, with scratches, and very dirty, and his toes bore the common grasp of monkeys and boys who do not wear shoes in summer and winter. He had a long grey pole in his hand, which had recently been cut down."
+  },
+  "22": {
+   "sim": 0.643,
+   "chrf": 47.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "A figure stood sadly, bent, on the kitchen floor. When Dixon looked at it, he remembered Means Street and the irregular Boy Scouts marching tin cans. In front of him stood the ducal leader of the Corbels die-hards. Suddenly he remembered the donor, Mackintosh, and that he had paid ten pounds for the camp fund. He was happy to see the rogues here, as they reminded him of the quiet of home when he found himself in an unpleasant situation."
+  },
+  "23": {
+   "sim": 0.802,
+   "chrf": 43.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Nice to see you, Ducal,\" he said cheerfully. \"How are you all doing?\" Then, with a vague memory of the scouts'code, he asked, \"Do you remember doing a good deed every day?\""
+  },
+  "24": {
+   "sim": 0.437,
+   "chrf": 15.7,
+   "ratio": 0.83,
+   "why": [],
+   "back": "The head of the leader is black."
+  },
+  "25": {
+   "sim": 0.727,
+   "chrf": 45.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Good deed!\" he repeated bitterly. \"I tell you, I am very tired of good deeds. The Macintosh man told me it was going to be a big holiday. Vacation! Goo tick! It was like a Saturday night on Main Street - a fight, a fight."
+  },
+  "26": {
+   "sim": 0.665,
+   "chrf": 48.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "No syllables can be added to create the ducal accent, and I won't try it. It had an Irish tone, the musical idiom was spicy, and the Glasgow vernacular had a distinct flavour. He was strong in vowels, but consonants, especially the letter't ', were only a thin syllable."
+  },
+  "27": {
+   "sim": 0.675,
+   "chrf": 31.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Sit down, let's talk things over,\" Dixon said."
+  },
+  "28": {
+   "sim": 0.733,
+   "chrf": 48.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "The boy turned to the back door, which was still open, and there Mrs. Moran was heard crying out in labor. He walked over to the other side and closed the door. \"I don't want to hear that old wife,\" he said. Then he sat down on the sewing mat near the oven and warmed his blue-black hair. He looked at the light of the fire and observed, \"I saw you two that night by the great barn.\""
+  },
+  "29": {
+   "sim": 0.842,
+   "chrf": 35.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Suddenly, Heritage awoke and asked, \"What have you done, Devil!\" Where were you?"
+  },
+  "30": {
+   "sim": 0.753,
+   "chrf": 39.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Hide yourself in a tree seven feet above your head. That's my main focus. Oh God! I need one. Leanne chases me with a gun. He shot me two days ago."
+  },
+  "31": {
+   "sim": 0.441,
+   "chrf": 27.9,
+   "ratio": 1.34,
+   "why": [
+    "meaning"
+   ],
+   "back": "Dixon shouted in surprise, and the ducal proudly showed the tearing on his gilt. \"If I had been wearing trousers, he would have killed me.\""
+  },
+  "32": {
+   "sim": 0.835,
+   "chrf": 47.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Who is Leanne?\" asked Heritage."
+  },
+  "33": {
+   "sim": 0.85,
+   "chrf": 67.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The man with the black coat. The other one - the lame one - they called Spittal."
+  },
+  "34": {
+   "sim": 0.313,
+   "chrf": 56.7,
+   "ratio": 1.47,
+   "why": [
+    "meaning"
+   ],
+   "back": "How do you know?"
+  },
+  "35": {
+   "sim": 0.359,
+   "chrf": 20.8,
+   "ratio": 1.35,
+   "why": [
+    "meaning"
+   ],
+   "back": "I have heard them speak together."
+  },
+  "36": {
+   "sim": 0.708,
+   "chrf": 46.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But why did the man want to shoot you?\" asked Dixon, embarrassed."
+  },
+  "37": {
+   "sim": 0.649,
+   "chrf": 48.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Why? Because they are afraid of death if anyone goes near their old coos. The two of them are ghosts, worse than any Red Indian, but they sweat in fear. Why are You ask. Because they are hiding a secret. I knew it as soon as I saw Lynn's face. Once I saw the same kind of rascal in Pictor. When he opened his mouth and began to scream, I knew he was a foreigner, like the young men in Brumilla. He was black, but I didn't know the worst of it. Then he shot at me."
+  },
+  "38": {
+   "sim": 0.644,
+   "chrf": 21.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Aren't you afraid?\" asked Dixon."
+  },
+  "39": {
+   "sim": 0.722,
+   "chrf": 49.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Yes, I was scared. But you can't shoot down Gorbals die-hards with a gun. We had a meeting around the campfire and we decided to get to the bottom of the matter. Since I was their leader, it was my duty to formulate what they should take into account, since that was the dangerous work. So, till today I was thinking in my mind about the policies. I found some interesting things.",
+   "old_ta": "\"ஆமாம், நான் பயந்தேன். ஆனால் கோர்பல்ஸின் தீவிரவாதிகளை துப்பாக்கியால் சுட்டுக் கொல்ல முடியாது. நாங்கள் முகாம் தீயைச் சுற்றி ஒரு கூட்டத்தை நடத்தினோம், மேலும் விஷயத்தின் அடிப்பகுதிக்குச் செல்ல முடிவு செய்தோம். நான் அவர்களின் தலைவனாக இருப்பதால், அவர்கள் ஒரு கணக்கீட்டைச் செய்ய வைப்பது எனது கடமை, ஏனெனில் அது ஆபத்தான வேலை. எனவே இன்று வரை நான் கொள்கைகள் பற்றி என் வயிற்றின் மீது சென்று கொண்டிருக்கிறேன். சில வினோதமான விஷயங்களை நான் கண்டுபிடித்தேன்.\"",
+   "old_sim": 0.511,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "40": {
+   "sim": 0.762,
+   "chrf": 36.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Heritage got up and looked at the small figure leaning over."
+  },
+  "41": {
+   "sim": 0.882,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What did you find? Quickly. Tell me right away. \"His voice was sharp and excited."
+  },
+  "42": {
+   "sim": 0.626,
+   "chrf": 43.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Wait a moment,\" said the ducal, who did not blink. \"I won't let you into this business until I know you'll help. A lot more work than I thought it would be. There's a lot more to it than lean and spittle. There is the big man who keeps the public - Dobson, they call him. He's an American, and that sounds bad. Also two to three repairmen have set up camp at Corble Dean. They are in it because Dobson had been talking to them since morning. When I saw you, I thought you were in our group, but I noticed that one of you was an old McCann who had a shop on Maines Street. I saw that you didn't like Leanne's appearance, so I came here thinking you needed help. \""
+  },
+  "43": {
+   "sim": 0.734,
+   "chrf": 65.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Heritage grabbed the ducal from the shoulder, and lifted him to his feet."
+  },
+  "44": {
+   "sim": 0.824,
+   "chrf": 57.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"In God's name, boy,\" he cried, \"tell us what you know!\""
+  },
+  "45": {
+   "sim": 0.479,
+   "chrf": 44.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Will you help?"
+  },
+  "46": {
+   "sim": 0.891,
+   "chrf": 54.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course, you are a fool.\""
+  },
+  "47": {
+   "sim": 0.83,
+   "chrf": 51.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Then swear,\" said the ritualist. From the dirty purse, he took a copy of the damaged book \"Sacred Songs and Solos.\" \"Here! Take this in your right hand, and place your left hand upon my pole, and say behind me,'Help me, God, I swear, to keep secret from you, and to be swift and sure in obeying orders.'\" Kiss the sine bux. \""
+  },
+  "48": {
+   "sim": 0.613,
+   "chrf": 49.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Dixon at first refuses, declaring it was all a sham, but Heritage's humility makes him follow. Both of them swore."
+  },
+  "49": {
+   "sim": 0.993,
+   "chrf": 72.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Now,\" said Heritage."
+  },
+  "50": {
+   "sim": 0.562,
+   "chrf": 38.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The ducal sat again at the fireplace, and captivated the eyes of the audience. He enjoyed it."
+  },
+  "51": {
+   "sim": 0.635,
+   "chrf": 47.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"This day,\" he said slowly, \"I entered the hose.\""
+  },
+  "52": {
+   "sim": 0.506,
+   "chrf": 57.5,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"\" \"Figurative man,\" \"said Heritage;\" \"what did you find there?\" \"\""
+  },
+  "53": {
+   "sim": 0.758,
+   "chrf": 44.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I got into that cage, but I didn't try once or twice. If someone didn't come looking for me, I found an invisible corner, I climbed into a tube tube, but the windows were locked and I was on the point of breaking my neck. Then I tried the roof, and I had a pain, but when I got there there were no skylights. I finally went in through the coal hole. That's why you might think I'm not clean."
+  },
+  "54": {
+   "sim": 0.929,
+   "chrf": 57.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Heritage's patience is almost exhausted."
+  },
+  "55": {
+   "sim": 0.907,
+   "chrf": 82.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I don't want to hear how you got here. What did you find, you little devil?"
+  },
+  "56": {
+   "sim": 0.555,
+   "chrf": 55.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Inside the cage, said the ducal, slowly (there was a sad climax in his voice, as one who liked to speak of gold, jewels, and armed men) - there was nothing but two women inside the cage.",
+   "old_ta": "\"ஹூஸுக்குள்,\" டூகல் மெதுவாக கூறினார் (அவரது குரலில் ஒரு சோகமான உச்சக்கட்ட உணர்வு இருந்தது, தங்கம், நகைகள் மற்றும் ஆயுதம் ஏந்தியவர்களைப் பற்றி பேச விரும்பிய ஒருவரைப் போல) - \"அந்த ஹூஸுக்குள் இரண்டு பெண்களைத் தவிர வேறு எதுவும் இல்லை.\"",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "57": {
+   "sim": 0.956,
+   "chrf": 76.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Heritage sat down in front of him with a stern face."
+  },
+  "58": {
+   "sim": 0.788,
+   "chrf": 51.0,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Describe them,\" he ordered."
+  },
+  "59": {
+   "sim": 0.706,
+   "chrf": 34.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"One of them is dead, he is as old as his wife here. He did not understand me well."
+  },
+  "60": {
+   "sim": 0.669,
+   "chrf": 25.6,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Another one?\" \"\""
+  },
+  "61": {
+   "sim": 0.551,
+   "chrf": 16.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Oh, it's a lacy.\""
+  },
+  "62": {
+   "sim": 0.549,
+   "chrf": 27.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "How was she?"
+  },
+  "63": {
+   "sim": 0.58,
+   "chrf": 36.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "It was as if Ducal was looking for enough words. \"She...\" he began. A popular song inspired him then. She is as pure as a lullaby on a hilltop!"
+  },
+  "64": {
+   "sim": 0.744,
+   "chrf": 54.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Undeterred in any way by Heritage's harsh interrogation approach, he continued: \"She would be foreign or English, for she did not understand what I said, and I could not understand anything with her tongue. But I could see that she was welcomed. She was fearful and at the same time determined. I wondered if I could do something for her, and when she understood my comment, she was very curious to know if I saw a big man - a big man with a yellow beard, she said. She didn't seem to know his name, and she would have told him if she had. The old wife was very timid and always spoke in a foreign language. I immediately saw that it was Leanne and her friends who were scaring them, and as I was starting to think about them, I heard a sound like a man walking down the aisle. She thought of hiding me behind a sofa, but I didn't want to get stuck like that, so I came out through the other door and went down the kitchen stairs into the coal pit. Oh my God, it was a hairline accident!"
+  },
+  "65": {
+   "sim": 0.642,
+   "chrf": 47.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The boy stood up. \"I have to go to the camp in the morning to give orders. I return to that hose because it is a fight between the extremists of the Gorbals and the scoundrels who threaten women. The question is, will you come with me? Remember, you have made a promise. But if you don't come, I'll go alone, though I'll be glad to come with you. You anyway - \"he added, nodding at Heritage. Perhaps the elderly McCann won't go through the coal mine."
+  },
+  "66": {
+   "sim": 0.664,
+   "chrf": 26.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You're a brave boy,\" said an angry Dixon. \"We cannot go with you. Entering other people's homes! This is the job of the police!"
+  },
+  "67": {
+   "sim": 0.609,
+   "chrf": 36.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Your wish,\" said the chief, looking at Heritage.",
+   "reviewed": true
+  },
+  "68": {
+   "sim": 0.544,
+   "chrf": 25.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I'm ready,\" said the big man."
+  },
+  "69": {
+   "sim": 0.692,
+   "chrf": 37.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Well, start the morning as if you were walking in the Garble Valley. I will be on the journey, and you will receive orders."
+  },
+  "70": {
+   "sim": 0.627,
+   "chrf": 47.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The ducal walked out through the kitchen without much protest. Mrs. There was a short rebuke from Moran, then the outer door was knocked, and he was gone."
+  },
+  "71": {
+   "sim": 0.755,
+   "chrf": 47.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "The poet sat motionless with his hands below his head, while Dixon, in great discomfort, wandered here and there on the floor. He even forgot to light his tobacco pipe."
+  },
+  "72": {
+   "sim": 0.739,
+   "chrf": 30.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"You won't think of that ragam phin boy,\" he said, bravely."
+  },
+  "73": {
+   "sim": 0.823,
+   "chrf": 47.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I shall certainly go into the mansion to-morrow,\" replied Heritage, \"and it would be better if he showed me a way. He is a young, energetic guy. Are there many like him in Glasgow?"
+  },
+  "74": {
+   "sim": 0.586,
+   "chrf": 36.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"There are many,\" said Dixon bitterly. \"Look here, Mr. Heritage. I can't expect to rob houses just because a brother says so. I was a respectable man. Besides, I'm here on vacation, and I don't need strangers to interfere. \""
+  },
+  "75": {
+   "sim": 0.931,
+   "chrf": 55.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You didn't. But I think I have a friend there. Anyway, there are women in trouble. If you wish, we can say goodbye after breakfast and continue as if you had never returned to this ruined peninsula. But I have to stay. \""
+  },
+  "76": {
+   "sim": 0.604,
+   "chrf": 44.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Dixon nodded. What happened to his fantasies, what happened to his soft-book love story? It vanished before a reality full of gruesome drama and ugly crime. His throat was choked when he saw the picture, but one thought troubled him. Perhaps love was coarse and ugly in the moment, but only in retrospect did it look beautiful. Does he lie against his deepest convictions?"
+  },
+  "77": {
+   "sim": 0.651,
+   "chrf": 50.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Mrs. Let's get Moran to come in, \"he said, bravely. \"She is a smart old lady and I want to hear her opinion on this business.\" Let's get common sense from her.",
+   "old_ta": "“மொரான் அம்மாவிடம் பேசலாம்,” என்று அவர் துணிந்து கூறினார். “அவர் ஒரு அனுபவமுள்ள வயதானவர், இந்த விஷயத்தில் அவருடைய கருத்தை நான் கேட்க விரும்புகிறேன். அவரிடம் இருந்து பொது அறிவைப் பெறலாம்.”",
+   "old_sim": 0.405,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "78": {
+   "sim": 0.965,
+   "chrf": 77.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I don't object,\" Heritage said. But no amount of common sense will change my mind."
+  },
+  "79": {
+   "sim": 0.7,
+   "chrf": 51.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Their host turned back to the kitchen at that moment and overtook them."
+  },
+  "80": {
+   "sim": 0.659,
+   "chrf": 43.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"We need your advice, my lady,\" Dixon said to her. Accordingly, she sat carefully in the large chair, as if a lawyer were with a client, finding and fixing her nose mirror, and waiting to hear the matter while kneeling and with her hands clasped. Dixon described their actions before dinner and gave a summary of Ducal's testimony. His interpretation was careful, colorless, and non-committal. He seemed to expect a strong disbelief from the listener."
+  },
+  "81": {
+   "sim": 0.562,
+   "chrf": 61.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Mrs. Moran was listening with the intensity of one in the church. When Dixon finished speaking, he seemed to be meditating."
+  },
+  "82": {
+   "sim": 0.727,
+   "chrf": 44.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"There is no trick that surprises me in new folk music. What do you call them - Lean and Spital? Ebbie Holmes told me they were furriners, not furr names."
+  },
+  "83": {
+   "sim": 0.674,
+   "chrf": 51.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What I want to hear from you is, Mrs. Morren, do you think there's anything to the boy's story? \"asked Dixon, surprised."
+  },
+  "84": {
+   "sim": 0.787,
+   "chrf": 34.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I think that's more likely to be true. He's a bad rude caller, but he's not a leer. \"",
+   "old_ta": "\"இது உண்மையாக இருக்க அதிக வாய்ப்புள்ளது என்று நான் நினைக்கிறேன். அவர் ஒரு மோசமான, பொறுமையற்ற கலைஞர், ஆனால் அவர் ஒரு லீடர் அல்ல.\"",
+   "old_sim": 0.509,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "85": {
+   "sim": 0.83,
+   "chrf": 50.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"So you think a gang is holding two lonely women in that house for their own purposes?\""
+  },
+  "86": {
+   "sim": 0.481,
+   "chrf": 7.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I'm not surprised.\""
+  },
+  "87": {
+   "sim": 0.947,
+   "chrf": 77.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But this is ridiculous! It is a Christian and law-abiding country. What will the police say?"
+  },
+  "88": {
+   "sim": 0.434,
+   "chrf": 38.0,
+   "ratio": 1.2,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"They never bothered the Dollhardter trio. There is no police officer nearer than Nagro - like Johnny Drumm, he is as useless as a frozen toddy."
+  },
+  "89": {
+   "sim": 0.49,
+   "chrf": 29.3,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The smart thing, as I think, is to get the prosecutor involved. That's his job, not ours, \"Dixon said."
+  },
+  "90": {
+   "sim": 0.522,
+   "chrf": 25.6,
+   "ratio": 1.8,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Well, I don't want to say, but you're right,\" the woman said."
+  },
+  "91": {
+   "sim": 0.713,
+   "chrf": 55.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"What would you have done if you were me?\" Dixon's voice was a little secret. \"My friend wants to go into Parliament in the morning with that red-haired boy and find out the facts. I say no. Don't disturb sleeping dogs, I say, and report those animals to the authorities if you think they are crazy. What will you do to yourself?"
+  },
+  "92": {
+   "sim": 0.624,
+   "chrf": 40.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"If I were you,\" the man replied bluntly, \"I would have taken the first train into town in the morning and stayed there when I got there. You have a good physique, but you are not the type to travel on roads."
+  },
+  "93": {
+   "sim": 0.796,
+   "chrf": 36.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Maybe you are?\" asked Heritage with his strange angular smile."
+  },
+  "94": {
+   "sim": 0.678,
+   "chrf": 35.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"If I were a young man like you, I would not rest until I had entered the city, uncovered the truth, and rooted out every scam in the city. If you don't come, I will remove my fortifications and come myself. Having served Kennedy for forty years, I did not want to carry the city's prestige on my chest. You have accepted my advice, sir, and you have received it. Now let me prepare your dinner."
+  },
+  "95": {
+   "sim": 0.685,
+   "chrf": 53.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Dixon asked for a candle and, like the night before, went to bed immediately. He had approached the sage of wisdom, but she betrayed him and advised him to folly. But is that so? Of course, for Dixon McCann, a wholesale and retail food merchant from Maines Street, Glasgow, the oldest at Guthrie Memorial Kirk, is fifty-five. Yes, that is the problem. He was getting old. The woman had seen it and advised him to go home. But the plea was strangely irritating, yet it gave him the excuse he needed. If you pretend to be young, you have to take on the duties of youth, and he despised his boyish enthusiasm of days gone by. Sad, but sad. What happened to that innocent joy that he had dreamt of as a joyous morning pilgrimage of spring, enlivened by the tags of poets? His angel had betrayed him. Love was a very difficult test for him."
+  },
+  "96": {
+   "sim": 0.637,
+   "chrf": 53.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He had been awake for a long time, and common sense and a desire to be faithful to some vague, strange standard had been tormenting him. Even his tradition seemed to be sleepless, as it was played while he was rolling on the bed. Dixon was jealous of anyone whose troubles, whatever they were, were not the troubles of a divided mind.",
+   "old_ta": "அவன் விழித்திருந்து வெகு நேரம் கழித்து, பொது அறிவிற்கும், ஏதோ ஒரு தெளிவற்ற வினோதமான நியதிக்கு விசுவாசமாக இருக்க வேண்டும் என்ற விருப்பத்திற்கும் இடையே தவித்தான். அவனுடைய பாரம்பரியம் கூட தூக்கமில்லாமல் இருந்தது போல் தோன்றியது, ஏனெனில் அவன் புரளும்போது படுக்கை சத்தம் எழுந்தது. டிட்சன், யாருடைய கஷ்டங்கள் எதுவாக இருந்தாலும், பிளவுபட்ட மனதின் கஷ்டங்கள் அல்லாதவர்களைப் பார்த்து பொறாமைப்பட்டான்.",
+   "old_sim": 0.507,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  }
+ }
+}

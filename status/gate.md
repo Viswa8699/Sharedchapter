@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **அப்பாவித்தனத்தின் காலம்** (the-age-of-innocence) published: 2071 paragraphs, 13 still suspect
+- ⏸️ **ஹன்டிங்டவர்** (huntingtower) held back: 53 of 1376 paragraphs still suspect (3.9%)
+- ✅ **டார்சனும் ஓபாரின் ரத்தினங்களும்** (tarzan-and-the-jewels-of-opar) published: 1123 paragraphs, 6 still suspect
+- ✅ **மந்திரக் கோட்டை** (the-enchanted-castle) published: 2290 paragraphs, 10 still suspect
+- ✅ **நீதியின் நான்கு மனிதர்கள்** (the-four-just-men) published: 1383 paragraphs, 32 still suspect
+
+## 2026-12-24
 - ✅ **எம்மா** (emma) published: 2318 paragraphs, 24 still suspect
 - ✅ **ஊதாப் புல்வெளியின் குதிரை வீரர்கள்** (riders-of-the-purple-sage) published: 2276 paragraphs, 28 still suspect
 - ⏸️ **ஆக்னஸ் கிரே** (agnes-grey) held back: 34 of 988 paragraphs still suspect (3.4%)

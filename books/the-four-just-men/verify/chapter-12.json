@@ -1,0 +1,849 @@
+{
+ "chapter": 12,
+ "paras": 118,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.08,
+ "mean_sim": 0.801,
+ "paras_detail": {
+  "1": {
+   "sim": 0.689,
+   "chrf": 49.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The court was once again packed today, awaiting the testimony of the Assistant Commissioner of Police and the eminent surgeon Sir Francis Gatling."
+  },
+  "2": {
+   "sim": 0.895,
+   "chrf": 56.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Before the inquest resumed, the coroner noted that he had received numerous letters containing theories from all sorts of people about the cause of Sir Philip Ramon's death, some of them strange."
+  },
+  "3": {
+   "sim": 0.817,
+   "chrf": 44.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"The police informed me that they were keen to seek advice,\" the coroner said, \"and they were ready to welcome even the most bizarre of comments.\""
+  },
+  "4": {
+   "sim": 0.896,
+   "chrf": 49.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The Assistant Commissioner of Police was the first witness called and detailed the reasons why the late secretary's body was found. He then described the appearance of the room. The room had heavy bookshelves on two sides, a third or three windows on the southwest side, and a box with cylindrical drawings on the fourth side."
+  },
+  "5": {
+   "sim": 0.701,
+   "chrf": 54.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Were the windows locked? Yes."
+  },
+  "6": {
+   "sim": 0.809,
+   "chrf": 51.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Are there adequate safeguards? Yes; by steel-coated wooden folding shutters."
+  },
+  "7": {
+   "sim": 0.941,
+   "chrf": 57.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Were there any signs that these had been tampered with? - Nothing."
+  },
+  "8": {
+   "sim": 0.807,
+   "chrf": 37.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Did you start looking for that room? Yes, just a minute's search."
+  },
+  "9": {
+   "sim": 0.843,
+   "chrf": 55.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The Chairman of the Court of Arbitration: Immediately? Yes; after removing the body every piece of furniture in the room was taken out, carpets were removed, walls and ceilings were cleaned."
+  },
+  "10": {
+   "sim": 0.599,
+   "chrf": 33.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Didn't get anything? - Nothing."
+  },
+  "11": {
+   "sim": 0.987,
+   "chrf": 86.6,
+   "ratio": 0.82,
+   "why": [],
+   "back": "Is there a fireplace in the room? Yes."
+  },
+  "12": {
+   "sim": 0.5,
+   "chrf": 46.1,
+   "ratio": 0.81,
+   "why": [
+    "meaning"
+   ],
+   "back": "Was there any possibility of anyone getting in through that system? - Definitely not."
+  },
+  "13": {
+   "sim": 0.902,
+   "chrf": 71.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Have you seen the newspapers? Yes, I have seen some of them."
+  },
+  "14": {
+   "sim": 0.697,
+   "chrf": 45.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Have you seen the suggestion that the deceased was killed by a lethal injection? Yes."
+  },
+  "15": {
+   "sim": 0.633,
+   "chrf": 47.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Is that possible? \"I don't think that's possible."
+  },
+  "16": {
+   "sim": 0.704,
+   "chrf": 47.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Job Supervisor: Did you find any way to get this gas in? (Witness hesitates.) There was nothing but an old unused gas pipe with an opening above the desk. (Emotion.)"
+  },
+  "17": {
+   "sim": 0.979,
+   "chrf": 78.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Was there any indication of the presence of such a gas? - Definitely not."
+  },
+  "18": {
+   "sim": 0.912,
+   "chrf": 33.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "No smell? - Nothing."
+  },
+  "19": {
+   "sim": 0.827,
+   "chrf": 50.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "But are there gases that are simultaneously biocidal and odorless - carbon dioxide, for example? - Yes, there are."
+  },
+  "20": {
+   "sim": 0.861,
+   "chrf": 67.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "By the supervisor: Did you test the atmosphere for the presence of such a gas? - No; but I entered the room before it was dark; I must have noticed it."
+  },
+  "21": {
+   "sim": 0.691,
+   "chrf": 40.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Was the room in any way disorganized? - There is no irregularity except at the table."
+  },
+  "22": {
+   "sim": 0.895,
+   "chrf": 84.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Did you find the contents of the table disturbing? Yes."
+  },
+  "23": {
+   "sim": 0.884,
+   "chrf": 53.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Would you describe the look of the table exactly? - Only one or two heavy pieces of table furniture, such as a silver candle, were in their places. On the floor were several sheets of paper, ink, pen, and (here the witness took a note box out of his pocket and picked up a small black shrink) a crumpled flower bowl and several roses."
+  },
+  "24": {
+   "sim": 0.881,
+   "chrf": 75.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Did you find anything in the deceased's hand? Yes, I found this."
+  },
+  "25": {
+   "sim": 0.757,
+   "chrf": 53.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The police officer held up a withered rosebud, and horror broke out in the courtroom."
+  },
+  "26": {
+   "sim": 0.927,
+   "chrf": 35.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Is it a rose? - Yes."
+  },
+  "27": {
+   "sim": 0.941,
+   "chrf": 73.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The coroner viewed the commissioner's written report."
+  },
+  "28": {
+   "sim": 0.66,
+   "chrf": 44.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Have you noticed anything strange on your hands? Yes, there was a round black stain on the spot. (Emotions)"
+  },
+  "29": {
+   "sim": 0.534,
+   "chrf": 19.6,
+   "ratio": 1.73,
+   "why": [],
+   "back": "Could you explain that to me? - No way."
+  },
+  "30": {
+   "sim": 0.91,
+   "chrf": 72.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "By the supervisor: What steps did you take when you discovered this? - I collected the flowers carefully and soaked the water in as much clean absorbent paper as possible; these were sent to the Home Office for analysis."
+  },
+  "31": {
+   "sim": 0.673,
+   "chrf": 49.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Do you know the outcome of that study? As far as I know, it didn't reveal anything."
+  },
+  "32": {
+   "sim": 0.86,
+   "chrf": 43.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Did the leaves of the rose plant in your hand make it into the analysis? Yes."
+  },
+  "33": {
+   "sim": 0.883,
+   "chrf": 63.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The Assistant Commissioner began to explain the details of the police arrangements for the day. He stated categorically that if anyone entered or left 44, Downing Street, they could not remain unmonitored. Immediately after the murder, the guards on duty were ordered to be ready immediately. The witness stated that most of the guards were on duty for twenty-six hours at a stretch."
+  },
+  "34": {
+   "sim": 0.864,
+   "chrf": 63.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It was at this point that the most sensational aspect of the investigation was revealed. It came with dramatic suddenness, and was the result of a question asked by the post-mortem examiner, who continued to refer to the Commissioner's signed report, which was before him."
+  },
+  "35": {
+   "sim": 0.534,
+   "chrf": 47.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Do you know of a man named Terry? Yes."
+  },
+  "36": {
+   "sim": 0.77,
+   "chrf": 55.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "He was one of a band that called themselves the \"Four Righteous Ones\" - I believe so."
+  },
+  "37": {
+   "sim": 0.689,
+   "chrf": 24.3,
+   "ratio": 1.77,
+   "why": [],
+   "back": "Was it announced that a reward would be given to those who would capture him? Yes."
+  },
+  "38": {
+   "sim": 0.96,
+   "chrf": 70.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "He was suspected of complicity in a plot to assassinate Sir Philip Ramon? Yes."
+  },
+  "39": {
+   "sim": 0.961,
+   "chrf": 77.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Has he been found? Yes."
+  },
+  "40": {
+   "sim": 0.817,
+   "chrf": 60.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "The single-word response elicited a spontaneous roar of surprise from the crowded court."
+  },
+  "41": {
+   "sim": 0.98,
+   "chrf": 83.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "When was he found? - This morning."
+  },
+  "42": {
+   "sim": 0.759,
+   "chrf": 32.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Where is - In the Romney swamps."
+  },
+  "43": {
+   "sim": 0.716,
+   "chrf": 45.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Is he dead? - Yes. (Emotion.)"
+  },
+  "44": {
+   "sim": 0.959,
+   "chrf": 58.8,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Was there anything strange about the body? (The whole court waited for a breathless response.) - Yes; there was a stain on his right palm, like the one on Sir Philip Ramon's hand!"
+  },
+  "45": {
+   "sim": 0.613,
+   "chrf": 14.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "There was a shudder in the audience."
+  },
+  "46": {
+   "sim": 0.873,
+   "chrf": 35.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Did he have a rose in his hand? No."
+  },
+  "47": {
+   "sim": 0.438,
+   "chrf": 50.9,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "By the supervisor: Was there any indication of how Teri got to where she was found? - No."
+  },
+  "48": {
+   "sim": 0.892,
+   "chrf": 32.4,
+   "ratio": 0.77,
+   "why": [],
+   "back": "The witness said the man had no papers."
+  },
+  "49": {
+   "sim": 0.728,
+   "chrf": 88.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Sir Francis Gatling was the next witness."
+  },
+  "50": {
+   "sim": 0.874,
+   "chrf": 53.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He took the oath of office and was allowed to testify from the lawyers'table. On the table he spread detailed notes of his observations. For half an hour he devoted himself to a technical record of his investigations. There were three possible causes of death. It could be natural: the man's weak heart was enough for it to happen; it could be due to asphyxiation; or it could be the result of a blow with no apparent cause."
+  },
+  "51": {
+   "sim": 0.782,
+   "chrf": 52.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Is there no trace of poison? - No."
+  },
+  "52": {
+   "sim": 0.87,
+   "chrf": 47.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Did you hear the testimony of the last witness? Yes."
+  },
+  "53": {
+   "sim": 0.776,
+   "chrf": 37.3,
+   "ratio": 0.77,
+   "why": [],
+   "back": "That part of the evidence regarding the black spot? Yes."
+  },
+  "54": {
+   "sim": 0.81,
+   "chrf": 26.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Have you checked the stain? Yes."
+  },
+  "55": {
+   "sim": 0.944,
+   "chrf": 46.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Have you come up with any theories about this? Yes; it looks to me like it was formed by an acid."
+  },
+  "56": {
+   "sim": 0.826,
+   "chrf": 33.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Carbolic acid, for example? Yes; but no acid used in the business has been used."
+  },
+  "57": {
+   "sim": 0.619,
+   "chrf": 26.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Did you see Terry's hand? Yes."
+  },
+  "58": {
+   "sim": 0.702,
+   "chrf": 25.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Is the stain the same? Yes, but it was big and unkempt.",
+   "old_ta": "அந்தக் கறை அதே தன்மையுடையதா? ஆம், ஆனால் பெரியதாகவும் ஒழுங்கற்றதாகவும் இருந்தது.",
+   "old_sim": 0.544,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "59": {
+   "sim": 0.881,
+   "chrf": 54.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Were there any symptoms of acidity? - No."
+  },
+  "60": {
+   "sim": 0.751,
+   "chrf": 48.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Supervisor: Have you seen many wonderful theories put forward by the press and the public? Yes, I have looked at them carefully."
+  },
+  "61": {
+   "sim": 0.729,
+   "chrf": 50.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Also, do you not find anything in it that leads you to believe that the deceased died by the prescribed methods? No."
+  },
+  "62": {
+   "sim": 0.892,
+   "chrf": 60.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Gas? - It is not possible; it should have been detected immediately."
+  },
+  "63": {
+   "sim": 0.775,
+   "chrf": 46.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Injecting a subtle poison into the room that causes suffocation and disappears without a trace? Medical science does not know such a drug."
+  },
+  "64": {
+   "sim": 0.953,
+   "chrf": 45.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Did you see the rose in Sir Philip's hand? Yes."
+  },
+  "65": {
+   "sim": 0.945,
+   "chrf": 80.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "How do you account for that? I can't account for it."
+  },
+  "66": {
+   "sim": 0.473,
+   "chrf": 30.2,
+   "ratio": 0.78,
+   "why": [],
+   "back": "For the sake of dirt? No."
+  },
+  "67": {
+   "sim": 0.719,
+   "chrf": 52.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "By the supervisor: Have you not made any definite comment on the cause of death? - No; I am only submitting one of the three suggestions I have made."
+  },
+  "68": {
+   "sim": 0.93,
+   "chrf": 46.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Do you believe in hypnotism? Yes, I believe to some extent."
+  },
+  "69": {
+   "sim": 0.66,
+   "chrf": 60.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "On the note of hypnotism? - Again, to a certain extent."
+  },
+  "70": {
+   "sim": 0.76,
+   "chrf": 35.8,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Could death have been brought about by the provocative suggestion that death would come at a certain time? \"I don't understand."
+  },
+  "71": {
+   "sim": 0.846,
+   "chrf": 39.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Could the deceased be under the influence of hypnotism? And I don't believe that's possible."
+  },
+  "72": {
+   "sim": 0.647,
+   "chrf": 47.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "By the supervisor: You say that one blow, no injury. Have you ever seen such a phenomenon in your experience? Yes, twice."
+  },
+  "73": {
+   "sim": 0.629,
+   "chrf": 43.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But is it enough to cause death? Yes."
+  },
+  "74": {
+   "sim": 0.918,
+   "chrf": 44.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Without any injury or any mark? Yes; I saw a person in Japan who had a strange pressure in his throat that caused instant death."
+  },
+  "75": {
+   "sim": 0.777,
+   "chrf": 55.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Is that normal? No; that is highly unusual; enough to cause a significant stir in medical circles. The case was registered in the British Medical Journal in 1896."
+  },
+  "76": {
+   "sim": 0.807,
+   "chrf": 21.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "And, was there any bruising or injury? - Nothing, of course."
+  },
+  "77": {
+   "sim": 0.917,
+   "chrf": 55.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Later, the famous surgeon read a long piece from a British medical journal confirming this statement."
+  },
+  "78": {
+   "sim": 0.92,
+   "chrf": 68.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Would you say that this is how the deceased would have died? - It is possible."
+  },
+  "79": {
+   "sim": 0.503,
+   "chrf": 46.5,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "By supervisor: Are you presenting it as a serious possibility? - Yes."
+  },
+  "80": {
+   "sim": 0.822,
+   "chrf": 45.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "The exam ended with a few more technical questions."
+  },
+  "81": {
+   "sim": 0.956,
+   "chrf": 60.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "As the great surgeon left the box, some sort of heated talk arose, and disappointment was on all sides. It was hoped that the medical expert's evidence would shed light on the murky matters, but it left the mystery of Sir Philip Ramon's death as inexplicable as ever."
+  },
+  "82": {
+   "sim": 0.812,
+   "chrf": 62.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The next person called to the inquiry was Superintendent Falmouth."
+  },
+  "83": {
+   "sim": 0.941,
+   "chrf": 56.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "It was clear that the detective, who testified in a clear voice, was speaking under great stress. He felt very strongly that the police had failed to protect the life of the deceased minister. It is an open secret that after the tragedy, the officer and the assistant commissioner immediately gave their resignation letters. On the direct orders of the Prime Minister, it was not accepted."
+  },
+  "84": {
+   "sim": 0.815,
+   "chrf": 52.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Mr. Falmouth retracted much of the testimony the commissioner had already given. He also described how he was at the doorstep of the Secretary of State during the tragic moment. As he described the events of that evening, a deathly silence prevailed in the court."
+  },
+  "85": {
+   "sim": 0.955,
+   "chrf": 72.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "You say you heard a noise coming from the study? Yes."
+  },
+  "86": {
+   "sim": 0.862,
+   "chrf": 47.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "What's that sound? It is difficult to describe what I heard; it was an uncertain noise, like the pulling of a chair on a soft surface."
+  },
+  "87": {
+   "sim": 0.763,
+   "chrf": 38.7,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Does it sound like a door or panel is sliding? - Yes. (Feelings.)"
+  },
+  "88": {
+   "sim": 0.844,
+   "chrf": 60.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Is that the sound as you described in your report? Yes."
+  },
+  "89": {
+   "sim": 0.814,
+   "chrf": 32.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Have any panels been found? No."
+  },
+  "90": {
+   "sim": 0.841,
+   "chrf": 56.1,
+   "ratio": 1.84,
+   "why": [],
+   "back": "Or is it a sliding door? No."
+  },
+  "91": {
+   "sim": 0.664,
+   "chrf": 35.7,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Can a person hide in any office room or bookshelf? No; these have been examined."
+  },
+  "92": {
+   "sim": 0.858,
+   "chrf": 49.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "What happened next? - I heard Sir Philip make a noise and cry, and I tried to break down the door."
+  },
+  "93": {
+   "sim": 0.548,
+   "chrf": 26.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Mestri: Was it locked? Yes."
+  },
+  "94": {
+   "sim": 0.972,
+   "chrf": 76.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Was Sir Philip alone? Yes; it was on his wish: a wish expressed earlier in the day."
+  },
+  "95": {
+   "sim": 0.918,
+   "chrf": 52.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Did you search the house regularly, both inside and out, after the tragedy? Yes."
+  },
+  "96": {
+   "sim": 0.576,
+   "chrf": 29.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Did you find anything? - No, I made an invention that was likely to arouse curiosity, but now that invention is in no way relevant to this case."
+  },
+  "97": {
+   "sim": 0.893,
+   "chrf": 47.7,
+   "ratio": 0.83,
+   "why": [],
+   "back": "What is this - There were two dead sparrows on the edge of the window of the room."
+  },
+  "98": {
+   "sim": 0.673,
+   "chrf": 55.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Have they been tested? Yes; but the surgeon who saw them cut them down commented that they had died of exposure and had fallen from the barricade above."
+  },
+  "99": {
+   "sim": 0.976,
+   "chrf": 54.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Were there any traces of poison in these birds? No poison was found."
+  },
+  "100": {
+   "sim": 0.839,
+   "chrf": 59.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "At this time Sir Francis Gatling was recalled. He saw the birds. No trace of poison was found on him."
+  },
+  "101": {
+   "sim": 0.859,
+   "chrf": 56.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "As we have already spoken, even if the possibility of such a gas is approved - a deadly gas with a rapid dispersion property - would not a small amount of smoke release lead to the death of these birds? - Yes, if they are resting on the edge of the window."
+  },
+  "102": {
+   "sim": 0.771,
+   "chrf": 50.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "By the supervisor: Do you associate these birds with this tragedy? - The witness replied categorically that I did not think so."
+  },
+  "103": {
+   "sim": 0.892,
+   "chrf": 77.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Superintendent Falmouth resumed his testimony."
+  },
+  "104": {
+   "sim": 0.779,
+   "chrf": 57.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Were there any other features that surprised you? - No."
+  },
+  "105": {
+   "sim": 0.918,
+   "chrf": 51.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The coroner questioned the witness about Marks'relationship with the police."
+  },
+  "106": {
+   "sim": 0.932,
+   "chrf": 48.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Did the stain found on Sir Philip's hand and Therie's hand also appear on Mark's hand? No."
+  },
+  "107": {
+   "sim": 0.841,
+   "chrf": 48.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "As the court was dissolving, the men were discussing in small groups the highly unusual verdict given by an autopsy jury, \"death by some unknown cause, and intentional homicide against some unknown person or persons,\" when the autopsy jury met a familiar face at the court's door."
+  },
+  "108": {
+   "sim": 0.861,
+   "chrf": 56.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Hello, Carson!\" he said, surprised. \"Are you here? I had thought that your bankruptcy cases would keep you busy even on a day as extraordinary as this."
+  },
+  "109": {
+   "sim": 0.746,
+   "chrf": 47.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Unusual,\" agreed the other."
+  },
+  "110": {
+   "sim": 0.663,
+   "chrf": 61.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Were you there the whole time?"
+  },
+  "111": {
+   "sim": 0.67,
+   "chrf": 35.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes,\" the visitor replied."
+  },
+  "112": {
+   "sim": 0.585,
+   "chrf": 41.5,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Did you notice how talented a supervisor we had?\""
+  },
+  "113": {
+   "sim": 0.952,
+   "chrf": 77.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes; I think he would be a better lawyer than a company promoter.\""
+  },
+  "114": {
+   "sim": 0.561,
+   "chrf": 45.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Do you know him?"
+  },
+  "115": {
+   "sim": 0.771,
+   "chrf": 49.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes,\" yelled the official receiver; \"sin, he thought we were going to set fire to the Thames and started a company to reproduce and sell photographs - he let the Etherngtons have their hand, but it's back.\""
+  },
+  "116": {
+   "sim": 0.934,
+   "chrf": 59.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Did he fail?\" the coroner asked in surprise."
+  },
+  "117": {
+   "sim": 0.77,
+   "chrf": 34.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"It didn't work out. He leaves it, saying the climate is not right for him - what is his name?"
+  },
+  "118": {
+   "sim": 0.995,
+   "chrf": 79.3,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"Manfred,\" said the coroner."
+  }
+ }
+}
