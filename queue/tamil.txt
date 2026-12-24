@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-ஒரே உரிமை | slug=ore-urimai | title=ஒரே உரிமை | author=விந்தன் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள் | about=விந்தன் எழுதிய சிறுகதைகள்.
 கண் திறக்குமா | slug=kan-thirakkuma | title=கண் திறக்குமா | author=விந்தன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள் | about=விந்தன் எழுதிய புதினம்.
 சுயம்வரம் | slug=suyamvaram | title=சுயம்வரம் | author=விந்தன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள் | about=விந்தன் எழுதிய புதினம்.
 ஆடும் தீபம் | slug=aadum-deepam | title=ஆடும் தீபம் | author=பூவை எஸ். ஆறுமுகம் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள் | about=பூவை எஸ். ஆறுமுகம் எழுதிய புதினம்.
