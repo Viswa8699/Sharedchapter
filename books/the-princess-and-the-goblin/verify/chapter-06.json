@@ -1,0 +1,826 @@
+{
+ "chapter": 6,
+ "paras": 113,
+ "suspect_before": 5,
+ "fixed": 3,
+ "suspect_after": 3,
+ "median_ratio": 1.22,
+ "mean_sim": 0.827,
+ "paras_detail": {
+  "1": {
+   "sim": 0.956,
+   "chrf": 59.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The next day the huge cloud was still hanging over the mountain, and the rain poured down like water from a full punt. The princess loved being outside and almost cried when she saw the weather was even worse. But the mist was not so dark grey; it had a glow; it grew brighter and brighter as time went on, and it was very bright to see; and the sun was so brilliantly revealed in the afternoon that Irene clapped her hands and wept:"
+  },
+  "2": {
+   "sim": 0.833,
+   "chrf": 57.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Look at you! The sun washed his face. Look how bright he is! Come on, take my hat off, and let's go for a walk. Oh, dear! Oh, dear! How happy I am!"
+  },
+  "3": {
+   "sim": 0.903,
+   "chrf": 58.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Looty was very happy to please the princess. With her hat and cloak, they both went for a walk up the hill; for the path was so hard and steep that the water could not stay in it, and it was always dry even after the rain had stopped for a few minutes. The clouds rolled up in broken pieces like large, woolly sheep, their wool bleached by the sun and too white for the eyes. The sky was a deep and pure blue due to the rain. The trees along the road were covered with droplets that glittered like jewels in the sunlight. The streams running down the hill are not the only ones brightened by the rain; they have changed from a marble-like clarity to a muddy brown; but they have lost their colour but gained sound - or at least noise, because a stream is not as sweet as it used to be when it was swollen. But Irene was excited by the great brown streams of water that were falling everywhere; Luty shared her joy, for she too had been confined to the house for three days."
+  },
+  "4": {
+   "sim": 0.83,
+   "chrf": 51.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "She noticed that the sun had started to set on one way and said that it was time to go back. She repeated, but each time, the princess begged to go a little farther; reminding her that it was very easy to get down, and that they would be home in a second when they returned. So they continued, now to watch the water as it poured down the bend, to watch the potatoes, now to pick a bright stone from a rock on the way, and now to watch some birds fly. Suddenly, the shadow of a huge mountain peak came from behind and flowed in front of them. On seeing this, Dadi was startled and trembled, and holding the hand of the princess turned and started running away from the mountain."
+  },
+  "5": {
+   "sim": 0.698,
+   "chrf": 20.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"What's the hurry, Narsi?\" Irene ran after her."
+  },
+  "6": {
+   "sim": 0.487,
+   "chrf": 26.1,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "We shouldnt be out for another minute.",
+   "old_ta": "\"நாம் ஒரு நொடி கூட வெளியே இருக்கக் கூடாது.\"",
+   "old_sim": 0.414,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.532,
+   "chrf": 39.0,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "But we can't afford to be out for too many moments."
+  },
+  "8": {
+   "sim": 0.892,
+   "chrf": 54.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "And it was very true. The nurse was almost crying. They were far away from home. It was against the order to be out with the princess a second after the sun had set; and they were up on the hill for almost a mile! If Irene's father, His Majesty, hears of this, Luti will surely be dismissed; it will break her heart to leave the princess. No wonder she ran away. But Irene was not afraid at all, and knew nothing to be afraid of. She kept grasping as much as she could, but it wasn't easy."
+  },
+  "9": {
+   "sim": 0.891,
+   "chrf": 36.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Loot! Loot! Why are you running so fast? My teeth tremble when I speak."
+  },
+  "10": {
+   "sim": 0.656,
+   "chrf": 34.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Then don't speak,\" said Luti."
+  },
+  "11": {
+   "sim": 0.902,
+   "chrf": 36.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "But the princess continued to speak. She kept saying, \"Look, Looty!\" but Looty didn't listen to her and kept running."
+  },
+  "12": {
+   "sim": 0.844,
+   "chrf": 54.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Look, look, Looty! Did you not see that funny man who was looking down at the rock?"
+  },
+  "13": {
+   "sim": 0.912,
+   "chrf": 46.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Looty ran fast. They had to walk over the rock, and as they approached, the princess saw that it was only a rock, which she mistook for a man."
+  },
+  "14": {
+   "sim": 0.833,
+   "chrf": 44.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Look, look, Looty! Under the old tree is a strange creature. Look at that, Lootie! It makes us squirm, I think."
+  },
+  "15": {
+   "sim": 0.944,
+   "chrf": 53.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Looty ran even faster with a limp - so fast that Irene's tiny legs could not touch her, she fell with a loud thud. It was a hard downhill road and she was running very fast - which is why it was no surprise that she started crying. This made the nurse almost cry herself to death; but all she could do was run away as soon as she had put the princess back on her feet."
+  },
+  "16": {
+   "sim": 0.915,
+   "chrf": 49.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Who is laughing at me?\" said the princess, trying to suppress her cry, and she ran fast, her knees touching the ground."
+  },
+  "17": {
+   "sim": 0.88,
+   "chrf": 37.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"No one, baby,\" the nurse said, almost in anger."
+  },
+  "18": {
+   "sim": 0.754,
+   "chrf": 32.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "But at that moment a rude laugh was heard from somewhere, and a hoarse, unmistakable voice said, \"Lie! Lies! It was a lie! \"he said."
+  },
+  "19": {
+   "sim": 0.932,
+   "chrf": 65.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh!\" the nurse shouted with a sigh that was almost like screaming, and she ran faster than ever."
+  },
+  "20": {
+   "sim": 0.698,
+   "chrf": 42.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Nurse! Loot! I can't run anymore. Let's go for a walk. \""
+  },
+  "21": {
+   "sim": 0.954,
+   "chrf": 42.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"What do I do?\" the nurse asked. \"Here, I'm going to carry you.\""
+  },
+  "22": {
+   "sim": 0.816,
+   "chrf": 41.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She caught up with her; but finding it very difficult to run with her, she had to be put down again. Then she turned frantically, and with a loud scream,"
+  },
+  "23": {
+   "sim": 0.957,
+   "chrf": 66.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"We have taken a wrong turn somewhere and I don't know where we are. We are lost, we are lost!"
+  },
+  "24": {
+   "sim": 0.845,
+   "chrf": 36.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The fear she experienced made her very confused. It is true that they have lost their way. They came running into a small valley, where no houses were to be found."
+  },
+  "25": {
+   "sim": 0.916,
+   "chrf": 57.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Now Irene did not know what had caused her grandmother's fear, for all the servants had strict orders never to speak to her about the goblins, but it was very uncomfortable to see her grandmother so terrified. However, before she could be fully frightened like her, she heard the sound of the whistle, which brought her to life. Now she saw a boy coming down the road from the valley and meeting them. He was the one who blew the whistle, but before they met, his whistle became a song. He sang something like this:"
+  },
+  "26": {
+   "sim": 0.864,
+   "chrf": 49.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Ring! Dude! Bang! The sound of the guns! Hit and hit! The fury and the smoke and the roar! Thus we cut the rocks, break the locks of the goblins. - Look at the shining starch! One, two, three - bright as gold! Four, five, six - shovels, daggers, and crores! Seven, eight, nine - take my lamp. Ten, eleven, twelve - hold the handle loosely. We are happy miners, let the goblins keep their voice."
+  },
+  "27": {
+   "sim": 0.921,
+   "chrf": 39.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Don't make a noise,\" the nurse said sternly, because at that moment, the word \"goblin\" in the place was what made her shiver. She thought that if she did, the goblins would surely come looking for them. But it didn't matter if the guy heard it or not, he didn't stop singing."
+  },
+  "28": {
+   "sim": 0.843,
+   "chrf": 58.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Thirteen, fourteen, fifteen - this is boring; sixteen, seventeen, eighteen - there is the matchbox, and it is inside. Nineteen, twenty - there are a lot of goblins."
+  },
+  "29": {
+   "sim": 0.843,
+   "chrf": 42.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Just be quiet,\" the nurse shouted in a low voice. But the boy, who was nearby, continued to speak."
+  },
+  "30": {
+   "sim": 0.659,
+   "chrf": 20.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Hush! Shush! Scurry! \"Hurry! Angry! Angry! Angry! Here is a blow-up; blow-up, blow-up, blow-up! The blow! The blow! Hope-Bob-Goblin! - Hey!",
+   "old_ta": "\"சும்மா இரு! மெதுவாக! வேகமாக! இதோ அவசரமா போற! விழுங்கு! விழுங்கு! விழுங்கு! இதோ தடுமாறி போற; விழுங்கு, விழுங்கு, விழுங்கு - விழுங்கு! விழுங்கு! விழுங்கு! விழுங்கு! விழுங்கு! - ஊஊஊ!\"",
+   "old_sim": 0.399,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "31": {
+   "sim": 0.864,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Look at that!\" said the boy, standing motionless before them. \"Look at that! That is enough for them. They cannot sing, and they cannot stand the song. They cannot sing themselves, for they have no voice higher than that of a crow; they do not like others to sing."
+  },
+  "32": {
+   "sim": 0.897,
+   "chrf": 58.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The boy was wearing a miner's suit and had a strange hat on his head. He was so beautiful to look at, he had eyes as dark as the mines he worked in, and eyes that glittered like the crystals in their rocks. He was about twelve years old. His face was too pale for beauty, which came from his being too small in the open air and in the sunshine - even the vegetables growing in the dark were white; but he was cheerful and bustling - perhaps remembering the driving away of the demons; and there was no clownishness or rudeness in his manner when he stood before them."
+  },
+  "33": {
+   "sim": 0.843,
+   "chrf": 41.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I saw them,\" he continued, \"when I came up; I am very glad I saw. I know they're chasing someone, but I can't see who it is. They will not touch you while I am there. \""
+  },
+  "34": {
+   "sim": 0.905,
+   "chrf": 55.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Why, who are you?\" asked the nurse, who was annoyed that he spoke to them freely."
+  },
+  "35": {
+   "sim": 0.977,
+   "chrf": 42.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I am Peter's son.\""
+  },
+  "36": {
+   "sim": 0.858,
+   "chrf": 51.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Who is Peter?"
+  },
+  "37": {
+   "sim": 0.675,
+   "chrf": 46.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Peter the Minor.\""
+  },
+  "38": {
+   "sim": 0.965,
+   "chrf": 59.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I don't know him."
+  },
+  "39": {
+   "sim": 0.883,
+   "chrf": 30.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I am his son.\""
+  },
+  "40": {
+   "sim": 0.798,
+   "chrf": 52.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Then why should the goblins care about you?\""
+  },
+  "41": {
+   "sim": 0.753,
+   "chrf": 57.4,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"Because I don't have any grudge against them. I'm used to them."
+  },
+  "42": {
+   "sim": 0.419,
+   "chrf": 57.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "What difference will it make?"
+  },
+  "43": {
+   "sim": 0.811,
+   "chrf": 42.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"If you are not afraid of them, they are afraid of you. I don't fear them. That's just it. But here's what it's all about. Below is another matter. Down the line they don't even care for the song anymore. If someone sings it, they smile at him in horror; if he is afraid and misses a word, or says the wrong word, they say, \"Oh! Will you not punish him?"
+  },
+  "44": {
+   "sim": 0.969,
+   "chrf": 62.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What are they doing to him?\" asked Irene, in a trembling voice."
+  },
+  "45": {
+   "sim": 0.944,
+   "chrf": 52.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Don't scare the princess,\" said the nurse."
+  },
+  "46": {
+   "sim": 0.792,
+   "chrf": 51.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Princess!\" said the little miner again, taking off his curious hat. \"Sorry, but you shouldn't have been out so long. Everyone knows that it is against the law."
+  },
+  "47": {
+   "sim": 0.798,
+   "chrf": 39.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, that's true!\" the nurse began to cry again. \"I have to suffer a lot for that.\""
+  },
+  "48": {
+   "sim": 0.923,
+   "chrf": 44.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What is that?\" the boy asked. \"It's your fault. The princess must suffer for it. They must not have known that you called her a princess. If known, they will recognize her again: they are very sharp."
+  },
+  "49": {
+   "sim": 0.977,
+   "chrf": 69.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Loot! Lootie! \"cried the princess. \"Take me home.\""
+  },
+  "50": {
+   "sim": 0.881,
+   "chrf": 42.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Don't say that,\" the nurse said almost in a frantic manner to the boy. \"How can I help? I lost my way. \""
+  },
+  "51": {
+   "sim": 0.687,
+   "chrf": 49.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I shouldn't have been out for so long. If you had not been afraid, you would not have lost your way, \"said the boy. \"Come on. I'll fix you up soon. Shall I carry your prince away?"
+  },
+  "52": {
+   "sim": 0.818,
+   "chrf": 61.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Brave!\" the nurse murmured, but she did not say it aloud, for she thought that if he became angry, he might take revenge by telling someone at home, and then it would surely come to the king's ears. \"No, thank you,\" said Irene. \"I can walk well, but I can't run as fast as the nurse. If you give me one hand, Looty will give me another, and then I will do better."
+  },
+  "53": {
+   "sim": 0.968,
+   "chrf": 61.3,
+   "ratio": 1.82,
+   "why": [],
+   "back": "Soon they had her between them, each holding out a hand."
+  },
+  "54": {
+   "sim": 0.987,
+   "chrf": 66.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Now let's run,\" said the nurse."
+  },
+  "55": {
+   "sim": 0.934,
+   "chrf": 57.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, no!\" said the little miner. \"It's a very bad thing to do. If you hadn't run earlier, you wouldn't have lost your way. If you run now, they will come after you."
+  },
+  "56": {
+   "sim": 0.985,
+   "chrf": 55.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I don't want to run,\" Irene said."
+  },
+  "57": {
+   "sim": 0.993,
+   "chrf": 73.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"You don't think of me,\" said the nurse."
+  },
+  "58": {
+   "sim": 0.947,
+   "chrf": 67.5,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Yes, Lootie, I am afraid. The boy says they won't touch us if we don't run. \""
+  },
+  "59": {
+   "sim": 0.838,
+   "chrf": 44.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Yes, but if people at home know that I kept you out for so long, I'll be sent back, and that will break my heart.\""
+  },
+  "60": {
+   "sim": 0.826,
+   "chrf": 45.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Go back, Lootie!\" \"Who will turn you away?\" \"\"",
+   "old_ta": "\"தள்ளிவிட்டேன், லூட்டி! உன்னைத் தள்ளிவிடுவது யார்?\"",
+   "old_sim": 0.478,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "61": {
+   "sim": 0.763,
+   "chrf": 15.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Your father, baby.\""
+  },
+  "62": {
+   "sim": 0.803,
+   "chrf": 37.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But I'll tell him that I was wrong. You know that, Lootie."
+  },
+  "63": {
+   "sim": 0.792,
+   "chrf": 13.9,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"He's not going to worry about it. He certainly won't care. \""
+  },
+  "64": {
+   "sim": 0.859,
+   "chrf": 40.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Then I cry, kneel down and approach him, pleading with him not to take my dear Looty away from me.\""
+  },
+  "65": {
+   "sim": 0.932,
+   "chrf": 41.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "The nurse was relieved to hear this and did not say anything more. They kept walking, fast but careful not to take a step."
+  },
+  "66": {
+   "sim": 0.949,
+   "chrf": 67.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I want to talk to you,\" said Irene to the little miner; \"but it is very uncomfortable! I don't know your name. \""
+  },
+  "67": {
+   "sim": 0.758,
+   "chrf": 63.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"My name is Curti, little princess.\""
+  },
+  "68": {
+   "sim": 0.859,
+   "chrf": 79.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What a funny name! Curd! What more?"
+  },
+  "69": {
+   "sim": 0.919,
+   "chrf": 73.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Curdy Peterson. What is your name, please?"
+  },
+  "70": {
+   "sim": 0.981,
+   "chrf": 59.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Irene.\""
+  },
+  "71": {
+   "sim": 0.692,
+   "chrf": 22.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What else?"
+  },
+  "72": {
+   "sim": 0.599,
+   "chrf": 48.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I don't know what. What's my name, Lottie?"
+  },
+  "73": {
+   "sim": 0.947,
+   "chrf": 61.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Princesses may not have more than one name. They don't need it. \""
+  },
+  "74": {
+   "sim": 0.919,
+   "chrf": 47.2,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Oh, then, Curdy, you can only call me Irene, and nothing more.\""
+  },
+  "75": {
+   "sim": 0.847,
+   "chrf": 48.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"No, of course,\" said the nurse, angrily. He will do no such thing."
+  },
+  "76": {
+   "sim": 0.856,
+   "chrf": 24.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So, he can call me Looty?\""
+  },
+  "77": {
+   "sim": 0.46,
+   "chrf": 11.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"To your excellency.\""
+  },
+  "78": {
+   "sim": 0.869,
+   "chrf": 48.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"My lord! What is it No, no, Lootie. Don't call me that name. I don't like it. You yourself once told me that it was the rude children who called names like that; and I hope Curdy will not be rude. Curdy, my name is Irene."
+  },
+  "79": {
+   "sim": 0.826,
+   "chrf": 48.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Well, Irene,\" said Karti, looking at the nurse, \"it is very kind of you to let me call you whatever. I like your name. \""
+  },
+  "80": {
+   "sim": 0.921,
+   "chrf": 61.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He expected the nurse to intervene again, but soon saw that she was trembling and afraid to speak. She was staring at an object a few yards away in the middle of the path, which was narrow between the rocks and could only be walked by one person at a time."
+  },
+  "81": {
+   "sim": 0.78,
+   "chrf": 30.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Thank you for taking such pains to get us home,\" said Irene."
+  },
+  "82": {
+   "sim": 0.745,
+   "chrf": 51.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I'm not out of my way yet,\" Curti said. On the other side of those rocks my father's path splits."
+  },
+  "83": {
+   "sim": 0.844,
+   "chrf": 28.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I hope you'll leave us only after we're home safely,\" the nurse said, choking up."
+  },
+  "84": {
+   "sim": 0.567,
+   "chrf": 54.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Of course not,\" Curti said."
+  },
+  "85": {
+   "sim": 0.94,
+   "chrf": 68.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Dear, good boy, kind boy! I'll give you a kiss when we get home, \"said the princess."
+  },
+  "86": {
+   "sim": 0.824,
+   "chrf": 61.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The nurse took her hand and pulled her well. But at that moment, something on the way, like a huge lump of mud rolled down by the rain, began to move. It let out four long things, one after the other, like two hands and two feet, but it was too dark to tell what they were. The nurse began to tremble from head to foot. Irene held Curti's hand even faster, and Curti began to sing again:"
+  },
+  "87": {
+   "sim": 0.763,
+   "chrf": 42.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"One, two, hit and cut! Three, four - blowout hole! Five, six - all right! Seven, eight - hold straight! Nine, ten - step again! Quick! Run! Bored! Breathe! There's a bug in the road! Hit it! Throw it away! Roast it! Dry it! You're another one! Go away! Enough! - Whooooo!"
+  },
+  "88": {
+   "sim": 0.955,
+   "chrf": 61.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When he uttered his last words, Curdey let go of his companion's grip and ran as fast as he could to trample the object on the road under his feet. It gave a big puff and ran straight over one of the rocks like a huge spider. Curdie turned around, smiling, and took Irene's hand again. She held him very tightly, but said nothing until they had crossed the rocks. A few more yards later, she was on a stretch of road she knew and could speak again."
+  },
+  "89": {
+   "sim": 0.818,
+   "chrf": 53.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You know, Carthy, I don't like your song: it sounds very rude to me,\" she said."
+  },
+  "90": {
+   "sim": 0.662,
+   "chrf": 45.4,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Well, maybe it's true,\" replied Curti. \"I have not thought about it; it is a way between us. We do it because they don't like it. \""
+  },
+  "91": {
+   "sim": 0.606,
+   "chrf": 54.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Who doesnt like it?"
+  },
+  "92": {
+   "sim": 0.363,
+   "chrf": 34.2,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "We call them corn."
+  },
+  "93": {
+   "sim": 0.854,
+   "chrf": 59.9,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No!\" said the nurse."
+  },
+  "94": {
+   "sim": 0.544,
+   "chrf": 38.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Why not?\" asked Curti."
+  },
+  "95": {
+   "sim": 0.672,
+   "chrf": 34.8,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Please don't do that,\" I begged."
+  },
+  "96": {
+   "sim": 0.959,
+   "chrf": 58.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh! If you ask me that, I certainly won't; although I don't know why. Look here! Below are the lights of your great house. You'll be home in five minutes. \""
+  },
+  "97": {
+   "sim": 0.878,
+   "chrf": 61.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Nothing more happened. They reached home safely. No one missed them, or even knew they had gone out; they reached the door of their part of the house without anyone noticing. The nurse came hurriedly and gave Gordy a hasty, yet excessively impolite good-night greeting; but the princess snatched her hand from hers and, while throwing her arms around Gordy's neck, caught her again and dragged her away."
+  },
+  "98": {
+   "sim": 0.934,
+   "chrf": 50.7,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"Loot! Loot! I promised you a kiss, \"Irene cried."
+  },
+  "99": {
+   "sim": 0.767,
+   "chrf": 26.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"A princess should not kiss. That's not right, \"Luty said."
+  },
+  "100": {
+   "sim": 0.995,
+   "chrf": 83.8,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"But I promised,\" said the princess."
+  },
+  "101": {
+   "sim": 0.765,
+   "chrf": 20.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"He can't do anything; he's a miner's son.\""
+  },
+  "102": {
+   "sim": 0.799,
+   "chrf": 56.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"He was a good boy, a brave boy, and he was very kind to us. Loot! Loot! I voted. \""
+  },
+  "103": {
+   "sim": 0.903,
+   "chrf": 65.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Then you should not have made the promise.\""
+  },
+  "104": {
+   "sim": 0.982,
+   "chrf": 77.3,
+   "ratio": 2.22,
+   "why": [],
+   "back": "\"Lootie, I promised to give him a kiss.\""
+  },
+  "105": {
+   "sim": 0.694,
+   "chrf": 42.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Your Majesty,\" said Luti, suddenly with great reverence, \"you must come in directly.\""
+  },
+  "106": {
+   "sim": 0.822,
+   "chrf": 60.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Nurse, a princess must not break her promise,\" Irene said, raising herself and standing motionless."
+  },
+  "107": {
+   "sim": 0.815,
+   "chrf": 60.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Looty doesn't know which thing will be worse - whether to let the princess out after the sun goes down, or to let her kiss a miner's boy. Like many kings, she did not know that, though a good man, he would not have thought anything bad. No matter how much he hated his daughter kissing the miner's boy, he would not have voted her out for all the demons in the creation. But, as I say, this nurse was not big enough to understand this, so she was in a big trouble, because if she insisted, someone might come running to hear the princess cry, and then everyone would come out. But here Curti again came to the rescue."
+  },
+  "108": {
+   "sim": 0.873,
+   "chrf": 48.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's all right, Princess Irene,\" he said. \"You must not kiss me tonight. But don't go over what you said. I'll be back again. You can be sure that I will come. \""
+  },
+  "109": {
+   "sim": 0.771,
+   "chrf": 74.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Oh, thank you, Karti!\" said the princess, and she stopped crying."
+  },
+  "110": {
+   "sim": 0.786,
+   "chrf": 71.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Good night, Irene; good night, Lootie,\" said Curti, and in a moment he was out of sight."
+  },
+  "111": {
+   "sim": 0.952,
+   "chrf": 59.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I need to see him!\" the nurse murmured, as she led the princess to the nursery."
+  },
+  "112": {
+   "sim": 0.635,
+   "chrf": 35.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You'll see him,\" said Irene. \"Be assured that Kurti will do what he says. He will definitely come back. \""
+  },
+  "113": {
+   "sim": 0.816,
+   "chrf": 61.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I want to see him!\" the nurse repeated, saying nothing more. She did not want to start a new fight, saying more openly what she had come to tell the princess. She was happy because she had succeeded in going home without anyone watching and in preventing the princess from kissing the miner's son. She decided to take better care of her. Her carelessness had already doubled her danger. Previously vampires were her only fear; now she had to protect her charge from Curie as well."
+  }
+ }
+}

@@ -59,6 +59,7 @@
 | [அவரது கடைசி வணக்கம்](verify/his-last-bow.md) | 1430 | 50 | 21 | 31 | 0.81 |
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
+| [நான் பழி தீர்ப்பேன்](verify/i-will-repay.md) | 1893 | 44 | 18 | 30 | 0.80 |
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
@@ -70,6 +71,7 @@
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 67 | 0.81 |
+| [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 4 | 0.81 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
 | [மான்ஸ்ஃபீல்டு பார்க்](verify/mansfield-park.md) | 1792 | 18 | 11 | 8 | 0.86 |
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
@@ -114,6 +116,7 @@
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
+| [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 62 | 0.78 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
@@ -126,12 +129,14 @@
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
+| [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [இளவரசியும் கர்டியும்](verify/the-princess-and-curdie.md) | 917 | 26 | 11 | 15 | 0.79 |
+| [இளவரசியும் பூதங்களும்](verify/the-princess-and-the-goblin.md) | 1209 | 33 | 16 | 19 | 0.82 |
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
@@ -165,4 +170,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 215499 | 5346 | 2576 | 2959 | |
+| **மொத்தம்** | 223478 | 5578 | 2686 | 3098 | |

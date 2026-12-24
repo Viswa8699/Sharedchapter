@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **லார்ட் ஜிம்** (lord-jim) published: 648 paragraphs, 4 still suspect
+- ✅ **காஸ்டர்பிரிட்ஜின் மேயர்** (the-mayor-of-casterbridge) published: 2397 paragraphs, 24 still suspect
+- ⏸️ **கடவுள்களின் உணவு** (the-food-of-the-gods) held back: 62 of 1832 paragraphs still suspect (3.4%)
+- ✅ **நான் பழி தீர்ப்பேன்** (i-will-repay) published: 1893 paragraphs, 30 still suspect
+- ✅ **இளவரசியும் பூதங்களும்** (the-princess-and-the-goblin) published: 1209 paragraphs, 19 still suspect
+
+## 2026-12-24
 - ✅ **மான்ஸ்ஃபீல்டு பார்க்** (mansfield-park) published: 1792 paragraphs, 8 still suspect
 - ✅ **டார்சனின் மகன்** (the-son-of-tarzan) published: 1389 paragraphs, 12 still suspect
 - ✅ **மந்திரத் தாயத்தின் கதை** (the-story-of-the-amulet) published: 2382 paragraphs, 24 still suspect
