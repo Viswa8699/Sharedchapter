@@ -2,14 +2,12 @@
 book: "moottam"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "அத்தியாயம் 1"
 source_page: "மூட்டம்/001"
 part: ""
 ---
 
-# 001 →
-
-மூட்டம்
+# அத்தியாயம் 1
 
 ஒ
 ரு பக்கம் வேப்பமரமும்,
