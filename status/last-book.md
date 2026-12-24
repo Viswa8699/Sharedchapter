@@ -1,24 +1,55 @@
-# Add book: dorothy-and-the-wizard-in-oz
+# Add book: poor-folk
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 51 paragraphs, complete=True
-done chapter 2: 93 paragraphs, complete=True
-done chapter 3: 98 paragraphs, complete=True
-done chapter 4: 68 paragraphs, complete=True
-done chapter 5: 81 paragraphs, complete=True
-done chapter 6: 46 paragraphs, complete=True
-done chapter 7: 27 paragraphs, complete=True
-done chapter 8: 72 paragraphs, complete=True
-done chapter 9: 77 paragraphs, complete=True
-done chapter 10: 40 paragraphs, complete=True
-done chapter 11: 61 paragraphs, complete=True
-done chapter 12: 83 paragraphs, complete=True
-done chapter 13: 54 paragraphs, complete=True
-done chapter 14: 104 paragraphs, complete=True
-done chapter 15: 77 paragraphs, complete=True
-done chapter 16: 76 paragraphs, complete=True
-done chapter 17: 45 paragraphs, complete=True
-done chapter 18: 57 paragraphs, complete=True
-done chapter 19: 59 paragraphs, complete=True
-done chapter 20: 22 paragraphs, complete=True
-meta: {'title_ta': 'டோரதி மற்றும் ஓஸில் உள்ள மந்திரவாதி', 'author_ta': 'எல். ஃபிராங்க் பாம்', 'about': 'டோரதி கேல், தனது பூனை யூரேகாவுடன் கலிபோர்னியாவில் இருக்கும் தனது மாமா ஹென்றி மற்றும் மற்ற உறவினர்களைப் பார்க்கப் பயணம் செய்கிறார். அப்போது அவர் தனது இரண்டாம் தலைமுறை உறவினரான ஜெப் என்பவரைச் சந்திக்கிறார். குதிரை வண்டியில் செல்லும் வழியில், பூகம்பம் ஒன்று ஏற்பட்டு, ஒரு பெரிய பிளவு உண்டாகிறது. அதில் டோரதி, ஜெப், யூரேகா மற்றும் ஜிம் என்ற குதிரை வண்டி குதிரை ஆகியவை விழுகின்றன. நிலத்தடியில் இருக்கும்போது, அவர்கள் மந்திரவாதியைச் சந்திக்கிறார்கள். அவர் கடைசியாக "தி வொண்டர்ஃபுல் விஸார்ட் ஆஃப் ஓஸ்" திரைப்படத்தின் முடிவில் பலூனில் பறந்து சென்றதாகக் காட்டப்படுகிறார். அவரும் அவரது பலூனும் பூகம்பத்தில் விழுந்து, டோரதி மற்றும் நண்பர்களைப் போலவே அவரும் சிக்கிக்கொள்கிறார். டோரதி, மந்திரவாதி மற்றும் அவர்களின் மற்ற நண்பர்கள் நிலத்தடி உலகங்களில் ஒரு ஆபத்தான பயணத்தைத் தொடங்குகிறார்கள். அவர்கள் கண்ணாடி நகரத்தில் வாழும் காய்கறி இனத்தவர், மரத்தாலான கார்கோயில்கள், கண்ணுக்குத் தெரியாத கரடிகள் மற்றும் இளம் டிராகன் குஞ்சுகள் போன்ற பல்வேறு விசித்திரமான உயிரினங்களைச் சந்திக்கிறார்கள். ஓஸ் புத்தகங்களுக்கு கிடைத்த வரவேற்புக்குப் பிறகு, எல். ஃபிராங்க் பாம் மற்ற விஷயங்களைப் பற்றி எழுத விரும்பினார், ஆனால் ஓஸ் கதைகளின் வெற்றி அவரைத் தடுக்கவில்லை. அவர் மேலும் பல கதைகளை எழுதத் தொடங்கினார். இந்த புத்தகம், ஓஸ்மா ஆஃப் ஓஸ் என்ற தொடரின் முந்தைய பதிப்பு வெளியான ஒரு வருடத்திற்குப் பிறகு வெளியிடப்பட்டது. அவரது ரசிகர்கள் "மந்திரவாதியைப் பற்றி மேலும்" கேட்க விரும்பினர், எனவே அவர் அவர்களின் வேண்டுகோளுக்கு கவனம் செலுத்த முயன்றார். 1908 இல் வெளியிடப்பட்ட இந்த புத்தகம், பாம் கலிபோர்னியாவுக்கு குடிபெயர்ந்த நேரத்தில் எழுதப்பட்டது; இரண்டு ஆண்டுகளுக்கு முன்பு நடந்த பெரிய சான் பிரான்சிஸ்கோ பூகம்பம் கதையின் தொடக்கத்தை பாதித்திருக்கலாம்.'}
+done chapter 1: 11 paragraphs, complete=True
+done chapter 2: 7 paragraphs, complete=True
+done chapter 3: 5 paragraphs, complete=True
+done chapter 4: 5 paragraphs, complete=True
+done chapter 5: 8 paragraphs, complete=True
+done chapter 6: 3 paragraphs, complete=True
+done chapter 7: 5 paragraphs, complete=True
+done chapter 8: 76 paragraphs, complete=True
+done chapter 9: 3 paragraphs, complete=True
+done chapter 10: 6 paragraphs, complete=True
+done chapter 11: 5 paragraphs, complete=True
+done chapter 12: 3 paragraphs, complete=True
+done chapter 13: 3 paragraphs, complete=True
+done chapter 14: 3 paragraphs, complete=True
+done chapter 15: 29 paragraphs, complete=True
+done chapter 16: 4 paragraphs, complete=True
+done chapter 17: 7 paragraphs, complete=True
+done chapter 18: 4 paragraphs, complete=True
+done chapter 19: 3 paragraphs, complete=True
+done chapter 20: 5 paragraphs, complete=True
+done chapter 21: 4 paragraphs, complete=True
+done chapter 22: 3 paragraphs, complete=True
+done chapter 23: 5 paragraphs, complete=True
+done chapter 24: 3 paragraphs, complete=True
+done chapter 25: 5 paragraphs, complete=True
+done chapter 26: 3 paragraphs, complete=True
+done chapter 27: 4 paragraphs, complete=True
+done chapter 28: 4 paragraphs, complete=True
+done chapter 29: 3 paragraphs, complete=True
+done chapter 30: 4 paragraphs, complete=True
+done chapter 31: 6 paragraphs, complete=True
+done chapter 32: 3 paragraphs, complete=True
+done chapter 33: 3 paragraphs, complete=True
+done chapter 34: 3 paragraphs, complete=True
+done chapter 35: 3 paragraphs, complete=True
+done chapter 36: 3 paragraphs, complete=True
+done chapter 37: 7 paragraphs, complete=True
+done chapter 38: 8 paragraphs, complete=True
+done chapter 39: 7 paragraphs, complete=True
+done chapter 40: 3 paragraphs, complete=True
+done chapter 41: 6 paragraphs, complete=True
+done chapter 42: 3 paragraphs, complete=True
+done chapter 43: 3 paragraphs, complete=True
+done chapter 44: 7 paragraphs, complete=True
+done chapter 45: 3 paragraphs, complete=True
+done chapter 46: 4 paragraphs, complete=True
+done chapter 47: 3 paragraphs, complete=True
+done chapter 48: 3 paragraphs, complete=True
+done chapter 49: 3 paragraphs, complete=True
+done chapter 50: 3 paragraphs, complete=True
+done chapter 51: 4 paragraphs, complete=True
+meta: {'title_ta': 'ஏழை மக்கள்', 'author_ta': 'ஃபியோதர் தஸ்தயேவ்ஸ்கி', 'about': '1840களில் செயின்ட் பீட்டர்ஸ்பர்க்கில், வயதான நகல் எடுப்பாளர் மகர் டீவுஷ்கின், பல்வேறு நுட்பங்களுடன், அதிர்ஷ்டம் சீர்குலைந்துள்ள இளம் பெண் பார்பரா டோப்ரோசெலோவாவை வசீகரிக்க முயற்சிக்கிறார். ஒருவருக்கொருவர் மாறி மாறி கடிதங்கள் மூலம் சொல்லப்படும் அவர்களின் கடந்த கால கதைகளும், தற்போதைய நம்பிக்கைகளும், அக்கறையற்ற மற்றும் ஆடம்பரமான நகரத்தின் அன்றாட யதார்த்தங்கள் ஆதிக்கம் செலுத்தும் போது, \u200b\u200bகடுமையான மற்றும் தனிப்பட்ட விவரங்களுடன் வெளிப்படுகின்றன. ஃபோய்டர் தஸ்தயேவ்ஸ்கியின் முதல் நாவல் ஏழை மக்கள், அவரது ஆடம்பர வாழ்க்கை மற்றும் சூதாட்ட பழக்கத்திலிருந்து அதிகரித்துவரும் கடன்களை அடைக்க எழுதப்பட்டது. தஸ்தயேவ்ஸ்கிக்கு அதிர்ஷ்டவசமாக, செயின்ட் பீட்டர்ஸ்பர்க் கலெக்ஷனில் வெளியிடப்பட்டபோது அது உடனடியாக வெற்றி பெற்றது, மேலும் பெலின்ஸ்கி மற்றும் ஹெர்சென் போன்ற விமர்சகர்களின் பாராட்டுகள் அவரை ரஷ்ய இலக்கிய சமூகத்தின் உயர்மட்டத்திற்கு கொண்டு சென்றன. இந்த பதிப்பு சி. ஜே. ஹோகார்த் என்பவரால் 1915 இல் மொழிபெயர்க்கப்பட்டது.'}
 wrong-script paragraphs left: 0
