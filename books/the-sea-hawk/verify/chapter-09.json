@@ -3,7 +3,7 @@
  "paras": 75,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.754,
  "paras_detail": {
@@ -333,10 +333,9 @@
    "sim": 0.418,
    "chrf": 27.1,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "Will you promise me that?"
+   "why": [],
+   "back": "Will you promise me that?",
+   "reviewed": true
   },
   "48": {
    "sim": 0.88,

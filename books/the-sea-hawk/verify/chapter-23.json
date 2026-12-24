@@ -3,7 +3,7 @@
  "paras": 78,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.761,
  "paras_detail": {
@@ -179,10 +179,9 @@
    "sim": 0.457,
    "chrf": 17.8,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I am not telling, his actions are telling,\" he replied worriedly."
+   "why": [],
+   "back": "\"I am not telling, his actions are telling,\" he replied worriedly.",
+   "reviewed": true
   },
   "26": {
    "sim": 0.794,
@@ -488,10 +487,9 @@
    "sim": 0.548,
    "chrf": 19.8,
    "ratio": 1.56,
-   "why": [
-    "meaning"
-   ],
-   "back": "The basha's forehead became more and more compressed. \"Is that stupid?\" he asked. Where is the stupidity?"
+   "why": [],
+   "back": "The basha's forehead became more and more compressed. \"Is that stupid?\" he asked. Where is the stupidity?",
+   "reviewed": true
   },
   "69": {
    "sim": 0.77,
@@ -518,16 +516,15 @@
    "sim": 0.545,
    "chrf": 38.8,
    "ratio": 1.08,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"But yesterday you insisted on me in the market that you yourself should join this journey and lead it,\" Azad reminded with calculated pressure. \"You yourself recalled those days when we had swept aside the atheist with a sword in hand, and you begged me to engage with you again.\" \"Now...\" \"He stretched out his hands, anger welling up in his eyes.\" \"Where did this change come from?\" he asked sharply.",
    "old_ta": "\"ஆனால் நேற்று சந்தையில் நீயே இந்த படையெடுப்பில் சேர்ந்து அதை வழிநடத்தும்படி என்னை வற்புறுத்தினாய்,\" என்று ஆசாத் திட்டமிட்டு வலியுறுத்தி நினைவுபடுத்தினான். \"நீயே கடந்த கால நினைவுகளை நினைவுபடுத்தினாய், கையில் அரிவாளுடன், நாம் பக்கபலமாக அந்த இறைமறுப்பாளரின் மீது பாய்ந்தோம், மேலும் உனக்கு அருகில் மீண்டும் ஈடுபடும்படி நீ என்னை வேண்டினாய். இப்போது...\" அவன் கைகளை விரித்தான், அவன் கண்களில் கோபம் குவியும். \"இந்த மாற்றம் எங்கிருந்து வந்தது?\" என்று அவன் கடுமையாகக் கேட்டான்.",
    "old_sim": 0.493,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "73": {
    "sim": 0.791,

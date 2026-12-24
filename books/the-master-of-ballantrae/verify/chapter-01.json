@@ -3,7 +3,7 @@
  "paras": 28,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.756,
  "paras_detail": {
@@ -32,16 +32,15 @@
    "sim": 0.503,
    "chrf": 52.9,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"It is far better than nothing,\" said the teacher. \"But what is this, this thing in my way?\"",
    "old_ta": "\"இல்லாததை விட இது மிகவும் சிறந்தது,\" என்று ஆசிரியர் கூறினார். \"ஆனால் இது என்ன, இது என் வழியில் இருக்கிறது அல்லவா?\"",
    "old_sim": 0.359,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "5": {
    "sim": 0.558,

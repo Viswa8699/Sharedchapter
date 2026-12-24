@@ -3,7 +3,7 @@
  "paras": 68,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.77,
  "paras_detail": {
@@ -220,10 +220,9 @@
    "sim": 0.455,
    "chrf": 39.7,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "Then, suddenly, a shout was heard from the forward ship's hull."
+   "why": [],
+   "back": "Then, suddenly, a shout was heard from the forward ship's hull.",
+   "reviewed": true
   },
   "31": {
    "sim": 0.762,

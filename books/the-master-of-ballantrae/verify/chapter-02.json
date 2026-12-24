@@ -3,7 +3,7 @@
  "paras": 52,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.822,
  "paras_detail": {
@@ -291,10 +291,9 @@
    "sim": 0.467,
    "chrf": 22.5,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Who is that handsome young man who trusted you?\" she asked."
+   "why": [],
+   "back": "\"Who is that handsome young man who trusted you?\" she asked.",
+   "reviewed": true
   },
   "42": {
    "sim": 0.902,

@@ -3,7 +3,7 @@
  "paras": 68,
  "suspect_before": 4,
  "fixed": 4,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.805,
  "paras_detail": {
@@ -254,16 +254,15 @@
    "sim": 0.532,
    "chrf": 14.0,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Nothing? Did I just say it all in vain?",
    "old_ta": "\"இல்லை? நான் சொன்னது எல்லாம் பொய்யா?\"",
    "old_sim": 0.373,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "35": {
    "sim": 0.947,

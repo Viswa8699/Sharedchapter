@@ -3,7 +3,7 @@
  "paras": 69,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.84,
  "paras_detail": {
@@ -172,10 +172,9 @@
    "sim": 0.465,
    "chrf": 49.8,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "I started to move, and Calvin squeezed my hand."
+   "why": [],
+   "back": "I started to move, and Calvin squeezed my hand.",
+   "reviewed": true
   },
   "25": {
    "sim": 0.778,

@@ -3,7 +3,7 @@
  "paras": 96,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.799,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.273,
    "chrf": 31.2,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
-   "back": "I have attached a table with some essential notes."
+   "why": [],
+   "back": "I have attached a table with some essential notes.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.725,
@@ -236,16 +235,15 @@
    "sim": 0.547,
    "chrf": 29.5,
    "ratio": 1.62,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I couldn't utter a word in response.",
    "old_ta": "பதிலுக்கு என்னால் ஒரு வார்த்தைகூட பேச முடியவில்லை.",
    "old_sim": 0.45,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "33": {
    "sim": 0.942,

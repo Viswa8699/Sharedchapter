@@ -3,7 +3,7 @@
  "paras": 75,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.792,
  "paras_detail": {
@@ -409,16 +409,15 @@
    "sim": 0.334,
    "chrf": 41.3,
    "ratio": 1.05,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I am nobody's slave,\" he replied, hating the charge - and hating it even more because of the truth in it.",
    "old_ta": "\"நான் யாருக்கும் அடிபணிந்தவன் அல்ல,\" என்று பதிலளித்த அவர், அந்த குற்றச்சாட்டை வெறுத்தார் - அதிலும் அதில் இருந்த உண்மை காரணமாக அதை இன்னும் வெறுத்தார்.",
    "old_sim": 0.279,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "58": {
    "sim": 0.885,

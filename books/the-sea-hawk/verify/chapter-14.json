@@ -3,7 +3,7 @@
  "paras": 56,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.762,
  "paras_detail": {
@@ -325,10 +325,9 @@
    "sim": 0.403,
    "chrf": 21.5,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "The reply was, \"Peace be with you, Samanni.\" Did you bring the message?"
+   "why": [],
+   "back": "The reply was, \"Peace be with you, Samanni.\" Did you bring the message?",
+   "reviewed": true
   },
   "46": {
    "sim": 0.779,

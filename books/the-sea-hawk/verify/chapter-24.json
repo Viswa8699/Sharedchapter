@@ -3,7 +3,7 @@
  "paras": 62,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.724,
  "paras_detail": {
@@ -129,10 +129,9 @@
    "sim": 0.537,
    "chrf": 36.2,
    "ratio": 1.04,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I have never lived with women to answer you,\" said the pirate."
+   "why": [],
+   "back": "\"I have never lived with women to answer you,\" said the pirate.",
+   "reviewed": true
   },
   "18": {
    "sim": 0.565,
@@ -298,10 +297,9 @@
    "sim": 0.526,
    "chrf": 58.9,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Vizitello,\" he said, \"is there any possibility that I have been betrayed to the Pasha?\""
+   "why": [],
+   "back": "\"Vizitello,\" he said, \"is there any possibility that I have been betrayed to the Pasha?\"",
+   "reviewed": true
   },
   "41": {
    "sim": 0.712,
@@ -440,16 +438,15 @@
    "sim": 0.528,
    "chrf": 35.9,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I have no desire to do so,\" replied Chakr-el-Bahr. \"I don't want to do that at any cost. I wanted to know how I would cope if a fight broke out between me. He later died.",
    "old_ta": "\"நான் அப்படிச் செய்ய விரும்பவில்லை,\" என்று சக்ரெல்-பஹ்ர் பதிலளித்தார். \"எந்தச் சூழ்நிலையிலும் நான் அப்படிச் செய்ய விரும்பவில்லை. ஒருவேளை என்னுடன் சண்டை ஏற்பட்டால் நான் எப்படி இருப்பேன் என்பதை அறியவே விரும்பினேன்.\" என்று கூறிவிட்டு அவர் நகர்ந்தார்.",
    "old_sim": 0.477,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "61": {
    "sim": 0.746,

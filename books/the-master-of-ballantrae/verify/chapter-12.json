@@ -3,7 +3,7 @@
  "paras": 83,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.79,
  "paras_detail": {
@@ -214,16 +214,15 @@
    "sim": 0.514,
    "chrf": 47.7,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"What?\" I asked. \"I think it's for a good reason. What are these words that you sing when you come in? Be kind to others so you can be kind to yourself. You can be whatever you want, but I wouldn't agree with being half way. If you're a striker, strike, and if you're a bleater, bleed!",
    "old_ta": "\"என்னது?\" என்று நான் கத்தினேன். \"ஒரு நல்ல விஷயத்துக்காக என்று நினைக்கிறேன். உள்ளே வரும்போது என்ன வார்த்தைகள் பாடினாய்? மற்றவர்களுக்கு இரக்கம் காட்டு, பிறகு உனக்கு நீயே இரக்கம் காட்டிக்கொள்ளலாம். நீ ஏதாவது ஒரு விஷயமா இரு, ஆனால் நான் எந்த அரைவேளை வேலைகளிலும் பங்கு கொள்ள மாட்டேன். நீ ஒரு வேலை செய்பவனா என்றால், வேலை செய், நீ ஒரு உளறுபவனா என்றால், உளறு!\"",
    "old_sim": 0.363,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "31": {
    "sim": 0.77,

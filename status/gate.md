@@ -1,6 +1,15 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **இரும்புக் குதிகால்** (the-iron-heel) published: 1265 paragraphs, 0 still suspect
+
+## 2026-12-24
+- ✅ **கடல் பருந்து** (the-sea-hawk) published: 2795 paragraphs, 0 still suspect
+
+## 2026-12-24
+- ✅ **பாலன்ட்ரேயின் வாரிசு** (the-master-of-ballantrae) published: 1244 paragraphs, 0 still suspect
+
+## 2026-12-24
 - ✅ **மர்மத் தீவு** (the-mysterious-island) published: 4335 paragraphs, 83 still suspect
 - ⏸️ **பாலன்ட்ரேயின் வாரிசு** (the-master-of-ballantrae) held back: chapter 4: words repeated: நாங்கள் எங்கள் துறைமுகத்தை உருவாக்க ஒன்ப…
 - ✅ **ஃபாதர் பிரவுனின் ஐயங்கள்** (the-incredulity-of-father-brown) published: 1141 paragraphs, 8 still suspect

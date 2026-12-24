@@ -3,7 +3,7 @@
  "paras": 117,
  "suspect_before": 4,
  "fixed": 4,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.828,
  "paras_detail": {
@@ -521,16 +521,15 @@
    "sim": 0.543,
    "chrf": 29.8,
    "ratio": 1.03,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "There was discontent. There were shouts and shouts.",
    "old_ta": "இதைக் கேட்டதும் அதிருப்தி எழுந்தது. தலைகள் ஆட்டப்பட்டன, முணுமுணுப்புகள் எழுந்தன.",
    "old_sim": 0.404,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "74": {
    "sim": 0.684,
