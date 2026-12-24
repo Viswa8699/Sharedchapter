@@ -1,0 +1,780 @@
+{
+ "chapter": 31,
+ "paras": 107,
+ "suspect_before": 3,
+ "fixed": 3,
+ "suspect_after": 1,
+ "median_ratio": 1.22,
+ "mean_sim": 0.824,
+ "paras_detail": {
+  "1": {
+   "sim": 0.703,
+   "chrf": 58.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Polliana was so happy that night after writing to Jimmy that she couldn't contain it. Always before going to bed, she would enter her aunt's room to see if anything was needed. Tonight, after the usual questions, when she returned to turn off the light, a sudden stimulus made her go back to her aunt's bedside. She fell to her knees with a gasp."
+  },
+  "2": {
+   "sim": 0.87,
+   "chrf": 59.5,
+   "ratio": 1.99,
+   "why": [],
+   "back": "\"Aunt Polly, I'm so happy, I thought I'd tell someone. And I want to tell you. Can I tell you?"
+  },
+  "3": {
+   "sim": 0.692,
+   "chrf": 41.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Tellme? What do you say, baby? Of course you can. You mean good news for me, don't you?"
+  },
+  "4": {
+   "sim": 0.726,
+   "chrf": 52.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Why, yes, dear; that is what I hope,\" said Polliana. \"I hope it will make you and me a little happier. Jimmy will tell you everything right one day. But I wanted to tell you first. \""
+  },
+  "5": {
+   "sim": 0.881,
+   "chrf": 40.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Jimmy!\" said Mrs. Chilton's face became clear."
+  },
+  "6": {
+   "sim": 0.854,
+   "chrf": 48.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Yes, when he asks you about me,\" Pollyanna stammered, a bright color on her face. \"Oh, I - I'm so happy, I have to tell you!\""
+  },
+  "7": {
+   "sim": 0.884,
+   "chrf": 52.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"She's asking about you! Pollyanna! \"Smt. Chilton lifted himself up on the bed. \"You didn't say there was something serious between you and Jimmy Bean, did you?\""
+  },
+  "8": {
+   "sim": 0.472,
+   "chrf": 54.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Polliana fell back in despair."
+  },
+  "9": {
+   "sim": 0.988,
+   "chrf": 74.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Why, Auntie, I thought you liked Jimmy!\""
+  },
+  "10": {
+   "sim": 0.925,
+   "chrf": 63.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"So I am - in his place. But that place is not my niece's husband."
+  },
+  "11": {
+   "sim": 0.898,
+   "chrf": 81.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Aunt Polly!"
+  },
+  "12": {
+   "sim": 0.923,
+   "chrf": 62.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Come, come, child, do not look so shocked. This is absolutely stupid, and I'm glad I was able to stop it before it went any further. \""
+  },
+  "13": {
+   "sim": 0.678,
+   "chrf": 38.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"But, Grandma Polly, it's even more,\" Pollyanna shuddered. \"Why, I have already learned to love him very much.\""
+  },
+  "14": {
+   "sim": 0.783,
+   "chrf": 47.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Then you'll have to forget it, Balayya, I'll never give my consent to Jimmy Bean for your marriage.\""
+  },
+  "15": {
+   "sim": 0.934,
+   "chrf": 39.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"But - why, Auntie?\""
+  },
+  "16": {
+   "sim": 0.657,
+   "chrf": 53.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "First, we know nothing about him."
+  },
+  "17": {
+   "sim": 0.921,
+   "chrf": 67.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, Grandma Polly, we've always known him since I was a little girl!\""
+  },
+  "18": {
+   "sim": 0.733,
+   "chrf": 41.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Yes, who is he? A boy who ran away from an orphanage! We know nothing about his people and his ancestry."
+  },
+  "19": {
+   "sim": 0.71,
+   "chrf": 34.1,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"But I will not marry his B-people, nor will I marry his B-lineage!\""
+  },
+  "20": {
+   "sim": 0.626,
+   "chrf": 37.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "The mother, impatient, leaned back on the pillow.",
+   "old_ta": "பொறுமையின்றி முனகிய பாட்டி பொத்தலத்தின் மீது சாய்ந்தார்.",
+   "old_sim": 0.355,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "21": {
+   "sim": 0.673,
+   "chrf": 49.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You are making me very tired, Bolliana. My heart is beating like a hammer. I won't sleep a minute tonight. Can't you leave this thing until morning? '"
+  },
+  "22": {
+   "sim": 0.842,
+   "chrf": 40.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Pollyanna immediately rose to her feet, her face in a trance."
+  },
+  "23": {
+   "sim": 0.845,
+   "chrf": 48.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Why, yes - yes, of course, Aunt Polly! I know you'll be different tomorrow. I know for sure you will be, \"the woman repeated, her voice trembling with confidence, as she turned to turn off the light."
+  },
+  "24": {
+   "sim": 0.88,
+   "chrf": 58.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "But Grandma Polly didn't feel \"different\" in the morning. On the contrary, his opposition to the marriage was even more determined. No amount of pleading and arguing is of any use. She also showed how deep her joy was. Grandmother Polly was adamant. She disagreed with the idea. She rebuked and warned Polliana of the possible evils of hereditary diseases. She also warned of the dangers of marrying into a family that she did not know what kind of family she was marrying into. She finally reminded herself of her sense of duty and gratitude to herself, and of the loving care she had received at her aunt's house over the years. And she begged, as she had for her mother years before, not to have her heart broken by this marriage."
+  },
+  "25": {
+   "sim": 0.828,
+   "chrf": 40.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When Jimmy arrived at ten o'clock with a bright face and glowing eyes, a frightened and weeping girl named Polliana prevented him from grabbing her by both hands. With pale cheeks, but bold soft hands holding her close, he asked for an explanation."
+  },
+  "26": {
+   "sim": 0.936,
+   "chrf": 39.8,
+   "ratio": 0.62,
+   "why": [],
+   "back": "\"Pollyanna, dear, what does this mean?\"",
+   "old_ta": "\"பொல்லியானா, அன்பே, இதன் அர்த்தம் என்ன?\"",
+   "old_sim": 0.467,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "27": {
+   "sim": 0.844,
+   "chrf": 45.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Oh Jimmy, Jimmy, why have you come, why have you come? I would have written to you directly, \"Pollyanna lamented."
+  },
+  "28": {
+   "sim": 0.952,
+   "chrf": 75.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"But you wrote to me, dear. I got it just in time to catch my train yesterday afternoon."
+  },
+  "29": {
+   "sim": 0.789,
+   "chrf": 23.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No, no, I'll say it again. I don't know, I can't. \""
+  },
+  "30": {
+   "sim": 0.856,
+   "chrf": 44.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No way! Pollyanna said, \"- his eyes burning with rage -\" won't you tell me who else you think you've got love for, to keep me waiting? \"he asked, holding her at arm's length."
+  },
+  "31": {
+   "sim": 0.901,
+   "chrf": 58.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No, Jimmy. Don't look at me like that. I can't stand it!"
+  },
+  "32": {
+   "sim": 0.84,
+   "chrf": 46.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"So what is it? What can you not do?"
+  },
+  "33": {
+   "sim": 0.924,
+   "chrf": 49.5,
+   "ratio": 2.24,
+   "why": [],
+   "back": "\"I cannot marry you.\""
+  },
+  "34": {
+   "sim": 0.63,
+   "chrf": 31.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You love me, you bastard?\""
+  },
+  "35": {
+   "sim": 0.828,
+   "chrf": 47.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes. Oh, yeah. \""
+  },
+  "36": {
+   "sim": 0.889,
+   "chrf": 55.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Then you'll marry me,\" Jimmy said triumphantly, his arms around her again."
+  },
+  "37": {
+   "sim": 0.537,
+   "chrf": 44.4,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"No, no, Jimmy, you don't understand. \"This is - Bali aunty,\" Baliana fought.",
+   "old_ta": "\"இல்லை, இல்லை ஜிம்மி, உங்களுக்குப் புரியவில்லை. அது - பாட்டி பாலி,\" என்று பாலியானா போராடினாள்.",
+   "old_sim": 0.388,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "38": {
+   "sim": 0.898,
+   "chrf": 81.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Aunt Polly!"
+  },
+  "39": {
+   "sim": 0.895,
+   "chrf": 47.7,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Yes. She will not let me."
+  },
+  "40": {
+   "sim": 0.658,
+   "chrf": 30.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Ho!\" Jimmy nodded, smiling slightly. \"We will fix the baby. I'm going to miss you, but I can remind you that she's going to have a new brother and a son! \"he concluded with a kind of pride."
+  },
+  "41": {
+   "sim": 0.782,
+   "chrf": 51.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "But she wasn't smiling. She turned her head from side to side in disbelief."
+  },
+  "42": {
+   "sim": 0.832,
+   "chrf": 53.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"No, no, Jimmy, you do not understand! She-she-oh, how can I tell you? - She's against you - against you - against me. \""
+  },
+  "43": {
+   "sim": 0.747,
+   "chrf": 41.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Jimmy's hands were a little loose. His eyes were calm."
+  },
+  "44": {
+   "sim": 0.782,
+   "chrf": 36.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Well, I don't think I can blame her for that. I don't - surprise, of course, \"he admitted reluctantly. \"Anyway,\" he said, looking at her fondly - \"I'm trying to keep you happy, darling.\""
+  },
+  "45": {
+   "sim": 0.713,
+   "chrf": 36.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"You definitely can! I know you will, \"said Pollyanna, breaking down in tears."
+  },
+  "46": {
+   "sim": 0.811,
+   "chrf": 65.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Then why not - give me a chance to try, even if she doesn't approve of it at first. Maybe in time, after we get married, we can win her over."
+  },
+  "47": {
+   "sim": 0.823,
+   "chrf": 41.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Alas, I cannot - I cannot do it,\" said Polliana, after she had said it. I can't do it without her consent. Because she has done so much for me and she trusts me so much. Now she's not feeling well, Jimmy. In fact, she has been very loving lately and she is trying very hard to play despite all the hardships. She cried, Jimmy, pleading with her not to break her heart, as the mother had done long ago. Jimmy, I couldn't - after everything she'd done for me."
+  },
+  "48": {
+   "sim": 0.655,
+   "chrf": 58.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "There was a moment of silence; then, with a reddish tinge on her forehead, Balayanna spoke again in a broken voice."
+  },
+  "49": {
+   "sim": 0.889,
+   "chrf": 48.3,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Jimmy, if you can tell your grandmother Polly anything about your dad, your people, and -\""
+  },
+  "50": {
+   "sim": 0.869,
+   "chrf": 33.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Jimmy's hands were suddenly hanging down. He paused a moment. The colour of his face was gone."
+  },
+  "51": {
+   "sim": 0.7,
+   "chrf": 38.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Is that so?\" he asked."
+  },
+  "52": {
+   "sim": 0.824,
+   "chrf": 49.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes.\" Pollyanna approached, and reluctantly touched his hand. \"Don't think - this is not for me, Jimmy. I'm not worried. Not only that, but your father and all your people - I know that everyone is good and high, because you are also good and high. But she said, Jimmy, don't look at me like that!"
+  },
+  "53": {
+   "sim": 0.795,
+   "chrf": 55.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "But Jimmy, with a thin forearm, walked away from her. After a minute, he left the house, saying only a few words that she could not understand."
+  },
+  "54": {
+   "sim": 0.857,
+   "chrf": 53.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Jimmy went straight home from the Harrington house and went in search of John Pendleton. A few years earlier, he had found him in the large red-topped library where Polliana had been searching in horror for the \"skeleton in John Pendleton's wardrobe.\""
+  },
+  "55": {
+   "sim": 0.962,
+   "chrf": 58.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Uncle John, remember that packet Dad gave me?\" asked Jimmy."
+  },
+  "56": {
+   "sim": 0.978,
+   "chrf": 55.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Why, yes. What's the matter, son? \"John Pendleton was surprised to see Jimmy's face."
+  },
+  "57": {
+   "sim": 0.739,
+   "chrf": 35.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"You need to open that package, sir.\""
+  },
+  "58": {
+   "sim": 0.793,
+   "chrf": 53.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "But - conditions!"
+  },
+  "59": {
+   "sim": 0.651,
+   "chrf": 36.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I can't avoid it. And it should happen. That's just it. Will you do it?"
+  },
+  "60": {
+   "sim": 0.917,
+   "chrf": 66.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Why, yes, my son, if you insist, of course; but -\" he paused helplessly."
+  },
+  "61": {
+   "sim": 0.895,
+   "chrf": 62.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Uncle John, you may have guessed, I love Pollyanna. I asked her to be my wife and she agreed. \"The elder one said happily, but the other did not stop, or change his stern countenance. \"She says she cannot marry me now. Mrs. Chilton objects. She objects to me."
+  },
+  "62": {
+   "sim": 0.767,
+   "chrf": 37.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I defy you!\" said John Pendleton, his eyes glinting with anger."
+  },
+  "63": {
+   "sim": 0.881,
+   "chrf": 57.9,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Yes. I only realized why I did it when Pollyanna begged what to do if she couldn't tell her aunt about my father and my people."
+  },
+  "64": {
+   "sim": 0.89,
+   "chrf": 49.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "'Shhh! I thought Polly Chilton knew a little - but she was just like me. John Pendleton was furious that the Harringtons had always been proud of their caste and family. \"Well, can you?\""
+  },
+  "65": {
+   "sim": 0.889,
+   "chrf": 60.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I can do it! I was about to tell Pollyanna that there could be no better dad than my Papa; then, suddenly, I remembered - the packet, what was in it. I was afraid. I didn't dare say a word until I knew what was in the package. There's one thing Dad didn't want me to say until I was thirty - when I was a grown man and could stand anything. Have you seen? There is a secret somewhere in our lives. I need to know that secret, and I need to know it now."
+  },
+  "66": {
+   "sim": 0.817,
+   "chrf": 44.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"But Jimmy, boy, don't be so sad. This may be a good secret. Maybe this is something you want to know."
+  },
+  "67": {
+   "sim": 0.764,
+   "chrf": 40.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Maybe. But if it were true, would I have kept it from myself until I was thirty? No no! Uncle John, that was what he tried to keep from me until I was big enough to bear it and not cramp. I don't blame my father. Whatever it is, he can't avoid it, I promise. But I want to know what it is. Please take it. It's in your safe, you know. \""
+  },
+  "68": {
+   "sim": 0.667,
+   "chrf": 50.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "John Pendleton got up immediately."
+  },
+  "69": {
+   "sim": 0.908,
+   "chrf": 59.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I'll take it,\" he said. Three minutes later it was in Jimmy's hand; but Jimmy took it out immediately."
+  },
+  "70": {
+   "sim": 0.876,
+   "chrf": 44.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Sir, please read it and then tell me.\""
+  },
+  "71": {
+   "sim": 0.887,
+   "chrf": 63.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But, Jimmy, I'm-right.\" With a firm gesture, John Pendleton picked up a paper cutter, opened the envelope, and took out what was inside. There was a package of several sheets of paper bound together, and only one folded sheet, which appeared to be a letter. It was first opened and read by John Pendleton. As he read, Jimmy, tense and breathless, looked at John Pendleton's face. He saw the look of amazement, joy, and something he couldn't name jump out of John Pendleton's face."
+  },
+  "72": {
+   "sim": 0.859,
+   "chrf": 46.2,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Uncle John, what? What? \"he asked."
+  },
+  "73": {
+   "sim": 0.943,
+   "chrf": 66.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Read this for yourself,\" the man replied, thrusting the letter into Jimmy's outstretched arm. Jimmy read this:"
+  },
+  "74": {
+   "sim": 0.892,
+   "chrf": 54.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"The attached documents are legal proof that my son Jimmy is indeed James Kent, son of John Kent. John Kent married Doris Weatherby, daughter of William Weatherby of Boston. One letter also contains an explanation as to why I kept my son away from his mother's family for so many years. If this package is opened by him at the age of thirty, he will read this letter and hopefully forgive this extreme step taken by a father who was afraid of losing his son completely to keep him to himself. If this package is opened by strangers because he is dead, I urge you to immediately inform his mother's family in Boston and have the attached documents turned over to them. \""
+  },
+  "75": {
+   "sim": 0.982,
+   "chrf": 75.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"John Kent.\""
+  },
+  "76": {
+   "sim": 0.937,
+   "chrf": 68.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Jimmy looked up to meet John Pendleton's eyes, who was pale and shocked."
+  },
+  "77": {
+   "sim": 0.84,
+   "chrf": 28.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I'm - lost - Jamie?\" he stammered."
+  },
+  "78": {
+   "sim": 0.963,
+   "chrf": 71.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"The letter says you have documents to prove it,\" the other nodded."
+  },
+  "79": {
+   "sim": 0.489,
+   "chrf": 40.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Is he Mrs. Kerr's nephew?"
+  },
+  "80": {
+   "sim": 0.966,
+   "chrf": 75.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "81": {
+   "sim": 0.915,
+   "chrf": 42.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But why - I can't feel it!\" There was a moment of silence before a new look of joy appeared on Jimmy's face. \"So, now I know who I am! About my people, Mrs. I can tell Chilton. \""
+  },
+  "82": {
+   "sim": 0.761,
+   "chrf": 50.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You may,\" replied John Pendleton, in a dry voice. \"Boston Weatherpieces can go back as far as the Crusader years, and I know it will be until the first year. It should satisfy her. As for your father, he is a good man, Mrs. Carew told me, though he was a little strange and not pleasing to the family, you know."
+  },
+  "83": {
+   "sim": 0.795,
+   "chrf": 45.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes. Sorry Dad! How many years would he have lived with me - afraid of being chased by me at any time? I understand - now there were many things that were new to me. Once a girl called me'Jamie '. Jawwow! How angry he was! I now understand why he hurried to pick me up that night without even having dinner. Sorry Dad! After that, he was sick. He could do nothing with his hands or feet, and soon he could not speak. There was something wrong with his speech. I remember this packet trying to say something when he was dying. Now I think he opened it and told my mother to go to the landlord; but then I thought he said it was safe. That's why I voted for him. But it doesn't make him happy. That still worries him. Don't you understand, Daddy?"
+  },
+  "84": {
+   "sim": 0.901,
+   "chrf": 46.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"We can look at these documents,\" said John Pendleton. \"And I know that you have received a letter from your father. You don't want to read it? '"
+  },
+  "85": {
+   "sim": 0.838,
+   "chrf": 44.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, definitely. Then - \"the young man smiled shyly and looked at the clock -\" I was thinking how soon I could go back to Pollyanna. \""
+  },
+  "86": {
+   "sim": 0.79,
+   "chrf": 47.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "A look of consternation came over John Pendleton's face with the idea. He looked at Jimmy hesitantly, then spoke up."
+  },
+  "87": {
+   "sim": 0.671,
+   "chrf": 39.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I know you want to see Polliana, boy, I'm not blaming you; but in this situation, you're Mrs. I think it's better to go to Gary and get these things. \"He tapped the papers in front of him."
+  },
+  "88": {
+   "sim": 0.799,
+   "chrf": 22.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Jimmy thought with his eyebrows."
+  },
+  "89": {
+   "sim": 0.677,
+   "chrf": 29.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, sir, I do,\" he agreed."
+  },
+  "90": {
+   "sim": 0.866,
+   "chrf": 52.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If you don't mind, I'd like to come with you,\" added John Pendleton, a little reluctantly."
+  },
+  "91": {
+   "sim": 0.715,
+   "chrf": 20.8,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"I'll talk to your mother about something. Can I go at three o'clock? '"
+  },
+  "92": {
+   "sim": 0.807,
+   "chrf": 35.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Good! Let's do it, sir. Gauri! I'm the one Jamie! I still can't understand! \"the young man rose excitedly and walked restlessly through the room. \"Now I'm thinking,\" he paused, and spoke like a child, \"do you think Aunt Ruth won't like this?\""
+  },
+  "93": {
+   "sim": 0.828,
+   "chrf": 46.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "John Pendleton nodded his head. A tinge of old sadness was visible in his eyes."
+  },
+  "94": {
+   "sim": 0.792,
+   "chrf": 37.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"My son is suffering. But I'm thinking about me. How is that? Where do I come in when you're her boy?"
+  },
+  "95": {
+   "sim": 0.871,
+   "chrf": 45.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You! Do you think anyone can put you on a side? \"Jimmy joked. \"You don't have to worry about that. She doesn't like anything. You don't know she has Jamie, either - \"he paused, a look of confusion in his eyes. \"O God! Uncle John, I forgot - Jamie. This will be very difficult for Jamie!"
+  },
+  "96": {
+   "sim": 0.903,
+   "chrf": 44.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Yes, I thought about it. However, he is legally adopted, right?"
+  },
+  "97": {
+   "sim": 0.899,
+   "chrf": 58.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, no, it's not that. The fact that he is not the real Jamie - that too with his two useless legs! Why, Uncle John, it will only kill him. I heard him speak. I know Not only that, Pollyanna and Mrs. Both Carew and I have been told how he feels, how determined he is, and how happy he is. Oh God! I can't take this away from him - but what can I do? '"
+  },
+  "98": {
+   "sim": 0.813,
+   "chrf": 43.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I don't know, my son. I don't think there's anything you can do but do it. \""
+  },
+  "99": {
+   "sim": 0.822,
+   "chrf": 46.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "There was silence for a long time. Jimmy began to walk back and forth nervously in the room again. Suddenly, his face brightened and swirled."
+  },
+  "100": {
+   "sim": 0.94,
+   "chrf": 66.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"There is a way, I will do it. I know that Mrs. Carew will agree. We won't tell! We will tell no one but Mrs. Carew, and - and Pollyanna and her aunt. I have to tell them, \"he said defensively."
+  },
+  "101": {
+   "sim": 0.863,
+   "chrf": 43.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Of course you will, my son. About the rest... \"John Pendleton stopped, doubtful."
+  },
+  "102": {
+   "sim": 0.965,
+   "chrf": 56.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"This is nobody's business.\""
+  },
+  "103": {
+   "sim": 0.879,
+   "chrf": 61.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"But remember, you are sacrificing in many ways. I want you to weigh it well."
+  },
+  "104": {
+   "sim": 0.873,
+   "chrf": 59.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Do you weigh? I've weighed it, and there's nothing in it - Jamie's on the other side of the drawer, sir. I couldn't do it. That's all. \""
+  },
+  "105": {
+   "sim": 0.803,
+   "chrf": 44.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "John Pendleton declared, \"I don't blame you, I think you're right.\" \"And, Mrs. I'm sure Caro agrees with you, especially now that she knows the real Jamie has finally been found."
+  },
+  "106": {
+   "sim": 0.906,
+   "chrf": 42.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You know she always says she saw me somewhere,\" Jimmy said, laughing. \"When is the train leaving? I am ready. \""
+  },
+  "107": {
+   "sim": 0.902,
+   "chrf": 40.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, I don't,\" John Pendleton laughed. \"Luckily I haven't got a few more hours,\" he concluded, and got up and left the room."
+  }
+ }
+}

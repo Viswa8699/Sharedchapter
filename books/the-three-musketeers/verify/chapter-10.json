@@ -1,0 +1,849 @@
+{
+ "chapter": 10,
+ "paras": 118,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.21,
+ "mean_sim": 0.831,
+ "paras_detail": {
+  "1": {
+   "sim": 0.94,
+   "chrf": 54.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Half an hour later, d'Artagnan returned, as Athos and Porthos had expected. He missed his man again, who seemed to be hidden by the magic. D'Artagnan ran through all the nearby streets with the sword, but could not find anyone who looked like the man he was looking for. Then he returned to where he had begun, that is, to knock on the door where the stranger was leaning; but this proved to be futile - for no one answered him even after he had knocked ten or twelve times in succession, and some people had stretched their noses out of the windows or had come to their doors at the sound of the door, and had assured him that for six months the house, though all its openings were tightly shut, had been inhabited by no one."
+  },
+  "2": {
+   "sim": 0.926,
+   "chrf": 71.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "While d'Artagnan was running through the streets and knocking on doors, Aramis joined his companions; so when d'Artagnan returned home, he found the meeting completed."
+  },
+  "3": {
+   "sim": 0.727,
+   "chrf": 37.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Good!\" cried the three together, when they saw that d'Artagnan entered in a rage, his forehead covered with sweat."
+  },
+  "4": {
+   "sim": 0.904,
+   "chrf": 59.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Good!\" he cried, throwing his sword over the bed, \"this man must be the devil; he has disappeared like a ghost, like a shadow, like a ghost.\""
+  },
+  "5": {
+   "sim": 0.549,
+   "chrf": 54.2,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Do you believe you have seen the Spirit?\" asked Athos of Borthos."
+  },
+  "6": {
+   "sim": 0.679,
+   "chrf": 53.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I do not believe in anything I have not seen, nor do I believe in spirits, because I have not seen any."
+  },
+  "7": {
+   "sim": 0.763,
+   "chrf": 61.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The Bible,\" said Aramis, \"makes our belief in them a law,\" and it is an element of hope that Samuel's spirit appeared to Saul, and that I would be very sorry to see any suspicion cast upon Borthos."
+  },
+  "8": {
+   "sim": 0.802,
+   "chrf": 51.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"In any case, whether man or devil, body or shadow, illusion or fact, this man is born for my curse; for his running has made me miss a wonderful event, gentleman - an event that could have got a hundred pistols and perhaps more.\""
+  },
+  "9": {
+   "sim": 0.859,
+   "chrf": 62.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"How is it?\" asked Porthos and Aramis in one breath."
+  },
+  "10": {
+   "sim": 0.61,
+   "chrf": 32.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Athos remained true to his peace, he was content to interrogate d'Ardagnan through a vision."
+  },
+  "11": {
+   "sim": 0.838,
+   "chrf": 57.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Blanchet,\" said d'Artagnan to his housekeeper, who then thrust his head through the half-open door to catch some snippets of conversation, \"is the name of M., my landlord.\" Go to Bonacci and ask him to send me six bottles of Beaugency wine; that is my choice."
+  },
+  "12": {
+   "sim": 0.876,
+   "chrf": 54.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Aha! Do you have a good reputation with your landlord? \"asked Porthos."
+  },
+  "13": {
+   "sim": 0.969,
+   "chrf": 59.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes,\" replied d'Artagnan, \"from today; and if the wine is bad, we will send him to look for a better one.\""
+  },
+  "14": {
+   "sim": 0.557,
+   "chrf": 26.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "We should use, not misuse, advises Aramis."
+  },
+  "15": {
+   "sim": 0.761,
+   "chrf": 44.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I always say that the head is the greatest of the four for d'Ardognan,\" said Athos, and as soon as he had made his remark, d'Ardognan replied with a salute, and immediately continued his usual silence."
+  },
+  "16": {
+   "sim": 0.95,
+   "chrf": 65.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But come on, what is this?\" asked Porthos."
+  },
+  "17": {
+   "sim": 0.801,
+   "chrf": 44.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes,\" said Aramis, \"our dear friend, if any woman's honour is not affected by this trust, give it to us; if not, it is better to keep it to yourself.\""
+  },
+  "18": {
+   "sim": 0.672,
+   "chrf": 34.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Be content,\" replied d'Ardognan; \"there will be no need for anyone to complain about what I am about to say.\""
+  },
+  "19": {
+   "sim": 0.861,
+   "chrf": 54.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He then explained to his friends, word for word, everything that had happened between him and his host, and that the same man who had kidnapped his prized landlord's wife was also responsible for the disagreement he had at Jolly Miller's party."
+  },
+  "20": {
+   "sim": 0.902,
+   "chrf": 52.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Your affair is not bad,\" said Athos, tasting the wine like an expert, and nodding that it was fine; \"you may take fifty or sixty pistols from this good man.\" All that remains is to make sure that these fifty or sixty pistols are worth the risk of taking four heads. \""
+  },
+  "21": {
+   "sim": 0.808,
+   "chrf": 55.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "But watch out, cried d'Ardagnan,'for there is a woman in this affair - a woman kidnapped, a woman undoubtedly threatened and tortured, because she is faithful to her mistress. '"
+  },
+  "22": {
+   "sim": 0.827,
+   "chrf": 57.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Alert, d'ordagnan, alert,\" said Aramis. \"I think you are a little too concerned about the fate of Madame Bonacieuse. The woman was created for our destruction, and from her we derive all our suffering."
+  },
+  "23": {
+   "sim": 0.922,
+   "chrf": 61.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "During this speech of Aramis, Athos's brow contracted and he bit his lips."
+  },
+  "24": {
+   "sim": 0.938,
+   "chrf": 71.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It is not Madame Bonacieuse that I am concerned about,\" said d'Artagnan, \"but the queen, whom the king abandons, whom the cardinal persecutes, and whom he sees fall the heads of all his friends one after another.\""
+  },
+  "25": {
+   "sim": 0.858,
+   "chrf": 74.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Why does she like the Spaniards and the English, whom we hate the most in the world?"
+  },
+  "26": {
+   "sim": 0.937,
+   "chrf": 70.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Spain is her country,\" replied d'Ardagnan; \"it is quite natural that she should love the Spaniards, the sons of the soil, as herself.\" As for the second reproach, I have heard that she does not love the English, but an Englishman."
+  },
+  "27": {
+   "sim": 0.812,
+   "chrf": 39.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Well, according to my belief,\" said Athos, \"this Englishman must be admitted to be dear. I have never seen a man higher than he is."
+  },
+  "28": {
+   "sim": 0.919,
+   "chrf": 56.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Not taking into account that he will dress differently than the others,\" said Porthos. \"I was in the Louvre on the day he scattered his pearls; and, sorry to say, I took two pearls and sold them for ten pistols each. Do you know him, Aramis?"
+  },
+  "29": {
+   "sim": 0.835,
+   "chrf": 53.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"As you do, gentlemen; for I was one of those who caught him in the garden at Amiens, M., the Queen's horseman. He took me there. I was in school at the time, and I found the adventure cruel to the king."
+  },
+  "30": {
+   "sim": 0.828,
+   "chrf": 59.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If I knew where Lord Buckingham was, what would prevent me from taking him by the hand and taking him to the Queen,\" said d'Ardagnan, \"if it were only to annoy the Cardinal, and if I could find means to play him on a sharp turn, I promise myself to risk my head in doing it.\""
+  },
+  "31": {
+   "sim": 0.883,
+   "chrf": 58.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"And did Mercer tell you that the Queen thought Buckingham had been brought in by a forged letter, d'Ardognan?\" asked Athos again."
+  },
+  "32": {
+   "sim": 0.896,
+   "chrf": 13.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"She's scared.\""
+  },
+  "33": {
+   "sim": 0.959,
+   "chrf": 55.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Wait a minute,\" Aramis said."
+  },
+  "34": {
+   "sim": 0.778,
+   "chrf": 37.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Why?\" asked Porthos."
+  },
+  "35": {
+   "sim": 0.502,
+   "chrf": 45.1,
+   "ratio": 1.48,
+   "why": [
+    "meaning"
+   ],
+   "back": "Keep saying it, I'm trying to recall the circumstances.",
+   "old_ta": "\"தொடர்ந்து சொல்லுங்கள், நான் சூழ்நிலைகளை நினைவுபடுத்த முயற்சிக்கிறேன்.\"",
+   "old_sim": 0.439,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.826,
+   "chrf": 52.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Now I am sure, said d'Ardognan, that the abduction of the queen's lady is related to the events of which we are speaking, and is probably due to Buckingham's presence in Paris."
+  },
+  "37": {
+   "sim": 0.912,
+   "chrf": 37.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Gascon has a lot of ideas,\" praised Porthos."
+  },
+  "38": {
+   "sim": 0.774,
+   "chrf": 28.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I like his speech,\" said Athos; \"I like his speech very much.\""
+  },
+  "39": {
+   "sim": 0.767,
+   "chrf": 45.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"\" \"Elders,\" \"said Aramis,\" \"listen to this.\" \"\""
+  },
+  "40": {
+   "sim": 0.993,
+   "chrf": 86.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Listen to Aramis,\" said his three friends."
+  },
+  "41": {
+   "sim": 0.744,
+   "chrf": 55.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Yesterday I was at the home of a theological doctor who sometimes gave me advice on my studies."
+  },
+  "42": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Athos smiled."
+  },
+  "43": {
+   "sim": 0.884,
+   "chrf": 55.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"He lives in a quiet area,\" Aramis continued; \"his desires and his profession demand it. Now, the moment I left his house - \""
+  },
+  "44": {
+   "sim": 0.854,
+   "chrf": 51.1,
+   "ratio": 1.74,
+   "why": [],
+   "back": "Here Aramis stopped for a while."
+  },
+  "45": {
+   "sim": 0.893,
+   "chrf": 56.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well,\" said his auditors; \"when you left his house?\""
+  },
+  "46": {
+   "sim": 0.94,
+   "chrf": 59.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Aramis seemed to be making a strong inward effort, like a man stopped by an unexpected obstacle in a whole relationship of a lie; but the eyes of his three companions were upon him, and their ears were wide open, and there was no way to turn back."
+  },
+  "47": {
+   "sim": 0.91,
+   "chrf": 61.4,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"This doctor has a sister,\" Aramis continued."
+  },
+  "48": {
+   "sim": 0.929,
+   "chrf": 69.3,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Ah, he has a sister!\" interrupted Porthos."
+  },
+  "49": {
+   "sim": 0.993,
+   "chrf": 85.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"A very respectable lady,\" said Aramis."
+  },
+  "50": {
+   "sim": 0.909,
+   "chrf": 53.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The three friends laughed."
+  },
+  "51": {
+   "sim": 0.972,
+   "chrf": 66.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Ah, if you laugh,\" replied Aramis, \"and doubt me, you will know nothing.\""
+  },
+  "52": {
+   "sim": 0.94,
+   "chrf": 70.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"We believe like Mohammedans and are as silent as tombstones,\" Athos said."
+  },
+  "53": {
+   "sim": 0.898,
+   "chrf": 56.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Then I will continue,\" Aramis repeated. \"This sister sometimes comes to visit her uncle; she was there at the same time as I was yesterday, and it was my duty to take her to her carriage.\""
+  },
+  "54": {
+   "sim": 0.783,
+   "chrf": 37.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Aha! So, does this doctor's daughter-in-law have a cab? \"interrupted Porthos, one of his weaknesses being his speech impediment. Good introduction, my friend!"
+  },
+  "55": {
+   "sim": 0.854,
+   "chrf": 39.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Porthos,\" replied Aramis, \"I have more than once observed you to be very imprudent; it will do you harm among women.\""
+  },
+  "56": {
+   "sim": 0.795,
+   "chrf": 41.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Ladies and gentlemen,\" said D'Ardagnan, loudly, as he began to look at the outcome of the adventure, \"the matter is serious. If possible, we try not to make jokes. Keep going Aramis, keep going."
+  },
+  "57": {
+   "sim": 0.848,
+   "chrf": 32.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Like you, a tall, black man, d'Artagnan.\""
+  },
+  "58": {
+   "sim": 0.667,
+   "chrf": 16.8,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Maybe it is,\" he said."
+  },
+  "59": {
+   "sim": 0.912,
+   "chrf": 43.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Perhaps,\" continued Aramis, \"five or six men followed him, and came ten paces behind, and in a very respectful tone, said,'M. He said to me,'Duke, and you, madam,'\" he continued, looking at the woman in my arms."
+  },
+  "60": {
+   "sim": 0.715,
+   "chrf": 35.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Is she the doctor's sister?"
+  },
+  "61": {
+   "sim": 0.551,
+   "chrf": 30.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"\" \"Borthos, shut up,\" \"said Athos;\" \"you could not bear it.\" \"\""
+  },
+  "62": {
+   "sim": 0.812,
+   "chrf": 46.5,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"\" \"Will you get into this carriage and go without any resistance, without making a sound?\" \"\""
+  },
+  "63": {
+   "sim": 0.842,
+   "chrf": 45.8,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"He thought you were Buckingham!\" said d'Artagnan."
+  },
+  "64": {
+   "sim": 0.919,
+   "chrf": 55.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I hope so,\" replied Aramis."
+  },
+  "65": {
+   "sim": 0.92,
+   "chrf": 53.4,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"But what about the woman?\" asked Porthos."
+  },
+  "66": {
+   "sim": 0.965,
+   "chrf": 53.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"He took her as queen!\" said d'Artagnan."
+  },
+  "67": {
+   "sim": 0.879,
+   "chrf": 39.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Exactly,\" Aramis replied."
+  },
+  "68": {
+   "sim": 0.979,
+   "chrf": 53.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Gascon is a devil!\" cried Athos; \"nothing can escape him.\""
+  },
+  "69": {
+   "sim": 0.892,
+   "chrf": 50.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"The truth is,\" said Porthos, \"that Aramis is of the same height and figure as the nobleman; but it seems to me to be the dress of a musketeer -\""
+  },
+  "70": {
+   "sim": 0.786,
+   "chrf": 23.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I was wearing a big robe,\" Aramis said."
+  },
+  "71": {
+   "sim": 0.896,
+   "chrf": 52.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"In July? What a shame! \"said Porthos. \"Is the doctor afraid that someone will recognize you?\""
+  },
+  "72": {
+   "sim": 0.911,
+   "chrf": 58.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I can understand that the spy may have been tricked by the man; but the face -\""
+  },
+  "73": {
+   "sim": 0.977,
+   "chrf": 52.0,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I had a big hat,\" said Aramis."
+  },
+  "74": {
+   "sim": 0.862,
+   "chrf": 50.6,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Oh, God,\" said Porthos, \"what precautions must be taken for the study of religion!\""
+  },
+  "75": {
+   "sim": 0.577,
+   "chrf": 34.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Ladies and gentlemen,\" said D'Ardognan, \"let us not waste time having fun. We will separate and look for the wife of the Compassionate One - that is the key to the plot."
+  },
+  "76": {
+   "sim": 0.87,
+   "chrf": 44.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Such a lowly woman! Can you believe this? \"said Porthos, stretching his lips in disgust."
+  },
+  "77": {
+   "sim": 0.877,
+   "chrf": 52.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"She is the adopted daughter of Laporte, the Queen's secret servant. Did I not tell you, gentlemen? And, perhaps, it was her calculation to seek such lowly support on this occasion. The high heads reveal themselves from a distance, and the cardinal is far-sighted. \""
+  },
+  "78": {
+   "sim": 0.958,
+   "chrf": 46.5,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Well,\" said Porthos, \"first make a good bargain with Mercer.\""
+  },
+  "79": {
+   "sim": 0.957,
+   "chrf": 59.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"That is useless,\" said d'Artagnan; \"if he does not pay us, I hope we shall be adequately paid by another party.\""
+  },
+  "80": {
+   "sim": 0.822,
+   "chrf": 56.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "At that moment, suddenly, footsteps were heard on the stairs; the door was rapidly opened, and the unfortunate Mercer hurried into the chamber where the congregation was held."
+  },
+  "81": {
+   "sim": 0.831,
+   "chrf": 37.6,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Sir, please save me, please save me!\" he cried. \"Four people have come to arrest me. Please save me! Please save me!"
+  },
+  "82": {
+   "sim": 0.608,
+   "chrf": 62.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "The Porathos and Aramis appeared."
+  },
+  "83": {
+   "sim": 0.869,
+   "chrf": 44.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"One minute,\" cried d'Artagnan, making a gesture to put their swords, which were formed to half length, into the sheath. \"Courage is not required; it is prudence that is required.\""
+  },
+  "84": {
+   "sim": 0.854,
+   "chrf": 49.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Still,\" said Porthos, \"we will not leave -\""
+  },
+  "85": {
+   "sim": 0.789,
+   "chrf": 55.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You will leave D'Ardognan to act as he thinks,\" Athos said. \"He has the longest head of the four, I repeat, I will obey him. Do what you think, d'Ardognan."
+  },
+  "86": {
+   "sim": 0.779,
+   "chrf": 62.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "At that moment four guards appeared at the front door of the room, but seeing four gunmen standing and their swords on their sides, they hesitated to go any further."
+  },
+  "87": {
+   "sim": 0.8,
+   "chrf": 70.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Come in, gentlemen, come in,\" called d'Ardognan; \"you are in my chamber, and we are all faithful servants of the king and the cardinal.\""
+  },
+  "88": {
+   "sim": 0.87,
+   "chrf": 74.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Then, gentlemen, will you not object to our carrying out the orders we have received?\" asked one who appeared to be the leader of the party."
+  },
+  "89": {
+   "sim": 0.82,
+   "chrf": 54.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Rather, gentlemen, we will be ready to assist you if necessary.\""
+  },
+  "90": {
+   "sim": 0.843,
+   "chrf": 45.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"What is he saying?\" said Porthos, grumbling."
+  },
+  "91": {
+   "sim": 0.632,
+   "chrf": 22.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You're an idiot,\" Athos said. \"Be still!\""
+  },
+  "92": {
+   "sim": 0.987,
+   "chrf": 84.2,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"But you promised me -\" whispered the poor mercer."
+  },
+  "93": {
+   "sim": 0.795,
+   "chrf": 47.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"We can only save you if we are free,\" replied d'Ardagnan, in a quick, low tone; \"if it seems that we want to save you, they will arrest you.\""
+  },
+  "94": {
+   "sim": 0.618,
+   "chrf": 19.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"But it seems so.\""
+  },
+  "95": {
+   "sim": 0.813,
+   "chrf": 48.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Buy, gentlemen, buy!\" said d'Artagnan, loudly; \"there is no reason for me to support Monsieur. Today was the first time I saw him and I can tell you what occasion he saw; he came to ask for rent for my accommodation. Isn't that true, M. Bonus? Answer me!"
+  },
+  "96": {
+   "sim": 0.681,
+   "chrf": 43.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That is true,\" cried the merchant; \"but M. I didn't tell you. \""
+  },
+  "97": {
+   "sim": 0.686,
+   "chrf": 48.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Silence about me, silence about my friends; above all, silence about the queen, or else you will save yourself and destroy everyone! Come, come, gentlemen, get the man out. \"D'Ardognan said, pushing the half-conscious porter between the guards,\" You are a bad old man, my dear. You're asking a gunman for money! Put him in jail! Elders, put him back in jail and keep him under the key as long as possible; that will give me time to pay."
+  },
+  "98": {
+   "sim": 0.954,
+   "chrf": 67.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The officers were full of gratitude and took their prey away. As they descended, d'Artagnan placed his hand on the shoulder of their leader."
+  },
+  "99": {
+   "sim": 0.826,
+   "chrf": 35.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I drink not for your health, but for mine,\" said d'Artagnan M. Buzenci, who had been won over by Bonacius's generosity, filled two glasses of wine."
+  },
+  "100": {
+   "sim": 0.485,
+   "chrf": 34.9,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "That would make me proud, said the chairman of the committee, and I accept it with gratitude."
+  },
+  "101": {
+   "sim": 0.86,
+   "chrf": 57.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"So you have, Monsieur - what is your name?\""
+  },
+  "102": {
+   "sim": 0.986,
+   "chrf": 80.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Boisrenard.\""
+  },
+  "103": {
+   "sim": 0.756,
+   "chrf": 69.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Monsieur Bosrenard.\""
+  },
+  "104": {
+   "sim": 0.781,
+   "chrf": 37.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"What's your name, and when it's your turn, please tell me!\""
+  },
+  "105": {
+   "sim": 0.979,
+   "chrf": 62.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"D'Artagnan.\""
+  },
+  "106": {
+   "sim": 0.758,
+   "chrf": 57.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"For your sake, Monsieur.\""
+  },
+  "107": {
+   "sim": 0.924,
+   "chrf": 53.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Above all,\" cried d'Artagnan, moved by his enthusiasm, \"for the king and the cardinal.\""
+  },
+  "108": {
+   "sim": 0.75,
+   "chrf": 58.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "If the wine had been bad, the president of the committee would have doubted d'Ardognan's sincerity; but the wine was good, and he was sure."
+  },
+  "109": {
+   "sim": 0.86,
+   "chrf": 52.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What a terrible betrayal you have committed here,\" said Porthos, adding that when the officer was reunited with his companions, the four friends were alone. \"Shame, shame, let four gunmen arrest an unfortunate man in their midst who was crying out for help! And a gentleman got acquainted with a bailiff!"
+  },
+  "110": {
+   "sim": 0.793,
+   "chrf": 60.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Porthos,\" said Aramis, \"Athos has already told you that you are a fool, and I fully agree with him. D'Ardagnan, you are a great man; you are M. Once I occupy de Treville's place, I will come and ask you to use your influence to get me a monastery. \""
+  },
+  "111": {
+   "sim": 0.751,
+   "chrf": 64.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Well, I am on a complicated track,\" said Porthos; \"do you approve of what d'Ardagnan has done?\""
+  },
+  "112": {
+   "sim": 0.774,
+   "chrf": 50.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Of course I accept it,\" said Athos; \"not only do I approve of what he has done, but I commend him for it.\""
+  },
+  "113": {
+   "sim": 0.871,
+   "chrf": 54.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Now, gentlemen,\" said d'Artagnan, without explaining his conduct to Porthos, \"everybody for somebody, everybody for somebody - that is our goal, is it not?\""
+  },
+  "114": {
+   "sim": 0.828,
+   "chrf": 51.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"But,\" said Porthos."
+  },
+  "115": {
+   "sim": 0.905,
+   "chrf": 49.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Swear by your hand!\" shouted Athos and Aramis at the same time."
+  },
+  "116": {
+   "sim": 0.828,
+   "chrf": 60.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Overwhelmed by the example, and muttering to himself, Porthos extended his hand, and the four friends repeated in one voice the formula stated by d'Ardagnan:"
+  },
+  "117": {
+   "sim": 0.733,
+   "chrf": 58.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "One for all, all for one."
+  },
+  "118": {
+   "sim": 0.783,
+   "chrf": 57.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"That's good! Now let us all go to his house, \"said D'Ardognan, as if he had done nothing but command the rest of his life;\" and attention! Because from this moment on we are fighting with the Cardinal. \""
+  }
+ }
+}

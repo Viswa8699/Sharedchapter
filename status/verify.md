@@ -80,6 +80,7 @@
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
+| [பின்னோக்கிய பார்வை](verify/looking-backward.md) | 868 | 13 | 10 | 4 | 0.83 |
 | [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 3 | 0.81 |
 | [மேடம் பொவாரி](verify/madame-bovary.md) | 2747 | 56 | 34 | 26 | 0.82 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
@@ -103,6 +104,7 @@
 | [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
 | [ஓபரா மாளிகையின் பேய்](verify/phantom-of-the-opera.md) | 2328 | 72 | 34 | 42 | 0.80 |
 | [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
+| [பாலியானா வளர்கிறாள்](verify/pollyanna-grows-up.md) | 2061 | 56 | 39 | 18 | 0.81 |
 | [பாலியானா](verify/pollyanna.md) | 1923 | 56 | 29 | 31 | 0.81 |
 | [ஏழை மக்கள்](verify/poor-folk.md) | 321 | 1 | 0 | 1 | 0.82 |
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
@@ -184,14 +186,17 @@
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
 | [புதையல் தேடும் குழந்தைகள்](verify/the-story-of-the-treasure-seekers.md) | 1300 | 45 | 29 | 17 | 0.83 |
+| [மூன்று போர்வீரர்கள்](verify/the-three-musketeers.md) | 8124 | 224 | 103 | 130 | 0.80 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
+| [வேக்ஃபீல்டின் பாதிரியார்](verify/the-vicar-of-wakefield.md) | 405 | 11 | 5 | 6 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் பயணங்கள்](verify/the-voyages-of-doctor-dolittle.md) | 1654 | 19 | 8 | 14 | 0.84 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [வில்லோ மரங்களில் காற்று](verify/the-wind-in-the-willows.md) | 918 | 16 | 11 | 6 | 0.83 |
 | [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 11 | 0.84 |
+| [நில்ஸின் அற்புதப் பயணம்](verify/the-wonderful-adventures-of-nils.md) | 3171 | 61 | 41 | 23 | 0.82 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 7 | 0.86 |
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
@@ -205,4 +210,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 284002 | 7242 | 3531 | 3861 | |
+| **மொத்தம்** | 298631 | 7607 | 3729 | 4042 | |

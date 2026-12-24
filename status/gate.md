@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **மூன்று போர்வீரர்கள்** (the-three-musketeers) published: 8124 paragraphs, 130 still suspect
+- ✅ **வேக்ஃபீல்டின் பாதிரியார்** (the-vicar-of-wakefield) published: 405 paragraphs, 6 still suspect
+- ✅ **பின்னோக்கிய பார்வை** (looking-backward) published: 868 paragraphs, 4 still suspect
+- ✅ **நில்ஸின் அற்புதப் பயணம்** (the-wonderful-adventures-of-nils) published: 3171 paragraphs, 23 still suspect
+- ✅ **பாலியானா வளர்கிறாள்** (pollyanna-grows-up) published: 2061 paragraphs, 18 still suspect
+
+## 2026-12-24
 - ✅ **அப்பாவித்தனத்தின் காலம்** (the-age-of-innocence) published: 2071 paragraphs, 13 still suspect
 - ⏸️ **ஹன்டிங்டவர்** (huntingtower) held back: 53 of 1376 paragraphs still suspect (3.9%)
 - ✅ **டார்சனும் ஓபாரின் ரத்தினங்களும்** (tarzan-and-the-jewels-of-opar) published: 1123 paragraphs, 6 still suspect

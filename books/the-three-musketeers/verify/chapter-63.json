@@ -1,0 +1,910 @@
+{
+ "chapter": 63,
+ "paras": 127,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.23,
+ "mean_sim": 0.785,
+ "paras_detail": {
+  "1": {
+   "sim": 0.935,
+   "chrf": 53.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Ah,\" cried Milady and Rochefort, \"you are!\""
+  },
+  "2": {
+   "sim": 0.816,
+   "chrf": 18.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Yes, I am.\""
+  },
+  "3": {
+   "sim": 0.665,
+   "chrf": 40.6,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Are you coming too?\" asked Mileti."
+  },
+  "4": {
+   "sim": 0.956,
+   "chrf": 67.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"From La Rochelle; you?\""
+  },
+  "5": {
+   "sim": 0.97,
+   "chrf": 82.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"From England.\""
+  },
+  "6": {
+   "sim": 0.843,
+   "chrf": 83.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Buckingham?"
+  },
+  "7": {
+   "sim": 0.833,
+   "chrf": 44.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"He would have died or been seriously injured, and I left without hearing anything about him. A fanatic has murdered him. '"
+  },
+  "8": {
+   "sim": 0.694,
+   "chrf": 36.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Ah,\" said Rochfort, smiling; \"it is a good opportunity - it will please His Majesty!\" Have you informed him?"
+  },
+  "9": {
+   "sim": 0.604,
+   "chrf": 47.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I wrote to him from Phulon. But why have you come here?"
+  },
+  "10": {
+   "sim": 0.682,
+   "chrf": 49.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"His Highness was restless and sent me to find you.\""
+  },
+  "11": {
+   "sim": 0.83,
+   "chrf": 37.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"I just came yesterday.\""
+  },
+  "12": {
+   "sim": 0.755,
+   "chrf": 86.3,
+   "ratio": 0.89,
+   "why": [],
+   "back": "What have you been doing since yesterday?"
+  },
+  "13": {
+   "sim": 0.45,
+   "chrf": 32.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I am not wasting my time."
+  },
+  "14": {
+   "sim": 0.954,
+   "chrf": 45.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, I don't doubt it.\""
+  },
+  "15": {
+   "sim": 0.864,
+   "chrf": 40.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Do you know who I met here?\""
+  },
+  "16": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "17": {
+   "sim": 0.477,
+   "chrf": 4.3,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Yuki.\""
+  },
+  "18": {
+   "sim": 0.156,
+   "chrf": 44.2,
+   "ratio": 1.5,
+   "why": [
+    "meaning"
+   ],
+   "back": "How can it be?"
+  },
+  "19": {
+   "sim": 0.903,
+   "chrf": 71.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The young woman whom the queen brought out of prison."
+  },
+  "20": {
+   "sim": 0.824,
+   "chrf": 28.7,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Is that the man D'Artagnan's girlfriend?\""
+  },
+  "21": {
+   "sim": 0.846,
+   "chrf": 48.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Yes; Madame Bonaciu, the cardinal is not aware of his retreat.\""
+  },
+  "22": {
+   "sim": 0.777,
+   "chrf": 48.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Well, well,\" said Rochford, \"here is a chance to join the rest! Cardinal is a privileged man!"
+  },
+  "23": {
+   "sim": 0.706,
+   "chrf": 44.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Imagine the surprise I felt when I met this woman face to face,\" continued Miledi."
+  },
+  "24": {
+   "sim": 0.585,
+   "chrf": 24.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Do you know her?"
+  },
+  "25": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "26": {
+   "sim": 0.926,
+   "chrf": 47.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"So she sees you as a stranger?\""
+  },
+  "27": {
+   "sim": 0.85,
+   "chrf": 71.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Milady smiled. I am her closest friend."
+  },
+  "28": {
+   "sim": 0.56,
+   "chrf": 43.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Roseford said, \"You are the one who needs to perform such miracles on my dignity, my dear lord!\""
+  },
+  "29": {
+   "sim": 0.822,
+   "chrf": 49.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I know better Chevalier,\" said Miledi, \"because you know what's going on here?\""
+  },
+  "30": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "31": {
+   "sim": 0.976,
+   "chrf": 69.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"They will come for her tomorrow or the day after with the Queen's orders.\""
+  },
+  "32": {
+   "sim": 0.652,
+   "chrf": 6.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Of course! Who is that?"
+  },
+  "33": {
+   "sim": 0.769,
+   "chrf": 68.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"D'Ardognan and his friends.\""
+  },
+  "34": {
+   "sim": 0.664,
+   "chrf": 44.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "In fact, they will go too far, forcing them to the Bastille."
+  },
+  "35": {
+   "sim": 0.512,
+   "chrf": 21.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Why has this not yet been done?"
+  },
+  "36": {
+   "sim": 0.916,
+   "chrf": 66.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"What are you going to do? The cardinal has a weakness for these men, which I cannot understand."
+  },
+  "37": {
+   "sim": 0.688,
+   "chrf": 3.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Of course!\""
+  },
+  "38": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "39": {
+   "sim": 0.849,
+   "chrf": 58.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Well, Rochford, tell him this. Tell me that these four men heard us talking at the Red Dovecat inn; tell me that after he had gone one of them came up to me and took away by force the protection I had given him; tell me that they warned Lord de Winter of my journey to England; that this time they tried to foil my journey, just as they had foiled the case of the Horse Barbs; tell me that of these four only two were to be feared, D'Ardognan and Athos; tell me that the third, Aramis, was the lover of Madame de Chevreuse; leave him alone, we know his secret, and it may be useful; and that the fourth, Porthos, was a fool, an innocent, a braggart, and need not be worried about him."
+  },
+  "40": {
+   "sim": 0.944,
+   "chrf": 53.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"But should these four men now be besieged at La Rochelle?\""
+  },
+  "41": {
+   "sim": 0.909,
+   "chrf": 55.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"I thought so too; but Madame Bonacieuse showed me the letter she had received from Madame the Constable, and I believe that these four men were coming here to take her away, against her.\""
+  },
+  "42": {
+   "sim": 0.64,
+   "chrf": 18.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, God! What are we going to do?"
+  },
+  "43": {
+   "sim": 0.915,
+   "chrf": 94.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "What did the cardinal say about me?"
+  },
+  "44": {
+   "sim": 0.786,
+   "chrf": 64.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I should take your letters, written or oral, and return them by post; and when he knows what you have done, he will advise what you should do.\""
+  },
+  "45": {
+   "sim": 0.847,
+   "chrf": 17.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"So, I should stay here?\""
+  },
+  "46": {
+   "sim": 0.786,
+   "chrf": 41.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Here, or in the vicinity.\""
+  },
+  "47": {
+   "sim": 0.956,
+   "chrf": 56.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Can't you take me with you?\""
+  },
+  "48": {
+   "sim": 0.95,
+   "chrf": 58.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No, this order is mandatory. You may be recognized near the camp; your presence, you must know, will compromise the cardinal. \""
+  },
+  "49": {
+   "sim": 0.912,
+   "chrf": 63.3,
+   "ratio": 2.04,
+   "why": [],
+   "back": "\"Should I wait here or in the neighborhood?\""
+  },
+  "50": {
+   "sim": 0.97,
+   "chrf": 61.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Tell me ahead of time where you will wait to receive intelligence from the cardinal; always let me know where you can be found.\""
+  },
+  "51": {
+   "sim": 0.805,
+   "chrf": 28.3,
+   "ratio": 0.72,
+   "why": [],
+   "back": "\"I might not be able to stay here.\""
+  },
+  "52": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "53": {
+   "sim": 0.928,
+   "chrf": 50.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You have forgotten that my enemies may come at any time.\""
+  },
+  "54": {
+   "sim": 0.67,
+   "chrf": 35.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"That is true; but will this little girl outgrow his greatness?\""
+  },
+  "55": {
+   "sim": 0.969,
+   "chrf": 55.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Bah!\" said Milady, with a smile of her own; \"you have forgotten that I am her best friend.\""
+  },
+  "56": {
+   "sim": 0.562,
+   "chrf": 41.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, that's true! I can respectfully tell the headmaster about this little girl. \""
+  },
+  "57": {
+   "sim": 0.682,
+   "chrf": 37.6,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"That he might be at peace.\""
+  },
+  "58": {
+   "sim": 0.88,
+   "chrf": 68.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Is that all?\" he said."
+  },
+  "59": {
+   "sim": 0.694,
+   "chrf": 36.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "He knows what it means."
+  },
+  "60": {
+   "sim": 0.834,
+   "chrf": 18.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"He can guess. If so, what should I do?"
+  },
+  "61": {
+   "sim": 0.687,
+   "chrf": 25.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Come back immediately. The message you are bringing seems to me to be worth a little effort."
+  },
+  "62": {
+   "sim": 0.582,
+   "chrf": 41.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"My chassis broke on the way to Lilliers.\""
+  },
+  "63": {
+   "sim": 0.877,
+   "chrf": 76.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Capital!"
+  },
+  "64": {
+   "sim": 0.838,
+   "chrf": 33.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What, Capitol?\""
+  },
+  "65": {
+   "sim": 0.591,
+   "chrf": 68.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Yes, I want your cheese.\""
+  },
+  "66": {
+   "sim": 0.66,
+   "chrf": 34.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "How can I travel then?"
+  },
+  "67": {
+   "sim": 0.889,
+   "chrf": 27.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"On a horse.\""
+  },
+  "68": {
+   "sim": 0.884,
+   "chrf": 64.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You speak so comfortably - a hundred and eighty leagues away!\""
+  },
+  "69": {
+   "sim": 0.806,
+   "chrf": 39.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "70": {
+   "sim": 0.755,
+   "chrf": 39.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Anyone can do this! After that?"
+  },
+  "71": {
+   "sim": 0.838,
+   "chrf": 42.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Then what? Why, when you pass Lilliers, you will send me your chasse and order me to put your servant under my control."
+  },
+  "72": {
+   "sim": 0.717,
+   "chrf": 2.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay.\""
+  },
+  "73": {
+   "sim": 0.879,
+   "chrf": 51.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Did you get any orders from the cardinal about yourself?\""
+  },
+  "74": {
+   "sim": 0.701,
+   "chrf": 38.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I have all the power."
+  },
+  "75": {
+   "sim": 0.758,
+   "chrf": 74.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Show it to the abbot, and tell her that someone will come and take me today or tomorrow, and that I must follow the one who presents himself in your name.\""
+  },
+  "76": {
+   "sim": 0.975,
+   "chrf": 75.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Very well.\""
+  },
+  "77": {
+   "sim": 0.632,
+   "chrf": 41.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"When Mother Thirumagal talks about me to them, don't forget to speak to me harshly.\""
+  },
+  "78": {
+   "sim": 0.444,
+   "chrf": 2.9,
+   "ratio": 0.56,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "79": {
+   "sim": 0.861,
+   "chrf": 39.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"I am in the possession of the Cardinal. The poor little girl must trust Madame Bonacieuse. \""
+  },
+  "80": {
+   "sim": 0.923,
+   "chrf": 80.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That's true. Now, will you give me a report of all that has happened?"
+  },
+  "81": {
+   "sim": 0.863,
+   "chrf": 58.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Why, I have told you what happened. You have a good memory; repeat what I said. Perhaps the paper is lost."
+  },
+  "82": {
+   "sim": 0.682,
+   "chrf": 41.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You're right; just let me know where to find you so I don't wander around unnecessarily.\""
+  },
+  "83": {
+   "sim": 0.82,
+   "chrf": 24.2,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"That's right, wait!"
+  },
+  "84": {
+   "sim": 0.994,
+   "chrf": 84.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Do you want a map?\""
+  },
+  "85": {
+   "sim": 0.931,
+   "chrf": 59.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, I know this country so well!\""
+  },
+  "86": {
+   "sim": 0.77,
+   "chrf": 36.6,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Are you? When did you come?"
+  },
+  "87": {
+   "sim": 0.735,
+   "chrf": 30.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I grew up here.\""
+  },
+  "88": {
+   "sim": 0.608,
+   "chrf": 13.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Really?"
+  },
+  "89": {
+   "sim": 0.74,
+   "chrf": 31.4,
+   "ratio": 0.69,
+   "why": [],
+   "back": "\"It's worth it that you grew up somewhere\""
+  },
+  "90": {
+   "sim": 0.921,
+   "chrf": 42.8,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"So, will you wait for me?\""
+  },
+  "91": {
+   "sim": 0.708,
+   "chrf": 32.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I'm thinking! Ah, that's enough - at Armentières."
+  },
+  "92": {
+   "sim": 0.695,
+   "chrf": 37.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Where are the Armentiers?"
+  },
+  "93": {
+   "sim": 0.908,
+   "chrf": 56.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"A little town on the river Lys; if I go across the river, I shall be in a strange country.\""
+  },
+  "94": {
+   "sim": 0.834,
+   "chrf": 67.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Chief! But it is understood that you will cross the river only in case of danger. \""
+  },
+  "95": {
+   "sim": 0.963,
+   "chrf": 73.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's well understood.\""
+  },
+  "96": {
+   "sim": 0.831,
+   "chrf": 43.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"So how do I know where you are?\""
+  },
+  "97": {
+   "sim": 0.362,
+   "chrf": 23.3,
+   "ratio": 1.33,
+   "why": [
+    "meaning"
+   ],
+   "back": "Dont you need your servant?"
+  },
+  "98": {
+   "sim": 0.402,
+   "chrf": 26.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Is he a man of integrity?"
+  },
+  "99": {
+   "sim": 0.822,
+   "chrf": 34.0,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"For proof.\""
+  },
+  "100": {
+   "sim": 0.771,
+   "chrf": 46.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Give it to me. No one knows him. I leave him where I left him, and he will bring you to me."
+  },
+  "101": {
+   "sim": 0.882,
+   "chrf": 60.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"And you say you're waiting for me at Armentier?\""
+  },
+  "102": {
+   "sim": 0.907,
+   "chrf": 69.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"In Armentières.\""
+  },
+  "103": {
+   "sim": 0.836,
+   "chrf": 54.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Write the name down on a piece of paper so I don't forget it. There should be no compromise on the name of a town. Isn't that right?"
+  },
+  "104": {
+   "sim": 0.754,
+   "chrf": 42.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Who knows? Don't worry about it, \"said Mileti, who was writing his name on a half-sheet;\" I will compromise. \""
+  },
+  "105": {
+   "sim": 0.852,
+   "chrf": 67.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Well,\" said Rochfort, taking the paper from Milady, folding it, and putting it on the inside of his hat, \"you may be easy. I would do it like children, repeating the name along the way, afraid of losing the paper. Now, is that all? \"he said."
+  },
+  "106": {
+   "sim": 0.795,
+   "chrf": 16.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I hope so.\""
+  },
+  "107": {
+   "sim": 0.929,
+   "chrf": 67.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"See: whether Buckingham is dead or seriously wounded; your conversation with the Cardinal, heard by four musketeers; Lord de Winter warned of your arrival at Portsmouth; d'Ardognan and Athos to Bastille; Aramis, the lover of Madame de Chevreuse; Porthos a donkey; Madame Bonacieuse found again; to send you away as soon as possible in a chasse-cart; to put my assistant under your control; to make you the Cardinal's scapegoat so that the Mother will have no suspicion; Armentières by the river Lys. Is that all?"
+  },
+  "108": {
+   "sim": 0.609,
+   "chrf": 59.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Indeed, my dear sister-in-law, you are a miracle of memory. Appropriately, add one thing - \""
+  },
+  "109": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "110": {
+   "sim": 0.829,
+   "chrf": 42.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I saw the most beautiful forest adjoining the convent garden. Tell me if I can get permission to walk in those woods. Who knows Maybe I need a retreat."
+  },
+  "111": {
+   "sim": 0.524,
+   "chrf": 49.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "You are thinking about everything yourself."
+  },
+  "112": {
+   "sim": 0.451,
+   "chrf": 40.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "You forgot something."
+  },
+  "113": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "114": {
+   "sim": 0.908,
+   "chrf": 78.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"They ask me if I want money.\""
+  },
+  "115": {
+   "sim": 0.823,
+   "chrf": 63.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"That's true. How much do you need?"
+  },
+  "116": {
+   "sim": 0.931,
+   "chrf": 65.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"All you have is gold.\""
+  },
+  "117": {
+   "sim": 0.893,
+   "chrf": 43.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I have five hundred handguns, or something like that.\""
+  },
+  "118": {
+   "sim": 0.836,
+   "chrf": 41.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I have a lot. With a thousand handguns, anything can be countered. Empty your bags."
+  },
+  "119": {
+   "sim": 0.963,
+   "chrf": 59.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"There.\""
+  },
+  "120": {
+   "sim": 0.722,
+   "chrf": 12.4,
+   "ratio": 0.62,
+   "why": [],
+   "back": "\"Okay. You go. \""
+  },
+  "121": {
+   "sim": 0.694,
+   "chrf": 34.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"In an hour - there's time to eat a piece, then I'll have to call a horse.\""
+  },
+  "122": {
+   "sim": 0.542,
+   "chrf": 53.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Capital!\" \"Adiyu, Chevaler.\"",
+   "old_ta": "\"தலைவரே! விடைபெறுகிறேன் சேவலேர்.\"",
+   "old_sim": 0.37,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "123": {
+   "sim": 0.993,
+   "chrf": 86.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Adieu, Countess.\""
+  },
+  "124": {
+   "sim": 0.671,
+   "chrf": 72.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Recommend me to the Cardinal."
+  },
+  "125": {
+   "sim": 0.6,
+   "chrf": 44.2,
+   "ratio": 1.82,
+   "why": [],
+   "back": "Hand me over to Satan."
+  },
+  "126": {
+   "sim": 0.859,
+   "chrf": 57.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Milady and Rochefort looked at each other and parted, smiling. An hour later Rochefort set off at a great speed; five hours later he passed through Arras."
+  },
+  "127": {
+   "sim": 0.929,
+   "chrf": 61.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Our readers already know how d'Artagnan identified him and how that recognition, which instilled fear in the four musketeers, gave new activity to their expedition."
+  }
+ }
+}

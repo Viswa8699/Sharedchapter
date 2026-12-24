@@ -1,0 +1,1285 @@
+{
+ "chapter": 49,
+ "paras": 178,
+ "suspect_before": 6,
+ "fixed": 4,
+ "suspect_after": 2,
+ "median_ratio": 1.18,
+ "mean_sim": 0.811,
+ "paras_detail": {
+  "1": {
+   "sim": 0.964,
+   "chrf": 62.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Athos invented the phrase \"family affair.\" A family affair is not subject to the trial of a cardinal; a family affair affects no one. People can involve themselves in a family affair in front of the world. So Athos invented the phrase \"family affair.\""
+  },
+  "2": {
+   "sim": 0.696,
+   "chrf": 33.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Aramis invented this idea, those crooks."
+  },
+  "3": {
+   "sim": 0.892,
+   "chrf": 63.7,
+   "ratio": 0.76,
+   "why": [],
+   "back": "Porthos discovered the diamond."
+  },
+  "4": {
+   "sim": 0.816,
+   "chrf": 44.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "D'Ardognan was the only one who found nothing - he was, generally, the most inventive of the four; but it was Milady's name that crippled him."
+  },
+  "5": {
+   "sim": 0.871,
+   "chrf": 35.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Aha! No, we were wrong; he had found his diamond buyer."
+  },
+  "6": {
+   "sim": 0.95,
+   "chrf": 54.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "M. De Treville's breakfast was as cheerful and lively as possible. D'Artagnan was already wearing his uniform - because he was almost the same size as Aramis, and because the publisher who had bought Aramis'poem had paid him generously, he was able to buy everything twice as much, he even sold his friend a complete suit."
+  },
+  "7": {
+   "sim": 0.799,
+   "chrf": 70.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "D'Ardognan would have been at the height of his desires had he not constantly seen Milady as a black cloud hovering over the horizon."
+  },
+  "8": {
+   "sim": 0.993,
+   "chrf": 81.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "After breakfast, it was agreed that they should meet again in the evening at Athos's lodgings and complete their plans."
+  },
+  "9": {
+   "sim": 0.816,
+   "chrf": 58.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "D'Artagnan spent the day displaying his rifleman's uniform in every street of the camp."
+  },
+  "10": {
+   "sim": 0.797,
+   "chrf": 71.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "In the evening, at the appointed time, the four friends met. There they had only three things to decide: what they should write to Milledi's brother; what they should write to the wise man in Tours; and who were the footmen who should carry the letters."
+  },
+  "11": {
+   "sim": 0.816,
+   "chrf": 44.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Each presented his or her own talent. Athos spoke of Krayemat not saying a word and never opening her mouth. Porthos boasted of Mousquetan's strength, being large enough to smash four normal figures. Aramis, convinced by Bhasin's address, went overboard about his candidate. Finally, d'Artagnan had full confidence in Blanchett's valour and reminded them of her conduct in the Boulogne affair."
+  },
+  "12": {
+   "sim": 0.841,
+   "chrf": 53.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "These four virtues discussed the gift for a long time and led to wonderful speeches, which we do not repeat here for fear of being considered too long."
+  },
+  "13": {
+   "sim": 0.928,
+   "chrf": 52.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Unfortunately,\" said Athos, \"the person we are sending must have all four qualities in himself.\""
+  },
+  "14": {
+   "sim": 0.347,
+   "chrf": 46.5,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "But where will such a submissive be found?"
+  },
+  "15": {
+   "sim": 0.882,
+   "chrf": 54.6,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"I didn't see it!\" cried Athos. \"I know that very well, so take Grimaud.\""
+  },
+  "16": {
+   "sim": 0.607,
+   "chrf": 17.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Take the musket.\"",
+   "old_ta": "\"மஸ்கெட்டனை எடுத்துக் கொள்ளுங்கள்.\"",
+   "old_sim": 0.397,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.551,
+   "chrf": 18.8,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Take the bait.\"",
+   "old_ta": "\"பாசினை எடுத்துக் கொள்ளுங்கள்.\"",
+   "old_sim": 0.272,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.73,
+   "chrf": 54.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Take the planchette. Blanchett is brave and smart; they have two of the four qualities. \""
+  },
+  "19": {
+   "sim": 0.717,
+   "chrf": 48.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Elders,\" said Aramis, \"it is not important to know which of our four underlings is the wisest, which is the strongest, which is the most intelligent, and which is the most courageous; it is important to know which loves money the most.\""
+  },
+  "20": {
+   "sim": 0.898,
+   "chrf": 53.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Very fair to say, Aramis,\" replied Athos; \"we should only judge the grievances of the people, not their virtues. Monsieur Abbé, you are a great moralist. \""
+  },
+  "21": {
+   "sim": 0.739,
+   "chrf": 44.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Of course,\" said Aramis, \"because we must not only be well served to succeed, but also to not fail; and if we fail, the leaders are in question, not our achievements.\""
+  },
+  "22": {
+   "sim": 0.86,
+   "chrf": 46.6,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"Aramis, speak a little slower,\" Athos said."
+  },
+  "23": {
+   "sim": 0.722,
+   "chrf": 48.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"That is wisdom - not for slaves,\" Aramis repeated, \"but for master - for masters, we may say. Are our slaves dedicated enough to risk their lives for us? No. \""
+  },
+  "24": {
+   "sim": 0.671,
+   "chrf": 46.1,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"My hope,\" said d'Artagnan. \"I'll answer for Blanchett, almost.\""
+  },
+  "25": {
+   "sim": 0.816,
+   "chrf": 56.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, my dear friend, instead of replying to him once, adding a good amount to his natural devotion, answer him twice.\""
+  },
+  "26": {
+   "sim": 0.89,
+   "chrf": 52.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why, God! You will be similarly deceived, \"Athos said. He is confident without worrying about anything, but worries if he questions humans. \"They will say they will give anything for money, but fear will not make them act. Once caught, they will be pressured; when pressed, they will admit everything. What the devil! We are not children. To reach England \"- Athos lowered his voice -\" all France must be covered with spies and the creatures of the cardinal. A passport is required to board; English is required to hear the way to London. In fact, I think it's a very difficult thing. \""
+  },
+  "27": {
+   "sim": 0.87,
+   "chrf": 59.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Certainly not,\" cried d'Artagnan, and he was anxious that the matter should be carried through; \"on the contrary, I think it is very easy. If the Lord were to write about matters of the highest importance to de Winter, about the horrors of the cardinal, it would, no doubt, become'Barbleau '."
+  },
+  "28": {
+   "sim": 0.778,
+   "chrf": 57.7,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Speak loudly!\" said Athos."
+  },
+  "29": {
+   "sim": 0.824,
+   "chrf": 48.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"On political intrigues and the secrets of the state,\" continued d'Ardognan, in keeping with the suggestion, \"we shall all be broken on the wheel, no doubt; but in the name of God, as you said, Athos, do not forget that we are writing to him only on a family matter; and once Milady has arrived in London, we are writing to him begging him to spare us the power of injury. I will write to him in almost these words."
+  },
+  "30": {
+   "sim": 0.909,
+   "chrf": 37.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Let's see,\" Athos thought beforehand, with a critical look."
+  },
+  "31": {
+   "sim": 0.84,
+   "chrf": 54.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Sir and dear friend -\""
+  },
+  "32": {
+   "sim": 0.907,
+   "chrf": 61.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, yes! A dear friend of an Englishman, \"Athos interrupted;\" well! D'Artagnan! Only with that word will you be thrown out instead of being broken on the wheel."
+  },
+  "33": {
+   "sim": 0.8,
+   "chrf": 30.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well, maybe. If so, I will be very brief, Monsieur."
+  },
+  "34": {
+   "sim": 0.81,
+   "chrf": 49.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "You may even say, \"My Lord,\" Athos replied, appropriately."
+  },
+  "35": {
+   "sim": 0.955,
+   "chrf": 67.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"My lord, do you remember the little sheep pasture in Luxembourg?\""
+  },
+  "36": {
+   "sim": 0.884,
+   "chrf": 38.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, Luxembourg! One might hope that this would refer to the Queen Mother! It's very clever, \"Athos said."
+  },
+  "37": {
+   "sim": 0.82,
+   "chrf": 56.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, then, we say simply, my lord, do you remember a little block where your life was saved?\""
+  },
+  "38": {
+   "sim": 0.882,
+   "chrf": 50.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"My dear d'Artagnan, you will only be a poor secretary. Where your life was saved! Shame! It's not worth it. A man with a soul should not be reminded of such services. It is considered a crime if a benefit is claimed."
+  },
+  "39": {
+   "sim": 0.873,
+   "chrf": 46.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Devil!\" said D'Artagnan, \"you cannot bear it. If the letter is to be written under your censure, I will, in my conviction, give up this work."
+  },
+  "40": {
+   "sim": 0.835,
+   "chrf": 48.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"You do the right thing. Handle the gun and the sword, my dear friend. You will do well in both exercises; but give the pen to Monsieur Abbé. It is his responsibility."
+  },
+  "41": {
+   "sim": 0.827,
+   "chrf": 67.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Ah, ah!\" said Porthos; \"hand the pen to Aramis, who writes treatises in Latin.\""
+  },
+  "42": {
+   "sim": 0.907,
+   "chrf": 47.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Well, let it be,\" said d'Artagnan. \"Aramis, make this note for us; but by the order of our holy father the Pope, write this briefly, for I will cut you off when my turn comes, and I will warn you.\""
+  },
+  "43": {
+   "sim": 0.837,
+   "chrf": 57.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I have not asked for anything more,\" said Aramis, with the confidence that every poet has; \"but I have heard that this sister-in-law is an immoral one. I have also obtained proof of this by listening to her conversation with the Cardinal. So allow me to get a good grasp of the subject."
+  },
+  "44": {
+   "sim": 0.612,
+   "chrf": 35.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Down! Shakeel! \"said Athos."
+  },
+  "45": {
+   "sim": 0.839,
+   "chrf": 57.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"But,\" continued Aramis, \"I don't remember the details.\""
+  },
+  "46": {
+   "sim": 0.911,
+   "chrf": 48.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Me too,\" said Porthos."
+  },
+  "47": {
+   "sim": 0.825,
+   "chrf": 43.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "D'Ardognan and Athos stared at each other in silence for a while. As a way out Athos, after deep thought, agreed with d'Ardognan, more frankly than usual. Hearing this, d'Artagnan understood that he could speak."
+  },
+  "48": {
+   "sim": 0.943,
+   "chrf": 67.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Well, that is what you have to say,\" said d'Artagnan: \"my lord, your sister-in-law is a bad woman, who wanted to kill you to inherit your wealth; but she could not marry your brother, because he was already married in France, and she -\" d'Artagnan stopped as if to search for the word, and looked at Athos."
+  },
+  "49": {
+   "sim": 0.793,
+   "chrf": 53.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"She was rejected by her husband,\" Athos said."
+  },
+  "50": {
+   "sim": 0.65,
+   "chrf": 40.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Because she was marked,\" D'Ardognan continued."
+  },
+  "51": {
+   "sim": 0.849,
+   "chrf": 50.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh! Not possible! What u say? Did she want to kill her brother-in-law? \"asked Porthos."
+  },
+  "52": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "53": {
+   "sim": 0.972,
+   "chrf": 61.1,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Is she married?\" asked Aramis."
+  },
+  "54": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "55": {
+   "sim": 0.743,
+   "chrf": 78.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Her husband found out that she had a fleur-de-lis on her shoulder,\" Borthos said."
+  },
+  "56": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "57": {
+   "sim": 0.66,
+   "chrf": 51.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "These three verses were all chanted by Athos, each with a sad tone."
+  },
+  "58": {
+   "sim": 0.738,
+   "chrf": 52.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Who has seen this Flora-de-lis?\" asked Aramis."
+  },
+  "59": {
+   "sim": 0.846,
+   "chrf": 42.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"D'Artagnan and me. Or chronologically, me and d'Ardagnan, \"Athos replied."
+  },
+  "60": {
+   "sim": 0.882,
+   "chrf": 57.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Is the husband of this terrible creature still alive?\" asked Aramis."
+  },
+  "61": {
+   "sim": 0.62,
+   "chrf": 36.1,
+   "ratio": 2.06,
+   "why": [],
+   "back": "He is still alive."
+  },
+  "62": {
+   "sim": 0.821,
+   "chrf": 29.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Are you sure about that?\""
+  },
+  "63": {
+   "sim": 0.933,
+   "chrf": 26.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I am him."
+  },
+  "64": {
+   "sim": 0.793,
+   "chrf": 57.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "There was a moment of silence, when everyone suffered according to their nature."
+  },
+  "65": {
+   "sim": 0.743,
+   "chrf": 51.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"This time,\" Athos said at first, after the silence, \"d'Ardognan has given us a better plan, so the letter must be written immediately.\""
+  },
+  "66": {
+   "sim": 0.836,
+   "chrf": 56.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Oh bhai! You are right, Athos, \"said Aramis;\" it is a very difficult thing. The chancellor himself is confused as to how to write such a letter, but the chancellor prepares an official statement very easily. It's okay! Keep quiet, I will write."
+  },
+  "67": {
+   "sim": 0.842,
+   "chrf": 52.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Accordingly, Aramis took the feather pen, thought for a few moments, and wrote eight or ten lines with the hand of a beautiful little girl, and then, in a soft and slow voice, read as if he had weighed each word carefully:"
+  },
+  "68": {
+   "sim": 0.801,
+   "chrf": 54.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "My lord, the author of these few lines, who had the honour of a sword fight with you in a little place called Rue d'Enfer. Since you have repeatedly referred to the person as your friend, he or she is obligated to pass on important information to you in response to that friendship. Twice you may have been infected by a close relative. You trust him as your heir because you don't know that he was already married in France before he married in England. But the third time, that is now, you may become the victim. Your cousin left La Rochelle for England at night. Watch him come because he has big and terrible plans. If you want to know for sure what he is capable of, read his past history on his left shoulder."
+  },
+  "69": {
+   "sim": 0.919,
+   "chrf": 53.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Well, it will work out great now,\" Athos said. \"Dear Aramis, you have a secretary of state's pen. If the letter reaches him, Lord de Winter will now be very careful; even if it falls into the hands of the cardinal, we will not be reconciled. But a certain fortune-teller may convince us that he can go to London and stay at the Châtellerault, and so we will give him only half the promised sum by letter, with the agreement that he will receive the other half in return. Do you have a diamond? Athos continued."
+  },
+  "70": {
+   "sim": 0.91,
+   "chrf": 52.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I have the best. I have the price; \"said D'Artagnan, throwing the bag on the table. When Aramis heard the sound of gold, he raised his eyes, and Porthos got up and ran. Athos was unmoved."
+  },
+  "71": {
+   "sim": 0.746,
+   "chrf": 83.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "How much is in that little bag?"
+  },
+  "72": {
+   "sim": 0.931,
+   "chrf": 65.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Seven thousand livres in Louis of the Twelve Francs."
+  },
+  "73": {
+   "sim": 0.981,
+   "chrf": 73.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Seven thousand livres!\" cried Porthos. \"Is that poor diamond worth seven thousand livres?\""
+  },
+  "74": {
+   "sim": 0.681,
+   "chrf": 39.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"That seems to be the case,\" said Athos, \"because they are here. I do not think our friend d'Ardognan would have added his share to this sum."
+  },
+  "75": {
+   "sim": 0.963,
+   "chrf": 69.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"But, gentlemen, in all this,\" said d'Artagnan, \"we do not think of the Queen. Let us pay some attention to the welfare of his beloved Buckingham. That is the least we owe him."
+  },
+  "76": {
+   "sim": 0.93,
+   "chrf": 42.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"That is true,\" said Athos; \"but it is about Aramis.\""
+  },
+  "77": {
+   "sim": 0.912,
+   "chrf": 41.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Well,\" he replied, and blushing, \"what shall I say?\""
+  },
+  "78": {
+   "sim": 0.875,
+   "chrf": 49.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, that's so easy!\" replied Athos. Write a second letter to that wise man who lives in Tours."
+  },
+  "79": {
+   "sim": 0.866,
+   "chrf": 67.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Aramis took back his pen, thought for a while and wrote the following lines, which he immediately submitted for the approval of his friends."
+  },
+  "80": {
+   "sim": 0.984,
+   "chrf": 83.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"My dear cousin.\""
+  },
+  "81": {
+   "sim": 0.871,
+   "chrf": 31.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Ah, ah!\" said Athos. \"So, is this wise man your cousin?\""
+  },
+  "82": {
+   "sim": 0.878,
+   "chrf": 19.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"German relatives.\""
+  },
+  "83": {
+   "sim": 0.743,
+   "chrf": 19.7,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Okay, go to your relatives!\""
+  },
+  "84": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "Aramis continued:"
+  },
+  "85": {
+   "sim": 0.863,
+   "chrf": 46.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "My dear cousin, Lord Cardinal, whose happiness is for France and whose mischief is for the enemies of the country, is about to put an end to the radical insurrection of La Rochelle. The help of the British navy was unlikely to reach the site. A major event. I am sure that de Buckingham will prevent the departure. He will be the most celebrated politician in the past, present and future. If the sun hinders him, he will turn off the sun. Tell this happy news to your sister, my dear cousin. I dreamed that the unfortunate Englishman was dead. I don't remember if it was steel or poison; but I know one thing for sure, I dreamed he was dead, and you know my dreams won't disappoint me. So, you can be sure that I will be back soon."
+  },
+  "86": {
+   "sim": 0.841,
+   "chrf": 62.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"O chief!\" cried Athos; \"you are the king of poets, my dear Aramis. You speak like the Word of God and like the Gospel. Now there is no other way but to put an address to this letter."
+  },
+  "87": {
+   "sim": 0.868,
+   "chrf": 40.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It's easy,\" said Aramis."
+  },
+  "88": {
+   "sim": 0.931,
+   "chrf": 61.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He folded the letter awkwardly, took out his pen and wrote:"
+  },
+  "89": {
+   "sim": 0.879,
+   "chrf": 62.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "To the tailor Mademoiselle Michon, Tours."
+  },
+  "90": {
+   "sim": 0.993,
+   "chrf": 87.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The three friends looked at each other and laughed; they were caught."
+  },
+  "91": {
+   "sim": 0.755,
+   "chrf": 51.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Now,\" said Aramis, \"you better understand, gentlemen, that only Bazan can take this letter to Tours. My cousin knows no one but Bazan, and trusts no one but him; he will fail no matter who else is. Moreover, Pazan is ambitious and knowledgeable; Pazan has studied history and, gentlemen, knows that Sixtus VI became pope after raising pigs. He wants to enter the Church like I do, so he is not desperate to become Pope or at least a cardinal. You can understand that a man with such thoughts would not let anyone seize him, or even if he were captured, would sacrifice himself without speaking."
+  },
+  "92": {
+   "sim": 0.726,
+   "chrf": 51.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Very well,\" said d'Artagnan, \"I accept the bazin with all my heart, but give me the planchette. One day Miledi chased him out, hitting him repeatedly with a good stick to quicken his movements. Now, Blanchett has a better memory; I'm sure she'd rather allow herself to be lynched than give up any path to revenge. If your arrangements for Tours are your arrangements, mine are for London. I beg, therefore, that Blanchett may be chosen, especially as she has already accompanied me to London and knows how to speak properly: London, sir, if you please, and my master, Lord d'Ardognan. You can be satisfied that he will find the right way to go and return."
+  },
+  "93": {
+   "sim": 0.825,
+   "chrf": 61.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"In that case,\" said Athos, \"Blanchet shall receive seven hundred livres for going, and seven hundred for returning; and Bhasin shall receive three hundred livres for going, and three hundred for returning.\" This will reduce the total to five thousand livres. Each person can take as many as a thousand livres as they need. Also, for extraordinary events or common needs, a thousand livres can be left as a fund under the protection of Monsieur Abbey, which is located here. Is that enough?"
+  },
+  "94": {
+   "sim": 0.966,
+   "chrf": 52.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Dear Athos,\" said Aramis, \"you speak as Nestor, the most intelligent of the Greeks, and everyone knows it.\""
+  },
+  "95": {
+   "sim": 0.771,
+   "chrf": 44.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, then,\" said Athos, \"it was agreed. Let the planchette and the basin go. All things considered, I don't regret retaining Grimaud; he's used to my lawsuits and I'm strict. Yesterday's incident must have disturbed him a little; his journey must have disturbed him a lot. '"
+  },
+  "96": {
+   "sim": 0.621,
+   "chrf": 40.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Blanchet was sent for and given instructions. D'Ardognan told him the matter, pointing first to money, then to fame, then to danger."
+  },
+  "97": {
+   "sim": 0.773,
+   "chrf": 52.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I'll carry the letter on the inside of my coat,\" said Blanchett; \"and if I get caught I'll swallow it.\""
+  },
+  "98": {
+   "sim": 0.711,
+   "chrf": 38.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Well, but you cannot carry out your mission,\" said d'Artagnan."
+  },
+  "99": {
+   "sim": 0.866,
+   "chrf": 75.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You will give me a copy this evening, which I shall memorize tomorrow.\""
+  },
+  "100": {
+   "sim": 0.976,
+   "chrf": 73.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "D'Artagnan looked at his friends and said, \"Well, what did I tell you?\""
+  },
+  "101": {
+   "sim": 0.86,
+   "chrf": 68.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Now,\" he continued, looking at Blanchett, \"you have eight days to get an interview with Lord de Winter; you have eight days to come back - sixteen days in all. If you're not here at eight o'clock in the evening, the sixteenth day after you leave, there's no money - even if it's five minutes past eight. \""
+  },
+  "102": {
+   "sim": 0.718,
+   "chrf": 67.0,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"\" \"Well then, Monsieur,\" \"said Blanchett,\" \"you must buy me a watch.\" \"\""
+  },
+  "103": {
+   "sim": 0.806,
+   "chrf": 50.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Take this,\" said Athos, with his usual indifferent generosity, handing him what he owned, \"and be a good boy.\" Remember, if you talk, talk, drink, your master's head is at risk, he has a lot of faith in your faith and will answer for you. But remember also that if your mistake causes any harm to d'Ardognan, I will find you wherever you are, to rip your belly out. \""
+  },
+  "104": {
+   "sim": 0.584,
+   "chrf": 47.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Blanchett, embarrassed by the suspicion, said, \"Oh, Monsieur!\" and was horrified at the gunman's calm demeanor."
+  },
+  "105": {
+   "sim": 0.913,
+   "chrf": 68.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "And I said, \"said Porthos, rolling his big eyes,\" remember that I will skin you alive. \""
+  },
+  "106": {
+   "sim": 0.686,
+   "chrf": 12.1,
+   "ratio": 0.6,
+   "why": [],
+   "back": "\"Oh, sir!"
+  },
+  "107": {
+   "sim": 0.867,
+   "chrf": 55.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"And I remember that I will burn you like a savage in a slow fire,\" said Aramis in his soft, sweet voice."
+  },
+  "108": {
+   "sim": 0.686,
+   "chrf": 12.1,
+   "ratio": 0.6,
+   "why": [],
+   "back": "\"Oh, sir!"
+  },
+  "109": {
+   "sim": 0.55,
+   "chrf": 50.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Blanchett began to cry. We dare not say it was out of fear created by threats or out of tenderness at the sight of four friends so closely joined."
+  },
+  "110": {
+   "sim": 0.612,
+   "chrf": 46.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "D'Ardagnan took his hand. \"Look, Blanchett,\" he said, \"these gentlemen say this because they love me, but in fact they all want you.\""
+  },
+  "111": {
+   "sim": 0.714,
+   "chrf": 52.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Ah, Monsieur,\" said Blanchett, \"I shall succeed or agree to be cut in four myself; if they cut me in four, rest assured that not a morsel will speak of me.\""
+  },
+  "112": {
+   "sim": 0.649,
+   "chrf": 57.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "It was decided that Blanchett should leave at eight o'clock the next morning, and, as he said, she should memorize the letter at night. He gained only twelve hours by this engagement; he was to return by eight o'clock on the evening of the sixteenth day.",
+   "old_ta": "பிளாஞ்செட் மறுநாள் காலை எட்டு மணிக்கு புறப்பட வேண்டும் என்று முடிவு செய்யப்பட்டது. அவர் சொன்னது போல, இரவில் அந்த எழுத்தை மனப்பாடம் செய்ய வேண்டும். இந்த ஒப்பந்தத்தின் மூலம் அவருக்கு பன்னிரண்டு மணிநேரம் கிடைத்தது; அவர் பதினாறாவது நாள் மாலை எட்டு மணிக்கு திரும்பி வர வேண்டும்.",
+   "old_sim": 0.535,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "113": {
+   "sim": 0.763,
+   "chrf": 64.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "In the morning, as he was mounting his horse, d'Artagnan, who had a feeling of partiality towards the duke, took Blanchet alone."
+  },
+  "114": {
+   "sim": 0.87,
+   "chrf": 61.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Ask him,\" he said. \"You give the letter to Lord de Winter and when he has read it, you add to him: Take care of his grace, Lord Buckingham, for they intend to murder him. But this, Blanchett, is so serious and important that I did not inform my friends that I was going to hand this secret over to you; and I would not write it for a captain's commission. \""
+  },
+  "115": {
+   "sim": 0.422,
+   "chrf": 25.8,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Be content,\" said Blanchett, \"and let me see if I can keep your faith in me.\""
+  },
+  "116": {
+   "sim": 0.664,
+   "chrf": 40.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Set out to take the position after a good twenty leagues on a fine horse, Blanchet, although depressed at having been promised three times by the musketeers, set out as quickly as possible in a lighter mood."
+  },
+  "117": {
+   "sim": 0.691,
+   "chrf": 49.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The next day Bazan left for Tours, and was given eight days to complete his mission."
+  },
+  "118": {
+   "sim": 0.878,
+   "chrf": 40.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The four friends were awake, ear to ear, nose to nose, watching carefully for something, so as not to miss anything, during both their absences. Their days were spent in observing what the cardinal was saying and watching the messengers who were coming. They were more than once taken aback when something unexpected came up. In addition, they had to take care of their own safety; because the Milady was a mystical figure that, once it appeared to people, would not let them sleep peacefully."
+  },
+  "119": {
+   "sim": 0.802,
+   "chrf": 59.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "On the eighth morning, as was customary, Bhasin, always fresh and smiling, entered Parfaiello's cabaret while the four friends were sitting down to breakfast, and as they agreed, said, \"The answer from your cousin, Monsieur Aramis.\""
+  },
+  "120": {
+   "sim": 0.881,
+   "chrf": 41.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The four friends looked at each other happily; half the work was done. But that is the easy and small part."
+  },
+  "121": {
+   "sim": 0.828,
+   "chrf": 49.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Aramis, as shy as he could be, took the letter, which was in large, coarse handwriting and had no notation in its lettering."
+  },
+  "122": {
+   "sim": 0.842,
+   "chrf": 39.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Oh, God!\" he said, laughing, \"I hate my sin Michonne very much; she is M. She would never write like de Voisier."
+  },
+  "123": {
+   "sim": 0.811,
+   "chrf": 50.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The Swiss man who was talking to four friends when the letter arrived said, \"What do you mean Michonne is rude?\""
+  },
+  "124": {
+   "sim": 0.83,
+   "chrf": 46.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, Pardew, less than one,\" said Aramis; \"a beautiful little tailor, whom I love very much, and from whose hand I asked for a few lines as a souvenir.\""
+  },
+  "125": {
+   "sim": 0.769,
+   "chrf": 43.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"She is a great lady, and if her writing is as great as it is, you are lucky, my friend!\" said the Swiss."
+  },
+  "126": {
+   "sim": 0.958,
+   "chrf": 70.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Aramis read the letter and gave it to Athos."
+  },
+  "127": {
+   "sim": 0.912,
+   "chrf": 41.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Look, Athos,\" he said, \"at what she is writing to me.\""
+  },
+  "128": {
+   "sim": 0.73,
+   "chrf": 38.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Athos took one look at the letter and read it aloud, dispelling any doubts that might have been caused by it:"
+  },
+  "129": {
+   "sim": 0.798,
+   "chrf": 37.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "My sister / sister-in-law and I are good at understanding dreams, and we are afraid of dreams; but your dreams, let's say, are an illusion. Goodbye! Look after yourself and make sure we talk about you from time to time."
+  },
+  "130": {
+   "sim": 0.969,
+   "chrf": 95.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Marie Michonne"
+  },
+  "131": {
+   "sim": 0.74,
+   "chrf": 64.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"What dream does she represent?\" asked the horseman, who approached during the reading."
+  },
+  "132": {
+   "sim": 0.952,
+   "chrf": 62.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Hey, what's the dream?\" said the Swiss."
+  },
+  "133": {
+   "sim": 0.801,
+   "chrf": 40.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, excuse me!\" said Aramis, \"I had a dream, and I told her so.\""
+  },
+  "134": {
+   "sim": 0.722,
+   "chrf": 38.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Hey, hey,\" said the Swiss; \"it's easy to dream, but I don't dream.\""
+  },
+  "135": {
+   "sim": 0.833,
+   "chrf": 43.1,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"You are very lucky,\" said Athos, standing up; \"how much better it would be if I could say so too!\""
+  },
+  "136": {
+   "sim": 0.829,
+   "chrf": 53.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Nefer,\" replied the Swiss, wondering what a man like Athos could envy. \"Nefer, Nefer!\""
+  },
+  "137": {
+   "sim": 0.73,
+   "chrf": 35.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "D'Ardognan did the same and went out, holding Athos'hand as he saw him rise."
+  },
+  "138": {
+   "sim": 0.847,
+   "chrf": 64.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Porthos and Aramis stayed behind until they encountered the dragoons and the Swiss soldiers'jokes."
+  },
+  "139": {
+   "sim": 0.757,
+   "chrf": 58.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "As for Poussin, he went and lay down on a haystack; and since he had more imagination than the people of Switzerland, he dreamed that when Aramis became pope, he wore a cardinal's hat on his head."
+  },
+  "140": {
+   "sim": 0.699,
+   "chrf": 56.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "But, as we have said, Bhasin, with his lucky arrival, had removed only a part of the unease that had plagued the four friends. The days of anticipation were long, especially since d'Ardognan would have bet that those days would be forty-four hours. He forgot the necessary slowness of the cruise; he overestimated the power of the Millet and imagined it for himself. He believed that the woman, who seemed to be the equivalent of a ghost, had supernatural powers similar to his; at the slightest sound, he imagined that he was about to be arrested and that Blanchett was being brought back to confront him and his friends. Moreover, his confidence in Bartók, once very high, was diminishing with each passing day. This concern became so great that it spread even to Aramis and Porthos. Athos was the only one immobile, no danger was hovering over him, and it was as if he was breathing in his usual state."
+  },
+  "141": {
+   "sim": 0.818,
+   "chrf": 74.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "On the sixteenth day in particular, the signs were so strong upon d'Artagnan and his two friends that they could not keep quiet in one place, and wandered like ghosts along the path where Blanchett was expected to come."
+  },
+  "142": {
+   "sim": 0.721,
+   "chrf": 54.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Truly,\" Athos said to them, \"you are not human beings, but children, and you allow a woman to frighten you!\" And, more importantly, why is it there? Imprisonment. Okay, but we have to get out of jail; Madame Bonacieuse is released. Should the head be cut off? Why, every day in the trenches we joyfully expose ourselves and suffer worse - a bomb can break a leg, and I believe a surgeon will give more pain in cutting a thigh than in cutting a head. Wait quietly; in two hours, in four hours, at most in six hours, Blanchett will be here. He promised to be here, and I have great confidence in Blanchett, who seems like a good guy to me."
+  },
+  "143": {
+   "sim": 0.974,
+   "chrf": 59.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But what if he doesn't come?\" said d'Artagnan."
+  },
+  "144": {
+   "sim": 0.753,
+   "chrf": 51.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Well, if he hadn't come, he would have been late, that's all. He may have fallen from a horse, or played on the top deck of a ship; or he may have caught a severe cold from sailing fast against the wind. Well, elders, let us think of accidents! Life is a lace of small sufferings, which a philosopher counts with a smile. Be philosophers, as I am, and drink at the table, you elders. There is nothing like looking into the future through a glass of chamfered."
+  },
+  "145": {
+   "sim": 0.876,
+   "chrf": 49.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"They are all well,\" replied d'Artagnan; \"but when I open a new bottle, I am terrified and bored, fearing that the wine may have come from Milady's dungeon.\""
+  },
+  "146": {
+   "sim": 0.805,
+   "chrf": 64.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You are very strict,\" said Athos; \"and such a beautiful woman!\""
+  },
+  "147": {
+   "sim": 0.883,
+   "chrf": 56.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"A great woman!\" said Porthos with his loudest laugh."
+  },
+  "148": {
+   "sim": 0.784,
+   "chrf": 43.5,
+   "ratio": 0.81,
+   "why": [],
+   "back": "Athos first put his hand on his forehead to remove the drops of sweat and woke up with a nervous breakdown that he could not control."
+  },
+  "149": {
+   "sim": 0.825,
+   "chrf": 55.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The day passed; the evening came slowly, but finally. The bars were full of drinkers. Athos, who had taken his share of the diamond, would rarely leave Barbillot. M. At De Bussigny, he found a companion who had given a wonderful party. They were playing together as usual when seven o'clock struck; the patrol was heard approaching two police stations. At half past seven the retreat was announced."
+  },
+  "150": {
+   "sim": 0.974,
+   "chrf": 48.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"We are lost,\" said d'Artagnan in Athos's ear."
+  },
+  "151": {
+   "sim": 0.733,
+   "chrf": 52.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You mean we lost?\" Athos said quietly, taking four pistols out of his pocket and throwing them at the table. \"Come, gentlemen,\" he said, \"they play the percussion. Let's go to bed!"
+  },
+  "152": {
+   "sim": 0.887,
+   "chrf": 57.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Athos departed from Barbillot, followed by d'Artagnan. Aramis stepped back and offered his hand to Porthos. Aramis muttered verses to himself, and Porthos occasionally plucked a hair or two from his moustache, a sign of his frustration."
+  },
+  "153": {
+   "sim": 0.869,
+   "chrf": 77.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "But at once a shadow appeared in the darkness, the outline of which was familiar to d'Ardognan, when a well-known voice said, \"Sir, I have brought your cloak; it is cold this evening.\""
+  },
+  "154": {
+   "sim": 0.62,
+   "chrf": 35.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Blanchett!\" cried D'Artagnan, who was stammering in delight."
+  },
+  "155": {
+   "sim": 0.701,
+   "chrf": 83.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Blanchet!\" repeated Aramis and Porthos."
+  },
+  "156": {
+   "sim": 0.669,
+   "chrf": 61.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Well, yes, Blanchett, of course,\" said Athos, \"what's so surprising about that? He promised to be back by eight o'clock, and eight o'clock was a good thing. Bravo, Blanchett, you keep your promise, and if you ever leave your master, I will give you a place in my service."
+  },
+  "157": {
+   "sim": 0.658,
+   "chrf": 58.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Oh, no, never,\" said Blanchett, \"I am M. I will never leave D'Ardognan."
+  },
+  "158": {
+   "sim": 0.683,
+   "chrf": 52.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "At the same time d'Artagnan realized that Blanchett was holding a note in her hand."
+  },
+  "159": {
+   "sim": 0.797,
+   "chrf": 60.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "D'Artagnan felt a strong desire to embrace Blanchet, just as he had embraced him on his departure; but he restrained himself, fearing that this sign of affection, which was given to his assistant in the open air, might appear unusual to passers-by."
+  },
+  "160": {
+   "sim": 0.814,
+   "chrf": 55.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I have the note,\" he told it and his friends."
+  },
+  "161": {
+   "sim": 0.81,
+   "chrf": 42.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"That's fine,\" said Athos, \"we'll go home and study it.\""
+  },
+  "162": {
+   "sim": 0.888,
+   "chrf": 56.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The note burned d'Ardognan's hand. He wanted to hasten their step; but Athos took his hand and carried him under his arm, and the youth was forced to follow his friend's pace."
+  },
+  "163": {
+   "sim": 0.858,
+   "chrf": 68.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They eventually reached the tent, lit a lamp, and while the four friends stood at the entrance to Blanchett so as not to be surprised, d'Artagnan broke the seal with a trembling hand and opened the most eagerly awaited letter."
+  },
+  "164": {
+   "sim": 0.867,
+   "chrf": 37.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "It consisted of a half-line, in one hand, that was entirely British in style and a shortened Spartan in style."
+  },
+  "165": {
+   "sim": 0.415,
+   "chrf": 45.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Thank you, be calm."
+  },
+  "166": {
+   "sim": 0.658,
+   "chrf": 56.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "D'Ardagnan translated it for others."
+  },
+  "167": {
+   "sim": 0.938,
+   "chrf": 71.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Athos took the letter from d'Artagnan's hands, approached the lamp, set fire to the paper, and did not let go until it turned to ashes."
+  },
+  "168": {
+   "sim": 0.749,
+   "chrf": 65.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Then, calling Blanchett, he said, \"Now, my son, you can claim your seven hundred livres, but you are not taking much risk with a note like that.\""
+  },
+  "169": {
+   "sim": 0.569,
+   "chrf": 42.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I shouldn't be blamed because I tried every means to shorten it,\" Blanchett said.",
+   "old_ta": "\"அதைச் சுருக்க அனைத்து வழிகளையும் நான் முயற்சி செய்ததில் எனக்கு எந்தக் குற்றமும் இல்லை,\" என்று பிளாஞ்செட் கூறினார்.",
+   "old_sim": 0.46,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "170": {
+   "sim": 0.905,
+   "chrf": 60.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Well!\" said D'Artagnan, \"tell us all about it.\""
+  },
+  "171": {
+   "sim": 0.798,
+   "chrf": 67.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Mom, that's a long job, Monsieur.\""
+  },
+  "172": {
+   "sim": 0.675,
+   "chrf": 45.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You are right, Blanchett,\" said Athos; \"and we shall be noticed if we are struck on the tattoo, and let the light shine longer than others.\""
+  },
+  "173": {
+   "sim": 0.803,
+   "chrf": 43.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Let it be so,\" said D'Artagnan. \"Go to bed and sleep well, Blanchett.\""
+  },
+  "174": {
+   "sim": 0.736,
+   "chrf": 54.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Sir,\" he said, \"this is the first time I have done this for sixteen days.\""
+  },
+  "175": {
+   "sim": 0.891,
+   "chrf": 40.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I am too!\" said D'Artagnan."
+  },
+  "176": {
+   "sim": 0.946,
+   "chrf": 53.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Me too!\" said Porthos."
+  },
+  "177": {
+   "sim": 0.865,
+   "chrf": 45.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I am!\" said Aramis."
+  },
+  "178": {
+   "sim": 0.956,
+   "chrf": 66.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, if you have the truth, I will have it too!\" said Athos."
+  }
+ }
+}

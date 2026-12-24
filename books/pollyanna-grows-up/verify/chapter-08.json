@@ -1,0 +1,673 @@
+{
+ "chapter": 8,
+ "paras": 92,
+ "suspect_before": 3,
+ "fixed": 3,
+ "suspect_after": 0,
+ "median_ratio": 1.27,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.736,
+   "chrf": 60.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Polliana did not see the boy \"tomorrow.\" It was raining, so she could not go to the garden. The next day it rained. She did not see him on the third day also, because though the sun had come up bright and hot, and she had gone to the garden very early in the afternoon and waited for a long time, he did not come. But on the fourth day he was at his old place, and Polliana hurried away with a cheerful greeting."
+  },
+  "2": {
+   "sim": 0.895,
+   "chrf": 47.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh, it's nice to see you, happy! But where were you? You were not here yesterday. \""
+  },
+  "3": {
+   "sim": 0.901,
+   "chrf": 46.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I couldn't. Yesterday the pain didn't let me, \"the young man explained, and he looked very white."
+  },
+  "4": {
+   "sim": 0.878,
+   "chrf": 54.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Pain! Oh, does it hurt? \"Pollyanna stammered, at once sympathetic."
+  },
+  "5": {
+   "sim": 0.771,
+   "chrf": 25.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Yes, always,\" the boy nodded happily. \"Normally I'd be here with this, but if it's as bad as yesterday, it's not possible.\""
+  },
+  "6": {
+   "sim": 0.789,
+   "chrf": 38.3,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"But how can you bear it - to be in pain all the time?\" asked Pollyanna, surprised."
+  },
+  "7": {
+   "sim": 0.761,
+   "chrf": 36.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "With a slightly wide eye, the boy replied, \"Why, I must tell you. Some things are like that, and they can't be different. What is the use of thinking about how they might look? In addition, if the pain is greater one day, it will be better the next day if it is less."
+  },
+  "8": {
+   "sim": 0.807,
+   "chrf": 58.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I know!\" said Pollyanna, \"it's like\" Ka \"\"; but the boy interrupted her.",
+   "old_ta": "\"எனக்குத் தெரியும்! அது ஒரு கே—\" என்று பாலியானா தொடங்கினாள்; ஆனால் அந்த சிறுவன் அவளை இடைமறித்தான்.",
+   "old_sim": 0.517,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.897,
+   "chrf": 56.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Did you bring a lot this time?\" he asked anxiously. \"Ah, I hope you have brought it! Because I couldn't bring him anything today. Jerry couldn't spend a penny this morning, and I don't have enough in the box for this afternoon."
+  },
+  "10": {
+   "sim": 0.954,
+   "chrf": 59.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Pollyanna was shocked."
+  },
+  "11": {
+   "sim": 0.634,
+   "chrf": 33.3,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Are you saying that's not enough? Are you saying that you don't have enough? Are you saying you don't have enough for lunch? '"
+  },
+  "12": {
+   "sim": 0.845,
+   "chrf": 54.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The boy smiled and said, \"Of course!\" \"But don't worry. This is not the first time - and it won't be the last. I'm used to this. Hello! Here comes Sir Lancelot."
+  },
+  "13": {
+   "sim": 0.635,
+   "chrf": 54.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "However, Polliana did not think of squirrels."
+  },
+  "14": {
+   "sim": 0.478,
+   "chrf": 16.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Is there no one else in the house?"
+  },
+  "15": {
+   "sim": 0.818,
+   "chrf": 53.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Alas, there is always nothing left at home,\" the boy laughed. \"Look, Mom works - stairs and washing - so she eats some of her food in those places, and Jerry takes it wherever he can, except nights and mornings; then he eats with us, if we have him.\""
+  },
+  "16": {
+   "sim": 0.51,
+   "chrf": 43.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Polliana was even more shocked."
+  },
+  "17": {
+   "sim": 0.761,
+   "chrf": 36.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "What will you do if you have nothing to eat?"
+  },
+  "18": {
+   "sim": 0.929,
+   "chrf": 75.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Stay hungry, of course.\""
+  },
+  "19": {
+   "sim": 0.89,
+   "chrf": 54.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"But I've never heard of anyone who had nothing to eat,\" Bolleana said, choking up. \"Of course Dad and I are poor, and when we wanted to eat turkey we had to feed him lentils and fish balls. But we had something. Why not tell all these people who live in these houses?"
+  },
+  "20": {
+   "sim": 0.651,
+   "chrf": 56.7,
+   "ratio": 0.71,
+   "why": [],
+   "back": "What is the use?"
+  },
+  "21": {
+   "sim": 0.961,
+   "chrf": 81.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Why, they'll give you something, of course!\""
+  },
+  "22": {
+   "sim": 0.866,
+   "chrf": 83.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The boy laughed once more, this time a little strangely."
+  },
+  "23": {
+   "sim": 0.698,
+   "chrf": 40.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Just don't assume, little boy. You'll get another one. I know no one will give you roast beef, frosted cake, for nothing. Besides, if you're not hungry every now and then, you don't know how good potatoes and milk are; and you can't write a lot of jolly books."
+  },
+  "24": {
+   "sim": 0.662,
+   "chrf": 11.9,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"What is?"
+  },
+  "25": {
+   "sim": 0.936,
+   "chrf": 53.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The boy laughed embarrassedly and suddenly turned red."
+  },
+  "26": {
+   "sim": 0.849,
+   "chrf": 64.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Forget it! I didn't think for a minute, but you were either Mom or Jerry."
+  },
+  "27": {
+   "sim": 0.639,
+   "chrf": 46.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But what is your jolly book?\" asked Polliana. \"Please tell me. Are there soldiers, nobles, and nobles in it?"
+  },
+  "28": {
+   "sim": 0.754,
+   "chrf": 40.3,
+   "ratio": 0.84,
+   "why": [],
+   "back": "The boy nodded his head. His eyes were darkened by laughter."
+  },
+  "29": {
+   "sim": 0.791,
+   "chrf": 45.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No; I wish it were not,\" he sighed longingly. \"But you - you can't even walk, you can't fight battles and win trophies, you can't have beautiful women giving you swords and giving you gold medals.\" The boy's eyes suddenly lit up. His jaw rose as if responding to a trumpet call. Then, with the same speed, the fire was extinguished, and the boy returned to his old lethargy."
+  },
+  "30": {
+   "sim": 0.842,
+   "chrf": 53.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You can't do anything,\" he said, starting again wearily after a moment of silence. \"You must sit down and think; your thoughts will be terrible when you think like that. And that was my thoughts. I wanted to go to school and learn things - more things than my mother would tell me; I thought about it. I wanted to run and play with the other boys; I thought about it. I wanted to go out with Jerry and sell the newspaper; I thought about it. I didn't want anyone to be looking after me for the rest of my life; I thought about it."
+  },
+  "31": {
+   "sim": 0.904,
+   "chrf": 57.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I know, oh, I know,\" Pollyanna sighed with her clear eyes. Did I not lose my legs for a while?"
+  },
+  "32": {
+   "sim": 0.828,
+   "chrf": 44.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"You know that? If so, I think you know. But you've got it back. I don't, you know, \"the boy sighed, his eyes deepening in shadow."
+  },
+  "33": {
+   "sim": 0.906,
+   "chrf": 47.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"But you still haven't told me about that jolly book,\" Pollyanna asked after a minute."
+  },
+  "34": {
+   "sim": 0.597,
+   "chrf": 22.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The boy grinned and grinned."
+  },
+  "35": {
+   "sim": 0.803,
+   "chrf": 46.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, you know, it's no big deal except for me. You can't see much of it. I started this a year ago. I felt very bad that day. Nothing is right. I kept thinking about it for a while, then picked up one of Dad's books and started reading. This is what I saw first: I learned it later, so I can say it now.",
+   "old_ta": "சரி, பார்த்தால், எனக்குத் தவிர வேறு யாருக்கும் இது பெரிய விஷயம் இல்லை. உங்களுக்கு இதில் பெரிதாக எதுவும் தெரியாது. நான் இதை ஒரு வருடம் முன்பு ஆரம்பித்தேன். அன்று நான் மிகவும் மோசமாக உணர்ந்தேன். எதுவுமே சரியாக இல்லை. கொஞ்ச நேரம் நான் அதைப் பற்றி யோசித்துக்கொண்டே இருந்தேன்; பிறகு அப்பாவின் புத்தகங்களில் ஒன்றை எடுத்துப் படிக்க ஆரம்பித்தேன். நான் முதலில் பார்த்தது இதுதான்: அதை நான் பிறகு தெரிந்து கொண்டேன், அதனால் இப்போது சொல்ல முடியும்.",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.881,
+   "chrf": 48.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Where there is no pleasure, there is a thicket of pleasures; and every leaf that falls to the ground is a joy of silence or sound.\""
+  },
+  "37": {
+   "sim": 0.806,
+   "chrf": 46.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Well, I'm very angry. I wanted to keep the person who wrote the thing in my place and see what kind of joy he would find in my'leaves '. I was so angry that I decided to prove that he did not know what he was talking about. So I began to look for the joys in my'leaves '. I took an old blank notebook Jerry had given me and told myself I could write it down. I wrote all of my favorite things in the book. Then I will show you how many'joys'I have."
+  },
+  "38": {
+   "sim": 0.843,
+   "chrf": 42.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Pollyanna felt the boy pause for a moment before he sighed, \"Yes, yes!\""
+  },
+  "39": {
+   "sim": 0.771,
+   "chrf": 46.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Well, I wasn't expecting to get a lot, but - you know? I got a lot. I liked the one thing that could be said'most'a little bit, so I had to go a little bit from that. First, the book was available - I had bought it to write. Then someone gave me a flower in a tub and Jerry found a beautiful book in the tunnel. After that it was a lot of fun hunting them down - sometimes I found them in the strangest of places. One day Jerry picked up the little notebook and figured out what it was. Then he gave it a name - Jolly Book. That's just it."
+  },
+  "40": {
+   "sim": 0.784,
+   "chrf": 41.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Everything!\" cried Polliana, struggling to control her bright little face in joy and wonder. \"That's the game! You play the game of happiness, you don't know it - you always play it much better than I did! Why, I couldn't play it at all, and if I didn't have enough food, I wouldn't be able to walk or anything, \"she gasped."
+  },
+  "41": {
+   "sim": 0.755,
+   "chrf": 49.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Is this a game? What game? I don't know about any sport, \"the boy said."
+  },
+  "42": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.82,
+   "why": [],
+   "back": "Pollyanna clapped her hands."
+  },
+  "43": {
+   "sim": 0.857,
+   "chrf": 54.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I know you don't like it - I know you don't like it, that's why it's so beautiful, so wonderful! But listen. Let me tell you what the game is."
+  },
+  "44": {
+   "sim": 0.9,
+   "chrf": 68.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She told him."
+  },
+  "45": {
+   "sim": 0.733,
+   "chrf": 32.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When she finished, the boy sighed in surprise. \"How do you think it will be now?\""
+  },
+  "46": {
+   "sim": 0.943,
+   "chrf": 58.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Here you are, playing my game better than anyone I've ever seen, and I don't even know what your name is!\" said Pollyanna, almost in awe. \"But I want to know; - I want to know everything.\""
+  },
+  "47": {
+   "sim": 0.75,
+   "chrf": 41.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "'Shhh! There is nothing to know, \"the boy shrugged his shoulders. \"Look, then,\" he concluded, \"and wait for his supper, for the sin of Sir Lancelot and all the others.\""
+  },
+  "48": {
+   "sim": 0.842,
+   "chrf": 52.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh, that's right,\" sighed Polliana, looking impatiently at the fluttering and buzzing creatures around them. She inadvertently turned her bag upside down, scattering her belongings in all four directions. \"Okay, now that it's over, let's talk again,\" she said happily. \"And there are so many things I need to know. First of all, what is your name, please? I only know that it was not Sir James."
+  },
+  "49": {
+   "sim": 0.921,
+   "chrf": 40.2,
+   "ratio": 1.8,
+   "why": [],
+   "back": "The boy grinned."
+  },
+  "50": {
+   "sim": 0.887,
+   "chrf": 41.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No, it is not; but Jerry calls me'most '. Mom and the others call me Jamie."
+  },
+  "51": {
+   "sim": 0.854,
+   "chrf": 40.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Jamie!\" Pollyanna gasped. A wild hope had come into her eyes. But it almost immediately turned into a fear-filled suspicion."
+  },
+  "52": {
+   "sim": 0.678,
+   "chrf": 27.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "Does \"Mummy\" mean \"Mother \"?"
+  },
+  "53": {
+   "sim": 0.785,
+   "chrf": 13.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Of course!\""
+  },
+  "54": {
+   "sim": 0.662,
+   "chrf": 45.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Polliana seemed at ease. Her face flushed. If this Jamie had a mother, she would be Mrs. Carrieu's Jamie can't be, because his mother died a long time ago. Yet, no matter how he is, he is very interesting."
+  },
+  "55": {
+   "sim": 0.881,
+   "chrf": 55.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But where do you live?\" she asked curiously. \"Is there anyone else in your family besides your mother and - Jerry?\" Do you come here every day? Where's your jolly book? Can't I see it? Didn't the doctors tell you that you could walk anytime you wanted? Where did you say you got it? - This wheelchair, I tell you. \""
+  },
+  "56": {
+   "sim": 0.853,
+   "chrf": 34.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The boy grinned."
+  },
+  "57": {
+   "sim": 0.916,
+   "chrf": 55.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Tell me, how many of these questions do you expect me to answer at once?\" Anyway, I'm going to start at the end and work backwards, maybe, forgetting what I have. I bought this chair a year ago. Jerry knows what these guys write for the papers, you know, so he made me write - how can I not walk, all that, and - jolly book with the dudes. The first thing I knew was that many men and women had come one day with this chair and said,'This is for me. ' She had read everything about me, and she said she wanted me to remember her."
+  },
+  "58": {
+   "sim": 0.762,
+   "chrf": 56.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh! How happy you must have been!"
+  },
+  "59": {
+   "sim": 0.963,
+   "chrf": 72.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I was. It took a whole page in my jolly book to tell me about that chair."
+  },
+  "60": {
+   "sim": 0.921,
+   "chrf": 55.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"But can't you walk again?\" Pollyanna's eyes were misty with tears."
+  },
+  "61": {
+   "sim": 0.77,
+   "chrf": 46.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"It doesn't seem so. They said I couldnt."
+  },
+  "62": {
+   "sim": 0.894,
+   "chrf": 71.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Oh, but they said that about me, then they sent me to Dr. Ames, and I stayed for almost a year; he made me walk. Maybe he can heal you!"
+  },
+  "63": {
+   "sim": 0.666,
+   "chrf": 53.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The boy nodded his head."
+  },
+  "64": {
+   "sim": 0.768,
+   "chrf": 29.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"He cannot - you know; I cannot go to him anyway. It costs a lot. Let's leave it at that. I can't walk anymore. But don't worry about it. \" \"I try not to think about it. You know when your thoughts start to run."
+  },
+  "65": {
+   "sim": 0.795,
+   "chrf": 47.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, yes, of course - this is what I am talking about!\" cried Polliana sadly. \"I told you that you know better than me. But keep saying it. You still haven't told me half the things. Where do u stay? Is Jerry one of your brothers and sisters?"
+  },
+  "66": {
+   "sim": 0.884,
+   "chrf": 67.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "A quick change came over the boy's face. His eyes glowed."
+  },
+  "67": {
+   "sim": 0.665,
+   "chrf": 34.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes - he does not really belong to me. He has no relationship, and neither does his mother. Think of how good they were to me!"
+  },
+  "68": {
+   "sim": 0.849,
+   "chrf": 34.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"What is that?\" asked Pollyanna, and she immediately awoke. \"Isn't that\" \"Mumzy\" \"your mother?\"",
+   "old_ta": "\"அது என்ன?\" என்று கேட்டாள் பொல்லியானா, உடனடியாக விழித்துக் கொண்டாள். \"அது உங்க அம்மா இல்லையா?\"",
+   "old_sim": 0.54,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "69": {
+   "sim": 0.44,
+   "chrf": 5.2,
+   "ratio": 0.66,
+   "why": [],
+   "back": "\"No, it's not..."
+  },
+  "70": {
+   "sim": 0.888,
+   "chrf": 42.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Don't you have a mother?\" Pollyanna interrupted excitedly."
+  },
+  "71": {
+   "sim": 0.963,
+   "chrf": 62.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No; I don't remember any mother, Dad died six years ago.\""
+  },
+  "72": {
+   "sim": 0.46,
+   "chrf": 51.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "How old are you?"
+  },
+  "73": {
+   "sim": 0.752,
+   "chrf": 26.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I don't know. I was a small child. My mother said I was six years old. That's why I went with him. \""
+  },
+  "74": {
+   "sim": 0.91,
+   "chrf": 45.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Your name is Jamie?\" Pollyanna gasped."
+  },
+  "75": {
+   "sim": 0.924,
+   "chrf": 67.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why, yes, I told you so.\""
+  },
+  "76": {
+   "sim": 0.654,
+   "chrf": 34.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What is another name?\" asked Polliana, curious but fearful."
+  },
+  "77": {
+   "sim": 0.978,
+   "chrf": 45.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I don't know.\""
+  },
+  "78": {
+   "sim": 0.942,
+   "chrf": 54.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You don't know!"
+  },
+  "79": {
+   "sim": 0.951,
+   "chrf": 49.6,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I don't remember. I think I was too small. Even the Murphy family doesn't know. They didn't know me for anything except Jamie. \""
+  },
+  "80": {
+   "sim": 0.87,
+   "chrf": 60.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "A look of utter disappointment came over Pollyanna's face, but immediately a flash of lightening repelled the shadow."
+  },
+  "81": {
+   "sim": 0.957,
+   "chrf": 63.4,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Well, anyway, if you don't know what your name is, you don't know it's not'Kent '!\" she exclaimed."
+  },
+  "82": {
+   "sim": 0.955,
+   "chrf": 45.6,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"'Kent '? \"the boy was puzzled."
+  },
+  "83": {
+   "sim": 0.818,
+   "chrf": 49.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes,\" said Polliana, excitedly. \"You know, there was a boy named Jamie Kent -\" she said, stopping abruptly and biting her lip. Polliana felt that if she knew the boy was Jamie, who had been lost, she would be better off not telling him. It is best to confirm any expectations before raising them, as otherwise it may cause him grief instead of happiness. Even though the Ladies'Aid had to tell him they didn't want him, Mr. She doesn't forget how disappointed Jimmy Bean was when Pendleton didn't like him at first. She was determined not to make the same mistake a third time; and so, in this very dangerous matter, she very quickly gave the appearance of some sort of indifference, and said:"
+  },
+  "84": {
+   "sim": 0.931,
+   "chrf": 69.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But don't worry about Jamie Kent. Tell me about yourself. I am very interested in it!"
+  },
+  "85": {
+   "sim": 0.876,
+   "chrf": 55.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"There's nothing to say. I don't know any good things, \"the boy hesitated. \"They said that my father was a little different and would not speak at all. They don't even know what his name is. Everyone calls him'The Professor '. Mom says that Mom and I lived in a small back room on the floor of the house they lived in Lowell. They were poor then, but not as poor as they are now. Jerry's dad was alive in those days and had a job. '"
+  },
+  "86": {
+   "sim": 0.94,
+   "chrf": 63.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Yes, yes, go on,\" said Pollyanna."
+  },
+  "87": {
+   "sim": 0.655,
+   "chrf": 36.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Well, Dad was sick often, and it got worse. That's why I was told to stay down for so long. Then I can walk a little, but my feet are not well. I was playing with Jerry, and the little girl died. When Dad died, there was no one to take me, and some people said they would take me to the shelter; but Mom said that Jerry and I were such good kids together, that she was waiting for me. He has been saved. The little girl died, and I said I would be her replacement. He has been protecting me ever since. If someone has a good child, that is pride, isn't it? '"
+  },
+  "88": {
+   "sim": 0.593,
+   "chrf": 53.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes, oh, yes,\" cried Polliana. \"But they will get their reward - I know they will get their reward!\" Bolliana now trembled in joy. The last doubt has disappeared. She has found the lost Jamie. She was sure of it. But she still can't speak. First of all, Mrs. Kerou has to see him. Then - and then -! Mrs. Polliana's imagination fails to imagine the joy that Caro and Jamie will experience at that happy meeting."
+  },
+  "89": {
+   "sim": 0.812,
+   "chrf": 29.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When Sir Lancelot, who had returned, stealthily stole the nuts from her lap, she stood up at once, unmindful of it."
+  },
+  "90": {
+   "sim": 0.844,
+   "chrf": 46.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I am going now, but I will come back tomorrow. Maybe there's a girl with me who you might want to know about. You'll be here tomorrow, won't you? \"she concluded nervously."
+  },
+  "91": {
+   "sim": 0.873,
+   "chrf": 46.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Of course, if it is good. Jerry will come pick me up here. They fixed it for him to do; I'll bring my dinner and stay until four o'clock. Jerry is good to me - he is good!"
+  },
+  "92": {
+   "sim": 0.656,
+   "chrf": 40.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I know, I know,\" Bolleana nodded. \"Maybe you'll find someone else to be nice to you,\" she sang. With those mysterious words and a bright smile, she disappeared."
+  }
+ }
+}
