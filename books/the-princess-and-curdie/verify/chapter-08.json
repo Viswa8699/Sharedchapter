@@ -1,0 +1,784 @@
+{
+ "chapter": 8,
+ "paras": 107,
+ "suspect_before": 6,
+ "fixed": 3,
+ "suspect_after": 3,
+ "median_ratio": 1.2,
+ "mean_sim": 0.781,
+ "paras_detail": {
+  "1": {
+   "sim": 0.667,
+   "chrf": 64.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The next night, Karti went home from the mine a little earlier than usual. He thought he should keep himself clean before going to the Pigeon Tower. The princess did not give him a specific time to go there; he would go as close as he could to the time he had gone first. On his way to the foot of the mountain, he saw his father coming up. The sun was then setting, and the twilight filled the evening. He climbed the hill in great fatigue: he thought that the road must have been steep at some places since he was of the age of Kharti. His back was to the light of the sunset, which enveloped him in a beautiful ambience, and Karti thought how majestic a man he looked even when his father was tired. It is not hunger, fatigue, or cold, but greed, laziness, and selfishness that take away a man's dignity and make him look down."
+  },
+  "2": {
+   "sim": 0.757,
+   "chrf": 45.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Oh, kiddo! Here you are! \"he said, seeing his son stumbling as if he were coming in the morning."
+  },
+  "3": {
+   "sim": 0.734,
+   "chrf": 26.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Daddy, you're tired,\" Curdy said."
+  },
+  "4": {
+   "sim": 0.914,
+   "chrf": 50.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes, my son. I am not as young as you. \""
+  },
+  "5": {
+   "sim": 0.727,
+   "chrf": 56.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Not as old as the princess,\" Curti said."
+  },
+  "6": {
+   "sim": 0.882,
+   "chrf": 64.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Tell me this,\" said Peter: \"why do people talk about going downhill when they start to age? That's when it seems to me that they first start to go upwards."
+  },
+  "7": {
+   "sim": 0.809,
+   "chrf": 43.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Dad, when I saw you, I thought you had been climbing the mountain all your life and would soon reach the top.\""
+  },
+  "8": {
+   "sim": 0.866,
+   "chrf": 56.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No one can say when that will be,\" Peter replied. \"We keep thinking we are at the peak, but it is miles away. But I do not want to delay you, my son, you are in need; and we shall be anxious to know what the princess says to you - that is, if she will let you tell us. \""
+  },
+  "9": {
+   "sim": 0.612,
+   "chrf": 42.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I think she'll believe because she'll know that there's no one more believable than my father and mother,\" Curti said proudly."
+  },
+  "10": {
+   "sim": 0.927,
+   "chrf": 42.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "He ran, jumped, and flew down a long, winding, steep path, shooting at the king's house gate."
+  },
+  "11": {
+   "sim": 0.869,
+   "chrf": 58.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "There he encountered an unexpected obstacle: the maid stood at the open door, and seemed to stretch herself until she almost filled the door."
+  },
+  "12": {
+   "sim": 0.904,
+   "chrf": 46.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"So!\" said she; \"are you, young man? You are the one who comes into my house. You walk up and down the stairs of my house without my permission, you don't even wipe your shoes, you always leave the door open! Don't you know this is my house? '"
+  },
+  "13": {
+   "sim": 0.675,
+   "chrf": 32.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No,\" replied Curti, politely. \"You forgot that this is the king's house, mother.\""
+  },
+  "14": {
+   "sim": 0.924,
+   "chrf": 55.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"It's all the same. The king entrusted me to take care of it, and you should know that!"
+  },
+  "15": {
+   "sim": 0.721,
+   "chrf": 47.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Is the king dead, mother, did he leave it to you?\" asked Karti, who was suspicious of the woman's self-assertion."
+  },
+  "16": {
+   "sim": 0.75,
+   "chrf": 29.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh bhai! Even if you see my dress, don't you know that I work for the king? \"said the servant in anger."
+  },
+  "17": {
+   "sim": 0.985,
+   "chrf": 76.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Am I not one of his miners?\""
+  },
+  "18": {
+   "sim": 0.714,
+   "chrf": 37.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Ah! It won't help anything. I work in his house. You're working outside. You are an ordinary person. You are carrying the shovel. I carry the key on my waist. Look! \""
+  },
+  "19": {
+   "sim": 0.716,
+   "chrf": 50.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But you shouldn't call someone who the king has spoken to as a nobody,\" Curti said."
+  },
+  "20": {
+   "sim": 0.78,
+   "chrf": 48.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Come with you!\" cried the servant, and she might have shut the door and sent him out, but when she turned back, she feared that he would come in before she could open the door, for it was very heavy and she was not always willing to close it. Curdy approached quickly. She took the large house key from her side, threatened to beat him with it, and called aloud to her subordinates Mar, Welk, and Plut to come to her aid. Before any of them could answer, she let out a loud scream and ran back, leaving the door open."
+  },
+  "21": {
+   "sim": 0.878,
+   "chrf": 49.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Curdy looked back at him. Despite knowing many strange creatures that lived inside the mountain with their masters, the goblins, no two of them were the same. But he saw an animal that no one had ever seen. His eyes were burning with anger. It trembled in fear at the sight of the maid, walked slowly and lay down on the floor at Curti's feet. Curdie did not delay to look at it, and before any of the men could arrive and disturb him, he ran up the stairs and into the house. He is not afraid that they will stop him. Though the streets were dark, he reached the door of the princess's workroom and knocked."
+  },
+  "22": {
+   "sim": 0.98,
+   "chrf": 53.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Come in,\" the princess's voice said."
+  },
+  "23": {
+   "sim": 0.724,
+   "chrf": 45.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Karthi opened the door. But, to his surprise, there was no room. Did he open the wrong door? There were stars and stars. But he couldn't see anything below. It was just darkness! But what was directly in front of him in the sky? A huge fire wheel, rotating repeatedly, emitted a blue light!"
+  },
+  "24": {
+   "sim": 0.731,
+   "chrf": 51.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Come in, Carthy,\" the voice said again."
+  },
+  "25": {
+   "sim": 0.668,
+   "chrf": 33.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If I'm sure I'm standing right there at your door, I'll be right back,\" Curdy said."
+  },
+  "26": {
+   "sim": 0.676,
+   "chrf": 43.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Why would you doubt that, Karti?\""
+  },
+  "27": {
+   "sim": 0.94,
+   "chrf": 53.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Because I don't see walls or floor, there is only darkness and a big sky.\""
+  },
+  "28": {
+   "sim": 0.787,
+   "chrf": 30.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It's okay, Curdy. Come in. \""
+  },
+  "29": {
+   "sim": 0.82,
+   "chrf": 41.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Curd went ahead immediately. He dared to take his leg for a moment, but he realized that it would be an insult to the princess and that he could not do her any greater disservice. So he went straight in - he was a little shaken by the thought that there was no ground under his feet. But the ground was needed, he got the ground, and his foot was satisfied."
+  },
+  "30": {
+   "sim": 0.878,
+   "chrf": 52.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "As soon as he entered, he saw at the other end of the room a huge spinning wheel in the sky, spinning very fast like a princess's chariot. He could not see the sky or the stars, but the wheel glowed blue - what a beautiful azure light! - The princess was behind it, but he could not make out whether it was the old grandmother, thin as a skeleton leaf, or the young wonderful lady, like perfection, because the spin and the lightning of the wheel mesmerized him."
+  },
+  "31": {
+   "sim": 0.723,
+   "chrf": 46.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Listen to the sound of the wheel,\" said the voice that had already been dear to Curti: the tone of its voice was precious as a gem, and it was not a gem, for no gem could be worth its price."
+  },
+  "32": {
+   "sim": 0.657,
+   "chrf": 23.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Curdy kept listening to it."
+  },
+  "33": {
+   "sim": 0.573,
+   "chrf": 20.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What do you mean?\" he asked."
+  },
+  "34": {
+   "sim": 0.568,
+   "chrf": 17.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It sings,\" replied Carthy."
+  },
+  "35": {
+   "sim": 0.561,
+   "chrf": 44.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "What song are you singing?",
+   "old_ta": "\"என்ன பாட்டு?\"",
+   "old_sim": 0.322,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.625,
+   "chrf": 39.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Curdy tried to grab something, but he thought he couldn't; because once he grabbed something, it disappeared again. But he kept listening, and he was overwhelmed with joy.",
+   "old_ta": "கர்தி எதையோ கண்டுபிடிக்க முயற்சித்தான், ஆனால் அவனால் முடியவில்லை என்று நினைத்தான்; ஏனென்றால் அவன் எதையாவது பிடித்தவுடன் அது மீண்டும் மறைந்துவிட்டது. ஆனாலும் அவன் கேட்டுக் கொண்டே இருந்தான், மகிழ்ச்சியில் மயங்கி.",
+   "old_sim": 0.491,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "37": {
+   "sim": 0.661,
+   "chrf": 49.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Thank you, Karti,\" the voice said."
+  },
+  "38": {
+   "sim": 0.529,
+   "chrf": 55.7,
+   "ratio": 1.33,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Madam,\" said Curti, \"I tried hard for a while, but I could not do anything.\""
+  },
+  "39": {
+   "sim": 0.888,
+   "chrf": 42.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, yes, you said it, and you are telling me so! Can I repeat to you what I told my wheel, and what you told me, without my knowledge?"
+  },
+  "40": {
+   "sim": 0.667,
+   "chrf": 42.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Please, Mama.\""
+  },
+  "41": {
+   "sim": 0.911,
+   "chrf": 62.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Then the woman began to sing, and her wheel spun to accompany her song, and the sound of the wheel was like the sound of an aeolian yar, blowing wherever the wind blew. Aha! The sweet sounds of the spinning wheel! Now they were gold, now silver, now grass, now palm trees, now ancient cities, now rubies, now mountain streams, now peacock feathers, now clouds, now icebergs, now islands in the sea. But I have no words to describe the voice that sang through it. You'll cry if I can tell you what it was like, it was so beautiful, so real, and so sweet. But it's like the words to its song:"
+  },
+  "42": {
+   "sim": 0.94,
+   "chrf": 47.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "The stars spin their threads, the clouds are flying dust, and the suns weave them for the sleepers to rise."
+  },
+  "43": {
+   "sim": 0.92,
+   "chrf": 42.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The ocean of music rolls in, and gems become eyes, and trees gather souls for the hour when sleepers rise."
+  },
+  "44": {
+   "sim": 0.691,
+   "chrf": 35.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Those who are crying learn to laugh and laugh to sigh; those who are sleeping, when the day comes, burn out the cares and intrigue."
+  },
+  "45": {
+   "sim": 0.849,
+   "chrf": 49.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Oh, the dewdrops, the moths, the daisy-red colour, the larks, the glitterati and the otters! Lilly flowers, sparrows and daily food, and something no one knows!"
+  },
+  "46": {
+   "sim": 0.947,
+   "chrf": 72.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The princess stopped, her wheel stopped, and she smiled. Her laughter was sweeter than song and the wheel; sweeter than the flowing stream and the silver bell; sweeter than joy, for the heart of laughter was love."
+  },
+  "47": {
+   "sim": 0.829,
+   "chrf": 52.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Come now this side of my wheel, and I will appear to you,\" she said; her laugh lingering over the words, as if they were made of smiled breaths."
+  },
+  "48": {
+   "sim": 0.803,
+   "chrf": 52.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Curdy obeyed and turned the wheel, and she stood there to greet him! She was more beautiful than when he had last seen her, and still a little younger, not in green and emerald clothes, but in pale blue, wearing a silver crown of pearls, and sandals of opal stones, which shone in every colour of the rainbow. It took Curti a while to take her eyes off the wonder of her beauty. He turned his eyes away, afraid that he would be rude in the end; and behold, he was in a room of marvelous beauty! The high ceiling was all gilded, its great lattices, rubies, and chrysopherels, like the tops of concave arches, and in its centre hung the most wonderful lamp ever seen by human eyes - the silver moon, like a silver sphere, with a heart of light of marvellous energy, which made the object translucent and absolutely brilliant."
+  },
+  "49": {
+   "sim": 0.93,
+   "chrf": 63.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The room was so large that, looking back, he did not know where he had entered; but there was another one a few yards from him - and there he saw another miracle: a great fire was burning in a great oven, and the fire was a great heap of roses, but it was fire. The scent of roses filled the air, and the heat of their flames glowed in his face. He looked at the woman with a curious look and saw that she was now sitting on an antique chair, her legs covered with gems, but the upper part was like a den of daisies and mosses and green grass."
+  },
+  "50": {
+   "sim": 0.787,
+   "chrf": 56.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Curdy,\" she replied to his eyes, \"you have already gone through more than one trial and you have coped with them well: now I am going to put you through an even more difficult one. Do you think you are ready for that?"
+  },
+  "51": {
+   "sim": 0.76,
+   "chrf": 47.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"How can I say, mother?\" he replied, \"I don't know what it is, I don't know what preparation it requires. Judge for yourself, mother. \""
+  },
+  "52": {
+   "sim": 0.89,
+   "chrf": 53.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"It requires only trust and obedience,\" the woman replied."
+  },
+  "53": {
+   "sim": 0.701,
+   "chrf": 43.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I didn't dare say anything. If you think me worthy, give me orders."
+  },
+  "54": {
+   "sim": 0.789,
+   "chrf": 35.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"It'll hurt you a lot, Karti, but that's it; there won't be any real hurt, but you'll get a lot of real benefit out of it.\""
+  },
+  "55": {
+   "sim": 0.66,
+   "chrf": 25.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Curdy did not respond, but stared at the woman's face."
+  },
+  "56": {
+   "sim": 0.916,
+   "chrf": 52.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Go and put both your hands on that fire,\" she said quickly and urgently."
+  },
+  "57": {
+   "sim": 0.585,
+   "chrf": 50.8,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Kurti did not dare to think. It was very scary. He rushed towards the fire and entered it with both his hands in the middle of a burning pile of roses, half his height up to his elbows. It hurts! But he did not turn them away. He held it, thinking that the pain would kill him - it would, in fact, kill him. He was afraid that he would win. But when it rose so high that it could no longer bear it, it began to fall again, and declined still further, becoming more pleasant compared with the rigor it had before. Finally it stopped completely, and Kurti thought that his hands would turn black if they were not ash, because he did not feel them at all. The princess told him to take them out and see. He did so, and it consisted only of coarse hard skin; they were white and smooth, like the skin of a princess."
+  },
+  "58": {
+   "sim": 0.995,
+   "chrf": 71.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Come to me,\" she said."
+  },
+  "59": {
+   "sim": 0.855,
+   "chrf": 35.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When he obeyed, he was surprised because her face was like crying."
+  },
+  "60": {
+   "sim": 0.731,
+   "chrf": 42.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, my lord! What's the matter? \"he asked. \"Did I make any noise and make you feel bad?\""
+  },
+  "61": {
+   "sim": 0.707,
+   "chrf": 45.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, Karti,\" she replied; \"but it was very bad.\""
+  },
+  "62": {
+   "sim": 0.965,
+   "chrf": 66.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Did you feel it then?\""
+  },
+  "63": {
+   "sim": 0.921,
+   "chrf": 68.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Of course I did. But now it's all over, and everything is fine. Do you want to know why I made you put your hands in the fire?"
+  },
+  "64": {
+   "sim": 0.733,
+   "chrf": 56.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Curdy looked at them again and said:"
+  },
+  "65": {
+   "sim": 0.855,
+   "chrf": 56.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I think we should take the marks of the work off them and make them worthy of the royal court.\""
+  },
+  "66": {
+   "sim": 0.788,
+   "chrf": 54.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"No, Karti,\" replied the princess, shaking her head, for she was not pleased with the answer. \"It would be a bad way for the king to remove the marks on your hands to make you worthy of his court. There is a big difference between you. You don't know anything? '"
+  },
+  "67": {
+   "sim": 0.889,
+   "chrf": 13.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, Ma."
+  },
+  "68": {
+   "sim": 0.931,
+   "chrf": 50.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You will know when the time comes. But maybe you still don't know what you were given, so let me tell you. - Have you ever heard some philosophers say that all men were once animals?"
+  },
+  "69": {
+   "sim": 0.889,
+   "chrf": 13.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, Ma."
+  },
+  "70": {
+   "sim": 0.565,
+   "chrf": 41.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"This is not the issue. But there is another very important thing - that if humans are not careful, they will go from the mountain to the animal habitat; many will become animals for the rest of their lives. People knew this at one time, but they had long since forgotten."
+  },
+  "71": {
+   "sim": 0.856,
+   "chrf": 58.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I'm not surprised, Mom, when I think of our miners.\""
+  },
+  "72": {
+   "sim": 0.879,
+   "chrf": 53.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Aha! But Curti, be careful how you say about this man or that man, that he is traveling on the side of the beasts. At first glance, not as many people went that route as you might think. When your father met you on the mountain tonight, you both stood in one place and talked; and even if one of you went up and the other came down, at some distance no one could tell who was going in one direction and who was going in the other. Similarly, two people may be in the same place in behavior and habits, but while one may improve, the other may deteriorate, and this is the greatest difference that can exist between them."
+  },
+  "73": {
+   "sim": 0.638,
+   "chrf": 55.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"But, Mother,\" said Curti, \"what good is it to know that there is such a difference, if you do not know where it is?\""
+  },
+  "74": {
+   "sim": 0.767,
+   "chrf": 58.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Now, Curdy, you'll have to watch carefully the words I use, because even if the right words can't do what I wanted, the wrong words will surely do what I don't want. I'm not saying you never know. When you need to know, and have important business to do with this or that person, there's always a way to know enough to prevent yourself from making any big mistakes. And you'll have to do important business from time to time with people you don't know anything about until then, and you'll need better-than-usual ways to get to know their nature. Now listen. What they always do is that they are mentally or physically inferior to humans, that is, animals, because change always comes first in their hands - first in the hands inside, and only as if the outer hands were gloves. They do not know it, because an animal does not know that it is an animal, and the closer a man comes to becoming an animal, the less he knows it. Neither their best friends nor even their worst enemies can see any difference in their hands, because they only see their live gloves. But there are many who feel a vague disgust at the hand of a man who grows up to be an animal. Here is what the rose fire has done for you: it has made your hands so aware and intelligent that it has brought your real hands so close to the outside of your fleshly gloves that you can instantly recognize the hand of a man who is growing into an animal from now on; no, and - you will immediately feel the morning of the animal he is growing into, as if there were no glove like a man's hand between you and it. So you often, and in zoological education, you can always tell not only when a man grows into an animal, but also what animal he grows into, because you know the morning - what it is and what animal's morning it is. So according to your knowledge of the animal, your knowledge of the human being will be what you have to do. One of the beautiful and terrible things about it is that once someone uses it for his own purposes with this feeling, it is taken away from him, and then, not knowing that it is gone, he is in a worse condition than before, because he believes what he does not have. \""
+  },
+  "75": {
+   "sim": 0.511,
+   "chrf": 23.5,
+   "ratio": 1.56,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"How terrible!\" said Curti. \"I need to watch what I'm doing.\""
+  },
+  "76": {
+   "sim": 0.587,
+   "chrf": 14.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, of course, Karti.\""
+  },
+  "77": {
+   "sim": 0.903,
+   "chrf": 39.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"But sometimes one can't help but accidentally make a mistake, can they?\""
+  },
+  "78": {
+   "sim": 0.879,
+   "chrf": 58.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes. But as long as he does not act for his own ends, he will never commit a serious error. \""
+  },
+  "79": {
+   "sim": 0.715,
+   "chrf": 48.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I think you want me to warn whoever is showing me the hand that I am raising an animal, because, as you say, he does not know about it.\""
+  },
+  "80": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The princess smiled."
+  },
+  "81": {
+   "sim": 0.752,
+   "chrf": 48.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What's the use, Curdy! I am not saying that there are no occasions when it is used, but they are very rare and strange occasions, you know if something like that comes up. In general, there is no shame that can match the truth. He cannot bear it, not because he grows up to be an animal, but because he ceases to be a human being. The dying man in him is the one who makes it uncomfortable, who stumbles, or crawls, or swims, or runs out of its way - calling it a silly feeling, a capricious act, a grandmother's tale, a priest's trick, a useless superstition. \""
+  },
+  "82": {
+   "sim": 0.718,
+   "chrf": 46.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Does he not have any faith? Can't you do anything? It's scary to think about going down, down, down like that!"
+  },
+  "83": {
+   "sim": 0.644,
+   "chrf": 36.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Even if it is of his own free will?"
+  },
+  "84": {
+   "sim": 0.588,
+   "chrf": 44.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It seems to me the worst of all,\" Curti said.",
+   "old_ta": "\"இதுதான் எல்லாவற்றிலும் மோசமானதாக எனக்குத் தோன்றுகிறது,\" என்று கர்டி கூறினார்.",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "85": {
+   "sim": 0.862,
+   "chrf": 43.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You are right,\" replied the princess, nodding; \"but there is a reason for all this, and remember - they do not know what or what terrible future awaits them. Many women, very delicate and good, cannot bear anything harder than a thin cloth to touch their bodies, but if a mirror showed them what the animal they were growing in looked like, beautiful skin, fine cloth, silk, and nails inside, they would be in for a shock, which would probably wake them up."
+  },
+  "86": {
+   "sim": 0.813,
+   "chrf": 44.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So, Mom, why shouldn't she have it?\""
+  },
+  "87": {
+   "sim": 0.593,
+   "chrf": 43.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The princess was silent."
+  },
+  "88": {
+   "sim": 0.671,
+   "chrf": 65.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "After a long pause, she said, \"Come here, Leena.\""
+  },
+  "89": {
+   "sim": 0.75,
+   "chrf": 60.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "From somewhere behind the karti, the same ravenous animal was moving slowly. The same animal that had bowed at his feet at the door had followed him down every step of the dovecote without his knowledge. It ran to the princess, lay down at her feet, and looked up at her. In Karti's mind, the animal's pitiful appearance transcended all the absurdity of her gory contradictions. She had a very short body and long legs like those of an elephant. So when she lay down, she knelt with both pairs of legs. Her tail, which dragged along the ground behind her, was twice as long and thick as her body. Her head was between that of a polar bear and that of a snake. Her eyes were dark green with a yellowish tinge. Her lower teeth were like the edges of ice cubes, but only the outside of her upper lip was white. Her throat was as if it had been plucked. It showed a white and smooth skin."
+  },
+  "90": {
+   "sim": 0.668,
+   "chrf": 55.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Give Gertie a hand, Lina,\" said the princess."
+  },
+  "91": {
+   "sim": 0.93,
+   "chrf": 54.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The creature rose, lifted a long front leg, and showed Curd a large dog-like paw. He took it slowly. But instead of a dog-like paw appearing to his eyes, a tremor of terrible joy came over him when he caught a soft, fine little hand of a child in his big mining hand! He held it in both of his hands and held it as if it could not be released. The green eyes looked at him with a yellow light, and the mouth turned to him with a half-smile, but here was the child's hand! How much better it would be if he could pull the baby out of the animal! His eyes searched for the princess. She looked at him with obvious satisfaction."
+  },
+  "92": {
+   "sim": 0.662,
+   "chrf": 60.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Madam, here is a child's hand!\" said Curti."
+  },
+  "93": {
+   "sim": 0.903,
+   "chrf": 62.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Your gift does more for you than you could ever have hoped for. It is still better to see the hidden good than the hidden evil. \""
+  },
+  "94": {
+   "sim": 0.788,
+   "chrf": 36.1,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"But,\" Curdy began."
+  },
+  "95": {
+   "sim": 0.777,
+   "chrf": 60.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I'm not going to answer any questions this evening,\" the princess interrupted. \"You have not yet gone into the depth of the answers I have already given. That foot in your hand may teach you the whole science of nature - that is, the science of the divine."
+  },
+  "96": {
+   "sim": 0.746,
+   "chrf": 36.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I'll think about it,\" Curdy said. \"But please! One more word: Shall I tell my parents about this?"
+  },
+  "97": {
+   "sim": 0.855,
+   "chrf": 33.4,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"Sure - maybe it's a little hard for them to believe that things happened the way you're saying they do now.\""
+  },
+  "98": {
+   "sim": 0.428,
+   "chrf": 34.2,
+   "ratio": 1.48,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"They'll see that I've relied on this for so long,\" Curti said."
+  },
+  "99": {
+   "sim": 0.82,
+   "chrf": 53.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Tell them you have to leave for the court tomorrow morning. Be poor like yourself, not like a big man. They shouldn't talk about it. Tell them that it will be a long time before they hear from you again and that they should not be discouraged. Tell him to put the stone I gave your father last night in a safe place. Not because it was expensive, but because it was the only emerald that no king had in his crown. But that it may be a communication between you and him. Whenever he's worried about you, you should take it, put it on the fire, and leave it there when you go to bed. In the morning he must find it in the ashes. If it's always green, everything goes well for you; if it's discolored, you're not okay; but if it's too pale, you're in big trouble, and he should come to me."
+  },
+  "100": {
+   "sim": 0.594,
+   "chrf": 31.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Yes, Mom,\" said Curti. \"Can I go now, please?\""
+  },
+  "101": {
+   "sim": 0.911,
+   "chrf": 52.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Yes,\" the princess replied, and extended her hand to him."
+  },
+  "102": {
+   "sim": 0.764,
+   "chrf": 46.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Karti took it with a shudder of delight. It was a very beautiful hand - not small, not soft, but not soft - to the touch, trained by his fire, as it was to his eyes. If she hadn't picked it up slowly, he'd have held it there all night."
+  },
+  "103": {
+   "sim": 0.933,
+   "chrf": 47.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I will give you a servant to go on your journey and serve you after that,\" she said."
+  },
+  "104": {
+   "sim": 0.813,
+   "chrf": 40.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"But where should I go, mother, what should I do? You have not given me any message, nor have you told me what I am being sought for. I don't know if I should go this way or that way, or if I should go anywhere I don't know what to do. \""
+  },
+  "105": {
+   "sim": 0.856,
+   "chrf": 58.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Curdy!\" said the princess, and as she said this there was a reminder in his own name, \"Did I not tell you to tell your father and mother that you must go to court?\" You know it's going to go north. You should learn to use less direct methods. You should not be like a dull servant who has to repeat things to understand. You have enough orders to start with, and you'll find out where you're going and what you need to know. But I warn you, maybe you've thought about what I want you to do, and it won't be anything like that. I have an idea about you and your work, and you have another idea. I don't blame you for that - you can't avoid it yet; but my idea of making you work is to be willing to put your idea right. Be honest, be honest, be fearless, and all will be well with you and your work, with those with whom your work is, and with your parents, even me, Curd, \"she added after a pause."
+  },
+  "106": {
+   "sim": 0.91,
+   "chrf": 68.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The young miner nodded, patted the strange head at the princess's feet, and turned away."
+  },
+  "107": {
+   "sim": 0.919,
+   "chrf": 45.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "As soon as he passed the wheel, it was old, worn out, dirty, and dusty, like any wheel in a country cottage in the middle of that huge room. The grandeur of the place has disappeared. He only saw the large empty room where he had first appeared to enter. The princess's moon was shining through one of the windows of the spinning wheel."
+  }
+ }
+}

@@ -1,5 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-24
+- ✅ **மான்ஸ்ஃபீல்டு பார்க்** (mansfield-park) published: 1792 paragraphs, 8 still suspect
+- ✅ **டார்சனின் மகன்** (the-son-of-tarzan) published: 1389 paragraphs, 12 still suspect
+- ✅ **மந்திரத் தாயத்தின் கதை** (the-story-of-the-amulet) published: 2382 paragraphs, 24 still suspect
+- ✅ **இளவரசியும் கர்டியும்** (the-princess-and-curdie) published: 917 paragraphs, 15 still suspect
+- ✅ **ஏழை மக்கள்** (poor-folk) published: 321 paragraphs, 1 still suspect
+
 ## 2026-12-23
 - ✅ **கிரிம் சகோதரர்களின் தேவதைக் கதைகள்** (grimms-fairy-tales) published: 810 paragraphs, 1 still suspect
 - ✅ **ஒரு யோகியின் சுயசரிதை** (autobiography-of-a-yogi) published: 3551 paragraphs, 25 still suspect
