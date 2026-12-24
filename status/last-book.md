@@ -1,29 +1,35 @@
-# Add book: the-road-to-oz
+# Add book: the-emerald-city-of-oz
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 6 paragraphs, complete=True
-done chapter 2: 102 paragraphs, complete=True
-done chapter 3: 72 paragraphs, complete=True
-done chapter 4: 67 paragraphs, complete=True
-done chapter 5: 76 paragraphs, complete=True
-done chapter 6: 44 paragraphs, complete=True
-done chapter 7: 57 paragraphs, complete=True
-done chapter 8: 74 paragraphs, complete=True
-done chapter 9: 71 paragraphs, complete=True
-done chapter 10: 55 paragraphs, complete=True
-done chapter 11: 55 paragraphs, complete=True
-done chapter 12: 59 paragraphs, complete=True
-done chapter 13: 23 paragraphs, complete=True
-done chapter 14: 41 paragraphs, complete=True
-done chapter 15: 64 paragraphs, complete=True
-done chapter 16: 27 paragraphs, complete=True
-done chapter 17: 31 paragraphs, complete=True
-done chapter 18: 37 paragraphs, complete=True
-done chapter 19: 32 paragraphs, complete=True
-done chapter 20: 15 paragraphs, complete=True
-done chapter 21: 51 paragraphs, complete=True
-done chapter 22: 59 paragraphs, complete=True
-done chapter 23: 51 paragraphs, complete=True
-done chapter 24: 13 paragraphs, complete=True
-done chapter 25: 58 paragraphs, complete=True
-meta: {'title_ta': 'ஓஸ் செல்லும் பாதை', 'author_ta': 'எல். ஃபிராங்க் பாம்', 'about': 'ஓஸ் செல்லும் பாதை என்பது டோரதி கேல் தனது பண்ணைக்கு வெளியே தோன்றும் ஒரு முடிக் கொண்ட பயணியை அழைத்துச் செல்லும் கதையாகும். அவர்கள் விரைவில் ஒரு கற்பனை நிலத்திற்கு கொண்டு செல்லப்படுகிறார்கள். இதை உணர்ந்த டோரதியும், முடிக் கொண்ட மனிதனும், அந்தப் பாதை ஓஸிற்கு அழைத்துச் செல்லும் என்ற நம்பிக்கையில் சாலையில் பயணிக்கிறார்கள். இது டோரதி வீடு திரும்புவதற்கான வழியைக் காட்டுகிறது. 1909 இல் வெளியிடப்பட்ட இந்த கதை, பாம் அவர்களின் வாசகர்களின் வேண்டுகோளின் பேரில் ஓஸுக்குத் திரும்புவதாகும். மேலும் அவரது மற்ற கற்பனை புத்தகங்களின் கதாபாத்திரங்களின் சிறப்புத் தோற்றங்களையும் கொண்டுள்ளது. இந்த கதை அவரது மற்ற ஓஸ் புத்தகங்களுடன் ஒப்பிடும்போது ஒரு பயணக் கட்டுரை பாணியில் சொல்லப்படுகிறது.'}
+done chapter 1: 5 paragraphs, complete=True
+done chapter 2: 67 paragraphs, complete=True
+done chapter 3: 41 paragraphs, complete=True
+done chapter 4: 41 paragraphs, complete=True
+done chapter 5: 54 paragraphs, complete=True
+done chapter 6: 48 paragraphs, complete=True
+done chapter 7: 30 paragraphs, complete=True
+done chapter 8: 75 paragraphs, complete=True
+done chapter 9: 41 paragraphs, complete=True
+done chapter 10: 68 paragraphs, complete=True
+done chapter 11: 88 paragraphs, complete=True
+done chapter 12: 75 paragraphs, complete=True
+done chapter 13: 91 paragraphs, complete=True
+done chapter 14: 46 paragraphs, complete=True
+done chapter 15: 76 paragraphs, complete=True
+done chapter 16: 82 paragraphs, complete=True
+done chapter 17: 78 paragraphs, complete=True
+done chapter 18: 90 paragraphs, complete=True
+done chapter 19: 17 paragraphs, complete=True
+done chapter 20: 59 paragraphs, complete=True
+done chapter 21: 71 paragraphs, complete=True
+done chapter 22: 57 paragraphs, complete=True
+done chapter 23: 67 paragraphs, complete=True
+done chapter 24: 82 paragraphs, complete=True
+done chapter 25: 56 paragraphs, complete=True
+done chapter 26: 41 paragraphs, complete=True
+done chapter 27: 83 paragraphs, complete=True
+done chapter 28: 25 paragraphs, complete=True
+done chapter 29: 42 paragraphs, complete=True
+done chapter 30: 42 paragraphs, complete=True
+done chapter 31: 5 paragraphs, complete=True
+meta: {'title_ta': 'ஓஸின் மரகத நகரம்', 'author_ta': 'எல். ஃபிராங்க் பாம்', 'about': 'டோரதி கேலின் மாயாஜால ஓஸ் தேசத்தில் நடந்த சாகசங்களுக்குப் பிறகு, அவளும், அவளுடைய அத்தை மற்றும் மாமாவும், அவளுடைய நாய் டோட்டோவும் கன்சாஸில் இருந்த வறுமையான வாழ்க்கையிலிருந்து தப்பித்து, டோரதியின் நண்பரான ஓஸ் இளவரசி ஓஸ்மாவின் பராமரிப்பில் எமரால்டு நகரில் ஆடம்பர வாழ்க்கை வாழ்கிறார்கள். டோரதியும் அவளுடைய நண்பர்கள் சிலரும் சேர்ந்து, அவர்கள் புதிதாகக் குடியேறிய தாயகத்திற்கு ஒரு சுற்றுப்பயணம் மேற்கொண்டு, டோரதியின் குடும்பம் அங்கு குடியேற உதவுகிறார்கள். அவர்கள் தொடர்ச்சியான சாகசங்களில் ஈடுபடுகிறார்கள், விசித்திரமான புதிய நபர்களைச் சந்திக்கிறார்கள், பழைய நண்பர்களைப் பார்க்கிறார்கள். இதற்கிடையில், நோம் மன்னன் கூட்டாளிகளைத் திரட்டி, ஓஸ்மாவின் ஓஸ்மாவில் டோரதியும் ஓஸ்மாவும் அவனுடைய தீய திட்டங்களை முறியடித்ததால், அவர்களுக்கு எதிராகப் பழிவாங்கத் துடிக்கிறான். எல். ஃபிராங்க் பாம், எமரால்டு சிட்டி ஆஃப் ஓஸ் புத்தகத்தை ஓஸ் பற்றிய இறுதிப் புத்தகமாக எழுத விரும்பினார், ஆனால் ஓஸ் அல்லாத புத்தகங்கள் வணிக ரீதியாக தோல்வியடைந்த பிறகு, அவர் இந்தத் தொடரில் மேலும் எட்டு புத்தகங்களை எழுதினார்.'}
 wrong-script paragraphs left: 0
