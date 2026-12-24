@@ -1,0 +1,528 @@
+{
+ "chapter": 9,
+ "paras": 71,
+ "suspect_before": 5,
+ "fixed": 2,
+ "suspect_after": 4,
+ "median_ratio": 1.24,
+ "mean_sim": 0.778,
+ "paras_detail": {
+  "1": {
+   "sim": 0.843,
+   "chrf": 48.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "In the middle of the morning they started climbing a long hill. After some time the hill suddenly descended into a beautiful valley where, to the amazement of the travellers, there was a small house by the roadside."
+  },
+  "2": {
+   "sim": 0.832,
+   "chrf": 65.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "It was the first house they had ever seen. They rushed into the valley to find out who was living there. No one was in sight as they approached, but as they began to move closer to the house, they heard strange noises coming from it. At first they could not understand them, but as they became louder, our friends thought they were listening to some kind of music, like a choked hand-organ playing; the music fell on their ears:"
+  },
+  "3": {
+   "sim": 0.569,
+   "chrf": 26.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tittle-wittle-dittle oom-bom! Umm, bum-bum! Umm, bum-bum! Tittle-tittle-tittle ohm pom-pom! Umm, bam-bam-ba!",
+   "old_ta": "டில்-டில்-டில் ஊம்-ஊம்-ஊம்! ஊம், ஊம்-ஊம்! ஊம், ஊம்-ஊம்! டில்-டில்-டில் ஊம்-ஊம்-ஊம்! ஊம், ஊம்-ஊம்—பஹ்!",
+   "old_sim": 0.51,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.993,
+   "chrf": 77.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"What is this, a band or a mouth-organ?\" asked Dorothy."
+  },
+  "5": {
+   "sim": 0.962,
+   "chrf": 57.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I don't know,\" Button-Bright said."
+  },
+  "6": {
+   "sim": 0.733,
+   "chrf": 31.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"It sounds like an old phonograph,\" the bald man asked, raising his big ears."
+  },
+  "7": {
+   "sim": 0.794,
+   "chrf": 50.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Oh, there can't be a Fanny Graff in Fairyland!\" shouted Dorothy."
+  },
+  "8": {
+   "sim": 0.61,
+   "chrf": 40.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"It's very beautiful, isn't it?\" asked Palikkuram, trying to dance to the tune."
+  },
+  "9": {
+   "sim": 0.519,
+   "chrf": 25.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Tittle-wittle-dittle, oom bam-bam, oom bam-bam; oom bam-bam!"
+  },
+  "10": {
+   "sim": 0.897,
+   "chrf": 57.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "As they neared the house, the music became clearer to their ears. After a while, they saw a plump man sitting on a bench in front of the door. He wore a long red knit jacket up to his waist, a blue cloak, and white trousers with golden stripes on the sides. On his bald head, below his jaw, was a small, round, red hat held up by rubber elastic. His face was round, his eyes were a pale blue, and he wore white cotton gloves. The man was leaning on a thick golden-headed cane, leaning back in his seat and watching the audience."
+  },
+  "11": {
+   "sim": 0.906,
+   "chrf": 52.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The musical sounds they heard seemed to come from inside the fat man, for he played no instruments, and no instruments were found near him."
+  },
+  "12": {
+   "sim": 0.749,
+   "chrf": 50.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They lined up and looked at him, and he looked at them, while strange sounds came from him as before:"
+  },
+  "13": {
+   "sim": 0.612,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Tittle-ittle-ittle, oom bom-bom, oom, bom-bom; oom bom-bom! Tittle-wittle-ittle, oom bom-bom, oom, bom-bom-ba!"
+  },
+  "14": {
+   "sim": 0.793,
+   "chrf": 63.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Why, he's a regular musician!\" said Button-Bright."
+  },
+  "15": {
+   "sim": 0.854,
+   "chrf": 58.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"What is a musician?\" asked Dorothy."
+  },
+  "16": {
+   "sim": 0.863,
+   "chrf": 60.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"He is!\" said the boy."
+  },
+  "17": {
+   "sim": 0.873,
+   "chrf": 68.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Upon hearing this, the plump man sat down a little harder than before, as if he had received a compliment, but still those sounds came:"
+  },
+  "18": {
+   "sim": 0.548,
+   "chrf": 27.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Tittle-wittle-dittle, oom bam-bam, oom bam-bam, oom-"
+  },
+  "19": {
+   "sim": 0.727,
+   "chrf": 29.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Stop!\" the bearded man shouted. Stop that horrible noise."
+  },
+  "20": {
+   "sim": 0.946,
+   "chrf": 56.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The fat man looked at him sadly and began to respond. The music changed as he began to speak, and the words sounded in tune with the tune. He said - or sang:"
+  },
+  "21": {
+   "sim": 0.959,
+   "chrf": 64.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "It's not the noise you hear, but the music, melodic and clear. My breath makes me play like an organ, all day long - that bass mark is in my left ear."
+  },
+  "22": {
+   "sim": 0.906,
+   "chrf": 62.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"What fun!\" said Dorothy; \"he says his breath makes the music.\""
+  },
+  "23": {
+   "sim": 0.76,
+   "chrf": 66.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"That is all nonsense,\" declared the hairdresser; but now the music resumed, and they all listened carefully."
+  },
+  "24": {
+   "sim": 0.76,
+   "chrf": 47.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "My lungs are full of cords like organs, so if I breathe in or out through the nose, I think the cords will start to play."
+  },
+  "25": {
+   "sim": 0.952,
+   "chrf": 58.9,
+   "ratio": 1.74,
+   "why": [],
+   "back": "So when I breathe to live, you know, I let out music as I go; I'm so sorry it's like this - forgive my pipe music, pray!"
+  },
+  "26": {
+   "sim": 0.504,
+   "chrf": 33.5,
+   "ratio": 1.2,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Sorry,\" said the multicoloured voice; \"he cannot help it. What a tragedy this is!",
+   "old_ta": "\"பாவம்,\" என்று பல வண்ணங்கள் சொன்னது; \"அவரால் அதைத் தவிர்க்க முடியவில்லை. எவ்வளவு பெரிய துரதிர்ஷ்டம்!\"",
+   "old_sim": 0.448,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "27": {
+   "sim": 0.752,
+   "chrf": 52.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes,\" replied the bald man; \"we are bound to hear this music only till we have parted from him; but the poor man must keep on listening to himself till he lives, and that is enough to drive him mad.\" Is that what you think?"
+  },
+  "28": {
+   "sim": 0.976,
+   "chrf": 59.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I don't know,\" said Button-Bright. \"Bow-wow!\" said Toto. Others laughed."
+  },
+  "29": {
+   "sim": 0.944,
+   "chrf": 61.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Perhaps that is why he lives alone,\" said Dorothy."
+  },
+  "30": {
+   "sim": 0.731,
+   "chrf": 40.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Yes; if he has neighbours, they may harm him,\" replied the bald man."
+  },
+  "31": {
+   "sim": 0.609,
+   "chrf": 25.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "All this time the plump musician was playing, exhaling."
+  },
+  "32": {
+   "sim": 0.545,
+   "chrf": 33.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Tittle-tittle-ittle, oom, bam-bam,"
+  },
+  "33": {
+   "sim": 0.786,
+   "chrf": 43.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "They had to speak loudly so that they could be heard. The man with the hair said:"
+  },
+  "34": {
+   "sim": 0.695,
+   "chrf": 87.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Who are you, sir?"
+  },
+  "35": {
+   "sim": 0.533,
+   "chrf": 44.5,
+   "ratio": 0.89,
+   "why": [
+    "meaning"
+   ],
+   "back": "The answer came in the form of this song:"
+  },
+  "36": {
+   "sim": 0.833,
+   "chrf": 56.8,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I am Allegro da Gabo, a very famous man; if you can, look for another like me, higher or lower. Some people try, but can't read, and have to practice every day; but I've always been musically inclined since the beginning of my career."
+  },
+  "37": {
+   "sim": 0.811,
+   "chrf": 49.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Why, I'm sure he's proud of it,\" said Dorothy; \"I think I've heard worse music than he does.\""
+  },
+  "38": {
+   "sim": 0.991,
+   "chrf": 81.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Where?\" asked Button-Bright."
+  },
+  "39": {
+   "sim": 0.824,
+   "chrf": 55.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I just forgot. But Mr. Da Capo is certainly a strange person - isn't he? - Perhaps he is the only one unique in the world. \""
+  },
+  "40": {
+   "sim": 0.767,
+   "chrf": 41.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The compliment seemed to please the plump musician, who stretched out his chest, appeared to be prominent, and sang:"
+  },
+  "41": {
+   "sim": 0.537,
+   "chrf": 48.1,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "I don't wear any stripes, but I am a stripe! I don't take the trouble to build up my strains, but, on the other hand, my music is always free of plates or other errors; looking sharp and being natural are minor horrors for me."
+  },
+  "42": {
+   "sim": 0.936,
+   "chrf": 60.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I don't quite get it,\" said Polychrome, with a puzzled look; \"perhaps because I am only used to the music of the spheres.\""
+  },
+  "43": {
+   "sim": 0.974,
+   "chrf": 72.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What is that?\" asked Button-Bright."
+  },
+  "44": {
+   "sim": 0.603,
+   "chrf": 58.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, I think Bali means atmosphere and hemisphere,\" Dorothy explained."
+  },
+  "45": {
+   "sim": 0.994,
+   "chrf": 79.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh,\" said Button-Bright."
+  },
+  "46": {
+   "sim": 0.71,
+   "chrf": 47.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Bou-wou!\" said Toto."
+  },
+  "47": {
+   "sim": 0.738,
+   "chrf": 39.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "But the musician continued to breathe."
+  },
+  "48": {
+   "sim": 0.819,
+   "chrf": 34.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Oom, Bom-Bom; Oom Bom-Bom -"
+  },
+  "49": {
+   "sim": 0.442,
+   "chrf": 17.0,
+   "ratio": 1.52,
+   "why": [
+    "meaning"
+   ],
+   "back": "It was as if it were touching the veins of the man with the hair."
+  },
+  "50": {
+   "sim": 0.889,
+   "chrf": 65.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Stop, can't you?\" he shouted angrily; \"or breathe in a whisper; or put a cloth clip in your nose. Do something!"
+  },
+  "51": {
+   "sim": 0.818,
+   "chrf": 54.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "But the fat man, with a sad face, sang this reply:"
+  },
+  "52": {
+   "sim": 0.874,
+   "chrf": 38.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "They say music has charm and can soothe the savage; so if you feel savage, watch my reel, for it is the true way."
+  },
+  "53": {
+   "sim": 0.731,
+   "chrf": 47.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Then the bald man laughed at this, and when he laughed, he opened his ass-like mouth. Dorothy said:"
+  },
+  "54": {
+   "sim": 0.901,
+   "chrf": 70.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I don't know how good his poetry is, but it seems to fit the notes, so that's the only thing to expect.\""
+  },
+  "55": {
+   "sim": 0.909,
+   "chrf": 59.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I like it,\" said Button-Bright, looking at the musician. His small legs were wide apart. To the surprise of his friends, the boy asked a long question:"
+  },
+  "56": {
+   "sim": 0.851,
+   "chrf": 47.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"If I swallow a mouth-part, what will I be?\""
+  },
+  "57": {
+   "sim": 0.818,
+   "chrf": 64.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"An organette,\" said the man with the grimace. \"But come on, my dear; I think the best thing we can do before the button-braid swallows anything is to continue our journey. We should try to find that Oz country, you know."
+  },
+  "58": {
+   "sim": 0.871,
+   "chrf": 64.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The musician, hearing this speech, quickly sang:"
+  },
+  "59": {
+   "sim": 0.893,
+   "chrf": 48.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "If you go to Oz country, please take me along, because I always look forward to playing the most beautiful song on Ozma's birthday."
+  },
+  "60": {
+   "sim": 0.932,
+   "chrf": 68.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"No,\" said Dorothy; \"we wish to travel alone.\" But if I see Osma, I'll tell her you want to come to her birthday party. \""
+  },
+  "61": {
+   "sim": 0.569,
+   "chrf": 24.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Let's go,\" said the bearded man nervously."
+  },
+  "62": {
+   "sim": 0.754,
+   "chrf": 48.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Pali was dancing far ahead on the road itself and others also turned to follow her. Toto could not catch the plump musician, so he tried to grab the plump leg. Dorothy quickly grabbed the little roaring dog and rushed after the others. They walked faster than usual and managed to escape without hearing the others. They had to climb a cliff and could not avoid the musician's stereotype until they reached the top."
+  },
+  "63": {
+   "sim": 0.565,
+   "chrf": 26.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Oom, bam-bam; oom, bam-bam; dittle-ittle-wittle, oom, bam-bam; oom, bam-bam-ba!"
+  },
+  "64": {
+   "sim": 0.813,
+   "chrf": 58.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "However, as they crossed the crest of the mountain and descended the other side, the sounds gradually faded away, leaving them all very relieved."
+  },
+  "65": {
+   "sim": 0.895,
+   "chrf": 58.7,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"I'm glad I don't have to live with that organ player; are you happy too, Polly?\" said Dorothy."
+  },
+  "66": {
+   "sim": 0.892,
+   "chrf": 35.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes, that is true,\" replied the rainbow daughter."
+  },
+  "67": {
+   "sim": 0.545,
+   "chrf": 39.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"He's good,\" Butson-Bright declared calmly."
+  },
+  "68": {
+   "sim": 0.82,
+   "chrf": 44.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I hope your Princess Osma won't invite him to her birthday party,\" said the man, grumbling; \"why don't you sing for the prince and all his guests will be so angry.\" I had an idea, button-bright; it was like the musician had swallowed a young accordion. \""
+  },
+  "69": {
+   "sim": 0.429,
+   "chrf": 34.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"What is a Guardian?\" the boy asked."
+  },
+  "70": {
+   "sim": 0.782,
+   "chrf": 43.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It was kind of a wrap,\" Dorothy explained, as she put the dog down."
+  },
+  "71": {
+   "sim": 0.696,
+   "chrf": 32.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Pow-wow!\" said Toto, running with a swift sprint to chase down a wasp."
+  }
+ }
+}

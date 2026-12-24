@@ -1,0 +1,766 @@
+{
+ "chapter": 8,
+ "paras": 105,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.772,
+ "paras_detail": {
+  "1": {
+   "sim": 0.705,
+   "chrf": 46.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You're coming at the right time, Mr. Brand, \"Amos's voice said. \"But oh! What did you do to your trousers! What did you do with your bits? You are not very respectable in your appearance."
+  },
+  "2": {
+   "sim": 0.781,
+   "chrf": 65.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "I'm not like that. The jumbled rocks of the coolin left their mark on my shoes, which hadn't been cleaned in a week, and the same hills ripped my jacket off at the shoulder, tore my trousers above the right knee, and stained every part of my clothes with charcoal and moss."
+  },
+  "3": {
+   "sim": 0.7,
+   "chrf": 38.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I threw myself down on the shore near Amos and ignited my tobacco. \"Have you received my message?\" I asked."
+  },
+  "4": {
+   "sim": 0.773,
+   "chrf": 48.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Yes. It has gone to a place we know of with a skilled hand. You managed well, Mr. Brand, but I wish you were back in London. \"He puffed out his smoke, and his thick eyebrows were lowered enough to cover his wary eyes. Then he began to think."
+  },
+  "5": {
+   "sim": 0.668,
+   "chrf": 49.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You cannot go back through Mallaik. I not only understand why, but they are looking for you in that order. When your friends, the police, try to sabotage your plan, you'll have a hard time convincing them. I can send word to the chief constable and get you to London without any hindrance, like a cargo of fish from Iberdene, but that would spoil the good character you have so painstakingly built. Na, na! There is a risk that you will be traveling through Muirtown without any certificates.",
+   "old_ta": "\"நீ மல்லிகே வழியாகத் திரும்பிப் போக முடியாது. ஏன் என்று எனக்குப் புரியவில்லை, ஆனால் அவர்கள் உன்னை அந்த வழியில் தேடிக்கொண்டிருக்கிறார்கள். உன் நண்பர்கள், அதாவது காவல்துறை, உன் திட்டங்களைச் சீர்குலைக்க எங்களால் முடிந்த அனைத்தையும் செய்யும்போது, உன்னால் அவர்களுக்கு விளக்கமளிக்க முடியாமல் இருப்பது ஒரு தொல்லைதரும் விஷயம். நான் தலைமை காவலருக்குத் தகவல் அனுப்பி, ஐபர்டீனில் இருந்து மீன் சரக்கு போல் எந்தத் தடங்கலும் இல்லாமல் உன்னை லண்டனுக்கு அழைத்துச் செல்ல முடியும், ஆனால் அது நீ இவ்வளவு சிரமப்பட்டு உருவாக்கிய நல்ல குணத்தை கெடுத்துவிடும். வேண்டாம், வேண்டாம்! நீ எந்தவிதமான சான்றிதழ்களும் இல்லாமல் முர்டவுன் வழியாக ஆபத்தான பயணத்தை மேற்கொள்ளலாம்.\"",
+   "old_sim": 0.533,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.781,
+   "chrf": 38.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It can't be a big risk,\" I speculated."
+  },
+  "7": {
+   "sim": 0.792,
+   "chrf": 47.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I'm not so sure. Cresson has left Tobermory. He went here yesterday in the jasmine boat, and a little black man went down with him near Kyle. He is still staying at the hotel. They call him Linklater and take him away in a whiskey. He is not good looking. '"
+  },
+  "8": {
+   "sim": 0.452,
+   "chrf": 44.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "But Cresson doesnt doubt me?"
+  },
+  "9": {
+   "sim": 0.415,
+   "chrf": 38.7,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Maybe not. But you won't want to see him here. You don't leave anything to chance. Make sure that everyone on Kresson's team is fully aware of you and has your details down to the nook of your neck."
+  },
+  "10": {
+   "sim": 0.735,
+   "chrf": 42.3,
+   "ratio": 2.18,
+   "why": [],
+   "back": "\"Then they are misunderstanding,\" I replied."
+  },
+  "11": {
+   "sim": 0.658,
+   "chrf": 37.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "I spoke in a metaphorical way, said Amos. \"I noticed your case yesterday and have done my best for you. I wish you could have worn more respectable clothes, but a nice coat will cover up the flaws."
+  },
+  "12": {
+   "sim": 0.788,
+   "chrf": 48.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "From the back of the concert stage, he picked up an antique Gladstone bag and revealed its contents. It had a ragged and rustic style of boulour; a ready-made black cloth cloak worn by a clerk on his way to office; a pair of detachable celluloid cuffs, and a linen collar and tiki. Also, there was a small handbag-like box that the boy carried in his hand."
+  },
+  "13": {
+   "sim": 0.692,
+   "chrf": 47.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"These are your possessions,\" Amos said proudly. \"There are so many models in this small bag. I'll assume you're okay, since I measured you in Glasgow. You have a new name, Mr. Brand, I've got a room for you at the hotel. You are Archibald McCuskey, and you are travelling for Dodd, Sons & Brothers in Edinburgh. Are you familiar with these people? They publish little religious books, which you have been trying to sell to the free Kirk ministers in Skye for Sabbath school presents."
+  },
+  "14": {
+   "sim": 0.802,
+   "chrf": 32.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The thought amused Amos, and he let out his usual sad laugh that made him laugh."
+  },
+  "15": {
+   "sim": 0.797,
+   "chrf": 52.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "I put the hat and the waterproof suit in my bag and put on the bowler and the cloak. They were somewhat similar. Also, the armbands and collar fit perfectly. But here I had a problem, because I had lost my scarf somewhere in the cooler, and Amos, like a seagull, had to hand over the rusty black neckband that decorated his body. It was a bizarre arrangement, in which I felt as if I had worn nothing on earth, but Amos was satisfied."
+  },
+  "16": {
+   "sim": 0.603,
+   "chrf": 52.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Mr. McCaskey, sir, \"he said,\" you are the perfect model for a publisher's journey. You'd better know a few biographical details that you've probably forgotten. You are from Edinburgh, but you were in London for a few years, and that explains the way you speak. You live at 6, Russell Street, near the Meadows, and you're on the Nethergate யு.எஃப். You are an elder in the church of Kirk. If you're involved in the conversation, do you have any special interests that you can pass along to Craig?"
+  },
+  "17": {
+   "sim": 0.939,
+   "chrf": 69.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I recommended the English classics."
+  },
+  "18": {
+   "sim": 0.601,
+   "chrf": 49.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"And very appropriate. You can also try politics. You're better off being a free trader, but you'll have to adapt through Lloyd George. That's a common case, and you should be normal... If I were you, I'd hang around here for a while, only coming to your hotel after dark. Then you can have dinner and go to bed. The Muirtown train leaves at six-thirty in the morning... No, you can't come with me. It's not right that we are seen there. If I met you on the street, I would never pretend that you knew me."
+  },
+  "19": {
+   "sim": 0.85,
+   "chrf": 49.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Amos got into the boat and hurried home. I went to the beach, sat among the rocks, and ate the leftovers after tea time. At dusk, I walked to the riverbank, took a boat, and went to the inn. It was a comfortable place. There was an affectionate old housekeeper who guided me to my room and promised me pork and eggs for dinner, and cold salmon. After a good bath that I needed, I stepped out for a meal in a coffee room lit by a dim paraffin lamp, with a sincere attempt to make my clothes fair."
+  },
+  "20": {
+   "sim": 0.911,
+   "chrf": 48.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "The food was excellent and as I ate, my mind was filled with joy. In two days I will be back in London, near Blaengkraun and a day's drive from Mary's place. I could only imagine the place if I thought of how Mary fits in there. I really liked Biggleswick for her, because I had seen her there. I don't know if it will be love, but it's something I never dreamed of before and now I'm really happy about it. It turned my world pink and golden, made me feel so worth living, that I felt raw as I thought of the days ahead."
+  },
+  "21": {
+   "sim": 0.802,
+   "chrf": 60.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I had just finished dinner when another guest joined me. When viewed in that infamous light, he appeared to be a small, alert man with a thick, black mustache and black hair parted down the middle. He had already eaten and seemed to be hungry for human society."
+  },
+  "22": {
+   "sim": 0.944,
+   "chrf": 56.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He told me he was leaving Portree in three minutes and heading to Leith. A minute later he picked up a card that said \"J. J. Linklater \"and the name Hatherwick Brothers in the corner. His accent betrayed that he was from the West."
+  },
+  "23": {
+   "sim": 0.637,
+   "chrf": 49.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I have been among the breweries,\" he told me. \"Liquor manufacturing is a bad industry in these times. Those who do not drink alcohol lament the shame of the country and the way it lost the war. I am a moderate drinker, but I think it is a shame to spoil the career of good people. If the government wants to stop alcohol, let them buy us. They have allowed good money to be invested in the industry and they should ensure that we get it back. Going the other way will hurt public confidence. That's what I am saying. What if a Labour government thought soap was bad for the nation? Are they going to shut down Port Sunlight? Or are you going to close the nice clothes? Or are you going to close the horse hats? Once they go down that path, there is no end to their stupidity. I say that legal profession is legal profession and it is against public policy to leave it to the mercy of psychopaths. Don't you agree, sir? That's right, I don't know what your name is. \""
+  },
+  "24": {
+   "sim": 0.657,
+   "chrf": 41.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "I told him, and he continued to mutter."
+  },
+  "25": {
+   "sim": 0.855,
+   "chrf": 51.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"We are blenders, doing business of the highest quality, mostly overseas. The war has affected our export trade, but we are not as bad as some. What is your profession, Mr. McCaskey?"
+  },
+  "26": {
+   "sim": 0.47,
+   "chrf": 34.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He was very happy when he heard that."
+  },
+  "27": {
+   "sim": 0.795,
+   "chrf": 52.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Is that so? You're from Dodds! Dude, I was in a book business, then I switched it to a slightly more profitable business. I traveled for three years for Andrew Matheson. You know the name - I forgot the Paternoster row number. I had an ambition to start my own bookstore and make Linklater O'Bailey a big name in the industry. But I got a job offer from Hatherwicks and I wanted to get married, so greed won. I don't regret the change. If it weren't for this war, I would have earned in the four digits with my salary and commissions... My bag is gone. Do you have any rare and valuable items called spunk, Mr. McCaskey?"
+  },
+  "28": {
+   "sim": 0.761,
+   "chrf": 38.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He was a jovial little man, who kept grinning until I told him I was going to bed. If he was the porter of Amos, who was seen with Cresson, I understood how idle the doubts of a wise man could be. He joined Cresson on the ski boat and may have worn the spirit down that Saturday with his laughter."
+  },
+  "29": {
+   "sim": 0.76,
+   "chrf": 54.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I got up early, paid the fare, ate porridge and fresh haddock fish, and walked a few hundred yards to the station. It was a hot, dense morning, the sun was not visible, and the ski hills were surrounded by fog at their base. The three compartments in the mini-train were almost full when I bought the ticket and I opted for the third-class smoke-carriage carrying four players who had just returned from holiday."
+  },
+  "30": {
+   "sim": 0.784,
+   "chrf": 47.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "As the train was getting ready to leave, a latecomer came speeding up the platform and climbed up next to me. My fellow guest at the hotel said, \"Good morning, Mr. McCaskey, \"he said to a roaring reception."
+  },
+  "31": {
+   "sim": 0.919,
+   "chrf": 53.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "We went down the coast through a large valley and then into a vast swampy area with large mountains visible to the north. It was a dull day and I felt my eyes closing in the atmosphere of those lazy and crowded men. I took a short nap, Mr. I woke up to find Linklater had changed his seat and was now beside me."
+  },
+  "32": {
+   "sim": 0.896,
+   "chrf": 37.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"We won't get any Scots until Muirtown,\" he said. \"What kind of samples do you have, and can you read them for me?\""
+  },
+  "33": {
+   "sim": 0.771,
+   "chrf": 62.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I forgot about the models. When I opened the box, there was a collection of strange little books, all in gay bindings. Some were religiously related, with names like Herman's Snow and Cold Siloam; some were innocent stories, like how Tommy saved his pennies, a missionary child in China, and Little Susie and her uncle. There was a biography of David Livingstone, a children's book about oysters, and a richly gilded edition of James Montgomery's poems. I chose Mr. I gave it to Linklater, who laughed and chose the missionary child. \"It's not the reading I'm used to,\" he said. \"I like strong meat - Hal Cain and Jack London. In fact, how do you deal with booksellers in your business? If I had dealt directly with the public like you did when I was in Madison, there would have been trouble."
+  },
+  "34": {
+   "sim": 0.858,
+   "chrf": 57.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The puzzled person started talking about the details of the book trade, which I knew nothing about. He wanted to know under what terms we sold \"children's books,\" what discounts we gave to big wholesalers, and what kind of books we put \"on sale.\" I didn't understand his professional words, and I think I was making a bad impression because he asked me questions about companies I hadn't heard of and I had to give some sort of answer. I told myself that the donkey was harmless and that his opinion of me was unimportant, but as far as I could, I pretended to be immersed in the \"Pilgrim's Progress,\" the pretentious book on models. It opened with the Christian and Hopeful episode in \"Encountered Ground,\" where I was in a deep sleep following the example of the carefree and overbearing man in the closed carriage. I woke up to the sound of a train rolling at the points of a small swampy junction. I sat down, with my eyes closed, immersed in a pleasant slumber, and then secretly saw my friend. He was reading a book in a slightly dull colour, leaving the missionary child, and was referring to the Pencilal passages. His face was deep, it was a fresh face, not the plain, good-natured look of a fluent pakeman, but something sly, purposeful, and terrifying. I was still bent over as if I were sleeping, trying to see what the book was about. But my eyes, however good, could not find anything in the text or title except the strong impression that the book was not written in the English language."
+  },
+  "35": {
+   "sim": 0.785,
+   "chrf": 38.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I suddenly woke up and turned to him. He took his pencil out of his shirt at lightning speed and turned to me with a goofy laugh."
+  },
+  "36": {
+   "sim": 0.893,
+   "chrf": 45.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What is this, Mr. McCaskey? It is a small book. I took this from a rouble. There are fifty more. I paid five shillings for it. This is the Gairman model. But when I was young, I didn't speak any foreign languages. '"
+  },
+  "37": {
+   "sim": 0.804,
+   "chrf": 42.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I flipped the book over, trying not to notice any smugness on my face. It was in German, a small hydrographic map book, which did not have the name of any publisher. The government department was similar to the textbook that it provided to its officers."
+  },
+  "38": {
+   "sim": 0.909,
+   "chrf": 54.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "And I gave it back. \"It will be either German or Dutch. I know very little of anything except French and the Latin I learned at Heriot's Hospital... It's a very slow train, Mr. Linklater. \""
+  },
+  "39": {
+   "sim": 0.647,
+   "chrf": 59.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The soldiers were sleeping when the boy proposed a game of cards. I am the Nethergate யு.எஃப். I refused a little too strongly, remembering being an elder in the church. After that I closed my eyes again because I wanted to think about this new phenomenon."
+  },
+  "40": {
+   "sim": 0.819,
+   "chrf": 48.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It was clear that the man knew German. He has also seen Cresson's presence. I don't believe he suspected me, but I suspected him deeply. It is my duty to do my job properly and not give him any reason to doubt me. He was doing his own thing by keeping me, and I had to pretend to believe what he said. So, I fell asleep and got up to have a discussion about the ethics of selling alcohol. He immediately replied, and explained the reason for the wine very sharply and seriously. The discussion interested the players, and one of them took a bottle and gave it to Linklater to show that he was on his side. I ended by saying sadly that the boy was a good man when he sold books for Alexander Matheson, and that brought the business to an end."
+  },
+  "41": {
+   "sim": 0.788,
+   "chrf": 52.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The train was a record. It stood at every station, tired in the afternoon and sat in the middle of a swamp and thought for an hour. I periodically stretched my head out of the window, smelling the root of the marsh, and as we stood on a bridge I looked at the kendai fish in the brown river pools. Then I took turns sleeping and smoking, and I started to get a craving."
+  },
+  "42": {
+   "sim": 0.934,
+   "chrf": 63.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "One day when I woke up, soldiers were talking about war. There was an argument between a Lance Corporal in the Camerons and a Sapper Private about a minor incident on the Somme."
+  },
+  "43": {
+   "sim": 0.781,
+   "chrf": 50.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I'll tell you from there,\" Cameron said. \"We were getting rid of the Black Watch, Fritz was bombing the road, and we didn't arrive at the border until one o'clock in the morning. Fray Frigouet Circus, at the southern end of High Wood, is five miles away."
+  },
+  "44": {
+   "sim": 0.502,
+   "chrf": 25.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No more than three,\" the dog said firmly."
+  },
+  "45": {
+   "sim": 0.684,
+   "chrf": 23.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh, I'm going to trample it.\""
+  },
+  "46": {
+   "sim": 0.709,
+   "chrf": 35.0,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"It's the same for me. I used the wire connection every day for a week."
+  },
+  "47": {
+   "sim": 0.794,
+   "chrf": 45.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Cameron looked around the company sadly. \"If there was someone else here, this place could be saved. He threw me out. These guys are not good because they joined late. I tell you, it's five miles. \""
+  },
+  "48": {
+   "sim": 0.642,
+   "chrf": 49.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Three,\" said the soldier."
+  },
+  "49": {
+   "sim": 0.726,
+   "chrf": 34.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The tempers rose as each of the squabbling members felt their integrity had been attacked. The heat was too much for the fight and I was sleep-deprived and careless."
+  },
+  "50": {
+   "sim": 0.844,
+   "chrf": 44.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Shut up, you idiot,\" I said. \"It's only six miles, so you're both wrong.\""
+  },
+  "51": {
+   "sim": 0.784,
+   "chrf": 72.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "The tone I spoke was so familiar to the men that it stopped the fight, but it was not the tone of a publisher's passengers. Mr. Linklater sharpened his ears."
+  },
+  "52": {
+   "sim": 0.922,
+   "chrf": 61.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"What is a kilometre, Mr. McCaskey? \"he asked bored."
+  },
+  "53": {
+   "sim": 0.877,
+   "chrf": 80.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Multiply by five and divide by eight to get the miles."
+  },
+  "54": {
+   "sim": 0.803,
+   "chrf": 55.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I was very careful now. I told a long story about a nephew who had been killed in the Battle of the Somme and how I had contacted the War Office about his case. \"And,\" I said, \"I am a good reader of newspapers, and I have read all the books on war. This is a difficult time for all of us, and it would be very helpful if you could take an active interest in the war. That means finding places on the map and reading reports from the hack."
+  },
+  "55": {
+   "sim": 0.878,
+   "chrf": 49.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Exactly,\" he said dryly, and I thought he looked at me with a curious look."
+  },
+  "56": {
+   "sim": 0.823,
+   "chrf": 51.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "A new thought occurred to me. This man was in Cresson's company, and he knew German, and was quite different from what he was openly telling himself. What if he was in our own secret service? I looked blank in the Kyle area and only made a poor impression as a boy-at-work, showing no knowledge of my own profession. I was in an area restricted to the general public; and there was good reason for him to track my movements. He went south, and so did I; it is clear that somehow we must be pleased."
+  },
+  "57": {
+   "sim": 0.946,
+   "chrf": 57.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"We're moving to Muirtown, aren't we?\" I asked. When does the train to the south leave?"
+  },
+  "58": {
+   "sim": 0.66,
+   "chrf": 44.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He looked at a pocket timetable. \"Ten thirty-three. Normally we have to wait for four hours because we have to come at six fifteen. But if this old car comes in at nine, good luck. \""
+  },
+  "59": {
+   "sim": 0.786,
+   "chrf": 47.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He was right. We entered the plains with a thunderous roar from the hills and saw a view of the North Sea. Then a goods train passed through the line and our call was cut off. It was almost dark when we finally entered Muirtown Station and unloaded our cargo of exhausted soldiers."
+  },
+  "60": {
+   "sim": 0.873,
+   "chrf": 50.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I gave Linklater a lavish farewell. \"A pleasure to meet you. See you later on the train to Edinburgh. I'm walking a little farther, and I'm going to have dinner. \"I was determined that the ten-thirty train heading south would leave without me."
+  },
+  "61": {
+   "sim": 0.863,
+   "chrf": 52.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "My idea was to get a bed and a meal in a lonely inn, leave the next morning, and take a slow train. Linklater disappeared towards the guard's van to search for his belongings, and the soldiers sat on their bags feeling completely lost and neglected. It refers to the characteristics of a British soldier on a mission. I gave up my ticket and walked into town without any hindrance, as I arrived on a Northern train."
+  },
+  "62": {
+   "sim": 0.868,
+   "chrf": 55.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "It was market night, and the streets were crowded. Navy blue jackets, folk came to buy supplies, and military personnel of all types crowded the sidewalks. Fish sellers wailed their wares, and a torn pipe in a corner made the night unpleasant. I took a winding route and chose a simple looking public house on a back street. When I inquired to a room, I could not find anyone in authority, but a disorganized woman informed me that there was an empty bed and that I could eat pork and eggs at the bar. So, after banging my head hard against a cross, I stumbled a few steps and entered a small, disgusting place with a smell of spilled beer and old tobacco."
+  },
+  "63": {
+   "sim": 0.836,
+   "chrf": 58.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The promised pork and egg were not available - no eggs were available at Muir Town that night - but I was given cold lamb and a pint of wine. There was no one at the site except two farmers, who were drinking hot whiskey and water and discussing with keen interest the rising prices of fodder products. I had dinner and was preparing to find the location of my bedroom when a dozen soldiers entered through the street door."
+  },
+  "64": {
+   "sim": 0.806,
+   "chrf": 56.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "In an instant the quiet place became a buzz. The men were strictly abstinent from alcohol; but they were in a kind of hospitable mood that demanded some drink. One was ready for the treat; he was the leader of the group, and he was hosting his friends to celebrate the end of the holiday. I couldn't see him from where I was sitting, but his voice was dominant. \"What do you think, mate? Do you want a beer, Andra? I have a pint and a drum. It is better than Wongplong and Wongrooj, Davie. Friend, when I sit in those Estaminds, as they call them, I often wish for a guiding Scots public."
+  },
+  "65": {
+   "sim": 0.812,
+   "chrf": 60.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The sound was familiar to me. I moved my seat to look at the speaker, then hurriedly stepped back. It was the Scots Fusilier who slapped me in the jaw while defending Cresson after the Glasgow meeting."
+  },
+  "66": {
+   "sim": 0.746,
+   "chrf": 26.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "But he found me through a strange accident."
+  },
+  "67": {
+   "sim": 0.574,
+   "chrf": 42.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's that around the corner?\" he shouted, looking at me from the bar. Now that's a strange thing, but you once fought with someone, and for a few seconds, you sat under a glass-like trash can to remember his face. Jack was very good to me."
+  },
+  "68": {
+   "sim": 0.597,
+   "chrf": 28.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Oh my God!\" he cried, \"this is not even a bit of luck! Well, here's the guy I fought in Gleska. Didn't I tell you this? He threw me down, and now I will answer him. I thought I was going to be a big man. No one can beat Gearty Hamilton and never give Gearty a day's respite. Get up, I'm going to break your skull. '"
+  },
+  "69": {
+   "sim": 0.649,
+   "chrf": 27.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I got up on time and looked at him face to face, as calmly as I could."
+  },
+  "70": {
+   "sim": 0.792,
+   "chrf": 55.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"My friend, you are mistaken. I have never seen you before, and I have never been to Glasgow in my life."
+  },
+  "71": {
+   "sim": 0.772,
+   "chrf": 34.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"That was a bad lee,\" said the fusilier. \"You're the guy, and if you're not, you're too much like him to hide!\"",
+   "old_ta": "\"அது ஒரு சாத்தானியமான மறைவிடம்,\" என்று அந்த துப்பாக்கி வீரர் கூறினார். \"நீதான் அந்த ஆள், நீ இல்லையென்றால், நீ அவனைப் போல் இருந்தாய், உனக்கு ஒரு மறைவிடம் தேவைப்பட்டது!\"",
+   "old_sim": 0.354,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "72": {
+   "sim": 0.81,
+   "chrf": 56.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Stop your nonsense!\" I said. \"I have no quarrel with you, and I have other business than fighting with a stranger in a public place.\""
+  },
+  "73": {
+   "sim": 0.595,
+   "chrf": 44.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Is that so? Well, I'll take good care of you. I'm going to beat you, and then you're going to have to fight whether you want it or not. Tom, take my jacket, and see that there is no adulterant in my drink."
+  },
+  "74": {
+   "sim": 0.736,
+   "chrf": 50.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "It was like a hell of a pain because if there was a fight here the police would come and my suspicious condition would be exposed. I thought I could put up a fight because I was sure I could beat the guy a second time, but the worst part was I didn't know where it could go. I may have to fight them all, and that will be a big public scandal. I did my best to speak fairly to my opponent. I offered to serve drinks at the party, saying that we were all good friends. But the gunman's blood boiled, he was ready for a fight, and his comrades encouraged him skillfully. He now took off his robe and jumped in front of me with his double hands."
+  },
+  "75": {
+   "sim": 0.799,
+   "chrf": 50.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "I did the best I could in that situation. My seat was near the steps leading to the other part of the inn. I took off my hat and walked up the stairs, locking the door behind me, before realizing what they were doing. I could hear a single explosion in the bar."
+  },
+  "76": {
+   "sim": 0.784,
+   "chrf": 37.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I slipped into a dark lane. The road led to another road in front of me. The path was like a street-door connecting the inn and the backyard. There were voices in the small hallway that startled me."
+  },
+  "77": {
+   "sim": 0.901,
+   "chrf": 55.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "One of them was Linklater's, but he didn't speak as Linklater did. He spoke in English. I heard someone else speak, who had a Scottish accent, and I thought he was the homeowner. Third, he spoke very quickly and authoritatively, like a police officer. I also heard a phrase from Linklater - \"He calls himself McCaskey.\" Then they stopped, as the commotion from the bar reached the front door. The fusilier and his friends were looking for me at the other entrance."
+  },
+  "78": {
+   "sim": 0.785,
+   "chrf": 54.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The attention of the men in the stadium was diverted and it gave me an opportunity. There is no other option but the back door. I walked through it into a courtyard, stumbled upon a tank of water and came to a point of falling. I put that door so that if someone came through it, they would fall on top of it. A door led me to a deserted storeroom, from which I walked into an alley. Everything was ridiculously easy, but as I started to descend through the passageway I heard a loud noise and angry voices. Someone had gone into the tank, and I believed it must be Linklater. I had a crush on Fusilier Jack."
+  },
+  "79": {
+   "sim": 0.864,
+   "chrf": 49.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "It was as if a moon had been born somewhere, but the path was very dark. I ran left because on the right it was like a crossroads. It took me to a quiet lane lined with two-storeyed shanties, with a street light at one end. So I went the other way, because I didn't want all the people of Muirtown chasing me and yelling at me. I came into a rural lane and also came upon the cab of the chasing vehicle, which must have taken a short cut. They screamed when they saw me, but I was a little startled and I ran fast down that road, hoping I was going into the open."
+  },
+  "80": {
+   "sim": 0.937,
+   "chrf": 56.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "That's where I was wrong. The road took me to the other side of town, and when I began to think I had a good chance, I saw the lights of a signal box ahead of me and the lights of a railway station to its left. The train leaves Edinburgh in half an hour, but I've made it impossible. The chasers behind me were sticking out their tongues like puppies, for they had invited some drunken gentlemen to their party. I did not know where to turn, and that is when I noticed a long line of dim lights outside the station, which may indicate that the coach's mirrors had been unloaded. It had an engine attached to it and was like two freight cars waiting to take off as soon as they arrived. It was a chance, but it was the only chance I saw. I rushed across a barren land, climbed a bank, and was on top of the metals. I bent under the links, turned away from the enemy, and climbed onto the other side of the train."
+  },
+  "81": {
+   "sim": 0.901,
+   "chrf": 54.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Two things happened at the same time. I heard the men chasing me a dozen yards away yelling, and the train accelerated. I climbed onto the footboard and looked into the open window. The box was full of troops, six on one side, two sitting on the floor, and the door locked. I jumped headlong through the window and fell on the neck of the exhausted soldier who had fallen asleep."
+  },
+  "82": {
+   "sim": 0.863,
+   "chrf": 49.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When I was falling down, I came to a conclusion about my behavior. I must have been intoxicated, for I knew that the English soldiers would have endless sympathy for those so captured. They lifted me off the ground, and the man I fell on rubbed his skull and asked for despicable explanations."
+  },
+  "83": {
+   "sim": 0.555,
+   "chrf": 32.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"General,\" I said, \"I beg your pardon. I'm late for this damn train, I have to be in Edinburgh tomorrow, or I'll lose my job. I apologise. If I had hit my friend in the head, I would fix it."
+  },
+  "84": {
+   "sim": 0.868,
+   "chrf": 58.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Hearing this, everyone starts laughing. \"You better accept this, Pete,\" said one. This is the first time anyone has ever offered to kiss your ugly head."
+  },
+  "85": {
+   "sim": 0.866,
+   "chrf": 47.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "One person asked who I was, and I showed up looking for a card case."
+  },
+  "86": {
+   "sim": 0.769,
+   "chrf": 42.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Losh,\" I said. \"Lost, my little bag is gone, and my hat is off. I'm a bad scene, Generalman - a bad warning to get on time for the trains. I am John Johnstone, Messrs. Waters, Brown & Elfgorn, 923 Charlotte Street, Edinburgh Administrative Clerk. I have come north to visit my mother."
+  },
+  "87": {
+   "sim": 0.798,
+   "chrf": 48.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"You must be in France,\" said one."
+  },
+  "88": {
+   "sim": 0.818,
+   "chrf": 55.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I wished I had, but they wouldn't let me. 'Mr. Johnstone,'they said,'you are not clean or good. ' You have varicose veins and a bad heart,'they said. So I said,'Good morning, General. Don't blame me for ruling the country. '"
+  },
+  "89": {
+   "sim": 0.891,
+   "chrf": 57.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "At the time, I occupied the only remaining space on the site. According to the philosophy of their race, men accepted my presence and returned to their own utterances. The train picked up speed and I expected some stops as I thought it would be some special train. Also it was not a foot-over-the-bridge train but something old-fashioned, so I was safe for a while from the unnecessary attention of the conductors. I stretched my legs down to the seat and rested my head on the knees of a strong shooter, ready to make the best of it."
+  },
+  "90": {
+   "sim": 0.776,
+   "chrf": 66.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "My thoughts are not pleasant. I had gotten so far below the surface that I had the feeling of nakedness that occurs in a dream when you think you've gone to the theater in your nightgown. I had three names in two days and so many characters. I felt that I had no home or position anywhere, and was like a stray dog that had everyone's hand and foot against me. It was a bad feeling, not redeemed by any intense fear or knowledge of being involved in some desperate drama. I knew I could easily get to Edinburgh, and if the police bothered, as they do, sending a wire to Scotland Yard would end things in a few hours. There is no doubt that there is a physical risk to restore my dignity. Worse, Ivory would hear about me being made a friend by the authorities, and the part I agreed to play would become impossible. He will surely listen. I have great respect for his intelligence service."
+  },
+  "91": {
+   "sim": 0.764,
+   "chrf": 52.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Anyway, that was enough. So far I have done well. I've undoubtedly put Cresson aside. I found out what Bullivant wanted to know, and I should have returned to London without the pomp and pageantry and won the game. I said everything to myself, but it didn't excite my mind. I felt bad, hunched over, and very cold about my feet."
+  },
+  "92": {
+   "sim": 0.88,
+   "chrf": 53.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "But I have a strong will. It doesn't let me give up on anything. I will not give up until I have completely given it up. The odds were against me. The Scottish police took an active interest in my movements and were ready to receive me at the end of my journey. As Amos observed, I have spoiled my hat, and my clothes are not respectable. The night before I had done away with a four-day beard, but I cut myself in the attempt. Also, I looked more like a carpenter than a normal boy with my face and tangled hair affected by the bad weather. I longed for my portmanteau at the Pentland Hotel in Edinburgh, the elegant blue Serge dress and the clean linen towels. This is not a case of a trick play, as I have no cards. But I was determined not to give up. I would get off wherever the train stopped, and the rest would depend on my own wits and the fortunes of the British army."
+  },
+  "93": {
+   "sim": 0.794,
+   "chrf": 50.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The opportunity came when we stopped at a small meeting just before dawn. I yawned and tried to open the door, not remembering that it was locked. Immediately I stretched my legs out of the window on the opposite side of the platform, and Seaforth, who was in a daze, stopped me and said that he thought I was going to kill myself."
+  },
+  "94": {
+   "sim": 0.747,
+   "chrf": 37.6,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Let me go,\" I said. I will be right back."
+  },
+  "95": {
+   "sim": 0.566,
+   "chrf": 34.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Let him fight, you sportsman,\" said another voice. \"You know how it would be if a man got drunk and went berserk. The breeze will clear him.",
+   "old_ta": "\"அவனை விட்டுடு, ஜாக்,\" என்று இன்னொரு குரல் சொன்னது. \"ஒருத்தன் குடித்துவிட்டு வெறித்துப் போயிருந்தால் எப்படி இருப்பான் என்று உனக்குத் தெரியுமா. அந்த காடு காற்று அவனை தெளிவாக்கும்.\"",
+   "old_sim": 0.51,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "96": {
+   "sim": 0.895,
+   "chrf": 62.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I was released, then did some gymnastics and went through the back of the train. As I climbed onto the platform it began to move, and a face appeared out of one of the rear compartments. It was Linklater, and he recognized me. He tried to leave, but an angry porter slammed the door. I heard him protest and he held his head out until the train was around the bend. It ruined my game. He will report to the police from the next station."
+  },
+  "97": {
+   "sim": 0.882,
+   "chrf": 61.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "There was only one passenger in that clean, empty, cold place. He was a lean young man, with a small bag and a gun case. His clothes were beautiful, wearing a green homburg hat, an elegant green tweed coat, and brightly polished boots like a horse chestnut. I saw his picture when he handed over his ticket, and to my surprise, I recognized him."
+  },
+  "98": {
+   "sim": 0.62,
+   "chrf": 49.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When I submitted myself to the official viewing in a damaged and dislocated condition, the station manager gave me a look. I tried to speak in an authoritative tone."
+  },
+  "99": {
+   "sim": 0.751,
+   "chrf": 39.8,
+   "ratio": 0.82,
+   "why": [],
+   "back": "Who was the man who went out?"
+  },
+  "100": {
+   "sim": 0.582,
+   "chrf": 61.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "What's your ticket?"
+  },
+  "101": {
+   "sim": 0.853,
+   "chrf": 53.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I have no time to shop in Muirtown, and as you can see I have left my possessions. Take it off the pound and I'll be back for retail. I should like to know if it was Sir Archibald Roylanza. '"
+  },
+  "102": {
+   "sim": 0.769,
+   "chrf": 52.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He looked at the note with suspicion. \"I think that's the name. He is a captain at Flea's school. What did you ask him?"
+  },
+  "103": {
+   "sim": 0.711,
+   "chrf": 45.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I ran out of the booking office, where I saw my boss getting ready to board a big grey motor car."
+  },
+  "104": {
+   "sim": 0.821,
+   "chrf": 55.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Archie,\" I shouted, hitting him on the shoulders."
+  },
+  "105": {
+   "sim": 0.8,
+   "chrf": 36.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He suddenly looked back. \"What is this! Who are you? \"Then a mark appeared on his face. He shouted in joy. \"My dear aunty! You're playing Charlie Chaplin! Can you take me anywhere, sir?"
+  }
+ }
+}

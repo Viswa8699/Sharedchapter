@@ -14,9 +14,9 @@
 | chapter 6 | Toomai of the Elephants | யானைகளின் தூமை | Elephant's Dread | 0.51 |
 | chapter 7 | Her Majesty’s Servants | அரசி மாட்சிமை பொருந்தியவரின் ஊழியர்கள் | Servants of Her Majesty | 0.98 |
 
-## சந்தேகமான பத்திகள்: 13
+## சந்தேகமான பத்திகள்: 12
 
-சோதித்த பத்திகள் 968, சந்தேகம் 30, bot தானே சரிசெய்தது 18, இன்னும் சந்தேகம் 13.
+சோதித்த பத்திகள் 968, சந்தேகம் 30, bot தானே சரிசெய்தது 18, இன்னும் சந்தேகம் 12.
 
 ### அத்தியாயம் 2, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
 
@@ -41,14 +41,6 @@
 **தமிழ்:** "அட! காட்டுச் சட்டம் என்ன சொல்கிறது பாலு?"
 
 **தமிழ் சொல்வது (back-translation):** "Oh! What does the wilderness law say?
-
-### அத்தியாயம் 3, பத்தி 110 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
-
-**English:** “Look well, O Wolves. Have I kept my word?” said Mowgli when he had finished; and the wolves bayed “Yes,” and one tattered wolf howled:
-
-**தமிழ்:** "ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ "நான் சொன்னதைச் செய்தேனா?" என்று மோக்லி முடித்ததும் ஓநாய்கள் "ஆம்" என்று கத்தின. ஒரு கந்தல் ஓநாய் "ஓ" என்று அலறியது.
-
-**தமிழ் சொல்வது (back-translation):** "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, A ravening wolf shouted "Oh!"
 
 ### அத்தியாயம் 5, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 

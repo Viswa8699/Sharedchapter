@@ -5,13 +5,13 @@
 | புத்தகம் | பத்திகள் | சந்தேகம் | தானே சரிசெய்தது | இன்னும் சந்தேகம் | சராசரி ஒற்றுமை |
 |---|---|---|---|---|---|
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
-| [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 4 | 0.84 |
+| [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 3 | 0.84 |
 | [ஆர்தர் மன்னரின் அரசவையில் ஒரு அமெரிக்கன்](verify/a-connecticut-yankee-in-king-arthurs-court.md) | 1900 | 77 | 38 | 47 | 0.78 |
 | [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
 | [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
 | [இரு நகரங்களின் கதை](verify/a-tale-of-two-cities.md) | 3258 | 151 | 65 | 95 | 0.78 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
-| [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 56 | 0.81 |
+| [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 55 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [ஆலன் குவாட்டர்மெயின்](verify/allan-quatermain.md) | 1101 | 20 | 10 | 10 | 0.82 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
@@ -21,9 +21,9 @@
 | [தீவின் அன்னே](verify/anne-of-the-island.md) | 1769 | 37 | 18 | 21 | 0.81 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
-| [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 43 | 0.79 |
+| [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 42 | 0.79 |
 | [பணம் ஈட்டும் கலை](verify/art-of-money-getting.md) | 135 | 3 | 2 | 2 | 0.84 |
-| [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 46 | 0.82 |
+| [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 45 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
@@ -47,10 +47,11 @@
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
-| [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 61 | 0.80 |
-| [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 12 | 0.82 |
+| [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 60 | 0.80 |
+| [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 11 | 0.82 |
 | [கிரிம் சகோதரர்களின் தேவதைக் கதைகள்](verify/grimms-fairy-tales.md) | 810 | 4 | 3 | 1 | 0.87 |
 | [கல்லிவரின் பயணங்கள்](verify/gullivers-travels.md) | 632 | 8 | 5 | 3 | 0.83 |
+| [ஹாஜி முராத்](verify/hadji-murad.md) | 1109 | 30 | 11 | 21 | 0.84 |
 | [கடின காலங்கள்](verify/hard-times.md) | 2215 | 90 | 47 | 50 | 0.78 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
@@ -63,15 +64,15 @@
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
-| [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 34 | 0.80 |
-| [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 13 | 0.80 |
-| [அப்படியே சொன்ன கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 9 | 0.81 |
+| [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
+| [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
+| [அப்படியே சொன்ன கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 8 | 0.81 |
 | [கடத்தப்பட்டவன்](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
 | [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
-| [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 67 | 0.81 |
-| [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 4 | 0.81 |
+| [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
+| [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 3 | 0.81 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
 | [மான்ஸ்ஃபீல்டு பார்க்](verify/mansfield-park.md) | 1792 | 18 | 11 | 8 | 0.86 |
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
@@ -81,17 +82,18 @@
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
+| [மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்](verify/mr-standfast.md) | 1940 | 57 | 35 | 27 | 0.80 |
 | [என் நினைவுகள்](verify/my-reminiscences-tagore.md) | 670 | 5 | 4 | 3 | 0.84 |
-| [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 1 | 0.86 |
+| [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 0 | 0.86 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
-| [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 15 | 0.82 |
+| [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 14 | 0.82 |
 | [இணக்கம்](verify/persuasion.md) | 1009 | 8 | 5 | 6 | 0.85 |
 | [பீட்டரும் வெண்டியும்](verify/peter-and-wendy.md) | 1654 | 30 | 12 | 18 | 0.84 |
 | [ஓபரா மாளிகையின் பேய்](verify/phantom-of-the-opera.md) | 2328 | 72 | 34 | 42 | 0.80 |
 | [பினோக்கியோவின் சாகசங்கள்](verify/pinocchio.md) | 1739 | 44 | 18 | 27 | 0.83 |
-| [பாலியானா](verify/pollyanna.md) | 1923 | 56 | 29 | 32 | 0.81 |
+| [பாலியானா](verify/pollyanna.md) | 1923 | 56 | 29 | 31 | 0.81 |
 | [ஏழை மக்கள்](verify/poor-folk.md) | 321 | 1 | 0 | 1 | 0.82 |
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
@@ -102,12 +104,12 @@
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
 | [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
 | [அறிவும் உணர்ச்சியும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
-| [அவள்](verify/she.md) | 1251 | 45 | 22 | 29 | 0.80 |
+| [அவள்](verify/she.md) | 1251 | 45 | 22 | 19 | 0.80 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சைலஸ் மார்னர்](verify/silas-marner.md) | 813 | 22 | 16 | 12 | 0.81 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
-| [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 8 | 0.81 |
+| [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
 | [டர்பர்வில் குடும்பத்து டெஸ்](verify/tess-of-the-durbervilles.md) | 3223 | 68 | 32 | 40 | 0.80 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
@@ -116,14 +118,17 @@
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
-| [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 62 | 0.78 |
+| [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 0 | 0.78 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
+| [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
+| [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 7 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
+| [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 6 | 0.82 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
@@ -143,6 +148,7 @@
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
+| [ஓஸுக்குப் போகும் பாதை](verify/the-road-to-oz.md) | 1240 | 18 | 8 | 12 | 0.83 |
 | [கருஞ்சிவப்பு எழுத்து](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [ஸ்கார்லெட் பிம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
@@ -150,15 +156,15 @@
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [டார்சனின் மகன்](verify/the-son-of-tarzan.md) | 1389 | 24 | 15 | 12 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
-| [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 24 | 0.81 |
+| [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
-| [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 22 | 0.78 |
+| [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [வில்லோ மரங்களில் காற்று](verify/the-wind-in-the-willows.md) | 918 | 16 | 11 | 6 | 0.83 |
-| [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 12 | 0.84 |
-| [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 8 | 0.86 |
+| [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 11 | 0.84 |
+| [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 7 | 0.86 |
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
@@ -170,4 +176,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 223478 | 5578 | 2686 | 3098 | |
+| **மொத்தம்** | 232644 | 5817 | 2803 | 3146 | |

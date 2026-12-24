@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்** (mr-standfast) published: 1940 paragraphs, 27 still suspect
+- ✅ **காலம் மறந்த நிலம்** (the-land-that-time-forgot) published: 1359 paragraphs, 6 still suspect
+- ⏸️ **இரும்புக் குதிகால்** (the-iron-heel) held back: chapter 2: words repeated: "சரி," என்றார் அவர். "பார்க்கலாம். சிகாக…
+- ✅ **வெற்று ஊசி** (the-hollow-needle) published: 2253 paragraphs, 66 still suspect
+- ✅ **ஹாஜி முராத்** (hadji-murad) published: 1109 paragraphs, 21 still suspect
+- ✅ **ஓஸுக்குப் போகும் பாதை** (the-road-to-oz) published: 1240 paragraphs, 12 still suspect
+
+## 2026-12-24
 - ✅ **கடவுள்களின் உணவு** (the-food-of-the-gods) published: 1832 paragraphs, 0 still suspect
 
 ## 2026-12-24

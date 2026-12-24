@@ -23,17 +23,9 @@
 | chapter 15 | Rewards | சாதனைகள் | Achievements | 0.55 |
 | chapter 16 | The New Ruler | புதிய அரசன் | The new king | 0.62 |
 
-## சந்தேகமான பத்திகள்: 22
+## சந்தேகமான பத்திகள்: 21
 
-சோதித்த பத்திகள் 1318, சந்தேகம் 40, bot தானே சரிசெய்தது 20, இன்னும் சந்தேகம் 22.
-
-### அத்தியாயம் 1, பத்தி 71 — பொருள் மாறியிருக்கலாம், தேவையில்லாத வரிகள் / திரும்பத் திரும்ப (ஒற்றுமை 0.33)
-
-**English:** Had they pulled in below me they must surely have seen me against the faint glow of light ahead, but from where they finally came to rest I was as secure from detection as though miles separated us.
-
-**தமிழ்:** அவர்கள் எனக்குக் கீழே இழுத்து வந்திருந்தால், அவர்கள் நிச்சயமாக முன்னால் மங்கலான ஒளியின் எதிரில் என்னைப் பார்த்திருக்க வேண்டும், ஆனால் அவர்கள் இறுதியாக எங்கிருந்து ஓய்வெடுத்தார்களோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ, எங்கிருந்து நாங்கள் ஓய்வெடுத்தோமோ,
-
-**தமிழ் சொல்வது (back-translation):** If they had come after me, they would certainly have seen me in the dim light ahead, but they were finally resting from where we had come, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from where we had come to rest, from
+சோதித்த பத்திகள் 1318, சந்தேகம் 40, bot தானே சரிசெய்தது 20, இன்னும் சந்தேகம் 21.
 
 ### அத்தியாயம் 2, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.45)
 

@@ -1,0 +1,856 @@
+{
+ "chapter": 17,
+ "paras": 118,
+ "suspect_before": 5,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.23,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.841,
+   "chrf": 79.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "He pointed to the skid on the table."
+  },
+  "2": {
+   "sim": 0.711,
+   "chrf": 63.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Have you seen the orders?"
+  },
+  "3": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.0,
+   "why": [],
+   "back": "I nodded."
+  },
+  "4": {
+   "sim": 0.743,
+   "chrf": 35.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"A long time has passed. You should be happy because I think your role was the hardest. Won't you tell me about it one day? '"
+  },
+  "5": {
+   "sim": 0.746,
+   "chrf": 59.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The man's face was sincere and kind, and it was like that of the engineer Gaudian whom I had met in Germany two years before. But his eyes fascinated me because they were those of a dreamer and a fanatic who would not stop his search as long as he lived. I thought Ivory chose her colleague well."
+  },
+  "6": {
+   "sim": 0.683,
+   "chrf": 60.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"My work is not done yet,\" I said. \"I came here to see Celeus.\""
+  },
+  "7": {
+   "sim": 0.785,
+   "chrf": 94.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He will be back tomorrow evening."
+  },
+  "8": {
+   "sim": 0.829,
+   "chrf": 56.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"It's too late. I need to see him right away. He has gone to Italy, and I must meet him somehow."
+  },
+  "9": {
+   "sim": 0.838,
+   "chrf": 51.9,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"You know your duty well,\" he said anxiously."
+  },
+  "10": {
+   "sim": 0.799,
+   "chrf": 27.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But I need your help. I have to catch him in Santa Ciara because it's a matter of survival. Can I get a car?"
+  },
+  "11": {
+   "sim": 0.791,
+   "chrf": 62.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"It's mine. But there is no driver. Chelius took him away."
+  },
+  "12": {
+   "sim": 0.808,
+   "chrf": 56.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I can drive the car alone, I know the road. But I don't have a pass to cross the border line. '"
+  },
+  "13": {
+   "sim": 0.866,
+   "chrf": 49.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"It can be easily delivered,\" he said, smiling."
+  },
+  "14": {
+   "sim": 0.849,
+   "chrf": 51.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "There were some fake books on a bookshelf. He opened it and saw a small cupboard, from which he took a tin box. From some papers he took out something that seemed to be already signed."
+  },
+  "15": {
+   "sim": 0.905,
+   "chrf": 47.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"What's your name?\" he asked."
+  },
+  "16": {
+   "sim": 0.953,
+   "chrf": 67.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Call me Hans Gruber, from the town of Brieg,\" I said. I am traveling to pick up my master who is in the timber business."
+  },
+  "17": {
+   "sim": 0.416,
+   "chrf": 9.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Your visit?"
+  },
+  "18": {
+   "sim": 0.774,
+   "chrf": 61.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I shall return to my old course,\" I said mysteriously; and if he knew what I meant, it was more than I."
+  },
+  "19": {
+   "sim": 0.878,
+   "chrf": 64.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He finished the sheet and handed it to me. \"It will take you through the border posts. Now about the car. The servants will be in bed because they have prepared for the long journey, but I will show you. There is enough petrol to take you to Rome."
+  },
+  "20": {
+   "sim": 0.953,
+   "chrf": 61.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He led me through the hall, opened the front door, and we walked across the snow-covered lawn to the garage. The place was empty, but there was a big car with signs of having come from the muddy lowlands. I was happy and saw that it was the Daimler type of car I knew. I turned on the lights, started the engine, and drove down the road."
+  },
+  "21": {
+   "sim": 0.95,
+   "chrf": 50.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You'll need an overcoat,\" he said."
+  },
+  "22": {
+   "sim": 0.733,
+   "chrf": 88.5,
+   "ratio": 1.75,
+   "why": [],
+   "back": "I never wear them."
+  },
+  "23": {
+   "sim": 0.947,
+   "chrf": 48.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Food?"
+  },
+  "24": {
+   "sim": 0.89,
+   "chrf": 74.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I have some chocolate. I'll have breakfast at Santa Ciara."
+  },
+  "25": {
+   "sim": 0.847,
+   "chrf": 58.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Well, God will be with you!\""
+  },
+  "26": {
+   "sim": 0.719,
+   "chrf": 60.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "A minute later, I rushed along the lake shore towards the village of St. Anton."
+  },
+  "27": {
+   "sim": 0.891,
+   "chrf": 49.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I stood in the hut on the hill. Peter is not in bed yet. He was sitting by the fire trying to read, but the look on his face showed that he was eagerly waiting for me to arrive."
+  },
+  "28": {
+   "sim": 0.468,
+   "chrf": 38.4,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "I closed the door and said, \"Grandpa, we're in big trouble.\" In a dozen sentences, I told him what had happened that night, Ivory's plan, and my urgent work."
+  },
+  "29": {
+   "sim": 0.636,
+   "chrf": 57.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"You want a share,\" I shouted. \"Well, everything depends on you now. I'm going to go find Ivory, God knows what will happen. Until then, you'll have to go to Blenkron and tell him what I said. He must somehow ஜி.எச்.கியிடம் tell this message. You have to catch the wild birds before they go. I don't know how, but he must. Tell him that everything is in your hands and I am leaving from here. I must save Mary, and if God is willing, I will be at peace with Ivory. But the big job is for Blenkraun - and it's for you. Somehow he made a bad mistake and the enemy got ahead of him. He'll have to bleed to fix it somehow. My God, Peter, this is a very important moment in our lives. I don't see any light, but we shouldn't miss any opportunity. I leave everything to you. \""
+  },
+  "30": {
+   "sim": 0.89,
+   "chrf": 59.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I spoke like a man in a fever, because I was not properly sane after what I had been through. The silence I had in the Pink House was a crazy silence. I can still see Peter standing in the lamp light, supporting the back of the chair, eyebrows curled, and slowly scratching the tip of his left ear, as he always does in moments of excitement. His face was brimming with happiness."
+  },
+  "31": {
+   "sim": 0.746,
+   "chrf": 27.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Don't be afraid, Dick,\" he said. \"Everything will be fine. We will make a plan. '"
+  },
+  "32": {
+   "sim": 0.711,
+   "chrf": 30.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Even after that, the ghost of unrest kept chasing me, and I headed back to the pass leading to Italy."
+  },
+  "33": {
+   "sim": 0.916,
+   "chrf": 68.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The fog was absent from the sky, and the stars shone brightly. The moon, now at the end of the first quarter, began to fade into the gap in the hills, and I climbed the low col from St. Anton's Valley to the great stop. The frost and hard snow were blasting under my wheels, but there was also a sense of wind that foretold the storm. I wondered if I should run in the snow on the high mountains. The whole land was in a deep silence. There was no light in the hamlets I passed through, and not a soul on the highway."
+  },
+  "34": {
+   "sim": 0.813,
+   "chrf": 49.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "At the stop I joined the main road and turned left into the narrow valley bed. The road was in excellent condition, and as I drove through the snow-covered pine forests, I came upon a land where the mountains were close. The highway meandered around corners of large rocks or along the edges of dangerously deep canyons. There was only a row of wooden poles to protect it from emptiness. In some places the snow was walled on both sides, where the road was left open by human labour. In other areas it was thinner, and in the dim light it looked as if one were walking through open grasslands."
+  },
+  "35": {
+   "sim": 0.882,
+   "chrf": 53.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Slowly, my mind began to clear, and I could look around at my problem. I pushed the situation out of my mind. Blenkron has to deal with it as best he can. It was up to him to deal with the wild birds, and Ivory was my only job. Early in the morning he reaches Santa Ciara, where he finds Mary. Beyond that, I can't imagine anything. She will be alone - I can count on his intelligence for that; he will try to persuade her to come with him, or convince her with some false story. With God's trust, I would come to the last moment of the interview, cursing the steep slopes I was climbing at the thought, and longing for some magic that would lift Daimler beyond the peak and make him flow down the slope towards Italy."
+  },
+  "36": {
+   "sim": 0.742,
+   "chrf": 55.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I think it was three and a half when I saw the lights of the border police station. The air was a little softer than the valleys, and there was a thin layer of snow on my right cheek. As I approached, two sleepy Swiss guards with their guns jammed out."
+  },
+  "37": {
+   "sim": 0.791,
+   "chrf": 47.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "They took my pass into the hut and gave me a tense quarter of an hour until they could check it. The play was repeated fifty yards away on the Italian border. To my surprise, the guards were talking. I acted more foolish, acting as an angry servant, and answering in one word."
+  },
+  "38": {
+   "sim": 0.897,
+   "chrf": 58.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You're on time, my friend,\" said one in German. \"The weather is getting worse and the pass will be closed soon. It is as cold as last winter in Tonle. Remember, Giuseppe?"
+  },
+  "39": {
+   "sim": 0.892,
+   "chrf": 55.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But eventually they let me go ahead. For a while I went slowly and carefully, as the road had many turns on the hilltop, and the snow was a mess to the eyes. A short distance later there was a sharp drop and I stopped Daimler. The cold grew colder, and I trembled a little; the snow became a wet white mist around the gleaming headlights; and ever the road descended, now long curves, now steep narrow gorges, until I felt a valley opening towards the south. Having lived in the wilderness for a long time, I have some sort of sense of the landscape without eye-witnessing it, and I know where the valley narrows or widens, even if it is pitch black."
+  },
+  "40": {
+   "sim": 0.772,
+   "chrf": 53.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I was restless, but I had to go slowly. Because after the first speed down the hill, I realized that if I wasn't careful, I would crash the car and spoil everything. The road surface on the southern slope of the hills was a thousand times worse than on the other slope. I slipped and slid sideways and once scratched the edge of the gorge. It was more frustrating than climbing up because then Daimler tried her best and went straight but now I had to hold her back because of my incompetence. The time I got down from Stop Peak was one of the hardest I've ever had to go through."
+  },
+  "41": {
+   "sim": 0.838,
+   "chrf": 55.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Suddenly I came running from bad weather to a different climate. The sky above me was clear, and I saw the dawn approaching. The first pine trees started and finally came a straight slope where I could park the car. I began to search my very tired mind, and to calculate how far I still had to travel... Then, without any prior notice, a new world arose around me. Suddenly, white figures rose like ghosts in the twilight, peaks, pins and ice domes, their bottom fading into shadow, but their tops burning until they shone like jewels. I had never seen such a sight, and the miracle drove the anxiety out of my heart for a moment. And, it gave me the confidence of a win. I was back in the clear air, and surely in this diamond sky the evil things that love darkness must be defeated..."
+  },
+  "42": {
+   "sim": 0.832,
+   "chrf": 38.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Then, a mile away, I saw the small square with the red roof, which I knew would be Santa Ciara's inn."
+  },
+  "43": {
+   "sim": 0.864,
+   "chrf": 57.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Unfortunately, I met my fate here. I became carefree now and looked at the house rather than the road. At one point the hillside collapsed - it must have happened recently, because the road was well maintained - and I noticed it only after I fell down that slope. I slid to the right and turned into a very wide curve, braking before I could realise the car was on the far edge, but I had to leave the road to avoid the car reversing. I slid down a steep slope into a meadow, where through my own sin I hit a jar at the base of a tree, which threw me out of my seat and nearly broke my arm. I knew what had happened before I checked the car. The front axle was curved, and the front wheel was badly bent."
+  },
+  "44": {
+   "sim": 0.679,
+   "chrf": 48.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I don't have time to complain about my stupidity. I came back to the road and started running at my full speed. Ivory's rifle didn't fit me in the joint well, so I was very stiff, but I realized that it slowed my speed down and wasn't a big bother. My whole mind was on the house in front of me and what might happen there."
+  },
+  "45": {
+   "sim": 0.799,
+   "chrf": 48.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "There was a man at the door of the inn. When he saw my figure, he moved to meet me. He was known as Lanchalot Wake. The sight reassured me."
+  },
+  "46": {
+   "sim": 0.683,
+   "chrf": 25.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "But I was scared to see his face. The face is as withered as if asleep, and the eyes are on fire."
+  },
+  "47": {
+   "sim": 0.52,
+   "chrf": 47.1,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Hanne,\" he cried, \"what does it mean in the name of God?\""
+  },
+  "48": {
+   "sim": 0.863,
+   "chrf": 38.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Where's Mary?\" I asked breathlessly, remembering when I held the seam of his coat."
+  },
+  "49": {
+   "sim": 0.899,
+   "chrf": 53.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He dragged me to a stone wall on the roadside."
+  },
+  "50": {
+   "sim": 0.857,
+   "chrf": 59.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I don't know,\" he said in a hoarse voice. \"We received an order this morning asking you to come here. We were in Chiavagno, where Blenkron told us to wait. But last night Mary disappeared... I found out that she had hired a cab and had arrived early. I followed right away and got here an hour ago, but she wasn't there... The woman who looks after the place has gone abroad and there are only two old servants. They tell me that Mary was late getting here and came early in the morning with a man at a closed car stop. They say that he asked permission to see the young woman, that they talked for a while, and then she went with him in the car down the valley... I should have told you about it on the way up... There have been some bad things that I have not been able to find. Who's that man? Who is that man?"
+  },
+  "51": {
+   "sim": 0.573,
+   "chrf": 43.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He looked at me as if he was slapping me.",
+   "old_ta": "அவன் என்னைக் கழுத்தை நெரித்து கொல்ல நினைப்பது போல் இருந்தது.",
+   "old_sim": 0.516,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "52": {
+   "sim": 0.725,
+   "chrf": 51.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I can tell you that,\" I said. \"That's it.\""
+  },
+  "53": {
+   "sim": 0.754,
+   "chrf": 32.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He seemed to be unaware for a moment. Then he suddenly rose and scolded like a warrior. \"You've spoiled it, just as I expected. I know that no good will come of your hellish amusements. \"He dedicated me, Blenkron, the British Army, Ivory, and all the others to Satan."
+  },
+  "54": {
+   "sim": 0.711,
+   "chrf": 34.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I'm angry. \"Please sit down,\" I said, \"Listen to me.\" I told him what was going on at Pink Salai. He put his hand on my head and asked me to speak. That's not just a saying."
+  },
+  "55": {
+   "sim": 0.736,
+   "chrf": 43.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"That underground train!\" he murmured. \"I'm crazy when I think about it. Hanne, why are you so quiet? She is in the hands of the devil, the wisest man in the world, and you are silent. You must be a rabid lunatic."
+  },
+  "56": {
+   "sim": 0.83,
+   "chrf": 62.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If it's something useful I will be, but I did all my cheering last night at Ivory Terrain. We've got to pull ourselves together, Wake. First, I believe in Mary on the other side of eternity. She went with him of her own free will. I don't know why, but she must have had a reason, and be sure it was a good reason, because she is smarter than you and me... We have to follow her somehow. Ivory goes to Germany, but his route is through the Pink Chalet, because he hopes to take me there. He has descended the valley; so he goes to Switzerland via Marjolana. It is a long circuit and takes him all day. I don't know why he chose that route, but that's the truth. We have to get back through the stop. '"
+  },
+  "57": {
+   "sim": 0.89,
+   "chrf": 55.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"How did you get here?\" he asked."
+  },
+  "58": {
+   "sim": 0.864,
+   "chrf": 58.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That is our misfortune. I arrived in a first-class six-cylinder Daimler, which is now lying wrecked in a meadow a mile away. We have to walk. \""
+  },
+  "59": {
+   "sim": 0.582,
+   "chrf": 22.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"And we can't do that to you. It will take more time. Not only that, but you have to cross the border line."
+  },
+  "60": {
+   "sim": 0.895,
+   "chrf": 59.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I thought sadly that if I had thought of anything else at the time but going to Santa Ciara, I might have received a passport from a Portuguese Jew who had been turned away."
+  },
+  "61": {
+   "sim": 0.803,
+   "chrf": 54.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Then we must go around the hillside and avoid the guards. There's no use in creating difficulties, Wake. We are in a very critical situation, but we must continue to try until we die. Otherwise, I will take your advice and go mad. \""
+  },
+  "62": {
+   "sim": 0.747,
+   "chrf": 47.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "If you go back to St. Anton, you will find that the house is closed and the passengers have left several hours before by subway train."
+  },
+  "63": {
+   "sim": 0.678,
+   "chrf": 31.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Very possible. But, my friend, there is always a chance. Don't give up until the game is over. '"
+  },
+  "64": {
+   "sim": 0.937,
+   "chrf": 65.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Leave your proverbial philosophy, Mr. Look up, Martin Tupper."
+  },
+  "65": {
+   "sim": 0.8,
+   "chrf": 51.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He spent one morning perched on a wall, staring out at the crevice in the snow across the valley. Part of the high peak has steeply declined into a crevasse and risen again into a long, beautiful ice rink. Everything was still in deep shadow below the fault, but from the arrangement of the slopes, I guessed that a subsidiary glacier was leading from it to the main glacier at the mouth of the river."
+  },
+  "66": {
+   "sim": 0.901,
+   "chrf": 59.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"That was the Colle delle Rondini,\" he said, \"the goal of the Swallows. It runs straight up to Stabthal near Grunewald. On a good day I have finished it in seven hours, but this is not the road for winter. Of course this has been done before, but not often. ... However, if the weather cooperates, it could go even now, taking us to St. Antons by evening. I wonder. \"- He looked at me with a measured look.\" I wonder if you can. \""
+  },
+  "67": {
+   "sim": 0.491,
+   "chrf": 12.3,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "I was losing my erection, so I was very eager to work on my body."
+  },
+  "68": {
+   "sim": 0.972,
+   "chrf": 57.6,
+   "ratio": 2.03,
+   "why": [],
+   "back": "\"If I can do it, you can do it,\" I said."
+  },
+  "69": {
+   "sim": 0.843,
+   "chrf": 49.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No. You're wrong. You are a great man, but you are not a mountaineer, and the ice of Colle delle Rondini requires knowledge. If there is no other option, it would be crazy to risk it with a new person. But it seems I have no choice, so I'm going to do it. A rope and axe can be purchased at the inn. Do you like it?"
+  },
+  "70": {
+   "sim": 0.875,
+   "chrf": 36.6,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"You're right. You say seven hours. We have to finish it in six hours."
+  },
+  "71": {
+   "sim": 0.853,
+   "chrf": 51.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"You'll be polite and modest when you get on the ice,\" he said sternly. \"It is better that we eat breakfast, for God knows when we will eat again.\""
+  },
+  "72": {
+   "sim": 0.821,
+   "chrf": 49.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "We left the inn five minutes before nine o'clock at night. The sky was cloudless and there was a strong wind blowing from the northwest which we could see in the deep valley as well. Wake took a slow, long step that tested my patience. I wanted to walk faster, but he told me to walk along. \"Obey my orders, for I have done this work before. Remember that discipline is essential."
+  },
+  "73": {
+   "sim": 0.807,
+   "chrf": 48.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "We crossed the river valley via a wooden bridge, crossed the sand dunes on the right bank and reached the mouth of the glacier. It was very difficult, as the snow covered the rocks, and I often stumbled into the pits. Wake did not slow down, but stopped to sniff the air from time to time."
+  },
+  "74": {
+   "sim": 0.709,
+   "chrf": 48.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I noticed that the weather was fine, but he had a different opinion. \"The sky is very clear. There will be a full-fledged storm in the Galle region and there is a possibility of snowfall in the afternoon, \"he said. He pointed out that a large yellow cloud had begun to rise over the nearby mountain. I thought he increased his speed after that."
+  },
+  "75": {
+   "sim": 0.953,
+   "chrf": 66.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I was lucky that the bottom of these boots was changed and nailed at Chiavagno,\" was the only remark he made until he had crossed the seracs of the main glacier and returned to the small ice stream from Colle delle Rondini."
+  },
+  "76": {
+   "sim": 0.871,
+   "chrf": 50.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "By ten-thirty we were near its top. A strip of pure ice could be clearly seen between the black rocks. The rocks are not suitable for ice. That was the way to get to the goal. The sky was overcast, and ugly snowflakes floated on the high slopes. We tied the rope at the foot of the Bergsrund, which is easily passable due to the winter snow. Wake gave the direction and soon we reached the icefall."
+  },
+  "77": {
+   "sim": 0.91,
+   "chrf": 54.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I have climbed many rocks in my childhood. I have promised myself a full season of climbing in the Alps to test myself on the great peaks. If I ever go, it will be to climb the honest rock towers around Chamonix, because I will have nothing to do with the snowy mountains. I hated seeing the snow that day at Colle delle Rondini. I think it would have been better if I did it in a holiday mood, relaxed, in a good mood. But crawling down that mountainside with a sick mind and a rush was a nightmare. The place was steep like a wall made of black ice, which looked hard as granite. He cut the step and I admired him a lot. He did not use much force, but each step was neatly cut in the right order, and they were at the right distance. He is a true expert in this work. I was grateful that Blenkron was not with us, because that thing would have made a squirrel dizzy. The ice sheets slipped between my legs and I was watching them until they came up above the Bergsrund."
+  },
+  "78": {
+   "sim": 0.897,
+   "chrf": 52.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The ice was all around, making it unbearably cold. When we crawled upstairs, I didn't have a chance to warm myself with the axe. I was so numb that I stood on one leg waiting to take the next step. Worse, my legs began to ache. I was in good shape, but that time under Ivory's Rock took its toll on my joints. My calf muscles became painful lumps from the wrong place, and I almost screamed out in pain. I was terrified of slipping and falling, and I called Wake every time I moved to warn him. He fixed the tip of his axe to the ice, before I could shake, seeing what was happening. He often spoke and encouraged me, and there was no harshness in his voice. He was like some of the rogue generals I knew, very gentle in battle."
+  },
+  "79": {
+   "sim": 0.849,
+   "chrf": 45.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "At last it began to snow, and the powder, soft as a storm wave, swept over the ridge. It was then that Wake shouted, \"We'll be at the top in five minutes.\" He looked at his watch. \"It's a very good time. I was only twenty-five minutes behind my best. It's not even an hour yet. \""
+  },
+  "80": {
+   "sim": 0.888,
+   "chrf": 48.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The next moment, I was lying on the ice-sheet, resting with my short legs stretched out. At the same time, Wake shouted in my ear that something bad was going to happen. I knew a blizzard would blow, but I didn't think of anything else but that relief from the pain. For a few minutes, I lay down with my legs raised and my toes inward. Only then did my muscles return to their proper position."
+  },
+  "81": {
+   "sim": 0.715,
+   "chrf": 62.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "It certainly has no place to stay. We looked into the thick fog, which sometimes swirled and showed a patch of black rock below. We ate some chocolate, while Wake shouted in my ear that the distance that now swept us was reduced. He did his best to cheer me up, but he couldn't hide his worry. Our faces were frozen like wedding cakes, and the pain of the wind was like a whip in our eyelids."
+  },
+  "82": {
+   "sim": 0.77,
+   "chrf": 57.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The first part was easy, with no steps required on a firm iceberg. Then the snow came again and the new surface had to be cut below the snow. This was so difficult that Wake went to the rocks on the right side of the colliery, where there was some shelter from the main force of the explosion. For me it was easy because I knew something about rocks, but it was very difficult because every handle and foot was ice-bound. Now we were forced back onto the ice and painfully cut through the neck of the valley, which was narrow on the sides. The wind was terrible there, for the craters formed some kind of funnel, and we clung to the wall and descended, barely able to breathe, while the hurricane caught our bodies, dragging them like grasshoppers down a deep gorge."
+  },
+  "83": {
+   "sim": 0.935,
+   "chrf": 56.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "After that the valley widened, the slope was easier, and suddenly we were sitting on a huge rock, around which the snow was blowing like foam in a spiral stream. As we stood to catch our breath, Wake shouted in my ear that this was the Black Stone."
+  },
+  "84": {
+   "sim": 0.605,
+   "chrf": 17.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"What?\" I asked."
+  },
+  "85": {
+   "sim": 0.929,
+   "chrf": 84.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Schwarzstein. The Swiss call the pass Schwarzstein Thor. You can see it from Grunewald."
+  },
+  "86": {
+   "sim": 0.818,
+   "chrf": 52.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I think every human being has a tinge of superstition. Hearing the name on that deadly spot, I suddenly had a sense of hope. I saw everything I was doing as part of a larger, predetermined plan. It was certainly not in vain that the word, which had been the key to my first adventure in the long struggle, appeared at this last stage. I felt a new strength in my legs and more power in my lungs. \"Good luck,\" I said. \"Get up, old man, we are going to win.\""
+  },
+  "87": {
+   "sim": 0.824,
+   "chrf": 43.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"There are worse things to come,\" he said."
+  },
+  "88": {
+   "sim": 0.83,
+   "chrf": 57.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He said it right. One of the tasks that brought us to the brink of exhaustion was to carry the tongue of the rock down the snow below the mountain pass. I can still feel the sour, bare smell of wet rock and ice, and the hard nerve pain that has crept up my forehead. The infidels would say that there are ghosts in the high ice, a place that was definitely given to the forces of the wind that did not think about human life. It seemed as if I was in a world that had existed since before man was dreamt of. There was no mercy in it, and the natural elements used their immortal strength against the two dwarfs who had defiled their sanctuary. I longed for warmth, I longed for the light of a fire, I longed for a tree or grass or anything that would mean a safe haven in death. I knew then what the Greeks meant by panic, for I was terrified by nature's apathy. But the horror also gave me some sort of comfort. Ivory and his actions don't seem all that terrible. If I get out of this cold hell, I can meet him with a new hope."
+  },
+  "89": {
+   "sim": 0.895,
+   "chrf": 58.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Wake went ahead because he knew the path and wanted to know the path. Otherwise he must have been the last one on the rope, for that is where the best man should be when descending a mountain. There were some scary moments when I followed the rope when it was tight because I didn't get any help from it. We crawled through the rock, sometimes into the ice of the nearby valleys, sometimes on the outer ridge of the black stone, sometimes in small crevices and on the worst boiler plates. The ice did not settle on it, but the rock was either blasted by thin ice or the ice leaked water. Most likely by God's grace, I did not fall headlong, but dragged Veg down from his grasp to the far-off glacier. I slipped more than once, but always redeemed myself by a miracle. To make matters worse, Wake was getting tired. I could feel him pulling on the rope, and his movements lacked the precision of the morning. He is a mountaineer, I am new. If he gets tired, we will never reach the valley."
+  },
+  "90": {
+   "sim": 0.871,
+   "chrf": 63.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The man was all determined. As we reached the base of the tooth and sat with our faces away from the wind, I saw that he was on the verge of fainting. You can imagine how much that effort would have cost him his morale, but he didn't fail until the worst had passed. His lips were colorless, and he was choking with the nausea of exhaustion. I found a bottle of brandy in his pocket, and he revived after a mouthful."
+  },
+  "91": {
+   "sim": 0.698,
+   "chrf": 36.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I'm very tired,\" he said. \"Now the road is easy, and I can tell you the rest of the way... You'd better leave me. I will be a burden. I will be fine. \""
+  },
+  "92": {
+   "sim": 0.611,
+   "chrf": 35.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"No, you are not. You took me to that infernal glacier, and I'm taking you home."
+  },
+  "93": {
+   "sim": 0.851,
+   "chrf": 51.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I rubbed his hands and feet and made him eat some chocolate. But when he woke up, he was very weak, like an old man. We easily skied on an avalanche, which we did in a very unconventional fashion. The fast movement refreshed him a little, and he was able to brake with an axe to prevent us from falling into the Bergsrund glaciers. We crossed it via an ice bridge and started the journey on the serra of the Schwarzstein Glacier."
+  },
+  "94": {
+   "sim": 0.807,
+   "chrf": 49.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I'm not a climber - not a climber in snow and ice - but I have a lot of physical strength, and I needed it right away. All that Xerox is is the invention of the devil. Crossing that illusionary path in a blizzard of blinding snow with an unconscious friend, in a weakened state unable to cross even the narrowest crevices, was more than I could handle, hanging on like lead in case I had to use a rope. And every step closer to the valley made me rush, wander in that illusion of frozen snow, standing on the track when the express train came, like a dream that could not be climbed on the platform. As soon as possible I went down the glacier to the mountain, which, although conscientiously difficult, helped to lead me straight. Waugh didn't say a word. When I saw him, his face was grey in the storm where his cheeks should have shone, and he had his eyes half-closed. He was stumbling on the limits of his endurance..."
+  },
+  "95": {
+   "sim": 0.807,
+   "chrf": 51.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Slowly we were on the slope and after wading through a dozen small glacial streams, we came to the path leading to the hilltop. When I asked if this was right, Wake nodded weakly. Then I was happy when I saw a twisted pine tree."
+  },
+  "96": {
+   "sim": 0.904,
+   "chrf": 37.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I unbuckled the rope, and Wake fell to the ground like a log. \"Let me go,\" he said. \"I'm almost done. I will come later. \""
+  },
+  "97": {
+   "sim": 0.982,
+   "chrf": 58.4,
+   "ratio": 0.98,
+   "why": [],
+   "back": "My watch said it was after five o'clock."
+  },
+  "98": {
+   "sim": 0.945,
+   "chrf": 59.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Get on my back,\" I said. \"I will not leave you until I find a cottage. You're a hero. You brought me across those mountains in a blizzard, which no other man in England could have done. Get up. \""
+  },
+  "99": {
+   "sim": 0.894,
+   "chrf": 57.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "He obeyed because he had gone too far and could not be argued with. I tied his wrists together with a handkerchief and tucked them under my jaw, as I wanted my hands to lift his legs. I left the rope and axe in a hiding place under the pine tree. Then I started walking down the path to the nearest apartment."
+  },
+  "100": {
+   "sim": 0.911,
+   "chrf": 65.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "My strength was inexhaustible, and the speed of my bones was like silver that propelled me forward. The snow was still falling, but the wind was slowing down, and it was summer after the deadly heat of the pass. The road curved over the clay of the hillside, then into what should have been springtime upland meadows. Then it ran through the trees, and I could hear the glacier river below me on the right, merging into its valley. Soon small empty huts appeared, rickety packed sheds, and soon I was out on a hill above the stream, sniffing the wood smoke of a human habitation."
+  },
+  "101": {
+   "sim": 0.786,
+   "chrf": 63.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "In the hut I found a middle-aged farmer, engaged in business as a guide in summer and a woodcutter in winter."
+  },
+  "102": {
+   "sim": 0.719,
+   "chrf": 49.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I have brought my herring from Santa Ciara,\" I said, \"on Schwarzsteintorin. He is so tired he needs to sleep."
+  },
+  "103": {
+   "sim": 0.866,
+   "chrf": 50.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I sat Wake down on a chair, his head on his chest. But his color was good."
+  },
+  "104": {
+   "sim": 0.759,
+   "chrf": 48.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You and your chief are fools,\" said the man, sternly, but not without mercy. \"He has to sleep, otherwise he will get fever. Is Schwarzenegger in this bad weather? Is he English?"
+  },
+  "105": {
+   "sim": 0.894,
+   "chrf": 56.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes,\" I said, \"as do all madmen.\" But he was a good herder, a brave mountaineer. \""
+  },
+  "106": {
+   "sim": 0.875,
+   "chrf": 60.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "We had worn out Wake's Red Cross uniform and were now a collection of soaked clothes. We made him sit in the middle of the blankets and placed a large earthenware pot of hot water at his feet. The woodcutter's wife boiled the milk, added some brandy to it, and we made him drink. I was very relaxed about him mentally because I had seen this condition before. In the morning he will be stiff like an idiot, but will recover."
+  },
+  "107": {
+   "sim": 0.875,
+   "chrf": 52.1,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Now I am leaving for St. Anton,\" I said. I have to go there tonight."
+  },
+  "108": {
+   "sim": 0.801,
+   "chrf": 56.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You are a brave man,\" the man laughed. \"I'll show you the quickest route to Grunewald, where the railway is. If there is good luck, the last train may be available."
+  },
+  "109": {
+   "sim": 0.753,
+   "chrf": 55.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I gave him fifty francs on behalf of my erase, and told him the way to go on the road, and after drinking the goat's milk I took my last bite of chocolate and set out. I was still in a mechanical job and ran three miles to the stop without feeling tired. I had arrived twenty minutes before the train, and as I sat on a bench on the platform, my power suddenly went down. This is what happens after a great deal of hard work. I was desperate to sleep and when the train arrived I got into a carriage like a man suffering from a stroke. There seemed to be no power in my hands. I felt a tingling sensation in my leg, which is sometimes seen in horses but not often in humans."
+  },
+  "110": {
+   "sim": 0.918,
+   "chrf": 59.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I lay like a log in a state of daze throughout the journey. I barely recognised my destination and stumbled out of the train. But as soon as I left St. Anton station, I was hooked again. There had been a lot of snow since yesterday, but now it had stopped, the sky was clear, and the moon was bright. When I saw the familiar place, all my worries returned. That day on Swallows Colne was wiped from my memory, I only saw the inn at Santa Ciara and heard Wake's hoarse voice speaking of Mary. The lights were flickering from the village below, and I saw a cluster of trees with a pink salad on the right."
+  },
+  "111": {
+   "sim": 0.877,
+   "chrf": 47.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I went crosswise through the field, avoiding the small town. I ran faster and stumbled more often because my legs were still not safe even though I had regained my mental strength. The station clock said it was about nine o'clock."
+  },
+  "112": {
+   "sim": 0.764,
+   "chrf": 55.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Soon I was on the highway, then at the gates of Salé. I heard in my dream three sharp explosions, like the sound of a whistle. Then a big car passed me, and it was heading towards St. Anton. I would have welcomed it for a second, but it has passed me by. But I was sure that my business was in that house, because I thought Ivory was there, and Ivory was important."
+  },
+  "113": {
+   "sim": 0.746,
+   "chrf": 42.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "With no plan, and a blinding speed in my head, I proceeded down the path. I faintly remembered that I had three more bullets in my revolver."
+  },
+  "114": {
+   "sim": 0.961,
+   "chrf": 67.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The front door was open, I entered, and I walked slowly down the path to the room where I found the Portuguese Jew. No one stopped me, but not because of the lack of servants. I had an idea that there were people near me in the dark, and I thought I heard them slowly speaking German. There was someone in front of me, probably the speaker, as I listened carefully for footsteps. It was very dark, but a light came from below the door of the room. Then I heard the door of the hall behind me, and a key screwed into its lock. I walked straight into a trap, and all retreat was cut off."
+  },
+  "115": {
+   "sim": 0.747,
+   "chrf": 58.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "My mind began to work clearly, though my purpose was still unclear. I wanted to reach Ivory, and I believed he was somewhere in front of me. Then I thought of the door leading from the cell where I was imprisoned. If I get in that way, I'll get a surprise."
+  },
+  "116": {
+   "sim": 0.774,
+   "chrf": 55.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I tapped on the right side of the track and found a handle. It opened on the way to a dining room, as the smell of food was mild there. Again, I had a feeling that there were people nearby who for some reason did not bother me. I saw another door in the distance, which led to a second room, which I guessed would be near the library. Beyond that there should be a path from the room with the shelf. The whole place was like the silence of a sea oyster."
+  },
+  "117": {
+   "sim": 0.774,
+   "chrf": 63.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I guessed correctly. I was standing in the same corridor where I had stood the night before. There was a library in front of me and the same light was visible. Very slowly I turned the handle and opened it a slit..."
+  },
+  "118": {
+   "sim": 0.625,
+   "chrf": 64.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Ivory's profile was the first thing that caught my eye. He looked at the writing desk, where someone was sitting.",
+   "old_ta": "ஐவரி மேஜைல யாரோ உட்கார்ந்துட்டு இருந்தாங்க.",
+   "old_sim": 0.345,
+   "old_why": [
+    "meaning",
+    "too-short"
+   ],
+   "fixed": true
+  }
+ }
+}

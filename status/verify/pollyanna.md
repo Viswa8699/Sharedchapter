@@ -39,9 +39,9 @@
 | chapter 31 | A New Uncle | புதிய மாமா | The new uncle | 0.96 |
 | chapter 32 | Which Is a Letter from Pollyanna | எது பொல்லையனது கடிதம் | What a wicked letter | 0.47 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 32
+## சந்தேகமான பத்திகள்: 31
 
-சோதித்த பத்திகள் 1923, சந்தேகம் 56, bot தானே சரிசெய்தது 29, இன்னும் சந்தேகம் 32.
+சோதித்த பத்திகள் 1923, சந்தேகம் 56, bot தானே சரிசெய்தது 29, இன்னும் சந்தேகம் 31.
 
 ### அத்தியாயம் 1, பத்தி 28 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.21)
 
@@ -218,14 +218,6 @@
 **தமிழ்:** பொல்லியானாவின் முகத்தில் ஒரு மெல்லிய சந்தேகம் தோன்றியது.
 
 **தமிழ் சொல்வது (back-translation):** A faint suspicion appeared on Polliana's face.
-
-### அத்தியாயம் 20, பத்தி 32 — பொருள் மாறியிருக்கலாம், தேவையில்லாத வரிகள் / திரும்பத் திரும்ப (ஒற்றுமை 0.20)
-
-**English:** “Indeed! Well, I’m afraid I shall have to say that Nancy⁠—didn’t know.”
-
-**தமிழ்:** "நிச்சயமாக! சரி, நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல வேண்டும் என்று நினைக்கிறேன், நான் நான் தான் சொல்ல
-
-**தமிழ் சொல்வது (back-translation):** "Of course! Okay, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I think I should say, I say, I say, I say, I say, I say, I say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say, say,
 
 ### அத்தியாயம் 20, பத்தி 65 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.28)
 
