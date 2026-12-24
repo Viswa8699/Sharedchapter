@@ -1,18 +1,25 @@
-# Add book: thuvia-maid-of-mars
+# Add book: the-beasts-of-tarzan
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 89 paragraphs, complete=True
+done chapter 1: 73 paragraphs, complete=True
 done chapter 2: 83 paragraphs, complete=True
-done chapter 3: 48 paragraphs, complete=True
-done chapter 4: 88 paragraphs, complete=True
-done chapter 5: 116 paragraphs, complete=True
-done chapter 6: 86 paragraphs, complete=True
-done chapter 7: 114 paragraphs, complete=True
-done chapter 8: 110 paragraphs, complete=True
-done chapter 9: 92 paragraphs, complete=True
-done chapter 10: 80 paragraphs, complete=True
-done chapter 11: 97 paragraphs, complete=True
-done chapter 12: 74 paragraphs, complete=True
-done chapter 13: 108 paragraphs, complete=True
-done chapter 14: 109 paragraphs, complete=True
-meta: {'title_ta': 'துவியா, செவ்வாய் கிரகத்தின் பணிப்பெண்', 'author_ta': 'எட்கர் ரைஸ் பரோஸ்', 'about': 'துவியா, செவ்வாய் கிரகத்தின் பணிப்பெண், பர்ரோஸின் செவ்வாய் கிரகத் தொடரின் கவனத்தை மனிதரான ஜான் கார்டரின் மகனும், செவ்வாய் கிரகத்தின் தேஜா தோரிஸின் மகனும், ஹீலியத்தின் இளவரசனுமான கார்தோரிஸுக்கு மாற்றுகிறது. பட்டார்த் இளவரசி துவியாவும், ஹீலியத்தின் இளவரசர் கார்தோரிஸும் காதலிக்கிறார்கள். ஆனால், விதி அவர்களுக்கு எதிராக உள்ளது: இளவரசி வேறு ஒருவருக்கு, அதாவது கௌலான் டித் என்ற காவோலின் ஜெடக்காவிற்கு நிச்சயிக்கப்பட்டுள்ளார். எனவே, இளவரசி கடத்தப்படும்போது, கார்தோரிஸ் மீது சந்தேகம் ஏற்படுகிறது. தன் தந்தை செய்திருக்க வேண்டியதைச் செய்ய, அவர் அந்தப் பெண்ணை மீட்டு தன் பெயரைச் சுத்தப்படுத்தத் தொடங்குகிறார். செவ்வாய் கிரகத்தின் இராணுவ சக்திகளின் பெரிய வான்வழி கடற்படைகள் தேவையற்ற போரை நோக்கி முன்னேறும்போது, கார்தோரிஸ் ஆபத்தில் இருக்கும் இளவரசியை எல்லைகள் மற்றும் போர்க்களங்கள் வழியாகத் துரத்துகிறார். பார்சூமின் தொலைதூர மற்றும் மறக்கப்பட்ட மூலைகளில் ஒரு பயணம் மேற்கொள்கிறார். துவியா, செவ்வாய் கிரகத்தின் பணிப்பெண், பர்ரோஸின் புத்தகங்களிலிருந்து பல பழக்கமான கருப்பொருள்களை வழங்குகிறது, அதாவது ஆபத்தில் இருக்கும் பெண்கள், அற்புதமான சாகசங்கள், வீர தீரம் மற்றும் துணிச்சல் ஆகியவை போர் மற்றும் அரசியல் சூழ்ச்சிகளின் பின்னணியில் அமைக்கப்பட்டுள்ளன. ஆனால் இது மனோரீதியான படைகள் மற்றும் புதிய விமான தொழில்நுட்பங்கள் போன்ற புதிய கூறுகளையும் அறிமுகப்படுத்துகிறது, அத்துடன் முற்றிலும் புதிய இனங்களையும் அமைப்புகளையும் இந்தத் தொடருக்குக் கொண்டுவருகிறது. இது முதலில் 1916 இல் ஆல்-ஸ்டோரி வீக்லியில் மூன்று தொடர் பகுதிகளாக வெளியிடப்பட்டது, பின்னர் 1920 இல் ஒரு நாவலாக வெளியிடப்பட்டது.'}
+done chapter 3: 91 paragraphs, complete=True
+done chapter 4: 79 paragraphs, complete=True
+done chapter 5: 60 paragraphs, complete=True
+done chapter 6: 64 paragraphs, complete=True
+done chapter 7: 76 paragraphs, complete=True
+done chapter 8: 70 paragraphs, complete=True
+done chapter 9: 79 paragraphs, complete=True
+done chapter 10: 63 paragraphs, complete=True
+done chapter 11: 65 paragraphs, complete=True
+done chapter 12: 82 paragraphs, complete=True
+done chapter 13: 55 paragraphs, complete=True
+done chapter 14: 62 paragraphs, complete=True
+done chapter 15: 57 paragraphs, complete=True
+done chapter 16: 57 paragraphs, complete=True
+done chapter 17: 68 paragraphs, complete=True
+done chapter 18: 85 paragraphs, complete=True
+done chapter 19: 26 paragraphs, complete=True
+done chapter 20: 68 paragraphs, complete=True
+done chapter 21: 93 paragraphs, complete=True
+meta: {'title_ta': 'டார்சான் மிருகங்கள்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'டார்சன் தொடரின் மூன்றாவது புத்தகமான "தி பீஸ்ட்ஸ் ஆஃப் டார்சன்" 1914 ஆம் ஆண்டில் ஆல்-ஸ்டோரி கேவலியர் இதழில் முதன்முதலில் வெளியிடப்பட்டது. பின்னர் இது 1916 இல் ஒரு நாவலாக வெளியிடப்பட்டது. டார்சனின் பழைய எதிரியான நிக்கோலாஸ் ரோகோஃப் சிறையிலிருந்து தப்பி, டார்சனின் மகன், கிரேஸ்டோக்கின் வாரிசானவரை கடத்தி தனது பழிவாங்கலைத் திட்டமிடுகிறார். அவர் டார்சன் மற்றும் ஜேன் ஆகியோரையும் பிடித்து, அவர்கள் அனைவரையும் ஆப்பிரிக்காவுக்கு அழைத்துச் செல்கிறார், அங்கு அவர் குரங்கு மனிதனை ஒரு தீவில் விட்டுவிட்டு தனது கொடிய திட்டத்தை தொடர்கிறார். தீவு சிறையில் டார்சன் அகுட் தலைமையிலான குரங்குகளின் குழுவுடன் நட்பு கொள்கிறார், மேலும் ஷீட்டா என்ற சிறுத்தையை அடக்கி, பின்னர் தப்பித்து தனது மனைவி மற்றும் குழந்தையை மீட்க பயணிக்கிறார்.'}
 wrong-script paragraphs left: 0
