@@ -2,13 +2,13 @@
 book: "the-three-musketeers"
 chapter: 63
 title_en: "Two Varieties of Demons"
-title_ta: "இரண்டு வகை பேய்கள்"
+title_ta: "இருவகைப் பேய்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இரண்டு வகை பேய்கள்
+# இருவகைப் பேய்கள்
 
 "ஆஹா," என்று மிலேடியும் ரோச்ஃபோர்ட்டும் சேர்ந்து கூச்சலிட்டனர், "நீங்களா!"
 
