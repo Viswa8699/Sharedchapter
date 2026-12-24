@@ -1,16 +1,33 @@
-# Add book: the-enchanted-castle
+# Add book: looking-backward
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 217 paragraphs, complete=True
-done chapter 2: 193 paragraphs, complete=True
-done chapter 3: 242 paragraphs, complete=True
-done chapter 4: 159 paragraphs, complete=True
-done chapter 5: 212 paragraphs, complete=True
-done chapter 6: 174 paragraphs, complete=True
-done chapter 7: 182 paragraphs, complete=True
-done chapter 8: 233 paragraphs, complete=True
-done chapter 9: 179 paragraphs, complete=True
-done chapter 10: 185 paragraphs, complete=True
-done chapter 11: 210 paragraphs, complete=True
-done chapter 12: 104 paragraphs, complete=True
-meta: {'title_ta': 'மந்திரக் கோட்டை', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'எடித் நெஸ்பிட் எழுதிய "தி என்காண்டட் காஸில்" (The Enchanted Castle) என்ற நாவல், விக்டோரியன் காலத்தின் பிற்பகுதியிலும், எட்வர்டியன் காலத்தின் தொடக்கத்திலும் பிரிட்டனில் எழுதும் எழுத்தாளரின் இளம் வாசகர்களுக்கான நாவல் ஆகும். அவரது மற்ற குழந்தைகளுக்கான புத்தகங்களைப் போலவே, இதுவும் சாதாரண உலகில் தொடங்குகிறது, ஆனால் விரைவில் அற்புதமான மற்றும் மாயாஜால விஷயங்களைக் கொண்டுவருகிறது. நெஸ்பிட்டின் புத்தகங்களின் மகிழ்ச்சியின் ஒரு பெரிய பகுதி என்னவென்றால், அவரது குழந்தைகள் மிகவும் சாதாரணமான வழிகளில் நடந்து கொள்கிறார்கள், சேற்றில் தங்களை நனைத்துக் கொள்கிறார்கள், அழுக்கடையிறார்கள், அவர்களின் ஆடைகள் கிழிந்து போகின்றன, அந்த நேரத்தில் அவர்களுக்குச் சரியெனத் தோன்றும் முடிவுகளை எடுக்கிறார்கள், ஆனால் அவை பொதுவாக தவறானவை. குழந்தைகளின் சாதாரணத்தன்மைக்கும், அவர்கள் ஈடுபடும் மாயாஜால சாகசங்களுக்கும் இடையிலான வேறுபாடே புத்தகங்களை மிகவும் வசீகரிக்கிறது. "தி என்காண்டட் காஸில்" முதலில் தி ஸ்ட்ராண்ட் இதழில் ரூட்யார்ட் கிப்லிங் மற்றும் ஆர்தர் கோனன் டாயில் ஆகியோரின் கதைகளுடன் தொடராக வெளியிடப்பட்டது. முதல் புத்தக பதிப்பு 1907 இல் வெளியிடப்பட்டது. கதையில், கேத்லீன் மற்றும் அவளுடைய சகோதரர்கள் ஜெரால்ட் மற்றும் ஜிம்மி ஆகியோர் ஒரு பல்லாடியன் நிலப்பரப்பை உருவாக்கும் வகையில் வடிவமைக்கப்பட்ட ஒரு அற்புதமான தோட்டத்தில் நுழைகிறார்கள். அந்த தோட்டம் சிலைகள் மற்றும் போலி-பாரம்பரிய கோவில்கள் மற்றும் கட்டிடங்கள் நிறைந்தது. விரைவில் அவர்கள் தூங்கிக் கொண்டிருக்கும் ஒரு இளவரசியைக் காண்கிறார்கள். அவர்கள் அவளை எழுப்புகிறார்கள், அவள் உண்மையான மாயாஜால மதிப்புள்ள ஒரு பொருளை அவர்களுக்கு அறிமுகப்படுத்துகிறாள், அது அணிபவரை கண்ணுக்கு தெரியாதவராக மாற்றும் ஒரு மோதிரம். ஆனால் ஒருமுறை அணிந்தால், அந்த மோதிரத்தை அகற்ற முடியாது! "கண்ணுக்கு தெரியாத ஒரு துணையுடன் அதிக தூரம் சென்ற எனது வாசகர்கள், அந்த முழு விஷயமும் எவ்வளவு சங்கடமானது என்பதை சொல்லத் தேவையில்லை," என்று ஆசிரியர் கூறுகிறார், இது அவர் பயன்படுத்தும் எளிய மற்றும் நேரடியான மொழியையும், புத்தகங்களின் நகைச்சுவையையும் குறிக்கிறது. கண்ணுக்கு தெரியாத மோதிரம் கூட பார்ப்பதற்கு அவ்வளவு எளிமையானது அல்ல; மேலும் பல சுவாரஸ்யமான மற்றும் வேடிக்கையான சாகசங்கள் தொடர்கின்றன.'}
+done chapter 1: 5 paragraphs, complete=True
+done chapter 2: 17 paragraphs, complete=True
+done chapter 3: 13 paragraphs, complete=True
+done chapter 4: 61 paragraphs, complete=True
+done chapter 5: 22 paragraphs, complete=True
+done chapter 6: 27 paragraphs, complete=True
+done chapter 7: 17 paragraphs, complete=True
+done chapter 8: 25 paragraphs, complete=True
+done chapter 9: 24 paragraphs, complete=True
+done chapter 10: 54 paragraphs, complete=True
+done chapter 11: 41 paragraphs, complete=True
+done chapter 12: 45 paragraphs, complete=True
+done chapter 13: 39 paragraphs, complete=True
+done chapter 14: 46 paragraphs, complete=True
+done chapter 15: 23 paragraphs, complete=True
+done chapter 16: 32 paragraphs, complete=True
+done chapter 17: 35 paragraphs, complete=True
+done chapter 18: 29 paragraphs, complete=True
+done chapter 19: 6 paragraphs, complete=True
+done chapter 20: 37 paragraphs, complete=True
+done chapter 21: 23 paragraphs, complete=True
+done chapter 22: 19 paragraphs, complete=True
+done chapter 23: 28 paragraphs, complete=True
+done chapter 24: 28 paragraphs, complete=True
+done chapter 25: 10 paragraphs, complete=True
+done chapter 26: 31 paragraphs, complete=True
+done chapter 27: 39 paragraphs, complete=True
+done chapter 28: 38 paragraphs, complete=True
+done chapter 29: 54 paragraphs, complete=True
+meta: {'title_ta': 'பின்னோக்கிப் பார்த்தல்', 'author_ta': 'எட்வர்ட் பெல்லாமி', 'about': '"லக்கிங் பேக்வேர்ட்" நாவலில், பாஸ்டனைச் சேர்ந்த வசதியான ஜூலியன் வெஸ்ட் 113 வருடங்கள் தூங்கி, 2000-ம் ஆண்டு உலகம் முற்றிலும் மாறியிருப்பதைக் கண்டு கண் விழிக்கிறார். ஒரு வயதான மனிதரும் அவரது மகளும் அவரை கவனித்து, புதிய உலகத்தை சுற்றிப் பார்க்க அழைத்துச் செல்கிறார்கள். புதிய சமூகத்தில், ஒரு தேசியமயமாக்கப்பட்ட கூட்டுறவு அரசு, ஒரே அரசியல் கட்சியின் கீழ், "தொழிற்சாலை இராணுவத்தில்" உள்ள அனைவருக்கும் வேலை, வசதி மற்றும் ஆடம்பரத்தை உறுதி செய்கிறது. "லக்கிங் பேக்வேர்ட்" தாமஸ் மோர் எழுதிய "உடோப்பியா", மார்கரெட் கேவென்டிஷ் எழுதிய "தி பிளேசிங் வேர்ல்ட்", மற்றும் லூயிஸ்-செபாஸ்டியன் மெர்சியர் எழுதிய "தி இயர் 2440" போன்ற புத்தகங்களால் போடப்பட்ட பாதையைப் பின்பற்றும் ஒரு முக்கியமான கற்பனாவாத நாவல் ஆகும். "லக்கிங் பேக்வேர்ட்" பெரும் வரவேற்பைப் பெற்றதுடன், 19-ஆம் நூற்றாண்டின் அமெரிக்காவில் (அங்கிள் டாம்ஸ் கேபின் நாவலுக்குப் பிறகு) இரண்டாவது அதிகம் விற்பனையான நாவலாக விரைவாக மாறியது. இது அரசியல் சீர்திருத்தவாதிகள், "பெல்லாமி கிளப்புகள்" மற்றும் வில்லியம் மோரிஸின் "நியூஸ் ஃப்ரம் நௌவேர்" என்ற தொழில்துறை எதிர்ப்பு கற்பனாவாத நாவலில் நேரடி பதிலளிப்பைத் தூண்டியது. பெல்லாமியே 1897-ல் "ஈக்வாலிட்டி" என்ற தொடர்ச்சியை எழுதினார், இது ஆரம்பத்தில் நன்றாக விற்பனையானாலும் ஒட்டுமொத்தமாக குறைவான வெற்றியையே பெற்றது.'}
 wrong-script paragraphs left: 0
