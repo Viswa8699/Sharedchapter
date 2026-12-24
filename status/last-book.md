@@ -1,36 +1,39 @@
-# Add book: the-princess-and-the-goblin
+# Add book: the-princess-and-curdie
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 4 paragraphs, complete=True
-done chapter 2: 6 paragraphs, complete=True
-done chapter 3: 90 paragraphs, complete=True
-done chapter 4: 53 paragraphs, complete=True
-done chapter 5: 13 paragraphs, complete=True
-done chapter 6: 113 paragraphs, complete=True
-done chapter 7: 18 paragraphs, complete=True
-done chapter 8: 82 paragraphs, complete=True
-done chapter 9: 24 paragraphs, complete=True
-done chapter 10: 32 paragraphs, complete=True
-done chapter 11: 65 paragraphs, complete=True
-done chapter 12: 6 paragraphs, complete=True
-done chapter 13: 6 paragraphs, complete=True
-done chapter 14: 9 paragraphs, complete=True
-done chapter 15: 101 paragraphs, complete=True
-done chapter 16: 14 paragraphs, complete=True
-done chapter 17: 15 paragraphs, complete=True
-done chapter 18: 40 paragraphs, complete=True
-done chapter 19: 55 paragraphs, complete=True
-done chapter 20: 11 paragraphs, complete=True
-done chapter 21: 110 paragraphs, complete=True
-done chapter 22: 68 paragraphs, complete=True
-done chapter 23: 57 paragraphs, complete=True
-done chapter 24: 26 paragraphs, complete=True
-done chapter 25: 23 paragraphs, complete=True
-done chapter 26: 14 paragraphs, complete=True
-done chapter 27: 27 paragraphs, complete=True
-done chapter 28: 45 paragraphs, complete=True
-done chapter 29: 13 paragraphs, complete=True
-done chapter 30: 17 paragraphs, complete=True
-done chapter 31: 47 paragraphs, complete=True
-done chapter 32: 5 paragraphs, complete=True
-meta: {'title_ta': 'இளவரசியும் கோப்ளினும்', 'author_ta': 'ஜார்ஜ் மெக்டொனால்டு', 'about': 'இளவரசியும் பூதமும் சிறந்த பாரம்பரிய தேவதைக் கதைகளின் பாணியில் எழுதப்பட்ட ஒரு குழந்தைகளுக்கான கற்பனை நாவல் ஆகும். இளவரசி ஐரீன் ஒரு கோட்டை கோபுரத்தில் தனக்கு மட்டுமே செல்லக்கூடிய ஒரு பேய் உறவினரைக் கண்டுபிடிப்பது எளிய கதைக்களமாகும். ஒரு நாள் வெளியே நடந்து செல்லும்போது, கோட்டைக்கு அருகில் பூதங்கள் வசிக்கும் இடத்தின் அச்சுறுத்தலை அவள் சந்திக்கிறாள் - மேலும் கியூரி என்ற இளம் சுரங்கத் தொழிலாளியை ஒரு புதிய நண்பராகவும் சந்திக்கிறாள். பூதங்கள் தங்கள் தீய சதித்திட்டத்தை நிறைவேற்றுவதற்கு முன்பு அவளும் கியூரியும் அவர்களைத் தடுத்து நிறுத்த வேண்டும்.'}
+done chapter 1: 12 paragraphs, complete=True
+done chapter 2: 3 paragraphs, complete=True
+done chapter 3: 63 paragraphs, complete=True
+done chapter 4: 21 paragraphs, complete=True
+done chapter 5: 22 paragraphs, complete=True
+done chapter 6: 14 paragraphs, complete=True
+done chapter 7: 49 paragraphs, complete=True
+done chapter 8: 107 paragraphs, complete=True
+done chapter 9: 16 paragraphs, complete=True
+done chapter 10: 11 paragraphs, complete=True
+done chapter 11: 11 paragraphs, complete=True
+done chapter 12: 4 paragraphs, complete=True
+done chapter 13: 43 paragraphs, complete=True
+done chapter 14: 32 paragraphs, complete=True
+done chapter 15: 29 paragraphs, complete=True
+done chapter 16: 15 paragraphs, complete=True
+done chapter 17: 10 paragraphs, complete=True
+done chapter 18: 10 paragraphs, complete=True
+done chapter 19: 64 paragraphs, complete=True
+done chapter 20: 42 paragraphs, complete=True
+done chapter 21: 15 paragraphs, complete=True
+done chapter 22: 26 paragraphs, complete=True
+done chapter 23: 33 paragraphs, complete=True
+done chapter 24: 53 paragraphs, complete=True
+done chapter 25: 24 paragraphs, complete=True
+done chapter 26: 35 paragraphs, complete=True
+done chapter 27: 17 paragraphs, complete=True
+done chapter 28: 13 paragraphs, complete=True
+done chapter 29: 7 paragraphs, complete=True
+done chapter 30: 9 paragraphs, complete=True
+done chapter 31: 13 paragraphs, complete=True
+done chapter 32: 45 paragraphs, complete=True
+done chapter 33: 14 paragraphs, complete=True
+done chapter 34: 26 paragraphs, complete=True
+done chapter 35: 9 paragraphs, complete=True
+meta: {'title_ta': 'இளவரசியும் கர்தியும்', 'author_ta': 'ஜார்ஜ் மெக்டொனால்டு', 'about': 'இளவரசியும் கோப்ளினும் நிகழ்வுகளுக்குப் பிறகு, கர்டி தனது தந்தையுடன் அரசரின் வெள்ளிச் சுரங்கங்களில் கடினமான ஆனால் திருப்திகரமான வேலையைச் செய்யும் தனது மாகாண வாழ்க்கைக்குத் திரும்பியுள்ளார். இளமைப் பருவத்தில் நடந்த ஒரு கொடூரமான செயல் இளவரசி ஐரீனின் கொள்ளுப் பாட்டியுடன் அவரைச் சந்திக்க வழிவகுக்கும்போது, அவர் ஒரு மர்மமான தேடலில் ஈடுபடுத்தப்படுகிறார் - அதற்கு வலிமை, நகைச்சுவை மற்றும் தைரியம் தேவைப்படும். தனது பணியில் அவருக்கு உதவ ஒரு இயற்கைக்கு அப்பாற்பட்ட திறன் வழங்கப்பட்ட கர்டி மற்றும் ஒரு கொடூரமான புதிய தோழர் தலைநகருக்குப் பயணிக்க வேண்டும், அங்கு இளவரசி ஐரீனும் அவரது தந்தை, அரசரும், முழு ராஜ்யத்திற்கும் ஒரு பெரிய அச்சுறுத்தலை எதிர்கொள்கின்றனர்.'}
 wrong-script paragraphs left: 0
