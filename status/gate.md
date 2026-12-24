@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **கடவுள்களின் உணவு** (the-food-of-the-gods) published: 1832 paragraphs, 0 still suspect
+
+## 2026-12-24
 - ✅ **லார்ட் ஜிம்** (lord-jim) published: 648 paragraphs, 4 still suspect
 - ✅ **காஸ்டர்பிரிட்ஜின் மேயர்** (the-mayor-of-casterbridge) published: 2397 paragraphs, 24 still suspect
 - ⏸️ **கடவுள்களின் உணவு** (the-food-of-the-gods) held back: 62 of 1832 paragraphs still suspect (3.4%)
