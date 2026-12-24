@@ -5,6 +5,7 @@
 | புத்தகம் | பத்திகள் | சந்தேகம் | தானே சரிசெய்தது | இன்னும் சந்தேகம் | சராசரி ஒற்றுமை |
 |---|---|---|---|---|---|
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
+| [813](verify/813.md) | 5120 | 179 | 87 | 105 | 0.80 |
 | [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 3 | 0.84 |
 | [ஆர்தர் மன்னரின் அரசவையில் ஒரு அமெரிக்கன்](verify/a-connecticut-yankee-in-king-arthurs-court.md) | 1900 | 77 | 38 | 47 | 0.78 |
 | [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
@@ -43,6 +44,7 @@
 | [டிராகுலா](verify/dracula.md) | 1968 | 35 | 19 | 0 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
+| [ஆரவாரத்திலிருந்து வெகுதூரம்](verify/far-from-the-madding-crowd.md) | 3404 | 165 | 79 | 93 | 0.78 |
 | [தந்தையரும் பிள்ளைகளும்](verify/fathers-and-children.md) | 1920 | 62 | 25 | 39 | 0.79 |
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
@@ -119,6 +121,7 @@
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
+| [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
@@ -134,15 +137,15 @@
 | [ஃபாதர் பிரவுனின் ஐயங்கள்](verify/the-incredulity-of-father-brown.md) | 1141 | 14 | 8 | 8 | 0.84 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
-| [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 7 | 0.84 |
+| [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 0 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
-| [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 6 | 0.82 |
+| [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
-| [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 20 | 0.80 |
+| [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
 | [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
@@ -155,22 +158,25 @@
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
+| [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 10 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
 | [ஓஸுக்குப் போகும் பாதை](verify/the-road-to-oz.md) | 1240 | 18 | 8 | 12 | 0.83 |
 | [கருஞ்சிவப்பு எழுத்து](verify/the-scarlet-letter.md) | 692 | 8 | 4 | 4 | 0.80 |
 | [ஸ்கார்லெட் பிம்பர்னெல்](verify/the-scarlet-pimpernel.md) | 2063 | 19 | 4 | 16 | 0.82 |
-| [கடல் பருந்து](verify/the-sea-hawk.md) | 2795 | 95 | 52 | 50 | 0.78 |
+| [கடல் பருந்து](verify/the-sea-hawk.md) | 2795 | 95 | 52 | 0 | 0.78 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
 | [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
+| [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
 | [டார்சனின் மகன்](verify/the-son-of-tarzan.md) | 1389 | 24 | 15 | 12 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
 | [புதையல் தேடும் குழந்தைகள்](verify/the-story-of-the-treasure-seekers.md) | 1300 | 45 | 29 | 17 | 0.83 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
+| [டாக்டர் டூலிட்டிலின் பயணங்கள்](verify/the-voyages-of-doctor-dolittle.md) | 1654 | 19 | 8 | 14 | 0.84 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
@@ -188,4 +194,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 252351 | 6341 | 3078 | 3433 | |
+| **மொத்தம்** | 265849 | 6785 | 3303 | 3603 | |

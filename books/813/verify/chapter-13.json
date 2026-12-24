@@ -1,0 +1,2425 @@
+{
+ "chapter": 13,
+ "paras": 339,
+ "suspect_before": 9,
+ "fixed": 5,
+ "suspect_after": 5,
+ "median_ratio": 1.18,
+ "mean_sim": 0.798,
+ "paras_detail": {
+  "1": {
+   "sim": 0.726,
+   "chrf": 53.6,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Do you want to see this gentleman, Mom?\""
+  },
+  "2": {
+   "sim": 0.845,
+   "chrf": 68.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Dolores Kesselbach picked up the card from the pedestrian and read:"
+  },
+  "3": {
+   "sim": 0.846,
+   "chrf": 50.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"André Beauney...\" \"No,\" \"he said,\" \"I don't know him.\" \"\"",
+   "old_ta": "\"ஆண்ட்ரே பியூனி... இல்லை,\" என்று அவர் கூறினார், \"எனக்கு அவரைத் தெரியாது.\"",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.782,
+   "chrf": 41.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"The gentleman is very much looking forward to seeing you, mother. He says you are waiting for him."
+  },
+  "5": {
+   "sim": 0.957,
+   "chrf": 46.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh... Perhaps... Yes, bring him here."
+  },
+  "6": {
+   "sim": 0.934,
+   "chrf": 55.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "After a stay at the Hotel Bristol, Dolores settled into a quiet home on Rue de Vignes in Passy, due to the events that turned her life upside down and chased her with unrelenting hatred. There was a beautiful garden at the back of the house with many leafy gardens around it. On days when more distressing attacks than usual did not allow her to stay behind the closed shutters of the bedroom from morning to night, she carried her servants under the trees, where she lay full length, depressed, and unable to fight her hard fate."
+  },
+  "7": {
+   "sim": 0.75,
+   "chrf": 52.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "There was the sound of footsteps on the stone path. The pedestrian came back. He was followed by a young man, rather plain and intelligent in appearance, wearing a neck tie with white spots on a blue background and a turn down collar, in the primitive style practised by some of our painters."
+  },
+  "8": {
+   "sim": 0.349,
+   "chrf": 12.1,
+   "ratio": 1.33,
+   "why": [
+    "meaning"
+   ],
+   "back": "The cavalcade retreated."
+  },
+  "9": {
+   "sim": 0.707,
+   "chrf": 49.5,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I think your name is Andrei Bueni, is that so?\" said Dolores.",
+   "old_ta": "\"உங்கள் பெயர் ஆண்ட்ரே பியூனி என்று நினைக்கிறேன்?\" என்று டாலோர்ஸ் கூறினார்.",
+   "old_sim": 0.473,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.634,
+   "chrf": 18.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes, Ma."
+  },
+  "11": {
+   "sim": 0.376,
+   "chrf": 12.1,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I'm not proud of that..."
+  },
+  "12": {
+   "sim": 0.81,
+   "chrf": 62.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Sorry, Mum. எம்.எம்.இ Genevieve's grandmother. Knowing that I was a friend of Ernemont's, you wrote to him at Carches that you wished to speak to me. I have come. \""
+  },
+  "13": {
+   "sim": 0.915,
+   "chrf": 50.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Dolores rose to her seat with great excitement:"
+  },
+  "14": {
+   "sim": 0.748,
+   "chrf": 30.9,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Oh, you..."
+  },
+  "15": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "16": {
+   "sim": 0.632,
+   "chrf": 19.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She paused:"
+  },
+  "17": {
+   "sim": 0.869,
+   "chrf": 37.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Is that true? . . . Are you . . . I don't recognize you. \""
+  },
+  "18": {
+   "sim": 0.775,
+   "chrf": 58.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Don't you recognize Prince Paul Cernin?\""
+  },
+  "19": {
+   "sim": 0.916,
+   "chrf": 45.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"No... Everything is different... The forehead... The eyes... It's not like that..."
+  },
+  "20": {
+   "sim": 0.915,
+   "chrf": 54.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"How was the prisoner in Sante jail represented in the newspapers?\" he said with a smile. \"It's really me.\""
+  },
+  "21": {
+   "sim": 0.758,
+   "chrf": 38.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "There was a long period of silence thereafter, during which they were uncomfortable and uncomfortable."
+  },
+  "22": {
+   "sim": 0.824,
+   "chrf": 52.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Finally, he asked:"
+  },
+  "23": {
+   "sim": 0.811,
+   "chrf": 53.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Do you know the reason?"
+  },
+  "24": {
+   "sim": 0.96,
+   "chrf": 54.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Didn't Genevieve tell you?"
+  },
+  "25": {
+   "sim": 0.917,
+   "chrf": 46.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I didn't see her... But her grandmother seemed to need you my services... \""
+  },
+  "26": {
+   "sim": 0.448,
+   "chrf": 1.8,
+   "ratio": 0.53,
+   "why": [],
+   "back": "\"Yes... Yes... \""
+  },
+  "27": {
+   "sim": 0.796,
+   "chrf": 25.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"In what way? I am very happy... \""
+  },
+  "28": {
+   "sim": 0.795,
+   "chrf": 38.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She hesitated for a moment, then slowly said:"
+  },
+  "29": {
+   "sim": 0.894,
+   "chrf": 10.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"I'm scared."
+  },
+  "30": {
+   "sim": 0.797,
+   "chrf": 15.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Are you scared?\" he asked."
+  },
+  "31": {
+   "sim": 0.889,
+   "chrf": 54.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" she said in a low voice, \"I am afraid, afraid of everything, afraid of today and tomorrow... I'm scared for the next day. I am afraid of life. I was very hurt. ... I can't take it anymore. \""
+  },
+  "32": {
+   "sim": 0.896,
+   "chrf": 58.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He looked at her with a kindly expression in his eyes. The ambivalent feeling that had always attracted him to this woman was now more precise when she asked for his protection. He felt an intense need to devote himself entirely to her, expecting no response."
+  },
+  "33": {
+   "sim": 0.834,
+   "chrf": 82.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "He continued:"
+  },
+  "34": {
+   "sim": 0.931,
+   "chrf": 54.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I am alone now, completely alone, with the servants I have chosen by chance, and I am afraid. . . I feel people moving around me."
+  },
+  "35": {
+   "sim": 0.434,
+   "chrf": 51.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "But with what purpose?"
+  },
+  "36": {
+   "sim": 0.909,
+   "chrf": 59.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I don't know. But the enemy is coming closer and closer."
+  },
+  "37": {
+   "sim": 0.856,
+   "chrf": 49.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Did you see him? Did you notice anything?"
+  },
+  "38": {
+   "sim": 0.926,
+   "chrf": 71.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Yes, a few days ago two men passed by several times in the street and stood in front of the house.\""
+  },
+  "39": {
+   "sim": 0.472,
+   "chrf": 91.1,
+   "ratio": 1.83,
+   "why": [],
+   "back": "Can you describe them?"
+  },
+  "40": {
+   "sim": 0.948,
+   "chrf": 69.6,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I saw one of them as better than the other. He was tall, strong, clean shaven, and wore a little black cloth jacket that was cut very short."
+  },
+  "41": {
+   "sim": 0.969,
+   "chrf": 45.1,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Maybe a waiter at a cafe?\""
+  },
+  "42": {
+   "sim": 0.771,
+   "chrf": 67.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, a chief barber. He was followed by one of my servants. He passed through the Rue de la Pompe, and entered a modest house. There is a bar on the ground floor: it is the first house on the street, on the left. Then, a day or two ago, I saw a shadow in the garden from my bedroom window."
+  },
+  "43": {
+   "sim": 0.88,
+   "chrf": 68.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Is that all?\" he said."
+  },
+  "44": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "45": {
+   "sim": 0.985,
+   "chrf": 79.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He thought and made a suggestion:"
+  },
+  "46": {
+   "sim": 0.932,
+   "chrf": 45.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Can you let two of my men sleep in one of the rooms downstairs?\""
+  },
+  "47": {
+   "sim": 0.958,
+   "chrf": 71.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Two of your men?"
+  },
+  "48": {
+   "sim": 0.876,
+   "chrf": 47.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh, you don't have to be afraid! They are good people, old Charolais and his son, and they don't look like they do. . . You will be very protective of them. . . For me. . . \""
+  },
+  "49": {
+   "sim": 0.879,
+   "chrf": 37.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He hesitated. She waited for him to return. When she didn't speak, he said:"
+  },
+  "50": {
+   "sim": 0.819,
+   "chrf": 34.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"For me, it's best that I'm not seen here. Yes, that is the best... For your benefit. My men will tell me what is happening... \""
+  },
+  "51": {
+   "sim": 0.902,
+   "chrf": 61.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He would have liked to say more and sit with her and comfort her. But he felt that they had said all they had to say and that it would be a shame if he had one more word to say on their behalf."
+  },
+  "52": {
+   "sim": 0.754,
+   "chrf": 21.8,
+   "ratio": 1.61,
+   "why": [],
+   "back": "He then bowed low and left her."
+  },
+  "53": {
+   "sim": 0.806,
+   "chrf": 44.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He walked quickly up the garden, and he had an urgency to go out and suppress his feelings. A guard was waiting for him on the sidewalk. As he entered the street, someone, a young woman rang the bell."
+  },
+  "54": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.06,
+   "why": [],
+   "back": "He gave a start:"
+  },
+  "55": {
+   "sim": 0.979,
+   "chrf": 43.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Genevieve!\""
+  },
+  "56": {
+   "sim": 0.798,
+   "chrf": 56.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She looked at him with a pair of surprised eyes, and although puzzled by the extreme youthfulness of his appearance, recognized him immediately; this gave her a shock, and she had to stumble and lean against the door and seek support. He took off his hat and looked at her, not daring to take his hand out. Could she hold out her hand? He is no longer Prince Czernin: he is Arsen Lubin. She knows that he is Arsene Lubin and that he has just come out of prison."
+  },
+  "57": {
+   "sim": 0.859,
+   "chrf": 76.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "It was raining outside. She gave her umbrella to the pedestrian,"
+  },
+  "58": {
+   "sim": 0.918,
+   "chrf": 52.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Please leave it somewhere to open and dry.\""
+  },
+  "59": {
+   "sim": 0.914,
+   "chrf": 66.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Then she went straight in."
+  },
+  "60": {
+   "sim": 0.765,
+   "chrf": 46.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"My sin!\" said Lubin to himself, and walked away. \"What a blow to a creature as sensitive and determined as you! You need to keep looking after your heart or... Oh, what's next? My eyes are starting to water now! And that's a bad sign. M. Lupin: You are getting old!"
+  },
+  "61": {
+   "sim": 0.948,
+   "chrf": 75.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "He tapped the shoulder of a young man who was crossing the Chaussée de la Muette and heading towards the Rue des Vignes. The young man stood up and looked at him and said:"
+  },
+  "62": {
+   "sim": 0.566,
+   "chrf": 28.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Sorry, sir, but I think I don't have that courage...\""
+  },
+  "63": {
+   "sim": 0.923,
+   "chrf": 69.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Think again, my dear M. Leduc. Or have you completely lost your memory? Don't you remember Versailles? Remember that little room at the Hotel des Trois-Empires?"
+  },
+  "64": {
+   "sim": 0.622,
+   "chrf": 48.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The young man stepped back."
+  },
+  "65": {
+   "sim": 0.889,
+   "chrf": 32.2,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"You!\" \"\""
+  },
+  "66": {
+   "sim": 0.889,
+   "chrf": 56.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Why, yes, I am! Let's say Prince Cernine, or Lupin, because you know my real name! Did you think Lupin had left this world? ... Oh, yes, I understand, prison. ... You were expecting... Get out, baby! \"he said, patting Lupin gently on the shoulder. \"There, there, young man, do not be afraid: there are still some good quiet days before you can write your poems. The time has not yet come. Write your poems... Poet!"
+  },
+  "67": {
+   "sim": 0.839,
+   "chrf": 51.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "He then violently seized LeDue's hand, and looking him in the face, said:"
+  },
+  "68": {
+   "sim": 0.778,
+   "chrf": 45.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"But the time is approaching... Poet! Don't forget that you are my body and soul. Be prepared to pay your share. It will be a difficult and exciting part. As long as I'm alive, I'm sure you're the right person to do it! \""
+  },
+  "69": {
+   "sim": 0.747,
+   "chrf": 40.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He suddenly smiled, turned on one foot, and startled young LeDue."
+  },
+  "70": {
+   "sim": 0.844,
+   "chrf": 55.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "A short distance away, on the corner of the Rue de la Pompe, was the bar where Mrs. Kesselbach had spoken to him. He went inside and talked to its owner for a long time."
+  },
+  "71": {
+   "sim": 0.9,
+   "chrf": 70.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He then took a taxi to the Grand Hotel, where he stayed under the name André Beauny, and found the Dudeville brothers waiting for him."
+  },
+  "72": {
+   "sim": 0.882,
+   "chrf": 49.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Lupin, though accustomed to that kind of pleasure, enjoyed the admiration and admiration that his friends showered on him."
+  },
+  "73": {
+   "sim": 0.883,
+   "chrf": 34.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Governor, tell me what happened. We expect a variety of surprises from you. But everything has a limit. Are you free? You are in the heart of Paris! \""
+  },
+  "74": {
+   "sim": 0.824,
+   "chrf": 43.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Eat a cigar,\" said Lubin."
+  },
+  "75": {
+   "sim": 0.961,
+   "chrf": 41.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"No, thank you.\""
+  },
+  "76": {
+   "sim": 0.675,
+   "chrf": 56.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Doodville, you are wrong. These are suitable for smoking. I got these from a great chef who is nice enough to call himself my friend."
+  },
+  "77": {
+   "sim": 0.494,
+   "chrf": 15.3,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Oh, can you hear me?"
+  },
+  "78": {
+   "sim": 0.625,
+   "chrf": 53.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Kesar! Come on, don't be so surprised, both of you! You tell me things: I don't look at magazines. What effect did my escape have on the public?"
+  },
+  "79": {
+   "sim": 0.886,
+   "chrf": 36.6,
+   "ratio": 0.65,
+   "why": [],
+   "back": "\"Excellent governor!\""
+  },
+  "80": {
+   "sim": 0.53,
+   "chrf": 42.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "What is the police's side?"
+  },
+  "81": {
+   "sim": 0.837,
+   "chrf": 68.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"During the attempt to reenact the murder of Altenheim, your plane took off in Carcès. Unfortunately, journalists have proved that it is impossible."
+  },
+  "82": {
+   "sim": 0.905,
+   "chrf": 75.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"After that?\" \"\""
+  },
+  "83": {
+   "sim": 0.67,
+   "chrf": 42.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"After that, there was a general commotion. People were surprised, laughing, and rejoicing."
+  },
+  "84": {
+   "sim": 0.52,
+   "chrf": 25.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Vebera?\""
+  },
+  "85": {
+   "sim": 0.844,
+   "chrf": 90.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "Weber is badly let in."
+  },
+  "86": {
+   "sim": 0.806,
+   "chrf": 55.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Besides that, isn't there any news at the detective's office?\" Nothing has been found about the killer? Is there no clue to help us establish Aldenheim's identity? '"
+  },
+  "87": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "88": {
+   "sim": 0.888,
+   "chrf": 51.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What are they doing! If we think we're paying millions a year to keep those people, if this happens, I'll refuse to pay. Sit down and pick up the pen. I am writing the letter you are to give to the Grand Journal this evening. The world has been waiting for news about me for a long time. Patience is running out. Write it. \""
+  },
+  "89": {
+   "sim": 0.442,
+   "chrf": 16.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "He ordered:"
+  },
+  "90": {
+   "sim": 0.975,
+   "chrf": 70.1,
+   "ratio": 0.83,
+   "why": [],
+   "back": "To the editor of the \"Grand Journal\":"
+  },
+  "91": {
+   "sim": 0.964,
+   "chrf": 54.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Sir,"
+  },
+  "92": {
+   "sim": 0.645,
+   "chrf": 29.6,
+   "ratio": 0.9,
+   "why": [],
+   "back": "I am sorry for the reasonable patience of your readers."
+  },
+  "93": {
+   "sim": 0.959,
+   "chrf": 66.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I have escaped from jail and I cannot reveal how I escaped. Likewise, since my escape, I have discovered the famous secret, and I cannot reveal what that secret is and how I discovered it."
+  },
+  "94": {
+   "sim": 0.935,
+   "chrf": 64.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"All these will one day or another be the subject of a unique story that my ordinary biographer will publish from my notes. It will be a page from the history of France that our grandchildren will read with interest."
+  },
+  "95": {
+   "sim": 0.646,
+   "chrf": 43.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"At the moment, there are a lot of important things I need to look into. Disgusted at the hands into which the work I had previously been observing had fallen, and fed up with the fact that the Kesselbach-Altenheim case was still dragging on, he dismissed எம்.வெபரை and appointed M. I resume the office I held with great honor under the name Lenomond."
+  },
+  "96": {
+   "sim": 0.989,
+   "chrf": 33.3,
+   "ratio": 2.09,
+   "why": [],
+   "back": "\"I am, sir,"
+  },
+  "97": {
+   "sim": 0.581,
+   "chrf": 13.5,
+   "ratio": 0.57,
+   "why": [],
+   "back": "\"Your slave.\""
+  },
+  "98": {
+   "sim": 0.836,
+   "chrf": 30.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Arsene Lubin,"
+  },
+  "99": {
+   "sim": 0.885,
+   "chrf": 55.7,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Detective - the head of the service.\""
+  },
+  "100": {
+   "sim": 0.746,
+   "chrf": 54.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "At eight o'clock in the evening, Arsène Lubin and Jean Dudeville entered the famous restaurant Gaillards, Lubin in evening dress but like an artist, with wide trousers and a loose neckband, Dudeville with a frank-coat, with the serious look of a judge."
+  },
+  "101": {
+   "sim": 0.882,
+   "chrf": 53.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "They sat in a section of the restaurant, which was separated from the larger room by two columns."
+  },
+  "102": {
+   "sim": 0.732,
+   "chrf": 47.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A chief waiter, dressed in fine clothes and in a very high manner, came to receive their orders with a notebook in hand. Lubin chose the dinner with the good intention of a great foodie:"
+  },
+  "103": {
+   "sim": 0.782,
+   "chrf": 44.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Of course,\" he said, \"prison food is more acceptable; but, at the same time, it is good to have carefully regulated food available.\""
+  },
+  "104": {
+   "sim": 0.91,
+   "chrf": 53.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He ate with a good appetite, and was quietly satisfied by uttering only a short sentence, which from time to time represented the series of his thoughts."
+  },
+  "105": {
+   "sim": 0.839,
+   "chrf": 56.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Of course, I will cope... But it will be a difficult task... Such an enemy! What baffles me is that after six months of fighting, I have no idea what he wants... His main ally is dead, we are nearing the end of the war, and yet, even now, I cannot understand his plan... What does the desolate man want? My own plan is very clear: to lay hands on the Grand-Duchy, to enthrone the Grand-Duke I have created, to give him Geneviève as wife... to govern. That is what I would say is clear, honest and fair. But he, the lowly man, is a ghost in the dark: what is he aiming at?"
+  },
+  "106": {
+   "sim": 0.811,
+   "chrf": 77.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "He called out:"
+  },
+  "107": {
+   "sim": 0.982,
+   "chrf": 66.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Waiter!\""
+  },
+  "108": {
+   "sim": 0.331,
+   "chrf": 16.7,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "The chief dispatcher arrived:",
+   "old_ta": "தலைமை பரிமாறுநர் வந்தார்:",
+   "old_sim": 0.269,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "109": {
+   "sim": 0.912,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes sir?"
+  },
+  "110": {
+   "sim": 0.91,
+   "chrf": 36.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Cigar.\""
+  },
+  "111": {
+   "sim": 0.602,
+   "chrf": 33.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The chief waiter went back, came back, and opened several boxes."
+  },
+  "112": {
+   "sim": 0.508,
+   "chrf": 68.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "What do you recommend?"
+  },
+  "113": {
+   "sim": 0.699,
+   "chrf": 58.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"These gentlemen are very good, sir.\""
+  },
+  "114": {
+   "sim": 0.726,
+   "chrf": 58.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Lubin gave Dudeville a parable, taking one for himself and cutting it out. The chief waiter took out a matchstick and held it out to him. With a sudden movement, Lupin clutched his wrist:"
+  },
+  "115": {
+   "sim": 0.658,
+   "chrf": 60.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Not a word. . . I know you. . . Your real name is Dominic Legace!"
+  },
+  "116": {
+   "sim": 0.803,
+   "chrf": 57.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "The man, who was large and strong, tried to escape. He suppressed a convulsive scream: Lubin had twisted his wrist."
+  },
+  "117": {
+   "sim": 0.798,
+   "chrf": 70.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Your name is Dominic... You live on the fourth floor, in the rue de la Pompe, where you retired with a small fortune, acquired in the service of the parson Aldenheim, in whose house you were a butler. Listen to me, you fool, or I will break every bone in your body! \""
+  },
+  "118": {
+   "sim": 0.859,
+   "chrf": 68.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Another man stood motionless, his face pale with fear. Around them, the small room was empty. In the restaurant next door, three adults were smoking and two couples were talking about alcoholic beverages."
+  },
+  "119": {
+   "sim": 0.916,
+   "chrf": 36.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Look, we are silent... We can talk. \""
+  },
+  "120": {
+   "sim": 0.95,
+   "chrf": 74.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Who're you? Who are you?"
+  },
+  "121": {
+   "sim": 0.791,
+   "chrf": 50.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Don't you remember me? Why, think of that famous lunch at Villa Dupont! ... You yourself, that old slave, gave me a plate of cake... What a cake that is!"
+  },
+  "122": {
+   "sim": 0.604,
+   "chrf": 25.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"My lord. . . The Princess. . . \"The other one laughed."
+  },
+  "123": {
+   "sim": 0.928,
+   "chrf": 62.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, yes, Prince Arsene, Prince Lupin has come in person. Ahhhh, you're breathing again! You tell yourself you have no fear from Lupin, right? Well, you're wrong, old friend, you have everything to fear. \"He took a card out of his pocket and showed it to her. \"Look, I belong to the police now. Nothing can be done: we are all robber kings and emperors of crime, and this is what will happen in the end."
+  },
+  "124": {
+   "sim": 0.602,
+   "chrf": 33.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well?\" said the chief barber, still very nervous."
+  },
+  "125": {
+   "sim": 0.726,
+   "chrf": 37.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Okay, go to that customer over there, you've been called, and buy whatever he wants. And then come to me. Don't just go: Don't try to escape. There are ten people outside, asking to see you. Leave."
+  },
+  "126": {
+   "sim": 0.725,
+   "chrf": 53.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The chief steward obeyed. Five minutes later he returned and stood before the table, as if talking to the customers at the back of the restaurant about the quality of the curls, he said:"
+  },
+  "127": {
+   "sim": 0.556,
+   "chrf": 19.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Okay? What's the matter?"
+  },
+  "128": {
+   "sim": 0.857,
+   "chrf": 54.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Lubin had a row of hundred franc notes on the table:"
+  },
+  "129": {
+   "sim": 0.686,
+   "chrf": 57.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "A note for every correct answer to my questions."
+  },
+  "130": {
+   "sim": 0.759,
+   "chrf": 6.4,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Finished!\""
+  },
+  "131": {
+   "sim": 0.696,
+   "chrf": 36.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Okay. How many people were you with grandson Aldenheim?"
+  },
+  "132": {
+   "sim": 0.835,
+   "chrf": 12.7,
+   "ratio": 0.58,
+   "why": [],
+   "back": "\"Seven besides me.\""
+  },
+  "133": {
+   "sim": 0.549,
+   "chrf": 8.2,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Not yet?\" he said."
+  },
+  "134": {
+   "sim": 0.858,
+   "chrf": 44.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No. Only once, we took some workers in Italy and built an underground line from Villa des Glycines in Carcès."
+  },
+  "135": {
+   "sim": 0.843,
+   "chrf": 94.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Were there two underground passages?"
+  },
+  "136": {
+   "sim": 0.928,
+   "chrf": 56.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes, one led to Pavillon Hortense, the other separated from the first building and became Mrs. It went under the house of Kesselbach. '"
+  },
+  "137": {
+   "sim": 0.441,
+   "chrf": 15.4,
+   "ratio": 0.64,
+   "why": [],
+   "back": "\"What does it mean?\" \"\""
+  },
+  "138": {
+   "sim": 0.781,
+   "chrf": 55.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "To kidnap Mrs. Kesselbach."
+  },
+  "139": {
+   "sim": 0.921,
+   "chrf": 71.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Are the two maids Susanne and Gertrude accomplices?\""
+  },
+  "140": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "141": {
+   "sim": 0.506,
+   "chrf": 86.5,
+   "ratio": 1.82,
+   "why": [],
+   "back": "Where are they?"
+  },
+  "142": {
+   "sim": 0.711,
+   "chrf": 5.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Foreigner.\""
+  },
+  "143": {
+   "sim": 0.782,
+   "chrf": 61.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "And your seven friends from the Altenheim gang?"
+  },
+  "144": {
+   "sim": 0.86,
+   "chrf": 60.8,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"I left them. They are still working. '"
+  },
+  "145": {
+   "sim": 0.985,
+   "chrf": 88.5,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"Where can I find them?\""
+  },
+  "146": {
+   "sim": 0.681,
+   "chrf": 48.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Dominic was stunned. Lubin spread out two notes of one thousand francs each,"
+  },
+  "147": {
+   "sim": 0.633,
+   "chrf": 47.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Your conscience honors you, Dominic. There is no other way but to swallow them like a man. \""
+  },
+  "148": {
+   "sim": 0.557,
+   "chrf": 34.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Dominic answered:"
+  },
+  "149": {
+   "sim": 0.957,
+   "chrf": 65.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You can find them at No. 3, Route de la Révolté, Neuil. One of them is called a broker."
+  },
+  "150": {
+   "sim": 0.945,
+   "chrf": 71.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The capital. Now the name, the actual name of Altenheim. Do you know that?"
+  },
+  "151": {
+   "sim": 0.763,
+   "chrf": 55.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Yes, Ribera.\""
+  },
+  "152": {
+   "sim": 0.64,
+   "chrf": 44.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Dominic, Dominic, you're only adding to your own problems. Ribera is just a name. I asked for the real name."
+  },
+  "153": {
+   "sim": 0.428,
+   "chrf": 21.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Barbary.\""
+  },
+  "154": {
+   "sim": 0.695,
+   "chrf": 79.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "That is another assumed name."
+  },
+  "155": {
+   "sim": 0.739,
+   "chrf": 57.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The chief exchange hesitated. Lubin circulated three hundred francs notes."
+  },
+  "156": {
+   "sim": 0.681,
+   "chrf": 37.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Well, what do I care about that?\" said the man. \"He died anyway, didn't he? He died. \""
+  },
+  "157": {
+   "sim": 0.825,
+   "chrf": 55.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"His name,\" said Lubin."
+  },
+  "158": {
+   "sim": 0.938,
+   "chrf": 59.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"What's his name? Chevalier de Malriche. \""
+  },
+  "159": {
+   "sim": 0.957,
+   "chrf": 49.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Lupin jumped into his chair:"
+  },
+  "160": {
+   "sim": 0.92,
+   "chrf": 47.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"What the? What u say? Chevalier - say it again - chevalier...?"
+  },
+  "161": {
+   "sim": 0.921,
+   "chrf": 61.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Raoul de Malriche.\""
+  },
+  "162": {
+   "sim": 0.767,
+   "chrf": 52.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Long gap Lubin fixed his eyes in the foreground, thinking of the madwoman in Veldens who had been poisoned to death: the same name as Isilda, Malrich. It is also the name of a minor French nobleman who came to the court of the Veldens in the eighteenth century."
+  },
+  "163": {
+   "sim": 0.882,
+   "chrf": 55.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "He continued with his questions:"
+  },
+  "164": {
+   "sim": 0.77,
+   "chrf": 47.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"This Malrich belongs to which country?\""
+  },
+  "165": {
+   "sim": 0.861,
+   "chrf": 49.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"He is of French origin, but was born in Germany... I once saw some documents... That's how I knew his name. . . If he had found it, I'm sure he would have strangled me!"
+  },
+  "166": {
+   "sim": 0.706,
+   "chrf": 35.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Lupin thought and said the following:"
+  },
+  "167": {
+   "sim": 0.476,
+   "chrf": 29.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Did he take all of you?"
+  },
+  "168": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "169": {
+   "sim": 0.601,
+   "chrf": 37.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "But did he have a partner, a partner?"
+  },
+  "170": {
+   "sim": 0.407,
+   "chrf": 4.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, don't say that. Don't talk!",
+   "reviewed": true
+  },
+  "171": {
+   "sim": 0.729,
+   "chrf": 37.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "A look of extreme fear suddenly appeared on the chief exchange's face. Lubin observed the same kind of fear and disgust he felt when he thought of the killer."
+  },
+  "172": {
+   "sim": 0.961,
+   "chrf": 78.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Who's he? Have you seen him?"
+  },
+  "173": {
+   "sim": 0.763,
+   "chrf": 26.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Oh, don't talk about it... It is not right to speak of him."
+  },
+  "174": {
+   "sim": 0.96,
+   "chrf": 45.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Who is he, I ask you.\""
+  },
+  "175": {
+   "sim": 0.816,
+   "chrf": 44.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"He is the master. The president... No one knows him."
+  },
+  "176": {
+   "sim": 0.968,
+   "chrf": 87.5,
+   "ratio": 2.11,
+   "why": [],
+   "back": "\"But you have seen him, you. Answer me. Have you seen him?"
+  },
+  "177": {
+   "sim": 0.915,
+   "chrf": 53.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Sometimes, in the dark... At night. Never in the light of day. His orders would come through small pieces of paper or by phone."
+  },
+  "178": {
+   "sim": 0.881,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's his name?"
+  },
+  "179": {
+   "sim": 0.833,
+   "chrf": 35.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't know that. We never spoke about him. It is unfortunate. \""
+  },
+  "180": {
+   "sim": 0.783,
+   "chrf": 20.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"He's wearing black, right?\""
+  },
+  "181": {
+   "sim": 0.889,
+   "chrf": 43.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Yes, black. He is short and thin... He has light-colored hair... \""
+  },
+  "182": {
+   "sim": 0.694,
+   "chrf": 56.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He kills, doesnt he?"
+  },
+  "183": {
+   "sim": 0.948,
+   "chrf": 44.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes, he kills... He kills where someone else can steal some bread."
+  },
+  "184": {
+   "sim": 0.862,
+   "chrf": 66.5,
+   "ratio": 1.7,
+   "why": [],
+   "back": "His voice shook. He requested:"
+  },
+  "185": {
+   "sim": 0.739,
+   "chrf": 32.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Let's stop this. It's not right to talk about him. I'll tell you... It is unfortunate. \""
+  },
+  "186": {
+   "sim": 0.81,
+   "chrf": 44.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Lupin was silent at the man's anguish, he was silent as he restrained himself. He thought for a long time and got up and said to the chief butler:"
+  },
+  "187": {
+   "sim": 0.941,
+   "chrf": 63.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Here, here is your money; but if you want to live in peace, you had better not say a word about our conversation to anyone.\""
+  },
+  "188": {
+   "sim": 0.827,
+   "chrf": 59.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He left the restaurant with Dudeville, immersed in all he had heard, and walked towards the Porte Saint-Denis, speechless. Finally, he took hold of his companion's hand and said:"
+  },
+  "189": {
+   "sim": 0.929,
+   "chrf": 74.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Tudeville, listen to me carefully. Go to Carré du Nord. You will be there in time to catch the Luxembourg Express. Go to Veldenz, the capital of the Grand-Duchy of Zweibrücken-Veldenz. At the town hall, you can easily get the birth certificate of the Chevalier de Malriche and further information about the family. You will be back the next day: it will be Saturday."
+  },
+  "190": {
+   "sim": 0.832,
+   "chrf": 46.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Do I have to report them to the detective's office?\""
+  },
+  "191": {
+   "sim": 0.834,
+   "chrf": 54.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I'll take care of that. I'll call to say you're sick. Oh, one more word: on Saturday, meet me at twelve o'clock at the small restaurant called Restaurant Buffalo on Route de la Révélède. Come dressed as a worker."
+  },
+  "192": {
+   "sim": 0.818,
+   "chrf": 58.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The next day, Lubin, wearing a short coat and hat, went to Neuilly and began his investigation on Route de la Révolté No. 3. A gateway opened to the outer courtyard; there he found a large cluster of workers'quarters, a series of paths and workshops, a gathering of artisans, women and boys. Within minutes, he had the goodwill of the harbour guard, with whom he conversed for an hour on a wide range of topics. During this time, he saw three men pass by in succession, and their behaviour fascinated him:"
+  },
+  "193": {
+   "sim": 0.836,
+   "chrf": 44.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"This is the game,\" he thought, \"and it is the best game!\" They follow each other through the scent! It's a treat to watch, but we have to see it from the perspective of a deer hunter who knows that the enemy is all around us and that every grass, every hair of every grass can be a hiding place."
+  },
+  "194": {
+   "sim": 0.767,
+   "chrf": 61.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Later that afternoon and into Saturday morning, he continued his investigations. He ensured that the seven companions of Aldenheim resided in the complex itself. Four of them apparently followed the business of sellers of used clothes. Two others sold newspapers; the third described himself as a broker, and was nicknamed accordingly."
+  },
+  "195": {
+   "sim": 0.894,
+   "chrf": 50.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "They went in and out in succession, as if they did not know each other. But, in the evening, Lupin discovers that they met at a horse-drawn carriage stop at the end of the store. The broker at the place had found his old things, broken kitchen stoves, rusted stove taps... And of course, he also piled up the best part of the stolen goods."
+  },
+  "196": {
+   "sim": 0.83,
+   "chrf": 46.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Come,\" he said, \"the work is well under way. I asked my cousin in Germany for a month, and I hope a fortnight will be enough. I wish it, I should begin proceedings with the traitors who have driven me headlong into the Seine. My sinful old voice, I will avenge you at last. This is the right time!"
+  },
+  "197": {
+   "sim": 0.882,
+   "chrf": 53.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "At twelve o'clock on Saturday, he went to a small thatched room called Restaurant Buffalo. Brick masons and cart drivers would go there for lunch. Then a man came and sat down beside him."
+  },
+  "198": {
+   "sim": 0.917,
+   "chrf": 41.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Done, Governor.\""
+  },
+  "199": {
+   "sim": 0.547,
+   "chrf": 37.8,
+   "ratio": 1.29,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Oh, you are a Hindu? That's right! I'm curious to know. Do you have the details? Do you have a birth certificate? Tell me quickly. \""
+  },
+  "200": {
+   "sim": 0.854,
+   "chrf": 71.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well, it's like this: Aldenheim's father and mother have died abroad.\""
+  },
+  "201": {
+   "sim": 0.835,
+   "chrf": 41.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Don't worry about them.\""
+  },
+  "202": {
+   "sim": 0.811,
+   "chrf": 92.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "They left three children."
+  },
+  "203": {
+   "sim": 0.489,
+   "chrf": 2.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Munna?"
+  },
+  "204": {
+   "sim": 0.97,
+   "chrf": 86.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Yes. The eldest would have been thirty years old by now. His name is Raoul de Malriche. \""
+  },
+  "205": {
+   "sim": 0.944,
+   "chrf": 76.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"He is our man, Altenheim. Next?"
+  },
+  "206": {
+   "sim": 0.793,
+   "chrf": 58.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"The youngest of the children is a girl, Ichilda. The new ink on the register says'deceased '."
+  },
+  "207": {
+   "sim": 0.727,
+   "chrf": 47.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Shhhh... Ichilta, \"Lupin repeated. \"That's what I thought: Ichilda is the sister of Aldenheim. The look on her face seemed familiar to me. So that is the relationship between them. But the other one, the third child, or the second child?"
+  },
+  "208": {
+   "sim": 0.83,
+   "chrf": 50.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"One son. He must be twenty-six years old now."
+  },
+  "209": {
+   "sim": 0.881,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's his name?"
+  },
+  "210": {
+   "sim": 0.927,
+   "chrf": 61.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Louis de Malriche.\""
+  },
+  "211": {
+   "sim": 0.87,
+   "chrf": 42.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Lupin gave a small beginning:"
+  },
+  "212": {
+   "sim": 0.801,
+   "chrf": 58.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"That's it! Louis de Malriche. . . The first letters l. M. . . Terrifying and terrifying handwriting! . . . The name of the killer was Louis de Malriche. . . He was the brother of Aldenheim and the brother of Ichilda, and he killed them both for fear of what they might reveal."
+  },
+  "213": {
+   "sim": 0.681,
+   "chrf": 32.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Lupin was trapped by the mysterious creature and sat in silence and darkness for a long time."
+  },
+  "214": {
+   "sim": 0.333,
+   "chrf": 43.9,
+   "ratio": 1.65,
+   "why": [
+    "meaning"
+   ],
+   "back": "Tutwili objected:"
+  },
+  "215": {
+   "sim": 0.925,
+   "chrf": 48.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"What was he afraid of, his sister Isilda? They told me she was crazy."
+  },
+  "216": {
+   "sim": 0.791,
+   "chrf": 49.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Crazy, yes, but she has the ability to remember some details of her childhood. She must have recognized her grown-up brother... The memory took her life. \"He added,\" Crazy! But all those people are crazy. ... The mother is crazy. ... Dad is a romantic. ... Altenheim is a ferocious beast. ... Ilchilda, a poor innocent. ... The other, the murderer, he is a monster, a madman... \""
+  },
+  "217": {
+   "sim": 0.966,
+   "chrf": 85.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Are you crazy? Do you think so, governor?"
+  },
+  "218": {
+   "sim": 0.877,
+   "chrf": 49.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Yes, madness! A flash of genius, with satanic cunning and instinct, but a fool, a madman, like the Malrich family. Only the madmen kill, especially the madmen of his label. Because, above all,..."
+  },
+  "219": {
+   "sim": 0.551,
+   "chrf": 47.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He interrupted himself; Tudevil was amazed at the great change in his face:"
+  },
+  "220": {
+   "sim": 0.853,
+   "chrf": 79.0,
+   "ratio": 0.77,
+   "why": [],
+   "back": "What's the matter, governor?"
+  },
+  "221": {
+   "sim": 0.967,
+   "chrf": 46.9,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Look.\""
+  },
+  "222": {
+   "sim": 0.817,
+   "chrf": 45.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "One man entered, and hung a soft, black hat on a nail. He sat at a small table, looked at the menu brought by the waiter, placed his order, and waited, motionless, stiff and erect, with both hands crossed on the table mat."
+  },
+  "223": {
+   "sim": 0.75,
+   "chrf": 30.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Lupin looked at him face to face."
+  },
+  "224": {
+   "sim": 0.881,
+   "chrf": 58.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The lean, hard face, very delicate, was pierced with two slits, and at its deepest point a pair of steel gray eyes appeared. The skin seemed to stretch from bone to bone, like a parchment, so hard and so thick that not a hair could penetrate."
+  },
+  "225": {
+   "sim": 0.918,
+   "chrf": 49.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The face was grim. There was no expression on his face. No thought remained in the ivory forehead; the eyelids, hairless and never moving, gave the eyes the fixed look of eyes in a statue."
+  },
+  "226": {
+   "sim": 0.625,
+   "chrf": 15.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Lupin called an exchange:"
+  },
+  "227": {
+   "sim": 0.465,
+   "chrf": 38.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Who is the great man?"
+  },
+  "228": {
+   "sim": 0.624,
+   "chrf": 36.9,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Who is eating lunch there?"
+  },
+  "229": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "230": {
+   "sim": 0.984,
+   "chrf": 96.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"He is a customer. He comes here two or three times a week."
+  },
+  "231": {
+   "sim": 0.694,
+   "chrf": 91.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Can you tell me his name?"
+  },
+  "232": {
+   "sim": 0.983,
+   "chrf": 64.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why, yes... Leon Massier. \""
+  },
+  "233": {
+   "sim": 0.881,
+   "chrf": 52.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh!\" said Lubin, excitedly. \"L. M... The same two letters... Could it be Louis de Malriche?"
+  },
+  "234": {
+   "sim": 0.765,
+   "chrf": 49.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He looked at her expectantly. In fact, the appearance of the man coincided with what Lubin had speculated. It matched what he knew about him and his cruel lifestyle. But what puzzled him was the sight of death all around him: where he expected life and fire, where he expected agony, disorder, and deadly facial disfigurement, he simply saw numbness."
+  },
+  "235": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "He asked the waiter:"
+  },
+  "236": {
+   "sim": 0.549,
+   "chrf": 32.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "What is he doing?"
+  },
+  "237": {
+   "sim": 0.85,
+   "chrf": 44.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I can't say. He works in a rum shop... He will always be alone... He doesn't talk to anyone... Those of us here don't even know the sound of his voice... He points to the dishes in the bill for the food he needs... He would finish eating in twenty minutes, pay the bill, and leave. \""
+  },
+  "238": {
+   "sim": 0.597,
+   "chrf": 28.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Will he come back?"
+  },
+  "239": {
+   "sim": 0.864,
+   "chrf": 60.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Once every three or four days. He is not normal. \""
+  },
+  "240": {
+   "sim": 0.859,
+   "chrf": 50.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"It's him, it can't be anyone else,\" Lubin said to himself. \"It's a malaise. Here he is... He is breathing... Four steps away from me. There are hands that kill. The brain is happy to smell blood. That monster, that vampire!..."
+  },
+  "241": {
+   "sim": 0.896,
+   "chrf": 53.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "And is it possible? Seeing Malrich in person, Lupin was disturbed by his coming, going, and moving, as he was a wonderful man. He could not explain how this man could eat bread and meat like other men, and drink beer like others: he had imagined himself as a deadly beast, eating living flesh and sucking the blood of his prey."
+  },
+  "242": {
+   "sim": 0.693,
+   "chrf": 23.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Doodville, come on out.\""
+  },
+  "243": {
+   "sim": 0.64,
+   "chrf": 31.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"What's wrong with you, sir? You are so white!"
+  },
+  "244": {
+   "sim": 0.951,
+   "chrf": 58.9,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"I need air. Come out. \""
+  },
+  "245": {
+   "sim": 0.912,
+   "chrf": 57.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Outside, he took a deep breath, wiped the sweat off his forehead, and murmured:"
+  },
+  "246": {
+   "sim": 0.674,
+   "chrf": 40.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"That's good. I was gasping for breath. \"He added, holding himself back,\" Now we have to play our game carefully and not forget his track. \""
+  },
+  "247": {
+   "sim": 0.909,
+   "chrf": 54.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Is it better for us to separate, governor? Our man saw that we were together. He won't notice us much if he finds us alone. '"
+  },
+  "248": {
+   "sim": 0.726,
+   "chrf": 28.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Did he see us?\" asked Lubin, worried. \"I don't know if he sees or hears or sees anything. What a strange pattern!"
+  },
+  "249": {
+   "sim": 0.958,
+   "chrf": 65.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "In fact, ten minutes later, Léon Massier appeared and walked away, not being able to see if he was being followed. He lit a cigarette, smoked, put one of his hands behind his back, and walked slowly, like a stroller enjoying the sunshine and fresh air, not suspecting that someone was watching his movements."
+  },
+  "250": {
+   "sim": 0.939,
+   "chrf": 55.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "He passed the tolls, went around the fortifications, re-entered the Porte Champerret, and went back along the Route de la Révolté."
+  },
+  "251": {
+   "sim": 0.835,
+   "chrf": 67.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Will he enter building number 3? Lubin eagerly anticipated his entry, as it would have been conclusive evidence of his complicity with the Altenheim gang; but the man turned and headed for the Rue Delaissement, which he followed until he passed the Velodrome Buffalo."
+  },
+  "252": {
+   "sim": 0.903,
+   "chrf": 69.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On the left, opposite the cycle track, between the public tennis court and the booths on the rue Delaissement line, was a small detached house, surrounded by a small garden. Léon Massier stood up, took his key, and opened the door of the garden first, and then the door of the house, and disappeared."
+  },
+  "253": {
+   "sim": 0.837,
+   "chrf": 44.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Lupin moved ahead carefully. He immediately noticed that the barrier along the Route de la Révolté extended to the garden wall. Still closer, he saw that the wall was very high and a horse-drawn carriage-park was located on it at the bottom of the garden. Looking at the layout of the buildings, it was evident that his horse-drawn carriage parking lot was located at the back of the yard of No. 3, next to each other, like a log cabin for a broker."
+  },
+  "254": {
+   "sim": 0.89,
+   "chrf": 59.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Leon Masier lived in a house near where seven members of the Altenheim gang held their meetings. As a result, Léon Massier was in fact the leader who led the mob; and there was a passage between the two horse-drawn carriage houses through which he communicated with his followers."
+  },
+  "255": {
+   "sim": 0.947,
+   "chrf": 70.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I was right,\" Lupin said. \"Léon Massier and Louis de Malraux were the same man. The situation is much simpler than it used to be."
+  },
+  "256": {
+   "sim": 0.561,
+   "chrf": 62.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"There is no doubt about it,\" said Tudevil, \"and everything will be over in a few days.\""
+  },
+  "257": {
+   "sim": 0.704,
+   "chrf": 43.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I mean, I would have been stabbed in the neck,\" he said."
+  },
+  "258": {
+   "sim": 0.662,
+   "chrf": 63.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What are you saying, sir? There is an idea!"
+  },
+  "259": {
+   "sim": 0.677,
+   "chrf": 48.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Who knows? I have always thought that the demon would bring me bad luck."
+  },
+  "260": {
+   "sim": 0.767,
+   "chrf": 47.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Thereafter, it became a routine to closely observe Malrich's life. No one can ignore his movements. When Dudeville asked the people in the neighborhood, their lives were strange. \"He's from that villa,\" they called him, and he had only been living there for a few months. He never saw or met anyone. He does not appear to have had any type of servant. The windows were always open, even at night, but they were always dark. They do not burn in the light of a lamp or candle."
+  },
+  "261": {
+   "sim": 0.726,
+   "chrf": 48.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Also, Leon Mazier often went out at the end of the day and did not come back until the early morning, according to people who saw him at sunrise."
+  },
+  "262": {
+   "sim": 0.747,
+   "chrf": 41.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "The next time they met, Lubin asked his friend, \"Does anyone know what he's doing?\""
+  },
+  "263": {
+   "sim": 0.843,
+   "chrf": 39.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No, he lives a completely irregular life. Sometimes he disappears for days... Or he'll be at home. Speaking of everything, no one knows anything."
+  },
+  "264": {
+   "sim": 0.802,
+   "chrf": 32.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Well, that will be known soon.\""
+  },
+  "265": {
+   "sim": 0.835,
+   "chrf": 55.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He was wrong. After a week of persistent efforts and investigations, he knew no more about the strange man than he had before. This was the extraordinary thing that kept happening, and suddenly, as Lubin followed him, the man who had been walking slowly, taking small steps in the streets, never looking back, never stopping, would disappear like a miracle. True, sometimes he enters houses that have two entrances. But at other times, he seemed to disappear like a ghost in the midst of the crowd. Lubin alone, frozen, bewildered, angry and confused, stayed behind."
+  },
+  "266": {
+   "sim": 0.888,
+   "chrf": 60.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He immediately rushed to the Rue Delaissement and stood guard outside the house. Minutes after minutes, half an hour after half an hour. A part of the night passed. Then, suddenly, the mysterious man caught his eye. What could he have done?"
+  },
+  "267": {
+   "sim": 0.681,
+   "chrf": 60.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"An urgent message for you, Governor,\" said Tudeville, as he joined him one night at eight o'clock in the Rue Delaissement."
+  },
+  "268": {
+   "sim": 0.889,
+   "chrf": 49.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Lubin opened the envelope. Mrs. Kesselbach begged her to help him. Two men were standing under her windows at night. As one of them put it:"
+  },
+  "269": {
+   "sim": 0.686,
+   "chrf": 52.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"How fortunate we were to defeat them completely this time! So it's understood; we will attack tonight. \""
+  },
+  "270": {
+   "sim": 0.866,
+   "chrf": 59.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Mrs. Kesselbach went downstairs and found that the store's shutter was not properly closed or at least it could be opened from the outside."
+  },
+  "271": {
+   "sim": 0.802,
+   "chrf": 33.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Finally,\" said Lupin, \"it is the enemy who comes forward to fight. That's a good one! I went down to Malrich's windows and came back exhausted."
+  },
+  "272": {
+   "sim": 0.59,
+   "chrf": 36.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Is he there now?"
+  },
+  "273": {
+   "sim": 0.879,
+   "chrf": 64.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"No, he had me in a trick again in Paris when I was going to cheat on him. But first, listen to me, Dudeville. Go get ten of our men and bring them to the Rue des Vignes. Look here, and bring Marco and the messenger Jerome. I have given them leave because business is closed at the Palace Hotel: let them come this time. Father Charolais and his son must now have arrived at the prison. Make arrangements with them and come at eleven thirty and join me at the corner of Rue des Vignes and Rue Reinouard. From there, we will watch the house."
+  },
+  "274": {
+   "sim": 0.766,
+   "chrf": 50.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He went to the toilet. Lubin waited for an hour, the quiet street rue Delaissement was completely deserted, and then when he saw that Léon Massier had not returned, he changed his mind and went to the villa."
+  },
+  "275": {
+   "sim": 0.814,
+   "chrf": 44.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "There's nobody there. . . He ran and jumped over the stone on the compound wall of the garden. He was inside in a few minutes."
+  },
+  "276": {
+   "sim": 0.736,
+   "chrf": 57.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "His plan was to break down the door of the house and search the rooms to find the letters of the emperor that Malric had stolen from the Weltans. But he thought it was more important to ride the horse carriage home."
+  },
+  "277": {
+   "sim": 0.752,
+   "chrf": 43.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "He was surprised when he opened it. Then, looking into the light of the lamp, it was completely empty. There is no door in the back wall. He searched for a long time but did not find any result. But, outside, he saw a ladder standing against the box and it was the way to a loft created under the board roof."
+  },
+  "278": {
+   "sim": 0.688,
+   "chrf": 48.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The staircase was clogged, or appeared to be clogged, with old packing boxes, haystacks, and gardener's frames, as he soon found a walkway that led him up to the wall. Here, he knocked against a cucumber frame, which he tried to move. As his purpose was not served, he peered into the law, first, it was mounted on the wall, and second, a glass window was missing. He got the blank when he put his hand inside. He threw the lamp through the opening and found a large shed, a carriage house larger than the villa, and full of old ironwork and all sorts of things."
+  },
+  "279": {
+   "sim": 0.856,
+   "chrf": 40.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"That's all,\" Lubin said to himself. \"This window is set above, in the wooden room of the broker, from where Louis de Malriche can see, hear, and observe his associates, but they cannot see or hear him. Now I understand how they are unaware of their leader."
+  },
+  "280": {
+   "sim": 0.88,
+   "chrf": 45.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "When he knew what he wanted, he turned off the light and was about to leave when a door opened downstairs, right in front of him. Someone came in and lit a lamp. He identified the broker. Since he could not travel as long as the man did, he decided to stay."
+  },
+  "281": {
+   "sim": 0.722,
+   "chrf": 38.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "The broker took two pistols out of his pocket. He pressed the button and replaced the bullets. While doing so, he whistled the steps of a musical theatre."
+  },
+  "282": {
+   "sim": 0.808,
+   "chrf": 23.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "An hour passed like this. But, undecided whether to go or not, Lupin began to lose his cool."
+  },
+  "283": {
+   "sim": 0.838,
+   "chrf": 69.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "More minutes went by, half an hour, an hour. . ."
+  },
+  "284": {
+   "sim": 0.909,
+   "chrf": 71.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Finally, the man said aloud:"
+  },
+  "285": {
+   "sim": 0.983,
+   "chrf": 66.8,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Come in.\""
+  },
+  "286": {
+   "sim": 0.585,
+   "chrf": 37.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "A con man entered the shed; in succession, a third and a fourth man arrived."
+  },
+  "287": {
+   "sim": 0.697,
+   "chrf": 43.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"We're all here,\" the broker said. \"Teuton and Chappie will meet us there. Come on, let's not delay. . . Are you armed?"
+  },
+  "288": {
+   "sim": 0.839,
+   "chrf": 61.0,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"For the teeth.\""
+  },
+  "289": {
+   "sim": 0.497,
+   "chrf": 11.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's okay. It is a very difficult job. \""
+  },
+  "290": {
+   "sim": 0.993,
+   "chrf": 89.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"How do you know, Broker?\""
+  },
+  "291": {
+   "sim": 0.749,
+   "chrf": 41.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I have seen the president. . . When I say I have seen him, no. . . But he was talking to me. . . \""
+  },
+  "292": {
+   "sim": 0.944,
+   "chrf": 61.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" said one of the men, \"in the dark, at the street corner, as usual. Ah, the ways of Altenheim are better. At the very least, one should know what one is doing."
+  },
+  "293": {
+   "sim": 0.853,
+   "chrf": 35.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Don't you know?\" the broker replied. We enter the house of the woman of Kesselbach."
+  },
+  "294": {
+   "sim": 0.704,
+   "chrf": 33.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"What about those two guards?\" \"Who did Lupin send there?\"",
+   "old_ta": "\"அந்த இரண்டு காவலாளிகள் பற்றி என்ன? லுபின் அங்கு வைத்திருந்த இரண்டு குடாக்கள் பற்றி என்ன?\"",
+   "old_sim": 0.493,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "295": {
+   "sim": 0.794,
+   "chrf": 63.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"That is their responsibility: there are seven of us. They should give us as little trouble as possible."
+  },
+  "296": {
+   "sim": 0.734,
+   "chrf": 68.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "What about Kesselbach?"
+  },
+  "297": {
+   "sim": 0.771,
+   "chrf": 27.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"First of all, tie her up. . . There on that old couch. . . Then wait until the order comes."
+  },
+  "298": {
+   "sim": 0.566,
+   "chrf": 22.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "Is there a good salary for this job?"
+  },
+  "299": {
+   "sim": 0.951,
+   "chrf": 40.6,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"The jewels of Kesselbach first.\""
+  },
+  "300": {
+   "sim": 0.762,
+   "chrf": 47.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes, if it comes out... But I am talking about certainty."
+  },
+  "301": {
+   "sim": 0.753,
+   "chrf": 34.9,
+   "ratio": 0.8,
+   "why": [],
+   "back": "Three hundred francs at first, then twice as much \""
+  },
+  "302": {
+   "sim": 0.453,
+   "chrf": 34.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Do you have any money?"
+  },
+  "303": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "304": {
+   "sim": 0.86,
+   "chrf": 40.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's okay. You can say whatever you want, but in terms of payment, there is no one to match that person. \"And Lubin said in a voice too thin to be heard,\" I mean, broker, if we are forced to use a knife, is there any reward for it? \""
+  },
+  "305": {
+   "sim": 0.93,
+   "chrf": 65.6,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"As usual, two thousand.\""
+  },
+  "306": {
+   "sim": 0.794,
+   "chrf": 21.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"What if it's Lubin?\""
+  },
+  "307": {
+   "sim": 0.984,
+   "chrf": 84.9,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Three thousand.\""
+  },
+  "308": {
+   "sim": 0.629,
+   "chrf": 23.3,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"How nice it would be if you could catch him!\""
+  },
+  "309": {
+   "sim": 0.76,
+   "chrf": 38.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "One by one they left the furniture cabin. Lubin heard the broker's farewell words:"
+  },
+  "310": {
+   "sim": 0.892,
+   "chrf": 47.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"This is the plan of attack. We must split into three groups, blow the whistle and all run... \""
+  },
+  "311": {
+   "sim": 0.92,
+   "chrf": 70.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Lupin hurriedly left his hiding place, climbed down the ladder, ran around the house without going inside, and climbed back up the handlebar."
+  },
+  "312": {
+   "sim": 0.645,
+   "chrf": 33.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"The broker's claim is correct; it is a very difficult job. . . Wow, they're targeting my skin! A reward for Lubin! They are bad!"
+  },
+  "313": {
+   "sim": 0.849,
+   "chrf": 42.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He crossed the toll plaza and got into a taxi:"
+  },
+  "314": {
+   "sim": 0.726,
+   "chrf": 46.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Rue Reinouard.\""
+  },
+  "315": {
+   "sim": 0.703,
+   "chrf": 69.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He stopped the hire car two hundred yards from the Rue des Vignes and walked towards the corner of two streets. He was, surprisingly, not there at the doodle."
+  },
+  "316": {
+   "sim": 0.921,
+   "chrf": 54.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"It's fun,\" Lupin said. \"It's past twelve. . . This business seems suspicious to me."
+  },
+  "317": {
+   "sim": 0.82,
+   "chrf": 63.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He waited ten minutes, twenty minutes. No one came at 12: 30. Further delay is dangerous. After all, if Dudeville and his men were prevented from coming, Charlois, her son, and she, Lubin, were enough to prevent the attack without counting on the help of servants."
+  },
+  "318": {
+   "sim": 0.95,
+   "chrf": 66.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "So he went ahead. But he found two men who tried to hide in the shadow of a wall in a corner."
+  },
+  "319": {
+   "sim": 0.568,
+   "chrf": 30.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Take it off!\" he said. \"They are the forerunner of the gang, the Teuton and the Chappi. I have allowed others to overtake me, as if I were an idiot."
+  },
+  "320": {
+   "sim": 0.727,
+   "chrf": 48.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He wasted a lot of time here. Should he go straight to them, deactivate them, and then climb into the house through the kitchen window that he knows is open? That would be the most sensible way, and Mrs. The Gesellbach can also be picked up immediately and moved to a safe location."
+  },
+  "321": {
+   "sim": 0.906,
+   "chrf": 67.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Yes, but it also means the failure of his plan; it means missing this wonderful opportunity to implicate the whole gang, including Louis de Malriche, beyond doubt."
+  },
+  "322": {
+   "sim": 0.776,
+   "chrf": 56.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Suddenly, a whistle was heard from somewhere on the other side of the house. Have other friends arrived so soon? Is someone going to attack from the garden?"
+  },
+  "323": {
+   "sim": 0.845,
+   "chrf": 74.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "But, at the signal before the concert, the two men climbed through the window and disappeared out of sight."
+  },
+  "324": {
+   "sim": 0.942,
+   "chrf": 60.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Lupin at one point climbed onto the balcony and jumped into the store. He guessed that the assailants had gone into the garden when they heard their footsteps; the noise was so clear that he felt mentally relieved: Charolais and his son could not help hearing the noise."
+  },
+  "325": {
+   "sim": 0.937,
+   "chrf": 64.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "So he went upstairs. Mrs. The Kesselbach's bedroom was on the first floor. He entered without knocking on the door."
+  },
+  "326": {
+   "sim": 0.916,
+   "chrf": 60.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "One night in the room, the light was on; he saw Dolores on a sofa fainting. He ran to her, lifted her up, and in a commanding voice, urged her to answer:"
+  },
+  "327": {
+   "sim": 0.951,
+   "chrf": 68.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Listen... Charolais? His son... Where are they?"
+  },
+  "328": {
+   "sim": 0.632,
+   "chrf": 19.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She paused:"
+  },
+  "329": {
+   "sim": 0.9,
+   "chrf": 49.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why, what are you saying? ... They're gone, of course!"
+  },
+  "330": {
+   "sim": 0.841,
+   "chrf": 42.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"What, are you gone?\""
+  },
+  "331": {
+   "sim": 0.817,
+   "chrf": 34.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You sent me a phone call an hour ago...\""
+  },
+  "332": {
+   "sim": 0.976,
+   "chrf": 64.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He picked up the blue piece of paper lying next to her and read:"
+  },
+  "333": {
+   "sim": 0.835,
+   "chrf": 51.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Send the two guards away immediately... Send all my men... Tell him to meet me at the Grand Hotel. Don't be scared. \""
+  },
+  "334": {
+   "sim": 0.563,
+   "chrf": 43.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Thunder!\" Did you believe it?... But what about your employees?",
+   "old_ta": "\"இடி! அதையும் நீங்கள் நம்பினீர்களா? ... ஆனால் உங்கள் ஊழியர்கள்?\"",
+   "old_sim": 0.323,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "335": {
+   "sim": 0.752,
+   "chrf": 9.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Go away.\""
+  },
+  "336": {
+   "sim": 0.887,
+   "chrf": 64.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He approached the window. Three people were coming from the other end of the garden."
+  },
+  "337": {
+   "sim": 0.92,
+   "chrf": 59.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Looking down the street through the window in the next room, he saw two others on the sidewalk."
+  },
+  "338": {
+   "sim": 0.658,
+   "chrf": 47.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He thought of Teuton, Chappie, Louis de Malriche, and above all, now he was wandering around, invisible and threatening."
+  },
+  "339": {
+   "sim": 0.654,
+   "chrf": 40.7,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Kill him!\" he murmured. \"I believe they killed me this time!\""
+  }
+ }
+}

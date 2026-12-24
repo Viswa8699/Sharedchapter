@@ -32,62 +32,6 @@
 | chapter 24 | Nightmare | கொடுங்கனவு | Gift | 0.22 ⚠️ |
 | chapter 25 | The Terrorists | பயங்கரவாதிகள் | The terrorists | 1.00 |
 
-## சந்தேகமான பத்திகள்: 7
+## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 1265, சந்தேகம் 23, bot தானே சரிசெய்தது 18, இன்னும் சந்தேகம் 7.
-
-### அத்தியாயம் 2, பத்தி 86 — தேவையில்லாத வரிகள் / திரும்பத் திரும்ப (ஒற்றுமை 0.83)
-
-**English:** “All right,” he said. “Let us see. In Chicago there are women who toil all the week for ninety cents. Has the Church protested?”
-
-**தமிழ்:** "சரி," என்றார் அவர். "பார்க்கலாம். சிகாகோவில் வாரமேற்போல தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி தொண்டாற்றி "சர்ச் எதிர்ப்பு தெரிவித்ததா?"
-
-**தமிழ் சொல்வது (back-translation):** "Okay," he said. "Let's see. In Chicago, the weekly, "Did the Church Protest?"
-
-### அத்தியாயம் 3, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** “They might a-given me that watchman’s job,” were his last words as I went away.
-
-**தமிழ்:** நான் அங்கிருந்து புறப்படும் போது அவர் கடைசியாக, "ஒருவேளை அவர்கள் எனக்கு அந்த காவலாளி வேலையைத் தரலாம்" என்று கூறினார்.
-
-**தமிழ் சொல்வது (back-translation):** He said for the last time as I left, "Maybe they'll give me that janitor's job."
-
-### அத்தியாயம் 3, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
-
-**English:** “Why did you lose the case?” I asked.
-
-**தமிழ்:** "நீ ஏன் கேஸ்ல தோத்துட்ட?"னு நான் கேட்டேன்.
-
-**தமிழ் சொல்வது (back-translation):** "Why are you so upset?" he asked.
-
-### அத்தியாயம் 3, பத்தி 58 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** I was becoming interested in the man. He certainly was of a superior kind.
-
-**தமிழ்:** அந்த மனிதர் மீது எனக்கு ஆர்வம் ஏற்பட்டது. அவர் நிச்சயமாக உயர்ந்தவர்.
-
-**தமிழ் சொல்வது (back-translation):** I was interested in this man. He is certainly the highest.
-
-### அத்தியாயம் 8, பத்தி 73 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** Here arose dissent. There was a shaking of heads, and mutterings arose.
-
-**தமிழ்:** இங்கே அதிருப்தி எழுந்தது. அங்கு தலை அசைவுகளும் முணுமுணுப்புகளும் எழுந்தன.
-
-**தமிழ் சொல்வது (back-translation):** There was discontent. There were shouts and shouts.
-
-### அத்தியாயம் 16, பத்தி 10 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
-
-**English:** “ ‘Bother that!’ he snorted. ‘I mean something substantial.’
-
-**தமிழ்:** "அடடா!" என்று அவர் மூக்கைச் சிதறிச் சிரித்தார். "எனக்கு ஏதாவது உறுதியான விஷயம் வேண்டும்."
-
-**தமிழ் சொல்வது (back-translation):** "Oh!" he said, laughing. "I need something concrete."
-
-### அத்தியாயம் 22, பத்தி 24 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
-
-**English:** I started to go, and Galvin wrung my hand.
-
-**தமிழ்:** நான் செல்ல ஆரம்பித்தேன், கால்வின் என் கையை பிசைந்தார்.
-
-**தமிழ் சொல்வது (back-translation):** I started to move, and Calvin squeezed my hand.
+சோதித்த பத்திகள் 1265, சந்தேகம் 23, bot தானே சரிசெய்தது 18, இன்னும் சந்தேகம் 0.

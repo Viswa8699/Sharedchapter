@@ -29,17 +29,9 @@
 | chapter 21 | IV | IV | IV. | 0.92 |
 | chapter 22 | V | வி | V | 1.00 |
 
-## சந்தேகமான பத்திகள்: 6
+## சந்தேகமான பத்திகள்: 5
 
-சோதித்த பத்திகள் 1359, சந்தேகம் 15, bot தானே சரிசெய்தது 10, இன்னும் சந்தேகம் 6.
-
-### அத்தியாயம் 2, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
-
-**English:** A second shell passed over us, and then I gave the command to change our direction, at the same time directing Bradley to go below and give the order to submerge. I passed Nobs down to him, and following, saw to the closing and fastening of the hatch.
-
-**தமிழ்:** இரண்டாவது குண்டு எங்கள் மீது விழுந்தது, பின்னர் நான் எங்கள் திசையை மாற்ற உத்தரவிட்டேன், அதே நேரத்தில் பிராட்லியை கீழே சென்று மூழ்கிவிட உத்தரவிடச் சொன்னேன். நான் நோப்ஸை அவரிடம் ஒப்படைத்தேன், அதைத் தொடர்ந்து, கதவை மூடி, பூட்டினேன்.
-
-**தமிழ் சொல்வது (back-translation):** The second bomb fell on us, and then I ordered our direction to be changed, while I told Bradley to go down and order the sinking. I handed Nobbs over to him, and following that, closed and locked the door.
+சோதித்த பத்திகள் 1359, சந்தேகம் 15, bot தானே சரிசெய்தது 10, இன்னும் சந்தேகம் 5.
 
 ### அத்தியாயம் 8, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 

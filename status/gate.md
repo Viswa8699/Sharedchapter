@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **ஆரவாரத்திலிருந்து வெகுதூரம்** (far-from-the-madding-crowd) published: 3404 paragraphs, 93 still suspect
+- ✅ **813** (813) published: 5120 paragraphs, 105 still suspect
+- ✅ **டாக்டர் டூலிட்டிலின் பயணங்கள்** (the-voyages-of-doctor-dolittle) published: 1654 paragraphs, 14 still suspect
+- ✅ **டார்சனின் விலங்குகள்** (the-beasts-of-tarzan) published: 1456 paragraphs, 9 still suspect
+- ⏸️ **வீரத்தின் சிவப்புச் சின்னம்** (the-red-badge-of-courage) held back: chapter 3: words repeated: "நான் முதல் முறையாக வெளியே சென்றுவிட்டேன…
+- ✅ **நிழல் கோடு** (the-shadow-line) published: 895 paragraphs, 17 still suspect
+
+## 2026-12-24
 - ✅ **இரும்புக் குதிகால்** (the-iron-heel) published: 1265 paragraphs, 0 still suspect
 
 ## 2026-12-24

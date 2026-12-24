@@ -287,7 +287,7 @@
 
 **English:** “Est-ce que je ne puis pas prendrie une seule de ces fleurs magnifiques, mademoiselle? Seulement pour completer ma toilette.”
 
-**தமிழ்:** "இந்த அழகான மலர்களில் ஒன்றைக்கூட நான் பறிக்க முடியாதா, இளம் பெண்ணே?" "கழிப்பறையைச் சுத்தம் செய்வதற்குப் பணம் கொடுங்கள்."
+**தமிழ்:** "இந்த அழகான மலர்களில் ஒன்றைக்கூட நான் பறிக்க முடியாதா, இளம் பெண்ணே?" "என் அலங்காரத்தை முழுமையாக்க மட்டும்தான்."
 
 **தமிழ் சொல்வது (back-translation):** "Can't I pluck one of these beautiful flowers, young lady?" "Pay for cleaning the toilet."
 
@@ -535,7 +535,7 @@
 
 **English:** “I want a night’s shelter in an outhouse or anywhere, and a morsel of bread to eat.”
 
-**தமிழ்:** "எனக்கு ஒரு இரவு கழிப்பறையிலோ அல்லது வேறு எங்காவது தங்குமிடமும், ஒரு துண்டு ரொட்டியும் வேண்டும்."
+**தமிழ்:** "எனக்கு ஒரு இரவு கொட்டகையிலோ அல்லது வேறு எங்காவது தங்குமிடமும், ஒரு துண்டு ரொட்டியும் வேண்டும்."
 
 **தமிழ் சொல்வது (back-translation):** I want a night in the restroom or somewhere else to stay and a piece of bread.
 

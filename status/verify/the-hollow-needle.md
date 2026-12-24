@@ -73,7 +73,7 @@
 
 **English:** “Monsieur le Juge d’Instruction⁠—”
 
-**தமிழ்:** "Monsieur le Juge d’Instruction⁠—"
+**தமிழ்:** "விசாரணை நீதிபதி அவர்களே—"
 
 **தமிழ் சொல்வது (back-translation):** Monsieur le Juge d'Instruction -
 

@@ -1,0 +1,896 @@
+{
+ "chapter": 42,
+ "paras": 123,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 3,
+ "median_ratio": 1.19,
+ "mean_sim": 0.791,
+ "paras_detail": {
+  "1": {
+   "sim": 0.92,
+   "chrf": 58.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Throughout the evening when they returned from the market, Bathsheba did not speak much to her husband, and he did not want to speak much to her. He exhibited an unpleasant combination, such as a calm tongue with a restless mood. The next day, that is, Sunday, passed almost in the same way as when they observed their silence, and Bathsheba went to church in the morning and afternoon. It was the day before the races at Putmouth. In the evening, Troy suddenly said:"
+  },
+  "2": {
+   "sim": 0.972,
+   "chrf": 56.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Bathsheba, can you give me twenty pounds?\""
+  },
+  "3": {
+   "sim": 0.76,
+   "chrf": 31.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "A look of sadness immediately came over her face. \"Twenty pounds?\" she asked."
+  },
+  "4": {
+   "sim": 0.853,
+   "chrf": 34.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The truth is, I really need it.\" The concern on Troy's face was unusual and clear. It was the height of his mood all day."
+  },
+  "5": {
+   "sim": 0.916,
+   "chrf": 49.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Aha! The races for tomorrow."
+  },
+  "6": {
+   "sim": 0.603,
+   "chrf": 42.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Trai has not responded so far. Her mistake was favorable to a man who now did not want his mind to be tested. \"Well, suppose I want it for the races?\" he said finally."
+  },
+  "7": {
+   "sim": 0.893,
+   "chrf": 49.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, Frank!\" replied Bathsheba, the words having such a pleading tone. \"Only a few weeks ago you said that I was sweeter than all other joys to you, and that I would give it all up for you; now, will you not give up this one thing that is more worrying than happiness?\" Do it, Frank. Come on, I'm doing everything I can to charm you - beautiful words, beautiful looks, everything I can think of - just tell me to stay home. Tell your wife - say yes!"
+  },
+  "8": {
+   "sim": 0.924,
+   "chrf": 53.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The soft and tender moments of Bathsheba's nature now prevailed - the caution of her character often prevailed without any disguises and safeguards thrown at them, and the impulse for her approval prevailed. Few men could have resisted the curvaceous, yet dignified appeal of a beautiful face. It was thrown slightly backwards and sideways in a well-known posture that conveyed more than those words, and it seemed designed for these special occasions. If the woman had not been his wife, Troy would have fallen immediately; yet he thought he should not deceive her any longer."
+  },
+  "9": {
+   "sim": 0.772,
+   "chrf": 46.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"This money is not needed for betting debts,\" he said."
+  },
+  "10": {
+   "sim": 0.876,
+   "chrf": 66.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Why is that?\" she asked. \"You worry me a lot about these mysterious responsibilities, Frank.\""
+  },
+  "11": {
+   "sim": 0.855,
+   "chrf": 34.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Troy hesitated. He is not willing to submit to her ways, so that he does not love her too much. But it is important to be civilized. It is unfair for me to act so suspiciously, he said. \"Such a rigid attitude will not suit you in the short term.\""
+  },
+  "12": {
+   "sim": 0.933,
+   "chrf": 50.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I think I have a right to grumble a little when I pay,\" she said with a smiling face."
+  },
+  "13": {
+   "sim": 0.922,
+   "chrf": 55.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Right; and suppose, when the former is over, we move on to the latter. Bathsheba, the fun is all good, but don't go too far, or you might regret something."
+  },
+  "14": {
+   "sim": 0.85,
+   "chrf": 36.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "She was red. \"I've already done that,\" she said hastily."
+  },
+  "15": {
+   "sim": 0.32,
+   "chrf": 22.9,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you sad about?",
+   "old_ta": "\"எதைப் பற்றி வருத்தப்படுகிறீர்கள்?\"",
+   "old_sim": 0.242,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.515,
+   "chrf": 13.3,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "My love has ended."
+  },
+  "17": {
+   "sim": 0.836,
+   "chrf": 41.2,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"All love stories end in marriage.\""
+  },
+  "18": {
+   "sim": 0.669,
+   "chrf": 22.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"You could have said that. You made me look smart and made me feel bad."
+  },
+  "19": {
+   "sim": 0.692,
+   "chrf": 34.6,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"You are so mean to me. I think you hate me."
+  },
+  "20": {
+   "sim": 0.854,
+   "chrf": 33.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"It's not you - it's your mistakes. I hate them. \""
+  },
+  "21": {
+   "sim": 0.814,
+   "chrf": 53.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It would be more appropriate if you tried to cure them. Come on, let's balance with twenty pounds and be friends."
+  },
+  "22": {
+   "sim": 0.813,
+   "chrf": 48.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "She let out a sigh. \"I have that amount for household expenses. If you need it, take it."
+  },
+  "23": {
+   "sim": 0.778,
+   "chrf": 42.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Very good. Diolch. I hope to be gone by the time you come in for breakfast tomorrow."
+  },
+  "24": {
+   "sim": 0.848,
+   "chrf": 54.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You want to go? Aaah! At one time, Frank, it would have taken a lot of promises to other people to pull you away from me. You'll always call me love. But now it doesn't matter to you how my days go by. '"
+  },
+  "25": {
+   "sim": 0.772,
+   "chrf": 39.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "While saying, \"I must go, even if I have the feeling.\" Troy looked at his watch, prompted by the principles of no light, and opened the box at the back, which had a small knot in it."
+  },
+  "26": {
+   "sim": 0.928,
+   "chrf": 58.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "At that moment Bathsheba's eyes mistakenly opened, and she saw the act, and looked at the hair. She blushed in pain and surprise, and some words emerged before she could think, and she wondered if it was wise to say them or not. \"A woman's curly hair!\" she said. \"Oh, Frank, whose is it?\""
+  },
+  "27": {
+   "sim": 0.926,
+   "chrf": 54.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Troy immediately closed his watch. As if he had concealed some of the feelings the scene had evoked, he said, \"Why, yours, of course. Whose should it be? I had completely forgotten that it was me. \""
+  },
+  "28": {
+   "sim": 0.767,
+   "chrf": 34.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What a terrible lie, Frank!\""
+  },
+  "29": {
+   "sim": 0.932,
+   "chrf": 57.9,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I tell you, I forgot about it!\" he said, loudly."
+  },
+  "30": {
+   "sim": 0.481,
+   "chrf": 38.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "I didnt say that - it was yellow."
+  },
+  "31": {
+   "sim": 0.627,
+   "chrf": 1.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Stupid.\""
+  },
+  "32": {
+   "sim": 0.844,
+   "chrf": 59.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"It embarrasses me. I know it's yellow. Now whose is it? I want to know. \""
+  },
+  "33": {
+   "sim": 0.716,
+   "chrf": 54.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Okay, I'll tell you, so don't make any more noise. This is the hair of a young woman who was about to be married before I knew you. \""
+  },
+  "34": {
+   "sim": 0.817,
+   "chrf": 35.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You must tell me what her name is.\""
+  },
+  "35": {
+   "sim": 0.89,
+   "chrf": 52.4,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"I can't do that."
+  },
+  "36": {
+   "sim": 0.588,
+   "chrf": 45.1,
+   "ratio": 1.81,
+   "why": [],
+   "back": "Is she still married?"
+  },
+  "37": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "38": {
+   "sim": 0.751,
+   "chrf": 83.7,
+   "ratio": 1.8,
+   "why": [],
+   "back": "Is she alive?"
+  },
+  "39": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "40": {
+   "sim": 0.595,
+   "chrf": 23.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Is she beautiful?"
+  },
+  "41": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "42": {
+   "sim": 0.616,
+   "chrf": 26.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's amazing how she can be, sin, in such dire straits!\""
+  },
+  "43": {
+   "sim": 0.711,
+   "chrf": 21.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What is suffering?\" he asked quickly."
+  },
+  "44": {
+   "sim": 0.668,
+   "chrf": 14.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"That's a terrible color.\""
+  },
+  "45": {
+   "sim": 0.764,
+   "chrf": 32.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh! I love it! \"Troy said. \"Why, since everyone who saw her hair saw her, since she hung it up, it wasn't long. It's beautiful. That sin, people were turning their heads to see it!"
+  },
+  "46": {
+   "sim": 0.631,
+   "chrf": 32.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "'Shhh! It's nothing - it's nothing! \"she shouted in an initial fit of rage. \"If I had looked at your love as carefully as I did before, I might have said that people were starting to see mine.\""
+  },
+  "47": {
+   "sim": 0.876,
+   "chrf": 58.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Bathsheba, don't be so stubborn and jealous. You know what married life is like, and if you were afraid of these coincidences, you should not have entered into them."
+  },
+  "48": {
+   "sim": 0.928,
+   "chrf": 60.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "By this time Troy had driven her to bitterness: her heart had come to a throbbing halt, and the veins leading to her eyes were painful. Embarrassed to show emotion, she finally burst out:"
+  },
+  "49": {
+   "sim": 0.864,
+   "chrf": 52.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"This is my gift for loving you so much! Aaah! When I married you, your life was dearer to me than my own. How truly I can say that I was willing to die for you - and I am willing to die for you! Now you look at me with derision at my stupidity in marrying me. Oh! Isn't it better for me to see my own faults directly on my face? Whatever you think of my wisdom, when I am in your hands, you should not say it to me so unkindly."
+  },
+  "50": {
+   "sim": 0.862,
+   "chrf": 45.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I can't control how things turn out,\" said Troy; \"over my mind, women are the death of me!\""
+  },
+  "51": {
+   "sim": 0.976,
+   "chrf": 62.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Well, you shouldn't be keeping people's hair. You'll burn it, won't you, Frank?"
+  },
+  "52": {
+   "sim": 0.761,
+   "chrf": 34.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Frank spoke as if he didn't hear her. \"There are some things I have to consider for you before I can; there are some things you don't know. If you regret getting married, I regret it too."
+  },
+  "53": {
+   "sim": 0.811,
+   "chrf": 43.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "In a trembling state, she placed her hand on his arm and said in a voice of pity and entreaty, \"I am only sorry if you do not love me more than any woman in the world!\" If not, I'm not sorry, Frank. You're not upset because you love someone more than me, are you? \""
+  },
+  "54": {
+   "sim": 0.957,
+   "chrf": 80.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't know. Why do you say that?"
+  },
+  "55": {
+   "sim": 0.801,
+   "chrf": 50.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You won't burn that curly hair. You like the girl with that beautiful hair - yes; it's beautiful - more beautiful than my miserable black hair! Well, that's no use; I can't be unattractive. You like her more, don't you?"
+  },
+  "56": {
+   "sim": 0.711,
+   "chrf": 30.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "To this day, when I pick it up from a cupboard, I haven't seen that one hair in months - I can swear."
+  },
+  "57": {
+   "sim": 0.919,
+   "chrf": 36.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"But now you said'ties'; then - the girl we met?\""
+  },
+  "58": {
+   "sim": 0.855,
+   "chrf": 83.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It was the meeting with her that reminded me of that hair."
+  },
+  "59": {
+   "sim": 0.652,
+   "chrf": 12.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"So it was her?\" \"\""
+  },
+  "60": {
+   "sim": 0.752,
+   "chrf": 57.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes. Now that you have left me, I hope you are content."
+  },
+  "61": {
+   "sim": 0.322,
+   "chrf": 55.0,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "And what are those relationships?",
+   "old_ta": "\"மேலும் என்ன பிணைப்புகள் உள்ளன?\"",
+   "old_sim": 0.166,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "62": {
+   "sim": 0.561,
+   "chrf": 8.4,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"Oh! It's just a joke. \""
+  },
+  "63": {
+   "sim": 0.829,
+   "chrf": 55.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"A simple joke!\" she said with a sad exclamation. \"Can you be funny when I'm so serious? Tell the truth, Frank. I'm not an idiot, you know, I'm a woman, I have my moments of a woman. Come on! Treat me fairly, \"she said, looking at his face honestly and without fear. \"I don't need much; blatant justice is enough! Aha! I once thought that I could be content with nothing less than the highest honor from the husband I would choose. Now, anything but cruelty would satisfy me. Yes! The independent and brave Bathsheba has come to this point!"
+  },
+  "64": {
+   "sim": 0.804,
+   "chrf": 36.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Troy said, \"Don't be so desperate for God!\" He got up in anger and left the room."
+  },
+  "65": {
+   "sim": 0.615,
+   "chrf": 51.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Directly after he left, Badsheba began to cry profusely - tears dried and burst out without a tear. But she decided to suppress all signs of emotion. She was defeated; but she would not admit it as long as she lived. Her pride was lowered by marrying someone less chaste than herself. Like a caged leopard, she pranced back and forth in rebellion; her whole soul was in arms, and blood burned her face. Until she met Troy, Badsheba was proud of her status as a woman; she was proud to know that no man on earth had ever touched her lips - her waist had never been wrapped around a lover's arm. She hated herself now. In those earlier days, she had always secretly hated women who were the slaves of the first handsome young man who would choose to worship them. Like most women around her, she never considered marriage as an ideological consideration. In a flurry of anxiety for her lover, she agreed to marry him; but in this case the feeling that came over her happy hours was one of self-sacrifice rather than rank and prestige. Although the name of the goddess is unknown, Diana was the goddess whom Badsheba naturally worshipped. She never encouraged a man to approach her, by sight, word, or gesture - she felt herself sufficient, and she thought it a sort of shame to leave the simple life of a virgin and be reduced to the lowly state of an uncaring married life - these are now remembered with bitterness. Oh, if she had never bowed to this kind of folly, no matter how honorable it might be, and if she could stand again as she did on the mountain at Norcombe, if Troy or any other man dared to touch even a hair on her head!"
+  },
+  "66": {
+   "sim": 0.883,
+   "chrf": 58.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The next morning she got up earlier than usual and saddled her horse to go around the farm in the usual way. When she came in at eight-thirty in the morning - which was their usual breakfast time - she was told that her husband had got up, had breakfast, and had taken a horse-cart and a crate and was off to Casterbridge."
+  },
+  "67": {
+   "sim": 0.836,
+   "chrf": 49.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "After breakfast, she was relaxed and quiet - very relaxed indeed - and walked up to the gate, intending to walk to another part of the farm. She personally supervised another part of the farm. She found herself thinking ahead and finishing Gabriel Oak, continuing until the chores allowed. He and she began to develop a real sister-like friendship. At times, she thought of him as an old lover, with fleeting fantasies of what it would be like to live with him as her husband; she also thought of living with Boltwood in the same situation. But Bathsheba was not very fond of vain dreaming, and her thoughts on this thought were short and confined to the times when the boycott of Troy was more frequent."
+  },
+  "68": {
+   "sim": 0.813,
+   "chrf": 58.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She was on the road. She saw a man like Boltwood coming. It was Mr. It's the boltwood. Bathsheba looked red with pain. The farmer stopped while he was still far away and raised his hand to Gabriel Ock, who was on the sidewalk across the field. The two men then approached each other and appeared to be having a serious conversation."
+  },
+  "69": {
+   "sim": 0.824,
+   "chrf": 57.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They went on like this for a long time. Joseph the Poor Cross now approached them, loaded the apples into a cart for Bathsheba's house and carried them up the hill. Boltwood and Gabriel called him, talked to him for a few minutes, then the three parted, and Joseph immediately came up the hill with his carriage."
+  },
+  "70": {
+   "sim": 0.758,
+   "chrf": 47.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Bathsheba, who had watched the pretentious drama with some surprise, was greatly relieved when Boltwood returned. \"Well, what's the news, Joseph?\" he asked."
+  },
+  "71": {
+   "sim": 0.666,
+   "chrf": 42.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "He stopped his carriage and spoke to Bathsheba near the door, displaying the gentlemanly appearance required for a conversation with a woman."
+  },
+  "72": {
+   "sim": 0.825,
+   "chrf": 39.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"You can't see Fanny Robin anymore - you can't see the teacher or the principal.\""
+  },
+  "73": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "74": {
+   "sim": 0.668,
+   "chrf": 57.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Because he died in the Union."
+  },
+  "75": {
+   "sim": 0.968,
+   "chrf": 43.4,
+   "ratio": 2.1,
+   "why": [],
+   "back": "\"Fanny is dead - never!\""
+  },
+  "76": {
+   "sim": 0.888,
+   "chrf": 19.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, Ma."
+  },
+  "77": {
+   "sim": 0.705,
+   "chrf": 43.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Why did she die?"
+  },
+  "78": {
+   "sim": 0.681,
+   "chrf": 52.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I don't know for sure; but I think it may have been due to the general body composition. It is said that she was so flexible that she could withstand any hardship and even though I knew her, she would go off like a candle. She was very bad in the morning, and very weak and tired, and died in the evening. By law she belongs to our share; and Mr. Boltwood is going to send a carriage at three o'clock this afternoon to bring her home here and bury her. \""
+  },
+  "79": {
+   "sim": 0.815,
+   "chrf": 51.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Of course I am Mr. I won't let Boltwood do anything like that - I'll do it! Fanny was my uncle's maid, and though I knew her only for a couple of days, she was my own. How sad it is! - Enough of Fanny being in a workplace. \"Bathsheba was just beginning to understand what suffering was, and she spoke with genuine emotion... \"Mr. Tell Boltwood and send, Mrs. Tell him that Troy will take it upon himself to bring an old servant of the family... We shouldn't put her in a cart; we'll take a hearse. '"
+  },
+  "80": {
+   "sim": 0.615,
+   "chrf": 13.6,
+   "ratio": 0.72,
+   "why": [],
+   "back": "\"Don't have time, do you?\" \"\""
+  },
+  "81": {
+   "sim": 0.889,
+   "chrf": 48.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Probably not,\" she said thoughtfully. \"When did you say we should be at the door - it's three o'clock?\""
+  },
+  "82": {
+   "sim": 0.808,
+   "chrf": 47.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"It's three o'clock this afternoon, Mom, if you will.\""
+  },
+  "83": {
+   "sim": 0.7,
+   "chrf": 51.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Very well - you take it. A beautiful carriage is better than an ugly one. Joseph, take the new spring cab with the blue body and red wheels and clean it up. And Joseph. \""
+  },
+  "84": {
+   "sim": 0.888,
+   "chrf": 19.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, Ma."
+  },
+  "85": {
+   "sim": 0.763,
+   "chrf": 45.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Take some green plants and flowers to put in her coffin - in fact, collect a lot and bury her completely in them. Get some branches of Laurustinus, Multi-colored Box, Yew, and Boys-love; yes, bring some Crocanthium bouquets, too. Let old Pleasant draw her, for she knows him well."
+  },
+  "86": {
+   "sim": 0.83,
+   "chrf": 54.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I will do it. I should have said that the union, in the form of four workers, should meet me when I came to the entrance of our church and bury her according to the rites of the guardianship council appointed by law."
+  },
+  "87": {
+   "sim": 0.86,
+   "chrf": 44.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Dear, Casterbridge Union - is Fanny here?\" asked Bathsheba thoughtfully. \"I knew that before. I thought she was far away. Have you been here all this time?"
+  },
+  "88": {
+   "sim": 0.432,
+   "chrf": 41.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I have only been there a couple of days."
+  },
+  "89": {
+   "sim": 0.799,
+   "chrf": 35.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Oh! - So he didn't stay there as a regular prisoner? \""
+  },
+  "90": {
+   "sim": 0.859,
+   "chrf": 56.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"No. She first went to live in a garrison town on the other side of the Wessex, and since then she has been living for several months in Melchester doing shipping work. There is a respectable widow woman who accepts those kinds of jobs. I think it was on Sunday morning that she came to the Union house. It is said that she may have walked every step of the way from Melchester. I can't tell you why she left the place, because I don't know; if I had to lie, I wouldn't. That's the gist of the story, Mom."
+  },
+  "91": {
+   "sim": 0.711,
+   "chrf": 10.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Aha!\" he said."
+  },
+  "92": {
+   "sim": 0.835,
+   "chrf": 49.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "No gem has changed from a rose to a white ray more rapidly when the word came from her with a long breath than when it was the change in the face of the young wife. \"Did she walk on our highway?\" she asked suddenly in a restless and curious voice."
+  },
+  "93": {
+   "sim": 0.721,
+   "chrf": 37.8,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"I hope she did... Mom, can I call Lidi? You're not feeling well, Mom, are you? You look like an alley - you're so pale and thin!"
+  },
+  "94": {
+   "sim": 0.857,
+   "chrf": 83.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No; do not call her; it is nothing. When did she pass Wetherbury?"
+  },
+  "95": {
+   "sim": 0.984,
+   "chrf": 88.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Last Saturday night.\""
+  },
+  "96": {
+   "sim": 0.934,
+   "chrf": 64.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"That's enough, Joseph; now you may go.\""
+  },
+  "97": {
+   "sim": 0.633,
+   "chrf": 5.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Of course, Mom.\""
+  },
+  "98": {
+   "sim": 0.776,
+   "chrf": 41.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Joseph, come here for a minute. What color is Fannie Robin's hair? '"
+  },
+  "99": {
+   "sim": 0.625,
+   "chrf": 31.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Truly, my lady, now that it has been given to me, if you believe me, I cannot recall it!\""
+  },
+  "100": {
+   "sim": 0.726,
+   "chrf": 15.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"It's okay, I did what I said. Stop - OK, don't, do it."
+  },
+  "101": {
+   "sim": 0.773,
+   "chrf": 41.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She left him. She did so so that he would not notice the change in her mood. She went into the house with a sort of shaky dizzy feeling and a throbbing forehead. About an hour later, she came out when she heard the sound of the carriage. She was upset at the thought of her confused and disturbed appearance. Joseph, dressed in his best clothes, was riding a horse. As she said, all the bushes and flowers were piled up in the cart. Looking at them now, it doesn't seem that much to her."
+  },
+  "102": {
+   "sim": 0.886,
+   "chrf": 30.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Why did he die? You said Joseph?"
+  },
+  "103": {
+   "sim": 0.735,
+   "chrf": 33.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I don't know, Mom.\""
+  },
+  "104": {
+   "sim": 0.907,
+   "chrf": 39.1,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Are you sure?\""
+  },
+  "105": {
+   "sim": 0.63,
+   "chrf": 16.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Yes, of course,\" she said."
+  },
+  "106": {
+   "sim": 0.628,
+   "chrf": 83.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Sure of what?",
+   "old_ta": "\"எதைப் பற்றிக்?\"",
+   "old_sim": 0.241,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "107": {
+   "sim": 0.905,
+   "chrf": 52.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I only know that she came in the morning and died in the evening, leaving no room for any talk. Oh, and Mr. These are just a few words that Boltwood also said to me. 'Little Fanny Robin is dead, Joseph,'said Gabriel, looking at my face in his usual old fashioned way. I was so upset, I was like,'Ah! \"How did she die?\" \"\" 'Well, she died at Casterbridge Union,'he said,'and there's no need to worry too much about how she died. ' She reached the Union early on Sunday morning, and died at noon - it is evident.'Then I asked what she had been doing lately, Mr. Boltwood turned to me and stopped kicking the punch with the tip of his stick. She said she lived by the sea in Melchester and as I mentioned to you, she walked from there last weekend and passed here at dusk on Saturday night. They said they would leave you with just one note about her death. Her death was probably caused by a wind blowing in the night, you know, Mother; for people would say that she would die of ill health: she would cough much in the winter. However, we are not too worried about it now, because it is all over."
+  },
+  "108": {
+   "sim": 0.886,
+   "chrf": 51.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Have you heard any other story?\" he looked at him so sharply that Joseph's eyes trembled."
+  },
+  "109": {
+   "sim": 0.79,
+   "chrf": 51.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Not a word, Mom, I promise!\" he said. No one in the parish knows the news yet."
+  },
+  "110": {
+   "sim": 0.845,
+   "chrf": 47.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I wonder why Gabriel didn't bring me the message. He would want to see me even for the smallest work. \"These words were simply muttered, and she was looking at the floor."
+  },
+  "111": {
+   "sim": 0.866,
+   "chrf": 57.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Maybe he was working, Mom,\" Joseph said. \"And sometimes he seems to have some concerns inside, which have to do with the time when he was better than he is now. 'A'is a curious person, but a very understanding shepherd, and learned in books. \""
+  },
+  "112": {
+   "sim": 0.861,
+   "chrf": 43.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Did he have anything in mind when he talked to you about this?\""
+  },
+  "113": {
+   "sim": 0.744,
+   "chrf": 38.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I can't say no, Mom. He was very upset, and so was Farmer Boultwood."
+  },
+  "114": {
+   "sim": 0.93,
+   "chrf": 66.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Thank you, Joseph. That's enough. Go now, or you will be late. \""
+  },
+  "115": {
+   "sim": 0.858,
+   "chrf": 45.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Bathsheba, still dissatisfied, went back into the house. She asked Liddy, who knew about the incident in the afternoon, \"What color was Fanny Rob's hair? Do you know I don't remember - I only saw her for a day or two. \""
+  },
+  "116": {
+   "sim": 0.786,
+   "chrf": 47.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It was a light head of hair, Mom; but he had cut it a little short and hidden it under his hat so you wouldn't notice it. But I've seen him put it down when he goes to bed, and it was beautiful then. True golden hair."
+  },
+  "117": {
+   "sim": 0.801,
+   "chrf": 51.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Her young man was a warrior, wasn't he?\""
+  },
+  "118": {
+   "sim": 0.949,
+   "chrf": 62.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Yes. Mr. He is in the same regiment as Troy. He says he knows him well."
+  },
+  "119": {
+   "sim": 0.918,
+   "chrf": 43.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"What, sir. Does Troy say that? How could he say that?"
+  },
+  "120": {
+   "sim": 0.94,
+   "chrf": 52.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"One day I told him the name and asked him if he knew Fanny's youth. He replied,'Yes, I know the young man as well as he does, and there is not a better man in the regiment than he. '"
+  },
+  "121": {
+   "sim": 0.698,
+   "chrf": 18.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Ah! Did you say that?"
+  },
+  "122": {
+   "sim": 0.867,
+   "chrf": 68.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes; and he said that there was a strong resemblance between him and the young man, so that sometimes people misunderstood them -\""
+  },
+  "123": {
+   "sim": 0.636,
+   "chrf": 37.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Lydie, please stop talking!\" said Bathsheba, with a nervous grin, irritated by the thought of the comments."
+  }
+ }
+}
