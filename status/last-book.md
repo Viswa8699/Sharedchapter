@@ -1,62 +1,10 @@
-# Add book: far-from-the-madding-crowd
+# Add book: the-castle-of-otranto
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 6 paragraphs, complete=True
-done chapter 2: 30 paragraphs, complete=True
-done chapter 3: 37 paragraphs, complete=True
-done chapter 4: 67 paragraphs, complete=True
-done chapter 5: 91 paragraphs, complete=True
-done chapter 6: 21 paragraphs, complete=True
-done chapter 7: 89 paragraphs, complete=True
-done chapter 8: 43 paragraphs, complete=True
-done chapter 9: 177 paragraphs, complete=True
-done chapter 10: 64 paragraphs, complete=True
-done chapter 11: 89 paragraphs, complete=True
-done chapter 12: 68 paragraphs, complete=True
-done chapter 13: 39 paragraphs, complete=True
-done chapter 14: 54 paragraphs, complete=True
-done chapter 15: 22 paragraphs, complete=True
-done chapter 16: 102 paragraphs, complete=True
-done chapter 17: 21 paragraphs, complete=True
-done chapter 18: 13 paragraphs, complete=True
-done chapter 19: 19 paragraphs, complete=True
-done chapter 20: 42 paragraphs, complete=True
-done chapter 21: 59 paragraphs, complete=True
-done chapter 22: 80 paragraphs, complete=True
-done chapter 23: 62 paragraphs, complete=True
-done chapter 24: 53 paragraphs, complete=True
-done chapter 25: 72 paragraphs, complete=True
-done chapter 26: 14 paragraphs, complete=True
-done chapter 27: 102 paragraphs, complete=True
-done chapter 28: 37 paragraphs, complete=True
-done chapter 29: 52 paragraphs, complete=True
-done chapter 30: 62 paragraphs, complete=True
-done chapter 31: 49 paragraphs, complete=True
-done chapter 32: 59 paragraphs, complete=True
-done chapter 33: 90 paragraphs, complete=True
-done chapter 34: 83 paragraphs, complete=True
-done chapter 35: 144 paragraphs, complete=True
-done chapter 36: 36 paragraphs, complete=True
-done chapter 37: 58 paragraphs, complete=True
-done chapter 38: 59 paragraphs, complete=True
-done chapter 39: 34 paragraphs, complete=True
-done chapter 40: 45 paragraphs, complete=True
-done chapter 41: 48 paragraphs, complete=True
-done chapter 42: 123 paragraphs, complete=True
-done chapter 43: 71 paragraphs, complete=True
-done chapter 44: 68 paragraphs, complete=True
-done chapter 45: 68 paragraphs, complete=True
-done chapter 46: 28 paragraphs, complete=True
-done chapter 47: 37 paragraphs, complete=True
-done chapter 48: 7 paragraphs, complete=True
-done chapter 49: 32 paragraphs, complete=True
-done chapter 50: 36 paragraphs, complete=True
-done chapter 51: 68 paragraphs, complete=True
-done chapter 52: 69 paragraphs, complete=True
-done chapter 53: 87 paragraphs, complete=True
-done chapter 54: 124 paragraphs, complete=True
-done chapter 55: 22 paragraphs, complete=True
-done chapter 56: 32 paragraphs, complete=True
-done chapter 57: 83 paragraphs, complete=True
-done chapter 58: 57 paragraphs, complete=True
-meta: {'title_ta': 'மதம் பிடித்த கூட்டத்திலிருந்து', 'author_ta': 'தாமஸ் ஹார்டி', 'about': '"ஃபார் ஃப்ரம் தி மேடிங் கிரவுட்" தாமஸ் ஹார்டியின் நான்காவது நாவல் ஆகும், இது 1874 இல் நிறைவு பெற்றது. இது முதலில் கார்ன்ஹில் இதழில் தொடராக வெளியிடப்பட்டது, பின்னர் விரைவில் ஒரு வெற்றிகரமான ஒற்றை தொகுப்பாக வெளியிடப்பட்டது. ஹார்டி வெசெக்ஸை "வெறும் யதார்த்தமான கனவு தேசம்" என்று வர்ணித்தார். "ஃபார் ஃப்ரம் தி மேடிங் கிரவுட்" நாவலில், கிராமப்புறத்தின் ஒரு அழகான காட்சி விவசாய வாழ்க்கையின் கசப்பான யதார்த்தத்தால் தடைபடுகிறது. ஹார்டி கற்பனையான வெசெக்ஸில் அமைத்த முதல் நாவல் இது; அங்கு நாவல்களை அமைப்பது தனது கவிதை எழுதும் லட்சியங்களுக்கு நிதியுதவி செய்யும் ஒரு வருமானத்தை ஈட்டித் தரும் என்பதை அவர் விரைவில் உணர்ந்தார். கேப்ரியல் ஓக், விசுவாசமான மனிதர் மற்றும் விவசாயியாக விரும்பும் நபர்; பாட்ஷேபா எவர்டீன், இளம் மற்றும் சுதந்திரமான பெண் விவசாயி; வில்லியம் போல்ட்வுட், தனிமையான அண்டை வீட்டுக்காரர்; மற்றும் சார்ஜென்ட் ட்ராய், துடிப்பான இராணுவ வீரர், இவர்கள் அனைவரும் அன்பு மற்றும் இழப்புகள் நிறைந்த வாழ்க்கையை நடத்துகிறார்கள்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 7 paragraphs, complete=True
+done chapter 2: 178 paragraphs, complete=True
+done chapter 3: 160 paragraphs, complete=True
+done chapter 4: 127 paragraphs, complete=True
+done chapter 5: 143 paragraphs, complete=True
+done chapter 6: 122 paragraphs, complete=True
+meta: {'title_ta': 'ஓட்ராண்டோ கோட்டை', 'author_ta': 'ஹோரஸ் வால்போல்', 'about': 'ஓட்ராண்டோ கோட்டை முதல் "கோதிக்" நாவலாக கருதப்படுகிறது - அதாவது, மறைக்கப்பட்ட பாதைகள், பேய் ஓவியங்கள், மர்மமான ஒலிகள், எலும்புக்கூடு பேய்கள், மூதாதையர் சாபங்கள் மற்றும் விளக்க முடியாத மரணங்கள் போன்ற உருவகங்களின் கலவையைக் கொண்டது, இது எட்கர் ஆலன் போ, பிராம் ஸ்டோகர் அல்லது ஹென்றி ஜேம்ஸ் போன்ற எழுத்தாளர்களால் பின்னர் பிரபலமாக்கப்பட்ட வகையை உருவாக்கியது. வால்போல் ஒரு நாவலை உருவாக்கியதில் ஒரு விஷயத்தை சுட்டிக்காட்டினார், அது இயற்கைக்கு அப்பாற்பட்ட கூறுகளை கதாபாத்திரங்கள் மற்றும் நிகழ்வுகளின் மிகவும் யதார்த்தமான சித்தரிப்புகளுடன் கலக்கிறது. கதை ஓட்ராண்டோ கோட்டையின் பிரபுவான மான்ஃப்ரெட்டை மையமாகக் கொண்டுள்ளது, அவர் தனது மகன் திருமணம் செய்து கொள்ளவிருந்த நேரத்தில் மர்மமான சூழ்நிலையில் தனது மகனின் மரணத்தை நேரில் பார்த்தார். மான்ஃப்ரெட் இயற்கைக்கு அப்பாற்பட்ட விஷயங்களை பெரிதும் சார்ந்திருக்கும் ஒரு வேகமான மற்றும் உணர்ச்சிகரமான தொடர் நிகழ்வுகளுக்குள் தள்ளப்படுகிறார். வால்போல் ஆரம்பத்தில் தி காஸில் ஆஃப் ஓட்ராண்டோவை ஒரு புனைப்பெயரில் வெளியிட்டார், அவரது படைப்பு ஒரு பழங்கால இத்தாலிய கையெழுத்துப் பிரதியின் மொழிபெயர்ப்பு என்று கூறினார். இந்த கட்டமைப்பு, வேண்டுமென்றே பழமையான எழுத்து நடையுடன் சேர்ந்து, நாவலின் இயற்கைக்கு அப்பாற்பட்ட தன்மைகளுக்கு ஒரு உறுதியான உண்மையான சுவையைக் கொடுக்கிறது. பிற்கால பதிப்புகளில் வால்போல் தனது ஆசிரியர் என்பதை ஒப்புக்கொள்கிறார். ஓட்ராண்டோ ஒரு வேகமான மற்றும் பழக்கமான வாசிப்பாக உள்ளது, ஏனெனில் அது அறிமுகப்படுத்திய மற்றும் பிரபலமாக்கிய பல்வேறு வகையான உருவகங்கள் உள்ளன.'}
+wrong-script paragraphs left: 10
