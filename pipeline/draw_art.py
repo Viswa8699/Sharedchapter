@@ -61,13 +61,7 @@ def masks(r):   # a stage: curtains, one laughing and one weeping mask
     c = "".join(f'<path fill="{"#a82a2f" if i % 2 else "#7d1a22"}" d="M{x} 0h44Q{x + 50} 400 {x + 22 + s * 26} 640h-44Q{x - 6} 400 {x} 0Z"/>' for s, xs in ((-1, (0, 40, 80, 120)), (1, (636, 676, 716, 756))) for i, x in enumerate(xs))
     return c + m(490, "#d9a441", -1, 9) + m(310, "#f4e6c6", 1, -9)
 def climb(r): return "".join(rect(140 + i * 90, 470 - i * 55, 92, 400, "#141a26") for i in range(6)) + circ(640, 120, 9, D) + line("M640 130V165M640 140L672 112M640 140L612 150M640 165L622 192M640 165L656 192", D, 9)
-ART = {k: v.split() for k, v in (l.split("=") for l in """pudhumaipithan-varalaru=city violet
-uthara-kandam=house grey
-vanjimanagaram=boat dawn
-the-adventures-of-pinocchio=puppet sea
-sethupathi-mannar-varalaru=fort dusk
-sivagangai-seemai=fort green
-kaviyarasar-tagore=book sea
+ART = {k: v.split() for k, v in (l.split("=") for l in """the-adventures-of-pinocchio=puppet sea
 maanavar-purananooru-kathaigal=lion dusk
 tamil-thatha-uvesa=scroll green""".split("\n"))}
 def draw(slug, scene, sky):
