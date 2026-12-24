@@ -1,21 +1,29 @@
-# Add book: the-gambler
+# Add book: the-road-to-oz
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 69 paragraphs, complete=True
-done chapter 2: 18 paragraphs, complete=True
-done chapter 3: 14 paragraphs, complete=True
-done chapter 4: 21 paragraphs, complete=True
-done chapter 5: 71 paragraphs, complete=True
-done chapter 6: 48 paragraphs, complete=True
-done chapter 7: 41 paragraphs, complete=True
-done chapter 8: 58 paragraphs, complete=True
-done chapter 9: 81 paragraphs, complete=True
-done chapter 10: 107 paragraphs, complete=True
-done chapter 11: 75 paragraphs, complete=True
-done chapter 12: 139 paragraphs, complete=True
-done chapter 13: 45 paragraphs, complete=True
-done chapter 14: 56 paragraphs, complete=True
-done chapter 15: 98 paragraphs, complete=True
-done chapter 16: 37 paragraphs, complete=True
-done chapter 17: 51 paragraphs, complete=True
-meta: {'title_ta': 'சூதாடி', 'author_ta': 'ஃபியோதர் தஸ்தயேவ்ஸ்கி', 'about': 'ஜெர்மனியில் உள்ள ரூலெட்டன்பர்க் என்ற கற்பனையான நகரத்தில், வசதியான ஜெனரலின் குழந்தைகளுக்கு ரஷ்ய ஆசிரியராக இருந்த ஒருவர், உள்ளூர் சூதாட்ட விடுதியில் ரூலெட் விளையாட தூண்டப்படுகிறார். முதலில் மற்றவர்களுக்காக (அவரது அன்புக்குரிய போலினா அலெக்ஸாண்ட்ரோவ்னா உட்பட) விளையாடிய அவர், விரைவில் அந்த அனுபவத்தை சுவைக்கத் தொடங்குகிறார், இது ஒரே ஒரு திசையில் மட்டுமே வழிவகுக்கும். டொஸ்டோவ்ஸ்கி இந்த கதையை குறைந்தபட்சம் தனிப்பட்ட அனுபவத்தின் அடிப்படையில் எழுதினார். அவரது இரண்டாவது திருமணத்திற்குப் பிறகு (மற்றும் குற்றமும் தண்டனையும் வெற்றிகரமாக வெளியிடப்பட்ட பிறகு) அவரும் அவரது மனைவியும் பேடன்-பேடனில் தேனிலவுக்காகச் சென்றனர், அங்கு டொஸ்டோவ்ஸ்கி ரூலெட் மேசையில் அதிக அளவு பணத்தை இழந்தார். தனது நிதி நிலையை மீண்டும் இயல்பு நிலைக்கு கொண்டுவர, அவர் தனது பதிப்பாளருடன் ஒரு பந்தயம் கட்டினார்: அவர் நவம்பர் 1866க்குள் இந்த நாவலை வழங்க முடியாவிட்டால், ஒன்பது வருடங்களுக்கு அவரது படைப்பை இலவசமாக வெளியிட அவர்களுக்கு உரிமை உண்டு. அதில் அவர் வெற்றி பெற்றார், மேலும் தி இடியட் எழுதத் தொடங்கினார். தி கேம்பிளர் திரைப்படம் மற்றும் வானொலியில் மொழிபெயர்க்கப்பட்டுள்ளது, மேலும் இது புரோகோஃபீவ் என்பவரால் ஒரு ஓப்பராகவும் மாற்றப்பட்டது. இந்த பதிப்பு சி. ஜே. ஹோகார்த் என்பவரால் 1915 இல் மொழிபெயர்க்கப்பட்டது.'}
+done chapter 1: 6 paragraphs, complete=True
+done chapter 2: 102 paragraphs, complete=True
+done chapter 3: 72 paragraphs, complete=True
+done chapter 4: 67 paragraphs, complete=True
+done chapter 5: 76 paragraphs, complete=True
+done chapter 6: 44 paragraphs, complete=True
+done chapter 7: 57 paragraphs, complete=True
+done chapter 8: 74 paragraphs, complete=True
+done chapter 9: 71 paragraphs, complete=True
+done chapter 10: 55 paragraphs, complete=True
+done chapter 11: 55 paragraphs, complete=True
+done chapter 12: 59 paragraphs, complete=True
+done chapter 13: 23 paragraphs, complete=True
+done chapter 14: 41 paragraphs, complete=True
+done chapter 15: 64 paragraphs, complete=True
+done chapter 16: 27 paragraphs, complete=True
+done chapter 17: 31 paragraphs, complete=True
+done chapter 18: 37 paragraphs, complete=True
+done chapter 19: 32 paragraphs, complete=True
+done chapter 20: 15 paragraphs, complete=True
+done chapter 21: 51 paragraphs, complete=True
+done chapter 22: 59 paragraphs, complete=True
+done chapter 23: 51 paragraphs, complete=True
+done chapter 24: 13 paragraphs, complete=True
+done chapter 25: 58 paragraphs, complete=True
+meta: {'title_ta': 'ஓஸ் செல்லும் பாதை', 'author_ta': 'எல். ஃபிராங்க் பாம்', 'about': 'ஓஸ் செல்லும் பாதை என்பது டோரதி கேல் தனது பண்ணைக்கு வெளியே தோன்றும் ஒரு முடிக் கொண்ட பயணியை அழைத்துச் செல்லும் கதையாகும். அவர்கள் விரைவில் ஒரு கற்பனை நிலத்திற்கு கொண்டு செல்லப்படுகிறார்கள். இதை உணர்ந்த டோரதியும், முடிக் கொண்ட மனிதனும், அந்தப் பாதை ஓஸிற்கு அழைத்துச் செல்லும் என்ற நம்பிக்கையில் சாலையில் பயணிக்கிறார்கள். இது டோரதி வீடு திரும்புவதற்கான வழியைக் காட்டுகிறது. 1909 இல் வெளியிடப்பட்ட இந்த கதை, பாம் அவர்களின் வாசகர்களின் வேண்டுகோளின் பேரில் ஓஸுக்குத் திரும்புவதாகும். மேலும் அவரது மற்ற கற்பனை புத்தகங்களின் கதாபாத்திரங்களின் சிறப்புத் தோற்றங்களையும் கொண்டுள்ளது. இந்த கதை அவரது மற்ற ஓஸ் புத்தகங்களுடன் ஒப்பிடும்போது ஒரு பயணக் கட்டுரை பாணியில் சொல்லப்படுகிறது.'}
 wrong-script paragraphs left: 0
