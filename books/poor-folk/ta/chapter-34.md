@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 34
 title_en: "August 14th: What Is the Matter with You, Makar Alexievitch?"
-title_ta: "ஆகஸ்ட் 14: உங்களுக்கு என்ன நேர்ந்தது, மகர் அலெக்ஸிவிட்ச்?"
+title_ta: "ஆகஸ்ட் 14: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆகஸ்ட் 14: உங்களுக்கு என்ன நேர்ந்தது, மகர் அலெக்ஸிவிட்ச்?
+# ஆகஸ்ட் 14: மகருக்கு
 
 ஆகஸ்ட் 14.
 

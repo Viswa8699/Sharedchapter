@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 9
 title_en: "June 11th: How I Thank You for Our Walk to the Islands Yesterday, Makar Alexievitch!"
-title_ta: "ஜூன் 11: நேற்று தீவுகளுக்கு நாம் சென்றதற்கு நான் உங்களுக்கு எப்படி நன்றி சொல்வது, மகர் அலெக்ஸிவிட்ச்!"
+title_ta: "ஜூன் 11: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூன் 11: நேற்று தீவுகளுக்கு நாம் சென்றதற்கு நான் உங்களுக்கு எப்படி நன்றி சொல்வது, மகர் அலெக்ஸிவிட்ச்!
+# ஜூன் 11: மகருக்கு
 
 ஜூன் 11.
 

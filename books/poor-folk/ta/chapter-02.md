@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 2
 title_en: "April 8th: My Beloved Makar Alexievitch"
-title_ta: "ஏப்ரல் 8 - என் அன்பார்ந்த மகர் அலெக்ஸிவிட்ச்"
+title_ta: "ஏப்ரல் 8: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஏப்ரல் 8 - என் அன்பார்ந்த மகர் அலெக்ஸிவிட்ச்
+# ஏப்ரல் 8: மகருக்கு
 
 ஏப்ரல் 8.
 

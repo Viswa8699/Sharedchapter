@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 18
 title_en: "July 1st: Rubbish, Rubbish, Barbara!"
-title_ta: "ஜூலை 1: குப்பை, குப்பை, பார்பரா!"
+title_ta: "ஜூலை 1: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூலை 1: குப்பை, குப்பை, பார்பரா!
+# ஜூலை 1: பார்பராவுக்கு
 
 ஜூலை 1.
 

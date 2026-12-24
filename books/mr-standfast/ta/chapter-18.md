@@ -2,13 +2,13 @@
 book: "mr-standfast"
 chapter: 18
 title_en: "The Underground Railway"
-title_ta: "நிலத்தடி இரயில்"
+title_ta: "நிலத்தடி ரயில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நிலத்தடி இரயில்
+# நிலத்தடி ரயில்
 
 இந்தக் கதையை நான் பின்னர் மேரியிடமிருந்து கேட்டேன்...
 

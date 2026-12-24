@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 20
 title_en: "July 8th: My Dearest Barbara Alexievna"
-title_ta: "ஜூலை 8 - என் அன்பான பார்பரா அலெக்ஸீவ்னா"
+title_ta: "ஜூலை 8: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூலை 8 - என் அன்பான பார்பரா அலெக்ஸீவ்னா
+# ஜூலை 8: பார்பராவுக்கு
 
 ஜூலை 8.
 

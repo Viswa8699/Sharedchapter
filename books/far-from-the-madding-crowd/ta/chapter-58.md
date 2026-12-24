@@ -2,13 +2,13 @@
 book: "far-from-the-madding-crowd"
 chapter: 58
 title_en: "A Foggy Night and Morning; Conclusion"
-title_ta: "மூடுபனி இரவும் காலைப் பொழுதும்; முடிவுரை"
+title_ta: "மூடுபனி இரவும் காலையும்; முடிவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மூடுபனி இரவும் காலைப் பொழுதும்; முடிவுரை
+# மூடுபனி இரவும் காலையும்; முடிவு
 
 "இது மிகவும் தனிப்பட்ட, ரகசியமான, மிக எளிமையான திருமணம்."
 

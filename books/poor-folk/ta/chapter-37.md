@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 37
 title_en: "September 3rd: The Reason Why I Did Not Finish My Last Letter, Makar Alexievitch, Was That I Found It So Difficult to Write"
-title_ta: "செப்டம்பர் 3: நான் எனது கடைசி கடிதத்தை முடிக்காததற்கான காரணம், மகர் அலெக்ஸிவிட்ச், அதை எழுதுவது எனக்கு மிகவும் கடினமாக இருந்தது."
+title_ta: "செப்டம்பர் 3: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செப்டம்பர் 3: நான் எனது கடைசி கடிதத்தை முடிக்காததற்கான காரணம், மகர் அலெக்ஸிவிட்ச், அதை எழுதுவது எனக்கு மிகவும் கடினமாக இருந்தது.
+# செப்டம்பர் 3: மகருக்கு
 
 செப்டம்பர் 3.
 

@@ -2,13 +2,13 @@
 book: "far-from-the-madding-crowd"
 chapter: 26
 title_en: "The New Acquaintance Described"
-title_ta: "புதிய அறிமுகம் விவரிக்கப்பட்டது"
+title_ta: "புதிய அறிமுகம் பற்றி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# புதிய அறிமுகம் விவரிக்கப்பட்டது
+# புதிய அறிமுகம் பற்றி
 
 தனித்துவமும், மாறுபட்ட தன்மையும் சார்ஜென்ட் ட்ராய் ஒரு அசாதாரணமானவர் என்பதை உறுதிப்படுத்தியது.
 

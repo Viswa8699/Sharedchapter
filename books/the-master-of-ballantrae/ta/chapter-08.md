@@ -2,13 +2,13 @@
 book: "the-master-of-ballantrae"
 chapter: 8
 title_en: "Adventure of Chevalier Burke in India"
-title_ta: "செவாலியர் பர்க் இந்தியாவில் சாகசம்"
+title_ta: "இந்தியாவில் செவாலியர் பர்க்கின் சாகசம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செவாலியர் பர்க் இந்தியாவில் சாகசம்
+# இந்தியாவில் செவாலியர் பர்க்கின் சாகசம்
 
 அவரது நினைவுக் குறிப்புகளிலிருந்து எடுத்தது
 

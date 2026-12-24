@@ -2,13 +2,13 @@
 book: "i-will-repay"
 chapter: 17
 title_en: "Under Arrest"
-title_ta: "கைதுக்குட்பட்டவர்"
+title_ta: "கைது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கைதுக்குட்பட்டவர்
+# கைது
 
 டெரூலெட் அவளிடம் செல்ல முயற்சிக்கவில்லை.
 

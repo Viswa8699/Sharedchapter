@@ -2,13 +2,13 @@
 book: "the-elusive-pimpernel"
 chapter: 31
 title_en: "Final Dispositions"
-title_ta: "இறுதிப் படுத்தல்கள்"
+title_ta: "இறுதி ஏற்பாடுகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இறுதிப் படுத்தல்கள்
+# இறுதி ஏற்பாடுகள்
 
 சாவெலினைப் பொறுத்தவரை, அந்த நாள் அமைதியற்ற, பதற்றமான கவலையுடன் இருந்தது.
 

@@ -2,13 +2,13 @@
 book: "i-will-repay"
 chapter: 11
 title_en: "Denunciation"
-title_ta: "கண்டிப்புரை"
+title_ta: "குற்றச்சாட்டு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கண்டிப்புரை
+# குற்றச்சாட்டு
 
 ஆனால் ஜூலியட்டைப் பற்றி என்ன?
 

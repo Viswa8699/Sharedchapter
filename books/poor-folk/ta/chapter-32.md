@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 32
 title_en: "August 11th: O Barbara Alexievna, I Am Undone"
-title_ta: "ஆகஸ்ட் 11: ஓ பார்பரா அலெக்ஸீவ்னா, ஐ ஆம் அன்டோன்"
+title_ta: "ஆகஸ்ட் 11: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆகஸ்ட் 11: ஓ பார்பரா அலெக்ஸீவ்னா, ஐ ஆம் அன்டோன்
+# ஆகஸ்ட் 11: பார்பராவுக்கு
 
 ஆகஸ்ட் 11.
 

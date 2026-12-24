@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 46
 title_en: "September 27th: Dear Makar Alexievitch"
-title_ta: "செப்டம்பர் 27 - அன்புள்ள மகர் அலெக்ஸிவிச்"
+title_ta: "செப்டம்பர் 27: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செப்டம்பர் 27 - அன்புள்ள மகர் அலெக்ஸிவிச்
+# செப்டம்பர் 27: மகருக்கு
 
 செப்டம்பர் 27.
 

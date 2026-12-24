@@ -2,13 +2,13 @@
 book: "mr-standfast"
 chapter: 17
 title_en: "The Col of the Swallows"
-title_ta: "சுவாலோஸின் கர்னல்"
+title_ta: "தூக்கணாங்குருவிகளின் கணவாய்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சுவாலோஸின் கர்னல்
+# தூக்கணாங்குருவிகளின் கணவாய்
 
 அவர் மேஜையில் இருந்த சறுக்கலை சுட்டிக்காட்டினார்.
 

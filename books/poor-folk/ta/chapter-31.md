@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 31
 title_en: "August 5th: My Darling Little Barbara"
-title_ta: "ஆகஸ்ட் 5. என் செல்லக் குட்டிப் பார்பரா"
+title_ta: "ஆகஸ்ட் 5: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆகஸ்ட் 5. என் செல்லக் குட்டிப் பார்பரா
+# ஆகஸ்ட் 5: பார்பராவுக்கு
 
 ஆகஸ்ட் 5.
 

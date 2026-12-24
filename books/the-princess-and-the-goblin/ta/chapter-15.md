@@ -2,13 +2,13 @@
 book: "the-princess-and-the-goblin"
 chapter: 15
 title_en: "Woven and Then Spun"
-title_ta: "நெய்தும் பின் நூற்பும்"
+title_ta: "நெய்து, பின் நூற்று"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நெய்தும் பின் நூற்பும்
+# நெய்து, பின் நூற்று
 
 "உள்ளே வா, ஐரீன்," என்று அவளது பாட்டியின் வெள்ளி நிற குரல் ஒலித்தது.
 

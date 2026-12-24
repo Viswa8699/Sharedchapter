@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 23
 title_en: "July 28th: Dearest Little Barbara"
-title_ta: "ஜூலை 28. அன்புள்ள குட்டி பார்பரா"
+title_ta: "ஜூலை 28: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூலை 28. அன்புள்ள குட்டி பார்பரா
+# ஜூலை 28: பார்பராவுக்கு
 
 ஜூலை 28.
 

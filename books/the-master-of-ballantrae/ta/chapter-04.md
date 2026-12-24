@@ -2,13 +2,13 @@
 book: "the-master-of-ballantrae"
 chapter: 4
 title_en: "The Master’s Wanderings"
-title_ta: "ஆசிரியரின் அலைந்து திரிதல்"
+title_ta: "எஜமானரின் அலைச்சல்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆசிரியரின் அலைந்து திரிதல்
+# எஜமானரின் அலைச்சல்கள்
 
 செவலேர் டி பர்க்கின் நினைவுக் குறிப்புகளிலிருந்து
 

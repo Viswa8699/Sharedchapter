@@ -2,13 +2,13 @@
 book: "the-elusive-pimpernel"
 chapter: 18
 title_en: "No. 6"
-title_ta: "எண். 6"
+title_ta: "எண் 6"
 model: ""
 test: false
 fixed: 0
 ---
 
-# எண். 6
+# எண் 6
 
 உணர்வு மிகவும் மெதுவாக, மிகவும் வேதனையுடன் திரும்பியது.
 

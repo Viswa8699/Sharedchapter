@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 12
 title_en: "June 21st: My Own, My Darling"
-title_ta: "ஜூன் 21. என் சொந்தம், என் அன்பே"
+title_ta: "ஜூன் 21: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூன் 21. என் சொந்தம், என் அன்பே
+# ஜூன் 21: பார்பராவுக்கு
 
 ஜூன் 21.
 

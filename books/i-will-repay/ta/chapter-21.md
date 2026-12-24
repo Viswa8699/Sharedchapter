@@ -2,13 +2,13 @@
 book: "i-will-repay"
 chapter: 21
 title_en: "The Cheval Borgne"
-title_ta: "செவல் போர்க்னே"
+title_ta: "செவால் போர்ன் விடுதி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செவல் போர்க்னே
+# செவால் போர்ன் விடுதி
 
 அது நள்ளிரவுக்கு அருகில் இருந்தது.
 

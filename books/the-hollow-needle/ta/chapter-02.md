@@ -2,13 +2,13 @@
 book: "the-hollow-needle"
 chapter: 2
 title_en: "Isidore Beautrelet, Sixth-Form Schoolboy"
-title_ta: "இசிடோர் பௌட்ரேலெட், ஆறாம் படிவ பள்ளி மாணவர்"
+title_ta: "பள்ளி மாணவன் இசிடோர் போட்ரெலே"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இசிடோர் பௌட்ரேலெட், ஆறாம் படிவ பள்ளி மாணவர்
+# பள்ளி மாணவன் இசிடோர் போட்ரெலே
 
 கிராண்ட் ஜர்னலில் இருந்து.
 

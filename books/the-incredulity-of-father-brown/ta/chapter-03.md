@@ -2,13 +2,13 @@
 book: "the-incredulity-of-father-brown"
 chapter: 3
 title_en: "The Oracle of the Dog"
-title_ta: "நாயின் ஞானம்"
+title_ta: "நாய் சொன்ன குறி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நாயின் ஞானம்
+# நாய் சொன்ன குறி
 
 "ஆமாம்," ஃபாதர் பிரவுன் கூறினார், "எனக்கு எப்போதும் நாய்கள் பிடிக்கும், ஆனால் அது ஸ்பெல்லிங் பிழையாக இருக்கக் கூடாது."
 

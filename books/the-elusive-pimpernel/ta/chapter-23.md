@@ -2,13 +2,13 @@
 book: "the-elusive-pimpernel"
 chapter: 23
 title_en: "The Hostage"
-title_ta: "கைதி"
+title_ta: "பணயக்கைதி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கைதி
+# பணயக்கைதி
 
 சாவெலின் பேசாமல், மார்குரீட்டை நகரத்தை பார்க்க அழைப்பது போல நகரத்தை நோக்கி தனது கையை நீட்டினார்.
 

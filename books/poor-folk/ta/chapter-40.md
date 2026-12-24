@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 40
 title_en: "September 10th: My Beloved Makar Alexievitch"
-title_ta: "செப்டம்பர் 10 - என் அன்பார்ந்த மகர் அலெக்ஸிவிட்ச்"
+title_ta: "செப்டம்பர் 10: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செப்டம்பர் 10 - என் அன்பார்ந்த மகர் அலெக்ஸிவிட்ச்
+# செப்டம்பர் 10: மகருக்கு
 
 செப்டம்பர் 10.
 

@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 27
 title_en: "August 3rd: My Angel, Barbara Alexievna"
-title_ta: "ஆகஸ்ட் 3 - என் தேவதை, பார்பரா அலெக்ஸீவ்னா"
+title_ta: "ஆகஸ்ட் 3: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆகஸ்ட் 3 - என் தேவதை, பார்பரா அலெக்ஸீவ்னா
+# ஆகஸ்ட் 3: பார்பராவுக்கு
 
 ஆகஸ்ட் 3.
 

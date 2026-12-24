@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 43
 title_en: "September 19th: My Beloved Barbara Alexievna"
-title_ta: "செப்டம்பர் 19 - என் அன்பான பார்பரா அலெக்ஸீவ்னா"
+title_ta: "செப்டம்பர் 19: பார்பராவுக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செப்டம்பர் 19 - என் அன்பான பார்பரா அலெக்ஸீவ்னா
+# செப்டம்பர் 19: பார்பராவுக்கு
 
 செப்டம்பர் 19.
 

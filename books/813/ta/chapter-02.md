@@ -2,13 +2,13 @@
 book: "813"
 chapter: 2
 title_en: "The Blue-Edged Label"
-title_ta: "நீல விளிம்பு முத்திரை"
+title_ta: "நீல விளிம்புச் சீட்டு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நீல விளிம்பு முத்திரை
+# நீல விளிம்புச் சீட்டு
 
 "ஆர்சென் லுபின்!"
 

@@ -2,13 +2,13 @@
 book: "the-hollow-needle"
 chapter: 9
 title_en: "Open, Sesame!"
-title_ta: "திற, எள்ளே!"
+title_ta: "திறந்திடு சீசேம்!"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திற, எள்ளே!
+# திறந்திடு சீசேம்!
 
 எட்ரெடாட் ஊசி உள்ளே வெற்று!
 

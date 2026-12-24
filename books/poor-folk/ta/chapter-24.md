@@ -2,13 +2,13 @@
 book: "poor-folk"
 chapter: 24
 title_en: "July 29th: My Dearest Makar Alexievitch"
-title_ta: "ஜூலை 29 - என் அன்பான மகார் அலெக்ஸிவிச்"
+title_ta: "ஜூலை 29: மகருக்கு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜூலை 29 - என் அன்பான மகார் அலெக்ஸிவிச்
+# ஜூலை 29: மகருக்கு
 
 ஜூலை 29.
 
