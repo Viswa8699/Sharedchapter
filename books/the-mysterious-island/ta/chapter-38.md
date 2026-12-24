@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 38
 title_en: "XXXVIII"
 title_ta: "அத்தியாயம் 38"

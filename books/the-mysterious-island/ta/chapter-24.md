@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 24
 title_en: "XXIV"
 title_ta: "அத்தியாயம் 24"

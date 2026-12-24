@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 53
 title_en: "LIII"
 title_ta: "அத்தியாயம் 53"

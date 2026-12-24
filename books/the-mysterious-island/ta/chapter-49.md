@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 49
 title_en: "XLIX"
 title_ta: "அத்தியாயம் 49"

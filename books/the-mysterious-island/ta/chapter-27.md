@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 27
 title_en: "XXVII"
 title_ta: "அத்தியாயம் 27"

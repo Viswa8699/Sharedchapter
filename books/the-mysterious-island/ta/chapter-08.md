@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 8
 title_en: "VIII"
 title_ta: "அத்தியாயம் 8"

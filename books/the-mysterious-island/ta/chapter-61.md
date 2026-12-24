@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 61
 title_en: "LXI"
 title_ta: "அத்தியாயம் 61"

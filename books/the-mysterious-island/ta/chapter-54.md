@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 54
 title_en: "LIV"
 title_ta: "அத்தியாயம் 54"

@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 6
 title_en: "VI"
 title_ta: "அத்தியாயம் 6"

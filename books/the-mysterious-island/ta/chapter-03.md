@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 3
 title_en: "III"
 title_ta: "அத்தியாயம் 3"

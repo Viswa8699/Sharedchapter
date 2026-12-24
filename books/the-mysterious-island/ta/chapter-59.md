@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 59
 title_en: "LIX"
 title_ta: "அத்தியாயம் 59"

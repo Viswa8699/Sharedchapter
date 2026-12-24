@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 10
 title_en: "X"
 title_ta: "அத்தியாயம் 10"

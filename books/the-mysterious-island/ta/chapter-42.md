@@ -1,5 +1,5 @@
 ---
-book: "the-mysterious-island-stephen-w-white"
+book: "the-mysterious-island"
 chapter: 42
 title_en: "XLII"
 title_ta: "அத்தியாயம் 42"
