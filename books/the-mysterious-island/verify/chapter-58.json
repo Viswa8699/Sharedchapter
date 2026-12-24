@@ -1,0 +1,591 @@
+{
+ "chapter": 58,
+ "paras": 82,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.1,
+ "mean_sim": 0.849,
+ "paras_detail": {
+  "1": {
+   "sim": 0.962,
+   "chrf": 60.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Captain Nemo - his first words - the history of a hero of freedom - hatred of invaders - his comrades - underwater life - alone - the last refuge of the nautilus - the mysterious genius of the island."
+  },
+  "2": {
+   "sim": 0.866,
+   "chrf": 54.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "The man rose at the sound of these words, and the light was fully illuminated on his face: his head was very beautiful, and a great deal of hair had been thrown back from his forehead, and he had a white beard, and a proud expression on his face."
+  },
+  "3": {
+   "sim": 0.805,
+   "chrf": 50.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "This man stood up, with one hand on the diwan. One could see that the slow illness had made him tremble, but his voice was still strong, and he said in English, with intense surprise:"
+  },
+  "4": {
+   "sim": 0.952,
+   "chrf": 52.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't have a name, sir!\""
+  },
+  "5": {
+   "sim": 0.931,
+   "chrf": 44.2,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"I know you!\" Smith replied."
+  },
+  "6": {
+   "sim": 0.946,
+   "chrf": 75.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Captain Nemo looked at the engineer, as if he would have destroyed him. Then, leaning back on the cushions, he murmured:"
+  },
+  "7": {
+   "sim": 0.748,
+   "chrf": 29.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"All this is irrelevant; I am dying!\"",
+   "old_ta": "\"எது எப்படியோ, நான் இறந்துவிடுவேன்!\"",
+   "old_sim": 0.304,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.85,
+   "chrf": 70.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Smith approached Captain Nemo, and Spillett held his hand, hot with fever. Others stood respectfully in a corner of the great hall flooded with light."
+  },
+  "9": {
+   "sim": 0.757,
+   "chrf": 52.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Captain Niemo held out his hand, gesturing for Smith and the reporter to sit down."
+  },
+  "10": {
+   "sim": 0.775,
+   "chrf": 51.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Everyone looked at him with a sense of excitement. Here was the man they called \"the genius of the island,\" whose intervention was most effective and to whom they were most indebted. Before their eyes, where Pencroft and Knepp had hoped to see a creature resembling a goddess, there was only one man - the dying man!"
+  },
+  "11": {
+   "sim": 0.653,
+   "chrf": 30.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "But how do you know Smith is the captain? How did he look when he heard the name said?"
+  },
+  "12": {
+   "sim": 0.794,
+   "chrf": 39.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The captain took his seat on the diwan, leaning on his hand, and looked at the engineer sitting next to him."
+  },
+  "13": {
+   "sim": 0.808,
+   "chrf": 66.2,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Do you know the name I bear?\" he asked."
+  },
+  "14": {
+   "sim": 0.881,
+   "chrf": 58.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I know this as well as I know the name of this wonderful submarine.\""
+  },
+  "15": {
+   "sim": 0.97,
+   "chrf": 46.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Nautilus,\" said the captain, half-smiling."
+  },
+  "16": {
+   "sim": 0.988,
+   "chrf": 82.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"The Nautilus.\""
+  },
+  "17": {
+   "sim": 0.929,
+   "chrf": 58.9,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"But you know - you know who I am?\""
+  },
+  "18": {
+   "sim": 0.973,
+   "chrf": 35.0,
+   "ratio": 2.57,
+   "why": [],
+   "back": "\"I do.\""
+  },
+  "19": {
+   "sim": 0.95,
+   "chrf": 56.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"For thirty years I was out of touch with the world in which people lived, and for thirty years I lived in the depths of the sea, and that is where I found freedom! Now who betrayed my secret?"
+  },
+  "20": {
+   "sim": 0.71,
+   "chrf": 50.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Captain Niemo, you are a man who never promised anything to me, and therefore you cannot be accused of treason.\""
+  },
+  "21": {
+   "sim": 0.687,
+   "chrf": 37.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Was it the French who accidentally came in my way?\""
+  },
+  "22": {
+   "sim": 0.859,
+   "chrf": 53.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It's the same."
+  },
+  "23": {
+   "sim": 0.771,
+   "chrf": 65.7,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"So this man and his companions did not perish in the storm in which the Nautilus was dragged?\""
+  },
+  "24": {
+   "sim": 0.964,
+   "chrf": 71.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"They didn't, and a work has appeared entitled Twenty Thousand Leagues Under the Sea, which contains your history.\""
+  },
+  "25": {
+   "sim": 0.943,
+   "chrf": 65.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Sir, the history of a few months of my life,\" replied the captain, quickly."
+  },
+  "26": {
+   "sim": 0.927,
+   "chrf": 65.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"True,\" Smith replied, \"but a few months of that strange life were enough to make you know -\""
+  },
+  "27": {
+   "sim": 0.757,
+   "chrf": 42.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"As a big criminal, without a doubt,\" said Captain Neemo with a smile. Yes, a revolutionary, a curse on mankind."
+  },
+  "28": {
+   "sim": 0.861,
+   "chrf": 70.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The engineer did not respond."
+  },
+  "29": {
+   "sim": 0.951,
+   "chrf": 77.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Well, sir?"
+  },
+  "30": {
+   "sim": 0.902,
+   "chrf": 42.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I can't judge Captain Nemo on his past career,\" Smith said. \"I am as ignorant as the world of the motives of this strange life. I could not determine the consequences without knowing the causes. But ever since we came here, we have always had the hand of a good, generous, and powerful man. You are the good, generous, powerful, good man, Captain!"
+  },
+  "31": {
+   "sim": 0.864,
+   "chrf": 44.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's me,\" the captain replied quietly."
+  },
+  "32": {
+   "sim": 0.84,
+   "chrf": 65.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The engineer and the reporter had risen, and the others had drawn near, trying to express in words and gestures the gratitude that had overflowed in their hearts, when Captain Niemo gestured to them to be quiet, and in a voice more emotional than he had intended, he said:"
+  },
+  "33": {
+   "sim": 0.861,
+   "chrf": 74.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"After you asked me,\" he said. Then, in a few short, clear sentences, he told them the history of his life."
+  },
+  "34": {
+   "sim": 0.847,
+   "chrf": 55.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The story was short. However, it required all his remaining strength to complete it. It was clear that he was fighting against a serious weakness. Smith repeatedly asked him to take some rest, but he nodded, like someone who knew he had no tomorrow, when the reporter offered his services -"
+  },
+  "35": {
+   "sim": 0.822,
+   "chrf": 36.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"They are useless,\" he replied, \"and my time is up.\""
+  },
+  "36": {
+   "sim": 0.738,
+   "chrf": 63.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Captain Nimmo was an Indian prince, Prince Thakkar, son of the Raja of Bundelkhand, a then independent territory, and nephew of Tipu-Sahib, the Hero of India. His father sent him to Europe at the age of ten, where he received a thorough education; and it was the king's secret intention that his son should one day engage in an equal war with those whom he regarded as the oppressors of his country."
+  },
+  "37": {
+   "sim": 0.832,
+   "chrf": 52.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Prince Thakkar, from the age of ten to thirty, was of high bounty, of high mind and courage, and educated himself in everything; he pushed his studies in science, literature, and art to the fullest limits."
+  },
+  "38": {
+   "sim": 0.932,
+   "chrf": 54.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He traveled throughout Europe. His birth and fortune set his company in a very desirable way, but the attractions of the world gave him no beauty. Young and handsome, he was intense, sad, and with an insatiable thirst for knowledge and a mentally insatiable rage."
+  },
+  "39": {
+   "sim": 0.873,
+   "chrf": 58.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He hated it. The only country he did not want to set foot in was the one he refused advances from, and he hated England more and more. This Indian had in himself summed up all the bitter hatred of the vanquished against the victor. The invader cannot always be kind to the invaded. The submission to the United Kingdom was only nominal, and the son of one of those kings, a prince of the Tipu-Sakhip family, educated in the thoughts of redemption and revenge, deeply in love with his poetic country, carried in the chains of England, never wanting to set foot on that land, cursed for the land to which India owed its submission."
+  },
+  "40": {
+   "sim": 0.827,
+   "chrf": 45.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Prince Dakar became an artist, enthusiastically admiring the wonders of art; a scholar well versed in science; and a statesman educated in European courts. From the superficial viewpoint, he looked like a world traveler, eager for knowledge but unwilling to use it; a luxury traveler who had travelled the world and had no country, and was enthusiastic and Platonic in his thinking."
+  },
+  "41": {
+   "sim": 0.797,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "It's not so. This artist, this scholar, this man was Indian in mind, Indian in his desire for revenge, Indian in his hope of one day restoring the rights of his country, freeing it, freeing it, freeing it, freeing it from the yoke of the alien."
+  },
+  "42": {
+   "sim": 0.835,
+   "chrf": 56.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He returned to Bundelkhand in 1849. He married an Indian woman. His heart bled at the sight of his country's sufferings. He had two children. He loved them. But family happiness did not make him forget Indian slavery. He was waiting for an opportunity. It came in one way."
+  },
+  "43": {
+   "sim": 0.786,
+   "chrf": 51.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The yoke of the British was perhaps too much on the Indian people. Prince Thakkar became the voice of the dissidents. He instilled in their minds all his hatred of strangers. He visited not only the liberated areas of the Indian peninsula, but also the areas directly under British control. He reminded them of the golden age of Tipu Sahib, who died a heroic death in Seringapatam to defend his country."
+  },
+  "44": {
+   "sim": 0.9,
+   "chrf": 64.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The Sepoy Mutiny broke out in 1857. Prince Thakkar was its soul. He organized that great uprising. He devoted his talents and wealth to that end. He devoted himself; fought in the front line; risked his life as the humblest of the soldiers who rose to free their country; was wounded ten times in twenty battles, and could not see death even when the last of the soldiers of freedom fell before the English guns."
+  },
+  "45": {
+   "sim": 0.929,
+   "chrf": 53.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "British rule in India was never so precarious; and, had the sepoys received no assistance, Asia might not be under the dominion of the United Kingdom today."
+  },
+  "46": {
+   "sim": 0.826,
+   "chrf": 67.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The name of Prince Thakkar was famous at that time. He never concealed himself, and he fought openly. His head was put on the price, and though he was not handed over by any traitor, his father, mother, wife, and children suffered for him before he knew the dangers they faced on his behalf."
+  },
+  "47": {
+   "sim": 0.835,
+   "chrf": 68.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Once again, the right fell before the right. Civilization never goes back, her laws are necessary, etc. The sepoys were defeated, and the country of the ancient kings fell again under the harsh rule of England."
+  },
+  "48": {
+   "sim": 0.795,
+   "chrf": 61.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Prince Thakkar, who could not die, returned to his hills in Bundelkhand. There, from it, arose a great hatred of all who bore the name of man - a hatred and horror of the civilized world - and wishing to fly from it, he gathered the ruins of his fortune, gathered twenty of his most faithful companions, and disappeared one day."
+  },
+  "49": {
+   "sim": 0.812,
+   "chrf": 58.0,
+   "ratio": 0.8,
+   "why": [],
+   "back": "Where did Prince Thakkar seek the freedom that was due to the dead earth? Under the water, in the depths of the sea, no one could follow him."
+  },
+  "50": {
+   "sim": 0.911,
+   "chrf": 53.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "From being a warshipman, he became a scientist. On a desert island in the Pacific Ocean, he set up his workshops, where he built a submarine according to his own plans. By means of means which will one day be known, he used electricity, which was an immeasurable force, for all the needs of his instruments, such as the motor, the lamp, and heat. Endless treasures, innumerable fish, the harvest of werewolf and charcus, gigantic mammals, and all the resources of nature, all that man had lost, were enough for the prince and his entourage; thus he fulfilled his heart's desire without any connection to the earth. He named his submarine Nautilus, calling himself Captain Nemo, and disappeared beneath the sea."
+  },
+  "51": {
+   "sim": 0.913,
+   "chrf": 60.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Over the years, the captain sailed all the seas from one pole to the other. As the earth's outcast, he harvested the treasures of the unknown worlds. The millions of properties lost in Vigo Bay to Spanish ships in 1702 provided him with an inexhaustible mine of wealth. He gave it anonymously to the people who fought for his freedom."
+  },
+  "52": {
+   "sim": 0.901,
+   "chrf": 59.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He had no contact with his relatives for many years. On the night of 6 November 1866, three men were thrown overboard his ship. They are a French professor, his servant, and a Canadian fisherman. The trio were thrown overboard in shock after colliding with the Nautilus and the American frigate Abraham Lincoln, which was chasing them."
+  },
+  "53": {
+   "sim": 0.955,
+   "chrf": 66.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Captain Nemo learned through the professor that the Nautilus, sometimes considered a gigantic mammal of the cetacean family and sometimes a submarine craft with a crew of pirates, was hunted in every sea."
+  },
+  "54": {
+   "sim": 0.912,
+   "chrf": 56.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Captain Nemo may have thrown these three men into the sea, accidentally interrupting his mysterious life. He did not do that, he kept them captive, and in seven months, he could feel all the wonders they had traveled 20,000 leagues under the sea."
+  },
+  "55": {
+   "sim": 0.93,
+   "chrf": 63.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "On 22 June 1867, the three men, who knew nothing of Captain Nemo's past, attempted to escape by seizing a boat belonging to the Nautilus. But just then the Nautilus was caught in a cyclonic storm off the coast of Norway. The captain believed that those who had escaped the terrible whirlpool had drowned. Little did he know that the Frenchman and his friends had been miraculously thrown ashore, that the fishermen of the Lofotine Islands had rescued them, and that on the professor's return to France he had published a book describing seven months of this strange and adventurous sea voyage."
+  },
+  "56": {
+   "sim": 0.864,
+   "chrf": 66.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "For a long time Captain Neemo continued this lifestyle by sailing the seas. One by one his friends died and rested on the coral reefs at the bottom of the Pacific Ocean. In time Captain Neemo became the last survivor of those who sought refuge in the depths of the sea."
+  },
+  "57": {
+   "sim": 0.915,
+   "chrf": 59.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He was sixty-five then. Since he was alone, it was necessary to take his nautilus to one of those submarine ports that had previously been his port."
+  },
+  "58": {
+   "sim": 0.934,
+   "chrf": 61.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "One of these ports was under Lincoln Island, which was the present-day refuge of the Nautilus. For six years the captain waited there for the death of his friends to be reunited, when he saw the balloon carrying the prisoners fall. He was wearing his waterproof jacket and walking under the water for a length of some cables from the shore of the island when the engineer was thrown into the sea. A good push moved captain Nemo - who saved Cyrus Smith."
+  },
+  "59": {
+   "sim": 0.785,
+   "chrf": 52.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When these five pirates arrived, he wanted to get away from them, but his harbor of refuge was closed. The Nautilus could not pass the tunnel entrance because of the rocks rising due to volcanic activity, although there was enough water for the low-flowing boat to pass."
+  },
+  "60": {
+   "sim": 0.885,
+   "chrf": 67.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "So, Captain Neemo stayed back and watched the men who were dumped on the desert island with no resources, but he did not want to be seen. As he watched their honest, energetic lives unfold little by little, he realized how they were bound together in brotherhood and he involved himself in their endeavors. He discovered, without her wanting to, all the secrets of their lives. Wearing his impenetrable jacket, he could easily reach the bottom of the well at Granite House, and climbing through the rock's stretches to its mouth, he heard the settlers talking about their past and discussing their present and future. He learned from them about the struggle waged against him by the United States for the abolition of slavery. Yes! These men were worthy of reconciling Captain Nemo to that humanity, which they so sincerely represented on the island."
+  },
+  "61": {
+   "sim": 0.837,
+   "chrf": 50.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Captain Neemo saved Smith. He was the one who took the dog to the chimney, threw Dab out of the water, carried a box of useful supplies to Jetsam's Point, brought down the Mercy Boat, threw the rope when Granite House was attacked by monkeys, let Ayrton know of his presence on Taber Island through a bottle of paper, blew up the ship with a torpedo, saved Herbert from death with quinine, and finally, killed the criminals with the power balls he used on his submarine hunting trips. All supernatural incidents attesting to the captain's generosity and power are thus explained."
+  },
+  "62": {
+   "sim": 0.834,
+   "chrf": 50.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Nevertheless, this ardent anti-human was thirsty for good. He had to give some useful advice to his disciples, and sensing that death was approaching, he had called for the cavalry from the Granite House, as we have seen, by the wire that went from the backyard to Nautilus. If Smith knew enough about his history to think he could have been called Nemo, he probably wouldn't have done it."
+  },
+  "63": {
+   "sim": 0.83,
+   "chrf": 43.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "As the ship's captain finished the best speech of his life, Smith spoke. He recalled incidents of his beneficence to the settlers. Then he thanked the man for all the good he had done, on behalf of his friends and himself."
+  },
+  "64": {
+   "sim": 0.794,
+   "chrf": 59.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "But Captain Neemo never dreamed of asking for any reward for his services. One last thought troubled him, and before the engineer could take his outstretched hand, he said:"
+  },
+  "65": {
+   "sim": 0.738,
+   "chrf": 53.9,
+   "ratio": 2.14,
+   "why": [],
+   "back": "\"Now, sir, you know about my life, decide it yourself!\""
+  },
+  "66": {
+   "sim": 0.914,
+   "chrf": 51.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "In so speaking, the captain pointed out an apparently serious incident, witnessed by three strangers on board the Nautilus - an incident, which the French professor must have described in his book, and whose description was quite appalling."
+  },
+  "67": {
+   "sim": 0.897,
+   "chrf": 53.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "In short, a few days before the Professor and his companions were to leave, the Nautilus, chased by a frigate in the North Atlantic, struck them like an assault machine and sank them mercilessly."
+  },
+  "68": {
+   "sim": 0.594,
+   "chrf": 32.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Smith understood the note and made no response."
+  },
+  "69": {
+   "sim": 0.746,
+   "chrf": 44.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"It's an English warship, sir!\" cried Captain Nimmo, temporarily transformed into Prince Tucker, \"It's an English warship, you see! It hit me! I was confined in a narrow and shallow bay; I had to leave, - I left! \""
+  },
+  "70": {
+   "sim": 0.739,
+   "chrf": 45.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Then, speaking more quietly: -"
+  },
+  "71": {
+   "sim": 0.953,
+   "chrf": 74.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"There was right and justice in my favour,\" he added. \"I did good when I could, and evil when I had to. All justice is not in forgiveness. \""
+  },
+  "72": {
+   "sim": 0.807,
+   "chrf": 61.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "After this reply there were a few moments of silence, and Captain Neemo asked again:"
+  },
+  "73": {
+   "sim": 0.594,
+   "chrf": 91.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "What do you think of me?"
+  },
+  "74": {
+   "sim": 0.819,
+   "chrf": 32.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Smith held the captain's hand and replied in a stern voice:"
+  },
+  "75": {
+   "sim": 0.869,
+   "chrf": 48.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Captain, your mistake was that you believed you could bring back the old system. You fought against the necessary progress. It is mistakes like these that some of us praise and others blame. But God alone can do it. The human mind condemns it. If one misleads oneself and acts with the intention of being believed to be praiseworthy, we may resist it. At the same time, you can respect him. Your mistake will not be a hindrance to praise. Your name need not fear the judgment of history. She loves heroic deeds, but she condemns the consequences."
+  },
+  "76": {
+   "sim": 0.698,
+   "chrf": 46.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Captain Neemo's chest was pounding; he raised his hand to the sky."
+  },
+  "77": {
+   "sim": 0.905,
+   "chrf": 50.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Am I wrong or right?\" he murmured."
+  },
+  "78": {
+   "sim": 0.917,
+   "chrf": 88.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Smith continued:"
+  },
+  "79": {
+   "sim": 0.91,
+   "chrf": 57.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"All good works return to God, through whom they came!\" Captain Nemo, the worthy men you supported, will always cry for you!"
+  },
+  "80": {
+   "sim": 0.997,
+   "chrf": 84.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Herbert approached him. He knelt down and took the captain's hand and kissed it."
+  },
+  "81": {
+   "sim": 0.795,
+   "chrf": 39.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tears welled up in the dying man's eyes."
+  },
+  "82": {
+   "sim": 0.721,
+   "chrf": 42.5,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"My child,\" he said, \"may good things befall you!\""
+  }
+ }
+}

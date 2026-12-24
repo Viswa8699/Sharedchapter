@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **மர்மத் தீவு** (the-mysterious-island) published: 4335 paragraphs, 83 still suspect
+- ⏸️ **பாலன்ட்ரேயின் வாரிசு** (the-master-of-ballantrae) held back: chapter 4: words repeated: நாங்கள் எங்கள் துறைமுகத்தை உருவாக்க ஒன்ப…
+- ✅ **ஃபாதர் பிரவுனின் ஐயங்கள்** (the-incredulity-of-father-brown) published: 1141 paragraphs, 8 still suspect
+- ✅ **சூதாடி** (the-gambler) published: 1029 paragraphs, 27 still suspect
+- ✅ **பூமியின் ஆழத்தில்** (at-the-earths-core) published: 783 paragraphs, 8 still suspect
+- ✅ **ஆதாமுக்கு முன்** (before-adam) published: 423 paragraphs, 0 still suspect
+
+## 2026-12-24
 - ⏸️ **கடல் பருந்து** (the-sea-hawk) held back: chapter 3: words repeated: "எதிர்பார்ப்பின் குறுகிய காலத்தின் போது,…
 - ✅ **மேடம் பொவாரி** (madame-bovary) published: 2747 paragraphs, 26 still suspect
 - ✅ **பிடிபடாத பிம்பர்னல்** (the-elusive-pimpernel) published: 1985 paragraphs, 21 still suspect

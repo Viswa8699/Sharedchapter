@@ -1,0 +1,591 @@
+{
+ "chapter": 9,
+ "paras": 81,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.15,
+ "mean_sim": 0.796,
+ "paras_detail": {
+  "1": {
+   "sim": 0.769,
+   "chrf": 47.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "On the top floor of the hotel, he climbed the stairs, sat on a chair, and among the staff, maids and other employees of the hotel, led by the landlord (the officer had actually gone out to meet a visitor.) The visitor had come with much fanfare, his own entourage, and lots of boxes and shelves) - Grandma was sitting, as I say, on the top floor! Yes, it was he - the rich, the majestic, the seventy-five-year-old Antonida Vasilievna Tarasevitsa, the landlady and the grande dame of Moscow - who was responsible for sending and receiving so many telegrams, \"La Papulenka\" - he was dying, but not dying - he came down on us, in his own image, like snow falling from the clouds! Although unable to walk, he was carried in a chair (the mode of transport he had used for the past five years), as active, aggressive, self-satisfied, upright, with loud authority, and generally a bully. In fact, he was the same on both occasions that I saw him since I was posted to the General's residence. Naturally, I was frozen in surprise. He saw me a hundred feet away! He recognized me even when he was carried in the chair and called me by my name and family name (as usual, after asking once, he always remembered it)."
+  },
+  "2": {
+   "sim": 0.849,
+   "chrf": 52.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I thought to myself,'This is her, we're going to write her will and visit her in her grave!'\" \"She will live longer than us and everyone else in the hotel. Oh God! Now what is going to happen to us? What will happen to the General? She will turn this place around!"
+  },
+  "3": {
+   "sim": 0.934,
+   "chrf": 54.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Sir,\" continued the old woman, in a hoarse voice, \"what do you stand here with your eyes downcast?\" Can't you tell me how you are? Are you too proud to shake hands? Or don't you recognize me? Here, Potapitch! \"she shouted to an old servant. He was dressed in a frank coat and white top, and had a bald and scarlet head (he was always the chamberlain accompanying him on his travels). \"Think about that! Alexis Ivanovitch doesn't recognize me! They have buried me forever! Yes, they sent several telegrams to see if I was dead! Yes, yes, I heard the whole story. As you can see, I am still alive. \""
+  },
+  "4": {
+   "sim": 0.826,
+   "chrf": 42.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Sorry, Antonida Vasilievna,\" I replied jokingly, and I regained my composure. \"I don't want anything bad to happen to you. I am surprised to see you. Why should I not be like that, and how unexpectedly... \""
+  },
+  "5": {
+   "sim": 0.877,
+   "chrf": 32.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Why are you surprised? I just sat down in my chair. The train is noisy because there is no one to talk to. Did you walk out?"
+  },
+  "6": {
+   "sim": 0.943,
+   "chrf": 38.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Yes. I just went to the casino."
+  },
+  "7": {
+   "sim": 0.917,
+   "chrf": 46.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh? Is that so? It's good here, \"she said. \"The place also looks comfortable and all the trees are outside. I like this very much. Are your people at home? For example, is the general inside?"
+  },
+  "8": {
+   "sim": 0.866,
+   "chrf": 18.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes; perhaps they are all.\""
+  },
+  "9": {
+   "sim": 0.724,
+   "chrf": 56.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Do they keep up with the customs and maintain the look? Such things always give the same tone. I heard they have a car, as Russian gentlemen are supposed to do. When abroad, our Russian people always make a trash can. Is Praskovia here too?"
+  },
+  "10": {
+   "sim": 0.976,
+   "chrf": 93.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes. Polina Alexandrovna is here."
+  },
+  "11": {
+   "sim": 0.843,
+   "chrf": 45.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Is that French? But I'll still be looking for them. Tell them the nearest way to their room. Would you like to stay here?"
+  },
+  "12": {
+   "sim": 0.954,
+   "chrf": 76.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Yes, I thank you, Antonita Vasilievna.\""
+  },
+  "13": {
+   "sim": 0.703,
+   "chrf": 34.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Go ahead, tell that stupid innkeeper to get me a room. They should be beautifully decorated and not too high. Tell me to take my boxes there. But why do you all fall for each other? Why are you running? What are these! Who is with you? \"she asked.",
+   "reviewed": true
+  },
+  "14": {
+   "sim": 0.965,
+   "chrf": 71.5,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Mr. Astley, \"I replied."
+  },
+  "15": {
+   "sim": 0.972,
+   "chrf": 40.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Mr. Who is Astley?"
+  },
+  "16": {
+   "sim": 0.706,
+   "chrf": 55.9,
+   "ratio": 0.71,
+   "why": [],
+   "back": "A fellow passenger, a very good friend of mine, and an acquaintance of the general."
+  },
+  "17": {
+   "sim": 0.835,
+   "chrf": 53.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Oh, you are English? Why then did he look at me without opening his lips? I like the English, though. Now take me upstairs, go to their rooms. Where are they staying?"
+  },
+  "18": {
+   "sim": 0.907,
+   "chrf": 57.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Madame was lifted up in her chair by the reeds, and I ascended the grand staircase before her. Our advance was very fruitful, for all we met were watching the procession closely. The hotel was known to be the best, most expensive and most aristocratic in the spa, and at every turn on the stairs or in the corridors we met fine ladies and important-looking Englishmen - many of whom rushed down to enquire who the newcomer was. She gave the same answer to all such questions - that the old woman was an influential foreigner, a Russian, a countess, and a noblewoman, and she took the suit, which had been rented the previous week by the Grande Duchesse d'En."
+  },
+  "19": {
+   "sim": 0.864,
+   "chrf": 48.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Meanwhile, the cause of the feeling - the grandmother - was sitting high in her chair. He looked at each one he met with a curious look, and at first asked me out loud about him. He was fat-looking and could not get up from the chair, but upon seeing him for the first time, he could also feel that he was tall. His back was straight as a board, and he never leaned back in his seat. Furthermore, his large grey head with sharp, rugged features was always erect as he looked around in a dominating, challenging fashion, and it was evident that his gaze and gestures were unintended. Although he had reached the age of seventy-six, his face was still fresh and his teeth were not a possession. Finally, she was wearing a black silk gown and a white mopcap."
+  },
+  "20": {
+   "sim": 0.807,
+   "chrf": 44.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"She was very impressed with me,\" Mr. Astley whispered as he walked up to me, smoking. Meanwhile, the old lady knows everything about telegraphy, and why even about De Crier's, but Mrs. I'm Mr. Blanche, who doesn't know much about Blanche. I told Astley."
+  },
+  "21": {
+   "sim": 0.573,
+   "chrf": 35.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "But how weak is man! Even before my first surprise had subsided, I was happy with the shock we were about to give the general. The thought moved me so much that I moved on in a very happy way."
+  },
+  "22": {
+   "sim": 0.873,
+   "chrf": 46.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Our party stayed on the third floor. Without knocking on the door or making our presence known, I opened the doors and grandma entered in triumph. As planned, all the guests were gathered in the general's room at that time. It was eleven o'clock and it seemed as if some sort of excursion had been arranged (in which some of the guests were to go by horse-drawn carriage, others by horse-riding, and one or two strangers). There were the general, Polina, the children, their nannies, de Grières, Mlle Blanche (who was wearing a horse-drawn carriage), her mother, the prince, and a German scholar whom I saw for the first time. In the middle of this meeting, the stewardesses placed the stage on the chair and made the general sit three feet away!"
+  },
+  "23": {
+   "sim": 0.794,
+   "chrf": 50.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Ohh God! I can't forget what happened after that! Just before we entered, the general was addressing the group, supported by de Grières. I should also mention that for the last two or three days, both Blanche and de Griars had been giving the prince much importance under the nose of the poor general. In short, the group was in a disciplined and regular mood, but in a bustling, familiar mood. But as soon as Grandma appeared, the general stood still in the middle of a word, clenched his jaw, and stared at the old Grandma - his eyes almost out of his head, and his countenance as faint as if he had seen a brochure. In response, Grandma stared at him, motionless in silence - yet her eyes had a mixed look of challenge, triumph, and mockery. For ten seconds the two men stared at each other, amidst the profound silence of the group; even De Griers was frozen to the ground - an unusual look of disquiet on his face. Blanche also raised her eyebrows, parted her lips, and stared at her grandmother - while the prince and the German scholar marvelled at the sight. But Polina is not the only one who seems confused or surprised. But, after a while, she also became pale, and then the cheeks turned red. Indeed, Grandma's arrival seemed a disaster to everyone! As for me, I was looking from the grandmother towards the group, and looking back again, while Mr. Astley was watching the scene quietly and orderly from the background as usual."
+  },
+  "24": {
+   "sim": 0.875,
+   "chrf": 43.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Well, here I am - that too instead of the telegram!\" cried the grandmother, finally breaking the silence. \"What the? Didn't you expect me? '"
+  },
+  "25": {
+   "sim": 0.841,
+   "chrf": 38.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Antonita Vasilievna! My dear mother! But how, how -? \"the unhappy general murmured."
+  },
+  "26": {
+   "sim": 0.857,
+   "chrf": 38.1,
+   "ratio": 0.81,
+   "why": [],
+   "back": "I believe the stroke would have occurred if Grandma had kept her mouth shut for a little longer."
+  },
+  "27": {
+   "sim": 0.929,
+   "chrf": 46.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"How did I get here?\" she asked, surprised. \"I came here by train. What is the railway for? But you thought I had folded my toes and left my property to you. I know everything about the telegram you sent. I think it would have cost a lot. Because telegrams are not simply sent from abroad. I came in a hurry. Who is this Frenchman? I think Monsieur de Grières. \""
+  },
+  "28": {
+   "sim": 0.53,
+   "chrf": 30.0,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Yes, Mama,\" De Griers agreed. \"Ed, crois, je suis si enshante!\" Your health will be a miracle here. Amazing charm!",
+   "old_ta": "\"ஆம் அம்மா,\" என்று டி கிரியர்ஸ் கூறினார். \"மேலும், நம்புங்கள், நான் மிகவும் மகிழ்ச்சியடைகிறேன்! உங்கள் உடல்நிலை - இங்கே நீங்கள் பார்ப்பது ஒரு அதிசயம். ஒரு அற்புதமான ஆச்சரியம்!\"",
+   "old_sim": 0.36,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "29": {
+   "sim": 0.926,
+   "chrf": 50.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "You said right. 'Charmante!'she said,'I know you are a mountebank, so I won't trust you any more.'She pointed her index finger. \"Who is he?\" she said, turning to Mrs. Blanche. The Frenchwoman was so beautiful in her riding dress with a whip in her hand that she had made an impression on the old woman. Who is the woman there?"
+  },
+  "30": {
+   "sim": 0.771,
+   "chrf": 57.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Miss de Comminges,\" I said. \"This is his mother, Madame de Comminges. They are also staying at this hotel."
+  },
+  "31": {
+   "sim": 0.887,
+   "chrf": 49.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Is the daughter married?\" asked the old woman without any rituals."
+  },
+  "32": {
+   "sim": 0.851,
+   "chrf": 50.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No,\" I replied as respectfully as I could, but in my mind."
+  },
+  "33": {
+   "sim": 0.569,
+   "chrf": 44.5,
+   "ratio": 0.68,
+   "why": [],
+   "back": "Is she good?"
+  },
+  "34": {
+   "sim": 0.696,
+   "chrf": 72.0,
+   "ratio": 0.58,
+   "why": [],
+   "back": "I don't understand the question."
+  },
+  "35": {
+   "sim": 0.866,
+   "chrf": 55.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Is she a boring person or not? Can she speak Russian? While this de Griers was in Moscow, he soon learned to speak in a manner that made him understandable."
+  },
+  "36": {
+   "sim": 0.807,
+   "chrf": 41.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I told my aged mother that Blanche had never been to Russia."
+  },
+  "37": {
+   "sim": 0.738,
+   "chrf": 40.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Bonjour, then,\" said the mother, suddenly and sharply."
+  },
+  "38": {
+   "sim": 0.831,
+   "chrf": 59.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Bonjour, ma'am,\" replied Mrs. Blanche with an elegant, formal salutation, as she tried, under a casual modesty, to express her extreme surprise at her face and figure at such strange behaviour on the part of Grandma."
+  },
+  "39": {
+   "sim": 0.746,
+   "chrf": 40.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"How does that girl look at me? How she cuts and lightens! \"said Grandma. Then she turned suddenly to the general and said, \"I live here, so I'm going to be your next housekeeper. Are you happy to hear this? \""
+  },
+  "40": {
+   "sim": 0.802,
+   "chrf": 47.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Believe me, my dear mother, when I say that I am really happy,\" replied the general, who was now somewhat self-conscious; and, as the occasion arose, and he was able to speak with fluency, intensity, and some kind of impact, he began to elaborate his remarks, and continued: \"We were very sad to hear of your ill-health! We received hopeless telegrams about you! Then suddenly..."
+  },
+  "41": {
+   "sim": 0.607,
+   "chrf": 39.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Lies, lies!\" interrupted Grandma."
+  },
+  "42": {
+   "sim": 0.845,
+   "chrf": 40.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"How did you decide to go on this trip?\" the general said in a loud voice, hurrying to pass on the last remark of the old grandmother. \"At your age and current physical condition, this is quite unexpected and our surprise is understandable. However, I am happy to see you (in fact, we are all happy too), \"he said with a polite, yet peaceful smile. \"I will do my best to make your stay as pleasant as possible.\""
+  },
+  "43": {
+   "sim": 0.697,
+   "chrf": 47.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Enough! All this is just talk. You're just talking the usual stupid stuff. I know how to spend my time. You ask how I made this journey? What is surprising in this? And it was done very simply. Why is everyone so happy? How are you, Brascovia? What are you doing here?"
+  },
+  "44": {
+   "sim": 0.811,
+   "chrf": 34.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Grandma, how are you?\" Paulina asked the old grandmother. Have you traveled long enough?"
+  },
+  "45": {
+   "sim": 0.771,
+   "chrf": 48.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"This is the most sensible question I have ever been asked! Well, ask yourself how this happened. I was treated lying down and the doctors treated me repeatedly. I finally chased the doctors away and called a pharmacist from Nikolai. He had cured an old woman with a disease similar to my own with just a little hay. He did me a lot of good because on the third day I was drenched in sweat and could get out of bed. Then my German doctors consulted again, put on their glasses, and said that once I went abroad and took hydrotherapy, I would be fine. 'Why not?'I thought to myself. So I had everything ready and I left the next day on Friday. I travelled in a special coach on the train and found the station staff willing to carry me for a few bucks, no matter where I had to change. 'You have good facilities here, \"she said, looking around the room. \"But where did all this money come from, sir? I thought you had everything on the line? This Frenchman must be the only one who owes you a lot. Oh, I know everything, I know everything."
+  },
+  "46": {
+   "sim": 0.808,
+   "chrf": 49.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I wonder at you, my dear mother,\" said the general, puzzled. \"I am very surprised. But I don't need any control over my finances. Also, my expenses are not more than my income, and we - \""
+  },
+  "47": {
+   "sim": 0.607,
+   "chrf": 52.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Didn't they violate it? Che! Why, you are taking away from your children their last penny - and you, their guardian!"
+  },
+  "48": {
+   "sim": 0.869,
+   "chrf": 53.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"After this,\" said the general, utterly bewildered, \"after hearing what you have just said, I do not know...\""
+  },
+  "49": {
+   "sim": 0.772,
+   "chrf": 52.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"You don't know what? God, are you never going to give up your roulette? Are you going to lose all your possessions?"
+  },
+  "50": {
+   "sim": 0.785,
+   "chrf": 28.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "This affected the general so much that he seemed to choke on his anger."
+  },
+  "51": {
+   "sim": 0.687,
+   "chrf": 40.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Roohi? Am I playing roulette? In fact, if you look at my condition, my dear mother, remember what you are saying. You should still be feeling sick."
+  },
+  "52": {
+   "sim": 0.776,
+   "chrf": 44.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Stupid, stupid!\" she replied. \"The truth is, you can't escape that casino. You're just lying. Today I am going to go see for myself what gambling looks like. Ask Praskovia, what is there to see here; Alexis Ivanovitch, show me everything; and Potapitch, make me a travel list. What do you want to see? \"she asked Polina again."
+  },
+  "53": {
+   "sim": 0.663,
+   "chrf": 72.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "There is a ruined castle there, the Schlangenberg."
+  },
+  "54": {
+   "sim": 0.362,
+   "chrf": 57.8,
+   "ratio": 0.93,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Schlangenberg? What is it A kata?"
+  },
+  "55": {
+   "sim": 0.874,
+   "chrf": 50.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No, there is a mountain on its top, and there is a place on its top. You can get a very beautiful view from it."
+  },
+  "56": {
+   "sim": 0.79,
+   "chrf": 20.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Can you take a chair up your hill?\""
+  },
+  "57": {
+   "sim": 0.396,
+   "chrf": 37.1,
+   "ratio": 1.61,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Of course we can find those responsible for this purpose,\" I interrupted."
+  },
+  "58": {
+   "sim": 0.906,
+   "chrf": 57.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "At that moment, a nurse named Theodosia approached the old woman with the general's children."
+  },
+  "59": {
+   "sim": 0.919,
+   "chrf": 60.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"No, I don't want to see them,\" said Grandma. \"I hate kissing babies because their noses are always wet. How are you, Theodosia?"
+  },
+  "60": {
+   "sim": 0.651,
+   "chrf": 34.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I'm fine, thank you, Mom,\" the maid replied. \"How is your health? We were so worried about you!"
+  },
+  "61": {
+   "sim": 0.875,
+   "chrf": 47.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, I know, you are a simple soul - but who are the other guests?\" the old woman turned to Polina again. For example, who is the old man with the glasses?"
+  },
+  "62": {
+   "sim": 0.929,
+   "chrf": 62.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Prince Nilsky, Grandma,\" Polina whispered."
+  },
+  "63": {
+   "sim": 0.948,
+   "chrf": 42.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, a Russian? I didn't know he would understand me! I think he didn't hear me? Mr. I've already seen Astley and he's here again. How are you? \"she asked the gentleman further."
+  },
+  "64": {
+   "sim": 0.914,
+   "chrf": 57.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Mr. Astley bowed quietly."
+  },
+  "65": {
+   "sim": 0.942,
+   "chrf": 49.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You have nothing to say to me?\" the old woman continued. \"Please tell me! Translate to him, Polina. \""
+  },
+  "66": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.71,
+   "why": [],
+   "back": "Polina did so."
+  },
+  "67": {
+   "sim": 0.701,
+   "chrf": 39.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"It is good to see you in good health,\" said Mr. Astley responded with concern, but at the same time curiosity. This was told to the grandmother, who seemed very pleased."
+  },
+  "68": {
+   "sim": 0.858,
+   "chrf": 58.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The British know how to respond! she said. \"That is why I like the English more than the French. Come here, \"she said. She said to Astley. \"I'll try not to bore you too much. Polina, tell him that I am staying in the rooms on the ground floor. Yes, downstairs, \"she repeated to Astley, pointing down with her finger."
+  },
+  "69": {
+   "sim": 0.888,
+   "chrf": 49.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Astley was delighted when he received the invitation."
+  },
+  "70": {
+   "sim": 0.782,
+   "chrf": 45.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Next, the old woman looked at Polina very sharply from head to foot."
+  },
+  "71": {
+   "sim": 0.785,
+   "chrf": 48.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I would have liked you Praskovia,\" she said suddenly, \"because you are a good woman - the best of all. You have a little bit of character. I have character too. Look back. Is it a false hair that you are wearing?"
+  },
+  "72": {
+   "sim": 0.668,
+   "chrf": 12.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"No, Aunty. This is mine. \""
+  },
+  "73": {
+   "sim": 0.904,
+   "chrf": 43.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Good good. I don't like the stupid fashions of today. And you're so beautiful. If I were a man, I'd love you. Why didn't you get married? Now it's time for me to go. I like to walk, but always by car. Are you still angry? \"she added to the general."
+  },
+  "74": {
+   "sim": 0.643,
+   "chrf": 26.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"No, not really,\" the now-silent general repeated."
+  },
+  "75": {
+   "sim": 0.72,
+   "chrf": 36.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I understand it very well at this stage of your life -\""
+  },
+  "76": {
+   "sim": 0.652,
+   "chrf": 46.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"This old woman died in infancy,\" De Griers whispered to me."
+  },
+  "77": {
+   "sim": 0.861,
+   "chrf": 49.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But I want to take a little detour,\" the old woman said to the general. \"Will you give me Alexis Ivanovich for that?\""
+  },
+  "78": {
+   "sim": 0.713,
+   "chrf": 48.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"As much as you want. But we wish to have the pleasure of receiving you, myself, Paulina, and even Monsieur de Grières. \""
+  },
+  "79": {
+   "sim": 0.614,
+   "chrf": 34.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But, Ma, it will be a delightful experience,\" said De Griers with a mesmerising smile."
+  },
+  "80": {
+   "sim": 0.661,
+   "chrf": 41.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You said'Bizarre '! Why, I see you as a complete idiot, mensieur. \"Then she said to the general:\" I'm not going to give you any of my money. I have to go to my rooms now and see how they look. Then we'll take a look around. Lift me up. \""
+  },
+  "81": {
+   "sim": 0.783,
+   "chrf": 46.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Again Paty was carried away and lowered down the stairs in the midst of a crowd of followers - the general walked as if struck on the head by a baton, and de Grières seemed to be deeply moved. Mrs. Blanche, who had tried to be left behind, thought about it later and followed the others with the prince. The German scholar and Madame de Comminges were the only ones who did not leave the general's chambers."
+  }
+ }
+}

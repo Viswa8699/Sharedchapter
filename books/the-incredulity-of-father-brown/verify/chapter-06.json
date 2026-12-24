@@ -1,0 +1,874 @@
+{
+ "chapter": 6,
+ "paras": 123,
+ "suspect_before": 1,
+ "fixed": 0,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.857,
+ "paras_detail": {
+  "1": {
+   "sim": 0.77,
+   "chrf": 51.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Father Brown, at one point in his life, could not help but have a little tremble when he hung the hat on a stick. The reason for this strange habit was a small detail in the most complicated of events; but it was all that remained to remind him of that whole thing in his hectic life. The only cases in which this was seen remotely were on a particular frosty morning in December, when Dr. Boyne, a medical officer in the police department, caused the priest to be summoned on a particular morning."
+  },
+  "2": {
+   "sim": 0.945,
+   "chrf": 58.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Dr. Boyne was a large black Irishman. One of the most disturbing Irishmen to be found in the world. He would speak extensively about scientific skepticism, materialism, and resentment. But he would never refer anything that touched on the ritual of religion to anything other than the traditional religion of their own country. It is difficult to say whether their policy is superficial or basic grounding; but often it can be both, with a lot of materialism in between. Anyway, when he thought that such things might be involved, he asked Father Brown to call, although he did not pretend to be interested in that aspect."
+  },
+  "3": {
+   "sim": 0.842,
+   "chrf": 55.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I don't know that I need you, you know,\" was his response. \"I'm not sure about anything yet. If I can find out whether it is a case of a doctor, a case of a policeman or a priest, I will be hanged."
+  },
+  "4": {
+   "sim": 0.959,
+   "chrf": 47.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Well,\" said Brown's father, smiling, \"I think you are both a policeman and a doctor, and I am but a minority.\""
+  },
+  "5": {
+   "sim": 0.772,
+   "chrf": 50.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I agree with the politicians calling you a planned minority,\" the doctor replied. \"I know that I had to do a little bit of your work and our work. But it is very difficult to say whether this matter is your business or ours, or that of the Commissioners for Psychiatrists. Here is a message from a man who lives in the White House on the Hill asking for protection against a murderous bully. We got as much information as possible, and maybe I should tell you the story from the beginning."
+  },
+  "6": {
+   "sim": 0.874,
+   "chrf": 62.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Aylmer, a man who was a prosperous landowner in the West Country, married late in life. He had three sons, Philip, Stephen, and Arnold. But when he was young and thought he would have no heir, he adopted a boy named John Strake. He thought he was very intelligent and confident. His background seems obscure; some say he was a destitute child; others say he was a vagabond. Aylmer indulged in all sorts of mystical superstitions in his old age, including fingerprinting and astrology. His three sons say that Strake encouraged him. But they said many other things besides that. They said Strake was a brilliant con man, and a particularly brilliant liar; a genius at spotting and telling lies at the time, to the dismay of a detective. But that may be a natural prejudice in light of the events that took place. You can imagine what would have happened. The old man left practically everything to his adopted son; when he died the three real sons contested the will. They said that their father was afraid and surrendered, which was stupid to say without exaggerating. They claimed that despite the nurses and family, Strake had strange and cunning ways of approaching him and frightened him while he was on his deathbed. In any case, they seemed to prove something about the deceased's state of mind, as the courts annulled the will and awarded the property to the sons. Strake bursts out in the most terrifying manner, and is said to have sworn that he will kill them all three one by one, and that nothing can hide them from his vengeful spirit. Arnold Aylmer, the third or last of the brothers, is the one asking for police protection."
+  },
+  "7": {
+   "sim": 0.932,
+   "chrf": 50.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Third and last,\" the priest looked at him sharply."
+  },
+  "8": {
+   "sim": 0.676,
+   "chrf": 42.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes,\" said Boone. Two others are dead."
+  },
+  "9": {
+   "sim": 0.639,
+   "chrf": 63.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "There was a silence before he continued. \"That is where the suspicion comes in. There is no evidence that they were murdered, but it is possible that they were murdered. The eldest, who took the position of squire, is said to have committed suicide on his estate. The second man, who went into business as a manufacturer, was hit on the head by the machine at the factory; he may have taken a step by mistake and fallen. But if Strayke has killed them, he is too cunning to work and escape. On the other hand, it is more likely to be a craze of conspiracy founded on a coincidence. Look, here's what I want: someone who is not an officer, who is knowledgeable, this Mr. Arnold has to go and talk to Aylmer and form an opinion of him. You know what a man with an illusion looks like, and what a man looks like when he tells the truth. I want you to be a pioneer before we take this thing on."
+  },
+  "10": {
+   "sim": 0.756,
+   "chrf": 59.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"It seems very strange,\" said Father Brown, \"that you have not had to take this before. If anything in this business, it's going on a good time. Is there any reason why he should call you now more than at any other time?"
+  },
+  "11": {
+   "sim": 0.858,
+   "chrf": 58.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It seemed to me, as you suppose,\" replied Dr. Boyne. \"He gives a reason, but it makes me wonder one thing. I suspect that the whole thing was the result of some kind of obsessive tendency on the part of some dull, cranky person. He says that all his servants suddenly went on strike and left him. He is thus forced to call the police to take care of his house. Upon further inquiry, I certainly found that the servants had generally left the house on the hill; certainly the whole town was full of stories, I think very one-sided stories. Their account is that their boss has become so impossibly impotent in his restlessness, fear, and strictness; that he has preferred them to guard the house like guards or sit in the hospital like night nurses; that he should never be left alone, so that they should never be left alone. So they all declared loudly that he was a madman and left. Of course, this does not prove that he was a madman; but it seems very strange now for a man to expect his servant or maid to act as an armed guard. \""
+  },
+  "12": {
+   "sim": 0.759,
+   "chrf": 66.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"That is why,\" said the priest with a smile, \"he wants a policeman to act as his maid, because his maid will not act as a policeman.\""
+  },
+  "13": {
+   "sim": 0.739,
+   "chrf": 61.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I found it a little difficult too,\" admitted the doctor; \"but I cannot take the responsibility of categorical refusal until I have tried a compromise. You are the compromise. \""
+  },
+  "14": {
+   "sim": 0.874,
+   "chrf": 42.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Well,\" said Father Brown, simply. \"I'm going to go see him now, if you want.\""
+  },
+  "15": {
+   "sim": 0.805,
+   "chrf": 52.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The plains surrounding the small town were covered with snow and were bound by ice. The sky was clear and cold as steel, except in the northeast. In the northeast, clouds with bright lights began to rise into the sky. Against those dark and sinister colors, the house on the hill formed a small row of columns in the traditional style, with a row of light-colored columns. A winding road went up it from the hill, and descended into a thickly bushy area. Just before reaching the bushes, the wind was so cold that it was as if he were approaching an ice house or the North Pole. But he was a very practical person, who did not take such fantasies to heart, considering them to be mere fantasies. He simply looked at the large black cloud that was crawling over the house and said with joy:"
+  },
+  "16": {
+   "sim": 0.773,
+   "chrf": 72.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It's going to snow."
+  },
+  "17": {
+   "sim": 0.847,
+   "chrf": 59.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He entered the garden through an Italian-style low decorative iron gate, a sort of void only for disorderly objects. The dark green plants were grey with a thin powdery dust of dewdrops, the large weeds surrounded the fading form of the flower plants like a tattered frame; and the house stood waist-high in a forest of shrubs and plants. The vegetation consisted mostly of evergreen or very hardy plants; although it was dense and heavy, it was too northern to be called fertile. It can be described as an arctic forest. Such were some of the features of the house, which had a row of columns and a traditional facade overlooking the Mediterranean Sea; but now it seemed to be withering away by the winds of the North Sea. Traditional decorative work here and there highlighted the contrast; caryatites and carved masks of comedy or tragedy looked out from the corners of the building into the grey chaos of the garden paths; but the faces seemed frozen. The tips of the pillars may have even curled up in the cold."
+  },
+  "18": {
+   "sim": 0.929,
+   "chrf": 58.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Brown's father climbed the steps that lined the lawn and knocked on the door of the square-shaped corridor surrounded by large pillars. He knocked again about four minutes later. Then he patiently turned his back to the door and stood looking at the slowly darkening landscape. Darkness was enveloping the shadow of the great cloud that flew from the north; and looking beyond the pillars of the verandah, which seemed large and black above him in the twilight, he saw the translucent edge of the great cloud hovering over the roof, and leaning over the verandah like a canopy. The grey canopy with its pale edges was sinking ever more over the garden in the distance, and the recently clear and pale winter sky was like a sickening sunset, with some silver tapes and rags. Brown's dad was waiting; there was no sound inside."
+  },
+  "19": {
+   "sim": 0.869,
+   "chrf": 54.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He then quickly walked down the stairs and looked for another entrance to the house. Eventually, he found a side door that was on a flat wall. When he opened it, too, the door was either locked or somehow locked. He then moved to the side, thinking about the possibilities of the place, and the curious Mr. Aylmer wondered if he had locked himself inside the house so that he would not hear any calls, or if he would still, assuming that any call would have been a challenge from the vengeful Strake. Perhaps the servants had only one door open when they left in the morning, which their master had locked; but whatever he had done, it is unlikely that they had looked so carefully at the security arrangements at the time. He continued to search the place; it was not really a big place, maybe a little fancy; and within seconds he realized that he had come around the whole circle. A moment after he had discovered and searched what he suspected, the French window of a room, covered with curtains and shaded by a flag, was open through a crack, which he probably opened by chance, and he was in a central room, which was comfortably furnished in a very primitive manner, with a staircase leading up on one side and an exit door on the other. Directly opposite him was another door, fitted with red glass, a little too fancy for later tastes; it was like a figure in a red robe on cheap stained glass. On a round table to the right was a kind of fish tank - a large bowl of green water, with fish and similar things moving in it like in a tank; opposite to it was a palm tree, with large green leaves. It was all very dusty and early Victorian in style, and it was surprising that the telephone was in the place where the curtain was mounted."
+  },
+  "20": {
+   "sim": 0.942,
+   "chrf": 57.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Who is that?\" a voice from behind the stained glass door asked suspiciously."
+  },
+  "21": {
+   "sim": 0.964,
+   "chrf": 61.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I am Mr. Can I see Aylmer? \"the priest asked apologetically."
+  },
+  "22": {
+   "sim": 0.892,
+   "chrf": 61.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The door opened, and a gentleman dressed in peacock-green came out with a probing eye. His hair was a little coarse and unkempt, as if he were in bed or in a slow rising position, but his eyes were not only awake but alert, as some would fear. Father Brown knew that this contradiction would be enough in a man who had fled under the shadow of a hallucination or danger. He had a beautiful eagle face when he looked sideways, but when he looked at the full face he had the first impression of the unkempt nature of his loose brown beard and the wilderness."
+  },
+  "23": {
+   "sim": 0.85,
+   "chrf": 47.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I am Mr. Aylmer, he said, \"but I'm out of the way to expect an audience.\""
+  },
+  "24": {
+   "sim": 0.798,
+   "chrf": 53.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Mr. Something in Aylmer's restless eyes prompted the priest to come directly to the point that if the man's persecution was only a mental illness, he was unlikely to hate it."
+  },
+  "25": {
+   "sim": 0.759,
+   "chrf": 51.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I was thinking,\" \"said Father Brown, softly,\" \"is it absolutely true that you never expect an audience?\" \"\""
+  },
+  "26": {
+   "sim": 0.811,
+   "chrf": 41.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"You're right,\" his host replied firmly. \"I always look forward to a guest. He may even be the last guest."
+  },
+  "27": {
+   "sim": 0.693,
+   "chrf": 49.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I hope I am not, said Father Brown, but at least I am assuming that I am not like him."
+  },
+  "28": {
+   "sim": 0.937,
+   "chrf": 54.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Mr. Aylmer shook himself with a kind of hysterical laugh. \"Absolutely not,\" he said."
+  },
+  "29": {
+   "sim": 0.871,
+   "chrf": 49.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Mr. Aylmer, \"said Father Brown, plainly,\" some of my friends have told me of the trouble you have had, and have asked me to see if I can do anything for you. I have some experience with this."
+  },
+  "30": {
+   "sim": 0.717,
+   "chrf": 40.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"There are no such things,\" Aylmer said."
+  },
+  "31": {
+   "sim": 0.907,
+   "chrf": 68.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Are you saying that the tragedies in your unfortunate family were not ordinary deaths?\" asked Father Brown."
+  },
+  "32": {
+   "sim": 0.813,
+   "chrf": 52.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What I mean is, they are not even ordinary murders,\" the other replied. The man who is chasing us all to the brink of death is a hell demon whose power comes from hell."
+  },
+  "33": {
+   "sim": 0.914,
+   "chrf": 63.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"All evil has only one origin,\" said the priest. \"But how do you know they're not ordinary murderers?\""
+  },
+  "34": {
+   "sim": 0.891,
+   "chrf": 58.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Aylmer responded with a gesture that offered his host a chair; he then sat down slowly in another chair, with his forehead curled and his hands on his knees; but when he looked up his countenance was gentle and thoughtful, and his voice was very kind and quiet."
+  },
+  "35": {
+   "sim": 0.747,
+   "chrf": 55.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Sir,\" he said, \"I do not want you to think that I am in the least unjust. I attribute these results to, unfortunately the reason actually leads there. I have read much on these subjects; for I alone acquired my father's erudition in somewhat obscure matters, and I also acquired his library. But what I am telling you is not based on what I have read, but on what I have seen."
+  },
+  "36": {
+   "sim": 0.945,
+   "chrf": 63.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Father Brown nodded, and continued as if the other man were choosing his words:"
+  },
+  "37": {
+   "sim": 0.919,
+   "chrf": 60.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I wasn't sure about my brother at first. There were no marks or footprints at the scene of his shooting, and the handgun was near him. But he had received a threatening letter, which was certainly from our enemy, as it was with a mark like a winged blade, and it was one of his deadly intrigues. And one servant reported seeing something moving on the garden wall at dusk, something too big to be a cat. I leave it at that; all I can say is that if the killer has come, he has left no trace of his arrival. But it was different when my brother Stephen died; I've known that since. A machine was working on the open scaffolding under the factory tower; and as soon as he was struck with an iron hammer, I ascended the platform for a moment; I saw nothing else striking him, but what I saw."
+  },
+  "38": {
+   "sim": 0.867,
+   "chrf": 64.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "A great mass of factory smoke was rolling between me and the factory tower; but through one of its slits, I saw at its top a dark human figure in a black cloak. Then the sulfur smoke passed between us again; and when it had withdrawn, I saw the chimney at a distance - and there was no one there. I am a rational man and I will ask all rational men how he reached that dizzy, inaccessible tower and how he left it."
+  },
+  "39": {
+   "sim": 0.964,
+   "chrf": 63.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He looked at the priest with a challenge like a sphinx; then after a silence he said suddenly:"
+  },
+  "40": {
+   "sim": 0.855,
+   "chrf": 56.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"My brother's brain has been hit, but his body is not damaged much. And we found one of the warning messages in his pocket, dated the day before, which had a flying knife imprint on it."
+  },
+  "41": {
+   "sim": 0.898,
+   "chrf": 62.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I am sure,\" he continued, gravely, \"that the symbolism of the winged knife is not merely arbitrary or accidental. Nothing about that despicable man is accidental. He is a complete planner; however it is a very dark and complicated planning. His mind is woven not only from elaborate plans, but also from all kinds of secret languages, signs, silent signals, and wordless images that are the names of nameless objects. He is the worst man the world has ever known; he is an evil mystic. Now, I do not pretend that I am penetrating all that is conveyed by this symbol; but it certainly seems to have a connection with all that was most remarkable or incredible in his movements, when he was moving around my unfortunate family. Is there no connection between the idea of a winged weapon, and the mystery of Philip's death on his own lawn, without any trace, even if any particles touched the dust or grass? Isn't the feather-tipped dagger flying like a feathered arrow and the figure hanging in the distance from the discarded chimney related to the feather-coat? '"
+  },
+  "42": {
+   "sim": 0.734,
+   "chrf": 41.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You say he is in a stable floating condition,\" Father Brown said thoughtfully."
+  },
+  "43": {
+   "sim": 0.922,
+   "chrf": 61.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Simon Magus did it,\" replied Aylmer, \"and it was one of the common predictions of the Dark Ages, namely that the Antichrist could fly. In any case, the document had a flying blade; it could certainly strike, let alone fly. \""
+  },
+  "44": {
+   "sim": 0.853,
+   "chrf": 44.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Did you see what kind of paper it was on?\" asked Brown's dad. Is it ordinary paper?"
+  },
+  "45": {
+   "sim": 0.603,
+   "chrf": 20.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "A fierce smile suddenly broke out on the face of the lion."
+  },
+  "46": {
+   "sim": 0.796,
+   "chrf": 50.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"You can see what they are like,\" Aylmer said worriedly, \"and I had a person like that this morning.\""
+  },
+  "47": {
+   "sim": 0.808,
+   "chrf": 54.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "He was now sitting on the bench. His long legs were stretched out under a green cloak that was a little too short for him. His beard-bearing jawline rested on his chest. Without moving otherwise, he inserted his hand deep into the coat pocket and extended a piece of paper at the end of the stiffened arm. His entire state of mind was one of paralysis, with both stiffness and collapse. But the priest's next remark had a curious effect of awakening him."
+  },
+  "48": {
+   "sim": 0.911,
+   "chrf": 50.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Father Brown was looking at the paper he had been given. It was a unique piece of paper, coarse rather than ordinary, as if taken from an artist's sketchbook; and it had a blade decorated with wings like Hermes'staff boldly painted in red ink, with the inscription \"The day that passes is death, as it came to your brothers.\""
+  },
+  "49": {
+   "sim": 0.726,
+   "chrf": 49.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Father Brown threw the magazine to the floor and sat up in the chair."
+  },
+  "50": {
+   "sim": 0.792,
+   "chrf": 51.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Such things should not paralyse you,\" he said sternly. These demons are always trying to make us helpless by making us hopeless."
+  },
+  "51": {
+   "sim": 0.893,
+   "chrf": 58.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "To his surprise, a wake wave went over the figure, which jumped out of its chair as if it had been jolted out of a dream."
+  },
+  "52": {
+   "sim": 0.852,
+   "chrf": 54.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You are right, you are right!\" cried Aylmer with a strange excitement; \"the devils will also find that I am not so hopeless, so helpless. Perhaps I have more confidence and better help than I think I have."
+  },
+  "53": {
+   "sim": 0.813,
+   "chrf": 44.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He put his hands in his pockets and stared at the suspicious priest for a moment during that tense silence to see if the man's long-term danger had touched his brain. But he was very calm when he spoke."
+  },
+  "54": {
+   "sim": 0.912,
+   "chrf": 71.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I believe that my unfortunate brothers failed because they used the wrong weapons. Philip was carrying a pistol, which is why his death was called a suicide. Stephen had police protection, but he also knew what made him ridiculous; he could not allow a policeman to climb the ladder behind him and onto the scaffolding where he had stood for a moment. They were both scoffers, and my father had changed from the strange spirituality of his last days to a skeptical spirit. But I always knew that my father had more than they understood. It is true that he studied magic and eventually fell into the grip of black magic; the black magic of this rascal streak. But my brothers were wrong about the alternative. The antidote to black magic is not brutal materialism or worldly wisdom. White magic is an alternative to black magic."
+  },
+  "55": {
+   "sim": 0.976,
+   "chrf": 68.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It depends on what you mean by white magic,\" said Father Brown."
+  },
+  "56": {
+   "sim": 0.961,
+   "chrf": 69.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I say silver magic,\" said the other, in a low voice, as if to speak of a secret revelation. Then after a pause he said: \"Do you know what I mean by silver magic? Forgive me a minute."
+  },
+  "57": {
+   "sim": 0.926,
+   "chrf": 66.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He turned, opened the red-glass central door, and walked into a lane beyond. The house was less deep than Brown had thought; instead of the door opening to the inner rooms, the verandah it revealed ended in another door in the garden. The door of one room was on one side of the passage; doubtless, the priest said to himself, it was the owner's bedroom, from which he would have hurried out with his cloak. On the side was nothing but a simple hat stand, with a faintly ordinary cluster of old hats and cloaks; but on the other side was something more interesting; there was a dark old oak side table with some old silverware, and a cup or ornament of old weapons hung from it. There Arnold Aylmer stood, looking up at a long, antique pistol with a bell-shaped mouth."
+  },
+  "58": {
+   "sim": 0.858,
+   "chrf": 60.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The door at the end of the passage was open, and a white light came through the gap. The priest had a keen intuition of natural things, and something in the extraordinary brightness of the whiteness told him what had happened outside. This was what he had predicted as he approached the house. He opened the door beyond the startled host and encountered something that was empty and at the same time a glow. What he saw through the gap was not only the negative whiteness of daylight, but the positive whiteness of snow. All around, the vast expanse of the country was covered by a white blanket of whiteness and at the same time carefree character."
+  },
+  "59": {
+   "sim": 0.813,
+   "chrf": 58.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Here is the white magic anyway,\" said Father Brown in his cheerful voice. Then he returned to the hall and murmured, \"I think there's silver magic too,\" as the white touched the silver with brilliance and illuminated the old steel that lay here and there in the dark armory. Ailmer's thick head, deep in thought, was like a halo of silver foil, and he turned, face in the shade, with a curious pistol in his hand."
+  },
+  "60": {
+   "sim": 0.861,
+   "chrf": 61.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Do you know why I choose this kind of old blunderbuss?\" he asked. \"Because I can load these kinds of bombs in it.\""
+  },
+  "61": {
+   "sim": 0.825,
+   "chrf": 52.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He took a small apostle spoon from the side table and broke the small figure on top of it. \"We will go to the other room,\" he added."
+  },
+  "62": {
+   "sim": 0.968,
+   "chrf": 65.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Have you ever read about Dundee's death?\" he asked as they sat down again. He had recovered from the temporary irritation caused by the priest's restlessness. \"Graham of Claverhouse, you know, he persecuted the Covenanters, and there was a black horse that could climb straight up a steep hilltop. Don't you know that he could only be shot with a silver bullet because he sold himself to the devil? That's a comfort about you; at least you know enough to trust the devil."
+  },
+  "63": {
+   "sim": 0.896,
+   "chrf": 59.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, yes,\" replied Brown's father, \"I believe in the devil. I don't believe in Dante. That is, with his nightmare-like horse, the dandy in the Covenant legends. John Graham was simply a seventeenth-century professional soldier, better than most. If he had brought them down by a horse, it was because he was a horseman, not a dragon. My experience now is that a sword with that kind of arrogance does not sell itself to the devil. The devil worshippers I know are very different. Don't name names, it could cause a social shock, and I'll take a man in Dundee's time. Have you ever heard of Stair's Dalrymple?"
+  },
+  "64": {
+   "sim": 0.827,
+   "chrf": 47.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"No,\" the other replied, rudely."
+  },
+  "65": {
+   "sim": 0.951,
+   "chrf": 57.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You have heard what he did,\" said Father Brown, \"and it was worse than Dundee's; yet he escapes disgrace by oblivion. He was the perpetrator of the Glencoe massacre. He was a brilliant scholar, a clear lawyer, a statesman with serious and expanded views of political astuteness, and a quiet man with a very fair and intellectual face. He is the one who sells himself to the devil."
+  },
+  "66": {
+   "sim": 0.761,
+   "chrf": 41.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Aylmer began with dedication from his chair with eagerness."
+  },
+  "67": {
+   "sim": 0.859,
+   "chrf": 53.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"O God! You are right, \"he said. \"A very smart face! That is the face of John Strake."
+  },
+  "68": {
+   "sim": 0.757,
+   "chrf": 42.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Then he stood up and looked at the Guru with curiosity. \"If you wait here a while,\" he said, \"I'll show you something.\""
+  },
+  "69": {
+   "sim": 0.963,
+   "chrf": 56.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He went back through the central door, closed the door, and left; the priest thought he had gone to the old luggage desk or perhaps to his bedroom. Father Brown was sitting there, staring at the carpet with a dim red light beaming from the door glass. Once it was bright as a gem, then it was dark again as if the stormy day's sun had moved from cloud to cloud. Nothing moved except the aquatic creatures that swam in the dim green bowl. Father Brown was deep in thought."
+  },
+  "70": {
+   "sim": 0.864,
+   "chrf": 56.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "After a minute or two he got up and walked quietly to the shelf where the phone was. There he made a phone call to his friend Dr. Boyne at headquarters. \"I want to tell you about Aylmer and his affairs,\" he said quietly. \"It's a bizarre story, but I think there's something to it. If I were you, I'd send four or five people here immediately and surround the house. If something happens, there will be some shocking way to escape."
+  },
+  "71": {
+   "sim": 0.895,
+   "chrf": 63.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Then he turned and sat down again, staring at the dark carpet that was glowing red again with the light of the glass door. Something in that filtered light stirred his mind in some frontier thought, the first white dawn before the colours came, and all the mysteries alternately concealed and revealed in the sign of the windows and doors."
+  },
+  "72": {
+   "sim": 0.879,
+   "chrf": 53.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "From beyond the closed doors, as soon as the sound of gunfire was heard, an inhuman scream was heard in the human voice. Before the noise could be heard, the door was forced open. His housekeeper entered the room in a huff. His robe was torn in half from his shoulder, and a long pistol was smoking in his hand. He seemed to be trembling in every element, yet he trembled with an unnatural laugh."
+  },
+  "73": {
+   "sim": 0.785,
+   "chrf": 46.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Let us add glory to the white magic!\" he cried; \"let us add glory to the silver bomb! The infernal dog has been hunted down more than once, and my brothers are finally being avenged."
+  },
+  "74": {
+   "sim": 0.97,
+   "chrf": 66.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He leaned back in a chair, the pistol slipping from his hand and falling to the ground. Father Brown rushed past him, opened the glass door and went down the hallway. When he had done so, he placed his hand on the handle of the bedroom door, as if about to enter; then he bent down for a moment, as if to examine something; then he ran to the outer door and opened it."
+  },
+  "75": {
+   "sim": 0.909,
+   "chrf": 53.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "A moment ago, a black object lay in a barren patch of snow. At first glance, it looked like a big bat. At second glance, it appeared to be a human figure; the head of the figure lying face down was wearing a wide black hat, which had a Latin American appearance; the black wings appeared to be from two folds of a large black cloak, which had accidentally stretched out along its entire length on both sides. Both hands were hidden, although Brown's father thought he could find the position of one hand, and under the edge of the cloak, he saw the glitter of some metal weapon. The main effect, however, was similar to the simple luxuries of heraldry; the black eagle was visible on a white ground. But walking around it and peering under the hat, he saw once the face of the priest, which was actually called by his host elegant and knowledgeable; skeptical and stern: the face of John Strake."
+  },
+  "76": {
+   "sim": 0.869,
+   "chrf": 45.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Well, I'm baffled,\" Father Brown murmured. It looks like a huge vampire that has fallen down like a bird."
+  },
+  "77": {
+   "sim": 0.968,
+   "chrf": 73.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"How else could he have come?\" said a voice from the doorway, and Father Brown looked at Aylmer, who was standing there."
+  },
+  "78": {
+   "sim": 0.882,
+   "chrf": 35.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Can't he walk?\" Father Brown asked, avoiding a reply."
+  },
+  "79": {
+   "sim": 0.818,
+   "chrf": 67.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Aylmer reached out his hand and visited the white landscape with a gesture."
+  },
+  "80": {
+   "sim": 0.875,
+   "chrf": 65.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Look at the snow,\" he said in a deep voice that had a sort of rolling, agitating sound. \"Isn't the snow spotless - not as pure as the white magic you called it?\" Is there a stain on it for miles, except for that one black spot that has fallen there? There are no footprints, but there are some footprints, both yours and mine; no one is coming home from anywhere."
+  },
+  "81": {
+   "sim": 0.763,
+   "chrf": 52.1,
+   "ratio": 0.99,
+   "why": [
+    "letters"
+   ],
+   "back": "Then he looked at the little master for a moment with a puzzled look and said:"
+  },
+  "82": {
+   "sim": 0.929,
+   "chrf": 57.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"And I'll tell you something else. The cloak he is flying in is very long. He was not a very tall man and it would drag on like a royal train behind him. If you want, stretch it all over his body."
+  },
+  "83": {
+   "sim": 0.958,
+   "chrf": 63.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What happened to you two?\" asked Father Brown suddenly."
+  },
+  "84": {
+   "sim": 0.863,
+   "chrf": 46.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It was inexplicably fast,\" Aylmer replied. \"I looked out the door, and as I was coming back, there was a sort of wind blowing around me, as if I was being hit by a wheel spinning in midair. Somehow I spun around and shot blindly; now I see nothing but what you see. But I'm pretty sure you wouldn't have seen it if my gun didn't have a silver bullet in it. It must have been another body lying in the snow. '"
+  },
+  "85": {
+   "sim": 0.807,
+   "chrf": 36.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Just saying,\" said Father Brown, \"can we leave this on the ice?\" No, do you want to take it to your room? Isn't that on your bedroom floor? '"
+  },
+  "86": {
+   "sim": 0.896,
+   "chrf": 62.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, no,\" replied Aylmer, hastily; \"you must leave it there until the police see it.\" Besides, I have tolerated such things as long as I could. Whatever else happens, I'm going to drink. After that, they can hang me if they want."
+  },
+  "87": {
+   "sim": 0.842,
+   "chrf": 57.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Inside the central apartment, between a palm tree and a fishbowl, Aylmer stumbled onto a chair. He had almost knocked the bowl when he entered the room, but after blindly inserting his hand into several shelves and corners, Prandi was able to find the bowl. He does not appear to have been a scheming figure at any time, but his distraction must have been intense at this time. He got drunk with a long sip and began to speak very frantically, as if to fill a silence."
+  },
+  "88": {
+   "sim": 0.901,
+   "chrf": 61.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I think you are still in doubt,\" he said, \"even if you have seen the thing with your own eyes. Believe me, there was something more behind the feud between Strake's spirit and the spirit of the Aylmer family. Besides, you have no right to be an atheist. You have to be in favor of everything these idiots call superstitions. Come on, don't you think there's a lot of that old grandma story about luck, amulets, and silver bullets? What do you say about them as a Catholic?"
+  },
+  "89": {
+   "sim": 0.87,
+   "chrf": 39.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I am an atheist,\" Father Brown replied with a smile."
+  },
+  "90": {
+   "sim": 0.834,
+   "chrf": 54.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Stupid,\" said Aylmer, impatiently. It is your job to believe things."
+  },
+  "91": {
+   "sim": 0.959,
+   "chrf": 72.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, I believe some things, of course,\" Brown's father admitted; \"and therefore, of course, I do not believe other things.\""
+  },
+  "92": {
+   "sim": 0.83,
+   "chrf": 47.7,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Aylmer leaned forward and looked at him with a strange intensity, like a magician."
+  },
+  "93": {
+   "sim": 0.921,
+   "chrf": 71.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You believe it,\" he said. \"You believe in everything. Even when we deny everything, we all believe everything. The deniers believe. Those who do not believe, believe. Don't you feel in your heart that these contradictions are not really contradictory, that there is a universe that includes them all? The soul goes around on the wheel of the stars, and all things turn; and perhaps Streak and I have fought in many forms, beast against beast, bird against bird, and perhaps we shall fight forever. But because we seek and need one another, even that eternal hatred is an eternal love. Good and evil revolve around one and not many. Do you not feel in your heart, do you not believe behind all your beliefs, there is only one truth, we are its shadows; and all are aspects of one thing: a center where men melt into man and man becomes God?"
+  },
+  "94": {
+   "sim": 0.961,
+   "chrf": 38.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No,\" said Brown's father."
+  },
+  "95": {
+   "sim": 0.925,
+   "chrf": 59.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Outside, on that snow-covered evening, when the ground seemed brighter than the sky, dusk began to fall. In the corridor of the main entrance, looking through a half-screened window, Brown's father could faintly see a large figure standing. He looked out at the French windows that had been entered first, which were darkened by two immobile figures. The inner door, fitted with coloured glass, was lightly open; and, in that narrow corridor, he could see the ends of two long shadows, superimposed and distorted by the evening light, but still like grey caricatures of human figures. Dr. Boyne had already accepted his phone call. The house was surrounded."
+  },
+  "96": {
+   "sim": 0.909,
+   "chrf": 66.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"What's the point of saying no?\" his host insisted with the same bewildered look. \"You have seen with your own eyes a part of that eternal drama. You've seen John Strake threaten to kill Arnold Aylmer with black magic. You have also seen Arnold Aylmer kill John Strake with white magic. You also see Arnold Aylmer speaking to you, alive. And yet you do not believe it. \""
+  },
+  "97": {
+   "sim": 0.907,
+   "chrf": 57.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"No, I don't believe it,\" Father Brown said, and rose from his chair as if he were just finishing a meeting."
+  },
+  "98": {
+   "sim": 0.992,
+   "chrf": 77.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Why not?\" asked the other."
+  },
+  "99": {
+   "sim": 0.873,
+   "chrf": 65.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The priest spoke only a little louder, but it sounded like a bell ringing in every corner of the room."
+  },
+  "100": {
+   "sim": 0.915,
+   "chrf": 63.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Because you're not Arnold Aylmer,\" he said. \"And I know who you are. Your name is John Strake; you killed the last brother lying outside on the ice. \""
+  },
+  "101": {
+   "sim": 0.899,
+   "chrf": 56.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "A white ring appeared around the iris of another's eyes; with his eyes bursting, he appeared to be making a last-ditch effort to seduce his friend. Then he suddenly moved to the side; while he did so, the door behind him opened, and a large plainclothes detective quietly placed a hand on his shoulder. The other hand was hanging, but it had a pistol. The man looked around frantically and saw people in plain clothes in all corners of the quiet room."
+  },
+  "102": {
+   "sim": 0.951,
+   "chrf": 59.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "That evening Brown's father had a long conversation with Dr. Boyne again about the tragic event for the Aylmer family. There was no doubt about the central fact of the case at the time, as John Strake admitted his identity and also admitted his crimes; but it would still be true to say that he boasted of his successes. Everything seemed uninteresting to him, including life, compared to the fact that he had completed his life's work while the last Aylmer lay dead."
+  },
+  "103": {
+   "sim": 0.823,
+   "chrf": 52.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The man was kind of crazy,\" Brown's dad said. \"He is not interested in anything else; not even in any other murder. I owe him something for that, because I have been comforted this afternoon by thinking about it many times. Instead of making up that wild but clever story about winged vampires and silver bullets, you know, he could have just put a normal lead bomb in me and left the house. I can assure you that it occurred to me often."
+  },
+  "104": {
+   "sim": 0.624,
+   "chrf": 50.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I wonder why he didn't,\" Boenye said. \"I don't understand it; but I still don't understand anything. How did you find it, and what did you find?"
+  },
+  "105": {
+   "sim": 0.911,
+   "chrf": 53.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, you gave me very valuable information,\" replied Father Brown, politely, \"an especially important one. That means you said that Strake was a clever and imaginative liar, with a great mind for making up his lies. He needed it this afternoon, but he made the most of the opportunity. Perhaps the only mistake he made was choosing a supernatural story; he thought I should believe anything because I was a priest. Many people have fewer thoughts like this."
+  },
+  "106": {
+   "sim": 0.672,
+   "chrf": 33.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"But I could not understand anything about it,\" said the doctor. You really have to start from scratch."
+  },
+  "107": {
+   "sim": 0.825,
+   "chrf": 61.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It started as a cloak,\" Father Brown said simply. \"It was one of the best disguises I've ever known. When you meet a man in a house wearing a cloak, you automatically think he is in his own house. I thought the same thing, but then strange little things started to happen. When he took the pistol down, he clicked it with his hand out, as a man would do to make sure a strange weapon was not loaded; of course he knew whether the pistols in his cabin were loaded or not. I didn't like how he looked at the prawn, or how he almost entered the fish bowl. A man who keeps that kind of dress in his closets has a mechanical habit of avoiding it. But these may have been fictions; the first real thing is this. He came out of the little passage between the two doors; there is only one door leading to a room on that passage; so I thought it was the bedroom he had just come into. I tried the handle; but it was locked. I thought it was strange; and I looked through the keyhole. It was a completely empty room, apparently without any movement; no bed, nothing. So he is not coming from any room but from outside the house. When I saw it, I think I saw the whole picture."
+  },
+  "108": {
+   "sim": 0.889,
+   "chrf": 62.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"The sinful Arnold Aylmer would have been asleep, perhaps living on the floor, wearing a dressing gown and coming down and going through the red glass door. At the end of the track, which was black in the winter light, he saw the enemy of his house. He saw a tall bearded man wearing a broad-brimmed black cap and a large black cloak. He didn't see much in the world. Strake ran up to him, strangled or stabbed him; we cannot be sure until the investigation is complete. Strake was then standing in the narrow lane between the hat stand and the old luggage desk, watching the last of his opponents as if he had won, when he heard something he had not expected. There was a sound of footsteps outside the reception. It is my entry through the French windows."
+  },
+  "109": {
+   "sim": 0.818,
+   "chrf": 60.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "His disguise is a marvelous act of bravery. It involves not only a disguise, but also a romance; an instant love. He took off his large black hat and cloak and put on the vestments of the deceased. Then he did a terrible thing; at least one thing that strikes my imagination more terribly than any other. He hung the corpse like a coat on a hatchet rod. He covered it with his own long cloak and found it hanging down to the heels; he covered his head entirely with his own broad hat. That's the only way to hide it in that little passage with a locked door; but it's really a clever way. I once walked past a hat stand without knowing that it was nothing more than a hat stand. I think that faint feeling of mine will always give me a shiver."
+  },
+  "110": {
+   "sim": 0.792,
+   "chrf": 51.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"He might have left it at that; but I could have found the body at any time; it was a body that sought an explanation, because it was hung where it was. He adopted the bold approach of inventing and explaining it himself."
+  },
+  "111": {
+   "sim": 0.82,
+   "chrf": 53.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then, a strange and terrifying thought occurred to the rich mind to make a story; to change parts. He had already accepted the role of Arnold Aylmer. Why not take on the role of his dead enemy, John Strake? Something in that reversal must have caught the attention of that dark imaginary man. It was like a horrifying disguised dance festival, in which two mortal enemies were about to dress up as each other. But the disguised dance ceremony must be a dance of death: and one of the dancers must have died. That's why I can imagine the man having it in his mind; and I can imagine him laughing."
+  },
+  "112": {
+   "sim": 0.882,
+   "chrf": 37.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Brown's father was staring blankly into the void with his big grey eyes, and while his eyes were not dimmed by the trick of the daze, his face was remarkable in itself. He spoke simply and with intensity."
+  },
+  "113": {
+   "sim": 0.914,
+   "chrf": 64.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"All things are from God; and they are above all the great gifts of reason, imagination, and mind. They are good in themselves; and we must not entirely forget their appearance, even in their contrast. Now this man had a very noble power to transform; the power to tell stories. He was a great novelist; but he diverted his imaginative power to practical and evil purposes; deceiving people with false facts instead of true fiction. It began with deceiving old Aylmer with elaborate excuses and cleverly detailed lies; but even that may have been more than the tall tales and nonsense of a child who, at first, could be said to have seen the King of England or the King of Fairies. It was strengthened in him by the evil that sustains all evil, pride; he became more and more vain in his haste to make up stories, their uniqueness and subtlety. The young Aylmers said that they could always cast a spell on their father; it was true. It was the narrator's spell on the tyrant in the Arabian Nights. To the last he walked the world with the pride of a poet; and with the false and immeasurable courage of a great liar. If his neck is in danger, he can always make more Arabian Nights. Today, his neck was in danger."
+  },
+  "114": {
+   "sim": 0.888,
+   "chrf": 61.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But I am sure, he enjoyed it as a plot and as a fantasy. He portrayed the dead man as the living man and the living man as the dead, and set out to tell the true story in the wrong way. He had already put on Aylmer's cloak; he had begun to penetrate Aylmer's body and soul. He saw the corpse as his own frozen in the snow. Then, in a strange way, he stretched out the swift wing of a bird of prey, and adorned it not only in his own dark and flying clothes, but also in a whole dark fairy tale about the black bird that could only be dropped by a silver bullet. I don't know if it was the glitter on the silver plate or the glint of ice beyond the door, but it gave his serious artistic spirit a sense of the theme of white magic and white metal used against witches. But whatever its origin, he made it his own like a poet; and very quickly like a practical man. Strake's corpse was thrown into the snow, replaced, and reversed. He tried his best to create a terrifying impression of Strake as floating in the air everywhere, like a witch with swift wings and claws of death; explaining the absence of footprints and other things. I admire him very much for an artistic audacity. He actually turned one of the contradictions in his case into an argument for it; and said that the man's coat was too long for him, proving that he did not walk on the ground like a normal man. But he looked at me very hard as he said it; at that moment something struck me that he was doing a great deception."
+  },
+  "115": {
+   "sim": 0.861,
+   "chrf": 53.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dr. Boyne was seen with deep thought. \"Did you find out the truth then?\" he asked. \"I think there is something very strange and intimate about ideas that affect identity. I don't know if it would be too strange to get such a guess quickly or slowly. I wonder when you doubted and when you were sure."
+  },
+  "116": {
+   "sim": 0.888,
+   "chrf": 55.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I think I got suspicious the moment I phoned you,\" his friend replied. \"It was like the red light of a closed door shining on the carpet and going dark. It was like blood splattered, it was like a cry for revenge. And why should it change? I knew the sun had not come; it could only have been because the second door, behind the sun, opened and closed on the garden. But if he had gone out and seen his enemy, he would have shouted at once; it was only after the commotion had taken place. I started to feel that he was out to do something... To prepare something... But when I was sure is another matter. I know he finally tried to hypnotize me, trying to control me with the black art of amulet-like eyes and a magic-like voice. That's what he did with Old Aylmer, no doubt. But it's not just the way he said it, but what he said that matters. It is his religion and philosophy."
+  },
+  "117": {
+   "sim": 0.903,
+   "chrf": 55.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I am a practical man,\" said the doctor with a wry smile, \"and I do not care much for religion and philosophy.\""
+  },
+  "118": {
+   "sim": 0.824,
+   "chrf": 58.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You can't be a practical man until you do it,\" said Father Brown. \"Look here, Doctor; you know me well; I think you know that I am not a fanatic. You know that in all religions there are all kinds of people; good people are in bad religion and bad people are in good religion. But one little fact, a purely practical thing, which I have learned as a practical man, is that I have learned by experience, like the tricks of an animal or the mark of a fine wine. I have never met a criminal who did not philosophize about things like the East and reincarnation and the wheel of destiny and the snake biting his own tail. I have found in practice that the serpent's servants have a curse; they will go into their bellies, and eat dust; there is not a thief or an immoral being born who cannot speak of that kind of spirituality. It may not be so in its true religious appearance; but here in our working world it is the religion of scoundrels; I know that he who speaks is a scoundrel. \""
+  },
+  "119": {
+   "sim": 0.601,
+   "chrf": 50.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Why,\" said Boine, \"I should have thought that an irresponsible man could follow any religion he liked.\""
+  },
+  "120": {
+   "sim": 0.937,
+   "chrf": 61.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes,\" agreed the other; \"he may follow any religion; that is, if it is a pretence, he may pretend to be of any religion.\" If it is only a mechanical pretence, it can no doubt be done only by a mechanical pretender. Any face mask can be worn. Anyone can learn some phrases or verbalize some ideas. I fear that I may go out into the street and say that I am a Wesleyan Methodist or a Sandemanian, but not in a convincing accent. But we are talking about an artist; and for the artist's pleasure, the mask should be designed to some extent on the face. What he does on the outside must correspond to something inside him; he can only create his effects from some substance of his soul. I think he might have said he was a Wesleyan Methodist; but he could be a great spiritualist and a believer in destiny, but not a great Methodist. If a man really tries to be idealistic, I am talking about the ideal he thinks he is. His whole game, when with me, was to be as idealistic as possible; and whenever that kind of man tried it, it was usually that kind of idealism. That kind of man may be bloodthirsty; but you can be very honest that Buddhism is better than Christianity. No, he will tell you very honestly that Buddhism is more Christian than Christianity. That alone is enough to cast a cruel and terrible light on his conception of Christianity."
+  },
+  "121": {
+   "sim": 0.882,
+   "chrf": 61.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"On my soul,\" said the doctor, laughing, \"I cannot find out whether you are blaming him or defending him.\""
+  },
+  "122": {
+   "sim": 0.971,
+   "chrf": 69.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"To say that someone is a genius is not to defend him,\" Father Brown said. \"That's not true. It is a psychological fact that an artist will betray himself by some honesty. Leonardo da Vinci cannot draw like he cannot draw. Even if he tries, it will always be a strong parody of a weak subject. This man would have made something very terrible and wonderful out of the Wesleyan Methodist. \""
+  },
+  "123": {
+   "sim": 0.884,
+   "chrf": 61.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When the saint went out again and turned his face toward the house, the cold was still intense, but something was causing the faint. The trees stood tall like silver lamps of incredible cold candles of purity. It was an impenetrable cold, like a silver sword of pure pain that once penetrated the very heart of purity. But it was not a deadly cold, it seemed to kill all the death barriers to our immortal and immeasurable vitality. The pale green sky in the twilight seemed to be a cave of clarity, with a star like the Star of Bethlehem, something of a strange paradox. It may be a green furnace of coolness that makes everything come alive like heat, and the deeper they go into those cold crystal colors, the more they glow like winged creatures and are clear as colored glass. It glittered with truth and separated truth from error with an icy knife; but all that was left did not feel so alive before. All the joy was like a gem in the heart of a glacier. The saint did not understand his own mood, he advanced deeper into the green twilight and drank deep drinks of the virginal pulse of the wind. Some forgotten confusion and morbidity seemed to have been left behind, or the footprints of the bloodied man were wiped away as if by snow. As he walked home through the snow, he muttered to himself: \"He's right about having a white magic wand, if he knows where to look for it.\""
+  }
+ }
+}

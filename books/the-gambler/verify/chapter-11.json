@@ -1,0 +1,556 @@
+{
+ "chapter": 11,
+ "paras": 75,
+ "suspect_before": 6,
+ "fixed": 2,
+ "suspect_after": 4,
+ "median_ratio": 1.2,
+ "mean_sim": 0.767,
+ "paras_detail": {
+  "1": {
+   "sim": 0.849,
+   "chrf": 56.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The old woman was sitting brightly on that chair. They rolled the chair over to the doors at the other end of the saloon. Our group gathered around her and rushed to greet her. In fact, though her conduct was strange, it was overshadowed by her success; and as a result, the general was no longer afraid of being reconciled in public by being seen with a strange woman, but smiled in a demure, cheerfully familiar way, as if to placate a child, and extended his greetings to the old woman. At the same time, he and the rest of the audience were visibly impressed. People were showing off Grandma everywhere and talking about her. Many people even walked by her chair, just so they could get a good look at her, while Astley was chatting about the subject with two of her English acquaintances a short distance away. De Criers was simply flooded with smiles and compliments, and many of the best ladies looked up to Patty, who was something of a prodigy."
+  },
+  "2": {
+   "sim": 0.722,
+   "chrf": 34.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What a victory!\" said De Griers.",
+   "old_ta": "\"என்ன ஒரு வெற்றி!\" என்று டி கிரியர்ஸ் கூறினார்.",
+   "old_sim": 0.366,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "3": {
+   "sim": 0.631,
+   "chrf": 28.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But, Mom, it was so good!\" said Blanche with a smile."
+  },
+  "4": {
+   "sim": 0.947,
+   "chrf": 69.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes, I have won twelve thousand florins,\" replied the old woman. \"There is still this gold. With this comes a total of about thirteen thousand. How much is that in Russian money? Six thousand rubles, I suppose?"
+  },
+  "5": {
+   "sim": 0.787,
+   "chrf": 72.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "However, I calculated that this amount would exceed seven thousand rubles - or, at the current exchange rate, even eight thousand rubles."
+  },
+  "6": {
+   "sim": 0.574,
+   "chrf": 34.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Eight hundred rupees! And what a wonderful thing that is! But you are sitting idle not knowing what! Go! Martha! Look what I have won!"
+  },
+  "7": {
+   "sim": 0.755,
+   "chrf": 45.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"How did you do that, Mom?\" asked Martha, excited. Eight thousand rubles!"
+  },
+  "8": {
+   "sim": 0.685,
+   "chrf": 27.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"And I have given you fifty kulden of gold. Here it is. \""
+  },
+  "9": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Potapitch and Martha rushed towards her to kiss her hand."
+  },
+  "10": {
+   "sim": 0.754,
+   "chrf": 49.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"And I will give ten gold kudchen to each bearer. Give it to them out of gold, Alexis Ivanovitch. But why is this infantryman bowing down to me, and why is that man? Do they greet me? Well, give them ten gold kudchen each."
+  },
+  "11": {
+   "sim": 0.818,
+   "chrf": 44.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Madame la princesse - une pauvre expratié - malheue continental - les princesses russons chat si généreau!\" a man said, circling the old woman's chair. He once walked around the woman's chair. The woman was wearing an old frock coat and a colored waistcoat. He often took off his hat and laughed sadly."
+  },
+  "12": {
+   "sim": 0.818,
+   "chrf": 48.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Give him ten gudchen,\" said Grandmother. \"No, give me twenty. Enough, enough of this, or I won't be able to handle you all. Rest for a minute, then pick me up. Praskovia, I think I'll buy you a new dress tomorrow. Yes, you can too, Miley. Blanche. Please translate as Praskovia."
+  },
+  "13": {
+   "sim": 0.73,
+   "chrf": 44.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Mercy, ma'am,\" replied Mrs. Blanche, thankfully. He turned the cheeky smile he usually had only for de Crieres and the general back on his face. When we reached the avenue the general seemed confused and greatly relieved."
+  },
+  "14": {
+   "sim": 0.908,
+   "chrf": 56.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"How wonderful Theodosia will be too!\" continued the grandmother (thinking of the general's nurse). \"She should buy a new gown just like you. Here is Alexis Ivanovitch! Give the beggar something \"(a crooked-backed rockmuffin had come to stare at us)."
+  },
+  "15": {
+   "sim": 0.779,
+   "chrf": 53.6,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Perhaps he is not a beggar - just an irresponsible one,\" I replied."
+  },
+  "16": {
+   "sim": 0.528,
+   "chrf": 24.1,
+   "ratio": 1.3,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It's okay, it's okay. Give him a gustan. \""
+  },
+  "17": {
+   "sim": 0.753,
+   "chrf": 36.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "I approached the beggar and gave him the coin. He looked at me in utter surprise and quietly took the begging. But a strong puff of alcohol fell from his body."
+  },
+  "18": {
+   "sim": 0.812,
+   "chrf": 78.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Alexis Ivanovich, have you never tried your luck?"
+  },
+  "19": {
+   "sim": 0.638,
+   "chrf": 27.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"No, Ma."
+  },
+  "20": {
+   "sim": 0.559,
+   "chrf": 28.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I just saw you were interested in doing that?\""
+  },
+  "21": {
+   "sim": 0.563,
+   "chrf": 39.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I want to try my luck now."
+  },
+  "22": {
+   "sim": 0.778,
+   "chrf": 48.5,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Then put everything at zero. Have you seen how to do that? How much capital do you have?"
+  },
+  "23": {
+   "sim": 0.73,
+   "chrf": 38.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Two hundred and fifty, lady.\""
+  },
+  "24": {
+   "sim": 0.862,
+   "chrf": 36.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Not much. Look at this; I'll give you five hundred if you want. Here's my wallet. \"She said sternly to the general:\" But don't expect to get anything. \""
+  },
+  "25": {
+   "sim": 0.787,
+   "chrf": 74.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "This seemed to upset him, but he said nothing, and de Crières contented himself with anger."
+  },
+  "26": {
+   "sim": 0.644,
+   "chrf": 42.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What a pity!\" he whispered to the general. \"This is a terrible old woman.\""
+  },
+  "27": {
+   "sim": 0.841,
+   "chrf": 65.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Look! Another beggar, another beggar! \"said the grandmother. \"Alexis Ivanovich, go get him a goody.\""
+  },
+  "28": {
+   "sim": 0.902,
+   "chrf": 54.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "As she was talking, I saw an old man with grey hair and wooden claws approaching us. He was wearing a blue shirt and a pair of trousers. He looked like an old soldier. As soon as I gave him the coin, he took a step or two back and looked at me threateningly."
+  },
+  "29": {
+   "sim": 0.5,
+   "chrf": 20.2,
+   "ratio": 0.99,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What's wrong!\" he shouted, and told a dozen lies."
+  },
+  "30": {
+   "sim": 0.717,
+   "chrf": 31.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"That man is a complete idiot!\" said Grandma, waving her hand. \"Now I'm hungry. Lunch and then we can go back to the place."
+  },
+  "31": {
+   "sim": 0.775,
+   "chrf": 52.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"What?\" I asked. Are you going to play again?"
+  },
+  "32": {
+   "sim": 0.839,
+   "chrf": 35.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What else do you think?\" she replied. \"You think you want to sit here and go sour and see me?\""
+  },
+  "33": {
+   "sim": 0.449,
+   "chrf": 37.4,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Madam,\" said De Griers confidently, \"the chances may change. Just one bad chance, and you'll lose everything - especially in your game. It was terrible!"
+  },
+  "34": {
+   "sim": 0.44,
+   "chrf": 23.1,
+   "ratio": 1.3,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Yes; you will be utterly lost,\" said Blanche."
+  },
+  "35": {
+   "sim": 0.9,
+   "chrf": 43.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What have you to do with me?\" the old woman replied. \"It's not your money that I'm going to lose; it's mine. Your Mr. Where is Astley? \"he said to himself."
+  },
+  "36": {
+   "sim": 0.817,
+   "chrf": 40.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He stayed at the casino."
+  },
+  "37": {
+   "sim": 0.691,
+   "chrf": 19.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"What a shame! What a fine man he is!"
+  },
+  "38": {
+   "sim": 0.805,
+   "chrf": 51.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "On reaching home and meeting the owner of the house on the stairs, the grandmother called him to her and told him proudly about the prize money she had won. Then, doing the same to Theodosia, he gave her thirty guldans; and afterwards, he ordered that lunch be served. When the meal was over, Theodosia and Martha were equally ecstatic."
+  },
+  "39": {
+   "sim": 0.931,
+   "chrf": 63.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I have always cared for you, mother,\" said Martha, in a trembling voice, \"and I asked Potapitch what the mistress was trying to do. It's amazing! There was a pile of money on the table! I have never seen so much money in my life. There were some big men around it, and other big men were sitting. So I asked Potapitch where all these great men came from, for I thought that the Holy Mother of God might help our mistress among them. Yes, I prayed for you, Mother, my heart died within me, so I kept on trembling. I thought to myself that the Lord would be with her; and in answer to my prayer, He has now sent you what He has done! Still I tremble - I tremble at the thought of it all."
+  },
+  "40": {
+   "sim": 0.931,
+   "chrf": 55.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Alexis Ivanovitch,\" said the old woman, \"when lunch is finished - that is, about four o'clock - get ready to go out with me again. But until then, I say goodbye. Don't forget to call the doctor because I need to drink water. Now go and rest a while."
+  },
+  "41": {
+   "sim": 0.695,
+   "chrf": 33.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I came out of Grandma's presence in a confused mood."
+  },
+  "42": {
+   "sim": 0.765,
+   "chrf": 54.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I frantically tried to imagine what the state of our group would be or what turn this affair would take next. I could sense that peace of mind had not yet returned to anyone in the group - especially to the general. The news of the grandfather's arrival (with the resulting assets, of course) instead of the telegram announcing his death confused the whole scheme of plans and programs. The conspirators therefore viewed the old man's future performances with a sense of dread and increasing paralysis. However, this second factor is not as significant as the first, since although the grandfather had twice declared his unwillingness to give the general any money, that declaration was not an absolute reason to renounce the trust. Of course, de Grières, who had been neck-to-neck in this affair with the general, had not entirely lost heart; and I was sure that Mrs. Blanche - who, like the other two, was deeply involved, and aspired to be Madame General and important successor - would not give up that office easily, and would use every source of her charm upon the old man, to provide a contrast to the impetuous Polina, who was difficult to understand and lacking in the art of entertaining."
+  },
+  "43": {
+   "sim": 0.791,
+   "chrf": 44.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Now, Grandma had accomplished a wonderful feat in gambling; now, the old woman's personality had become clear and regular, as a rude, haughty woman, \"Grandma in her childhood\"; now, when all seemed lost, Grandma was happy as a child playing with her pearly horns. \"Oh my God!\" I thought, and God forgive me, with a deadly smile, \"every ten gulden coin that Grandmother put into the casino must have caused a blister in the general's heart, must have made de Grières mad, and must have made Mrs. de Comminges almost mad to see this spoon hanging before her lips.\" Another factor was that in her joy at the victory, Grandmother divided the charity into left and right, treating everyone as beggars, and again categorically told the general that none of her money would be given to him - meaning that the old lady was sure of that, and she was sure of that. Yes, the danger was ahead."
+  },
+  "44": {
+   "sim": 0.776,
+   "chrf": 47.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Within seconds of leaving the old grandmother's room and walking up to my room on the floor, all these thoughts ran through my mind. What surprised me most was that I was unaware of the methods and secrets of the game, although I had discovered the main, bulky strands that unite the various characters in the play. Because Polina never spoke to me openly. Although at times, she herself revealed to me what was on her mind, in most cases - literally, always - she made fun of the revelations, confused them, or deliberately gave them a false impression. Yes, she must have hidden a lot of things from me. But I felt that the end of this tight and mysterious situation was near. Another step, and it will all be over. I don't care about my own luck. I had only two hundred guldans, no work, no means of livelihood, little hope, and no plans for the future, but I was not worried about this. If my mind were not full of pollina, I would have devoted myself to the humorous fun of the impending conclusion and laughed my stomach out at it. But the thought of Polina was painful to me. I already had an idea that her fate was over; but that thought did not give me the same peace. I wanted to know her secrets. I wanted her to come up to me and say, \"I love you,\" and if she didn't come like that, or if it was just unthinkably absurd to even hope she would, I didn't need anything else. I don't even know what I need yet. I feel like a lost man. I long to be in her presence and within her circle of light and brightness - and I wish to be now, forever, and for the rest of my life. I don't know more. How can I leave her?"
+  },
+  "45": {
+   "sim": 0.897,
+   "chrf": 45.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When I reached the third floor of the hotel, I was shocked. As I passed the general's room, something made me look around. Polina came from about twenty feet away, through a door! She hesitated for a moment when she saw me, then called me to her."
+  },
+  "46": {
+   "sim": 0.992,
+   "chrf": 89.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Polina Alexandrovna!\""
+  },
+  "47": {
+   "sim": 0.63,
+   "chrf": 31.8,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Just be still! Don't be so loud."
+  },
+  "48": {
+   "sim": 0.856,
+   "chrf": 43.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Something just startled me,\" I whispered, \"I looked around, I saw you. It looks like something electric is coming out of your figure."
+  },
+  "49": {
+   "sim": 0.843,
+   "chrf": 52.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Take this letter,\" she said, her face contorted (perhaps she had not heard my words, she was occupied with another business), \"and this was personally delivered by Mr. Give it to Astley. Please go as soon as possible. No answer is required. He said to himself - \"She did not finish the sentence."
+  },
+  "50": {
+   "sim": 0.872,
+   "chrf": 29.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Mr. For Astley? \"I asked in surprise."
+  },
+  "51": {
+   "sim": 0.917,
+   "chrf": 29.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "But again she disappeared."
+  },
+  "52": {
+   "sim": 0.885,
+   "chrf": 47.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Aha! So they were both carrying letters! However, I set out in search of Astley - first at his hotel, then at the casino, where I visited the saloons and returned empty-handed. After a long time, disgusted and almost disillusioned, I met him in a group of English women and men, as I was going home. I gave him the letter, gesturing for him to stop. We didn't even get time to see each other, but I suspected that he was re-racing the horse so fast that it was for a purpose."
+  },
+  "53": {
+   "sim": 0.793,
+   "chrf": 47.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Was I jealous then? In any case, I was very depressed, even though I had no desire to know what the correspondence was about. Just think that he must be her confidant! \"My friend, my own friend!\" it went through my mind. But did he love her? \"Of course not,\" said my conscience. But in such cases, conscience does not speak much. I thought I should clear this up, because it was getting unpleasantly complicated."
+  },
+  "54": {
+   "sim": 0.792,
+   "chrf": 49.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "As soon as I stepped inside the hotel, the commissioner and the house owner (who was from his room) informed me that a search was going on around me. There have been three separate messages from the General, who said he wanted to know where I was. When I entered his room, I had no good idea. I saw the general, de Criers, and Mlle Blanche there, but I did not see Mlle's mother. Miley's daughter used her mother only as a display. Because the daughter protected herself in all business matters. It is unlikely that the mother knew anything about them."
+  },
+  "55": {
+   "sim": 0.858,
+   "chrf": 49.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "A heated discussion was going on while the door of the study room was open - an unprecedented situation. As I approached the door, I heard loud voices, as de Crier's sharp, poisoned accents were mixed with the stirring, brave, foul speech of Mlle Blanche and the pitiless scream of the general, who was trying to justify himself in something. But when I arrived, everyone stopped talking and tried to make things right. De Grières combed his hair and turned an angry face into a smile - the low, planned, respectful French smile I had despised; while the headstrong, confused general made a dignified appearance - but only in a mechanical manner. Malle Blanche, on the other hand, did not need to hide the frown on her face, but turned her gaze towards me with impatient anticipation. I may mention that so far he has treated me with utter superiority and always ignored my greetings, instead of responding to them."
+  },
+  "56": {
+   "sim": 0.923,
+   "chrf": 45.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Alexis Ivanovitch,\" said the general, beginning in an affectionate tone of reproach, \"may I tell you one thing, which is strange to me, very strange, namely - in short, the way you treat me and my family - in a word, you - Extremely -\""
+  },
+  "57": {
+   "sim": 0.634,
+   "chrf": 47.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh! That's not it, \"De Griers interrupted with impatience and contempt (he was clearly the dominant spirit of the congregation). \"My lord, our general is deceiving you. All he has to say is that he warns you - he begs you very earnestly - not to spoil him. I use this term because..."
+  },
+  "58": {
+   "sim": 0.807,
+   "chrf": 33.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Why? Why? \"I asked."
+  },
+  "59": {
+   "sim": 0.722,
+   "chrf": 41.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Because you have offered to be a guide to this old sinful woman, how can I express it? But she will lose everything she has - like a pearl in a gamble. You've seen her play. If she becomes interested in gambling, she will never leave the gambling table, but will risk everything to lose it, purely out of paranoia and anger. A gambler cannot be separated from the game in the case of people like her; after that - and after that - \""
+  },
+  "60": {
+   "sim": 0.913,
+   "chrf": 57.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Then,\" said the general firmly, \"you will destroy my whole family. My family and I are her heirs, as she has no nearer relatives than we do. I tell you plainly that my affairs are in a very, very, very bad mess; and you yourself know how bad they are. If she loses a large sum of money, or perhaps, her whole property, what will become of us - what will become of my children \"(here exchanged a glance with General de Grières)\" or what will become of me? \"(here he saw Mrs. Blanche, who turned her head in contempt). Alexis Ivanovitch, I beg you to save us."
+  },
+  "61": {
+   "sim": 0.76,
+   "chrf": 47.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"General, tell me how I should do this? On what basis do I stand here?"
+  },
+  "62": {
+   "sim": 0.878,
+   "chrf": 40.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Don't take her. Leave her alone. '"
+  },
+  "63": {
+   "sim": 0.889,
+   "chrf": 52.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"But soon she will find someone else in my place, won't she?\""
+  },
+  "64": {
+   "sim": 0.638,
+   "chrf": 37.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"What is this, what is this,\" De Griers interrupted again. \"What the hell! Don't leave her alone, give her advice, get her to agree, and keep her away. Don't gamble with her anyway; find her something else to flirt with."
+  },
+  "65": {
+   "sim": 0.802,
+   "chrf": 39.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"And how do I do that? You are up to the task, Monsieur de Grières! \"I said as naively as I could at last, but I saw a quick, enthusiastic questioning look pass from Mrs. Blanche to de Grières at once, and she saw something in Blanche's face that she could not suppress."
+  },
+  "66": {
+   "sim": 0.819,
+   "chrf": 44.0,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Well, for the time being he will refuse to accept my services,\" he said, gesturing. \"But then,"
+  },
+  "67": {
+   "sim": 0.799,
+   "chrf": 54.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He was there. Blanche looked at me with a look of meaning; she immediately advanced towards me with a mesmerizing smile, and took hold of my hands and pressed them. Satan take it, but how could that devilish face of hers change! In the present moment it is a pleading face, and as gentle in its expression as a smiling, wistful child. She slowly separated me, as if to separate me more completely from the rest; and there was no harm in her doing so - for it was a foolish trick, no more - but the situation was very unpleasant to me."
+  },
+  "68": {
+   "sim": 0.889,
+   "chrf": 50.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The general rushed to offer her his support."
+  },
+  "69": {
+   "sim": 0.874,
+   "chrf": 47.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Alexis Ivanovitch,\" he began, \"forgive me for saying now - I have said more than I intended to say. I beg you, I beg you, I kiss the hem of your robe, and as our Russian proverb says, you are the only one who can save us. I, and Mrs. D. Cummings, we are all begging you - but you understand, don't you? Surely you understand? \"he said, showing Mrs. Blanche his eyes. He looked really miserable!"
+  },
+  "70": {
+   "sim": 0.742,
+   "chrf": 35.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "At that moment there was a knock at the door; and as soon as the door was opened a maid came in, and Potapitch was behind her. \"Grandma has called to take me to her room,\" Potapitch said. \"She is mentally unstable,\" he said."
+  },
+  "71": {
+   "sim": 0.456,
+   "chrf": 19.6,
+   "ratio": 0.41,
+   "why": [],
+   "back": "Three and a half hours."
+  },
+  "72": {
+   "sim": 0.834,
+   "chrf": 55.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"My mistress is not sleeping,\" explained Podapitch; \"so, without sleeping for a while, she suddenly got up, summoned her chair, and sent me to come and look for you. He is now in the corridor."
+  },
+  "73": {
+   "sim": 0.622,
+   "chrf": 28.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What a thing!\" said De Griers."
+  },
+  "74": {
+   "sim": 0.566,
+   "chrf": 40.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "In fact, I found the stage in the hotel verandah - he was very upset that I was late, because he didn't control himself until four o'clock.",
+   "old_ta": "உண்மையாகவே, நான் ஹோட்டல் வராண்டாவில் மேடத்தைக் கண்டேன்-நான் தாமதமாக வந்ததால் அவர் மிகவும் வருத்தப்பட்டார், ஏனெனில் அவரால் நான்கு மணி வரை தன்னைக் கட்டுப்படுத்த முடியவில்லை.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.657,
+   "chrf": 41.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Lift me up,\" she shouted to the bearers, and we headed back to the casinos."
+  }
+ }
+}
