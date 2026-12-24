@@ -3,7 +3,7 @@
  "paras": 86,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.756,
  "paras_detail": {
@@ -81,10 +81,9 @@
    "sim": 0.436,
    "chrf": 51.8,
    "ratio": 1.54,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You have a pair! Can you use it?"
+   "why": [],
+   "back": "\"You have a pair! Can you use it?",
+   "reviewed": true
   },
   "12": {
    "sim": 0.978,

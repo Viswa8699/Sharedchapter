@@ -3,7 +3,7 @@
  "paras": 57,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.822,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.527,
    "chrf": 31.0,
    "ratio": 0.79,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What's the matter, you cow?\" asked the friend."
+   "why": [],
+   "back": "\"What's the matter, you cow?\" asked the friend.",
+   "reviewed": true
   },
   "3": {
    "sim": 0.824,
@@ -180,10 +179,9 @@
    "sim": 0.478,
    "chrf": 47.4,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "But this is a very favorable model of the activities of a day."
+   "why": [],
+   "back": "But this is a very favorable model of the activities of a day.",
+   "reviewed": true
   },
   "25": {
    "sim": 0.828,

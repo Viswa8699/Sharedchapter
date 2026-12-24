@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.769,
  "paras_detail": {
@@ -53,10 +53,9 @@
    "sim": 0.47,
    "chrf": 22.1,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Why? I will not attend the dance party."
+   "why": [],
+   "back": "\"Why? I will not attend the dance party.",
+   "reviewed": true
   },
   "8": {
    "sim": 0.909,

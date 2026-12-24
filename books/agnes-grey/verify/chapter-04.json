@@ -3,7 +3,7 @@
  "paras": 45,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.801,
  "paras_detail": {
@@ -123,10 +123,9 @@
    "sim": 0.362,
    "chrf": 19.9,
    "ratio": 2.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "I didn't ask for anything more, but it was enough."
+   "why": [],
+   "back": "I didn't ask for anything more, but it was enough.",
+   "reviewed": true
   },
   "18": {
    "sim": 0.803,

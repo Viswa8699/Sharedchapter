@@ -6,6 +6,13 @@
 - ✅ **பின்னோக்கிய பார்வை** (looking-backward) published: 868 paragraphs, 4 still suspect
 - ✅ **நில்ஸின் அற்புதப் பயணம்** (the-wonderful-adventures-of-nils) published: 3171 paragraphs, 23 still suspect
 - ✅ **பாலியானா வளர்கிறாள்** (pollyanna-grows-up) published: 2061 paragraphs, 18 still suspect
+- ✅ **ஹன்டிங்டவர்** (huntingtower) published: 1376 paragraphs, 0 still suspect
+
+## 2026-12-24
+- ✅ **வீரத்தின் சிவப்புச் சின்னம்** (the-red-badge-of-courage) published: 969 paragraphs, 0 still suspect
+
+## 2026-12-24
+- ✅ **ஆக்னஸ் கிரே** (agnes-grey) published: 988 paragraphs, 0 still suspect
 
 ## 2026-12-24
 - ✅ **அப்பாவித்தனத்தின் காலம்** (the-age-of-innocence) published: 2071 paragraphs, 13 still suspect

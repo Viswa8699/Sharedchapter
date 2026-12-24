@@ -3,7 +3,7 @@
  "paras": 42,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.828,
  "paras_detail": {
@@ -214,10 +214,9 @@
    "sim": 0.47,
    "chrf": 37.2,
    "ratio": 1.8,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Really! How could you think I'd be joking about something like this?"
+   "why": [],
+   "back": "\"Really! How could you think I'd be joking about something like this?",
+   "reviewed": true
   },
   "31": {
    "sim": 0.872,

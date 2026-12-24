@@ -3,7 +3,7 @@
  "paras": 34,
  "suspect_before": 3,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.749,
  "paras_detail": {
@@ -184,16 +184,15 @@
    "sim": 0.527,
    "chrf": 32.5,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Oh, keep quiet, they come behind. I have seen everything I need. \"Don't tell me about coming in.\"",
    "old_ta": "\"ஓ, அமைதியாக இருங்கள், அவர்கள் பின்னால் வாருங்கள். எனக்கு வேண்டிய எல்லாவற்றையும் நான் பார்த்துவிட்டேன். அவர்கள் பின்னால் வருவதைப் பற்றி என்னிடம் சொல்ல வேண்டாம்—\"",
    "old_sim": 0.456,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "25": {
    "sim": 0.65,

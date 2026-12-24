@@ -3,7 +3,7 @@
  "paras": 63,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.789,
  "paras_detail": {
@@ -431,17 +431,15 @@
    "sim": 0.593,
    "chrf": 43.5,
    "ratio": 3.33,
-   "why": [
-    "too-long",
-    "loop"
-   ],
+   "why": [],
    "back": "\"I have gone out for the first time, and - I want you to take away these things that are here - I am sorry for my own loss. He handed the young man a small package wrapped in a yellow envelope.",
    "old_ta": "\"நான் முதல் தடவை வந்திருக்கிறேன், இந்த விஷயங்களை நீங்க எடுத்துட்டு போங்க, என் நண்பர்களுக்கு.\" என்று கூறிவிட்டு, அவர் தன்னைப் பற்றியே பரிதாபப்பட்டு அழுதார். அவர் அந்த இளைஞனிடம் மஞ்சள் நிற உறையில் அடைக்கப்பட்ட ஒரு சிறிய பொட்டலத்தைக் கொடுத்தார்.",
    "old_sim": 0.534,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "62": {
    "sim": 0.836,

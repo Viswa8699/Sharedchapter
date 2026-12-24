@@ -3,7 +3,7 @@
  "paras": 73,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.786,
  "paras_detail": {
@@ -88,10 +88,9 @@
    "sim": 0.463,
    "chrf": 30.6,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Well, it's your choice whether you believe me or not. I don't care about that. \""
+   "why": [],
+   "back": "\"Well, it's your choice whether you believe me or not. I don't care about that. \"",
+   "reviewed": true
   },
   "13": {
    "sim": 0.709,

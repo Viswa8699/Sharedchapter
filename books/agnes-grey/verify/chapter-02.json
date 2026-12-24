@@ -3,7 +3,7 @@
  "paras": 44,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.29,
  "mean_sim": 0.793,
  "paras_detail": {
@@ -214,19 +214,17 @@
    "sim": 0.317,
    "chrf": 45.8,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "Why do you like them?"
+   "why": [],
+   "back": "Why do you like them?",
+   "reviewed": true
   },
   "31": {
    "sim": 0.385,
    "chrf": 40.2,
    "ratio": 1.72,
-   "why": [
-    "meaning"
-   ],
-   "back": "Dad says they are harmful."
+   "why": [],
+   "back": "Dad says they are harmful.",
+   "reviewed": true
   },
   "32": {
    "sim": 0.712,

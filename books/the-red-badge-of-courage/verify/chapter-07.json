@@ -3,7 +3,7 @@
  "paras": 25,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.819,
  "paras_detail": {
@@ -137,10 +137,9 @@
    "sim": 0.509,
    "chrf": 14.6,
    "ratio": 0.85,
-   "why": [
-    "meaning"
-   ],
-   "back": "He saw an object near the door and was startled."
+   "why": [],
+   "back": "He saw an object near the door and was startled.",
+   "reviewed": true
   },
   "20": {
    "sim": 0.916,

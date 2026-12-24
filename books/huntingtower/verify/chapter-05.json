@@ -3,7 +3,7 @@
  "paras": 96,
  "suspect_before": 14,
  "fixed": 7,
- "suspect_after": 8,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.703,
  "paras_detail": {
@@ -46,16 +46,15 @@
    "sim": 0.538,
    "chrf": 37.5,
    "ratio": 1.24,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Dixon is a bad liar. \"I asked for something,\" he admitted.",
    "old_ta": "டிட்சன் பொய் சொல்வதில் மிகவும் மோசமானவர். \"நான் ஏதோ கேட்டேன்,\" என்று அவர் ஒப்புக்கொண்டார்.",
    "old_sim": 0.474,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "7": {
    "sim": 0.863,
@@ -235,10 +234,9 @@
    "sim": 0.441,
    "chrf": 27.9,
    "ratio": 1.34,
-   "why": [
-    "meaning"
-   ],
-   "back": "Dixon shouted in surprise, and the ducal proudly showed the tearing on his gilt. \"If I had been wearing trousers, he would have killed me.\""
+   "why": [],
+   "back": "Dixon shouted in surprise, and the ducal proudly showed the tearing on his gilt. \"If I had been wearing trousers, he would have killed me.\"",
+   "reviewed": true
   },
   "32": {
    "sim": 0.835,
@@ -258,19 +256,17 @@
    "sim": 0.313,
    "chrf": 56.7,
    "ratio": 1.47,
-   "why": [
-    "meaning"
-   ],
-   "back": "How do you know?"
+   "why": [],
+   "back": "How do you know?",
+   "reviewed": true
   },
   "35": {
    "sim": 0.359,
    "chrf": 20.8,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "I have heard them speak together."
+   "why": [],
+   "back": "I have heard them speak together.",
+   "reviewed": true
   },
   "36": {
    "sim": 0.708,
@@ -394,10 +390,9 @@
    "sim": 0.506,
    "chrf": 57.5,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"\" \"Figurative man,\" \"said Heritage;\" \"what did you find there?\" \"\""
+   "why": [],
+   "back": "\"\" \"Figurative man,\" \"said Heritage;\" \"what did you find there?\" \"\"",
+   "reviewed": true
   },
   "53": {
    "sim": 0.758,
@@ -667,28 +662,25 @@
    "sim": 0.434,
    "chrf": 38.0,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"They never bothered the Dollhardter trio. There is no police officer nearer than Nagro - like Johnny Drumm, he is as useless as a frozen toddy."
+   "why": [],
+   "back": "\"They never bothered the Dollhardter trio. There is no police officer nearer than Nagro - like Johnny Drumm, he is as useless as a frozen toddy.",
+   "reviewed": true
   },
   "89": {
    "sim": 0.49,
    "chrf": 29.3,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"The smart thing, as I think, is to get the prosecutor involved. That's his job, not ours, \"Dixon said."
+   "why": [],
+   "back": "\"The smart thing, as I think, is to get the prosecutor involved. That's his job, not ours, \"Dixon said.",
+   "reviewed": true
   },
   "90": {
    "sim": 0.522,
    "chrf": 25.6,
    "ratio": 1.8,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Well, I don't want to say, but you're right,\" the woman said."
+   "why": [],
+   "back": "\"Well, I don't want to say, but you're right,\" the woman said.",
+   "reviewed": true
   },
   "91": {
    "sim": 0.713,

@@ -3,7 +3,7 @@
  "paras": 33,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.759,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.334,
    "chrf": 25.3,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
-   "back": "Hennisis's battery is out."
+   "why": [],
+   "back": "Hennisis's battery is out.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.699,

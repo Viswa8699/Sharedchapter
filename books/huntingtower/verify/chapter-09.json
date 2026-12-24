@@ -3,7 +3,7 @@
  "paras": 87,
  "suspect_before": 7,
  "fixed": 5,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.722,
  "paras_detail": {
@@ -241,10 +241,9 @@
    "sim": 0.393,
    "chrf": 47.6,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I apologize for saying too much. But I was sad to hear you say that. ... I speak to you frankly, Mr. Believe me, McCain, I'm speaking for your own good. I assure you that there is nothing wrong with Parliament. I'm on the side of the law, and if I tell you the whole story you'll agree. But I can't tell you that yet. ... It is a quaint, lonely area, with very few people. It was a strange time, a lot of strange things were happening, and they never made it into the press. I'll tell you that it's in your best interest to leave Dolquhart for the time being. I can't say much, but as a sane person I urge you to look into this. You are used to a quiet life and are not suited to hard work. You can do no good if you stay here, and you could get into some bad trouble."
+   "why": [],
+   "back": "\"I apologize for saying too much. But I was sad to hear you say that. ... I speak to you frankly, Mr. Believe me, McCain, I'm speaking for your own good. I assure you that there is nothing wrong with Parliament. I'm on the side of the law, and if I tell you the whole story you'll agree. But I can't tell you that yet. ... It is a quaint, lonely area, with very few people. It was a strange time, a lot of strange things were happening, and they never made it into the press. I'll tell you that it's in your best interest to leave Dolquhart for the time being. I can't say much, but as a sane person I urge you to look into this. You are used to a quiet life and are not suited to hard work. You can do no good if you stay here, and you could get into some bad trouble.",
+   "reviewed": true
   },
   "34": {
    "sim": 0.604,
@@ -375,16 +374,15 @@
    "sim": 0.327,
    "chrf": 21.9,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "What do you say?",
    "old_ta": "\"என்ன சொல்கிறாய்?\"",
    "old_sim": 0.21,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "52": {
    "sim": 0.88,
@@ -521,10 +519,9 @@
    "sim": 0.487,
    "chrf": 31.6,
    "ratio": 1.08,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Max! Femi Moran! \"she shouted. \"I have come to see you. John is buying tubs in Dumfries. Come inside. The kettle is boiling. \""
+   "why": [],
+   "back": "\"Max! Femi Moran! \"she shouted. \"I have come to see you. John is buying tubs in Dumfries. Come inside. The kettle is boiling. \"",
+   "reviewed": true
   },
   "70": {
    "sim": 0.593,
