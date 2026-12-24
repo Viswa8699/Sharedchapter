@@ -1,18 +1,36 @@
-# Add book: the-story-of-the-amulet
+# Add book: the-princess-and-the-goblin
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 113 paragraphs, complete=True
-done chapter 2: 129 paragraphs, complete=True
-done chapter 3: 110 paragraphs, complete=True
-done chapter 4: 134 paragraphs, complete=True
-done chapter 5: 122 paragraphs, complete=True
-done chapter 6: 152 paragraphs, complete=True
-done chapter 7: 187 paragraphs, complete=True
-done chapter 8: 238 paragraphs, complete=True
-done chapter 9: 197 paragraphs, complete=True
-done chapter 10: 176 paragraphs, complete=True
-done chapter 11: 210 paragraphs, complete=True
-done chapter 12: 222 paragraphs, complete=True
-done chapter 13: 185 paragraphs, complete=True
-done chapter 14: 207 paragraphs, complete=True
-meta: {'title_ta': 'அடையாளச் சின்னத்தின் கதை', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'சாம்மேட் முத்தொகுப்பின் இந்த முடிவில், சிரில், அந்தியா, ராபர்ட் மற்றும் ஜேன் ஆகியோர் முரட்டுத்தனமான மணல் தேவதையுடன் மீண்டும் இணைகிறார்கள். அந்த பழைய உயிரினத்தால் இனி அவர்களின் விருப்பங்களை நிறைவேற்ற முடியாவிட்டாலும், அவர்களின் இதயத்தின் விருப்பத்தை நிறைவேற்றக்கூடிய ஒரு பழைய எகிப்திய தாயத்துவை அது அவர்களுக்கு சுட்டிக்காட்டுகிறது - இந்த விஷயத்தில் அவர்களின் பெற்றோர்கள் மற்றும் தம்பி திரும்ப வேண்டும் என்பது அவர்களின் விருப்பம். அவர்களின் தாயத்து முழுமையின் பாதி மட்டுமே என்றாலும், அது ஒரு கால வாயிலாக செயல்படுகிறது, அதை அவர்கள் பண்டைய எகிப்து, பாபிலோன், அட்லாண்டிஸ் போன்ற இடங்களுக்கும், காணாமல் போன மற்ற பாதியைத் தேடி ஒரு கற்பனை எதிர்காலத்திற்கும் பயன்படுத்துகிறார்கள். ஒருவேளை ஈ. நெஸ்பிட்டின் மிகவும் தனிப்பட்ட படைப்புகளில் ஒன்றான தாயத்து கதை, பண்டைய உலகில், குறிப்பாக எகிப்தில் இருந்த அவரது ஆர்வத்திலிருந்து பயனடைந்தது. ஏ. ஈ. வாலிஸ் பட்ஜ் அவர்களின் உதவியுடன் - யாருக்கு இந்த புத்தகம் அர்ப்பணிக்கப்பட்டுள்ளது - அவர் பிரிட்டிஷ் அருங்காட்சியகத்தின் அசீரிய துறைகளின் தலைவராகவும், எகிப்திய இறந்தோர் புத்தகத்தின் மொழிபெயர்ப்பாளராகவும் இருந்தார் - அவர் இந்த தலைப்பில் விரிவான ஆராய்ச்சியை மேற்கொண்டார், இதனால் விவரங்களுக்கு ஒரு சிறந்த கவனத்தை கொண்டு வர முடிந்தது. உதாரணமாக, தலைப்பு தாயத்து டைட் என்ற எகிப்திய சின்னத்தின் அடிப்படையில் வடிவமைக்கப்பட்டுள்ளது, இது "ஐசிஸின் முடிச்சு" என்றும் அழைக்கப்படுகிறது. அதேபோல், தாயத்துவின் பின்புறத்தில் உள்ள கல்வெட்டு உண்மையான எகிப்திய ஹைரோகிளிஃப்களில் எழுதப்பட்டுள்ளது. ஜனநாயக சோசலிசத்தின் தீவிர ஆதரவாளரும், ஃபேபியன் சங்கத்தின் நிறுவன உறுப்பினருமான ஈ. நெஸ்பிட், ஜார்ஜ் பெர்னார்ட் ஷா மற்றும் எச். ஜி. வெல்ஸ் போன்ற ஒத்த எண்ணம் கொண்ட எழுத்தாளர்களுடன் நட்பை வளர்த்தார், இந்த புத்தகத்தில் அவர்களின் செல்வாக்கை எளிதில் கவனிக்க முடியும். அவர் என்ன போதிக்கிறாரோ அதைத்தான் கடைப்பிடித்தார், அதனால் அவரது இலக்கிய வெற்றிகள் இருந்தபோதிலும், அவரது தொண்டு செயல்கள் அவரை திவால் நிலைக்கு கொண்டு சென்றன. இந்த அரசியல் நம்பிக்கைகள் புத்தகத்தில் முக்கியமாக காட்டப்பட்டுள்ளன. குழந்தைகள் தங்கள் சாகசங்களின் போது மறக்கமுடியாத கதாபாத்திரங்களை சந்திக்கிறார்கள், அவர்களில் பாபிலோனின் ராணி முக்கியமானவர், அவர் பின்னர் லண்டனில் அவர்களைச் சந்திக்க வரும்போது ஒரு பரபரப்பை ஏற்படுத்துகிறார். லண்டன் தொழிலாள வர்க்கத்தின் மோசமான வாழ்க்கை நிலைமைகளை பார்வையிடும் ராணி, தனது சொந்த பாபிலோனின் அடிமைகளுடன் ஒப்பிடும்போது அவர்கள் எவ்வளவு மோசமாக நடத்தப்படுகிறார்கள் என்று ஆச்சரியப்படுகிறார். அதேபோல், கற்பனை எதிர்காலம் - இது அவரது நண்பர் எச். ஜி. வெல்ஸுக்கு ஒரு கண் சிமிட்டலை கொண்டுள்ளது, "சிறந்த சீர்திருத்தவாதி" - பொது மக்களின் மகிழ்ச்சி, அக்கறை மற்றும் கல்வி ஆகியவற்றின் அடிப்படையில் ஒரு குறிப்பிடத்தக்க மாறுபாடு. புத்தகத்தின் மரபு மற்ற எழுத்தாளர்களின் படைப்புகளில் காணப்படுகிறது. குறிப்பாக, சி. எஸ். லூயிஸ் தனது நார்கினியாவின் நாளேடுகளில் பல கூறுகளை இணைத்தார்: குதிரை மற்றும் அவரது சிறுவனின் கலோர்மென் நாகரிகம் தாயத்துவின் பாபிலோனிலிருந்து பெரிதும் பெறப்படுகிறது, மேலும் மந்திரவாதியின் மருமகனில் ஜாடிஸ் என்ற வெள்ளை சூனியக்காரி லண்டனில் தனது குறுகிய தங்குமிடத்தின் போது குழப்பத்தை ஏற்படுத்துவது ராணியின் மேற்கூறிய வருகைக்கு நேரடி அஞ்சலியாகும். இந்த கதைகளின் வடிவம், ஒரு குழு மக்கள் தங்கள் பார்வையாளர்களை தொலைதூர கலாச்சாரங்களைப் பற்றி அறிய நேரம் மற்றும் இடத்தின் மூலம் சாகசங்களுக்கு அழைத்துச் செல்வது, பிரபலமான பிரிட்டிஷ் தொலைக்காட்சி தொடரான டாக்டர் ஹூவுக்கு ஒரு விசித்திரமான முன்னோடியாகும்.'}
+done chapter 1: 4 paragraphs, complete=True
+done chapter 2: 6 paragraphs, complete=True
+done chapter 3: 90 paragraphs, complete=True
+done chapter 4: 53 paragraphs, complete=True
+done chapter 5: 13 paragraphs, complete=True
+done chapter 6: 113 paragraphs, complete=True
+done chapter 7: 18 paragraphs, complete=True
+done chapter 8: 82 paragraphs, complete=True
+done chapter 9: 24 paragraphs, complete=True
+done chapter 10: 32 paragraphs, complete=True
+done chapter 11: 65 paragraphs, complete=True
+done chapter 12: 6 paragraphs, complete=True
+done chapter 13: 6 paragraphs, complete=True
+done chapter 14: 9 paragraphs, complete=True
+done chapter 15: 101 paragraphs, complete=True
+done chapter 16: 14 paragraphs, complete=True
+done chapter 17: 15 paragraphs, complete=True
+done chapter 18: 40 paragraphs, complete=True
+done chapter 19: 55 paragraphs, complete=True
+done chapter 20: 11 paragraphs, complete=True
+done chapter 21: 110 paragraphs, complete=True
+done chapter 22: 68 paragraphs, complete=True
+done chapter 23: 57 paragraphs, complete=True
+done chapter 24: 26 paragraphs, complete=True
+done chapter 25: 23 paragraphs, complete=True
+done chapter 26: 14 paragraphs, complete=True
+done chapter 27: 27 paragraphs, complete=True
+done chapter 28: 45 paragraphs, complete=True
+done chapter 29: 13 paragraphs, complete=True
+done chapter 30: 17 paragraphs, complete=True
+done chapter 31: 47 paragraphs, complete=True
+done chapter 32: 5 paragraphs, complete=True
+meta: {'title_ta': 'இளவரசியும் கோப்ளினும்', 'author_ta': 'ஜார்ஜ் மெக்டொனால்டு', 'about': 'இளவரசியும் பூதமும் சிறந்த பாரம்பரிய தேவதைக் கதைகளின் பாணியில் எழுதப்பட்ட ஒரு குழந்தைகளுக்கான கற்பனை நாவல் ஆகும். இளவரசி ஐரீன் ஒரு கோட்டை கோபுரத்தில் தனக்கு மட்டுமே செல்லக்கூடிய ஒரு பேய் உறவினரைக் கண்டுபிடிப்பது எளிய கதைக்களமாகும். ஒரு நாள் வெளியே நடந்து செல்லும்போது, கோட்டைக்கு அருகில் பூதங்கள் வசிக்கும் இடத்தின் அச்சுறுத்தலை அவள் சந்திக்கிறாள் - மேலும் கியூரி என்ற இளம் சுரங்கத் தொழிலாளியை ஒரு புதிய நண்பராகவும் சந்திக்கிறாள். பூதங்கள் தங்கள் தீய சதித்திட்டத்தை நிறைவேற்றுவதற்கு முன்பு அவளும் கியூரியும் அவர்களைத் தடுத்து நிறுத்த வேண்டும்.'}
 wrong-script paragraphs left: 0
