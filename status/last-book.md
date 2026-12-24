@@ -1,22 +1,12 @@
-# Add book: before-adam
+# Add book: the-incredulity-of-father-brown
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 22 paragraphs, complete=True
-done chapter 2: 23 paragraphs, complete=True
-done chapter 3: 28 paragraphs, complete=True
-done chapter 4: 29 paragraphs, complete=True
-done chapter 5: 26 paragraphs, complete=True
-done chapter 6: 20 paragraphs, complete=True
-done chapter 7: 22 paragraphs, complete=True
-done chapter 8: 32 paragraphs, complete=True
-done chapter 9: 26 paragraphs, complete=True
-done chapter 10: 21 paragraphs, complete=True
-done chapter 11: 20 paragraphs, complete=True
-done chapter 12: 22 paragraphs, complete=True
-done chapter 13: 24 paragraphs, complete=True
-done chapter 14: 18 paragraphs, complete=True
-done chapter 15: 22 paragraphs, complete=True
-done chapter 16: 27 paragraphs, complete=True
-done chapter 17: 26 paragraphs, complete=True
-done chapter 18: 15 paragraphs, complete=True
-meta: {'title_ta': 'ஆதமுக்கு முன்', 'author_ta': 'ஜாக் லண்டன்', 'about': '"பீஃபோர் ஆடம்" என்ற நாவலில், பெயரிடப்படாத ஒரு கதைசொல்லி, மனிதக் குரங்கிலிருந்து மனிதனாக மாறிய காலகட்டத்தில் வாழ்ந்த தனது மூதாதையர் ஒருவரின் வாழ்க்கையை விவரிக்கிறார். 20-ஆம் நூற்றாண்டின் முற்பகுதியில் எழுதப்பட்டு வெளியிடப்பட்ட இந்த நாவல், அறிவியல் இனவெறி மற்றும் இன நினைவாற்றல் போன்ற அக்காலத்திற்கு பொதுவான கருத்துக்களை முன்வைக்கிறது, மேலும் யூஜெனிக் சிந்தனையின் கூறுகளையும் கொண்டுள்ளது. இது இந்த படைப்பை அறிவியல் ரீதியாகவும் சமூக ரீதியாகவும் காலாவதியானதாக ஆக்குகிறது. இன்று, இந்த நாவல் ஜாக் லண்டனின் "கால் ஆஃப் தி வைல்ட்" மற்றும் "மார்ட்டின் ஈடன்" போன்ற மிகவும் வெற்றிகரமான படைப்புகளால் மறைக்கப்பட்டுள்ளது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 96 paragraphs, complete=True
+done chapter 2: 197 paragraphs, complete=True
+done chapter 3: 117 paragraphs, complete=True
+done chapter 4: 151 paragraphs, complete=True
+done chapter 5: 148 paragraphs, complete=True
+done chapter 6: 123 paragraphs, complete=True
+done chapter 7: 170 paragraphs, complete=True
+done chapter 8: 139 paragraphs, complete=True
+meta: {'title_ta': 'அப்பா பிரவுனின் விசுவாசமின்மை', 'author_ta': 'ஜி. கே. செஸ்டர்டன்', 'about': 'முழுநேர கத்தோலிக்க பாதிரியாரும், பகுதி நேர அமெச்சூர் துப்பறியும் நிபுணருமான ஃபாதர் பிரவுன், இந்த மூன்றாவது சிறுகதைத் தொகுப்பில் மீண்டும் வருகிறார். முதல் இரண்டு தொகுப்புகளைப் போலல்லாமல், இந்த முறை ஃபாதர் பிரவுன் தனியாகவே விசாரணையை மேற்கொள்கிறார்; அவருடைய உதவியாளரும், முன்னாள் குற்றவாளியுமான ஃப்ளாம்போவைக் காணவில்லை. ஒவ்வொரு கதையிலும் ஃபாதர் பிரவுன் ஒரு கொலையை (அவருடையது உட்பட!) தீர்க்க வேண்டியிருக்கிறது. மேலும், பல கதைகள் இயற்கைக்கு அப்பாற்பட்ட விஷயங்களையும் உள்ளடக்கியிருப்பதால், அதைப் பற்றி அவர் தனது எண்ணங்களை விரிவாகக் கூற போதுமான வாய்ப்பு உள்ளது. முதல் இரண்டு தொகுப்புகளைப் போலவே, செஸ்டர்டன் பெரும்பாலும் மர்மத்தை விட கதையின் ஒழுக்க நெறிமுறைகளில் அதிக அக்கறை காட்டுகிறார். பெரும்பாலான கதைகள் முன்பு தி பால் மால் இதழில் வெளியிடப்பட்டன, இருப்பினும் ஒன்று கேசெல்ஸ் இதழில் வெளிவந்தது, மற்றொன்று இந்தத் தொகுப்புக்காகவே எழுதப்பட்டது.'}
+wrong-script paragraphs left: 1
