@@ -1,48 +1,20 @@
-# Add book: lord-jim
+# Add book: at-the-earths-core
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 9 paragraphs, complete=True
-done chapter 2: 13 paragraphs, complete=True
-done chapter 3: 15 paragraphs, complete=True
-done chapter 4: 13 paragraphs, complete=True
-done chapter 5: 11 paragraphs, complete=True
-done chapter 6: 18 paragraphs, complete=True
-done chapter 7: 31 paragraphs, complete=True
-done chapter 8: 23 paragraphs, complete=True
-done chapter 9: 28 paragraphs, complete=True
-done chapter 10: 30 paragraphs, complete=True
-done chapter 11: 31 paragraphs, complete=True
-done chapter 12: 17 paragraphs, complete=True
-done chapter 13: 20 paragraphs, complete=True
-done chapter 14: 16 paragraphs, complete=True
-done chapter 15: 8 paragraphs, complete=True
-done chapter 16: 17 paragraphs, complete=True
-done chapter 17: 7 paragraphs, complete=True
-done chapter 18: 11 paragraphs, complete=True
-done chapter 19: 7 paragraphs, complete=True
-done chapter 20: 43 paragraphs, complete=True
-done chapter 21: 6 paragraphs, complete=True
-done chapter 22: 7 paragraphs, complete=True
-done chapter 23: 16 paragraphs, complete=True
-done chapter 24: 12 paragraphs, complete=True
-done chapter 25: 5 paragraphs, complete=True
-done chapter 26: 8 paragraphs, complete=True
-done chapter 27: 7 paragraphs, complete=True
-done chapter 28: 6 paragraphs, complete=True
-done chapter 29: 4 paragraphs, complete=True
-done chapter 30: 12 paragraphs, complete=True
-done chapter 31: 19 paragraphs, complete=True
-done chapter 32: 17 paragraphs, complete=True
-done chapter 33: 17 paragraphs, complete=True
-done chapter 34: 18 paragraphs, complete=True
-done chapter 35: 9 paragraphs, complete=True
-done chapter 36: 25 paragraphs, complete=True
-done chapter 37: 11 paragraphs, complete=True
-done chapter 38: 5 paragraphs, complete=True
-done chapter 39: 10 paragraphs, complete=True
-done chapter 40: 7 paragraphs, complete=True
-done chapter 41: 9 paragraphs, complete=True
-done chapter 42: 11 paragraphs, complete=True
-done chapter 43: 10 paragraphs, complete=True
-done chapter 44: 29 paragraphs, complete=True
-meta: {'title_ta': 'லார்ட் ஜிம்', 'author_ta': 'ஜோசப் கான்ராட்', 'about': 'லார்ட் ஜிம் முதன்முதலில் பிளாக்வுட்ஸ் இதழில் அக்டோபர் 1899 மற்றும் நவம்பர் 1900 க்கு இடையில் ஒரு தொடராக வெளியிடப்பட்டது. முழு புத்தகத்தின் முதல் பதிப்பு 1900 ஆம் ஆண்டில் வில்லியம் பிளாக்வுட் அண்ட் சன்ஸ் மூலம் வெளியிடப்பட்டது. படகு பாட்னா ஆபத்தில் இருக்கும்போது, அதன் குழுவில் ஒருவரான இளம் பிரிட்டிஷ் மாலுமி ஜிம் கப்பலை கைவிடுவதிலிருந்து கதை தொடங்குகிறது. இதன் விளைவாக ஜிம் நிலையான வேலைவாய்ப்பை அடைய முடியாமல் போகிறது. பின்னர் மார்க்லோ என்ற கேப்டன், தெற்கு கடலில் உள்ள ஒரு தொலைதூர தீவில் உள்ள சிறிய கிராமமான பாட்ஸனில் தனது எதிர்காலத்தைக் கண்டுபிடிக்க பரிந்துரைக்கிறார். அங்கு அவர் தீவு மக்களின் மரியாதையைப் பெறுகிறார், மேலும் "லார்ட் ஜிம்" என்று அழைக்கப்படுகிறார். 1880 ஆம் ஆண்டில் எஸ்.எஸ். ஜெட்டா கைவிடப்பட்டதை அடிப்படையாகக் கொண்டு படகின் குழுவினரால் பாட்னா கைவிடப்பட்டதாகக் கூறப்படுகிறது. லார்ட் ஜிம் காலனித்துவம், வீர கனவுகள், குற்ற உணர்வு, தோல்வி மற்றும் மீட்பு போன்ற பிரச்சினைகளை ஆராய்கிறார். கேப்டன் மார்க்லோ மற்றும் பல கதாபாத்திரங்கள் கதாநாயகனின் பல கண்ணோட்டங்களை வழங்கும் அசாதாரணமான கதை அமைப்புடன் புத்தகம் குறிப்பிடத்தக்கது. அவர்களின் வளமான விளக்கமான கண்ணோட்டங்களின் படிப்படியான உருவாக்கம் ஜிம்மின் உள் வாழ்க்கையின் சில காட்சிகளை வழங்குகிறது, ஆனால் இறுதியில் அவரை அறியமுடியாதவராக விட்டுவிடுகிறது.'}
-wrong-script paragraphs left: 3
+done chapter 1: 12 paragraphs, complete=True
+done chapter 2: 63 paragraphs, complete=True
+done chapter 3: 61 paragraphs, complete=True
+done chapter 4: 38 paragraphs, complete=True
+done chapter 5: 53 paragraphs, complete=True
+done chapter 6: 50 paragraphs, complete=True
+done chapter 7: 33 paragraphs, complete=True
+done chapter 8: 31 paragraphs, complete=True
+done chapter 9: 72 paragraphs, complete=True
+done chapter 10: 35 paragraphs, complete=True
+done chapter 11: 85 paragraphs, complete=True
+done chapter 12: 25 paragraphs, complete=True
+done chapter 13: 25 paragraphs, complete=True
+done chapter 14: 25 paragraphs, complete=True
+done chapter 15: 116 paragraphs, complete=True
+done chapter 16: 59 paragraphs, complete=True
+meta: {'title_ta': 'பூமியின் மையத்தில்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': '1914 ஆம் ஆண்டில் வெளியிடப்பட்ட "பூமியின் மையத்தில்", எட்கர் ரைஸ் பர்ரோஸ் எழுதிய அறிவியல் புனைகதை நாவல்களின் வரிசையில் முதலாவது. இது ஒரு வெற்று பூமியின் உள்ளே எழுதப்பட்டது. அதில் ஒரு "சூரியன்" உள்ளது, அது பெல்லூசிடார் என்று அழைக்கப்படுகிறது. இந்த சூழ்நிலை சாத்தியமற்றதாக இருந்தாலும், பர்ரோஸ் தனது செவ்வாய் கிரகத் தொடரில் உள்ள அற்புதமான செவ்வாய் கிரக பதிப்பிற்கு கூடுதலாக, மற்றொரு வேற்று கிரகச் சூழலில் வீர சாகசங்களை உருவாக்க இது அவருக்கு சுதந்திரம் அளித்தது. கதையின் நாயகன் டேவிட் இன்னெஸ், ஒரு வயதான மனிதர் பெர்ரியால் தனது கண்டுபிடிப்பான "இயந்திர நிலத்தடி சுரங்கத் தொழிலாளிக்கு" நிதியளிக்கவும், பின்னர் அதை சோதிக்கவும் பணியமர்த்தப்படுகிறார். துரதிர்ஷ்டவசமாக சக்திவாய்ந்த சுரங்க இயந்திரம் இயங்கத் தொடங்கியவுடன், அதைத் திருப்ப முடியாது, மேலும் இருவரும் பூமியின் மேலோட்டத்தில் ஆழமாகத் தோண்டிக் கொண்டே இருக்கிறார்கள். அவர்கள் மூச்சுத் திணறி இறப்பதற்குப் பதிலாக அல்லது வெப்பம் அதிகரிப்பதால் இறப்பதற்குப் பதிலாக, பூமியின் உள்ளே ஒரு வெற்று ஓட்டைக்குள் அவர்கள் வெளிவருகிறார்கள். இந்த உலகம் வரலாற்றுக்கு முந்தைய உயிரினங்கள், பழமையான மனிதர்கள், அறிவார்ந்த கொரில்லாக்கள் மற்றும் இந்த நிலத்தின் தலைவர்களான மிக உயர்ந்த அறிவார்ந்த டெரோசார்கள் ஆகியவற்றால் நிரம்பியுள்ளது. டேவிட் மற்றும் பெர்ரி இந்த உயிரினங்களால் பிடிக்கப்படுகிறார்கள், மேலும் பல சாகசங்கள் நடக்கின்றன.'}
+wrong-script paragraphs left: 0
