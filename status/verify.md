@@ -13,6 +13,7 @@
 | [இரு நகரங்களின் கதை](verify/a-tale-of-two-cities.md) | 3258 | 151 | 65 | 95 | 0.78 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 55 | 0.81 |
+| [ஆக்னஸ் கிரே](verify/agnes-grey.md) | 988 | 41 | 7 | 34 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [ஆலன் குவாட்டர்மெயின்](verify/allan-quatermain.md) | 1101 | 20 | 10 | 10 | 0.82 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
@@ -41,7 +42,9 @@
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
 | [உரைகள்](verify/discourses-george-long.md) | 459 | 12 | 6 | 6 | 0.82 |
 | [டோரியன் கிரேவின் சித்திரம்](verify/dorian-gray.md) | 1499 | 23 | 6 | 18 | 0.85 |
+| [டோரதியும் ஓஸின் மந்திரவாதியும்](verify/dorothy-and-the-wizard-in-oz.md) | 1291 | 13 | 8 | 7 | 0.83 |
 | [டிராகுலா](verify/dracula.md) | 1968 | 35 | 19 | 0 | 0.83 |
+| [எம்மா](verify/emma.md) | 2318 | 55 | 34 | 24 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [ஆரவாரத்திலிருந்து வெகுதூரம்](verify/far-from-the-madding-crowd.md) | 3404 | 165 | 79 | 93 | 0.78 |
@@ -104,6 +107,7 @@
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
+| [ஊதாப் புல்வெளியின் குதிரை வீரர்கள்](verify/riders-of-the-purple-sage.md) | 2276 | 43 | 19 | 28 | 0.81 |
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
 | [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
 | [ஸ்காரமூஷ்](verify/scaramouche.md) | 3217 | 121 | 66 | 61 | 0.78 |
@@ -126,6 +130,7 @@
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
+| [ஓஸின் மரகத நகரம்](verify/the-emerald-city-of-oz.md) | 1743 | 36 | 22 | 14 | 0.83 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 0 | 0.78 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
@@ -186,6 +191,7 @@
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
+| [துவியா, செவ்வாயின் இளவரசி](verify/thuvia-maid-of-mars.md) | 1294 | 69 | 37 | 37 | 0.74 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
 | [அடிமைத்தனத்திலிருந்து விடுதலை](verify/up-from-slavery.md) | 604 | 10 | 4 | 6 | 0.87 |
@@ -194,4 +200,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 265849 | 6785 | 3303 | 3603 | |
+| **மொத்தம்** | 275759 | 7042 | 3430 | 3747 | |

@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ✅ **எம்மா** (emma) published: 2318 paragraphs, 24 still suspect
+- ✅ **ஊதாப் புல்வெளியின் குதிரை வீரர்கள்** (riders-of-the-purple-sage) published: 2276 paragraphs, 28 still suspect
+- ⏸️ **ஆக்னஸ் கிரே** (agnes-grey) held back: 34 of 988 paragraphs still suspect (3.4%)
+- ✅ **ஓஸின் மரகத நகரம்** (the-emerald-city-of-oz) published: 1743 paragraphs, 14 still suspect
+- ✅ **துவியா, செவ்வாயின் இளவரசி** (thuvia-maid-of-mars) published: 1294 paragraphs, 37 still suspect
+- ✅ **டோரதியும் ஓஸின் மந்திரவாதியும்** (dorothy-and-the-wizard-in-oz) published: 1291 paragraphs, 7 still suspect
+
+## 2026-12-24
 - ✅ **ஆரவாரத்திலிருந்து வெகுதூரம்** (far-from-the-madding-crowd) published: 3404 paragraphs, 93 still suspect
 - ✅ **813** (813) published: 5120 paragraphs, 105 still suspect
 - ✅ **டாக்டர் டூலிட்டிலின் பயணங்கள்** (the-voyages-of-doctor-dolittle) published: 1654 paragraphs, 14 still suspect
