@@ -1,14 +1,39 @@
-# Add book: the-hollow-needle
+# Add book: the-sea-hawk
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 299 paragraphs, complete=True
-done chapter 2: 256 paragraphs, complete=True
-done chapter 3: 267 paragraphs, complete=True
-done chapter 4: 198 paragraphs, complete=True
-done chapter 5: 190 paragraphs, complete=True
-done chapter 6: 204 paragraphs, complete=True
-done chapter 7: 219 paragraphs, complete=True
-done chapter 8: 132 paragraphs, complete=True
-done chapter 9: 179 paragraphs, complete=True
-done chapter 10: 309 paragraphs, complete=True
-meta: {'title_ta': 'உள்ளீடற்ற ஊசி', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': "இந்த முதல் முழு நீள ஆர்சென் லுபின் நாவலில், அந்த ஜென்டில்மேன் திருடன் நாவலின் பெரும்பகுதிக்கு ஒரு மர்மமான நபராகவே இருக்கிறார், ஒரு மறைமுக நோக்கத்துடன் சட்டத்திற்கு அப்பாற்பட்டு இரண்டு அடிகள் வேலை செய்கிறார். இந்த எதிர்நாயகனுக்கு எதிராகப் போராட, லெப்லாங்க், ஐசிடோர் பௌட்ரேலெட்டை அறிமுகப்படுத்துகிறார், அவர் ஒரு அற்புதமான பள்ளி மாணவர் துப்பறிவாளர். பழைய எதிரிகளான துப்பறிவாளர் கனிமார்ட் மற்றும் (பதிப்புரிமையை மீறும் பெயர் மாற்றத்தில்) ஹெர்லாக் ஷோம்ஸ் ஆகியோரும் தோன்றுகிறார்கள். லுபினின் நோக்கங்களின் அடிப்பகுதிக்குச் செல்ல ஐசிடோர் முயற்சிக்கும்போது, ஏற்படும் மன உறுதிப் போராட்டம் அவரை கிராமப்புற பிரான்ஸ் வழியாக இழுக்கிறது. தி ஹாலோ நீடில் முதலில் 1908 முதல் 1909 வரை ஜெ சாய்ஸ் டூட் இதழில் தொடராக வெளியிடப்பட்டது, மேலும் 1910 இல் ஆங்கிலத்தில் மொழிபெயர்க்கப்பட்டது. ஆர்சென் லுபின் மேலும் பல கதைகள் மற்றும் நாடகங்களில் நடித்தார், மேலும் இந்த கதையின் நேரடி தொடர்ச்சியான லே செகண்ட் விசேஜ் டி'ஆர்சென் லுபின், பியர் பொய்லியோ மற்றும் பியர் அய்ராட் ஆகியோரால் 1975 இல் எழுதப்பட்டது."}
-wrong-script paragraphs left: 10
+done chapter 1: 6 paragraphs, complete=True
+done chapter 2: 75 paragraphs, complete=True
+done chapter 3: 87 paragraphs, complete=True
+done chapter 4: 68 paragraphs, complete=True
+done chapter 5: 75 paragraphs, complete=True
+done chapter 6: 82 paragraphs, complete=True
+done chapter 7: 110 paragraphs, complete=True
+done chapter 8: 50 paragraphs, complete=True
+done chapter 9: 75 paragraphs, complete=True
+done chapter 10: 45 paragraphs, complete=True
+done chapter 11: 66 paragraphs, complete=True
+done chapter 12: 25 paragraphs, complete=True
+done chapter 13: 87 paragraphs, complete=True
+done chapter 14: 56 paragraphs, complete=True
+done chapter 15: 67 paragraphs, complete=True
+done chapter 16: 67 paragraphs, complete=True
+done chapter 17: 98 paragraphs, complete=True
+done chapter 18: 84 paragraphs, complete=True
+done chapter 19: 168 paragraphs, complete=True
+done chapter 20: 162 paragraphs, complete=True
+done chapter 21: 116 paragraphs, complete=True
+done chapter 22: 108 paragraphs, complete=True
+done chapter 23: 78 paragraphs, complete=True
+done chapter 24: 62 paragraphs, complete=True
+done chapter 25: 83 paragraphs, complete=True
+done chapter 26: 34 paragraphs, complete=True
+done chapter 27: 100 paragraphs, complete=True
+done chapter 28: 107 paragraphs, complete=True
+done chapter 29: 68 paragraphs, complete=True
+done chapter 30: 58 paragraphs, complete=True
+done chapter 31: 101 paragraphs, complete=True
+done chapter 32: 60 paragraphs, complete=True
+done chapter 33: 83 paragraphs, complete=True
+done chapter 34: 139 paragraphs, complete=True
+done chapter 35: 45 paragraphs, complete=True
+meta: {'title_ta': 'கடல் பருந்து', 'author_ta': 'ரஃபேல் சபாத்தினி', 'about': 'ஓய்வுபெற்ற மாலுமியான சர் ஆலிவர் ட்ரெசிலியன், கார்ன்வாலில் தனது ஒன்றுவிட்ட சகோதரர் லியோனலுடன் வசிக்கிறார். ஆலிவரின் காதலியான ரோசமண்டின் சகோதரனை லியோனல் கொன்ற பிறகு, ஆலிவர் தான் அந்த கொலையைச் செய்ததாகக் கருதி அவனைப் பாதுகாக்கிறார். ஆலிவர் ஒரு நாள் தன்னை வெளிப்படுத்திவிடுவார் என்று லியோனல் பயந்து, ஆலிவரை கடத்தி அடிமைத்தனத்தில் விடுகிறான். ஆலிவரின் கப்பல் முஸ்லீம் கடற்கொள்ளையர்களால் தாக்கப்படும்போது, ஆலிவர் அவர்களுடன் சேர்ந்து இஸ்லாத்தை ஏற்று தனது விடுதலையை மீண்டும் பெறுகிறார். இறுதியில் அவர் தலைவரின் வலது கரமாக உயர்ந்து, சாகர்-எல்-பஹர் ("கடலின் பருந்து") என்ற பட்டத்தைப் பெறுகிறார். கடற்கொள்ளையர்களுடன் அவர் வெற்றி பெற்றாலும், தனக்கு இழைக்கப்பட்ட அநீதிகளை ஆலிவர் ஒருபோதும் மறப்பதில்லை, மேலும் வாய்ப்பு கிடைக்கும்போது, லியோனலிடம் பழிவாங்கவும், ரோசமண்டின் இதயத்தை மீண்டும் பெறவும் அவர் திட்டமிடுகிறார். சபாத்தினி மட்டுமே எழுதக்கூடிய ஒரு பிரம்மாண்டமான, துணிச்சலான சாகசம் பின்வருமாறு. தி சீ ஹாக் இரண்டு திரைப்படங்களுக்கு உத்வேகம் அளித்தது, அவற்றில் சமீபத்தியது 1940 இல் திரையிடப்பட்டது, அதில் எர்ரோல் ஃப்ளின் நடித்தார்.'}
+wrong-script paragraphs left: 0
