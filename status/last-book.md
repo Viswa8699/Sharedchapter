@@ -1,16 +1,66 @@
-# Add book: the-food-of-the-gods
+# Add book: the-mysterious-island-stephen-w-white
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 47 paragraphs, complete=True
-done chapter 2: 212 paragraphs, complete=True
-done chapter 3: 349 paragraphs, complete=True
-done chapter 4: 229 paragraphs, complete=True
-done chapter 5: 56 paragraphs, complete=True
-done chapter 6: 140 paragraphs, complete=True
-done chapter 7: 83 paragraphs, complete=True
-done chapter 8: 127 paragraphs, complete=True
-done chapter 9: 184 paragraphs, complete=True
-done chapter 10: 94 paragraphs, complete=True
-done chapter 11: 169 paragraphs, complete=True
-done chapter 12: 142 paragraphs, complete=True
-meta: {'title_ta': 'தெய்வங்களின் உணவு', 'author_ta': 'ஹெச். ஜி. வெல்ஸ்', 'about': 'இருபதாம் நூற்றாண்டின் தொடக்கத்தில், இரண்டு விஞ்ஞானிகள் தாவரங்கள் மற்றும் விலங்குகளின் தொடர்ச்சியான வளர்ச்சியை ஊக்குவிக்கும் ஒரு பொருளை உருவாக்குகிறார்கள். ஒரு சோதனை பண்ணையில் கோழிகளுக்கு அதை பரிசோதிக்கும்போது, "கடவுள்களின் உணவு" கவனக்குறைவாக சிதறடிக்கப்படுகிறது, இதன் விளைவாக ராட்சத பூச்சிகள், ராட்சத எலிகள் மற்றும் பல உருவாகின்றன. கவலைப்படும் பெற்றோர்கள் அதை நோய்வாய்ப்பட்ட குழந்தைகளுக்கு கொடுக்கும்போது, அது ராட்சத மனிதர்களின் இனத்தை உருவாக்குகிறது. சமூகம் மற்றும் ஒரு கண்டுபிடிப்பு அல்லது கண்டுபிடிப்பு அதை எவ்வாறு புரட்டிப் போட முடியும் என்பது பற்றிய இந்த சற்று பகடி பார்வையில் பல நகைச்சுவையான விஷயங்கள் இருந்தாலும், புத்தகம் மிகவும் தீவிரமான மற்றும் சிந்தனைமிக்க குறிப்பில் முடிவடைகிறது, மேலும் முதலாளித்துவத்தின் கைகளில் கட்டுப்பாடற்ற தொழில்நுட்பத்திற்கு எதிரான எச்சரிக்கையையும் உள்ளடக்கியது. ஒரு கொந்தளிப்பான அரசியல்வாதி எவ்வாறு வித்தியாசமானவர்கள் மீது வெறுப்பை எளிதில் தூண்ட முடியும் என்பதையும் இது சுட்டிக்காட்டுகிறது. இந்த புத்தகம் அதன் முழு தலைப்பான, கடவுள்களின் உணவு மற்றும் அது எப்படி பூமிக்கு வந்தது என்ற பெயரில் 1904 இல் வெளியிடப்பட்டது, மேலும் இது பல திரைப்படங்கள் மற்றும் காமிக் புத்தகங்களுக்கு அடிப்படையாக இருந்து வருகிறது.'}
-wrong-script paragraphs left: 1
+done chapter 1: 48 paragraphs, complete=True
+done chapter 2: 49 paragraphs, complete=True
+done chapter 3: 49 paragraphs, complete=True
+done chapter 4: 58 paragraphs, complete=True
+done chapter 5: 74 paragraphs, complete=True
+done chapter 6: 37 paragraphs, complete=True
+done chapter 7: 73 paragraphs, complete=True
+done chapter 8: 82 paragraphs, complete=True
+done chapter 9: 108 paragraphs, complete=True
+done chapter 10: 43 paragraphs, complete=True
+done chapter 11: 65 paragraphs, complete=True
+done chapter 12: 53 paragraphs, complete=True
+done chapter 13: 62 paragraphs, complete=True
+done chapter 14: 64 paragraphs, complete=True
+done chapter 15: 49 paragraphs, complete=True
+done chapter 16: 61 paragraphs, complete=True
+done chapter 17: 70 paragraphs, complete=True
+done chapter 18: 74 paragraphs, complete=True
+done chapter 19: 34 paragraphs, complete=True
+done chapter 20: 53 paragraphs, complete=True
+done chapter 21: 52 paragraphs, complete=True
+done chapter 22: 86 paragraphs, complete=True
+done chapter 23: 92 paragraphs, complete=True
+done chapter 24: 78 paragraphs, complete=True
+done chapter 25: 63 paragraphs, complete=True
+done chapter 26: 66 paragraphs, complete=True
+done chapter 27: 101 paragraphs, complete=True
+done chapter 28: 97 paragraphs, complete=True
+done chapter 29: 53 paragraphs, complete=True
+done chapter 30: 34 paragraphs, complete=True
+done chapter 31: 86 paragraphs, complete=True
+done chapter 32: 86 paragraphs, complete=True
+done chapter 33: 51 paragraphs, complete=True
+done chapter 34: 104 paragraphs, complete=True
+done chapter 35: 74 paragraphs, complete=True
+done chapter 36: 84 paragraphs, complete=True
+done chapter 37: 84 paragraphs, complete=True
+done chapter 38: 112 paragraphs, complete=True
+done chapter 39: 99 paragraphs, complete=True
+done chapter 40: 80 paragraphs, complete=True
+done chapter 41: 86 paragraphs, complete=True
+done chapter 42: 78 paragraphs, complete=True
+done chapter 43: 67 paragraphs, complete=True
+done chapter 44: 66 paragraphs, complete=True
+done chapter 45: 48 paragraphs, complete=True
+done chapter 46: 77 paragraphs, complete=True
+done chapter 47: 53 paragraphs, complete=True
+done chapter 48: 69 paragraphs, complete=True
+done chapter 49: 71 paragraphs, complete=True
+done chapter 50: 19 paragraphs, complete=True
+done chapter 51: 68 paragraphs, complete=True
+done chapter 52: 48 paragraphs, complete=True
+done chapter 53: 51 paragraphs, complete=True
+done chapter 54: 86 paragraphs, complete=True
+done chapter 55: 92 paragraphs, complete=True
+done chapter 56: 35 paragraphs, complete=True
+done chapter 57: 131 paragraphs, complete=True
+done chapter 58: 82 paragraphs, complete=True
+done chapter 59: 87 paragraphs, complete=True
+done chapter 60: 101 paragraphs, complete=True
+done chapter 61: 80 paragraphs, complete=True
+done chapter 62: 52 paragraphs, complete=True
+meta: {'title_ta': 'மர்மத் தீவு', 'author_ta': 'ஜூல்ஸ் வெர்ன்', 'about': '"மர்மமான தீவு" என்பது உள்நாட்டுப் போரிலிருந்து தப்பிக்க முயன்று, ஒரு வெப்பக் காற்று பலூனில் ஏறி பசிபிக் பெருங்கடலில் எங்கோ ஒரு பாலைவனத் தீவில் விபத்துக்குள்ளாகும் ஐந்து அமெரிக்கர்களின் கதையைச் சொல்கிறது. வெர்ன், ராபின்சன் க்ரூஸோ மற்றும் தி ஸ்விஸ் ஃபேமிலி ராபின்சன் போன்ற படைப்புகளால் பெரிதும் ஈர்க்கப்பட்டார், மேலும் அந்த செல்வாக்கு பொறியியல் திறமை மற்றும் சாகசம் நிறைந்த இந்த நாவலில் பிரகாசமாக ஒளிர்கிறது. வெர்ன் தப்பித்தவர்களுக்கு மிகையான புத்திசாலித்தனத்தையும், அதிர்ஷ்டவசமாக அமைக்கப்பட்ட பல வளங்களையும் வழங்குகிறார், அவை நவீன வாசகர்களுக்கு அந்தத் தீவை அவர்கள் எந்த அளவிற்கு அடக்குகிறார்கள் என்பது வேடிக்கையாக இருக்கலாம். இருந்தபோதிலும், இந்தத் தீவில் சாகசக்காரர்கள் தீர்க்க உண்மையான மர்மங்கள் உள்ளன. "மர்மமான தீவு" என்ற புத்தகத்தின் நிலையான மொழிபெயர்ப்பு 1875 இல் தயாரிக்கப்பட்டது, மேலும் இது W. H. G. கிங்ஸ்டனுக்குக் காரணம் கூறப்படுகிறது. அதன் புகழ் இருந்தபோதிலும், உரையின் முக்கியமான பகுதிகளைச் சுருக்கி, பாவுட்லரைஸ் செய்ததற்காக இது பரவலாக விமர்சிக்கப்படுகிறது. இங்கே வழங்கப்பட்ட மொழிபெயர்ப்பு, ஸ்டீபன் W. வைட் என்பவரால் 1876 இல் தயாரிக்கப்பட்டது, இது சில பகுதிகளைச் சுருக்கியிருந்தாலும், மிகவும் துல்லியமான மொழிபெயர்ப்பாகக் கருதப்படுகிறது.'}
+wrong-script paragraphs left: 0
