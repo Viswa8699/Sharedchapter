@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 39
 title_en: "Vermland and Dalsland"
-title_ta: "வெர்ம்லாண்ட் மற்றும் டால்ஸ்லாண்ட்"
+title_ta: "வெர்ம்லாந்தும் டால்ஸ்லாந்தும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வெர்ம்லாண்ட் மற்றும் டால்ஸ்லாண்ட்
+# வெர்ம்லாந்தும் டால்ஸ்லாந்தும்
 
 அக்டோபர் ஐந்தாம் தேதி புதன்கிழமை.
 

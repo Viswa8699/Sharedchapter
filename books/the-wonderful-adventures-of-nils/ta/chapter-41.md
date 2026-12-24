@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 41
 title_en: "The Journey to Vemminghög"
-title_ta: "வெம்மிங்கோக் பயணம்"
+title_ta: "வெம்மென்ஹோக் பயணம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வெம்மிங்கோக் பயணம்
+# வெம்மென்ஹோக் பயணம்
 
 நவம்பர் மூன்றாம் தேதி, வியாழக்கிழமை.
 

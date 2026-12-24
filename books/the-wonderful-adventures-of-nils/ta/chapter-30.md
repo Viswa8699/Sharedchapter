@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 30
 title_en: "On Over Gästrikland"
-title_ta: "ஓவர் காஸ்ட்ரிக்லாண்ட்"
+title_ta: "யெஸ்ட்ரிக்லாந்தின் மேல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஓவர் காஸ்ட்ரிக்லாண்ட்
+# யெஸ்ட்ரிக்லாந்தின் மேல்
 
 புதன்கிழமை, ஜூன் பதினைந்து.
 

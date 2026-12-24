@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 20
 title_en: "Ulvåsa-Lady"
-title_ta: "உல்வாசா-பெண்"
+title_ta: "உல்வோசா சீமாட்டி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உல்வாசா-பெண்
+# உல்வோசா சீமாட்டி
 
 வெள்ளிக்கிழமை, ஏப்ரல் இருபத்தி இரண்டாவது.
 

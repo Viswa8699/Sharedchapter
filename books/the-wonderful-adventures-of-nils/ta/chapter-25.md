@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 25
 title_en: "Thumbietot and the Bears"
-title_ta: "தும்பியெட்டையும் கரடிகளையும்"
+title_ta: "தம்பியேட்டாட்டும் கரடிகளும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தும்பியெட்டையும் கரடிகளையும்
+# தம்பியேட்டாட்டும் கரடிகளும்
 
 வியாழக்கிழமை, ஏப்ரல் இருபத்தி எட்டாம் தேதி.
 

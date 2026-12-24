@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 33
 title_en: "A Morning in Ångermanland"
-title_ta: "ஆங்கர்மேன்லாந்தில் ஒரு காலை"
+title_ta: "ஓங்கர்மான்லாந்தில் ஒரு காலை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆங்கர்மேன்லாந்தில் ஒரு காலை
+# ஓங்கர்மான்லாந்தில் ஒரு காலை
 
 ஜூன் பதினெட்டாம் தேதி சனிக்கிழமை.
 

@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 13
 title_en: "Little Karl’s Island"
-title_ta: "லிட்டில் கார்ல்ஸ் தீவு"
+title_ta: "குட்டி கார்ல் தீவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# லிட்டில் கார்ல்ஸ் தீவு
+# குட்டி கார்ல் தீவு
 
 வெள்ளிக்கிழமை, ஏப்ரல் எட்டாம் தேதி.
 

@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 11
 title_en: "Öland’s Southern Point"
-title_ta: "ஓலாண்டின் தெற்கு முனை"
+title_ta: "ஓலாந்தின் தெற்கு முனை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஓலாண்டின் தெற்கு முனை
+# ஓலாந்தின் தெற்கு முனை
 
 ஏப்ரல் மூன்றாம் தேதி முதல் ஆறாம் தேதி வரை.
 

@@ -2,13 +2,13 @@
 book: "the-four-just-men"
 chapter: 9
 title_en: "The Pocketbook"
-title_ta: "பக்கெட் புக்"
+title_ta: "குறிப்புப் புத்தகம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பக்கெட் புக்
+# குறிப்புப் புத்தகம்
 
 இறுதி எச்சரிக்கை சுருக்கமாகவும், குறிக்கோள் சார்ந்ததாகவும் இருந்தது:
 

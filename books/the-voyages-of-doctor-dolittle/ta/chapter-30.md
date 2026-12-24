@@ -2,13 +2,13 @@
 book: "the-voyages-of-doctor-dolittle"
 chapter: 30
 title_en: "Goodbye!"
-title_ta: "போ!"
+title_ta: "போய் வருகிறோம்!"
 model: ""
 test: false
 fixed: 0
 ---
 
-# போ!
+# போய் வருகிறோம்!
 
 அதற்கு இரண்டு நாட்களுக்குப் பிறகு நாங்கள் புறப்படுவதற்குத் தயாராக இருந்தோம்.
 

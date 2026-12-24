@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 8
 title_en: "By Ronneby River"
-title_ta: "ரோனெபி ஆற்றின் அருகில்"
+title_ta: "ரோனெபி ஆற்றருகில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ரோனெபி ஆற்றின் அருகில்
+# ரோனெபி ஆற்றருகில்
 
 வெள்ளிக்கிழமை, ஏப்ரல் முதல்.
 

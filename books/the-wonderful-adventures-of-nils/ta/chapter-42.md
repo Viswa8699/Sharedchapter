@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 42
 title_en: "Home at Last"
-title_ta: "வீடு சேர்ந்தது"
+title_ta: "கடைசியில் வீடு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வீடு சேர்ந்தது
+# கடைசியில் வீடு
 
 செவ்வாய்க்கிழமை, நவம்பர் எட்டாம் தேதி.
 

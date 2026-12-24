@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 43
 title_en: "The Parting with the Wild Geese"
-title_ta: "காட்டு வாத்துகளுடன் பிரிதல்"
+title_ta: "காட்டு வாத்துகளிடமிருந்து பிரிவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காட்டு வாத்துகளுடன் பிரிதல்
+# காட்டு வாத்துகளிடமிருந்து பிரிவு
 
 புதன்கிழமை, நவம்பர் ஒன்பதாவது.
 

@@ -2,13 +2,13 @@
 book: "the-voyages-of-doctor-dolittle"
 chapter: 28
 title_en: "Destiny and Destination"
-title_ta: "விதியும் இலக்கும்"
+title_ta: "விதியும் சேருமிடமும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# விதியும் இலக்கும்
+# விதியும் சேருமிடமும்
 
 நாங்க ரெண்டு பேரும் கண் திறந்துட்டு, எங்க போகணும்னு ஆர்வத்துல தலையில அடிச்சுக்கிட்டு, குனிஞ்சு பாத்துட்டோம்.
 

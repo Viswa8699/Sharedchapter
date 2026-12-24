@@ -2,13 +2,13 @@
 book: "the-voyages-of-doctor-dolittle"
 chapter: 25
 title_en: "The Purple Bird-of-Paradise"
-title_ta: "ஊதாப் பரடைப் பறவை"
+title_ta: "ஊதா நிறச் சொர்க்கப் பறவை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஊதாப் பரடைப் பறவை
+# ஊதா நிறச் சொர்க்கப் பறவை
 
 போலினீசியா எங்களுக்காக வீட்டு வாசல்ல காத்துட்டு இருந்தா. அவள பாத்தா ஏதோ முக்கியமான நியூஸ் இருக்குன்னு தெரிஞ்சுது.
 

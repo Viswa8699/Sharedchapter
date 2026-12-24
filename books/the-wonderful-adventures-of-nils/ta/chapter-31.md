@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 31
 title_en: "A Day in Hälsingland"
-title_ta: "ஹால்சிங்லாந்தில் ஒரு நாள்"
+title_ta: "ஹெல்சிங்லாந்தில் ஒரு நாள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஹால்சிங்லாந்தில் ஒரு நாள்
+# ஹெல்சிங்லாந்தில் ஒரு நாள்
 
 ஜூன் பதினாறாம் தேதி வியாழக்கிழமை.
 

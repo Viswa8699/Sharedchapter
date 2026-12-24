@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 18
 title_en: "From Taberg to Huskvarna"
-title_ta: "தபர்கிலிருந்து ஹஸ்க்வர்னா வரை"
+title_ta: "தாபெர்கிலிருந்து ஹுஸ்க்வர்னா வரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தபர்கிலிருந்து ஹஸ்க்வர்னா வரை
+# தாபெர்கிலிருந்து ஹுஸ்க்வர்னா வரை
 
 வெள்ளிக்கிழமை, ஏப்ரல் பதினைந்து.
 

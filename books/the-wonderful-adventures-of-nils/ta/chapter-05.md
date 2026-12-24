@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 5
 title_en: "The Great Crane Dance on Kullaberg"
-title_ta: "குல்லாபெர்க் பெருங் கொக்கு நடனம்"
+title_ta: "குல்லாபெர்க்கில் கொக்குகளின் மாபெரும் நடனம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# குல்லாபெர்க் பெருங் கொக்கு நடனம்
+# குல்லாபெர்க்கில் கொக்குகளின் மாபெரும் நடனம்
 
 மார்ச் இருபத்தி ஒன்பதாம் தேதி செவ்வாய்க்கிழமை.
 

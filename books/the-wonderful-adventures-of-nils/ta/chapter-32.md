@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 32
 title_en: "In Medelpad"
-title_ta: "மேடல்படில்"
+title_ta: "மெடல்பாட்டில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மேடல்படில்
+# மெடல்பாட்டில்
 
 வெள்ளிக்கிழமை, ஜூன் பதினேழாம் தேதி.
 

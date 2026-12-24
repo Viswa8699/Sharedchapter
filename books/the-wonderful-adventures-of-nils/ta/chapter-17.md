@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 17
 title_en: "The Old Peasant Woman"
-title_ta: "மூதாட்டிப் பாட்டி"
+title_ta: "வயதான குடியானவப் பெண்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மூதாட்டிப் பாட்டி
+# வயதான குடியானவப் பெண்
 
 ஏப்ரல் பதினான்காம் தேதி, வியாழக்கிழமை.
 

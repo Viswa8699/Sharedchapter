@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 38
 title_en: "Legends from Härjedalen"
-title_ta: "ஹர்ஜெடலன் புராணங்கள்"
+title_ta: "ஹெர்யெடாலன் புராணக் கதைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஹர்ஜெடலன் புராணங்கள்
+# ஹெர்யெடாலன் புராணக் கதைகள்
 
 செவ்வாய்க்கிழமை, அக்டோபர் நான்காம் தேதி.
 

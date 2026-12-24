@@ -2,13 +2,13 @@
 book: "the-voyages-of-doctor-dolittle"
 chapter: 34
 title_en: "The Bed-Maker of Monteverde"
-title_ta: "மாண்டேவெர்டே படுக்கை-செய்வோர்"
+title_ta: "மான்டேவெர்டேயின் கட்டில் செய்பவர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மாண்டேவெர்டே படுக்கை-செய்வோர்
+# மான்டேவெர்டேயின் கட்டில் செய்பவர்
 
 நாங்கள் மூன்று நாட்கள் கபா பிளாங்கா தீவுகளில் தங்கியிருந்தோம்.
 

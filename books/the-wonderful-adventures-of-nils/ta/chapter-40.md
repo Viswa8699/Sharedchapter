@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 40
 title_en: "The Treasure on the Island"
-title_ta: "தீவில் புதையல்"
+title_ta: "தீவில் ஒரு புதையல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தீவில் புதையல்
+# தீவில் ஒரு புதையல்
 
 வெள்ளிக்கிழமை, அக்டோபர் ஏழாம் தேதி.
 

@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 6
 title_en: "In Rainy Weather"
-title_ta: "மழைக்காலத்து"
+title_ta: "மழைக்காலத்தில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மழைக்காலத்து
+# மழைக்காலத்தில்
 
 மார்ச் முப்பதாம் தேதி புதன்கிழமை.
 

@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 7
 title_en: "The Stairway with the Three Steps"
-title_ta: "மூன்று படிகள் கொண்ட வழி"
+title_ta: "மூன்று படிகள் கொண்ட படிக்கட்டு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மூன்று படிகள் கொண்ட வழி
+# மூன்று படிகள் கொண்ட படிக்கட்டு
 
 மார்ச் முப்பத்தி ஒன்றாம் தேதி, வியாழக்கிழமை.
 

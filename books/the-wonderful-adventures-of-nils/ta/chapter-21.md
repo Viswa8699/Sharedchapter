@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 21
 title_en: "The Homespun Cloth"
-title_ta: "வீட்டுத் துணி"
+title_ta: "வீட்டில் நெய்த துணி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வீட்டுத் துணி
+# வீட்டில் நெய்த துணி
 
 சனிக்கிழமை, ஏப்ரல் இருபத்தி மூன்று.
 

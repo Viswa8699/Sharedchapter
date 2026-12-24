@@ -2,13 +2,13 @@
 book: "the-wonderful-adventures-of-nils"
 chapter: 10
 title_en: "The Trip to Öland"
-title_ta: "ஓலாந்துக்குச் சென்றது"
+title_ta: "ஓலாந்துப் பயணம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஓலாந்துக்குச் சென்றது
+# ஓலாந்துப் பயணம்
 
 ஞாயிற்றுக்கிழமை, ஏப்ரல் மூன்றாம் தேதி.
 
