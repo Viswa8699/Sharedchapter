@@ -1,6 +1,14 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-24
+- ⏸️ **கடல் பருந்து** (the-sea-hawk) held back: chapter 3: words repeated: "எதிர்பார்ப்பின் குறுகிய காலத்தின் போது,…
+- ✅ **மேடம் பொவாரி** (madame-bovary) published: 2747 paragraphs, 26 still suspect
+- ✅ **பிடிபடாத பிம்பர்னல்** (the-elusive-pimpernel) published: 1985 paragraphs, 21 still suspect
+- ✅ **பெலூசிடார்** (pellucidar) published: 1188 paragraphs, 13 still suspect
+- ✅ **புதையல் தேடும் குழந்தைகள்** (the-story-of-the-treasure-seekers) published: 1300 paragraphs, 17 still suspect
+- ✅ **ஒட்ரான்டோ கோட்டை** (the-castle-of-otranto) published: 737 paragraphs, 14 still suspect
+
+## 2026-12-24
 - ✅ **மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்** (mr-standfast) published: 1940 paragraphs, 27 still suspect
 - ✅ **காலம் மறந்த நிலம்** (the-land-that-time-forgot) published: 1359 paragraphs, 6 still suspect
 - ⏸️ **இரும்புக் குதிகால்** (the-iron-heel) held back: chapter 2: words repeated: "சரி," என்றார் அவர். "பார்க்கலாம். சிகாக…

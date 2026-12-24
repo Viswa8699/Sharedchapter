@@ -1,0 +1,757 @@
+{
+ "chapter": 9,
+ "paras": 100,
+ "suspect_before": 9,
+ "fixed": 7,
+ "suspect_after": 2,
+ "median_ratio": 1.3,
+ "mean_sim": 0.816,
+ "paras_detail": {
+  "1": {
+   "sim": 0.858,
+   "chrf": 68.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Being editors is not the best way to make a fortune. We all realize this now, and highway robbers are not as respected as they used to be.",
+   "old_ta": "ஆசிரியராக இருப்பது செல்வத்தை ஈட்டுவதற்கான சிறந்த வழி அல்ல. நாம் அனைவரும் இப்போது இதை உணர்கிறோம், மேலும் நெடுஞ்சாலைக் கொள்ளையர்கள் முன்பு போல் மதிக்கப்படுவதில்லை.",
+   "old_sim": 0.409,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.868,
+   "chrf": 59.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Of course, we tried our best to recover our declining fortunes. We felt their downfall so much because we knew that the Bastables were once rich. Dora and Oswald can remember Dad always bringing goodies home from London, and Christmas time has turkeys, ducks, wine and cigars in the carrier, and candy in the patties and French plums in the decorative boxes coated with silk, velvet and gold. They were called dried fruits, but the dried fruits you buy at the grocery store are very different. But now there are no good things coming from London, and the people selling turkey and dried fruit have forgotten Dad's address."
+  },
+  "3": {
+   "sim": 0.923,
+   "chrf": 53.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "How can we restore those horribly fallen fortunes? said Oswald. We dug, wrote, were princesses, and editors."
+  },
+  "4": {
+   "sim": 0.626,
+   "chrf": 29.1,
+   "ratio": 1.87,
+   "why": [],
+   "back": "\"And since they were robbers,\" said H. Oh. said."
+  },
+  "5": {
+   "sim": 0.971,
+   "chrf": 71.7,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"When did you try it?\" asked Dora quickly. \"You know I told you that was wrong, don't you?\""
+  },
+  "6": {
+   "sim": 0.884,
+   "chrf": 48.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"We didn't do anything wrong,\" Alice said, still faster. By then Oswald had asked, \"Who asked you to say something about yourself?\" It would have been rude, but he was glad he didn't. We only caught the neighbor, Albert."
+  },
+  "7": {
+   "sim": 0.956,
+   "chrf": 58.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, Albert, next door!\" said Dora scornfully, and I felt more comfortable; for even after I had not said, \"Who asked you, and so on,\" I was afraid that Dora would come and attack us as the good elder sister. She does it often."
+  },
+  "8": {
+   "sim": 0.797,
+   "chrf": 47.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Dickie stood up from the paper he was reading, said, \"It looks possible,\" and read it."
+  },
+  "9": {
+   "sim": 0.807,
+   "chrf": 49.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "You can become a partner in a profitable business for £100 by selling an effective patent. £10 a week. No need to come in person. Jobbins, 300, Old Street Road."
+  },
+  "10": {
+   "sim": 0.869,
+   "chrf": 46.0,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"How much better,\" said Oswald, \"if we can get that joint plan confirmed.\" He was twelve. He is very thoughtful for his age."
+  },
+  "11": {
+   "sim": 0.848,
+   "chrf": 56.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Alice looked up from the painting. She was trying to draw a fairy queen costume with a green patch, but it didn't rub. There's something funny about a green pizza. No matter how expensive a paintbox it is, it won't rub; even boiling water won't help."
+  },
+  "12": {
+   "sim": 0.862,
+   "chrf": 53.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She said, \"He is busy! Oswald, there's no use in thinking about it. Where will you get a hundred pounds? \"she said."
+  },
+  "13": {
+   "sim": 0.939,
+   "chrf": 46.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Ten pounds a week is five pounds for us, continued Oswald - who was counting on Alice's mind as he spoke - \"because partnership is half.\" It will be A1. \""
+  },
+  "14": {
+   "sim": 0.918,
+   "chrf": 59.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Noel was writing poetry as usual - he was munching on a pencil. I saw the first two lines..."
+  },
+  "15": {
+   "sim": 0.523,
+   "chrf": 51.2,
+   "ratio": 1.65,
+   "why": [
+    "meaning"
+   ],
+   "back": "I wonder why Green Pies was never good."
+  },
+  "16": {
+   "sim": 0.883,
+   "chrf": 65.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "Suddenly he said, \"I want an angel to come down the chimney and lay a jewel on the table - a jewel worth a hundred pounds.\""
+  },
+  "17": {
+   "sim": 0.955,
+   "chrf": 51.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"She might give you a hundred pounds when she does it,\" said Dora."
+  },
+  "18": {
+   "sim": 0.914,
+   "chrf": 57.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Or when she does, she might give us five pounds a week, said Alice."
+  },
+  "19": {
+   "sim": 0.953,
+   "chrf": 53.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Or fifty,\" I said."
+  },
+  "20": {
+   "sim": 0.947,
+   "chrf": 73.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Or five hundred,\" said Dickey."
+  },
+  "21": {
+   "sim": 0.913,
+   "chrf": 65.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "H. Oh. I saw the mouth open, and I knew he was going to say \"or five thousand,\" so I said -"
+  },
+  "22": {
+   "sim": 0.915,
+   "chrf": 61.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, she won't give us fivepence, but if you do as I always say, and save a rich old gentleman from grave danger, he will give us a lot of money, we may get the partnership and five pounds a week. Five pounds a week will help you buy a lot of things."
+  },
+  "23": {
+   "sim": 0.922,
+   "chrf": 47.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Then Dickey asked, \"Why don't we borrow it?\""
+  },
+  "24": {
+   "sim": 0.731,
+   "chrf": 43.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "So we asked, \"From whom?\" and then he read this from the magazine -"
+  },
+  "25": {
+   "sim": 0.683,
+   "chrf": 23.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Cash alone without charge"
+  },
+  "26": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The Bond Street Bank"
+  },
+  "27": {
+   "sim": 0.98,
+   "chrf": 91.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The manager, Z. Rosenbaum."
+  },
+  "28": {
+   "sim": 0.747,
+   "chrf": 38.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "An advance of £20 to £10,000 will be paid, without any security, on the signature of women or men only. There's no fee. There are no investigations. Complete confidentiality is guaranteed."
+  },
+  "29": {
+   "sim": 0.885,
+   "chrf": 51.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What does all this mean?\" asked H. Oh. he asked."
+  },
+  "30": {
+   "sim": 0.818,
+   "chrf": 52.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I mean, there's a nice guy who has a lot of money, and he doesn't know enough poor people to help him, so he writes them on paper saying he'll lend them his money and help them, right, Dickie?\""
+  },
+  "31": {
+   "sim": 0.707,
+   "chrf": 52.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Dora explained this, and Dixie said, \"Yes.\" Further, H. Oh, and as in Miss Edgeworth, she said she was a generous donor. Then Noel wanted to know what the signature was, and Dixie knew it because he had read it in a book, a letter that said you would pay when you could, and it would have your signature on it."
+  },
+  "32": {
+   "sim": 0.828,
+   "chrf": 41.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"No investigation!\" said Alice. \"Oh - Dick - do you think he'll do that?\""
+  },
+  "33": {
+   "sim": 0.602,
+   "chrf": 55.0,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Yes, I think so too,\" said Dixie. \"I wonder why Dad didn't go to this kind of nice man. I had seen his name before in a circular in Dad's study."
+  },
+  "34": {
+   "sim": 0.977,
+   "chrf": 47.8,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Maybe he has,\" said Dora."
+  },
+  "35": {
+   "sim": 0.846,
+   "chrf": 63.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "But the rest of us were convinced that he didn't, because, if he did, there would still be money to buy good things. Just then, Pincher jumped in and knocked over the painting water. He is a very carefree dog. I wonder why painted water is always a bad color? Dora ran and grabbed a dust cloth to wipe it off, and H. O. He poured water into his hands and said he had the plague. So we played plague for a while, and I was an Arab doctor with a bath towel and I cured the plague with magic acid drops. Then it was dinner time, and after dinner we talked about everything and decided that the very next day we were going to see good people who were generous. But we thought that the so-called good man with a generous heart might not like us having so many people. I've often noticed that it's bad to say six - when kids think six, they think it's kids. That sentence seems to be wrong. That means it doesn't matter if they have six pairs of boots, or six pounds of apples, or six oranges, especially in equations, but they think you can't have five brothers and sisters. Of course Tiki has to go, because it was his idea. Dora had to go to Blackheath to see an elderly grandmother, who was a friend of Dad's, so she couldn't go. Alice said she had to go, because it said \"ladies and gentlemen,\" and perhaps the generous gentleman would allow her to pay if both were present."
+  },
+  "36": {
+   "sim": 0.874,
+   "chrf": 37.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "H. Oh, Alice said there was no good girl; she said he was not going to go. Then he told her she was a rogue cat and she started crying."
+  },
+  "37": {
+   "sim": 0.947,
+   "chrf": 61.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "But Oswald is always trying to settle quarrels, so he said -"
+  },
+  "38": {
+   "sim": 0.434,
+   "chrf": 27.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "You two are little idiots!"
+  },
+  "39": {
+   "sim": 0.908,
+   "chrf": 51.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Dora said, \"Don't cry, Alice; he only said you weren't a great woman.\""
+  },
+  "40": {
+   "sim": 0.662,
+   "chrf": 61.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "Then ஹெச்.ஓ. asked, \"What else did you think I wanted to say, Disagreeable?\""
+  },
+  "41": {
+   "sim": 0.74,
+   "chrf": 40.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "So Dickie said, \"Don't be rude to yourself, H. Oh. Leave her alone and say, \"Excuse me, or I'll take good care of you!\"",
+   "old_ta": "அதற்கு டிக்ஸி, “நீயும் முரட்டுத்தனமாக இருக்காதே, எச். ஓ. அவளைத் தனியாக விட்டுவிட்டு, நீ வருத்தம் தெரிவித்தால் போதும், இல்லையென்றால் நான் உன்னை நன்றாகவே கவனித்துக்கொள்கிறேன்!” என்றான்.",
+   "old_sim": 0.492,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "42": {
+   "sim": 0.934,
+   "chrf": 47.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Therefore, H. Oh. He said he was sorry. Alice then kissed him, saying that she was sorry too; after which H. Oh. He hugged her and said, \"Now I am really sorry.\" So everything is fine."
+  },
+  "43": {
+   "sim": 0.932,
+   "chrf": 54.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Noel didn't show up the last time we visited London, so he was not conscious. We are h. O. If I took him, Dora said she would take him to Blackheath. There was a little disagreement, so we thought it would be better to take him, and we took him. First, we tore our old clothes a little, pasted patches of different colors on it, and brought G.B. We thought we would show how much money we wanted for it. But Dora said it was some kind of trickery, which means pretending to be poorer than we are. Dora is sometimes right, but she is our older sister nonetheless. Then, we thought it would be nice to wear our best clothes, so G.B. We know we are not that poor, so we can hope to return the money when it is. But Dora said that was wrong too. So as Dora said, we had to be very honest and went without washing our face and hands; but on the train H. O. When I saw it, I thought we shouldn't have been so honest."
+  },
+  "44": {
+   "sim": 0.889,
+   "chrf": 63.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Everyone who read it knows what it's like to travel on this train, so I'm not going to tell you about it - it was fun, especially when it came to Garden Tickets at Waterloo, H. O. He also acted like a dog under the seat without a ticket. We went to Charing Cross, then Whitehall and saw the players, and for the same reason we went through St James's - we looked in the shops for a while and then went to Brook Street, Bond Street. It was a brass plate on the door next to a store - a very grand place, where they sold bonnets and hats - everything was so bright and elegant that there were no tickets to tell the price. We rang a bell, a boy opened the door, and we saw Mr. We asked for Rosanbaum. The boy was not polite; he did not invite us in. Dickie then gave him his visiting card; it was Dad's, but the name was the same, Mr. Richard Pastable, we others wrote our names down. I had a pink sockpiece in my pocket, which we wrote on."
+  },
+  "45": {
+   "sim": 0.773,
+   "chrf": 52.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Then the guy slammed the door right in our face and we waited on the staircase. But after a while he came down and asked about our work. Then Dickie said..."
+  },
+  "46": {
+   "sim": 0.604,
+   "chrf": 35.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"The money has been paid, young man! Don't spend all day thinking about it!"
+  },
+  "47": {
+   "sim": 0.979,
+   "chrf": 67.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Then he made us wait again, until my legs were very stiff, but Alice liked it because she saw the hats and bonnets, and finally the door opened, and the boy said -"
+  },
+  "48": {
+   "sim": 0.919,
+   "chrf": 55.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Mr. Rosenbaum will see you,\" we said, putting our feet on the mat. We walked up the stairs to a room lined with soft carpets. And it's a beautiful room. I thought then, we should have dressed in our best clothes, or at least had some washing to do. But now it is too late."
+  },
+  "49": {
+   "sim": 0.875,
+   "chrf": 61.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The room had velvet curtains and soft carpeting. It was full of the most wonderful things. There were black and gold coloured shelves, ceramic items, idols and pictures. There was a picture of a cabbage, a quail and a dead rabbit. It was like life, and I wanted to own it. Her hair was so natural that I would not be tired of looking at it; but Alice liked the picture of the woman with the broken jug. Clocks with pictures, candle stands and vases, gold-plated glasses, and cigarettes, perfume, and many other items were strewn all over the chairs and tables. It was a wonderful place, and in the middle of all the pomp was a little old gentleman. He had a very long black coat, a very long white beard, and a sharp nose like a hawk. He put on a pair of gold glasses and looked at us as if he knew how much our clothes were worth. While we adults were thinking about how to get started, we all came in and said \"Good morning.\" Before we could stop him, H. Oh. He started. He said -"
+  },
+  "50": {
+   "sim": 0.088,
+   "chrf": 6.7,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "You ஜி.பி.யா?"
+  },
+  "51": {
+   "sim": 0.763,
+   "chrf": 21.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What?\" asked the old man."
+  },
+  "52": {
+   "sim": 0.639,
+   "chrf": 60.1,
+   "ratio": 1.59,
+   "why": [],
+   "back": "ஜி.பி., said H. said. Oh., I winked and gestured for him to shut up, but he didn't notice me, but the GB looked. He waved his hand at me to shut up, so I had to do so, and H. Oh. He continued -",
+   "old_ta": "\"ஜி.பி.,\" என்று ஹெச்.ஓ. சொன்னார், நான் வாயை மூடுமாறு அவரைப் பார்த்து கண் சிமிட்டினேன், ஆனால் அவர் என்னைப் பார்க்கவில்லை, ஜி.பி. பார்த்தார். அவர் வாயை மூடச் சொல்லி கையசைத்தார், அதனால் நான் மூட வேண்டியிருந்தது, ஹெச்.ஓ. தொடர்ந்து பேசினார்—",
+   "old_sim": 0.385,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "53": {
+   "sim": 0.754,
+   "chrf": 34.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "It represents the benevolent benefactor."
+  },
+  "54": {
+   "sim": 0.816,
+   "chrf": 48.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The old man shrugged. Then he said, \"Your father would have sent you here, right?\""
+  },
+  "55": {
+   "sim": 0.573,
+   "chrf": 49.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"No, he didn't think so,\" Dixie said. Why did you think that?"
+  },
+  "56": {
+   "sim": 0.911,
+   "chrf": 48.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The old man extended the card and I explained that we took it because Dad's name and Dickie's name are the same."
+  },
+  "57": {
+   "sim": 0.758,
+   "chrf": 39.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Does he not know that you have come?"
+  },
+  "58": {
+   "sim": 0.938,
+   "chrf": 51.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No,\" said Alice, \"we will not tell him until we have the partnership, for his own business worries him so much that we do not want to disturb him until our business is finished, after which we will give him half our share.\""
+  },
+  "59": {
+   "sim": 0.863,
+   "chrf": 52.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The old man took off his nose-glass, and, with his hands and hair parted, asked, \"Then what did you come for?\""
+  },
+  "60": {
+   "sim": 0.882,
+   "chrf": 54.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"We saw your advertisement,\" said Dickie, \"and we wanted a hundred pounds on our handwriting, and our sister came to be both our kind; and we want to buy a partnership in a profitable business of useful patent sales. No one needs to come in person."
+  },
+  "61": {
+   "sim": 0.852,
+   "chrf": 47.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I don't think I understand you,\" said the GB. \"But before I get into the matter fully, I want to make one thing clear: Why did you call me a generous benefactor?\""
+  },
+  "62": {
+   "sim": 0.935,
+   "chrf": 52.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well, look,\" said Alice, smiling, to show that she was not afraid, but in fact I knew she was afraid, \"we thought it was a very kind act to try to find poor people who needed money and help them and give them your money.\""
+  },
+  "63": {
+   "sim": 0.662,
+   "chrf": 48.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Hmmm!\" said the GB. \"Sit down."
+  },
+  "64": {
+   "sim": 0.942,
+   "chrf": 67.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "He removed the clocks, mugs, and candle stands from some of the chairs and we sat down. The chairs were velvet, with legs plated in gold. It was like a king's palace."
+  },
+  "65": {
+   "sim": 0.948,
+   "chrf": 63.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Now,\" he said, \"you should be in school instead of thinking about money. Why arent you?"
+  },
+  "66": {
+   "sim": 0.918,
+   "chrf": 57.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "We told him that if Dad could cope, we should go back to school. But in the interim we wanted to do something to restore the declining fortunes of the Bastable family. Also, we thought a profitable patent would be a good thing. He asked a lot of questions and we told him everything we thought Dad would have no objection to. Finally, he said:"
+  },
+  "67": {
+   "sim": 0.885,
+   "chrf": 67.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"You want to borrow money. When will you pay it back?"
+  },
+  "68": {
+   "sim": 0.808,
+   "chrf": 40.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Of course, once it's got it,\" Dickey said."
+  },
+  "69": {
+   "sim": 0.582,
+   "chrf": 58.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Then ஜி.பி., he said to Oswald, \"You look older,\" but I explained to him that it was Dickie's idea, so it didn't matter that I was older. Then he said to Dickie:"
+  },
+  "70": {
+   "sim": 0.734,
+   "chrf": 17.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I assume you're underage?\""
+  },
+  "71": {
+   "sim": 0.805,
+   "chrf": 50.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Dickey said he hadn't done so yet, but he had thought of going to the Klondike as a miner one day."
+  },
+  "72": {
+   "sim": 0.799,
+   "chrf": 27.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"\" \"Boy, not a miner,\" \"said GB,\" \"I'm just asking if you're not old enough.\" \"\""
+  },
+  "73": {
+   "sim": 0.835,
+   "chrf": 46.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I'll be back in ten years,\" said Dickey."
+  },
+  "74": {
+   "sim": 0.855,
+   "chrf": 42.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Then you can't pay back the loan,\" said GB, to which Dickie asked \"What?\" Surely he should have said \"sorry.\" \"I don't quite understand what you mean\" - that's what Oswald would have said. It is more fashionable than \"what.\"",
+   "old_ta": "\"அப்படியானால் நீங்கள் கடனைத் திருப்பித் தர மறுக்கலாம்,\" என்று ஜி.பி. கூறினார், அதற்கு டிக்கி, \"என்ன?\" என்று கேட்டான். நிச்சயமாக அவர் \"மன்னிக்கவும். நீங்கள் என்ன சொன்னீர்கள் என்று எனக்குப் புரியவில்லை\" என்று சொல்லியிருக்க வேண்டும் - அதுதான் ஓஸ்வால்ட் சொல்லியிருப்பார். \"என்ன\" என்று சொல்வதை விட இது மிகவும் நாகரீகமானது.",
+   "old_sim": 0.485,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.627,
+   "chrf": 28.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I will not pay back the loan.\" ஜி.பி He said again. \"I mean, you can say you won't refund me, but you can't legally make me do that.\""
+  },
+  "76": {
+   "sim": 0.577,
+   "chrf": 44.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh, if you think we're too tricky,\" said Dixie, who rose from her chair. But the GB said, \"Sit down, sit down; I said it in jest.\""
+  },
+  "77": {
+   "sim": 0.888,
+   "chrf": 65.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Then he spoke a little more, and at last he said,"
+  },
+  "78": {
+   "sim": 0.912,
+   "chrf": 55.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I advise you not to engage in that joint enterprise. It's a fraud. Many advertisements are like that. Today I don't have a hundred pounds to lend you. But I'll lend you a pound, which you can spend as you please. You must give it back to me when you are twenty-one. \""
+  },
+  "79": {
+   "sim": 0.62,
+   "chrf": 31.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I'll give you a refund before then,\" Dickey said. \"Thank you! What about the signature?",
+   "old_ta": "\"அதற்கு முன்பே நான் உனக்கு பணத்தை திருப்பித் தருவேன்,\" என்று டிக்ஸி கூறினார். \"நன்றி, மிகவும் நன்றி! அந்த கையெழுத்து குறிப்பைப் பற்றி என்ன?\"",
+   "old_sim": 0.519,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "80": {
+   "sim": 0.588,
+   "chrf": 31.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh,\" said ஜி.பி. He said, \"I believe in your honor. Among the adults, you know - and the women, too \"he said, giving Alice a lovely salute -\" a word is like a bond. \""
+  },
+  "81": {
+   "sim": 0.646,
+   "chrf": 47.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Then he picked up a sovereign coin, held it in his hand, and spoke to us. He gave us a lot of good advice about not doing business at a young age and reading the lessons properly. That is, he advised us to study little by little, on our own initiative, so that we would not be considered inferior when we returned to school. He was tapping the coin and thinking that it was very beautiful. It was so, because it was a new currency. He finally gave it to Dickie, and after Dickie extended his hand to take it, ஜி.பி. He immediately put the coin back in his pocket."
+  },
+  "82": {
+   "sim": 0.879,
+   "chrf": 58.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No,\" he said, \"I will not give you the coin. I'll give you fifteen shillings and this beautiful bottle of perfume. It is worth more than I will give you five shillings. When you can, you must give me back that one pound and sixty percent interest - sixty percent, sixty percent - \""
+  },
+  "83": {
+   "sim": 0.828,
+   "chrf": 34.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"What is that?\" asked H. Oh. he asked."
+  },
+  "84": {
+   "sim": 0.714,
+   "chrf": 60.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "GB will tell us that when we pay for sovereignty, but sixty percent is nothing to be afraid of. He gave the money to Dickie. The guy called for a taxi, GB called us in, shook hands with everyone, and asked us to give Alice a kiss, and she did, and H. Oh. He would do the same, though his face was dirtier than it had always been. GB paid the taxi driver and told him which station to go to, so we went home.",
+   "old_ta": "ஜி.பி. சாவதை திரும்பக் கொடுக்கும்போது சொல்லுவதாகச் சொன்னார், ஆனால் அறுபது சதவீதம் பயப்பட ஒன்றுமில்லை என்றார். அவர் டிக்கியிடம் பணத்தைக் கொடுத்தார். அந்தப் பையன் ஒரு டாக்ஸிக்கு போன் செய்யும்படி சொன்னார், ஜி.பி. எங்களை உள்ளே அழைத்து, எங்கள் அனைவருடனும் கைகுலுக்கி, ஆலிஸிடம் ஒரு முத்தம் கொடுக்கச் சொன்னார், அவளும் செய்தாள், எச்.ஓ.வும் அதைச் செய்வார், இருப்பினும் அவருடைய முகம் எப்போதும் இருந்ததை விட அழுக்காக இருந்தது. ஜி.பி. டாக்ஸி ஓட்டுனருக்கு பணம் கொடுத்து, எந்த நிலையத்திற்குப் போக வேண்டும் என்று சொன்னார், அதனால் நாங்கள் வீட்டிற்குச் சென்றோம்.",
+   "old_sim": 0.366,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "85": {
+   "sim": 0.796,
+   "chrf": 38.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Dad received a letter shortly after seven that evening. After reading it, he came to the nursery room. He wasn't all that sadder than usual, but he was serious."
+  },
+  "86": {
+   "sim": 0.93,
+   "chrf": 53.2,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"You are Mr. You have been to Rosenbaum, \"he said."
+  },
+  "87": {
+   "sim": 0.808,
+   "chrf": 56.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "We told him everything. It took a long time, and Dad sat down in the chair. It was joyous. He doesn't come to us often now. He has to spend time thinking about his business. When we told him everything, he said,"
+  },
+  "88": {
+   "sim": 0.961,
+   "chrf": 59.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Children, this time you have done no harm; it is better than doing harm actually. Mr. Rosenbaum has written me a very kind letter."
+  },
+  "89": {
+   "sim": 0.954,
+   "chrf": 36.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Is he your friend, Dad?\" asked Oswald."
+  },
+  "90": {
+   "sim": 0.943,
+   "chrf": 69.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"He was an acquaintance,\" said my father, with a slight frown, \"and we have done some business together.\" And this letter - \"and then he said:\" No; you have done no harm today; but I want you not to do anything serious in the future, such as try to buy a partnership without consulting me, that's all. I do not wish to interfere with your dramas and pleasures; but you will consult me on matters of business, will you not? \""
+  },
+  "91": {
+   "sim": 0.817,
+   "chrf": 55.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Of course we said we should be happy, but Alice, who was sitting on his lap, said, \"We don't want to disturb you.\""
+  },
+  "92": {
+   "sim": 0.877,
+   "chrf": 52.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Dad said, \"I don't have much time to be with you, because my business is taking up too much of my time. It's a stressful business - but I can't imagine you being left alone like this."
+  },
+  "93": {
+   "sim": 0.855,
+   "chrf": 34.6,
+   "ratio": 1.67,
+   "why": [],
+   "back": "He was very sad, so we all said we would rather be alone. Then he was even more sad than before."
+  },
+  "94": {
+   "sim": 0.923,
+   "chrf": 27.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Alice replied, \"Dad, we didn't say that. Sometimes I feel lonely because my mother is dead. \""
+  },
+  "95": {
+   "sim": 0.82,
+   "chrf": 27.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "After that, we all went silent for a while."
+  },
+  "96": {
+   "sim": 0.766,
+   "chrf": 52.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Dad was with us until we went to bed and was very happy when he said goodnight. So we told him, and he said -"
+  },
+  "97": {
+   "sim": 0.626,
+   "chrf": 36.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Well, the truth is, the letter relieved a burden from my mind."
+  },
+  "98": {
+   "sim": 0.756,
+   "chrf": 38.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "I don't understand what he meant, but I'm sure GB would be happy to know that he's taken a load off someone's mind. I think he is that kind of person.",
+   "old_ta": "அவர் என்ன சொல்ல வந்தார் என்று எனக்குப் புரியவில்லை—ஆனால் அவர் ஒருவரின் மனதிலிருந்து ஒரு சுமையைக் குறைத்திருக்கிறார் என்பதை அறிந்தால் ஜி.பி. மகிழ்ச்சியடைவார் என்று நான் நம்புகிறேன். அவர் அப்படிப்பட்ட மனிதர் என்று நினைக்கிறேன்.",
+   "old_sim": 0.417,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "99": {
+   "sim": 0.595,
+   "chrf": 47.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "We gave the perfume to Dora. It didn't smell as good as we thought, but we had fifteen shillings - they all smelled good, and so did the ஜி.பி.யும்."
+  },
+  "100": {
+   "sim": 0.975,
+   "chrf": 66.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Until that fifteen shillings had been spent, we felt as happy as if our fortunes had been restored properly. As long as you have money in your pocket, you don't care about your general luck that much. That is why many children with the usual pocket-money did not consider it their duty to search for treasure. So, perhaps, it was a blessing in disguise that we didn't have a pocket-money. But the disguise was as impenetrable as the villains in the books; and it seemed even more so when the whole fifteen shillings had been spent. Finally, the others agreed to let Oswald try his way out of the treasure hunt, but they were not that keen on it, and many boys less determined than Oswald would have thrown the matter away. But Oswald knew that a hero must rely on himself alone. So he stuck to it, and soon others realised their duty and supported him."
+  }
+ }
+}

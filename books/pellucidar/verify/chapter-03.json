@@ -1,0 +1,798 @@
+{
+ "chapter": 3,
+ "paras": 109,
+ "suspect_before": 4,
+ "fixed": 4,
+ "suspect_after": 0,
+ "median_ratio": 1.15,
+ "mean_sim": 0.801,
+ "paras_detail": {
+  "1": {
+   "sim": 0.806,
+   "chrf": 29.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "We camped on the bank of a quiet river. Perry told me everything that happened to him after I moved to the suburbs."
+  },
+  "2": {
+   "sim": 0.584,
+   "chrf": 47.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "It seemed that Huja had betrayed Diane that I had deliberately left her and would never return to Bellucidor again. He told them that I was from another world and that I was bored with this and the people here.",
+   "old_ta": "நான் வேண்டுமென்றே டயனை விட்டுவிட்டு வந்துவிட்டதாகவும், இனி ஒருபோதும் பெல்லூசிடருக்குத் திரும்பப் போவதில்லை என்றும் ஹூஜா காட்டிக் கொடுத்ததாகத் தோன்றியது. நான் வேறொரு உலகத்தைச் சேர்ந்தவன் என்றும், இதனால் நான் சலிப்படைந்துவிட்டேன் என்றும், இதன் மக்கள் மீது எனக்கு வெறுப்பு வந்துவிட்டது என்றும் அவர்களிடம் சொன்னான்.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "3": {
+   "sim": 0.741,
+   "chrf": 50.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "He had explained to Diane that I had a companion in the world I was going back to; he had said that he did not want me to take the beautiful Diane back with me, and that she was the last person he saw of me."
+  },
+  "4": {
+   "sim": 0.714,
+   "chrf": 56.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Diane disappeared from the camp shortly afterwards, and Perry never saw or heard from her again."
+  },
+  "5": {
+   "sim": 0.789,
+   "chrf": 39.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He didn't know how long had passed since I left, but he guessed that the years had slowly drifted into the past."
+  },
+  "6": {
+   "sim": 0.589,
+   "chrf": 49.2,
+   "ratio": 0.85,
+   "why": [],
+   "back": "Soon after Diane's departure, Huja also disappeared. The Charites, under Kak, and the Amosites, under Dakar, the brother of Diane, quarrelled over my infidelity, as Kak did not believe that I had treacherously deceived them and deserted them.",
+   "old_ta": "டயான் சென்ற உடனேயே ஹூஜாவும் மறைந்துவிட்டார். சாரிஸ்கள், காக்கின் கீழ் ஹேரி ஒன், மற்றும் அமோஸைட்ஸ் டாகரின் கீழ் ஸ்ட்ராங் ஒன், டயானின் சகோதரர், எனது துரோகம் குறித்து சண்டையிட்டனர், ஏனெனில் நான் இவ்வாறு துரோகமாக அவர்களை ஏமாற்றிவிட்டு விட்டுச் சென்றதை காக் நம்பவில்லை.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.826,
+   "chrf": 51.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "These two mighty tribesmen attacked each other with the new weapons Perry and I had taught them. Other tribes of the new confederacy sided with the original disputants or caused minor revolts among themselves."
+  },
+  "8": {
+   "sim": 0.864,
+   "chrf": 61.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The result was a total destruction of the work we had begun so well."
+  },
+  "9": {
+   "sim": 0.907,
+   "chrf": 53.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Taking advantage of the tribal warfare, the Mahars gathered their Sakoths in strength and attacked every tribe in succession, causing terrible havoc among them and bringing most of the tribes to the same terrible state in which we had raised them."
+  },
+  "10": {
+   "sim": 0.736,
+   "chrf": 44.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Only the once-mighty confederacy of the Chariot and Amosite tribes and a few tribes continued to fight against Maharashtra. But these tribes were divided among themselves. When Perry was last among them, it didn't seem like any effort would be made to reunite them."
+  },
+  "11": {
+   "sim": 0.945,
+   "chrf": 62.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He concluded, \"Thus, Your Majesty, it has disappeared into the oblivion of our wonderful dream of the Stone Age, and with it the First Empire of Pellucidar.\""
+  },
+  "12": {
+   "sim": 0.841,
+   "chrf": 54.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "We both smiled at the use of my royal title, but I was really \"Emperor of the Bellucidars,\" and I thought that one day I should rebuild what the treacherous Huja had destroyed with his lowly act."
+  },
+  "13": {
+   "sim": 0.921,
+   "chrf": 65.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "But first I will find my empress. To me, she is equal to forty empires."
+  },
+  "14": {
+   "sim": 0.62,
+   "chrf": 25.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Don't you know where Diane is?\" I asked."
+  },
+  "15": {
+   "sim": 0.683,
+   "chrf": 55.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Nothing,\" Berry replied. \"It was in search of her that I came to the beautiful hill country you found, from which, David, you saved me."
+  },
+  "16": {
+   "sim": 0.576,
+   "chrf": 42.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I know very well that you did not abandon Diana or Bellucidar deliberately. I guessed that in some way, the king of intrigue, Huja, was behind it. I thought Diane might come to Amos for her brother's safety. I did everything I could to calm her down. And through Diane, a strongman named Docker, I also made him realize that we were all victims of a treacherous plot. You have no part in it. \""
+  },
+  "17": {
+   "sim": 0.652,
+   "chrf": 68.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I came to Amos after a very difficult and terrible journey, when I learned that Diane was not among her brother's people, and that they knew nothing of her whereabouts."
+  },
+  "18": {
+   "sim": 0.815,
+   "chrf": 54.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Taker, I know he wanted to be fair and honest, but the grief and anger caused by his sister's death was so great that he could not ask for justice and repeatedly told Pellucidar that only by your return could you prove the sincerity of your intentions."
+  },
+  "19": {
+   "sim": 0.763,
+   "chrf": 77.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Then came a stranger from another tribe, who I am sure was sent at the instigation of Huja. He turned the Amosites against me, so that I was forced to flee their country to escape being killed."
+  },
+  "20": {
+   "sim": 0.883,
+   "chrf": 52.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I got lost trying to get back to Sari, and then the Sakoths found me. For a long time I avoided them, hiding in caves, walking in rivers and keeping them out of my path."
+  },
+  "21": {
+   "sim": 0.758,
+   "chrf": 54.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I lived on nuts, fruits, and edible roots that I had accidentally found on my way."
+  },
+  "22": {
+   "sim": 0.883,
+   "chrf": 47.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I kept travelling, going in directions I could not have foreseen; I could not escape them at last, and the end came as I had long hoped, but I did not expect you to be there to save me.\""
+  },
+  "23": {
+   "sim": 0.737,
+   "chrf": 72.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "We rested in our camp until Perry had gained enough strength to travel again. We planned to rebuild all our shattered air fortifications; but above all we planned to find Diane."
+  },
+  "24": {
+   "sim": 0.795,
+   "chrf": 45.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I can't believe she's dead, but I can't guess where she might be in this wild world and what terrible conditions she's living in."
+  },
+  "25": {
+   "sim": 0.718,
+   "chrf": 50.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When Perry was rested, we went back to the ore inspector, where he was fully dressed like a civilized man - wearing underwear, stockings, shoes, a khaki jacket and trousers, and good, sturdy shoes."
+  },
+  "26": {
+   "sim": 0.804,
+   "chrf": 41.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When I approached him, he was wearing coarse chadak sandals, a rope, and a robe made of a dhak's fur. After the monkeys had stripped us of our clothes that long ago, which saw our arrival at Bellucidar, he was again wearing real clothes for the first time."
+  },
+  "27": {
+   "sim": 0.943,
+   "chrf": 66.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He was a very rejuvenated Perry, with a ball of cartridges on his shoulder, two six-shooters on his waist, and a rifle in his hand."
+  },
+  "28": {
+   "sim": 0.798,
+   "chrf": 50.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "In fact, he was a very different person from that tremulous old man who had accompanied me on a mining expedition ten or eleven years earlier, and whose trial journey had plunged us into such wonderful adventures and into a strange world that we had never dreamed of."
+  },
+  "29": {
+   "sim": 0.899,
+   "chrf": 46.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "He was now straight and active. His muscles, which had been almost contracted in a previous life of underuse, were now stronger."
+  },
+  "30": {
+   "sim": 0.919,
+   "chrf": 60.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Of course he was still an old man, but instead of looking ten years older than he did when we left the outside world, he now looked about ten years younger. Pellucidar's wild, independent life had done him miracles."
+  },
+  "31": {
+   "sim": 0.928,
+   "chrf": 57.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He must have done so or killed him, as Perry's previous health meant that he could not survive long enough, enduring the dangers and severe challenges of the primitive life of the inner world."
+  },
+  "32": {
+   "sim": 0.81,
+   "chrf": 43.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Perry had a keen interest in my drawing and the \"Royal Observatory\" in Greenwich. Using pedometers, we easily and accurately returned to the ore inspector's location."
+  },
+  "33": {
+   "sim": 0.774,
+   "chrf": 60.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Now that we were ready to start the journey again, we decided to follow a different route in the unlikely event that it led to a place we were familiar with."
+  },
+  "34": {
+   "sim": 0.8,
+   "chrf": 53.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I don't want to bore you by repeating the myriad adventures of our long search. Encounters with gigantic wild beasts were almost a daily occurrence; but with our lethal guns, we were comparatively less dangerous when we recalled that in the past we had both traversed this world of terrible dangers almost naked, with the worst weapons."
+  },
+  "35": {
+   "sim": 0.898,
+   "chrf": 58.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "We ate and slept many times - we forgot the number - and I don't know how long we roamed around, although our map shows the distances and directions very accurately. We must have covered an area of several thousand square miles, yet not seeing anything like a familiar landmark, as we passed from the height of a ridge, I saw huge clouds gathering in the distance."
+  },
+  "36": {
+   "sim": 0.953,
+   "chrf": 48.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Now the presence of clouds in the pellucidar sky is practically unknown. My heart leapt as my eyes fell on them. I grabbed Perry's hand, pointed it out into the distance without boundaries, and shouted:"
+  },
+  "37": {
+   "sim": 0.614,
+   "chrf": 22.4,
+   "ratio": 0.43,
+   "why": [],
+   "back": "Clouds!"
+  },
+  "38": {
+   "sim": 0.825,
+   "chrf": 41.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"They are near Putra and in the land of the Mahars, our worst enemies,\" said Perry."
+  },
+  "39": {
+   "sim": 0.685,
+   "chrf": 51.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I know that,\" I replied, \"but they provide a starting point to continue our search in a clever way. They are at least a familiar sign."
+  },
+  "40": {
+   "sim": 0.82,
+   "chrf": 71.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"They tell us that we are on the right track and not too far in the wrong direction."
+  },
+  "41": {
+   "sim": 0.825,
+   "chrf": 55.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"And, there is a good friend who lives near the Cloud Mountains, who is Ja the Mesop. You do not know him, but you know that everything he did for me, he will gladly do to help me."
+  },
+  "42": {
+   "sim": 0.627,
+   "chrf": 54.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"At least he can guide us in the right direction, the way to the chariot.\""
+  },
+  "43": {
+   "sim": 0.816,
+   "chrf": 57.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The Cloud Mountains form a great mountain range, Berry replied. \"They must cover a large area. How do you find your friend in the great country that is visible from their rugged sides?"
+  },
+  "44": {
+   "sim": 0.814,
+   "chrf": 42.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Easily,\" I replied, \"because Jha gave me the most correct directions. I still remember his words:"
+  },
+  "45": {
+   "sim": 0.906,
+   "chrf": 64.5,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"You have come to the foot of the highest peak of the Cloud Mountains. There you can see a river flowing into the Lural Az."
+  },
+  "46": {
+   "sim": 0.873,
+   "chrf": 50.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Just opposite the mouth of the river, you will find three large islands in the distance. Because they are so far away, you won't be able to spot them. If you look out from the mouth of the river, the island on the left is Anorog. I rule over the Anorak tribe. \""
+  },
+  "47": {
+   "sim": 0.67,
+   "chrf": 39.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "So, we hurried towards the big cloud crowd that was to guide us on many a tiring journey. Finally, we came close to the towering rocks like the majestic Alps."
+  },
+  "48": {
+   "sim": 0.597,
+   "chrf": 33.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "One gigantic peak towering over all the high peaks was thousands of feet higher than the rest. That is what we were looking for, but no river at its base leads to any sea."
+  },
+  "49": {
+   "sim": 0.892,
+   "chrf": 50.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"It must rise from the opposite side,\" said Perry, and looked up in derision at the high mountains blocking the advance. \"We cannot stand the arctic cold of those high passes and it may take a year or more to cross this endless mountain range. The land we are looking for should be on the opposite side of the mountains."
+  },
+  "50": {
+   "sim": 0.819,
+   "chrf": 62.0,
+   "ratio": 2.05,
+   "why": [],
+   "back": "\"Then we must pass them by,\" I insisted."
+  },
+  "51": {
+   "sim": 0.931,
+   "chrf": 76.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "Perry shrugged his shoulders."
+  },
+  "52": {
+   "sim": 0.856,
+   "chrf": 53.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"We can't, David,\" he repeated. \"We are in tropical clothes. We should have found a pass to the opposite side before we froze to death in the middle of the ice and glaciers. \""
+  },
+  "53": {
+   "sim": 0.691,
+   "chrf": 43.6,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"We have to get through them,\" I reiterated. We will pass them by."
+  },
+  "54": {
+   "sim": 0.925,
+   "chrf": 45.8,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I had a plan and we executed that plan. It took a while."
+  },
+  "55": {
+   "sim": 0.874,
+   "chrf": 65.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "First, we set up a permanent camp on the slopes where there was good water. Then we set out in search of the big, thick-haired cave bear in the highlands."
+  },
+  "56": {
+   "sim": 0.845,
+   "chrf": 61.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He is a strong animal - a terrible animal. He is a little larger than his cousin who lives in the small hills; but he makes up for it in the terror of his ferocity and the length and thickness of his thick hair. We were just looking for his hair."
+  },
+  "57": {
+   "sim": 0.885,
+   "chrf": 44.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "We met him unexpectedly. I walked ahead on a path full of rocks, softened by the feet of countless wild animals. I met the Titan face to face on one shoulder of the mountain where the path leads."
+  },
+  "58": {
+   "sim": 0.917,
+   "chrf": 48.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I went up for the fur coat. He came down for breakfast. The two realized that this was where he was looking for the item."
+  },
+  "59": {
+   "sim": 0.662,
+   "chrf": 22.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "The animal came running towards me with a terrible roar."
+  },
+  "60": {
+   "sim": 0.774,
+   "chrf": 37.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "A thousand feet high rock rose steeply to my right."
+  },
+  "61": {
+   "sim": 0.8,
+   "chrf": 31.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "It fell into a dim, deep valley to my left."
+  },
+  "62": {
+   "sim": 0.888,
+   "chrf": 54.6,
+   "ratio": 0.82,
+   "why": [],
+   "back": "There was a bear in front of me."
+  },
+  "63": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.75,
+   "why": [],
+   "back": "Behind me was Perry."
+  },
+  "64": {
+   "sim": 0.854,
+   "chrf": 42.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I shouted at him in a warning manner, then raised my gun and shot the creature in the chest. There was no time to mark; it was near me."
+  },
+  "65": {
+   "sim": 0.578,
+   "chrf": 30.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "But my bomb worked, as was evident when his anger and pain seeped out of his mouth. That didn't stop him."
+  },
+  "66": {
+   "sim": 0.627,
+   "chrf": 24.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I shot again, then he pounced on me. I fell upon his madness, his claws, his muscles, and his veins."
+  },
+  "67": {
+   "sim": 0.807,
+   "chrf": 46.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I thought my time had come. I felt sad for the sin Perry had left alone in this vile, barbaric world."
+  },
+  "68": {
+   "sim": 0.898,
+   "chrf": 49.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Suddenly I realized that the bear was gone and that he had no injuries. I suddenly got up, still holding my rifle in my hand, and looked for the enemy."
+  },
+  "69": {
+   "sim": 0.806,
+   "chrf": 34.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I thought I should see him farther away, perhaps with Perry at the end. So, I jumped in the direction I thought he might be. Perry was sitting on a rock a few feet off the track. I warned him, so he reached a safe place."
+  },
+  "70": {
+   "sim": 0.636,
+   "chrf": 40.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "There he sat, bowed, his eyes wide open, his mouth open, and he was the very embodiment of fear and horror."
+  },
+  "71": {
+   "sim": 0.893,
+   "chrf": 65.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When he saw me, he cried out, \"Where is he?\" Where is he?"
+  },
+  "72": {
+   "sim": 0.968,
+   "chrf": 64.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Did he come this way?\" I asked."
+  },
+  "73": {
+   "sim": 0.978,
+   "chrf": 73.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Nothing came of this way,\" replied the old man. \"But I heard his roar - he must have been as big as an elephant.\""
+  },
+  "74": {
+   "sim": 0.923,
+   "chrf": 50.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"He was,\" I admitted; \"but where do you think he disappeared?\""
+  },
+  "75": {
+   "sim": 0.78,
+   "chrf": 39.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Then I had a clearer explanation. I returned to where the bear had left off and looked down the steep hillside into the deep valley below."
+  },
+  "76": {
+   "sim": 0.859,
+   "chrf": 46.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "In the distance, I saw a small brown spot at the bottom of the valley. It is a bear."
+  },
+  "77": {
+   "sim": 0.81,
+   "chrf": 46.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The second shot must have killed him, so his corpse, after throwing me on the track, must have fallen into the cellar. I shuddered to think how close I would have been to him too."
+  },
+  "78": {
+   "sim": 0.639,
+   "chrf": 47.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "It took a long time to reach the carcass and hard work was required to remove the large skin. But finally the matter was settled and we returned to the camp with a heavy victory trophy.",
+   "old_ta": "அந்தப் பிணத்தை அடைய எங்களுக்கு நீண்ட நேரம் பிடித்தது, பெரிய தோலை அகற்ற கடினமான உழைப்பு தேவைப்பட்டது. ஆனால் இறுதியாக அந்த விஷயம் நிறைவேறியது, நாங்கள் கனமான வெற்றிக் கோப்பையை பின்னால் இழுத்துக்கொண்டு முகாமிற்குத் திரும்பினோம்.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "79": {
+   "sim": 0.892,
+   "chrf": 67.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Here we devoted another considerable period to its exploitation and cure. When this was done to our satisfaction, we made thick boots, trousers, and overalls out of the fur and turned the fur in."
+  },
+  "80": {
+   "sim": 0.767,
+   "chrf": 41.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "We put torn clothes and made caps that hang below the ears and pieces that fall over the shoulders and breasts. We were well enough prepared to search for the path to the other side of the cloud mountains."
+  },
+  "81": {
+   "sim": 0.693,
+   "chrf": 38.8,
+   "ratio": 0.77,
+   "why": [],
+   "back": "Our first step now was to move our camp to the edge of the dunes. Here we built a small, safe hut in which we stored fuel."
+  },
+  "82": {
+   "sim": 0.785,
+   "chrf": 42.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Based in our hut, we set out in search of a pass that passes through the ridge."
+  },
+  "83": {
+   "sim": 0.845,
+   "chrf": 47.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "We carefully marked our every move on our maps, which we now had as a copy. This avoided the hassle and unnecessary travel of having to repeat routes that had already been explored."
+  },
+  "84": {
+   "sim": 0.848,
+   "chrf": 51.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "We proceeded systematically in both directions from our base, and when we finally found a viable route, we moved our possessions to a new hut further up."
+  },
+  "85": {
+   "sim": 0.823,
+   "chrf": 45.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "It was hard work - cold, bitter, cruel work. We took no action, but the angel of death walked silently down our path."
+  },
+  "86": {
+   "sim": 0.866,
+   "chrf": 41.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Among the trees were large cave bears and slender, skinny wolves - creatures twice as large as our Canadian tree wolves. Once up, we were attacked by hungry, deadly great white bears. They roared over the rugged glaciers as soon as they saw us, or sneaked in through the scent when they didn't see us."
+  },
+  "87": {
+   "sim": 0.88,
+   "chrf": 54.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "One of the peculiarities of pellucidar life is that the human is more of a predator than a hunter. There are countless large-bellied carnivores in this ancient world. From birth to death, those large bellies are not adequately filled, so their mighty owners are always on the prowl for meat."
+  },
+  "88": {
+   "sim": 0.797,
+   "chrf": 37.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Armed and ready for battle, the man provides them with an easy prey in his natural state, naturally weak, slow, fragile, without natural protective weapons."
+  },
+  "89": {
+   "sim": 0.675,
+   "chrf": 47.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The bears saw us as easy prey. Only our heavy guns saved us from immediate destruction. Sin Berry was never a deadly lion at heart, and I am sure the horrors of that terrible period must have been heartbreaking for him."
+  },
+  "90": {
+   "sim": 0.777,
+   "chrf": 48.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "When we were abroad, we kept pushing our way far and wide. We thought that the distance was the only possible way to cross the range. But we never know when the great machine of destruction, moving and moving, with its teeth, will come rushing at us from behind, or will lie in wait for us beyond the edge of the iceberg or the steep cliffs."
+  },
+  "91": {
+   "sim": 0.837,
+   "chrf": 42.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The roar of our guns kept disturbing the world-famous silence of the great valleys that man had never seen before. As we slept in the relatively safe space of our hut, large animals roared and fought their way past the walls, slamming and slamming the door, or banging their gigantic bodies against the side of the hut and shaking and shaking."
+  },
+  "92": {
+   "sim": 0.454,
+   "chrf": 46.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Yes, it is a happy life."
+  },
+  "93": {
+   "sim": 0.837,
+   "chrf": 48.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Perry kept a count of our ammunition every time we returned to the cottage. It became a passion for him."
+  },
+  "94": {
+   "sim": 0.797,
+   "chrf": 42.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He would count our bullets one by one, calculate how long it would take for the last one to go off, and wonder if he should stay in the hut until he died of starvation or go out in the open to feed the hungry bear."
+  },
+  "95": {
+   "sim": 0.675,
+   "chrf": 53.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I must admit that I was worried because our progress was slow and our ammunition could not last forever. While discussing this issue, we finally decided to forget the past and make one last effort to overcome the separation."
+  },
+  "96": {
+   "sim": 0.913,
+   "chrf": 45.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "This means that we will have to stay asleep for a long time, and when the time comes when there is a possibility that we will not be able to refuse sleep, we may still be in frozen areas of permanent snow and ice, where sleep will mean death, we will be exposed to attacks by wild animals and without shelter from the terrible cold."
+  },
+  "97": {
+   "sim": 0.91,
+   "chrf": 45.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "But we decided that we should take advantage of these opportunities. So, at last, we left our hut, taking the essentials we could not have without. The bears were unusually troublesome and determined. As we slowly climbed up beyond the high point we had reached earlier, the cold was more intense."
+  },
+  "98": {
+   "sim": 0.916,
+   "chrf": 56.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Presently, we entered a thick fog as two huge bears were chasing our footsteps."
+  },
+  "99": {
+   "sim": 0.586,
+   "chrf": 22.7,
+   "ratio": 0.92,
+   "why": [],
+   "back": "We were at a very high altitude, and it would often be cloudy. Nothing is known about the distance."
+  },
+  "100": {
+   "sim": 0.785,
+   "chrf": 27.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "We didn't dare look back at the bears that were chasing us. Meeting them in this fog was like inviting death."
+  },
+  "101": {
+   "sim": 0.875,
+   "chrf": 36.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Perry was very tired of thinking that the situation there was going to be so bad. He just fell to his knees and started praying."
+  },
+  "102": {
+   "sim": 0.719,
+   "chrf": 55.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "After my return to Bellucidar I heard him for the first time that he was keeping his old habit, and thought that he had given up his individuality; but he did not give it up. It's very far away.",
+   "old_ta": "நான் பெல்லூசிடாரிலிருந்து திரும்பி வந்த பிறகு, அவர் பழைய பழக்கத்துடன் இருந்ததை நான் முதல் முறையாகக் கேட்டேன், அவர் தனது தனித்துவமான குணத்தை விட்டுவிட்டார் என்று நினைத்தேன்; ஆனால் அவர் அதை விட்டுவிடவில்லை. அது உண்மையல்ல.",
+   "old_sim": 0.496,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "103": {
+   "sim": 0.94,
+   "chrf": 48.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I let him pray without disturbance for a while, then as I was about to say that I should push one of the bears behind us faster, there arose a roar so loud that the earth trembled under our feet."
+  },
+  "104": {
+   "sim": 0.77,
+   "chrf": 39.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "It made Perry squat like a sponge, and made him run faster through the blinding mist, in a procedure that I knew would soon end in disaster."
+  },
+  "105": {
+   "sim": 0.721,
+   "chrf": 42.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The cracks in the glacier were so frequent that we could not speed carelessly even in clear weather, and there were terrible steep slopes along its edges, through which we passed. I shuddered at the thought of the danger of the old man who had committed the sin."
+  },
+  "106": {
+   "sim": 0.773,
+   "chrf": 40.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "I shouted and told him to stop, but he didn't answer me. Then I hurried in his direction, speeding past security."
+  },
+  "107": {
+   "sim": 0.833,
+   "chrf": 55.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "For a moment I felt him walk ahead of me, but at last, though I often asked and called out to him, I heard nothing, not even the snarl of the bears behind us. Everywhere there was the silence of death - the silence of the grave. A thick, impenetrable fog surrounded me."
+  },
+  "108": {
+   "sim": 0.978,
+   "chrf": 56.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I was alone. Perry is gone - gone forever, I have no doubt."
+  },
+  "109": {
+   "sim": 0.822,
+   "chrf": 47.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Somewhere nearby was a dangerous rift, at the bottom of which were all the dead bodies of my old friend Abner Perry. His body will be preserved in its icy grave for countless ages. On a distant day, the slow-moving icy river would pass through the hot spot in its snail-like course, revealing the testimony of his terrible tragedy there. In that distant future, it could pose a disturbing mystery."
+  }
+ }
+}
