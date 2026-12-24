@@ -1,29 +1,59 @@
-# Add book: agnes-grey
+# Add book: emma
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 53 paragraphs, complete=True
-done chapter 2: 44 paragraphs, complete=True
-done chapter 3: 57 paragraphs, complete=True
+done chapter 1: 47 paragraphs, complete=True
+done chapter 2: 14 paragraphs, complete=True
+done chapter 3: 15 paragraphs, complete=True
 done chapter 4: 45 paragraphs, complete=True
-done chapter 5: 29 paragraphs, complete=True
-done chapter 6: 29 paragraphs, complete=True
-done chapter 7: 39 paragraphs, complete=True
-done chapter 8: 37 paragraphs, complete=True
-done chapter 9: 36 paragraphs, complete=True
-done chapter 10: 36 paragraphs, complete=True
-done chapter 11: 66 paragraphs, complete=True
-done chapter 12: 33 paragraphs, complete=True
-done chapter 13: 34 paragraphs, complete=True
-done chapter 14: 82 paragraphs, complete=True
-done chapter 15: 47 paragraphs, complete=True
-done chapter 16: 22 paragraphs, complete=True
-done chapter 17: 37 paragraphs, complete=True
-done chapter 18: 56 paragraphs, complete=True
-done chapter 19: 11 paragraphs, complete=True
-done chapter 20: 34 paragraphs, complete=True
-done chapter 21: 15 paragraphs, complete=True
-done chapter 22: 41 paragraphs, complete=True
-done chapter 23: 20 paragraphs, complete=True
+done chapter 5: 31 paragraphs, complete=True
+done chapter 6: 44 paragraphs, complete=True
+done chapter 7: 47 paragraphs, complete=True
+done chapter 8: 58 paragraphs, complete=True
+done chapter 9: 112 paragraphs, complete=True
+done chapter 10: 41 paragraphs, complete=True
+done chapter 11: 28 paragraphs, complete=True
+done chapter 12: 62 paragraphs, complete=True
+done chapter 13: 46 paragraphs, complete=True
+done chapter 14: 27 paragraphs, complete=True
+done chapter 15: 39 paragraphs, complete=True
+done chapter 16: 20 paragraphs, complete=True
+done chapter 17: 15 paragraphs, complete=True
+done chapter 18: 37 paragraphs, complete=True
+done chapter 19: 33 paragraphs, complete=True
+done chapter 20: 17 paragraphs, complete=True
+done chapter 21: 58 paragraphs, complete=True
+done chapter 22: 14 paragraphs, complete=True
+done chapter 23: 49 paragraphs, complete=True
 done chapter 24: 43 paragraphs, complete=True
-done chapter 25: 42 paragraphs, complete=True
-meta: {'title_ta': 'அக்னஸ் கிரே', 'author_ta': 'ஆன் பிரான்டே', 'about': '1847 டிசம்பர் மாதத்தில் வெளியிடப்பட்ட ஆக்னஸ் கிரே, ஆக்டன் பெல் என்ற புனைப்பெயரில் எழுதிய அன்னே பிரான்டேயின் முதல் நாவல் ஆகும். பெரும்பாலும் அன்னே ஒரு ஆசிரியை என்ற முறையில் பெற்ற தனிப்பட்ட அனுபவங்களின் அடிப்படையில் எழுதப்பட்ட இந்த நாவல், 1800களில் ஒரு ஆசிரியை செய்யும் வேலை என்ன, அது கதாநாயகியின் மீது என்ன விளைவுகளை ஏற்படுத்தியது என்பதை எடுத்துக்காட்ட முயற்சிக்கிறது. ஆவலோடு இருக்கும் இளம் பெண் ஆக்னஸ், இளையவளாக நடத்தப்படுவதில் சலிப்படைந்து, அதிகப்படியான லட்சியத்துடன், பணக்கார மற்றும் கொடூரமான ப்ளூம்ஃபீல்ட்ஸ் குடும்பத்திற்கு ஆசிரியை வேலைக்குச் செல்கிறாள். அவள் நடத்தப்படும் முன்னோடியில்லாத மற்றும் மோசமான ஒழுக்கக்கேடு அவளை தனிமையாகவும், தனிமைப்படுத்தப்பட்டவராகவும் ஆக்குகிறது, அவள் குடும்பத்தை இழந்து, வீட்டிற்குத் திரும்ப விரும்புகிறாள்.'}
-wrong-script paragraphs left: 17
+done chapter 25: 22 paragraphs, complete=True
+done chapter 26: 102 paragraphs, complete=True
+done chapter 27: 53 paragraphs, complete=True
+done chapter 28: 55 paragraphs, complete=True
+done chapter 29: 60 paragraphs, complete=True
+done chapter 30: 42 paragraphs, complete=True
+done chapter 31: 16 paragraphs, complete=True
+done chapter 32: 61 paragraphs, complete=True
+done chapter 33: 44 paragraphs, complete=True
+done chapter 34: 59 paragraphs, complete=True
+done chapter 35: 30 paragraphs, complete=True
+done chapter 36: 51 paragraphs, complete=True
+done chapter 37: 12 paragraphs, complete=True
+done chapter 38: 61 paragraphs, complete=True
+done chapter 39: 13 paragraphs, complete=True
+done chapter 40: 40 paragraphs, complete=True
+done chapter 41: 40 paragraphs, complete=True
+done chapter 42: 76 paragraphs, complete=True
+done chapter 43: 63 paragraphs, complete=True
+done chapter 44: 34 paragraphs, complete=True
+done chapter 45: 21 paragraphs, complete=True
+done chapter 46: 69 paragraphs, complete=True
+done chapter 47: 50 paragraphs, complete=True
+done chapter 48: 21 paragraphs, complete=True
+done chapter 49: 42 paragraphs, complete=True
+done chapter 50: 14 paragraphs, complete=True
+done chapter 51: 38 paragraphs, complete=True
+done chapter 52: 59 paragraphs, complete=True
+done chapter 53: 36 paragraphs, complete=True
+done chapter 54: 80 paragraphs, complete=True
+done chapter 55: 12 paragraphs, complete=True
+meta: {'title_ta': 'எம்மா', 'author_ta': 'ஜேன் ஆஸ்டின்', 'about': 'எம்மா, ஜேன் ஆஸ்டினின் மிகவும் விரும்பப்பட்ட நாவல்களில் ஒன்றாகும். இதன் தலைப்பு கதாபாத்திரமான எம்மா வுட்ஹவுஸ், ஆடம்பரமான, பாதுகாப்பான வாழ்க்கையை வாழ்ந்தவர். அதனால், ஒரு இளம் நண்பருக்காக திருமண ஏற்பாடு செய்பவராக ஆசைப்படும்போது, அவர் சற்று யதார்த்தமற்றவராக இருக்கிறார். இந்த நாவல், ரீஜென்சி காலத்தில் இங்கிலாந்தின் கடுமையான வர்க்க கட்டமைப்பின் வேறுபாடுகள் மற்றும் உயர்ந்த மற்றும் தாழ்ந்த நிலையாகக் கருதப்பட்ட நபர்களுக்கிடையேயான திருமணத்திற்கு இருந்த சமூக தடைகள் பற்றிய ஒரு லேசான நுண்ணறிவை வழங்குகிறது. எம்மா 1815 இல் வெளியிடப்பட்டது, ஆஸ்டின் உயிருடன் இருந்தபோது வெளியிடப்பட்ட கடைசி நாவல் இதுவாகும். இது பொதுவாக மிகவும் சாதகமான வரவேற்பைப் பெற்றது, மேலும் சர் வால்டர் ஸ்காட் (பெயரில்லாமல்) நன்கு விமர்சனம் செய்தார். நாவலின் விமர்சனங்கள், இருந்தபோதிலும், அதன் கதைக்களம் இல்லாதது என்று கருதப்பட்டது, இருப்பினும் கதாபாத்திரங்களின் சித்தரிப்பு அங்கீகரிக்கப்பட்டு பாராட்டப்பட்டது. இன்று இது ஆஸ்டினின் சிறந்த படைப்புகளில் ஒன்றாக கருதப்படுகிறது. இந்த நாவல் பலமுறை நாடகங்கள், திரைப்படங்கள் மற்றும் தொலைக்காட்சிக்கு தழுவி எடுக்கப்பட்டுள்ளது.'}
+wrong-script paragraphs left: 0
