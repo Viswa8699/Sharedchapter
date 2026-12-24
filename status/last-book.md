@@ -1,26 +1,35 @@
-# Add book: the-land-that-time-forgot
+# Add book: i-will-repay
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 38 paragraphs, complete=True
-done chapter 2: 52 paragraphs, complete=True
-done chapter 3: 71 paragraphs, complete=True
-done chapter 4: 92 paragraphs, complete=True
-done chapter 5: 36 paragraphs, complete=True
-done chapter 6: 33 paragraphs, complete=True
-done chapter 7: 19 paragraphs, complete=True
-done chapter 8: 39 paragraphs, complete=True
-done chapter 9: 29 paragraphs, complete=True
-done chapter 10: 20 paragraphs, complete=True
-done chapter 11: 30 paragraphs, complete=True
-done chapter 12: 63 paragraphs, complete=True
-done chapter 13: 47 paragraphs, complete=True
-done chapter 14: 51 paragraphs, complete=True
-done chapter 15: 78 paragraphs, complete=True
-done chapter 16: 45 paragraphs, complete=True
-done chapter 17: 56 paragraphs, complete=True
-done chapter 18: 108 paragraphs, complete=True
-done chapter 19: 104 paragraphs, complete=True
-done chapter 20: 113 paragraphs, complete=True
-done chapter 21: 118 paragraphs, complete=True
-done chapter 22: 117 paragraphs, complete=True
-meta: {'title_ta': 'காலம் மறந்த நிலம்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'காலம் மறந்துபோன நிலம் என்ற புத்தகம், கிரீன்லாந்துக்கு அருகில் மிதக்கும் ஒரு தெர்மாஸ் குடுவையில் டைலர் போவன் ஜூனியர் எழுதிய கையெழுத்துப் பிரதியைக் கண்டுபிடிப்பதில் தொடங்குகிறது. அந்த ஆவணம், ஜெர்மன் நீர்மூழ்கிக் கப்பலுக்கு எதிரான கடல் போருடன் தொடங்கி, விரோதமான வரலாற்றுக்கு முந்தைய விலங்குகள் மற்றும் மனிதர்கள் வசிக்கும் ஒரு மர்மமான தீவில் முடிவடையும் தொடர்ச்சியான சாகசங்களை விவரிக்கிறது. புத்தகத்தின் இரண்டாம் பாகமான "காலம் மறந்துபோன மக்கள்" என்ற கதை, போவனின் கையெழுத்துப் பிரதி கண்டுபிடிக்கப்பட்ட பின்னர் அவனை மீட்கும் பணியில் அனுப்பப்பட்ட டாம் பில்லிங்ஸின் கதையுடன் தொடர்கிறது. அவர் தீவைச் சுற்றியுள்ள மலைப்பாங்கான குன்றுகளின் மீது தனியாகப் பறந்து செல்கிறார், அப்போது ஒரு பயங்கரமான பறக்கும் ஊர்வன அவரைத் தாக்கி, தரையிறங்க வேண்டிய கட்டாயத்திற்கு உள்ளாகிறார். பில்லிங்ஸ் பின்னர் மனித வளர்ச்சியின் வெவ்வேறு நிலைகளில் உள்ள ஆபத்தான குடியிருப்பாளர்களுடன் போராடி, தனது குழுவின் மற்ற உறுப்பினர்களிடம் மீண்டும் நடந்து செல்ல முயற்சிக்கிறார். கதையின் இறுதிப் பகுதியான "காலத்தின் ஆழத்திலிருந்து வெளியே" என்பது, கதையின் ஆரம்பத்தில் ஒரு தேடல் பயணத்தில் அனுப்பப்பட்டு, பின்னர் எந்தத் தகவலும் இல்லாமல் காணாமல் போன குழு உறுப்பினர் பிராட்லிக்கு என்ன நடந்தது என்பதை வெளிப்படுத்துகிறது. இந்த மூன்று குறுநாவல்களின் தொகுப்பு முதலில் 1918 இல் ப்ளூ புக் இதழில் தொடர்ச்சியாக வெளியிடப்பட்டது. 1924 இல் அவை ஏ. சி. மெக்லர்க் என்பவரால் ஒரே தொகுதியாக வெளியிடப்பட்டன. பர்ரோஸ் ரசிகர் சமூகம், இந்த கதை மூன்று தனித்தனி குறுநாவல்களைக் கொண்டதா அல்லது மூன்று பகுதிகளாகப் பிரிக்கப்பட்ட ஒரு நாவலா என்பது குறித்து இரண்டு குழுக்களாகப் பிரிக்கப்பட்டதாகத் தெரிகிறது. இந்த ஸ்டாண்டர்ட் ஈபுக்குகள் பதிப்பு, 1924 பதிப்பைப் பின்பற்றி, மூன்று நாவல்களையும் ஒரே நாவலாக இணைக்கிறது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 183 paragraphs, complete=True
+done chapter 2: 75 paragraphs, complete=True
+done chapter 3: 54 paragraphs, complete=True
+done chapter 4: 50 paragraphs, complete=True
+done chapter 5: 24 paragraphs, complete=True
+done chapter 6: 82 paragraphs, complete=True
+done chapter 7: 64 paragraphs, complete=True
+done chapter 8: 33 paragraphs, complete=True
+done chapter 9: 69 paragraphs, complete=True
+done chapter 10: 26 paragraphs, complete=True
+done chapter 11: 57 paragraphs, complete=True
+done chapter 12: 80 paragraphs, complete=True
+done chapter 13: 95 paragraphs, complete=True
+done chapter 14: 40 paragraphs, complete=True
+done chapter 15: 35 paragraphs, complete=True
+done chapter 16: 81 paragraphs, complete=True
+done chapter 17: 41 paragraphs, complete=True
+done chapter 18: 66 paragraphs, complete=True
+done chapter 19: 34 paragraphs, complete=True
+done chapter 20: 62 paragraphs, complete=True
+done chapter 21: 65 paragraphs, complete=True
+done chapter 22: 60 paragraphs, complete=True
+done chapter 23: 80 paragraphs, complete=True
+done chapter 24: 39 paragraphs, complete=True
+done chapter 25: 51 paragraphs, complete=True
+done chapter 26: 88 paragraphs, complete=True
+done chapter 27: 21 paragraphs, complete=True
+done chapter 28: 48 paragraphs, complete=True
+done chapter 29: 70 paragraphs, complete=True
+done chapter 30: 90 paragraphs, complete=True
+done chapter 31: 30 paragraphs, complete=True
+meta: {'title_ta': 'செலுத்துவேன்', 'author_ta': 'பரோனெஸ் ஓர்சி', 'about': 'இளம் வயதான விகோன்ட் டி மார்னி ஒரு பிரெஞ்சு அதிகாரியை ஒரு சண்டைக்கு அவசரப்பட்டு அழைக்கிறார், அதன் விளைவாக இறந்து விடுகிறார். விகோன்ட்டின் தந்தை, பழமையான டக் டி மார்னி, தனது மகள் ஜூலியட் தனது சகோதரனைக் கொன்ற மனிதனைப் பழிவாங்க கடவுளின் முன் சத்தியம் செய்ய வேண்டும் என்று வலியுறுத்துகிறார். பல ஆண்டுகளுக்குப் பிறகு, பிரெஞ்சுப் புரட்சி தீவிரமடையும்போது, ஜூலியட் அந்த அதிகாரியின் குடும்பத்தில் தன்னை ஈடுபடுத்திக் கொள்கிறாள், மேலும் தேசிய மாநாட்டின் முன் அவரை அநாமதேயமாக குற்றம் சாட்ட ஒரு வழியைக் கண்டுபிடிப்பாள். ஸ்கார்லெட் பிம்பர்னலின் புத்திசாலித்தனம் அனைத்தையும் பயன்படுத்தி தனது நண்பனை கில்லட்டின் கடியிலிருந்து காப்பாற்ற வேண்டும். "ஐ வில் ரிப்பே" என்பது பாரோனெஸ் ஆர்சி எழுதிய பல தொடர்ச்சிகளில் முதலாவது, இது "தி ஸ்கார்லெட் பிம்பர்னல்" புத்தகத்தின் மற்றும் நாடகத்தின் அபார வெற்றிக்குப் பிறகு எழுதப்பட்டது. இந்த முதல் தொடர்ச்சியில், அவர் பெரும்பாலும் பின்னணியில் இருக்கிறார், கதை முடியும் வரை. பிம்பர்னல் ஒரு நண்பனையும் அவரது குடும்பத்தையும் காப்பாற்ற மாறுவேடம் மற்றும் தந்திரத்தில் தனது திறன்கள் அனைத்தையும் மீண்டும் பயன்படுத்த வேண்டியிருக்கும்.'}
+wrong-script paragraphs left: 2
