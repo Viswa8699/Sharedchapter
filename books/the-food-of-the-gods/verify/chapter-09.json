@@ -3,7 +3,7 @@
  "paras": 184,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.812,
  "paras_detail": {
@@ -794,10 +794,9 @@
    "sim": 0.262,
    "chrf": 25.8,
    "ratio": 1.58,
-   "why": [
-    "meaning"
-   ],
-   "back": "This seems completely silly to me."
+   "why": [],
+   "back": "This seems completely silly to me.",
+   "reviewed": true
   },
   "113": {
    "sim": 0.748,
@@ -1055,10 +1054,9 @@
    "sim": 0.392,
    "chrf": 43.3,
    "ratio": 1.53,
-   "why": [
-    "meaning"
-   ],
-   "back": "Not for a while?"
+   "why": [],
+   "back": "Not for a while?",
+   "reviewed": true
   },
   "150": {
    "sim": 0.639,

@@ -3,7 +3,7 @@
  "paras": 118,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.84,
  "paras_detail": {
@@ -780,9 +780,7 @@
    "sim": 0.49,
    "chrf": 5.6,
    "ratio": 2.07,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh, A ravening wolf shouted \"Oh!\"",
    "old_ta": "\"ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ ஓ",
    "old_sim": 0.22,
@@ -790,7 +788,8 @@
     "meaning",
     "too-long"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "111": {
    "sim": 0.71,

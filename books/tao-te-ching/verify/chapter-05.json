@@ -3,7 +3,7 @@
  "paras": 253,
  "suspect_before": 12,
  "fixed": 7,
- "suspect_after": 5,
+ "suspect_after": 4,
  "median_ratio": 1.08,
  "mean_sim": 0.791,
  "paras_detail": {
@@ -1807,10 +1807,9 @@
    "sim": 0.675,
    "chrf": 28.6,
    "ratio": 6.76,
-   "why": [
-    "too-long"
-   ],
-   "back": "A state on the side should be visible, and the sounds of chickens and dogs should be heard from somewhere."
+   "why": [],
+   "back": "A state on the side should be visible, and the sounds of chickens and dogs should be heard from somewhere.",
+   "reviewed": true
   },
   "251": {
    "sim": 0.782,

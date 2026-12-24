@@ -3,7 +3,7 @@
  "paras": 131,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.802,
  "paras_detail": {
@@ -151,11 +151,9 @@
    "sim": 0.513,
    "chrf": 20.0,
    "ratio": 5.68,
-   "why": [
-    "meaning",
-    "too-long"
-   ],
-   "back": "\"One comes slowly, like a breathless thief, and sneaks in like this, and then one comes back."
+   "why": [],
+   "back": "\"One comes slowly, like a breathless thief, and sneaks in like this, and then one comes back.",
+   "reviewed": true
   },
   "21": {
    "sim": 0.689,

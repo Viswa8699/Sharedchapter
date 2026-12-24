@@ -3,7 +3,7 @@
  "paras": 222,
  "suspect_before": 5,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 2,
  "median_ratio": 1.27,
  "mean_sim": 0.824,
  "paras_detail": {
@@ -11,11 +11,9 @@
    "sim": 0.435,
    "chrf": 12.8,
    "ratio": 5.49,
-   "why": [
-    "meaning",
-    "too-long"
-   ],
-   "back": "\"Look here,\" said Samuel."
+   "why": [],
+   "back": "\"Look here,\" said Samuel.",
+   "reviewed": true
   },
   "2": {
    "sim": 0.617,

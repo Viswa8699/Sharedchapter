@@ -3,7 +3,7 @@
  "paras": 47,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.8,
  "paras_detail": {
@@ -158,10 +158,9 @@
    "sim": 0.258,
    "chrf": 30.7,
    "ratio": 1.54,
-   "why": [
-    "meaning"
-   ],
-   "back": "Do you think this will work?"
+   "why": [],
+   "back": "Do you think this will work?",
+   "reviewed": true
   },
   "23": {
    "sim": 0.834,

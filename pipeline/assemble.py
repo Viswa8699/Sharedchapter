@@ -105,6 +105,7 @@ def build(slug, n, review):
                 review.append((n, key, s["en"], ta, s.get("back", ""), fl))
         paras.append(" ".join(out))
 
+    paras = [re.sub(r"(?:[.…] ?){7,}", "…", p) for p in paras]   # rows of dots
     meta = {"book": slug, "chapter": n, "title_en": work["title_en"], "title_ta": title,
             "model": work.get("model", ""), "test": work.get("test", False),
             "fixed": len(fixes)}

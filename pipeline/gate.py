@@ -33,6 +33,10 @@ for slug in slugs:
         paras += d["paras"]; suspect += d["suspect_after"]
     if paras and suspect / paras > MAX_SUSPECT:
         why.append(f"{suspect} of {paras} paragraphs still suspect ({100*suspect/paras:.1f}%)")
+    for md in sorted(glob.glob(f"{B}/ta/chapter-*.md")):   # the model got stuck repeating itself
+        for p in open(md, encoding="utf-8").read().split("\n\n"):
+            if any(len(m[0]) >= 100 for m in re.finditer(r"([^\n]{2,60}?)\1{4,}", p)):
+                why.append(f"chapter {int(md[-5:-3])}: words repeated: {p[:40]}…"); break
     titles = [book.get("title_ta", ""), book.get("author_ta", "")]
     for md in glob.glob(f"{B}/ta/chapter-*.md"):
         m = re.search(r'^title_ta: "(.*)"$', open(md, encoding="utf-8").read(), re.M)

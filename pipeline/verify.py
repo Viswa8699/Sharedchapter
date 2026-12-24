@@ -101,6 +101,11 @@ def score(en_list, back_list):
     return [(round(s, 3), round(chrf.sentence_score(b, [e]).score, 1)) for s, e, b in zip(sims, en_list, back_list)]
 
 
+def is_loop(t):
+    """The model got stuck and wrote the same words again and again."""
+    return any(len(m[0]) >= 36 for m in re.finditer(r"([^\n]{2,60}?)\1{4,}", t))
+
+
 def judge(en, ta, sim, ratio, med):
     why = []
     short = len(en.split()) < 8
@@ -112,6 +117,8 @@ def judge(en, ta, sim, ratio, med):
         why.append("too-long")
     if letters_bad(ta):
         why.append("letters")
+    if is_loop(ta) and not is_loop(en):
+        why.append("loop")
     return why
 
 

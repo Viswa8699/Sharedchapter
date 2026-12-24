@@ -3,7 +3,7 @@
  "paras": 214,
  "suspect_before": 5,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 2,
  "median_ratio": 1.17,
  "mean_sim": 0.804,
  "paras_detail": {
@@ -1413,11 +1413,9 @@
    "sim": 0.5,
    "chrf": 41.5,
    "ratio": 12.07,
-   "why": [
-    "meaning",
-    "too-long"
-   ],
-   "back": "\"The white cat is the one who is in the middle of the fort."
+   "why": [],
+   "back": "\"The white cat is the one who is in the middle of the fort.",
+   "reviewed": true
   },
   "200": {
    "sim": 0.856,
