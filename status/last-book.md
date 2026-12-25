@@ -1,28 +1,14 @@
-# Add book: the-chessmen-of-mars
+# Add book: the-king-in-yellow
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 13 paragraphs, complete=True
-done chapter 2: 59 paragraphs, complete=True
+done chapter 1: 261 paragraphs, complete=True
+done chapter 2: 114 paragraphs, complete=True
 done chapter 3: 53 paragraphs, complete=True
-done chapter 4: 35 paragraphs, complete=True
-done chapter 5: 44 paragraphs, complete=True
-done chapter 6: 79 paragraphs, complete=True
-done chapter 7: 72 paragraphs, complete=True
-done chapter 8: 29 paragraphs, complete=True
-done chapter 9: 67 paragraphs, complete=True
-done chapter 10: 74 paragraphs, complete=True
-done chapter 11: 41 paragraphs, complete=True
-done chapter 12: 72 paragraphs, complete=True
-done chapter 13: 50 paragraphs, complete=True
-done chapter 14: 81 paragraphs, complete=True
-done chapter 15: 83 paragraphs, complete=True
-done chapter 16: 60 paragraphs, complete=True
-done chapter 17: 80 paragraphs, complete=True
-done chapter 18: 41 paragraphs, complete=True
-done chapter 19: 67 paragraphs, complete=True
-done chapter 20: 50 paragraphs, complete=True
-done chapter 21: 71 paragraphs, complete=True
-done chapter 22: 75 paragraphs, complete=True
-done chapter 23: 82 paragraphs, complete=True
-done chapter 24: 26 paragraphs, complete=True
-meta: {'title_ta': 'செஸ்மென் ஆஃப் மார்ஸ்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'செஸ்மென் ஆஃப் மார்ஸ், செவ்வாய் கிரகத் தொடரின் ஐந்தாவது பாகம், முதலில் ஆர்கோசி ஆல்-ஸ்டோரி வீக்லியில் ஆறு பகுதிகளாகத் தொடராக வெளியிடப்பட்டது. பின்னர் 1922 இல் ஒரு நாவலாக வெளியிடப்பட்டது. இது ஹீலியத்தின் இளவரசியான தாராவை அறிமுகப்படுத்துகிறது. இவர் செவ்வாய் கிரகத்தின் போர்வீரர் ஜான் கார்ட்டரின் பிடிவாதமான மகள். இந்த நாவல், தொடரின் மற்ற நாவல்களைப் போலவே, கற்பனையான கதாபாத்திரங்கள் மற்றும் இடங்கள் நிறைந்தது. உண்மையான பார்சூமிய பாணியில், பர்ரோஸ் அதிரடி சாகசத்துடன் நம்மை மகிழ்விக்கிறார்: கிரகத்தை உலுக்கும் புயல்கள், துணிச்சலான வாள் சண்டைகள், கொடூரமான நிலவறைகள், சிக்கலான வேற்று கிரக கலாச்சாரங்கள் மற்றும் காட்டுத்தனமான தப்பித்தல். கதை ஒரு வழக்கமான சாகசமாக கருதப்படலாம், ஆனால் இது மனம் மற்றும் உடலுக்கு இடையிலான தொடர்பை ஆராய்வதன் மூலம் தத்துவத்தையும் அறிமுகப்படுத்துகிறது. குறிப்பாக ஜெட்டன் அல்லது செவ்வாய் கிரக சதுரங்கம் கதையில் முக்கிய இடத்தைப் பெறுகிறது. ஆர்வமுள்ள வாசகர்கள் தாங்களாகவே விளையாட ஒரு பின் இணைப்பையும் பர்ரோஸ் சேர்த்துள்ளார்.'}
+done chapter 4: 168 paragraphs, complete=True
+done chapter 5: 131 paragraphs, complete=True
+done chapter 6: 52 paragraphs, complete=True
+done chapter 7: 44 paragraphs, complete=True
+done chapter 8: 380 paragraphs, complete=True
+done chapter 9: 506 paragraphs, complete=True
+done chapter 10: 192 paragraphs, complete=True
+meta: {'title_ta': 'மஞ்சள் நிற அரசன்', 'author_ta': 'ராபர்ட் டபிள்யூ. சேம்பர்ஸ்', 'about': 'மஞ்சள் நிற அரசன் ஒரு வசீகரமான, ஏறக்குறைய இரு முகங்கள் கொண்ட படைப்பு. முதல் பாதி ஐந்து புராண வினோதமான கதைகளைக் கொண்டுள்ளது, அவை ஒரு கற்பனையான நாடகத்தால் தளர்வாக இணைக்கப்பட்டுள்ளன - அதே பெயரைக் கொண்ட மஞ்சள் நிற அரசன் - அது படிப்பவர்களை பைத்தியமாக்குகிறது. எச். பி. லவ்கிராஃப்ட் மற்றும் லின் கார்ட்டர் போன்ற எழுத்தாளர்களால் கொண்டாடப்படும் இந்த கதைகள் பைத்தியம், விரக்தி மற்றும் விசித்திரமான நிகழ்வுகளின் உன்னதமான கதைகள். ஐந்தாவது கதையுடன், வாசகர் ஒருவித சுவை-சுத்திகரிப்பு குறுகிய உரைநடை கவிதைகளின் தொகுப்பைக் காண்கிறார், இது கடைசி நான்கு கதைகளுக்கு வழிவகுக்கிறது, அவை விசித்திரத்திலிருந்து விலகி காதல் நோக்கி ஒரு கூர்மையான திருப்பத்தை எடுக்கின்றன. இறுதி கதைகள் பாரிஸின் கலை உலகில் அமைக்கப்பட்டுள்ளன. நவீன காலங்களில் மஞ்சள் நிற அரசன் அதன் முதல் பாதியின் திகிலூட்டும் கதைகளின் வலிமை காரணமாக ஒரு நற்பெயரைப் பெற்றுள்ளது, ஆனால் அது இரண்டாம் பாதியை குறைவான சுவாரஸ்யமாக்குவதில்லை. இரண்டு பகுதிகளும் விரைவான, இலகுவான உரைநடை பாணியில் எழுதப்பட்டுள்ளன, இது சேம்பர்ஸ் ஏன் அவரது காலத்தில் சிறந்த விற்பனையாக இருந்தார் என்பதைக் காட்டுகிறது.'}
 wrong-script paragraphs left: 0
