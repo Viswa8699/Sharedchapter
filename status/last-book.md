@@ -1,15 +1,20 @@
-# Add book: nicomachean-ethics
+# Add book: a-confession
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 163 paragraphs, complete=True
-done chapter 3: 97 paragraphs, complete=True
-done chapter 4: 211 paragraphs, complete=True
-done chapter 5: 177 paragraphs, complete=True
-done chapter 6: 188 paragraphs, complete=True
-done chapter 7: 124 paragraphs, complete=True
-done chapter 8: 141 paragraphs, complete=True
-done chapter 9: 124 paragraphs, complete=True
-done chapter 10: 117 paragraphs, complete=True
-done chapter 11: 141 paragraphs, complete=True
-meta: {'title_ta': 'நிக்கோமாசியன் நெறிமுறைகள்', 'author_ta': 'அரிஸ்டாட்டில்', 'about': 'அரிஸ்டாட்டில், மிகச் சிறந்த மனிதர்களை அடையாளப்படுத்தும் நற்பண்புகளின் தன்மையைப் பார்த்து, எப்படி வாழ்வது சிறந்தது என்பதை ஆராய்கிறார். மேலும், அத்தகைய நற்பண்புகளை எவ்வாறு பெறுவது மற்றும் வளர்ப்பது என்பதையும் ஆராய்கிறார். இந்த புத்தகம் "நற்பண்பு நெறிமுறைகள்" என்று அழைக்கப்படும் மரபின் நிறுவன ஆவணமாக கருதப்படுகிறது. இதன் வழியில், அரிஸ்டாட்டில் இன்பம், மகிழ்ச்சி, நீதி, நட்பு மற்றும் மன உறுதி ஆகியவற்றில் ஆழமாக ஆராய்கிறார். நிக்கோமாசியன் எதிக்ஸ் தனது அரசியல் நூலை உருவாக்குவதற்கான அடித்தளமாக இருக்க வேண்டும் என்று அவர் விரும்பினார். நிக்கோமாசியன் எதிக்ஸ் அரிஸ்டாட்டில் லைசியம் கல்லூரியில் ஆற்றிய சொற்பொழிவுகளை அடிப்படையாகக் கொண்டது. இது முதலில் பத்து சுருள்களின் தொடராக சேகரிக்கப்பட்டது. மொழிபெயர்ப்பில், இது மேற்கத்திய தத்துவ மரபின் வளர்ச்சியில் மிகப்பெரிய செல்வாக்கு செலுத்தியது, மேலும் இது இடைக்கால தத்துவத்தின் முக்கிய படைப்புகளில் ஒன்றாக விரைவாக மாறியது.'}
+done chapter 1: 13 paragraphs, complete=True
+done chapter 2: 17 paragraphs, complete=True
+done chapter 3: 13 paragraphs, complete=True
+done chapter 4: 13 paragraphs, complete=True
+done chapter 5: 17 paragraphs, complete=True
+done chapter 6: 27 paragraphs, complete=True
+done chapter 7: 22 paragraphs, complete=True
+done chapter 8: 6 paragraphs, complete=True
+done chapter 9: 23 paragraphs, complete=True
+done chapter 10: 12 paragraphs, complete=True
+done chapter 11: 6 paragraphs, complete=True
+done chapter 12: 18 paragraphs, complete=True
+done chapter 13: 6 paragraphs, complete=True
+done chapter 14: 8 paragraphs, complete=True
+done chapter 15: 8 paragraphs, complete=True
+done chapter 16: 6 paragraphs, complete=True
+meta: {'title_ta': 'ஒரு வாக்குமூலம்', 'author_ta': 'லியோ டால்ஸ்டாய்', 'about': 'லியோ டால்ஸ்டாய் தனது நடுத்தர வயதில் இருந்தபோது துக்கம் மற்றும் வாழ்க்கையின் அர்த்தம் குறித்து இந்தச் சிறு தியானத்தை எழுதினார். அவர் ஏற்கனவே தனது தலைசிறந்த படைப்புகளான அன்னா கரீனினா மற்றும் போர் மற்றும் அமைதி ஆகியவற்றை எழுதி முடித்து, பதினான்கு குழந்தைகளை வளர்த்து, ரஷ்யாவில் ஒரு எழுத்தாளராகப் புகழ் மற்றும் பாராட்டைப் பெற்றிருந்தார். ஆனால் அந்த வெற்றியை அடைந்தும், அவர் மகிழ்ச்சியற்றவராகவே இருந்தார், மேலும் எல்லா சாதனைகளும் அர்த்தமற்றவை என்ற தொந்தரவான எண்ணத்திற்குத் திரும்பினார். தற்கொலைக்கு விளிம்பில் இருந்தபோது, இந்த எண்ணங்களை வார்த்தைகளில் வெளிப்படுத்தும் முயற்சியே ஒரு ஒப்புதல் வாக்குமூலம். இது நான்கு பாகங்கள் கொண்ட தொடரில் முதலாவது. இதில் கோட்பாட்டு இறையியலின் விமர்சனம், சுருக்கமான நற்செய்தி மற்றும் நான் நம்புவது (என் மதம் அல்லது என் நம்பிக்கை என்றும் அழைக்கப்படுகிறது) ஆகியவை அடங்கும்.'}
 wrong-script paragraphs left: 1
