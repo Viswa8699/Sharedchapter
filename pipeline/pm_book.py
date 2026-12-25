@@ -120,6 +120,8 @@ def main():
     ap.add_argument("--parts", default="", help="part names, ; separated, one per file (optional)")
     ap.add_argument("--skip", default="", help="regex: leave out chapters whose title matches")
     ap.add_argument("--raw", default="")
+    ap.add_argument("--keep", default="", help="regex: only titles that match start a chapter; others join the one before")
+    ap.add_argument("--merge", default="", help="regex: titles that match join the chapter before")
     a = ap.parse_args()
     if a.raw:
         for f in a.raw.split(","): print("=====", f); raw(f.strip())
@@ -140,7 +142,16 @@ def main():
     rx = re.compile(a.skip) if a.skip else None
     bdir = os.path.join(ROOT, "books", a.slug); os.makedirs(os.path.join(bdir, "ta"), exist_ok=True)
     titles, n = {}, 0
+    keep, mrg = (re.compile(x) if x else None for x in (a.keep, a.merge))
     for fi, (f, chs) in enumerate(book(files)):
+        if keep or mrg:
+            new = []
+            for t, p in chs:
+                if (keep and not keep.search(t)) or (mrg and mrg.search(t)):
+                    if new: new[-1][1].extend([t] + p)
+                    else: print("left out:", t)
+                else: new.append((t, list(p)))
+            chs = new
         part = pnames[fi] if fi < len(pnames) else (f"பாகம் {fi + 1}" if len(files) > 1 else "")
         for title, paras in chs:
             if rx and rx.search(title):

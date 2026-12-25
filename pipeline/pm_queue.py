@@ -1,6 +1,6 @@
 """Import every book in queue/pm.txt (Project Madurai), commit each as it finishes, and empty the queue.
 Used by pm.yml mode=queue; one deploy runs at the end."""
-import os, subprocess, sys
+import json, os, subprocess, sys
 
 Q = "queue/pm.txt"
 def sh(cmd):
@@ -21,9 +21,13 @@ for line in todo:
         print("skip (already there):", slug); continue
     rc = sh([sys.executable, "pipeline/pm_book.py", "--files", a["files"], "--slug", slug, "--title", a.get("title", ""),
              "--author", a.get("author", ""), "--genre", a.get("genre", ""), "--year", a.get("year", ""),
-             "--about", a.get("about", ""), "--parts", a.get("parts", ""), "--skip", a.get("skip", "").replace(";", "|")])
+             "--about", a.get("about", ""), "--parts", a.get("parts", ""), "--skip", a.get("skip", "").replace(";", "|"),
+             "--keep", a.get("keep", "").replace(";", "|"), "--merge", a.get("merge", "").replace(";", "|")])
     if rc != 0 or not os.path.exists(f"books/{slug}/book.json"):
         print("FAILED:", slug); left.append(line); continue
+    if a.get("hidden"):   # stays off the site until someone has looked at it
+        p = f"books/{slug}/book.json"; b = json.load(open(p, encoding="utf-8")); b["hidden"] = True
+        json.dump(b, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if not os.path.exists(f"books/{slug}/cover.jpg"):
         if os.path.exists(f"art/{slug}.svg"):
             sh(["cp", f"art/{slug}.svg", f"books/{slug}/art.svg"])

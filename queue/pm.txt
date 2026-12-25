@@ -1,2 +1,41 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
+pmuni0402.html | slug=aathmaavin-raagangal | title=ஆத்மாவின் ராகங்கள் | author=நா. பார்த்தசாரதி | genre=புதினம் | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை | hidden=1
+pmuni0458.html | slug=samudhaaya-veedhi | title=சமுதாய வீதி | author=நா. பார்த்தசாரதி | genre=புதினம் | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை | hidden=1
+pmuni0580.html | slug=thulasi-maadam | title=துளசி மாடம் | author=நா. பார்த்தசாரதி | genre=புதினம் | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை;^துளசி | hidden=1
+pmuni0839_01.html,pmuni0839_02.html | slug=netrik-kann | title=நெற்றிக் கண் | author=நா. பார்த்தசாரதி | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை | hidden=1
+pmuni0840_01.html,pmuni0840_02.html | slug=moolak-kanal | title=மூலக் கனல் | author=நா. பார்த்தசாரதி | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை | hidden=1
+pmuni0656_01.html,pmuni0656_02.html,pmuni0656_03.html,pmuni0658_01.html,pmuni0658_02.html | slug=mani-pallavam | title=மணிபல்லவம் | author=நா. பார்த்தசாரதி | genre=வரலாற்றுப் புதினம் | parts=முதல் பருவம்;இரண்டாம் பருவம்;மூன்றாம் பருவம்;நான்காம் பருவம்;ஐந்தாம் பருவம் | hidden=1
+pmuni0519.html | slug=verukku-neer | title=வேருக்கு நீர் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
+pmuni0547.html | slug=karippu-manigal | title=கரிப்பு மணிகள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
+pmuni0593.html | slug=kurinji-thaen | title=குறிஞ்சித் தேன் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
+pmuni0619.html | slug=saetril-manidhargal | title=சேற்றில் மனிதர்கள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
+pmuni0691.html | slug=kodugalum-kolangalum | title=கோடுகளும் கோலங்களும் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
+pmuni0923_01.html,pmuni0923_02.html | slug=paadhaiyil-padhindha-adigal | title=பாதையில் பதிந்த அடிகள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | hidden=1
+pmuni0924_01.html,pmuni0924_02.html | slug=penn-kural | title=பெண் குரல் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | merge=^[\[*+#‘“"\'★(-] | hidden=1
+pmuni0732.html | slug=valarppu-magal | title=வளர்ப்பு மகள் | author=சு. சமுத்திரம் | genre=புதினம் | hidden=1
+pmuni0540.html | slug=washingtonil-thirumanam | title=வாஷிங்டனில் திருமணம் | author=சாவி | genre=புதினம் | keep=^முன்னுரை;^ஷி$;^ங்$;^ட$;^னி$;^ல்$;^தி$;^ரு$;^ம$;^ண$;^ம்$ | hidden=1
+pmuni0606.html | slug=vedha-viththu | title=வேத வித்து | author=சாவி | genre=புதினம் | skip=^நன்றி | hidden=1
+pmuni0643.html | slug=visiri-vaazhai | title=விசிறி வாழை | author=சாவி | genre=புதினம் | keep=^விசிறி;^குருத்து | hidden=1
+pmuni0872.html | slug=vathsalaiyin-vaazhkkai | title=வத்ஸலையின் வாழ்க்கை | author=சாவி | genre=சிறுகதைகள் | hidden=1
+pmuni0533.html | slug=abitha | title=அபிதா | author=லா. ச. ராமாமிர்தம் | genre=புதினம் | hidden=1
+pmuni0537.html | slug=janani | title=ஜனனி | author=லா. ச. ராமாமிர்தம் | genre=சிறுகதைகள் | keep=^தபஸ்;^ஜனனி;^யோகம்;^புற்று;^எழுத்தின்;^அரவான்;^பூர்வா;^சோம்பேறி;^ஆவணி;^மஹாபலி;^கணுக்கள்;^கொட்டு;^ரயில் | hidden=1
+pmuni0654.html | slug=sugunasundari | title=சுகுணசுந்தரி சரித்திரம் | author=மாயூரம் வேதநாயகம் பிள்ளை | genre=புதினம் | skip=^Preface | hidden=1
+pmuni0718.html | slug=paarvathi-ba | title=பார்வதி பி.ஏ. | author=கா. ந. அண்ணாதுரை | genre=புதினம் | hidden=1
+pmuni0697.html | slug=annavin-naangu-kathaigal | title=அண்ணாவின் நான்கு கதைகள் | author=கா. ந. அண்ணாதுரை | genre=சிறுகதைகள் | hidden=1
+pmuni0716.html | slug=ettu-naatkal | title=எட்டு நாட்கள் | author=கா. ந. அண்ணாதுரை | genre=கட்டுரைகள் | hidden=1
+pmuni0579_01.html,pmuni0579_02.html | slug=vallikannan-kathaigal | title=வல்லிக்கண்ணன் கதைகள் | author=வல்லிக்கண்ணன் | genre=சிறுகதைகள் | parts=பாகம் 1;பாகம் 2 | hidden=1
+pmuni0631.html | slug=chinna-sankaran-kathai | title=சின்னச் சங்கரன் கதை | author=சுப்பிரமணிய பாரதியார் | genre=சிறுகதைகள் | skip=^முற்றிற்று | hidden=1
+pmuni0632.html | slug=gnaana-radham | title=ஞானரதம் | author=சுப்பிரமணிய பாரதியார் | genre=புனைவு | hidden=1
+pmuni0385_01.html,pmuni0385_02.html | slug=maandharukkul-oru-dheivam | title=மாந்தருக்குள் ஒரு தெய்வம் | author=கல்கி | genre=வாழ்க்கை வரலாறு | parts=பாகம் 1;பாகம் 2 | skip=^அமரர் கல்கி | merge=^கவர்னர் ஜெனரலாகவும்;^யிருந்தார்கள்;^உட்படுத்திக்;^என்று எண்ணிப்;^-$ | hidden=1
+pmuni0443_01.html,pmuni0443_02.html | slug=arumbu-ambugal | title=அரும்பு அம்புகள் | author=கல்கி | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | hidden=1
+pmuni0334.html | slug=thambikku-mu-va | title=தம்பிக்கு | author=மு. வரதராசனார் | genre=கட்டுரைகள் | hidden=1
+pmuni0367.html | slug=pudhumai-penn | title=புதுமைப் பெண் | author=ப. ஜீவானந்தம் | genre=கட்டுரைகள் | hidden=1
+pmuni0736.html | slug=machiavelli | title=சிந்தனையாளர் மாக்கியவெல்லி | author=நாரா. நாச்சியப்பன் | genre=வாழ்க்கை வரலாறு | hidden=1
+pmuni0748.html | slug=thaayaar-kodutha-dhanam | title=தாயார் கொடுத்த தனம் | author=நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை | genre=தன் வரலாறு | hidden=1
+pmuni0647.html | slug=thamizhar-valartha-azhagu-kalaigal | title=தமிழர் வளர்த்த அழகுக் கலைகள் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
+pmuni0648.html | slug=bouthamum-thamizhum | title=பௌத்தமும் தமிழும் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
+pmuni1034.html | slug=naan-kandadhum-kettadhum | title=நான் கண்டதும் கேட்டதும் | author=உ. வே. சாமிநாதையர் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
+pmuni0721.html | slug=arivu-kathaigal-nooru | title=அறிவுக் கதைகள் நூறு | author=கி. ஆ. பெ. விசுவநாதம் | genre=சிறுவர் கதைகள் | skip=^பதிப்புரை | merge=^[‘“"] | hidden=1
+pmuni0786.html | slug=pennin-perumai | title=பெண்ணின் பெருமை | author=திரு. வி. கலியாணசுந்தரனார் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
+pmuni0613.html | slug=thamizh-virundhu | title=தமிழ் விருந்து | author=ரா. பி. சேதுப்பிள்ளை | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
