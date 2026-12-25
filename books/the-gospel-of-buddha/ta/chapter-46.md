@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 46
 title_en: "THE PREACHER'S MISSION"
-title_ta: "பிரசங்கியின் பணி"
+title_ta: "அறம் பரப்புவோரின் பணி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பிரசங்கியின் பணி
+# அறம் பரப்புவோரின் பணி
 
 அருளாளர் தம் சீடர்களிடம் கூறினார்: 1
 

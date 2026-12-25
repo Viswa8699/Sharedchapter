@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 32
 title_en: "THE BHIKKHUS' CONDUCT TOWARD WOMEN"
-title_ta: "பெண்களைப் பற்றிய பிக்குகள் நடத்தை"
+title_ta: "பெண்களிடம் பிக்குகளின் நடத்தை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பெண்களைப் பற்றிய பிக்குகள் நடத்தை
+# பெண்களிடம் பிக்குகளின் நடத்தை
 
 பிக்ஷுக்கள் பகவானிடம் வந்து அவரிடம் கேட்டனர்: 1
 

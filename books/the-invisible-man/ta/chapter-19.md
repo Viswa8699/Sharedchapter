@@ -2,13 +2,13 @@
 book: "the-invisible-man"
 chapter: 19
 title_en: "Certain First Principles"
-title_ta: "சில முதற்பொருள்கள்"
+title_ta: "சில அடிப்படைக் கொள்கைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சில முதற்பொருள்கள்
+# சில அடிப்படைக் கொள்கைகள்
 
 கெம்ப், கண்ணுக்குத் தெரியாத மனிதன் அவரை அனுமதித்தபோது, "என்ன விஷயம்?" என்று கேட்டார்.
 

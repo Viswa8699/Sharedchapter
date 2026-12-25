@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 94
 title_en: "CHUNDA, THE SMITH"
-title_ta: "சுண்டா, கொல்லர்"
+title_ta: "கொல்லர் சுந்தர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சுண்டா, கொல்லர்
+# கொல்லர் சுந்தர்
 
 அருள் பெற்றவர் பாவாவுக்குச் சென்றார்.1
 

@@ -2,13 +2,13 @@
 book: "the-confessions-of-arsene-lupin"
 chapter: 10
 title_en: "Edith Swan-Neck"
-title_ta: "எடித் ஸ்வான்-நெக்"
+title_ta: "ஓவியத் திரைச்சீலை மர்மம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# எடித் ஸ்வான்-நெக்
+# ஓவியத் திரைச்சீலை மர்மம்
 
 "ஆர்சென் லுபின், இன்ஸ்பெக்டர் கனிமார்ட் பற்றி உங்கள் உண்மையான கருத்து என்ன?"
 

@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 58
 title_en: "WORDS OF INSTRUCTION"
-title_ta: "கற்பித்தல் சொற்கள்"
+title_ta: "அறிவுரைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கற்பித்தல் சொற்கள்
+# அறிவுரைகள்
 
 பிக்ஷுக்கள் பகவானிடம் வந்து, கைகளை இணைத்து அவரை வணங்கி பின்வருமாறு கூறினர்:1
 

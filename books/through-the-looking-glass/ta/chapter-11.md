@@ -2,13 +2,13 @@
 book: "through-the-looking-glass"
 chapter: 11
 title_en: "Shaking"
-title_ta: "நடுக்கம்"
+title_ta: "உலுக்கல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நடுக்கம்
+# உலுக்கல்
 
 அவள் பேசிக்கொண்டிருந்தபோதே மேஜையிலிருந்து அவளை கீழே தள்ளி, தன்னால் முடிந்தவரை அவளை முன்னும் பின்னும் குலுக்கினாள்.
 

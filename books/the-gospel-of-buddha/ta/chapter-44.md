@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 44
 title_en: "THE ANNIHILATION OF SUFFERING"
-title_ta: "துயரங்களின் அழித்தொழிப்பு"
+title_ta: "துன்பத்தின் முடிவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# துயரங்களின் அழித்தொழிப்பு
+# துன்பத்தின் முடிவு
 
 புத்தர் கூறினார்: "நண்பர்களே, தீமை என்றால் என்ன? 1
 

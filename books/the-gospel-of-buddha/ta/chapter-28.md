@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 28
 title_en: "YASODHARĀ"
-title_ta: "யசோதரா"
+title_ta: "யசோதரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# யசோதரா
+# யசோதரை
 
 மறுநாள் காலையில் புத்தர் தனது கிண்ணத்தை எடுத்துக்கொண்டு உணவுக்காக யாசிக்க புறப்பட்டார்.
 

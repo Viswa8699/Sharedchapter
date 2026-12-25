@@ -2,13 +2,13 @@
 book: "twenty-thousand-leagues-under-the-sea"
 chapter: 10
 title_en: "THE MAN OF THE SEAS"
-title_ta: "கடல் மனிதன்"
+title_ta: "கடலின் மனிதன்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கடல் மனிதன்
+# கடலின் மனிதன்
 
 கப்பலின் தளபதி இவ்வாறு பேசினார்.
 

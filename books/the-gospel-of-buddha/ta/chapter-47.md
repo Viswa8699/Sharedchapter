@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 47
 title_en: "THE DHAMMAPADA"
-title_ta: "தர்மபாடம்"
+title_ta: "தம்மபதம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தர்மபாடம்
+# தம்மபதம்
 
 இதுவே தம்மபதம், புத்தரின் வழிபாட்டாளர்கள் கடைப்பிடிக்கும் மார்க்கப் பாதை: 1
 

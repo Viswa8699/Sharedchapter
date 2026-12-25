@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 13
 title_en: "THE FIRST CONVERTS"
-title_ta: "முதல் மதம்மாற்றங்கள்"
+title_ta: "முதல் சீடர்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# முதல் மதம்மாற்றங்கள்
+# முதல் சீடர்கள்
 
 அருள் பெற்றவர் ஏழு முறை ஏழு நாட்கள் தனிமையில் தங்கி, முக்தி ஆனந்தத்தை அனுபவித்தார். 1
 

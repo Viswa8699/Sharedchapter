@@ -2,13 +2,13 @@
 book: "the-confessions-of-arsene-lupin"
 chapter: 7
 title_en: "A Tragedy in the Forest of Morgues"
-title_ta: "சவக்குழி வனத்தில் ஒரு சோகம்"
+title_ta: "மோர்க் காட்டில் ஒரு துயரம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சவக்குழி வனத்தில் ஒரு சோகம்
+# மோர்க் காட்டில் ஒரு துயரம்
 
 அந்த கிராமம் பயத்தில் உறைந்து போயிருந்தது.
 

@@ -2,13 +2,13 @@
 book: "the-gospel-of-buddha"
 chapter: 60
 title_en: "THE TEACHER UNKNOWN"
-title_ta: "தெரியாத ஆசிரியர்"
+title_ta: "அறியப்படாத ஆசான்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தெரியாத ஆசிரியர்
+# அறியப்படாத ஆசான்
 
 அப்பொழுது பகவான் ஆனந்தரிடம் கூறினார்:1
 
