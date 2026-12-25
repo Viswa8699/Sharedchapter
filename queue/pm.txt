@@ -1,3 +1,2 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0613.html | slug=thamizh-virundhu | title=தமிழ் விருந்து | author=ரா. பி. சேதுப்பிள்ளை | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
