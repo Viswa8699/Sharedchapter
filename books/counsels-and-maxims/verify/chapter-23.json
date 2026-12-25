@@ -3,7 +3,7 @@
  "paras": 6,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.694,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.192,
    "chrf": 8.8,
    "ratio": 3.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "What am I saying?"
+   "why": [],
+   "back": "What am I saying?",
+   "reviewed": true
   },
   "3": {
    "sim": 0.888,

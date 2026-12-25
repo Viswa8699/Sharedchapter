@@ -3,7 +3,7 @@
  "paras": 39,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.828,
  "paras_detail": {
@@ -200,10 +200,9 @@
    "sim": 0.353,
    "chrf": 8.3,
    "ratio": 0.56,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I don't feel it?\" \"\""
+   "why": [],
+   "back": "\"I don't feel it?\" \"\"",
+   "reviewed": true
   },
   "29": {
    "sim": 0.878,

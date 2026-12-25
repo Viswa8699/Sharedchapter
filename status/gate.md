@@ -1,6 +1,15 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **கிறிஸ்துவைப் பின்பற்றுதல்** (the-imitation-of-christ) published: 673 paragraphs, 0 still suspect
+
+## 2026-12-25
+- ✅ **அறிவுரைகளும் பொன்மொழிகளும்** (counsels-and-maxims) published: 361 paragraphs, 0 still suspect
+
+## 2026-12-25
+- ✅ **வாழ்க்கையின் ஞானம்** (the-wisdom-of-life) published: 256 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **வாழ்க்கையின் ஞானம்** (the-wisdom-of-life) held back: 22 of 256 paragraphs still suspect (8.6%)
 - ⏸️ **அறிவுரைகளும் பொன்மொழிகளும்** (counsels-and-maxims) held back: 20 of 361 paragraphs still suspect (5.5%)
 - ⏸️ **கிறிஸ்துவைப் பின்பற்றுதல்** (the-imitation-of-christ) held back: 31 of 673 paragraphs still suspect (4.6%)

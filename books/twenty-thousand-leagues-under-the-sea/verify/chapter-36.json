@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.845,
  "paras_detail": {
@@ -220,10 +220,9 @@
    "sim": 0.307,
    "chrf": 15.0,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "Do you want to do something else?"
+   "why": [],
+   "back": "Do you want to do something else?",
+   "reviewed": true
   },
   "31": {
    "sim": 0.855,

@@ -3,7 +3,7 @@
  "paras": 79,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.824,
  "paras_detail": {
@@ -452,10 +452,9 @@
    "sim": 0.541,
    "chrf": 43.2,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
-   "back": "I wonder if we will be there the day after tomorrow."
+   "why": [],
+   "back": "I wonder if we will be there the day after tomorrow.",
+   "reviewed": true
   },
   "65": {
    "sim": 0.653,

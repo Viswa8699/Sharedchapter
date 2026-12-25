@@ -3,7 +3,7 @@
  "paras": 34,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.807,
  "paras_detail": {
@@ -193,16 +193,15 @@
    "sim": 0.494,
    "chrf": 15.1,
    "ratio": 1.54,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"You are right, Mr. Speaker. I think there's a lot of potential for us to be ridiculed for the efforts we put in. \"",
    "old_ta": "\"நீங்கள் சொல்வது போல, கவுன்சில். நாம் எடுக்கும் முயற்சிகளுக்காக நாம் கேலி செய்யப்படுவதற்கான வாய்ப்பு உள்ளது.\"",
    "old_sim": 0.408,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "28": {
    "sim": 0.838,

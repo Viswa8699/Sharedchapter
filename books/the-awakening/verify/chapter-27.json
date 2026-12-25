@@ -3,7 +3,7 @@
  "paras": 20,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.78,
  "paras_detail": {
@@ -81,10 +81,9 @@
    "sim": 0.343,
    "chrf": 13.0,
    "ratio": 0.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "For example?"
+   "why": [],
+   "back": "For example?",
+   "reviewed": true
   },
   "12": {
    "sim": 0.932,
@@ -97,16 +96,15 @@
    "sim": 0.33,
    "chrf": 34.2,
    "ratio": 1.76,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Which place would you like to fly to?",
    "old_ta": "\"எங்கே பறக்கப் போகிறாய்?\"",
    "old_sim": 0.27,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "14": {
    "sim": 0.925,

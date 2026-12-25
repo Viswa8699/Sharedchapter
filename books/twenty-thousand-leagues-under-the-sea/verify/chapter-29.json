@@ -3,7 +3,7 @@
  "paras": 107,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.831,
  "paras_detail": {
@@ -640,10 +640,9 @@
    "sim": 0.465,
    "chrf": 53.6,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
-   "back": "If so, you can reduce it as you wish."
+   "why": [],
+   "back": "If so, you can reduce it as you wish.",
+   "reviewed": true
   },
   "91": {
    "sim": 0.874,

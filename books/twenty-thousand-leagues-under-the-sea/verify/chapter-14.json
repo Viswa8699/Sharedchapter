@@ -3,7 +3,7 @@
  "paras": 65,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.83,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.445,
    "chrf": 48.0,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "As soon as I got dressed, I went to the salon. It's very simple."
+   "why": [],
+   "back": "As soon as I got dressed, I went to the salon. It's very simple.",
+   "reviewed": true
   },
   "3": {
    "sim": 0.789,

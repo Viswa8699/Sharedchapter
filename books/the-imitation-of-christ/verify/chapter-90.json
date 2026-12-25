@@ -3,7 +3,7 @@
  "paras": 8,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.882,
  "paras_detail": {
@@ -60,10 +60,9 @@
    "sim": 1.0,
    "chrf": 100.0,
    "ratio": 0.92,
-   "why": [
-    "letters"
-   ],
-   "back": "(1) 1 Chronicles xxix. 11. (2) 1 Chronicles xxix. 17."
+   "why": [],
+   "back": "(1) 1 Chronicles xxix. 11. (2) 1 Chronicles xxix. 17.",
+   "reviewed": true
   }
  }
 }

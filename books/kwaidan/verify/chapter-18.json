@@ -3,7 +3,7 @@
  "paras": 75,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.08,
  "mean_sim": 0.854,
  "paras_detail": {
@@ -193,16 +193,15 @@
    "sim": 0.368,
    "chrf": 15.3,
    "ratio": 0.82,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Little-great-great-great King Kuchukana!",
    "old_ta": "சிறுஹன நீ— கருச அரசோ குச்சோகன!",
    "old_sim": 0.208,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "28": {
    "sim": 0.873,

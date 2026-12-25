@@ -3,7 +3,7 @@
  "paras": 111,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.829,
  "paras_detail": {
@@ -578,10 +578,9 @@
    "sim": 0.508,
    "chrf": 53.4,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Well, sir, I am forced to believe that you were in touch with Havana.\""
+   "why": [],
+   "back": "\"Well, sir, I am forced to believe that you were in touch with Havana.\"",
+   "reviewed": true
   },
   "83": {
    "sim": 0.731,

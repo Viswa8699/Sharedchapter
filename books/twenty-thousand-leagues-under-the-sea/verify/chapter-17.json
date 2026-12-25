@@ -3,7 +3,7 @@
  "paras": 31,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.829,
  "paras_detail": {
@@ -172,10 +172,9 @@
    "sim": 0.348,
    "chrf": 56.6,
    "ratio": 0.83,
-   "why": [
-    "meaning"
-   ],
-   "back": "What's the matter, Council?"
+   "why": [],
+   "back": "What's the matter, Council?",
+   "reviewed": true
   },
   "25": {
    "sim": 0.805,

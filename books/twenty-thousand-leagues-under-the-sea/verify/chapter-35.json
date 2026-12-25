@@ -3,7 +3,7 @@
  "paras": 71,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.851,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.547,
    "chrf": 52.9,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "I must say that it does not require a large team to operate."
+   "why": [],
+   "back": "I must say that it does not require a large team to operate.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.613,

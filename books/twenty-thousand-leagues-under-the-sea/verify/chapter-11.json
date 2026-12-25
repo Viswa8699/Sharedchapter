@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.815,
  "paras_detail": {
@@ -179,10 +179,9 @@
    "sim": 0.479,
    "chrf": 54.1,
    "ratio": 1.46,
-   "why": [
-    "meaning"
-   ],
-   "back": "But how can you get back on the boat?"
+   "why": [],
+   "back": "But how can you get back on the boat?",
+   "reviewed": true
   },
   "26": {
    "sim": 0.936,
@@ -202,10 +201,9 @@
    "sim": 0.534,
    "chrf": 46.0,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"As per my instructions. An electric cord connects us. I'll contact it, that's enough."
+   "why": [],
+   "back": "\"As per my instructions. An electric cord connects us. I'll contact it, that's enough.",
+   "reviewed": true
   },
   "29": {
    "sim": 0.757,

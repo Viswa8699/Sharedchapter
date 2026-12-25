@@ -3,7 +3,7 @@
  "paras": 45,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.81,
  "paras_detail": {
@@ -102,10 +102,9 @@
    "sim": 0.496,
    "chrf": 24.7,
    "ratio": 0.77,
-   "why": [
-    "meaning"
-   ],
-   "back": "I am not opposed to these arguments."
+   "why": [],
+   "back": "I am not opposed to these arguments.",
+   "reviewed": true
   },
   "15": {
    "sim": 0.896,

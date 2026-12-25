@@ -3,7 +3,7 @@
  "paras": 11,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.846,
  "paras_detail": {
@@ -87,10 +87,9 @@
    "sim": 1.0,
    "chrf": 100.0,
    "ratio": 1.07,
-   "why": [
-    "letters"
-   ],
-   "back": "(1) John vi. 63. (2) Psalm xciv. 13. (3) Isaiah xxiii. 4."
+   "why": [],
+   "back": "(1) John vi. 63. (2) Psalm xciv. 13. (3) Isaiah xxiii. 4.",
+   "reviewed": true
   }
  }
 }

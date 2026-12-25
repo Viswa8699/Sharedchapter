@@ -3,7 +3,7 @@
  "paras": 83,
  "suspect_before": 5,
  "fixed": 1,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.808,
  "paras_detail": {
@@ -102,10 +102,9 @@
    "sim": 0.924,
    "chrf": 66.2,
    "ratio": 1.29,
-   "why": [
-    "letters"
-   ],
-   "back": "{Footnote\\ 1: Disk: iii. 17.}"
+   "why": [],
+   "back": "{Footnote\\ 1: Disk: iii. 17.}",
+   "reviewed": true
   },
   "15": {
    "sim": 0.79,
@@ -195,16 +194,15 @@
    "sim": 0.251,
    "chrf": 32.2,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Are you worse than Fiend? Your friends will think that you are what you seem to be, and are you a permanent forewarner? {Footnote\\ 1: De Constantia, 11.}",
    "old_ta": "உனக்கு ஃபைண்டே மீது வெறுப்பு இருந்ததா? சோல்டன் சோல்ச்சே உன் நண்பர்களைப் பற்றி என்ன நினைக்கிறாய், நீ எப்படி இருக்கிறாய், நான் இன்னும் ஒரு நிரந்தரமான முன்னறிவிப்பை வைத்திருக்கிறேனா? { அடிக்குறிப்பு 1: டி கான்ஸ்டன்ஷியா, 11.}",
    "old_sim": 0.191,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "28": {
    "sim": 0.786,
@@ -224,19 +222,17 @@
    "sim": 0.496,
    "chrf": 51.8,
    "ratio": 1.37,
-   "why": [
-    "meaning"
-   ],
-   "back": "{Footnote\\ 1: சி.ஜி. See von Wehder's contributions to German history, especially the chapter on criminal law.]"
+   "why": [],
+   "back": "{Footnote\\ 1: சி.ஜி. See von Wehder's contributions to German history, especially the chapter on criminal law.]",
+   "reviewed": true
   },
   "31": {
    "sim": 0.788,
    "chrf": 63.8,
    "ratio": 1.19,
-   "why": [
-    "letters"
-   ],
-   "back": "{Footnote\\ 1: Translator's note. - It is true that this expression has another special meaning in the technical terms of the heroic realm, but the closest I could find to the German word was the English word - ein Bescholtener."
+   "why": [],
+   "back": "{Footnote\\ 1: Translator's note. - It is true that this expression has another special meaning in the technical terms of the heroic realm, but the closest I could find to the German word was the English word - ein Bescholtener.",
+   "reviewed": true
   },
   "32": {
    "sim": 0.774,
@@ -452,10 +448,9 @@
    "sim": 0.511,
    "chrf": 52.7,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "After I said that, the political and financial records of that country show that they are not very respectable. It does not seem strange that the country's double-dealing system should be carried to the height of bloody passion. One question that is asked of those who have experience in the subject is how the country is in its personal and family life. Their urbanization and social culture is conspicuous by their absence for a long period of time."
+   "why": [],
+   "back": "After I said that, the political and financial records of that country show that they are not very respectable. It does not seem strange that the country's double-dealing system should be carried to the height of bloody passion. One question that is asked of those who have experience in the subject is how the country is in its personal and family life. Their urbanization and social culture is conspicuous by their absence for a long period of time.",
+   "reviewed": true
   },
   "63": {
    "sim": 0.758,

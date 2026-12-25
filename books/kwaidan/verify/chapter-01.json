@@ -3,7 +3,7 @@
  "paras": 54,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.807,
  "paras_detail": {
@@ -179,10 +179,9 @@
    "sim": 0.528,
    "chrf": 37.6,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Excuse me sir! I had some personal work to do, so I could not have noticed the matter at any other time."
+   "why": [],
+   "back": "\"Excuse me sir! I had some personal work to do, so I could not have noticed the matter at any other time.",
+   "reviewed": true
   },
   "26": {
    "sim": 0.876,

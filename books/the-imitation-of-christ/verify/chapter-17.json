@@ -3,7 +3,7 @@
  "paras": 8,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.701,
  "paras_detail": {
@@ -60,10 +60,9 @@
    "sim": 0.386,
    "chrf": 20.7,
    "ratio": 0.78,
-   "why": [
-    "meaning"
-   ],
-   "back": "(1) Sang 25.17."
+   "why": [],
+   "back": "(1) Sang 25.17.",
+   "reviewed": true
   }
  }
 }

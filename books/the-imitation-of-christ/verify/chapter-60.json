@@ -3,7 +3,7 @@
  "paras": 5,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.856,
  "paras_detail": {
@@ -39,10 +39,9 @@
    "sim": 1.0,
    "chrf": 100.0,
    "ratio": 1.12,
-   "why": [
-    "letters"
-   ],
-   "back": "(1) 1 John ii. 15. (2) Psalm lxviii. 30."
+   "why": [],
+   "back": "(1) 1 John ii. 15. (2) Psalm lxviii. 30.",
+   "reviewed": true
   }
  }
 }

@@ -3,7 +3,7 @@
  "paras": 15,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.27,
  "mean_sim": 0.724,
  "paras_detail": {
@@ -88,16 +88,15 @@
    "sim": 0.537,
    "chrf": 41.9,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The clutches of youth are not understood! What I longed for, what I thought had joined me, were the people of my race: but they grew old, and were thus doomed and forbidden: none but new relatives belonged to my country!",
    "old_ta": "இளமையின் பிணைப்புகள் புரியாதவைகளே! எதற்காக நான் ஏங்கினேன், எதற்காக என்னோடு சேர்ந்துவிட்டதாக நினைத்தேன், என் இனத்தவர்களே: ஆனால் அவர்கள் வயதாகி, இவ்வாறு அழிந்து தடை செய்யப்பட்டனர்: புதிய உறவினர்கள் தவிர வேறு யாரும் என் நிலத்தில் சொந்தமானவர்கள் அல்ல!",
    "old_sim": 0.485,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "13": {
    "sim": 0.666,

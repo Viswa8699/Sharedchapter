@@ -3,7 +3,7 @@
  "paras": 10,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.764,
  "paras_detail": {
@@ -74,10 +74,9 @@
    "sim": 1.0,
    "chrf": 100.0,
    "ratio": 1.05,
-   "why": [
-    "letters"
-   ],
-   "back": "(1) Matthew xxiv. 44. (2) Luke xvi. 9. (3) Hebrews xiii. 14."
+   "why": [],
+   "back": "(1) Matthew xxiv. 44. (2) Luke xvi. 9. (3) Hebrews xiii. 14.",
+   "reviewed": true
   }
  }
 }

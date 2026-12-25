@@ -3,7 +3,7 @@
  "paras": 125,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.783,
  "paras_detail": {
@@ -381,10 +381,9 @@
    "sim": 0.436,
    "chrf": 61.7,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You want him to lean on you? Then you must be embarrassed before him."
+   "why": [],
+   "back": "\"You want him to lean on you? Then you must be embarrassed before him.",
+   "reviewed": true
   },
   "54": {
    "sim": 0.771,
@@ -586,10 +585,9 @@
    "sim": 0.446,
    "chrf": 16.3,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "The most harsh words I have heard are: \"In true love the soul that surrounds the body is the body that surrounds the body.\""
+   "why": [],
+   "back": "The most harsh words I have heard are: \"In true love the soul that surrounds the body is the body that surrounds the body.\"",
+   "reviewed": true
   },
   "83": {
    "sim": 0.671,
@@ -888,16 +886,15 @@
    "sim": 0.476,
    "chrf": 21.1,
    "ratio": 0.86,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "There is a kind of benevolent pride that seems to be evil-minded.",
    "old_ta": "தீய எண்ணம் கொண்டிருப்பதாகத் தோன்றும் ஒரு வகையான கருணை மேட்டிமை உள்ளது.",
    "old_sim": 0.416,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "125": {
    "sim": 0.693,

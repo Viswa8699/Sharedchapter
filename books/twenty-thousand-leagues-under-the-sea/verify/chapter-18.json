@@ -3,7 +3,7 @@
  "paras": 52,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.844,
  "paras_detail": {
@@ -347,10 +347,9 @@
    "sim": 0.44,
    "chrf": 32.2,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "With this, I found it at the site of the last crash."
+   "why": [],
+   "back": "With this, I found it at the site of the last crash.",
+   "reviewed": true
   },
   "50": {
    "sim": 0.835,

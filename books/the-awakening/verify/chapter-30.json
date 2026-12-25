@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -235,10 +235,9 @@
    "sim": 0.341,
    "chrf": 20.0,
    "ratio": 0.89,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Ah! You said it!"
+   "why": [],
+   "back": "\"Ah! You said it!",
+   "reviewed": true
   },
   "34": {
    "sim": 0.904,
@@ -251,16 +250,15 @@
    "sim": 0.483,
    "chrf": 25.0,
    "ratio": 0.98,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Ah! You said it! \"\" Cheque des eques me disant \"",
    "old_ta": "\"ஆ! நீ சொல்வதே! உன் கண்கள் சொல்வதே!\"",
    "old_sim": 0.341,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "36": {
    "sim": 0.855,
