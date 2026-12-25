@@ -1,7 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
-- ✅ **கேட்ரியோனா** (catriona) published: 1884 paragraphs, 0 still suspect
+- ✅ **பவளத் தீவு** (the-coral-island) published: 1342 paragraphs, 2 still suspect
+- ✅ **பசி** (hunger) published: 1266 paragraphs, 13 still suspect
 
 ## 2026-12-25
 - ⏸️ **கேட்ரியோனா** (catriona) held back: 78 of 1884 paragraphs still suspect (4.1%)

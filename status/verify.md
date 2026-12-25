@@ -82,6 +82,7 @@
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
 | [வெற்றி பெறுவது எப்படி](verify/how-to-succeed.md) | 970 | 16 | 11 | 5 | 0.85 |
+| [பசி](verify/hunger.md) | 1266 | 28 | 16 | 13 | 0.81 |
 | [ஹன்டிங்டவர்](verify/huntingtower.md) | 1376 | 100 | 55 | 0 | 0.75 |
 | [நான் பழி தீர்ப்பேன்](verify/i-will-repay.md) | 1893 | 44 | 18 | 30 | 0.80 |
 | [வால்நட்சத்திர நாட்களில்](verify/in-the-days-of-the-comet.md) | 1417 | 43 | 24 | 22 | 0.80 |
@@ -180,6 +181,7 @@
 | [வளைந்த மெழுகுவர்த்தியின் துப்பு](verify/the-clue-of-the-twisted-candle.md) | 2048 | 116 | 99 | 20 | 0.82 |
 | [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
 | [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 0 | 0.75 |
+| [பவளத் தீவு](verify/the-coral-island.md) | 1342 | 7 | 5 | 2 | 0.83 |
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
 | [சிவப்பு வட்டம்](verify/the-crimson-circle.md) | 2311 | 63 | 26 | 39 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
@@ -306,4 +308,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 439218 | 12171 | 5883 | 5436 | |
+| **மொத்தம்** | 441826 | 12206 | 5904 | 5451 | |
