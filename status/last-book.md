@@ -1,28 +1,28 @@
-# Add book: tarzan-the-untamed
+# Add book: the-chessmen-of-mars
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 64 paragraphs, complete=True
-done chapter 2: 70 paragraphs, complete=True
-done chapter 3: 48 paragraphs, complete=True
-done chapter 4: 66 paragraphs, complete=True
-done chapter 5: 85 paragraphs, complete=True
-done chapter 6: 62 paragraphs, complete=True
-done chapter 7: 45 paragraphs, complete=True
-done chapter 8: 85 paragraphs, complete=True
-done chapter 9: 77 paragraphs, complete=True
-done chapter 10: 75 paragraphs, complete=True
-done chapter 11: 63 paragraphs, complete=True
-done chapter 12: 49 paragraphs, complete=True
-done chapter 13: 46 paragraphs, complete=True
-done chapter 14: 42 paragraphs, complete=True
-done chapter 15: 105 paragraphs, complete=True
-done chapter 16: 71 paragraphs, complete=True
-done chapter 17: 46 paragraphs, complete=True
-done chapter 18: 92 paragraphs, complete=True
-done chapter 19: 102 paragraphs, complete=True
-done chapter 20: 42 paragraphs, complete=True
-done chapter 21: 51 paragraphs, complete=True
-done chapter 22: 63 paragraphs, complete=True
-done chapter 23: 79 paragraphs, complete=True
-done chapter 24: 60 paragraphs, complete=True
-meta: {'title_ta': 'டார்சன் தி அன்டேம்டு', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'டார்சன் தி அன்டேம்டு (Tarzan the Untamed) என்பது ஆப்பிரிக்க காடுகளில் குரங்குகளால் வளர்க்கப்பட்ட அனாதை சிறுவனான டார்சனின் சாகசங்களை தொடர்கிறது. இது டார்சன் தொடரின் ஏழாவது புத்தகம். இது முதலில் 1919 ஆம் ஆண்டு மார்ச் முதல் ஆகஸ்ட் வரை "தி ரெட் புக்" இதழில் ஆறு பாகங்களாகத் தொடராக வெளியிடப்பட்டது. மேலும், "டார்சன் அண்ட் தி வேலி ஆஃப் லூனா" என்ற கதையை 1920 ஆம் ஆண்டு மார்ச் மற்றும் ஏப்ரல் மாதங்களில் "ஆர்கோசி ஆல்-ஸ்டோரி வீக்லி" இதழில் ஐந்து பாகங்களாகத் தொடராக வெளியிட்டார். பின்னர் இந்த நாவல் தொகுக்கப்பட்டு 1920 ஆம் ஆண்டில் A. C. McClurg & Co. நிறுவனத்தால் முழு புத்தகமாக வெளியிடப்பட்டது. முதலாம் உலகப் போரின்போது ஜெர்மன் வீரர்கள் பிரிட்டிஷ் கிழக்கு ஆப்பிரிக்காவில் இருந்த டார்சனின் எஸ்டேட்டைத் தாக்கியபோது, அதற்கு காரணமானவர்களைப் பழிவாங்க டார்சன் விடாப்பிடியாகத் துரத்தத் தொடங்குகிறார். அவரது பயணத்தின்போது, டார்சன் ஜெர்மன் வீரர்களை மட்டுமல்லாமல், காட்டு விலங்குகள், பகைமை குணம் கொண்ட பழங்குடியினர் மற்றும் துரோகத்தனமான நிலப்பரப்புகள் போன்ற பிற ஆபத்துகளையும் எதிர்கொள்கிறார். அவற்றை சமாளிக்க தனது அசாதாரண வலிமை, சுறுசுறுப்பு மற்றும் உயிர்வாழும் திறன்களைப் பயன்படுத்துகிறார். எதிர்பாராத விதமாக ஒரு பிரிட்டிஷ் விமானி மற்றும் அழகான ஜெர்மானிய உளவாளியையும் சந்தித்து, ஒரு பாதுகாப்பாளராகவும் கூட்டாளியாகவும் மாறுகிறார்.'}
-wrong-script paragraphs left: 1
+done chapter 1: 13 paragraphs, complete=True
+done chapter 2: 59 paragraphs, complete=True
+done chapter 3: 53 paragraphs, complete=True
+done chapter 4: 35 paragraphs, complete=True
+done chapter 5: 44 paragraphs, complete=True
+done chapter 6: 79 paragraphs, complete=True
+done chapter 7: 72 paragraphs, complete=True
+done chapter 8: 29 paragraphs, complete=True
+done chapter 9: 67 paragraphs, complete=True
+done chapter 10: 74 paragraphs, complete=True
+done chapter 11: 41 paragraphs, complete=True
+done chapter 12: 72 paragraphs, complete=True
+done chapter 13: 50 paragraphs, complete=True
+done chapter 14: 81 paragraphs, complete=True
+done chapter 15: 83 paragraphs, complete=True
+done chapter 16: 60 paragraphs, complete=True
+done chapter 17: 80 paragraphs, complete=True
+done chapter 18: 41 paragraphs, complete=True
+done chapter 19: 67 paragraphs, complete=True
+done chapter 20: 50 paragraphs, complete=True
+done chapter 21: 71 paragraphs, complete=True
+done chapter 22: 75 paragraphs, complete=True
+done chapter 23: 82 paragraphs, complete=True
+done chapter 24: 26 paragraphs, complete=True
+meta: {'title_ta': 'செஸ்மென் ஆஃப் மார்ஸ்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'செஸ்மென் ஆஃப் மார்ஸ், செவ்வாய் கிரகத் தொடரின் ஐந்தாவது பாகம், முதலில் ஆர்கோசி ஆல்-ஸ்டோரி வீக்லியில் ஆறு பகுதிகளாகத் தொடராக வெளியிடப்பட்டது. பின்னர் 1922 இல் ஒரு நாவலாக வெளியிடப்பட்டது. இது ஹீலியத்தின் இளவரசியான தாராவை அறிமுகப்படுத்துகிறது. இவர் செவ்வாய் கிரகத்தின் போர்வீரர் ஜான் கார்ட்டரின் பிடிவாதமான மகள். இந்த நாவல், தொடரின் மற்ற நாவல்களைப் போலவே, கற்பனையான கதாபாத்திரங்கள் மற்றும் இடங்கள் நிறைந்தது. உண்மையான பார்சூமிய பாணியில், பர்ரோஸ் அதிரடி சாகசத்துடன் நம்மை மகிழ்விக்கிறார்: கிரகத்தை உலுக்கும் புயல்கள், துணிச்சலான வாள் சண்டைகள், கொடூரமான நிலவறைகள், சிக்கலான வேற்று கிரக கலாச்சாரங்கள் மற்றும் காட்டுத்தனமான தப்பித்தல். கதை ஒரு வழக்கமான சாகசமாக கருதப்படலாம், ஆனால் இது மனம் மற்றும் உடலுக்கு இடையிலான தொடர்பை ஆராய்வதன் மூலம் தத்துவத்தையும் அறிமுகப்படுத்துகிறது. குறிப்பாக ஜெட்டன் அல்லது செவ்வாய் கிரக சதுரங்கம் கதையில் முக்கிய இடத்தைப் பெறுகிறது. ஆர்வமுள்ள வாசகர்கள் தாங்களாகவே விளையாட ஒரு பின் இணைப்பையும் பர்ரோஸ் சேர்த்துள்ளார்.'}
+wrong-script paragraphs left: 0
