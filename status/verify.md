@@ -12,6 +12,7 @@
 | [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
 | [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
 | [இரு நகரங்களின் கதை](verify/a-tale-of-two-cities.md) | 3258 | 151 | 65 | 95 | 0.78 |
+| [இரவில் ஒரு திருடன்](verify/a-thief-in-the-night.md) | 1245 | 54 | 36 | 22 | 0.80 |
 | [ஏக்கர்ஸ் ஆஃப் டைமண்ட்ஸ் : நமது அன்றாட வாய்ப்புகள்](verify/acres-of-diamonds.md) | 430 | 2 | 1 | 1 | 0.88 |
 | [ஷெர்லக் ஹோம்ஸின் சாகசங்கள்](verify/adventures-of-sherlock-holmes.md) | 2531 | 90 | 36 | 55 | 0.81 |
 | [ஆக்னஸ் கிரே](verify/agnes-grey.md) | 988 | 41 | 7 | 0 | 0.81 |
@@ -159,6 +160,7 @@
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
+| [கறுப்பு முகமூடி](verify/the-black-mask.md) | 1219 | 51 | 22 | 32 | 0.79 |
 | [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
@@ -203,6 +205,7 @@
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [அரசனாக விரும்பிய மனிதன்](verify/the-man-who-would-be-king.md) | 203 | 4 | 4 | 0 | 0.83 |
+| [மராகோட் ஆழம்](verify/the-maracot-deep.md) | 494 | 9 | 6 | 4 | 0.82 |
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
 | [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
@@ -267,4 +270,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 363007 | 9671 | 4670 | 4403 | |
+| **மொத்தம்** | 365965 | 9785 | 4734 | 4461 | |

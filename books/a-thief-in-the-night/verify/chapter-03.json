@@ -1,0 +1,842 @@
+{
+ "chapter": 3,
+ "paras": 117,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.22,
+ "mean_sim": 0.799,
+ "paras_detail": {
+  "1": {
+   "sim": 0.855,
+   "chrf": 49.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I had not seen Raffles in a month or so, and his advice was very necessary to me. A crook who bought a furniture sales contract on Mount Street had made my life a burden. Only by living elsewhere can I drive that insidious villain from my doorstep. This required immediate cash and I had to get my balance back in the bank through raffles. However, if he had been in my place, he could not have been more effectively hidden from the face of the town and the eyes of all who knew him."
+  },
+  "2": {
+   "sim": 0.916,
+   "chrf": 50.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He did not play any first-class cricket after July. This was because a young player had started to replace him in the Middlesex team. I searched my Field and Sportsman magazines for the country matches he deliberately wanted to finish that season; there were matches, but A. J. The magic name Raffles is just not available. Nothing is known of him in Albany; he left no notes of his letters there or at the club. I began to fear that something bad might have hit him. I saw the pictures of the prisoners in the Sunday magazines; every time I took a breath, nothing happened involving the raffles. I will not deny that I was less concerned about him than I was about myself. But I had a double relief when he showed the first sign of life."
+  },
+  "3": {
+   "sim": 0.882,
+   "chrf": 39.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "I was on my fiftieth visit to Albany, and as usual, returning disappointed to Piccadilly, a street vendor approached me indirectly and asked if my name was that."
+  },
+  "4": {
+   "sim": 0.709,
+   "chrf": 39.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Because this is for you,\" he replied to my disapproval, and on hearing it I felt a tingling note on my palm."
+  },
+  "5": {
+   "sim": 0.89,
+   "chrf": 38.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "It came from Raffles. I checked the folded piece of paper, which had only a few lines written in pencil:"
+  },
+  "6": {
+   "sim": 0.919,
+   "chrf": 42.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Meet me tonight in the dark on the Holland Corridor. Walk here and there until I come."
+  },
+  "7": {
+   "sim": 0.989,
+   "chrf": 73.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "A. J. R. \""
+  },
+  "8": {
+   "sim": 0.782,
+   "chrf": 53.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "That's all! There was no more writing after all these weeks, and some of his intelligent and elegant hand-written words were a curious caricature! I should not be bothered any longer by such things; it was like the raffles I had so hated; and to add to my anger, as I looked up from the mysterious letter, the same mysterious messenger had vanished in a manner worthy of the affair. However, he was the first creature I saw under the trees of Holland Walk."
+  },
+  "9": {
+   "sim": 0.67,
+   "chrf": 24.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Did you see him?\" he asked secretly, letting out a stench from his terrible smoke pipe."
+  },
+  "10": {
+   "sim": 0.958,
+   "chrf": 57.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No, I haven't; I want to know where you saw him,\" I replied sternly. \"Why did you run away like this when you saw the note he gave me?\""
+  },
+  "11": {
+   "sim": 0.585,
+   "chrf": 35.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Orders, orders,\" was the reply. \"I will not be a big man, I will not command a big man to do what he says, I will have to listen to my old tongue.\"",
+   "old_ta": "\"கட்டளைகள், கட்டளைகள்,\" என்பது பதிலாக வந்தது. \"நான் ஒரு பெரிய ஆள் இல்லை, ஒரு பெரிய மனிதர் சொல்வதைக் கேட்டு நடக்க வேண்டும் என்று சொல்லும் அளவுக்கு நான் ஒன்றும் பெரிய ஆள் இல்லை.\"",
+   "old_sim": 0.5,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.867,
+   "chrf": 39.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Who are you?\" I asked, looking jealous. What is your relationship with Mr. Raffles?"
+  },
+  "13": {
+   "sim": 0.756,
+   "chrf": 35.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What a fool, don't tell all of Kensington that I'm in town!\" said my ragged lady, suddenly erect and soft as a simple ruffles. \"Look, hold my hand - I'm not that terrible to look at. But I am not in the city, nor in England, nor on earth, and no one knows anything about me except you."
+  },
+  "14": {
+   "sim": 0.802,
+   "chrf": 35.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Where are you then,\" I asked, \"among us?\""
+  },
+  "15": {
+   "sim": 0.681,
+   "chrf": 49.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I have bought a house here for the holidays. I am going there to get myself a \"rest cure.\" Why? Because, my dear rabbit, there are plenty of reasons for that. Among other reasons, I have long had a desire to grow my own beard. You'll also see it growing well under the next lamppost. You may not know it, but a cunning man at Scotland Yard has been spying on me longer than I'd like. I thought it was time to check on him. I saw him face to face this morning outside of Albany. When you walked in, I wrote you a note. If he had caught what we were talking about, he would have found it right away."
+  },
+  "16": {
+   "sim": 0.64,
+   "chrf": 27.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"So you're hiding here!\""
+  },
+  "17": {
+   "sim": 0.835,
+   "chrf": 49.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I like to call it my relaxation therapy,\" Raffles replied, \"It's really nothing else. I have got a comfortable house at a time when no one else is thinking of buying a house in the city; my neighbours don't know I am there, but I am obliged to say that none of them are at home. I don't keep anything as a servant, I do everything myself. It's the next best fun to Desert Island. I don't work out much because I'm really relaxed, but I haven't done that much reading in years. A joke, Bunny: The man I hired was one of His Majesty's prison inspectors, and his study is a repository of criminology. It was fun to see one's self better while lying on one's back and thinking of others watching them. \""
+  },
+  "18": {
+   "sim": 0.784,
+   "chrf": 49.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But are you exercising at all?\" I asked, as he was leading me at a good pace through the green lanes of Kempton Hill; and his gait was as brisk and light as ever."
+  },
+  "19": {
+   "sim": 0.821,
+   "chrf": 52.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"It was the best workout I've ever done in my life,\" Raffles said; \"you can't guess what it was. This is one of the reasons I go in this bad dress. I follow rental cars. Yes, Bunny, I catch the express trains at Euston or King's Cross at dusk; that is, I'll idle outside and take my hire car, and drive three or four miles for a penny or less. Not only will it keep you pink, but if you're nice enough, they'll let you take the boxes upstairs; and I've taken notes from the interiors of more than one cozy home that might be useful in the fall. In fact, Bunny, with these new rotan houses, my beard, and my well-spent vacation, I hope I have a good autumn before the unruly raffles come to town."
+  },
+  "20": {
+   "sim": 0.862,
+   "chrf": 42.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I felt that the time had come to say a word about the things in my own life that were not so satisfying. But I don't need to describe half my difficulties. Raffles may be thinking too much of himself, but he is no worse than I am, and I do not like his company because of the expressions of these men. They made me understand myself better because he brought me to my position at that time. But his arrogance was not superficial; it was a blanket, which Raffles could shed more quickly than any man I had ever known, as he now showed me."
+  },
+  "21": {
+   "sim": 0.649,
+   "chrf": 47.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Why, Bunny, this is it!\" he cried. \"You must come and stay with me, and we will lie down side by side in silence. Just remember that this is a relaxation treatment. I want to be as calm as I was without you. Can we become a peaceful organization immediately? Do u agree? Well, here's the street, that's the house."
+  },
+  "22": {
+   "sim": 0.909,
+   "chrf": 60.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "It was always a quiet little street, leading off one of the streets ascending a pleasant hill. On one side, occupied by the garden wall of a beautiful but enviable mansion; standing on its own plot; opposite was a row of small but tall houses; not many windows glittered on either side, not a single soul on the pavement or the road. Raffles gave way to a small high-rise. It was immediately behind a lantern, and I could not help noticing that a romantic lock of the Virginia flag stretched almost to the step, and the bow-window on the ground floor was tightly closed. Raffles let himself in with his latch key, and I walked past him into a very narrow hallway. I didn't hear him close the door, but we were no longer at the light and he slowly walked past me."
+  },
+  "23": {
+   "sim": 0.894,
+   "chrf": 51.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I'll get a lamp,\" he murmured, and went on; but I was leaning on some power switches as he went, and I turned on one of them without thinking. In a second the hall and the staircase were filled with light; and in the next instant Raffles leaped upon me in a rage, and everything was dark again. He didn't say a word, but I heard him bite his teeth and breathe."
+  },
+  "24": {
+   "sim": 0.596,
+   "chrf": 31.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "I have nothing to say now. An electric light went off in a chaotic place, and that was enough for me when Ruffles scrambled to turn the light off."
+  },
+  "25": {
+   "sim": 0.835,
+   "chrf": 46.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"So this is how you take the house,\" I said in his own tone. \"Good to take; beautiful to take!\""
+  },
+  "26": {
+   "sim": 0.774,
+   "chrf": 33.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You think I did this through an agent?\" he snorted. \"I swear, Bunny, I thought you were always watching Jock!\""
+  },
+  "27": {
+   "sim": 0.858,
+   "chrf": 46.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Why don't you just have a house and pay for it?\" I asked."
+  },
+  "28": {
+   "sim": 0.893,
+   "chrf": 71.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Why should I be within three miles of Albany? Besides, I would have had no peace; and every word I said about my Rest Cure was true. \""
+  },
+  "29": {
+   "sim": 0.847,
+   "chrf": 54.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You're actually staying in a house that you broke into?\""
+  },
+  "30": {
+   "sim": 0.755,
+   "chrf": 35.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Don't steal! I didn't steal anything. But I am certainly here, and I am getting as full a rest as a servant could wish."
+  },
+  "31": {
+   "sim": 0.668,
+   "chrf": 25.8,
+   "ratio": 0.86,
+   "why": [],
+   "back": "I will have no rest!"
+  },
+  "32": {
+   "sim": 0.879,
+   "chrf": 47.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Raffles smiled as he lit the matchbox. I followed him to what I could call a back salon in a normal house in London. The Inspector of Prisons had converted it into a separate cell by placing bookshelves on the folding doors. I immediately looked for the appropriate books that Raffles had mentioned. I couldn't take my research too far. Raffles lit a candle and pasted it (with its oil) on top of an opera hat. He opened the thread as soon as it started to spill oil. The light thus entered the ceiling in an elliptical pattern, which darkened the rest of the room as before."
+  },
+  "33": {
+   "sim": 0.857,
+   "chrf": 57.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Sorry, Bunny!\" said Raffles, sitting on the platform of a table. The top of the table had been removed. He placed his makeshift lamp on the other platform. \"In the light, when you can't see from outside, you can have as much artificial light as you want. If you want to write something, the top of the table will be against the mantlepiece. If you look at it as interference, you won't have a better opportunity. But don't stay up until midnight or use the electricity! You notice that the last thing they did was fix these shutters. They seem to have tried to get them without taking the top off the table and standing on it; but the dreadful things did not go up completely, and the piece they leave behind will betray us to the back of other houses if we light a lamp after dark. Look at that phone. If you touch the receiver, they'll know in the exchange that the house isn't empty and the colonel may have told them exactly how long he'll be out. He is very strict: look at the pieces of paper so that no dust can settle on his precious books!"
+  },
+  "34": {
+   "sim": 0.875,
+   "chrf": 47.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Is he a colonel?\" I asked, realizing that Raffles was referring to someone who was not at home."
+  },
+  "35": {
+   "sim": 0.662,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"About the chappers,\" he replied, \"and even an V.C.யும், what to call him! Roerkes was available from drift; since then the prison governor or inspector; favourite pastime, what do you think? Revolver shooting! You can read all about him in his autobiography. A bad guy, Bunny, who is a little hard to deal with when he's at home!"
+  },
+  "36": {
+   "sim": 0.871,
+   "chrf": 38.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Where is he now?\" I asked, hesitantly. \"You know he didn't come home?\""
+  },
+  "37": {
+   "sim": 0.862,
+   "chrf": 48.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Switzerland,\" replied Raffles, laughing; \"he has written a lot of identity cards and left it for our guidance. You know nobody comes back from Switzerland in early September; nobody thinks of coming back before the servants arrive. They won't come in. I lock the lock, but the servants will think the lock is locked, and when they have gone in search of the locker, if we have not already left, we will leave as good men."
+  },
+  "38": {
+   "sim": 0.801,
+   "chrf": 43.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"When you walked in, right?\""
+  },
+  "39": {
+   "sim": 0.755,
+   "chrf": 36.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Raffles nodded in the dim light, and my eyes got used to the light."
+  },
+  "40": {
+   "sim": 0.862,
+   "chrf": 56.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"No, Bunny, I'm sorry to say, I've come in through the loft window. They were painting the house next door, but only one window. I don't like working with ladders, but it takes less time than opening a lock when the street light is on. \""
+  },
+  "41": {
+   "sim": 0.904,
+   "chrf": 61.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"They left you a latch and everything else!\""
+  },
+  "42": {
+   "sim": 0.79,
+   "chrf": 57.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"No, baba. And I did it myself. I'm playing Robinson Crusoe, not The Swiss Family Robinson. Now, my dear Friday, please take off those boots so we can go around the island before we go to sleep at night."
+  },
+  "43": {
+   "sim": 0.775,
+   "chrf": 53.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "As Ruffles climbed up with the only candle in the crown of the colonel's hat, the stairs became very steep and narrow, and they made a terrible noise. He turned it off before we reached half the ground, where an open window looked out to the back of the houses on the next road, but re-ignited it at the saloon door. I reached for a semi-massive and gold-plated row of watercolours, covered in white. A fine bathroom ended our trip to the second floor."
+  },
+  "44": {
+   "sim": 0.566,
+   "chrf": 38.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Tonight I drink the oen,\" I said, with a determination of unknown grandeur in my last wretched sanctuary."
+  },
+  "45": {
+   "sim": 0.861,
+   "chrf": 57.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You mustn't do anything like that,\" Raffles shouted, burning. \"Remember that our island is one of a group of hostile tribes. You can fill the bath silently if you try, but it will empty under the reading window and make a loud noise. No, Bunny, I'm taking out every drop and putting it out through the kitchen sink, so please ask me before you turn the tap. Here is your room; hold the light out while I pull the curtains; this is the old man's changing room. Now you bring the lamp. How does it look for a happy wardrobe? And look at his coats of arms in the cross-trees inside: That's what you mean, majestic old dog? Look at the boots on the shelf above and the little brass cord for his bandages! Didn't I tell you how strict he was? And how much more willing is he to catch us while he's wearing his clothes? '"
+  },
+  "46": {
+   "sim": 0.513,
+   "chrf": 15.2,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I'm afraid he's going to have a stroke,\" I said, shaking."
+  },
+  "47": {
+   "sim": 0.871,
+   "chrf": 55.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I shouldn't have built it,\" Raffles replied. \"That is the problem of the great man, and neither you nor I can enter the great man's clothes. But come on, Bunny, to the best bedroom. You wouldn't consider me selfish if I didn't give it to you? Look at this, my son, look at this! It's the only thing I use at home."
+  },
+  "48": {
+   "sim": 0.936,
+   "chrf": 51.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I followed him into a nice room. There were many windows in the room. They were covered with curtains. He turned on the light in the hanging lamp by the bed. The light rays came from a flat, thick green tube. The light fell on a table with a lot of books on it. I noticed several books about the invasion of the Crimea."
+  },
+  "49": {
+   "sim": 0.954,
+   "chrf": 61.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"That's where I rest my body and exercise my brain,\" Raffles said. \"I have long wanted to read my Kinglake from A to Z, and I read about one book a night. You have a style, Bunny! I like the precision of the whole; I can understand how our careful colonel likes it. Did you say his name? Crutchley, Bunny - Colonel Crutchley, R.E., V.C. \""
+  },
+  "50": {
+   "sim": 0.689,
+   "chrf": 37.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"We're going to test his mettle!\" I felt very brave after our tour-off inspection."
+  },
+  "51": {
+   "sim": 0.728,
+   "chrf": 67.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Don't be so loud on the stairs,\" Ruffles whispered. \"There is only one door between us and her.\""
+  },
+  "52": {
+   "sim": 0.924,
+   "chrf": 54.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Raffles stood motionless at my feet, and it was good that he did! The deafening double-tap echoed through the deserted house; to make the terrifying moment worse, Raffles immediately turned off the light. I heard my heart pounding. We both couldn't breathe. We were descending to the first floor, and stood for a moment like rats; then Raffles let out a sigh, and in the depths of the room was heard the door opening."
+  },
+  "53": {
+   "sim": 0.939,
+   "chrf": 52.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's the postman, Bunny! He would visit from time to time, even if they left instructions at the post office. I hope the old colonel punishes them when he returns. I admit it gave me a kick."
+  },
+  "54": {
+   "sim": 0.732,
+   "chrf": 51.7,
+   "ratio": 2.14,
+   "why": [],
+   "back": "\"Come back!\" I gasped. \"I must have a drink, and I don't mind dying for it.\""
+  },
+  "55": {
+   "sim": 0.937,
+   "chrf": 40.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"My dear rabbit, that's not part of my rest cure.\""
+  },
+  "56": {
+   "sim": 0.714,
+   "chrf": 58.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Well, then! I cannot bear this; touch my forehead; listen to the sound of my heart! Groucho found a footprint, but he didn't hear the double-knocking at the street door!"
+  },
+  "57": {
+   "sim": 0.773,
+   "chrf": 35.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It's better to live in a place of danger than in this deadly place,\" Raffles said. \"We have a fight on both counts, Bunny. But there is nothing in the house except tea."
+  },
+  "58": {
+   "sim": 0.856,
+   "chrf": 44.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where are you doing this? Aren't you afraid of smoking? '"
+  },
+  "59": {
+   "sim": 0.833,
+   "chrf": 63.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "There is a gas stove in the dining room."
+  },
+  "60": {
+   "sim": 0.596,
+   "chrf": 22.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"But there are certainly good things,\" I shouted, \"and there is a dungeon below!\""
+  },
+  "61": {
+   "sim": 0.77,
+   "chrf": 45.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"My dear, good rabbit,\" said Raffles, \"I have already told you that I am not here on business. I came here to cure the disease. These people don't lose a penny, they only spend on their laundry and the lights, and I want to spend enough on these two things. \""
+  },
+  "62": {
+   "sim": 0.909,
+   "chrf": 50.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If so,\" I said, \"Brutus being a very honourable man, we will take a bottle from the basement and change it before we go.\""
+  },
+  "63": {
+   "sim": 0.913,
+   "chrf": 50.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Raffles slapped me gently on the back, and I knew I had accomplished what I had come to say. I have stood up to him when I was brave and determined. But I have never received anything as much as this small victory. Of course it was a small basement, a cupboard under the kitchen stairs, with a ridiculous lock on it. There wasn't much wine on the shelf. But, one jar of whiskey, one cupboard of gelding, another of claret, and a small cupboard above were bottles and corks of gold leaf. Raffles hadn't put his hand down yet. He looked at the labels while I had my folded hat and bright light on."
+  },
+  "64": {
+   "sim": 0.669,
+   "chrf": 51.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Mom,'84!\" he whispered. \"G. H. Mom, and கி.பி. 1884. I'm no wine drinker, Bunny, you know, but I hope you'll appreciate the details as much as I do. To me it seems to be a single bottle, the last of its box, and that seems a little shameful; but even more shameful to Kanchan, who stores in her basement what was kept for mankind! Come on, Bunny, show me the way. This baby is fit to drink milk. If something were to happen now, my heart would break!"
+  },
+  "65": {
+   "sim": 0.853,
+   "chrf": 54.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "So, we celebrated my first night in the decorated house; I slept incredibly well and slept like I wasn't sleeping there anymore. But it was strange to hear the milkman coming in early in the morning, and the postman knocking on the door an hour later, and I was passed by a succession of ravishing fairies. I arrived early enough and saw all the steps in the street being cleaned, but not just our house. Raffles had apparently been up for a while; the house seemed to be clean overnight, as he had ventilated the room; and there was a rattling sound from the room where the gas stove was, which filled the heart."
+  },
+  "66": {
+   "sim": 0.887,
+   "chrf": 54.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "How much better it would have been if I had had a pen to do justice to the week I spent indoors in Campton Hill! It might be fun reading; but for me it's not funny. When Raffles and I were together, not many people denied that I smiled modestly. But we never saw each other for half of our time. I don't need to tell you who is wrong. He would be silent; he would talk about his poor character in a humorous, hurtful way. He would read Kinglake's book all day and night, for hours, lying on the best mattress in the attic, near the hanging lamp. I had ample light in the saloon below; there I would be, immersed in crime books, weakly charmed, and shaking with my stockings. Often I wanted to do something with a frantic desperation, to get Raffles up and bring the street to our ears; once I pressed a soft pedal on the piano and pressed a single note to bring him to my ears. His disregard for me seemed deliberate at the time. I have long felt that it was wise for him to keep quiet at the expense of dangerous comforts, and that it was entirely reasonable in those secret and solitary pursuits to cause bad blood to flow in my veins. He is wiser than I in going in and coming out; but even if I had been the recompense for his stealth and warnings, my deputy would have doubled every danger. If the general caution had allowed me, I now admit that he had behaved with great sympathy towards me. But at that time I took it very badly and planned a small revenge."
+  },
+  "67": {
+   "sim": 0.904,
+   "chrf": 60.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "It cannot be denied that, together with his rich beard and the filthiness of the only dress he brought home, Raffles now had the advantage of permanent disguise. That was also an excuse for him to leave me, which I was determined to remove. One morning, when I saw him fly away again, I began to implement a plan I had already made up in my mind. Colonel Crutsley was married; there was no indication of children in the house; on the other hand, there was much evidence that the wife was a civilized woman. Her clothes filled the wardrobe and the room; large, flat cardboard boxes could be seen in every corner of the upper floors. She is a tall woman; I am not that tall a man. Like Raffles, I didn't do the shoveling at Campton Hill. However, that morning, I did the best I could with the most elegant razor the colonel had left in my room; then I opened the lady's wardrobe and cardboard boxes, and picked out what I wanted."
+  },
+  "68": {
+   "sim": 0.85,
+   "chrf": 52.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "I have light colored hair, which at the time was very long. With a pair of Mrs. Crutchley's Idukki and a discarded haircut, I could almost make out a seamless edge. A large black hat with a winter feather completed my skating skirt and a turban that didn't fit like a feather boa; of course, the nice lady had left all her summer clothes in Switzerland. September was very sunny, so I was very sad to think that Raffles had come, because I was applying powder to my face that was red in the sun. I watched for a while while at the landing, but when he went into the study room, I decided to clean my toilet thoroughly. My first thought was to give him a fair scare, and secondly, to show him that I was as worthy as he was to go abroad. I admit, though, that I buttoned a pair of the colonel's gloves when I went into the reading room more quietly than usual. The lamp usually burned during the day, and under it stood a terrible figure, whom I had met in a life of crime."
+  },
+  "69": {
+   "sim": 0.671,
+   "chrf": 56.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Imagine a thin but very stocky man, well past middle age, brown and bloodless like any crab apple, but as relaxed and attentive as Ruffles is when he is in a bad mood. It could be, it could be, the Colonel, the fire-eater and the Inspector of Prisons! He was ready for me, and he had a revolver in his hand, taken as I saw it from one of the locked shelves on the pedestal that Ruffles refused to touch; the shelf was open, and a bunch of keys were hanging from the lock. A terrible smile narrowed the paper's face, so that one eye was shrunken out of sight; the other was open with a glass, and it was hanging on its cord when I appeared."
+  },
+  "70": {
+   "sim": 0.616,
+   "chrf": 24.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Oh, a woman!\" said the player. \"Where is that man, you shameful bastard?\""
+  },
+  "71": {
+   "sim": 0.715,
+   "chrf": 46.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I couldn't speak a word. But, to my horror and surprise, I have no doubt that I did the role I accepted in a way that I shouldn't have done in happier circumstances."
+  },
+  "72": {
+   "sim": 0.653,
+   "chrf": 48.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Come, come, my daughter,\" cried the old oak-tree-player, \"I'm not going to shoot you, you know! Tell me everything, and it will do you more good than harm. Look, I'll take that damn thing, God bless me, if that shameless woman doesn't get into the wife's box!"
+  },
+  "73": {
+   "sim": 0.809,
+   "chrf": 43.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "A crisis arose, and it was more than ever in my emotion; but his sudden discovery did not increase the veteran's hostility towards me. Instead, a comic light was shone through his glittering glasses, as if he were a gentleman pocketing his revolver."
+  },
+  "74": {
+   "sim": 0.698,
+   "chrf": 42.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Well, I saw the good time, \"he continued. \"I came only to say that the letters would come, otherwise you would have been happy for another week. However, your handwriting is visible when you enter the nose! Think well, and tell me where your good man is. \""
+  },
+  "75": {
+   "sim": 0.773,
+   "chrf": 48.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I don't have a male companion. I was alone, and I entered alone. There was no one else in the house (not to mention me). I stumbled and stumbled in a voice that was too hoarse to betray me in that place. But the old man, full of worldly wisdom, shook his old head."
+  },
+  "76": {
+   "sim": 0.769,
+   "chrf": 46.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It's okay not to betray your friend,\" he said. \"But I'm not a Marine, my dear, you shouldn't expect me to swallow all that. Well, if you don't say it, don't say it, and we'll have to send people who will. '"
+  },
+  "77": {
+   "sim": 0.821,
+   "chrf": 46.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Suddenly I saw his handcrafted design. A telephone directory was open on the platforms. He must have been looking at it when he heard I was upstairs; now he saw it again; it gave me a chance. I had scarcely the mental capacity to justify the pride, so I leaped to the instrument in the corner and threw myself with all my might to the ground. At the same time, I also fell by the opposite corner. But the tool was of a very detailed design standard, and I credited myself with disabling that delicate machine for the day."
+  },
+  "78": {
+   "sim": 0.773,
+   "chrf": 40.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "My opponent didn't bother to confirm it. He looked at me quizzically at the light, standing solemnly in his guard, his right hand in his pocket holding a revolver. I also - without my knowledge - took what I could immediately get for self-defense, and Ruffles and I were throwing an empty bottle to commemorate my arrival at this dangerous place."
+  },
+  "79": {
+   "sim": 0.868,
+   "chrf": 47.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You'll be shot if I don't believe you're the guy!\" the colonel shouted, pointing a weapon in my face. \"Young wolf in a goatee. You were definitely in my wine! Put that bottle down; put it down immediately, or I'll dig a tunnel through you. I thought! Sir, you have to pay for this! Don't give me an excuse to arrest you now, or I'll take that chance! My last bottle of 84 - the pathetic black boy - is an unspeakable beast!"
+  },
+  "80": {
+   "sim": 0.811,
+   "chrf": 53.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He threatened me and made me sit on his corner chair; he was standing over me, empty bottle in one hand, pistol in the other, and his angry face was purple with murderous rage. I don't want to say what words he used: his thin throat was swollen and trembling with those terrible noises. He could smile at the look on my wife's dress; he would have had my blood on the end of his best bottle of champagne. His eyes were no longer hidden; he did not need glasses to keep them open; they began with a pale mask, magnified in anger. I didn't see anything else. I can't understand why they started like that. I didn't try. I say I didn't see anything else - until I saw Raffles'face on the unfortunate officer's shoulder."
+  },
+  "81": {
+   "sim": 0.887,
+   "chrf": 49.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "At the height of our argument, Raffles walked in slowly, listening, saw an opportunity, and attacked his man without either of us knowing. When I was in full attention, he grabbed the colonel's pistol and turned it behind the colonel's back. As I tried to explain, the colonel's eyes welled up. But the fighting man had a little more fighting spirit; before I could understand the situation, he struck the bottle from behind with a poisonous substance that crashed into Raffles's shin. Then I attacked him with all my strength; and within a few minutes our officer was sitting on a chair with a cloth tied around his mouth. But it was not one of our bloodless victories. Raffles's broken glass broke his bone; blood flowed everywhere he walked lame; the angry eyes of the bound man stared with deadly satisfaction at the wet track."
+  },
+  "82": {
+   "sim": 0.783,
+   "chrf": 48.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I thought I had never seen someone so badly tied up and gagged before. But when Raffles'blood ran out, it was as if the humanity in him had dissolved. He tore up the tables, cut the ropes, brought dust from the saloon, and strengthened every bond. The miser's feet were clamped to the legs of the chair, his hands to his arms, and his thighs and back to his skin. Both ends of his own scale were peeling off his swollen cheeks - the middle part was hidden by his moustache - and the back of his head was tied up in a ruthless manner, so the mouthpiece was fine. I could not bear to look at the fiery glare of those hideous eyes for long. But Raffles laughed at my shyness, and threw a sheet of dust over the man and the chair; the clear line drove me from the room."
+  },
+  "83": {
+   "sim": 0.906,
+   "chrf": 53.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Raffles was at his worst. He was a ruffles I had never seen him before or since - obsessed with pain and anger, and as hopeless as any other criminal in the land. But he made no vicious attack, no insulting taunt, and perhaps not a drop of pain that he had to endure. True, he was obviously wrong, and his victim was admirably right. However, even assuming the original sin of the situation, and considering this unexpected development, I cannot see how Raffles could combine any respect for our collective security with much humanity; if his barbarities had ended here, I would not have regarded them as an extraordinary escalation of a minor crime. But in the light of the bathroom, which had a floor glass window, a window that was not blind, I immediately saw the severity of his injury and the effect it had on the man."
+  },
+  "84": {
+   "sim": 0.781,
+   "chrf": 52.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It will paralyse me for a month,\" he said; \"and, if the VC comes out alive, I will be able to identify the wound he gave me with the one I received.\""
+  },
+  "85": {
+   "sim": 0.238,
+   "chrf": 30.9,
+   "ratio": 0.99,
+   "why": [
+    "meaning"
+   ],
+   "back": "வே.சி. ! There, there was a burning sensation of a contradictory thought. But one minute of doubt is enough to ensure that he comes out alive!"
+  },
+  "86": {
+   "sim": 0.811,
+   "chrf": 36.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Of course he will come out,\" I said. We have to decide for sure."
+  },
+  "87": {
+   "sim": 0.851,
+   "chrf": 47.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Did he tell you that the servants or his wife would come?\" That being said, we must move quickly."
+  },
+  "88": {
+   "sim": 0.957,
+   "chrf": 53.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, Raffles, I think he's not expecting anyone. He told me that if he didn't look for the letters, he would have to keep the place alone for another week. That's the worst thing. '"
+  },
+  "89": {
+   "sim": 0.74,
+   "chrf": 46.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Ruffles smiled as he applied a typical dust-sheeting putt. No blood came out of it."
+  },
+  "90": {
+   "sim": 0.85,
+   "chrf": 28.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I don't accept this, Bunny,\" he said. For me, this is the best."
+  },
+  "91": {
+   "sim": 0.664,
+   "chrf": 20.7,
+   "ratio": 0.7,
+   "why": [],
+   "back": "What, does he want to die?"
+  },
+  "92": {
+   "sim": 0.476,
+   "chrf": 71.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Why not?"
+  },
+  "93": {
+   "sim": 0.926,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Raffles stared at me with a hard and merciless light in his blue eyes - the light froze my blood."
+  },
+  "94": {
+   "sim": 0.758,
+   "chrf": 61.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"If he has a choice between life and our freedom, you are entitled to your decision, I am entitled to mine, and I took it before I restrained him,\" Raffles said. \"If you think he is an obstacle to your being able to back out and free yourself before he dies, I am sorry I took so much trouble. Maybe you should go and think, I'll wash my bags and dry them on the gas stove. It will take me at least an hour, which will give me time to finish the last volume of Kinglek."
+  },
+  "95": {
+   "sim": 0.907,
+   "chrf": 56.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I waited in the hallway long before he was ready to leave. I was dressed but not in the mood I want to recall. Once or twice in the dining room where Raffles was sitting in front of the stove, I stared at him without hearing him. He too was ready to leave for the street in a second; but while he was engrossed in his scarlet book, a steam rose from his left leg. I never went back to that room; but Raffles went to put this book and all the others he had taken out on the right shelf, and to destroy any trace of the man's manner of making himself one in the house. On his last visit, I heard him carry a dust-cloth; then he waited a minute; and when he came out, he led the way in the open, as if the accursed house were his."
+  },
+  "96": {
+   "sim": 0.893,
+   "chrf": 62.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"We'll be caught,\" I whispered into his heels. \"Raffles, Raffles, there's a policeman in the corner!\""
+  },
+  "97": {
+   "sim": 0.773,
+   "chrf": 53.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I know him well,\" replied Raffles, but remained indifferent. \"He came to me on Monday and spoke to me when I told him that I was an old soldier of the Colonel's regiment and that I used to come to the place once in a few days to deliver mail and send letters. I always carry one or two letters that will be sent back to that address in Switzerland. When I showed them to him, everything was fine. But after that, knowing that there is no obstacle in the letter box, there is no use in asking for it, is there?"
+  },
+  "98": {
+   "sim": 0.802,
+   "chrf": 50.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I did not answer; at that moment there were many things that annoyed this cunning genius, who hesitated to tell me. I know why he kept his recent achievements to himself: without hesitating to confide in me outside the house, he planned and exaggerated the dangers of going alone abroad; and to these injuries, added a patronising insult about my indirect role, I again made no reply."
+  },
+  "99": {
+   "sim": 0.945,
+   "chrf": 63.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "As I followed him across the main stream of Notting Hill, he asked, \"What good is it that you come with me?\""
+  },
+  "100": {
+   "sim": 0.763,
+   "chrf": 42.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We can sink or swim together,\" I replied boredom-stricken."
+  },
+  "101": {
+   "sim": 0.895,
+   "chrf": 63.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes? Well, I'm going to swim to the provinces, shovel my way, buy a new kit including a cricket bag as a bicep (which I really want), and come back to Albany with the same old trouble with my bowling foot. Needless to say, I have been playing domestic cricket under a pseudonym for the past month; it is the only decent way to do it when one's county needs one. That's my itinerary, Bunny, but I don't see why you should come with me."
+  },
+  "102": {
+   "sim": 0.82,
+   "chrf": 42.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Let's swing together!\" I roared."
+  },
+  "103": {
+   "sim": 0.84,
+   "chrf": 44.2,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"If you will, my dear friend,\" replied Raffles. \"But I am afraid of your association with this drop!\""
+  },
+  "104": {
+   "sim": 0.91,
+   "chrf": 59.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I will not be keeping my pen on that provincial tour. It was not that I joined Raffles in the little endeavours he made to cheat the gaps in our journey; it was that the last act we did in London that was the greatest burden on my soul. I saw the brave officer in the chair, and saw him at every hour of the day and night, and now his impassive eyes were meeting with mine aggressively, and now a clear outline was under a plate. The scene darkened my day and gave me sleepless nights. I was with our victim in all his pain; my mind would only leave him for that moment when Raffles said the real things in jest. No, I cannot face such a lowly death lightly, but I can somehow meet it, rather than endure the guilt-filled suspense. That morning, I decided to meet it half way through, although there might still be time to save a life in danger, in the second night's watches. I woke up early in the morning to tell Raffles of my decision."
+  },
+  "105": {
+   "sim": 0.901,
+   "chrf": 55.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "His room in the hotel where we were staying was full of clothes and belongings that any groom could have new; I lifted a locked cricket bag, which weighed more than what a cricket bag should have. But on the bed Raffles was sleeping like a baby, his buttocks once more. When I shook him, he woke up with a smile."
+  },
+  "106": {
+   "sim": 0.8,
+   "chrf": 46.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Do you agree, what is it? Wait a minute; the local police won't thank you for troubling them this time. I bought a late edition, you can see; it's the one that stays on the floor. Look at the stop-press passage, Bunny. \""
+  },
+  "107": {
+   "sim": 0.356,
+   "chrf": 47.0,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "I was heartbroken and this is what I read:"
+  },
+  "108": {
+   "sim": 0.985,
+   "chrf": 72.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "West End Outrage"
+  },
+  "109": {
+   "sim": 0.809,
+   "chrf": 51.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Colonel Crutchley, ஆர்.ஈ., வி.சி., was the victim of a vicious attack at his residence in Peter Street, Campton Hill. When the family unexpectedly returned to his house, which had been left unoccupied while he was abroad, two irresponsible men entered and, with great violence, seized the distinguished officer. Discovered by detectives from Kensington Police, the player had the victim with a cloth over his mouth, hands and feet bound, and was at the height of exhaustion."
+  },
+  "110": {
+   "sim": 0.723,
+   "chrf": 60.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Thanks to the Kensington police,\" said Ruffles, \"and I read aloud the last words with my horror. They could not have left when they received my letter."
+  },
+  "111": {
+   "sim": 0.68,
+   "chrf": 68.0,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Is it your letter?"
+  },
+  "112": {
+   "sim": 0.973,
+   "chrf": 67.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I printed them a line while they waited for the train at Euston. They should have got that night, but they couldn't have focused on it until yesterday morning. Whenever they do, they take all the credit and will not give me any more than you did, Bunny! \""
+  },
+  "113": {
+   "sim": 0.898,
+   "chrf": 54.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I saw the curly hair on the pillow, the smiling, beautiful face under the curly hair. I finally understood."
+  },
+  "114": {
+   "sim": 0.558,
+   "chrf": 17.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Then you are not telling the truth!\""
+  },
+  "115": {
+   "sim": 0.798,
+   "chrf": 52.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Slow killing? You should have known me better. The worst thing I did to him was to give him a few hours of forced rest."
+  },
+  "116": {
+   "sim": 0.954,
+   "chrf": 65.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You could have told me, Raffles!\""
+  },
+  "117": {
+   "sim": 0.932,
+   "chrf": 42.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"It may be, Bunny, but you must trust me!\""
+  }
+ }
+}
