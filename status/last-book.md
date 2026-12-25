@@ -1,22 +1,17 @@
-# Add book: the-science-of-being-well
+# Add book: mental-efficiency
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 10 paragraphs, complete=True
-done chapter 2: 22 paragraphs, complete=True
-done chapter 3: 22 paragraphs, complete=True
-done chapter 4: 18 paragraphs, complete=True
-done chapter 5: 29 paragraphs, complete=True
-done chapter 6: 24 paragraphs, complete=True
-done chapter 7: 9 paragraphs, complete=True
-done chapter 8: 11 paragraphs, complete=True
-done chapter 9: 13 paragraphs, complete=True
-done chapter 10: 13 paragraphs, complete=True
-done chapter 11: 14 paragraphs, complete=True
-done chapter 12: 8 paragraphs, complete=True
-done chapter 13: 12 paragraphs, complete=True
-done chapter 14: 10 paragraphs, complete=True
-done chapter 15: 6 paragraphs, complete=True
-done chapter 16: 19 paragraphs, complete=True
-done chapter 17: 11 paragraphs, complete=True
-done chapter 18: 11 paragraphs, complete=True
-meta: {'title_ta': 'நலவாழ்வின் விஞ்ஞானம்', 'author_ta': 'டபிள்யூ. டி. (வாலஸ் டெலோயிஸ்) வாட்டில்ஸ்', 'about': 'சுகம்'}
+done chapter 1: 5 paragraphs, complete=True
+done chapter 2: 5 paragraphs, complete=True
+done chapter 3: 5 paragraphs, complete=True
+done chapter 4: 23 paragraphs, complete=True
+done chapter 5: 6 paragraphs, complete=True
+done chapter 6: 5 paragraphs, complete=True
+done chapter 7: 5 paragraphs, complete=True
+done chapter 8: 7 paragraphs, complete=True
+done chapter 9: 6 paragraphs, complete=True
+done chapter 10: 4 paragraphs, complete=True
+done chapter 11: 5 paragraphs, complete=True
+done chapter 12: 19 paragraphs, complete=True
+done chapter 13: 24 paragraphs, complete=True
+meta: {'title_ta': 'மனத்திறனும், ஆண்களுக்கும் பெண்களுக்கும் பிற குறிப்புகளும்', 'author_ta': 'அர்னால்ட் பென்னட்', 'about': 'வாழ்க்கை நெறி'}
 wrong-script paragraphs left: 0
