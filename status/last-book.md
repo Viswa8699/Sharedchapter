@@ -1,40 +1,43 @@
-# Add book: the-mystery-of-a-hansom-cab
+# Add book: the-leavenworth-case
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 14 paragraphs, complete=True
-done chapter 3: 97 paragraphs, complete=True
-done chapter 4: 4 paragraphs, complete=True
-done chapter 5: 15 paragraphs, complete=True
-done chapter 6: 95 paragraphs, complete=True
-done chapter 7: 83 paragraphs, complete=True
-done chapter 8: 54 paragraphs, complete=True
-done chapter 9: 75 paragraphs, complete=True
-done chapter 10: 88 paragraphs, complete=True
-done chapter 11: 87 paragraphs, complete=True
-done chapter 12: 194 paragraphs, complete=True
-done chapter 13: 75 paragraphs, complete=True
-done chapter 14: 130 paragraphs, complete=True
-done chapter 15: 68 paragraphs, complete=True
-done chapter 16: 69 paragraphs, complete=True
-done chapter 17: 60 paragraphs, complete=True
-done chapter 18: 110 paragraphs, complete=True
-done chapter 19: 78 paragraphs, complete=True
-done chapter 20: 62 paragraphs, complete=True
-done chapter 21: 5 paragraphs, complete=True
-done chapter 22: 56 paragraphs, complete=True
-done chapter 23: 80 paragraphs, complete=True
-done chapter 24: 81 paragraphs, complete=True
-done chapter 25: 12 paragraphs, complete=True
-done chapter 26: 110 paragraphs, complete=True
-done chapter 27: 81 paragraphs, complete=True
-done chapter 28: 84 paragraphs, complete=True
-done chapter 29: 68 paragraphs, complete=True
-done chapter 30: 70 paragraphs, complete=True
-done chapter 31: 36 paragraphs, complete=True
-done chapter 32: 77 paragraphs, complete=True
-done chapter 33: 68 paragraphs, complete=True
-done chapter 34: 5 paragraphs, complete=True
-done chapter 35: 84 paragraphs, complete=True
-done chapter 36: 16 paragraphs, complete=True
-meta: {'title_ta': 'அழகிய வண்டி மர்மம்', 'author_ta': 'ஃபெர்கஸ் ஹியூம்', 'about': '1886 ஆம் ஆண்டில் வெளியிடப்பட்ட "தி மிஸ்டரி ஆஃப் எ ஹான்சம் கேப்" ஃபெர்கஸ் ஹியூமின் முதல் நாவல் ஆகும். இது ஒரு பரபரப்பான கொலையுடன் தொடங்குகிறது, ஒரு இறந்த மனிதனின் உடல் ஒரு ஹான்சம் டாக்ஸி வண்டியில் ஓட்டுநரால் கண்டுபிடிக்கப்படுகிறது. ஆஸ்திரேலியாவின் மெல்போர்னில் அமைந்த இந்த நாவல், பல எதிர்பாராத திருப்பங்களுடன், குற்றம் மற்றும் துப்பறியும் கதையை வழங்குகிறது. மேலும், 19 ஆம் நூற்றாண்டின் பொற்காலத்தின் உச்சத்தில் இருந்த காலனித்துவ நகரத்தின் தெளிவான மற்றும் சுவாரஸ்யமான உருவப்படத்தையும் இது வழங்குகிறது. அந்த நேரத்தில் அது "அற்புதமான மெல்போர்ன்" என்று அழைக்கப்பட்டது. இந்த நாவல், காலனியின் பணக்காரர்கள் மற்றும் நன்கு இணைக்கப்பட்டவர்களின் வசதியான வாழ்க்கையையும், நகரத்தின் பின்புற தெருக்களில் உள்ள மோசமான சேரிகளில் வசிப்பவர்களின் துயரத்தையும் வேறுபடுத்துகிறது. இந்த நாவல் முதலில் ஒரு உள்ளூர் செய்தித்தாளில் தொடர் வடிவில் வெளியிடப்பட்டது, பின்னர் புத்தக வடிவில் வெளியானபோது ஆரம்பத்தில் சில உள்ளூர் வெற்றியைப் பெற்றது, ஆனால் ஆசிரியர் பின்னர் அதன் உரிமைகளை ஒரு பிரிட்டிஷ் நிறுவனத்திற்கு விற்றார். இங்கிலாந்தில் ஆரம்பத்தில் நல்ல விமர்சனங்களைப் பெற்ற பிறகு, "தி மிஸ்டரி ஆஃப் எ ஹான்சம் கேப்" ஒரு சிறந்த விற்பனையாக மட்டுமல்லாமல், இன்று நாம் ஐக்கிய இராச்சியம், அதன் ஆங்கிலம் பேசும் காலனிகள் மற்றும் அமெரிக்காவில் "பிளாக்பஸ்டர்" என்று அழைப்பதாகவும் மாறியது. இது விக்டோரியன் சகாப்தத்தின் அதிகம் விற்பனையான மர்ம நாவலாக இருந்தது, மேலும் இது கொனான் டாயில் தனது ஷெர்லாக் ஹோம்ஸ் கதைகளை எழுதத் தொடங்கியதற்கான உத்வேகத்தின் ஒரு பகுதியாக இருந்தது. ஃபெர்கஸ் ஹியூம் இறுதியில் ஆஸ்திரேலியாவை விட்டு இங்கிலாந்து திரும்பினார். இன்று அதிகம் அறியப்படாவிட்டாலும், "தி மிஸ்டரி ஆஃப் எ ஹான்சம் கேப்" இன் வெற்றிக்குப் பிறகு ஹியூம் குற்ற வகைகளில் நூற்றுக்கும் மேற்பட்ட நாவல்களை எழுதியுள்ளார், அத்துடன் பல நாடகங்களையும் எழுதியுள்ளார்.'}
-wrong-script paragraphs left: 1
+done chapter 1: 74 paragraphs, complete=True
+done chapter 2: 10 paragraphs, complete=True
+done chapter 3: 239 paragraphs, complete=True
+done chapter 4: 74 paragraphs, complete=True
+done chapter 5: 76 paragraphs, complete=True
+done chapter 6: 26 paragraphs, complete=True
+done chapter 7: 55 paragraphs, complete=True
+done chapter 8: 193 paragraphs, complete=True
+done chapter 9: 73 paragraphs, complete=True
+done chapter 10: 89 paragraphs, complete=True
+done chapter 11: 45 paragraphs, complete=True
+done chapter 12: 50 paragraphs, complete=True
+done chapter 13: 64 paragraphs, complete=True
+done chapter 14: 110 paragraphs, complete=True
+done chapter 15: 60 paragraphs, complete=True
+done chapter 16: 36 paragraphs, complete=True
+done chapter 17: 100 paragraphs, complete=True
+done chapter 18: 56 paragraphs, complete=True
+done chapter 19: 51 paragraphs, complete=True
+done chapter 20: 34 paragraphs, complete=True
+done chapter 21: 84 paragraphs, complete=True
+done chapter 22: 171 paragraphs, complete=True
+done chapter 23: 81 paragraphs, complete=True
+done chapter 24: 91 paragraphs, complete=True
+done chapter 25: 85 paragraphs, complete=True
+done chapter 26: 108 paragraphs, complete=True
+done chapter 27: 38 paragraphs, complete=True
+done chapter 28: 63 paragraphs, complete=True
+done chapter 29: 21 paragraphs, complete=True
+done chapter 30: 56 paragraphs, complete=True
+done chapter 31: 91 paragraphs, complete=True
+done chapter 32: 202 paragraphs, complete=True
+done chapter 33: 28 paragraphs, complete=True
+done chapter 34: 211 paragraphs, complete=True
+done chapter 35: 76 paragraphs, complete=True
+done chapter 36: 25 paragraphs, complete=True
+done chapter 37: 38 paragraphs, complete=True
+done chapter 38: 40 paragraphs, complete=True
+done chapter 39: 34 paragraphs, complete=True
+meta: {'title_ta': 'லீவன்வொர்த் வழக்கு', 'author_ta': 'அன்னா கேத்தரின் கிரீன்', 'about': 'ஹொரேஷியோ லீவன்வொர்த், ஒரு செல்வந்தரும், விதவையானதும், கொடையாளருமானவர், மேரி மற்றும் எலினோர் என்ற தனது இரண்டு அழகான அனாதை சகோதரிகளையும் வளர்க்கிறார். அந்த உறவினர்களில் ஒருவரான மேரி, அவரது நியமிக்கப்பட்ட வாரிசு. லீவன்வொர்த் மர்மமான சூழ்நிலையில் கொலை செய்யப்படுகிறார், அப்போது மனமுடைந்த அந்த உறவினர்களுக்கு ஆதரவளிக்க ஒரு இளம் வழக்கறிஞர் அழைக்கப்படுகிறார். மரண விசாரணை நீதிமன்றத்தில், குற்றவாளி அந்த குடும்பத்தைச் சேர்ந்தவராக மட்டுமே இருக்க முடியும் என்பது தெளிவாகிறது - ஆனால் யாரையும் குற்றவாளியாக நிரூபிக்க எந்த உறுதியான ஆதாரமும் கிடைக்கவில்லை. புலனாய்வு செய்யும் துப்பறியும் அதிகாரி தோண்டத் தோண்ட, வழக்கறிஞர் ரேமண்ட் மேலும் ஆழமாக சிக்கிக் கொள்கிறார். லீவன்வொர்த் வழக்கு அன்னா கேத்தரின் கிரீனின் முதல் நாவல், மேலும் இது விரைவில் அதிகம் விற்பனையான நாவலாக மாறியது. மர்ம நாவல்களை எழுதிய ஆரம்பகால பெண்களில் ஒருவரான கிரீன், சட்ட விவரங்களை திறமையாக கையாண்டது அவரது நற்பெயரை உயர்த்தியது மற்றும் இந்த நாவல் பரவலாக பாராட்டப்படக் காரணமாயிற்று. "நான் லீவன்வொர்த் வழக்கை படித்திருக்கிறேனா?" என்று வில்க்கி காலின்ஸ் கிரீனின் அமெரிக்க பதிப்பாளருக்கு எழுதினார், "நான் அதை ஒரே அமர்வில் முழுவதுமாகப் படித்து முடித்தேன்." லீவன்வொர்த் வழக்கு எபெனெசர் கிரைஸ் என்ற கதாபாத்திரத்தின் வாழ்க்கையைத் தொடங்கியதற்காகவும் குறிப்பிடத்தக்கது, அவர் முதல் "தொடர்" துப்பறியும் அதிகாரிகளில் ஒருவர், அவரது மிகவும் பிரபலமான ஆங்கிலேய பிரதிநிதியான ஷெர்லாக் ஹோம்ஸுக்கு பல ஆண்டுகளுக்கு முன்பு. அவர் கிரீனின் பிற்கால மர்மக் கதைகளில் ஒரு டஜன் கதைகளில் தோன்றுகிறார்.'}
+wrong-script paragraphs left: 0
