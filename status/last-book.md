@@ -1,17 +1,16 @@
-# Add book: the-crystal-stopper
+# Add book: jungle-tales-of-tarzan
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 225 paragraphs, complete=True
-done chapter 2: 206 paragraphs, complete=True
-done chapter 3: 234 paragraphs, complete=True
-done chapter 4: 179 paragraphs, complete=True
-done chapter 5: 224 paragraphs, complete=True
-done chapter 6: 259 paragraphs, complete=True
-done chapter 7: 177 paragraphs, complete=True
-done chapter 8: 187 paragraphs, complete=True
-done chapter 9: 260 paragraphs, complete=True
-done chapter 10: 161 paragraphs, complete=True
-done chapter 11: 288 paragraphs, complete=True
-done chapter 12: 164 paragraphs, complete=True
-done chapter 13: 314 paragraphs, complete=True
-meta: {'title_ta': 'கண்ணாடித் தடுப்பான்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'அர்சென் லுபின், பிரதிநிதி டௌப்ரெக்கை கொள்ளையடிக்க முயன்றது மோசமான விளைவுகளை ஏற்படுத்தியது. ஒரு கொலை செய்யப்பட்ட மனிதனையும், அவனுடைய இரண்டு கூட்டாளிகளையும் காவல்துறையினரின் கைகளில் ஒப்படைத்தது. இப்போது, தன்னுடைய ஆட்களை விடுவிக்கக்கூடியவர்கள் மீது செல்வாக்கு பெற முயற்சிக்கும்போது, அவர் ஒரு சதிச் சுழலில் சிக்கிக் கொள்கிறார். முந்தைய 813 நிகழ்வுகளின் பின்னணியில், இந்த கதை லுபினை முந்தைய புத்தகங்களிலிருந்து முற்றிலும் மாறுபட்ட கண்ணோட்டத்தில் சித்தரிக்கிறது. சில நேரங்களில் விரக்தி அடையும் நிலைக்கு வரும் அவர், தனக்கு நெருக்கமானவர்களுக்குச் சிறந்ததைச் செய்ய முயற்சிக்கும் அதே வேளையில், தனது தனிப்பட்ட ஒழுக்கங்களுடன் போராடுவதைக் காட்டுகிறது. இந்த கதை முதலில் 1912 இல் லே ஜர்னலில் தொடராக வெளியிடப்பட்டது, பின்னர் 1913 இல் அலெக்சாண்டர் டெக்ஸெய்ரா டி மேட்டோஸ் என்பவரால் அசல் பிரெஞ்சு மற்றும் இந்த ஆங்கில மொழிபெயர்ப்பில் நாவலாக வெளியிடப்பட்டது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 112 paragraphs, complete=True
+done chapter 2: 82 paragraphs, complete=True
+done chapter 3: 64 paragraphs, complete=True
+done chapter 4: 95 paragraphs, complete=True
+done chapter 5: 131 paragraphs, complete=True
+done chapter 6: 96 paragraphs, complete=True
+done chapter 7: 52 paragraphs, complete=True
+done chapter 8: 72 paragraphs, complete=True
+done chapter 9: 55 paragraphs, complete=True
+done chapter 10: 93 paragraphs, complete=True
+done chapter 11: 88 paragraphs, complete=True
+done chapter 12: 90 paragraphs, complete=True
+meta: {'title_ta': 'ஜங்கிள் டேல்ஸ் ஆஃப் டார்சன்', 'author_ta': 'எட்கர் ரைஸ் பரோஸ்', 'about': 'ஜங்கிள் டேல்ஸ் ஆஃப் டார்சன் என்பது டார்சன் காட்டில் வளர்ந்த அனுபவங்களைப் பற்றிய சிறுகதைகளின் தொகுப்பாகும். ஒவ்வொரு கதையும் தனித்து நின்றாலும், அவை ஒன்றாக ஒரு தளர்வான கதையை உருவாக்குகின்றன. டார்சன் ஒரு சிறுவனாக இருந்து இளைஞனாக வளர்ந்ததையும், அந்த அனுபவங்கள் அவர் வளரும் குரங்குகளின் அனுபவங்களுடன் எவ்வாறு ஒத்திருக்கின்றன மற்றும் வேறுபடுகின்றன என்பதையும் இந்த கதைகள் ஆராய்கின்றன. இந்த கதைகள் முதலில் 1919 இல் ஒரு புத்தகமாக தொகுக்கப்படுவதற்கு முன்பு, ப்ளூ புக் இதழில் வெளியிடப்பட்டன. காலவரிசைப்படி, இந்த கதைகள் டார்சன் ஆஃப் தி ஏப்ஸ் புத்தகத்தின் 11 ஆம் அத்தியாயத்தில், அவரது குரங்கு வளர்ப்பு தாயின் மரணத்திற்குப் பிறகு மற்றும் அவர் இங்கிலாந்திலிருந்து யாரையும் சந்திப்பதற்கு முன்பு நடக்கின்றன.'}
+wrong-script paragraphs left: 1
