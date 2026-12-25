@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-அமுதும் தேனும் | slug=amudhum-thaenum | title=அமுதும் தேனும் | author=சுரதா | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 புதிய திரிபுரங்கள் | slug=pudhiya-thiripurangal | title=புதிய திரிபுரங்கள் | author=சு. சமுத்திரம் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அந்தி நிலாச் சதுரங்கம் | slug=andhi-nilaa-chadhurangam | title=அந்தி நிலாச் சதுரங்கம் | author=பூவை எஸ். ஆறுமுகம் | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 ஏலக்காய் | slug=yelakkaai | title=ஏலக்காய் | author=பூவை எஸ். ஆறுமுகம் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
