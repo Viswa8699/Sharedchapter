@@ -1,9 +1,14 @@
-# Add book: on-liberty
+# Add book: beyond-good-and-evil
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 16 paragraphs, complete=True
-done chapter 2: 44 paragraphs, complete=True
+done chapter 1: 26 paragraphs, complete=True
+done chapter 2: 21 paragraphs, complete=True
 done chapter 3: 19 paragraphs, complete=True
-done chapter 4: 21 paragraphs, complete=True
-done chapter 5: 23 paragraphs, complete=True
-meta: {'title_ta': 'சுதந்திரம் பற்றி', 'author_ta': 'ஜான் ஸ்டூவர்ட் மில்', 'about': "ஜான் ஸ்டூவர்ட் மில் ஒரு சிறந்த மற்றும் நன்கு மதிக்கப்பட்ட எழுத்தாளர் மற்றும் தத்துவஞானி. அவர் வாழ்ந்த காலத்தில் அவர் மிகவும் பிரபலமானவர். ஆனால், அவருடைய காலத்திலிருந்து இன்று வரை மிகவும் பிரபலமான படைப்பாக இருப்பது 'சுதந்திரம்' என்ற கட்டுரை. பல வருடங்கள் மற்றும் அவரது மனைவியின் பங்களிப்புடன் உருவாக்கப்பட்ட இந்த கட்டுரை, பயன்பாட்டு அறநெறி கோட்பாட்டை சமூகம் மற்றும் நிர்வாகத்தின் மீது அவர் கொண்டிருந்த கருத்துக்களைப் பயன்படுத்துகிறது. இதன் விளைவாக, நவீன வரலாற்றில் தாராளவாத அரசியல் சிந்தனையின் மீது மிகவும் செல்வாக்கு செலுத்திய கட்டுரைகளில் ஒன்றாக இது மாறியது. 'சுதந்திரம்' என்ற கட்டுரையில், மில் பேச்சு சுதந்திரம், தனிமனிதனின் முக்கியத்துவம், மற்றும் தனிமனிதனின் மீது சமூகத்தின் செல்வாக்கின் எல்லைகள் போன்ற நன்கு தெரிந்த கருத்துக்களைப் பற்றி பேசுகிறார். கல்வி மற்றும் பொருளாதாரம் உட்பட அன்றைய பிரச்சினைகளுக்கு இந்த கோட்பாடுகளைப் பயன்படுத்துவதன் மூலம் அவர் தனது விவாதத்தை நிறைவு செய்கிறார்."}
-wrong-script paragraphs left: 2
+done chapter 4: 125 paragraphs, complete=True
+done chapter 5: 19 paragraphs, complete=True
+done chapter 6: 10 paragraphs, complete=True
+done chapter 7: 34 paragraphs, complete=True
+done chapter 8: 20 paragraphs, complete=True
+done chapter 9: 40 paragraphs, complete=True
+done chapter 10: 15 paragraphs, complete=True
+meta: {'title_ta': 'நன்மையும் தீமையும்', 'author_ta': 'ஃபிரெட்ரிக் நீட்சே', 'about': 'நீட்சேவின் நான்கு "பிந்தைய காலகட்ட" படைப்புகளில் ஒன்றான \'Beyond Good and Evil\', ஒன்பது பகுதிகளாகவும் 296 சிறிய தனிப் பிரிவுகளாகவும் ஒழுங்கமைக்கப்பட்ட ஒரு தத்துவக் கட்டுரை ஆகும். சமகால தத்துவவாதிகளால் ஏற்றுக்கொள்ளப்பட்ட ஒழுக்கத்தின் கருத்தையும், "நல்லது" மற்றும் "தீமை" ஒரே நாணயத்தின் இரண்டு பக்கங்களாக கருதப்பட வேண்டுமா என்பதையும் அவர் இதில் ஆராய்கிறார்.'}
+wrong-script paragraphs left: 1
