@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-புத்தர் பொன்மொழி நூறு | slug=puththar-ponmozhi-nooru | title=புத்தர் பொன்மொழி நூறு | author=சுந்தர சண்முகனார் | genre=ஆன்மிகம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கெடிலக் கரை நாகரிகம் | slug=kedila-karai-naagarigam | title=கெடிலக் கரை நாகரிகம் | author=சுந்தர சண்முகனார் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 மனத்தின் தோற்றம் | slug=manathin-thotram | title=மனத்தின் தோற்றம் | author=சுந்தர சண்முகனார் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கலிங்கம் கண்ட காவலர் | slug=kalingam-kanda-kaavalar | title=கலிங்கம் கண்ட காவலர் | author=கா. கோவிந்தன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
