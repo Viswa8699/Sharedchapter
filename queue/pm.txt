@@ -1,5 +1,4 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0721.html | slug=arivu-kathaigal-nooru | title=அறிவுக் கதைகள் நூறு | author=கி. ஆ. பெ. விசுவநாதம் | genre=சிறுவர் கதைகள் | skip=^பதிப்புரை | merge=^[‘“"] | hidden=1
 pmuni0786.html | slug=pennin-perumai | title=பெண்ணின் பெருமை | author=திரு. வி. கலியாணசுந்தரனார் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
 pmuni0613.html | slug=thamizh-virundhu | title=தமிழ் விருந்து | author=ரா. பி. சேதுப்பிள்ளை | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
