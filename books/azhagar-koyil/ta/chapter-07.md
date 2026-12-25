@@ -2,14 +2,12 @@
 book: "azhagar-koyil"
 chapter: 7
 title_en: ""
-title_ta: "5.1. ﻿ கோயிலும் கள்ளரும்"
+title_ta: "கோயிலும் கள்ளரும்"
 source_page: "அழகர் கோயில்/007"
 part: ""
 ---
 
-# 5.1. ﻿ கோயிலும் கள்ளரும்
-
-5. 1. கோயிலும் கள்ளரும்
+# கோயிலும் கள்ளரும்
 
 5. 1. 0. அழகர்கோயில் இறைவன் ‘கள்ளழகர்’ என்ற பெயரிலேயே இன்று அழைக்கப்படுகிறார். ‘திருமலைநம்பிகள் என்னும் பணிப்பிரிவினரின் வசமுள்ள’ கி.பி. 1863 ஆம் ஆண்டைச் சேர்ந்த ஓர் ஆலயத்தின் மூலம் கி.பி. 1815 இல் இக்கோயில் ‘கள்ளழகர் கோயில்’ எனக் குறிப்பிடப்பட்டிருப்பது தெரிகின்றது. 1 இப்பெயர் வழக்குக் குறித்த முதல் ஆவணச்சான்று இதுவேயாகும்.
 
@@ -209,7 +207,7 @@ part: ""
 
 தவிர, நாட்டுக்கள்ளரில் மாங்குளம் கிராமத்தாருக்கு மட்டும் கோயில் எல்லைக்குள் இரணியன் வாசலருகில் ஒரு பழைய மண்டபம் உரிமையாயுள்ளது. சித்திரைத் திருவிழாவில் இறைவனின் ஆடை, அணிகலப் பெட்டியினை மதுரைக்குத் தூக்கி வரும் உரிமையும் மாங்குளத்தாருக்கே உண்டு.
 
-﻿இச்செய்திகள் அனைத்தும் அழகர்கோயிலுக்குத் தென்கிழக்காக ஏறத்தாழ மூன்று கல் தொலைவிலுள்ள மாங்குளம் கிராமத்தைச் சேர்ந்த கள்ளர்களே அழகர்கோயில் இறைவன் ஊர்வலத்தை வழிமறித்துக் கொள்ளையிட முயன்றவர்கள் என்பதனை விளக்கும் சான்றுகளாக அமைகின்றன.
+இச்செய்திகள் அனைத்தும் அழகர்கோயிலுக்குத் தென்கிழக்காக ஏறத்தாழ மூன்று கல் தொலைவிலுள்ள மாங்குளம் கிராமத்தைச் சேர்ந்த கள்ளர்களே அழகர்கோயில் இறைவன் ஊர்வலத்தை வழிமறித்துக் கொள்ளையிட முயன்றவர்கள் என்பதனை விளக்கும் சான்றுகளாக அமைகின்றன.
 
 5. 1. 14. நாட்டுக்கள்ளர்-கோயில் நடைமுறைத் தொடர்பு :
 
@@ -287,8 +285,6 @@ part: ""
 
 இப்படியாகக் கள்ள ரிடக்குகள் செய்கிறார்கள்” 38
 
-இப்படியாகக் கள்ள ரிடக்குகள் செய்கிறார்கள்” 38
-
 என்ற செய்தி செல்கிறது. அங்கிருந்து விசயரெங்க சொக்கநாதன் கள்ளர்களை அடக்க மதுரைவீரனை அனுப்புகிறான். மதுரை வந்து சேர்ந்த மதுரைவீரன் ஒருநாள் கோயிலுக்குப் போய்த் திரும்பும் போது கள்ளர்களெல்லாம்.
 
 “கூட்டமிட்டு வளைதடியைக் கொண்டு புறப்பட்டு
@@ -313,7 +309,7 @@ part: ""
 
 5. 1. 17. கள்ளரும் வைணவமும் :
 
-அழகர்கோயில் ஆண்டாரின் சமயத்தார் பதினெண்மரில் சிவகங்கை வட்டம் கூட்டுறவுபட்டி வெள்ளையத்தாதர் நாட்டுக்கள்ளர் சாதியினர் ஆவார். கள்ளருக்கும் கோயிலுக்கும் இவ்வளவு நெருங்கிய ﻿தொடர்பிருந்தும் இச்சாதியினரில் ஒருவர் மட்டுமே சமயத்தாராக இருப்பது சிந்திப்பதற்குரியது.
+அழகர்கோயில் ஆண்டாரின் சமயத்தார் பதினெண்மரில் சிவகங்கை வட்டம் கூட்டுறவுபட்டி வெள்ளையத்தாதர் நாட்டுக்கள்ளர் சாதியினர் ஆவார். கள்ளருக்கும் கோயிலுக்கும் இவ்வளவு நெருங்கிய தொடர்பிருந்தும் இச்சாதியினரில் ஒருவர் மட்டுமே சமயத்தாராக இருப்பது சிந்திப்பதற்குரியது.
 
 1979 ஆம் ஆண்டு சித்திரைத் திருவிழாவில் வேடமிட்டு வழிபடும் அடியவரிடத்தில் ஆய்வாளர் நடத்திய கள ஆய்வில், இச்சாதியினர் ஒரு விழுக்காடே வேடமிட்டு வழிபடுகின்றனர் என்ற முடிவே கிடைத்தது. 42 எனவே அழகர்கோயில் இறைவனை வழிபட்டாலும், முத்திரைபெற்ற வைணவ அடியாராகி வைணவ சமய எல்லைக்குள் புகுவதில் இச்சாதியினர் நாட்டம் கொள்ளவில்லை எனத்தெரிகிறது. மக்கட் பெயர் வழக்கிலும், இச்சாதியினரிடத்தில் பெரியகருப்பன், சின்னக்கருப்பன், நல்லகருப்பன் முதலிய பெயர்களே பெருவழக்காக இருப்பதனையும் ஆய்வாளர் கள ஆய்வில் காண முடிந்தது.
 
@@ -323,17 +319,9 @@ part: ""
 
 1. Copy of the Register of Inams, issued by the Madurai Collectorate, dated 13.2.1864 , Column No. 21 .
 
-1. Copy of the Register of Inams, issued by the Madurai Collectorate, dated 13.2.1864 , Column No. 21 .
-
-2. திருமாலிருஞ்சோலைமலை அழகர்மாலை, கையெழுத்துப்படி, R 8551 , கீழ்த்திசைச் சுவடி நூலகம், சென்னை, பாடல்கள் 47 & 12 .
-
 2. திருமாலிருஞ்சோலைமலை அழகர்மாலை, கையெழுத்துப்படி, R 8551 , கீழ்த்திசைச் சுவடி நூலகம், சென்னை, பாடல்கள் 47 & 12 .
 
 3. ஸ்ரீ கிருஷ்ணாவதாரன் வர்ணிப்பு, ராம. குருசாமிக்கோனார் வெளியீடு. ப. 19 : சாமிக்கண்ணுக்கோனார், தசாவதார வர்ணிப்பு, ப. 1 .
-
-3. ஸ்ரீ கிருஷ்ணாவதாரன் வர்ணிப்பு, ராம. குருசாமிக்கோனார் வெளியீடு. ப. 19 : சாமிக்கண்ணுக்கோனார், தசாவதார வர்ணிப்பு, ப. 1 .
-
-4. அழகர்கோயில் சித்திரைப் பெருந்திருவிழா அழைப்பிதழ், 1977 , ப. 1 .
 
 4. அழகர்கோயில் சித்திரைப் பெருந்திருவிழா அழைப்பிதழ், 1977 , ப. 1 .
 
@@ -346,61 +334,31 @@ part: ""
 
 7. Minendra Nath Basu & Malay Nath Basu, A Study on Material Culture, pp. 4-5 .
 
-7. Minendra Nath Basu & Malay Nath Basu, A Study on Material Culture, pp. 4-5 .
-
 8. Ibid., p. 16 .
-
-8. Ibid., p. 16 .
-
-9. தி.சந்திரசேகரன் (ப. ஆ.), சிவகங்கை சரித்திரக் கும்மியும் அம்மானையும், ப. 148 .
 
 9. தி.சந்திரசேகரன் (ப. ஆ.), சிவகங்கை சரித்திரக் கும்மியும் அம்மானையும், ப. 148 .
 
 10. மீ. மனோகரன், ‘வளரி’, மு. நூல், ப. 84 .
 
-10. மீ. மனோகரன், ‘வளரி’, மு. நூல், ப. 84 .
-
 11. அழகர் வர்ணிப்பு, ஸ்ரீமகள் கம்பெனி பதிப்பு, பதிப்பு ஆண்டு இல்லை, பக். 6-7 .
-
-11. அழகர் வர்ணிப்பு, ஸ்ரீமகள் கம்பெனி பதிப்பு, பதிப்பு ஆண்டு இல்லை, பக். 6-7 .
-
-12. அழகுமலை, மாடக்கொட்டான், நாள் : 11-5-‘79 .
 
 12. அழகுமலை, மாடக்கொட்டான், நாள் : 11-5-‘79 .
 
 13. கள்ளர் ஜாதி விளக்கம், R 370b , கையெழுத்துப்படி, கீழ்த்திசைச் சுவடி நூலகம், சென்னை.
 
-13. கள்ளர் ஜாதி விளக்கம், R 370b , கையெழுத்துப்படி, கீழ்த்திசைச் சுவடி நூலகம், சென்னை.
-
 14. பார்க்க: பிற்சேர்க்கை எண் IV : 2 .
-
-14. பார்க்க: பிற்சேர்க்கை எண் IV : 2 .
-
-15. தகவல் தந்தவர் : வீரப்பன் அம்பலம், மாங்குளம், நாள்: 28-6-‘78 . கள்ளர்நாடு, சமூகம் பற்றிய பிற தகவல்கள் தந்துதவியவர்கள் பா. அ. மலையாண்டி அம்பலம், கொடிக்குளம், நாள் : 29-6-‘78 : நல்லகருப்பன் அம்பலம், வெள்ளரிப்பட்டி, நாள் : 20-7-‘78 .
 
 15. தகவல் தந்தவர் : வீரப்பன் அம்பலம், மாங்குளம், நாள்: 28-6-‘78 . கள்ளர்நாடு, சமூகம் பற்றிய பிற தகவல்கள் தந்துதவியவர்கள் பா. அ. மலையாண்டி அம்பலம், கொடிக்குளம், நாள் : 29-6-‘78 : நல்லகருப்பன் அம்பலம், வெள்ளரிப்பட்டி, நாள் : 20-7-‘78 .
 
 16. ஆய்வாளர் இக்கல்வெட்டை நேரில் கண்டு வாசித்த நாள்: 29.6.78
 
-16. ஆய்வாளர் இக்கல்வெட்டை நேரில் கண்டு வாசித்த நாள்: 29.6.78
-
 17. இராமச்சந்திரன் (ப. ஆ.), இராமய்யன் அம்மானை, 1950 , ப. 41 .
-
-17. இராமச்சந்திரன் (ப. ஆ.), இராமய்யன் அம்மானை, 1950 , ப. 41 .
-
-18. நா. வானமாமலை (ப. ஆ.), இராமய்யன் அம்மானை, 1972 , ப. 17 .
 
 18. நா. வானமாமலை (ப. ஆ.), இராமய்யன் அம்மானை, 1972 , ப. 17 .
 
 19. “The kallans, the most criminal caste, exact for example, what amounts to blackmail from all classes, even from Europeans, by ensuring that those households which employ a watchman belonging this community shall be exempt from thefts, but that those which do not shall suffer proportionately. This practice is the relic of the old native police system”.
 
-19. “The kallans, the most criminal caste, exact for example, what amounts to blackmail from all classes, even from Europeans, by ensuring that those households which employ a watchman belonging this community shall be exempt from thefts, but that those which do not shall suffer proportionately. This practice is the relic of the old native police system”.
-
 —Imperial Gazetteer of India, Provincial series- Madras II, Calcutta, 1908 , pp. 184-185 .
-
-—Imperial Gazetteer of India, Provincial series- Madras II, Calcutta, 1908 , pp. 184-185 .
-
-20. இராமய்யன் அம்மானை, ப. 41 .
 
 20. இராமய்யன் அம்மானை, ப. 41 .
 
@@ -410,45 +368,23 @@ part: ""
 
 22. R. Bruce foote, quoted by Edgar Thurston, Ethnographic Notes in Southern India, p. 558 .
 
-22. R. Bruce foote, quoted by Edgar Thurston, Ethnographic Notes in Southern India, p. 558 .
-
 23. Ibid., p. 559 .
-
-23. Ibid., p. 559 .
-
-24. கள்ளர் ஜாதி விளக்கம், R 370 b கையெழுத்துப்படி, கீழ்த்திசைச் சுவடி நூலகம், சென்னை.
 
 24. கள்ளர் ஜாதி விளக்கம், R 370 b கையெழுத்துப்படி, கீழ்த்திசைச் சுவடி நூலகம், சென்னை.
 
 25. J. H. Nelson, Manual of Madurai, part II, p. 55 , Quoted by Rev. M.A. Sherring. Hindu Tribes and Castes, Vol. III , p. 114
 
-25. J. H. Nelson, Manual of Madurai, part II, p. 55 , Quoted by Rev. M.A. Sherring. Hindu Tribes and Castes, Vol. III , p. 114
-
 26. வெள்ளியக்குன்றம் ஜமீன்தார் வசமுள்ள, பதிவு செய்யப்பெறாத செப்புப் பட்டயம், ஆய்வாளர் கள ஆய்வில், நேரில் கண்டது. நாள்: 9-8-1977 . பார்க்க: பிற்சேர்க்கை எண் III : 2 .
-
-26. வெள்ளியக்குன்றம் ஜமீன்தார் வசமுள்ள, பதிவு செய்யப்பெறாத செப்புப் பட்டயம், ஆய்வாளர் கள ஆய்வில், நேரில் கண்டது. நாள்: 9-8-1977 . பார்க்க: பிற்சேர்க்கை எண் III : 2 .
-
-27. தொழில் சுதந்திர அட்டவணை, ப. 14 .
 
 27. தொழில் சுதந்திர அட்டவணை, ப. 14 .
 
 28. தகவல் தந்தவர்: பெரிய மஞ்சாக்கவுண்டர், ஆனந்தூர்ப்பட்டி, நாள்: 18-7-1977 .
 
-28. தகவல் தந்தவர்: பெரிய மஞ்சாக்கவுண்டர், ஆனந்தூர்ப்பட்டி, நாள்: 18-7-1977 .
-
-29. Robert Sewell (Ed.), List of Historical Inscriptions of South India, No. 26A .
-
 29. Robert Sewell (Ed.), List of Historical Inscriptions of South India, No. 26A .
 
 30. பார்க்க: பிற்சேர்க்கை எண் III : 2 .
 
-30. பார்க்க: பிற்சேர்க்கை எண் III : 2 .
-
 31. சந்திரசேகரபட்டர், ‘மதுரைத் திருவிழாக்கள்’, The Madurai Temple Complex Kumbabhishega Souvenir, 1974. p. 108 .
-
-31. சந்திரசேகரபட்டர், ‘மதுரைத் திருவிழாக்கள்’, The Madurai Temple Complex Kumbabhishega Souvenir, 1974. p. 108 .
-
-32. அழகர்மாலை, R 8551 , கீழ்த்திசைச் சுவடி நூலகம், சென்னை, பாடல் 7 .
 
 32. அழகர்மாலை, R 8551 , கீழ்த்திசைச் சுவடி நூலகம், சென்னை, பாடல் 7 .
 
@@ -461,21 +397,11 @@ part: ""
 
 34. Military Consultations, Madras, 19 th June 1755 , Vol. 4 . 1912 , pp. 206-207 .
 
-34. Military Consultations, Madras, 19 th June 1755 , Vol. 4 . 1912 , pp. 206-207 .
-
-35. “This Caste of Thieves became so powerful within these few years...... not above two years since the caste in question, joining with a prince pretented a right to that crown, beseiged the city of Madura, for merely the capital of this kingdom, and taking it, kept it in their possession; however they did not enjoy it long, they being less able to defend a city in form, than to make a sudden attack”.
-
 35. “This Caste of Thieves became so powerful within these few years...... not above two years since the caste in question, joining with a prince pretented a right to that crown, beseiged the city of Madura, for merely the capital of this kingdom, and taking it, kept it in their possession; however they did not enjoy it long, they being less able to defend a city in form, than to make a sudden attack”.
 
 -Fr. Peter Martin's letter to Fr. Le Gobien, dated 11 , Dec. 1700 , quoted by Sathyanatha Iyer, History of the Nayaks of Madurai, Appendix B, p. 305 .
 
--Fr. Peter Martin's letter to Fr. Le Gobien, dated 11 , Dec. 1700 , quoted by Sathyanatha Iyer, History of the Nayaks of Madurai, Appendix B, p. 305 .
-
 36. “These robbers are absolute masters of this whole country and pay no kind of tribute or tax to the prince... About five or six years since, he marched out all his troops to oppose them, and advanced so far as their forests; when making a great havoc of these rebels he built a fortress, in which he left a strong garrison to curb them. However, they soon shook of his yoke; for assembling together about a year after the expedition in question, they took the fortress by surprise, razed it, put all the garrison to the sword and possessed themselves of whole country. From that time they have been the terror of the whole district”.
-
-36. “These robbers are absolute masters of this whole country and pay no kind of tribute or tax to the prince... About five or six years since, he marched out all his troops to oppose them, and advanced so far as their forests; when making a great havoc of these rebels he built a fortress, in which he left a strong garrison to curb them. However, they soon shook of his yoke; for assembling together about a year after the expedition in question, they took the fortress by surprise, razed it, put all the garrison to the sword and possessed themselves of whole country. From that time they have been the terror of the whole district”.
-
--Fr. peter Martin's letter to Fr. De Villete, dated 8 , Nov, 1709 , Quoted by Ibid., p. 323 .
 
 -Fr. peter Martin's letter to Fr. De Villete, dated 8 , Nov, 1709 , Quoted by Ibid., p. 323 .
 
@@ -488,24 +414,12 @@ part: ""
 
 39. மேலது, பக். 57-58 .
 
-39. மேலது, பக். 57-58 .
-
 40. மேலது, ப. 59 .
-
-40. மேலது, ப. 59 .
-
-41. R. Sathyanatha Iyear, op. cit., p. 223 .
 
 41. R. Sathyanatha Iyear, op. cit., p. 223 .
 
 42. பார்க்க: பிற்சேர்க்கை எண் IV : 2 .
 
-42. பார்க்க: பிற்சேர்க்கை எண் IV : 2 .
-
 43. Dennis Hudson, “Siva, Minaksi. Visnu—Reflcions on a popular Myth in Madurai”, South Indian Temples, Burton Stein (Ed.), p. 112 .
-
-43. Dennis Hudson, “Siva, Minaksi. Visnu—Reflcions on a popular Myth in Madurai”, South Indian Temples, Burton Stein (Ed.), p. 112 .
-
-44. K. N. Radhakrishna, Thirumalirunjolaimalai (Alagarkoil) Sthalapurana, Part I . p. 211 .
 
 44. K. N. Radhakrishna, Thirumalirunjolaimalai (Alagarkoil) Sthalapurana, Part I . p. 211 .

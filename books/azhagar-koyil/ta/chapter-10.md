@@ -2,14 +2,12 @@
 book: "azhagar-koyil"
 chapter: 10
 title_en: ""
-title_ta: "5.4. ﻿ கோயிலும் வலையரும்"
+title_ta: "கோயிலும் வலையரும்"
 source_page: "அழகர் கோயில்/010"
 part: ""
 ---
 
-# 5.4. ﻿ கோயிலும் வலையரும்
-
-5. 4. கோயிலும் வலையரும்
+# கோயிலும் வலையரும்
 
 5. 4. 0. அழகர் மலையையொட்டிய கிராமங்களில் கள்ளர் சாதியினரையடுத்து, வலையர் என்னும் சாதியினர் பெரும்பான்மையினராக வாழ்கின்றனர். இக்கோயில், கள்ளர், அரிசனங்கள். இடையர் ஆகிய சாதியாரிடத்தில் தனது சொல்வாக்கை நிலைநிறுத்தியது போல, கோயிலையொட்டிய பகுதிகளில் வாழும் இந்தச் சாதியாரிடத்தும் பாதிப்பை ஏற்படுத்தியுள்ளதா என்ற கேள்வி இயல்யாகவே எழுகிறது. இக்கோயிலுக்கும் வலையர் சாதியார்க்குமுள்ள தொடர்பு இங்கு ஆராயப்படுகின்றது.
 
@@ -96,41 +94,21 @@ part: ""
 
 1. Rev. M.A. Sherring. Hindu Tribes and Castes, Vol. III , p. 143 .
 
-1. Rev. M.A. Sherring. Hindu Tribes and Castes, Vol. III , p. 143 .
-
 2. Edgar Thurston, Castes and Tribes of Southern India, Vol. VII , p. 274 .
-
-2. Edgar Thurston, Castes and Tribes of Southern India, Vol. VII , p. 274 .
-
-3. lbid., p. 274 .
 
 3. lbid., p. 274 .
 
 4. Ibid., p. 274 .
 
-4. Ibid., p. 274 .
-
 5. Ibid. p. 273 .
-
-5. Ibid. p. 273 .
-
-6. தகவலாளி : சேகர், கள்ளந்திரி, கள ஆய்வு நாள் : 27-11-1977 .
 
 6. தகவலாளி : சேகர், கள்ளந்திரி, கள ஆய்வு நாள் : 27-11-1977 .
 
 7. தகவலாளி : ஆறுமுகம், கள்ளந்திரி, களஆய்வு நாள் 27-11-1977 .
 
-7. தகவலாளி : ஆறுமுகம், கள்ளந்திரி, களஆய்வு நாள் 27-11-1977 .
-
-8. பார்க்க: பிற்சேர்க்கை எண் II : 2 .
-
 8. பார்க்க: பிற்சேர்க்கை எண் II : 2 .
 
 9. பார்க்க : பிற்சேர்க்கை எண் II : 4 , வரி 83 .
-
-9. பார்க்க : பிற்சேர்க்கை எண் II : 4 , வரி 83 .
-
-10. மேலது, வரிகள் 47—49 .
 
 10. மேலது, வரிகள் 47—49 .
 
@@ -140,7 +118,5 @@ part: ""
 11. மேலது, வரிகள் 58—59 .
 
 12. மேலது, வரிகள் 75—76 .
-
-13. “one of the most important function of folklore is its service as a vehicle for social protest. Whenever there is injustice and oppression, one can be sure tha the victims will find some solace in folklore. Through jokes, songs and proverbs, the anger of the folk is vent upon the often frighteningly unassailable individual or institution.”-Alan Dundes (Ed.), The Study of folklore, 1695 , p. 3 , Quoted by S.C.Sri Vastava, Folk Culture and Oral Tradition, p. 306 .
 
 13. “one of the most important function of folklore is its service as a vehicle for social protest. Whenever there is injustice and oppression, one can be sure tha the victims will find some solace in folklore. Through jokes, songs and proverbs, the anger of the folk is vent upon the often frighteningly unassailable individual or institution.”-Alan Dundes (Ed.), The Study of folklore, 1695 , p. 3 , Quoted by S.C.Sri Vastava, Folk Culture and Oral Tradition, p. 306 .
