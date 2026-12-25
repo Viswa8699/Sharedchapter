@@ -1,0 +1,709 @@
+{
+ "chapter": 15,
+ "paras": 98,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.792,
+ "paras_detail": {
+  "1": {
+   "sim": 0.932,
+   "chrf": 62.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The long highway stretched straight with the dust in the sun's grey. On either side were water-filled banks surrounded by oases, and in the distance stood the towers of Emmet Priory with tall poplar trees."
+  },
+  "2": {
+   "sim": 0.68,
+   "chrf": 38.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "A soldier passed by the bridge. Behind him were many physical warriors. The player was wearing a grey coat with a large leather belt around his waist. A long knife and a large sword were hanging from the belt. Although he was dressed simply, the horse he rode was a majestic one. It had a lot of silk and silver beads in its appearance."
+  },
+  "3": {
+   "sim": 0.866,
+   "chrf": 58.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The band thus travelled along the inter-bank route, and eventually reached the great gate of Emmet Priory. There the soldier called one of his men and told him to knock the porter's lodgings with the weight of his sword."
+  },
+  "4": {
+   "sim": 0.662,
+   "chrf": 39.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Porter was sleeping on his bench inside the dormitory, but upon knocking he woke himself up, opened the door, and began to walk lame, while a bright star hung from a cane cage, shouting \"In Coelho Güez! In coylo queas! \"the poor old lame porter revealed the words he had taught him."
+  },
+  "5": {
+   "sim": 0.817,
+   "chrf": 59.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Where is your predecessor?\" asked the old porter's knight.",
+   "old_ta": "\"உன் முன்னோடி எங்கே?\" என்று அந்தக் கோட்டைக் காவலர் கேட்டார்.",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.739,
+   "chrf": 36.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"He is in the flesh, good soldier, and he is awaiting your arrival,\" said Porter, \"and if I am not mistaken, you are Sir Richard of Lee.\""
+  },
+  "7": {
+   "sim": 0.716,
+   "chrf": 41.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I am Sir Richard of Lee; so I shall go in search of him at once,\" said the player."
+  },
+  "8": {
+   "sim": 0.859,
+   "chrf": 50.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But I won't send your horse to the stable, will I?\" said the porter. He patted the horse's tail with his palm, saying, \"By our mother, this is the noblest horse, and the best used, that I have ever seen in my life.\""
+  },
+  "9": {
+   "sim": 0.883,
+   "chrf": 53.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"No,\" said Sir Richard, \"I have not the stables of this place, so give way, please.\" He pushed on, and when the doors were opened, he entered the stone courtyard of the priory, his men behind him. They came in with the noise of steel, the clash of swords, and the roar of horses, where the sun-bowed doves flapped their wings and flew to the high edges of the round towers."
+  },
+  "10": {
+   "sim": 0.826,
+   "chrf": 58.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The priest was on his way to Emmet when a merry feast was taking place in the tavern. The midday sun came in through the large arched windows and fell in broad squares of light on the stone floor and the board covered with a snow-covered cloth, over which a large feast was spread. At the head of the table was Emmet's Prior Vincent, fully dressed in fine linen and silk; on his head was a black velvet hat worked with gold, and around his neck hung a heavy gold chain, from which hung a large locket. Beside him, in the arm of his large chair, sat his favourite violin, for Prior was fond of the delicate art of violin. In his right hand sat the Sheriff of Nottingham in dark purple robes decorated with fur, and in his left hand was the famous Doctor of Laws in a dark and sober robe. Below them sat the other important of Emmet's noble dungeons and brothers."
+  },
+  "11": {
+   "sim": 0.748,
+   "chrf": 48.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Joy and laughter spread widely, and everything was happy. The legal luminary's mature face was in a brief smile, for in his bag were one hundred and eighty golden angels, who had been paid by the Prior to him for the litigation between him and Sir Richard of the Leaves. The learned physician had been paid before, as he did not place much trust in Saint Vincent of Emmet."
+  },
+  "12": {
+   "sim": 0.918,
+   "chrf": 56.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "The Sheriff of Nottingham asked, \"But are you sure you have those lands safe, Sir Prior?\""
+  },
+  "13": {
+   "sim": 0.908,
+   "chrf": 55.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes, marry,\" said Prior Vincent, tapping his lips after a large sip of wine, \"although he was unaware of it, I watched him closely, and I knew very well that he had no money to pay me.\""
+  },
+  "14": {
+   "sim": 0.748,
+   "chrf": 44.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, indeed,\" said the lawyer, in a hoarse, dry voice, \"if he does not come to pay, his land will certainly be confiscated; but you must obtain a release, Sir Prior, under his handwriting, or you will not be able to keep the land without any trouble from him.\""
+  },
+  "15": {
+   "sim": 0.674,
+   "chrf": 52.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes,\" said the Prior, \"you have told me this before, but I know that this player will be willing to give up his lands for two hundred pounds in money, because he is very poor.\""
+  },
+  "16": {
+   "sim": 0.739,
+   "chrf": 49.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Later, the top landlord said, \"I think it is a shame that an unfortunate hero is thrown into such a land. It is sad that the highest land in Derbyshire should be taken away from him for a mere five hundred pounds. In fact, I am. \""
+  },
+  "17": {
+   "sim": 0.707,
+   "chrf": 43.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"What is it?\" interrupted Prior in a trembling voice, his eyes twinkling, his cheeks red with anger, \"Why do you make such a fuss about my beard, sir? I swear by St. Hubert, you must not hold your breath to cool your food, or you may shoot your mouth off."
+  },
+  "18": {
+   "sim": 0.653,
+   "chrf": 40.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No,\" said the lawyer softly, \"today I am sure that this player will never come to terms, but he will be proved treacherous. However, we will look for ways to get his lands from him, so don't be afraid. '"
+  },
+  "19": {
+   "sim": 0.774,
+   "chrf": 48.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "While the doctor was speaking, he suddenly heard the sound of horseshoes and the sound of an iron chain in the courtyard below. Then the teacher called one of the brothers who was sitting down. He asked her to look out the window and see who was downstairs. He told him to do so, although he knew full well that it could be none other than Sir Richard."
+  },
+  "20": {
+   "sim": 0.817,
+   "chrf": 45.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Then the brother got up and looked. He said, \"I see a twenty-something strong armed men below, and a knight coming down from his horse. He wears long robes in grey. They look bad, but the horse he rides has the best speed I've ever seen. The player comes down, they come this way, they are still in the great hall. \""
+  },
+  "21": {
+   "sim": 0.593,
+   "chrf": 40.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Look there now,\" said Prior Vincent. \"Here a horseman has so little money that he cannot afford a single piece of bread, but he keeps a team and makes fancy decorations on his horse's skin, while his back is bare. Is it not better for such people to be humbled?",
+   "old_ta": "\"இதோ, நீங்கள் இப்போது அதைப் பாருங்கள்,\" என்று பிரையர் வின்சென்ட் கூறினார். \"இங்கே ஒரு வீரர் இருக்கிறார், அவர் ஒரு துண்டு ரொட்டி கூட வாங்க முடியாத அளவுக்குக் குறைவான பணத்தைக் கொண்டுள்ளார், ஆனால் அவர் ஒரு குழுவை வைத்திருக்கிறார், மேலும் தனது குதிரையின் தோலில் ஆடம்பரமான அலங்காரங்களைச் செய்கிறார், அதே நேரத்தில் அவரது சொந்த முதுகு வெறுமையாக இருக்கிறது. இத்தகைய மனிதர்கள் தாழ்த்தப்படுவது நல்லதல்லவா?\"",
+   "old_sim": 0.476,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "22": {
+   "sim": 0.672,
+   "chrf": 42.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But are you sure this player won't do us any harm?\" the little doctor asked in a trembling voice. \"He's ferocious if he comes across, and there are a bunch of bad guys in his heels. Perhaps you'd better extend his loan. \"He said this because he was afraid Sir Richard might harm him."
+  },
+  "23": {
+   "sim": 0.676,
+   "chrf": 54.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You don't have to be afraid,\" said Prior, looking at the little man beside him. \"This player is gentle and won't think to harm an old woman like you.\""
+  },
+  "24": {
+   "sim": 0.725,
+   "chrf": 52.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "When the brier was finished, the door at the lower end of the restaurant opened. Sir Richard came in with his hands folded, his head resting on his chest. Thus humbly he walked slowly into the hall, his armed soldiers standing around the door. When he reached the place where Prior was sitting, he knelt down on one knee. \"I will protect you, Sir Prior,\" he said, \"and I have come for my day.\""
+  },
+  "25": {
+   "sim": 0.764,
+   "chrf": 37.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Then, \"Did you bring my money?\" were the first words he said."
+  },
+  "26": {
+   "sim": 0.819,
+   "chrf": 40.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh! There is not a penny in my body, \"said the knight; and the friar's eyes shone brightly when he heard it."
+  },
+  "27": {
+   "sim": 0.852,
+   "chrf": 46.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Now, you're a tricky debtor, I know,\" he said. Then, \"Sir Sheriff, I'll drink for you.\""
+  },
+  "28": {
+   "sim": 0.602,
+   "chrf": 27.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "However, the player knelt on the hard rock, and the friar turned back to face him. \"What do you want?\" he asked sternly."
+  },
+  "29": {
+   "sim": 0.758,
+   "chrf": 38.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Upon hearing these words, the warrior's cheeks slowly turned red, but he still knelt. \"I beg your mercy,\" he said. \"Have mercy on me, as you have hoped for the mercy of heaven.\" Don't take away my lands and impoverish a true hero. '"
+  },
+  "30": {
+   "sim": 0.723,
+   "chrf": 30.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Your day is over, your lands have been taken away,\" said the lawyer, who was moved by the knights'polite speech."
+  },
+  "31": {
+   "sim": 0.711,
+   "chrf": 33.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Sir Richard asked, \"Will you not help me in my hour of trouble, O lawyer?\""
+  },
+  "32": {
+   "sim": 0.796,
+   "chrf": 44.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No,\" said the other, \"I am bound by this holy sage, because he has paid me in hard gold.\""
+  },
+  "33": {
+   "sim": 0.934,
+   "chrf": 77.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Will you not be my friend, Sir Sheriff?\" asked Sir Richard."
+  },
+  "34": {
+   "sim": 0.843,
+   "chrf": 46.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No,'before heaven ',\" said the Sheriff of Nottingham, \"it is not my business, but I will do my best,\" he said, and pushed Prior with his knee. \"Sir Prior, won't you write off some of his debts?\""
+  },
+  "35": {
+   "sim": 0.753,
+   "chrf": 45.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "The Prior laughed with some disgust when he heard this. \"Give me three hundred pounds, Richard,\" he said, \"and I will write you off.\""
+  },
+  "36": {
+   "sim": 0.928,
+   "chrf": 69.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"You know, Sir Prior,\" said Sir Richard, \"that it is as easy to pay four hundred pounds as it is to pay three hundred pounds.\" \"Won't you give me another twelve months to pay back my debt?\""
+  },
+  "37": {
+   "sim": 0.988,
+   "chrf": 84.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Not another day,\" said Prior sternly."
+  },
+  "38": {
+   "sim": 0.564,
+   "chrf": 31.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Is that all you're going to do for me?\" the player asked."
+  },
+  "39": {
+   "sim": 0.679,
+   "chrf": 39.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Now, you false hero, I am sending you out!\" he said, clutching his fist. \"Either pay back your debt as I said, or release your land and leave my hall.\""
+  },
+  "40": {
+   "sim": 0.734,
+   "chrf": 44.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Then Sir Richard stood up. \"False, false priest!\" he said in a harsh voice, and the jurist trembled. \"I am not a false hero, you know very well, but I have kept my place in the press and in the competition. Why do you have so little respect for a real player that you can watch him kneel for so long or watch him come into your hall and not offer him meat or drink? '"
+  },
+  "41": {
+   "sim": 0.713,
+   "chrf": 46.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The legal professional then said in a trembling voice, \"It is certainly a wrong way to talk about business matters; we should be polite. What will you give this soldier, Sir Prior, to free his land? \""
+  },
+  "42": {
+   "sim": 0.803,
+   "chrf": 51.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I would have given him two hundred pounds, said the Prior, but he would not have got more than a hundred pounds, because he spoke so badly of my teeth."
+  },
+  "43": {
+   "sim": 0.86,
+   "chrf": 56.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You gave me a thousand pounds, but a false promise,\" said the soldier, \"you would not have got an inch of my land.\" Then he called to his men armed at the door, \"Come here,\" and gestured with his finger; and immediately one of them, tall, came forward and handed him a long leather bag. Sir Richard took the bag and shot a shimmering river of gold coins from it onto the table. \"Remember, Sir Prior,\" he said, \"that you have promised me three hundred pounds, and you will not get a penny more.\" He counted three hundred pounds and pushed it towards Prior."
+  },
+  "44": {
+   "sim": 0.753,
+   "chrf": 59.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "But now the lord's hands hung by his sides, and the lord's head hung on his shoulder, for not only had he lost all hope of the land, but he had forgiven the soldier a hundred pounds of debt and made an unnecessary payment of sixty fairies to the man of law. He said to him, \"Give me back the money that you have.\""
+  },
+  "45": {
+   "sim": 0.634,
+   "chrf": 28.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No,\" shouted the other, \"it is my payment, you paid it to me, you cannot take it back.\" He held his robe tight."
+  },
+  "46": {
+   "sim": 0.805,
+   "chrf": 52.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Now, Sir Prior,\" said Sir Richard, \"I have spent the whole of my day, and have paid all the duties that have been asked of me; and therefore, as there is no longer any animosity between us, I leave this despicable place at once.\" Having said this, he turned away."
+  },
+  "47": {
+   "sim": 0.948,
+   "chrf": 50.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "All this time, the sheriff was looking at the tall man with arms outstretched and wide-mouthed, standing as if he had carved a stone. At last he sighed and shouted, \"Reynold Greenleaf!\""
+  },
+  "48": {
+   "sim": 0.884,
+   "chrf": 47.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Upon hearing this, the tall, armed man, who was called Dwarf John, looked at the sheriff with a smiled face. \"Good whisperers, I will give you a good punishment,\" he said. \"I have heard all the beautiful words you have spoken today, and I would say that you should tell it to Robin Hood properly, dear Sheriff. So, I say goodbye for now, until we meet again in Sherwood Forest. \"Then he turned, followed Sir Richard through the hall, and the sheriff frowned, curling himself up in his chair in surprise."
+  },
+  "49": {
+   "sim": 0.895,
+   "chrf": 44.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Sir Richard had come to a joyous feast, but those he left behind were sad and had no appetite for the food they were given as a treat. Only the learned doctor was happy because he was paid."
+  },
+  "50": {
+   "sim": 0.759,
+   "chrf": 51.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "A year has passed since Imit's Prior Vincent sat down to dinner, and another year's soft fall has come again. But I know that the year has brought a great change to the lands of Sir Richard of the Lea; for where formerly thick wild grass grew in the meadows, now all is spread out as golden rays, and that indicates that a rich and abundant crop has been harvested. One year also brought a great change in the fort, for where there had been empty moats and ruins of neglect, everything was now in order and well maintained."
+  },
+  "51": {
+   "sim": 0.755,
+   "chrf": 45.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The sun shone brightly on the tower and the palace's front wall. In the blue sky, a crow flew around a gold-plated weather vane and tower. Then, in the morning glow, the tug passed the trench with the sound of chainsaws and the whispering. The gate of the fort slowly opened. Many iron-clad soldiers, accompanied by a soldier in chain armor, came out of the citadel yard at lightning speed, white as snow on the thorns and thorns of a winter's morning. The player had a large spear in his hand, at the tip of which flew a blood-red flag about the size of a person's palm. Thus the army came out of the fort, and in their midst walked three horses, laden with packages of various shapes and types."
+  },
+  "52": {
+   "sim": 0.76,
+   "chrf": 51.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Thus, Richard, the good oyer of Lee, set out on that bright and happy morning to repay his debt to Robin Hood. They made their way along the highway slowly, with the jostling and jostling of swords and saddles. They advanced until they came near Denby, where they saw multi-coloured flags and decorative pieces flying in the bright wind from the top of a hill, beyond the town. Iyer Richard then turned to the armed man beside him. \"What is there in Denby today?\" he asked."
+  },
+  "53": {
+   "sim": 0.781,
+   "chrf": 56.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Your Highness,\" replied the armed man, \"there is a joyous festival going on today, and a great wrestling match, in which many people have come, because gifts are given, such as a pipe of red wine, a beautiful gold ring, and a pair of gloves, all of which will go to the best wrestler.\""
+  },
+  "54": {
+   "sim": 0.869,
+   "chrf": 50.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Now, according to my belief,\" said Sir Richard, who was so fond of good men's games, \"it will be a good thing to see it. I think we should stay on the journey for a while and watch this merry game. \"So he turned his horse's head towards Denby and the fair, and he and his men went there."
+  },
+  "55": {
+   "sim": 0.807,
+   "chrf": 53.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "There they found a great center of happiness. Flags and decorative sheets flew, mugs rolled on the green lawn, bagpipes were played, and young men and young women danced to the music. But the crowd was more gathered around a wrestling ring, where Sir Richard and his men turned their feet."
+  },
+  "56": {
+   "sim": 0.894,
+   "chrf": 63.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Now the referees of the wrestling match saw Sir Richard coming, and knowing who he was, the chief of them got down from the seat where he was sitting with the others, and went to the player, took his hand, and begged him to come and sit with them and judge the match. Then Sir Richard got down from his horse and went near the platform where he was fighting with others."
+  },
+  "57": {
+   "sim": 0.892,
+   "chrf": 52.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "There was great commotion that morning, as Egbert, a great man from Stoke in Staffordshire, easily routed all who came against him. But a man from Denby, known throughout the village as William of the Scar, was waiting for the Stoke man. Once Egbert had beaten all the others, the strong William jumped into the fray. Then there was a fierce fight and he finally knocked Egbert down with force, and hearing that there was a huge shout and handshake, as all the Denby men were proud of their wrestler."
+  },
+  "58": {
+   "sim": 0.827,
+   "chrf": 55.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "When Sir Richard arrives, William, his body swollen from the screams of his friends, walks back and forth to the scene of the fight, challenging anyone to come and punch him. \"Buy it!\" he says. \"I stand here, William, William of the scar, against any man. If no one comes against me in Derbyshire, come on, all you willing from Nottingham, Stafford, or York, and if I do not gather them together and crush them to the ground like pigs in the woods, do not call me a player William the Wrestler any more. \""
+  },
+  "59": {
+   "sim": 0.782,
+   "chrf": 54.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Everyone laughed at this, but above the laughter a loud voice was heard to shout, \"O sin, you are talking so loudly, that someone is coming from Nottinghamshire to fight with you.\" Immediately, a tall young man, with a large stick in his hand, pushed himself through the crowd, and finally entered the fighting scene with a light tap on the rope. He was not as fat as the plump William, but he was tall and broad at the shoulders, and his joints were well-connected. Sir Richard observed him closely, then said to one of the judges, \"Do you know who this young man is?\" I think I have seen him before. \""
+  },
+  "60": {
+   "sim": 0.757,
+   "chrf": 62.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"No,\" said the judge, \"he is unfamiliar to me.\""
+  },
+  "61": {
+   "sim": 0.664,
+   "chrf": 48.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Meanwhile, the young man, without saying a word, put aside his turban and began to take off his shirt and body-covering clothes one by one. When he finally stood with his bare hands and body, he looked beautiful. Because his muscles were spinning, soft, and sharp like fast water."
+  },
+  "62": {
+   "sim": 0.821,
+   "chrf": 48.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Now each one was ready to spit in his hands, tap his knees, and watch the other, holding him in his grasp. Immediately they jumped together, and William caught up faster than the two men, causing a huge commotion. They held on for a while, and then William performed his trick kick and throw, but the stranger countered with more skill, so that the kick missed. Suddenly, with a twist, the stranger freed himself, and his hands clutched William's ribs enough to break them. So, with heavy, hot breaths, they held on for a while, their bodies glistening with sweat, and the sweat trickling down their faces in large droplets. But the stranger's tumour was so close that William's muscles became tender in his grip, and he let out a sigh. Then the young man, using all his strength, suddenly threw himself on his heels and right hip, and William fell down with a nauseous noise, and he again lay down with his limbs immobile."
+  },
+  "63": {
+   "sim": 0.871,
+   "chrf": 51.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "But now there was no outcry for the stranger, but angry murmurings were heard in the crowd, and he won the match so easily. Then the cousin of William of the Scar, one of the arbiters, rose with trembling lips and a wicked look. He said, \"If you had killed that man, bad things would have happened to you, I tell you, my friend.\" But the stranger boldly replied, \"He was as favorable to me as I was to him. No law can touch me even if I kill him, and that was fair in the wrestling arena."
+  },
+  "64": {
+   "sim": 0.906,
+   "chrf": 62.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Let us see,\" said the judge, looking at the young man, while once more an angry murmur ran through the crowd; for, as I said, Denby's men were proud of William of the Scar."
+  },
+  "65": {
+   "sim": 0.767,
+   "chrf": 52.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Then Sir Richard spoke softly. \"No,\" he said, \"the young man is right; if the other dies, he dies in the wrestling arena, where he has used his opportunity and has been fairly put down.\""
+  },
+  "66": {
+   "sim": 0.895,
+   "chrf": 62.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "But when three men came forward in the meantime and lifted the plump William from the ground, he was not dead, but was very shaken by his heavy fall. Then the chief justice rose and said, \"Young man, the prize is yours. Here is the red-gold ring, here are the gloves, and here is the winepress for you to do as you please. \""
+  },
+  "67": {
+   "sim": 0.773,
+   "chrf": 49.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The young man put on his clothes, took out his handkerchief, bowed without saying a word, then took out his glove and ring, fixed one to his waist and held the other to his thumb, turned around, jumped lightly over the ropes again, and walked through the crowd and disappeared."
+  },
+  "68": {
+   "sim": 0.737,
+   "chrf": 56.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Now, I wonder who the young man will be,\" said the judge, turning to Sir Richard, \"he looks like a fat Saxon with red cheeks and white hair. Our William was also a fat man, and I had never seen him go to war before, though he had not yet fought great wrestlers like Thomas of Cornwall, Tilcon of York, and the young David of Doncaster. Do you think he has no firm grip on the battlefield, Sir Richard?"
+  },
+  "69": {
+   "sim": 0.771,
+   "chrf": 38.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes, in fact, this young man threw him very easily. I wonder who he is. \"Sir Richard said thoughtfully."
+  },
+  "70": {
+   "sim": 0.8,
+   "chrf": 44.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The soldier was talking about himself for a while, but finally he got up and prepared to leave, so he called his men, tightened the straps of his saddle, and mounted his horse again."
+  },
+  "71": {
+   "sim": 0.851,
+   "chrf": 54.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Meanwhile, the young stranger had passed through the crowd, but as he passed, he heard murmurings around him, such as \"Look at the chicken!\" \"Look at how he's tying his feathers!\" \"I can tell for sure he knocked William down unfairly!\" \"Yeah, really, don't you see the bird lemons on his hands?\" \"He better cut the chicken's comb!\" But the stranger paid no attention to all this and walked away proudly as if he had not heard it. So he slowly walked to the green lawn where the dancing tent was, and stood at the door and watched the game. As he was doing so, a stone suddenly struck his hand with a sharp stick, and when he turned around, he saw an angry crowd following him from the wrestling arena. Then, seeing him turn around, there was a huge roar from everywhere, so people came running out of the dance hall to see what was happening. Finally, a tall, broad-shouldered, fat slayer came forward from the crowd, swinging a large black pin in his hand."
+  },
+  "72": {
+   "sim": 0.849,
+   "chrf": 53.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Jack in the Box, will you come here to our beautiful town of Denby to win over a good honest young man with a low, adventurous trick?\" he roared in a deep voice, like the roar of an angry bull. \"Take it, then!\" he said, and suddenly he struck the young man who could tilt a bull. But the other one skillfully turned the attack around and returned another attack so terrible that the Denby man fell headlong as if struck by lightning. The crowd roared again when they saw their leader fall, but the stranger leaned his back against the tent he was standing in and waved the dreaded staff, so terrible was the attack that no one dared to even reach the size of the staff that struck the plump killer. So the crowd began to retreat like dogs chasing a bear. But now a coward threw a sharp, irregular stone from behind, which hit the stranger on the head, so he stumbled and retreated, red blood gushing from the cut and running all over his face and shirt. Seeing him startled by this low blow, the crowd pounced on him, so much so that he fell at their feet as they pounced on him."
+  },
+  "73": {
+   "sim": 0.841,
+   "chrf": 53.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Now the young man was sick and had lost his youth, and Sir Richard had not come to the ceremony; suddenly there were shouts, and steel knives flashed in the air, and swords cut with their bottoms, while in the midst of the crowd Sir Richard of Lee came rushing in on his white horse. The crowd, seeing the steel-clad soldier and the men in arms, melted like melting ice in the hot oven and left the young man on the ground, bloodied and dusty."
+  },
+  "74": {
+   "sim": 0.757,
+   "chrf": 36.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The young man, who had been set free, got up, wiped the blood off his face, and looked up. He said, \"Lord Richard of Leigh, perhaps today my life was spared.\""
+  },
+  "75": {
+   "sim": 0.668,
+   "chrf": 40.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Who is it that you know so well as Richard of Leigh?\" asked the player. \"Young man, I think I've seen your face before.\""
+  },
+  "76": {
+   "sim": 0.686,
+   "chrf": 67.6,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Yes, you have,\" said the young man, \"for men call me David of Donchester.\""
+  },
+  "77": {
+   "sim": 0.792,
+   "chrf": 48.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Ha!\" said Sir Richard, \"it is a wonder that I do not know you, David; but from this twelfth month your beard has grown long, and you are also manly. David, come here to the tent and wash the blood off your face. Ralph, bring a clean shirt right away. I am sorry for you, but I am very glad that I have the opportunity to thank your good master Robin Hood for the help I have rendered, and it would not have been better for you, young man, if I had not come."
+  },
+  "78": {
+   "sim": 0.836,
+   "chrf": 65.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Upon saying this, the soldier led David into the tent, where the young man washed the blood off his face and put on a clean jerkin."
+  },
+  "79": {
+   "sim": 0.756,
+   "chrf": 48.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Meanwhile, a whisper spread from those standing nearby. It was said to be the giant David of Doncaster, the best wrestler in the middle of the country. He fought Adam O'Lincoln at Selby, Yorkshire, last spring. He now holds the title of the country's middle division champion. When David came out of the tent with Sir Richard, all the blood on his face was washed away and the dirty jerkin was changed to clean jerkin. There was no sound of anger. But everyone went ahead to see the young man, proud that one of England's best wrestlers had fought at the Denby exhibition. Because that's how unstable people are."
+  },
+  "80": {
+   "sim": 0.817,
+   "chrf": 52.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Sir Richard then said in a loud voice, \"Friends, I am David of Donchester; do not be ashamed that your Denby man has been knocked down by a wrestler. He did you no harm for what happened, but let this be a warning for how you treat strangers from now on. It would have been a bad day for you if you had killed him, for Robin Hood would have chased your city like a kestrel chasing a dove. I bought the wine bottle from him and now I give it to you to drink for free as long as you want. But never again attack a man because he is strong. \""
+  },
+  "81": {
+   "sim": 0.703,
+   "chrf": 40.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Everyone was screaming when they heard this, but in reality they were thinking more about the wine than the words of the player. Sir Richard then turned back and left the ceremony, with David nearby and armed soldiers surrounding him."
+  },
+  "82": {
+   "sim": 0.762,
+   "chrf": 53.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "But a few days later, when the men who watched the wrestling match were bending over because of their age, if they heard of any strong sport, they would shake their heads and say, \"Ah, but you must have seen the giant David of Donchester beat William at the Denby Fair.\""
+  },
+  "83": {
+   "sim": 0.869,
+   "chrf": 51.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Robin Hood, along with Little John and several of his strongest soldiers, was standing in the green forest waiting for Sir Richard to arrive. Finally, a steel light appeared among the brown tree leaves and Sir Richard advanced with his soldiers from the hideout into the open. He came straight towards Robin Hood, jumped off his horse, and clasped the soldier in his arms."
+  },
+  "84": {
+   "sim": 0.731,
+   "chrf": 50.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Why, now how,\" said Robin, after a while, stopping Sir Richard, and looking him from head to foot, \"I think you are much happier now than when I last saw you.\""
+  },
+  "85": {
+   "sim": 0.759,
+   "chrf": 58.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes, thank you, Robin,\" said the soldier, placing his hand on the nobleman's shoulder. \"If it were not for you, I would be wandering in a far-off country at this time. But I have kept my word, Robin, and I have brought back the money you gave me, and I have doubled it four times over, and I have become rich once more. With this money, I have brought a small gift for you and your soldiers from my dear chief and myself. \"Then he said to his men,\" Bring out the buckets. \""
+  },
+  "86": {
+   "sim": 0.911,
+   "chrf": 52.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "But Robin stopped him. \"No, Sir Richard,\" he said, \"don't think I'm brave enough to disobey you, but we'll have some business after we've eaten and drunk at Sherwood.\" Immediately, Sir took Richard by the hand and led him to a seat under a green tree, while the other leading men of the group came and sat around. Robin then asked, \"How did I see young David of Doncaster with you and your men, Sir Knight?\""
+  },
+  "87": {
+   "sim": 0.841,
+   "chrf": 46.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Later, the player told the same about his stay in Denby, the events at the exhibition and how it was difficult to get along with young David. He told his story and said, \"Good Robin, that's what stopped me on the way for so long, otherwise I would have arrived an hour earlier.\""
+  },
+  "88": {
+   "sim": 0.951,
+   "chrf": 59.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Then, when he had finished speaking, Robin reached out his hand and clasped the knight's palm. In a trembling voice he said, \"I owe you a debt which I can never repay, Sir Richard. I want to tell you, I would rather have him suffer such a fate than lose my right hand, as happened to David of Doncaster at Denby. \""
+  },
+  "89": {
+   "sim": 0.846,
+   "chrf": 41.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "After a while, everyone got up and went there, so that one could say that the feast was ready. When the feast was over, the player called for the horses to be brought out. They brought out the horses at his command. Then a player brought a box to the player and opened it, took a bag from it and counted the five hundred pounds he received from Robin."
+  },
+  "90": {
+   "sim": 0.879,
+   "chrf": 38.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Sir Richard,\" said Robin, \"it would please us if you would take the money we have given from Sherwood as a present. Is that all right, my friends?"
+  },
+  "91": {
+   "sim": 0.721,
+   "chrf": 26.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Then everyone shouted loudly \"Aya!\""
+  },
+  "92": {
+   "sim": 0.779,
+   "chrf": 49.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"My sincere thanks to all of you,\" said the player, \"but don't get me wrong if I can't take it. I have gladly borrowed it from you, but I may not be able to take it as a gift."
+  },
+  "93": {
+   "sim": 0.867,
+   "chrf": 44.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Robin Hood then told Little John to put the money in the treasury, without saying anything else, because he was wise enough to understand that when one could not choose, gifts forced upon him would cause disgust and resentment."
+  },
+  "94": {
+   "sim": 0.783,
+   "chrf": 48.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Then, when Sir Richard had spread the packages on the ground and opened them, there was a great commotion. It made the forest echo again. This was because there were tens of thousands of exquisite Spanish fig wood wares. They were all polished until they were shiny again. Each bow was decorated with silver work, but the workmanship was not diminished. Near these were tens of thousands of leather arrowheads embroidered with gold thread. Each arrow had tens of thousands of arrows. Their heads were as white as silver. Each arrow was decorated with peacock feathers and was inlaid with silver."
+  },
+  "95": {
+   "sim": 0.883,
+   "chrf": 52.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Sir Richard gave each farmer a bow and a quiver of arrows, but Robin was given a strong bow with fine work done in gold, and every arrow in his quiver was filled with gold."
+  },
+  "96": {
+   "sim": 0.86,
+   "chrf": 50.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Then, in the joy of receiving that beautiful gift, all shouted again, and swore to one another that they were ready to give their lives for Sir Richard and his wife if necessary."
+  },
+  "97": {
+   "sim": 0.825,
+   "chrf": 40.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Finally, it was time for Sir Richard to leave. Then Robin Hood called his team around. Each warrior took a fireball in his hand and lit a path into the forest. They reached the Sherwood border. There the player kissed Robin on the cheek and left."
+  },
+  "98": {
+   "sim": 0.837,
+   "chrf": 47.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Thus, Robin Hood saved an elite soldier from his tragic misfortunes that would otherwise have deprived him of happiness in his life."
+  }
+ }
+}

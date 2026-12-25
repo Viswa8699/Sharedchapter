@@ -91,7 +91,7 @@
 
 **English:** Did Mlle. Daaé not see you come down from your room by the curious road which you selected?
 
-**தமிழ்:** நீங்கள் தேர்ந்தெடுத்த வினோதமான பாதையில் உங்கள் அறையிலிருந்து கீழே வருவதை எம்.எல்.இ. டா ஏ பார்க்கவில்லையா?
+**தமிழ்:** நீங்கள் தேர்ந்தெடுத்த வினோதமான பாதையில் உங்கள் அறையிலிருந்து கீழே வருவதை செல்வி டாயே பார்க்கவில்லையா?
 
 **தமிழ் சொல்வது (back-translation):** எம்.எல்.இ to come down from your room on the bizarre path you've chosen. Don't you see it?
 
@@ -243,7 +243,7 @@
 
 **English:** Mme. Giry looked into the envelope with a lackluster eye, which soon recovered its brilliancy.
 
-**தமிழ்:** எம்.எம்.ஈ. கிரி அந்த உறையை மந்தமான பார்வையுடன் பார்த்தார், அது விரைவில் தனது பிரகாசத்தை மீட்டெடுத்தது.
+**தமிழ்:** திருமதி கிரி அந்த உறையை மந்தமான பார்வையுடன் பார்த்தார், அது விரைவில் தனது பிரகாசத்தை மீட்டெடுத்தது.
 
 **தமிழ் சொல்வது (back-translation):** எம்.எம்.ஈ. Giri looked at the envelope with a faint glance, and it soon regained its brightness.
 

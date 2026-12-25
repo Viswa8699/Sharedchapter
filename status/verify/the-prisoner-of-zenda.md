@@ -173,7 +173,7 @@
 
 **English:** “Then we come to this,” pursued Sapt: “ ‘Mme. de Mauban, whose movements have been watched according to instructions, left by train at midday. She took a ticket for Dresden⁠—’ ”
 
-**தமிழ்:** "பிறகு நாம் இதைப் பற்றிப் பேசலாம்," என்று சப்தா தொடர்ந்தார்: " 'எம்.இ.டி.மவுபன், அவருடைய அசைவுகள் அறிவுறுத்தல்களின்படி கண்காணிக்கப்பட்டு வந்தன, அவர் மதியம் ரயிலில் புறப்பட்டார். அவர் ட்ரெஸ்டனுக்கு ஒரு டிக்கெட் எடுத்தார்-' "
+**தமிழ்:** "பிறகு நாம் இதைப் பற்றிப் பேசலாம்," என்று சப்தா தொடர்ந்தார்: " 'திருமதி மவுபன், அவருடைய அசைவுகள் அறிவுறுத்தல்களின்படி கண்காணிக்கப்பட்டு வந்தன, அவர் மதியம் ரயிலில் புறப்பட்டார். அவர் ட்ரெஸ்டனுக்கு ஒரு டிக்கெட் எடுத்தார்-' "
 
 **தமிழ் சொல்வது (back-translation):** "Then we can talk about it," Sapta continued: "எம்.இ.டி.மவுபன், his movements were being monitored according to instructions, and he left by train in the afternoon. He took a ticket to Treston - "
 

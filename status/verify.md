@@ -51,7 +51,7 @@
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [ஆரவாரத்திலிருந்து வெகுதூரம்](verify/far-from-the-madding-crowd.md) | 3404 | 165 | 79 | 93 | 0.78 |
-| [தந்தை கோரியோ](verify/father-goriot.md) | 1834 | 57 | 42 | 18 | 0.82 |
+| [தந்தை கோரியோ](verify/father-goriot.md) | 1834 | 57 | 42 | 0 | 0.82 |
 | [தந்தையரும் பிள்ளைகளும்](verify/fathers-and-children.md) | 1920 | 62 | 25 | 39 | 0.79 |
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
@@ -104,11 +104,12 @@
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
+| [மேலும் ஜாதகக் கதைகள்](verify/more-jataka-tales.md) | 390 | 2 | 1 | 1 | 0.89 |
 | [மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்](verify/mr-standfast.md) | 1940 | 57 | 35 | 27 | 0.80 |
 | [என் நினைவுகள்](verify/my-reminiscences-tagore.md) | 670 | 5 | 4 | 3 | 0.84 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 0 | 0.86 |
 | [தேசியவாதம்](verify/nationalism.md) | 184 | 1 | 1 | 0 | 0.88 |
-| [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 54 | 0.79 |
+| [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
@@ -126,8 +127,10 @@
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
 | [ஊதாப் புல்வெளியின் குதிரை வீரர்கள்](verify/riders-of-the-purple-sage.md) | 2276 | 43 | 19 | 28 | 0.81 |
+| [ராபின் ஹூட்](verify/robin-hood.md) | 1583 | 31 | 13 | 21 | 0.80 |
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
 | [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
+| [தனியாக உலகைச் சுற்றிய கடல் பயணம்](verify/sailing-alone-around-the-world.md) | 534 | 9 | 1 | 8 | 0.85 |
 | [ஸ்காரமூஷ்](verify/scaramouche.md) | 3217 | 121 | 66 | 61 | 0.78 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
 | [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
@@ -153,8 +156,9 @@
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
-| [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 20 | 0.77 |
+| [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 0 | 0.77 |
 | [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
+| [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 15 | 0.75 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
@@ -166,7 +170,7 @@
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
-| [புத்தரின் நற்செய்தி](verify/the-gospel-of-buddha.md) | 1593 | 49 | 28 | 23 | 0.81 |
+| [புத்தரின் நற்செய்தி](verify/the-gospel-of-buddha.md) | 1593 | 49 | 28 | 0 | 0.81 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
@@ -187,6 +191,7 @@
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
+| [அரசனாக விரும்பிய மனிதன்](verify/the-man-who-would-be-king.md) | 203 | 4 | 4 | 0 | 0.83 |
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
 | [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
@@ -204,7 +209,7 @@
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 0 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
-| [குடியரசு](verify/the-republic.md) | 4308 | 318 | 97 | 236 | 0.78 |
+| [குடியரசு](verify/the-republic.md) | 4308 | 318 | 97 | 0 | 0.78 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
 | [ஓஸுக்குப் போகும் பாதை](verify/the-road-to-oz.md) | 1240 | 18 | 8 | 12 | 0.83 |
@@ -237,7 +242,7 @@
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
-| [சரதுஷ்டிரன் இவ்வாறு கூறினான்](verify/thus-spake-zarathustra.md) | 3472 | 289 | 134 | 187 | 0.74 |
+| [சரதுஷ்டிரன் இவ்வாறு கூறினான்](verify/thus-spake-zarathustra.md) | 3472 | 289 | 134 | 0 | 0.74 |
 | [துவியா, செவ்வாயின் இளவரசி](verify/thuvia-maid-of-mars.md) | 1294 | 69 | 37 | 37 | 0.74 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
@@ -248,4 +253,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 345873 | 9275 | 4515 | 4850 | |
+| **மொத்தம்** | 349111 | 9349 | 4547 | 4357 | |

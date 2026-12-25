@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **ராபின் ஹூட்** (robin-hood) published: 1583 paragraphs, 21 still suspect
+- ✅ **தனியாக உலகைச் சுற்றிய கடல் பயணம்** (sailing-alone-around-the-world) published: 534 paragraphs, 8 still suspect
+- ✅ **தத்துவத்தின் ஆறுதல்** (the-consolation-of-philosophy) published: 528 paragraphs, 15 still suspect
+- ✅ **மேலும் ஜாதகக் கதைகள்** (more-jataka-tales) published: 390 paragraphs, 1 still suspect
+- ✅ **அரசனாக விரும்பிய மனிதன்** (the-man-who-would-be-king) published: 203 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **புத்தரின் நற்செய்தி** (the-gospel-of-buddha) published: 1593 paragraphs, 0 still suspect
 
 ## 2026-12-25

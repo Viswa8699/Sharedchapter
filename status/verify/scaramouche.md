@@ -181,7 +181,7 @@
 
 **English:** Somebody tittered, but that somebody was not M. Binet. He had been touched on the raw, and the look in his little eyes betrayed the fact that his bonhomme exterior covered anything but a bonhomme.
 
-**தமிழ்:** யாரோ ஒருவர் சிரித்தார், ஆனால் அந்த நபர் எம் அல்ல. பினே. அவர் மிகவும் உணர்ச்சிவசப்பட்டிருந்தார், அவரது சிறிய கண்களில் இருந்த பார்வை அவர் ஒரு நல்ல மனிதர் என்பதை வெளிக்காட்டியது.
+**தமிழ்:** யாரோ ஒருவர் சிரித்தார், ஆனால் அது பினே அல்ல. அவர் மிகவும் உணர்ச்சிவசப்பட்டிருந்தார், அவரது சிறிய கண்களில் இருந்த பார்வை அவர் ஒரு நல்ல மனிதர் என்பதை வெளிக்காட்டியது.
 
 **தமிழ் சொல்வது (back-translation):** Someone laughed, but the person wasn't M. Bina. He was very emotional and the look in his small eyes showed that he was a good man.
 
