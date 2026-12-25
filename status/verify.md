@@ -187,6 +187,7 @@
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 0 | 0.78 |
 | [முன்னோடி](verify/the-forerunner.md) | 216 | 3 | 2 | 1 | 0.84 |
+| [நான்கு இறகுகள்](verify/the-four-feathers.md) | 2082 | 38 | 17 | 24 | 0.83 |
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
@@ -226,6 +227,7 @@
 | [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
 | [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
+| [மிடில் டெம்பிள் கொலை](verify/the-middle-temple-murder.md) | 2149 | 120 | 52 | 80 | 0.76 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
@@ -294,4 +296,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 416809 | 11297 | 5483 | 5239 | |
+| **மொத்தம்** | 415761 | 11353 | 5498 | 5290 | |

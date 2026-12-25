@@ -1,0 +1,575 @@
+{
+ "chapter": 5,
+ "paras": 78,
+ "suspect_before": 7,
+ "fixed": 1,
+ "suspect_after": 6,
+ "median_ratio": 1.25,
+ "mean_sim": 0.759,
+ "paras_detail": {
+  "1": {
+   "sim": 0.848,
+   "chrf": 56.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The lawyer and the journalist, thus left in disrepute, stared at each other on a crowded sidewalk. Breton laughed."
+  },
+  "2": {
+   "sim": 0.854,
+   "chrf": 49.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"We don't seem to have got much information,\" he said. I am as smart as ever."
+  },
+  "3": {
+   "sim": 0.807,
+   "chrf": 68.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No - smart,\" Sparko said. \"Anyway, I'm a smart person. I now know that this dead man called himself John Marbury, that he came from Australia, that he had just landed at Southampton yesterday morning, and that he was last night with a man described to us - a tall, grey-bearded, well-dressed man, probably a gentleman."
+  },
+  "4": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Breton shrugged his shoulders."
+  },
+  "5": {
+   "sim": 0.857,
+   "chrf": 63.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I would say that the commentary applies to a hundred thousand men in London,\" he remarked."
+  },
+  "6": {
+   "sim": 0.664,
+   "chrf": 42.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You're right,\" Sparko replied. \"But suppose it is one in a hundred thousand, or half a million. The important thing is to find that one."
+  },
+  "7": {
+   "sim": 0.904,
+   "chrf": 64.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Do you think you can do this?\""
+  },
+  "8": {
+   "sim": 0.551,
+   "chrf": 41.3,
+   "ratio": 1.66,
+   "why": [],
+   "back": "I think I'm going to put a big effort into it."
+  },
+  "9": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Breton shrugged his shoulders again."
+  },
+  "10": {
+   "sim": 0.852,
+   "chrf": 41.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What the? - By going to them each time they answer the description and saying,'Sir, you were the one who went to the English with John Marbury '?"
+  },
+  "11": {
+   "sim": 0.654,
+   "chrf": 87.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Sparko suddenly interrupted him."
+  },
+  "12": {
+   "sim": 0.917,
+   "chrf": 49.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Look here!\" he said. \"Didn't you say you knew someone who lived at the entrance to the street where Marbury was found?\""
+  },
+  "13": {
+   "sim": 0.883,
+   "chrf": 44.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"No, I didn't,\" Breton replied. \"Mr. Elphicke said. However, I know the man - he is Mr. Cordylestone, another lawyer. He and Mr. LP also has friends - they're both avid stamp collectors - you know - and Mr. I dare say that Elphicke was looking into something new that Cardleston had last night. Why?"
+  },
+  "14": {
+   "sim": 0.518,
+   "chrf": 30.6,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I'd like to go over there and do some investigating,\" Sparko replied. \"Please...\""
+  },
+  "15": {
+   "sim": 0.862,
+   "chrf": 48.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, I'm coming with you too!\" replied Breton, eagerly. \"Sparko, I am as interested in this matter as you are! I want to know who this Marbury is and how my name and address came to him. If I were a famous man in my profession, you know why. \""
+  },
+  "16": {
+   "sim": 0.683,
+   "chrf": 55.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes,\" Sparko said as they got into a taxi, \"yes, that would have explained a lot of things. It seems to me that we will find the killer much quicker with that piece of paper than with Rathbari's. Yes, that is what I think."
+  },
+  "17": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Breton looked at his companion with interest."
+  },
+  "18": {
+   "sim": 0.61,
+   "chrf": 40.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"But - you don't know what Rathbari's motive is,\" he said."
+  },
+  "19": {
+   "sim": 0.854,
+   "chrf": 51.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, I do,\" Sparko said. Rathbury has gone to find out who Marbury went with from the Anglo-Orient Hotel last night. That is his job."
+  },
+  "20": {
+   "sim": 0.811,
+   "chrf": 41.0,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"And what do you want?"
+  },
+  "21": {
+   "sim": 0.716,
+   "chrf": 57.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I want to know the full significance of the paper and who wrote it,\" Sparko replied. \"I want to know why he came to you when the old man was murdered.\""
+  },
+  "22": {
+   "sim": 0.975,
+   "chrf": 33.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Breton began."
+  },
+  "23": {
+   "sim": 0.644,
+   "chrf": 48.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Oh my God!\" he said. \"I never thought about that. Did you really think he would come to me when he was knocked down? '"
+  },
+  "24": {
+   "sim": 0.932,
+   "chrf": 49.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Of course. Doesn't he have an address in the temple? Isn't he in the temple? Of course, he was looking for you."
+  },
+  "25": {
+   "sim": 0.544,
+   "chrf": 14.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "But - is the time up?"
+  },
+  "26": {
+   "sim": 0.875,
+   "chrf": 63.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It's okay. How else can you explain his presence in the temple? I think he was asking for directions. That is why I want to do some research in this area."
+  },
+  "27": {
+   "sim": 0.683,
+   "chrf": 49.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "What struck Sparko was that a significant number of people, especially office assistants, wanted to investigate the dead man. Since it was lunchtime, the Middle Temple Lane area, where the body was found, was teeming with curious onlookers and thrill seekers. Because the news of the murder had spread. Although nothing could be seen except the bare stones where the body lay, there were many mouths and prying eyes around the entrance that Sparko had not seen for several days. The disturbance was so great that the occupants of the adjoining rooms had called for a guard to disperse the curious. When Sparko and his friend arrived at the entrance, the guard was being instructed in his duties by a small-faced gentleman, very stocky and dressed in primitive clothes, and wearing an antique silk cap. It was clear that he was very disturbed by the unexpected confusion."
+  },
+  "28": {
+   "sim": 0.804,
+   "chrf": 47.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Drive them all out into the street!\" the man said. \"Drive them all away, Guard - to Fleet Street or to the shore - somewhere, until they have cleared this place. It is a shame, a nuisance, a disturbance, a - \""
+  },
+  "29": {
+   "sim": 0.831,
+   "chrf": 58.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"That's the old Cordelstone,\" whispered Breton. \"He's always annoying and I don't think I could get anything out of him. Mr. Cordilestone, \"he continued, now retreating up the stone stairs, and heading towards the old gentleman who was holding an umbrella as old as himself. \"I have come to see you, sir. He is Mr. Sparko, a journalist, takes a keen interest in the murder. He said-"
+  },
+  "30": {
+   "sim": 0.876,
+   "chrf": 48.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I know nothing about this murder, sir!\" said Mr. Cardleston said. \"I'm not talking to journalists - they'll be busy distracting you. I don't know of any murder, and I object to my door being filled with office attendants and street drinkers. There was no murder. The man may have fallen down these stairs and broken his neck - most likely while intoxicated."
+  },
+  "31": {
+   "sim": 0.836,
+   "chrf": 59.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He opened his outer door while he was talking, and Breton, with a reassuring smile, nodded at Sparko and followed him to his rooms on the first floor, gesturing to the journalist to follow him closer."
+  },
+  "32": {
+   "sim": 0.872,
+   "chrf": 60.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Mr. Elphick, he says he was with you until late last evening, Mr. Cordelstone, \"he said. Surely none of you have heard anything suspicious?"
+  },
+  "33": {
+   "sim": 0.874,
+   "chrf": 52.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What should we have asked for in the temple, sir?\" asked Mr. Cordyleston asked angrily. \"I hope there are no such things in the temple, young Mr. Breton. Your esteemed guardian and I spent a quiet evening in our usual quiet pastimes, and when he left everything was quiet as a grave, sir. I don't know what would have happened upstairs and in the rooms around me! Fortunately, our walls are thick, sir - sturdy. I think he may have fallen and broken his neck. I am not here to tell you what he was doing here."
+  },
+  "34": {
+   "sim": 0.65,
+   "chrf": 43.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, you know, Mr. Cordylestone,\" said Bretton, winking at Sparko again. \"But I only got a piece of paper with my name and address on it from this man. Nothing is known about him except that he is from Australia."
+  },
+  "35": {
+   "sim": 0.61,
+   "chrf": 43.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Mr. Gordilston suddenly looked at the young lawyer with a sharp, stern look."
+  },
+  "36": {
+   "sim": 0.901,
+   "chrf": 52.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What is it?\" he asked. \"What is this? This man had your name and address, young Breton! - Is it yours? Did he come from Australia?"
+  },
+  "37": {
+   "sim": 0.871,
+   "chrf": 31.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That is it,\" replied Breton. \"That's all I know."
+  },
+  "38": {
+   "sim": 0.734,
+   "chrf": 65.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Mr. Gordilstone put aside his umbrella, picked up a bandana handkerchief in vibrant colours, and poked his nose in a reflective way."
+  },
+  "39": {
+   "sim": 0.871,
+   "chrf": 38.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's a mystery,\" he said. \"Mmm - does Elphicke know all this?\""
+  },
+  "40": {
+   "sim": 0.393,
+   "chrf": 42.6,
+   "ratio": 1.04,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. Bretton looked at Sparko as if he had been asked to explain Cordelstone's changed behavior. Sparko continued the conversation."
+  },
+  "41": {
+   "sim": 0.816,
+   "chrf": 50.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No,\" he said. \"Mr. All Elphicke knew was that Mr. The paper found on the body had Ronald Bratton's name and address. Mr. Elphick \"- here Sparko stopped and looked at Breton -\" Mr. Elphick, \"he continued, now looking gently at the old lawyer,\" said he was going to see the body. \""
+  },
+  "42": {
+   "sim": 0.848,
+   "chrf": 48.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Oh!\" said Mr. Cardleston said eagerly. \"Can you see it? If so, I'll go and see. Where is it?"
+  },
+  "43": {
+   "sim": 0.975,
+   "chrf": 33.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Breton began."
+  },
+  "44": {
+   "sim": 0.857,
+   "chrf": 32.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But - sir!\" he said. \"Why?"
+  },
+  "45": {
+   "sim": 0.699,
+   "chrf": 55.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Mr. Gordilston took up his umbrella again."
+  },
+  "46": {
+   "sim": 0.774,
+   "chrf": 40.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I have a genuine interest in a mystery happening right on my doorstep,\" he said. \"And I know more people than one who have been to Australia. It's probably - I mean, maybe, young adults - someone I once knew. Show me where this body is. \""
+  },
+  "47": {
+   "sim": 0.745,
+   "chrf": 61.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Breton looked at Sparko helplessly: it was clear that he did not understand which way things were turning. But Sparko was quick to seize an opportunity. In another moment, he saw Mr. He led the cartelstone through the interior and exterior of the temple towards the Blackfriars. When they returned to Tudor Street, Mr. They met LP."
+  },
+  "48": {
+   "sim": 0.704,
+   "chrf": 42.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I'm going to the morgue,\" he said. \"So, I suppose you're going too, Cordylestone?\" Young man, have you found anything else?"
+  },
+  "49": {
+   "sim": 0.718,
+   "chrf": 51.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Sparko tried one chance - he didn't know what he had done. \"The man's name is Marbury,\" he said. He is from Australia."
+  },
+  "50": {
+   "sim": 0.682,
+   "chrf": 34.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He watched Elphick closely, but could not see that Elphick was not expressing the surprise expressed by Cordelstone. Instead, he seemed unconcerned."
+  },
+  "51": {
+   "sim": 0.936,
+   "chrf": 55.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh?\" he said. \"Marbury? It is also from Australia. Well - I want to see the body."
+  },
+  "52": {
+   "sim": 0.563,
+   "chrf": 62.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Sparko and Bretton had to wait outside the morgue while the two oldest adults went inside. When they reappeared, there was nothing to learn from them.",
+   "old_ta": "ஸ்பார்கோவும் பிரெட்டனும் பிணவறைக்கு வெளியே காத்திருக்க வேண்டியிருந்தது, அதே நேரத்தில் இரண்டு பெரியவர்களும் உள்ளே சென்றனர். அவர்கள் மீண்டும் வந்தபோது அவர்கள் இருவரிடமிருந்தும் எதையும் தெரிந்துகொள்ள முடியவில்லை.",
+   "old_sim": 0.439,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "53": {
+   "sim": 0.862,
+   "chrf": 50.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We don't know who the man is,\" Mr. Elphicke said quietly. \"Mr. Cordyleston, as I understand it, has already told you - we know people who have been to Australia, and since this man has apparently wandered around the temple, we thought he might be one of them, and has returned. But we didn't recognize him. '"
+  },
+  "54": {
+   "sim": 0.868,
+   "chrf": 39.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"He could not be identified,\" Mr. Cardleston. \"No!\" he said."
+  },
+  "55": {
+   "sim": 0.326,
+   "chrf": 38.6,
+   "ratio": 1.09,
+   "why": [
+    "meaning"
+   ],
+   "back": "They shook hands and went together, and Bretton saw Sparko."
+  },
+  "56": {
+   "sim": 0.654,
+   "chrf": 50.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "He said, \"They thought someone on earth would recognize him!\" \"Well, what are you going to do now, Sparko? I have to go. \""
+  },
+  "57": {
+   "sim": 0.492,
+   "chrf": 41.9,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "Sparko, who was sticking his handcuff into a crack in the pedestrian path, emerged from it in a fit of rage."
+  },
+  "58": {
+   "sim": 0.801,
+   "chrf": 48.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Me?\" he asked. \"Oh - I'm going to the office.\" He said, and turned around, walking straight to the editorial rooms of Watchman. There, he went into the room where the teacher's official bodyguard was sitting. \"Give me a few minutes to talk to the chairman,\" he said."
+  },
+  "59": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The private secretary looked up."
+  },
+  "60": {
+   "sim": 0.991,
+   "chrf": 80.2,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Really important?\" he asked."
+  },
+  "61": {
+   "sim": 0.561,
+   "chrf": 30.7,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"Great!\" replied Sparko. \"Fix it.\""
+  },
+  "62": {
+   "sim": 0.442,
+   "chrf": 33.1,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "Sparko, who was close to the great man at the time, was well aware of his peculiarities and did not delay."
+  },
+  "63": {
+   "sim": 0.944,
+   "chrf": 57.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Have you heard of this murder in Middle Temple Lane?\" he asked."
+  },
+  "64": {
+   "sim": 0.847,
+   "chrf": 41.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Only facts,\" the editor replied succinctly."
+  },
+  "65": {
+   "sim": 0.738,
+   "chrf": 47.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I was there when the body was found,\" Sparko continued, and gave a brief account of what he did. \"I'm pretty sure it's a very unusual thing,\" he added. \"It's full of mysteries - as many as it can. I want to focus on this. I want to specialize in this. I can create a story that we haven't had in a while - for ages. Give it to me. To start more, I need two paragraphs for tomorrow morning. I will make it - BIG!"
+  },
+  "66": {
+   "sim": 0.55,
+   "chrf": 62.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The teacher looked across his desk at Sparko's curious face."
+  },
+  "67": {
+   "sim": 0.828,
+   "chrf": 39.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Your other job?\" he asked."
+  },
+  "68": {
+   "sim": 0.674,
+   "chrf": 52.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Good in the hand,\" Sparko replied. \"I'm a week ahead of the curve in both articles and reviews. I can handle both."
+  },
+  "69": {
+   "sim": 0.527,
+   "chrf": 78.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The teacher put his fingertips together."
+  },
+  "70": {
+   "sim": 0.954,
+   "chrf": 63.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Do you have any idea about this, young man?\" he asked."
+  },
+  "71": {
+   "sim": 0.621,
+   "chrf": 48.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I have a great idea,\" Sparko replied. He looked at the great man face to face and stared at him until he could see a smile on his face. \"That's why I want to do this,\" he added. And - it's not just bragging or overconfidence - I know I'll do this better than anyone."
+  },
+  "72": {
+   "sim": 0.265,
+   "chrf": 17.3,
+   "ratio": 0.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "The teacher thought about things for a while."
+  },
+  "73": {
+   "sim": 0.939,
+   "chrf": 62.5,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Do you want to find out who killed this man?\" he said finally."
+  },
+  "74": {
+   "sim": 0.683,
+   "chrf": 68.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Sparko nodded his head twice."
+  },
+  "75": {
+   "sim": 0.776,
+   "chrf": 32.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I will find out,\" he said firmly."
+  },
+  "76": {
+   "sim": 0.699,
+   "chrf": 53.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "The teacher picked up a pencil and leaned against his desk."
+  },
+  "77": {
+   "sim": 0.643,
+   "chrf": 22.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Okay,\" he said. You can write both of your paragraphs."
+  },
+  "78": {
+   "sim": 0.567,
+   "chrf": 48.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Sparko quietly went to a corner for himself and sat down. He took out a sheet of paper and began to write. He is going to explain how to do it."
+  }
+ }
+}

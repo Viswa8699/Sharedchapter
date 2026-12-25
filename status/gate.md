@@ -1,8 +1,8 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
-- ✅ **பெரும் ஆள்மாறாட்டம்** (the-great-impersonation) published: 2380 paragraphs, 41 still suspect
-- ✅ **சாவி இல்லாத வீடு** (the-house-without-a-key) published: 2899 paragraphs, 12 still suspect
+- ✅ **நான்கு இறகுகள்** (the-four-feathers) published: 2082 paragraphs, 24 still suspect
+- ⏸️ **மிடில் டெம்பிள் கொலை** (the-middle-temple-murder) held back: 80 of 2149 paragraphs still suspect (3.7%)
 
 ## 2026-12-25
 - ✅ **பாரடைஸ் மர்மம்** (the-paradise-mystery) published: 1697 paragraphs, 0 still suspect
