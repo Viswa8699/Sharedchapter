@@ -2,13 +2,13 @@
 book: "the-old-man-in-the-corner"
 chapter: 1
 title_en: "The Fenchurch Street Mystery"
-title_ta: "ஃபென்சர்க் தெரு மர்மம்"
+title_ta: "ஃபென்சர்ச் தெரு மர்மம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஃபென்சர்க் தெரு மர்மம்
+# ஃபென்சர்ச் தெரு மர்மம்
 
 மூலைக்குள்ளிருந்த அந்த நபர் தனது கண்ணாடியை ஒதுக்கி வைத்துவிட்டு மேசையின் குறுக்கே சாய்ந்தார்.
 

@@ -2,13 +2,13 @@
 book: "the-old-man-in-the-corner"
 chapter: 9
 title_en: "A Brokenhearted Woman"
-title_ta: "உடைந்த மனப் பெண்"
+title_ta: "மனமுடைந்த பெண்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உடைந்த மனப் பெண்
+# மனமுடைந்த பெண்
 
 மூலைக்குள்ளிருந்தவர் இன்னொரு கிளாஸ் பால் கொண்டு வரச் சொல்லி, அதை மெதுவாக குடித்துவிட்டுத் திரும்பவும் பேசினார்:
 
