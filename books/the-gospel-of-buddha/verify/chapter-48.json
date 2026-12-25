@@ -3,7 +3,7 @@
  "paras": 39,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.02,
  "mean_sim": 0.787,
  "paras_detail": {
@@ -143,10 +143,9 @@
    "sim": 0.32,
    "chrf": 68.7,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "Certainly not, Gotham. 19"
+   "why": [],
+   "back": "Certainly not, Gotham. 19",
+   "reviewed": true
   },
   "20": {
    "sim": 0.874,

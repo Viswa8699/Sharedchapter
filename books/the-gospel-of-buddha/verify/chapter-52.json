@@ -3,7 +3,7 @@
  "paras": 68,
  "suspect_before": 6,
  "fixed": 5,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.736,
  "paras_detail": {
@@ -268,10 +268,9 @@
    "sim": 0.47,
    "chrf": 54.8,
    "ratio": 0.85,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"They may have been switched off during the day,\" said Gudadanta."
+   "why": [],
+   "back": "\"They may have been switched off during the day,\" said Gudadanta.",
+   "reviewed": true
   },
   "37": {
    "sim": 0.632,

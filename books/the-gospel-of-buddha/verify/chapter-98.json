@@ -3,7 +3,7 @@
  "paras": 30,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.0,
  "mean_sim": 0.762,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.509,
    "chrf": 50.1,
    "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Truth has no place in intellectual matters. Reason is like a two-edged sword, equally useful for the purpose of love and the purpose of hatred. Reason is the platform on which truth rests. No truth can be attained without reason. Nevertheless, truth has no place in mere reasoning, even if it is the instrument by which worldly affairs are dominated.",
    "old_ta": "நியாயத்தில் உண்மைக்கு இடமில்லை. நியாயம் என்பது இருபுறமும் கூரான வாள். அது அன்பின் நோக்கத்திற்கும் வெறுப்பின் நோக்கத்திற்கும் சமமாகப் பயன்படுகிறது. நியாயம் என்பது உண்மை நிற்கும் தளம். காரணமின்றி எந்த உண்மையும் அடைய முடியாது. இருப்பினும், வெறும் நியாயத்தில் உண்மைக்கு இடமில்லை, அது உலக விஷயங்களை ஆதிக்கம் செலுத்தும் கருவியாக இருந்தாலும் கூட.",
    "old_sim": 0.44,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.914,
@@ -152,10 +151,9 @@
    "sim": 0.249,
    "chrf": 52.1,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Bugs can be molded to the liking of those who love them; so they are pleasant to look at, but they are unstable and carry the seeds of destruction."
+   "why": [],
+   "back": "Bugs can be molded to the liking of those who love them; so they are pleasant to look at, but they are unstable and carry the seeds of destruction.",
+   "reviewed": true
   },
   "21": {
    "sim": 0.616,

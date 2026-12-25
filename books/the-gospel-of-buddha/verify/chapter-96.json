@@ -3,7 +3,7 @@
  "paras": 36,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.0,
  "mean_sim": 0.783,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.506,
    "chrf": 17.6,
    "ratio": 0.93,
-   "why": [
-    "meaning"
-   ],
-   "back": "The great man said to them:"
+   "why": [],
+   "back": "The great man said to them:",
+   "reviewed": true
   },
   "3": {
    "sim": 0.703,

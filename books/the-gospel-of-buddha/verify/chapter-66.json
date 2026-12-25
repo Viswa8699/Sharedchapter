@@ -3,7 +3,7 @@
  "paras": 19,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.728,
  "paras_detail": {
@@ -60,10 +60,9 @@
    "sim": 0.371,
    "chrf": 23.3,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "The stork said,'I will hold you with my stick. '"
+   "why": [],
+   "back": "The stork said,'I will hold you with my stick. '",
+   "reviewed": true
   },
   "9": {
    "sim": 0.681,

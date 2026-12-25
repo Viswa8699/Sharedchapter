@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **புத்தரின் நற்செய்தி** (the-gospel-of-buddha) published: 1593 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **குடியரசு** (the-republic) published: 4308 paragraphs, 0 still suspect
 
 ## 2026-12-25

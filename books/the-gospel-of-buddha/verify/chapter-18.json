@@ -3,7 +3,7 @@
  "paras": 25,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.02,
  "mean_sim": 0.793,
  "paras_detail": {
@@ -74,10 +74,9 @@
    "sim": 0.499,
    "chrf": 46.7,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "There is no difference between the layman and the monk, but both must give up thinking of themselves. 10"
+   "why": [],
+   "back": "There is no difference between the layman and the monk, but both must give up thinking of themselves. 10",
+   "reviewed": true
   },
   "11": {
    "sim": 0.671,
