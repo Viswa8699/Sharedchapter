@@ -29,14 +29,6 @@
 | chapter 21 | BEAUTY AND BROWNIE | அழகனும் பழுப்பனும் | Beautiful and brown | 0.75 |
 | chapter 22 | THE ELEPHANT AND THE DOG | யானையும் நாயும் | The elephant and the dog | 1.00 |
 
-## சந்தேகமான பத்திகள்: 1
+## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 390, சந்தேகம் 2, bot தானே சரிசெய்தது 1, இன்னும் சந்தேகம் 1.
-
-### அத்தியாயம் 8, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** At once the man pulled back on his club.
-
-**தமிழ்:** உடனே அந்த நபர் தனது தடியை பின்னோக்கி இழுத்தார்.
-
-**தமிழ் சொல்வது (back-translation):** The man immediately pulled back his baton.
+சோதித்த பத்திகள் 390, சந்தேகம் 2, bot தானே சரிசெய்தது 1, இன்னும் சந்தேகம் 0.

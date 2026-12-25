@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **கடலுக்கடியில் இருபதாயிரம் லீக்குகள்** (twenty-thousand-leagues-under-the-sea) published: 2306 paragraphs, 29 still suspect
+- ✅ **நன்மை தீமைக்கு அப்பால்** (beyond-good-and-evil) published: 331 paragraphs, 8 still suspect
+- ✅ **விழிப்பு** (the-awakening) published: 1066 paragraphs, 11 still suspect
+- ✅ **குவைடன்: ஜப்பானியப் பேய்க் கதைகள்** (kwaidan) published: 464 paragraphs, 4 still suspect
+
+## 2026-12-25
 - ✅ **ராபின் ஹூட்** (robin-hood) published: 1583 paragraphs, 21 still suspect
 - ✅ **தனியாக உலகைச் சுற்றிய கடல் பயணம்** (sailing-alone-around-the-world) published: 534 paragraphs, 8 still suspect
 - ✅ **தத்துவத்தின் ஆறுதல்** (the-consolation-of-philosophy) published: 528 paragraphs, 15 still suspect

@@ -1,0 +1,516 @@
+{
+ "chapter": 35,
+ "paras": 71,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.851,
+ "paras_detail": {
+  "1": {
+   "sim": 0.93,
+   "chrf": 58.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "On the nights of 13 and 14 March, the Nautilus returned to its southern course. While in a straight line with Cape Horn, I thought he would turn the ship's direction westward to complete the voyage around the world, crossing the Pacific Ocean. But he did no such thing and continued on to the southern regions. Where is he going? Are you going to the pole? It was crazy! I began to think that the captain's bravery justified Nedland's fear. The Canadian hadn't spoken to me about his flight plans in a while; he spoke little and was almost silent. I saw this long imprisonment haunting him and also felt the anger burning inside him. When he met the captain, his eyes shone with suppressed anger; I was afraid that his natural violence would lead him into some extreme state. That day, March 14, Conseil and he came to my room. I asked them why they were coming."
+  },
+  "2": {
+   "sim": 0.991,
+   "chrf": 82.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"A simple question to ask you, sir,\" the Canadian replied."
+  },
+  "3": {
+   "sim": 0.941,
+   "chrf": 36.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Talk, Ned.\""
+  },
+  "4": {
+   "sim": 0.854,
+   "chrf": 60.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"How many people do you think will be on board the Nautilus?\""
+  },
+  "5": {
+   "sim": 0.943,
+   "chrf": 55.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I can't tell you, my friend.\""
+  },
+  "6": {
+   "sim": 0.547,
+   "chrf": 52.9,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "I must say that it does not require a large team to operate."
+  },
+  "7": {
+   "sim": 0.613,
+   "chrf": 32.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Of course, in the present situation, ten people at the most should be enough."
+  },
+  "8": {
+   "sim": 0.769,
+   "chrf": 68.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Well, why should it be anymore?\""
+  },
+  "9": {
+   "sim": 0.914,
+   "chrf": 58.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Why?\" I replied, looking at Ned Land. It was easy to guess what he meant. \"Because,\" I added, \"if I guess correctly, and I understand the Captain's existence well, the Nautilus is not only a ship: it is also a haven for those like its commander who have broken every bond on earth.\""
+  },
+  "10": {
+   "sim": 0.922,
+   "chrf": 50.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Perhaps,\" said Conseil; \"in any case, the nautilus can carry only a limited number of men with it. Can you not predict their maximum number?"
+  },
+  "11": {
+   "sim": 0.482,
+   "chrf": 19.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"How are you, Councillor?\""
+  },
+  "12": {
+   "sim": 0.856,
+   "chrf": 45.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"By calculation; you know the size of the ship, so you know how much air is in it, how much each man breathes, and you have to go to the surface of the Nautilus every twenty-four hours to compare.\""
+  },
+  "13": {
+   "sim": 0.802,
+   "chrf": 55.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Conseil didn't finish the sentence before I could see what he was about to say.",
+   "old_ta": "அவர் எதைச் சொல்ல வருகிறார் என்பதை நான் பார்ப்பதற்கு முன்பே கவுன்சில் வாக்கியத்தை முடித்திருக்கவில்லை.",
+   "old_sim": 0.491,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.932,
+   "chrf": 67.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I understand,\" said I; \"but this calculation, though simple enough, can lead to a very uncertain conclusion.\""
+  },
+  "15": {
+   "sim": 0.73,
+   "chrf": 28.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's okay,\" Ned Land said hurriedly."
+  },
+  "16": {
+   "sim": 0.795,
+   "chrf": 47.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Here,\" I said. \"Every human being consumes twenty gallons of oxygen in one hour; in twenty-four hours, 480 gallons of oxygen in the air. So we need to find out how many times the navutillus has 480 gallons of air."
+  },
+  "17": {
+   "sim": 0.783,
+   "chrf": 53.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Right,\" said Conseil."
+  },
+  "18": {
+   "sim": 0.965,
+   "chrf": 66.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Or,\" I continued, \"the volume of the nautilus is 1,500 tons; and one ton will contain 200 gallons; it contains 300,000 gallons of air, divided by 480, and will yield a quotient of 625. That is, strictly speaking, the air in the nautilus would be sufficient for 625 men for twenty-four hours."
+  },
+  "19": {
+   "sim": 0.996,
+   "chrf": 87.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Six hundred and twenty-five!\" repeated Ned."
+  },
+  "20": {
+   "sim": 0.816,
+   "chrf": 67.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "But remember that not all of us, including passengers, sailors, and officers, will be one-tenth of that number."
+  },
+  "21": {
+   "sim": 0.621,
+   "chrf": 29.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"That's more than three people,\" Kansei murmured."
+  },
+  "22": {
+   "sim": 0.919,
+   "chrf": 71.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "The Canadian shook his head, patted his forehead, and left the room without responding."
+  },
+  "23": {
+   "sim": 0.558,
+   "chrf": 52.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Sir, may I say something?\" asked Conseil. \"He is full of sin and yearns for everything that he does not have. His past is always before his eyes; he regrets everything he thinks we can't do. His head is full of old memories. We need to understand him. What is he doing here? Nothing; he is not as learned as you are; and he does not have the same taste for the beauty of the sea as we do. He is willing to risk anything to go back to a bar in his own country."
+  },
+  "24": {
+   "sim": 0.788,
+   "chrf": 52.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The Canadian was used to a free and active life, and the monotonous life on board ship must have been intolerable for him. Rare were the events that excited him; but one event happened that day that reminded him of the bright days of the mariner. The encounter did not surprise me, as I knew that at about eleven o'clock in the morning, while still on the surface of the sea, the Nautilus collided with a herd of whales - these creatures that were hunted and killed were taking refuge in high latitudes."
+  },
+  "25": {
+   "sim": 0.965,
+   "chrf": 64.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "We were sitting on the platform with the calm sea. October gave us some beautiful autumn days at those latitudes. It was the Canadian who - he could not be mistaken - spotted a whale on the eastern horizon. Looked at carefully, its black back can be seen rising and descending with the waves five miles from the Nautilus."
+  },
+  "26": {
+   "sim": 0.873,
+   "chrf": 42.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Ah!\" exclaimed Ned Land, \"if I had been on a whaling ship, such an encounter would now make me happy. This is a big one. Look at how powerfully its air holes push out columns of air and steam! Why am I bound with these steel plates?"
+  },
+  "27": {
+   "sim": 0.79,
+   "chrf": 45.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What the hell,\" I said, \"haven't you forgotten your old fishing habits?\""
+  },
+  "28": {
+   "sim": 0.796,
+   "chrf": 46.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Can a whaler forget his old occupation, sir? Can he forget the emotions that come with such a hunt?"
+  },
+  "29": {
+   "sim": 0.984,
+   "chrf": 76.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You've never fished in these seas, have you, Ned?\""
+  },
+  "30": {
+   "sim": 0.899,
+   "chrf": 48.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"No, sir, only in the north, even at Behring and Davis Straits.\""
+  },
+  "31": {
+   "sim": 0.898,
+   "chrf": 55.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Then you don't know about the southern whale yet. The only one you've ever hunted is the Greenland whale. There is no danger as it will pass into the warmer waters of the equator. Whales are found only in specific seas, according to their species. They never leave those seas. If one of these creatures had gone from Behring to Davis Strait, it must have gone on a route from one ocean to another on the American or Asian side. '"
+  },
+  "32": {
+   "sim": 0.939,
+   "chrf": 51.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, I don't know about the whales that frequent these seas, because I've never fished in them!\""
+  },
+  "33": {
+   "sim": 0.96,
+   "chrf": 61.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I told you, Ned.\""
+  },
+  "34": {
+   "sim": 0.765,
+   "chrf": 25.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That's the best reason to hang out with them,\" Conseil said."
+  },
+  "35": {
+   "sim": 0.808,
+   "chrf": 46.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Look! Look! \"said the Canadian,\" they are getting closer: they are annoying me; they know I cannot get closer to them! \""
+  },
+  "36": {
+   "sim": 0.737,
+   "chrf": 51.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Ned slammed his feet into the ground. His hand trembled as the imaginary arrow in his hand caught up with him."
+  },
+  "37": {
+   "sim": 0.852,
+   "chrf": 30.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Are these whales as big as the ones in the North Sea?\" he asked."
+  },
+  "38": {
+   "sim": 0.878,
+   "chrf": 28.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Very close, Ned.\""
+  },
+  "39": {
+   "sim": 0.934,
+   "chrf": 67.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Because I have seen great whales, sir, whales a hundred feet long. I was even told that whales from Hallamoch and Umkallik of the Aleutian Islands were sometimes one hundred and fifty feet long."
+  },
+  "40": {
+   "sim": 0.798,
+   "chrf": 67.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I think it's overrated. These creatures are only paleoapterans with dorsal fins; and, like the kachalotes, are generally much smaller than the Greenland whale. \""
+  },
+  "41": {
+   "sim": 0.911,
+   "chrf": 50.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Ah!\" said the Canadian, his eyes not far from the sea, \"they are approaching; they are in the same waters as the Nautilus.\""
+  },
+  "42": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Then, returning to the conversation, he said:"
+  },
+  "43": {
+   "sim": 0.736,
+   "chrf": 58.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You referred to the kachalot as a small creature. I've heard of big kettlebells. They are intelligent whales. About some, it is said that they covered themselves with sponges and fucus and were then considered islands. People camp on them, settle there, and light fires. \""
+  },
+  "44": {
+   "sim": 0.953,
+   "chrf": 68.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Build houses,\" said Conseil."
+  },
+  "45": {
+   "sim": 0.941,
+   "chrf": 53.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, Joker,\" said Ned Land. One day the creature carries all the creatures with it to the bottom of the sea."
+  },
+  "46": {
+   "sim": 0.803,
+   "chrf": 69.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Something like the voyages of Sealfad the Sailor,\" I replied, laughing."
+  },
+  "47": {
+   "sim": 0.904,
+   "chrf": 45.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Ah!\" said Ned Land suddenly, \"it is not a whale; it is a whole group of ten-and-twenty!\" And I couldn't do anything! Hands and feet are tied!"
+  },
+  "48": {
+   "sim": 0.944,
+   "chrf": 70.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But, friend Ned,\" said Conseil, \"why did you not ask Captain Nemo's permission to pursue them?\""
+  },
+  "49": {
+   "sim": 0.925,
+   "chrf": 60.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Before Conseil could finish his sentence, Ned lowered himself through the board in search of the Land Captain. A few minutes later the two appeared together on stage."
+  },
+  "50": {
+   "sim": 0.818,
+   "chrf": 58.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The ship's captain, Neemo, saw a flock of whales playing in the waters about a mile from the Nautilus."
+  },
+  "51": {
+   "sim": 0.845,
+   "chrf": 45.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"They are the southern direction whales,\" he said; \"a whole lot of whalers'luck is gone.\""
+  },
+  "52": {
+   "sim": 0.778,
+   "chrf": 52.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Well, sir,\" said the Canadian, \"may I not chase them, though it may remind me of my old work?\""
+  },
+  "53": {
+   "sim": 0.859,
+   "chrf": 61.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"For what?\" replied Captain Nimmo; \"only for destruction! We have nothing to do with the whale oil on board. '"
+  },
+  "54": {
+   "sim": 0.817,
+   "chrf": 75.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"But, sir,\" continued the Canadian, \"you allowed us to follow the Tagaung in the Red Sea.\""
+  },
+  "55": {
+   "sim": 0.924,
+   "chrf": 60.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Then, it was to get fresh meat for my crew. It was like killing for the sake of killing. I know it is a privilege only human beings are entitled to, but I do not approve of such murderous entertainment. By destroying the Southern Whale (a harmless creature like the Greenland whale), your merchants are committing a criminal act, Master Land. They have already depopulated the whole of Baffin Bay and are wiping out a section of useful animals. Leave those struggling whales. They have a lot of natural enemies - sea otters, swordfish, and kingfishers - so you might as well not disturb them."
+  },
+  "56": {
+   "sim": 0.921,
+   "chrf": 53.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The captain of the ship was right. The savage and thoughtless greed of these fishermen is one day responsible for hiding the last whale in the sea. Ned Land whistled \"Yankee-doodle\" between his teeth, hands cupped in his pockets, and showed us his back. But Captain Neemo saw the whale herd, looked at me, and said the following:"
+  },
+  "57": {
+   "sim": 0.699,
+   "chrf": 40.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I was right when I said that whales had enough natural enemies other than humans. They will be doing a lot of work soon. M. Are there any black spots visible in the airways, eight miles from Aronnax?"
+  },
+  "58": {
+   "sim": 0.995,
+   "chrf": 77.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes, Captain,\" I replied."
+  },
+  "59": {
+   "sim": 0.816,
+   "chrf": 54.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"They are Cachalot-type animals - terrible animals, I have met in herds of two or three hundred. For them, they are cruel, nasty creatures; it is right to exterminate them."
+  },
+  "60": {
+   "sim": 0.889,
+   "chrf": 64.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The Canadian was quick to return the last words."
+  },
+  "61": {
+   "sim": 0.877,
+   "chrf": 50.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Well, Captain,\" he said, \"there is still time for the whales'welfare.\""
+  },
+  "62": {
+   "sim": 0.895,
+   "chrf": 54.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It is useless for one to express oneself, Professor. The nautilus will drive them away. I think it would have been armed with a steel tip like Master Land's harpoon. \""
+  },
+  "63": {
+   "sim": 0.877,
+   "chrf": 61.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The Canadian did not express himself enough to tap his shoulders together. Attack the cetacea with a thorn! Who would have heard of such a thing?"
+  },
+  "64": {
+   "sim": 0.827,
+   "chrf": 58.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Wait. Aronnax, \"said Captain Niemo. \"We're going to show you something you've never seen before. We have no mercy for these cruel creatures. They are just mouths and teeth."
+  },
+  "65": {
+   "sim": 0.794,
+   "chrf": 67.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Mouth and teeth! No one can describe the Perunchappalas cocktail better than this, sometimes over seventy-five feet long. Its massive head occupies one-third of the body. It is better armed than the whale, and is composed only of the upper jaw whale bones. But it has twenty-five large tusks, which are about eight inches long, cylindrical, and conical at the top, each weighing two pounds. In the upper part of this gigantic head, in large cavities separated by cartilages, six to eight hundred pounds of a precious oil called spermatozeti are found. According to Fredol, the cachlat is an unpleasant creature, more a frog than a fish. It is badly bodied, with a \"failing\" (if we may say so) across its left side, and can only be seen with the right eye. But the terrible crowd was drawing near. They had seen the whales and were preparing to attack them. It is possible to predict ahead of time that the kachlads will succeed, as they are better built for attack than harmless enemies and can stay underwater longer without coming to the surface. It was the right time to go help the whales. The nautilus went into the water. Conseil, Ned Land, and I took our places before the window in the saloon, and Captain Niemo joined the pilot in his cage, operating his apparatus as a machine of destruction. Soon I felt the speed of the screw rotating, and our speed increased. The war between the Cachalades and the whales had already begun when the Nautilus arrived. They initially showed no fear at seeing this new demon join the battle. But soon they had to guard against its attacks. What a war! The Nautilus was just a terrible bait thrown by the hand of its captain. It hurled itself at the fleshy body, moving from one part to the other, leaving behind two trembling halves of the animal. It could not feel the terrible blows with their tails on its sides, and it could not feel more than the shock it had inflicted on itself. When a cachalot was killed, it ran towards the next, clung to the spot so as not to miss its prey, went forward and backward, responded to its decoy, sank when the whale was in deep water, came alongside it when it returned to the surface, struck it in the front or side, cut or tore at any speed in all directions, and pierced it with its terrible thorn. What a murder! What a noise on the surface of the waves! What a sharp scream, and what a snort, unique to these agitated animals! In these normally calm waters, their tails made perfect waves. The massacre continued for an hour, from which the rebels could not escape. Many times ten or twelve people came together to try to crush the nautilus with their weight. From the window one could see their large mouths, filled with tusks, and their terrifying eyes. Ned Land could not control himself; he threatened and scolded them. We could feel them clinging to our ship like a wild boar being bitten by a dog in a forest. But the Nautilus, with its screw rotating, carried them to and fro or to the upper levels of the sea, regardless of their great weight, or the powerful pressure on the ship. The crowd of kites broke up for a long time, the waves became calm, and I felt ourselves rising to the surface. The board was opened and we quickly went up to the stage. The sea was covered with mutilated bodies. A terrible explosion could not have separated this fleshy body with more violence. We were floating among gigantic bodies, blue on the back and white underneath, covered with huge bumps. Some terrified kites were flying towards the horizon. The waves were red for miles, and the Nautilus floated in a sea of blood: Captain Neemo joined us."
+  },
+  "66": {
+   "sim": 0.984,
+   "chrf": 69.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well, Master Land?\" he said."
+  },
+  "67": {
+   "sim": 0.679,
+   "chrf": 52.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, sir,\" replied the Canadian, his enthusiasm somewhat subdued; \"it is a terrible sight indeed.\" But I'm not a salesperson. I am a hunter, and I would call it a terrible thing."
+  },
+  "68": {
+   "sim": 0.917,
+   "chrf": 55.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"It is a cruel slaughter of creatures,\" replied the captain; \"and the nautilus is not a butcher knife.\""
+  },
+  "69": {
+   "sim": 0.96,
+   "chrf": 71.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I like my harpoon,\" said the Canadian."
+  },
+  "70": {
+   "sim": 0.854,
+   "chrf": 44.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Everyone's got their own preference,\" the captain replied, looking at Ned Land."
+  },
+  "71": {
+   "sim": 0.916,
+   "chrf": 59.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I was afraid that he might indulge in some act of violence, which would lead to tragic consequences. But his anger was tempered when he saw that the nautilus had just brought a whale up. The creature did not completely escape from Kachalat's teeth. I recognized the southern whale by its flat head, which was completely black. Anatomically, it is distinguished from the white whale and northern Cape whale by seven neck bones, and two ribs more than its species. The unfortunate whale lay on the side, perforated by the bite, and was completely dead. A young whale was hanging from its wrecked fin and could not be saved from slaughter. Its open mouth also allowed water to escape, and it murmured as waves broke on the beach. Captain Neemo laid the creature's body down nearby. Two of his men climbed up on its side, and I watched in amazement as they drew all the milk from its breasts, about two or three tons. The captain offered me a cup of milk, which was still warm. I could not help but show my disgust at the drink; but he assured me that it was excellent and indistinguishable from cow's milk. I tasted it and it was his opinion. That is a useful reserve for us, because in the form of salted butter or cheese it will create a pleasant contrast from our usual diet. From that day on, I watched with concern the growing hatred of the captain of the Netherlands, Neemo, and decided to watch the movements of the Canadian closely."
+  }
+ }
+}
