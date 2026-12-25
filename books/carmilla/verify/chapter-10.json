@@ -1,0 +1,457 @@
+{
+ "chapter": 10,
+ "paras": 62,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.16,
+ "mean_sim": 0.824,
+ "paras_detail": {
+  "1": {
+   "sim": 0.921,
+   "chrf": 64.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Since Carmilla didn't want to hear about an assistant sleeping in her room, my father arranged for a servant to sleep outside her door so she wouldn't try to make another trip without being arrested at her own door."
+  },
+  "2": {
+   "sim": 0.912,
+   "chrf": 55.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The night passed quietly; and early the next morning, the doctor, who had been summoned by my father without saying anything to me, came to see me."
+  },
+  "3": {
+   "sim": 0.908,
+   "chrf": 68.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Madam accompanied me to the library; where the little doctor, with the white hair and glasses I had mentioned earlier, was waiting to receive me."
+  },
+  "4": {
+   "sim": 0.672,
+   "chrf": 42.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "I told him my story, and he was very angry when he heard it."
+  },
+  "5": {
+   "sim": 0.773,
+   "chrf": 35.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "We both stood looking at each other through the gap in a window. When I finished speaking, he leaned his shoulders against the wall and looked at me sharply. There was a look of fear in his eyes."
+  },
+  "6": {
+   "sim": 0.861,
+   "chrf": 67.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "After thinking for a minute, he asked Madam if he could see my father."
+  },
+  "7": {
+   "sim": 0.966,
+   "chrf": 65.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He was sent accordingly, and when he entered, with a smile, he said:"
+  },
+  "8": {
+   "sim": 0.845,
+   "chrf": 44.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Doctor, I dare say you're going to say I'm an idiot for bringing you here; I hope I am.\""
+  },
+  "9": {
+   "sim": 0.781,
+   "chrf": 47.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "But his smile faded when the doctor called him with a very serious face."
+  },
+  "10": {
+   "sim": 0.869,
+   "chrf": 48.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "He and the doctor talked for a while in the same restroom where I met the doctor. It seemed like a serious and debatable conversation. The room was so large that the stage and I stood together at a distance, curious. However, because they spoke in a very thin voice, not a word was heard, and the deepest part of the window hid the doctor, and we only knew my father's leg, arm, and shoulder; I think the voices were less heard because of the thick wall and the hiding place that the window had created."
+  },
+  "11": {
+   "sim": 0.913,
+   "chrf": 69.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "After a while my father's face looked into the room; it was pale, thoughtful, and, as I had supposed, disturbed."
+  },
+  "12": {
+   "sim": 0.811,
+   "chrf": 48.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Laura, dear, come here for a minute. Mom, we won't bother you, the doctor has said now."
+  },
+  "13": {
+   "sim": 0.769,
+   "chrf": 54.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I approached it for the first time with some anxiety, because, although I felt very weak, I did not feel ill; and, one thing we can have when we want, is the strength we have always wanted."
+  },
+  "14": {
+   "sim": 0.83,
+   "chrf": 36.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "My father extended his hand as I approached, but he went to see the doctor."
+  },
+  "15": {
+   "sim": 0.694,
+   "chrf": 47.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Of course it is very strange; I do not quite understand it. Laura, come here, my dear; now go to Dr. Spielberg and have a word with yourself."
+  },
+  "16": {
+   "sim": 0.899,
+   "chrf": 53.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"The night you had your first terrible dream, you mentioned feeling like two needles piercing the skin somewhere in your neck. Is there any more pain?"
+  },
+  "17": {
+   "sim": 0.655,
+   "chrf": 12.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No,\" I replied."
+  },
+  "18": {
+   "sim": 0.91,
+   "chrf": 46.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Can you point with your finger to where you think this happened?\""
+  },
+  "19": {
+   "sim": 0.909,
+   "chrf": 60.4,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"There is very little below my throat - here,\" I replied."
+  },
+  "20": {
+   "sim": 0.897,
+   "chrf": 44.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I was wearing a morning dress that hid where I pointed."
+  },
+  "21": {
+   "sim": 0.72,
+   "chrf": 42.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Now you can satisfy yourself,\" said the doctor. \"You won't be upset about your dad pulling your dress down a bit.\" It's important to identify what you're suffering from.",
+   "old_ta": "\"இப்போது நீங்களே திருப்தி அடையலாம்,\" என்றார் மருத்துவர். \"உங்கள் அப்பா உங்கள் உடையை சற்று கீழே இறக்குவது பற்றி நீங்கள் கவலைப்பட மாட்டீர்கள். நீங்கள் எந்த நோயால் அவதிப்படுகிறீர்கள் என்பதைக் கண்டறிய இது அவசியம்.\"",
+   "old_sim": 0.518,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "22": {
+   "sim": 0.944,
+   "chrf": 73.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I agreed. It was an inch or two below the edge of my collar."
+  },
+  "23": {
+   "sim": 0.763,
+   "chrf": 42.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"God bless me! - That's how it goes,\" said my father, with a pale face."
+  },
+  "24": {
+   "sim": 0.861,
+   "chrf": 58.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Now you see it with your own eyes,\" said the doctor, with sad success."
+  },
+  "25": {
+   "sim": 0.602,
+   "chrf": 20.3,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"What is it?\" I asked."
+  },
+  "26": {
+   "sim": 0.922,
+   "chrf": 61.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Nothing, my dear young lady, but a little blue spot the size of your fingertip; now,\" he continued, turning to Papa, \"the question is what to do.\""
+  },
+  "27": {
+   "sim": 0.819,
+   "chrf": 70.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Is there any danger?\" I asked with great trepidation."
+  },
+  "28": {
+   "sim": 0.625,
+   "chrf": 40.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I do not believe it, my dear,\" replied the doctor. \"I don't know what the reason is that you can't recover. I don't know what makes you not start healing right away. Isn't that where the sense of congestion begins?"
+  },
+  "29": {
+   "sim": 0.892,
+   "chrf": 22.2,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Yes,\" I replied."
+  },
+  "30": {
+   "sim": 0.629,
+   "chrf": 46.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"And - remember as best you can - the point you just described was the center of the rebellion, and it was like a cold stream running against you?\""
+  },
+  "31": {
+   "sim": 0.76,
+   "chrf": 58.2,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"It could have been; I think it would have been.\""
+  },
+  "32": {
+   "sim": 0.816,
+   "chrf": 45.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Ah, you see?\" he said, turning to my father, \"May I say something to them, madam?\""
+  },
+  "33": {
+   "sim": 0.884,
+   "chrf": 48.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Of course,\" said my father."
+  },
+  "34": {
+   "sim": 0.435,
+   "chrf": 54.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "He called the mat to him and said:"
+  },
+  "35": {
+   "sim": 0.716,
+   "chrf": 32.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"My young friend is unwell. I hope there will not be any major impact, but some steps need to be taken. Let me explain that a little bit; until then, Mom, Laura shouldn't be alone for a minute. That's the only advice I have to give right now. That's very important. \""
+  },
+  "36": {
+   "sim": 0.765,
+   "chrf": 48.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"We can count on your kindness, Mom, I know,\" my father said."
+  },
+  "37": {
+   "sim": 0.836,
+   "chrf": 61.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The lady eagerly satisfied him."
+  },
+  "38": {
+   "sim": 0.863,
+   "chrf": 49.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Dear Laura, I know you will follow the doctor's advice.\""
+  },
+  "39": {
+   "sim": 0.818,
+   "chrf": 48.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I need to ask you for your opinion about another patient whose symptoms are similar to my daughter's. He just explained it to you. I believe his symptoms are very mild but similar. She is a young lady - our guest; but when you come this way again this evening, there is no better way than to have dinner here, and then you can see her. He won't come down until noon. '"
+  },
+  "40": {
+   "sim": 0.91,
+   "chrf": 42.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Thank you,\" the doctor said. \"Then I will be with you tonight at seven o'clock.\""
+  },
+  "41": {
+   "sim": 0.932,
+   "chrf": 66.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Then they repeated their directions to me and Madame, and with this farewell command my father left us, and walked out with the doctor; and I saw the two of them engaged in a vigorous conversation between the road and the moat, in the meadow in front of the castle."
+  },
+  "42": {
+   "sim": 0.928,
+   "chrf": 57.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The doctor did not return. I saw him riding on a horse, and from there, having said goodbye, going east through the forest."
+  },
+  "43": {
+   "sim": 0.887,
+   "chrf": 60.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It was at this time that I saw the man come from Dronfield with the letters and hand the bag to my father."
+  },
+  "44": {
+   "sim": 0.846,
+   "chrf": 43.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Meanwhile, both me and Madam were busy. We were speculating on the reasons for the unique and extreme order that the doctor and my father had unanimously imposed. Madame later told me that the doctor had suddenly felt a seizure and was afraid that without immediate help, I might die of a seizure or at least be severely injured."
+  },
+  "45": {
+   "sim": 0.777,
+   "chrf": 51.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "I did not mind that explanation; perhaps lucky for my nerves, I thought that the arrangement was suggested to ensure a mate who would prevent me from exercising too much, eating unripe fruit, or doing any of the fifty stupidest things young men can do."
+  },
+  "46": {
+   "sim": 0.958,
+   "chrf": 67.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "My father came in, and after about half an hour with a letter in his hand, he said:"
+  },
+  "47": {
+   "sim": 0.887,
+   "chrf": 63.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"The letter was sent late; it was from General Spielstorff. He may have been here yesterday, he may not be here until tomorrow, or he may be here today. '"
+  },
+  "48": {
+   "sim": 0.886,
+   "chrf": 49.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He handed me the open letter; but he did not seem as happy as he might be when a guest, especially one like a general, came."
+  },
+  "49": {
+   "sim": 0.779,
+   "chrf": 43.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Instead, he seemed to greet him from the bottom of the Red Sea. It was clear that there was something in his mind that he did not want to reveal."
+  },
+  "50": {
+   "sim": 0.811,
+   "chrf": 52.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Daddy, darling, will you tell me this?\" I suddenly put my hand on his arm and looked at him, begging his face of course."
+  },
+  "51": {
+   "sim": 0.895,
+   "chrf": 36.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Maybe,\" he replied, gently rubbing my hair over my eyes."
+  },
+  "52": {
+   "sim": 0.935,
+   "chrf": 62.7,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Does the doctor think I'm very sick?\""
+  },
+  "53": {
+   "sim": 0.868,
+   "chrf": 62.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"No, dear; he thinks that if you take the right steps, you will be completely healed in a couple of days,\" he replied, a little dry. \"I wish our good friend the General could have chosen any other time; that is, I wish you had been perfectly well to receive him.\""
+  },
+  "54": {
+   "sim": 0.702,
+   "chrf": 38.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"But, Daddy, tell me what he thinks is wrong with me,\" I insisted."
+  },
+  "55": {
+   "sim": 0.903,
+   "chrf": 43.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Nothing,\" he replied; \"you must not disturb me with questions.\" He replied with more irritation than he had shown before; and when he saw that I was wounded, he kissed me and said, \"In a couple of days you will know everything; that is, you will know everything I know. Until then, don't think too much about it. \""
+  },
+  "56": {
+   "sim": 0.911,
+   "chrf": 53.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He turned and left the room, but before I could think it over, he was back; he had told Kernstein he was going to leave, and to prepare the carriage for twelve o'clock, and that Madame and I should accompany him; he was going to visit the priest who lived near those beautiful landscapes, for a work, and since Carmilla had never seen them before, when she came down, Mademoiselle would come along, and she would bring us provisions for a snack in the ruined castle."
+  },
+  "57": {
+   "sim": 0.81,
+   "chrf": 52.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "At twelve o'clock, accordingly, I was ready, and after a while, my father and I began the planned journey."
+  },
+  "58": {
+   "sim": 0.865,
+   "chrf": 58.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "We cross the arch bridge and turn right, following the road west over the steep gothic bridge, to reach the ruined village and castle of Kürnstein."
+  },
+  "59": {
+   "sim": 0.583,
+   "chrf": 47.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "No forest can be more beautiful. The ground divides into soft hills and gullies, all covered with beautiful trees. It is completely devoid of the comparative systematics caused by artificial planting, early rearing, and pruning.",
+   "old_ta": "எந்த வனப்பகுதியும் இதைவிட அழகாக இருக்க முடியாது. நிலம் மென்மையான குன்றுகளாகவும் பள்ளங்களாகவும் பிரிகிறது, இவை அனைத்தும் அழகான மரங்களால் மூடப்பட்டிருக்கும், செயற்கை நடவு, ஆரம்பகால வளர்ப்பு மற்றும் கத்தரித்தல் ஆகியவற்றால் ஏற்படும் ஒப்பீட்டு முறையான ஒழுங்கமைப்பின்றி முற்றிலும் தனித்துவமாக இருக்கும்.",
+   "old_sim": 0.524,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "60": {
+   "sim": 0.767,
+   "chrf": 46.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The irregularity of the terrain often causes the road to deviate from its course and curve gracefully between a variety of almost imperfect terrain, along the sides of broken gorges and the steep sides of hills."
+  },
+  "61": {
+   "sim": 0.922,
+   "chrf": 55.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "On turning one of these points, we suddenly met our old friend the general, who was coming towards us with a servant on a horse. His portmanteau was followed by a hired carriage, which we call the cart."
+  },
+  "62": {
+   "sim": 0.882,
+   "chrf": 64.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The General got out of the carriage when we stopped, and after the usual greetings, was easily persuaded to climb into the empty seat and send his horse with his servant to Schloss."
+  }
+ }
+}

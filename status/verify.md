@@ -36,6 +36,7 @@
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
 | [துணிச்சலான கேப்டன்கள்](verify/captains-courageous.md) | 1309 | 14 | 3 | 11 | 0.75 |
+| [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
@@ -48,6 +49,7 @@
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [ஆரவாரத்திலிருந்து வெகுதூரம்](verify/far-from-the-madding-crowd.md) | 3404 | 165 | 79 | 93 | 0.78 |
+| [தந்தை கோரியோ](verify/father-goriot.md) | 1834 | 57 | 42 | 18 | 0.82 |
 | [தந்தையரும் பிள்ளைகளும்](verify/fathers-and-children.md) | 1920 | 62 | 25 | 39 | 0.79 |
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
@@ -142,6 +144,8 @@
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
+| [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
+| [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
 | [ஓஸின் மரகத நகரம்](verify/the-emerald-city-of-oz.md) | 1743 | 36 | 22 | 14 | 0.83 |
 | [மந்திரக் கோட்டை](verify/the-enchanted-castle.md) | 2290 | 27 | 18 | 10 | 0.84 |
@@ -155,6 +159,7 @@
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
+| [மனித இயந்திரம்](verify/the-human-machine.md) | 98 | 0 | 0 | 0 | 0.82 |
 | [பசித்த கற்கள்](verify/the-hungry-stones.md) | 966 | 13 | 8 | 6 | 0.84 |
 | [ஃபாதர் பிரவுனின் ஐயங்கள்](verify/the-incredulity-of-father-brown.md) | 1141 | 14 | 8 | 8 | 0.84 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
@@ -224,4 +229,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 312309 | 7931 | 3901 | 4026 | |
+| **மொத்தம்** | 320007 | 8173 | 4028 | 4153 | |

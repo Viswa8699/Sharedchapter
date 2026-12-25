@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **தந்தை கோரியோ** (father-goriot) held back: chapter 2: words repeated: மிகவும் தீவிரமாக யோசித்த பிறகு, இரண்டு வ…
+- ✅ **பளிங்கு மூடி** (the-crystal-stopper) published: 2878 paragraphs, 43 still suspect
+- ✅ **கடிகாரத்தின் எட்டு அடிகள்** (the-eight-strokes-of-the-clock) published: 2237 paragraphs, 54 still suspect
+- ✅ **கார்மிலா** (carmilla) published: 651 paragraphs, 12 still suspect
+- ✅ **மனித இயந்திரம்** (the-human-machine) published: 98 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **ஷேக்ஸ்பியர் கதைகள்** (tales-from-shakespeare) published: 1460 paragraphs, 7 still suspect
 - ✅ **பன்னிரண்டு ஆண்டுகள் அடிமையாக** (twelve-years-a-slave) published: 915 paragraphs, 9 still suspect
 - ✅ **பெண்கள் நாடு** (herland) published: 1384 paragraphs, 7 still suspect

@@ -1,0 +1,914 @@
+{
+ "chapter": 11,
+ "paras": 125,
+ "suspect_before": 6,
+ "fixed": 4,
+ "suspect_after": 2,
+ "median_ratio": 1.23,
+ "mean_sim": 0.814,
+ "paras_detail": {
+  "1": {
+   "sim": 0.812,
+   "chrf": 43.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Last evening the Italians played Rossini's'Barber of Seville'in the stadium,\" he said. \"I have never heard such beautiful music. Oh God! What a great fortune it is to have a box in the Italians'pavilion! '"
+  },
+  "2": {
+   "sim": 0.823,
+   "chrf": 47.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "Father Goriot was listening intently to every word Eugene was saying, and was watching Eugene's movements like a dog watching its master's smallest movements."
+  },
+  "3": {
+   "sim": 0.686,
+   "chrf": 41.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You men are fighting roosters,\" said Madhe Vaugher; \"do what you will.\""
+  },
+  "4": {
+   "sim": 0.973,
+   "chrf": 68.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"How did you get back?\" asked Vautrin."
+  },
+  "5": {
+   "sim": 0.945,
+   "chrf": 36.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I walked,\" Eugene replied."
+  },
+  "6": {
+   "sim": 0.65,
+   "chrf": 49.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"For me,\" said the experimenter, \"I don't care about doing anything half-baked. If I want to have fun doing that, I want to go in my car, sit in my own box, and do it comfortably. All or nothing; that is my goal. \""
+  },
+  "7": {
+   "sim": 0.602,
+   "chrf": 17.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"That's a good thing,\" said the mother. Vaukar.",
+   "old_ta": "\"அதுவும் நல்ல ஒன்று,\" என்று திருமதி வௌகர் கூறினார்.",
+   "old_sim": 0.518,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.857,
+   "chrf": 53.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Perhaps you are Mrs. Today. De Nucingen may be seen, \"Eugene said to Goriot in a low voice. \"I hope he will be so welcoming to you; he will want to ask you all sorts of little details about me. My cousin, Smt. I discovered that he would do anything in the world to be known by de Beaussant; be sure to tell him that I love him enough not to try to arrange this."
+  },
+  "9": {
+   "sim": 0.899,
+   "chrf": 60.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Rastignac immediately went to the École de Troyet. He does not want to stay in that detestable house for a moment longer than necessary. He wasted no time that day; he succumbed to the brain fever that accompanies the most ardent hopes of youth. Vautrin's arguments made him think about social life, and he was deeply involved in these thoughts when he met his friend Biancone at the Jardin du Luxembourg."
+  },
+  "10": {
+   "sim": 0.773,
+   "chrf": 48.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What makes you look so sad?\" the medical student said, putting a hand on Eugene, and they headed for the palace."
+  },
+  "11": {
+   "sim": 0.262,
+   "chrf": 9.7,
+   "ratio": 0.91,
+   "why": [
+    "meaning"
+   ],
+   "back": "I am afraid of trials."
+  },
+  "12": {
+   "sim": 0.661,
+   "chrf": 49.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What kind? There is a solution to this. \""
+  },
+  "13": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "14": {
+   "sim": 0.56,
+   "chrf": 20.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Submit to it.\""
+  },
+  "15": {
+   "sim": 0.956,
+   "chrf": 79.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You laugh, but you don't know what it's about. Have you read Rousseau?"
+  },
+  "16": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "17": {
+   "sim": 0.946,
+   "chrf": 57.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Do you remember him asking the reader somewhere, unshaken from Paris, what he would do if he simply liked an old mandarin somewhere in China, killed him by force and made a huge fortune?\""
+  },
+  "18": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "19": {
+   "sim": 0.704,
+   "chrf": 27.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Well, what if?"
+  },
+  "20": {
+   "sim": 0.756,
+   "chrf": 50.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "'Shhh! I am in thirty-third Mandarin."
+  },
+  "21": {
+   "sim": 0.781,
+   "chrf": 36.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Actually, think about it. Suppose you are convinced that you can do it, and you nod. Will you do it?"
+  },
+  "22": {
+   "sim": 0.765,
+   "chrf": 24.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Are you weak in your mandarin age?\" Whoever is old, young, lame, or healthy, I am telling the truth. Okay, then. No, hang it!",
+   "old_ta": "\"உங்க மாண்டரின் வயசாகிப் போயிருக்காரா? ச்சே! எப்படியிருந்தாலும், இளைஞராக இருந்தாலும், வயதானவராக இருந்தாலும், முடக்குவாதத்தால் பாதிக்கப்பட்டவராக இருந்தாலும், அல்லது நல்ல ஆரோக்கியத்துடன் இருந்தாலும், நான் சொல்றது உண்மை. சரி, அப்போதைக்கு அதைத் தூக்கிப் போட்டு விடுங்க, வேண்டாம்!\"",
+   "old_sim": 0.447,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "23": {
+   "sim": 0.889,
+   "chrf": 62.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"You are a good man, Bianchon. But suppose you loved a woman so much that you had to lose your soul to hell for her, and she wanted clothes and a cart and money for all her wishes, really?"
+  },
+  "24": {
+   "sim": 0.925,
+   "chrf": 53.9,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Why, here you want me to remove my reason and use my reason!\""
+  },
+  "25": {
+   "sim": 0.827,
+   "chrf": 65.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well, Bianchon, I'm mad; bring me to my senses. I have two sisters who are beautiful like fairies, innocent, and I want them to be happy. How can I find two hundred thousand francs for each of them over the next five years? From time to time in life, you see, you have to play big risks, and there's no point in wasting your luck on low risk."
+  },
+  "26": {
+   "sim": 0.845,
+   "chrf": 57.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"But you are telling the problem that everyone has at the beginning of life, and you want to cut it with a sword. If that's the way it is, dear boy, you must be an Alexander, or go to the shipwrecks. For me, I am very content with the little I have, with my father's foot, and with my desire to walk slowly. A man's affections are more fully satisfied by a small circle than by a large one. Napoleon could only eat once, and he could not have more concubines than a house-mistress in a capucine. Happiness, old man, depends on what lies between the bottom of your foot and your head; whether it costs a million or a hundred louis, the amount of true happiness you get is entirely up to you, and in any case it will be exactly the same. I am in favor of letting that China live."
+  },
+  "27": {
+   "sim": 0.986,
+   "chrf": 96.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Thank you, Bianchon; you have done me good. We will always be friends."
+  },
+  "28": {
+   "sim": 0.856,
+   "chrf": 50.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I mean,\" said the medical student as he came to the end of a wide corridor in the Jardin des Plantes, \"I saw Michonneau and Poiret a few moments ago on a bench talking to a gentleman. I have seen him hanging in the House of Representatives last year; in fact, he is dressed like a gentleman, a decent retired businessman. We'll look into that couple; I'll tell you why one day. Goodbye, it's almost four o'clock, I have to answer my name. \""
+  },
+  "29": {
+   "sim": 0.921,
+   "chrf": 73.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "When Eugene reached the inn, he found Father Goriot waiting for him."
+  },
+  "30": {
+   "sim": 0.868,
+   "chrf": 58.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Here,\" cried the old man, \"is the letter from her. Beautiful handwriting, isn't it?"
+  },
+  "31": {
+   "sim": 0.98,
+   "chrf": 81.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Eugene broke the seal and read:"
+  },
+  "32": {
+   "sim": 0.911,
+   "chrf": 47.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Sir, I have heard my father say that you like Italian music very much. I would be very happy if you would please reserve me a seat in my box. La Fodor and Pellegrini are going to sing on Saturday, so I hope you won't deny me. If you eat with us, M. De Nucingen and I will be happy; we will be alone. If you come and accompany me, my husband will be happy to be relieved of his marital duties. Don't answer, just come. - The Truth."
+  },
+  "33": {
+   "sim": 0.774,
+   "chrf": 28.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "D. D. N.",
+   "old_ta": "டி. டி.என்.",
+   "old_sim": 0.38,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "34": {
+   "sim": 0.776,
+   "chrf": 49.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "When Eugene read the letter, Father Coryot said, \"I see it.\" \"You're going, aren't you?\" he added, sniffing the writing paper. \"How good is that! Her fingers have touched it, that's for sure."
+  },
+  "35": {
+   "sim": 0.621,
+   "chrf": 51.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The student was thinking, \"A woman wouldn't throw herself at a man's head like that.\" \"She wants to use me to get de Marceau back; only anger makes a woman do this.\""
+  },
+  "36": {
+   "sim": 0.727,
+   "chrf": 69.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Well,\" said Father Coryot, \"what are you thinking about?\""
+  },
+  "37": {
+   "sim": 0.891,
+   "chrf": 63.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Eugene was unaware of the fever or vanity that possessed some women at the time; how he could think that a banker's wife would go to any lengths to open a door in the Faubourg Saint-Germain. The Faubourg Saint-Germain group was a glamorous circle, with women who moved in and were queens of the community at the time; and among these so-called Dames du Petit-Sato, Matri du Peusent and his friends, the Duchesse du Longues and the Duchesse du Mouffrinhuys, were prominent. Rastignac was alone, unaware of the frantic efforts of the women living in Chasse-d'Antin to enter this seventh heaven and shine among the bright constellations of their sex. But his watchful disposition served him well, and kept his judgment cool, and he had the enviable power of imposing conditions rather than accepting them."
+  },
+  "38": {
+   "sim": 0.782,
+   "chrf": 46.1,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Yes, I will,\" he replied."
+  },
+  "39": {
+   "sim": 0.777,
+   "chrf": 57.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Therefore, it is of interest that he is called Mrs. Di pulled at Nusingen; perhaps if he had insulted her, love might have brought him to her. But he was almost impatiently waiting for tomorrow and the time when he could go to her. A young man has as much charm in his first love as he has in his second. Success is a sure source of happiness that men do not admit to, and that some women find attractive. The desire to succeed comes more from simplicity than from the difficulty of succeeding, and every love is motivated or sustained by one of these two causes, which divide the realm of love. Perhaps this separation is the result of a larger question of characteristics; this is above all the one that dominates social life. Depressive temperament may seek encouragement of mildness, while those with nervous or euphoric complexions may turn away if they encounter too much stubborn resistance. In other words, the lymphatic temperament is essentially depressive, and the affective temperament is pitiless."
+  },
+  "40": {
+   "sim": 0.875,
+   "chrf": 49.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Eugene was in his bathroom, grateful for the self-love of a young man, enjoying every little detail of it. He is afraid to laugh and won't admit it. When he trimmed his hair, he thought that the sight of a beautiful woman would pass through the dark curly hair. Like any young girl dressing up for dance, he indulged in childish tricks and looked content with his handsome figure while adjusting the folds of his coat."
+  },
+  "41": {
+   "sim": 0.954,
+   "chrf": 72.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"There are worse figures, that's for sure,\" he said to himself."
+  },
+  "42": {
+   "sim": 0.878,
+   "chrf": 50.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Then he went downstairs and, as the rest of the family sat down to dinner, he accepted with good humour the cheers that his good looks had caused. It is very characteristic to pay attention to the dress in a hostel. No one can wear a new coat, but everyone else must have their say about it."
+  },
+  "43": {
+   "sim": 0.83,
+   "chrf": 41.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Cluck! Cluck! Cluck! \"cried Bianchon, shaking his tongue over his mouth as if a driver were stirring a horse."
+  },
+  "44": {
+   "sim": 0.717,
+   "chrf": 37.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"He considers himself to be one of the lords and nobles of France,\" said Madhe Vauquier."
+  },
+  "45": {
+   "sim": 0.493,
+   "chrf": 35.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Are you going to make love to someone?\" asked Michonne."
+  },
+  "46": {
+   "sim": 0.579,
+   "chrf": 23.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Chicken!\" cried the painter."
+  },
+  "47": {
+   "sim": 0.933,
+   "chrf": 49.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "A museum employee said, \"My compliments to your wife.\""
+  },
+  "48": {
+   "sim": 0.981,
+   "chrf": 64.4,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Your wife; do you have a wife?\" asked Poiret."
+  },
+  "49": {
+   "sim": 0.828,
+   "chrf": 58.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, in boxes, with non-hydrating and floating facility, firm fast colour, all prices from twenty-five to forty chow, exquisite experimental patterns in the latest style and in the best taste, washable, half-cloth, half-cotton, half-wool; a specific remedy for toothache and other complaints under the auspices of the Royal College of Physicians! The kids love it! A cure for headaches, indigestion, and all the diseases that afflict the throat, eyes, and ears! \"shouted Vautrin, humorously mimicking the speaking skills of a fake doctor at an exhibition. \"How much more shall I say to this wonder, gentlemen? Two pence? No. There's nothing like that. All that remained of the stock after the Great Mughal was given. All the crowned heads of Europe, including the Grand Duke of Baden, are eager to see it. Come on! Come on! Gentlemen! Pay at the table when you get in! Play music there! Broom, La, La, Trin! La, la, bum! Bhau! Mr. Clarinet, you're missing the beat there! \"he added, rudely;\" I'll tap your fingers! \""
+  },
+  "50": {
+   "sim": 0.69,
+   "chrf": 27.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "'Oh damn! What a funny man! \"said Madhe Vauquier to Madhe Couture;\" I never get bored when he is at home. \"",
+   "old_ta": "\"அடடா! என்ன ஒரு வேடிக்கையான மனிதர்!\" என்று மாதே வௌக்கர் மாதே கூச்சரிடம் கூறினார்; \"அவர் வீட்டில் இருக்கும்போது நான் ஒருபோதும் சலிப்படைய மாட்டேன்.\"",
+   "old_sim": 0.511,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "51": {
+   "sim": 0.816,
+   "chrf": 50.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "This parody of Vautrin was a signal for an explosion of joy, and under the cover of jokes and laughter Eugene, Mrs. caught Taillefer's eye; he was Mrs. He leaned over to whisper a few words in Coucher's ear."
+  },
+  "52": {
+   "sim": 0.75,
+   "chrf": 38.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"The taxi has arrived,\" Sylvie announced."
+  },
+  "53": {
+   "sim": 0.917,
+   "chrf": 75.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But where is he going to eat?\" asked Bianchon."
+  },
+  "54": {
+   "sim": 0.98,
+   "chrf": 78.6,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"With Madame la Baron de Nucingen.\""
+  },
+  "55": {
+   "sim": 0.962,
+   "chrf": 67.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"M. The daughter of Goriot, \"said the law student."
+  },
+  "56": {
+   "sim": 0.715,
+   "chrf": 49.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Upon seeing this, all eyes turned to the old Shemya maker, who was looking at Eugene with some jealousy."
+  },
+  "57": {
+   "sim": 0.915,
+   "chrf": 55.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Rastignac went to the house on Rue Saint-Lazare. It was one of the houses with many windows. The façade of the house, thought to be a banker's house in Paris, was lavishly decorated with verandahs and slender columns. The walls were plastered with sand, and the staircase was decorated with marble mosaics. Mrs. De Nucingen was seated in a small salon; the room was painted in the Italian style and decorated like a restaurant. The lord seemed to be in a trance. The effort he took to hide his feelings piqued Eugene's interest; it was clear that he was not acting in a play. He had expected a little fuss upon his arrival, but he looked depressed and sad. The disappointment triggered his arrogance."
+  },
+  "58": {
+   "sim": 0.671,
+   "chrf": 30.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Very little right I have to your trust, mother,\" he said after comforting her about her change of heart; \"but if I disturb you, please state it plainly; I trust your good sense.\""
+  },
+  "59": {
+   "sim": 0.949,
+   "chrf": 60.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No, stay with me,\" she said; \"if you go I shall be alone. Nusingen is eating in the city, and I don't want to be alone; I want to get away from myself. \""
+  },
+  "60": {
+   "sim": 0.916,
+   "chrf": 52.7,
+   "ratio": 0.56,
+   "why": [],
+   "back": "\"What's the matter?"
+  },
+  "61": {
+   "sim": 0.713,
+   "chrf": 18.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I'll tell you the last thing,\" she said, surprised."
+  },
+  "62": {
+   "sim": 0.743,
+   "chrf": 43.0,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"So I am somehow involved in this mystery. I wonder what it is."
+  },
+  "63": {
+   "sim": 0.773,
+   "chrf": 46.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Maybe it is. But no, \"she continued;\" it is a family feud that needs to be buried deep in the heart. I am very unhappy; didn't I tell you yesterday? The heaviest of all animals are the gold chains. \""
+  },
+  "64": {
+   "sim": 0.72,
+   "chrf": 73.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "When a woman tells a young man that she is very unhappy, and the young man is smart, well dressed, and has fifteen hundred francs in his pocket, he will certainly think as Eugene said, and he will become a cockscomb."
+  },
+  "65": {
+   "sim": 0.755,
+   "chrf": 51.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"What could you want anymore?\" he replied. You are young, beautiful, loved, and rich."
+  },
+  "66": {
+   "sim": 0.631,
+   "chrf": 30.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Let's not talk about my affairs,\" she said, shaking her head sadly. \"We sit together and listen to the best music. Do you like me? \"She got up and showed up in a white Kashmiri gown with the finest designs."
+  },
+  "67": {
+   "sim": 0.828,
+   "chrf": 29.0,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"I want you to be completely mine,\" said Eugene; \"you are beautiful.\""
+  },
+  "68": {
+   "sim": 0.779,
+   "chrf": 43.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You will have a ruined property,\" she said, laughing bitterly. \"I have nothing to betray my misery; yet, regardless of appearance, I am hopeless. I could not sleep; my troubles had spoiled my night's sleep; I would be disfigured."
+  },
+  "69": {
+   "sim": 0.783,
+   "chrf": 58.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Oh! It is impossible, \"said the law student;\" but I am curious to know what suffering will be that cannot be removed by devoted love. \""
+  },
+  "70": {
+   "sim": 0.704,
+   "chrf": 49.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Aha! If I tell you about them, you will leave me, \"she said. \"Your love for me still shows only the usual heroism of men; if you really loved me, you would be frustrated. I have to be quiet, you see. Let's talk about something else for kindness'sake, \"she added. \"I'll show you my rooms.\""
+  },
+  "71": {
+   "sim": 0.893,
+   "chrf": 54.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No; we may stay here,\" replied Eugene; he sat down on the sofa in front of the fire, and bravely asked Mrs. He took de Nucingen's hand in his. He handed it to her; she felt the pressure of his fingers on one of his grips, which expressed terrible agitation."
+  },
+  "72": {
+   "sim": 0.832,
+   "chrf": 62.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Listen,\" said Rastignac; \"if you are in any distress, you must tell me about it. I want to prove to you that I love you only for you. You must speak openly to me of your sufferings, so that I may put an end to them, even if I have to kill half a dozen; otherwise I shall be lost without return. \""
+  },
+  "73": {
+   "sim": 0.846,
+   "chrf": 62.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Very well,\" she cried, putting her hand to her forehead in a fit of despair, \"I will prove you, this very moment. Yes, she said to herself, I have no choice."
+  },
+  "74": {
+   "sim": 0.458,
+   "chrf": 11.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "She paused."
+  },
+  "75": {
+   "sim": 0.945,
+   "chrf": 67.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Are the horses ready for the master?\" she asked the servant."
+  },
+  "76": {
+   "sim": 0.634,
+   "chrf": 18.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes, Ma."
+  },
+  "77": {
+   "sim": 0.868,
+   "chrf": 60.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I'll take his car. He may own my carriage and my horses. Serve dinner at seven."
+  },
+  "78": {
+   "sim": 0.952,
+   "chrf": 55.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Now, come with me,\" she said to Eugene, who was sitting in the banker's carriage next to Mte de Nucingen when he thought he was definitely dreaming."
+  },
+  "79": {
+   "sim": 0.76,
+   "chrf": 65.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Go to the Palais-Royal,\" he said to the pony-carrier; \"stop near the Théâtre-Franche.\""
+  },
+  "80": {
+   "sim": 0.905,
+   "chrf": 57.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "She was very disturbed and excited to answer the innumerable questions that Eugene asked her. He didn't know what to think of her silent protest and stubborn silence."
+  },
+  "81": {
+   "sim": 0.76,
+   "chrf": 36.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"She'll be gone in a second,\" he said to himself."
+  },
+  "82": {
+   "sim": 0.855,
+   "chrf": 51.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "When the carriage finally stopped, the Baroness took one look at the law student, which silenced her hysterical words, as she had almost forgotten herself."
+  },
+  "83": {
+   "sim": 0.863,
+   "chrf": 41.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Do you really love me?\" she asked."
+  },
+  "84": {
+   "sim": 0.704,
+   "chrf": 30.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes,\" he replied, showing no sign of the discomfort he felt at her style and tone."
+  },
+  "85": {
+   "sim": 0.842,
+   "chrf": 35.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You won't think anything wrong of me if I ask you, will you?\""
+  },
+  "86": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "87": {
+   "sim": 0.542,
+   "chrf": 53.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Are you ready to do what I say?"
+  },
+  "88": {
+   "sim": 0.474,
+   "chrf": 4.5,
+   "ratio": 2.1,
+   "why": [],
+   "back": "\"Close your eyes.\""
+  },
+  "89": {
+   "sim": 0.904,
+   "chrf": 66.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Have you ever been to the gaming house?\" she asked in a trembling voice."
+  },
+  "90": {
+   "sim": 0.959,
+   "chrf": 59.4,
+   "ratio": 2.25,
+   "why": [],
+   "back": "\"Never.\""
+  },
+  "91": {
+   "sim": 0.928,
+   "chrf": 62.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Aha! I'm just getting breathless. You will be lucky. Here is my purse, \"she said. \"Take it! It contains a hundred francs, and all of it is mine, so much so that I can say I am a lucky man. Go to the casino - I don't know where they are, but they are near the palace. Try your luck with a hundred francs in a game they call roulette; lose it all or bring me back six thousand francs. I will tell you about my troubles when you return."
+  },
+  "92": {
+   "sim": 0.847,
+   "chrf": 37.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Take me, devil, even if I have a small idea of myself, and I will certainly obey you,\" he said with inner joy, \"she has gone so far as not to retreat - she cannot refuse anything now!\" he thought."
+  },
+  "93": {
+   "sim": 0.786,
+   "chrf": 41.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Eugene grabbed the cute little purse, asked the old clothes dealer for directions, and rushed to Number 9, the nearest casino. He climbed the stairs, handed over his hat, and asked for directions to the gambling table. To the surprise of the regulars, the waiter led him to the table. When Eugene shamelessly asked where he should deposit his bet money, all eyes were on him."
+  },
+  "94": {
+   "sim": 0.935,
+   "chrf": 62.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"If you put a louis on any of those thirty-six numbers, and it comes out right, you win thirty-six louis,\" said the old man with the decent-looking, white hair in answer to her question."
+  },
+  "95": {
+   "sim": 0.888,
+   "chrf": 57.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Eugene put all his money into the number 21 (his own age). A cry of amazement arose; and before he knew what he had done, he had succeeded."
+  },
+  "96": {
+   "sim": 0.749,
+   "chrf": 51.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Take your money, sir,\" said the old gentleman; \"you will not often succeed twice by that method.\""
+  },
+  "97": {
+   "sim": 0.76,
+   "chrf": 48.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Eugene grabbed the comb the old man had given him, took the three thousand six hundred francs in it, and played with the comb again, not knowing what he was doing. Those who were watching him looked at him with envy. The comb returned, and again he was successful; the bank officer again gave him three thousand six hundred francs."
+  },
+  "98": {
+   "sim": 0.857,
+   "chrf": 54.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You have seven thousand two hundred francs of your own,\" the old gentleman said in his ear. \"Take my advice and go with the money you won; the red one has already come eight times. If you are generous, you will thank an old officer, who was less fortunate than Napoleon, for good advice by giving him a small amount of money."
+  },
+  "99": {
+   "sim": 0.875,
+   "chrf": 69.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Rastignac's head was turned around; he saw his ten louis money go into the possession of the white-haired man, and went down with his seven thousand francs; he was still ignorant of the game, and was startled by his fortune."
+  },
+  "100": {
+   "sim": 0.951,
+   "chrf": 66.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"So, it is over; where will you take me now?\" he asked as he closed the door, and he showed the seven thousand francs to Mte de Nucingen."
+  },
+  "101": {
+   "sim": 0.93,
+   "chrf": 62.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Delphine threw her arms around him, but there was no emotion in the wild embrace."
+  },
+  "102": {
+   "sim": 0.918,
+   "chrf": 45.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You saved me!\" she cried, tears of joy rapidly rising."
+  },
+  "103": {
+   "sim": 0.926,
+   "chrf": 66.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I will tell you everything, my friend. You'll be my friend, won't you? I am rich, you think, very rich; I have everything I need, or it seems that I have everything. Okay, M. D. You should know that Nusingen does not allow me to control a single penny; he pays all the bills for the house; he pays for my cabs and opera set; he does not give me enough money to pay for my clothes, and he deliberately impoverishes me secretly. I am very proud of him. If I could buy his money at the price he offered, I'd be a very mean woman. How, you ask, was I allowed to be robbed, despite having seven hundred thousand francs of my own? I was proud, I was ashamed to speak. We were so young and so naive when our married life began! I never hesitated to ask my husband for money; the words would make my lips bleed, and I did not dare to ask; I first spent my savings, then the money my poor father gave me, and then I went into debt. Marriage for me is a cruel drama; I cannot speak of it, let alone say that Nusingen and I will have separate rooms and that I will throw myself out of the window, rather than admit to any other way of life. When I had to admit my womanly extravagance, when I was in debt for jewels and trifles (for our poor father had denied us nothing, and had spoiled us), I suffered torments, but finally had the courage to tell him of them. After all, I had a fortune of my own. Nusingan flew into a rage; he said, \"I will be his ruin,\" and used terrible words! I wanted to push myself a hundred feet down to the ground. He had my dowry, so he paid my debts, but at the same time stipulated that my expenses should not exceed a certain fixed amount in the future, and I made my way to peace. After that, \"she continued,\" I wanted to satisfy the self-love of someone you know. He may have cheated me, but I have to do him justice that there is nothing frivolous in his character. But, above all, he threw me away in disgrace. If, in a woman's greatest need, someone piles gold on top of her, he should never abandon her; that love should last forever! But you, at twenty-one, you, the soul of honor, with the unblemished conscience of youth, will ask me how a woman can afford to buy money like this? Mon Tu! Isn't it natural to share everything with someone who we owe happiness to? After all is given, why should we hesitate about a part? Money is nothing to us until the moment when we have no sense of what binds us together. Aren't we bound to each other for life? Does anyone who believes in love expect such an end to love? You swear to love us forever; how, then, can our interests be separate?"
+  },
+  "104": {
+   "sim": 0.876,
+   "chrf": 64.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You do not know how much I was hurt today when Nuggingan refused to give me six thousand francs; he spends it every month on his girlfriend, an opera dancer! I thought I might kill myself. I had very bad thoughts. At some point in my life I have envied my servants, and I would have moved in with my maid. It was madness to think of our father going to Anastasie, and I also drained him; our sinful father would have sold himself if he had earned six thousand francs that way. It is no use for me to make him mad. You have saved me from shame and death; I lost my consciousness in agony. Aha! Mensur, I owe you this explanation after my mad ramblings. When you left me, and you were invisible, I wanted to run away and run away... I don't know where. Half the women in Paris lead lives like mine; they lead lives of luxury, and their souls are troubled. I know of poor creatures worse than I; there are women who tell their merchants to make false bills, and there are women who rob their husbands. Some believe that an Indian shawl worth a thousand leucas is worth only five hundred francs, while others believe that a shawl worth five hundred francs is worth one hundred leucas. There are also women with meager incomes who save hard and starve their children to pay for a dress. I have been delivered from these lowly humiliations. But this is the last frontier of my suffering. Some women will sell themselves to their husbands and get their way through it, but I'm free either way. If I wanted to, Nukingan would cover me with gold, but I want to cry on the chest of a man I can respect. Aha! Tonight, M. De Marche no longer had the right to think of me as a woman who had been bought with money. \"She tried to hide the tears from her eyes, hiding her face in her hands; Eugene looked at her with them away; at that moment she seemed noble to him."
+  },
+  "105": {
+   "sim": 0.668,
+   "chrf": 37.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's disgusting to talk about money and love in one breath, isn't it?\" she groaned, adding, \"You can't love me after this.\""
+  },
+  "106": {
+   "sim": 0.837,
+   "chrf": 58.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The contradiction between the ideas of honor which make women the greatest and the misconduct which is imposed on them by the constitution of society perplexed Eugene's thought; he uttered words of comfort, and marveled at the beautiful woman before him, and at the dishonest folly of her demonstration of pain."
+  },
+  "107": {
+   "sim": 0.96,
+   "chrf": 57.8,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"You won't remember this against me, will you?\" she asked; \"promise me you won't.\""
+  },
+  "108": {
+   "sim": 0.809,
+   "chrf": 38.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Ah! I can't do that, \"she said. He took her hand and placed it on his heart and made a beautiful gesture expressing his deep gratitude."
+  },
+  "109": {
+   "sim": 0.925,
+   "chrf": 56.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Thanks to you, I am free and happy again,\" she said. \"Oh! Lately I've felt like I've been held by an iron hand. But after this I want to live simply and spend nothing. You think I'm pretty, don't you, my friend? Keep this, \"she said, taking out only six notes. \"I owe you a thousand crowns, according to conscience, for I really should part with you.\""
+  },
+  "110": {
+   "sim": 0.877,
+   "chrf": 56.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Eugene hesitated according to his conscience; but when the baroness said, \"I am obliged to look upon you as an ally or an enemy,\" he took the money."
+  },
+  "111": {
+   "sim": 0.503,
+   "chrf": 26.1,
+   "ratio": 1.32,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If something unfortunate happens, this will be the last backup,\" he said."
+  },
+  "112": {
+   "sim": 0.679,
+   "chrf": 34.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"That's what I was afraid to ask,\" she said, and wept. \"Oh, if you want me to be anything to you, promise me you'll never enter a casino again. Oh God! I'm going to spoil you! I will die in sorrow!"
+  },
+  "113": {
+   "sim": 0.853,
+   "chrf": 71.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "They had reached the Rue Saint-Lazare by this time. The contrast between the luxury of the house and the miserable condition of its mistress startled the student; Vautrines's sarcastic words began to ring in his ears."
+  },
+  "114": {
+   "sim": 0.893,
+   "chrf": 59.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Sit there,\" said the Baroness, pointing to a low chair by the fire. \"I have to write a hard letter,\" he added. \"Tell me what you want me to say.\""
+  },
+  "115": {
+   "sim": 0.905,
+   "chrf": 43.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Don't say anything,\" Eugene replied to her. Put the bills in an envelope and hand it over to your servant."
+  },
+  "116": {
+   "sim": 0.872,
+   "chrf": 42.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why, you are in love with a man,\" she said. \"Aha! Look at what it means to be well brought up. That's Beaussant, completely, \"she smiled at him."
+  },
+  "117": {
+   "sim": 0.798,
+   "chrf": 38.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"She's beautiful,\" Eugene thought, and became more and more romantic. He looked around the room; there was a pompousness of grandeur, and the grandeur had a luxurious flavour."
+  },
+  "118": {
+   "sim": 0.793,
+   "chrf": 47.7,
+   "ratio": 1.69,
+   "why": [],
+   "back": "When the bell rang to call the maid, she asked, \"Do you like this?\""
+  },
+  "119": {
+   "sim": 0.779,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Theres, this is M. Give to de Marche and put yourself in his hands. If he is not at home, bring the letter back to me."
+  },
+  "120": {
+   "sim": 0.907,
+   "chrf": 53.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Thérèse went, but not before she saw Eugene in disgust."
+  },
+  "121": {
+   "sim": 0.911,
+   "chrf": 67.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Dinner was announced. Rastignac offered his hand to the Madhe de Nucingen, who led the way into a beautiful dining room, and again he saw the luxury of the table he had marvelled at in his cousin's house."
+  },
+  "122": {
+   "sim": 0.816,
+   "chrf": 56.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Eat with me on opera evenings, and then we'll go to the Italians,\" he said."
+  },
+  "123": {
+   "sim": 0.813,
+   "chrf": 42.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"If this sweet life lasts, I will get used to it soon, but I am a poor student and I have ways of earning money.\""
+  },
+  "124": {
+   "sim": 0.908,
+   "chrf": 52.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh! You will succeed, \"she said, laughing. \"You'll see. Everything you thought would happen. I did not expect you to be so happy."
+  },
+  "125": {
+   "sim": 0.774,
+   "chrf": 45.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "It is customary for women to prove the impossible as possible and to destroy facts with arbitrary thoughts. Mrs. When de Nucingen and Rastignac were at Buffons, the joy on his face was gone. It made him look very handsome. The women were all involved in insecure minor taunts, as mild taunts were often believed to be serious. Those who know Paris, do not believe what is said there, and say nothing about what happens there."
+  }
+ }
+}

@@ -1,0 +1,2207 @@
+{
+ "chapter": 7,
+ "paras": 306,
+ "suspect_before": 14,
+ "fixed": 6,
+ "suspect_after": 9,
+ "median_ratio": 1.14,
+ "mean_sim": 0.785,
+ "paras_detail": {
+  "1": {
+   "sim": 0.928,
+   "chrf": 80.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Prince Serge Renin, Boulevard Haussmann, Paris"
+  },
+  "2": {
+   "sim": 0.827,
+   "chrf": 55.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "La Rancière, near Passicourt, November 14."
+  },
+  "3": {
+   "sim": 0.836,
+   "chrf": 74.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"My dear friend..."
+  },
+  "4": {
+   "sim": 0.924,
+   "chrf": 56.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You might think I'm being ungrateful to you. I have been here three weeks; but you have not sent me a letter! Not a word of thanks! But I have finished, having realized the terrible death from which you have saved me, and the secret of that terrible business! But I really couldn't resist! After all, I was so tired! I needed rest and solitude! Do I have to stay in Paris? Should I continue my travels with you? No, no, no! I had enough adventures! Other people's adventures can be more interesting, I agree. But when one sacrifices himself and escapes alive...? Oh, my dear friend, how terrible it was! When will I forget that?"
+  },
+  "5": {
+   "sim": 0.879,
+   "chrf": 56.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Here, in La Roncière, I am very quiet. My elderly unmarried cousin Ermelin cares for me like a sick person and supports me. I'm getting my old colour back and physically feeling much better... In fact, I don't think I'll be interested in other people's stuff anymore. Never again! For example (I only say this because you are irreplaceable, curious like any old witch, and always willing to pay attention to things about yourself), yesterday I was in a curious meeting. Antoinette took me to the inn at Passicourt, where we were having tea in the common room among the peasants (it was market day), when three people arrived, two men and a woman, and there was a sudden break in the conversation."
+  },
+  "6": {
+   "sim": 0.894,
+   "chrf": 57.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"One of them is a fat farmer, wearing a long blouse. He was red with a smiling face and a white moustache. The other was younger, wearing a kortur. He had lean, yellowish, cross-grained features. Each of them had a gun slung over their shoulders. In the middle of them was a short, thin young woman wearing a brown coat and a fur hat. His thin and very pale face was surprisingly smooth and distinct."
+  },
+  "7": {
+   "sim": 0.972,
+   "chrf": 77.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Father, son, daughter-in-law,\" whispered my cousin."
+  },
+  "8": {
+   "sim": 0.751,
+   "chrf": 33.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What! Could the beautiful creature be the fool's wife? '"
+  },
+  "9": {
+   "sim": 0.671,
+   "chrf": 28.5,
+   "ratio": 0.83,
+   "why": [],
+   "back": "'And, the niece of the Baron de Corne. '"
+  },
+  "10": {
+   "sim": 0.513,
+   "chrf": 27.0,
+   "ratio": 0.98,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Is that the old man Prabhu there?\""
+  },
+  "11": {
+   "sim": 0.889,
+   "chrf": 65.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes, he came from a very old, noble family. The family owned the mansion in ancient times. He has always lived like a farmer: a great hunter, a great drunkard, a great litigator, always in law with someone, now almost extinct. His son Mathias was more ambitious and less attached to the soil and studied for a degree in law. He later went to America. Next, the lack of money brought him back to the village, and as a result he fell in love with a young woman in a nearby town. The poor girl agreed to marry him without anyone knowing why; for the past five years she has been living the life of a hermit, or rather a prisoner, in a small farmhouse nearby, Manoir-au-Bouets, the Well House."
+  },
+  "12": {
+   "sim": 0.926,
+   "chrf": 48.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"With father and son?\" I asked."
+  },
+  "13": {
+   "sim": 0.882,
+   "chrf": 48.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"No, Dad lives on a lonely farm at the far end of town.\""
+  },
+  "14": {
+   "sim": 0.777,
+   "chrf": 73.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "'And, is Master Matthias jealous? '"
+  },
+  "15": {
+   "sim": 0.961,
+   "chrf": 80.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "'A perfect tiger! '"
+  },
+  "16": {
+   "sim": 0.947,
+   "chrf": 77.9,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Without reason?\" \"\""
+  },
+  "17": {
+   "sim": 0.699,
+   "chrf": 66.2,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Not without reason, because Natalie de Korne is the honest girl in the world, and it's not her fault if a handsome young man has been wandering around the mansion for the past few months. However, the De Cornes could not forget it."
+  },
+  "18": {
+   "sim": 0.651,
+   "chrf": 15.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "'What, Daddy or not? '"
+  },
+  "19": {
+   "sim": 0.74,
+   "chrf": 55.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That handsome young man is the last of the descendants of those who bought the castle a long time ago. This is the reason for the hatred of the old de Korn. Jerome Vignale - I know him and have great affection for him - is good-looking, affluent; and he has sworn to elope with Natalie de Korn. The old man says this whenever he has had too much to drink. Here, listen!"
+  },
+  "20": {
+   "sim": 0.644,
+   "chrf": 38.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The old man was sitting in the middle of a group of men. They were drinking and asking him questions. He was already in a bit of a'hot'mood. He spoke with a furious tone and a sarcastic laugh. And it was really fun to watch."
+  },
+  "21": {
+   "sim": 0.617,
+   "chrf": 41.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"He's wasting his time, I tell you, that idiot!\" It was by no means okay for him to hunt our way out and cheat on the girl. Hideouts are being monitored! If he comes too close, it means it's a bomb, right, Mathias?",
+   "old_ta": "\"அவன் நேரத்தை வீணடிக்கிறான், நான் உனக்குச் சொல்கிறேன், அந்த முட்டாள்! அவன் நம் பக்கம் வேட்டையாடி, அந்தப் பெண்ணை ஏமாற்றுவதில் எந்தப் பயனும் இல்லை. ... மறைவிடங்கள் கண்காணிக்கப்படுகின்றன! அவன் ரொம்ப அருகில் வந்தால், அது ஒரு குண்டு, இல்லையா, மத்தேயாஸ்?\"",
+   "old_sim": 0.53,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "22": {
+   "sim": 0.928,
+   "chrf": 63.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"He held his daughter-in-law's hand:\""
+  },
+  "23": {
+   "sim": 0.656,
+   "chrf": 37.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then the little girl will know how to protect herself, too,\" he smiled. \"Don't you want any fans, Natalie?\""
+  },
+  "24": {
+   "sim": 0.813,
+   "chrf": 49.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The young wife, in confusion, blushed as she called her so, while her husband frowned:"
+  },
+  "25": {
+   "sim": 0.725,
+   "chrf": 22.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Dad, shut up. Some things should not be spoken of in public."
+  },
+  "26": {
+   "sim": 0.614,
+   "chrf": 31.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It is best to settle matters in public that affect one's reputation,\" the old man replied. \"To me, de Cornes's prestige is above all else; that beautiful person, with her Parisian personality, should not be more important."
+  },
+  "27": {
+   "sim": 0.751,
+   "chrf": 49.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He suddenly stopped. A man was standing in front of him. It was as if he had come in and waited for him to finish his sentence. The new arrival was a tall, strong-bodied young man. He was dressed as a horse, with a hunting rifle in his hand. His strong and stern face was lit up by beautiful eyes that flashed an iron smile."
+  },
+  "28": {
+   "sim": 0.975,
+   "chrf": 70.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Jerome Vignal,\" whispered my cousin."
+  },
+  "29": {
+   "sim": 0.895,
+   "chrf": 68.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"The young man was not at all embarrassed. Upon seeing Natalie, he made a bow; and when Mathias de Corne took a step, he looked at him from head to foot, as if to say:"
+  },
+  "30": {
+   "sim": 0.813,
+   "chrf": 67.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Well, what about that?\""
+  },
+  "31": {
+   "sim": 0.752,
+   "chrf": 53.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"His attitude was so arrogant and contemptuous that the de Cornes put down their guns and grabbed them with both hands like athletes about to shoot. The boy's face was very serious."
+  },
+  "32": {
+   "sim": 0.919,
+   "chrf": 73.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Jerome was not at all moved by the threat. After a few seconds, turning to the innkeeper, he said:"
+  },
+  "33": {
+   "sim": 0.641,
+   "chrf": 40.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh! Is that so! I came to see the old Vassier. But his shop is closed. Can I give him my pistol case? It should have one or two stitches."
+  },
+  "34": {
+   "sim": 0.772,
+   "chrf": 78.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"He handed the envelope to the innkeeper and added, laughing:"
+  },
+  "35": {
+   "sim": 0.709,
+   "chrf": 29.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"If I need to, I'll have the revolver. Can't say when it will be needed!"
+  },
+  "36": {
+   "sim": 0.863,
+   "chrf": 43.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then, very quietly, he took the cigarette from a silver box, ignited it, and went out. We watched through the window as he rode slowly up the horse."
+  },
+  "37": {
+   "sim": 0.556,
+   "chrf": 31.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Auld de Corne threw down a glass of brony and cursed very badly."
+  },
+  "38": {
+   "sim": 0.82,
+   "chrf": 39.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"His son gagged the old man and made him sit down. Natalie de Korn was crying next to them."
+  },
+  "39": {
+   "sim": 0.79,
+   "chrf": 56.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Dear friend, this is my story. As you can see, it's not that interesting and doesn't deserve your attention either. There is no mystery, no role for you to play. In fact, I particularly stress that you should not look for an excuse for any kind of pre-emptive intervention. Of course, I would be happy to see that poor girl protected: she seems a perfect martyr. But, as I said before, let others be free from their own sufferings, and let us not go on with our own little trials."
+  },
+  "40": {
+   "sim": 0.81,
+   "chrf": 49.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Renin finished reading the letter and once again stated:"
+  },
+  "41": {
+   "sim": 0.805,
+   "chrf": 51.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"That's it. All is as it should be. She does not want to continue with our little trials, because this will be the seventh trial, and she is afraid of the eighth trial, which has a certain importance under the terms of our agreement. She does not want to... And she wants to... Don't pretend you don't want to. \""
+  },
+  "42": {
+   "sim": 0.951,
+   "chrf": 52.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He rubbed his hands. The letter was invaluable testimony to the influence that Hortense had gradually, gently, and patiently gained over Daniel. It conveyed a complex feeling: it was full of admiration, boundless hope, sometimes a sort of confusion, fear, and almost horror, but it also had love: he believed it. She was a good companion in his adventures with her. There is no rift between them. But suddenly she was afraid; a feeling of modesty and mischief stopped her."
+  },
+  "43": {
+   "sim": 0.803,
+   "chrf": 35.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "That same day, Sunday, Renin left by train."
+  },
+  "44": {
+   "sim": 0.819,
+   "chrf": 57.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "And, at dawn, after diligently traversing the five miles between the small town of Pompignat, where he had landed, and the village of Passicourt, on a snow-covered road, he knew that his journey might yield some advantage: he heard three shots in the direction of Manoir-au-Bhuitz at night."
+  },
+  "45": {
+   "sim": 0.901,
+   "chrf": 59.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Three shots, sergeant. I heard you as clearly as I could see you standing in front of me, \"said a peasant who was being interrogated by the gendarmes at the salon of the inn where Renin had entered."
+  },
+  "46": {
+   "sim": 0.912,
+   "chrf": 59.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Me too,\" said the waiter. \"Three shots. It is half past eleven in the night. The snow that had been falling since nine o'clock had stopped... Shots rang out all over the fields, one after another: bang, bang, bang."
+  },
+  "47": {
+   "sim": 0.79,
+   "chrf": 54.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Five more farmers gave their testimonies. The sergeant and his men heard nothing as the police station covered the fields. But a farm labourer and a woman came and said that they were in the service of Mathias de Corne. They said they were out for two days as they had come on a Sunday and had come directly from the farmhouse as they did not get permission anywhere."
+  },
+  "48": {
+   "sim": 0.851,
+   "chrf": 55.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The gate to the stadium is locked, Sergeant,\" said the man. \"This is the first time this has happened to me. M. Mathias comes to open it every morning at exactly six o'clock, in winter and summer. It's now eight o'clock. I called and shouted. No one replied. So we came here."
+  },
+  "49": {
+   "sim": 0.716,
+   "chrf": 44.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You are old. De Korn could have been questioned, \"the sergeant said. He lives on the highway."
+  },
+  "50": {
+   "sim": 0.648,
+   "chrf": 42.5,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"I swear, I can do that! I never thought about it."
+  },
+  "51": {
+   "sim": 0.822,
+   "chrf": 39.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"We'd better get there now,\" the sergeant concluded. Two of his men, the farmer and the locksmith, accompanied him. Renin joined them."
+  },
+  "52": {
+   "sim": 0.787,
+   "chrf": 53.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Soon, at the end of the village, they reached the old De Corne farm, whose location Rennin identified as that described by Hortense."
+  },
+  "53": {
+   "sim": 0.839,
+   "chrf": 68.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The old man was preparing his horse and his machinery. When he told him what had happened, he burst out laughing:"
+  },
+  "54": {
+   "sim": 0.897,
+   "chrf": 74.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Three shots? Bang, bang, bang? Why, my dear sergeant, Matthias's gun has only two barrels!"
+  },
+  "55": {
+   "sim": 0.757,
+   "chrf": 92.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "What about the locked gate?"
+  },
+  "56": {
+   "sim": 0.92,
+   "chrf": 51.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It means he is sleeping, that is all. Last night, he came and opened a bottle with me... Maybe two... Or three; I expect him to fall asleep and wake up... He and Natalie. \""
+  },
+  "57": {
+   "sim": 0.751,
+   "chrf": 44.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He climbed onto his bonnet - it was an old cart with a slight slant on it - and whipped out his whip:"
+  },
+  "58": {
+   "sim": 0.857,
+   "chrf": 41.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Hello everyone. The three shots you hit won't stop me from going to the Pompignat Market every Monday. I have two calves in the calf position; they are fit for slaughter. Have a nice day!"
+  },
+  "59": {
+   "sim": 0.788,
+   "chrf": 52.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The others continued. Renin went to the sergeant and said his name:"
+  },
+  "60": {
+   "sim": 0.786,
+   "chrf": 50.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I am a friend of Mrs. Ermelin of La Roncière; and since it is not yet time to call her, I shall be glad if you will allow me to accompany you to the farm. Mrs. Ermelin knows Madame de Corne; if she thinks there is nothing wrong with the farmhouse, I hope I shall be happy to confirm it."
+  },
+  "61": {
+   "sim": 0.878,
+   "chrf": 49.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"If so, because of the snow, we'll read it as clearly as we would on a map,\" the sergeant replied."
+  },
+  "62": {
+   "sim": 0.917,
+   "chrf": 53.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He appeared to be a likable young man, intelligent and sharp-witted. He showed great sharpness from day one in peering into the tracks left by Mathias while returning home in the evening of the previous day. The tracks soon became confused with the paths the farm worker and the woman had been on. Meanwhile they reached the walls of a property whose door was opened immediately by the locksmith."
+  },
+  "63": {
+   "sim": 0.828,
+   "chrf": 57.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "From here, a separate track appeared in the spotless snow, the track of Mathias; and it was easily discerned that the son must have played a major part in the father's drinks, for the line of the footpath described sudden bends, which went right up to the trees of the road."
+  },
+  "64": {
+   "sim": 0.916,
+   "chrf": 64.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Two hundred yards away was the dilapidated two-storey building of Manoir-au-Puides. The main door was open."
+  },
+  "65": {
+   "sim": 0.991,
+   "chrf": 69.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Let's go in,\" said the sergeant."
+  },
+  "66": {
+   "sim": 0.695,
+   "chrf": 26.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "And as he passed the door, he murmured:"
+  },
+  "67": {
+   "sim": 0.624,
+   "chrf": 28.8,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Oh! The old Corne did not come. They were fighting here!"
+  },
+  "68": {
+   "sim": 0.807,
+   "chrf": 53.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The large room was in disarray. Two broken chairs, an overturned table, broken glass, and ceramic objects were witness to the violence of the protest. The tall clock on the floor stopped at eleven o'clock ten minutes."
+  },
+  "69": {
+   "sim": 0.879,
+   "chrf": 65.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The farm woman guided them, and they ran up to the first floor. Neither Matthias nor his wife were there. But their bedroom door had been broken open with a hammer, which they found under the bed."
+  },
+  "70": {
+   "sim": 0.88,
+   "chrf": 56.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Renin and the sergeant went down again. There was a way from the reception to the kitchen. The kitchen was at the back of the house. It opened from the orchard into a small courtyard surrounded by a fence. At the end of the enclosure was a well, near which one had to go."
+  },
+  "71": {
+   "sim": 0.923,
+   "chrf": 59.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Now, from the kitchen door to the well, this side and that side were in a state of compression, as if a body had been dragged through the ice, which was not very thick. Further around the well, footprints were found stuck, showing that the struggle must have resumed at this place. The sergeant again found Mathias's footprints, as well as other footprints that were more elegant and lighter."
+  },
+  "72": {
+   "sim": 0.892,
+   "chrf": 51.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The two of them went into the orchard separately. Also, a revolver was taken thirty yards away, near the footpaths, and one of the peasants recognized that it was the same one that Jerome Vignal had kept at the inn two days earlier."
+  },
+  "73": {
+   "sim": 0.9,
+   "chrf": 77.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The sergeant examined the cylinder. Three of the seven bombs were fired."
+  },
+  "74": {
+   "sim": 0.72,
+   "chrf": 49.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The distress was thus slowly rebuilt along its main lines; and the sergeant, who had ordered all to stand aside and not to step on the foot-tracks, returned to the well, bowed down, asked the farm girl a few questions, and went to Renin, saying slowly:"
+  },
+  "75": {
+   "sim": 0.834,
+   "chrf": 33.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Everything is clear to me.\""
+  },
+  "76": {
+   "sim": 0.688,
+   "chrf": 29.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Renin took hold of his hand:"
+  },
+  "77": {
+   "sim": 0.746,
+   "chrf": 47.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Well, we can talk frankly. I know this business well, for, as I told you, I know Mrs. Ermelin, a friend of Jérôme Vignal and an acquaintance of Madame de Corne. What do you think?..."
+  },
+  "78": {
+   "sim": 0.829,
+   "chrf": 78.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I don't want to speculate anything. I simply declare that someone came there last night... \""
+  },
+  "79": {
+   "sim": 0.741,
+   "chrf": 57.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Which way? The tracks of a person coming towards Emmor House. Only tracks by De Corne. \""
+  },
+  "80": {
+   "sim": 0.879,
+   "chrf": 57.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That is, because the other person arrived before the snow, nine hours earlier.\""
+  },
+  "81": {
+   "sim": 0.704,
+   "chrf": 37.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"So he hid in a corner of the saloon and came after the snow. Shouldn't we wait for De Korn to come back? '"
+  },
+  "82": {
+   "sim": 0.761,
+   "chrf": 53.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That's it. Once Matthias was inside, the man walked towards him. There was a fight. Matthias escaped through the kitchen. The man chased him and ran to the well and shot him three times."
+  },
+  "83": {
+   "sim": 0.741,
+   "chrf": 48.0,
+   "ratio": 0.57,
+   "why": [],
+   "back": "Where is the body?",
+   "old_ta": "\"உடம்பு எங்கே?\"",
+   "old_sim": 0.339,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "84": {
+   "sim": 0.915,
+   "chrf": 54.6,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Go down to the well.\""
+  },
+  "85": {
+   "sim": 0.807,
+   "chrf": 64.4,
+   "ratio": 1.76,
+   "why": [],
+   "back": "Renin protested:"
+  },
+  "86": {
+   "sim": 0.834,
+   "chrf": 38.2,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Oh, what's this! You take a lot of things for granted, don't you? '"
+  },
+  "87": {
+   "sim": 0.825,
+   "chrf": 59.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, sir, there is snow to tell the tale; the snow tells it clearly, that after the struggle, after three shots, only one man walked alone and left the farm, only one man, whose footsteps were not those of Mathias de Corne. Where, then, could Mathias de Corne be?"
+  },
+  "88": {
+   "sim": 0.565,
+   "chrf": 26.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "But can you pull the well?"
+  },
+  "89": {
+   "sim": 0.864,
+   "chrf": 43.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No. The well is almost shallow. It is known throughout the district and is the name of the estate."
+  },
+  "90": {
+   "sim": 0.801,
+   "chrf": 67.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Do you really believe that?"
+  },
+  "91": {
+   "sim": 0.938,
+   "chrf": 61.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I repeat what I said. Before the snow, a visit, Mathias, a departure, that stranger. \""
+  },
+  "92": {
+   "sim": 0.818,
+   "chrf": 72.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"And Madame de Corne? Was she also killed and thrown into a well like her husband?"
+  },
+  "93": {
+   "sim": 0.61,
+   "chrf": 11.6,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"No, it was stolen.\""
+  },
+  "94": {
+   "sim": 0.529,
+   "chrf": 4.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "Taken away?"
+  },
+  "95": {
+   "sim": 0.856,
+   "chrf": 83.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Remember that her bedroom was broken into with a hammer."
+  },
+  "96": {
+   "sim": 0.752,
+   "chrf": 41.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Come on, sir! You yourself say that the stranger was the only one who left."
+  },
+  "97": {
+   "sim": 0.827,
+   "chrf": 61.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Look down. Look at the man's footprints. Look at how they sink into the snow and touch the ground. They were the footsteps of a man, who was carrying a great load. The stranger carried Madame de Corne on his shoulder."
+  },
+  "98": {
+   "sim": 0.935,
+   "chrf": 61.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"So is there an outlet this way?\""
+  },
+  "99": {
+   "sim": 0.84,
+   "chrf": 60.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, a small door, the key to which will always be with Mathias de Korn. The man must have taken it from him."
+  },
+  "100": {
+   "sim": 0.248,
+   "chrf": 28.2,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "Is there a way into the wilderness?"
+  },
+  "101": {
+   "sim": 0.87,
+   "chrf": 53.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, a road connects to the departmental road from here, three-fourth of a mile from here. . . Do you know where it is?"
+  },
+  "102": {
+   "sim": 0.897,
+   "chrf": 61.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "103": {
+   "sim": 0.844,
+   "chrf": 56.0,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"In the corner of the castle.\""
+  },
+  "104": {
+   "sim": 0.687,
+   "chrf": 29.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Jerome Vignale's mansion?"
+  },
+  "105": {
+   "sim": 0.616,
+   "chrf": 48.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"God, this looks serious!\" If the route goes to the fort and stops there, we know where we stand.",
+   "old_ta": "\"கடவுளே, இது தீவிரமாகத் தெரிகிறது! பாதை கோட்டைக்குச் சென்று அங்கேயே நின்றுவிட்டால், நாம் எங்கே நிற்கிறோம் என்பதை நாம் அறிவோம்.\"",
+   "old_sim": 0.531,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "106": {
+   "sim": 0.818,
+   "chrf": 60.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The trail continued till the fort as they could feel it after following it through undulating fields, in which snow had accumulated at some places. The approach to the main gates was cleared, but they found another lane formed by two wheels of a vehicle going in the opposite direction to the village."
+  },
+  "107": {
+   "sim": 0.845,
+   "chrf": 55.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The guard rang the bell. The porter, who was sweeping the door, came to the gate with a mop in his hand. To a question, M. The man said that Vignal had left this morning without waking anyone else and that he had also locked the horse in the carriage."
+  },
+  "108": {
+   "sim": 0.847,
+   "chrf": 48.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Then,\" said Renin after they had moved, \"we will follow the tracks of the wheels.\""
+  },
+  "109": {
+   "sim": 0.879,
+   "chrf": 54.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"It's no use,\" said the sergeant. They have occupied the railway line."
+  },
+  "110": {
+   "sim": 0.895,
+   "chrf": 71.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Is it the Pombignat station where I came from? But they would have gone through the village, wouldn't they? '"
+  },
+  "111": {
+   "sim": 0.855,
+   "chrf": 58.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"They have gone the other way because it leads to the city where the express trains stop. The city has an office for the Public Prosecutor. I call; and, since there is no train before eleven o'clock, all they have to do is watch the station. \""
+  },
+  "112": {
+   "sim": 0.933,
+   "chrf": 65.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I think you're doing the right thing, Sergeant,\" Renin said, \"and I congratulate you on the way you've gone about your investigation.\""
+  },
+  "113": {
+   "sim": 0.787,
+   "chrf": 51.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "They separated. Hortense Danielle returned to the inn in Renin's village and sent a letter to them in person:"
+  },
+  "114": {
+   "sim": 0.929,
+   "chrf": 66.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"My dear friend,"
+  },
+  "115": {
+   "sim": 0.887,
+   "chrf": 57.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Since your letter, I thought you would be emotional about anything that always touches the heart, you were eager to defend Jerome and Natalie's love affair. Now there is every reason to suppose that these two, without consulting their just defender, have driven Mathias de Corne into the well and run away."
+  },
+  "116": {
+   "sim": 0.712,
+   "chrf": 38.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I'm sorry I didn't come to see you. Everything is so vague; if I were with you, I would not have the mental clarity to think about this matter. \""
+  },
+  "117": {
+   "sim": 0.865,
+   "chrf": 50.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "It was ten past eight. Renin walked in the countryside. He returned, his hands clasped behind his back, not looking at the beautiful view of the white meadows. He came back for lunch. He was still deep in thought. The inn's customers were discussing recent events."
+  },
+  "118": {
+   "sim": 0.828,
+   "chrf": 47.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He went to his room and slept for a while when he heard a knock on the door. He got up and opened the door:"
+  },
+  "119": {
+   "sim": 0.863,
+   "chrf": 41.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Are you? ... Are you? \"he whispered."
+  },
+  "120": {
+   "sim": 0.963,
+   "chrf": 61.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Hortense and he stood in silence looking at each other for a few seconds, holding each other's hands, thinking that they should not allow any inappropriate thought or any word to interfere with the joy of their meeting. He then asked:"
+  },
+  "121": {
+   "sim": 0.708,
+   "chrf": 5.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"I came, okay?\" \"\""
+  },
+  "122": {
+   "sim": 0.858,
+   "chrf": 38.4,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Yes,\" she said softly, \"I was expecting you.\""
+  },
+  "123": {
+   "sim": 0.858,
+   "chrf": 54.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Perhaps it would have been better if you had called me sooner rather than later. . . Events are not waiting, and I don't know what will happen to Jerome Vignal and Natalie de Korne. \""
+  },
+  "124": {
+   "sim": 0.912,
+   "chrf": 59.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"What, don't you hear?\" she said quickly. \"They have been arrested. They were about to travel by express train."
+  },
+  "125": {
+   "sim": 0.72,
+   "chrf": 38.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Have you been arrested? No. \"Renin protests. \"No one can be arrested. They must be investigated first."
+  },
+  "126": {
+   "sim": 0.838,
+   "chrf": 35.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"That is what is happening now. Officers are conducting a search. '"
+  },
+  "127": {
+   "sim": 0.897,
+   "chrf": 61.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "128": {
+   "sim": 0.738,
+   "chrf": 50.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"In the fort. And because they are innocent... They are innocent, aren't they? Don't you agree with me that they are guilty? '"
+  },
+  "129": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.27,
+   "why": [],
+   "back": "He replied:"
+  },
+  "130": {
+   "sim": 0.727,
+   "chrf": 49.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I do not agree to anything, I cannot agree to anything, my dear. However, I am obliged to say that everything is against them... But everything is heavily stacked against them, except for one thing. With so much evidence piled on top of one another, it's not normal for a killer to tell his story so openly. Beyond this, there is only mystery and contradiction."
+  },
+  "131": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "132": {
+   "sim": 0.856,
+   "chrf": 22.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well, I'm very confused.\""
+  },
+  "133": {
+   "sim": 0.602,
+   "chrf": 70.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Do you have a plan?"
+  },
+  "134": {
+   "sim": 0.702,
+   "chrf": 59.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Nothing has happened so far. Oh, Jerome Vignale, how much better it would be if I could see her and Natalie de Corne, hear what they had to say, and know what they were saying in their own defense! But you can understand that I will not be allowed to ask them any questions or be at their trial. Not only that, it must be finished by this time."
+  },
+  "135": {
+   "sim": 0.74,
+   "chrf": 43.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"It ended at the castle,\" he said, \"but it's going to continue at the farmhouse.\""
+  },
+  "136": {
+   "sim": 0.869,
+   "chrf": 60.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Are they taking them to the mansion?\" he asked curiously."
+  },
+  "137": {
+   "sim": 0.692,
+   "chrf": 48.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes... At least, according to what was said to the driver of one of the lawyer's two cars."
+  },
+  "138": {
+   "sim": 0.808,
+   "chrf": 57.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, then,\" Renin exclaimed, \"the work is done! The House! We'll be in the front row of the arena! We shall see and hear everything; and, if a word, the tone of the voice, and the trembling of the eyelids, be sufficient to give me the little clue I need, we may make some hopes. Come on. \""
+  },
+  "139": {
+   "sim": 0.803,
+   "chrf": 54.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He took her on the direct route he took in the morning. It went to the locked door. The guards on duty at the mansion had made a path around the house through the snow, near the footpaths. Fortunately, Renin and Hortense entered a corridor near the back staircase through a side window, out of sight. A few steps up was a small room. It received light only through a sort of bullseye from the large room on the ground floor. When Renin arrived in the morning, he had noticed Bullseye. It was covered with a cloth inside. He removed the cloth and cut one of the windows."
+  },
+  "140": {
+   "sim": 0.93,
+   "chrf": 57.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "A few minutes later, voices arose from the other side of the house, which was probably near the well. The sound was clear. Many people came into the house. Some of them went upstairs, and the sergeant came up with a young man, and Renin and Hortense recognized only the tall figure."
+  },
+  "141": {
+   "sim": 0.968,
+   "chrf": 45.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Jerome Vignal,\" she said."
+  },
+  "142": {
+   "sim": 0.788,
+   "chrf": 41.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes,\" Renin said. Madame de Corne is first examined in her bedroom on the terrace."
+  },
+  "143": {
+   "sim": 0.882,
+   "chrf": 67.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "A quarter of an hour passed. Then the people on the first floor went down and went inside. They are the prosecutor's deputy, his clerk, a police commissioner, and two detectives."
+  },
+  "144": {
+   "sim": 0.819,
+   "chrf": 57.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Madame de Corneau was shown and asked Deputy Jérôme Vignal to come forward."
+  },
+  "145": {
+   "sim": 0.932,
+   "chrf": 53.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The face of Jérôme Vignal was certainly that of the strong man Hortense had portrayed in her letter. He did not display any discomfort, but rather a determined resolve and grit. Natalie, who is short in stature, very thin, and has feverishly bright eyes, exuded the same look of calm confidence."
+  },
+  "146": {
+   "sim": 0.865,
+   "chrf": 52.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The deputy, who was inspecting the messy furniture and traces of struggle, called him to sit down and told Jerome:"
+  },
+  "147": {
+   "sim": 0.688,
+   "chrf": 51.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Sir, I have not asked you many questions so far. This is a brief investigation. I am conducting this in your presence. The judge will continue the hearing at a later date. I wanted to explain to you the most important reasons why I asked you to stop your trip and come back here with Madame de Korn. Now you are in a position to deny the actual harassment charges that have been brought against you. So I ask that you tell me the truth."
+  },
+  "148": {
+   "sim": 0.823,
+   "chrf": 46.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Jerome replied, \"Mr. Vice-President, the charges in question do not trouble me much. The truth you hear will defeat all lies that have been accidentally heaped against me. That's it. \""
+  },
+  "149": {
+   "sim": 0.539,
+   "chrf": 26.5,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "He thought for a moment, then said in a clear, expressive tone:"
+  },
+  "150": {
+   "sim": 0.779,
+   "chrf": 65.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I love Madame de Korn very much. When I first met him, I felt a great sympathy and admiration for him. But my affection was always directed by the single thought of his happiness. I love him, but I respect him even more. Madame de Corne must have told you, and I repeat to you, that she and I exchanged a few words last night."
+  },
+  "151": {
+   "sim": 0.887,
+   "chrf": 66.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He continued in a low voice:"
+  },
+  "152": {
+   "sim": 0.736,
+   "chrf": 62.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I respect her even more because she is in so much distress. The whole world will know that every minute of her life is a sacrifice. Her husband tormented her with a passionate hatred and a frantic jealousy. Ask the workers. They will tell you about Natalie de Kornevin's long suffering, the injuries she received, and the humiliations she had to endure. When misery and injustice exceed a certain limit, I have tried to stop this torture by restoring the rights of appeal to which even a stranger can claim. I went three times to the old de Corneau and begged him to intervene; but I found in him an almost equal hatred of his niece, the hatred which many feel for anything beautiful and noble. Finally I decided to take direct action, and last night I took an action in relation to Marias de Corne, which... A little unusual, I agree, but likely to succeed given the man's character. I swear, Mr. I had no other intention than to speak to the deputy, Marius de Corne. Knowing some of the details of his life, I was able to put effective pressure on him and wanted to take this opportunity to achieve my objective. If things had gone differently, I wouldn't be fully responsible. ... So I went there a little before nine o'clock. I know the servants were out. He opened the door. He was alone."
+  },
+  "153": {
+   "sim": 0.69,
+   "chrf": 48.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Sir,\" the representative interrupted, \"you are saying something - as Madame de Corne said, which is obviously contrary to the truth. Matthias de Corne did not arrive home until eleven o'clock last night. We have two solid sources for this: his father's testimony and his footprints in the snow that fell between eleven and eleven o'clock at nine. \""
+  },
+  "154": {
+   "sim": 0.801,
+   "chrf": 63.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Mr. Vice-President,\" declared Jérôme Vignal, not caring for the worst effect of his obstinacy, \"I say things as they are, not as they may be interpreted. But let's continue. The clock showed ten minutes to nine when I entered this room. M. De Corne, believing that he was about to be attacked, kept his gun down. I put my pistol on the table, and it was out of reach of my hands, and I sat down :'I want to speak to you, mensieur,'I said. 'Please listen to me.'He didn't move, didn't say a word. So I spoke. Immediately, rudely, and without any previous explanations that might lessen the dullness of my proposal, I spoke a few words that I had prepared beforehand :'I have spent some months, menceur,'I said,'carefully inquiring into your financial situation. You have mortgaged every step of your land. You've signed up for bills that are due soon and are completely impossible for you to meet. You can't expect anything from your father, whose own affairs are in a very bad shape. So you are destroyed. I have come to save you. '... He looked at me, still speechless, and sat down, and I thought it was totally unpleasant of my advice. Then I took a bundle of notes from my pocket, and put it before him, and continued :'Here are sixty thousand francs, menceur. I will buy Manoir-au-Puides, its lands and dependencies, and take out mortgages. The amount named is more than double what they value. '... I saw his eyes light up. He asked for my conditions. 'Only one,'I said,'you must go to America. '... Mr. Vice President, we discussed for two hours. My offer did not arouse his indignation - I would not have risked it if I did not know with whom I was communicating - but he wanted more, and greedily bargained, although he did not mention Madame de Corneau's name, which I did not mention once. We could have been two men having a discussion and looking for an agreement on common ground, while a woman's happiness and entire destiny was at stake. Finally, exhausted by the debate, I accepted a compromise, and we came to an agreement, which I resolved to make at once. Two letters were exchanged between us: one in which he transferred the Manoir-au-Puitz to me for the amount he had paid me; the other, which he had immediately put in his pocket, was to send me more in America on the day the divorce decree was announced.... So the matter ended. I believe he accepted with good faith at the time. He saw me as a man who would serve him rather than as an enemy and rival. He even gave me the key to the small door that opens into the fields so I can cross to get home. Unfortunately, when I picked up my hat and coat, I made the mistake of leaving the sales letter he signed on the table. In a second, Marias de Corne saw the advantage of my drift: he could keep his property, he could keep his wife... You can also keep the money. At lightning speed, he hid the paper and hit me on the head with the back of his pistol, throwing the rifle to the ground and grabbing my neck with both hands. He did not take his patron into account. I was the stronger of the two; after a sharp but short struggle, I won him over and tied him with a rope lying in a corner... Mr. Vice President, if my opponent's determination was sudden, mine could not be less. Having said all that, since he accepted the bargain, I'll force him to keep it, at least as long as I care. A few steps took me to the first floor... I had no doubt that Madame de Corne was there, and I heard the sound of our discussion. I looked into the three bedrooms, turning on the light of my pocket torch. The fourth was locked. I knocked on the door. There's no reply. But this is one of those moments when a man does not let any obstacle stand in his way. I saw a hammer in one of the rooms. I picked it up and broke the door. ... Yes, Natalie was lying there on the floor, unconscious. I took her in my arms, brought her down and went to the kitchen. I immediately realized that my footprints would be easily found when I saw the snow outside. But how important is it, really? Is there any reason why I shouldn't give Marias de Corne a bad smell? Certainly not. Sixty thousand francs in his possession, not to mention his house and land, and the paper on which I agreed to pay him the same amount on the day of his divorce, he would leave Natalie de Corne to me. Nothing changed between us, except one thing: without waiting for his good will, I immediately took possession of the precious collateral I had coveted. So, what I feared was not the subsequent attack by Marius de Corneau, but the angry denunciations of his wife. What would she say if she realized she was a prisoner in my hands? ... The reasons why I escaped the censure of Madame de Corne, I believe I have the courage to tell you frankly. Love expresses love. That night, in my emotionally broken home, she confessed her feeling for me. She loved me just as I loved her. Our rules are mixed. She and I left at five o'clock this morning... We did not expect for a second that we were bound by the law."
+  },
+  "155": {
+   "sim": 0.89,
+   "chrf": 45.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Jerome Vignale's story is over. He told it straight from the reel, like a story that could not be memorized and edited down to any detail."
+  },
+  "156": {
+   "sim": 0.92,
+   "chrf": 51.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "There was a moment of silence, when Hortense whispered:"
+  },
+  "157": {
+   "sim": 0.915,
+   "chrf": 52.5,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"It's all very possible and very logical in any case.\""
+  },
+  "158": {
+   "sim": 0.897,
+   "chrf": 70.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"There are objections to come,\" Renin said. \"Wait until you hear them. They are very serious. There is one thing in particular..."
+  },
+  "159": {
+   "sim": 0.605,
+   "chrf": 34.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The deputy-advocate said it immediately:"
+  },
+  "160": {
+   "sim": 0.532,
+   "chrf": 16.6,
+   "ratio": 1.04,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"All of these. What happened to De Corne?"
+  },
+  "161": {
+   "sim": 0.763,
+   "chrf": 45.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Matthias de Corne?\" asked Jerome."
+  },
+  "162": {
+   "sim": 0.809,
+   "chrf": 55.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Yes. You have stated some facts with great sincerity, which I am prepared to admit. But you forgot one very important thing: what became of Mathias de Corne? You tied him up here, in this room. But this morning, he was gone."
+  },
+  "163": {
+   "sim": 0.677,
+   "chrf": 47.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course, Mr. The deputy, Matthias de Korn, eventually accepted the deal and left."
+  },
+  "164": {
+   "sim": 0.215,
+   "chrf": 6.8,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "Which way?"
+  },
+  "165": {
+   "sim": 0.789,
+   "chrf": 62.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "There is no doubt that the road leads to his father's house."
+  },
+  "166": {
+   "sim": 0.856,
+   "chrf": 45.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Where are his legs? The distribution of snow is a neutral witness. We see you moving on the ice after a fight with him. Why didn't you see him? He came. He didn't go again. Where is he? He is not a... Or... \""
+  },
+  "167": {
+   "sim": 0.709,
+   "chrf": 62.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "The Vice President lowered his voice:"
+  },
+  "168": {
+   "sim": 0.886,
+   "chrf": 65.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Or, yes, there are some traces on the way to the well and around the well... Traces proving that the last fight of all took place there... There is nothing after that... Nothing... \""
+  },
+  "169": {
+   "sim": 1.0,
+   "chrf": 84.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Jerome shrugged his shoulders:"
+  },
+  "170": {
+   "sim": 0.774,
+   "chrf": 53.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You have already mentioned this, Mr. Supplement, this refers to the murder charge against me. I don't want to say anything about it. \""
+  },
+  "171": {
+   "sim": 0.946,
+   "chrf": 47.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Do you want to say anything about your revolver being taken fifteen yards from the well?\""
+  },
+  "172": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "173": {
+   "sim": 0.669,
+   "chrf": 64.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Or the uncanny resemblance between the three shots heard at night and the three bullets missing from your revolver?"
+  },
+  "174": {
+   "sim": 0.665,
+   "chrf": 49.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No, Mr. Vice-President, there has been no last struggle of the well as you think, for I am M. I left de Korn tied up in this room, and I left my pistol here. On the other hand, if I heard a gunshot, it was not fired by me."
+  },
+  "175": {
+   "sim": 0.78,
+   "chrf": 36.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"So, is this a coincidence?\""
+  },
+  "176": {
+   "sim": 0.926,
+   "chrf": 47.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"The police should explain. My duty is only to tell the truth, and you have no right to ask me more."
+  },
+  "177": {
+   "sim": 0.604,
+   "chrf": 28.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "What if that fact contradicts what we have found?"
+  },
+  "178": {
+   "sim": 0.721,
+   "chrf": 58.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"This indicates that the facts are wrong, Mr. Vice President. \""
+  },
+  "179": {
+   "sim": 0.827,
+   "chrf": 62.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Your choice. But you will understand that I am obliged to keep you under arrest until the day the police agree with your claims."
+  },
+  "180": {
+   "sim": 0.815,
+   "chrf": 41.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"And Madame de Corne?\" asked Jerome, with great regret."
+  },
+  "181": {
+   "sim": 0.848,
+   "chrf": 63.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The officer did not respond. He exchanged a few words with the Commissioner of Police, then ordered him to bring one of the two motorcars, as he called a detective. He then turned to Natalie:"
+  },
+  "182": {
+   "sim": 0.758,
+   "chrf": 35.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Madam, M. You have heard Wignall's testimony. That is consistent with your testimony. M. Vignal specifically says that you are unconscious. But you just fainted?"
+  },
+  "183": {
+   "sim": 0.776,
+   "chrf": 36.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Jerome's calmness seemed to increase Madame de Corne's confidence. He replied:"
+  },
+  "184": {
+   "sim": 0.456,
+   "chrf": 32.2,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I did not regain consciousness until I arrived at the fort, menceur.\""
+  },
+  "185": {
+   "sim": 0.876,
+   "chrf": 43.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"This is very unusual. You haven't heard of the three shots that everyone in the village has heard? '"
+  },
+  "186": {
+   "sim": 0.911,
+   "chrf": 34.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I didn't.\""
+  },
+  "187": {
+   "sim": 0.914,
+   "chrf": 44.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Did you not see what happened near the well?\""
+  },
+  "188": {
+   "sim": 0.942,
+   "chrf": 74.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Nothing happened. M. Vignal has told you so."
+  },
+  "189": {
+   "sim": 0.471,
+   "chrf": 46.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "So what happened to your husband?"
+  },
+  "190": {
+   "sim": 0.978,
+   "chrf": 45.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I don't know.\""
+  },
+  "191": {
+   "sim": 0.691,
+   "chrf": 56.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Buy mom, you need to help the law officers, at least tell us what you think. M, who had been drinking more than usual, said there may have been an accident. Do you also believe that de Corneau may have lost control of his father while he was visiting him and fell into the well?"
+  },
+  "192": {
+   "sim": 0.793,
+   "chrf": 55.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "When my husband visited his father, he was not at all intoxicated."
+  },
+  "193": {
+   "sim": 0.954,
+   "chrf": 73.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"However, his father has said that he was drunk. His father and he had two or three bottles of wine."
+  },
+  "194": {
+   "sim": 0.781,
+   "chrf": 60.7,
+   "ratio": 0.89,
+   "why": [],
+   "back": "His father did not tell the truth."
+  },
+  "195": {
+   "sim": 0.855,
+   "chrf": 68.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"But the snow tells the truth, Mom,\" the deputy said irritably. The line of his footprints is swaying from side to side."
+  },
+  "196": {
+   "sim": 0.644,
+   "chrf": 39.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "My husband arrived at eight-thirty, before the snow began, menceur."
+  },
+  "197": {
+   "sim": 0.596,
+   "chrf": 44.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The Vice President hit the table with his hand:"
+  },
+  "198": {
+   "sim": 0.862,
+   "chrf": 52.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"But, in fact, Mother, you are acting against the evidence! ... That snowflake can't lie! ... I can accept your denial of things that cannot be verified. But the footprints in this snow... In the snow..."
+  },
+  "199": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "He controlled himself."
+  },
+  "200": {
+   "sim": 0.836,
+   "chrf": 69.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The motor car stopped outside the windows. With a sudden resolution, he said to Natalie:"
+  },
+  "201": {
+   "sim": 0.802,
+   "chrf": 49.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"You will be good enough to be under the control of the authorities yourself and to stay in this mansion, mother...\""
+  },
+  "202": {
+   "sim": 0.844,
+   "chrf": 45.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Furthermore, he gestured to the sergeant to get Jerome Vignal out of the car."
+  },
+  "203": {
+   "sim": 0.793,
+   "chrf": 49.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "The game ended in defeat for both lovers. Soon after they had come together, they had to fight against the most serious charges, separated far from each other."
+  },
+  "204": {
+   "sim": 0.962,
+   "chrf": 66.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Jerome took a step towards Natalie. They exchanged a long, sad look. He then bowed to her and walked towards the door behind the Gendarmes'sergeant."
+  },
+  "205": {
+   "sim": 0.826,
+   "chrf": 43.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Stop!\" a voice shouted. \"Sergeant, exactly... Come back! Jerome Vignale, stay where you are!"
+  },
+  "206": {
+   "sim": 0.838,
+   "chrf": 56.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "While the others present raised their heads, the angry deputy also raised his head. A voice came from the ceiling. The bull's eye window was open. Renin was waving his hands through it:"
+  },
+  "207": {
+   "sim": 0.702,
+   "chrf": 32.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Listen to me! ... I have a few comments to make... Especially about those curving footprints! ... All of that is in there! ... Matthias did not drink wine!"
+  },
+  "208": {
+   "sim": 0.922,
+   "chrf": 57.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He turned and entered both his legs through the opening and told Hortense, who tried to stop him:"
+  },
+  "209": {
+   "sim": 0.976,
+   "chrf": 68.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Don't move. . . No one will disturb you."
+  },
+  "210": {
+   "sim": 0.789,
+   "chrf": 40.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Further, loosening his grip, he fell into the room."
+  },
+  "211": {
+   "sim": 0.8,
+   "chrf": 32.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The deputy was startled:"
+  },
+  "212": {
+   "sim": 0.743,
+   "chrf": 57.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But, really, sir, who are you? Where are you from?"
+  },
+  "213": {
+   "sim": 0.803,
+   "chrf": 78.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Renin wiped the dust from his clothes and replied:"
+  },
+  "214": {
+   "sim": 0.785,
+   "chrf": 53.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Excuse me, Mr. Vice President. I should have come like the others. But I was in a hurry. And if I had come through the door instead of falling off the roof, my words would not have had that kind of impact."
+  },
+  "215": {
+   "sim": 0.828,
+   "chrf": 45.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The angry deputy proceeded to meet him:"
+  },
+  "216": {
+   "sim": 0.5,
+   "chrf": 81.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Who are you?"
+  },
+  "217": {
+   "sim": 0.905,
+   "chrf": 58.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Prince Renin. I was with the sergeant this morning as he continued his investigations, wasn't I, sergeant? I have been looking for information ever since. That is why, wanting to attend the trial, I found a corner in a small separate room... \""
+  },
+  "218": {
+   "sim": 0.585,
+   "chrf": 21.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Were you there? How dare you? \"he said."
+  },
+  "219": {
+   "sim": 0.745,
+   "chrf": 50.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"One must be brave when the truth is in question. If I hadn't been there, I wouldn't have had the slightest clue I missed. I wouldn't have known that Mathias de Corne hadn't been drinking at all. Just now the key to the puzzle is found. If we know that, we know the solution."
+  },
+  "220": {
+   "sim": 0.847,
+   "chrf": 59.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The deputy was in a funny position. He found it difficult to take any action against this intruder, as he failed to take the necessary precautions to ensure the secrecy of his interrogation. He quipped:"
+  },
+  "221": {
+   "sim": 0.748,
+   "chrf": 56.9,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Let's stop this. What are you asking?"
+  },
+  "222": {
+   "sim": 0.642,
+   "chrf": 68.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Your kind attention needs a few minutes."
+  },
+  "223": {
+   "sim": 0.192,
+   "chrf": 11.9,
+   "ratio": 0.96,
+   "why": [
+    "meaning"
+   ],
+   "back": "For what purpose?"
+  },
+  "224": {
+   "sim": 0.808,
+   "chrf": 80.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"M. To establish the innocence of Vignal and Madame de Corne. \""
+  },
+  "225": {
+   "sim": 0.781,
+   "chrf": 42.5,
+   "ratio": 0.9,
+   "why": [],
+   "back": "He displayed a certain calm, nonchalant look in his actions, at moments when the crisis of the play was entirely dependent on himself. Hortense felt a certain amount of rebellion and immediately became self-assured."
+  },
+  "226": {
+   "sim": 0.942,
+   "chrf": 65.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"They were saved,\" she thought, suddenly becoming emotional. \"I asked him to protect the young creature; he was saving her from prison and depression.\""
+  },
+  "227": {
+   "sim": 0.751,
+   "chrf": 62.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Jeromie and Natalie must have felt the same impact of sudden confidence, as they were so close to each other that this stranger who had descended from the clouds had already given them the right to shake hands."
+  },
+  "228": {
+   "sim": 0.7,
+   "chrf": 69.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The Vice President shrugged his shoulders:"
+  },
+  "229": {
+   "sim": 0.88,
+   "chrf": 52.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"In due course, the prosecution will have all the means to prove their innocence. You will be called. \""
+  },
+  "230": {
+   "sim": 0.622,
+   "chrf": 35.5,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"It's good to have it installed here right now. Delay can have serious consequences."
+  },
+  "231": {
+   "sim": 0.921,
+   "chrf": 36.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I'm in a hurry.\""
+  },
+  "232": {
+   "sim": 0.607,
+   "chrf": 63.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Two or three minutes is enough."
+  },
+  "233": {
+   "sim": 0.944,
+   "chrf": 87.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It only takes two or three minutes to explain a case like this!\""
+  },
+  "234": {
+   "sim": 0.877,
+   "chrf": 52.6,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Not anymore, I assure you.\""
+  },
+  "235": {
+   "sim": 0.343,
+   "chrf": 24.8,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "Are you so sure you believe that?"
+  },
+  "236": {
+   "sim": 0.789,
+   "chrf": 74.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I am here now. I have been thinking seriously since this morning."
+  },
+  "237": {
+   "sim": 0.519,
+   "chrf": 40.6,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "The civil servant realized that he was one of those gendarmes who clung to you like unshackled cocks, and had no choice but to bow down. He asked in a kind of sarcastic tone:",
+   "old_ta": "அரசுப் பிரதிநிதி, உங்களை ஒட்டுகின்ற ஒரு ஒட்டுண்ணியைப் போல ஒட்டிக்கொண்டிருக்கும் அந்த உயர்குடி மக்களில் இவரும் ஒருவர் என்பதை உணர்ந்தார், அதனால் பணிந்து செல்வதைத் தவிர வேறு வழியில்லை. ஒரு கேலியான தொனியில் அவர் கேட்டார்:",
+   "old_sim": 0.426,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "238": {
+   "sim": 0.572,
+   "chrf": 38.2,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"எம்.மத்தியாஸ் Can you tell me the exact location where De Corne is at this moment?\""
+  },
+  "239": {
+   "sim": 0.72,
+   "chrf": 37.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "Renin picked up his watch and replied:"
+  },
+  "240": {
+   "sim": 0.779,
+   "chrf": 49.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"In Paris, Mr. Subsidiary. \""
+  },
+  "241": {
+   "sim": 0.9,
+   "chrf": 35.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Paris? Are you alive?"
+  },
+  "242": {
+   "sim": 0.713,
+   "chrf": 24.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Alive, and beyond, and in good health\"",
+   "old_ta": "\"உயிருடன் இருக்கிறார், அதற்கும் மேலாக, நல்ல ஆரோக்கியத்துடன் இருக்கிறார்.\"",
+   "old_sim": 0.528,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "243": {
+   "sim": 0.944,
+   "chrf": 48.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I'm happy to hear that. But what did the footprints around the well, the revolver, and the three shots mean?"
+  },
+  "244": {
+   "sim": 0.582,
+   "chrf": 6.3,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Just a cover-up.\""
+  },
+  "245": {
+   "sim": 0.451,
+   "chrf": 13.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh, is that so? Who made this costume for?"
+  },
+  "246": {
+   "sim": 0.504,
+   "chrf": 33.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Written by Matthias de Corne."
+  },
+  "247": {
+   "sim": 0.474,
+   "chrf": 14.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"This is amazing! What purpose does that serve?"
+  },
+  "248": {
+   "sim": 0.79,
+   "chrf": 24.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"To pretend to be dead, and then M. He also did this to ensure that Vignal was convicted of murder."
+  },
+  "249": {
+   "sim": 0.87,
+   "chrf": 52.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"A clever theory,\" the deputy agreed, still speaking sarcastically. \"What do you think about this? Vignal?"
+  },
+  "250": {
+   "sim": 0.686,
+   "chrf": 49.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"That was the idea that came to my mind. Vice-President, \"replied Jerome. \"After our struggle and after I left, Mathias de Corne could have devised a new plan. With this, this time, his hatred may be fully satisfied. He loved and hated his wife. He hated me so much. This must be his revenge."
+  },
+  "251": {
+   "sim": 0.787,
+   "chrf": 62.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Considering that, according to you, Mathias de Corne is about to receive sixty thousand francs from you for the second time, his revenge will be costly to him.\""
+  },
+  "252": {
+   "sim": 0.799,
+   "chrf": 57.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"He will receive that amount in another quarter, Mr. Vice President. My study of the financial situation of the de Korn family revealed that both father and son had taken out each other's life insurance policies. If the son dies or is shown to be dead, the father will receive the insurance money and will pay damages to the son."
+  },
+  "253": {
+   "sim": 0.618,
+   "chrf": 47.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What you mean is, as you call it, the adjective, m. Does that mean that De Korn the elder will act as his son's accomplice? \"the deputy asked."
+  },
+  "254": {
+   "sim": 0.755,
+   "chrf": 53.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Renin accepted the challenge:"
+  },
+  "255": {
+   "sim": 0.624,
+   "chrf": 35.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That's it, Mr. Vice President. Father and son are partners."
+  },
+  "256": {
+   "sim": 0.916,
+   "chrf": 37.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Then shall we find the Son in the Father's house?\""
+  },
+  "257": {
+   "sim": 0.58,
+   "chrf": 54.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "You must have seen him there last night."
+  },
+  "258": {
+   "sim": 0.464,
+   "chrf": 23.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "What happened to him?"
+  },
+  "259": {
+   "sim": 0.624,
+   "chrf": 46.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He boarded the train at Bombignat."
+  },
+  "260": {
+   "sim": 0.502,
+   "chrf": 7.2,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"It's just a guess.\""
+  },
+  "261": {
+   "sim": 0.66,
+   "chrf": 14.5,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"No, I can tell you for sure.\""
+  },
+  "262": {
+   "sim": 0.905,
+   "chrf": 49.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Perhaps this is a moral certainty, but you will admit that there is no evidence for this.\""
+  },
+  "263": {
+   "sim": 0.937,
+   "chrf": 53.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The deputy did not wait for a response. He concluded the interview by saying that he had shown too much goodwill and felt that there was a limit to his patience."
+  },
+  "264": {
+   "sim": 0.83,
+   "chrf": 60.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Not a bit of evidence,\" he repeated, taking off his hat. \"And above all,... After all, there is nothing in what you said that could disprove the evidence of that incessant witness, the snow. His father, Mathias de Corne, must have left this house. Which way did he go?"
+  },
+  "265": {
+   "sim": 0.819,
+   "chrf": 59.3,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Lift it all up, M. Vignal told you: On the road from here to his father's house!"
+  },
+  "266": {
+   "sim": 0.764,
+   "chrf": 93.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "There are no tracks in the snow."
+  },
+  "267": {
+   "sim": 0.986,
+   "chrf": 83.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes, there are.\""
+  },
+  "268": {
+   "sim": 0.906,
+   "chrf": 51.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"But they show him coming here without leaving.\""
+  },
+  "269": {
+   "sim": 0.923,
+   "chrf": 72.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"It's the same thing."
+  },
+  "270": {
+   "sim": 0.831,
+   "chrf": 48.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What?"
+  },
+  "271": {
+   "sim": 0.899,
+   "chrf": 56.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Of course it is. There is more than one way to go. One does not always have to follow one's nose."
+  },
+  "272": {
+   "sim": 0.591,
+   "chrf": 63.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "What other way can one go forward?"
+  },
+  "273": {
+   "sim": 0.684,
+   "chrf": 19.1,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Walk back, Mr. Vice President.\""
+  },
+  "274": {
+   "sim": 0.883,
+   "chrf": 52.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "These few words, spoken very simply, but in a clear tone that made every word seem to have full meaning, caused a deep silence. Those present, immediately recognizing their serious significance and applying it to events, realized in a second the impenetrable truth that seems so natural in the world."
+  },
+  "275": {
+   "sim": 0.891,
+   "chrf": 66.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Renin continued his argument. Turning back in the direction the window was, he said:"
+  },
+  "276": {
+   "sim": 0.927,
+   "chrf": 56.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"If I want to go to that window, I can certainly walk straight towards it; but I can easily walk that way with my back turned. I reach my goal whichever way I go."
+  },
+  "277": {
+   "sim": 0.711,
+   "chrf": 25.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Immediately he continued in a strong tone:"
+  },
+  "278": {
+   "sim": 0.773,
+   "chrf": 53.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Here's the gist of it. Before the snow fell, at 8: 30 p.m., M. De Korn comes home from his father's house. M. Vignal comes in after twenty minutes. There is a long discussion and struggle, which takes three hours in total. M. After Vignal kidnaps Madame de Corne and escapes, Matthias de Corne, foaming at the mouth, frowns in anger, but suddenly sees an opportunity for the most cruel revenge, and makes the ingenious idea of using the snowflake you now rely on against the enemy. So, he plans his own murder, or his murder and he makes an impression of falling to the bottom of the well, and steps out, backwards, to record his arrival on the whiteboard."
+  },
+  "279": {
+   "sim": 0.819,
+   "chrf": 48.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The deputy no longer looked derisively. The strange intruder seemed to him a person worthy of attention, and it was not for him to be mocked. He asked:"
+  },
+  "280": {
+   "sim": 0.794,
+   "chrf": 53.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "How could he leave his father's house?"
+  },
+  "281": {
+   "sim": 0.58,
+   "chrf": 30.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"In a machine, very simply.\""
+  },
+  "282": {
+   "sim": 0.773,
+   "chrf": 56.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Who drove?"
+  },
+  "283": {
+   "sim": 0.919,
+   "chrf": 71.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's my father. This morning the sergeant and I saw the trapdoor. We spoke to my father, who was going to the market as usual. The son was hiding under the trap. He will board the train at the Pompignat railway station and be in Paris now."
+  },
+  "284": {
+   "sim": 0.767,
+   "chrf": 53.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Renin's explanation, as promised, was completed in less than five minutes. He set it up purely on logic and the probabilities of the case. Yet not a drop of the tragic mystery that haunted them remained. Darkness fell. The whole truth was revealed."
+  },
+  "285": {
+   "sim": 0.866,
+   "chrf": 65.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Madame de Corne burst into tears of joy, and Jerome Vignal thanked the good genius who had changed the course of events with his magic wand."
+  },
+  "286": {
+   "sim": 0.796,
+   "chrf": 57.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Vice-president, can we examine those footprints together?\" asked Renin. \"Do you have any objection? The mistake of the sergeant and I this morning was to look only for the footprints left by the alleged murderer, and not for those of Matthias de Corne. Why should they have really caught our attention? But that was where the crux of the matter lay."
+  },
+  "287": {
+   "sim": 0.925,
+   "chrf": 60.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "They entered the orchard and went towards the well. It didn't take long to notice that many of the footprints were jerky, hesitant, deeply embedded in the heel and toe, and different from each other in the angle at which the feet turned."
+  },
+  "288": {
+   "sim": 0.739,
+   "chrf": 49.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"This stumble is inevitable,\" Renin said. Mathias de Corne had to have had a proper training to compensate for his regressive stride and his casual manner; and his father and he must have been aware of this, especially of the curves caused by the old de Corne's failure to tell the sergeant that his son had drunk too much. And he said,'It was the discovery of this lie that really made me suddenly clear. When Madame de Corneau said that her husband did not drink, I thought of the footprints and guessed the truth. \""
+  },
+  "289": {
+   "sim": 0.776,
+   "chrf": 61.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "The deputy officer openly admitted to his role in the matter and began to laugh:"
+  },
+  "290": {
+   "sim": 0.613,
+   "chrf": 42.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "There was no other option but to send detectives to dispose of the fake body."
+  },
+  "291": {
+   "sim": 0.749,
+   "chrf": 52.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"For what reason, Mr. Vice-President?\" asked Renin. \"Mathias de Korn has committed no crime against the law. There is nothing wrong with paddling the soil around a well, moving a handgun you don't own, shooting three times, or walking backwards to one's father's house. What can we ask him? Sixty thousand francs? This is M. I assume that Vignal had no intention and that he did not intend to incriminate him?"
+  },
+  "292": {
+   "sim": 0.915,
+   "chrf": 19.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Of course not,\" Jerome said."
+  },
+  "293": {
+   "sim": 0.861,
+   "chrf": 41.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Well, then what? Is there an insurance policy in place to support the survivor? But nothing wrong will happen if the father does not ask for money. I would be very surprised if he asked. ... Hello, here's the old man! Soon you will know everything. \""
+  },
+  "294": {
+   "sim": 0.636,
+   "chrf": 42.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "The old man de Corne was walking, making gestures as he walked. His simple facial expressions were twisted to express grief and anger."
+  },
+  "295": {
+   "sim": 0.718,
+   "chrf": 54.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Where is my son?\" he cried. \"It seems that the beast has killed him! ... My sin Mathias is dead! Oh, that Wignall is a scoundrel!"
+  },
+  "296": {
+   "sim": 0.829,
+   "chrf": 25.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "And he raised his hand to Jerome."
+  },
+  "297": {
+   "sim": 0.709,
+   "chrf": 49.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "The deputy, sternly said:",
+   "old_ta": "துணைப் பதிவாளர், \"சட்டப்படி\" என்று திட்டவட்டமாகச் சொன்னார்.",
+   "old_sim": 0.224,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "298": {
+   "sim": 0.845,
+   "chrf": 52.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"M. De Korne, a word to you. Do you want to claim your rights under a particular insurance policy?"
+  },
+  "299": {
+   "sim": 0.815,
+   "chrf": 64.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, what do you think?\" said the old man, unexpectedly."
+  },
+  "300": {
+   "sim": 0.87,
+   "chrf": 49.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Really... Your son is not dead. People say you were a partner in his petty schemes and trapped him in your trap and took him to the police station."
+  },
+  "301": {
+   "sim": 0.897,
+   "chrf": 51.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The old man spat on the ground, stretched out his hand as if about to take a solemn oath, stood motionless for a moment, then suddenly, turning his mind and tact to sincere disbelief, relaxed his face, accepted the peaceful mood, and burst out laughing:"
+  },
+  "302": {
+   "sim": 0.587,
+   "chrf": 36.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"That's a fake! Did you try to escape? What a coward! Did you think I would be responsible for collecting and sending the insurance money to him? I know how to do such a mean, ugly trick! ... You don't know me, boy!"
+  },
+  "303": {
+   "sim": 0.614,
+   "chrf": 44.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "And, without waiting long, he set off, trembling with joy like a cheerful old man amused by a funny story, and yet, not forgetting to put his big bunny boots on every compromised footstep left by his son."
+  },
+  "304": {
+   "sim": 0.844,
+   "chrf": 50.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Later, when Renin returned to the mansion to let Hortense out, she found her missing."
+  },
+  "305": {
+   "sim": 0.913,
+   "chrf": 54.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He called her saying that she was at her cousin Ermelin's house. Hortense texted her to apologize: she was lying down feeling a little tired."
+  },
+  "306": {
+   "sim": 0.667,
+   "chrf": 57.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Chief!\" thought Renin. \"Chief! She avoids me, so she loves me. The end is not far off."
+  }
+ }
+}
