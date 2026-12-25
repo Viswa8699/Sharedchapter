@@ -99,6 +99,7 @@
 | [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 3 | 0.81 |
 | [மேடம் பொவாரி](verify/madame-bovary.md) | 2747 | 56 | 34 | 26 | 0.82 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
+| [உயிருள்ள மனிதன்](verify/manalive.md) | 916 | 15 | 9 | 8 | 0.83 |
 | [மான்ஸ்ஃபீல்டு பார்க்](verify/mansfield-park.md) | 1792 | 18 | 11 | 8 | 0.86 |
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
 | [மாஷி, பிற கதைகள்](verify/mashi-and-other-stories.md) | 784 | 8 | 5 | 3 | 0.82 |
@@ -163,6 +164,7 @@
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 0 | 0.77 |
+| [விசித்திரத் தொழில்களின் சங்கம்](verify/the-club-of-queer-trades.md) | 1049 | 25 | 11 | 16 | 0.81 |
 | [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
 | [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 0 | 0.75 |
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
@@ -230,6 +232,7 @@
 | [இரண்டாவது காட்டுப் புத்தகம்](verify/the-second-jungle-book.md) | 1044 | 50 | 27 | 27 | 0.79 |
 | [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
+| [ஃபாதர் பிரவுனின் ரகசியம்](verify/the-secret-of-father-brown.md) | 1209 | 19 | 8 | 12 | 0.83 |
 | [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
 | [டார்சனின் மகன்](verify/the-son-of-tarzan.md) | 1389 | 24 | 15 | 12 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
@@ -264,4 +267,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 359833 | 9612 | 4642 | 4367 | |
+| **மொத்தம்** | 363007 | 9671 | 4670 | 4403 | |

@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **விசித்திரத் தொழில்களின் சங்கம்** (the-club-of-queer-trades) published: 1049 paragraphs, 16 still suspect
+- ✅ **ஃபாதர் பிரவுனின் ரகசியம்** (the-secret-of-father-brown) published: 1209 paragraphs, 12 still suspect
+- ✅ **உயிருள்ள மனிதன்** (manalive) published: 916 paragraphs, 8 still suspect
+
+## 2026-12-25
 - ✅ **தேநீர்ப் புத்தகம்** (the-book-of-tea) published: 117 paragraphs, 0 still suspect
 - ✅ **பீட்டர் முயலும் நண்பர்களும்** (beatrix-potter-tales) published: 1324 paragraphs, 17 still suspect
 - ✅ **நீதியின் சபை** (the-council-of-justice) published: 1718 paragraphs, 21 still suspect
