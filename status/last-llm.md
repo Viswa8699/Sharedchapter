@@ -3,7 +3,7 @@ llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org
 442 empty tokens forbidden (scan 0s)
     broken letters, retrying
     broken letters, retrying
-chapter 31: 2 paragraphs, 0 already done
+chapter 7: 2 paragraphs, 0 already done
 decode: failed to find a memory slot for batch of size 1
 Traceback (most recent call last):
   File "/home/runner/work/Sharedchapter/Sharedchapter/pipeline/llm_translate.py", line 155, in <module>
