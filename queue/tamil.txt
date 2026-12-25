@@ -1,7 +1,6 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
 ஏலக்காய் | slug=yelakkaai | title=ஏலக்காய் | author=பூவை எஸ். ஆறுமுகம் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
-அங்கும் இங்கும் | slug=angum-ingum | title=அங்கும் இங்கும் | author=நெ. து. சுந்தரவடிவேலு | genre=பயணம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அம்புலிப் பயணம் | slug=ambuli-payanam | title=அம்புலிப் பயணம் | author=ந. சுப்புரெட்டியார் | genre=பயணம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 முதற் குலோத்துங்க சோழன் | slug=mudhar-kulothunga-chozhan | title=முதற் குலோத்துங்க சோழன் | author=தி. வை. சதாசிவ பண்டாரத்தார் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 பல்லவப் பேரரசர் | slug=pallava-perarasar | title=பல்லவப் பேரரசர் | author=மா. இராசமாணிக்கனார் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
