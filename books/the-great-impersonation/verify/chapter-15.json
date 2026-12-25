@@ -1,0 +1,728 @@
+{
+ "chapter": 15,
+ "paras": 101,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.2,
+ "mean_sim": 0.788,
+ "paras_detail": {
+  "1": {
+   "sim": 0.88,
+   "chrf": 53.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "One afternoon, Sir Everard Dominy, the newest and most famous member of the Norfolk Sports Club, was standing in the corner of a forest stretching a long way from the ridge behind Hall's kitchen gardens, a few months after returning from Germany. To his left, at a reasonable distance, were four guns positioned. On one side of him, Midleton, leaning on his grey stick, was listening to the close-up of the shooters; on the other, Seaman, in his dark grey suit and bowler hat, was grotesque. The old guard, all his fears removed by time, was slow, bustling, and cheerful."
+  },
+  "2": {
+   "sim": 0.662,
+   "chrf": 45.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's all right to have a mare Domini in this corner,\" he said, watching a large wild turtle fall on top of their heads. \"I was sad when your father, the knight Dominy, one day gave up this corner to Lord Vandermeer. People called him one of the best wildcat hunters in England. Though he flew like a sparrow flying over his head, he had nothing to do in the morning except some cripples."
+  },
+  "3": {
+   "sim": 0.614,
+   "chrf": 36.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Come up with a slightly different turn from the left, don't they?\" said Dominy, referring to his past record."
+  },
+  "4": {
+   "sim": 0.764,
+   "chrf": 40.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"That's what he'll do, sir,\" the old man agreed, \"as if Domini alone knew how to deal with them. The foreign prince, as they say, is very cunning, but I will not trust him in this corner."
+  },
+  "5": {
+   "sim": 0.555,
+   "chrf": 55.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The old man moved a few feet away and went up to a slightly higher place to observe the progress of those who had been swept through the wooded area. Simon turned to his friend, and there was genuine admiration in his voice.",
+   "old_ta": "அந்த முதியவர் சில அடிகள் தூரம் நகர்ந்து, மரத்தின் வழியாக அடித்துச் சென்றவர்களின் முன்னேற்றத்தைக் கவனிப்பதற்காக சற்று உயரமான இடத்திற்குச் சென்றார். சீமன் தன் நண்பனை நோக்கித் திரும்பினார், அவருடைய குரலில் உண்மையான பாராட்டு தொனித்தது.",
+   "old_sim": 0.516,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.649,
+   "chrf": 39.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"My friend,\" he said, \"you are a miracle. You will also have mastered the art of killing quail. \""
+  },
+  "7": {
+   "sim": 0.858,
+   "chrf": 66.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"You must remember that I have shot tall people in Hungary,\" was the easy answer."
+  },
+  "8": {
+   "sim": 0.903,
+   "chrf": 49.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I'm not a sportsperson,\" admitted Seaman. \"I don't know anything about the game. But I know this: An old man has lived in this land since the day he was born, has seen you shoot, with devotion, and is even familiar with the way you hold a gun."
+  },
+  "9": {
+   "sim": 0.828,
+   "chrf": 53.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That turn of the birds,\" Dominy explained, \"is just a local superstition. The tip of the tree is sloping, and they seem to fly to the left rather than actually flying."
+  },
+  "10": {
+   "sim": 0.401,
+   "chrf": 33.1,
+   "ratio": 0.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "Simon looked firmly at the edge of the forest for a moment."
+  },
+  "11": {
+   "sim": 0.731,
+   "chrf": 48.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Her mercy is coming,\" he said. \"She shares Prabhu's hatred as much as I do, and she is a great lady who cannot hide her feelings. A word before I leave. Princess Eiderstrom is coming this afternoon."
+  },
+  "12": {
+   "sim": 0.699,
+   "chrf": 45.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The keeper shouted and warned, and Dominy turned and killed a rabbit."
+  },
+  "13": {
+   "sim": 0.946,
+   "chrf": 41.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"My friend,\" he said in a challenging tone, \"I do not know whether you have told me everything you know about the princess's visit.\""
+  },
+  "14": {
+   "sim": 0.235,
+   "chrf": 25.8,
+   "ratio": 0.88,
+   "why": [
+    "meaning"
+   ],
+   "back": "Simon thought for a while."
+  },
+  "15": {
+   "sim": 0.798,
+   "chrf": 31.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You're right,\" he admitted, \"I didn't. I will fix it now. \""
+  },
+  "16": {
+   "sim": 0.853,
+   "chrf": 53.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He walked to the next stand, where Mr. Mangan displayed a completely different skill. The Duchess approached Domini a few minutes later."
+  },
+  "17": {
+   "sim": 0.795,
+   "chrf": 36.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "I told Henry not to stop him for another second, she said. He has shot forty bullets and wounded a rabbit."
+  },
+  "18": {
+   "sim": 0.865,
+   "chrf": 52.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Henry's not interested,\" said Dominy, \"I think you're a little hard on him, aren't you? I saw him now bring down a good serve. For birds, it doesn't really matter. They are all going home."
+  },
+  "19": {
+   "sim": 0.914,
+   "chrf": 50.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The Duchess had very finely tailored clothes made of a brown leather combination. He wore thick shoes, stockings, and a small hat. He was very handsome, but also a bit irritable."
+  },
+  "20": {
+   "sim": 0.948,
+   "chrf": 70.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I heard that Stephanie is coming today,\" he said."
+  },
+  "21": {
+   "sim": 0.671,
+   "chrf": 45.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Dominy nodded, and focused for a moment on observing a Gautami's flight, which was tantalizingly out of bounds."
+  },
+  "22": {
+   "sim": 0.866,
+   "chrf": 39.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"She's going to be out of here for a few days,\" he admitted. She is afraid she will get bored and die."
+  },
+  "23": {
+   "sim": 0.953,
+   "chrf": 71.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"How did you become so friendly with her?\" asked her cousin, curiously."
+  },
+  "24": {
+   "sim": 0.916,
+   "chrf": 56.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"We first met,\" Domini replied, \"a few days after I landed in England, in the Carlton Grill room.\" She mistook me for someone else and we parted with typical apologies. I met her that night on the terrace of Carlton House - she was from the Terniloff family - and we met often during my short time in the city."
+  },
+  "25": {
+   "sim": 0.96,
+   "chrf": 58.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Yes,\" murmured the Duchess, with deep thought. \"This is one of the little surprises you have in store for us. How did you become so friendly with the German ambassador?"
+  },
+  "26": {
+   "sim": 0.747,
+   "chrf": 60.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Domini smiled tolerably."
+  },
+  "27": {
+   "sim": 0.835,
+   "chrf": 62.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Truly,\" he replied, \"there is nothing so extraordinary about it, is there?\" My partner in one or two mining companies, Mr. Simon took me to see him. He is very interested in East Africa, both politically and as a sportsman. Our conversations piqued his interest and led to some kind of intimacy - something I can say I take pride in. I have great respect and admiration for the prince."
+  },
+  "28": {
+   "sim": 0.834,
+   "chrf": 45.4,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I do too,\" Caroline admitted. \"I think he's brilliant. Henry says he must be either a fool or a wretch."
+  },
+  "29": {
+   "sim": 0.798,
+   "chrf": 48.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The prejudice is blind to Henry,\" said Dominy, a little impatient. He can't imagine Germans having a party with anyone else."
+  },
+  "30": {
+   "sim": 0.754,
+   "chrf": 38.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Don't be angry, my dear,\" she pleaded, and for a moment she placed her fingers on the sleeve of his coat. \"I respect him a lot. Of those I met in Germany, he was the only one who could intuitively feel like a gentleman. - What are you laughing at now?"
+  },
+  "31": {
+   "sim": 0.786,
+   "chrf": 51.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Domini pleaded with a serious face towards her, \"I am not guilty.\""
+  },
+  "32": {
+   "sim": 0.95,
+   "chrf": 60.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I saw your smile.\""
+  },
+  "33": {
+   "sim": 0.794,
+   "chrf": 37.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It's a strange thought. You're thinking a little too much, aren't you, Caroline? '"
+  },
+  "34": {
+   "sim": 0.879,
+   "chrf": 50.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I'm generally right,\" she declared - \"let's get back to the Stephanie thing.\""
+  },
+  "35": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "36": {
+   "sim": 0.984,
+   "chrf": 82.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Do you know who she mistook you for in the Carlton Grill room?\""
+  },
+  "37": {
+   "sim": 0.843,
+   "chrf": 25.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Tell me?\" he asked."
+  },
+  "38": {
+   "sim": 0.833,
+   "chrf": 68.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"She mistook you for Baron Leopold von Ragustine,\" Caroline continued in a dry voice. \"Von Ragstein was her lover in Hungary. He got into a fight with her husband and killed him. Carcer was furious and deported him to East Africa."
+  },
+  "39": {
+   "sim": 0.733,
+   "chrf": 61.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Dominy took out his shooting-stick and handed his rifle to Middleton. Peters went through the tree."
+  },
+  "40": {
+   "sim": 0.927,
+   "chrf": 56.3,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Yes, I remember now,\" he said. She called me Leopold."
+  },
+  "41": {
+   "sim": 0.816,
+   "chrf": 39.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I still don't understand why she had to be called here,\" her friend said, a little annoyed. \"She may call you Leopold again!\""
+  },
+  "42": {
+   "sim": 0.879,
+   "chrf": 62.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If she does, I'll be deaf,\" Domini promised. \"But in fact, she is a cousin of Princess Ternilof, and the two women are devoted to each other. The princess hates gun parties, so I thought they might as well host each other."
+  },
+  "43": {
+   "sim": 0.746,
+   "chrf": 38.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Posh! Stephanie will always have you under her control! That is why she has come."
+  },
+  "44": {
+   "sim": 0.734,
+   "chrf": 35.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You're not saying she's seriously considering replacing me with my twin, are you?\" Domini asked, sounding a fake alarm."
+  },
+  "45": {
+   "sim": 0.835,
+   "chrf": 52.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Oh, I should not be surprised! And she's a very nice lady. I'm with the complaints, Everard. There's that other scary little man, Simon. You know Henry would be angry at the sight of him. I am sure he never expected to be seated at the same table with him."
+  },
+  "46": {
+   "sim": 0.798,
+   "chrf": 46.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I am very sorry for that,\" Domini assured her, \"but His Majesty is very interested in it because of this friendly association of which Seaman is the secretary, and he has specifically asked to have him brought here.\""
+  },
+  "47": {
+   "sim": 0.962,
+   "chrf": 67.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Well, you must admit that Henry is a little uncomfortable with the situation,\" she complained. \"Next to Lord Roberts, Henry is the leader of the national service movement here; he hates Germany and does not trust every German he meets, and at a small house party like this we meet the German ambassador and a man who works hard to put to sleep the feelings Henry is trying to arouse.\""
+  },
+  "48": {
+   "sim": 0.896,
+   "chrf": 62.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"It seems very pathetic,\" Domini admitted with a smile, \"but even Henry likes Ternilof, and sometimes it's exciting to meet one's opponents.\""
+  },
+  "49": {
+   "sim": 0.918,
+   "chrf": 49.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Of course he likes Ternilof,\" Caroline admitted, \"but he hates what he stands for. However, if Stephanie hadn't come I would have forgiven you everything. The woman is very annoying to me. She's always talking about mysterious things about your two's past, and that can only be based on your resemblance to her boyfriend from exile. Why, you never met her until that day in Carlton!"
+  },
+  "50": {
+   "sim": 0.687,
+   "chrf": 37.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"She was completely unfamiliar to me,\" Domini said."
+  },
+  "51": {
+   "sim": 0.783,
+   "chrf": 40.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"If you can make a past in one thing in three months, I can only say that you have acted extraordinarily fast!\" said Caroline, doubtfully. \"I would say her coming here was an obvious move, especially since it was an unmarried establishment.\""
+  },
+  "52": {
+   "sim": 0.878,
+   "chrf": 61.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "They arrived at the next stand and the conversation was temporarily stopped. The wild ducks were released from a pond and for a few minutes everyone was engaged in it. Middleton was watching his master with full support."
+  },
+  "53": {
+   "sim": 0.834,
+   "chrf": 43.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You are as talented as the old squire, Sir Everard,\" he said. \"It is true that very few people can touch them when they fly high like doves. They could not believe their speed."
+  },
+  "54": {
+   "sim": 0.986,
+   "chrf": 78.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Do you think Sir Everard shoots now as he did before he went to Africa?\" asked Caroline."
+  },
+  "55": {
+   "sim": 0.928,
+   "chrf": 80.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Middleton touched his hat and turned to the seamen standing in the background."
+  },
+  "56": {
+   "sim": 0.807,
+   "chrf": 41.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Well, Lord,\" he replied, \"as I was saying to this gentleman this morning. He is very relaxed and swings evenly. I must have seen his hand on the gun somewhere."
+  },
+  "57": {
+   "sim": 0.768,
+   "chrf": 51.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "A faint glint of admiration appeared in Simon's eyes. Guns filled with gunpowder came through the forest, and the small group of guns chatted together until the game was over. Terniloff, as usual, was brightly coloured, with a refreshing air and a joy of sport, but was also lively and eloquent. He had large estates of his own in Saxony and was explaining to the nobleman how he shot them. Middleton mounted his horn-designed watch."
+  },
+  "58": {
+   "sim": 0.568,
+   "chrf": 36.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"There is still an hour of good light, sir,\" he said. \"Will you go pigeon hunting or will you go through the forest inside the house?\""
+  },
+  "59": {
+   "sim": 0.588,
+   "chrf": 30.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"If I wanted to make a point,\" said Terniloff reluctantly, \"most of the wild turkeys went to the dark forests beyond the swamps.\""
+  },
+  "60": {
+   "sim": 0.757,
+   "chrf": 50.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "A moment of stunned silence ensued. Domini turned and looked at the tree. He was fascinated by its almost evil blackness and density. Middleton dropped the prey he was carrying and muttered to himself."
+  },
+  "61": {
+   "sim": 0.629,
+   "chrf": 44.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We call it Blackwood,\" said Dominy quietly, \"and I am afraid the cats that go there think it is a safe place for them and are seeking shelter. What do you think, Middleton?"
+  },
+  "62": {
+   "sim": 0.964,
+   "chrf": 56.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The old man slowly turned his head and looked at his master. Somehow, every color on his bronze-colored face had disappeared. His eyes were full of the supernatural horror found among the peasant population in various parts. His voice shook. The old fear is back."
+  },
+  "63": {
+   "sim": 0.74,
+   "chrf": 43.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"You won't put any hitters in there, Squire?\" he stammered; \"not one of them will go.\""
+  },
+  "64": {
+   "sim": 0.642,
+   "chrf": 57.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Have we stumbled upon a local superstition?\" asked Prabhu."
+  },
+  "65": {
+   "sim": 0.823,
+   "chrf": 42.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"That is not entirely local, Lord,\" replied Middleton, \"and the squire will tell you. Even if you give him the red gold, I suspect that a submissive player will pass through the Black Wood all over Norfolk. - Here you are, young people. \""
+  },
+  "66": {
+   "sim": 0.785,
+   "chrf": 55.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "He turned to the washers. They were waiting for orders a few yards away. They were a dozen, mostly sturdy men, wearing coarse smacks and breeches and carrying thick sticks."
+  },
+  "67": {
+   "sim": 0.744,
+   "chrf": 39.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"One of the great men here wants to know if he can go through Domini's black tree to a sovereign. Look at their faces, Lord. - Now, young people? \"declared Middleton to them."
+  },
+  "68": {
+   "sim": 0.791,
+   "chrf": 62.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "There is no possibility of any mistake. It was as if the idea had taken away the healthy sunshine from their cheeks. They clapped their fists and stumbled. One of them touched his hat and spoke to Domini."
+  },
+  "69": {
+   "sim": 0.625,
+   "chrf": 33.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I believe everything I see and hear,\" he said. I prefer to leave my farm than to go near the place."
+  },
+  "70": {
+   "sim": 0.781,
+   "chrf": 45.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Caroline suddenly thrust her hand into Domini's. There was a tinge of pain in her voice."
+  },
+  "71": {
+   "sim": 0.904,
+   "chrf": 45.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Henry, you're an idiot!\" she shouted. \"That was my fault, Everard. Forgive me. I forgot for a minute. Henry was stopped. The one who committed the sin has no memory."
+  },
+  "72": {
+   "sim": 0.678,
+   "chrf": 63.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Domini's hand responded to the pressure of his fingers for a moment. Then he turned to the instruments."
+  },
+  "73": {
+   "sim": 0.73,
+   "chrf": 51.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, nobody will tell you to go to the black hole,\" he promised. \"Go round the haircuts of the hunt, bring them to the roots, and then into the park. Let's go around the park fence. How are you, Middleton?"
+  },
+  "74": {
+   "sim": 0.798,
+   "chrf": 59.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The keeper touched his hat and made a quick exit."
+  },
+  "75": {
+   "sim": 0.904,
+   "chrf": 49.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I walk alone with them, sir,\" he said. \"Those birds are breaking up at Fuller's Corner. I look around them. You know where to put the guns, Squire."
+  },
+  "76": {
+   "sim": 0.786,
+   "chrf": 58.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Domini nodded. All the hitters walked towards their destination at an unusual speed. Their backs were towards the black tree. Ternilof came to his host."
+  },
+  "77": {
+   "sim": 0.909,
+   "chrf": 53.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Was I, by chance, very tactless?\" he asked."
+  },
+  "78": {
+   "sim": 0.529,
+   "chrf": 45.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Domini nodded his head."
+  },
+  "79": {
+   "sim": 0.819,
+   "chrf": 69.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You asked a natural question, my lord,\" he replied. \"There is no reason why you should not know the truth. It was near that tree that the tragedy that drove me from England for many years occurred."
+  },
+  "80": {
+   "sim": 0.72,
+   "chrf": 25.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I am very sorry,\" began the prince -"
+  },
+  "81": {
+   "sim": 0.787,
+   "chrf": 44.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It is a wrong notion to hide anything about it. One night I hit someone. There was a reason he was accusing me. We fought and I came home in a kind of frightened state. My health had terrified my wife so much that she has been unwell since then. But the thing that caused these superstitions was that it was what had made me suspicious for years. No one has seen the man I fought with since. \"Dominy interrupted."
+  },
+  "82": {
+   "sim": 0.948,
+   "chrf": 61.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Terniloff was at once very impressed with the story, and at the same time puzzled by the way his host was telling it, to maintain his apologetic mood."
+  },
+  "83": {
+   "sim": 0.881,
+   "chrf": 52.0,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"I haven't seen him since!\" he repeated."
+  },
+  "84": {
+   "sim": 0.733,
+   "chrf": 44.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What I know about the outcome of our fight is not certain,\" Dominy continued. \"I think I left the attacker on the ground unconscious.\""
+  },
+  "85": {
+   "sim": 0.721,
+   "chrf": 18.6,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I suppose it must be his spirit, then, that threatens the black tree.\""
+  },
+  "86": {
+   "sim": 0.714,
+   "chrf": 48.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Domini shook himself as one who repels evil thought."
+  },
+  "87": {
+   "sim": 0.788,
+   "chrf": 48.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Prince,\" he explained as they walked, \"the forest is a nuisance. In the middle of it are swamps where a man may drown and not be heard from again. All kinds of insects are abundant there, and every unclean insect and bird is found in those bushes. I think the nature of the place would have encouraged the local superstition that the men were convinced of."
+  },
+  "88": {
+   "sim": 0.968,
+   "chrf": 69.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So they absolutely believe the place is haunted?\""
+  },
+  "89": {
+   "sim": 0.826,
+   "chrf": 51.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Superstition has spread even more, continued Dominy. \"Our locals say that somewhere in the heart of the forest, where no human has dared to enter for years, a ghost with a spiritual spirit lives. It only comes out at night and rattles under my windows."
+  },
+  "90": {
+   "sim": 0.482,
+   "chrf": 44.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Has anyone seen this?"
+  },
+  "91": {
+   "sim": 0.895,
+   "chrf": 64.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"One or two of the villagers; there is no one else, according to my belief,\" replied Domini."
+  },
+  "92": {
+   "sim": 0.812,
+   "chrf": 53.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Ternilof seemed to be in a position to ask further questions, but the lord touched him on the hand and pulled him aside, drawing his attention to the sea mist rolling in from the marshes."
+  },
+  "93": {
+   "sim": 0.777,
+   "chrf": 58.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Your Majesty,\" he whispered, \"the details of the story are inextricably intermixed with Lady Domini's madness. I hope you understand."
+  },
+  "94": {
+   "sim": 0.866,
+   "chrf": 45.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The prince, who was known as the diplomat, appeared shocked, though there was a sneering smile on his lips."
+  },
+  "95": {
+   "sim": 0.83,
+   "chrf": 49.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I am very sorry for the mistake I made,\" he murmured. \"Sir Everard,\" he continued, \"you promised to tell me about your days with the gun in South Africa. Isn't there a bird that is related to your wild turkeys? \""
+  },
+  "96": {
+   "sim": 0.543,
+   "chrf": 52.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Tommy smiled."
+  },
+  "97": {
+   "sim": 0.808,
+   "chrf": 58.1,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"If you can kill the cowboys Middleton is going to send in the next ten minutes,\" he said, \"you can shoot anything that comes into East Africa with a catapult.\" Henry, Ternilof by the gate, Stilwell at the left hand corner, Mangan next, Eddy next, and I'll be a little way towards the oak tree. Caroline, will you come with me?"
+  },
+  "98": {
+   "sim": 0.857,
+   "chrf": 60.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "His cousin held his hand and pressed it as they walked."
+  },
+  "99": {
+   "sim": 0.869,
+   "chrf": 67.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Everard, I congratulate you,\" she said. \"You have completely conquered your courage. You did a simple and great thing to tell the whole story. Why, you were almost realistic. I could even imagine you saying that about someone else."
+  },
+  "100": {
+   "sim": 0.758,
+   "chrf": 35.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Her hostess smiled."
+  },
+  "101": {
+   "sim": 0.684,
+   "chrf": 28.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"You look amazing,\" he said. \"You know how I felt when I said that? Can you sit down for a bit? I'm going to blow the whistle. \""
+  }
+ }
+}

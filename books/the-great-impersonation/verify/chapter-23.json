@@ -1,0 +1,951 @@
+{
+ "chapter": 23,
+ "paras": 130,
+ "suspect_before": 9,
+ "fixed": 3,
+ "suspect_after": 6,
+ "median_ratio": 1.24,
+ "mean_sim": 0.792,
+ "paras_detail": {
+  "1": {
+   "sim": 0.895,
+   "chrf": 46.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Seaman did not immediately begin to approach the princess. Instead, he went to the servants'room and knocked on the cook's saloon door. There's been no reply. The door was locked even as he tried to hold on to the handle. A large man in black, with a majestic face, emerged from a nearby apartment."
+  },
+  "2": {
+   "sim": 0.939,
+   "chrf": 57.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Sir, are you looking for the person who came from abroad this evening?\" he asked."
+  },
+  "3": {
+   "sim": 0.603,
+   "chrf": 42.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I am,\" Simon replied. Did he lock himself up?"
+  },
+  "4": {
+   "sim": 0.995,
+   "chrf": 72.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"He has left the hall, sir!\""
+  },
+  "5": {
+   "sim": 0.58,
+   "chrf": 23.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Left!\" said Simon again. Does that mean you're gone forever?"
+  },
+  "6": {
+   "sim": 0.936,
+   "chrf": 67.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Clearly, sir. I do not understand his language, but I believe he considered his reception here unfavorable for one reason or another. He used the car to go to the train station for the evening newspapers and caught the last train."
+  },
+  "7": {
+   "sim": 0.578,
+   "chrf": 67.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Simon was silent for a moment. The news had shocked him."
+  },
+  "8": {
+   "sim": 0.811,
+   "chrf": 68.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"What is your position here?\" he asked his spy."
+  },
+  "9": {
+   "sim": 0.802,
+   "chrf": 56.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"My name is Reynolds, sir,\" was the polite reply. \"I am Mr. The servant of Belham. \""
+  },
+  "10": {
+   "sim": 0.847,
+   "chrf": 42.8,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"If this person had closed the door and gone out, could you tell me why the door would be locked?\""
+  },
+  "11": {
+   "sim": 0.925,
+   "chrf": 61.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Sir, Parkins locked it up before he went out. I think he went with Miller, I think his name was Miller, and he went to the station."
+  },
+  "12": {
+   "sim": 0.389,
+   "chrf": 42.8,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "Simon's face bore the look of a man who was not entirely satisfied."
+  },
+  "13": {
+   "sim": 0.7,
+   "chrf": 26.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Is this how you normally lock the reception?\" he asked."
+  },
+  "14": {
+   "sim": 0.774,
+   "chrf": 49.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Sir, that is what Parkins sir always does. The cigarette boxes are kept there, as are the bar's opening key and the tray's key. No other staff member uses the room except at the invitation of Mr. Parkins."
+  },
+  "15": {
+   "sim": 0.688,
+   "chrf": 59.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I understand,\" Simon said and turned away. \"Thank you so much for your information, Reynolds. I am Mr. I'll talk to Parkins later."
+  },
+  "16": {
+   "sim": 0.958,
+   "chrf": 54.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I'll let him know you want to see him, sir.\""
+  },
+  "17": {
+   "sim": 0.991,
+   "chrf": 89.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Good night, Reynolds!\""
+  },
+  "18": {
+   "sim": 0.965,
+   "chrf": 86.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Good night, sir!"
+  },
+  "19": {
+   "sim": 0.926,
+   "chrf": 49.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Seaman went back to the crowded hall and billiards room. He talked about a few things. Then he went up the stairs on the south side and went toward the west side. Stephanie reluctantly agreed to welcome him. She was reading a novel in front of the fire. It was in a small room that was open from her bedroom."
+  },
+  "20": {
+   "sim": 0.482,
+   "chrf": 27.1,
+   "ratio": 1.41,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Princess,\" Simon announced with a small salute, \"we are very sorry you have given up.\""
+  },
+  "21": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "She put down her book."
+  },
+  "22": {
+   "sim": 0.798,
+   "chrf": 49.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I was humiliated in this house,\" she said. Tomorrow I am leaving from here."
+  },
+  "23": {
+   "sim": 0.509,
+   "chrf": 47.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Seeman shook his head in guilt."
+  },
+  "24": {
+   "sim": 0.569,
+   "chrf": 50.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"High Manna,\" he continued, \"trust me, I do not want to transgress my position. I am only a German businessman and I was only allowed in such circles for reasons connected with the welfare of my country. However, I know what the truth of this matter is that has upset you. I urge you to reconsider your decision. Our friend, as I imagine, is very concerned about himself. When the end comes, his reward will be even greater. There's no telling how much he'll be thrilled when he bows down to you and kneels down to greet you.",
+   "old_ta": "\"உயர் மன்னா,\" என்று அவர் தொடர்ந்தார், \"என்னை நம்புங்கள், நான் என் அதிகாரத்தை மீற விரும்பவில்லை. நான் ஒரு ஜெர்மானிய வியாபாரி மட்டுமே, என் நாட்டின் நலனுக்காக மட்டுமே இதுபோன்ற வட்டாரங்களில் அனுமதிக்கப்பட்டிருக்கிறேன். இருப்பினும், இந்த விஷயத்தின் உண்மை பற்றி எனக்கு நிறைய தெரியும், அது உங்களுக்கு மன உளைச்சலை ஏற்படுத்துகிறது. உங்கள் முடிவை மறுபரிசீலனை செய்யும்படி நான் கெஞ்சுகிறேன். இங்கே இருக்கும் நம் நண்பர், நான் நினைக்கிறேன், தேவையற்ற கடினமானவர். முடிவு வரும்போது அவருக்கு கிடைக்கும் வெகுமதி இன்னும் அதிகமாக இருக்கும். அவர் உங்கள் முன் மண்டியிட்டு குதூகலத்துடன் தன்னை அர்ப்பணிப்பார்.\"",
+   "old_sim": 0.54,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "25": {
+   "sim": 0.77,
+   "chrf": 51.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Has he sent you to speak to me?\""
+  },
+  "26": {
+   "sim": 0.882,
+   "chrf": 66.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Not directly. However, I am to some extent his majordomo in this endeavour. I brought him from Africa. I have been watching him since the beginning. Two brains are better than one. I try to show him the places where mistakes should be avoided and point out the paths of danger and safety."
+  },
+  "27": {
+   "sim": 0.914,
+   "chrf": 53.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I should think that Sir Everard finds you useful,\" she said quietly."
+  },
+  "28": {
+   "sim": 0.987,
+   "chrf": 82.2,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"I hope he does.\""
+  },
+  "29": {
+   "sim": 0.692,
+   "chrf": 53.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "You know, he continued, that our friend has adapted himself marvellously to English life and customs."
+  },
+  "30": {
+   "sim": 0.73,
+   "chrf": 47.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You have to remember that he was educated here. However, his talent is amazing."
+  },
+  "31": {
+   "sim": 0.942,
+   "chrf": 52.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Maybe even terming it as supernatural,\" she admitted. \"Tell me, sir. Seaman, it seems that you have been entirely successful in establishing our friend as Sir Everard. What would be your true value to him? What work will he do?"
+  },
+  "32": {
+   "sim": 0.708,
+   "chrf": 30.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"We have him for bigger things. Have you seen our kind leader recently? \"he said, reluctantly."
+  },
+  "33": {
+   "sim": 0.84,
+   "chrf": 58.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I know what's going through your mind,\" she replied. \"Yes! I have to pick up my things and fly before the summer is over. I understand. \""
+  },
+  "34": {
+   "sim": 0.707,
+   "chrf": 59.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"When that time comes,\" said Seaman, astonished, \"Sir Everard Dominy, a typical English gentleman, never once doubted his loyalty, and we expect him to be of use to us. Most of those who help us now are skeptical. Authorized employees of our secret service can only work in obedience. You can see for yourself the advantage we have by having a confidential reporter who can reflect on the changing psychology of the British mind in all its stages. Other forms of assistance are available. The plans of ships, airports, and harbors, the voyages of the sailing parties, the calling of soldiers - all this is the ஏ.பி.சி of our secret service industry. We won't ask a single thing of the friend we have here, but from his townhouse in Berkeley Square, with the help of cabinet ministers, soldiers, and the best brains in the country, our fingers will never leave the pulse of everyday life in Britain. \""
+  },
+  "35": {
+   "sim": 0.764,
+   "chrf": 56.8,
+   "ratio": 0.85,
+   "why": [],
+   "back": "Stephanie sat down and clasped her hands behind her head."
+  },
+  "36": {
+   "sim": 0.912,
+   "chrf": 54.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Are these the things you expect from our current host?\""
+  },
+  "37": {
+   "sim": 0.734,
+   "chrf": 38.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"We are doing it and we hope we can do it. I have seen him every day. I have more confidence in him."
+  },
+  "38": {
+   "sim": 0.789,
+   "chrf": 55.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Stephanie was silent. She sat down and watched the fire. Simon, who had always been observant, sensed the change in her, but saw something mysterious in her new unassuming manner."
+  },
+  "39": {
+   "sim": 0.623,
+   "chrf": 59.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"High manna,\" he insisted, \"I am not here to speak on behalf of the one who is really your lover. He will plead his own cause when the time comes. But I am here to plead for patience and I beg you not to take any hasty action and not to do anything that would endanger his condition in any way. I stand outside the threshold of the world where your gender can make a paradise. I am not a judge of what happens there. But I feel that there is bitterness in your heart because the man you care about has chosen to put his country first. Princess, I beg your patience. I am well aware that it is only a rigid sense of duty that underlies Leopold von Ragustein's dogmatic attitude - and I beg you to believe it."
+  },
+  "40": {
+   "sim": 0.939,
+   "chrf": 69.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"What are you afraid I'll do?\" she asked curiously."
+  },
+  "41": {
+   "sim": 0.752,
+   "chrf": 55.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I am not afraid of anything - directly."
+  },
+  "42": {
+   "sim": 0.946,
+   "chrf": 48.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Indirectly? Please answer me. \""
+  },
+  "43": {
+   "sim": 0.909,
+   "chrf": 62.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He frankly admitted, \"I am afraid that in some corner of the world, if not in this country, you may whisper a word, a derisive or angry sentence, so much so that people may wonder what hatred you have for an ordinary Norfolk lord.\" \"I do not want that word to be spoken in the presence of anyone who knows your history and who realizes the striking resemblance between Sir Everard Dominy and Baron Leopold von Ragustein."
+  },
+  "44": {
+   "sim": 0.727,
+   "chrf": 43.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I understand,\" Stephanie said slowly, a thin smile separating her lips. \"Okay, sir. Simon, I don't think you need to be too afraid. Neither you nor anyone else knows what I am about to take away in my heart. I will leave this country in a few days. \""
+  },
+  "45": {
+   "sim": 0.97,
+   "chrf": 66.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Are you going back to Berlin - to Hungary?\""
+  },
+  "46": {
+   "sim": 0.858,
+   "chrf": 57.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She shook her head, called to her maid to open the door, and extended her hand as a sign to leave."
+  },
+  "47": {
+   "sim": 0.849,
+   "chrf": 47.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I'm going to go sailing,\" she announced. I am going to Africa."
+  },
+  "48": {
+   "sim": 0.781,
+   "chrf": 54.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The next day was a day of mild surprises. Eddie Pelham's empty seat was the first to catch everyone's attention as breakfast time ended."
+  },
+  "49": {
+   "sim": 0.747,
+   "chrf": 38.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Where is that pink and white thing, the pure thing?\" asked the noble old man. I am very surprised at how he tied his tie.",
+   "old_ta": "\"அந்த இளஞ்சிவப்பு மற்றும் வெள்ளை நிறத்தில் இருக்கும் சுத்தமான டயரெக்டர் எங்கே?\" என்று அந்த மாண்புமிகு பெரியவர் கேட்டார். \"அவர் எப்படி டயரெக்டரை கட்டினார் என்று நான் காலையில் ஆச்சரியப்பட்டதை இப்போது நினைத்து ஏங்குகிறேன்.\"",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "50": {
+   "sim": 0.806,
+   "chrf": 65.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Gone,\" Domini replied, looking around from the side table."
+  },
+  "51": {
+   "sim": 0.721,
+   "chrf": 16.1,
+   "ratio": 2.27,
+   "why": [],
+   "back": "\"Are you gone?\" they all asked again."
+  },
+  "52": {
+   "sim": 0.768,
+   "chrf": 38.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I don't think he's ever had anything like this happen to him before,\" Dominy said. He was being sought in the city."
+  },
+  "53": {
+   "sim": 0.781,
+   "chrf": 45.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Is Eddie going to need someone for a serious purpose?\" murmured Caroline."
+  },
+  "54": {
+   "sim": 0.897,
+   "chrf": 61.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Does anyone want him enough to lift him out of bed at midnight, pull him out by phone call, and send him to town on the breakfast train from Norwich?\" their host continued. \"When he came into my room with the purple robe and told me the news, I thought we had started a new ghost.\""
+  },
+  "55": {
+   "sim": 0.802,
+   "chrf": 37.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Who wants him?\" asked the lord. To his tailor?"
+  },
+  "56": {
+   "sim": 0.644,
+   "chrf": 42.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Dominie replied that \"his excuse was important business.\""
+  },
+  "57": {
+   "sim": 0.794,
+   "chrf": 49.3,
+   "ratio": 0.5,
+   "why": [
+    "too-short"
+   ],
+   "back": "There was a little laughter."
+  },
+  "58": {
+   "sim": 0.752,
+   "chrf": 31.4,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Is Eddie working on something?\" asked Caroline."
+  },
+  "59": {
+   "sim": 0.882,
+   "chrf": 62.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"As Director of Chelsea Motor Works, Shri. There is Pelham, \"Mangan told them. He got a small piece of property last year and his favorite taxi driver was the first to know about it."
+  },
+  "60": {
+   "sim": 0.717,
+   "chrf": 34.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"You didn't say that this was the kind of business that got Eddie away with it, did you?\" she exclaimed."
+  },
+  "61": {
+   "sim": 0.875,
+   "chrf": 48.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I think it's highly unlikely,\" Mangan admitted. In fact, he asked me if I knew where their premises were."
+  },
+  "62": {
+   "sim": 0.895,
+   "chrf": 45.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"We will miss him,\" he admitted. One of the events of the day was to see her dress after the shoot."
+  },
+  "63": {
+   "sim": 0.781,
+   "chrf": 64.1,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"His bridge was reasonably good,\" the lord noted."
+  },
+  "64": {
+   "sim": 0.864,
+   "chrf": 32.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"He was shooting well for the last couple of days,\" noted Mangan."
+  },
+  "65": {
+   "sim": 0.845,
+   "chrf": 52.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He secretly told me he was going to wear brown today, Caroline concluded. \"Now I think Eddie will be pretty in brown.\""
+  },
+  "66": {
+   "sim": 0.755,
+   "chrf": 51.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The missing youth's obituary ended when the morning newspapers arrived. After a while, Domini got up and left the room. The Seaman, who was unusually silent, followed him."
+  },
+  "67": {
+   "sim": 0.955,
+   "chrf": 58.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"My friend,\" he said, \"I don't know if you've heard, but there was a strange disappearance from the hall last night.\""
+  },
+  "68": {
+   "sim": 0.885,
+   "chrf": 43.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Whose?\" asked Domini, pausing briefly to pick up a cigarette."
+  },
+  "69": {
+   "sim": 0.583,
+   "chrf": 46.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Our friend Miller or Wolf - Dr. Schmidt's messenger,\" Simon declared, \"has disappeared.\""
+  },
+  "70": {
+   "sim": 0.752,
+   "chrf": 31.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Missing?\" asked Domini again. \"I think he's wandering around somewhere.\""
+  },
+  "71": {
+   "sim": 0.715,
+   "chrf": 47.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It is your responsibility to investigate more carefully,\" Seaman replied. \"I can only tell you that I decided last night to interview him once again and understand his mysterious behaviour. I saw that your housekeeper's salon was locked. He is Mr. It turned out to be Belham's servant. He told me that he had gone in the car carrying the evening newspapers."
+  },
+  "72": {
+   "sim": 0.865,
+   "chrf": 58.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I will go and make some enquiries,\" Domini decided after a moment of confused thought."
+  },
+  "73": {
+   "sim": 0.713,
+   "chrf": 48.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I don't understand it. When there is something I don't understand, I feel uncomfortable, \"Seaman said. \"If you want,\" Simon agreed. \"This issue is bothering me.",
+   "old_ta": "\"நீங்கள் விரும்பினால்,\" என்று சீமன் ஒப்புக்கொண்டார். \"இந்த விவகாரம் எனக்கு குழப்பத்தை ஏற்படுத்துகிறது, ஏனெனில் எனக்கு அது புரியவில்லை. எனக்குப் புரியாத ஒரு விஷயம் இருக்கும்போது, நான் சங்கடமாக உணர்கிறேன்.\"",
+   "old_sim": 0.45,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "74": {
+   "sim": 0.748,
+   "chrf": 61.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Domini hid inside the cellars, spent half an hour with Rosamund, and saw nothing of his disturbed host until he went to the first tree. They were together for a moment after Dominy pointed to the stands."
+  },
+  "75": {
+   "sim": 0.44,
+   "chrf": 8.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Okay?\" asked Simon."
+  },
+  "76": {
+   "sim": 0.839,
+   "chrf": 51.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Friend,\" Domini declared, \"it is as if he has suddenly decided to go. A small apartment opening from the butler's room on the ground floor had a bed arranged for him - or it always would. He said nothing about leaving until he saw that Parkins was ready to go with the driver to the station. She then insisted on going with him and, upon learning that there was a train to Norwich, said good-night to them both. No message has been sent to you or me."
+  },
+  "77": {
+   "sim": 0.438,
+   "chrf": 73.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Simon was thoughtful."
+  },
+  "78": {
+   "sim": 0.764,
+   "chrf": 52.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"There is no doubt that his departure indicates some kind of mistrust that he had for us,\" he said. \"He has come to find something, and I think he has found it. Friend, I envy your silence. We live on the edge of a volcano, and you hunt quail."
+  },
+  "79": {
+   "sim": 0.592,
+   "chrf": 45.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Let's hunt a quail for a change,\" Dominy observed. A Frenchman with a faded fence went over the fence behind them and landed a short distance away. A mangled pile of feathers fell down. \"I think it's fine, I guess?\" he said, turning to his friend."
+  },
+  "80": {
+   "sim": 0.55,
+   "chrf": 30.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Wonderful!\" replied Simon, with a slight quip. I envy your courage."
+  },
+  "81": {
+   "sim": 0.858,
+   "chrf": 41.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I can't take this thing seriously,\" Dominy admitted. The man seemed very harmless to me."
+  },
+  "82": {
+   "sim": 0.73,
+   "chrf": 40.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"My concerns have been directed in the other direction as well,\" Seaman said."
+  },
+  "83": {
+   "sim": 0.686,
+   "chrf": 32.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Is there any other problem?\" asked Domini."
+  },
+  "84": {
+   "sim": 0.683,
+   "chrf": 62.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "When you return this afternoon, you will find that you have no other guests with you."
+  },
+  "85": {
+   "sim": 0.908,
+   "chrf": 56.5,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Princess?\" \"\""
+  },
+  "86": {
+   "sim": 0.904,
+   "chrf": 43.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Princess,\" agreed the Seaman. \"I was as good as I could be with her last night, but she was in a very strange mood. However, we will no longer have any worries about her. She has decided to take a sea voyage."
+  },
+  "87": {
+   "sim": 0.762,
+   "chrf": 33.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "88": {
+   "sim": 0.969,
+   "chrf": 66.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Africa!\""
+  },
+  "89": {
+   "sim": 0.72,
+   "chrf": 47.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Domini paused for a moment while inserting the bullets into his rifle. He turned slowly and looked at his companion's numb face."
+  },
+  "90": {
+   "sim": 0.661,
+   "chrf": 34.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Why should she go there?\" he asked."
+  },
+  "91": {
+   "sim": 0.855,
+   "chrf": 58.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I cannot tell you more than this why Johann Wolf was sent here to spy on our exact work,\" replied Seaman. \"I am very unhappy, my friend. The things I understand, no matter how threatening they are, I am not afraid of. Things I don't understand are stressing me out."
+  },
+  "92": {
+   "sim": 0.77,
+   "chrf": 44.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Domini laughed softly."
+  },
+  "93": {
+   "sim": 0.816,
+   "chrf": 56.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Come on,\" he said, \"there is nothing here that poses a serious threat to our position. The princess is angry, but she is unlikely to betray us. This wolf cannot make any adverse statement about us. We are doing our job well. Let our conscience comfort us."
+  },
+  "94": {
+   "sim": 0.677,
+   "chrf": 30.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"That's fine,\" replied Simon, \"but I'm uncomfortable. I don't want to stay here for long. It is not wise for you and I to have a close relationship."
+  },
+  "95": {
+   "sim": 0.91,
+   "chrf": 50.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, I suppose I can be trusted,\" said Dominie, \"even if I am left alone.\""
+  },
+  "96": {
+   "sim": 0.428,
+   "chrf": 27.8,
+   "ratio": 0.99,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"In all but the matter of the princess,\" Simon admitted, \"your conduct is most prudent.\""
+  },
+  "97": {
+   "sim": 0.893,
+   "chrf": 68.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Except for the princess,\" Domini repeated, irritated. \"Honestly, my friend, I cannot understand your point of view on this matter. You can't expect me to mix a secret honeymoon with my current commitments!"
+  },
+  "98": {
+   "sim": 0.738,
+   "chrf": 32.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"There certainly could have been a neutral way,\" Seaman insisted. You are very cunning in other things."
+  },
+  "99": {
+   "sim": 0.899,
+   "chrf": 47.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You don't know the princess,\" Domini murmured."
+  },
+  "100": {
+   "sim": 0.955,
+   "chrf": 70.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Rosamund joined them for lunch, bringing news of Stephanie's sudden departure, as well as notes and messages for everyone. Caroline looked at her host and frowned."
+  },
+  "101": {
+   "sim": 0.926,
+   "chrf": 60.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You're in trouble!\" she whispered in his ear. \"But I support you. I like Stephanie, but she's a very dangerous person."
+  },
+  "102": {
+   "sim": 0.746,
+   "chrf": 23.2,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"I doubt she is,\" Domini thought."
+  },
+  "103": {
+   "sim": 0.747,
+   "chrf": 49.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Caroline replied, \"I think that's how men have usually found her. She had a wonderful love affair that ended with, you know, her husband being killed in a duel and her boyfriend being thrown out of the country. Yet, she is not the kind of girl who can be content with a deported boyfriend. While she was here, I thought I had noticed clear signs that she was ready to change!"
+  },
+  "104": {
+   "sim": 0.832,
+   "chrf": 51.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I feel as if some curse has come upon my house party,\" said Domini, with a monotonous indifference. \"First Eddy, then Mr. Ludwig Miller, now Stephanie."
+  },
+  "105": {
+   "sim": 0.907,
+   "chrf": 35.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Finally, Mr. Who is Ludwig Miller? \"asked Caroline."
+  },
+  "106": {
+   "sim": 0.81,
+   "chrf": 46.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"He is a German with thick, white hair. He brought me messages from old friends in Africa. He came with a handgun and no luggage. It seems that the men in my house were angry because she had gone missing after lying on a bed last night!"
+  },
+  "107": {
+   "sim": 0.723,
+   "chrf": 41.1,
+   "ratio": 0.65,
+   "why": [],
+   "back": "With a plate?"
+  },
+  "108": {
+   "sim": 0.934,
+   "chrf": 58.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Nothing was missing. Parkins agonized for half an hour and counted everything. Mr. Ludwig seems to be one of those unsolved mysteries that make up a flawed world. \""
+  },
+  "109": {
+   "sim": 0.842,
+   "chrf": 52.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, we were happy,\" recalled Caroline. \"Tomorrow Henry and I are leaving, and I think the others will too. Overall, I must say that I am delighted with our visit."
+  },
+  "110": {
+   "sim": 0.671,
+   "chrf": 49.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"You are very kind,\" Domini murmured."
+  },
+  "111": {
+   "sim": 0.88,
+   "chrf": 54.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Perhaps I should have expected to see you a little more,\" she continued, deliberately, \"but there is a great deal to my disappointment. I think your wife might be worried about Everard. She is very sweet, and her manner is very attractive."
+  },
+  "112": {
+   "sim": 0.952,
+   "chrf": 57.6,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"I'm glad you think so,\" he said warmly."
+  },
+  "113": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.88,
+   "why": [],
+   "back": "She looked away from him."
+  },
+  "114": {
+   "sim": 0.914,
+   "chrf": 47.0,
+   "ratio": 1.68,
+   "why": [],
+   "back": "Everard, she sighed, \"I'm sure you love your wife.\""
+  },
+  "115": {
+   "sim": 0.863,
+   "chrf": 60.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When he answered his face had a strange, almost terrible composition - a certain fear, a certain desire, a certain almost despairing resignation. Even his voice, which is usually slow and measured, trembled with a sensation that surprised his companion."
+  },
+  "116": {
+   "sim": 0.857,
+   "chrf": 48.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I hope so,\" he murmured. \"I am scared of the feelings I have for her. It may bring another tragedy upon us."
+  },
+  "117": {
+   "sim": 0.885,
+   "chrf": 49.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Don't be silly!\" shouted Caroline. \"Now what can you suffer? You have recovered your balance. You are a strong, determined person, and you have the ability to defend anything as sweet and beautiful as Rosamund. Sad, indeed! Why don't you take her to Everard, in the south of France, and honeymoon once more? '"
+  },
+  "118": {
+   "sim": 0.328,
+   "chrf": 16.0,
+   "ratio": 1.52,
+   "why": [
+    "meaning"
+   ],
+   "back": "I cannot do it now."
+  },
+  "119": {
+   "sim": 0.711,
+   "chrf": 34.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "She looked at him curiously. Sometimes it seemed as if he didn't understand her."
+  },
+  "120": {
+   "sim": 0.85,
+   "chrf": 59.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Are you still concerned about that thankless affair?\" he asked."
+  },
+  "121": {
+   "sim": 0.867,
+   "chrf": 59.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He paused for a moment."
+  },
+  "122": {
+   "sim": 0.778,
+   "chrf": 45.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Behind our sufferings is yet a aftermath,\" he told her, \"a cloud that hangs over us.\" I will remove it in time - but other things may happen before then."
+  },
+  "123": {
+   "sim": 0.725,
+   "chrf": 41.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Everard, you're taking yourself too seriously,\" she said, looking at him with a puzzled face. \"If someone thinks there's a side to your life that's important, you've got to keep it a secret. Why is that little man Simon always with you? No one is threatening you, are they?"
+  },
+  "124": {
+   "sim": 0.507,
+   "chrf": 60.5,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Instead,\" he told her, \"Simon was the first founder of my fortune.\""
+  },
+  "125": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "She shrugged her shoulders."
+  },
+  "126": {
+   "sim": 0.868,
+   "chrf": 53.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I've made a little money on the stock market once or twice, but then I don't have to carry my broker in my pocket,\" he said."
+  },
+  "127": {
+   "sim": 0.916,
+   "chrf": 39.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Seaman is a good-hearted boy who likes his friends very much. He will be gone in a little while, and nothing will be known about him for a long time. \""
+  },
+  "128": {
+   "sim": 0.844,
+   "chrf": 58.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Are you going to run for Parliament on behalf of the Anglo-German Alliance?\" she concluded in a dry voice, as Henry began to wonder."
+  },
+  "129": {
+   "sim": 0.803,
+   "chrf": 41.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Dominie laughed when she saw Middleton's stern look near the door of the farmer's kitchen where they were having lunch. He stood up."
+  },
+  "130": {
+   "sim": 0.886,
+   "chrf": 61.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I had some thoughts about Parliament, he admitted, but Henry need not have worried."
+  }
+ }
+}

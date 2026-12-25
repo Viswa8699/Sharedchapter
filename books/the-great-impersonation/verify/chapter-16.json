@@ -1,0 +1,596 @@
+{
+ "chapter": 16,
+ "paras": 81,
+ "suspect_before": 5,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.16,
+ "mean_sim": 0.8,
+ "paras_detail": {
+  "1": {
+   "sim": 0.902,
+   "chrf": 60.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Even in the grand dining room of Domini Hall, its proud mahogany table stretched to its full capacity that evening. Along with the house party, including the recently appointed cabinet minister, the Honourable Gerald Watson, there were many guests from the neighbourhood - the Lord Lieutenant of the county and other prominent figures. Caroline, with the Lord Lieutenant on one side and Ternilof on the other, acted adequately but unenthusiastically as hostess. Her eyes did not long depart from the other end of the table, where Stephanie, in Domini's left hand, with her crown of finely decorated red-gold hair, splendid jewels, and gentle gait, appeared to be one of the beauties of the ancient Venetian court rather than a modern Hungarian princess. The conversation was mainly local, on topics of the day such as sports and relatives. It was only after the meal was over that Prabhu was able to start his favourite bubble."
+  },
+  "2": {
+   "sim": 0.892,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I hope Everard,\" he said, raising his voice slightly as he turned to his host, \"that you will be diligent in instilling the principles of national service in your tenants here.\""
+  },
+  "3": {
+   "sim": 0.585,
+   "chrf": 28.7,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Domini's response was a bit suspicious."
+  },
+  "4": {
+   "sim": 0.809,
+   "chrf": 45.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I'm afraid people in this area won't like the idea,\" he said. The purely agricultural areas are always a little more difficult."
+  },
+  "5": {
+   "sim": 0.655,
+   "chrf": 40.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"It is your duty as a landlord to change their perspective,\" the lord insisted. He added that \"there is little doubt that we shall soon have to go to war with Germany,\" as he looked up at Seaman, who was sitting on the other side of the table, in a mood to fight, with his nose above the glass.",
+   "old_ta": "\"ஒரு நில உரிமையாளராக அவர்களின் கண்ணோட்டத்தை மாற்றுவது உங்கள் கடமை,\" என்று பிரபு வலியுறுத்தினார். \"அதில் சிறிதும் சந்தேகமில்லை,\" என்று மேஜையின் மறுபக்கத்தில் அமர்ந்திருந்த சீமனை நோக்கி, தனது மூக்குக் கண்ணாடி மேல் பார்க்கும்போது அவர் ஆக்ரோஷமாக கூறினார், \"விரைவில் நாம் ஜெர்மனியுடன் போரில் ஈடுபட வேண்டியிருக்கும் - அதுவும் ஒரு அதிர்ச்சியூட்டும் வகையில், எந்தவிதமான தயார்நிலையும் இல்லாமல்.\"",
+   "old_sim": 0.533,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.735,
+   "chrf": 56.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Lady Madeley, the Lord Lieutenant's wife, seemed a little taken aback as she sat at his side. He may have been one of the only people who was unaware of the lord's weakness."
+  },
+  "7": {
+   "sim": 0.881,
+   "chrf": 42.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Do you really think so?\" she asked. Germans appear to be more civilized, more peaceful in their own lives, and more family-oriented."
+  },
+  "8": {
+   "sim": 0.882,
+   "chrf": 45.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The Duke nodded. Prince Ternilof looked down at the table to make sure it was inaudible."
+  },
+  "9": {
+   "sim": 0.902,
+   "chrf": 62.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"My dear mother Madeley,\" he declared, \"Germany is not governed like England. When war comes, people will have nothing to do about it. Many of them will be surprised, as will you, but they will fight anyway."
+  },
+  "10": {
+   "sim": 0.46,
+   "chrf": 49.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "Seeman, who had been keeping a very difficult silence for the past few moments, now accepted Prabhu's challenge."
+  },
+  "11": {
+   "sim": 0.821,
+   "chrf": 55.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Madam,\" said he, leaning across the table, \"the Lord is afraid of war with Germany, but I can assure you that it will never come.\" \"I have some knowledge, although I was born German and have citizenship in this country. I have as many friends in Berlin as I have in London. Recently I met our host while I was in Africa. Other than that, I spent most of my time shuttling between the two capitals. I am also the secretary of an association that promotes better understanding between the citizens of Germany and England."
+  },
+  "12": {
+   "sim": 0.747,
+   "chrf": 51.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Stupid!\" said the Lord. \"The Germans did not want a good understanding. They only want to deceive us and make us believe that they do."
+  },
+  "13": {
+   "sim": 0.343,
+   "chrf": 39.8,
+   "ratio": 1.44,
+   "why": [
+    "meaning"
+   ],
+   "back": "Simon looked a little hurt. However, he was firm in his decision."
+  },
+  "14": {
+   "sim": 0.562,
+   "chrf": 20.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"His opinion and mine have long been enemies in this respect,\" he noted."
+  },
+  "15": {
+   "sim": 0.602,
+   "chrf": 55.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"We are indeed,\" admitted the Lord. \"You may be an honest man, Mr. Simon, but you are very ignorant on this subject.",
+   "old_ta": "\"நாங்கள் உண்மையிலேயே,\" என்று பிரபு ஒப்புக்கொண்டார். \"நீங்கள் ஒரு நேர்மையான மனிதராக இருக்கலாம், திரு. சீமன், ஆனால் இந்த குறிப்பிட்ட தலைப்பில் நீங்கள் மிகவும் அறியாதவர்.\"",
+   "old_sim": 0.525,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.783,
+   "chrf": 60.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You two might be right in your ways,\" Domini interjected, in the manner of a familiar host making his usual effort to smooth over two widely divergent points of view. \"There is no doubt that Germany has a war team and a peace team of politicians who put economic progress first. Others are mixed with outright militarism. It is very difficult for us to strike a balance between the two in this country."
+  },
+  "17": {
+   "sim": 0.56,
+   "chrf": 33.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Seeman expressed his gratitude to his host."
+  },
+  "18": {
+   "sim": 0.836,
+   "chrf": 53.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"I have friends in the highest circles of Germany who continue to encourage my work here. The Kaiser himself has blessed my efforts to promote a better spirit in this country. You have to forgive me, Prabhu, you have been constantly making false and baseless comments about my country. This is the only obstacle to a better understanding between us."
+  },
+  "19": {
+   "sim": 0.61,
+   "chrf": 33.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I have my opinions,\" he said angrily, \"and they have become firm convictions. I will always display them to the best of my ability."
+  },
+  "20": {
+   "sim": 0.899,
+   "chrf": 48.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "With parts of this conversation now overheard, the ambassador leaned forward slightly in his place."
+  },
+  "21": {
+   "sim": 0.861,
+   "chrf": 54.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I speak first as an individual,\" he pleaded, \"and I express the well-read opinion that war between our two countries is tantamount to racial suicide, an inexplicable and abhorrent crime. Then I will remember what I represent here, and dare to add that in my diplomatic capacity, I come with a mandate for complete and willing peace. My job here is to make sure of that."
+  },
+  "22": {
+   "sim": 0.922,
+   "chrf": 78.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Caroline cast a warning glance at her husband."
+  },
+  "23": {
+   "sim": 0.574,
+   "chrf": 51.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"How good it is, my lord,\" said she, \"to speak so plainly.\" \"In his pursuit of entertainment, Prabhu sometimes forgets that a private dinner table is not a stage. I insist that we discuss matters of genuine interest."
+  },
+  "24": {
+   "sim": 0.528,
+   "chrf": 36.7,
+   "ratio": 1.02,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"There is nothing more important in the world,\" said Tooke, who was prepared to remain silent, however."
+  },
+  "25": {
+   "sim": 0.694,
+   "chrf": 27.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"We can talk about how our host knocked that tall quail down,\" the ambassador said."
+  },
+  "26": {
+   "sim": 0.717,
+   "chrf": 47.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Perhaps you will tell me how you English women have more freedom than our German wives enjoy,\" said Simon to the woman on his right."
+  },
+  "27": {
+   "sim": 0.927,
+   "chrf": 59.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Then,\" whispered Stephanie to her host, with a slight tremor in her voice, \"there is a surprise for you.\""
+  },
+  "28": {
+   "sim": 0.896,
+   "chrf": 56.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "After dinner, Domini's guests went to rest as per his wish. There were two bridge tables, Terniloff and the cabinet minister played billiards, and Seaman, to everyone's surprise, picked up the eerie music from the yellow keys of the old-fashioned grand piano in the saloon. Stephanie and her host slowly advanced through the hall and the movie theater. For a while their conversation was only with the items that Domini had brought to her friend's attention. As they walked away, not hearing any of the other guests, Stephanie's fingers clasped her friend's hand tightly."
+  },
+  "29": {
+   "sim": 0.876,
+   "chrf": 30.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I want to talk to you alone,\" she said, \"so that no one can hear.\""
+  },
+  "30": {
+   "sim": 0.812,
+   "chrf": 66.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Domini hesitated and looked back."
+  },
+  "31": {
+   "sim": 0.853,
+   "chrf": 55.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Your guests are doing a good job,\" she continued, a little impatient, \"and I'm one of them anyway. I want your attention. \""
+  },
+  "32": {
+   "sim": 0.917,
+   "chrf": 57.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Dominie opened the library door and turned on the two electric lights. She went near the large open fireplace, in which a tree was burning, looked into the shadows of the room, and again saw the face of her host."
+  },
+  "33": {
+   "sim": 0.861,
+   "chrf": 47.9,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Just a minute,\" she pleaded, \"and turn on all the lights. I want to make sure we are alone."
+  },
+  "34": {
+   "sim": 0.711,
+   "chrf": 34.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Domini did as she was told. The shelves in the far corner of the room were lit up with books. She shook her head."
+  },
+  "35": {
+   "sim": 0.767,
+   "chrf": 47.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Now take out all the others except this one,\" she said, \"and get me a wheelchair. No, I choose this sofa. Please sit by my side."
+  },
+  "36": {
+   "sim": 0.91,
+   "chrf": 51.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Is this going to be serious?\" he asked, a little confused."
+  },
+  "37": {
+   "sim": 0.896,
+   "chrf": 63.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Harsh, but wonderful,\" she murmured, raising her eyes to look at him. \"Will you listen to me, Leopold, please?\""
+  },
+  "38": {
+   "sim": 0.85,
+   "chrf": 54.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She was sitting half-coiled in a corner of the sofa, her head lightly on her long fingers, her brown eyes fixed on her companion. There was an intense yet gentle atmosphere around her. Domini's face seemed to have become even more hard-lined as she felt the allure of her eyes."
+  },
+  "39": {
+   "sim": 0.921,
+   "chrf": 57.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Leopold,\" she began, \"I left this country a few weeks ago. I thought you were an animal and was determined never to see you again. I thought I should expose you before I became a fraud and a cheat. Germany meant nothing to me, and patriotism without regard for human duties made me utterly insensitive. I thought I would never go home and return to London. My heart was broken, and I was very unhappy."
+  },
+  "40": {
+   "sim": 0.778,
+   "chrf": 44.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She stopped, but her friend showed no signs. However, as she stopped for a long time, the talk became necessary."
+  },
+  "41": {
+   "sim": 0.937,
+   "chrf": 56.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You speak, princess,\" he said quietly, \"to someone who is not here now. My name is no longer Leopold."
+  },
+  "42": {
+   "sim": 0.804,
+   "chrf": 57.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "She smiled at him with a mixture of curiosity and bitterness."
+  },
+  "43": {
+   "sim": 0.942,
+   "chrf": 49.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"My friend,\" she continued, \"I am afraid to think how much humanity you have lost in your new identity, except for your name. I was comfortable staying in Berlin for a few days, so I had to park myself in Potsdam. A big surprise was waiting for me. Wilhelm talked to me about you, but, alas! My heart is still hurting, but he helped me understand."
+  },
+  "44": {
+   "sim": 0.656,
+   "chrf": 40.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Is this a smart move?\" he asked, a little disappointed."
+  },
+  "45": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.73,
+   "why": [],
+   "back": "She ignored his words."
+  },
+  "46": {
+   "sim": 0.89,
+   "chrf": 51.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I was again shown favor at court,\" she continued. \"And I have to thank you for that. Wilhelm was very impressed with your recent visit and the way you have established yourself here. He also warmly praised your efforts in Africa, which seemed to be even more appreciated because you were sent there in exile. Leopold, have my feelings for you not changed? \"she asked, lowering her voice a bit."
+  },
+  "47": {
+   "sim": 0.792,
+   "chrf": 43.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Domini's face was unimpressed. He continued to reject the challenge of her eyes."
+  },
+  "48": {
+   "sim": 0.919,
+   "chrf": 57.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I told him the truth,\" she continued. \"I told how it all began, how it could be with me - until the end. We also talked about fighting. I told you what both of your assistants had told me - the twist of the wrist, Conrad's wild attack, how he had thrown himself on your sword. Wilhelm understands and forgives, and he has sent you this letter."
+  },
+  "49": {
+   "sim": 0.881,
+   "chrf": 64.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "She took a small grey envelope from her pocket. The envelope bore the emblem of the Imperial Hohenzollern. She gave it to him."
+  },
+  "50": {
+   "sim": 0.929,
+   "chrf": 65.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Leopold, she whispered, please read it."
+  },
+  "51": {
+   "sim": 0.885,
+   "chrf": 55.5,
+   "ratio": 0.85,
+   "why": [],
+   "back": "He reluctantly accepted the letter, but shook his head."
+  },
+  "52": {
+   "sim": 0.573,
+   "chrf": 25.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Read the uppercase,\" he said."
+  },
+  "53": {
+   "sim": 0.893,
+   "chrf": 53.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He listened to what she said. It was addressed to Sir Everard Dominy, Baronet in a strange, irregular handwriting. He reluctantly broke the seal and took the letter. It was written about two weeks ago. It had no beginning or end; the thick note was only two sentences scrawled on it:"
+  },
+  "54": {
+   "sim": 0.778,
+   "chrf": 61.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "It is my desire to extend your hand to Princess Stephanie of Idarström. Your marriage will be blessed by the Church and approved by my court."
+  },
+  "55": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Wilhelm."
+  },
+  "56": {
+   "sim": 0.725,
+   "chrf": 22.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Domini sat quietly, like a man. She looked at him."
+  },
+  "57": {
+   "sim": 0.9,
+   "chrf": 53.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Haven't you fallen to your knees yet?\" she asked, with a thin but slightly disgusted sneer. \"Have you lost your love for me, Leopold? How much you have changed, and in what ways. Is the love gone?"
+  },
+  "58": {
+   "sim": 0.898,
+   "chrf": 57.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "His own voice sounded harsh and unnatural to him, and his words had the unkind cruelty of a clown."
+  },
+  "59": {
+   "sim": 0.888,
+   "chrf": 54.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"This is not practical,\" he declared. \"Think about that! I am here as I was called. I'll have to stay like this for a few more months. Everard Dominy, an Englishman, is the owner of this house, and Lady Dominy's husband. \""
+  },
+  "60": {
+   "sim": 0.786,
+   "chrf": 40.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Where is your famous wife?\" asked Stephanie angrily."
+  },
+  "61": {
+   "sim": 0.932,
+   "chrf": 53.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"She's been in the nursing home for the last few months and she's almost recovered. She cannot stay there for long, \"he replied."
+  },
+  "62": {
+   "sim": 0.649,
+   "chrf": 43.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "You have to insist that she do it."
+  },
+  "63": {
+   "sim": 0.697,
+   "chrf": 48.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I beg you to consider the doubts which such a course of action would raise,\" appealed Domini, \"and could you explain to me how I can take advantage of this decree, when, according to the belief of all, another wife is living?\""
+  },
+  "64": {
+   "sim": 0.746,
+   "chrf": 53.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She looked at him in surprise."
+  },
+  "65": {
+   "sim": 0.791,
+   "chrf": 38.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Are you having problems? You look like the cold Englishman sitting there, you have tears on my hand now, your lips - \""
+  },
+  "66": {
+   "sim": 0.731,
+   "chrf": 45.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"You are talking about a dead man,\" Domini interrupted, \"who will remain dead until great events bring him back to life. Until then, your lover should keep quiet."
+  },
+  "67": {
+   "sim": 0.903,
+   "chrf": 41.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Then her anger boiled over. She frowned, became emotional, pulled his face to hers, and the next second, held his hand tight, as if to strike him. She broke down in a storm of tears."
+  },
+  "68": {
+   "sim": 0.932,
+   "chrf": 54.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Not so hard - not so hard, Leopold!\" she pleaded. \"Oh! Yours is a big job, and you have to finish it to the end, but we have his permission - we can find a way - we can get married in secret. At least your lips - your hands! My heart is starving, Leopold."
+  },
+  "69": {
+   "sim": 0.889,
+   "chrf": 62.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "He stood up. Her arms were still wrapped around his neck, her lips were hungry for his kisses, and her eyes were shining into his."
+  },
+  "70": {
+   "sim": 0.777,
+   "chrf": 38.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Stephanie, have mercy on me,\" he pleaded. \"There is shame in even a kiss until our time comes. Wait until the day comes when you find out."
+  },
+  "71": {
+   "sim": 0.785,
+   "chrf": 35.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She put out her hands and shivered a little. Her wounded eyes stared at him in amazement."
+  },
+  "72": {
+   "sim": 0.874,
+   "chrf": 52.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Leopold,\" she said, stammering, \"what has made you like this?\" What has sucked all the passion out of you? You are a different person. I see you. \""
+  },
+  "73": {
+   "sim": 0.789,
+   "chrf": 41.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She grabbed him by the shoulders and pulled him down to the light and stood looking at his face. A large tree in the fireplace exploded and made a noise. A soft voice and a laugh came from outside the closed door. Her breathing was not smooth and her eyes tried to break the mask on his face."
+  },
+  "74": {
+   "sim": 0.907,
+   "chrf": 56.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Did you learn to take care of someone else?\" she murmured. \"There are no women in Africa. Rosamund Domini, your famous wife, so to speak. They say she is beautiful, that you have been kind to her, that her health has improved since you arrived, and that she loves you very much. You won't dare. \""
+  },
+  "75": {
+   "sim": 0.98,
+   "chrf": 74.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"No,\" he interrupted, \"I should not dare.\""
+  },
+  "76": {
+   "sim": 0.861,
+   "chrf": 48.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"What are you looking at?\" she asked. \"Tell me?"
+  },
+  "77": {
+   "sim": 0.627,
+   "chrf": 50.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Her eyes followed the shadowy figure leaving the room. He looked again at the thin, virgin figure. The pleading irises had a love-seeking glow, quivering lips, a sweet plea for protection from the frightened child, to the strong man. He felt the grip of those soft fingers on him, the sweetness of those wonderful emotions that had been brutally and grudgingly crushed for years. The woman's interest in his side suddenly seemed dull and false, and her lips seemed to be searching for something terrible for him. His back was to the door, and it was her angry cry that first made him realize that there was a welcome intruder. When he turned around, Seeman was standing at the doorway - Seeman, the angel of redemption for him."
+  },
+  "78": {
+   "sim": 0.884,
+   "chrf": 51.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I'm really sorry, Everard, sir,\" said the newcomer, his round, good-humoured face showing genuine concern. \"Something happened that you should have known about immediately. Can you spare me a minute?"
+  },
+  "79": {
+   "sim": 0.671,
+   "chrf": 38.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The queen passed them without greeting or looking back. She had the appearance and majesty of a disgraced queen. As Seeman respectfully moved to one side, a look of concern came over his face."
+  },
+  "80": {
+   "sim": 0.691,
+   "chrf": 34.8,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"What happened?\" asked Domini."
+  },
+  "81": {
+   "sim": 0.889,
+   "chrf": 55.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Lady Dominie is back,\" was the quiet reply."
+  }
+ }
+}
