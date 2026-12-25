@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **சரதுஷ்டிரன் இவ்வாறு கூறினான்** (thus-spake-zarathustra) published: 3472 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **அரேபிய இரவுகள்** (arabian-nights) published: 1820 paragraphs, 4 still suspect
 - ✅ **இரண்டாவது காட்டுப் புத்தகம்** (the-second-jungle-book) published: 1044 paragraphs, 27 still suspect
 - ⏸️ **புத்தரின் நற்செய்தி** (the-gospel-of-buddha) held back: chapter 16: words repeated: "உண்மையிலே, இன்பம், இன்பம், இன்பம், இன்ப…; chapter 26: words repeated: "சமணர்களே, பிறக்காத, தோன்றாத, உருவாக்கப்…

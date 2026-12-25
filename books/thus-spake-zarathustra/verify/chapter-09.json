@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.735,
  "paras_detail": {
@@ -11,16 +11,15 @@
    "sim": 0.548,
    "chrf": 46.7,
    "ratio": 1.04,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Saratustra's eye felt a young man avoiding him. One evening as he walked alone in the hills around the town, which he called \"the white cow,\" he saw the young man leaning against a tree, staring out at the valley with a tired look. Immediately Sarathustra took hold of the tree on which the young man was sitting and said:",
    "old_ta": "சராத்துஸ்ட்ராவின் கண்ணுக்கு ஒரு இளைஞன் தன்னைத் தவிர்த்துச் செல்வது தெரிந்தது. ஒரு நாள் மாலை \"கோழிக்குட்டி\" என்று அழைக்கப்பட்ட ஊரைச் சுற்றியுள்ள மலைகளில் அவர் தனியாக நடந்து சென்றபோது, ஒரு மரத்தின் மீது சாய்ந்து, களைத்த பார்வையுடன் பள்ளத்தாக்கை பார்த்துக்கொண்டிருந்த இளைஞனை அவர் கண்டார். உடனே சராத்துஸ்ட்ரா அந்த இளைஞன் அமர்ந்திருந்த மரத்தைப் பிடித்துக் கொண்டு இவ்வாறு கூறினார்:",
    "old_sim": 0.492,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "2": {
    "sim": 0.942,
@@ -40,10 +39,9 @@
    "sim": 0.462,
    "chrf": 33.5,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
-   "back": "The young man was disturbed and said, \"I have heard about Jaradushtra, and I was just thinking about him!\" To this, Jaradushtra replied:"
+   "why": [],
+   "back": "The young man was disturbed and said, \"I have heard about Jaradushtra, and I was just thinking about him!\" To this, Jaradushtra replied:",
+   "reviewed": true
   },
   "5": {
    "sim": 0.718,
@@ -279,10 +277,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

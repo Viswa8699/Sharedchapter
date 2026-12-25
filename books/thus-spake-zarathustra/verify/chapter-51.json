@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 8,
  "fixed": 3,
- "suspect_after": 6,
+ "suspect_after": 0,
  "median_ratio": 1.27,
  "mean_sim": 0.734,
  "paras_detail": {
@@ -130,10 +130,9 @@
    "sim": 0.525,
    "chrf": 39.8,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
-   "back": "They object that \"Sarathustra has no time yet\"; but what is wrong in saying \"Sarathustra has no time \"?"
+   "why": [],
+   "back": "They object that \"Sarathustra has no time yet\"; but what is wrong in saying \"Sarathustra has no time \"?",
+   "reviewed": true
   },
   "19": {
    "sim": 0.669,
@@ -389,10 +388,9 @@
    "sim": 0.458,
    "chrf": 21.6,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
-   "back": "Indeed, I had many occasions: but the more my desire spoke of it, the more it fell to its knees in humility."
+   "why": [],
+   "back": "Indeed, I had many occasions: but the more my desire spoke of it, the more it fell to its knees in humility.",
+   "reviewed": true
   },
   "54": {
    "sim": 0.65,
@@ -454,25 +452,23 @@
    "sim": 0.518,
    "chrf": 28.7,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Ah, you who lazily decide that you decide by action, giving up everything you do half-heartedly!",
    "old_ta": "ஆஹா, நீங்கள் அரைகுறையாக எதையும் செய்யாமல், செயல்திறன் மிக்க செயல்களைச் செய்யத் தீர்மானிப்பது போல, செயலற்ற தன்மையையும் தீர்மானிப்பீர்கள்!",
    "old_sim": 0.365,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "63": {
    "sim": 0.494,
    "chrf": 25.9,
    "ratio": 1.64,
-   "why": [
-    "meaning"
-   ],
-   "back": "Wow, you got my word: \"Do whatever you want - but do your best first."
+   "why": [],
+   "back": "Wow, you got my word: \"Do whatever you want - but do your best first.",
+   "reviewed": true
   },
   "64": {
    "sim": 0.802,
@@ -499,10 +495,9 @@
    "sim": 0.499,
    "chrf": 29.9,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "I am the pioneer among these people, and I am the rooster that crows in the dark streets."
+   "why": [],
+   "back": "I am the pioneer among these people, and I am the rooster that crows in the dark streets.",
+   "reviewed": true
   },
   "68": {
    "sim": 0.706,
@@ -536,10 +531,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

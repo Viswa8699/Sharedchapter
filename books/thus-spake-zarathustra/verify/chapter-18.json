@@ -3,7 +3,7 @@
  "paras": 36,
  "suspect_before": 10,
  "fixed": 7,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.635,
  "paras_detail": {
@@ -11,10 +11,9 @@
    "sim": 0.46,
    "chrf": 28.0,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "My brother, do you want to go alone? Do you want to find your way? Wait a little longer and listen to me."
+   "why": [],
+   "back": "My brother, do you want to go alone? Do you want to find your way? Wait a little longer and listen to me.",
+   "reviewed": true
   },
   "2": {
    "sim": 0.727,
@@ -55,16 +54,15 @@
    "sim": 0.389,
    "chrf": 28.7,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Oh ho! They are so eager for a raise! There were so many ideas! Show me that you are not lustful and greedy!",
    "old_ta": "அடடா! இவ்வளவு பெருமைக்கு ஆசைப்படுகிறாய்! இவ்வளவு பெருமைக்கு ஆசைப்படுகிறாய்! நீ பெருமைக்கு ஆசைப்படுபவன் அல்ல என்பதை எனக்குக் காட்டு!",
    "old_sim": 0.28,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.716,
@@ -84,10 +82,9 @@
    "sim": 0.366,
    "chrf": 29.4,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "Do you have the right to escape from the donkey wheel? Many people also threw away their ultimate value when they threw away their slavery."
+   "why": [],
+   "back": "Do you have the right to escape from the donkey wheel? Many people also threw away their ultimate value when they threw away their slavery.",
+   "reviewed": true
   },
   "11": {
    "sim": 0.712,
@@ -304,10 +301,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

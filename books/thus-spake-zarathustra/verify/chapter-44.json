@@ -3,7 +3,7 @@
  "paras": 42,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.737,
  "paras_detail": {
@@ -25,10 +25,9 @@
    "sim": 0.322,
    "chrf": 36.5,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "Ah, friends, do you feel my desire for duality?"
+   "why": [],
+   "back": "Ah, friends, do you feel my desire for duality?",
+   "reviewed": true
   },
   "4": {
    "sim": 0.705,
@@ -312,10 +311,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

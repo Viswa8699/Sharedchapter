@@ -3,7 +3,7 @@
  "paras": 35,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.767,
  "paras_detail": {
@@ -88,10 +88,9 @@
    "sim": 0.442,
    "chrf": 19.8,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "Good girls! Don't fight each other! And (I say so) about you, wretched one."
+   "why": [],
+   "back": "Good girls! Don't fight each other! And (I say so) about you, wretched one.",
+   "reviewed": true
   },
   "13": {
    "sim": 0.773,
@@ -251,10 +250,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

@@ -3,7 +3,7 @@
  "paras": 47,
  "suspect_before": 3,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.747,
  "paras_detail": {
@@ -88,16 +88,15 @@
    "sim": 0.529,
    "chrf": 31.0,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "It must not be suffocating in this tragic situation! It will be a light to faraway worlds and a light to faraway nights!",
    "old_ta": "இந்தத் துயரமான காலத்தில் அது மூச்சுத் திணறாமல் இருக்கட்டும்! தொலைதூர உலகங்களுக்கும், தொலைதூர இரவுகளுக்கும் அது ஒளியாக இருக்கட்டும்!",
    "old_sim": 0.479,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "13": {
    "sim": 0.921,

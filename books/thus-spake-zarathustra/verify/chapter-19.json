@@ -3,7 +3,7 @@
  "paras": 34,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.763,
  "paras_detail": {
@@ -73,10 +73,9 @@
    "sim": 0.446,
    "chrf": 32.0,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "I was helpful to the old man and spoke to him as follows:"
+   "why": [],
+   "back": "I was helpful to the old man and spoke to him as follows:",
+   "reviewed": true
   },
   "10": {
    "sim": 0.838,
@@ -250,10 +249,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

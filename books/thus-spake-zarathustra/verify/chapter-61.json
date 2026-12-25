@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 5,
  "fixed": 2,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.713,
  "paras_detail": {
@@ -25,16 +25,15 @@
    "sim": 0.543,
    "chrf": 38.5,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"When I'm playing, do you throw a glance, a laugh, a question, a meltdown, a thrown-out glance?\"",
    "old_ta": "\"நான் ஆடிக்கொண்டிருக்கும் போது, நீ ஒரு முறை பார்த்து, சிரித்து, கேள்வி கேட்டு, உருகும் விதத்தில் ஒரு முறை பார்த்துவிடு:",
    "old_sim": 0.447,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "4": {
    "sim": 0.673,
@@ -54,10 +53,9 @@
    "sim": 0.547,
    "chrf": 16.7,
    "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I leaped at you, and you escaped from my grasp; and you came at me, shaking your hair as you ran!\""
+   "why": [],
+   "back": "\"I leaped at you, and you escaped from my grasp; and you came at me, shaking your hair as you ran!\"",
+   "reviewed": true
   },
   "7": {
    "sim": 0.656,
@@ -104,10 +102,9 @@
    "sim": 0.471,
    "chrf": 19.1,
    "ratio": 1.9,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Now why do you come to me, you great woman and a brave woman? Now you are running away after cheating me; you are a sweet game, but it irritates me!"
+   "why": [],
+   "back": "\"Now why do you come to me, you great woman and a brave woman? Now you are running away after cheating me; you are a sweet game, but it irritates me!",
+   "reviewed": true
   },
   "13": {
    "sim": 0.804,
@@ -302,10 +299,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   },
   "41": {
    "sim": 0.878,

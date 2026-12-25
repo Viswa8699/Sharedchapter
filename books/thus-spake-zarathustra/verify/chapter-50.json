@@ -3,7 +3,7 @@
  "paras": 38,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.738,
  "paras_detail": {
@@ -255,10 +255,9 @@
    "sim": 0.517,
    "chrf": 22.5,
    "ratio": 1.24,
-   "why": [
-    "meaning"
-   ],
-   "back": "Or are you ashamed of us? - Now - you mean that the day has come, so I should go and be quiet?"
+   "why": [],
+   "back": "Or are you ashamed of us? - Now - you mean that the day has come, so I should go and be quiet?",
+   "reviewed": true
   },
   "36": {
    "sim": 0.651,
@@ -278,10 +277,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

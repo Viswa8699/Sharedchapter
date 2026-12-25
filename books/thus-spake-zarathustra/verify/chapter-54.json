@@ -3,7 +3,7 @@
  "paras": 47,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.764,
  "paras_detail": {
@@ -332,10 +332,9 @@
    "sim": 0.54,
    "chrf": 21.5,
    "ratio": 0.71,
-   "why": [
-    "meaning"
-   ],
-   "back": "Let the one who has ears hear."
+   "why": [],
+   "back": "Let the one who has ears hear.",
+   "reviewed": true
   },
   "47": {
    "sim": 0.626,

@@ -3,7 +3,7 @@
  "paras": 29,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.7,
  "paras_detail": {
@@ -18,16 +18,15 @@
    "sim": 0.52,
    "chrf": 27.5,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "You are young and want a baby and a wedding. But I ask you: Do you have the right to want a child?",
    "old_ta": "நீ இளமையாக இருக்கிறாய், குழந்தை மற்றும் திருமணத்தை விரும்புகிறாய். ஆனால் நான் உன்னைக் கேட்கிறேன்: குழந்தை பெற உனக்கு உரிமை இருக்கிறதா?",
    "old_sim": 0.463,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "3": {
    "sim": 0.617,
@@ -67,10 +66,9 @@
    "sim": 0.474,
    "chrf": 29.6,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "You need to nurture yourself not only going forward but also upwards, and the wedding garden will help you with that!"
+   "why": [],
+   "back": "You need to nurture yourself not only going forward but also upwards, and the wedding garden will help you with that!",
+   "reviewed": true
   },
   "8": {
    "sim": 0.561,
@@ -229,10 +227,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

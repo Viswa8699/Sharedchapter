@@ -3,7 +3,7 @@
  "paras": 42,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.75,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.471,
    "chrf": 40.0,
    "ratio": 1.36,
-   "why": [
-    "meaning"
-   ],
-   "back": "Because of that, the noble man orders himself not to be ashamed: he orders himself not to be ashamed in the presence of all those who suffer."
+   "why": [],
+   "back": "Because of that, the noble man orders himself not to be ashamed: he orders himself not to be ashamed in the presence of all those who suffer.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.655,
@@ -167,16 +166,15 @@
    "sim": 0.523,
    "chrf": 24.1,
    "ratio": 0.87,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "A blistering, evil act: it rots, irritates, and explodes, and speaks politely.",
    "old_ta": "கொப்புளம் போல தீய செயல்: அது அரித்து எரிச்சலூட்டி வெடித்து, கண்ணியமாகப் பேசுகிறது.",
    "old_sim": 0.451,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "24": {
    "sim": 0.714,
@@ -308,10 +306,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

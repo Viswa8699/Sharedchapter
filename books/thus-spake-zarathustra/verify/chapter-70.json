@@ -3,7 +3,7 @@
  "paras": 52,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.746,
  "paras_detail": {
@@ -374,10 +374,9 @@
    "sim": 0.493,
    "chrf": 40.7,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I love big fans. Man is something that must pass."
+   "why": [],
+   "back": "\"I love big fans. Man is something that must pass.",
+   "reviewed": true
   }
  }
 }

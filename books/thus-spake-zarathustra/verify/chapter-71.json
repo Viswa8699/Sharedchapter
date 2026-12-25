@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.712,
  "paras_detail": {
@@ -192,10 +192,9 @@
    "sim": 0.529,
    "chrf": 40.7,
    "ratio": 1.62,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"These people, these blonde, false people, whose fathers were thieves, or robbers, or ragpickers, and whose wives were amiable, and lustful, and forgetful; for they were not far from all the prostitutes.\""
+   "why": [],
+   "back": "\"These people, these blonde, false people, whose fathers were thieves, or robbers, or ragpickers, and whose wives were amiable, and lustful, and forgetful; for they were not far from all the prostitutes.\"",
+   "reviewed": true
   },
   "27": {
    "sim": 0.604,
@@ -284,16 +283,15 @@
    "sim": 0.435,
    "chrf": 31.8,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"But now, say goodbye to your cows immediately, you stranger! Dear! Even if it's hard for you, because they are your closest friends and mentors!",
    "old_ta": "\"ஆனால், இப்போது, உன்னுடைய பசுக்களிடமிருந்து உடனடியாக விடைபெறு! அந்நியனே! அன்பானவனே! உனக்கு கடினமாக இருந்தாலும் கூட. ஏனெனில், அவை உன்னுடைய நெருங்கிய நண்பர்கள் மற்றும் ஆசிரியர்கள்!\"",
    "old_sim": 0.34,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "39": {
    "sim": 0.742,

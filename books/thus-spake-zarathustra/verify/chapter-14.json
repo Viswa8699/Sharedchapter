@@ -3,7 +3,7 @@
  "paras": 21,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.729,
  "paras_detail": {
@@ -137,10 +137,9 @@
    "sim": 0.403,
    "chrf": 30.6,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Isn't it a matter of shame? But stupidity has come to us, and we are not coming to it."
+   "why": [],
+   "back": "\"Isn't it a matter of shame? But stupidity has come to us, and we are not coming to it.",
+   "reviewed": true
   },
   "20": {
    "sim": 0.71,
@@ -153,10 +152,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

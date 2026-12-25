@@ -3,7 +3,7 @@
  "paras": 19,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.721,
  "paras_detail": {
@@ -18,16 +18,15 @@
    "sim": 0.523,
    "chrf": 42.0,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Once when Sharadushtra told this to his disciples, they asked him, \"Sharadushtra, what is the justice of your story?\" To this, Saradushtra replied:",
    "old_ta": "ஒருமுறை ஜரதுஷ்டிரர் இதைத் தனது சீடர்களிடம் கூறியபோது அவர்கள் அவரிடம், “ஜரதுஷ்டிரா, உமது கதையின் நீதி என்ன?” என்று கேட்டனர். அதற்கு ஜரதுஷ்டிரர் இவ்வாறு பதிலளித்தார்:",
    "old_sim": 0.451,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "3": {
    "sim": 0.89,
@@ -130,10 +129,9 @@
    "sim": 0.419,
    "chrf": 38.1,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "Finally, my brothers, do not harm any saint. How can a saint forget! How could he answer?"
+   "why": [],
+   "back": "Finally, my brothers, do not harm any saint. How can a saint forget! How could he answer?",
+   "reviewed": true
   },
   "17": {
    "sim": 0.877,
@@ -159,10 +157,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

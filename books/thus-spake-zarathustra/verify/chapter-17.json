@@ -3,7 +3,7 @@
  "paras": 21,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.715,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.541,
    "chrf": 40.6,
    "ratio": 1.04,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "If you can't stand it with your closest ones or even neighbors, you may have to make your friend and his perfect heart out of yourself.",
    "old_ta": "உங்களுக்கு நெருக்கமானவர்கள் அல்லது அண்டை வீட்டாரோடு கூட உங்களால் அதைத் தாங்க முடியவில்லையென்றால், உங்கள் நண்பனையும் அவரது நிறைவான இதயத்தையும் உங்களிலிருந்தே உருவாக்க வேண்டும்.",
    "old_sim": 0.474,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "9": {
    "sim": 0.857,
@@ -166,10 +165,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

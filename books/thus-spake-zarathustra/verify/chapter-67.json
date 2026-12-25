@@ -3,7 +3,7 @@
  "paras": 35,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.69,
  "paras_detail": {
@@ -158,10 +158,9 @@
    "sim": 0.449,
    "chrf": 32.2,
    "ratio": 1.24,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Then you are probably well acquainted with the parasite, and are you investigating the basis of the parasite?\" asked Zarathushtra."
+   "why": [],
+   "back": "\"Then you are probably well acquainted with the parasite, and are you investigating the basis of the parasite?\" asked Zarathushtra.",
+   "reviewed": true
   },
   "23": {
    "sim": 0.687,
@@ -251,10 +250,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

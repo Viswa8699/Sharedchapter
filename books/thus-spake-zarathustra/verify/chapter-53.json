@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.709,
  "paras_detail": {
@@ -179,25 +179,23 @@
    "sim": 0.523,
    "chrf": 37.2,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "However, here, Jaradushtra interrupted the fool's speech and gagged him."
+   "why": [],
+   "back": "However, here, Jaradushtra interrupted the fool's speech and gagged him.",
+   "reviewed": true
   },
   "26": {
    "sim": 0.549,
    "chrf": 41.2,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Stop this immediately! \"\" \"Sharadushtra said,'Your speech and your caste have long disgusted me!\"",
    "old_ta": "உடனே இதை நிறுத்துங்கள்! என்று ஜராதுஷ்ட்ரா கூறினார், நீண்ட காலமாக உங்கள் பேச்சும் உங்கள் இனமும் என்னை வெறுப்படையச் செய்தன!",
    "old_sim": 0.488,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "27": {
    "sim": 0.764,
@@ -245,10 +243,9 @@
    "sim": 0.315,
    "chrf": 27.0,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
-   "back": "What attracted you in the first place? No one praised you enough: so you sat by this filth, and that gave you cause for much consternation."
+   "why": [],
+   "back": "What attracted you in the first place? No one praised you enough: so you sat by this filth, and that gave you cause for much consternation.",
+   "reviewed": true
   },
   "34": {
    "sim": 0.562,
@@ -302,16 +299,15 @@
    "sim": 0.511,
    "chrf": 44.0,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "However, you fool, during the separation I give you this advice: Where one can no longer love, one must pass!",
    "old_ta": "எனினும், முட்டாளே, நான் உனக்கு ஒரு அறிவுரையை வழங்குகிறேன்: யாரால் இனி ஒருவரை நேசிக்க முடியவில்லையோ, அவர் அந்த இடத்தை விட்டு விலகிச் செல்ல வேண்டும்!",
    "old_sim": 0.393,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "41": {
    "sim": 0.79,

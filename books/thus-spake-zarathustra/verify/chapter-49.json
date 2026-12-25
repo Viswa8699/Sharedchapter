@@ -3,7 +3,7 @@
  "paras": 39,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.738,
  "paras_detail": {
@@ -262,34 +262,31 @@
    "sim": 0.451,
    "chrf": 34.1,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Go away, it's a happy time! I have a special joy with you! I stand here ready for my severe pain: - You have come at the wrong time!"
+   "why": [],
+   "back": "Go away, it's a happy time! I have a special joy with you! I stand here ready for my severe pain: - You have come at the wrong time!",
+   "reviewed": true
   },
   "37": {
    "sim": 0.539,
    "chrf": 32.2,
    "ratio": 1.05,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Go ahead, it's a good time! I'd rather stay there with my kids! Hurry up and bless them with my joy before the end!",
    "old_ta": "போய்விடு, அந்த ஆனந்தமான நேரமே! அதற்குப் பதிலாக அங்கே தங்குங்கள் - என் குழந்தைகளுடன்! விரைந்து வாருங்கள்! அந்திக்கு முன் என் மகிழ்ச்சியால் அவர்களை ஆசீர்வதியுங்கள்!",
    "old_sim": 0.451,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "38": {
    "sim": 0.478,
    "chrf": 30.9,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "There, evening is approaching: the sun is setting. Here's my joy!"
+   "why": [],
+   "back": "There, evening is approaching: the sun is setting. Here's my joy!",
+   "reviewed": true
   },
   "39": {
    "sim": 0.838,

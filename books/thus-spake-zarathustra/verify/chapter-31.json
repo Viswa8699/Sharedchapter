@@ -3,7 +3,7 @@
  "paras": 39,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.738,
  "paras_detail": {
@@ -144,16 +144,15 @@
    "sim": 0.426,
    "chrf": 24.7,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I didn't see them. But they are serviceable and hard working when they shine in the golden armour.",
    "old_ta": "நான் அவர்களைக் கண்டுகொள்ளாமல் இருக்கவில்லை. ஆனால் அவர்கள் சேவை செய்பவர்களாகவே இருக்கிறார்கள். அவர்கள் தங்கக் கவசத்தில் ஜொலித்தாலும் அவர்கள் கவசமிட்டவர்களாகவே இருக்கிறார்கள்.",
    "old_sim": 0.312,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "21": {
    "sim": 0.819,
@@ -285,10 +284,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

@@ -3,7 +3,7 @@
  "paras": 35,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.74,
  "paras_detail": {
@@ -81,10 +81,9 @@
    "sim": 0.466,
    "chrf": 52.7,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "But I asked once, and was choked by my question: What? Is a team necessary for survival?"
+   "why": [],
+   "back": "But I asked once, and was choked by my question: What? Is a team necessary for survival?",
+   "reviewed": true
   },
   "12": {
    "sim": 0.7,

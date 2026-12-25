@@ -3,7 +3,7 @@
  "paras": 34,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.761,
  "paras_detail": {
@@ -81,10 +81,9 @@
    "sim": 0.547,
    "chrf": 25.1,
    "ratio": 1.34,
-   "why": [
-    "meaning"
-   ],
-   "back": "Too many people are born: because too many people are born with this condition!"
+   "why": [],
+   "back": "Too many people are born: because too many people are born with this condition!",
+   "reviewed": true
   },
   "12": {
    "sim": 0.776,
@@ -256,10 +255,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

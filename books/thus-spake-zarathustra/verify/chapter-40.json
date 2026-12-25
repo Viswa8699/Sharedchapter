@@ -3,7 +3,7 @@
  "paras": 46,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.769,
  "paras_detail": {
@@ -193,16 +193,15 @@
    "sim": 0.498,
    "chrf": 37.0,
    "ratio": 1.05,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I am today and so far, he said; but I have something for tomorrow, the day after, and the day after.",
    "old_ta": "நான் இன்று மற்றும் இதுவரை உள்ளவன் என்று அவர் கூறினார், ஆனால் என்னிடம் நாளை, மறுநாள் மற்றும் அதற்குப் பிறகும் உள்ளவன் என்று ஏதோ இருக்கிறது.",
    "old_sim": 0.439,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "28": {
    "sim": 0.834,
@@ -243,10 +242,9 @@
    "sim": 0.5,
    "chrf": 42.6,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "They want to prove themselves as peacemakers, but they are mediators, mixers, and half-and-half, filthy, to me!"
+   "why": [],
+   "back": "They want to prove themselves as peacemakers, but they are mediators, mixers, and half-and-half, filthy, to me!",
+   "reviewed": true
   },
   "34": {
    "sim": 0.884,
@@ -287,10 +285,9 @@
    "sim": 0.511,
    "chrf": 29.3,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "The buffalo carries its soul near the sand and looks indifferently, it is very close to the bush, but very close to the marsh."
+   "why": [],
+   "back": "The buffalo carries its soul near the sand and looks indifferently, it is very close to the bush, but very close to the marsh.",
+   "reviewed": true
   },
   "40": {
    "sim": 0.799,
@@ -338,10 +335,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

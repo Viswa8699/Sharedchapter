@@ -3,7 +3,7 @@
  "paras": 40,
  "suspect_before": 5,
  "fixed": 4,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.681,
  "paras_detail": {
@@ -136,16 +136,15 @@
    "sim": 0.549,
    "chrf": 44.4,
    "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Run away into your own space! You have lived very closely with children and the unfortunate. Run away from their invisible vengeance! You have nothing but revenge.",
    "old_ta": "உன் தனிமைக்குள் ஓடிவிடு! சிறுவர்களிடமும் பரிதாபத்திற்குரியவர்களிடமும் நீ மிகவும் நெருக்கமாக வாழ்ந்தாய். அவர்களின் கண்ணுக்குத் தெரியாத பழிவாங்கும் உணர்வுகளிலிருந்து ஓடிவிடு! அவர்களுக்கு உன்னிடம் பழிவாங்குவதைத் தவிர வேறு வழியில்லை.",
    "old_sim": 0.43,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "19": {
    "sim": 0.693,
@@ -207,16 +206,15 @@
    "sim": 0.518,
    "chrf": 39.8,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "They praise you as they would praise God or the devil; they praise you as they would praise God or the devil. What does this mean! They are flattering, condescending, and nothing more.",
    "old_ta": "தேவதையையோ பிசாசையோ போற்றிப் புகழும்போல, அவர்கள் உன்னைப் போற்றிப் புகழ்கிறார்கள்; தேவதையையோ பிசாசையோ போற்றிப் புகழும்போல, அவர்கள் உன்னைப் பார்த்துத் தவித்தார்கள். அதனால் என்ன பயன்? அவர்கள் வெறும் புகழ்ச்சி செய்பவர்கள், தவிப்பவர்கள், அவ்வளவுதான்.",
    "old_sim": 0.392,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "28": {
    "sim": 0.784,
@@ -243,16 +241,15 @@
    "sim": 0.538,
    "chrf": 38.2,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "You are gentle and honest, and you say, \"They are innocent for the short time they have lived.\" But their wrapped souls think, \"All great existences are reprehensible.\"",
    "old_ta": "நீ மென்மையானவனாகவும் நேர்மையான குணமுடையவனாகவும் இருப்பதால், \"அவர்களின் சிறிய வாழ்வுக்காக அவர்கள் குற்றமற்றவர்கள்\" என்று நீ கூறுகிறாய். ஆனால் அவர்களின் சுற்றப்பட்ட ஆன்மாக்கள், \"அவர்களின் பெரிய வாழ்வு முழுவதும் குற்றமானது\" என்று நினைக்கின்றன.",
    "old_sim": 0.452,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "32": {
    "sim": 0.643,
@@ -314,10 +311,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

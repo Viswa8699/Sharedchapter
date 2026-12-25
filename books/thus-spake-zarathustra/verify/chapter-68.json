@@ -3,7 +3,7 @@
  "paras": 47,
  "suspect_before": 8,
  "fixed": 6,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.708,
  "paras_detail": {
@@ -101,10 +101,9 @@
    "sim": 0.548,
    "chrf": 24.9,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"These are my art forms. I wanted to prove myself to you when I did this show. In fact, you have found me!"
+   "why": [],
+   "back": "\"These are my art forms. I wanted to prove myself to you when I did this show. In fact, you have found me!",
+   "reviewed": true
   },
   "14": {
    "sim": 0.69,
@@ -255,16 +254,15 @@
    "sim": 0.516,
    "chrf": 34.5,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "There I honor you as a repentant soul, though only for a moment, but in that one moment you were real.",
    "old_ta": "\"உன்னுடைய ஆன்மாவை நான் மதித்து, ஒரு நொடிப் பொழுதில் நீ உண்மையாக இருந்தாய்.\"",
    "old_sim": 0.41,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "34": {
    "sim": 0.687,
@@ -277,10 +275,9 @@
    "sim": 0.35,
    "chrf": 17.1,
    "ratio": 0.6,
-   "why": [
-    "meaning"
-   ],
-   "back": "What did you test me on?"
+   "why": [],
+   "back": "What did you test me on?",
+   "reviewed": true
   },
   "36": {
    "sim": 0.77,

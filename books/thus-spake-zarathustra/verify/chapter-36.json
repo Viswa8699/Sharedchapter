@@ -3,7 +3,7 @@
  "paras": 36,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.718,
  "paras_detail": {
@@ -109,10 +109,9 @@
    "sim": 0.535,
    "chrf": 53.1,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "A cow should do what it is supposed to do; its joy should express the smell of the earth, not contempt for the earth."
+   "why": [],
+   "back": "A cow should do what it is supposed to do; its joy should express the smell of the earth, not contempt for the earth.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.607,
@@ -202,16 +201,15 @@
    "sim": 0.51,
    "chrf": 31.6,
    "ratio": 0.89,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "When Shakti becomes grace and comes on the scene, such grace is what I call beauty.",
    "old_ta": "சக்தி கருணையாகி காட்சிக்கு வரும்போது, ​​அத்தகைய கருணையே அழகு என்று நான் அழைக்கிறேன்.",
    "old_sim": 0.45,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "29": {
    "sim": 0.751,
@@ -266,10 +264,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

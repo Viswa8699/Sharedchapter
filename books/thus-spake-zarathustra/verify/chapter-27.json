@@ -3,7 +3,7 @@
  "paras": 38,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -88,16 +88,15 @@
    "sim": 0.537,
    "chrf": 31.2,
    "ratio": 1.01,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "But finally it comes and awakens, devouring everything that has pitched its tents on it.",
    "old_ta": "ஆனால் இறுதியாக அது வந்து விழித்து, அது மீது கூடாரங்களை அமைத்த அனைத்தையும் விழுங்கி விழுங்குகிறது.",
    "old_sim": 0.404,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "13": {
    "sim": 0.844,
@@ -243,10 +242,9 @@
    "sim": 0.438,
    "chrf": 40.5,
    "ratio": 1.69,
-   "why": [
-    "meaning"
-   ],
-   "back": "A heart full of love and a cool mind; wherever these meet, there appears the proud one, called the \"Savior.\""
+   "why": [],
+   "back": "A heart full of love and a cool mind; wherever these meet, there appears the proud one, called the \"Savior.\"",
+   "reviewed": true
   },
   "34": {
    "sim": 0.599,
@@ -280,10 +278,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

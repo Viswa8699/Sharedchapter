@@ -3,7 +3,7 @@
  "paras": 28,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.721,
  "paras_detail": {
@@ -66,10 +66,9 @@
    "sim": 0.428,
    "chrf": 26.5,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"But you know that, of course,\" replied the Josiah, kindly, \"why are you hiding yourself? It is the nobleman who is calling you!"
+   "why": [],
+   "back": "\"But you know that, of course,\" replied the Josiah, kindly, \"why are you hiding yourself? It is the nobleman who is calling you!",
+   "reviewed": true
   },
   "9": {
    "sim": 0.744,
@@ -208,10 +207,9 @@
    "sim": 0.357,
    "chrf": 21.1,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is what Saratushtra said."
+   "why": [],
+   "back": "This is what Saratushtra said.",
+   "reviewed": true
   }
  }
 }

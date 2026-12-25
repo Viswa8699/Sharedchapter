@@ -3,7 +3,7 @@
  "paras": 43,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.746,
  "paras_detail": {
@@ -102,16 +102,15 @@
    "sim": 0.54,
    "chrf": 33.1,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Then again I was spoken to in a voiceless voice: \"Sharadushtra, will you not do this? Is this true? Don't hide behind your opposition!",
    "old_ta": "பிறகு மீண்டும் குரல் இல்லாமல் என்னிடம் பேசப்பட்டது: \"சராத்துஸ்த்ரா, நீ இதை ஏற்க மாட்டாயா? இது உண்மையா? உன் எதிர்ப்புக்கு பின்னால் உன்னை மறைத்துக் கொள்ளாதே!\"",
    "old_sim": 0.489,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "15": {
    "sim": 0.733,
@@ -214,10 +213,9 @@
    "sim": 0.54,
    "chrf": 34.6,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is your unforgivable stubbornness: you have the power, but you will not rule."
+   "why": [],
+   "back": "This is your unforgivable stubbornness: you have the power, but you will not rule.",
+   "reviewed": true
   },
   "29": {
    "sim": 0.871,
