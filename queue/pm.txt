@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0367.html | slug=pudhumai-penn | title=புதுமைப் பெண் | author=ப. ஜீவானந்தம் | genre=கட்டுரைகள் | hidden=1
 pmuni0736.html | slug=machiavelli | title=சிந்தனையாளர் மாக்கியவெல்லி | author=நாரா. நாச்சியப்பன் | genre=வாழ்க்கை வரலாறு | hidden=1
 pmuni0748.html | slug=thaayaar-kodutha-dhanam | title=தாயார் கொடுத்த தனம் | author=நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை | genre=தன் வரலாறு | hidden=1
 pmuni0647.html | slug=thamizhar-valartha-azhagu-kalaigal | title=தமிழர் வளர்த்த அழகுக் கலைகள் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
