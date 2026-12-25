@@ -19,20 +19,6 @@ part: ""
 
 இப்போது டெய்ஷ் வங்கியில் அதன் துணைப் பொது மேலாளராக வீற்றிருக்கிறார். இவ்வளவு பெரிய பதவி என்பது பலருக்குக் கனவோடு நின்று போகக் கூடிய ஒன்று. அந்த உன்னத சிம்மாசனத்தில் உட்காரும் வாய்ப்புப் பெற்ற தமிழர் அநேகமாக இவர் ஒருவராகத்தான் இருக்கும் என்று சொன்னார்கள்.
 
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
 மறைக்காடன்
 
 விடக் கூடாது என்பதில் கண்ணும் கருத்துமாக இருக்கிறார். இந்த லட்சியத்துக்காகவே தம் இரண்டாவது மகள் நந்தினியை சென்னை எத்திராஜ் கல்லூரியில் படிக்க வைத்திருக்கிறார். நந்தினி இறுதியாண்டு எம்.ஏ. படித்துக் கொண்டிருக்கிறார். மற்றொரு மகள், மூத்தவர். திருமணமாகிக் கணவருடன் இல்வாழ்க்கை நடத்தி வருகிறார்.

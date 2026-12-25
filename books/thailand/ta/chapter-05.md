@@ -82,17 +82,3 @@ part: ""
 “இந்தக் காலி இடத்தில் நின்றிருக்க வேண்டியவர் யார்? அவர் எங்கே?” என்று கேட்டேன்.
 
 “ராணிக்கு அடுத்து மூத்த மகள் நிற்க வேண்டிய இடம் அது. ஆனால் அவரோ அரச குடும்பத்திலிருந்து சாதாரண ஒருவரை மணம் புரிந்து கொண்டு வெளிநாட்டில் வாழ்ந்து வருகிறார். அதனால் அவரை அரச குடும்பத்திலிருந்து விலக்கி விட்டார்கள். அரச குடும்ப குரூப் போட்டோவை எங்கே பார்த்தாலும் அதில் மூத்த மகள் நிற்க வேண்டிய இடம் காலியாகவே
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)

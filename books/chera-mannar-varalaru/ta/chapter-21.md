@@ -329,5 +329,3 @@ part: ""
 அரும்பொருட்டு அனைத்தே அண்ணல் கோயில்;
 
 தாதின் அனையர் தண்டமிழ்க் குடிகள்.”
-
-(Upload an image to replace this placeholder.)

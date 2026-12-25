@@ -2,12 +2,12 @@
 book: "aarumugamaana-porul"
 chapter: 10
 title_en: ""
-title_ta: "1. நக்கீரர்"
+title_ta: "நக்கீரர்"
 source_page: "ஆறுமுகமான பொருள்/1நக்கீரர்"
 part: ""
 ---
 
-# 1. நக்கீரர்
+# நக்கீரர்
 
 1. நக்கீரர் கண்ட முருகன்
 
