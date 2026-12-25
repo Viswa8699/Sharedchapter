@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-மழலை அமுதம் | slug=mazhalai-amudham | title=மழலை அமுதம் | author=பெ. தூரன் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 பறவைகளைப் பார் | slug=paravaigalai-paar | title=பறவைகளைப் பார் | author=பெ. தூரன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 குழந்தை மனமும் அதன் மலர்ச்சியும் | slug=kuzhandhai-manamum | title=குழந்தை மனமும் அதன் மலர்ச்சியும் | author=பெ. தூரன் | genre=சுய முன்னேற்றம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அடிமனம் | slug=adimanam | title=அடிமனம் | author=பெ. தூரன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
