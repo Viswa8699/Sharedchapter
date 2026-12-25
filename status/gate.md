@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **சர் நைஜல்** (sir-nigel) published: 2261 paragraphs, 31 still suspect
+- ✅ **மைவாவின் பழி** (maiwas-revenge) published: 401 paragraphs, 4 still suspect
+
+## 2026-12-25
 - ✅ **மராகோட் ஆழம்** (the-maracot-deep) published: 494 paragraphs, 4 still suspect
 - ✅ **கறுப்பு முகமூடி** (the-black-mask) published: 1219 paragraphs, 32 still suspect
 - ✅ **இரவில் ஒரு திருடன்** (a-thief-in-the-night) published: 1245 paragraphs, 22 still suspect

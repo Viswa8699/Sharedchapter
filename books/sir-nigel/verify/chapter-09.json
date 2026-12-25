@@ -1,0 +1,473 @@
+{
+ "chapter": 9,
+ "paras": 62,
+ "suspect_before": 5,
+ "fixed": 4,
+ "suspect_after": 2,
+ "median_ratio": 1.19,
+ "mean_sim": 0.78,
+ "paras_detail": {
+  "1": {
+   "sim": 0.765,
+   "chrf": 45.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The king saw the motionless figure, the small crowd waiting quietly beyond the bridge, and finally the funny, shining face of Santosh."
+  },
+  "2": {
+   "sim": 0.997,
+   "chrf": 80.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"What is this, John?\" he asked."
+  },
+  "3": {
+   "sim": 0.853,
+   "chrf": 84.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Do you remember Sir Eustace Loring, sir?\""
+  },
+  "4": {
+   "sim": 0.956,
+   "chrf": 57.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I certainly cannot forget him or the manner of his death.\""
+  },
+  "5": {
+   "sim": 0.354,
+   "chrf": 27.7,
+   "ratio": 1.36,
+   "why": [
+    "meaning"
+   ],
+   "back": "He was a misfit player in his time."
+  },
+  "6": {
+   "sim": 0.518,
+   "chrf": 31.2,
+   "ratio": 1.72,
+   "why": [
+    "meaning"
+   ],
+   "back": "He really is like that - I've never known anyone better than him.",
+   "old_ta": "\"அவர்தான் அதுதான்-அவரை விட சிறந்தவர் எனக்குத் தெரியவில்லை.\"",
+   "old_sim": 0.424,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.803,
+   "chrf": 44.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"So was his son Nigel, a feisty young falcon who was eager to fight using his nose and claws, but so far he was determined to stay the course. This is his journey. As was customary in the days of our forefathers, he stands at the end of the bridge, ready to compare himself with others."
+  },
+  "8": {
+   "sim": 0.636,
+   "chrf": 44.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Of all the Englishmen, there was no player better than the king, and he was immersed in every curious habit of the players; so the situation was to his own liking."
+  },
+  "9": {
+   "sim": 0.563,
+   "chrf": 33.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Has he not been knighted yet?",
+   "old_ta": "\"அவர் இன்னும் ஒரு வீரர் ஆகவில்லையா?\"",
+   "old_sim": 0.328,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.581,
+   "chrf": 33.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, sir, only one servant.\""
+  },
+  "11": {
+   "sim": 0.582,
+   "chrf": 35.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"He must courageously stand up today if he is to make amends for what he did. Is it appropriate for a young inexperienced player to dare to use his spear against England's best player? '"
+  },
+  "12": {
+   "sim": 0.655,
+   "chrf": 45.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He has given me his cartel and challenge,\" Santos said, taking a piece of paper from his cloak. \"Am I allowed to publish it, sir?\""
+  },
+  "13": {
+   "sim": 0.751,
+   "chrf": 43.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Of course, John, there is no one better than you in heroic ethics. You know this young man, and you know how much he deserves the high honor he is asking for. Let us hear what he has to say. \""
+  },
+  "14": {
+   "sim": 0.805,
+   "chrf": 55.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The knights and horsemen, both veterans of the French war, were looking at the figure in front of them wearing steel armor with curiosity and some surprise. Now at the invitation of Sir Walter Manny, they assembled where the king and Chandos stood. Santosh was reading from his paper, with his throat slit.",
+   "old_ta": "பிரெஞ்சுப் போரில் வீரர்களாக இருந்த போர்வீரர்கள் பலர், தங்களுக்கு முன்னால் இருந்த எஃகு கவசம் அணிந்த உருவத்தை ஆர்வத்துடனும், சில ஆச்சரியத்துடனும் பார்த்துக் கொண்டிருந்தனர். சர் வால்டர் மேனியின் அழைப்பால், அவர்கள் அரசர் மற்றும் சாண்டோஸ் நின்ற இடத்தில் கூடினர். சாண்டோஸ் தொண்டையைச் செருமிக் கொண்டு தனது காகிதத்திலிருந்து வாசித்தார்—",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.888,
+   "chrf": 58.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The caption reads, \"All you nobles, soldiers and horsemen!\" This is the message of Nigel Loring, good squire of Tilford, who is the son of Sir Eustace Loring, with honourable memories. Squire Loring greets you with arms, gentlemen, at the crown of the old bridge. He says :'My great desire, that I should be a humble and unworthy squire, is that I should know the noble lords who ride with my royal master. I am now waiting at the bridge of the road, hoping that some of them will offer to perform a small-arms act on me, or that I will release them from any vow they may have taken. I say this without pride for myself, but only so that I may see the noble conduct of these famous horsemen and admire their skill in handling weapons. Therefore, with the help of St. George, I will hold the bridge with sharp spears against anyone who wishes to present themselves while it is still day. \""
+  },
+  "16": {
+   "sim": 0.848,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What do you mean by that, gentlemen?\" said the king, looking around with smiling eyes."
+  },
+  "17": {
+   "sim": 0.72,
+   "chrf": 39.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"It has been published in a very fine form indeed,\" said the Prince. \"No announcer could have done better, dressed as Claricio, Red Dragon, or Tabard. Did he paint it with his own hand?"
+  },
+  "18": {
+   "sim": 0.804,
+   "chrf": 55.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Santosh said, \"He has an old grandmother who is of the primitive breed. I have no doubt that Ermyntrude would have made a challenge or two before. But listen, my lord, I want to say one word in your ears - in your ears too, most noble prince."
+  },
+  "19": {
+   "sim": 0.625,
+   "chrf": 48.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Taking them aside, Santos offered some explanations, which the three of them laughed and cheered."
+  },
+  "20": {
+   "sim": 0.568,
+   "chrf": 36.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh! No decent human being should be put to such a plight, \"the king said. \"And I have to take care of that. But how to do it now? This valuable horseman is still waiting for his answer."
+  },
+  "21": {
+   "sim": 0.804,
+   "chrf": 53.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The soldiers were all talking together, but now Walter Manny had informed the king of the outcome of their consultation."
+  },
+  "22": {
+   "sim": 0.559,
+   "chrf": 41.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If you will,\" he said, \"we consider that this player has crossed all limits, thinking to cut a player with a sword, before he has proved his skill. If a player goes against him, we give him enough respect. With your consent, I have chosen my own soldier, John Whitcomb, to clear the way for us across the bridge."
+  },
+  "23": {
+   "sim": 0.657,
+   "chrf": 50.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Walter, you are right and fair,\" said the king. \"Master Santos, you have to tell our player there what is arranged. It is our royal wish that the match should not take place on the bridge, as it is evident that one or two soldiers are descending the river, but he should be advised to advance to the end of the bridge and fight on the plain. You should tell him that a blunt spear is sufficient for such a confrontation, but that if both players have their saddles, they can strike once or twice with a sword or dagger. If a blast is heard in the horn of the raul, it is a signal of the end."
+  },
+  "24": {
+   "sim": 0.738,
+   "chrf": 49.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Such attempts, where a person longing for glory waits for a worthy opponent to come that way at an important meeting, at the river bank or bridge, were quite common in the olden days of adventurers and were still in the minds of all men, as love stories and duer songs were full of such incidents. However, they have become rare to actually occur. When courtiers saw Santos riding into the bridge and commented on the strange figure of the challenger, there was much interest in it that did not mix with the humour. His physique was strange, and so was his figure, for such a tall man had a short body. His head was also tilted forward as if he was immersed in thought or suffering from deep depression."
+  },
+  "25": {
+   "sim": 0.92,
+   "chrf": 34.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"It's definitely a Cavalier of a heavy heart,\" Manny said. What's wrong with hanging his head?"
+  },
+  "26": {
+   "sim": 0.899,
+   "chrf": 40.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Perhaps his neck is weak,\" said the king."
+  },
+  "27": {
+   "sim": 0.769,
+   "chrf": 38.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"At least he doesn't have a weak voice,\" Prince said, when Nigel's reply to Santosh fell on their ears. \"By our lord, he roars like a crow.\""
+  },
+  "28": {
+   "sim": 0.874,
+   "chrf": 48.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "When Chandos returned to the king, Nigel replaced the old grey lance from his father with a faint bow taken from the hand of a strong archer there. He then rode to the end of the bridge, where a green meadow was in front of him for a hundred yards. At the same time, Sir Walter Manny's aide-de-camp, armed with a hasty charge, rushed in and took up his position."
+  },
+  "29": {
+   "sim": 0.852,
+   "chrf": 60.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The king raised his hand; and from the horn of the valiant one came a clang, and the two horsemen, lifting their heels, and shaking their girdles, charged each other furiously. In the centre, a green patch of marshy grassland, water gushing with horses'hooves, and two men leaning over, shone brightly in the evening sunshine, on one side a semi-circle of motionless horsemen, some in steel armour, some in velvet armour, silent and attentive, dogs, hawks and horses all turned to stone; on the other side was the old conical bridge, the blue lazy river, the village crowd with open mouths, and a dark old mansion with a terrible face peeking out of the upper window."
+  },
+  "30": {
+   "sim": 0.805,
+   "chrf": 54.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "John Whitcombe was a good man, but he had met someone better than him that day. Before the yellow hurricane horse and the rider on it, his knees could not release the grip. Nigel and Pomers were like a flying missile, their entire weight, strength, and power concentrated at the fixed end of the spear. If Whitcomb had been struck by lightning, he could not have flown faster or farther from his saddle. He did two full adventures, his wheels sounded like cymbals, and then he lay down to play."
+  },
+  "31": {
+   "sim": 0.792,
+   "chrf": 45.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "For a moment the king watched in concern as the colossal fall occurred. Whitcomb then stumbled and stood up, smiling again and drawing a loud applause. \"A fair path, fair run!\" he shouted. \"The five red roses establish themselves in peace, as I have seen in war. What now, my good Walter? Do you have another helper, or will you give us your way?"
+  },
+  "32": {
+   "sim": 0.723,
+   "chrf": 45.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Manny's anger was turned on its head when he saw the casual act of his representative. He now called a tall soldier, whose lean and ferocious face, as if an eagle was watching from a steel cage, looked out from the open bassinet.",
+   "old_ta": "தனது பிரதிநிதியின் தற்செயலான செயலால் மனோன் கோபத்தில் வெளிறிப் போனான். அவன் ஒரு உயரமான வீரனை அழைத்தான், அவனுடைய மெலிந்த மற்றும் கொடூரமான முகம் ஒரு கழுகு எஃகு கூண்டிலிருந்து பார்ப்பது போல் இருந்தது.",
+   "old_sim": 0.488,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "33": {
+   "sim": 0.938,
+   "chrf": 49.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Sir Hubert,\" he said, \"I remember the day you fatigued the Frenchman at Caen. Now you won't be our champion? '"
+  },
+  "34": {
+   "sim": 0.716,
+   "chrf": 39.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"When I fought Walter the Frenchman, I used only weapons,\" the player said sternly. \"I am a warrior and I love the job of a warrior, but I don't find these farm tricks invented to stimulate the imagination of stupid women.\""
+  },
+  "35": {
+   "sim": 0.852,
+   "chrf": 52.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, what a stupid speech!\" cried the king. \"If my good wife had heard this, she would have put you in a court of love with a jury of virgin women to answer for your sins. But please take a sharp spear, good sir Hubert!"
+  },
+  "36": {
+   "sim": 0.806,
+   "chrf": 54.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"My lord, I must bring a peacock feather; but if you ask me, I will do it. Here, Paige, give me one of those sticks, and I'll see what I can do."
+  },
+  "37": {
+   "sim": 0.91,
+   "chrf": 53.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "But Sir Hubert de Burgh was not destined to test his skill or fortune. The large horse he rode was, like its master, unaccustomed to this battlefield sport. And it lacks the willpower of its master. So, when it saw the balanced spear, the shining figure, and the frenzied yellow horse galloping over it, it turned, turned, and galloped to the riverbank. Sir Hubert, hearing the laughter of the villagers on the one side and the laughter of the courtiers on the other, dragged his staff in vain, and saw a shining and trembling light on the blackened hillside, beyond the thorn bushes and fire-plants. Nigel, who had pulled the pommel up to his back as soon as the opponent turned, saluted with his lance, and returned to the end of the bridge, waiting for his next attacker."
+  },
+  "38": {
+   "sim": 0.819,
+   "chrf": 43.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"The women will say that our good sir Hubert was punished for his godless words,\" said the king."
+  },
+  "39": {
+   "sim": 0.897,
+   "chrf": 52.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Let us hope that his horse charger breaks down while he is riding between two armies,\" said the prince. \"He may mistake the hard face of the horse for the soft mind of the rider. Look where he rides, and he still cleans every bush in his path."
+  },
+  "40": {
+   "sim": 0.821,
+   "chrf": 52.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Alas!\" said the king, \"if the gallant Hubert has not increased his fame as an equestrian, he has gained great honor as a knight. But the bridge is still closed, Walter. Now what do you say? Should this young nobleman never be put to death on horseback, or should your king rest his lance to mend his ways? The Sword on the Head of St. Thomas! I am ready for a fight with this gentle young man."
+  },
+  "41": {
+   "sim": 0.9,
+   "chrf": 52.6,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"No, no, Lord, he has already been given too much respect!\" said Manny, looking angrily at the knight, who was motionless. \"If this inexperienced boy could say that he had seen the back of one of England's bravest men, having dismounted my assistant's horse one evening, it would certainly be enough to turn his stupid head. Robert, get me a spear! I'll see what I can do with him."
+  },
+  "42": {
+   "sim": 0.845,
+   "chrf": 46.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When the famous warrior's spear was brought to him, he took it as a skilled craftsman would take an instrument. Balancing it, he waved it once or twice in the air and looked with his eyes to see if there was anything wrong with the tree. Finally, after confirming its position and weight, he carefully placed it under his arm. Then, he took the bridle to keep his horse in full control and went into battle wearing a shield hung around his neck."
+  },
+  "43": {
+   "sim": 0.774,
+   "chrf": 57.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Now, Nigel, young and inexperienced, no help of nature will help you against the mixed skill and strength of a warrior. There will come a day when not even Manio or Santos can take you off your saddle; but now, even if you have some less armor, you have less chance. Your fall is near; but your brave heart, which knows no fear, is only filled with joy and wonder at the honor done to you, as you see the famous black chevrons in gold. Your fall is near, but you can't even imagine in your dreams how strange your fall will be."
+  },
+  "44": {
+   "sim": 0.815,
+   "chrf": 49.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Again, horses galloped on the soft water meadow, with a dull clatter of hooves. Again, with the sound of metal colliding, the two players met. This time the javelin, which had been slung right into the face of Nigel's helmet, flew away from the horse behind him and landed loudly in the grass."
+  },
+  "45": {
+   "sim": 0.659,
+   "chrf": 49.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But, oh my God! What is this Mani was horrified and raised his hands, and the spear fell from his numb fingers. From all sides, with terrified shouts, and swears, and shouts, and chants for the saints, the horsemen are frantically pouring in. Has there ever been such a terrible, sudden, complete end to a delicate war? Surely there must be something wrong with their eyes? Some sorcerer's trick has been played against them to deceive their senses. But no, it was very clear. On the meadow lay the body of the wounded horseman, and, a good twelve yards away, his head was lying with the shield."
+  },
+  "46": {
+   "sim": 0.7,
+   "chrf": 43.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"O virgin goddess!\" cried Manye, leaping from his horse, \"I must somehow cancel this evening's work! How did this come about? What does this mean? Look, my lord bishop, it certainly smells of witchcraft and the devil."
+  },
+  "47": {
+   "sim": 0.78,
+   "chrf": 32.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The bishop, with a white face, leaped over the soldiers and horsemen who were bending in fear, and approached the body lying down."
+  },
+  "48": {
+   "sim": 0.836,
+   "chrf": 58.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I fear that the last offices of the Holy Church will arrive too late,\" he said in a trembling voice. \"Very sad news! What a sudden decision! In mid-life, as the scripture says - one moment in the glory of his youth, the next moment his head was torn from his body. Now God and his holy ones have mercy on me and are protecting me from the evil one."
+  },
+  "49": {
+   "sim": 0.815,
+   "chrf": 44.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When the bishop prayed for the last time, an unusual energy and intensity was manifested in his prayers. Then, one of his assistants suddenly screamed, lifted the helmet off the ground, threw it down again, and screamed in horror."
+  },
+  "50": {
+   "sim": 0.915,
+   "chrf": 53.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"It's empty!\" he shouted. It weighs as little as a feather."
+  },
+  "51": {
+   "sim": 0.919,
+   "chrf": 64.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"God, this is true!\" cried Manny, placing his hand on it. \"There is no one in it. What have I fought for, Bishop? Is it of this world or of another world? '"
+  },
+  "52": {
+   "sim": 0.8,
+   "chrf": 38.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The bishop could well observe the point by riding his horse."
+  },
+  "53": {
+   "sim": 0.71,
+   "chrf": 41.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If that terrible demon is out there,\" he said, \"my place is on that side, next to the king. Of course, that sulfur-colored horse has a very ferocious appearance. I can swear I saw smoke and flames coming out of its nose. The beast was dressed in a suit of armor and was fit for a fight, but there was no man inside."
+  },
+  "54": {
+   "sim": 0.866,
+   "chrf": 47.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No, not so fast, Bishop Dad,\" said one player. \"Everything you say may be true, but it may have been created in a human workshop. When I was making a battle in southern Germany, I saw a cunning figure in Nuremberg, fashioned by an armorer, who could ride a horse and shoot a sword. If this is one of those - \""
+  },
+  "55": {
+   "sim": 0.809,
+   "chrf": 48.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I thank you all for your gentle hospitality,\" a majestic voice called out from the figure on the floor."
+  },
+  "56": {
+   "sim": 0.764,
+   "chrf": 42.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Upon hearing those words, even the warrior Manny climbed into his saddle. Some ran like mad from the terrible tree. Some brave men stood there."
+  },
+  "57": {
+   "sim": 0.818,
+   "chrf": 41.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Above all,\" said the voice, \"should I thank Sir Walter Manny, such a great soldier, for setting aside his pride and offering to supply arms to so humble a soldier?\""
+  },
+  "58": {
+   "sim": 0.854,
+   "chrf": 38.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"God!\" said Manny, \"if this is the devil, the devil has a very soft spot. If he blows me up, I'll get him out of his shell!"
+  },
+  "59": {
+   "sim": 0.781,
+   "chrf": 51.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Having said this, he once again leapt from the horse, thrusting his hand through the crevice in the collapsed valley, and tightly covering Nigel's yellow curly hair with one hand. The noise from it made him realize that a man was lurking inside. At the same time, his eyes fell on the hole in the postcart that was the mask for the horseman, and he burst into deep joy. The king, the prince, and Santos, who had watched the scene from a distance, were so amused that they could neither explain nor interfere, and had everything figured out, that they came away smiling and tired."
+  },
+  "60": {
+   "sim": 0.772,
+   "chrf": 38.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Let him out!\" said the king, putting his hand to his side. \"Let him out! I have been to many javelin clubs, but I have never fallen closer than when I saw this javelin club. He was so distraught that I feared he might fall unconscious."
+  },
+  "61": {
+   "sim": 0.932,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Nigel was actually lying down with all the breath that had been shaken out of his body, and he did not understand either the alarm or the amusement he had caused, as he knew his helmet had been taken away. Now, shut up in a large hauberg like a pea, he stood with his eyes dimmed in the light, and was so ashamed of himself that he had to reveal to all this laughing courtiers the changes to which his poverty had reduced him. The king consoled him."
+  },
+  "62": {
+   "sim": 0.866,
+   "chrf": 51.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You have proved that you can use your father's weapons,\" he said, \"and that you are worthy to bear his name and his weapons, for you have the spirit for which he was renowned. But I know that a series of hungry men before your door will not bore you; so go on, and if the meat is as good as this bounty, it will surely be a feast. \""
+  }
+ }
+}
