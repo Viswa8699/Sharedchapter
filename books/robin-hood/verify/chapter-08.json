@@ -3,7 +3,7 @@
  "paras": 51,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.781,
  "paras_detail": {
@@ -200,16 +200,15 @@
    "sim": 0.516,
    "chrf": 39.4,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "So, without much fanfare, everyone slowly gathered with an angry and furious look, holding their rods in the middle.",
    "old_ta": "எனவே, அதிக ஆரவாரமின்றி, ஒவ்வொருவரும் தங்கள் தடியை நடுவில் பிடித்துக் கொண்டு, கோபமான மற்றும் ஆத்திரமான பார்வைகளுடன் மெதுவாக ஒன்று சேர்ந்தனர்.",
    "old_sim": 0.448,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "29": {
    "sim": 0.859,

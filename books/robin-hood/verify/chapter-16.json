@@ -3,7 +3,7 @@
  "paras": 90,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.79,
  "paras_detail": {
@@ -319,10 +319,9 @@
    "sim": 0.526,
    "chrf": 23.2,
    "ratio": 1.62,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Then we can ask how he taught you,\" said the repairman."
+   "why": [],
+   "back": "\"Then we can ask how he taught you,\" said the repairman.",
+   "reviewed": true
   },
   "46": {
    "sim": 0.872,

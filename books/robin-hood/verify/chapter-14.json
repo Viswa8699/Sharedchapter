@@ -3,7 +3,7 @@
  "paras": 98,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.816,
  "paras_detail": {
@@ -109,16 +109,15 @@
    "sim": 0.549,
    "chrf": 35.4,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"You are really kind,\" said the player, \"but I think you will find me a nasty and sad guest.\" \"You better let me go in peace.\"",
    "old_ta": "\"நீங்கள் மிகவும் கனிவானவர் தான்,\" என்று அந்த வீரர் கூறினார், \"ஆனால் நீங்கள் என்னை ஒரு மோசமான விருந்தாளியாகவும், துக்கமடைந்த விருந்தாளியாகவும் தான் காண்பீர்கள் என்று நினைக்கிறேன். நீங்கள் என்னை அமைதியாகப் போக அனுமதித்திருக்க வேண்டும்.\"",
    "old_sim": 0.455,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "16": {
    "sim": 0.814,
@@ -131,10 +130,9 @@
    "sim": 0.496,
    "chrf": 49.4,
    "ratio": 1.37,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I understand your point, my friend,\" said the player, worriedly, \"but I am not yours, for I have no money.\""
+   "why": [],
+   "back": "\"I understand your point, my friend,\" said the player, worriedly, \"but I am not yours, for I have no money.\"",
+   "reviewed": true
   },
   "18": {
    "sim": 0.685,

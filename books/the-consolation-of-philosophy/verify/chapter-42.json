@@ -3,7 +3,7 @@
  "paras": 6,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.725,
  "paras_detail": {
@@ -25,10 +25,9 @@
    "sim": 0.503,
    "chrf": 22.7,
    "ratio": 0.94,
-   "why": [
-    "meaning"
-   ],
-   "back": "Everything will be watched, everything will be observed."
+   "why": [],
+   "back": "Everything will be watched, everything will be observed.",
+   "reviewed": true
   },
   "4": {
    "sim": 0.828,

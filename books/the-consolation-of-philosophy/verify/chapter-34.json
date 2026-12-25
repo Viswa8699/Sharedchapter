@@ -3,7 +3,7 @@
  "paras": 44,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.768,
  "paras_detail": {
@@ -172,10 +172,9 @@
    "sim": 0.468,
    "chrf": 16.6,
    "ratio": 1.84,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I understand your point, but you go into more detail and I'll listen to it,\" he said."
+   "why": [],
+   "back": "\"I understand your point, but you go into more detail and I'll listen to it,\" he said.",
+   "reviewed": true
   },
   "25": {
    "sim": 0.955,

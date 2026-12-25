@@ -3,7 +3,7 @@
  "paras": 13,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.77,
  "paras_detail": {
@@ -46,10 +46,9 @@
    "sim": 0.293,
    "chrf": 25.3,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "Whatever I say will happen - or it may not."
+   "why": [],
+   "back": "Whatever I say will happen - or it may not.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.865,

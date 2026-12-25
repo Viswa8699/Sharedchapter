@@ -3,7 +3,7 @@
  "paras": 84,
  "suspect_before": 10,
  "fixed": 6,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.27,
  "mean_sim": 0.714,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.425,
    "chrf": 37.2,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Now what message have you brought so fast?\" asked one, \"Where are you traveling today?\"",
    "old_ta": "\"இப்போது என்ன செய்தி கொண்டு வந்திருக்கிறாய்?\" என்று ஒருவர் கேட்டார், \"இன்று எங்கே செல்கிறாய்?\"",
    "old_sim": 0.332,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.889,
@@ -96,10 +95,9 @@
    "sim": 0.494,
    "chrf": 34.0,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Now you are the one in charge of taking my money,\" said the ambassador. You will return with me to Nottingham."
+   "why": [],
+   "back": "\"Now you are the one in charge of taking my money,\" said the ambassador. You will return with me to Nottingham.",
+   "reviewed": true
   },
   "13": {
    "sim": 0.631,
@@ -119,10 +117,9 @@
    "sim": 0.502,
    "chrf": 37.8,
    "ratio": 1.62,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Yes, that is courage,\" said the repairman."
+   "why": [],
+   "back": "\"Yes, that is courage,\" said the repairman.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.879,
@@ -495,10 +492,9 @@
    "sim": 0.521,
    "chrf": 21.2,
    "ratio": 1.44,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"But, good friend, I don't need to give you any money,\" said the ironmonger."
+   "why": [],
+   "back": "\"But, good friend, I don't need to give you any money,\" said the ironmonger.",
+   "reviewed": true
   },
   "66": {
    "sim": 0.838,
@@ -566,10 +562,9 @@
    "sim": 0.385,
    "chrf": 26.8,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Now hand yourself over,\" said the carpenter, \"because you are my prisoner; if you do not hand yourself over, I will smash your head.\""
+   "why": [],
+   "back": "\"Now hand yourself over,\" said the carpenter, \"because you are my prisoner; if you do not hand yourself over, I will smash your head.\"",
+   "reviewed": true
   },
   "75": {
    "sim": 0.859,

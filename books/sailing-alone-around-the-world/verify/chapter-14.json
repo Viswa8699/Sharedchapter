@@ -3,7 +3,7 @@
  "paras": 44,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.828,
  "paras_detail": {
@@ -207,10 +207,9 @@
    "sim": 0.541,
    "chrf": 43.0,
    "ratio": 1.4,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Send your little boat, and I'll give you a clue.\""
+   "why": [],
+   "back": "\"Send your little boat, and I'll give you a clue.\"",
+   "reviewed": true
   },
   "30": {
    "sim": 0.742,

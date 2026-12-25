@@ -3,7 +3,7 @@
  "paras": 10,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.814,
  "paras_detail": {
@@ -53,10 +53,9 @@
    "sim": 0.498,
    "chrf": 41.2,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "The man immediately pulled back his baton."
+   "why": [],
+   "back": "The man immediately pulled back his baton.",
+   "reviewed": true
   },
   "8": {
    "sim": 0.83,
