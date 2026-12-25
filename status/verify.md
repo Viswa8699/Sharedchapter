@@ -68,6 +68,7 @@
 | [அவரது கடைசி வணக்கம்](verify/his-last-bow.md) | 1430 | 50 | 21 | 31 | 0.81 |
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
+| [வெற்றி பெறுவது எப்படி](verify/how-to-succeed.md) | 970 | 16 | 11 | 5 | 0.85 |
 | [ஹன்டிங்டவர்](verify/huntingtower.md) | 1376 | 100 | 55 | 0 | 0.75 |
 | [நான் பழி தீர்ப்பேன்](verify/i-will-repay.md) | 1893 | 44 | 18 | 30 | 0.80 |
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
@@ -100,6 +101,7 @@
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
+| [சுதந்திரம் பற்றி](verify/on-liberty.md) | 123 | 2 | 0 | 2 | 0.82 |
 | [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 14 | 0.82 |
 | [பெலூசிடார்](verify/pellucidar.md) | 1188 | 37 | 25 | 13 | 0.78 |
 | [இணக்கம்](verify/persuasion.md) | 1009 | 8 | 5 | 6 | 0.85 |
@@ -129,6 +131,7 @@
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
 | [அடங்காத டார்சன்](verify/tarzan-the-untamed.md) | 1588 | 11 | 8 | 4 | 0.86 |
 | [டர்பர்வில் குடும்பத்து டெஸ்](verify/tess-of-the-durbervilles.md) | 3223 | 68 | 32 | 40 | 0.80 |
+| [ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்](verify/the-adventures-of-huckleberry-finn.md) | 2176 | 149 | 71 | 92 | 0.77 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
@@ -150,6 +153,7 @@
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
+| [பசித்த கற்கள்](verify/the-hungry-stones.md) | 966 | 13 | 8 | 6 | 0.84 |
 | [ஃபாதர் பிரவுனின் ஐயங்கள்](verify/the-incredulity-of-father-brown.md) | 1141 | 14 | 8 | 8 | 0.84 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
@@ -215,4 +219,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 302624 | 7663 | 3766 | 3967 | |
+| **மொத்தம்** | 306859 | 7843 | 3856 | 4072 | |

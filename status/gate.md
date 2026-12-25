@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்** (the-adventures-of-huckleberry-finn) held back: 92 of 2176 paragraphs still suspect (4.2%)
+- ✅ **வெற்றி பெறுவது எப்படி** (how-to-succeed) published: 970 paragraphs, 5 still suspect
+- ✅ **பசித்த கற்கள்** (the-hungry-stones) published: 966 paragraphs, 6 still suspect
+- ✅ **சுதந்திரம் பற்றி** (on-liberty) published: 123 paragraphs, 2 still suspect
+
+## 2026-12-25
 - ✅ **அடங்காத டார்சன்** (tarzan-the-untamed) published: 1588 paragraphs, 4 still suspect
 - ✅ **டார்சனின் காட்டுக் கதைகள்** (jungle-tales-of-tarzan) published: 1030 paragraphs, 7 still suspect
 - ✅ **எல்லையோர வீடு** (the-house-on-the-borderland) published: 712 paragraphs, 5 still suspect
