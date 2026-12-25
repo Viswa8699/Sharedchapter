@@ -1,12 +1,57 @@
-# Add book: the-wisdom-of-life
+# Add book: counsels-and-maxims
 engine: modal, modal: success, translate: skipped, meta: skipped
 done chapter 1: 17 paragraphs, complete=True
-done chapter 2: 64 paragraphs, complete=True
-done chapter 3: 18 paragraphs, complete=True
-done chapter 4: 13 paragraphs, complete=True
-done chapter 5: 9 paragraphs, complete=True
-done chapter 6: 3 paragraphs, complete=True
-done chapter 7: 83 paragraphs, complete=True
-done chapter 8: 49 paragraphs, complete=True
-meta: {'title_ta': 'ஆர்தர் ஷோபன்ஹாவரின் கட்டுரைகள்: வாழ்வின் ஞானம்', 'author_ta': 'ஆர்தர் ஷோபன்ஹாவர்', 'about': 'வாழ்க்கை நெறி'}
-wrong-script paragraphs left: 20
+done chapter 2: 1 paragraphs, complete=True
+done chapter 3: 11 paragraphs, complete=True
+done chapter 4: 4 paragraphs, complete=True
+done chapter 5: 8 paragraphs, complete=True
+done chapter 6: 4 paragraphs, complete=True
+done chapter 7: 1 paragraphs, complete=True
+done chapter 8: 4 paragraphs, complete=True
+done chapter 9: 37 paragraphs, complete=True
+done chapter 10: 6 paragraphs, complete=True
+done chapter 11: 2 paragraphs, complete=True
+done chapter 12: 2 paragraphs, complete=True
+done chapter 13: 7 paragraphs, complete=True
+done chapter 14: 3 paragraphs, complete=True
+done chapter 15: 3 paragraphs, complete=True
+done chapter 16: 2 paragraphs, complete=True
+done chapter 17: 3 paragraphs, complete=True
+done chapter 18: 2 paragraphs, complete=True
+done chapter 19: 5 paragraphs, complete=True
+done chapter 20: 10 paragraphs, complete=True
+done chapter 21: 5 paragraphs, complete=True
+done chapter 22: 7 paragraphs, complete=True
+done chapter 23: 6 paragraphs, complete=True
+done chapter 24: 2 paragraphs, complete=True
+done chapter 25: 3 paragraphs, complete=True
+done chapter 26: 3 paragraphs, complete=True
+done chapter 27: 2 paragraphs, complete=True
+done chapter 28: 4 paragraphs, complete=True
+done chapter 29: 14 paragraphs, complete=True
+done chapter 30: 5 paragraphs, complete=True
+done chapter 31: 3 paragraphs, complete=True
+done chapter 32: 2 paragraphs, complete=True
+done chapter 33: 10 paragraphs, complete=True
+done chapter 34: 7 paragraphs, complete=True
+done chapter 35: 2 paragraphs, complete=True
+done chapter 36: 5 paragraphs, complete=True
+done chapter 37: 2 paragraphs, complete=True
+done chapter 38: 4 paragraphs, complete=True
+done chapter 39: 1 paragraphs, complete=True
+done chapter 40: 2 paragraphs, complete=True
+done chapter 41: 2 paragraphs, complete=True
+done chapter 42: 9 paragraphs, complete=True
+done chapter 43: 2 paragraphs, complete=True
+done chapter 44: 2 paragraphs, complete=True
+done chapter 45: 1 paragraphs, complete=True
+done chapter 46: 2 paragraphs, complete=True
+done chapter 47: 9 paragraphs, complete=True
+done chapter 48: 7 paragraphs, complete=True
+done chapter 49: 3 paragraphs, complete=True
+done chapter 50: 10 paragraphs, complete=True
+done chapter 51: 3 paragraphs, complete=True
+done chapter 52: 8 paragraphs, complete=True
+done chapter 53: 82 paragraphs, complete=True
+meta: {'title_ta': 'ஆர்தர் ஷோபன்ஹாவரின் கட்டுரைகள்; அறிவுரைகளும் நீதிமொழிகளும்', 'author_ta': 'ஆர்தர் ஷோபன்ஹாவர்', 'about': 'வாழ்க்கை நெறி'}
+wrong-script paragraphs left: 10
