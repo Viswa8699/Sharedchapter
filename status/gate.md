@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **பிம்பர்னல் அணி** (the-league-of-the-scarlet-pimpernel) published: 1680 paragraphs, 37 still suspect
+- ✅ **குதிரை வண்டி மர்மம்** (the-mystery-of-a-hansom-cab) published: 2396 paragraphs, 56 still suspect
+
+## 2026-12-25
 - ✅ **லார்ட் டோனியின் மனைவி** (lord-tonys-wife) published: 1825 paragraphs, 32 still suspect
 - ✅ **31 நியூ இன் மர்மம்** (the-mystery-of-31-new-inn) published: 1666 paragraphs, 16 still suspect
 

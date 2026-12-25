@@ -1,0 +1,793 @@
+{
+ "chapter": 26,
+ "paras": 110,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.22,
+ "mean_sim": 0.782,
+ "paras_detail": {
+  "1": {
+   "sim": 0.69,
+   "chrf": 29.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "After making his decision, Brian didn't delay and went to tell Madge at noon that he was leaving."
+  },
+  "2": {
+   "sim": 0.913,
+   "chrf": 66.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The servant told him that he was in the garden, so he went there, guided by the sound of happy voices and the laughter of beautiful women, and soon went to the tennis court. Madge and her guests were sitting there in the shade of a large witch elm tree, watching with great interest the match being played with a hand matchstick between Rolston and Peterson, both of whom were great players. Mr. Fretilby is not there. He was writing letters inside, and the old Mr. Walby was talking to him, and Brian sighed in relief when he noticed his absence. Madge saw him as he came down the garden path, and quickly flew towards him with his arms outstretched as he took off his hat."
+  },
+  "3": {
+   "sim": 0.798,
+   "chrf": 29.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "She held his hand and said in a cheerful voice, \"How glad you came on such a hot day!\""
+  },
+  "4": {
+   "sim": 0.595,
+   "chrf": 38.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Yes, there is something terrible in the shadow,\" said the beautiful Mrs. Rolston, stretching out her umbrella with a smile."
+  },
+  "5": {
+   "sim": 0.868,
+   "chrf": 43.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Forgive me if I am mistaken,\" replied Fitzgerald, bowing his head as he looked sensually at the group of beautiful women under the large tree."
+  },
+  "6": {
+   "sim": 0.636,
+   "chrf": 63.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mrs. Rolston was embarrassed and shook her head."
+  },
+  "7": {
+   "sim": 0.954,
+   "chrf": 58.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Aha! It seems easy that you are from Ireland, Mr. Fitzgerald, \"she observed, sitting in her seat. \"You make Madge jealous.\""
+  },
+  "8": {
+   "sim": 0.834,
+   "chrf": 39.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"So that's what he is,\" Madge replied with a happy laugh. \"If you make such bold comments, Brian, I'll definitely be talking about you Mr. I will report to Rolleston. \""
+  },
+  "9": {
+   "sim": 0.693,
+   "chrf": 53.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Here he is,\" said her boyfriend, as Rolston and Peterson finished their tennis and left the tennis court to join the group under the tree. Although in tennis clothes, they were both very hot and threw away his racquet, killing Mr. Rolston sat down with a sigh of relief."
+  },
+  "10": {
+   "sim": 0.604,
+   "chrf": 38.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Good time, I won,\" he said, wiping his forehead; \"even the kitchen servants couldn't have worked harder than we did, you were all sitting idle.\""
+  },
+  "11": {
+   "sim": 0.8,
+   "chrf": 43.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"What do you mean?\" his wife asked lazily."
+  },
+  "12": {
+   "sim": 0.786,
+   "chrf": 31.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Most people watch the game,\" her husband replied bravely."
+  },
+  "13": {
+   "sim": 0.882,
+   "chrf": 66.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I think that's what you call a free and easy translation,\" Peterson said, laughing. \"Mrs. Rolston, you must give something to the new and original adaptation of Virgil.\""
+  },
+  "14": {
+   "sim": 0.661,
+   "chrf": 60.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Then, make it ice cubes,\" replied Rolston, lying full length on the ground, looking up at the blue of the sky as he peered through the web of leaves. I always like something ice-cold."
+  },
+  "15": {
+   "sim": 0.783,
+   "chrf": 39.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's a favorite,\" Madge said, laughing, as she handed him a glass containing some sparkling, golden wine, with an ice cube playing as a musical instrument."
+  },
+  "16": {
+   "sim": 0.395,
+   "chrf": 33.0,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Not that he's the only one,\" Pietersen said happily, when offered the same."
+  },
+  "17": {
+   "sim": 0.797,
+   "chrf": 29.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"It's a way in the military, it's a way in the Navy, it's a way in the university.\""
+  },
+  "18": {
+   "sim": 0.647,
+   "chrf": 33.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"That's what we're all saying,\" Rolston concluded, and filling his glass, \"I want another one, please. Ah, it is hot. \""
+  },
+  "19": {
+   "sim": 0.921,
+   "chrf": 42.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What, drink?\" asked Julia, smiling."
+  },
+  "20": {
+   "sim": 0.806,
+   "chrf": 36.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"No,\" Felix replied, looking at her and frowning. It is the day when one can get out of one's skin, blow air through one's bones, and be inspired to follow the advice of Sidney Smith."
+  },
+  "21": {
+   "sim": 0.805,
+   "chrf": 34.8,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Such hot winds,\" said Peterson, worriedly, \"I fear they will soon become a skeleton.\""
+  },
+  "22": {
+   "sim": 0.884,
+   "chrf": 61.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Go, madman,\" replied Felix, who threw his hat at him, \"or I'll drag you out into the blazing sun and make you play another game.\""
+  },
+  "23": {
+   "sim": 0.767,
+   "chrf": 54.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I don't,\" Pietersen replied calmly. \"I am not a salamander, I am not yet used to your climate, and there is a limit to lawn tennis;\" he began to speak to Julia Featherweight, ignoring Rolston."
+  },
+  "24": {
+   "sim": 0.895,
+   "chrf": 50.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Meanwhile, Madge and her boyfriend have left all this trivia behind and slowly walk towards the house, Brian was telling her about his departure, but he didn't give reasons."
+  },
+  "25": {
+   "sim": 0.746,
+   "chrf": 57.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I received a letter last night,\" he said, turning away from her; \"and since it is an important matter, I must leave at once.\""
+  },
+  "26": {
+   "sim": 0.727,
+   "chrf": 33.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I guess we won't have long to follow,\" Madge replied thoughtfully. Dad is leaving this weekend."
+  },
+  "27": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "28": {
+   "sim": 0.925,
+   "chrf": 49.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I don't know,\" Madge said irritably; \"he is very restless and won't settle down. He says he's not going to do anything for the rest of his life; he's going to wander the world. \""
+  },
+  "29": {
+   "sim": 0.851,
+   "chrf": 44.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Suddenly, a line from Genesis flashed through Fitzgerald's mind, and it was Mr. It seemed to fit Fretilby uniquely - \"You will be a fugitive and a wanderer on the earth.\""
+  },
+  "30": {
+   "sim": 0.719,
+   "chrf": 44.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "It is normal for everyone to have these feelings of restlessness sooner or later, he said simply. \"In fact,\" he said with an embarrassed laugh, \"I think I'm one of them.\""
+  },
+  "31": {
+   "sim": 0.934,
+   "chrf": 54.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"It reminds me of what Dr. Chinston said yesterday,\" he said. It is a time of unrest, for electricity and steam have made us all Bohemians."
+  },
+  "32": {
+   "sim": 0.95,
+   "chrf": 54.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Aha! Bohemia is a pleasant place, \"Brian, unconcerned, casually quoted Thackeray,\" but we all get to it later in life. \""
+  },
+  "33": {
+   "sim": 0.697,
+   "chrf": 35.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "When they entered the cold, shady saloon after it was hot and sunny outside, she said with a laugh, \"If we go at that speed, we won't lose our way for a while.\""
+  },
+  "34": {
+   "sim": 0.953,
+   "chrf": 67.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "When they entered, Mr. Fretilby rose from the chair near the window. He seemed to be reading, as he held a book in his hand."
+  },
+  "35": {
+   "sim": 0.86,
+   "chrf": 45.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What! Fitzgerald, \"he said in a cheerful voice, as he extended his hand,\" it is good to see you. \""
+  },
+  "36": {
+   "sim": 0.868,
+   "chrf": 56.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I just let you know I'm alive, didn't I?\" Brian replied, his face red as he reluctantly took the hand that was offered. But the truth is, I'm here to say goodbye for a few days."
+  },
+  "37": {
+   "sim": 0.891,
+   "chrf": 60.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Aha! Are you going back to town, then? \" Fretilby was leaning back in his chair, playing with a watch chain. I dont know if you would be wise to replace the clear air of the countryside with the dusty atmosphere of Melbourne."
+  },
+  "38": {
+   "sim": 0.882,
+   "chrf": 58.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"But Madge tells me you're going back,\" Brian said, playing with the flower jar on the table."
+  },
+  "39": {
+   "sim": 0.597,
+   "chrf": 29.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Depends on the situation,\" the other replied nonchalantly. \"I can come and I can't. I think you should take care of your work."
+  },
+  "40": {
+   "sim": 0.746,
+   "chrf": 32.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Well, the truth is, Colton -\" Brian paused, biting his lip in frustration, as he didn't remember to say the lawyer's name."
+  },
+  "41": {
+   "sim": 0.872,
+   "chrf": 31.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes?\" he said. Fretilby asked, and he quickly sat up and took a good look at Brian."
+  },
+  "42": {
+   "sim": 0.774,
+   "chrf": 41.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"He wants to meet me on business,\" she concluded embarrassingly."
+  },
+  "43": {
+   "sim": 0.654,
+   "chrf": 40.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I think it has to do with the sales of your station,\" Franby said, looking the young man in the face. \"There can't be a better person than him. Colton was a great businessman."
+  },
+  "44": {
+   "sim": 0.795,
+   "chrf": 32.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Very well,\" replied Fitzgerald, sadly, \"he is incapable of leaving a good thing unattended.\""
+  },
+  "45": {
+   "sim": 0.172,
+   "chrf": 21.0,
+   "ratio": 0.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "About what?"
+  },
+  "46": {
+   "sim": 0.87,
+   "chrf": 46.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Nothing,\" Fitzgerald replied hurriedly, and that was when his eyes met Fretilby's. The two stared at each other for a moment, but in that short time, Rosanna Moore's name flashed across their minds. Mr. Fretilby first lowered his eyes and dissolved the illusion."
+  },
+  "47": {
+   "sim": 0.93,
+   "chrf": 45.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well,\" he said lightly, and getting up from his chair, he extended his hand, \"if you are in town for two weeks, come to St. Kilda, where you are more likely to see us.\""
+  },
+  "48": {
+   "sim": 0.827,
+   "chrf": 50.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Brian shook hands quietly and watched as he picked up his hat, walked down the hallway, and then out into the sun."
+  },
+  "49": {
+   "sim": 0.916,
+   "chrf": 48.3,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"He knows,\" he muttered spontaneously."
+  },
+  "50": {
+   "sim": 0.912,
+   "chrf": 53.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You know what, sir?\" said Madge, slowly following, inserting her hand through his, \"you're hungry and want something to eat before you leave us.\""
+  },
+  "51": {
+   "sim": 0.921,
+   "chrf": 51.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "As he walked towards the door, Brian said, \"I'm not hungry.\""
+  },
+  "52": {
+   "sim": 0.856,
+   "chrf": 42.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Stupid,\" Madge replied cheerfully. Like Eve, she was hospitable. \"I don't want you to come to Melbourne as a pale, doting boyfriend, as I treat you badly. Come on sir - no, \"she said, raising her hand, and as he tried to kiss her,\" First work, then happiness, \"they said, laughing, and went into the dining room."
+  },
+  "53": {
+   "sim": 0.912,
+   "chrf": 56.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Mark Fretilby went to the lawn tennis court, thinking about the look he saw in Brian's eyes. He shivered for a moment in the hot sun, and suddenly it seemed to cool down."
+  },
+  "54": {
+   "sim": 0.937,
+   "chrf": 66.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Someone is walking across my grave,\" he murmured to himself, with a sneering smile. 'Shhh! How superstitious I am, but he knows, he knows!"
+  },
+  "55": {
+   "sim": 0.692,
+   "chrf": 31.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Buy it, sir,\" cried Felix, as he looked at him, \"there is a rocket waiting for you.\""
+  },
+  "56": {
+   "sim": 0.77,
+   "chrf": 39.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "When Fredly woke up, he realized he was near a tennis court, and Felix was holding a cigarette to his elbow."
+  },
+  "57": {
+   "sim": 0.823,
+   "chrf": 54.0,
+   "ratio": 0.81,
+   "why": [],
+   "back": "He got up with great difficulty and lightly tapped the young man on the shoulder."
+  },
+  "58": {
+   "sim": 0.923,
+   "chrf": 61.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"What?\" he said with a false laugh, \"Do you really expect me to play lawn tennis on a day like this?\" You're crazy."
+  },
+  "59": {
+   "sim": 0.69,
+   "chrf": 38.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I'm hot, what do you mean,\" a restless Rolston replied, blowing away the smoke."
+  },
+  "60": {
+   "sim": 0.652,
+   "chrf": 55.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"That was a foregone conclusion,\" said Dr. Sinston, who was there at the time."
+  },
+  "61": {
+   "sim": 0.811,
+   "chrf": 41.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"What a beautiful novel this is,\" cried Julia, who had the last word."
+  },
+  "62": {
+   "sim": 0.902,
+   "chrf": 44.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What?\" asked Peterson, a little confused."
+  },
+  "63": {
+   "sim": 0.937,
+   "chrf": 47.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Howell's book, A Forgotten Conclusion,\" Julia said, also puzzled. You didnt talk about it?"
+  },
+  "64": {
+   "sim": 0.832,
+   "chrf": 33.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"This talk is a little confusing,\" Felix sighed. Today we all seem to be more angry than usual."
+  },
+  "65": {
+   "sim": 0.503,
+   "chrf": 55.0,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Speak for yourself,\" said Sinston, angrily, \"I am wiser than any man in the world.\""
+  },
+  "66": {
+   "sim": 0.884,
+   "chrf": 52.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Right,\" the other replied coldly, \"that's what I mean, you being a doctor, you should know that every man and woman in the world is almost mad.\""
+  },
+  "67": {
+   "sim": 0.656,
+   "chrf": 33.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Where do you have the facts?\" asked Sinsden, laughing."
+  },
+  "68": {
+   "sim": 0.739,
+   "chrf": 37.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"My facts are all eye-opening,\" Felix pointed anxiously at the company. They are all wrong about something."
+  },
+  "69": {
+   "sim": 0.782,
+   "chrf": 48.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "An angry rebuttal began to sound, and then Mr. Everyone laughed at the extraordinary way in which Rolleston argued."
+  },
+  "70": {
+   "sim": 0.757,
+   "chrf": 37.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If you do this in the House, you'll have an interesting Parliament anyway,\" joked Franby."
+  },
+  "71": {
+   "sim": 0.819,
+   "chrf": 33.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Aha! They can never make a recreational parliament until they let women in, \"Peterson said, looking at Julia with a curious look."
+  },
+  "72": {
+   "sim": 0.797,
+   "chrf": 36.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Then it will be a love parliament, not a transition parliament,\" the doctor replied in a dry voice."
+  },
+  "73": {
+   "sim": 0.69,
+   "chrf": 46.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Fredly walked with the doctor, holding his hand. As they walked towards the house, he said, \"Doctor, you must come to my room and examine me.\""
+  },
+  "74": {
+   "sim": 0.59,
+   "chrf": 49.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Why, are you sick?\" asked Sinston as they entered the house."
+  },
+  "75": {
+   "sim": 0.697,
+   "chrf": 32.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Not recently,\" Franby replied. I am afraid I have a heart condition."
+  },
+  "76": {
+   "sim": 0.807,
+   "chrf": 50.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The doctor looked at him sharply, then nodded."
+  },
+  "77": {
+   "sim": 0.86,
+   "chrf": 40.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Stupidity,\" he said, laughing, \"is a common delusion, that people think heart disease is a myth, and nine out of ten people think it is; perhaps,\" he said mischievously, \"if the patient is a young man, that's another story.\""
+  },
+  "78": {
+   "sim": 0.64,
+   "chrf": 52.3,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Aha! I think you think I am safe in that respect, \"said Fretilby, as they entered the reading-room;\" what did you think of Rolston's argument that people are mad? \""
+  },
+  "79": {
+   "sim": 0.588,
+   "chrf": 48.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"It was fun,\" replied Singston, sitting down in a chair, and Fribbly did the same. \"That's all I can say about that, though, and I think there are more crazy people in the world than there are.\""
+  },
+  "80": {
+   "sim": 0.688,
+   "chrf": 3.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Of course!\""
+  },
+  "81": {
+   "sim": 0.816,
+   "chrf": 63.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes; do you remember that terrible story in Dick's Pickwick Papers, that a man was mad, and he knew it, but successfully concealed it for many years? Well, I'm sure there are plenty of people in the world like that, whose lives are a long struggle against insanity, yet they eat, drink, talk, and walk with other fellow humans, and they are as happy and as lively as they appear."
+  },
+  "82": {
+   "sim": 0.79,
+   "chrf": 90.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "How extraordinary."
+  },
+  "83": {
+   "sim": 0.84,
+   "chrf": 50.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Half of murders and suicides are due to temporary mental illness, said Sinston, \"and if one is thinking about something, one's initial madness will sooner or later explode; but there are cases when even a completely mentally ill person can be aroused at one moment and commit a murder, but I consider those persons mad for the moment; but, again, a murder can be planned and executed in a very ruthless way.\""
+  },
+  "84": {
+   "sim": 0.634,
+   "chrf": 37.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Then, do you think the killer is crazy?\" asked Franby, playing with a paper knife without seeing a doctor."
+  },
+  "85": {
+   "sim": 0.761,
+   "chrf": 41.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes, I hope so,\" the doctor replied directly. \"He is mad as one who kills a man thinking that God has said so - but there is a method in his madness. For example, I believe about the horse-cart murder you were involved in - \""
+  },
+  "86": {
+   "sim": 0.696,
+   "chrf": 30.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I'm not getting into it,\" Fretilby interrupted, looking angry."
+  },
+  "87": {
+   "sim": 0.711,
+   "chrf": 45.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Sorry,\" said Sinquisten quietly, \"the tongue is missing; I was thinking of Fitzgerald. I believe the crime was planned and the perpetrator was insane. He may be hiding now, acting as smart as you and I, but the seed of madness is there, and sooner or later he will commit another crime."
+  },
+  "88": {
+   "sim": 0.571,
+   "chrf": 52.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"How do you know it was a planned thing?\" asked Franby abruptly."
+  },
+  "89": {
+   "sim": 0.766,
+   "chrf": 53.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Anyone can see that,\" the other replied. White was monitored that night, and when Fitzgerald left, he was ready to replace her in the same suit."
+  },
+  "90": {
+   "sim": 0.856,
+   "chrf": 62.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"That's nothing,\" Franby replied, looking at his friend sternly. There are dozens of men in Melbourne who wear evening dresses, skinny coats, and soft hats - in fact, I usually wear them."
+  },
+  "91": {
+   "sim": 0.943,
+   "chrf": 54.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Well, it may have been a coincidence,\" said the doctor, a little puzzled; \"but there is no question of chloroform being used; people do not usually carry chloroform.\""
+  },
+  "92": {
+   "sim": 0.75,
+   "chrf": 49.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I don't think so,\" the other replied, and then the matter just stopped. Sinston examined Mark Fretilby thoroughly, and although he finished and smiled at the billionaire's fear, his face was more serious."
+  },
+  "93": {
+   "sim": 0.823,
+   "chrf": 49.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"You're fine,\" he said cheerfully. \"The heart's action is a little weak, that's all - but,\" he said, surprisingly, \"avoid excitement - avoid excitement.\""
+  },
+  "94": {
+   "sim": 0.913,
+   "chrf": 50.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "While Fretilby was wearing his coat, the door was knocked on and Madge entered."
+  },
+  "95": {
+   "sim": 0.851,
+   "chrf": 39.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Brian's gone,\" she began. \"Oh, I'm sorry, doctor - but is Dad sick?\" she asked suddenly, with a look of horror."
+  },
+  "96": {
+   "sim": 0.727,
+   "chrf": 48.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"No, child, no,\" said Franbie, hurrying on, \"I am well; I thought my heart was stricken, but it is not.\""
+  },
+  "97": {
+   "sim": 0.632,
+   "chrf": 41.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Not a bit of it,\" promised Sinston. \"Okay, but avoid excitement.\"",
+   "old_ta": "\"கொஞ்சம் கூட இல்லை,\" என்று சின்ஸ்டன் உறுதியளித்தார். \"சரி, ஆனால் பதற்றத்தை மட்டும் தவிர்க்கவும்.\"",
+   "old_sim": 0.481,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "98": {
+   "sim": 0.855,
+   "chrf": 51.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "But when Fretilby turned toward the door, Madge, who was staring intently at the doctor, realized how serious it was."
+  },
+  "99": {
+   "sim": 0.909,
+   "chrf": 58.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Is there a danger?\" she asked, touching his hand as she stood for a moment at the door."
+  },
+  "100": {
+   "sim": 0.751,
+   "chrf": 20.8,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"No! No! \"he said."
+  },
+  "101": {
+   "sim": 0.815,
+   "chrf": 39.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Yes, it is,\" she said. \"Tell me the worst, and I'll be glad to know.\""
+  },
+  "102": {
+   "sim": 0.885,
+   "chrf": 60.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The doctor looked at her suspiciously for a few minutes, then put his hand on her shoulder."
+  },
+  "103": {
+   "sim": 0.943,
+   "chrf": 57.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"My dear young lady,\" he said anxiously, \"I am going to tell you what you dare not tell your father.\""
+  },
+  "104": {
+   "sim": 0.95,
+   "chrf": 69.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What?\" she asked in a low voice, her face pale."
+  },
+  "105": {
+   "sim": 0.565,
+   "chrf": 43.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "His heart is broken."
+  },
+  "106": {
+   "sim": 0.622,
+   "chrf": 57.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Is there a great danger?"
+  },
+  "107": {
+   "sim": 0.865,
+   "chrf": 41.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, it is a big risk. If there is a sudden shock - \"he hesitated."
+  },
+  "108": {
+   "sim": 0.79,
+   "chrf": 16.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "109": {
+   "sim": 0.571,
+   "chrf": 28.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He will probably fall and die."
+  },
+  "110": {
+   "sim": 0.874,
+   "chrf": 36.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Oh my God!\""
+  }
+ }
+}

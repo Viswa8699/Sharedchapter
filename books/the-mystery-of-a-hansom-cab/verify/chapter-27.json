@@ -1,0 +1,596 @@
+{
+ "chapter": 27,
+ "paras": 81,
+ "suspect_before": 5,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.27,
+ "mean_sim": 0.737,
+ "paras_detail": {
+  "1": {
+   "sim": 0.751,
+   "chrf": 61.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Mr. Colton was in his office reading the letter he had received from Fitzgerald, and the satisfied smile on his face seemed to give him the greatest satisfaction. \"I know,\" wrote Brian, \"that now you have taken up the matter in hand, and will not cease until you have discovered everything, and therefore, I wish to rest this matter now, and I will wait upon you and reveal everything. You are right in saying that I know one thing that will lead to the discovery of the white murderer; but when I tell you the reasons for keeping it a secret, I hope you will not accuse me. Remember that I did not say that I knew who the murderer was; but I have doubts - very strong doubts - and I wish to God that Rosanna Moore were dead before I could say what she did. However, I will tell you everything and leave it up to you to decide if I am justified in hiding what I was told. I will come to your office next week, and you will know everything that Rosanna Moore has told me; but once you have the knowledge, you will have mercy on me."
+  },
+  "2": {
+   "sim": 0.721,
+   "chrf": 52.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Very unusual,\" thought Colton, leaning back in his chair and holding the letter. \"I wonder if he's going to tell me he killed White, and if Sal Rawlins lied to save him! No, that's stupid, otherwise she would have come on time and not risked his life until the last minute. Although I have a rule not to be surprised by anything, I expect that what Brian Fitzgerald is going to tell me will shock me very much. I have never come across a case so extraordinary, and the conclusion is still not reached, all things considered. Above all, \"Mr. Colton thoughtfully said, \"Truth is stranger than fiction.\""
+  },
+  "3": {
+   "sim": 0.665,
+   "chrf": 38.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Here the door was knocked, the door was opened in response to the call to enter, and Gilchib entered the room."
+  },
+  "4": {
+   "sim": 0.975,
+   "chrf": 57.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"You're not engaged, sir?\" he said in a low voice."
+  },
+  "5": {
+   "sim": 0.673,
+   "chrf": 31.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh, no,\" replied Colton, indifferently; \"come in - come in!\""
+  },
+  "6": {
+   "sim": 0.605,
+   "chrf": 42.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Gilsbee closed the door slowly, slid in with his usual gentle feet, sat down on a chair next to Colton, put his hat on the floor, and looked intently at the lawyer."
+  },
+  "7": {
+   "sim": 0.694,
+   "chrf": 55.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Well, Gilchip,\" said Colton, yawning, playing with his watch chain, \"do I have any good news?\""
+  },
+  "8": {
+   "sim": 0.905,
+   "chrf": 49.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, there's nothing new about this,\" the detective said, rubbing his hands."
+  },
+  "9": {
+   "sim": 0.756,
+   "chrf": 55.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"There's nothing new, nothing real, no subject,\" Colton said, quoting Emerson. About what have you come to see me?"
+  },
+  "10": {
+   "sim": 0.778,
+   "chrf": 41.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Hansom Gapp murdered,\" the other replied calmly."
+  },
+  "11": {
+   "sim": 0.553,
+   "chrf": 40.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Shocking!\" cried Colton, losing his professional dignity. \"Do you know who did this?\"",
+   "old_ta": "\"அடடா!\" என்று கால்டன் தனது தொழில்முறை கண்ணியத்தை இழந்து அதிர்ச்சியுடன் கூறினார். \"இதைச் செய்தது யார் என்று உங்களுக்குத் தெரியுமா?\"",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.635,
+   "chrf": 34.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"No!\" replied Gilsip, with great regret; \"I have an idea.\""
+  },
+  "13": {
+   "sim": 0.624,
+   "chrf": 36.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"That's what Corby thought too,\" replied Colton, \"an idea, which ended up in the smoke. Do you have any practical resources?"
+  },
+  "14": {
+   "sim": 0.972,
+   "chrf": 66.8,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Not yet.\""
+  },
+  "15": {
+   "sim": 0.926,
+   "chrf": 58.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You mean you're going to get some?\""
+  },
+  "16": {
+   "sim": 0.852,
+   "chrf": 6.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"If you can.\""
+  },
+  "17": {
+   "sim": 0.654,
+   "chrf": 34.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"There's a lot of good in'if ',\" said Colton, taking out a pencil and flicking it on his flatting paper. Who does your doubt point to?"
+  },
+  "18": {
+   "sim": 0.879,
+   "chrf": 68.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Ah!\" said Mr. Kilchip, cautiously."
+  },
+  "19": {
+   "sim": 0.887,
+   "chrf": 52.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I don't know him,\" the other replied quietly; \"I think the family name is Humbug. Posh! Whom do you suspect?"
+  },
+  "20": {
+   "sim": 0.624,
+   "chrf": 50.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Gilsb looked around to make sure they were alone, then said in a low voice near a stage -"
+  },
+  "21": {
+   "sim": 0.871,
+   "chrf": 87.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Roger Moreland!"
+  },
+  "22": {
+   "sim": 0.65,
+   "chrf": 35.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He was the young man who testified about how White had been drinking."
+  },
+  "23": {
+   "sim": 0.67,
+   "chrf": 85.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Killsip nodded."
+  },
+  "24": {
+   "sim": 0.864,
+   "chrf": 28.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Well, what does this murder have to do with him?\""
+  },
+  "25": {
+   "sim": 0.824,
+   "chrf": 59.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Do you remember the testimony of Royston and Rankin, the cab drivers, that they both swore that the man with White that night was wearing a diamond ring on his right index finger?"
+  },
+  "26": {
+   "sim": 0.956,
+   "chrf": 63.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"What about that? Almost every second man in Melbourne seems to be wearing a diamond ring."
+  },
+  "27": {
+   "sim": 0.828,
+   "chrf": 56.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But the index finger of the right hand should not be on it.\""
+  },
+  "28": {
+   "sim": 0.759,
+   "chrf": 33.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh! And Land is wearing a ring like that?"
+  },
+  "29": {
+   "sim": 0.813,
+   "chrf": 26.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes!\" he said."
+  },
+  "30": {
+   "sim": 0.701,
+   "chrf": 46.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"This is just a coincidence. Is this your only source?"
+  },
+  "31": {
+   "sim": 0.681,
+   "chrf": 24.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"That's all I can get right now.\""
+  },
+  "32": {
+   "sim": 0.65,
+   "chrf": 55.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"It's very fragile,\" said Galton, scornfully."
+  },
+  "33": {
+   "sim": 0.625,
+   "chrf": 29.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Even the weakest of evidence can set a chain for a man to be hanged,\" Gilchib advised."
+  },
+  "34": {
+   "sim": 0.688,
+   "chrf": 62.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Moreland gave his testimony clearly enough,\" said Colton, getting up and walking around the room. \"He met White; they drank together. White left the hotel, and after a while Moreland followed him with the coat, which was left by White and then someone snatched it from him."
+  },
+  "35": {
+   "sim": 0.643,
+   "chrf": 33.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Ah, is that so?\" asked Kilchip, interrupting."
+  },
+  "36": {
+   "sim": 0.632,
+   "chrf": 42.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So Morland says,\" Colton said, suddenly. \"I understand; you think that Morland wasn't as drunk as he thought he was, and that he went out and got a white coat and got a taxi with him.\""
+  },
+  "37": {
+   "sim": 0.57,
+   "chrf": 19.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That's my opinion.\""
+  },
+  "38": {
+   "sim": 0.604,
+   "chrf": 47.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"It is clever enough,\" said the prosecutor; \"but why should Morland murder White? What was his purpose?"
+  },
+  "39": {
+   "sim": 0.717,
+   "chrf": 11.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"These documents are...\""
+  },
+  "40": {
+   "sim": 0.591,
+   "chrf": 52.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "'Shhh! Another idea from Corby, \"said Colton angrily. \"How do you know there were any documents there?\""
+  },
+  "41": {
+   "sim": 0.503,
+   "chrf": 55.2,
+   "ratio": 1.4,
+   "why": [
+    "meaning"
+   ],
+   "back": "In fact, Colton did not want Gilchip to know that White actually had the documents until he heard what Fitzgerald was going to say."
+  },
+  "42": {
+   "sim": 0.71,
+   "chrf": 51.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"One more thing,\" said Colton, continuing his walk, \"if your theory is correct, I don't think it is correct, what happened to White's coat? Did Moreland get it?",
+   "old_ta": "\"இன்னும் ஒன்று,\" என்று கால்டன் தன் நடைப்பயணத்தைத் தொடர்ந்தார், \"உங்கள் கோட்பாடு சரியானது என்றால், அது சரியில்லை என்று நான் நினைக்கிறேன், ஒய்ட்டின் கோட்டுக்கு என்ன ஆனது? அது மோர்லேண்டிற்கு கிடைத்ததா?\"",
+   "old_sim": 0.526,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "43": {
+   "sim": 0.759,
+   "chrf": 36.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"No, he didn't,\" the detective replied firmly."
+  },
+  "44": {
+   "sim": 0.818,
+   "chrf": 64.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"You seem to be very positive about it,\" the lawyer said after a moment. \"Did you ask Morland about this?\""
+  },
+  "45": {
+   "sim": 0.667,
+   "chrf": 43.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "A look of reproach appeared on Gilchiff's white face."
+  },
+  "46": {
+   "sim": 0.937,
+   "chrf": 52.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Not so green,\" he said, laughing. \"I thought you had a better opinion of me, Mr. Calton. Do you ask him? \"No.\""
+  },
+  "47": {
+   "sim": 0.806,
+   "chrf": 35.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"So how did you know?\""
+  },
+  "48": {
+   "sim": 0.858,
+   "chrf": 52.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The truth is, Moreland works as a bartender at the Kangaroo Hotel."
+  },
+  "49": {
+   "sim": 0.693,
+   "chrf": 55.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"A bartender!\" echoed Colton; \"and he came here as a gentleman of independent fortune. Why, take it up, that's enough to prove that he had no intention of murdering White. Moreland lived well with White, so what prompted him to kill his golden egg-laying duck and became a bartender - shhhh! The idea is absurd. '"
+  },
+  "50": {
+   "sim": 0.881,
+   "chrf": 45.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, you're probably right,\" said Kilchip, a little annoyed; \"if Corby makes mistakes, I won't say I'm not. But anyway, when I saw Moreland in the bar, he was wearing a silver ring on his right index finger."
+  },
+  "51": {
+   "sim": 0.857,
+   "chrf": 63.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Silver is not diamond."
+  },
+  "52": {
+   "sim": 0.959,
+   "chrf": 66.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No; but it shows that it was the finger with which he was accustomed to wear his ring. When I saw it, I decided to search his room. I was able to do that while he was away, and I found out - \""
+  },
+  "53": {
+   "sim": 0.74,
+   "chrf": 33.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "A horse's nest?"
+  },
+  "54": {
+   "sim": 0.67,
+   "chrf": 85.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Killsip nodded."
+  },
+  "55": {
+   "sim": 0.714,
+   "chrf": 43.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Then your slipstick will fall to the ground,\" Colton joked. \"Your idea is ridiculous. Moreland didn't kill any more than I did. Why, he was drinking heavily that night, and there was nothing he could do."
+  },
+  "56": {
+   "sim": 0.6,
+   "chrf": 38.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "Hump - that's what he says."
+  },
+  "57": {
+   "sim": 0.415,
+   "chrf": 45.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Well, men dont blame themselves without reason."
+  },
+  "58": {
+   "sim": 0.862,
+   "chrf": 48.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"It is less dangerous to avoid a great danger,\" replied Kilchip calmly. \"I'm pretty sure Moreland didn't come in drunk that night. He said so only to escape uncomfortable questions about his movements. Believe him, he knows more than he says."
+  },
+  "59": {
+   "sim": 0.647,
+   "chrf": 18.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Well, how are you going to approach this thing?\""
+  },
+  "60": {
+   "sim": 0.331,
+   "chrf": 39.4,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "I will first start searching for the fort."
+  },
+  "61": {
+   "sim": 0.839,
+   "chrf": 44.5,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Aha! Do you think he's hiding it?"
+  },
+  "62": {
+   "sim": 0.733,
+   "chrf": 51.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I am sure of it. That's my theory. When Morland exited the cars on Powlett Street - \""
+  },
+  "63": {
+   "sim": 0.74,
+   "chrf": 51.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"But he didn't,\" interrupted an angry Colton."
+  },
+  "64": {
+   "sim": 0.884,
+   "chrf": 53.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"For the sake of argument, suppose he did,\" said Kilchip quietly. \"He got off the taxi and walked down Poulett Street, turning left on George Street, and headed back into town through Fitzroy Gardens. He threw the coat away, or hid it, and walked from the garden into the city, knowing that it would catch his eye. \""
+  },
+  "65": {
+   "sim": 0.801,
+   "chrf": 39.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Evening dress - will attract more attention than a coat."
+  },
+  "66": {
+   "sim": 0.91,
+   "chrf": 54.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"He's not in his evening dress,\" said Kilchip quietly."
+  },
+  "67": {
+   "sim": 0.713,
+   "chrf": 52.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, neither does he,\" Colton said, excitedly, recalling the testimony of the trial. \"Another step towards your theory. The killer was in evening dress - the taxi driver said so."
+  },
+  "68": {
+   "sim": 0.863,
+   "chrf": 68.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes; because he had met Mr. President a few minutes before. He saw Fitzgerald in evening dress and thought he was the same man who had accompanied White into the taxi."
+  },
+  "69": {
+   "sim": 0.909,
+   "chrf": 55.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, what about that?\""
+  },
+  "70": {
+   "sim": 0.92,
+   "chrf": 52.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If you remember, the second person had his coat buttoned. Moreland was wearing black trousers - at least, I think so - and, with the line buttoned down, the taxi driver, Mr. It was easy to mistake Fitzgerald for him."
+  },
+  "71": {
+   "sim": 0.658,
+   "chrf": 58.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"That would be nice,\" Colton said thoughtfully. And what are you going to do?"
+  },
+  "72": {
+   "sim": 0.654,
+   "chrf": 64.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Look for the line at Fitzroy Gardens."
+  },
+  "73": {
+   "sim": 0.339,
+   "chrf": 8.3,
+   "ratio": 1.04,
+   "why": [
+    "meaning"
+   ],
+   "back": "'Shhh! It is a futile effort. \""
+  },
+  "74": {
+   "sim": 0.682,
+   "chrf": 27.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Perhaps,\" said Kilchip, and rose and left."
+  },
+  "75": {
+   "sim": 0.684,
+   "chrf": 61.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"When shall I see you again?\" asked Colton."
+  },
+  "76": {
+   "sim": 0.624,
+   "chrf": 43.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Gilsb stopped at the door and said, \"Oh, tonight.\" \"I almost forgot, Mom wants to see you Guttersun.\""
+  },
+  "77": {
+   "sim": 0.641,
+   "chrf": 41.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Why? What's the matter?"
+  },
+  "78": {
+   "sim": 0.98,
+   "chrf": 61.7,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"She's dying and wants to tell you a secret.\""
+  },
+  "79": {
+   "sim": 0.753,
+   "chrf": 53.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Rosanna Moore, my God!\" said Colton. \"She will tell you something about herself. I'll still go to the bottom of this. Well, I'll be here at eight."
+  },
+  "80": {
+   "sim": 0.891,
+   "chrf": 61.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Very well, sir!\" said the detective, and left."
+  },
+  "81": {
+   "sim": 0.62,
+   "chrf": 54.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I wonder if the old grandmother knows anything, said Colton to himself, and settled into his seat. \"She may have overheard a conversation between White and his girlfriend, and she intends to publish it. When Fitzgerald agrees, I fear I will know all too well."
+  }
+ }
+}

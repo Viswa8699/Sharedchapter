@@ -209,6 +209,7 @@
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
+| [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
@@ -224,6 +225,7 @@
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
+| [குதிரை வண்டி மர்மம்](verify/the-mystery-of-a-hansom-cab.md) | 2396 | 90 | 39 | 56 | 0.78 |
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
@@ -286,4 +288,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 400242 | 10726 | 5209 | 4965 | |
+| **மொத்தம்** | 404318 | 10877 | 5278 | 5058 | |

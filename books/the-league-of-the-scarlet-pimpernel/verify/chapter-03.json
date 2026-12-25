@@ -1,0 +1,346 @@
+{
+ "chapter": 3,
+ "paras": 47,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.15,
+ "mean_sim": 0.812,
+ "paras_detail": {
+  "1": {
+   "sim": 0.912,
+   "chrf": 48.9,
+   "ratio": 0.92,
+   "why": [],
+   "back": "This was the testimony of Fanny Roussel, a civilian who had been brought with her husband before the Revolutionary Tribunal on charges of treason, and both were later acquitted."
+  },
+  "2": {
+   "sim": 0.952,
+   "chrf": 63.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "My name is Fanny Roussel, I am a respectable married woman, and like all of you, I am a good patriot."
+  },
+  "3": {
+   "sim": 0.906,
+   "chrf": 60.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Yes, I will say it with my last breath, even if you send me to the guillotine... You probably do, because you are all thieves and murderers, every one of you, and I and my man have given refuge to that accursed Englishman whom they call Scarlet Pimpernel... You've already changed your mind about helping him escape."
+  },
+  "4": {
+   "sim": 0.902,
+   "chrf": 70.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "But I will tell you how it happened, because, even if you call me a traitor to the people of France, I am a true patriot and will prove to you exactly how everything happened, so that you may be on your guard against the wit of the man, who, I believe, is a friend and an accomplice of the devil... Otherwise, how could he have escaped from that time?"
+  },
+  "5": {
+   "sim": 0.759,
+   "chrf": 52.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "To be fair, three days ago, my husband and I were as bitter as I can remember. No passengers stayed in our house, for we were three leagues from Calais, and it was too far for those who did business in or around the port. Sometimes only at noon the coffee room would be filled with people going to or from the port.",
+   "old_ta": "சரி! அது மூன்று நாட்களுக்கு முன்பு நடந்தது. என் கணவரும் நானும் நினைவில் வைத்திருக்கும் அளவுக்குக் கடுங்குளிராக இருந்தது. எங்கள் வீட்டில் எந்தப் பயணிகளும் தங்குவதில்லை, ஏனென்றால் நாங்கள் கலே நகருக்கு மூன்று லீக் தூரத்தில் இருக்கிறோம். துறைமுகத்தில் அல்லது அதைச் சுற்றி வணிகம் செய்பவர்களுக்கு இது மிகவும் தொலைவில் உள்ளது. சில நேரங்களில் நண்பகலில் மட்டுமே காபி அறை துறைமுகத்திற்குச் செல்லும் அல்லது அங்கிருந்து வரும் மக்களால் நிரம்பி வழியும்.",
+   "old_sim": 0.52,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.956,
+   "chrf": 71.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "But in the evenings the place was very deserted and we thought that sometimes we could hear the wolves howling in the forest of St. Pierre."
+  },
+  "7": {
+   "sim": 0.843,
+   "chrf": 48.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "About eight o'clock, my husband was putting up the shutters, when suddenly he heard footsteps outside on the road, followed by a sharp \"Stop!\""
+  },
+  "8": {
+   "sim": 0.704,
+   "chrf": 43.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The next moment, there was a knock on the door. When my husband opened the door, four men from the 9th Regiment stood at the door... It is the same regiment that is based in Galle. I know the dress well, but I don't know who the men are."
+  },
+  "9": {
+   "sim": 0.909,
+   "chrf": 59.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"In the name of the people and on the orders of the Public Safety Committee!\" said one of the front-runners, and I noticed that he had a corporal's stripe on his left arm."
+  },
+  "10": {
+   "sim": 0.676,
+   "chrf": 34.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He handed over a piece of paper with stamps on it and letters written on it, but since neither he nor I could read it, it was of no use to look at it."
+  },
+  "11": {
+   "sim": 0.783,
+   "chrf": 46.6,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Hercule - that's my husband's name, citizens - asked the corporal what we wanted for the public safety team."
+  },
+  "12": {
+   "sim": 0.924,
+   "chrf": 70.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"All I need is food and shelter for tonight, for me and my men,\" the corporal replied very civilly."
+  },
+  "13": {
+   "sim": 0.865,
+   "chrf": 66.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You can relax here,\" said Hercule, and he pointed to the benches in the coffee room and said, \"If there's any soup left in the stock bottle, you can have it.\""
+  },
+  "14": {
+   "sim": 0.828,
+   "chrf": 38.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Hercule was a good patriot who had once been a warrior. . . No no! No. . . Don't interrupt me. . . You'd say I should have known. . . But listen to the end."
+  },
+  "15": {
+   "sim": 0.879,
+   "chrf": 41.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"We will gladly eat the soup,\" said the corporal, very cheerfully. \"Don't talk about the accommodation... I don't think this hot coffee room will help us at all. We needed a place to hide and at the same time keep an eye on the road. When we arrived, we found a shed outside. We will sleep there with your permission."
+  },
+  "16": {
+   "sim": 0.668,
+   "chrf": 29.1,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"As you wish,\" my man said briefly."
+  },
+  "17": {
+   "sim": 0.722,
+   "chrf": 66.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He shrugged as he said this, and it seemed as if some vague suspicion had entered Hercules'mind."
+  },
+  "18": {
+   "sim": 0.864,
+   "chrf": 46.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "However, the corporal seemed unaware of this, as he continued with much glee:"
+  },
+  "19": {
+   "sim": 0.902,
+   "chrf": 55.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Aha! That's great! Citizen, you and I, and my men, have an important client. I don't want to say his name because I think you've already guessed. A small red flower? Well, we know he is heading for the port of Calais, because he is being tracked through St. Omer and Ardres. But he will not be able to enter the city of Galle tonight because we are monitoring him. He must seek refuge somewhere for himself and the other nobles with him, and apart from this house, he will find no refuge anywhere else between Ardres and Calais. At night, it is cold and snowing. My men and I are assigned to watch this road, and other patrols guard the roads to Boulogne and Gravelines; but I have an idea, citizen, that our fox is heading for Calais, and I shall have the honour of handing over that tired red flower to the public prosecutor on the way to Madame la Guillotine."
+  },
+  "20": {
+   "sim": 0.605,
+   "chrf": 45.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Now I cannot tell you, citizens, what doubts entered Hercules'or my mind; indeed the doubts we had were still very vague."
+  },
+  "21": {
+   "sim": 0.915,
+   "chrf": 68.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I made soup for the men, and they ate it heartily, after which my husband gave way to the shed outside, where we sometimes parked a passenger's horse when the need arose."
+  },
+  "22": {
+   "sim": 0.771,
+   "chrf": 54.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "It was a nice dry place, always full of hot fresh hay. Its entrance was immediately across the road; the corporal declared that nothing could be more fitting for him and his men."
+  },
+  "23": {
+   "sim": 0.641,
+   "chrf": 47.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "They had apparently gone to rest, but two people were under constant surveillance inside the entrance, while two others lay curled up in haystacks."
+  },
+  "24": {
+   "sim": 0.905,
+   "chrf": 58.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Hercule turned off the lights in the coffee room and he and I went upstairs - not to bed, but to talk quietly about the events of the past half hour."
+  },
+  "25": {
+   "sim": 0.728,
+   "chrf": 53.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "At the end of our conversation, after ten minutes my man quietly got down and left the house. However, he did not exit through the front door, but through a back door. The gate leads through a cabbage grove and then through a field, joining the main road at an altitude of about two hundred meters."
+  },
+  "26": {
+   "sim": 0.875,
+   "chrf": 47.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Hercule and I had decided to walk three leagues to Calais in the bitter cold and blinding snow, to go to the garrison at the city gate, and to tell the officer there the true state of the case. The officer will then decide what to do; our responsibility as loyal citizens is completely over."
+  },
+  "27": {
+   "sim": 0.925,
+   "chrf": 68.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Hercule, you should know, when he was suddenly challenged, he had just come from our cabbage garden to the field:"
+  },
+  "28": {
+   "sim": 0.593,
+   "chrf": 20.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Koi wa la?"
+  },
+  "29": {
+   "sim": 0.875,
+   "chrf": 64.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He said his name. His citizenship certificate was in his pocket; he had nothing to fear. Through the darkness and mist he identified a small group of men in 9th Regiment uniforms."
+  },
+  "30": {
+   "sim": 0.868,
+   "chrf": 41.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Four men in uniform, one of my men and one of my men,\" said the first, quickly and commandingly, \"did you see them?\""
+  },
+  "31": {
+   "sim": 0.987,
+   "chrf": 61.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes,\" Hercule said hurriedly."
+  },
+  "32": {
+   "sim": 0.506,
+   "chrf": 86.5,
+   "ratio": 1.82,
+   "why": [],
+   "back": "Where are they?"
+  },
+  "33": {
+   "sim": 0.632,
+   "chrf": 19.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"In the shed nearby.\""
+  },
+  "34": {
+   "sim": 0.815,
+   "chrf": 40.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Another one suppressed the victory cry."
+  },
+  "35": {
+   "sim": 0.771,
+   "chrf": 40.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"To them, my men!\" he whispered, \"People, thank your luck that we are not too late.\""
+  },
+  "36": {
+   "sim": 0.888,
+   "chrf": 39.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"These men...\" Hercule whispered. \"I was skeptical.\""
+  },
+  "37": {
+   "sim": 0.739,
+   "chrf": 64.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"\" \"Nobles, citizens,\" \"repeated the commander of the little band,\" \"one of them is that accursed Englishman - Scarlet Pimpernel.\" \"\""
+  },
+  "38": {
+   "sim": 0.875,
+   "chrf": 59.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The soldiers, who had already been closely followed by Hercule, had come home again through our cabbage garden."
+  },
+  "39": {
+   "sim": 0.79,
+   "chrf": 51.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The next moment they rushed to the shed with a gallant pace. There was a lot of shouting, a lot of bad words and some gunshots. Hercule and I, a little frightened, waited nervously for the events in the coffee-room."
+  },
+  "40": {
+   "sim": 0.913,
+   "chrf": 52.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Now those soldiers came back, not the first ones, but the others. I noticed their leader, who seemed very tall."
+  },
+  "41": {
+   "sim": 0.921,
+   "chrf": 57.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He seemed very happy and laughed out loud as he entered the coffee room. From the moment I saw his face, I somehow knew that Hercule and I had been deceived, and now, in fact, we were face to face with that mysterious figure known as the Scarlet Pimpernel."
+  },
+  "42": {
+   "sim": 0.896,
+   "chrf": 77.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I screamed, and Hercule ran to the door; but what could two humble and peaceful citizens do against this group of desperate men who had their lives in their hands? They are four, we are two, and I believe their leader has supernatural strength and power."
+  },
+  "43": {
+   "sim": 0.799,
+   "chrf": 52.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He was very kind to us, although he ordered his followers to tie us to the floor mat and to tie a cloth around our mouth so that we would not hear our cries clearly."
+  },
+  "44": {
+   "sim": 0.671,
+   "chrf": 45.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Of course, my husband and I didn't sleep the whole night, but we heard the rogues in the coffee room downstairs. But they did no harm, and they did not steal any food or wine."
+  },
+  "45": {
+   "sim": 0.662,
+   "chrf": 62.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "We heard them going out through the front door at dawn, and the sound of their footsteps was heard towards Kale. The uniforms they had thrown away were found in the coffee room. Like other peaceful citizens, they must have entered the Kalev in broad daylight, that is, when the gates were opened. No doubt they have fake passports, just as they have stolen uniforms."
+  },
+  "46": {
+   "sim": 0.735,
+   "chrf": 53.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The steward of all our work relieved us of our worst condition in the morning, and we relieved the soldiers of the 9th Regiment, who were bound and gagged in the evacuation room, some of whom were wounded."
+  },
+  "47": {
+   "sim": 0.925,
+   "chrf": 67.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "That same afternoon we were arrested and we are ready to die, but I swear I told you the truth, and I ask you in the name of justice, if we have done anything wrong, and even if we have not acted as faithful and true citizens, we have been against a messenger of the devil?"
+  }
+ }
+}
