@@ -1,49 +1,17 @@
-# Add book: the-adventures-of-huckleberry-finn
+# Add book: the-casebook-of-sherlock-holmes
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 3 paragraphs, complete=True
-done chapter 2: 3 paragraphs, complete=True
-done chapter 3: 9 paragraphs, complete=True
-done chapter 4: 42 paragraphs, complete=True
-done chapter 5: 17 paragraphs, complete=True
-done chapter 6: 24 paragraphs, complete=True
-done chapter 7: 35 paragraphs, complete=True
-done chapter 8: 18 paragraphs, complete=True
-done chapter 9: 30 paragraphs, complete=True
-done chapter 10: 86 paragraphs, complete=True
-done chapter 11: 21 paragraphs, complete=True
-done chapter 12: 13 paragraphs, complete=True
-done chapter 13: 69 paragraphs, complete=True
-done chapter 14: 46 paragraphs, complete=True
-done chapter 15: 52 paragraphs, complete=True
-done chapter 16: 58 paragraphs, complete=True
-done chapter 17: 49 paragraphs, complete=True
-done chapter 18: 74 paragraphs, complete=True
-done chapter 19: 70 paragraphs, complete=True
-done chapter 20: 83 paragraphs, complete=True
-done chapter 21: 54 paragraphs, complete=True
-done chapter 22: 46 paragraphs, complete=True
-done chapter 23: 53 paragraphs, complete=True
-done chapter 24: 20 paragraphs, complete=True
-done chapter 25: 38 paragraphs, complete=True
-done chapter 26: 49 paragraphs, complete=True
-done chapter 27: 47 paragraphs, complete=True
-done chapter 28: 100 paragraphs, complete=True
-done chapter 29: 48 paragraphs, complete=True
-done chapter 30: 95 paragraphs, complete=True
-done chapter 31: 89 paragraphs, complete=True
-done chapter 32: 45 paragraphs, complete=True
-done chapter 33: 56 paragraphs, complete=True
-done chapter 34: 53 paragraphs, complete=True
-done chapter 35: 72 paragraphs, complete=True
-done chapter 36: 72 paragraphs, complete=True
-done chapter 37: 71 paragraphs, complete=True
-done chapter 38: 35 paragraphs, complete=True
-done chapter 39: 50 paragraphs, complete=True
-done chapter 40: 66 paragraphs, complete=True
-done chapter 41: 30 paragraphs, complete=True
-done chapter 42: 50 paragraphs, complete=True
-done chapter 43: 48 paragraphs, complete=True
-done chapter 44: 72 paragraphs, complete=True
-done chapter 45: 15 paragraphs, complete=True
-meta: {'title_ta': 'ஹக்கிள்பெர்ரி ஃபின் சாகசங்கள்', 'author_ta': 'மார்க் ட்வைன்', 'about': 'அமெரிக்காவின் மிகச்சிறந்த நாவல்களில் ஒன்றான "தி அட்வென்ச்சர்ஸ் ஆஃப் ஹக்கிள்பெர்ரி ஃபின்" ஹக் ஃபின் மற்றும் ஜிம் என்ற அடிமைத்தனத்திலிருந்து தப்பித்த ஒருவருடன் அவர் மேற்கொண்ட பயணங்களின் கதையைச் சொல்கிறது. சமகால விமர்சகர்களால் அதன் வண்ணமயமான மற்றும் நேரடியான மொழி காரணமாக கடுமையாக விமர்சிக்கப்பட்டதோடு, பல நூலகங்களால் தடை செய்யப்பட்டும், அமெரிக்க வட்டார மொழியில் எழுதப்பட்ட முதல் நாவல்களில் ஒன்றாக இது தனது வரலாற்று முக்கியத்துவத்தை உறுதிப்படுத்தியது. ஹக் ஃபின் வெளித்தோற்றத்தில் இளம் வாசகர்களுக்கான ஒரு சாகசக் கதையாக இருந்தாலும், இது ஒரு கூர்மையான நையாண்டியாகவும், இனவெறி மற்றும் ஒழுக்கத்தின் நுணுக்கமான ஆய்வாகவும் உள்ளது. ஹெமிங்வே இதை "நாங்கள் இதுவரை எழுதிய புத்தகங்களிலேயே சிறந்த புத்தகம்" என்று அழைத்தார்.'}
-wrong-script paragraphs left: 2
+done chapter 1: 5 paragraphs, complete=True
+done chapter 2: 222 paragraphs, complete=True
+done chapter 3: 169 paragraphs, complete=True
+done chapter 4: 257 paragraphs, complete=True
+done chapter 5: 226 paragraphs, complete=True
+done chapter 6: 191 paragraphs, complete=True
+done chapter 7: 151 paragraphs, complete=True
+done chapter 8: 253 paragraphs, complete=True
+done chapter 9: 163 paragraphs, complete=True
+done chapter 10: 175 paragraphs, complete=True
+done chapter 11: 95 paragraphs, complete=True
+done chapter 12: 199 paragraphs, complete=True
+done chapter 13: 154 paragraphs, complete=True
+meta: {'title_ta': 'ஷெர்லாக் ஹோம்ஸின் வழக்குப் புத்தகம்', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': '1927-ஆம் ஆண்டு வெளியிடப்பட்ட ஷெர்லாக் ஹோம்ஸ் கதைகளின் தொகுப்பு, ஆர்தர் கோனன் டாயில் எழுதிய ஷெர்லாக் ஹோம்ஸ் கதைகளின் இறுதித் தொகுப்பாகும். இதில் உள்ள அனைத்து கதைகளும் அக்டோபர் 1921 முதல் ஏப்ரல் 1927 வரை தி ஸ்ட்ராண்ட் இதழில் வெளிவந்தவை. வழக்கம்போல, இந்த மர்மக் கதைகள் அனைத்தும் ஹோம்ஸின் நண்பர் டாக்டர் ஜான் வாட்சன் எழுதியதாகக் கூறப்படுகிறது. ஆனால், இந்தத் தொகுப்பில் மூன்று கதைகள் மட்டும் மாறுபட்ட கண்ணோட்டத்தில் இருந்து சொல்லப்பட்டுள்ளன: "தி அட்வென்ச்சர் ஆஃப் தி மஸாரின் ஸ்டோன்" கதை மூன்றாம் நபரின் பார்வையில் சொல்லப்படுகிறது, ஏனெனில் இது வாட்சன் அதிகம் தோன்றாத ஒரு நாடகத்திலிருந்து எடுக்கப்பட்டது; மேலும் "தி அட்வென்ச்சர் ஆஃப் தி பிளான்ச்டு சோல்ஜர்" மற்றும் "தி அட்வென்ச்சர் ஆஃப் தி லயன்ஸ் மேன்" ஆகிய இரண்டு கதைகளும் ஹோம்ஸால் சொல்லப்படுகின்றன, பிந்தையது அவர் துப்பறியும் நிபுணராக ஓய்வு பெற்ற பிறகு நடக்கிறது.'}
+wrong-script paragraphs left: 0
