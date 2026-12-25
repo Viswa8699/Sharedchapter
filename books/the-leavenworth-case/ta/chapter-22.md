@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 22
 title_en: "Patchwork"
-title_ta: "பட்டுத் துணித் தைத்தல்"
+title_ta: "துண்டுகளை இணைத்தல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பட்டுத் துணித் தைத்தல்
+# துண்டுகளை இணைத்தல்
 
 "வாங்க, உங்க தரத்தை எங்களுக்கு சுவைக்கக் கொடுங்கள்."
 

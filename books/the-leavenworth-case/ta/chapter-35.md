@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 35
 title_en: "Fine Work"
-title_ta: "நுண்ண வேலை"
+title_ta: "நுட்பமான வேலை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நுண்ண வேலை
+# நுட்பமான வேலை
 
 "சந்தேகத்திற்கு இடமளிக்க எந்த பிணைப்பும் இல்லை!"
 

@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 2
 title_en: "The Coroner’s Inquest"
-title_ta: "சவப் பரிசோதனை விசாரணை"
+title_ta: "மரண விசாரணை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சவப் பரிசோதனை விசாரணை
+# மரண விசாரணை
 
 "வரவிருக்கும் விஷயங்களின் பிரம்மாண்டமான வெகுஜனத்தின் குழந்தை உருவம்."
 

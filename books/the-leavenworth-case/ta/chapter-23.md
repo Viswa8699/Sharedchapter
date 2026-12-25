@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 23
 title_en: "The Story of a Charming Woman"
-title_ta: "அழகிய பெண்ணின் கதை"
+title_ta: "ஓர் அழகிய பெண்ணின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அழகிய பெண்ணின் கதை
+# ஓர் அழகிய பெண்ணின் கதை
 
 "ஃபெ, ஃபி, ஃபோ, ஃபும், ஓர் ஆங்கிலேயரின் இரத்தம் வீசுகிறது"
 

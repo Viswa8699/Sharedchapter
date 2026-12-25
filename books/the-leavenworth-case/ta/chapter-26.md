@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 26
 title_en: "Mr. Gryce Explains Himself"
-title_ta: "திரு. கிரிஸ் தன்னைப்பற்றி விளக்குகிறார்"
+title_ta: "கிரைஸ் விளக்குகிறார்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திரு. கிரிஸ் தன்னைப்பற்றி விளக்குகிறார்
+# கிரைஸ் விளக்குகிறார்
 
 "அந்த மூலையில் காற்று வீசுகிறதா?"
 

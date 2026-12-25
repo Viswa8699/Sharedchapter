@@ -2,13 +2,13 @@
 book: "the-leavenworth-case"
 chapter: 11
 title_en: "The Summons"
-title_ta: "சம்மன்ஸ்"
+title_ta: "அழைப்பாணை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சம்மன்ஸ்
+# அழைப்பாணை
 
 "நன்னடத்தை என்னும் இளஞ்சிவப்பு நிறம்."
 
