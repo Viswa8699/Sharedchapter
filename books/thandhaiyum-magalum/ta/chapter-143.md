@@ -3,7 +3,7 @@ book: "thandhaiyum-magalum"
 chapter: 143
 title_en: ""
 title_ta: "அடுப்புக்கரியை விட நிலக்கரி நல்லது, ஏன்?"
-source_page: "தந்தையும் மகளும்/144⁠"
+source_page: "தந்தையும் மகளும்/144"
 part: ""
 ---
 

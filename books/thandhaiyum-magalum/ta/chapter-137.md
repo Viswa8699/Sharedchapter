@@ -3,7 +3,7 @@ book: "thandhaiyum-magalum"
 chapter: 137
 title_en: ""
 title_ta: "கத்தியால் நறுக்கக் கூடிய உலோகம் உண்டா?"
-source_page: "தந்தையும் மகளும்/137⁠"
+source_page: "தந்தையும் மகளும்/137"
 part: ""
 ---
 

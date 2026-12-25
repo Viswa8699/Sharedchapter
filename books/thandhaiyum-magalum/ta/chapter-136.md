@@ -3,7 +3,7 @@ book: "thandhaiyum-magalum"
 chapter: 136
 title_en: ""
 title_ta: "அசுத்தமான இடத்தில் வெள்ளைப்பொடி தூவுவது ஏன்?"
-source_page: "தந்தையும் மகளும்/136A⁠"
+source_page: "தந்தையும் மகளும்/136A"
 part: ""
 ---
 
