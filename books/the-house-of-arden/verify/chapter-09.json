@@ -1,0 +1,872 @@
+{
+ "chapter": 9,
+ "paras": 123,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.27,
+ "mean_sim": 0.86,
+ "paras_detail": {
+  "1": {
+   "sim": 0.944,
+   "chrf": 63.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Imprisoned in the Tower of London, accused of treason, and confessing to the closest knowledge of the Gunpowder Plot, Elfrida thought how good it would be to be back in her own time and in Fort Arden. Because if you leave the events as they are, with no magical changes, nothing dangerous, romantic, or thrilling will happen. Yet, when she was there, you know, she couldn't let go of events. She and Edred could not be satisfied with the castle and the house. Even if they stay up, it will keep you and me very happy. They needed the treasure, and Elfrida in particular needed the adventures. Now they both had an adventure. No one knows how it will turn out, after all, that is the essence of adventures. Edred was lodged in the White Tower with Lord Arden and several other gentlemen, while Elfrida and Lady Arden were in a completely different part of the building. Children are not allowed to visit. This, of course, made it impossible for any of them to attempt to return to their own time. Because, although they sometimes fought, you know, they really liked each other, and in the time of James I and the Gunpowder Plot, we would hesitate to leave a single prisoner in the Tower alone, even one we didn't like very much."
+  },
+  "2": {
+   "sim": 0.871,
+   "chrf": 48.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Elfrida had to wait for her mother. The elderly nurse had to sew the model dress she had carefully picked out, along with the clothes Elfrida would wear. But there is no time to play. The only place that can be reached outside Elfrida is a very narrow terrace. There were dead flower stalks peeling off the still narrower edge. There was a flag route. One can walk in it, and two cannot. From the terrace one could see the huge, strange ships on the river and the tower of St. Paul's Church."
+  },
+  "3": {
+   "sim": 0.952,
+   "chrf": 61.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Edred is lucky. He was allowed to play in the Lieutenant's garden of the Tower. But he didn't want to play. He wanted to find Elfrida and return to Arden. Everyone was very kind to him, but he had to be much quieter than usual, and say \"Sir\" and \"Madam,\" and not speak until spoken to. You never know how exhausting it can be to not talk until you talk, and there are a thousand interesting things around the world that you want to ask questions about."
+  },
+  "4": {
+   "sim": 0.867,
+   "chrf": 56.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "One day - they were there for several days - Edred met someone who was interested in answering questions, which made more difference than you might think."
+  },
+  "5": {
+   "sim": 0.896,
+   "chrf": 59.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "On a bright cold morning, Edred was walking in the private garden of the lieutenant of the tower. Then he saw a very handsome old great man coming towards him, dressed in very beautiful clothes, especially those that were embellished with jewels. Most of the adults who were prisoners in the tower thought that their old clothes would be enough to stay in the prison. So, that fancy look that he was getting in the garden was very unusual and at the same time eye-catching. Before Edred could remember the rules of not speaking until he had spoken, he suddenly bowed and said,... \""
+  },
+  "6": {
+   "sim": 0.7,
+   "chrf": 41.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Your servant, sir;\" and, \"You look very bad!\""
+  },
+  "7": {
+   "sim": 0.615,
+   "chrf": 43.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I don't understand your comment,\" said the big man, but he smiled politely."
+  },
+  "8": {
+   "sim": 0.721,
+   "chrf": 15.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh, how beautiful you are!\""
+  },
+  "9": {
+   "sim": 0.835,
+   "chrf": 41.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "The old man looked happy."
+  },
+  "10": {
+   "sim": 0.748,
+   "chrf": 40.1,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I am happy to receive your compliments,\" he said."
+  },
+  "11": {
+   "sim": 0.853,
+   "chrf": 37.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I'm talking about your dress,\" said Edred. Then he felt a sense of shock that he should not behave in this way and said, \"Your face is also beautiful - but I have learned virtues and I know that you should not tell others that your face is beautiful. 'The flattery of the face expresses shame,'says Mrs. Honeysett. '"
+  },
+  "12": {
+   "sim": 0.843,
+   "chrf": 56.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"It is no open shame to be praised right to my face,\" said the great man, \"but it is a pleasant novelty within these walls.\""
+  },
+  "13": {
+   "sim": 0.948,
+   "chrf": 45.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Do you have a birthday or something?\" asked Edred."
+  },
+  "14": {
+   "sim": 0.863,
+   "chrf": 53.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"It's not my birthday,\" the big man smiled. But why this question?"
+  },
+  "15": {
+   "sim": 0.919,
+   "chrf": 47.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Because you are so great,\" said Edred. \"So you're a prince?\""
+  },
+  "16": {
+   "sim": 0.957,
+   "chrf": 57.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"No, not the prince - a prisoner.\""
+  },
+  "17": {
+   "sim": 0.748,
+   "chrf": 51.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Oh, I understand,\" said Edred, as people often do when they don't; \"today you are going to be released, and you have dressed your best to go home. I'm very happy. At least, I'm sorry you're leaving, but I'm happy on your behalf."
+  },
+  "18": {
+   "sim": 0.875,
+   "chrf": 59.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"You are a fine, brave boy,\" said the gentleman. \"But no. I am a prisoner and I want to be that way. And for these fools, \"he said, stretching out his chest, his diamond buttons, his ruby earrings, and his gem-studded collar glistening in the winter sunshine,\" it must never be said that for these fools, Walter Raleigh allowed the shadow of his prison cell to stain his pride in properly adorning a body honoured to kneel before the Virgin Queen. \"In his last words he took off his hat and threw it, as a pomp, almost to the ground."
+  },
+  "19": {
+   "sim": 0.949,
+   "chrf": 62.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Oh!\" cried Edred, \"are you really Sir Walter Raleigh? Oh, how wonderful! Now you're going to tell us all about the golden South Americans, the sea fights, the Armada and the Spanish, and what you played when you were a kid."
+  },
+  "20": {
+   "sim": 0.869,
+   "chrf": 51.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes,\" said Sir Walter, \"I am going to tell you stories. They won't let me talk to you, I promise. I wish, \"he said, looking around impatiently,\" if I can see the river again. I watched it from my bedroom, and saw beautiful ships coming in and out - ships sailing on the great seas. \"He sighed, was silent for a moment, then spoke. \"Don't you know your old friend Raleigh? He was completely forgotten, completely forgotten! But you're up to my sword now, and I played with you in the yard at Arden. If England is so soon forgotten, who could expect more from a child?"
+  },
+  "21": {
+   "sim": 0.764,
+   "chrf": 32.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Excuse me,\" said Edred politely."
+  },
+  "22": {
+   "sim": 0.717,
+   "chrf": 51.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No,\" said Sir Walter, slowly, clicking his ear, \"it has been two years, and short-term memories are short. Come with me to my room, and I will show you the map and chart of Winterkova, which Her Majesty, the Queen, has granted me to rename after her great and gracious name, Virginia. \""
+  },
+  "23": {
+   "sim": 0.862,
+   "chrf": 53.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Edred was so happy and proud that he joined hands with Sir Walter Raleigh and visited his residences. He found feathers from Mexico, bizarre figures in gold from strange islands, the tip of a sponge horn from Greenland, and a variety of exotic items. Sir Walter told of his travels, his fights, the way Humphrey Gilbert, Adrian Gilbert and Little Jack Davis sailed their toy boats on the Long Stream, and the strange lands they came from, sailing between the big ships in the harbour, and seeing the big figureheads standing high above the water."
+  },
+  "24": {
+   "sim": 0.917,
+   "chrf": 54.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"And,\" said Sir Walter, \"we often see a sea captain who tells us young men stories of voyages like the one I told you about.\" We sailed our little ships, then our big ships - now I'm in the dock and never sail again. But I'm desperate to see the Devon marshes and clear stretches of the Long Stream again! I shall never see it. \"He leaned his hand against the window sill, and Edred thought he was crying, unless he was the great Sir Walter Raleigh of all history books."
+  },
+  "25": {
+   "sim": 0.895,
+   "chrf": 54.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Oh, be brave - be!\" said Etrette, embarrassed. \"I don't know if they'll let you go to Devonshire - but I do know they'll let you return to America one day. with twelve ships. I just read about it yesterday; your ship will be named Destiny, you will set sail from the Thames, Lord Arden will kiss you goodbye on the way, and give you a medal as a souvenir. Your son will come with you. And I know that's true. Everything is in the book."
+  },
+  "26": {
+   "sim": 0.887,
+   "chrf": 48.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Is that the book?\" asked Sir Walter. Like a prophecy?"
+  },
+  "27": {
+   "sim": 0.89,
+   "chrf": 43.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You may call it so if you wish,\" said Edred, cautiously; \"but it is true, anyway.\""
+  },
+  "28": {
+   "sim": 0.981,
+   "chrf": 56.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He had read it all through Arden's history."
+  },
+  "29": {
+   "sim": 0.885,
+   "chrf": 42.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"If it be true,\" said Sir Walter, his happy eyes smiling again, \"if I travel again to the golden West, leave me alone, but I will rob a Spanish town and bring you a gold necklace and eight pieces of silver - a large bag of money.\""
+  },
+  "30": {
+   "sim": 0.972,
+   "chrf": 66.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Thank you very much,\" said Edred, \"you are very kind: but I shall not be there.\""
+  },
+  "31": {
+   "sim": 0.926,
+   "chrf": 55.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "All of Sir Walter's questions were about how he knew this or what he meant by this."
+  },
+  "32": {
+   "sim": 0.871,
+   "chrf": 61.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "After this, he met Sir Walter daily in the lieutenant's garden, and the two prisoners comforted each other. Edred was relieved, and Sir Walter seemed to be relieved. But no one is sure if it was just a look. This was one of the questions that always confused the children - their heads began to spin as they talked together. The question is whether their presence in the past made any difference to others in the past. In other words, when you participate in historical scenes, does it matter what you said or did? Of course, it seemed like it was very important - at the time. But if going into the past is like a dream, then those who have been in the past know nothing about it, unless they have had a similar dream - as Elfrida often pointed out, that is very possible, especially if time is not counted or if they are deceived by white clocks. On the other hand, if they go into the real past - as Edred often said, what they did must be true. How is that possible since they have carried all that they have learnt here into the past? With that knowledge they could have revealed plots, shown the outcome of wars and the fate of kings, and, as Elfrida put it, \"changed history completely differently.\" There are difficulties, right? And Betty Lowell's claim that they can't leave any trace in the past somehow didn't make much of a difference."
+  },
+  "33": {
+   "sim": 0.99,
+   "chrf": 70.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "However, Elfrida and Edred were now in the tower and could not see each other, so they could not discuss it or any other question. They always hoped to meet, but they never did."
+  },
+  "34": {
+   "sim": 0.957,
+   "chrf": 60.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "But the Queen thought of Lady Arden as she went, and decided that she and her son Edred should be released from the Tower. He reported this to the king. The king also told it to someone. He told the lieutenant of the tower. Lady Arden and Edred were sent home immediately in their own coach, having been summoned suddenly from Arden House. But Elfrida was entrusted to the wife of the lieutenant of the tower. She is a very kind lady. Now Elfrida was in the Tower and Edred was at Arden House in Soho. They were unable to speak to each other or make any plans to return to 1908 and travel to Fort Arden by sea."
+  },
+  "35": {
+   "sim": 0.952,
+   "chrf": 68.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Of course Elfrida was put in the tower because she had sung a rhyme -"
+  },
+  "36": {
+   "sim": 0.96,
+   "chrf": 52.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Remember the fifth of November - gunpowder treason and conspiracy\""
+  },
+  "37": {
+   "sim": 0.883,
+   "chrf": 54.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "And it seemed to make people think or assume that she knew all about the ammunition plot. So of course she knew it, but she wouldn't have been able to show anyone how she knew it without being a traitor at the time."
+  },
+  "38": {
+   "sim": 0.844,
+   "chrf": 57.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She was now allowed to visit Lord Arden daily, and she had a great affection for him. He was curiously like her own dad, who had gone to South America with Uncle Jim and never returned to his little girl. Lord Arden also seemed to grow more fond of her with each day. \"You are a brave woman,\" he would tell her, \"and you are growing bolder every day. Aren't you afraid your father will beat you up for the way you ask him questions? '"
+  },
+  "39": {
+   "sim": 0.841,
+   "chrf": 35.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No!\" said Elfrida, remembering his rudeness, and embracing him as best she could. \"I know you won't beat your ass, right, Dad?\" he said, as if hugging his own father, who had never been home from the United States."
+  },
+  "40": {
+   "sim": 0.814,
+   "chrf": 58.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "So she was almost satisfied. She knows that Lord Arden is not one of those who will suffer for the Gunpowder Plot. From Orton's history, she knew that he would simply be banished from the court and would end his days happily in Orton. She was almost tempted to leave whatever happened and stay with this new father who lived three hundred years ago, to get used to him and be taken in by him. But because of Edred she felt she had to do something. Worse, she didn't know what to do. She has no idea what is happening to Edret - she has no idea if he is happy or unhappy."
+  },
+  "41": {
+   "sim": 0.819,
+   "chrf": 53.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The incident was such that he was not happy, but at least uncomfortable. Mr. Baratos, a bad man you might find at the seaside school for young men, was still staying at Arden House, teaching the boys, Edred and his cousin Richard. Mr. Baratos was in the king's high favour, for he asked what was unnecessary for him, and reported it where it was most injurious - a matter which always pleased King James I very much - and Lady Arden dared not reject him. In addition, he was plagued by distress and anxiety, which Edred repeated, \"The father will not be found guilty of treason - he will not be executed. He will be sent to Arden and live peacefully with you. I saw it all in a book. \""
+  },
+  "42": {
+   "sim": 0.872,
+   "chrf": 41.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "But Lady Arden wept and wept."
+  },
+  "43": {
+   "sim": 0.641,
+   "chrf": 35.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Mr. Baratos was very strict, constantly tapping Edred's fingers during the lesson, from which he said, \"He is the symbol of us always spying and threatening,\" said cousin Richard."
+  },
+  "44": {
+   "sim": 0.632,
+   "chrf": 31.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"He's always doing something. A prankster, \"Etred said. \"I have to answer him before I go. I will do it. \""
+  },
+  "45": {
+   "sim": 0.859,
+   "chrf": 51.2,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Before you leave? Where to go? \"asked cousin Richard."
+  },
+  "46": {
+   "sim": 0.883,
+   "chrf": 34.1,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"Elfrida and I are going out,\" began Edred. After Edred - that is, he - left in 1908, Elfrida and Edred would have remained in 1605. But now he has no time. He looked at the old questions. To Elfrida's surprise and delight, he spoke in a new voice."
+  },
+  "47": {
+   "sim": 0.941,
+   "chrf": 57.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Yes, I have two things to do: one, to be equal with the old parrot-nosed man - to take revenge on him, that is - and second, to bring Elfrida out of the tower. I'll do that first, because she'll want to help with the other thing."
+  },
+  "48": {
+   "sim": 0.94,
+   "chrf": 55.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The boys were in the lead, their backs to the chimney and faces to the trap door. That's the only way to get to the roof. It was very cold, and the north wind blew, but the reason they came there was that Mr. It is one of the few places where the parrot-monger cannot slow down to listen to them."
+  },
+  "49": {
+   "sim": 0.93,
+   "chrf": 46.6,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"Can you get her out of the tower?\" Dick laughed, then regretted it. \"I could, but I couldn't!\" he said."
+  },
+  "50": {
+   "sim": 0.858,
+   "chrf": 58.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We can,\" said Edred, excitedly. \"I had been thinking about this all the time since we left the tower, and I knew the way. I need you to help me, Dick. You are a great man too. \"He spoke in the same stern, confident tone that was so new to him."
+  },
+  "51": {
+   "sim": 0.681,
+   "chrf": 25.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"A big one?\" asked Dick."
+  },
+  "52": {
+   "sim": 0.834,
+   "chrf": 70.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Yes. I think the nurse would do that. I'm going to find out if we can trust him."
+  },
+  "53": {
+   "sim": 0.617,
+   "chrf": 34.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Do you trust her?\" asked Dick. \"Why, she will give life to whichever one of us she is. Yes, she will suffer the death penalty before betraying any of us."
+  },
+  "54": {
+   "sim": 0.849,
+   "chrf": 35.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"That's fine,\" said Edred."
+  },
+  "55": {
+   "sim": 0.878,
+   "chrf": 38.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"What's your plan?\" asked Dick; he didn't laugh, but he probably wanted to laugh. Edred was found to be too small and weak, and the tower too large and strong."
+  },
+  "56": {
+   "sim": 0.892,
+   "chrf": 60.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I will bring Elfrida out,\" said Edred, \"and I will do it just as Lady Nitzel brought out her husband. And it would be so easy. It all depends on knowing when the guard is changed, and I know that."
+  },
+  "57": {
+   "sim": 0.76,
+   "chrf": 43.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But how did my lady Nitzsche bring out my lord Nitzsche - from what?\" asked Dick."
+  },
+  "58": {
+   "sim": 0.954,
+   "chrf": 49.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Why, out of the tower, you know,\" said Edred, and he remembered that Dick neither knew nor could know, for Lord Nitchdale had not yet been thrown out of the tower, and why, not even inside - for, as far as Edred knew, he had not yet been born. So he said:"
+  },
+  "59": {
+   "sim": 0.865,
+   "chrf": 56.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "It's okay. I'll tell you all about Lady Nitchdale, \"I began, telling Dick the story of the wise and courageous woman, vaguely but encouragingly. I have no time to tell you that story, but any great man who knows history will be very happy to tell it."
+  },
+  "60": {
+   "sim": 0.942,
+   "chrf": 51.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "As the evening approached, Dick was listening with a very agreeable curiosity, even as the cold grew colder. The lights in the house started to flicker, and the trap door had turned into a yellow square. A shadow on the yellow square alerted Dick, who clipped Edred's hand."
+  },
+  "61": {
+   "sim": 0.835,
+   "chrf": 45.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Come,\" he said, \"let us devote ourselves to our books. Virtuous young people will always behave the way they would have if they had been, when their teachers were not. I feel like my teachers were. So, I think I am a virtuous young man."
+  },
+  "62": {
+   "sim": 0.872,
+   "chrf": 52.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Then the shadow suddenly disappeared, and the two boys went on to learn their lessons in the light emanating from the silver candle sticks, laughing breathlessly."
+  },
+  "63": {
+   "sim": 0.897,
+   "chrf": 54.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The next day Edred took the old nurse to court. The Queen was so fond of Lady Arden that he actually got to see the Queen. In addition, he was allowed to visit his father and sister in the tower. The Queen's handwritten permission stated that the Lieutenant Master of the Tower was to be Edred Arden, with Master Richard Arden and an assistant. Then Dadi was very busy in tailoring. Two days passed. Mr. Baratos tapped the boys'fingers, scolded them, and stared, wondering why they were enduring all this so patiently. And then the day came. And it was very cold. As the afternoon wore on, it started to snow."
+  },
+  "64": {
+   "sim": 0.816,
+   "chrf": 31.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"\" \"So good,\" \"said the old nurse,\" \"so good.\" \"\""
+  },
+  "65": {
+   "sim": 0.846,
+   "chrf": 52.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The watchman at the tower gate was changed only at dusk. Before nightfall, the summer ended, and Lord Arden's carriage stopped at the Tower Gate. An elderly nurse wearing a hat and veil stepped out of the carriage and pulled out two boys. One was dressed in black, her veil decorated with squirrel hair. He is Ed. Another was decked out in grey velvet and marten hair, Richard. The lieutenant was called, and he read the queen's order and looked at Edred kindly, and they all went in. As they made their way through the courtyard to the White Tower, where Lord Arden's lodgings were, the snow was falling heavily on their clothes and hair, freezing them because it was so cold."
+  },
+  "66": {
+   "sim": 0.819,
+   "chrf": 34.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "And, \"Even better,\" said the nurse, \"even better.\""
+  },
+  "67": {
+   "sim": 0.899,
+   "chrf": 47.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The audience came in when Elfrida was sitting with Lord Arden on her lap. She jumped up and cheered Edred on joyfully, hugging her closely."
+  },
+  "68": {
+   "sim": 0.842,
+   "chrf": 47.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Go with the nurse,\" he whispered through the shutter. Do what he says."
+  },
+  "69": {
+   "sim": 0.807,
+   "chrf": 44.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "But I have written a poem, whispered Elfrida, and now you are here."
+  },
+  "70": {
+   "sim": 0.728,
+   "chrf": 40.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Do whatever you say,\" Etrette murmured. She had never asked him before. She didn't say anything more about the poem. \"You need to get yourself out of this,\" continued Edred. \"Don't be stupid - think of Lady Nitzeld.\""
+  },
+  "71": {
+   "sim": 0.981,
+   "chrf": 68.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Then Elfrida understood. Her arms around Edred's neck fell away and she ran back to Lord Arden and kissed him repeatedly with her arms around his neck."
+  },
+  "72": {
+   "sim": 0.927,
+   "chrf": 67.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"There, here, my maid, here, here!\" he said, tapping her shoulder gently, for she was crying."
+  },
+  "73": {
+   "sim": 0.693,
+   "chrf": 43.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Come with me to your room,\" said the nurse. \"I'll have to get your size to buy you a new gown and box coat.\""
+  },
+  "74": {
+   "sim": 0.909,
+   "chrf": 55.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "But Elfrida clung to her closer. \"She doesn't want to leave her father,\" Lord Arden said, \"do you think so too?\""
+  },
+  "75": {
+   "sim": 0.915,
+   "chrf": 47.0,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"No, no,\" said Elfrida, very much agitated, \"I don't want to leave my father!\""
+  },
+  "76": {
+   "sim": 0.848,
+   "chrf": 32.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Come on,\" said Lord Arden, \"it's only a measure of time. You'll be back, you're a beautiful sheep. Hurry back and go now."
+  },
+  "77": {
+   "sim": 0.926,
+   "chrf": 63.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Dear, dear, dear father!\" said Elfrida, suddenly standing up. \"Oh, my dear father, goodbye!\""
+  },
+  "78": {
+   "sim": 0.865,
+   "chrf": 44.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Why, what's so much work about the new frock?\" the nurse said angrily. \"I can't bear the baby,\" she said, grabbing Elfrida by the arm and dragging her into the next room."
+  },
+  "79": {
+   "sim": 0.866,
+   "chrf": 47.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Now,\" she whispered, already untying Elfrida's gown at her knees, \"don't waste a second. Put your handkerchief on your face and pretend to cry when we go out. Why, you're already crying! That's even better!"
+  },
+  "80": {
+   "sim": 0.792,
+   "chrf": 41.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Underneath her wide bracelet and skirt, the nurse picked up the clothes hidden there, which were similar to Etrette's dress - hat, cloak, stockings, shoes - all similar to Etrette's."
+  },
+  "81": {
+   "sim": 0.921,
+   "chrf": 58.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "After Elfrida stopped crying, she saw her brother's figure as it was, but except for her face, she covered it with a handkerchief. Then very quickly the nurse went to the door of the apartment and spoke to the watchman."
+  },
+  "82": {
+   "sim": 0.795,
+   "chrf": 55.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Good luck, good man,\" she said, \"my little master is not well - he is too weak to bear these sad encounters and the more sad love. Please take us to the outer gate so I can find our horse-drawn carriage and take him home, and then I will return for my other assignment, his noble cousin."
+  },
+  "83": {
+   "sim": 0.675,
+   "chrf": 38.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Is that so?\" the policeman asked politely. \"Poor baby! Well, life is like that, my lady, and we all have tears to shed."
+  },
+  "84": {
+   "sim": 0.929,
+   "chrf": 69.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "But he could not lead them from Lord Arden's Gate to the Gate. But he told them the way, and they went through the courtyard alone, and as they went, snow fell on their cloaks and froze them."
+  },
+  "85": {
+   "sim": 0.878,
+   "chrf": 54.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The watchman at the gate, who had seen an old nurse and two boys pass through the snow, now saw an old nurse and a boy pass out in the snow. The boy seemed to be crying. The nurse explained that she was not surprised to see her beloved father and sister like this."
+  },
+  "86": {
+   "sim": 0.764,
+   "chrf": 55.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I will hand him over to our apprentice, good master,\" she said to the watchman, \"and then I will bring in my other charge, young master Richard Arden.\""
+  },
+  "87": {
+   "sim": 0.833,
+   "chrf": 50.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Afterward, she led Elfrida out of the gate in her son's dress and into the waiting carriage. The horseman was sleeping on the deck, as per the arrangement already made with the old nurse, and the footman was resting in a nearby bar, as per the arrangement made earlier."
+  },
+  "88": {
+   "sim": 0.858,
+   "chrf": 52.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Under the seat,\" said the old nurse, pushing Elfrida in, closing the door of the box and leaving her. There, Elfrida, dressed as a boy, lay reclining inside a straw box kept at the bottom of the box."
+  },
+  "89": {
+   "sim": 0.886,
+   "chrf": 55.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "All was going well so far. But the most dangerous part of the adventure was still ahead. The nurse went back inside easily; the watchman saw him coming out and let him in. As he walked slowly through the snow-covered courtyard, he heard the footsteps of those who had relieved the guard and had come to be the new guard. All was going well so far. The danger lay in the watchman at the door of Lord Arden's chamber and the possibility that some of the old guard might be loitering at the entrance as he came out. There was not just one boy, as they had expected, but two boys. But it had to be faced. The nurse waited as long as she could, minimizing the chance of encountering old guards while out with the children in her charge. Lord Arden was talking to the boys when he quietly waited in a corner. When he finally said, \"Time is up, my lord,\" he already knew that the guard at the door of the room had been replaced."
+  },
+  "90": {
+   "sim": 0.913,
+   "chrf": 79.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Now let's talk about it,\" said Edred, as he and Richard followed the nurse down the narrow stairs and walked across the snowy courtyard."
+  },
+  "91": {
+   "sim": 0.82,
+   "chrf": 48.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The new guard saw the woman and the two boys. The chief of the guards read the queen's paper. The old nurse had taken it safely from the lieutenant. Edred Orton and Richard Orton were now allowed to leave, as was their assistant. Two minutes later, a large horse-drawn carriage was slowly making its way through the snow-covered streets. Inside, four people were hugging in ecstasy at the success of their trick."
+  },
+  "92": {
+   "sim": 0.79,
+   "chrf": 45.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "But it was Eddratt's idea, Richard said, \"out of respect, he arranged everything and executed it.\""
+  },
+  "93": {
+   "sim": 0.899,
+   "chrf": 55.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"How majestic he is!\" said Elfrida fondly; and I think it was very good that he did not spoil her pride and joy in the first adventure, which he planned and did entirely himself. He could have spoiled it very easily, you know, by pointing out that the matter was completely unnecessary and that they could have got away with it more easily if they had gone to a corner of the tower and said the Mouldiarp poem."
+  },
+  "94": {
+   "sim": 0.987,
+   "chrf": 84.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "So they came to the Arden House."
+  },
+  "95": {
+   "sim": 0.849,
+   "chrf": 52.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The bus driver appeared to have fallen asleep again, and the infantryman opened the door and did something in a harness-like formation. The infantryman who opened the door was told by Mr. Arden and Mr. It was very easy for the nurse to tell Richard to serve food immediately. So instead of the two boys leaving the Arden house in the afternoon, no one saw the three boys return in the evening."
+  },
+  "96": {
+   "sim": 0.822,
+   "chrf": 51.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The nurse then took them to the reception and closed the door."
+  },
+  "97": {
+   "sim": 0.932,
+   "chrf": 67.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Now,\" said she, \"Master Richard will take off his fine dress and Miss Arden will go into the little room and change her dress. Wait for me here with you, Master Edred."
+  },
+  "98": {
+   "sim": 0.848,
+   "chrf": 33.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "After the others had obeyed, the nurse looked at Edred, and magnified her eyes, and he looked at her, and magnified his eyes more and more."
+  },
+  "99": {
+   "sim": 0.931,
+   "chrf": 57.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why,\" he said finally, \"you are the witch - the witch we took the tea and the supplies to.\""
+  },
+  "100": {
+   "sim": 0.898,
+   "chrf": 57.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"What if I were?\" she asked. \"Do you think you are the only people who can go back to other times?\" You're not all over the world yet, Arden Master of Arden. But you have the potential to become a better boy and a better man, and I think you learned something from these old times. \""
+  },
+  "101": {
+   "sim": 0.926,
+   "chrf": 56.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He had, no doubt. Whether it was considered important enough to be imprisoned in the Tower, or whether he had a long conversation with that great genius and great man, Sir Walter Raleigh, or whether Mr. I don't know if it was the rude words and insults of Parados. But this adventure was certainly the beginning of a change in Edred, who, as the old saying goes, ended up being \"bolder, kinder, and wiser.\""
+  },
+  "102": {
+   "sim": 0.954,
+   "chrf": 69.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Now,\" said the nurse, as Elfrida appeared in her little girl's clothes, \"there is not a second to lose. Already in the tower they have found our trick. You must return to your own time."
+  },
+  "103": {
+   "sim": 0.961,
+   "chrf": 42.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"She is the witch,\" said Edred, briefly, facing the surprise in Elfrida's eyes."
+  },
+  "104": {
+   "sim": 0.981,
+   "chrf": 87.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"There is no time to lose,\" the nurse repeated."
+  },
+  "105": {
+   "sim": 0.91,
+   "chrf": 62.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I must be first on level terms with the old Parados,\" said Edred; so he was, and it took exactly twenty minutes, of which I will tell you later."
+  },
+  "106": {
+   "sim": 0.878,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When she was with the old Parados, the old nurse sent Richard to bed; then Elfrida hurriedly said, \"I made some poem to call Moultiarp, but it is about the tower, and we are not there now. There is no point in saying anything, \"he said."
+  },
+  "107": {
+   "sim": 0.835,
+   "chrf": 52.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"'Oh, Moldyworp, you have the power to bring us out of this brutal tower.'\" \"\""
+  },
+  "108": {
+   "sim": 0.884,
+   "chrf": 62.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "When we were not in the tower, I could not think of anything else, and... \""
+  },
+  "109": {
+   "sim": 0.915,
+   "chrf": 53.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "But the nurse stopped her."
+  },
+  "110": {
+   "sim": 0.941,
+   "chrf": 53.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Don't worry about the poetry,\" she said; \"the poetry is very good for children, but I know a trick that is worth twice as much.\""
+  },
+  "111": {
+   "sim": 0.783,
+   "chrf": 51.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "She led them to the dining room, where there was a side table covered with silverware, put down the candle, and then she took down the large table with Orton's arms on it."
+  },
+  "112": {
+   "sim": 0.888,
+   "chrf": 61.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "She breathed in the salver and drew the triangles and the circle on the perforated surface; and when the moisture of her breath had disappeared and the silver had shone without fading again, suddenly, in the middle of the salver, was the living white moldy warp of Arden, which seemed so angry!"
+  },
+  "113": {
+   "sim": 0.867,
+   "chrf": 42.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You have no respect,\" it said to the nurse, \"for having brought me so indifferently and so rudely, without saying,'With your permission'or'With your permission '.\" Elfrida could also write poetry. You don't know very well, \"he said angrily,\" I have a hard time calling you because of your triangles and all this. Writing poetry is very easy, very simple."
+  },
+  "114": {
+   "sim": 0.939,
+   "chrf": 45.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"The poems will be too slow for this night's work,\" said the nurse. \"Come on, take the kids, I'm done.\""
+  },
+  "115": {
+   "sim": 0.886,
+   "chrf": 55.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You make everything so difficult,\" said Moldywarp, with a never-ending irritation. \"This is the worst quality of those who pretend to know everything, thinking they know too much, and really knowing little. If I had come in the way of poetry, I could have easily got them back. But now - well, it can't be avoided. I'll get them back, of course, but it'll be a way they won't want. They have to go to the roof tops and jump."
+  },
+  "116": {
+   "sim": 0.986,
+   "chrf": 75.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I don't believe that's necessary,\" said the witch nurse."
+  },
+  "117": {
+   "sim": 0.738,
+   "chrf": 40.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Well,\" said the moldyworp, \"drive them away yourself,\" and it really disappeared."
+  },
+  "118": {
+   "sim": 0.97,
+   "chrf": 49.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"No, no!\" said Elfrida, \"we will do what you say.\""
+  },
+  "119": {
+   "sim": 0.924,
+   "chrf": 70.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"There's a foot of snow on the roof,\" said the witch."
+  },
+  "120": {
+   "sim": 0.663,
+   "chrf": 31.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well, then,\" said the Moldywarp, \"well, well, well, then. You should know that."
+  },
+  "121": {
+   "sim": 0.82,
+   "chrf": 47.6,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"You think you're very smart,\" the nurse said."
+  },
+  "122": {
+   "sim": 0.734,
+   "chrf": 27.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"I'm not as smart as I used to be,\" said the Moldyworp, which seemed a little unfair to Elfrida. \"Look!\" said the door knocker, and the silence of the night was broken. \"Go to the roof alive! I don't know if there is time yet. \""
+  },
+  "123": {
+   "sim": 0.717,
+   "chrf": 21.5,
+   "ratio": 0.65,
+   "why": [],
+   "back": "The noise got louder."
+  }
+ }
+}

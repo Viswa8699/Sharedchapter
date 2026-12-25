@@ -156,6 +156,7 @@
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
+| [பயங்கர டார்சான்](verify/tarzan-the-terrible.md) | 1429 | 6 | 4 | 3 | 0.84 |
 | [அடங்காத டார்சன்](verify/tarzan-the-untamed.md) | 1588 | 11 | 8 | 4 | 0.86 |
 | [டர்பர்வில் குடும்பத்து டெஸ்](verify/tess-of-the-durbervilles.md) | 3223 | 68 | 32 | 40 | 0.80 |
 | [ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்](verify/the-adventures-of-huckleberry-finn.md) | 2176 | 149 | 71 | 0 | 0.77 |
@@ -201,6 +202,7 @@
 | [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 0 | 0.74 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
+| [ஆர்டன் வீடு](verify/the-house-of-arden.md) | 2044 | 28 | 15 | 14 | 0.84 |
 | [ஏழு முகடுகள் கொண்ட வீடு](verify/the-house-of-the-seven-gables.md) | 937 | 14 | 11 | 3 | 0.79 |
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
 | [சாவி இல்லாத வீடு](verify/the-house-without-a-key.md) | 2899 | 30 | 20 | 12 | 0.84 |
@@ -302,4 +304,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 432340 | 11990 | 5791 | 5327 | |
+| **மொத்தம்** | 435813 | 12024 | 5810 | 5344 | |

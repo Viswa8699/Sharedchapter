@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **பயங்கர டார்சான்** (tarzan-the-terrible) published: 1429 paragraphs, 3 still suspect
+- ✅ **ஆர்டன் வீடு** (the-house-of-arden) published: 2044 paragraphs, 14 still suspect
+
+## 2026-12-25
 - ✅ **வால்நட்சத்திர நாட்களில்** (in-the-days-of-the-comet) published: 1417 paragraphs, 22 still suspect
 - ✅ **நிலாக் குளம்** (the-moon-pool) published: 2410 paragraphs, 24 still suspect
 
