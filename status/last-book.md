@@ -1,40 +1,25 @@
-# Add book: the-old-man-in-the-corner
+# Add book: the-teeth-of-the-tiger
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 41 paragraphs, complete=True
-done chapter 2: 56 paragraphs, complete=True
-done chapter 3: 16 paragraphs, complete=True
-done chapter 4: 44 paragraphs, complete=True
-done chapter 5: 43 paragraphs, complete=True
-done chapter 6: 20 paragraphs, complete=True
-done chapter 7: 26 paragraphs, complete=True
-done chapter 8: 69 paragraphs, complete=True
-done chapter 9: 24 paragraphs, complete=True
-done chapter 10: 86 paragraphs, complete=True
-done chapter 11: 49 paragraphs, complete=True
-done chapter 12: 57 paragraphs, complete=True
-done chapter 13: 33 paragraphs, complete=True
-done chapter 14: 26 paragraphs, complete=True
-done chapter 15: 41 paragraphs, complete=True
-done chapter 16: 27 paragraphs, complete=True
-done chapter 17: 25 paragraphs, complete=True
-done chapter 18: 38 paragraphs, complete=True
-done chapter 19: 16 paragraphs, complete=True
-done chapter 20: 33 paragraphs, complete=True
-done chapter 21: 16 paragraphs, complete=True
-done chapter 22: 44 paragraphs, complete=True
-done chapter 23: 38 paragraphs, complete=True
-done chapter 24: 12 paragraphs, complete=True
-done chapter 25: 53 paragraphs, complete=True
-done chapter 26: 18 paragraphs, complete=True
-done chapter 27: 23 paragraphs, complete=True
-done chapter 28: 57 paragraphs, complete=True
-done chapter 29: 28 paragraphs, complete=True
-done chapter 30: 25 paragraphs, complete=True
-done chapter 31: 27 paragraphs, complete=True
-done chapter 32: 50 paragraphs, complete=True
-done chapter 33: 33 paragraphs, complete=True
-done chapter 34: 26 paragraphs, complete=True
-done chapter 35: 88 paragraphs, complete=True
-done chapter 36: 9 paragraphs, complete=True
-meta: {'title_ta': 'மூலை முதியவர்', 'author_ta': 'பரோனெஸ் ஓர்சி', 'about': 'ஒரு பத்திரிகையாளரான பாலி பர்டன், தேநீர் அருந்தும்போது ஒரு வயதான மனிதருடன் ஒரே மேசையில் அமர்ந்திருக்கிறார். காவல்துறையினரை குழப்பத்தில் ஆழ்த்திய பரபரப்பான உள்ளூர் குற்றங்களில் அவருக்கு ஆர்வம் உள்ளது. அவர் அங்கு சென்றிருந்த காலத்தில், அந்த வயதானவர் தனது குற்றங்களைத் தீர்க்கும் முறைகளை விளக்குகிறார். அந்த முறைகள் முக்கியமாக செய்தித்தாள் கணக்குகளைப் படித்தல், குற்ற நிகழ்வு இடங்களுக்குச் சென்று பார்வையிடுதல், நீதிமன்ற அவைகளைக் கவனித்தல் மற்றும் தர்க்கரீதியான அனுமானம் ஆகியவற்றின் அடிப்படையில் அமைந்தவை. அவர் அடிக்கடி குற்றவாளிகளின் பக்கம் நிற்கிறார், மேலும் தனது கண்டுபிடிப்புகளை காவல்துறையிடம் தெரிவிக்க மறுக்கிறார், இது வாசகரை அவரது கடந்த காலத்தைப் பற்றி ஊகிக்க வழிவகுக்கிறது. இந்த நாவல் அமெரிக்காவில் "தி மேன் இன் தி கார்னர்" என்ற பெயரில் வெளியிடப்பட்டது, மேலும் இது முன்பு பத்திரிகைகளில் தொடராக வெளிவந்த சிறுகதைகளை அடிப்படையாகக் கொண்டது.'}
-wrong-script paragraphs left: 1
+done chapter 1: 243 paragraphs, complete=True
+done chapter 2: 297 paragraphs, complete=True
+done chapter 3: 318 paragraphs, complete=True
+done chapter 4: 382 paragraphs, complete=True
+done chapter 5: 223 paragraphs, complete=True
+done chapter 6: 260 paragraphs, complete=True
+done chapter 7: 220 paragraphs, complete=True
+done chapter 8: 158 paragraphs, complete=True
+done chapter 9: 183 paragraphs, complete=True
+done chapter 10: 185 paragraphs, complete=True
+done chapter 11: 157 paragraphs, complete=True
+done chapter 12: 142 paragraphs, complete=True
+done chapter 13: 226 paragraphs, complete=True
+done chapter 14: 184 paragraphs, complete=True
+done chapter 15: 226 paragraphs, complete=True
+done chapter 16: 242 paragraphs, complete=True
+done chapter 17: 162 paragraphs, complete=True
+done chapter 18: 165 paragraphs, complete=True
+done chapter 19: 184 paragraphs, complete=True
+done chapter 20: 167 paragraphs, complete=True
+done chapter 21: 106 paragraphs, complete=True
+meta: {'title_ta': 'புலியின் பற்கள்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'டான் லூயிஸ் பெரென்னாவின் அதிர்ஷ்டம், அவருடைய நண்பர் காஸ்மோ மார்னிங்டனின் உயில் வாசிக்கப்பட்ட பிறகு மேலும் அதிகரிக்கவே செய்யும் போல் தெரிகிறது. உண்மையான வாரிசை அவர் கண்டுபிடித்தால், பெரென்னா ஒரு மில்லியன் பிராங்குகளும், கண்டுபிடிக்க முடியாவிட்டால் நூறு மில்லியன் பிராங்குகளும் லாபம் பெற வாய்ப்புள்ளது. ஆனால் ஒரு துப்பறியும் நிபுணரும், அந்த அதிர்ஷ்டத்தின் சாத்தியமான பெறுநரும் மார்னிங்டனைப் போலவே இறந்த பிறகு, பெரென்னா (அறங்காவலர் ஆர்சென் லுபின்) தனது நிரபராதித்துவத்தை நிரூபிக்கவும், உண்மையான கொலையாளியைக் கண்டுபிடிக்கவும் போராட வேண்டியுள்ளது. "தி டீத் ஆஃப் தி டைகர்" என்ற இந்த ஆங்கில மொழிபெயர்ப்பு 1914 இல் வெளியிடப்பட்டது, ஆனால் 1920 இல் லே ஜர்னலில் தொடராக வெளிவரும் வரை அசல் பிரெஞ்சு மொழியில் கிடைக்கவில்லை. இந்தத் தொடரின் காலவரிசையில், "தி டீத் ஆஃப் தி டைகர்" 813 ஆம் ஆண்டின் நிகழ்வுகளுக்குப் பிறகு அமைக்கப்பட்டுள்ளது, மேலும் லுபின் ஒரு கடவுள் போன்ற மேதை என்பதிலிருந்து தவறக்கூடிய, ஆனால் புத்திசாலியான மனிதனாக மாறுவதோடு தொடர்கிறது.'}
+wrong-script paragraphs left: 0
