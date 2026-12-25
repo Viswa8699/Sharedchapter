@@ -1,0 +1,1585 @@
+{
+ "chapter": 2,
+ "paras": 222,
+ "suspect_before": 4,
+ "fixed": 3,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.802,
+ "paras_detail": {
+  "1": {
+   "sim": 0.838,
+   "chrf": 44.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Nothing hurts now,\" said Mr. Sherlock Holmes said. He said this when I asked him for permission to publish the following story for the tenth time in ten years. Somehow, I finally got permission to record the most important moment of my friend's life."
+  },
+  "2": {
+   "sim": 0.937,
+   "chrf": 51.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Holmes and I had a weakness for Turkish baths. When a smoke came up in the pleasant quiet of the drying room, I found him less human than he had been elsewhere. My story begins on September 3, 1902, when we were lying on the top floor of the Northumberland Avenue establishment, in a separate corner flanked by two sofas. I asked him if anything would happen, and instead he took his long, thin, tense hand out of the rug that was covering him and pulled an envelope from the inner pocket of the coat that was hanging next to him."
+  },
+  "3": {
+   "sim": 0.704,
+   "chrf": 46.1,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Maybe he's a little stubborn and thinks too much of himself; maybe it's a matter of life or death,\" he said when he handed me the note. I dont know anything more than what this news is telling me."
+  },
+  "4": {
+   "sim": 0.962,
+   "chrf": 64.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "It was from the Carlton Club the evening before. I've read about this:"
+  },
+  "5": {
+   "sim": 0.967,
+   "chrf": 58.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Sir James Damery, Mr. Sherlock will convey his greetings to Holmes and visit him tomorrow at 1: 30 p.m. Mr. Sir James says that the matter he wishes to consult Holmes about is very delicate and of great importance. Therefore, Mr. He hopes that Holmes will make every effort to give this interview and confirm it by telephone to the Carlton Club."
+  },
+  "6": {
+   "sim": 0.956,
+   "chrf": 78.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I need not say that I have confirmed it, Watson,\" said Holmes, as I returned the paper. \"Do you know anything about this Dameri man?\""
+  },
+  "7": {
+   "sim": 0.601,
+   "chrf": 27.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The name is just a family word in the community.",
+   "old_ta": "\"இந்த பெயர் சமூகத்தில் ஒரு குடும்பச் சொல்லாக மட்டுமே உள்ளது.\"",
+   "old_sim": 0.505,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.704,
+   "chrf": 53.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Well, I can say a little more than that. He has a good reputation for regulating important matters that should be kept out of the press. You may remember his negotiations with Sir George Lewis over the Hammerford Will. He was a worldly man, naturally skilled in diplomacy. So, I hope it doesn't smell wrong and he needs our help."
+  },
+  "9": {
+   "sim": 0.835,
+   "chrf": 21.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Ours?\""
+  },
+  "10": {
+   "sim": 0.957,
+   "chrf": 58.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Well, if you're very good, Watson.\""
+  },
+  "11": {
+   "sim": 0.575,
+   "chrf": 17.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I'll be proud.\""
+  },
+  "12": {
+   "sim": 0.781,
+   "chrf": 51.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Then you have\\ 1: 30 hours. Until then, we can put this thing out of our minds."
+  },
+  "13": {
+   "sim": 0.871,
+   "chrf": 59.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I was then living in my own rooms in Queen Anne Street, but before the time of the naming I was in Baker Street. At exactly half-an-hour Colonel Sir James Damery was announced. There is no need to describe him, as many will remember his big, rugged, honest personality, wide, clean-shaven face, and above all, sweet, gentle voice. Transparency shone in his grey Irish eyes, and there was good humour in his moving, smiling lips. Her translucent top hat, her dark skirt coat, and indeed, every detail from the pearl needle in the black satin cravat to the lavender spots on the varnished shoes, revealed the attention she paid to dress. The large, majestic lord dominated the small room."
+  },
+  "14": {
+   "sim": 0.951,
+   "chrf": 61.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Of course, I was willing to look for Dr. Watson,\" he said with a respectful nod. \"His co-operation may be very necessary, for we are, on this occasion, in the service of Mr. Holmes, we are dealing with a man accustomed to violence, who will not give anything up. I would say that there is no more dangerous man in Europe than he."
+  },
+  "15": {
+   "sim": 0.898,
+   "chrf": 63.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I've had many enemies to whom that euphemism has been applied,\" Holmes said with a smile. \"You don't smoke? If I light my smoke, you will forgive me. If your man is more dangerous than the late Professor Moriarty or the living Colonel Sebastian Moran, it's worth meeting him. May I ask his name?"
+  },
+  "16": {
+   "sim": 0.768,
+   "chrf": 94.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Have you ever heard of Baron Gruner?"
+  },
+  "17": {
+   "sim": 0.672,
+   "chrf": 36.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "You're talking about the Austrian assassin?"
+  },
+  "18": {
+   "sim": 0.847,
+   "chrf": 39.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Colonel Damery raised his hands in laughter. \"No one can surpass you, Mr. Holmes! Great! So you've already decided he's a killer? '"
+  },
+  "19": {
+   "sim": 0.923,
+   "chrf": 52.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It is my job to look into the details of the crimes that I have witnessed. Who could doubt the man's guilt after reading what happened in Prague! It was a purely technical legal matter, and the suspicious death of a witness saved him! I am as certain as I can see that he killed his wife in what was said to be an'accident'at Spluggan Pass. I had an intuition that he would come to England and get me some job sooner or later. Well, what is Baron Gruner doing? I wonder if this old sadness has returned?"
+  },
+  "20": {
+   "sim": 0.717,
+   "chrf": 63.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No, it's much more serious than that. It is important to avenge the crime, but it is more important to prevent it. It is a terrible thing to see a terrible event, a terrible situation, preparing itself before your eye, to be able to clearly understand where it will go, but to be completely unable to prevent it. Can a human be put in a worse position?"
+  },
+  "21": {
+   "sim": 0.829,
+   "chrf": 17.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Probably not.\""
+  },
+  "22": {
+   "sim": 0.697,
+   "chrf": 44.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Only then will you have sympathy for the client for whose benefit I am acting."
+  },
+  "23": {
+   "sim": 0.702,
+   "chrf": 53.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"I don't understand that you are a middleman.\" \"Who is the principal?\" \"\"",
+   "old_ta": "\"நீங்கள் ஒரு இடைத்தரகர் என்பதை நான் புரிந்து கொள்ளவில்லை. முதல்வர் யார்?\"",
+   "old_sim": 0.391,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "24": {
+   "sim": 0.9,
+   "chrf": 59.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Mr. Holmes, I beg you not to ask that question. It is important that I assure him that his honourable name has not been in any way dragged into this matter. His motives are purely honorable and heroic, but he prefers to remain unknown. Needless to say, your payment will be guaranteed and you will be given complete freedom. Surely your client's real name is unimportant?"
+  },
+  "25": {
+   "sim": 0.935,
+   "chrf": 52.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Sorry,\" Holmes said. \"I am used to having mystery on one end of my cases, but it is very confusing to have it on both ends. Sir James, I fear I must refuse to act."
+  },
+  "26": {
+   "sim": 0.724,
+   "chrf": 31.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The man who came to our house was very sad. His large, emotional face was very dark."
+  },
+  "27": {
+   "sim": 0.879,
+   "chrf": 38.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You do not realize the consequence of your action, Mr. Holmes, \"he said. \"If I can give you the facts, I am sure you will be proud to take up this case. But, because of a promise, I can't reveal everything. At least, I can put everything I can in front of you?"
+  },
+  "28": {
+   "sim": 0.685,
+   "chrf": 27.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Until I understand that I am not involved in anything, I will not do anything.\""
+  },
+  "29": {
+   "sim": 0.933,
+   "chrf": 56.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"That was understood. First of all, you've heard of General de Merville, haven't you? '"
+  },
+  "30": {
+   "sim": 0.884,
+   "chrf": 82.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"De Merveille of the Khyber fame? Yes, I have heard of him."
+  },
+  "31": {
+   "sim": 0.919,
+   "chrf": 68.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"He has a daughter, Violet de Merville, who is young, rich, beautiful, talented, and a wonder woman in every way. We are trying to save this daughter, this beautiful, innocent girl, from the clutches of a demon."
+  },
+  "32": {
+   "sim": 0.836,
+   "chrf": 38.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Does Baron Gruner have any grudge against her?\""
+  },
+  "33": {
+   "sim": 0.85,
+   "chrf": 47.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "For a woman, the strongest hold of all is the hold of love. As you may have heard, the person is very handsome, has a charming style, a soft voice, and a romantic and mysterious appearance that is very important to a woman. It is said that he has subjected the entire sex to his mercy and he has made ample use of that fact."
+  },
+  "34": {
+   "sim": 0.86,
+   "chrf": 50.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"But how could such a man meet a woman who had the stature of Miss Violette de Merveille?\""
+  },
+  "35": {
+   "sim": 0.814,
+   "chrf": 47.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "They were on a Mediterranean cruise. The company selected only a few people, but they themselves bore the cost of the trip. The promoters may not have realised the true nature of the baron, it was too late. The villain attached himself to the girl, to the extent that she was completely won over. It's not even enough to say she loves him. She loves him so much that she keeps thinking about him. Nothing matters to her except him. She wouldn't say a word against him. It is useless to do anything to cure her madness. All in all, she plans to marry him next month. She is an adult, determined, and doesn't know how to stop her."
+  },
+  "36": {
+   "sim": 0.732,
+   "chrf": 73.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Does she know about the Austrian incident?"
+  },
+  "37": {
+   "sim": 0.856,
+   "chrf": 55.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"The scheming devil has told her every unpleasant public scandal of his past life, but always in a way that makes him look like an innocent martyr. She completely agrees with him and won't ask for anything else. '"
+  },
+  "38": {
+   "sim": 0.705,
+   "chrf": 45.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "'Oh damn! But surely you've mis-spelled your client's name? No doubt it was General de Merveille."
+  },
+  "39": {
+   "sim": 0.574,
+   "chrf": 22.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "Our guest was sitting on the chair in a huff."
+  },
+  "40": {
+   "sim": 0.859,
+   "chrf": 56.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Mr. Holmes, I could deceive you if I said so, but it is not true. De Mervil was a broken man. The mighty soldier is completely heartbroken by this incident. He has lost the courage not to defeat him on the battlefield and has become a frail, stumbling old man who cannot fight a clever, strong rascal like this Austrian. However, my client is an old friend who has known the General closely for many years and has had a fatherly concern for this young woman since she was dressed in skimpy clothes. Some efforts cannot be spared to prevent this tragedy from happening. Scotland Yard has nothing to work with. He suggested on his own that you be invited, but as I said, on the express condition that he not get involved in the matter personally. Mr. Holmes, I have no doubt that I can easily find my client with your great powers, but as a matter of honor, I must ask you to refrain from doing so and not to interfere with his secret life."
+  },
+  "41": {
+   "sim": 0.919,
+   "chrf": 53.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Holmes gave a curious smile."
+  },
+  "42": {
+   "sim": 0.737,
+   "chrf": 40.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I assure you,\" he said. \"I might add that your problem interests me and I would be willing to look into it. How can I contact you?"
+  },
+  "43": {
+   "sim": 0.95,
+   "chrf": 77.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The Carlton Club will find me. But in case of emergency, there is a personal phone call,'XX.31 '. \""
+  },
+  "44": {
+   "sim": 0.818,
+   "chrf": 44.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Holmes wrote it down, and sat down with a smile, holding the open notebook on his knee."
+  },
+  "45": {
+   "sim": 0.842,
+   "chrf": 33.7,
+   "ratio": 0.82,
+   "why": [],
+   "back": "What is the baron's current address?"
+  },
+  "46": {
+   "sim": 0.875,
+   "chrf": 63.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Vernon Lodge near Kingston. It is a big house. He has been lucky in some dubious speculations, and he is a rich man, which naturally makes him a very dangerous opponent."
+  },
+  "47": {
+   "sim": 0.629,
+   "chrf": 20.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Is he home now?"
+  },
+  "48": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "49": {
+   "sim": 0.913,
+   "chrf": 63.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Can you give me any other information about the man than what you told me?\""
+  },
+  "50": {
+   "sim": 0.856,
+   "chrf": 49.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He has lavish tastes. He is interested in horse breeding. He played polo in Hurlingham for a while, but had to leave when he heard of the Prague affair. He collects books and pictures. He is interested in art. I believe he is well-versed in Chinese pottery and has written a book on it."
+  },
+  "51": {
+   "sim": 0.864,
+   "chrf": 57.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"A complicated mind,\" Holmes said. \"All the big criminals will have it. My old friend Charlie Pease was a violinist. Wainwright was no ordinary artist. And there are many more. Sir James, you will inform your client that I am turning my mind to Baron Gruner. I can't say anything more than this. I also have some personal information, and I'm sure we can find some way to get this thing out."
+  },
+  "52": {
+   "sim": 0.894,
+   "chrf": 57.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "When our guest left us, Holmes sat for a long time in deep thought, and it seemed to me that he had forgotten my presence. Eventually, he quickly returned to reality."
+  },
+  "53": {
+   "sim": 0.826,
+   "chrf": 53.6,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Well, Watson, do you have any comments?\" he asked."
+  },
+  "54": {
+   "sim": 0.838,
+   "chrf": 40.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I think it's good that you got to see the young lady in person.\""
+  },
+  "55": {
+   "sim": 0.834,
+   "chrf": 57.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"My dear Watson, how can I, a stranger, succeed if her desolate old father cannot move her? If there is no other option, there is something to this idea. But I think we should start from a different angle. I think Shinwell Johnson might be a help."
+  },
+  "56": {
+   "sim": 0.946,
+   "chrf": 58.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I do not have occasion to mention Shinwell Johnson in these memoirs, as I have rarely taken up cases since the latter part of my friend's life. He was a valuable assistant during the first years of the century. Johnson, I regret to say, first made his name as a dangerous villain and served twice at Parkhurst. He eventually relented and partnered with Holmes, acting as his agent in London's huge criminal world, often obtaining sensitive information. If Johnson had been a \"police nigger,\" he would have been exposed sooner, but his actions were not perceived by his friends, as he handled cases that did not directly come to the courts. With the lure of two sentences, he was able to break into every nightclub, poorhouse, and casino in town, and his quick attention and active brain made him an excellent agent for obtaining information. Sherlock Holmes now proposed to go to him."
+  },
+  "57": {
+   "sim": 0.76,
+   "chrf": 43.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Since I had a busy career, I could not follow the prompt actions my friend took. But that evening I met and spoke with him at The Simpsons. There, sitting at a small table by the front window, he told me about things that had happened, watching the flow of life that was running through the Strand."
+  },
+  "58": {
+   "sim": 0.861,
+   "chrf": 57.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Johnson is hunting,\" he said. \"He may pick up some trash in the darkest parts of the underworld, because it is among the black roots of crime that we must search for this man's secrets.\""
+  },
+  "59": {
+   "sim": 0.881,
+   "chrf": 58.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But if the woman doesn't accept what she already knows, why should your new discovery divert her from her purpose?\""
+  },
+  "60": {
+   "sim": 0.788,
+   "chrf": 47.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Who knows? The mind and heart of a woman are puzzles that men do not understand. Murder may be condoned or explained away, but some minor offenses may be aggravated. Baron Gruner said to me - \""
+  },
+  "61": {
+   "sim": 0.613,
+   "chrf": 14.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Did he tell you!\""
+  },
+  "62": {
+   "sim": 0.851,
+   "chrf": 45.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Oh, of course, I did not tell you about my plans. Watson, I want to get to know my man closer. I want to meet him face to face and study for myself what he is made of. When I gave Johnson the instructions, I took a taxi to Kingston, where Barron was in a very flirtatious mood."
+  },
+  "63": {
+   "sim": 0.747,
+   "chrf": 90.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "Did he recognize you?"
+  },
+  "64": {
+   "sim": 0.904,
+   "chrf": 51.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There was no difficulty in that because I simply sent my card. He is a great opponent, as cool as ice, as sweet as a voice of silk and one of your civilized advisors, and as poisonous as a cobra. He has a good quality - a real lord of crime, behind which all the cruelty of the midday tea and the grave seems superficial. Yes, I am glad I got to know Baron Adelbert Gruner."
+  },
+  "65": {
+   "sim": 0.501,
+   "chrf": 13.1,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"You mean he's easy-going?\" \"\""
+  },
+  "66": {
+   "sim": 0.777,
+   "chrf": 46.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"A cat that thinks it sees rabbits. The kindness of some is more dangerous than the violence of rude spirits. His reception was typical. 'I thought I should see you sooner or later, Mr. Holmes,'he said. 'General de Merveille has appointed you to try to stop my marriage to his daughter Violette, has he not? '"
+  },
+  "67": {
+   "sim": 0.553,
+   "chrf": 14.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I agreed."
+  },
+  "68": {
+   "sim": 0.598,
+   "chrf": 39.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Dear man,\" he said, \"you will be ruining your own reputation. This is not a situation where you can win. You will have a fruitless job and may face some risks. I strongly advise you to leave immediately."
+  },
+  "69": {
+   "sim": 0.846,
+   "chrf": 48.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"'It is wonderful,'I replied,'but this is what I thought to give you. Barron, I value your knowledge, and what I've seen of your personality doesn't diminish it. I'm telling you this as a human being. No one wants to stir up your past and embarrass you unnecessarily. It's over, and you're now in calm waters, but if you stick to this marriage, you'll make a huge crowd of enemies who won't let you leave England until it becomes too hot to hold you. Is this game worth it? You'd be wise if you left the girl alone. It won't be pleasant for you if facts from your past are brought to her attention. '"
+  },
+  "70": {
+   "sim": 0.835,
+   "chrf": 33.5,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"The baron has a small hair-sprout under his nose, like the tiny fangs of an insect. He was happy to hear that and smiled softly."
+  },
+  "71": {
+   "sim": 0.66,
+   "chrf": 43.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Sorry, sir. Holmes, \"he said,\" but it's fun trying to play a hand without you having to play a single shot. I don't think anyone could have done it better, but it's sad. There is not a single colour slip, Mr. Holmes, there is only a very small slip."
+  },
+  "72": {
+   "sim": 0.751,
+   "chrf": 40.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You think so?"
+  },
+  "73": {
+   "sim": 0.848,
+   "chrf": 55.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I know it. I want to make something clear to you because my hand is very strong and I can show it. I was lucky to get all the love of this woman. This was given to me even though I had clearly told her all the unfortunate incidents that had happened in my past life. I warned her that some bad and scheming people - I hope you recognize yourself - would come up to her and say these things, and how to treat them. You've heard of post-hypnotic counseling, Mr. The Homes. Well, you'll see how it works because a man with a personality can use hypnotism without any indecent things or nonsense. So she is ready for you, and I have no doubt that she is perfectly amenable to her father's wishes - except in one small respect. \""
+  },
+  "74": {
+   "sim": 0.848,
+   "chrf": 66.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Well, Watson, there seemed to be nothing to say, so I said good-bye with as much stern dignity as I could, but he stopped me, because I had my hand on the door handle."
+  },
+  "75": {
+   "sim": 0.971,
+   "chrf": 60.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"On the way, Mr. Holmes,'he said,'do you know the French agent Le Brun? '"
+  },
+  "76": {
+   "sim": 0.86,
+   "chrf": 31.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes,\" I said."
+  },
+  "77": {
+   "sim": 0.415,
+   "chrf": 51.9,
+   "ratio": 1.69,
+   "why": [],
+   "back": "Do you know what happened to him?"
+  },
+  "78": {
+   "sim": 0.897,
+   "chrf": 72.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "'I heard that he had been beaten by some Apache in the Montmartre district and had been made disabled for life. '"
+  },
+  "79": {
+   "sim": 0.817,
+   "chrf": 55.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Of course, Mr. The Homes. By a curious coincidence, he had only inquired about my affairs a week earlier. Don't do that, Mr. Holmes; that is not a lucky thing. Many have found it. The last word I say to you is, go your way, and let me go my way. Goodbye!"
+  },
+  "80": {
+   "sim": 0.677,
+   "chrf": 34.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Then you are Watson. Now you are in a state of renewal."
+  },
+  "81": {
+   "sim": 0.529,
+   "chrf": 44.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The man looks dangerous."
+  },
+  "82": {
+   "sim": 0.671,
+   "chrf": 27.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"It's very dangerous. I ignore this craze, but he doesn't really do as much as he says."
+  },
+  "83": {
+   "sim": 0.843,
+   "chrf": 47.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Why should you interfere? Would it be a big deal if he married the girl?"
+  },
+  "84": {
+   "sim": 0.887,
+   "chrf": 61.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Considering that he undoubtedly killed his last wife, I must say that it was very important. Not just the customer. Well, well, we don't need to discuss that. When you finish your coffee, you should come home with me, because a happy Shinwell will be there with his report."
+  },
+  "85": {
+   "sim": 0.822,
+   "chrf": 39.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "And of course, we found him. He was a large, rugged, red-faced man, suffering from scurvy. His sharp black eyes were the only outward sign of his brilliant mind. He seemed to be immersed in a world that was unique to him. Next to him was a brand he had grown on the sofa. It was in the image of a young woman, lean, like a flame. She was pale, with a serious face, young, and full of sins and sorrows. In her appearance, one can read the deadly mark that years had left her."
+  },
+  "86": {
+   "sim": 0.917,
+   "chrf": 54.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"This is Miss Kitty Winter,\" Shinwell Johnson introduced, waving his cotton hand. \"He'll tell you what he doesn't know. Put my hand on him within an hour of your message, Mr. Holmes."
+  },
+  "87": {
+   "sim": 0.907,
+   "chrf": 45.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's easy to find me,\" said the young woman. \"London always disappoints me. It is the same address as Porky Shinwell. We are old friends, Porky, you and me. But, oh God! There must be someone in this world who is worse than us! He's the one you're looking for, Mr. Holmes."
+  },
+  "88": {
+   "sim": 0.977,
+   "chrf": 75.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Holmes smiled. \"We have your good wishes, Miss Winter,\" he said."
+  },
+  "89": {
+   "sim": 0.674,
+   "chrf": 55.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"If I can help him where he needs to be, I am bound to you,\" said our host with fierce energy. There was an intensity of hatred in her white, serene face and burning eyes that a woman could only ever achieve, and a man could never."
+  },
+  "90": {
+   "sim": 0.788,
+   "chrf": 49.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"You don't need to talk about my past, Mr. The Homes. It's not important here. But what matters is what Adelbert Gruner made of me. If I can pull him down! \"she said, holding her hands up frantically. \"How good it would be if he could drag him down to the pit, where he has thrown so many people!\""
+  },
+  "91": {
+   "sim": 0.688,
+   "chrf": 42.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"You know how things are?\""
+  },
+  "92": {
+   "sim": 0.867,
+   "chrf": 64.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Porgy Shinwell is telling me. He sets his eyes on some other poor fool and wants to marry her this time. You want to prevent it. Well, you know enough about this devil that no good woman would want to be in the same neighborhood with him."
+  },
+  "93": {
+   "sim": 0.856,
+   "chrf": 51.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"She is not self-conscious. She is madly in love. She told him everything about her. She doesn't care about anything. '"
+  },
+  "94": {
+   "sim": 0.703,
+   "chrf": 65.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Did you tell me about the murder?"
+  },
+  "95": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "96": {
+   "sim": 0.601,
+   "chrf": 29.5,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"My God, how brave she must be!\""
+  },
+  "97": {
+   "sim": 0.809,
+   "chrf": 52.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "She dismisses them all as slanders."
+  },
+  "98": {
+   "sim": 0.796,
+   "chrf": 32.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Can't you put the evidence before her stupid eyes?\""
+  },
+  "99": {
+   "sim": 0.929,
+   "chrf": 70.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Well, can you help us?\""
+  },
+  "100": {
+   "sim": 0.711,
+   "chrf": 34.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Am I a witness? If I stand up to her and tell her how she used me - \""
+  },
+  "101": {
+   "sim": 0.819,
+   "chrf": 53.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Will you do this?\""
+  },
+  "102": {
+   "sim": 0.58,
+   "chrf": 12.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Will I do it? You can't!"
+  },
+  "103": {
+   "sim": 0.861,
+   "chrf": 60.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Okay, let's try. But he has told her most of his sins and received forgiveness from her, and I understand that he will not pursue the question again."
+  },
+  "104": {
+   "sim": 0.895,
+   "chrf": 58.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I'm pretty sure he didn't tell her everything,\" Miss Winter said. \"I have seen one or two murders, except the one he committed. He would talk about someone in his velvet style, then look at me with a fixed gaze and say,'He's dead in a month. ' And it's not just negotiations. But I didn't notice it that much - because, at the time, I loved him. Whatever he did went with me, as did this poor fool! There was only one thing that bothered me. Yes, my God! If his poisoned, lying tongue hadn't explained and calmed him down, I would have left him that very night. He has a book - a brown leather book with a lock, and his hands are in gold on the outside. I think he must have been a little drunk that night, otherwise he wouldn't have shown it to me. '"
+  },
+  "105": {
+   "sim": 0.544,
+   "chrf": 14.6,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"So what is it?\" \"\""
+  },
+  "106": {
+   "sim": 0.922,
+   "chrf": 56.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I'll tell you. Mr. Holmes, this man is proud of his collection, as he collects women and some men collect moths or butterflies. All of that was in the book. Photos, names, details, everything about them. It was a terrible book - a man, even if he came from the street, could not have made it. But that was Adelbert Gruner's book. 'I'm spoiled souls.'He could have kept it out if he had thought. However, that is not the point here, because the book will not help you, and even if it did, you would not be able to get it."
+  },
+  "107": {
+   "sim": 0.435,
+   "chrf": 81.8,
+   "ratio": 1.64,
+   "why": [],
+   "back": "Where is it?"
+  },
+  "108": {
+   "sim": 0.791,
+   "chrf": 42.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"How do I tell where I put it now? I have been away from him for over a year. I know where he kept it. He is an accurate, elegant man in many respects, so it may still be in the cage of the old wardrobe. Do you know his house?"
+  },
+  "109": {
+   "sim": 0.733,
+   "chrf": 28.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I was in the lab,\" Holmes said."
+  },
+  "110": {
+   "sim": 0.817,
+   "chrf": 49.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Do you have it? If you came to work this morning, there was no shortage of work. Perhaps the beloved Adelbert has found the right match for himself this time. The outside staircase has Chinese pottery - a large glass cupboard is in the middle of the windows. Then there's the door to the study behind his desk - a small room where he'll put his papers and all that stuff."
+  },
+  "111": {
+   "sim": 0.746,
+   "chrf": 29.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Isn't he afraid of thieves?\" \"\""
+  },
+  "112": {
+   "sim": 0.886,
+   "chrf": 61.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Adelbert is not a coward. Even his worst enemy can't say the same about him. He can take care of himself. There is a burglar alarm at night. Besides, what is there for a thief unless they take all these fancy utensils and run away?"
+  },
+  "113": {
+   "sim": 0.75,
+   "chrf": 41.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Not good,\" said Shinwell Johnson, in the expert's firm voice. No salesperson wants things you can't melt or sell."
+  },
+  "114": {
+   "sim": 0.876,
+   "chrf": 55.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Of course,\" said Holmes. \"Well, now, Miss Winter, if you can be here tomorrow at five o'clock, I shall in the meantime consider whether you can arrange your idea of seeing this lady in person. I am very grateful to you for your cooperation. Needless to say, my clients will be generous with their consideration. \""
+  },
+  "115": {
+   "sim": 0.808,
+   "chrf": 58.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"That's nothing, sir. Holmes, \"the young woman shouted. \"I am not here for money. Let me see this man in the mud, and I will trample on his cursed face with my feet all that I have worked and earned. That's my price. As long as you are on his way, I will be with you tomorrow or any other day. This blonde can always tell where I am."
+  },
+  "116": {
+   "sim": 0.93,
+   "chrf": 66.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I didn't see Holmes until the next evening when we ate again at our Strand restaurant. He shrugged his shoulders when I asked how lucky he was to be interviewed. Then he told the story, which I will repeat in this way. His hard, dry statement needs some correction to make it soft in line with real-life terminology."
+  },
+  "117": {
+   "sim": 0.862,
+   "chrf": 46.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"There is no difficulty about the appointment,\" said Holmes, \"because the woman, in an attempt to make up for the unforgivable mistake she made in her engagement, is obedient in all other respects. The general told him over the phone that everything was ready, and Miss W. It came as planned. So at 5: 30 p.m., a taxi dropped us off at 104 Berkeley Square. That's where the old soldier lives - it's one of London's dreaded grey castles, and it's a church to be trifled with. An infantryman escorted us into a large yellow-screened saloon, where the lady was waiting for us, shy, pale, self-sufficient, not curving like a snowflake on a mountain, but distant."
+  },
+  "118": {
+   "sim": 0.865,
+   "chrf": 55.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Watson, I don't know how to explain it to you. Maybe you can meet her before we're done, and use your own word skills. She is beautiful, but like the spiritual world-beauty of some extremists, their thoughts are high. I have seen such faces in the paintings of old painters of the Middle Ages. I cannot imagine how an animal man could have his inferior feet on a creature of that world. You may have noticed how extremists call each other, and spiritualism calls the animal, and caveman calls the angel. You could not have seen a worse situation."
+  },
+  "119": {
+   "sim": 0.837,
+   "chrf": 51.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"She knows what we're here for, of course - and the villain wastes no time in poisoning her mind against us. I think Miss Winter's visit took her by surprise, but she asked us to sit in her chairs, like an abbot welcoming two lepers. If your head is swollen, my dear Watson, seek treatment from Miss Violet de Merville."
+  },
+  "120": {
+   "sim": 0.874,
+   "chrf": 55.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Well, sir,\" she said in a voice like the wind blowing from a glacier, \"your name is familiar to me. I understand that you have called to slander my future husband, Baron Gruner. I see you only at my father's request, and I warn you in advance that whatever you say will have little effect on my mind."
+  },
+  "121": {
+   "sim": 0.825,
+   "chrf": 50.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Watson, I was sorry for her. I thought of her as I thought of a virgin. I don't speak that much. I use my brain more than my mind. But I pleaded with her with the full heat of words that I had found in my nature. As a man's wife, I reminded her of the plight of the woman who wakes up only after knowing his character - a woman who must grieve with bloodied hands and lusty lips. I have not spared her shame, fear, anguish, and hopelessness. My warm words could not bring her father a drop of colour or a drop of emotion in those withdrawn eyes. I thought about what the rascal had said about the after-effect of a seduction. One can truly believe that she is living above the earth in an ecstatic dream. But none of her answers are definitive."
+  },
+  "122": {
+   "sim": 0.829,
+   "chrf": 56.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Mr. Holmes, I listened to you attentively, \"she said. \"The effect on my mind is exactly what you predicted. I know that Adalbert, my future husband, has lived a turbulent life and that he has carried bitter grudges and very unjust accusations. You are the last in the line of those who brought slander before me. Perhaps you came with good intentions, although I know you are a paid agent who would be willing to act against the baron. But in any case, I want you to understand once and for all that I love him and he loves me too, and that the perception of this world is no more important to me than the chirping of birds outside the window. If his noble quality had fallen even for a moment, I might have been better sent to raise it to its true and highest level. I'm not sure who this young lady is, \"she said, looking at my friend."
+  },
+  "123": {
+   "sim": 0.834,
+   "chrf": 56.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I was about to answer, when the woman entered like a storm. If you saw fire and ice face to face, it would be the two women."
+  },
+  "124": {
+   "sim": 0.699,
+   "chrf": 49.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I'll tell you who I am,\" she cried, jumping out of the chair, her mouth all curled up in lust - \"I'm his last girlfriend. I am one of the hundred people he has tried, used, destroyed, and thrown into the garbage. Your trash can can also be a cemetery, and perhaps that's best. I tell you, you stupid woman, if you marry this man, he will be dead to you. It could be a broken heart or a broken neck, but he'll get to you somehow. I'm not talking about you. I don't care if you live or die. I speak in hatred of him, to humiliate him, and to repay him for what he has done to me. But all the same, my good lady, you need not look at me like that, for you may be inferior to me before you are finished."
+  },
+  "125": {
+   "sim": 0.645,
+   "chrf": 41.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I do not wish to discuss such matters,\" said Miss de Merveille, sternly. Let me just say that I know of three instances in my future husbands life where he had affairs with women and I am sure that he will sincerely regret any wrong he may have done."
+  },
+  "126": {
+   "sim": 0.529,
+   "chrf": 19.5,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Three paragraphs!\" my friend shouted. \"Oh, you idiot! You stupid idiot!"
+  },
+  "127": {
+   "sim": 0.867,
+   "chrf": 47.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Mr. Holmes, I beg you to end this interview, \"said the frozen voice. \"I was bound by my father's wish to meet you, but I was not forced to listen to this person's intuitions.\""
+  },
+  "128": {
+   "sim": 0.792,
+   "chrf": 50.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Miss Winter hastened on, swearing, that if I had not grabbed her wrist, she would have grabbed this mentally ill woman by the hair and pulled her. I pulled him towards the door and was lucky to get him back into the taxi without any fuss in public, because he was mad with rage. I also felt very angry, Watson, in a sort of disgusted way, because there was an inexplicable irritation at the silent indifference and self-congratulatory nature of the woman we were trying to save. So now that you know how we stand, it's clear that I need to plan some new moves, because this trick won't work. I'll get back to you, Watson, because you're more likely to have your share, although the next move may not be with us but with them."
+  },
+  "129": {
+   "sim": 0.844,
+   "chrf": 57.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "That happened. Their blow fell - or his blow fell, as I could not believe the lady knew. I think I can show you the pavement stone on which I was standing, and it was then that I saw the board, and a terrible pain penetrated my soul. It was between the Grand Hotel and Charing Cross station, where a legless newspaper vendor had his evening newspapers on display. The date was two days after the last conversation. There, on a yellow background, was a terrible newspaper headline in black:"
+  },
+  "130": {
+   "sim": 0.973,
+   "chrf": 84.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The Murderous Attack on Sherlock Holmes"
+  },
+  "131": {
+   "sim": 0.676,
+   "chrf": 40.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I think I was stunned for a few moments. Then, I recall with confused memories the man's protest that I had not paid and, finally, my flip-flopping over that important passage while standing at the door of a drugstore. It was like this:"
+  },
+  "132": {
+   "sim": 0.868,
+   "chrf": 52.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The famous detective, Mr. It is with sadness that we report that Sherlock Holmes suffered a horrific attack this morning. The attack has left him in a critical condition. No exact details are currently available, but it appears that the incident took place in Regent Street, outside the Cafe Royal restaurant, at around twelve o'clock. Two men came with sticks and beat up Mr. Homes were attacked. They are Mr. Holmes was hit in the head and body. Doctors say that these injuries are very dangerous. He was taken to Charing Cross Hospital. He then insisted on being taken to his rooms in Baker Street. His attackers were dressed in decent clothes. They escaped through Cafe Royal and the Glasshouse Street behind it."
+  },
+  "133": {
+   "sim": 0.641,
+   "chrf": 40.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "They are no doubt members of the criminal group that often lament the activity and intelligence of the injured."
+  },
+  "134": {
+   "sim": 0.714,
+   "chrf": 49.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Needless to say, my eyes barely touched the passage before I got into the horse-drawn carriage and left for Baker Street. I found Sir Leslie Oakeshott, the famous surgeon, in the hall, his horse-drawn carriage waiting on the pavement."
+  },
+  "135": {
+   "sim": 0.753,
+   "chrf": 49.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"There is no immediate danger,\" he reported. \"There are two cut skull injuries and some significant injuries. Several stitches were required. The chest has been injected, and silence is necessary, but a few minutes of interview will not be completely forbidden."
+  },
+  "136": {
+   "sim": 0.869,
+   "chrf": 48.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "With this permission, I entered the dark room. The victim was awake and I heard my name in a hoarse voice. The curtain had come down three-quarters of the way, but a ray of sunshine slid down and hit the wounded man's bandaged head. A red area on the white cloth had been soaked. I sat down next to him and bowed my head."
+  },
+  "137": {
+   "sim": 0.903,
+   "chrf": 43.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Okay, Watson. Don't be afraid, \"he murmured in a weak voice. Not as bad as it looks."
+  },
+  "138": {
+   "sim": 0.402,
+   "chrf": 40.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Thank God!"
+  },
+  "139": {
+   "sim": 0.709,
+   "chrf": 46.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You know, I'm a unique expert. I took most of the people under my protection. The second man was too much for me."
+  },
+  "140": {
+   "sim": 0.77,
+   "chrf": 36.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What can I do, Holmes? Surely, it was the destroyer who provoked them. You tell me, I'll go and beat him up."
+  },
+  "141": {
+   "sim": 0.832,
+   "chrf": 49.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Good old Watson! No, we can't do anything until the police get their hands on those people. But their escape plan was well-prepared. We can be sure of that. Wait a bit. I have plans. First, I need to overstate my injuries. They will come to you for news. Watson, be brave. Shock, drowsiness - good luck if you enjoy what you like. It cannot be done much. \""
+  },
+  "142": {
+   "sim": 0.832,
+   "chrf": 92.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "But Sir Leslie Oakshott?"
+  },
+  "143": {
+   "sim": 0.799,
+   "chrf": 32.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh, he's fine. He will see the bad side of me. I will take care of it. \""
+  },
+  "144": {
+   "sim": 0.553,
+   "chrf": 86.5,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Anything else?"
+  },
+  "145": {
+   "sim": 0.88,
+   "chrf": 54.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes. Tell Shinwell Johnson to track down the woman. The beauties would be chasing her now. They know she was with me on this case. If they dare to destroy me, they will not abandon her. It's urgent. Do it tonight. \""
+  },
+  "146": {
+   "sim": 0.685,
+   "chrf": 25.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"I'm just leaving. Do you want anything else?"
+  },
+  "147": {
+   "sim": 0.85,
+   "chrf": 48.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Put my tobacco bag and my tobacco sandals on the table. Okay! Come in every morning and let's plan our campaign. \""
+  },
+  "148": {
+   "sim": 0.879,
+   "chrf": 64.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "That evening I met and talked with Johnson, who suggested that he take Miss Winter to a quiet suburb and make sure she remained in hiding until the danger was over."
+  },
+  "149": {
+   "sim": 0.865,
+   "chrf": 50.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "People thought Holmes had been on the verge of death for six days. The news reports were very serious and there were bad notes in the newspapers. As I continued to meet him, I became convinced that he was not so bad. His lean physique and steely willpower worked wonders. He was recovering fast, and I sometimes suspected that he was changing himself faster than even I had thought. The man had a strange secretive quality that led to many dramatic consequences, but even his closest friend could guess what his plans were. He vigorously asserted the claim that the only conspirator safe was the one who conspired alone. No one else I was closer to than him, yet I was always aware of the gap between the two."
+  },
+  "150": {
+   "sim": 0.816,
+   "chrf": 52.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The stitches were removed on the seventh day, and still the news of the Arrispellas appeared in the evening newspapers. That same evening the newspapers carried a notice that I had to take to a friend, whether I was sick or in good health. Among the passengers on board the Cunard yacht Ruritania, which left Liverpool on Friday, was Baron Adelbert Gruner, who had to complete some important financial matters in the United States before his upcoming marriage to Mrs. Violette de Merville. Holz looked at the news with a kind of nonchalant, serious look that made me realize that it affected him deeply."
+  },
+  "151": {
+   "sim": 0.894,
+   "chrf": 52.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Friday!\" he shouted. \"There are only three clear days. I believe that the rascal is trying to save himself from danger. But he won't, Watson! By God, he won't! Now, Watson, you need to do me a favor."
+  },
+  "152": {
+   "sim": 0.986,
+   "chrf": 82.8,
+   "ratio": 1.87,
+   "why": [],
+   "back": "\"I'm here to be used, Holmes.\""
+  },
+  "153": {
+   "sim": 0.778,
+   "chrf": 61.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "If so, spend the next twenty-four hours studying Chinese pottery in earnest."
+  },
+  "154": {
+   "sim": 0.886,
+   "chrf": 56.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "He didn't give any explanation, nor did I ask. I was learning the wisdom of obedience by long experience. But as soon as I left his room, I walked down Baker Street, and I kept thinking in my mind how I could carry out such a strange order. I finally drove to the London Library in St James's Square, explained the matter to Deputy Librarian Lomax, and left for my room with a good book in hand."
+  },
+  "155": {
+   "sim": 0.858,
+   "chrf": 56.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "It is said that the lawyer who studied a case so carefully and was adept enough to examine an expert witness on Monday forgot all the knowledge he had been forced to acquire before Saturday. Of course I don't want to be an expert on ceramic art right now. But all that evening, all that night, with a little break, all the next morning, I was absorbing knowledge and memorizing names. It was there that I learned about the identities of great artist-decorators, the mystery of cycle dates, the identities of Hung-Wu and the beauties of Yung-Lo, the writings of Dong-Ying, and the ancient glories of the Sung and Yuan periods. All this information was given to me when I met Holmes the next evening. He was now out of bed, but you could not have guessed it from the published reports, and he was sitting deep in his favorite chair with his head strapped over his arm."
+  },
+  "156": {
+   "sim": 0.845,
+   "chrf": 50.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Why, Holmes,\" I said, \"if one believes the press, you will die.\""
+  },
+  "157": {
+   "sim": 0.897,
+   "chrf": 49.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"That,\" he said, \"is the point I wanted to make. Now, Watson, have you learned your lessons?"
+  },
+  "158": {
+   "sim": 0.588,
+   "chrf": 78.1,
+   "ratio": 1.7,
+   "why": [],
+   "back": "At least I have tried."
+  },
+  "159": {
+   "sim": 0.816,
+   "chrf": 29.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Good. Can you have a smart conversation about this?"
+  },
+  "160": {
+   "sim": 0.787,
+   "chrf": 9.7,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"I hope I can.\""
+  },
+  "161": {
+   "sim": 0.8,
+   "chrf": 60.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Then give me that little box from the Mantle Piece.\""
+  },
+  "162": {
+   "sim": 0.786,
+   "chrf": 40.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He opened the lid and carefully took out a small item wrapped in an oriental silk cloth. He spread it out and revealed a small plate that was very beautiful dark blue."
+  },
+  "163": {
+   "sim": 0.904,
+   "chrf": 48.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Watson, this must be handled with care. This is the authentic egg shell pottery of the Ming Dynasty. Nothing better has ever come into Christie's auctions. The complete set is worth a king's money - in fact, it is unlikely that there was a complete set outside the palace of the Peking Empire. A true art lover will go crazy if he sees this. \""
+  },
+  "164": {
+   "sim": 0.857,
+   "chrf": 55.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"What am I going to do with this?\""
+  },
+  "165": {
+   "sim": 0.927,
+   "chrf": 61.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Holmes handed me a card that said, \"Dr. Hill Barton, 369 Hop Moon Street.\""
+  },
+  "166": {
+   "sim": 0.812,
+   "chrf": 41.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Watson, it's time for you tonight. You can call Baron Gruner. I know a little about his habits. He would have left at 8: 30pm. Let him know in advance with a note that you're going to call. Tell him you're going to take him a collection of the finest Ming Chinese pottery. It is better if you are a doctor because you can act without any pretence. You are a collector, you got this collection, you have heard that the baron is interested in it, and you will not hesitate to sell it for a price."
+  },
+  "167": {
+   "sim": 0.66,
+   "chrf": 47.2,
+   "ratio": 0.92,
+   "why": [],
+   "back": "What is the price?"
+  },
+  "168": {
+   "sim": 0.723,
+   "chrf": 53.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Good question Watson. You'll definitely fall for the worst if you don't know the value of your items. This saucer was bought for me by Sir James and I understand it comes from his client's collection. It would not be an exaggeration if you said that there is nothing in the world that can compare to this."
+  },
+  "169": {
+   "sim": 0.615,
+   "chrf": 49.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I might suggest that the package be evaluated by an expert.\""
+  },
+  "170": {
+   "sim": 0.674,
+   "chrf": 49.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Special one! You are doing very well today. Recommend Christie's or Sotheby's. Your gentleness prevents you from setting a price for yourself."
+  },
+  "171": {
+   "sim": 0.668,
+   "chrf": 40.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "What if he doesnt see me?"
+  },
+  "172": {
+   "sim": 0.841,
+   "chrf": 47.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, yes, he will see you. He has a collection obsession in its most extreme form - especially in this case, where he is a recognized expert. Watson, sit down, I'll write the letter. No answer is required. Just tell me you're coming, just tell me why. '"
+  },
+  "173": {
+   "sim": 0.732,
+   "chrf": 51.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "A laudatory document, it was concise, respectful, and aroused the interest of the alchemist. A district emissary was formally sent with it. That same evening, with the precious plate in my hand, and Dr. Hill Barton's card in my pocket, I set out on my own adventure."
+  },
+  "174": {
+   "sim": 0.927,
+   "chrf": 59.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The beautiful house and its premises showed that Baron Gruner was, as Sir James claimed, considerably wealthy. The long winding road, lined with rare shrubs on both sides, opened to a large graveled square decorated with statues. The site was built by a South African gold king during a time when gold mines were flourishing. The long, low house with towers at the corners, though an architectural dream, was majestic in its scale and solidity. A butler, who adorned the seat of the bishops, took me in, and handed me over to an infantryman in fine clothes, who led me to the baron's salient."
+  },
+  "175": {
+   "sim": 0.879,
+   "chrf": 67.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He was standing in the open forecourt of a large box between the windows, which contained a part of his Chinese collection. As I entered, he turned around with a small brown mug in his hand."
+  },
+  "176": {
+   "sim": 0.855,
+   "chrf": 48.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Please sit down, Doctor,\" he said. \"I was looking at my own treasures and wondering if I could add more to them. You may be interested in this small tang model from the seventh century. I am sure you could not have seen better workmanship or rich polish. Do you have the Ming Saucer you mentioned?"
+  },
+  "177": {
+   "sim": 0.85,
+   "chrf": 42.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "I carefully unrolled it and gave it to him. He sat down at his desk, put on the lamp as it began to get dark, and began to explore it. As he did so, a yellow light fell on his face so I could look at him calmly."
+  },
+  "178": {
+   "sim": 0.857,
+   "chrf": 57.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He is certainly a remarkably handsome man. His popularity in Europe for his beauty was entirely justified. Though medium built, she was built with a graceful and active appearance. His face was dark, almost oriental in appearance, with large, dark, lazy eyes that easily charmed women. His moustache was black, his mustache short, sharp, and carefully waxed. Her features were orderly and pleasing, except for her straight, thin-lipped mouth. If I had ever seen a murderer's mouth, it would be there - a cruel, hard cut in the face, compressed, merciless and terrible. It would not be a good idea for him to take his moustache off it, as it would have been set off as a warning to his victims, a danger signal of nature. His voice was impressive and his mannerisms were perfect. At age I would have considered him to be a little over thirty, although his record later showed him to be forty-two."
+  },
+  "179": {
+   "sim": 0.557,
+   "chrf": 43.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Very nice - very nice indeed!\" he said finally. \"You say you have six models. I wonder if I had never heard of such wonderful models. I only know of one equivalent in the UK, which is definitely unlikely to be on the market. Would it be unwise if I asked you, Dr. Hill Barton, how you got this?"
+  },
+  "180": {
+   "sim": 0.768,
+   "chrf": 38.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Does it really matter?\" I asked, as nonchalantly as I could. You know the item is genuine and can ask an expert for its value."
+  },
+  "181": {
+   "sim": 0.867,
+   "chrf": 51.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Very mysterious thing,\" he said, flashing his irises suspiciously. \"When dealing with items of such value, one would naturally want to know everything about the transaction. I have no doubt that the material is genuine. But what if it is later proven that you have no right to sell it? - I am obliged to consider every possibility."
+  },
+  "182": {
+   "sim": 0.869,
+   "chrf": 27.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I guarantee any such claim.\""
+  },
+  "183": {
+   "sim": 0.715,
+   "chrf": 67.9,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Of course, the question arose as to what your guarantee was worth.",
+   "old_ta": "\"நிச்சயமாக, அது உங்கள் உத்தரவாதத்தின் மதிப்பு என்ன என்ற கேள்வியை எழுப்பும்.\"",
+   "old_sim": 0.483,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "184": {
+   "sim": 0.711,
+   "chrf": 48.1,
+   "ratio": 1.87,
+   "why": [],
+   "back": "My bankers will answer."
+  },
+  "185": {
+   "sim": 0.738,
+   "chrf": 33.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Of course. But this transaction seems very unusual to me."
+  },
+  "186": {
+   "sim": 0.599,
+   "chrf": 53.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You may or may not do business,\" I said indifferently. \"I gave you the first chance because I understood that you were an alchemist, but I would have no difficulty in other places.\""
+  },
+  "187": {
+   "sim": 0.545,
+   "chrf": 52.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Who told you I was a gourmet?\""
+  },
+  "188": {
+   "sim": 0.849,
+   "chrf": 40.1,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I know you've written a book about this subject.\""
+  },
+  "189": {
+   "sim": 0.673,
+   "chrf": 91.1,
+   "ratio": 1.8,
+   "why": [],
+   "back": "Have you read the book?"
+  },
+  "190": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "191": {
+   "sim": 0.817,
+   "chrf": 38.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Oh, it's so hard for me to understand this! You have a wonderful thing, and you have a great art lover and collector, and you haven't even read a book that can tell you the true meaning and value of what you have. How can you say this?"
+  },
+  "192": {
+   "sim": 0.901,
+   "chrf": 44.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I am very busy. I am a doctor. \""
+  },
+  "193": {
+   "sim": 0.913,
+   "chrf": 80.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"That's not an answer. If a man has a hobby, he pursues it, whatever his other pursuits may be. You said in your note that you were a connoisseur of taste."
+  },
+  "194": {
+   "sim": 0.982,
+   "chrf": 59.4,
+   "ratio": 3.7,
+   "why": [],
+   "back": "\"So I am.\""
+  },
+  "195": {
+   "sim": 0.918,
+   "chrf": 62.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"May I ask you a few questions to test yourself? If you are a doctor, I am obliged to tell you that this incident is giving rise to more and more suspicion. I will ask you what you know about the Emperor Shomu and how you associate him with Shōsō-in near Nara. God, is this a mystery to you? Tell us a little about the Nonghorn Wei Dynasty and its place in ceramic history."
+  },
+  "196": {
+   "sim": 0.783,
+   "chrf": 20.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I jumped out of my seat in anger."
+  },
+  "197": {
+   "sim": 0.813,
+   "chrf": 47.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"This is intolerable, sir,\" I said. \"I have come here to help you, not to test you like a schoolboy. My knowledge of these matters may be less than yours, but I will not answer questions that have been asked in such a poor way."
+  },
+  "198": {
+   "sim": 0.745,
+   "chrf": 46.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He looked at me calmly. The gloom in his eyes was gone. They suddenly looked up. Between those hideous lips was a flash of teeth."
+  },
+  "199": {
+   "sim": 0.736,
+   "chrf": 47.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"What game is this? You came here as a spy. You are the ambassador of Homs. This is a trick to deceive me. I heard that the man was dying, so he sent men with him to keep an eye on me. You came here without permission, my God! It may be harder for you to get out than it is to get in."
+  },
+  "200": {
+   "sim": 0.92,
+   "chrf": 63.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He stood up immediately, and I stepped back, preparing myself for an attack, for the man was mad with rage. He might have suspected me at first sight; indeed this cross-examination showed him the truth; but it was clear that I could not deceive him. He searched frantically, leaving his hand on a side shelf. Then something struck him, for he was listening intently."
+  },
+  "201": {
+   "sim": 0.769,
+   "chrf": 26.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Aha!\" he shouted. \"Ah!\" said the man, running into the back room."
+  },
+  "202": {
+   "sim": 0.959,
+   "chrf": 66.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Two steps led me to the open door, and my mind would always carry the scene inside as a clear picture. The window leading to the garden was wide open. Near it, like some terrible ghost, stood Sherlock Holmes, his head bandaged with blood, his face pale and pale. The next moment he passed through the gap, and the sound of his body crashing was heard among the laurel bushes outside. The master of the house chased him to the open window with a scream of anger."
+  },
+  "203": {
+   "sim": 0.695,
+   "chrf": 50.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Then! It happened in a second, but I saw it clearly. A hand - a woman's hand - slipped out from between the leaves. At that very moment Prabhu let out a terrible scream - a scream that will forever be etched in my memory. He rushed around the room with both his hands to his face, and banged his head horribly against the walls. He then fell onto the carpet and rolled over, while the sound of screaming echoed throughout the house."
+  },
+  "204": {
+   "sim": 0.659,
+   "chrf": 25.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Water! Please give me water! \"he shouted."
+  },
+  "205": {
+   "sim": 0.777,
+   "chrf": 57.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I grabbed a mug from a side table and rushed to help him. At the same time the maid and several guards came running out of the hall. I remember one of them fainting as I knelt beside the wounded man and turned that horrible face to the light. The poison penetrates everywhere, dripping from the ears and jaws. One of the eyes was already white and faded. The other one was red. The faces I had marvelled at a few minutes earlier were now like a beautiful painting of an artist wiped with a wet and dirty punt. They were dim, discoloured, inhuman and horrible."
+  },
+  "206": {
+   "sim": 0.86,
+   "chrf": 53.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "In a few words, I explained what had happened in relation to the Viceregal attack. Some climbed through the window, others rushed to the lawn, but it was dark and it began to rain. The victim shouted angrily against the avenger amid the screams. \"That's the fucking cat, Kitty Winter!\" he growled. \"She's a monster! She'll pay for it! She'll give it! Oh, God in heaven, I cannot bear this pain!"
+  },
+  "207": {
+   "sim": 0.921,
+   "chrf": 52.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I poured oil on his face, put gauze on the green areas, and injected the morphea. In the presence of this shock, all doubts about me disappeared from his mind. He clasped my hands as if to ask if I had the power to remove even those dead fish-like eyes that stared at me. I may have wept over the destruction, but I do not remember well the despicable life that led to that terrible change. It was frustrating to feel him touch with his burning hands, and I was relieved when his family doctor, who was a specialist, came closer and relieved me of my responsibilities. A police inspector had also come and I gave him my original card. To do otherwise would have been not only futile but foolish, for I was better known than Holmes in the Yard. Then I left the house, full of darkness and horror. Within an hour I was on Baker Street."
+  },
+  "208": {
+   "sim": 0.945,
+   "chrf": 65.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Holmes was sitting in his familiar chair, very pale and tired. In addition to his wounds, even his iron nerves were shocked by the events of that evening, and he listened with horror to my account of the baron's conversion."
+  },
+  "209": {
+   "sim": 0.936,
+   "chrf": 64.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "He said, \"The wages of sin, Watson - the wages of sin!\" \"It will always come sooner or later. God knows, there was enough sin, \"he added, taking a brown book from the table. \"This is the book that the woman referred to. If it doesn't break the marriage, nothing can ever break it. But it will break, Watson. It has to happen. No self - respecting woman can stand it."
+  },
+  "210": {
+   "sim": 0.777,
+   "chrf": 77.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Is this his love diary?"
+  },
+  "211": {
+   "sim": 0.896,
+   "chrf": 62.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Or his lust diary. You can call it anything you want. The moment the woman told us about it, I realised what a great weapon it was if we took it in our hands. At that time I did not say anything to express my thoughts, because the woman could have expressed it. But I was thinking about it. Then he attacked me, giving me the opportunity to make the Baron think that he did not need to take any precautions against me. That's good. I could have waited a little longer, but I had to because he came to the US. He would not have left such a compromising document. So we had to act immediately. It is impossible to rob at night. He takes precautions. But there was a chance if I made sure he had my attention for the evening. That's where you and your blue tape came in. But I need to know what the status of the book is, and I know I have only a few minutes to act, because my time was restricted by your knowledge of Chinese pottery. So I called the girl at the last moment. How could I guess what little package she carried so carefully under her cloak? I thought she was just there for my business, but it seems she had some things of her own."
+  },
+  "212": {
+   "sim": 0.75,
+   "chrf": 55.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "He guessed that I was from you."
+  },
+  "213": {
+   "sim": 0.879,
+   "chrf": 36.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I was afraid he would do that. But since you had him on your side, I bought the book. But he didn't have enough time to escape. Wow, Sir James, I'm so glad you came!"
+  },
+  "214": {
+   "sim": 0.862,
+   "chrf": 59.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Our royal friend appeared in response to the previous summons. He listened with deep attention to Holmes's explanation of what had happened."
+  },
+  "215": {
+   "sim": 0.915,
+   "chrf": 55.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When he heard the story, he shouted, \"You have done wonders - wonders!\" But if these injuries are bad enough, as Dr. Watson describes, our intention to break up the marriage would certainly be sufficient without the use of this dreadful book."
+  },
+  "216": {
+   "sim": 0.74,
+   "chrf": 53.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Holmes nodded his head."
+  },
+  "217": {
+   "sim": 0.945,
+   "chrf": 60.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Women like de Merville don't behave like that. She will love him even more as the formless martyr. No, no. What we need to destroy is not his physical side, but his moral side. The book will bring her back to earth - and I know there can be nothing more. It is in his own writing. She cannot get over it."
+  },
+  "218": {
+   "sim": 0.856,
+   "chrf": 43.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Sir James took it and the expensive plate. Since I was late, I went out into the street with him. A horse-drawn carriage was waiting for him. He jumped, quickly gave a command to the horseman, and ran fast. He threw a part of his cloak out of the window and hid the weapon marks on the board, but I saw them in the light of our fan. I took a breath in surprise. Then I turned and went up the stairs to Holmes'room."
+  },
+  "219": {
+   "sim": 0.76,
+   "chrf": 42.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I've found out who our customer is,\" I shouted with my best message. \"Why, Holmes, that is -\""
+  },
+  "220": {
+   "sim": 0.769,
+   "chrf": 45.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"He was a loyal friend and a gallant gentleman,\" said Holmes, raising a hand. May it suffice us now and forever."
+  },
+  "221": {
+   "sim": 0.917,
+   "chrf": 49.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I don't know how the book that could be incriminating was used. Sir James could have done it. Or perhaps the young woman's father was entrusted with a very important job. In any case, the effect was greater than expected."
+  },
+  "222": {
+   "sim": 0.871,
+   "chrf": 63.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Three days later, a column appeared in the Morning Post. It stated that the marriage of Baron Adelbert Gruner and Miss Violet de Merville would not take place. In the same magazine, the first police-court trial of Miss Kitty Winter on charges of poisoning took place. Such circumstances came out in the investigation. The punishment, as will be remembered, was the lowest possible punishment for such a crime. Sherlock Holmes was threatened with prosecution for theft, but when an item is good and the client is reputable enough, the strict British law becomes humane and flexible. My friend has not yet been convicted."
+  }
+ }
+}

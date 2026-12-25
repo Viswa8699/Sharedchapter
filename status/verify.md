@@ -97,12 +97,15 @@
 | [மாஷி, பிற கதைகள்](verify/mashi-and-other-stories.md) | 784 | 8 | 5 | 3 | 0.82 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
 | [தியானங்கள்](verify/meditations.md) | 525 | 51 | 28 | 0 | 0.74 |
+| [மனத்திறன்](verify/mental-efficiency.md) | 95 | 1 | 1 | 0 | 0.84 |
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
 | [மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்](verify/mr-standfast.md) | 1940 | 57 | 35 | 27 | 0.80 |
 | [என் நினைவுகள்](verify/my-reminiscences-tagore.md) | 670 | 5 | 4 | 3 | 0.84 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 0 | 0.86 |
+| [தேசியவாதம்](verify/nationalism.md) | 184 | 1 | 1 | 0 | 0.88 |
+| [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 54 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
@@ -145,6 +148,7 @@
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
+| [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 20 | 0.77 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
@@ -169,6 +173,7 @@
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 0 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
+| [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
@@ -234,4 +239,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 327036 | 8543 | 4215 | 4375 | |
+| **மொத்தம்** | 332964 | 8752 | 4315 | 4501 | |

@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **நிகோமாக்கிய அறவியல்** (nicomachean-ethics) held back: 54 of 1488 paragraphs still suspect (3.6%)
+- ✅ **ஷெர்லாக் ஹோம்ஸின் வழக்கேடு** (the-casebook-of-sherlock-holmes) published: 2260 paragraphs, 38 still suspect
+- ✅ **மஞ்சள் அரசன்** (the-king-in-yellow) published: 1901 paragraphs, 34 still suspect
+- ✅ **தேசியவாதம்** (nationalism) published: 184 paragraphs, 0 still suspect
+- ✅ **மனத்திறன்** (mental-efficiency) published: 95 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **சரதுஷ்டிரன் இவ்வாறு கூறினான்** (thus-spake-zarathustra) held back: 187 of 3472 paragraphs still suspect (5.4%); chapter 52: words repeated: எனக்காக ஒரு தெளிவான வானம், பனி தாங்கிய க…
 - ⏸️ **செவ்வாயின் சதுரங்க வீரர்கள்** (the-chessmen-of-mars) held back: chapter 23: words repeated: "என்ன சொல்கிறாய்?" என்று ஹீலியம் தாராவை …
 - ✅ **மந்திர நகரம்** (the-magic-city) published: 1794 paragraphs, 9 still suspect
