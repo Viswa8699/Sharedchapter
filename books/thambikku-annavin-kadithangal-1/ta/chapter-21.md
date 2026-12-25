@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 21
 title_en: ""
-title_ta: "21. உலாவும் ஊழலும் !"
+title_ta: "21. உலாவும் ஊழலும் !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/021"
 part: ""
 ---
 
-# 21. உலாவும் ஊழலும் !
+# 21. உலாவும் ஊழலும் !
 
 கடிதம் : 21
 

@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 5
 title_en: ""
-title_ta: "5. வளை ஒலி கேட்கிறதா ! !"
+title_ta: "5. வளை ஒலி கேட்கிறதா ! !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/005"
 part: ""
 ---
 
-# 5. வளை ஒலி கேட்கிறதா ! !
+# 5. வளை ஒலி கேட்கிறதா ! !
 
 கடிதம் : 5
 

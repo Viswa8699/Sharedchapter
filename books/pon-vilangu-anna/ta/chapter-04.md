@@ -2,12 +2,12 @@
 book: "pon-vilangu-anna"
 chapter: 4
 title_en: ""
-title_ta: "பழங் கதை !"
+title_ta: "பழங் கதை !"
 source_page: "பொன் விலங்கு/பழங் கதை !"
 part: ""
 ---
 
-# பழங் கதை !
+# பழங் கதை !
 
 பழங் கதை ! (காஞ்சி—கல்யாணசுந்தரன்)
 —(::)—

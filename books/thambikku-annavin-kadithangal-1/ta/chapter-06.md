@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 6
 title_en: ""
-title_ta: "6. மானே ! தேனே ! !"
+title_ta: "6. மானே ! தேனே ! !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/006"
 part: ""
 ---
 
-# 6. மானே ! தேனே ! !
+# 6. மானே ! தேனே ! !
 
 கடிதம் : 6
 

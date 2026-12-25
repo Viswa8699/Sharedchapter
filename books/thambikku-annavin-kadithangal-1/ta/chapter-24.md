@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 24
 title_en: ""
-title_ta: "24. போலீஸ் ! போலீஸ் !"
+title_ta: "24. போலீஸ் ! போலீஸ் !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/024"
 part: ""
 ---
 
-# 24. போலீஸ் ! போலீஸ் !
+# 24. போலீஸ் ! போலீஸ் !
 
 கடிதம் : 24
 

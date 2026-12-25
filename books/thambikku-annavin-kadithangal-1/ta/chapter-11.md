@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 11
 title_en: ""
-title_ta: "11. போர் ! போர் ! !"
+title_ta: "11. போர் ! போர் ! !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/011"
 part: ""
 ---
 
-# 11. போர் ! போர் ! !
+# 11. போர் ! போர் ! !
 
 கடிதம் : 11.
 

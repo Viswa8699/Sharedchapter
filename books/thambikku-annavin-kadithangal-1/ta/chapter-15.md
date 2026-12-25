@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 15
 title_en: ""
-title_ta: "15. இந்திராணி சேலை !"
+title_ta: "15. இந்திராணி சேலை !"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/015"
 part: ""
 ---
 
-# 15. இந்திராணி சேலை !
+# 15. இந்திராணி சேலை !
 
 கடிதம்: 15.
 

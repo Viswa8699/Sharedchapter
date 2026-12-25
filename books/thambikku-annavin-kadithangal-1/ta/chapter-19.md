@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-1"
 chapter: 19
 title_en: ""
-title_ta: "19. “எங்கள் நாடு !”"
+title_ta: "19. “எங்கள் நாடு !”"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 1/019"
 part: ""
 ---
 
-# 19. “எங்கள் நாடு !”
+# 19. “எங்கள் நாடு !”
 
 கடிதம் : 19.
 
