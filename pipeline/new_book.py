@@ -6,7 +6,7 @@ Writes books/<slug>/book.json (English metadata; Tamil fields are filled after t
 books/<slug>/en/chapter-NN.txt and books/<slug>/work/chapter-NN.json (English sentences, no Tamil yet).
 Prints the chapter numbers as JSON on the last line, and writes them to $GITHUB_OUTPUT when set.
 """
-import argparse, hashlib, html, json, os, re, urllib.request
+import argparse, hashlib, html, json, os, re, time, urllib.error, urllib.request
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--repo", required=True, help="Standard Ebooks repo name, e.g. mary-shelley_frankenstein")
@@ -29,7 +29,14 @@ TXT = a.repo.strip()[5:] if a.repo.strip().startswith("file:") else None   # e.g
 
 
 def get(url):
-    return urllib.request.urlopen(url, timeout=60).read().decode("utf-8")
+    for k in range(6):                       # both sites answer 503 now and then
+        try:
+            return urllib.request.urlopen(url, timeout=60).read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or k == 5: raise
+        except urllib.error.URLError:
+            if k == 5: raise
+        time.sleep(10 * (k + 1))
 
 
 clean = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip()
@@ -123,6 +130,8 @@ def gutenberg_parts():
             t = re.sub(r"(?i)^chapter\s+[0-9ivxlc]+\b\s*[.:—–-]*\s*(?=\S)", "", t).strip(); t = re.sub(r"\s+([.,])", r"\1", t).rstrip(".")      # "CHAPTER I. START IN LIFE" -> "START IN LIFE"
             t = re.sub(r"\s*ToC$", "", t)
             rest = b[m.end():end]
+            sec = re.match(r"(?i)(section \d+)\.\s+(?=\S.{40})", t)          # the heading holds the first sentence too
+            if sec: t, rest = sec[1], f"<p>{html.escape(t[sec.end():])}.</p>" + rest
             if re.fullmatch(r"(?i)(chapter\s+)?[0-9ivxlc]+", t):      # a bare number: the real title is the next small heading
                 n2 = re.match(r'(?:\s|<br\s*/?>|</?div[^>]*>|<a [^>]*>\s*</a>)*<(h[2-6]|p)\b([^>]*)>(.*?)</\1>', rest, re.S)
                 if n2 and (n2.group(1) != "p" or "center" in n2.group(2)) and 0 < len(clean(n2.group(3))) < 120:
@@ -144,7 +153,7 @@ def gutenberg_parts():
         if score > best_score:
             best, best_score = parts, score
     # Drop tiny pieces (title pages, epigraphs) when there are real chapters.
-    big = [(t, h) for t, h in best if words(h) >= 100]
+    big = [(t, h) for t, h in best if words(h) >= (15 if re.match(r"(?i)section \d", t) else 100)]
     return big or best
 
 
@@ -208,7 +217,7 @@ for f in items:
         if not chapters and any(re.match(r"By\b|CONTENTS$", p) for p in [ch_title] + paras[:10]):   # title page / contents before the first chapter
             k = next((i for i, p in enumerate(paras) if len(p.split()) > 25), 0)
             paras = paras[k:]
-    if len(paras) < 3:          # part title pages and the like
+    if len(paras) < 3 and sum(len(p.split()) for p in paras) < (30 if TXT or GUT else 45):          # part title pages and the like
         continue
     n = len(chapters) + 1
     chapters.append(n)
