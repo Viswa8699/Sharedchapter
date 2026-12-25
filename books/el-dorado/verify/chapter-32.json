@@ -1,0 +1,556 @@
+{
+ "chapter": 32,
+ "paras": 77,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.22,
+ "mean_sim": 0.845,
+ "paras_detail": {
+  "1": {
+   "sim": 0.852,
+   "chrf": 42.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "She was in a state of exhaustion in the morning but was calm after that. Then she drank some coffee, washed her clothes, and prepared to go out."
+  },
+  "2": {
+   "sim": 0.823,
+   "chrf": 46.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Sir Andrew arrived in time and confirmed his wishes."
+  },
+  "3": {
+   "sim": 0.924,
+   "chrf": 60.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I promised Percy to go to the Rue de Charonne in the afternoon, she said. I have a little more time, and I want to use it in trying to talk to Mademoiselle Lange."
+  },
+  "4": {
+   "sim": 0.803,
+   "chrf": 66.5,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Has Blagney told you where she lives?\""
+  },
+  "5": {
+   "sim": 0.962,
+   "chrf": 75.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Yes. In the Square du Roule area. I know that well. I'll be there in half an hour. \""
+  },
+  "6": {
+   "sim": 0.954,
+   "chrf": 62.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Of course, he asked permission to go with her. Immediately, they both began to walk briskly towards Faubourg St. Honoré. The snow had stopped falling, but it was still very cold. Neither Marguerite nor Sir Andrew felt the temperature or the outward signs around them. They walked quietly until they reached the collapsed gates of the Square du Roule; there Sir Andrew, after arranging to meet Marguerite an hour later at a small restaurant he knew, parted from her before embarking on the long journey to the Rue de Charonne. There they can eat together."
+  },
+  "7": {
+   "sim": 0.828,
+   "chrf": 51.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Five minutes later Marguerite Blagney was escorted by the prestigious Madame Belhomme into the elegant salon, which had softly-toned hanging curtains and antique furnishings. There, Mademoiselle Lange sat on a spacious chair, her delicate figure surrounded by a dull old gold frame."
+  },
+  "8": {
+   "sim": 0.81,
+   "chrf": 62.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She was apparently reading when Marguerite was announced, as there was an open book on a table beside her; but the young woman's thoughts seemed to the viewer to have fled from her work, for her appearance was tired and apathetic, and a serious look of concern was visible on her childlike face."
+  },
+  "9": {
+   "sim": 0.883,
+   "chrf": 54.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Marguerite got up as she entered, confused by the unexpected arrival and a little surprised by the appearance of this beautiful woman with a sad look."
+  },
+  "10": {
+   "sim": 0.737,
+   "chrf": 39.4,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"Excuse me, mother,\" said Lady Blagney, when Madame Belhomme closed the door, and was alone with the young woman. \"You will regret that I came so soon. I am Marguerite St. Just, and I... \""
+  },
+  "11": {
+   "sim": 0.962,
+   "chrf": 86.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Her smile and outstretched arm completed the sentence."
+  },
+  "12": {
+   "sim": 0.749,
+   "chrf": 57.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Holy one!\" exclaimed Jeanne."
+  },
+  "13": {
+   "sim": 0.952,
+   "chrf": 40.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes. Sister of Armand!"
+  },
+  "14": {
+   "sim": 0.852,
+   "chrf": 48.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "She saw a rapid redness in the pale cheeks of the woman; her brown eyes expressed pure joy. Marguerite, who had been watching her closely, realized that her poor, aching heart was pitying this wonderful child, a faraway innocent suffering."
+  },
+  "15": {
+   "sim": 0.842,
+   "chrf": 52.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "A slightly shy, confused, and confused Jean pulled a chair close to the fire and begged Marguerite to sit down. Her words came out as short, pulsating sentences, and from time to time she looked at Armand's sister with a look of embarrassment."
+  },
+  "16": {
+   "sim": 0.692,
+   "chrf": 57.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You will excuse me, young lady,\" said Marguerite, whose simple and calm demeanour quickly helped to clear Jean Long's confusion; \"but I was very worried about my brother - I did not know where to find him.\""
+  },
+  "17": {
+   "sim": 0.772,
+   "chrf": 46.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So you came to me?\""
+  },
+  "18": {
+   "sim": 0.474,
+   "chrf": 81.8,
+   "ratio": 1.64,
+   "why": [],
+   "back": "Was I wrong?",
+   "old_ta": "\"நான் சொன்னது தவறா?\"",
+   "old_sim": 0.293,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "19": {
+   "sim": 0.718,
+   "chrf": 29.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh! What did you think of that? You think I know?"
+  },
+  "20": {
+   "sim": 0.996,
+   "chrf": 86.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I guessed,\" said Marguerite with a smile."
+  },
+  "21": {
+   "sim": 0.586,
+   "chrf": 73.8,
+   "ratio": 1.43,
+   "why": [],
+   "back": "You heard about me then?"
+  },
+  "22": {
+   "sim": 0.942,
+   "chrf": 69.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh, yes!"
+  },
+  "23": {
+   "sim": 0.932,
+   "chrf": 77.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"By whom? Did Armand tell you about me?"
+  },
+  "24": {
+   "sim": 0.874,
+   "chrf": 52.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"No, no! I haven't seen him in two weeks, since you came into his life; but many of Armand's friends are now in Paris; one of them informed me."
+  },
+  "25": {
+   "sim": 0.782,
+   "chrf": 58.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The soft red colour now covered the whole of the woman's face, extending to her beautiful neck. She waited to see Marguerite sitting comfortably in a chair, then she continued again shyly:"
+  },
+  "26": {
+   "sim": 0.984,
+   "chrf": 74.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It was Armand who told me all about you. He loves you very much. \""
+  },
+  "27": {
+   "sim": 0.741,
+   "chrf": 69.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Ormond and I were very young children when we lost our parents,\" Marguerite said softly, \"and we were all each other's everything then. He was the man I loved the most in the world until I got married."
+  },
+  "28": {
+   "sim": 0.862,
+   "chrf": 84.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He told me you were married to an Englishman."
+  },
+  "29": {
+   "sim": 0.9,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes?"
+  },
+  "30": {
+   "sim": 0.925,
+   "chrf": 68.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"He also likes England. At first he always talked about my going there with him as his wife and the joy we would find there together."
+  },
+  "31": {
+   "sim": 0.799,
+   "chrf": 55.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Why do you say \"first \"?"
+  },
+  "32": {
+   "sim": 0.871,
+   "chrf": 76.7,
+   "ratio": 1.65,
+   "why": [],
+   "back": "He now talks less about England."
+  },
+  "33": {
+   "sim": 0.704,
+   "chrf": 65.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Perhaps he thinks that now you know everything and that you understand each other about the future."
+  },
+  "34": {
+   "sim": 0.915,
+   "chrf": 5.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Maybe.\""
+  },
+  "35": {
+   "sim": 0.775,
+   "chrf": 54.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Jean was sitting on a small chair by the fire, opposite Margaret. Her knees were on her hips, and her face was half hidden by the wealth of her brown curly hair. She was sitting like this, looking beautiful with a slight hint of sadness, and a tired look. Margaret was here today ready to hate this young woman, who in a few short days had stolen not only Armand's heart, but his loyalty to his chief, and his trust in him. Last night, she developed thoughts of hatred and anger towards Jean after seeing her brother pass her by quietly like a thief in the night."
+  },
+  "36": {
+   "sim": 0.946,
+   "chrf": 54.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "But the hatred and anger dissolved when they saw this child. Marguerite, with the right understanding born of love, soon felt the attraction that a woman like Mademoiselle Lange must have for someone as heroic and spirited as Armandin. The protection in a good man's heart - perhaps the strongest of all - will inevitably draw him to this beautiful child with big, charming eyes and a full face of compassion. Marguerite silently looked at the beautiful picture before her, and when those eyes called out to her in the opposite direction, she resolved in her heart to forgive Armand for disobeying her master."
+  },
+  "37": {
+   "sim": 0.879,
+   "chrf": 56.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "How could any warrior endure this soft, fresh flower, which he had fallen into the hands of monsters who had no regard for chivalry or purity? And Armand may have been more or less human, if he had indeed agreed to leave the fate of the woman he had vowed to love and protect in other hands than his own."
+  },
+  "38": {
+   "sim": 0.698,
+   "chrf": 41.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Jean seemed to realize that Marguerite's vision was stable, as the redness on her cheeks gradually increased, although she did not look back."
+  },
+  "39": {
+   "sim": 0.959,
+   "chrf": 61.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Mademoiselle Lange,\" said Marguerite softly, \"don't you think you can trust me?\""
+  },
+  "40": {
+   "sim": 0.849,
+   "chrf": 54.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "She extended both her hands to the woman, and Jean slowly turned to look. The next moment she knelt down at Marguerite's feet and kissed the beautiful hands that had been lovingly extended to her by her sister."
+  },
+  "41": {
+   "sim": 0.826,
+   "chrf": 44.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Of course, of course, I believe you,\" she said, looking at the pale face above her with teary eyes. \"I wanted to talk to someone. I've been very lonely lately, and Armand - \""
+  },
+  "42": {
+   "sim": 0.795,
+   "chrf": 45.5,
+   "ratio": 0.73,
+   "why": [],
+   "back": "She lost her patience and wiped the tears that had gathered in her eyes."
+  },
+  "43": {
+   "sim": 0.712,
+   "chrf": 48.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What was Ormond doing?\" asked Marguerite with a cheerful smile."
+  },
+  "44": {
+   "sim": 0.833,
+   "chrf": 53.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, I have nothing to regret!\" the young woman replied eagerly, \"because he is kind, good, brave, and high. Oh, I love him with all my heart! I loved him from the moment I saw him, and then he came to visit me - you know, maybe! He spoke very beautifully of England, and very magnificently of her chief Scarlett Pimpernel - of whom have you heard?"
+  },
+  "45": {
+   "sim": 0.966,
+   "chrf": 80.6,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Yes,\" said Marguerite, smiling. I have heard of him."
+  },
+  "46": {
+   "sim": 0.967,
+   "chrf": 68.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"That day a citizen named Heron came with his soldiers! Oh! You don't know a citizen named Heron. He is the most cruel man in France. In Paris he is hated by everyone and no one is safe from his spies. He came to arrest Armand, but I managed to trick him and save Armand. Then, \"she added with charming innocence,\" after saving Armand's life, I felt that he belonged to me - and his love for me made me his. \""
+  },
+  "47": {
+   "sim": 0.88,
+   "chrf": 49.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Then I was arrested,\" he continued after a pause, his new voice trembling with horror as he recalled what he had just experienced."
+  },
+  "48": {
+   "sim": 0.847,
+   "chrf": 67.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"They dragged me to the jail, and I spent two days in a dark room, where -\""
+  },
+  "49": {
+   "sim": 0.853,
+   "chrf": 52.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "She covered her face with her hands, while some cries shook her whole body; then she continued more quietly:"
+  },
+  "50": {
+   "sim": 0.761,
+   "chrf": 67.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I have never seen Armaan. I was wondering where he was, and I knew he was going to die of a fear of his own. But God was watching over me. First I was transferred to the Temple Prison, where a kind creature - a man who does all the work in the prison - took pity on me. I don't know how he did it, but early one morning he brought me some dirty old clothes and told me to put them on quickly, and when I did he told me to follow. Oh! He must have been a very filthy, miserly man, but he must have had a kind heart. He took my hand and made me carry his napkin and brushes. No one paid much attention to us, it was only dawn, the roads were very dark and no one moved; once some soldiers started complaining about me to him :'C'est ma fille-va?'he said sharply. I laughed then, but I had the good sense to restrain myself, for I knew that my freedom, and perhaps my life, depended on my not betraying myself. There was a guide in that terrible building, dirty, in ragged clothes, and I went out of the building with him, begging God for him and for me. We came out through one of the service stairs and exits, then he dragged me through some narrow streets and we came to a corner where a closed cart was waiting. My kind friend asked to get in the cab and then asked the driver on the coach to take me straight to a house in rue Saint Germain l'Auxerrois. Oh! I was infinitely grateful to that poor creature who had helped me to get out of that terrible prison, and I would gladly have given him some money, for I am sure he would have been very poor; but I had none. He told me that I should be very safe at home, on rue St. Germain l'Auxerrois, and he begged me to wait there patiently for a few days until I heard from someone who cared for my welfare and who would make arrangements for my safety."
+  },
+  "51": {
+   "sim": 0.92,
+   "chrf": 53.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Marguerite listened in silence to this story, told so simply by this child that she did not know to whom she owed her freedom and her life. As the woman spoke, her mind following the indescribable pride and joy that made it possible to continue each stage of the scene into the dawn, the mysterious, all-working man risked his own high life for the one his friend and companion loved, unbeknownst even to the woman he was saving."
+  },
+  "52": {
+   "sim": 0.821,
+   "chrf": 39.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Did you not see that man again who saved your life?\" she asked."
+  },
+  "53": {
+   "sim": 0.902,
+   "chrf": 63.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No!\" replied Jean. \"I never saw him after that; but when I came to the place called Rue St. Germain l'Auxerrois, the good men who had charge of me said that the ragged man was none other than the mysterious Englishman whom Armand adored, and whom they called the Scarlet Pimpernel.\""
+  },
+  "54": {
+   "sim": 0.972,
+   "chrf": 64.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But you didn't stay long at Rue St. Germain l'Auxerrois, did you?\""
+  },
+  "55": {
+   "sim": 0.831,
+   "chrf": 60.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No. Just three more days to go. On the third day, I received a message from the Public Safety Committee, along with an unconditional security certificate. It meant that I was free - absolutely free. Aaah! I couldn't believe it. I laughed and cried until the people in the house thought I was crazy. The last few days have been a nightmare."
+  },
+  "56": {
+   "sim": 0.989,
+   "chrf": 77.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Then you saw Armand again?\""
+  },
+  "57": {
+   "sim": 0.922,
+   "chrf": 74.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes. They told him that I was free. He came here to see me. He will come often; he will be here soon."
+  },
+  "58": {
+   "sim": 0.831,
+   "chrf": 51.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"But are you not afraid of him and your own account? He is - he still is -'suspicious'; a well-known supporter of Scarlett Pimpernel, who is safe to leave Paris. \""
+  },
+  "59": {
+   "sim": 0.924,
+   "chrf": 76.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No! Oh, no! Armand is in no danger. He also has an unconditional certificate of security."
+  },
+  "60": {
+   "sim": 0.864,
+   "chrf": 52.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Unconditional security certificate?\" asked Marguerite. There was a deep frown between her eyes. What does that mean?"
+  },
+  "61": {
+   "sim": 0.911,
+   "chrf": 54.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"He is free to come and go as he pleases; this means that neither he nor I have to fear Heron and his dreadful spies. Oh! But if it had not been for the sad and anxious look on Armand's face, we might have been much happier; but he was not himself. He is Armand and one more; sometimes his gaze terrifies me."
+  },
+  "62": {
+   "sim": 0.929,
+   "chrf": 69.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"But you know why he is so sad,\" said Marguerite in a strange, tone-deaf voice, which he seemed unable to control, for the tone-deafness came from a terrible feeling of suffocation, a feeling as if his heart-strings were being held by large, hard hands."
+  },
+  "63": {
+   "sim": 0.671,
+   "chrf": 46.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes, I know,\" Jean said half hesitantly, as if he knew he hadn't been convinced yet."
+  },
+  "64": {
+   "sim": 0.731,
+   "chrf": 52.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "His boss, his companion, the Scarlet Pimpernel, the friend you mention, who risked her life to save you, is a prisoner in the hands of your haters."
+  },
+  "65": {
+   "sim": 0.862,
+   "chrf": 53.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Marguerite spoke suddenly, furiously. Now there was a plea in her voice, as if she were trying not to convince not only Jean but herself of something. It was very simple, very direct, but seemed to be moving away from her, an obscure one, a spirit that was gradually submitting to a force that had not yet been born, an illusion that had not yet emerged, a figure that had not emerged from her confusion."
+  },
+  "66": {
+   "sim": 0.727,
+   "chrf": 56.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "But Jean seemed to be unaware of all this. Her mind was, in a simple, complete way, absorbed in Armand, whom she had loved and who had lately seemed very different."
+  },
+  "67": {
+   "sim": 0.699,
+   "chrf": 58.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh, yes!\" she said with a deep, sad sigh, the ever-ready tears again welling up in her eyes, \"Armaan is very unhappy with him. Scarlett Pimpernel was his friend; Armaan loved and respected her. You know, \"said the woman, turning a large, horrified eye to Margret,\" they want to get some information about the Dauphin from him, and they want to force it out of him. \""
+  },
+  "68": {
+   "sim": 0.995,
+   "chrf": 81.1,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Yes, I know,\" said Marguerite."
+  },
+  "69": {
+   "sim": 0.944,
+   "chrf": 69.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Are you surprised that Armand is unhappy? Oh! Last night, after he left me, I cried for hours because he was so sad. He no longer talks about happy England, the cottage we should have kept, the Kentish orchards in May. He never ceases to love me, for sometimes his love seems so great that I tremble with a delicious sense of dread. But oh! His love for me no longer made him happy."
+  },
+  "70": {
+   "sim": 0.871,
+   "chrf": 54.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Her head slowly descended to her chest, her voice becoming a murmur broken by heart-rending sighs. Every generosity of spirit in Marguerite's noble character moved her to take the grieving child in her arms, to caress her if possible, and to pacify her if she had the strength. But while listening to Jean Long's simple, inexperienced talk, a strange icy sensation invaded her heart. Her hands were numb and moist, and she naturally moved away from the woman's proximity. She felt the room, its furniture, and even the window in front of her, perform a wild and passionate dance, and strange whistling sounds from everywhere reached her ears, causing her head to spin and her brain to spin."
+  },
+  "71": {
+   "sim": 0.759,
+   "chrf": 61.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Jean buried her head in her hands. She was crying - slowly, almost at first politely, as if ashamed of her grief; then, suddenly, as if she could not contain herself, a heavy cry issued from her throat and shook her delicate body with its violence. Grief is no longer denied, it insists on physical expression - it is a terrible act of tearing at the heart nerves, it numbs the body and suffocates it with pain."
+  },
+  "72": {
+   "sim": 0.847,
+   "chrf": 57.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "In a moment Marguerite was forgotten; the dark and formless spirit that had knocked at the door of her soul was again thrown into confusion. It was gone, it had shrunk and was burned in the great boiling pot of the woman's mercy. She - Marguerite Blagny - does not know what part this child played in the vast catastrophe of suffering that dragged a noble-minded activist into the dark torture chamber; she does not dare to guess what part her brother Armand played in it; all she knows is that here is a loving heart filled with pain - a young, inexperienced soul facing its first struggle with the cruel realities of life - and that every motherly instinct in Marguerite was aroused."
+  },
+  "73": {
+   "sim": 0.858,
+   "chrf": 55.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "She rose and slowly lifted the young woman from her knees, and drew near to her; she leaned her sorrow-stricken head on her shoulder, and whispered soft comforting words into the little ear."
+  },
+  "74": {
+   "sim": 0.968,
+   "chrf": 60.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"There is news for Armand,\" she whispered, \"and it will comfort him, a news - a letter from his friend. You'll see, dear, when Armand reads it he'll change; you'll see, Armand acted a little stupid a few days ago. His master had given him orders, which he did not respect - he was very worried about you - he should have obeyed; now, perhaps, he thinks that his disobedience has caused many other people much suffering; no doubt, that is why he is very sad. A letter from his friend will cheer him up, and you will see."
+  },
+  "75": {
+   "sim": 0.753,
+   "chrf": 43.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Do you really think so, ma'am?\" muttered Jean, the unwavering hope of youth already trying to shine in her teary eyes."
+  },
+  "76": {
+   "sim": 0.837,
+   "chrf": 50.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I am sure,\" said Marguerite."
+  },
+  "77": {
+   "sim": 0.788,
+   "chrf": 43.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "She was completely honest at that moment. The ghost had completely disappeared. Even she, if he had dared to reappear, would have scoffed at him for his futile attempt to turn the misery in her heart into a bitter hell."
+  }
+ }
+}

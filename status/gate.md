@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **எல் டொராடோ** (el-dorado) published: 2859 paragraphs, 29 still suspect
+- ✅ **இருவர் சண்டை** (the-duel) published: 979 paragraphs, 8 still suspect
+
+## 2026-12-25
 - ✅ **மூலையில் அமர்ந்த முதியவர்** (the-old-man-in-the-corner) published: 1317 paragraphs, 16 still suspect
 - ✅ **ஓசிரிஸின் கண்** (the-eye-of-osiris) published: 2228 paragraphs, 31 still suspect
 

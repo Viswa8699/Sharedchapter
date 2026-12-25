@@ -1,0 +1,774 @@
+{
+ "chapter": 9,
+ "paras": 107,
+ "suspect_before": 5,
+ "fixed": 1,
+ "suspect_after": 4,
+ "median_ratio": 1.16,
+ "mean_sim": 0.788,
+ "paras_detail": {
+  "1": {
+   "sim": 0.588,
+   "chrf": 30.6,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"You behaved very badly yesterday, and I cannot bear to be angry with you, no matter what you did. How could I laugh at you being so rude?"
+  },
+  "2": {
+   "sim": 0.832,
+   "chrf": 37.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I was not alone. How can I tell what is in my heart when the words spoken only for you are heard by the ears of the unmindful?"
+  },
+  "3": {
+   "sim": 0.797,
+   "chrf": 40.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Ah, mensieur, do you teach yourself to speak beautifully in England?\""
+  },
+  "4": {
+   "sim": 0.79,
+   "chrf": 47.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"No, young lady, that is an instinct born of the fire of a woman's eyes.\""
+  },
+  "5": {
+   "sim": 0.758,
+   "chrf": 56.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Madamoiselle Long sat on a small sofa with an antique design, with pillows covered in faded silk cloth piled up near her beautiful head. Armand thought he was similar to the carved cameo held by his sister Marguerite."
+  },
+  "6": {
+   "sim": 0.909,
+   "chrf": 57.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "He was sitting on a low chair, a little distance away from her. He had brought her a large bunch of dried violet flowers, as he knew she would love flowers, on her lapel, against the light grey of her gown."
+  },
+  "7": {
+   "sim": 0.724,
+   "chrf": 32.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "She looked a bit nervous and fussy and her apparent adorableness caused redness on her cheeks."
+  },
+  "8": {
+   "sim": 0.884,
+   "chrf": 58.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The room seemed to Armand a perfect frame for the beautiful picture she had given of herself. The furniture was small and rustic; antique Vernies-Martin small tables, softly faded curtains, and light-coloured opus carpet. Everything was smooth and in a way miserable. Mademoiselle Lange, an orphan, lived alone under the care of a middle-aged relative. The cousin acted as the penniless assistant, guardian, housekeeper and maid to the successful young actress, keeping away undeserving or over-bearing young men."
+  },
+  "9": {
+   "sim": 0.893,
+   "chrf": 62.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "She told Armand about her early life, her childhood in the backyard of the jeweler Maître Messier, a relative of her mother's, her desire to pursue her interest in art, her struggle against the middle-class prejudices of her relatives, her courageous resistance to them, and finally her freedom."
+  },
+  "10": {
+   "sim": 0.924,
+   "chrf": 60.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "She did not hide her humble background, nor did she have access to education in those days; rather, she took pride in what she had accomplished for herself. She was only twenty years old, but had already occupied a prominent place in the art world of Paris."
+  },
+  "11": {
+   "sim": 0.955,
+   "chrf": 61.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Armand was listening to her intuitions, was interested in everything she said, and questioned her with sympathy and understanding. He inquired a lot about her, and also about his beautiful sister Marguerite, who was, of course, the brightest star of that most brilliant constellation of comedy France. She had never seen Marguerite St Just, but Paris still resounded with her admiration, and all the art lovers were sorry that she had married and left them to mourn."
+  },
+  "12": {
+   "sim": 0.865,
+   "chrf": 57.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Thus the conversation returned to England as normal. Mademoiselle said she had a keen interest in the country the citizen had adopted."
+  },
+  "13": {
+   "sim": 0.874,
+   "chrf": 65.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I always thought of it as an ugly country,\" he said, \"because everywhere there was the noise and bustle of industrial life, and the smoke and fog were covering the landscape and freezing the trees.\""
+  },
+  "14": {
+   "sim": 0.77,
+   "chrf": 57.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"In the next time, Madame Madamexel,\" he replied, \"you should think of it as a carpet covered with greenery, where the orchard trees are covered with tender flowers in springtime and speak to you of a fairyland, where the snow-covered grass extends its velvety surface in the shade of ancient relict oak trees, and the ivy-covered towers raise their majestic crowns to the sky.\""
+  },
+  "15": {
+   "sim": 0.861,
+   "chrf": 63.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Tell me about the Scarlet Pimpernel, Missieur.\""
+  },
+  "16": {
+   "sim": 0.755,
+   "chrf": 57.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Ah, princess, what can I say that you do not already know? Scarlett Pimpernel has dedicated her entire life to the good of suffering humanity. He has only one thought, that too for those who need him; he hears only one sound - the cry of the oppressed."
+  },
+  "17": {
+   "sim": 0.794,
+   "chrf": 48.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But, they say, philanthropy plays a pathetic role in your hero's schemes. They say he sees his own efforts and his adventures through the lens of the game."
+  },
+  "18": {
+   "sim": 0.873,
+   "chrf": 50.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Like all Englishmen, Mademoiselle Scarlet Pimpernel is a little shy about emotions. Though his noble heart overflows with emotions, he denies its existence with his lips. Game? Okay! Perhaps sportsmanship is as sharp as charity - the race for lives, the struggle to save human lives, the throwing of a life into the danger of a dice."
+  },
+  "19": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"He is feared in France, menceur. He has saved many people who were condemned to death by the Public Safety Committee. '"
+  },
+  "20": {
+   "sim": 0.923,
+   "chrf": 59.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"God, please, he will save many more.\""
+  },
+  "21": {
+   "sim": 0.84,
+   "chrf": 62.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Ah, Mensieur, that poor boy in the Temple prison!\""
+  },
+  "22": {
+   "sim": 0.673,
+   "chrf": 41.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Does he have your sympathy, young lady?\""
+  },
+  "23": {
+   "sim": 0.919,
+   "chrf": 60.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Every wise woman in France, menceur. Oh! \"she said, holding her hands together with an excited gesture, and looking at Armand with her large teary eyes,\" if your noble Scarlet Pimpernel will do anything to save that poor innocent lamb, I will bless him in my heart and help him with my humble strength if I can. \""
+  },
+  "24": {
+   "sim": 0.844,
+   "chrf": 52.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The saints of God will bless you for your words, Madam,\" he said. Attracted by her beauty, charm, and perfect womanhood, he leaned over until his knee touched the carpet at her feet. \"I was beginning to lose faith in my poor wrong country, and thought that all the men in France were inferior, and all the women inferior. I can only kneel down and thank you for your kind words of sympathy and for the tender motherly feelings that came to your eyes when you spoke of the poor prince who had been abandoned in the church."
+  },
+  "25": {
+   "sim": 0.87,
+   "chrf": 54.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "She did not suppress her tears; like a child, they came so easily that when they accumulated in her eyes and rolled down her fresh cheeks, they in no way spoiled the beauty of her face. A hand was on her lap, fingering a small piece of gumbo fabric, which she held close to her eyes from time to time. She left the other one to Armand almost unknowingly."
+  },
+  "26": {
+   "sim": 0.925,
+   "chrf": 51.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The room was filled with the fragrance of violet flowers. It was as if it were coming from her, a trait befitting her young, not fully matured womanhood. The citizen was beautiful to look at; he was kneeling at her feet, his lips resting on her hand."
+  },
+  "27": {
+   "sim": 0.504,
+   "chrf": 57.1,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "Ormond was young and an idealist. I don't think he was in love at all at this point. That feeling had not yet dawned on him; it came only later, when a tragedy surrounded him and brought emotional maturity. Now he was devoting himself entirely to that enchanting moment, with all the dedication and enthusiasm of the Latin race. There was no reason why he should not kneel before this beautiful little spectacle, for it was through his very presence that he was given an hour of perfect joy and aesthetic delight."
+  },
+  "28": {
+   "sim": 0.855,
+   "chrf": 61.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Outside the world continued on its cruel, merciless way; men killed, quarrelled, and hated each other. Here in this little old-world saloon, with its faded satins and ivory-coloured lace pieces, the outside universe never really penetrated. It was a small world - completely quiet and absolutely beautiful, completely away from the rest of humanity."
+  },
+  "29": {
+   "sim": 0.827,
+   "chrf": 53.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Had Armand now been allowed to depart, and not as the cause and principal cause of the events that followed, Mademoiselle Long would no doubt have always been a beautiful memory to him. Like a magnificent bouquet of violets, held in reverence between the leaves of a favourite poetry book, the fragrance of spring flowers would always bring that beautiful image to his mind, even after so many years."
+  },
+  "30": {
+   "sim": 0.82,
+   "chrf": 49.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He murmured very kind words; and, feeling emotional, his hand fell round her waist; and if another tear came to her cheek like a drop of ice, he felt that he should kiss it at its source and remove it. Love did not sweep them away - not yet, because they were too young and life had not yet presented them with a very insurmountable problem."
+  },
+  "31": {
+   "sim": 0.701,
+   "chrf": 38.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "But they gave up on each other and called love, for the spring of their lives, which would soon join hands with the cruel helper of misery."
+  },
+  "32": {
+   "sim": 0.94,
+   "chrf": 57.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Armand's bright face finally rose to her face, and while she was listening with mute lips for the first kiss she was already ready to give, the heavy footsteps of men climbing the old oak steps, and then some shouting, a woman's cry, and the next instant Madame Belhomme, trembling, and wide-eyed, and with obvious fear, rushed into the room."
+  },
+  "33": {
+   "sim": 0.615,
+   "chrf": 33.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Jean! Jean! My baby! This is very bad! This is very bad! Mon Dieu - Mon Dieu! What is going to happen to us?"
+  },
+  "34": {
+   "sim": 0.728,
+   "chrf": 32.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "She was screaming as she ran, now she was leaning on a chair with her face covered with her coat, and she was constantly screaming."
+  },
+  "35": {
+   "sim": 0.892,
+   "chrf": 54.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mademoiselle and Armand did not move. They were like carved statues, and he was on one knee, and she stared at his face with big eyes. Neither of them looked at the old grandmother; they did not even feel her presence now. But their ears heard the sound of feet pushing on the stairs of the old house, and the stumbling of the landing; and they heard the brief words of the command:"
+  },
+  "36": {
+   "sim": 0.831,
+   "chrf": 80.5,
+   "ratio": 0.76,
+   "why": [],
+   "back": "Open in the name of the people!"
+  },
+  "37": {
+   "sim": 0.86,
+   "chrf": 58.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "They knew everything so well; they had not wandered far in the world of love, and so reality - the cruel, terrible reality of the moment - had no power to bring them back to earth."
+  },
+  "38": {
+   "sim": 0.899,
+   "chrf": 60.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "That compelling call to open in the name of the people was the prelude to a play these days. The play had only two final parts: the arrest, which was certain; and the guillotine, which was highly probable. Jean and Armand, these two young men, had just lifted the curtain of life, looked straight into each other's eyes, and felt the hand of death stand between them: they looked straight into each other's eyes, and knew that nothing could now separate them but the hand of death. Love came with its companion, sorrow; but he came without any uncertain step. Jean looked at the man in front of her, who tilted his head and planted a bright kiss on her hand."
+  },
+  "39": {
+   "sim": 0.742,
+   "chrf": 50.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Aunt Mary!"
+  },
+  "40": {
+   "sim": 0.843,
+   "chrf": 68.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It was Jean Lange who spoke, but his voice was no longer that of a reckless child; it was firm, steady, and hard. Although he spoke to the old woman, he did not look at her; his bright brown eyes were the drooping head of Armand St. Justin."
+  },
+  "41": {
+   "sim": 0.697,
+   "chrf": 38.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Aunt Mary!\" she repeated, as the old woman, with her cloak, was still frowning and feeling nothing but a superficial fear."
+  },
+  "42": {
+   "sim": 0.879,
+   "chrf": 63.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Open in the name of the people!\" said a stern voice again from the other side of the front door."
+  },
+  "43": {
+   "sim": 0.698,
+   "chrf": 52.4,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Sister-in-law Marie, you who value your life and mine,\" said Jean firmly, \"take a little control of yourself.\""
+  },
+  "44": {
+   "sim": 0.822,
+   "chrf": 43.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What do we do? Oh! What shall we do? \"said Madame Belhomme. But he pulled the cloak from his face and looked at the gentle, meek little Jean with some confusion, and she suddenly became very strange and authoritarian, in contrast to her usual slightly shy demeanor."
+  },
+  "45": {
+   "sim": 0.772,
+   "chrf": 44.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"If you will listen to me, Aunt Marie, you need have no fear,\" Jean continued quietly; \"if you give place to fear, we shall all perish. If you value your life and my life, she now officially repeated, \"Keep yourself clean and do what I tell you.\""
+  },
+  "46": {
+   "sim": 0.726,
+   "chrf": 41.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The woman's determination and her calmness bore the expected fruit. Madame Belhomme, though still trembling with fear, tried hard to control herself; she rose, adjusted her cloak down, and putting her hand on her dishevelled hair, said in a trembling voice:"
+  },
+  "47": {
+   "sim": 0.436,
+   "chrf": 55.4,
+   "ratio": 1.32,
+   "why": [
+    "meaning"
+   ],
+   "back": "What do you think we should do?"
+  },
+  "48": {
+   "sim": 0.814,
+   "chrf": 94.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Go quietly to the door and open it."
+  },
+  "49": {
+   "sim": 0.919,
+   "chrf": 54.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"But - the soldiers -\""
+  },
+  "50": {
+   "sim": 0.732,
+   "chrf": 49.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"If you don't open the door quietly, they'll break the door open in the next couple of minutes,\" Jean interrupted quietly. \"Go quietly and open the door. Try to hide your fear, openly yell at someone being annoying while cooking, and tell the players right away that they'll find you at the reception. Please hurry! \"she said. At the same time, subdued emotion overwhelmed her young voice; \"Go, before they break down the door!\""
+  },
+  "51": {
+   "sim": 0.808,
+   "chrf": 55.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The Belhomme Madame, very impressed and frightened, obeyed like a doll. He turned and walked straight out of the room. It wasn't even a minute late. Already the third and final call has come:"
+  },
+  "52": {
+   "sim": 0.831,
+   "chrf": 80.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Open in the name of the people!"
+  },
+  "53": {
+   "sim": 0.555,
+   "chrf": 26.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Then, the door must be opened with a tool."
+  },
+  "54": {
+   "sim": 0.735,
+   "chrf": 64.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Belhomme heard Uncle's heavy footsteps passing through the room. Armand was still kneeling at Jean's feet, holding her trembling little hand in his."
+  },
+  "55": {
+   "sim": 0.938,
+   "chrf": 40.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Love scene,\" she whispered, \"love scene - quick - you know something?\""
+  },
+  "56": {
+   "sim": 0.815,
+   "chrf": 33.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Even as he tried to get up, she stopped him and made him sit on her knee."
+  },
+  "57": {
+   "sim": 0.972,
+   "chrf": 47.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He thought she was distracted by fear."
+  },
+  "58": {
+   "sim": 0.721,
+   "chrf": 56.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Madamoiselle -\" he murmured, trying to calm her down."
+  },
+  "59": {
+   "sim": 0.877,
+   "chrf": 52.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Try to understand,\" she said with amazing calm, \"and do as I say. Aunt Mary has obeyed. Will you do the same?"
+  },
+  "60": {
+   "sim": 0.854,
+   "chrf": 67.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Until death!\" he whispered eagerly."
+  },
+  "61": {
+   "sim": 0.733,
+   "chrf": 44.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"A love scene next,\" she pleaded. \"You should know. Roderick and Simeon! Sure - sure, \"she insisted, even as tears of sorrow welled up in her eyes,\" you must - you must, or else something else. Quick! Every second is precious!"
+  },
+  "62": {
+   "sim": 0.908,
+   "chrf": 57.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "They really were! Madame Belhomme, obedient as a frightened dog, went to the door and opened it; her well-programmed murmurs and the stern inquiries from the soldiers were now heard."
+  },
+  "63": {
+   "sim": 0.74,
+   "chrf": 29.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Citysense lange!\" a roaring voice said."
+  },
+  "64": {
+   "sim": 0.567,
+   "chrf": 18.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "In her private room, what!"
+  },
+  "65": {
+   "sim": 0.896,
+   "chrf": 40.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Madame Belhomme, who seemed prepared for fear, did her part very well."
+  },
+  "66": {
+   "sim": 0.778,
+   "chrf": 18.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Good people! It's also a baking day! \"she murmured."
+  },
+  "67": {
+   "sim": 0.712,
+   "chrf": 52.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, Yossi-Yossi!\" murmured Jeanne, now in a painful whisper, her warm little hand grasping his arm so tightly that her nails lodged in his flesh. \"You must know something, and it will help save lives. ... Armand!"
+  },
+  "68": {
+   "sim": 0.969,
+   "chrf": 82.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "His name escaped her lips in the tense excitement of this terrible moment."
+  },
+  "69": {
+   "sim": 0.712,
+   "chrf": 37.6,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Suddenly with an instinct he understood what she wanted. As the door to the room was rapidly opened, he said aloud, from his knees, one hand on his chest and the other extended upwards in an exaggerated fashion:"
+  },
+  "70": {
+   "sim": 0.248,
+   "chrf": 13.1,
+   "ratio": 1.7,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If a man loses his wife, he loses his lover; if a man loses his lover, he leaves her that very day!\""
+  },
+  "71": {
+   "sim": 0.564,
+   "chrf": 41.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Mademoiselle Lang then acted very impatiently."
+  },
+  "72": {
+   "sim": 0.78,
+   "chrf": 45.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"No, no, my good cousin,\" she said with a beautiful scorn, \"that will never happen! You should not emphasize the end of each line in this way; poems should be more consistent, like this... \""
+  },
+  "73": {
+   "sim": 0.724,
+   "chrf": 46.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Herron hesitated at the door. It was he who opened it - he had come here, following his two detective dogs, thinking that the man condemned by De Pats would be one of the disciples of the irrepressible Scarlet Pimpernel. The man's Parisian accent somewhat startled Lange, who was kneeling before the citizens and quietly reciting poems from a play, in a posture that showed little personal admiration."
+  },
+  "74": {
+   "sim": 0.898,
+   "chrf": 52.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What does that mean?\" he asked rudely, and hurrying into the room he looked first at Mademoiselle and then at Armand."
+  },
+  "75": {
+   "sim": 0.699,
+   "chrf": 55.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Madamoiselle let out a small cry of surprise."
+  },
+  "76": {
+   "sim": 0.86,
+   "chrf": 43.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Why, isn't the civilian a heron!\" she shouted, jumping up with a pretty mischievous and uncomfortable motion. \"Why didn't Aunt Mary notify you? ... It was really her fault, but she would be so irritable on her baking days that I didn't even dare scold her. Citizen Heron, won't you sit down? And you, cousin, \"she added, looking at Armand derisively,\" I pray you don't keep that stupid attitude any longer, please. \""
+  },
+  "77": {
+   "sim": 0.796,
+   "chrf": 49.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The fever in her nature, the glow on her cheeks, were due to the natural shyness that this unexpected visit had caused. Heron was completely taken aback by this little spectacle, which was completely different from what he had expected. And it was in stark contrast to what he was used to while performing his dreaded duties. Heron was almost speechless in front of the little woman, who continued to speak in a simple, unemotional manner."
+  },
+  "78": {
+   "sim": 0.842,
+   "chrf": 60.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Mother-in-law,\" she said to Armand, who was already kneeling, \"this is Citizen Heron, of whom you have heard me speak. My cousin Belhomme, \"she said, turning back to Heran,\" is new from the country, citizen. He is from Orléans, where he has played leading roles in the tragic dramas of the late Citizen Corneille. But oh! I am afraid that the Parisian audience will be more critical than the good Orléansians. Did you hear him now saying those beautiful verses, citizen? He was killing them, I say - yes, he was killing the cabbie!"
+  },
+  "79": {
+   "sim": 0.893,
+   "chrf": 57.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "It was then that she seemed to realize something was amiss, that a civilian named Heron had come to see her not as an admirer of her talent who wanted to pay homage to a successful actress, but as a person who should be looked upon with awe."
+  },
+  "80": {
+   "sim": 0.88,
+   "chrf": 52.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She let out a curious, nervous laugh and murmured in a frightened childlike voice:"
+  },
+  "81": {
+   "sim": 0.856,
+   "chrf": 55.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What a citizen, how sad you are! I thought you were here to congratulate me on my recent success. I saw you last night in the theatre, but you haven't seen me in the greenroom since. Why! I had a normal reception! Look at my flowers! \"she added cheerfully, pointing to the many bouquets in the vases in the room. \"Citizen Danton brought me violets, citizen Xander brought Nargisi flowers, those laurel wreaths - how beautiful is this? - Isn't that a tribute from the citizen Robespierre? \""
+  },
+  "82": {
+   "sim": 0.884,
+   "chrf": 46.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Heron's usual mood was completely disrupted, as she was very simple, unassuming and natural. He expected to see the usual setting for theatrical events he usually hosted - screaming women, a man or woman with a sword in his hand, or a cloak hidden in a cupboard or chimney."
+  },
+  "83": {
+   "sim": 0.744,
+   "chrf": 57.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Everything was now in chaos. He was convinced that de Pots spoke of an Englishman, who was a red-skinned Pimpernel follower; every French patriot knew that all the followers of the red-skinned Pimpernel were Englishmen with red hair and big teeth, but this man was..."
+  },
+  "84": {
+   "sim": 0.723,
+   "chrf": 36.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Armand, facing a dangerous threat in his upgraded role, walked up and down the room, always declaring in a different tone:"
+  },
+  "85": {
+   "sim": 0.11,
+   "chrf": 17.4,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "Combine your efforts against a pleasant hope, because it is not fighting you."
+  },
+  "86": {
+   "sim": 0.588,
+   "chrf": 28.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"No! No! \"the woman said impatiently;\" don't say'You're not enough to finish this!'in the middle of the last line! \""
+  },
+  "87": {
+   "sim": 0.851,
+   "chrf": 43.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He mimicked Armand's accent so beautifully, his gait, his unusual gesture, and his mispronunciation with such amusing exaggeration that Heron could not help but laugh."
+  },
+  "88": {
+   "sim": 0.811,
+   "chrf": 31.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Is he then a relative from Orléans?\" he asked, his chair making a terrible noise by his body weight."
+  },
+  "89": {
+   "sim": 0.683,
+   "chrf": 53.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes! A normal kabhi - what is it? \"she asked sarcastically. \"Now, Citizen Herron, you'll have to stay here and have coffee with me. Aunt Mary will bring the direct. Hector, \"she said, turning to Armand,\" come down from the cloud and tell Aunt Mary to come quickly. \""
+  },
+  "90": {
+   "sim": 0.835,
+   "chrf": 64.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "This was the first time in his experience that he had been asked to stay and drink coffee with a quarry that was being hunted by herons. Mademoiselle's naive ways and her desire to prolong his visit further confused his mind. De Pots had undoubtedly spoken of an Englishman, and the cousin from Orléans was certainly every inch a Frenchman."
+  },
+  "91": {
+   "sim": 0.829,
+   "chrf": 40.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Perhaps Heron would have been more careful if he had been rebuked by someone other than de Baats; but the chief agent of the Committee of Public Safety suspected the man for whom he had accepted more bribes than anyone else in France. Suddenly, the thought occurred to him that perhaps De Pats had done a foolish thing to get himself out of Temple Prison safely at a certain time."
+  },
+  "92": {
+   "sim": 0.689,
+   "chrf": 47.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The impression formed and crystallized, causing him to quickly see De Pats enter his lodgings and steal his keys, leaving the guard lethargic, careless, and careless, allowing the adventurer to pass through all the obstacles that might come his way."
+  },
+  "93": {
+   "sim": 0.939,
+   "chrf": 65.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Now Heron knew for sure; it was a plot invented by de Bots. He forgot his principles that a man under arrest is always safer than a man who is free. Had his brain been perfectly normal, and had he not now been haunted by thoughts of the Dauphin's escape from prison, he would undoubtedly have been more suspicious of Armand, but all his worst suspicions were against de Bots. Armand seemed to him like an idiot, an actor? And obviously not an Englishman."
+  },
+  "94": {
+   "sim": 0.768,
+   "chrf": 66.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He suddenly rose and summarily refused the lady's hospitality. He wanted to get away immediately. Actors and actresses were always, with the tacit consent of the authorities, more immune than others. They were the only ones who provided entertainment in the intervals of those terrible scenes; they were irresponsible, harmless creatures, who did not interfere in politics."
+  },
+  "95": {
+   "sim": 0.88,
+   "chrf": 58.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Jeanne, at that moment, was talking with joy, her bright eyes fixed on the omnipotent enemy, trying to read his thoughts and understand what was going on behind those cruel, prominent eyes, and what were the chances of safety and survival for Armand."
+  },
+  "96": {
+   "sim": 0.852,
+   "chrf": 63.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "She knew that the visit was against Armand - someone had betrayed him, and that the loathsome de Potts might be - and she was fighting for Armand's safety, for his life. Her arsenal consisted of her mind's discernment, her sober courage, and her self-control; she used all these weapons for him, though she felt that sometimes the strain on her nerves would cut the fiber of her being. The effort seemed insurmountable to her."
+  },
+  "97": {
+   "sim": 0.756,
+   "chrf": 39.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "But she continued her contribution, provoking Heron's visit by asking him to delay her by at least five more minutes, with a delicate female instinct, only throwing away those clues about the safety of the little cabaret that were so calculated to make him fly back to the temple."
+  },
+  "98": {
+   "sim": 0.582,
+   "chrf": 38.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I was very proud last night, citizen,\" she said, a little, \"that you forgot even the little gabette to see my acquaintance, Selimen.\"",
+   "old_ta": "\"நேற்று இரவு நான் மிகவும் பெருமைப்பட்டேன், குடிமனே,\" என்று அவள் கொஞ்சமாகச் சொன்னாள், \"நீங்கள் சிறிய கேபெட்டை கூட மறந்துவிட்டு, செல்மென் என்ற எனது அறிமுகத்தை பார்க்க வந்தீர்கள்.\"",
+   "old_sim": 0.545,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "99": {
+   "sim": 0.913,
+   "chrf": 53.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Forget him!\" replied Heron, covering himself with a curse, \"I shall never forget the insect.\" I have to go back to him; there are a lot of cats sniffing around my mouse. Have a nice day, citizens. I should have brought flowers, I know; but I am a working man - a troubled man. \""
+  },
+  "100": {
+   "sim": 0.615,
+   "chrf": 52.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I hope so,\" she said, lowering her head; \"but come to the theatre tonight. I'm playing the role of Cam - it's a great character! One of my greatest successes."
+  },
+  "101": {
+   "sim": 0.836,
+   "chrf": 45.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Yes, yes, I am coming - maybe, maybe - but I am going now - it is good to see you, citizens. Where is your cousin staying? \"he asked abruptly."
+  },
+  "102": {
+   "sim": 0.907,
+   "chrf": 51.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Here,\" she replied boldly at that moment."
+  },
+  "103": {
+   "sim": 0.854,
+   "chrf": 62.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Good. Let him report himself to the Conciergerie tomorrow morning and get his security certificate. This is a new commandment, and you must have it."
+  },
+  "104": {
+   "sim": 0.863,
+   "chrf": 47.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Well, then, Hector and I will come along, and maybe Aunt Mary will too. Don't send us to the mother guillotine for a while longer, my fellow citizen, \"she said lightly;\" you're not going to get a camilla like this or a good salami like that. \""
+  },
+  "105": {
+   "sim": 0.84,
+   "chrf": 40.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "She is gay and is artistically lacking to the end. She escorted Heron to the door and taunted him about his safety."
+  },
+  "106": {
+   "sim": 0.718,
+   "chrf": 52.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You are a nobleman, citizen,\" she said, looking at the two detective dogs waiting at the reception, with a well-disguised admiration; \"I am honoured to see so many citizens at my door. Come and watch the game - come tonight, and don't forget the green room door - it's always open to invite you in."
+  },
+  "107": {
+   "sim": 0.79,
+   "chrf": 46.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "She bowed and greeted him, and he followed her out; then she closed the door gently. She stood there for a while, keeping her ear to the large wooden boards and listening to them walk steadily up the oak staircase. Finally, it rang loudly in the boulders below; she went slowly back into the room, satisfied that they were gone."
+  }
+ }
+}

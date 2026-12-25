@@ -51,6 +51,7 @@
 | [டோரியன் கிரேவின் சித்திரம்](verify/dorian-gray.md) | 1499 | 23 | 6 | 18 | 0.85 |
 | [டோரதியும் ஓஸின் மந்திரவாதியும்](verify/dorothy-and-the-wizard-in-oz.md) | 1291 | 13 | 8 | 7 | 0.83 |
 | [டிராகுலா](verify/dracula.md) | 1968 | 35 | 19 | 0 | 0.83 |
+| [எல் டொராடோ](verify/el-dorado.md) | 2859 | 55 | 27 | 29 | 0.82 |
 | [எம்மா](verify/emma.md) | 2318 | 55 | 34 | 24 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
@@ -175,6 +176,7 @@
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
 | [சிவப்பு வட்டம்](verify/the-crimson-circle.md) | 2311 | 63 | 26 | 39 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
+| [இருவர் சண்டை](verify/the-duel.md) | 979 | 17 | 9 | 8 | 0.83 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
 | [ஓஸின் மரகத நகரம்](verify/the-emerald-city-of-oz.md) | 1743 | 36 | 22 | 14 | 0.83 |
@@ -282,4 +284,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 392913 | 10577 | 5137 | 4880 | |
+| **மொத்தம்** | 396751 | 10649 | 5173 | 4917 | |
