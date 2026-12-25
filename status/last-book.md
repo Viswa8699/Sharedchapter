@@ -1,24 +1,53 @@
-# Add book: the-eye-of-osiris
+# Add book: el-dorado
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 28 paragraphs, complete=True
-done chapter 2: 92 paragraphs, complete=True
-done chapter 3: 76 paragraphs, complete=True
-done chapter 4: 106 paragraphs, complete=True
-done chapter 5: 85 paragraphs, complete=True
-done chapter 6: 117 paragraphs, complete=True
-done chapter 7: 116 paragraphs, complete=True
-done chapter 8: 87 paragraphs, complete=True
-done chapter 9: 136 paragraphs, complete=True
-done chapter 10: 99 paragraphs, complete=True
-done chapter 11: 79 paragraphs, complete=True
-done chapter 12: 117 paragraphs, complete=True
-done chapter 13: 120 paragraphs, complete=True
-done chapter 14: 240 paragraphs, complete=True
-done chapter 15: 88 paragraphs, complete=True
-done chapter 16: 103 paragraphs, complete=True
-done chapter 17: 97 paragraphs, complete=True
-done chapter 18: 179 paragraphs, complete=True
-done chapter 19: 181 paragraphs, complete=True
-done chapter 20: 82 paragraphs, complete=True
-meta: {'title_ta': 'ஒசைரிஸின் கண்', 'author_ta': 'ஆர். ஆஸ்டின் ஃப்ரீமேன்', 'about': 'புதிதாகத் தகுதி பெற்ற மருத்துவர் பால் பெர்க்லி, எகிப்திய கலைப்பொருட்களைச் சேகரிப்பதில் புகழ் பெற்ற ஜான் பெர்க்லியின் மூத்த சகோதரர், மர்மமான சூழ்நிலையில் காணாமல் போன காட்ஃப்ரே பெல்லிங்காமின் பராமரிப்பை ஏற்றுக்கொள்கிறார். ஜானின் இருப்பிடம் தெரியாததாலும், அவரது உயில் தீர்க்க முடியாத குழப்பமான நிலையிலும், குடும்பத்தின் சொத்துக்கள் நிச்சயமற்ற நிலையில் உள்ளன, மேலும் காட்ஃப்ரே மற்றும் அவரது மகள் ரூத் வறுமையின் விளிம்பில் தங்களைக் காண்கிறார்கள். பெர்க்லி இந்த வழக்கிலும் அதன் முடிவிலும் அதிக ஈடுபாடு கொண்டதால், மர்மத்தை தீர்க்க உதவும் பொருட்டு தனது முன்னாள் ஆசிரியரும், புகழ்பெற்ற தடயவியல் விஞ்ஞானியுமான டாக்டர் ஜான் தோர்ன்டிகேவை அழைக்கிறார்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 53 paragraphs, complete=True
+done chapter 2: 82 paragraphs, complete=True
+done chapter 3: 26 paragraphs, complete=True
+done chapter 4: 78 paragraphs, complete=True
+done chapter 5: 49 paragraphs, complete=True
+done chapter 6: 56 paragraphs, complete=True
+done chapter 7: 81 paragraphs, complete=True
+done chapter 8: 63 paragraphs, complete=True
+done chapter 9: 107 paragraphs, complete=True
+done chapter 10: 62 paragraphs, complete=True
+done chapter 11: 92 paragraphs, complete=True
+done chapter 12: 100 paragraphs, complete=True
+done chapter 13: 49 paragraphs, complete=True
+done chapter 14: 43 paragraphs, complete=True
+done chapter 15: 29 paragraphs, complete=True
+done chapter 16: 97 paragraphs, complete=True
+done chapter 17: 48 paragraphs, complete=True
+done chapter 18: 50 paragraphs, complete=True
+done chapter 19: 44 paragraphs, complete=True
+done chapter 20: 38 paragraphs, complete=True
+done chapter 21: 100 paragraphs, complete=True
+done chapter 22: 68 paragraphs, complete=True
+done chapter 23: 18 paragraphs, complete=True
+done chapter 24: 82 paragraphs, complete=True
+done chapter 25: 32 paragraphs, complete=True
+done chapter 26: 89 paragraphs, complete=True
+done chapter 27: 48 paragraphs, complete=True
+done chapter 28: 41 paragraphs, complete=True
+done chapter 29: 77 paragraphs, complete=True
+done chapter 30: 51 paragraphs, complete=True
+done chapter 31: 18 paragraphs, complete=True
+done chapter 32: 77 paragraphs, complete=True
+done chapter 33: 28 paragraphs, complete=True
+done chapter 34: 27 paragraphs, complete=True
+done chapter 35: 113 paragraphs, complete=True
+done chapter 36: 72 paragraphs, complete=True
+done chapter 37: 29 paragraphs, complete=True
+done chapter 38: 101 paragraphs, complete=True
+done chapter 39: 60 paragraphs, complete=True
+done chapter 40: 17 paragraphs, complete=True
+done chapter 41: 43 paragraphs, complete=True
+done chapter 42: 56 paragraphs, complete=True
+done chapter 43: 23 paragraphs, complete=True
+done chapter 44: 67 paragraphs, complete=True
+done chapter 45: 53 paragraphs, complete=True
+done chapter 46: 78 paragraphs, complete=True
+done chapter 47: 79 paragraphs, complete=True
+done chapter 48: 48 paragraphs, complete=True
+done chapter 49: 17 paragraphs, complete=True
+meta: {'title_ta': 'எல் டொராடோ', 'author_ta': 'பரோனெஸ் ஓர்சி', 'about': 'ஸ்கார்லெட் பிம்பெர்னலின் நான்காவது முயற்சியில், அவரும் அவரது குழுவும் பிரான்சின் அனாதைப் பேரரசனான டௌஃபினை சிறைபிடித்தவர்களிடமிருந்து விடுவிக்க விரும்புகிறார்கள். ஆனால் வேறு யாரோ அதே யோசனையை மிகவும் மாறுபட்ட மற்றும் சுயநல காரணங்களுக்காகக் கொண்டுள்ளனர். தனது போட்டியாளரைத் தாண்டிச் செல்ல முயற்சிப்பதோடு மட்டுமல்லாமல், பிம்பெர்னல் தனது உள்வட்டத்தைச் சேர்ந்த ஒரு உறுப்பினரையும் சமாளிக்க வேண்டியுள்ளது, அவருடைய காதல் அவரை உத்தரவுகளை மீறச் செய்து முழு திட்டத்தையும் ஆபத்தில் ஆழ்த்தியுள்ளது. மீண்டும் ஒருமுறை தனது பரம எதிரியான சாவெலின் பிடியிலிருந்து தப்பிக்கும் அதே வேளையில் தனது பணியை முடிப்பது பிம்பெர்னலை உடைக்கும் நிலைக்குத் தள்ளும்.'}
+wrong-script paragraphs left: 2
