@@ -1,14 +1,5 @@
-# Add book: the-republic
+# Add book: the-velveteen-rabbit
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 492 paragraphs, complete=True
-done chapter 2: 349 paragraphs, complete=True
-done chapter 3: 497 paragraphs, complete=True
-done chapter 4: 457 paragraphs, complete=True
-done chapter 5: 563 paragraphs, complete=True
-done chapter 6: 408 paragraphs, complete=True
-done chapter 7: 372 paragraphs, complete=True
-done chapter 8: 447 paragraphs, complete=True
-done chapter 9: 405 paragraphs, complete=True
-done chapter 10: 318 paragraphs, complete=True
-meta: {'title_ta': 'குடியரசு', 'author_ta': 'கிமு 428? - கிமு 348? பிளேட்டோ', 'about': 'பாரம்பரிய இலக்கியம்'}
+done chapter 1: 90 paragraphs, complete=True
+meta: {'title_ta': 'வெல்வெட்டீன் முயல்', 'author_ta': 'மார்கரி வில்லியம்ஸ் பியாங்கோ', 'about': 'பொம்மைகள் -- சிறுகதை'}
 wrong-script paragraphs left: 0
