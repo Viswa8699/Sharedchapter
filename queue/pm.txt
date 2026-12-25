@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0533.html | slug=abitha | title=அபிதா | author=லா. ச. ராமாமிர்தம் | genre=புதினம் | hidden=1
 pmuni0537.html | slug=janani | title=ஜனனி | author=லா. ச. ராமாமிர்தம் | genre=சிறுகதைகள் | keep=^தபஸ்;^ஜனனி;^யோகம்;^புற்று;^எழுத்தின்;^அரவான்;^பூர்வா;^சோம்பேறி;^ஆவணி;^மஹாபலி;^கணுக்கள்;^கொட்டு;^ரயில் | hidden=1
 pmuni0654.html | slug=sugunasundari | title=சுகுணசுந்தரி சரித்திரம் | author=மாயூரம் வேதநாயகம் பிள்ளை | genre=புதினம் | skip=^Preface | hidden=1
 pmuni0718.html | slug=paarvathi-ba | title=பார்வதி பி.ஏ. | author=கா. ந. அண்ணாதுரை | genre=புதினம் | hidden=1
