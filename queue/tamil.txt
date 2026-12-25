@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-கலிங்கம் கண்ட காவலர் | slug=kalingam-kanda-kaavalar | title=கலிங்கம் கண்ட காவலர் | author=கா. கோவிந்தன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 இலக்கியங்கண்ட காவலர் | slug=ilakkiyam-kanda-kaavalar | title=இலக்கியங்கண்ட காவலர் | author=கா. கோவிந்தன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 ஆரியர்க்கு முற்பட்ட தமிழ்ப்பண்பாடு | slug=aariyarkku-murpatta-thamizh-panbaadu | title=ஆரியர்க்கு முற்பட்ட தமிழ்ப் பண்பாடு | author=கா. கோவிந்தன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 காளிதாசன் உவமைகள் | slug=kalidasan-uvamaigal | title=காளிதாசன் உவமைகள் | author=த. கோவேந்தன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
