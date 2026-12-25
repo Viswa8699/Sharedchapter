@@ -2,14 +2,13 @@
 book: "kaelvi-naeram"
 chapter: 9
 title_en: ""
-title_ta: "9"
+title_ta: "கேள்வி நேரம் 9"
 source_page: "கேள்வி நேரம்/9"
 part: ""
 ---
 
-# 9
+# கேள்வி நேரம் 9
 
-﻿
 இடம் கோனாபட்டு,
 
 புதுக்கோட்டை மாவட்டம்

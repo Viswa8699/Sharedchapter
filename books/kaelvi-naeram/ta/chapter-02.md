@@ -2,12 +2,12 @@
 book: "kaelvi-naeram"
 chapter: 2
 title_en: ""
-title_ta: "2"
+title_ta: "கேள்வி நேரம் 2"
 source_page: "கேள்வி நேரம்/2"
 part: ""
 ---
 
-# 2
+# கேள்வி நேரம் 2
 
 கேள்வி கேட்பவர் : உமா
 
