@@ -1,3 +1,3 @@
 # Review list: the-gospel-of-buddha
 
-0 sentences flagged in 0 chapters. Fix one by adding it to books/the-gospel-of-buddha/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
+0 sentences flagged in 99 chapters. Fix one by adding it to books/the-gospel-of-buddha/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
