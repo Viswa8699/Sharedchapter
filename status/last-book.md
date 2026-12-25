@@ -1,33 +1,27 @@
-# Add book: the-great-impersonation
+# Add book: the-house-without-a-key
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 81 paragraphs, complete=True
-done chapter 2: 102 paragraphs, complete=True
-done chapter 3: 67 paragraphs, complete=True
-done chapter 4: 94 paragraphs, complete=True
-done chapter 5: 89 paragraphs, complete=True
-done chapter 6: 90 paragraphs, complete=True
-done chapter 7: 126 paragraphs, complete=True
-done chapter 8: 71 paragraphs, complete=True
-done chapter 9: 64 paragraphs, complete=True
-done chapter 10: 92 paragraphs, complete=True
-done chapter 11: 75 paragraphs, complete=True
-done chapter 12: 64 paragraphs, complete=True
-done chapter 13: 89 paragraphs, complete=True
-done chapter 14: 58 paragraphs, complete=True
-done chapter 15: 101 paragraphs, complete=True
-done chapter 16: 81 paragraphs, complete=True
-done chapter 17: 81 paragraphs, complete=True
-done chapter 18: 58 paragraphs, complete=True
-done chapter 19: 84 paragraphs, complete=True
-done chapter 20: 63 paragraphs, complete=True
-done chapter 21: 71 paragraphs, complete=True
-done chapter 22: 89 paragraphs, complete=True
-done chapter 23: 130 paragraphs, complete=True
-done chapter 24: 62 paragraphs, complete=True
-done chapter 25: 53 paragraphs, complete=True
-done chapter 26: 85 paragraphs, complete=True
-done chapter 27: 46 paragraphs, complete=True
-done chapter 28: 100 paragraphs, complete=True
-done chapter 29: 114 paragraphs, complete=True
-meta: {'title_ta': 'பெரிய ஆள்மாறாட்டம்', 'author_ta': 'இ. பிலிப்ஸ் ஓபன்ஹெய்ம்', 'about': '1913 ஆம் ஆண்டு. போர் மூளும் தருவாயில் உள்ளது. இங்கிலாந்து பிரபு எவரார்ட் டோமினி, கிழக்கு ஆப்பிரிக்காவில் தடுமாறிக்கொண்டிருக்கும்போது, தனது பழைய வகுப்புத் தோழரும், அதே போன்ற தோற்றமுடையவருமான ஜெர்மன் பிரபு வான் ராகஸ்டைனை சந்திக்கிறார். அவர்கள் எதிர்பாராத விதமாக சந்தித்த சிறிது நேரத்திலேயே, டோமினி இங்கிலாந்துக்குத் திரும்புகிறார். ஆனால் அவர் உண்மையில் அவர்தானா, அல்லது ஆங்கில சமூகத்தில் ஊடுருவ நினைக்கும் ஜெர்மன் உளவாளியா? டோமினி தனது வாழ்க்கையைத் தொடர முயற்சிக்கும்போது, தனது மனநலம் பாதிக்கப்பட்ட மற்றும் கொலைகார மனைவியையும், தன்னை அடையாளம் கண்டுகொள்ளும் முன்னாள் காதலியை மீண்டும் சந்திக்க வேண்டும். மேலும், அவர் நாடுகடத்தப்பட்டதற்கான மரணத்தின் மர்மத்தையும் வெளிக்கொணர வேண்டும். ஓபன்ஹெய்மின் உன்னதமான உளவாளி-திரில்லர் நாவல் 1920 இல் முதன்முதலில் வெளியிடப்பட்டபோது மிகப்பெரிய வரவேற்பைப் பெற்றது, ஒரு மில்லியனுக்கும் அதிகமான பிரதிகள் விற்றன, மேலும் மூன்று பெரிய திரைப்படங்களுக்கு வழிவகுத்தது. இது "எல்லோரும் படிக்க வேண்டிய 1,000 நாவல்கள்" என்ற தி கார்டியனின் பட்டியலில் இடம்பெற்றுள்ளது.'}
-wrong-script paragraphs left: 3
+done chapter 1: 148 paragraphs, complete=True
+done chapter 2: 53 paragraphs, complete=True
+done chapter 3: 144 paragraphs, complete=True
+done chapter 4: 95 paragraphs, complete=True
+done chapter 5: 73 paragraphs, complete=True
+done chapter 6: 37 paragraphs, complete=True
+done chapter 7: 157 paragraphs, complete=True
+done chapter 8: 133 paragraphs, complete=True
+done chapter 9: 149 paragraphs, complete=True
+done chapter 10: 140 paragraphs, complete=True
+done chapter 11: 177 paragraphs, complete=True
+done chapter 12: 101 paragraphs, complete=True
+done chapter 13: 121 paragraphs, complete=True
+done chapter 14: 135 paragraphs, complete=True
+done chapter 15: 170 paragraphs, complete=True
+done chapter 16: 154 paragraphs, complete=True
+done chapter 17: 107 paragraphs, complete=True
+done chapter 18: 149 paragraphs, complete=True
+done chapter 19: 136 paragraphs, complete=True
+done chapter 20: 150 paragraphs, complete=True
+done chapter 21: 142 paragraphs, complete=True
+done chapter 22: 156 paragraphs, complete=True
+done chapter 23: 72 paragraphs, complete=True
+meta: {'title_ta': 'சாவி இல்லாத வீடு', 'author_ta': 'ஏர்ல் டெர் பிகர்ஸ்', 'about': '1925-ல் வெளியிடப்பட்ட "தி ஹவுஸ் விதவுட் எ கீ" என்ற நாவல், ஏர்ல் டெர் பிகர்ஸ் என்பவரால் அக்கால சமூகத்தில் நிலவிய "மஞ்சள் ஆபத்து" என்ற தவறான எண்ணங்களுக்கு எதிராக உருவாக்கப்பட்ட கனிவான துப்பறியும் நிபுணர் சார்லி சானை அறிமுகப்படுத்துகிறது. ஜான் குவின்சி வின்டர்ஸ்லிப், தனது குடும்பத்தினரால் பாஸ்டனுக்குத் திரும்பும்படி தனது அத்தையை சமாதானப்படுத்த அனுப்பப்பட்ட நிலையில், ஹொனலுலுவில் ஒரு மர்மமான கடந்தகாலத்தைக் கொண்ட பணக்கார குடும்ப உறுப்பினர் கொலை செய்யப்பட்டிருப்பதைக் காண்கிறார். ஹொனலுலு காவல் துறையின் துப்பறியும் நிபுணர் சார்லி சான், ஜானை விசாரணையில் உதவ நியமிக்கிறார். கொலையாளியைக் கண்டுபிடிக்க அவர் முயற்சிக்கும்போது, ஜான் சீன கலாச்சாரம் மற்றும் உண்மையான காதல் பற்றி அறிந்து கொள்கிறார்.'}
+wrong-script paragraphs left: 0
