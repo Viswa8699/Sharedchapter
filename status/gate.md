@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **பாரடைஸ் மர்மம்** (the-paradise-mystery) held back: 67 of 1697 paragraphs still suspect (3.9%)
+- ✅ **வில்லா ரோஸில்** (at-the-villa-rose) published: 1838 paragraphs, 25 still suspect
+
+## 2026-12-25
 - ✅ **லெவன்வொர்த் வழக்கு** (the-leavenworth-case) published: 3058 paragraphs, 89 still suspect
 - ✅ **மூன்று ஏமாற்றுக்காரர்கள்** (the-three-impostors) published: 619 paragraphs, 14 still suspect
 

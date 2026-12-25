@@ -1,0 +1,503 @@
+{
+ "chapter": 15,
+ "paras": 66,
+ "suspect_before": 7,
+ "fixed": 3,
+ "suspect_after": 6,
+ "median_ratio": 1.19,
+ "mean_sim": 0.733,
+ "paras_detail": {
+  "1": {
+   "sim": 0.648,
+   "chrf": 60.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Price, who had taken considerable and strange delight in his secret interview with the old detective, smiled at Harger's last comment."
+  },
+  "2": {
+   "sim": 0.733,
+   "chrf": 35.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"That's a bit of a boring word, isn't it?\" he said. \"Of course, we know a lot of things - after we know a lot of things!\""
+  },
+  "3": {
+   "sim": 0.507,
+   "chrf": 45.5,
+   "ratio": 1.36,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I will not store up words of praise, sir,\" replied Harger. \"A word of praise that has already been established cannot be repeated too often - for it has a mark of good use. But now, until we know more - and Dr. Price, you've no doubt been thinking a lot about this subject - have you not noticed one aspect of Brake or Brayden's visit to Worcester that no one has paid particular attention to so far - as far as we know, anyway?",
+   "old_ta": "\"நான் மேலோட்டமான விஷயங்களை வைத்து சேமித்து வைக்கிறேன், ஐயா,\" என்று ஹர்கர் பதிலளித்தார். \"ஏற்கனவே நிலைநாட்டப்பட்ட ஒரு விஷயத்தை திரும்பத் திரும்பச் சொல்ல முடியாது - அது நல்ல பயன்பாட்டிற்கான அடையாளத்தைக் கொண்டுள்ளது. ஆனால் இப்போது, ​​நமக்கு இன்னும் அதிகமாகத் தெரியும் வரை - நீங்கள் நிச்சயமாக இந்த விஷயத்தைப் பற்றி நிறைய யோசித்துக்கொண்டிருப்பீர்கள், டாக்டர் பிரைஸ் - பிரேக் அல்லது பிரேடன் வ்ரிசெஸ்டருக்கு விஜயம் செய்ததோடு தொடர்புடைய ஒரு அம்சம் இதுவரை யாரும் குறிப்பாகக் கவனிக்கவில்லை என்பது உங்களுக்குத் தெரியவில்லையா - நமக்குத் தெரிந்தவரை, எந்த வகையிலும்?\"",
+   "old_sim": 0.414,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.498,
+   "chrf": 22.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"What?\" asked Price."
+  },
+  "5": {
+   "sim": 0.801,
+   "chrf": 49.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"This is it,\" replied Harger. \"Why did he want to see Lord Saxonstead? He definitely wanted to see him - and that too as soon as possible. You remember his clemency was questioned in the trial court, to which he could not give any explanation - he did not know anything about Brake, nor could he give a reason why Brake wanted to interview him. But I can!"
+  },
+  "6": {
+   "sim": 0.416,
+   "chrf": 13.4,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"Are you?\" asked Price, surprised."
+  },
+  "7": {
+   "sim": 0.739,
+   "chrf": 40.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I am,\" replied Harger. \"That's it - I just talked about a man named Glashdale. Now you know nothing about him, and since you have not established yourself in the criminal history, you do not know what crime he committed?"
+  },
+  "8": {
+   "sim": 0.56,
+   "chrf": 35.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"You said - fraud?\" Price replied."
+  },
+  "9": {
+   "sim": 0.718,
+   "chrf": 43.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You're right - cheating,\" admitted Harker. \"The signature he forged - that of the Lord of Saxonsted! In fact, he was the London estate agent of the nobleman. He somehow missed, forging the lord's name on a cheque. Now, given who Glasdale was, he was certainly an accomplice of Brake's, and I saw him at Worcester on the day Brake died - what can be concluded from this? Clasdale's wanted to see Lord Brake for something! No doubt! Perhaps he and Glastel wanted to see the lord together."
+  },
+  "10": {
+   "sim": 0.379,
+   "chrf": 45.3,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "Price considered the idea quietly for a while."
+  },
+  "11": {
+   "sim": 0.593,
+   "chrf": 27.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You just said you could find Glastel,\" he said at last."
+  },
+  "12": {
+   "sim": 0.687,
+   "chrf": 50.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Tressed - yes,\" replied Harger. \"As long as he stays in England.\""
+  },
+  "13": {
+   "sim": 0.504,
+   "chrf": 20.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Why not do it?\" said Price."
+  },
+  "14": {
+   "sim": 0.858,
+   "chrf": 58.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Not yet,\" said Harger. \"There are things to be done before that. First - let's find out what the mystery of that piece of paper is. You say you found Richard Jenkins'grave? Well - then the thing to do is to find out if there's anything hidden there. Try it tomorrow night. It's better to go alone - after dark. If you find anything, let me know. After that - we can decide on the next step. But from now until then, there will be a trial for Collishaw. About it - a word in your ear! Say as little as you can! - After all, you don't know anything except what you've seen. And - lest we meet in public - after we finish that study in Paradise tomorrow night, come here and let's go over things."
+  },
+  "15": {
+   "sim": 0.766,
+   "chrf": 52.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The next morning, Price had little to say or ask for at the inquest into Collishaw's mysterious death. The public was as interested and excited about Collishaw's death as they were about Breadon's. It was already whispered throughout the town that had Braydon not died on his arrival at Rochester, Collishaw would still be alive. The coroner's court was once again packed; again the same mysterious situation prevailed. But the nature of the investigation was very different from the one on Brayden. The supervisor, under whose orders Collishaw worked, gave details of the work done by the deceased on the morning of his death. He had been instructed to clear the debris beneath the south wall of the church due to recent construction works - he had a full day's work. He had been coming to Paradise in his car all day, disposing of trash. The supervisor saw him once or twice; he was found in normal health shortly before noon - he had not reported any complaints. When asked if he noticed where Collishaw kept his dinner basket and tin bottle while working, he replied that he saw - the bottle, the basket, and the man's jacket were kept in one of the box graves under a certain yew tree - and that he could point out if necessary."
+  },
+  "16": {
+   "sim": 0.674,
+   "chrf": 54.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Price's writing about his discovery of colisa was merely an admission of facts. The two doctors who performed the autopsy did not take much time and asked questions. Their testimony was brief and specific, only stating the cause of death. The man had been poisoned with a dose of hydrocyanic acid. They assumed that he had ingested the acid only minutes before Dr. Price discovered his body. It could have been a dose that could have caused instant death. There were no traces of poison in his dinner, and the liquid in his tin bottle, which contained old tea, was also not poisonous. But there is no doubt about the cause of his sudden death. Ransford was present from the beginning of the court proceedings and was called upon to give medical evidence. Price watched him closely and saw that he was suffering from suppressed enthusiasm - he realized that the enthusiasm was out of anger. His face was tight and stern, and he looked at the coroner with a sort of vague feeling. Attempting to investigate, Price told himself that he need not be surprised if a scene happened - Ransford was like a man rushing to say something vaguely. But at first he answered the questions put to him calmly and firmly."
+  },
+  "17": {
+   "sim": 0.843,
+   "chrf": 39.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"On examining this man's clothes, Dr. Ransford found a box of pills, signed by you. What if you had treated him professionally? \"the coroner said."
+  },
+  "18": {
+   "sim": 0.793,
+   "chrf": 50.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes,\" Ransford replied. \"Kolisha and his wife. Or, to be more precise, I was near my wife for a few weeks. A day or two before she died, she told me that Golisha was indigestion after a meal. I gave him some digestive pills - the pills you mention, no doubt."
+  },
+  "19": {
+   "sim": 0.949,
+   "chrf": 52.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What are these?\" the coroner asked, as he passed the box that Mitchington had found."
+  },
+  "20": {
+   "sim": 0.901,
+   "chrf": 37.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Right!\" agreed Ransford. \"Anyway, I think that's the box, that's the pills.\""
+  },
+  "21": {
+   "sim": 0.932,
+   "chrf": 39.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Did you make them yourself?\" the coroner asked."
+  },
+  "22": {
+   "sim": 0.655,
+   "chrf": 40.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I did - I'm giving my own medicine."
+  },
+  "23": {
+   "sim": 0.901,
+   "chrf": 48.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Is there a possibility that the poison we just heard about was accidentally mixed with one of those pills?\""
+  },
+  "24": {
+   "sim": 0.885,
+   "chrf": 43.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Absolutely impossible! My hands cannot do it at all, \"replied Ransford."
+  },
+  "25": {
+   "sim": 0.916,
+   "chrf": 39.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Still, I think it could have been given as a pill,\" the coroner said."
+  },
+  "26": {
+   "sim": 0.833,
+   "chrf": 41.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Maybe,\" Ransford agreed. \"But,\" he added, giving a critical look at the doctor who testified. As previous witnesses well know, that was not the way it was managed in this case!"
+  },
+  "27": {
+   "sim": 0.755,
+   "chrf": 51.6,
+   "ratio": 1.58,
+   "why": [],
+   "back": "The post-mortem examiner looked around him and waited for a while."
+  },
+  "28": {
+   "sim": 0.674,
+   "chrf": 24.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You can explain that last point,\" he concluded. \"You can do it if you want to.\""
+  },
+  "29": {
+   "sim": 0.844,
+   "chrf": 55.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Of course!\" replied Ransford at once. \"You will notice that the tablets are coated and the man swallows them immediately after the meal. A tablet dissolves, decomposes, and takes some time to digest. If Golisha had taken one of my pills, as instructed, after eating her dinner, and if the pill had contained poison, she would not have died immediately - as she apparently did. Death would have been delayed for some time until the pill was dissolved. But, according to the sources you have got earlier, he died suddenly while having dinner or soon after eating. I am not here legally represented - I do not think it is necessary - but I do recall Dr. Coates and ask him this question: Did he find one of those digestive pills in this man's stomach?"
+  },
+  "30": {
+   "sim": 0.955,
+   "chrf": 72.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The coroner turned with some suspicion to the two doctors who performed the autopsy. But before he could speak, the Superintendent of Police rose and began to whisper to him, and after a conversation between them, he looked around at the jury, each member of which seemed to be very impressed with Ransford's advice."
+  },
+  "31": {
+   "sim": 0.816,
+   "chrf": 51.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"At this stage,\" he said, \"it will be necessary to postpone the trial.\" Sirs, I adjourn the hearing for a week. You - \"Ransford, who was standing in the witness box, suddenly lost control. He made a sharp statement and hit the board in front of him with an open hand."
+  },
+  "32": {
+   "sim": 0.822,
+   "chrf": 45.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I protest this!\" he said, angrily. \"I am definitely protesting! First you make a point against me - and then, when I ask you to ask a question that is more important to my interests, you close the hearing - even if it is only for a moment. It is so unfair and unjust!"
+  },
+  "33": {
+   "sim": 0.782,
+   "chrf": 43.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You're wrong,\" the coroner said. During the deferred hearing, the two doctors can be called back and you will have the opportunity - or your attorney will have - to ask questions that you want for the time being."
+  },
+  "34": {
+   "sim": 0.778,
+   "chrf": 51.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Now you have me under suspicion!\" Ransford interrupted, angrily. \"You know - I say this with all due respect to your position - I know. Suspicion against me is widespread in the city. Rumours are being spread - secretly - and, I'm sure - from the police, who should know better. And - I will not be silent, Mr. The investigating officer! - I swear I know nothing about the causes of death of Colisha or Brayden - on my solemn oath! \""
+  },
+  "35": {
+   "sim": 0.973,
+   "chrf": 60.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"The inquest is adjourned until this week,\" the coroner said quietly."
+  },
+  "36": {
+   "sim": 0.899,
+   "chrf": 60.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Ransford suddenly stepped out of the witness box, left the court without seeing anyone present, without saying a word, with a determined face, and with resolve, and the excited audience gathered in groups and immediately began to discuss his serious outburst and speak for and against him."
+  },
+  "37": {
+   "sim": 0.815,
+   "chrf": 51.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Price, then feeling it best to stay away from Mitchington, and for the same reasons, away from Harker, left the crowded building alone, leaving his stepfather Mr. Price alone in court. Sackville Bonham, who was with Foliot, was to meet him in the street."
+  },
+  "38": {
+   "sim": 0.544,
+   "chrf": 58.0,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "Foliot, Price had noticed, was standing behind and was exchanging some conversation with the coroner. Sackville came to Price with a gesture. One of those young men who was in the habit of suggesting that his fund of knowledge was extensive and unique, Price waited for a revelation.",
+   "old_ta": "ஃபோலியோட், பிரைஸ் கவனித்திருந்தார், காரனருடன் சில உரையாடல்களைப் பரிமாறிக்கொண்டு பின்னால் நின்றிருந்தார். சாக்வில்லே ஒரு சைகையுடன் பிரைஸிடம் வந்தார். அவர்களின் அறிவுத் திரட்டு விரிவானது மற்றும் தனித்துவமானது என்று பரிந்துரைக்கும் பழக்கம் கொண்ட மிக இளம் ஆண்களில் அவர் ஒருவர், பிரைஸ் ஒரு வெளிப்பாட்டிற்காக காத்திருந்தார்.",
+   "old_sim": 0.479,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "39": {
+   "sim": 0.681,
+   "chrf": 43.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Brace, that's a strange business, that's all!\" said Sackville, secretly. \"Of course, Ransford is an idiot!\""
+  },
+  "40": {
+   "sim": 0.883,
+   "chrf": 43.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Do you think so?\" asked Price. He noted that Sackville's opinion was as valuable as the attorney general's opinion about anything. Do you feel that way?"
+  },
+  "41": {
+   "sim": 0.8,
+   "chrf": 50.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No other way could it have struck, you know,\" replied Sackville with the highest degree of superiority. \"Ransford should have acted immediately to clear any doubts. It is absurd that in his position - as guardian to Miss Pevere - such rumours should be allowed to circulate. God, sir, if it had been me, I would have stopped them! - Before they leave the stockpile!"
+  },
+  "42": {
+   "sim": 0.463,
+   "chrf": 13.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Ah?\" asked Price. How is it?"
+  },
+  "43": {
+   "sim": 0.785,
+   "chrf": 50.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I have set an example for someone,\" replied Sackville, under pressure. \"I believe that there is law in this country, is not it? - Law against defamation and paratour, things like that, right? Oh, yes!"
+  },
+  "44": {
+   "sim": 0.489,
+   "chrf": 10.2,
+   "ratio": 1.18,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It's not too long yet,\" Price said."
+  },
+  "45": {
+   "sim": 0.847,
+   "chrf": 54.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Whatever the time,\" replied the Chalkbill, waving his stick rapidly. \"No, sir, Ransford is a fool! However, if a man does nothing for himself, his friends must do something for him. Ransford needs to be pulled out of this hell hole - pulled out. Surely he is suspected! But my stepfather - he's going to lend a hand. And my stepfather, Price, is a big fan of this type of game!"
+  },
+  "46": {
+   "sim": 0.585,
+   "chrf": 38.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Mr. I'm sure no one doubted Foliot's abilities, \"Price said. \"But - you don't mind saying - how could he take one hand?\""
+  },
+  "47": {
+   "sim": 0.736,
+   "chrf": 33.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Bring everything to a clear stand,\" Sackville declared immediately. \"Look at everything. There are still things that are untouched. You will see for yourself, my son!"
+  },
+  "48": {
+   "sim": 0.576,
+   "chrf": 34.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"It's nice to hear,\" Price said. \"But - in releasing Ransford, Mr. Why should Foliot care so much?",
+   "old_ta": "\"கேட்க மகிழ்ச்சியாக இருக்கிறது,\" என்று பிரைஸ் கூறினார். \"ஆனால் - ரான்ஸ்ஃபோர்டை விடுவிப்பதில் திரு. ஃபோலியோ ஏன் இவ்வளவு அக்கறை காட்ட வேண்டும்?\"",
+   "old_sim": 0.547,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "49": {
+   "sim": 0.937,
+   "chrf": 58.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Sackville swung his stick, raised his collar, and slightly raised his nose."
+  },
+  "50": {
+   "sim": 0.848,
+   "chrf": 36.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Okay,\" he said. \"Of course, it is a matter well known to all, and you know what - between Miss Bewry and me, you know - certainly, there can be no doubt about her guardianship, can there?\" Family concerns, don't you know - Caesar's wife, things like that, right?"
+  },
+  "51": {
+   "sim": 0.704,
+   "chrf": 48.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I understand,\" Price replied calmly, \"it's like a family arrangement. It will happen with Ransford's consent and knowledge, right? '"
+  },
+  "52": {
+   "sim": 0.772,
+   "chrf": 43.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Chalkbill said indifferently, \"Don't ask Ransford for advice.\" \"My stepfather - the sharp man, that Price! He does everything in his own style. Expect sudden revelations!"
+  },
+  "53": {
+   "sim": 0.309,
+   "chrf": 33.5,
+   "ratio": 1.6,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I will,\" replied Price. \"Bhai-bhai!\""
+  },
+  "54": {
+   "sim": 0.694,
+   "chrf": 54.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He went to his rooms, wondering how much truth there was in Sackville's foolish remarks. And - is there any mystery that he and Harker have not yet dreamed of? Perhaps - he was still under the influence of Ransford's angry and dramatic claim of innocence. If Ransford was completely unaware of the immediate cause of Brayden's death, would he have allowed an explosion of that nature? Now Price was calculating, in whole or in part, Ransford's role in the death, for his own purposes - if Ransford really knew nothing about it, where Price's theory came from - and how his present machinations were resulting in it. And if Ransford's claim was true, if Warner's story was true, if it was true of the hand that was seen on the ramp for a moment - Warner was sure of it - then who had pushed Brayden to his death that morning? He realized that things were getting more and more complicated."
+  },
+  "55": {
+   "sim": 0.887,
+   "chrf": 58.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "But he felt something else. On the surface, there was strong suspicion against Ransford. It was reported in the morning before an autopsy and his jury; it would grow; the police were already full of suspicion and distrust. Wouldn't Price get paid to promote it and help it? He had his own duty to pay against Ransford; he had his own plans for Mary Bawry. In any case, he is not going to participate in any effort to free the man who has dishonorably thrown him out of the house - he will be patient. There were other things to do in the meantime - one of them that night."
+  },
+  "56": {
+   "sim": 0.716,
+   "chrf": 50.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "But before Price could embark on his secret mission of digging a little piece of heaven in the backyard of Richard Jenkins'grave, another strange event took place. That night, as darkness fell over the Old City, and he was about to begin his mission, Mitchington came in with two sheets of paper in his hand. The sheets were soaked in the press. He looked at Price in surprise."
+  },
+  "57": {
+   "sim": 0.52,
+   "chrf": 38.5,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Here's the weird news!\" he said. \"I don't understand it! Look at these huge leaflets - maybe you've seen them? They are pasted all over the city - a bundle has been thrown at us."
+  },
+  "58": {
+   "sim": 0.649,
+   "chrf": 31.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I didn't go out after lunch,\" Price said. What are they?"
+  },
+  "59": {
+   "sim": 0.798,
+   "chrf": 70.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Mitchington spread out the two sheets on the table, showing one to the other."
+  },
+  "60": {
+   "sim": 0.792,
+   "chrf": 46.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Look!\" he said. \"Five hundred pounds of presents! A thousand pounds of prizes! And both at the same time, from different places!"
+  },
+  "61": {
+   "sim": 0.773,
+   "chrf": 43.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"What evidence?\" asked Price, looking at the bills. \"Oh, I get it. One was signed by Phipps & Maynard, and the other was signed by Beechcraft. Strange, of course!"
+  },
+  "62": {
+   "sim": 0.801,
+   "chrf": 54.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Is it different?\" wondered Mitchington. \"I think it is! But do you understand, Doctor? A reward of five hundred rupees will be offered for any information leading to the deaths of John Braddon and James Collishaw, either in relation to their deaths or to the death of any other person. The amount will be paid by Phipps & Maynard for satisfactory information. Phipps & Maynard are Ransford's lawyers! The letter, sir, is from him! Now another, a thousand-rupee prize, for whoever could give conclusive information as to the causes of John Braddon's death - the money was to be given to Mr. He will give the Beechcraft. He is Mr. Foliot's lawyer! So - that is Mr. Comes from Foliot. What does he have to do with it? Are these two documents unrelated? Hang me if I misunderstand!"
+  },
+  "63": {
+   "sim": 0.689,
+   "chrf": 62.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Price read the contents of the two bills over and over again. And then he thought for a moment."
+  },
+  "64": {
+   "sim": 0.893,
+   "chrf": 53.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well,\" he said finally, \"maybe this is it - the Foliot family is very comfortable. Mrs. Foliot, as everyone knows, wants her son to marry Miss Pavery, the ward of Dr. Ransford. Perhaps he thinks that there should be no suspicion on the family. And that's all I can say. On the other hand, Ransford wants to free himself. Don't forget this, Mitchington! Maybe somebody knows something! Something. But that something might put Ransford in doubt. If you're thinking of making a strong case against Ransford, your work is done. Your comment was dealt a major blow by some of the words he said about the pill this morning. Did Coates and Everest just find a pill?"
+  },
+  "65": {
+   "sim": 0.767,
+   "chrf": 42.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I am not permitted to say, sir,\" replied Mitchington. \"Not at the moment. Ummm! I don't like these personalized rewards offers - I mean, the people who make them get hidden information from us, you understand! They are difficult. '"
+  },
+  "66": {
+   "sim": 0.661,
+   "chrf": 37.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Then he left, and Price, who had waited a while, until the night was quiet, quietly left the house and departed into the darkness of heaven."
+  }
+ }
+}

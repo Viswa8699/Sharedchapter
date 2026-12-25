@@ -32,6 +32,7 @@
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
 | [பூமியின் ஆழத்தில்](verify/at-the-earths-core.md) | 783 | 19 | 15 | 8 | 0.80 |
+| [வில்லா ரோஸில்](verify/at-the-villa-rose.md) | 1838 | 71 | 48 | 25 | 0.78 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
 | [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
 | [பீட்டர் முயலும் நண்பர்களும்](verify/beatrix-potter-tales.md) | 1324 | 24 | 9 | 17 | 0.81 |
@@ -228,6 +229,7 @@
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
 | [குதிரை வண்டி மர்மம்](verify/the-mystery-of-a-hansom-cab.md) | 2396 | 90 | 39 | 56 | 0.78 |
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
+| [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 67 | 0.76 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
@@ -290,4 +292,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 407995 | 11019 | 5332 | 5161 | |
+| **மொத்தம்** | 411530 | 11195 | 5429 | 5253 | |

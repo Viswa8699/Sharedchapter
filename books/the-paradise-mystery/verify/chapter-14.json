@@ -1,0 +1,523 @@
+{
+ "chapter": 14,
+ "paras": 70,
+ "suspect_before": 7,
+ "fixed": 2,
+ "suspect_after": 5,
+ "median_ratio": 1.24,
+ "mean_sim": 0.723,
+ "paras_detail": {
+  "1": {
+   "sim": 0.73,
+   "chrf": 48.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "If in Harger's small salon, a man capable of observing the peculiarities of mankind, were at that moment looking at Harger and his host, he would have been struck by what the old man asked the young man, suddenly and openly. Because Harker asked that question in a whisper, in a casual, almost friendly, confidential manner. But Price didn't move a finger or blink, and realized that it was actually a question he knew - the most surprising and shocking of all the questions he had ever asked. Instead, he looked the person who asked his question calmly in the eyes and asked a question in response."
+  },
+  "2": {
+   "sim": 0.545,
+   "chrf": 51.8,
+   "ratio": 1.34,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Who are you, sir? Harger? \"asked Price quietly."
+  },
+  "3": {
+   "sim": 0.66,
+   "chrf": 32.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Harger laughed - probably with pleasure."
+  },
+  "4": {
+   "sim": 0.731,
+   "chrf": 47.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Yes, it is your right!\" he said. \"Of course! I'm glad you took it that way. You will do it!"
+  },
+  "5": {
+   "sim": 0.55,
+   "chrf": 37.9,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"I qualify it, then,\" Price added. \"It doesn't matter who it is - it matters what you are!\""
+  },
+  "6": {
+   "sim": 0.706,
+   "chrf": 48.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Harker waved his curls towards the bookshelves where his host was sitting."
+  },
+  "7": {
+   "sim": 0.891,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Doctor, look at my collection of literature,\" he said. How is this for you?"
+  },
+  "8": {
+   "sim": 0.561,
+   "chrf": 28.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Price turned around and calmly visited each shelf.",
+   "old_ta": "பிரைஸ் திரும்பி, ஒவ்வொரு அலமாரியையும் நிதானமாகப் பார்த்தார்.",
+   "old_sim": 0.536,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.708,
+   "chrf": 48.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"There seems to be nothing but criminal cases and legal manuals,\" he said quietly. \"I'm beginning to doubt you, Mr. Harger. Here in Rixter they say you are a retired trader. I assume you are a retired police officer - a detective."
+  },
+  "10": {
+   "sim": 0.72,
+   "chrf": 81.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Harger laughed again."
+  },
+  "11": {
+   "sim": 0.61,
+   "chrf": 47.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"No Rixter man has passed my door since I settled here,\" he said. \"You were the first person I asked - with one notable exception. I didn't even keep Librarian Campany here. I am a saint. \""
+  },
+  "12": {
+   "sim": 0.709,
+   "chrf": 34.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But - are you a detective?\" asked Price."
+  },
+  "13": {
+   "sim": 0.716,
+   "chrf": 26.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Yes, fifty good years!\" replied Harger. \"That is also a good name, sir. But this is just with you, Doctor!"
+  },
+  "14": {
+   "sim": 0.829,
+   "chrf": 41.9,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Well, let me ask you a question,\" Price said. \"How do you know I took a piece of paper out of Braden's bag?\""
+  },
+  "15": {
+   "sim": 0.748,
+   "chrf": 52.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I know he had such a paper in his bag the night he came to Mitre,\" replied Harger, \"and it was sure to be there the next morning, and I also know you were left alone with the body for a few minutes after Warner took you there, and when Mitchington searched for Brayden's clothes and belongings, the paper was not there. So, of course, you took it yourself! I don't care what you took - I know you're in the same game as me - that's why you went to Leicestershire. \""
+  },
+  "16": {
+   "sim": 0.715,
+   "chrf": 46.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"You know Braden?\" asked Price."
+  },
+  "17": {
+   "sim": 0.757,
+   "chrf": 30.4,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"I know him!\" replied Harger."
+  },
+  "18": {
+   "sim": 0.515,
+   "chrf": 26.8,
+   "ratio": 1.4,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Did you see him - did you speak to him - here in Worcester?\" asked Price."
+  },
+  "19": {
+   "sim": 0.873,
+   "chrf": 53.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"He was here - in this room - in that chair - five minutes to ten after nine o'clock the night before he died,\" Harger replied."
+  },
+  "20": {
+   "sim": 0.803,
+   "chrf": 44.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Quietly enjoying a Havana cigar the old man had given him, Price took out his glasses, took a sip, and sat down on his reclining chair, as if he were going to be there for a while."
+  },
+  "21": {
+   "sim": 0.744,
+   "chrf": 35.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I think we should speak in secret, Mr. Harger, \"he said."
+  },
+  "22": {
+   "sim": 0.562,
+   "chrf": 47.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"That's exactly what we're doing, Dr. Price,\" Harger replied."
+  },
+  "23": {
+   "sim": 0.841,
+   "chrf": 60.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, my friend,\" said Price, briefly. \"Now we understand each other. Do you know who John Braden really is?"
+  },
+  "24": {
+   "sim": 0.879,
+   "chrf": 53.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes!\" replied Harger immediately. He is actually John Brake, the former bank manager, ex-convict."
+  },
+  "25": {
+   "sim": 0.62,
+   "chrf": 49.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Do you know if he has any relatives in Worcester?\" asked Price."
+  },
+  "26": {
+   "sim": 0.971,
+   "chrf": 73.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes,\" said Harker. The boy and girl who live with Ransford are Brake's son and daughter."
+  },
+  "27": {
+   "sim": 0.64,
+   "chrf": 38.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Did he know when Brake got here?\" Price continued."
+  },
+  "28": {
+   "sim": 0.807,
+   "chrf": 26.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"No, he doesn't know about it at all,\" replied Harker."
+  },
+  "29": {
+   "sim": 0.483,
+   "chrf": 28.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You then?\" asked Price.",
+   "old_ta": "\"அப்படியானால்?\" என்று பிரைஸ் கேட்டார்.",
+   "old_sim": 0.346,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.661,
+   "chrf": 36.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No - a little while longer,\" replied Harger."
+  },
+  "31": {
+   "sim": 0.539,
+   "chrf": 26.6,
+   "ratio": 1.65,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Did you find it in Barthorp?\" asked Price."
+  },
+  "32": {
+   "sim": 0.814,
+   "chrf": 41.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I had nothing to do with it; I worked here after Brake died,\" Harger said. I went to Barthorpe for a completely different job - that of a brake."
+  },
+  "33": {
+   "sim": 0.732,
+   "chrf": 47.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Ah!\" said Price. He looked quietly into the eyes of the elderly detective. \"You have to tell me everything,\" he added."
+  },
+  "34": {
+   "sim": 0.849,
+   "chrf": 50.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"If we're both going to tell each other everything,\" Harker said."
+  },
+  "35": {
+   "sim": 0.379,
+   "chrf": 11.6,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It's done,\" Price admitted."
+  },
+  "36": {
+   "sim": 0.956,
+   "chrf": 66.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Harker smoked thoughtfully for a while, and it seemed as if he was thinking about something."
+  },
+  "37": {
+   "sim": 0.901,
+   "chrf": 64.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I'd better get back to the beginning,\" he said. \"But, first of all - what do you know about the brake? I know what you were trying to find by going to Bardhorpe - how far did your searches take you?"
+  },
+  "38": {
+   "sim": 0.554,
+   "chrf": 56.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I know that Breck Bredon married a woman from Medworth, and he took her to London, where he was the manager of a branch bank, and he got into trouble and was sentenced to ten years,\" \"Price replied,\" \"with some minor details that we don't need to go into at the moment.\" \"\""
+  },
+  "39": {
+   "sim": 0.726,
+   "chrf": 45.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Well, if you know all this, there's a common basis and a common starting point,\" Harger said, \"so I'll start with the investigation of the brake. I was the one who arrested Brake. No problem, no hassle. He was unexpectedly arrested by an inspector at the bank. He had a major flaw - one that could not be fixed - which could only be explained by the half-hearted notes that he had been cruelly deceived. There is no security - there can't be. He said, \"his lawyer said."
+  },
+  "40": {
+   "sim": 0.399,
+   "chrf": 42.7,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "I have read the details of the investigation, Price interrupted."
+  },
+  "41": {
+   "sim": 0.743,
+   "chrf": 54.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well - then you know what I can tell you on that subject,\" said Harger. \"As you say, he got a ten-year sentence. I saw him just before he was fired and asked if I could do something about his wife and kids. I had never seen them before - I arrested him at the bank, and he has not been out of custody since. He gave a curt, curt reply that his wife and children were being taken care of. I heard that his wife had left or had come from home immediately after or before his arrest - there was something fishy about that. Anyway, he said nothing, and from that moment on I never saw him again, but recently when he came to the church of Mitre, which was in the street at Worcester. I recognized him immediately - he recognized me, too. We met near the big lights in the market square - I usually go for an evening walk before going to sleep. We both stood and looked at each other. Then he came with his hand outstretched, and we shook hands. 'It's a strange thing!'he said. I was looking for you! Come somewhere quiet, and I'll talk to you.'So - I brought him here. '"
+  },
+  "42": {
+   "sim": 0.594,
+   "chrf": 44.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Now Price was in full focus - once he had put all his faculties into what a man could say, intensely and deeply, leaving reflections and conclusions until he had said all he could hear."
+  },
+  "43": {
+   "sim": 0.815,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I brought him here,\" Harker repeated. \"I told him that I would retire and live alone here. He saw it. I didn't ask any questions about him - I just knew he was a well-dressed, comfortable man. Then he started talking about himself. He said he left England at the end of his term, travelled briefly in Canada and the United States, then to New Zealand, and then to Australia, where he settled and started a wool business. I hope he did well. Yes, he said he would have done better - then he gently stabbed me in the ribs. 'I'll tell you one thing I did, Harger,'he said. \"\" \"You were so respectful and caring when I was struggling, that I didn't hesitate to tell you.\" I paid the bank the money they lost because of the crap I did at the time - four years ago, I paid every penny with interest, and I have a receipt.'' Good to hear, Mister - is that still the name?'I asked. \"\" \"My name is Breton - John Breton since I left England,\" \"he said, looking at me.\" 'Yes,'he continued,'I paid them - but they had not a penny - not even a halfpenny - that I had taken at the time!'' Who had it, Mr. Breadon?'I asked him, thinking that perhaps he would say it later that time. 'It's okay, my boy!'he replied. \"It will still come out. Don't worry about it now. Let me tell you why I wanted to see you. The truth is, I've only been in England a few hours, but I've thought about you, and wondered where to find you - you're the only person I've ever met in your profession, see?'he said, laughing. 'And I need some help that way.'' Well, Mr. Breadon,'I said,'I'm retired, but if it's an easy job...'' It's an easy job you can do,'he said. \"\" \"What it was - I met someone in Australia who was very keen to get news of another man, Falkiner Ray, from Barthorpe, Leicestershire.\" I promised to investigate for him. Now, there are strong reasons why I don't want to go near Barthorp - Barthorp has unpleasant memories and associations for me and I don't want to be seen there. But this must be a personal inquiry - will you come here for me? I will make it worth it. All you have to do,'he continued,'is go there and see - police officers, city officials, anybody who knows the place and ask if they can tell you anything about a Faulkner Ray, who was once a small estate agent in Barthorpe and left the place about seventeen years ago - maybe eighteen - and is believed to have recently moved back to that neighborhood. ' That's just it. Get the information you can and send it to my bankers in London. Give me a sheet of paper, and I will write down the details. '"
+  },
+  "44": {
+   "sim": 0.803,
+   "chrf": 66.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Harker paused at this point and nodded at the old cupboard in a corner of his room."
+  },
+  "45": {
+   "sim": 0.798,
+   "chrf": 51.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The paper is there,\" he said. \"It had, in his handwriting, a brief note of what he wanted and the address of his bankers. When he gave it to me, he put his hand in his pocket and took out a purse that had a lot of money in it. He took a few notes. 'Here's the twenty-five pound account, Harger,'he said. \"You might have to spend a little. Don't be afraid - where it came from, there's a lot more to it. Will you do it soon?'he asked. 'Yes, I will, Mr. Breton,'I replied. 'It will be a holiday for me.'' It's okay,'he said. 'I'm glad I met you.'' Well, you couldn't be happier than I was,'I said. \"\" \"I never thought I'd see you in Worcester.\" What is the reason for your coming here, someone may ask - to have a picnic?'He laughed at it and he took out his wallet again. 'I'll show you something - a secret,'he said, as he took the folded paper out of his wallet. 'What do you think of that?'he asked. 'Do you know how to read Latin?'' No - except for a word or two,'I said,'but there's someone I know.'' Oh, it's okay,'he said. \"\" \"For me this Latin is enough - it is a secret.\" \"\" However, it won't be a secret for long, and you'll hear all about it.'He put the paper back in his wallet, and we started talking about other things, and soon he was leaving town, saying that he had promised to speak to a gentleman in Mitre who had accompanied him on the train. '"
+  },
+  "46": {
+   "sim": 0.708,
+   "chrf": 79.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Did he say how long he was going to stop here?\" asked Price."
+  },
+  "47": {
+   "sim": 0.781,
+   "chrf": 73.0,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Two or three days,\" replied Harger."
+  },
+  "48": {
+   "sim": 0.716,
+   "chrf": 33.2,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Did he say anything about Ransford?\" asked Price."
+  },
+  "49": {
+   "sim": 0.804,
+   "chrf": 52.3,
+   "ratio": 1.95,
+   "why": [],
+   "back": "\"Never!\" said Harger."
+  },
+  "50": {
+   "sim": 0.738,
+   "chrf": 52.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Did he mention anything about his wife and children?"
+  },
+  "51": {
+   "sim": 0.586,
+   "chrf": 9.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Not at all!\" \"\""
+  },
+  "52": {
+   "sim": 0.785,
+   "chrf": 39.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Isn't there even a hint that his suggestions were ignored during the trial?\""
+  },
+  "53": {
+   "sim": 0.779,
+   "chrf": 30.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I never mentioned that time except when I told you - he didn't have a penny, and he gave it back.\""
+  },
+  "54": {
+   "sim": 0.603,
+   "chrf": 56.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Price meditated for a while. Some things puzzled him about the old detective's story, and he now knew that there was more mystery in the Breadon affair than he had originally thought."
+  },
+  "55": {
+   "sim": 0.985,
+   "chrf": 71.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well,\" he asked after a while, \"did you see him again?\""
+  },
+  "56": {
+   "sim": 0.753,
+   "chrf": 57.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Not alive!\" replied Harger. \"I saw him dead - I shut my mouth, I keep on closing. But something happened that day. After I heard about that accident, I went to Crown and Cushion Bar - the truth is, I went to drink whiskey, because the news upset me. In that long bar, I saw a man I knew - a man I knew for sure was a fellow inmate of Brake. The name Glastelle is a fraud. He received the same sentence as Breck, and at about the same time, the same prisoners were in prison with Breck, and he and Breck would be released on about the same date. There is no doubt about his identity - I will never forget a face, and I will tell a face thirty years down the line. I saw him in the bar before he saw me, and I watched him carefully. He was also, like Brake, very well dressed and looked very comfortable. He put his glasses on and turned around, and looked at me - he knew me. Remember, he has been in my arms in the past! He immediately moved to a side door and disappeared. I went out and looked down - he was gone. I went straight to the station and found out later on in a little quiet inquiry that he had boarded the first train - a train was about to leave for the junction - and left the city. But I can catch him!"
+  },
+  "57": {
+   "sim": 0.445,
+   "chrf": 25.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Are you keeping this a secret too?\" asked Price."
+  },
+  "58": {
+   "sim": 0.759,
+   "chrf": 48.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Don't just say - I have a job,\" Harker replied. \"This conversation with you is part of that - buy yours, now I'll tell you why. But first, you know, I went to Bardorf. Anna, even if Brake dies, I thought I would go - for this reason. I was sure he knew that the man in Australia was a myth. Then I went, but I didn't know anything. As Brake said, this Faulkner Ray was a Barthorpe boy, and he knew it years ago. He left the city eighteen years ago, and no one knows anything about him. And that's why I came home. Now, Doctor - it's your turn! What were you looking for in Bardorf?"
+  },
+  "59": {
+   "sim": 0.726,
+   "chrf": 51.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Price thought for five minutes about his answer. He had always wanted to play the game on his own initiative, but from the moment he entered Harker's small room, he had heard and seen that he was with someone who had a sharper and more subtle intellect than himself, and that it would be advantageous for him to go with someone who had a wider and deeper experience. Therefore, he completely set aside his intention and openly admitted everything he did in the interrogation method."
+  },
+  "60": {
+   "sim": 0.66,
+   "chrf": 37.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "After listening quietly to everything Price had to say, Harger asked, \"You must have a theory, right?\" \"You definitely have! You cannot collect it without it."
+  },
+  "61": {
+   "sim": 0.757,
+   "chrf": 40.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well,\" Price admitted, \"to be honest, I don't have any of that. But I can see what kind of a theory might be. Ransford was the one who cheated on Brake, he ran off with Brake's wife, she died, and he raised the children without knowing anything about it - so - \""
+  },
+  "62": {
+   "sim": 0.873,
+   "chrf": 56.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"So,\" interrupted Harger with a smile, \"when he and Brake met - as you can imagine - Ransford pushed Brake out through the open door; Collishaw witnessed it, Ransford knew about Collishaw, and Collishaw was poisoned by Ransford. Is that so?"
+  },
+  "63": {
+   "sim": 0.803,
+   "chrf": 46.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"This is a theory supported by facts,\" Price said."
+  },
+  "64": {
+   "sim": 0.901,
+   "chrf": 51.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No doubt it would suit people like Mitchington,\" said the old detective with a smile. \"But - I am not, sir! Remember that I'm not saying there's something to it - there could be a lot. But - the mystery is much thicker than that. Brake didn't come here to find Ransford. He came because of the secrecy of the paper. You know, doctor - say it out!"
+  },
+  "65": {
+   "sim": 0.563,
+   "chrf": 44.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Price thought there was no reason to hide, and brought the piece of paper and placed it on the table between himself and the host. Harger watched it with interest."
+  },
+  "66": {
+   "sim": 0.971,
+   "chrf": 66.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Latin!\" he said. \"Of course you can read it. What does it say?"
+  },
+  "67": {
+   "sim": 0.41,
+   "chrf": 58.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Price repeated a straightforward translation."
+  },
+  "68": {
+   "sim": 0.898,
+   "chrf": 64.8,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I have found the place,\" he said. \"I found it this morning. Now, what do you think that means?"
+  },
+  "69": {
+   "sim": 0.808,
+   "chrf": 44.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Harker was closely watching the two lines."
+  },
+  "70": {
+   "sim": 0.936,
+   "chrf": 55.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"That's a great question, Doctor,\" he replied. \"But I'll go so far as to say this - once we figure out what it means, we'll know a lot more than we know now!\""
+  }
+ }
+}

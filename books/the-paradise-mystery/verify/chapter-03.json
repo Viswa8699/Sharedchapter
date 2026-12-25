@@ -1,0 +1,475 @@
+{
+ "chapter": 3,
+ "paras": 64,
+ "suspect_before": 5,
+ "fixed": 1,
+ "suspect_after": 5,
+ "median_ratio": 1.22,
+ "mean_sim": 0.736,
+ "paras_detail": {
+  "1": {
+   "sim": 0.822,
+   "chrf": 51.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The unrelated assistant, having been fired, paused for a moment in deep thought before moving toward Ransford's desk and picking up the check. He carefully looked at it, folded it neatly, and put it in his pocket; after which, he took some of his possessions, tools, books, and so on, from various shelves. As he put them into a small handbag, he heard a soft knock on the door as patients came in for surgery."
+  },
+  "2": {
+   "sim": 0.951,
+   "chrf": 61.4,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"Come in!\" he called out."
+  },
+  "3": {
+   "sim": 0.703,
+   "chrf": 63.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The door opened slightly but there was no response; instead, the knocking was repeated, and Price passed through the room and quickly opened the door."
+  },
+  "4": {
+   "sim": 0.771,
+   "chrf": 50.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "A man was standing outside - an old, thin, quiet-looking man, who looked at Price half-depleted and half-frightened; it was clear that he was a shy man, afraid to disturb anyone. Price's sharp, watchful eyes absorbed him in a moment, noticing a very tired and striped face, thin grey hair and tired eyes; he told himself that he was a man and had seen his troubles. However, he was not poor, as is evident from his general appearance - he was well dressed, and in the style usually worn by affluent merchants and townspeople; his clothes were fashionably cut, his silk cap was new, his linen and boots were impeccable; and his carefully trimmed neckband was edged with a fine diamond needle. Why, then, did this suspicious and semi-frightened look-alike seem a little relieved to see Price?"
+  },
+  "5": {
+   "sim": 0.944,
+   "chrf": 57.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Is Dr. Ransford in?\" the stranger asked. I was told that this was his house."
+  },
+  "6": {
+   "sim": 0.732,
+   "chrf": 40.7,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Dr. Ransford is out,\" Price replied. \"He was only five. He is going to undergo surgery. Can I help you with something?"
+  },
+  "7": {
+   "sim": 0.649,
+   "chrf": 61.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The man hesitated, looking across the room to Price."
+  },
+  "8": {
+   "sim": 0.89,
+   "chrf": 58.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No, thank you,\" he said finally. \"I - no, I don't need professional services - I just called to see Dr. Ransford - I - the fact is, I know someone by that name. It doesn't matter now. \""
+  },
+  "9": {
+   "sim": 0.35,
+   "chrf": 36.4,
+   "ratio": 0.9,
+   "why": [
+    "meaning"
+   ],
+   "back": "Price came out and pointed at Close."
+  },
+  "10": {
+   "sim": 0.715,
+   "chrf": 40.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Dr. Ransford,\" he said, \"has been there - I think he has been to church - he has a case there. If you go to heaven, you can meet him when he returns - the church is the big house in the distance."
+  },
+  "11": {
+   "sim": 0.608,
+   "chrf": 53.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The stranger continued to fingertip Price's outstretched hand."
+  },
+  "12": {
+   "sim": 0.764,
+   "chrf": 22.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Is it heaven?\" he asked in surprise. \"What is that?\" he asked."
+  },
+  "13": {
+   "sim": 0.71,
+   "chrf": 62.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Price pointed to the long grey wall that extends from the south wall of the cathedral into the Close."
+  },
+  "14": {
+   "sim": 0.909,
+   "chrf": 63.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It was a blockage - between the south porch and the crossroads,\" he said. \"I don't know why it is called paradise, full of old graves and trees - a kind of wilderness. There is a shortcut to the Deanery and that part of the Close - through the archway you see there. If you go across, you're almost certain to meet Dr. Ransford."
+  },
+  "15": {
+   "sim": 0.979,
+   "chrf": 73.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I am very much obliged to you,\" said the stranger. \"Thank you.\""
+  },
+  "16": {
+   "sim": 0.516,
+   "chrf": 55.9,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "He went back in the direction Price had indicated, and Price went out again and called out to him."
+  },
+  "17": {
+   "sim": 0.915,
+   "chrf": 53.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"If you don't meet him, may I say you will call again?\" he asked. What is your name?"
+  },
+  "18": {
+   "sim": 0.708,
+   "chrf": 64.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The stranger nodded his head."
+  },
+  "19": {
+   "sim": 0.687,
+   "chrf": 28.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"It doesn't matter,\" he replied. \"I'll meet him somewhere - or I'll meet him later. Thank you so much. \""
+  },
+  "20": {
+   "sim": 0.747,
+   "chrf": 53.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "He headed for heaven, and Price returned to the operating room and completed preparations for departure. Moreover, while he often looked out the window at the garden, Mary Bevere was still walking and talking to the young Sackville Bonham."
+  },
+  "21": {
+   "sim": 0.852,
+   "chrf": 52.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"No,\" he muttered to himself. \"I shall not be troubled by any farewell - not by Ransford's note, for it is not necessary. If Ransford thinks he is going to drive me away from Worcester before I leave, he is very mistaken - when I leave there will be enough time to say farewell - which is not the case at the moment. Now I wonder who the old man is? Was there anyone who knew Ransford's name at one time? Perhaps Ransford himself - if so, he knows more about Ransford than anyone in Worcester knows - because no one in Worcester knows anything more than what happened a few years ago. No, Dr. Ransford! - No one has a farewell party! Just a departure - until I come back."
+  },
+  "22": {
+   "sim": 0.606,
+   "chrf": 55.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "But Price did not want to leave the old house without a farewell. When he came out through the side door after the operation, Mary Bewry, who had just left young Bonham in the garden and was going to visit her dogs in the stables, arrived: she and Price met face to face. The woman was red with embarrassment, not just annoyance; Price was as calm as ever, showing no embarrassment. Instead, he smiled, tapping the handbag he was holding under one arm."
+  },
+  "23": {
+   "sim": 0.855,
+   "chrf": 40.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I turned around briefly, as if I had stolen spoons,\" he said. \"I go with my little possessions. This is my first gift - for devotion."
+  },
+  "24": {
+   "sim": 0.884,
+   "chrf": 59.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I have nothing to say to you,\" Mary replied, and passed him with a very displeased look. \"Nothing but that you have brought it upon yourself.\""
+  },
+  "25": {
+   "sim": 0.596,
+   "chrf": 44.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"A very feminine answer!\" Price observed. \"But is there anything wrong with that?\" Your anger will not last more than a day, will it?"
+  },
+  "26": {
+   "sim": 0.841,
+   "chrf": 59.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"You can say whatever you want,\" she replied. As I just said, I dont have anything to say - now or at any time."
+  },
+  "27": {
+   "sim": 0.637,
+   "chrf": 30.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"That still has to be proven,\" Price said. \"This phrase is very flexible. But for now - I'm going!"
+  },
+  "28": {
+   "sim": 0.844,
+   "chrf": 59.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He walked into the Close, without a single glance, and went across the lawn in the direction in which he had sent the strange man ten minutes before. He had rooms in a quiet alley on the far side of the cathedral complex, and his present thought was to leave his bag and go there to make some arrangements. He had no idea he was leaving Leicester - he knew there was another doctor in town who needed help: if necessary, he would tell him why he had left Ransford. He had many plans and ideas in his mind, and he began to think of some of them when he walked out of the Close and into the ancient enclosure which all the people of Rochester call Paradise, the name of the ancient city. It was in fact the outer courtyard of the old monasteries; its high walls, half in decay, were almost entirely covered with flagellation, enclosed in lawn, and generously decorated with yews and cypress trees and studded with gravestones and tombstones. A large elm tree stood at one corner; at the other the stone steps led up to a doorway, broken, and located in the nave walls; across the block was a path that led to the houses at the southeast corner of the Close. It was a strange, dark place, frequented by no one but those who passed through, rather than following the gravel paths outside, and it was unoccupied when Price entered. But he saw Ransford as he walked through the ramp. Ransford was hurrying out of a back door on the west porch - Price hesitated to look at him. Although they were twenty yards apart, Price saw that Ransford's face was very pale and almost white, and he was undoubtedly disturbed. He immediately related the disturbance to the man who came to the operating door."
+  },
+  "29": {
+   "sim": 0.852,
+   "chrf": 44.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"They've met!\" thought Price, looking at Ransford's retreating figure. \"What makes Ransford so sad about the mere presence of the man?\" He looks like a bad, unexpected man - a bad shock!"
+  },
+  "30": {
+   "sim": 0.71,
+   "chrf": 55.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He stood in the path of the arch and looked at the figure that had retreated. Ransford remained standing until he disappeared into his garden; still thinking and speculating, but not about his own affairs. Finally he turned through Paradise and headed for the far corner. There was a small cross, which was located on the fence; when Price opened it, a man dressed in a mason's work suit, whom Price recognized as one of the chief mason's servants, came running from the bushes. His face was pale, and his eyes were large with excitement. When he recognized Price, he took a breath."
+  },
+  "31": {
+   "sim": 0.277,
+   "chrf": 42.1,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What Warner?\" asked Price quietly. Did something happen?"
+  },
+  "32": {
+   "sim": 0.829,
+   "chrf": 63.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The man rubbed his hand on his forehead as if he were dazed, then moved his thumb to his shoulder."
+  },
+  "33": {
+   "sim": 0.761,
+   "chrf": 39.9,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"A man!\" he said, gasping for breath. \"There at the foot of the steps of the holy Vritha, Dr. Dead - or if not dead, close to it. I saw it!"
+  },
+  "34": {
+   "sim": 0.413,
+   "chrf": 20.0,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "Price grabbed Warner's hand and shook it.",
+   "old_ta": "பிரைஸ் வார்னரின் கையைப் பிடித்துக் கொண்டு அதை உதறினார்.",
+   "old_sim": 0.319,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.762,
+   "chrf": 22.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Did you see what?\" he asked."
+  },
+  "36": {
+   "sim": 0.638,
+   "chrf": 43.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I saw him. Or so it goes - tossed! \"Warner said with a sigh. \"Someone - I don't know who - threw him through that door. He fell down the stairs - suddenly! \"Price saw from the top of the yew and cypress trees on the doorstep Warner had pointed out - a low, open archway provided by the half-ruined staircase. It was at least forty feet above the ground."
+  },
+  "37": {
+   "sim": 0.755,
+   "chrf": 41.1,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Did you see him? He was thrown away! \"he exclaimed. \"Did you throw him out there? That is not possible!"
+  },
+  "38": {
+   "sim": 0.717,
+   "chrf": 50.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I'll tell you I saw it!\" Warner said, stubbornly. \"I was looking at one of the old graves in the distance - someone wants to make some repairs - and the crows were making the same noise near the roof, and I saw them. I saw a man being thrown through that door - thrown right! Oh God! Do you think I could mistake my eyes?"
+  },
+  "39": {
+   "sim": 0.603,
+   "chrf": 46.2,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Did you see who threw him?\" asked Price."
+  },
+  "40": {
+   "sim": 0.747,
+   "chrf": 44.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"No; I saw a hand on the door-side - for a second, whatever it was,\" Warner replied. \"I was so much into watching him! He stumbled outside the door for a second, flipped over and screamed - now he could hear! - He fell on the flags below."
+  },
+  "41": {
+   "sim": 0.558,
+   "chrf": 26.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"How long has it been?\" asked Price."
+  },
+  "42": {
+   "sim": 0.741,
+   "chrf": 45.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Five or six minutes, Warner said. \"I rushed to him - I did my best. But I saw that it was not right, so I ran for help - \""
+  },
+  "43": {
+   "sim": 0.691,
+   "chrf": 78.1,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Price pushed him towards the bushes where they were standing."
+  },
+  "44": {
+   "sim": 0.83,
+   "chrf": 55.4,
+   "ratio": 2.22,
+   "why": [],
+   "back": "\"Take me to him,\" he said. Come quickly!"
+  },
+  "45": {
+   "sim": 0.522,
+   "chrf": 49.4,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "Werner turned and made a route through the cypress trees. He led Price to the base of the Great Wall. There, on a wide corridor that ran along the corner of the wall and the crosswalk, lay the body of a man curled up and curiously twisted. Before he reached the spot, Price knew who it was from a single glance - the body of the man who had come snuggly and incognito to Ransford's door."
+  },
+  "46": {
+   "sim": 0.713,
+   "chrf": 48.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Look!\" Warner said, pointing suddenly. He is stirring!"
+  },
+  "47": {
+   "sim": 0.651,
+   "chrf": 44.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Price, who had fixed his gaze on the crooked figure, saw a small movement that instantly relaxed at the speed at which it occurred. Then came the peace. \"That's it!\" he said. \"The man is dead! I'll confirm that before I lay my hands on him. Enough is enough! \"he continued, reaching for the body and bending on one knee near it. \"He broke his neck.\""
+  },
+  "48": {
+   "sim": 0.834,
+   "chrf": 53.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The stonemason bent down and looked at the dead man, half in curiosity and half in fear. Then he looked up - the door that had opened above them on the walls."
+  },
+  "49": {
+   "sim": 0.618,
+   "chrf": 24.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"That was a terrible fall, sir,\" he said. \"He fell down very violently. Are you sure he is dead?"
+  },
+  "50": {
+   "sim": 0.657,
+   "chrf": 48.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"He died as soon as we got to the top,\" Price replied. \"That movement we saw was the last attempt - of course, it was involuntary. Look here, Warner! - You're going to need help. Bring some of the church people some of the pastors. No! \"he said, suddenly stopping, and the soft sound of a small musical instrument was heard from inside the huge building. \"They are just starting the morning worship - ten o'clock, of course. Don't worry about them - just go straight to the police station. Bring them back - I'm here."
+  },
+  "51": {
+   "sim": 0.847,
+   "chrf": 55.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The stonemason turned to look at the entrance to the Close, and when the organ played loudly, Price leaned over the dead man and wondered what had really happened. Was he thrown through the open door at the top of St. Vrita's stairs? It seemed almost impossible! But a sudden thought struck him: Suppose two men, who prefer to talk alone without being noticed, had gone up to the top of the cathedral - they could easily pass through more than one door, and up more than one staircase - suppose they had quarrelled, and one of them had thrown or pushed the other through the door at the top - what then? Behind that thought came another, more urgent one - this man, now lying dead, had come to the operating room looking for Ransford, and was probably looking for him afterwards, and Bryce had seen Ransford as he left the west porch, visibly shaken and with a pale chin; what did this mean? What is the obvious decision to make? Here the stranger lay dead - and Warner was ready to swear that he had thrown him through the door, which was forty feet high. It's murder! So who is the killer?"
+  },
+  "52": {
+   "sim": 0.554,
+   "chrf": 59.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Price looked around him carefully and sharply. After Warner left, as far as he knew, no human was in sight, not even close. On one side of him and the dead man, the grey walls and cross-walls of the sanctum rose; on the other, cypress trees and yew trees rose amidst the old graves and monuments. Convinced that no one was nearby and no one was looking, he inserted his hand into the inner breast pocket of the dead man's fine coat. Such a man should carry papers - papers that will reveal something. Price wanted to know anything to get information that would reveal any secret between this unfortunate stranger and Ransford."
+  },
+  "53": {
+   "sim": 0.858,
+   "chrf": 56.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "But there was nothing in the chest bag; there was no purse; there were no papers. The other bags he searched in a hurry had no paper anywhere else: not a single card with a name on it. But he found the purse, which was full of a lot of money - banknotes, gold, silver - and a piece of paper folded in one of its compartments, which was in the style of cocked-hat letters of another age, an age in which envelopes were not found. Price hurriedly spread it out, and upon seeing its contents, rushed to hide it in his own bag. He did this and heard Warner's voice as he put the wallet back in, and a second later the voice of Inspector Mitchington, a famous police officer. Price stood up when he heard that, and was looking intently at the dead man as the mason and his friends came out of the bushes. He turned his head back to Mitchington."
+  },
+  "54": {
+   "sim": 0.676,
+   "chrf": 39.7,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"He's dead!\" he said in a low voice. \"He was dead when we approached him. He was broken - everything was shattered, neck and spine of course. I think Warner would have told you what he saw."
+  },
+  "55": {
+   "sim": 0.87,
+   "chrf": 54.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "With sharp eyes, dark complexion, and quick movements, Mitchington nodded, and after one look at the body, he saw the door open above them."
+  },
+  "56": {
+   "sim": 0.727,
+   "chrf": 47.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Is that the door?\" he said, turning to Warner. Was it open?"
+  },
+  "57": {
+   "sim": 0.714,
+   "chrf": 36.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"It's always open,\" Warner replied. It has been open all spring, at least, as far as I know."
+  },
+  "58": {
+   "sim": 0.946,
+   "chrf": 51.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"What's behind it?\" asked Mitchington."
+  },
+  "59": {
+   "sim": 0.763,
+   "chrf": 58.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It's a sort of gallery, it runs around the sanctum,\" Warner replied. \"Clarestory Gallery - that's what it is. People can go there and walk around - a lot of people do - tourists, you know. There are two or three ways to get there - there are stairs in the towers."
+  },
+  "60": {
+   "sim": 0.768,
+   "chrf": 64.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Mitchington turned to one of the two guards who were following him."
+  },
+  "61": {
+   "sim": 0.676,
+   "chrf": 50.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Let the visitor show you the way up,\" he said. \"Go quietly - no fuss - the morning worship is just beginning. Don't say anything to anyone - just look quietly in that corridor, especially near the door - then come here. \"When the mason and the guard had gone, he saw the dead man again. \"I think a stranger, a doctor-tourist, most likely. But he was thrown down! That man is coming. It looks like something out of the ordinary. \""
+  },
+  "62": {
+   "sim": 0.849,
+   "chrf": 51.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh, no doubt about it!\" said Price, flatly. \"You have to look at it in depth. But the inside of the cathedral is like a rabbit hole, and whoever pushed the man through that door would know how to slip away without anyone knowing. Now, you'll have to take the body to the autopsy, of course - but let me get Dr. Ransford first. Before he takes the body, I want to have a doctor other than me see him - I'll have him here in five minutes."
+  },
+  "63": {
+   "sim": 0.909,
+   "chrf": 55.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Returning through the bushes, he came upon Close, and ran through the meadows towards the house he had left twenty minutes before. As he ran, he had only one thought - to see Ransford face to face with the dead man - to see him, to observe him, to see how he looked and behaved. Only then do he and Price know something."
+  },
+  "64": {
+   "sim": 0.872,
+   "chrf": 61.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "But he must have known something before that. He opened the door of the operating room abruptly, but with his usual quiet touch. He hesitated at the door. Ransford, the figure of despair, stood inside, one hand on the other, his face convulsing."
+  }
+ }
+}

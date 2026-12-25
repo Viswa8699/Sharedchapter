@@ -1,0 +1,435 @@
+{
+ "chapter": 12,
+ "paras": 58,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.19,
+ "mean_sim": 0.777,
+ "paras_detail": {
+  "1": {
+   "sim": 0.623,
+   "chrf": 60.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The next afternoon, Price made a breakthrough in solving the problem of Richard Jenkins and his tomb in Paradise. Since his return from Parthorp he has been trying to get at the true meaning of this mystery. Since he had made several visits to the cathedral library, Ambrose Campany jokingly asked if he was going to the rectory; Price replied that there was no reason why Rixter should not improve his knowledge of antiquities, as he had done nothing at the time. But he was very careful not to let the librarian know that he was looking for something in old books and documents and was looking for something. As Price well knew, Campany was a mobile encyclopedia of information about Leicester Cathedral: indeed, he was engaged at the time to complete its history. It was through that history that Price accidentally gained his precious information. The day after the interview with Mary Bevere and Ransford, Price was at the library when Comboni examined some drawings the librarian had made to illustrate his work. Most of those drawings depicted old brasses, coat of arms, etc. At the bottom of one of them, there was a shield with three crows carved on it. Price saw the name Richard Jenkins, Armiger. He did everything he could to suppress a start and control his tongue. But Campany knew nothing and quickly gave him the information he wanted.",
+   "old_ta": "மறுநாள் நண்பகலில், பாரடைஸில் உள்ள ரிச்சர்ட் ஜென்கின்ஸ் மற்றும் அவரது கல்லறையின் சிக்கலைத் தீர்க்கும் விஷயத்தில் பிரைஸ் ஒரு முன்னேற்றமான நடவடிக்கையை எடுத்தார். பார்தோர்பிலிருந்து திரும்பியதிலிருந்து, இந்த மர்மத்தின் உண்மையான அர்த்தத்தைப் பெற அவர் முயற்சித்து வந்தார். அவர் கதீட்ரல் நூலகத்திற்குப் பலமுறை சென்றிருந்ததால், அம்ப்ரோஸ் கம்பனி நகைச்சுவையாக, அவர் தொல்லியல் ஆய்வுக்குச் செல்கிறாரா என்று கேட்டார்; அதற்கு பிரைஸ், அப்போது எதுவும் செய்ய வழியில்லாததால், ரிக்ஸ்டர் பழங்காலப் பொருட்கள் பற்றிய அறிவை மேம்படுத்தக் கூடாது என்று எந்த காரணமும் இல்லை என்று பதிலளித்தார். ஆனால் பழைய புத்தகங்கள் மற்றும் ஆவணங்களில் அவர் துருவித் துருவி எதையோ பார்க்கிறார் என்பதை நூலகருக்குத் தெரியாமல் மிகவும் கவனமாக இருந்தார். பிரைஸுக்கு நன்றாகத் தெரிந்தபடி, கம்பனி ரிக்ஸ்டர் கதீட்ரல் பற்றிய தகவல்களின் நடமாடும் கலைக்களஞ்சியமாக இருந்தார்: உண்மையில், அவர் அந்த நேரத்தில் அதன் வரலாற்றை எழுதி முடிக்கும் பணியில் ஈடுபட்டிருந்தார். அந்த வரலாற்றின் மூலமாகவே பிரைஸ் தற்செயலாக தனது மதிப்புமிக்க தகவலைப் பெற்றார். மேரி பெவெரி மற்றும் ரான்ஸ்ஃபோர்டுடனான நேர்காணலுக்கு அடுத்த நாள், பிரைஸ் நூலகத்தில் இருந்தபோது, கம்பனி நூலகர் தனது படைப்பை விளக்குவதற்காக வரைந்த சில வரைபடங்களை அவருக்குக் காட்டினார் - அவற்றில் பெரும்பாலானவை பழைய பித்தளைகள், கோட் ஆஃப் ஆர்ம்ஸ் மற்றும் அதுபோன்றவற்றின் வரைபடங்கள் - மேலும் அவற்றில் ஒன்றின் கீழே, மூன்று காகங்கள் செதுக்கப்பட்ட ஒரு கேடயத்தின் வரைபடம் இருந்தது, அதில் ரிச்சர்ட் ஜென்கின்ஸ், ஆர்மிஜர் என்ற பெயரை பிரைஸ் பார்த்தார். ஒரு தொடக்கத்தை அடக்கி, தனது நாக்கை கட்டுப்படுத்த அவரால் முடிந்ததெல்லாம் செய்தார். ஆனால் கம்பனிக்கு எதுவும் தெரியாததால், அவர் விரும்பிய தகவலை விரைவாகக் கொடுத்தார்.",
+   "old_sim": 0.482,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.861,
+   "chrf": 64.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"All these paintings,\" he said, \"are about old things in and around the church. Some of them, for example the Jenkins shield, are decorations of tombs. They are so ancient that their inscriptions have completely disappeared - they are the tombs in the Cloisters and Paradise. Some of those graves can only be identified by these sculptures and decorations."
+  },
+  "3": {
+   "sim": 0.786,
+   "chrf": 41.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"For example, how do you know if a certain cemetery or monument is Jenkins'grave?\" asked Price, who felt he was in a safe place. \"If there is no inscription it must be a matter of suspicion, right?\""
+  },
+  "4": {
+   "sim": 0.929,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"No!\" replied Kampani. \"There's no doubt. In that particular case, there is no doubt that a grave which is near the east wall of the south verandah, in the corner of Paradise, is that of Richard Jenkins, because it has his coat-of-arms, and as you can see, it had these birds - they could have been crows or ravens. The inscription from that tomb is gone clean - that's why it's not mentioned in the map of the tombs in Paradise - and the man who made that map didn't know how to draw things like we do now. Richard Jenkins, you can guess, was a Welshman who settled in Worcester in the seventeenth century: he left some money outside the walls, for St Hedwidge's Church, but he is buried here. There are many other examples - see this, now - of this coat-of-arms - and this is the only way to identify another grave in Paradise - that of Gervase Tyrwhitt. Do you see his weapon codes on this map? Now they are..."
+  },
+  "5": {
+   "sim": 0.751,
+   "chrf": 55.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Price allowed the librarian to continue speaking and explaining, as if a man in a dream were listening to things, listening to everything he came to say - and indeed his mind was agog with the joy of this unexpected fortune: he might have searched for years, but he might not have been able to find Richard Jenkins'final resting place. As the great clock of the cathedral church struck noon, he left the company and left the library, he walked to Paradise and sank among its yew and cypress trees with the intention of seeing Jenkins'tomb in person. No one could have suspected anything from seeing him there, and he only wanted to see the ancient monument once."
+  },
+  "6": {
+   "sim": 0.748,
+   "chrf": 45.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "But neither that day nor the day after saw Price once visit Richard Jenkins'grave for several days - death met him in a different form before he had even taken several steps into the quiet place where the Wrichester deaths were sleeping."
+  },
+  "7": {
+   "sim": 0.828,
+   "chrf": 55.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "From the tops of the old guessing trees, a large beam of the noon sun fell on a section of the grey walls of the hall with a high ceiling. Beneath it, his back was comfortably aligned at the angle of a bear. One man was in a deep sleep in the heat of those powerful rays. His head was bent forward over his chest, his hands were tied at the waist, and he had the appearance of a man sleeping in the open eating and drinking. That he had fallen asleep while smoking was evident from the presence of a small, well-drained clay pipe that had fallen from his lips and was lying beside him in the lawn. Near the tap, in a colored handkerchief, were the remains of his dinner - Price's sharp eye noticed slices of bread, cheese, and onions. Nearby, there was one of the tin bottles in which the workers were carrying their drink; its cork, tied around the neck with a rope, was hanging from the side. A few yards away, fallen debris, a shovel, and a wheelbarrow showed what the sleeper was working on when dinnertime and recess arrived."
+  },
+  "8": {
+   "sim": 0.578,
+   "chrf": 54.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Something unusual, something curious - but he couldn't quite tell what it was - made Price approach the sleeping man. There was a strange silence around him - a stiffness that felt like something more than sleep. Suddenly, with a choked frown, he bent down and raised one of his folded hands. When Price released it, it fell like a heavy load, and he looked back at the man's face. In that instant, he realized that he had found a dead man in Worcester Paradise for the second time in less than two weeks."
+  },
+  "9": {
+   "sim": 0.714,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "There is no doubt that the man is dead. His hands and body were warm enough - but not a drop of breath; he was dead, as were others who lay six feet beneath the old graves that surrounded him. Price's experienced touch and vision knew that he had just died and that he had died in his sleep. Everything that happened there pointed to it without a doubt. The man ate a light dinner, drank it from his tin bottle, lit his smoke, and, reclining in the warm sunshine, fell asleep - and died peacefully, as a child goes from play to sleep."
+  },
+  "10": {
+   "sim": 0.769,
+   "chrf": 53.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "After looking more carefully one more time, Price turned and walked through the trees to the path that crossed the old cemetery. There, Dick Bevere, who was slowly walking home for lunch, looked at the young doctor with interest."
+  },
+  "11": {
+   "sim": 0.725,
+   "chrf": 41.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Hello!\" he shouted, with the freedom of youth, to someone younger than himself. \"Are you? Is there anything?"
+  },
+  "12": {
+   "sim": 0.609,
+   "chrf": 59.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Then he looked more clearly and saw that Price was pale and excited. Price placed a hand on the boy's arm."
+  },
+  "13": {
+   "sim": 0.906,
+   "chrf": 54.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Look here!\" he said. \"Something is wrong - again! - here. Run to the police station - get Mitchington - calm down, you understand! - and bring him here at once. If he's not there, bring someone else - no matter who's in the police. But don't tell anyone else. \""
+  },
+  "14": {
+   "sim": 0.854,
+   "chrf": 44.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Dick looked at him again and turned to run. Price turned to the dead man, took the tin bottle, made a cup with his left hand, and poured out a little of what was in it. Cold tea! He thought there was nothing more he could do. He tasted the tip of his finger on the weak liquid - it was nothing but the taste of too much sugar."
+  },
+  "15": {
+   "sim": 0.88,
+   "chrf": 48.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He stood there looking at the dead man. Then he heard a footfall behind him. It marked the arrival of Dick Bevere. Within a minute he had rushed through the bushes, followed by Mitchington. The boy was quietly looking at the motionless figure. But the inspector took a quick glance and looked at Price's face in horror."
+  },
+  "16": {
+   "sim": 0.586,
+   "chrf": 20.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Oh my God!\" he said, gasping for breath. \"This is Golisha!\""
+  },
+  "17": {
+   "sim": 0.679,
+   "chrf": 48.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Price did not understand the matter and Mitchington shook his head."
+  },
+  "18": {
+   "sim": 0.632,
+   "chrf": 46.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Kolisha!\" he repeated. \"You know, Colisa! The man I told you about last night. The man said:"
+  },
+  "19": {
+   "sim": 0.823,
+   "chrf": 66.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Mitchington suddenly checked himself and saw Dick Bevere once."
+  },
+  "20": {
+   "sim": 0.815,
+   "chrf": 43.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I remember - now,\" said Price. \"That servant of the mason! If so - is this him, yes? Well, Mitchington, he's dead! - I just saw him dead. He'll be dead five to ten minutes - not much. You better go get help - I want you to see another doctor before you take him out."
+  },
+  "21": {
+   "sim": 0.994,
+   "chrf": 80.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Mitchington looked at Dick again."
+  },
+  "22": {
+   "sim": 0.892,
+   "chrf": 53.5,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Perhaps you will bring Dr. Ransford, Mr. - Richard?\" he asked. \"He is the one who is near.\""
+  },
+  "23": {
+   "sim": 0.891,
+   "chrf": 55.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Dr. Ransford is not at home,\" said Dick. \"He went to Hyminster at ten o'clock this morning - some county council job or other - he wouldn't be back until four o'clock - I know that. Shall I go to Dr. Coates?"
+  },
+  "24": {
+   "sim": 0.835,
+   "chrf": 46.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"If you don't mind,\" said Mitchington, \"it's on the side, come back to the station, tell the sergeant to get two men and come here.\" I say! \"The boy hurried away,\" Dr. Price, this is a strange thing! What do you think? \"he continued."
+  },
+  "25": {
+   "sim": 0.781,
+   "chrf": 50.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I think so,\" Price replied. \"That man! Look at him! - A strong, healthy-looking man, at the peak of his life - the man died in the worst way. Take special care of his dinnerware - the leftovers from his dinner, every morsel - and that tin bottle. It is especially. Take all these things yourself and lock them up, Mitchington - they'll be needed for the investigation."
+  },
+  "26": {
+   "sim": 0.652,
+   "chrf": 30.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Mitchington saw the simple things Price was pointing out. Suddenly he saw his friend with a sort of fear."
+  },
+  "27": {
+   "sim": 0.906,
+   "chrf": 45.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"You don't want to say that you suspect he was poisoned, do you?\" he asked. \"God, if it were true..."
+  },
+  "28": {
+   "sim": 0.842,
+   "chrf": 46.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I don't think there's much doubt about that,\" Price replied. \"But it's something that will be resolved soon. Mitchington, you immediately tell the coroner, who will issue a formal order for Dr. Coates to perform an autopsy. And, \"he added, prominently,\" I'd be surprised if it wasn't poisonous as I say! \""
+  },
+  "29": {
+   "sim": 0.886,
+   "chrf": 49.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"If so,\" said Mitchington with a worried nod, \"if it is indeed so, I know what I am going to think!\" This! \"he continued, pointing to the dead man,\" this - a continuation of the other affair. There was something in what the poor man said - he knew something against someone, and that person had to hear it - and he was silenced. But, Lord and Doctor, how could this have happened?"
+  },
+  "30": {
+   "sim": 0.864,
+   "chrf": 54.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I can see how this could have happened, quite easily,\" Price said. \"It is clear that this man has been working here since morning, all by himself. He has certainly brought his dinner with him. He would keep his basket and bottle somewhere while he worked. What could be easier than for someone to come through these trees and bushes and put deadly poison in that bottle while the man's back is turned or while he is working in a corner? Nothing!"
+  },
+  "31": {
+   "sim": 0.939,
+   "chrf": 53.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Well,\" said Mitchington, \"if so, it proves something else - in my opinion.\""
+  },
+  "32": {
+   "sim": 0.556,
+   "chrf": 36.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What!\" asked Price."
+  },
+  "33": {
+   "sim": 0.835,
+   "chrf": 33.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"The person who did it must have known about the poison!\" replied Mitchington. \"It is unlikely that anyone but you and the chemists knew about the poison. This is a black money business!"
+  },
+  "34": {
+   "sim": 0.753,
+   "chrf": 51.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Price nodded quietly. He waited for Dr. Coates, the town's leading physician, to arrive. When he arrived, he carefully described what he had found. After the police took the body away, they took Mitchinton to the police station and found Collishaw's dinnerware and tin bottle locked up in the safe. He then went home for lunch. He was thinking about this strange phenomenon. The inspector was undoubtedly right when he said that Kolisha could have been murdered because someone wanted to silence him. But who could that person be? Price's thoughts immediately turned to Ransford. Ransford had heard everything that Mitchinton had said in the room. Price was eating lunch in the room. Ransford? Could Ransford have sensed any danger in Collishaw's knowledge, and..."
+  },
+  "35": {
+   "sim": 0.933,
+   "chrf": 60.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "At this point, he was interrupted by Mitchington, who had hurriedly arrived with a frightened face."
+  },
+  "36": {
+   "sim": 0.619,
+   "chrf": 41.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I mean, I mean!\" he whispered as Price's landlord closed the door. \"It's a good business! I heard something - something I couldn't believe - but it was true. I went to tell Kolisha's family what had happened. And - I am shocked by that - but it is true - it is!"
+  },
+  "37": {
+   "sim": 0.495,
+   "chrf": 26.5,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What's the matter?\" asked Price. What is truth?",
+   "old_ta": "\"என்ன விஷயம்?\" என்று பிரைஸ் கேட்டார். \"உண்மையாக என்ன இருக்கிறது?\"",
+   "old_sim": 0.44,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "38": {
+   "sim": 0.883,
+   "chrf": 63.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Mitchington leaned closer on the table."
+  },
+  "39": {
+   "sim": 0.93,
+   "chrf": 53.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Dr. Ransford was brought to Collishaw's cottage at six o'clock this morning!\" he said. \"Collishaw's wife seems to have been unwell for some time and Dr. Ransford has been attending to her from time to time. He had a seizure this morning - early in the morning - and was summoned to Ransford. He was there for a while - and I heard some strange things."
+  },
+  "40": {
+   "sim": 0.453,
+   "chrf": 24.7,
+   "ratio": 1.07,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What kind of weird stuff?\" asked Price. \"Don't be afraid to speak up! - No one else asked but me. \""
+  },
+  "41": {
+   "sim": 0.769,
+   "chrf": 48.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Well, on the surface, doubtful things,\" continued Mitchington, who was obviously very upset. \"When you hear about them, you agree. My next door neighbour, Mrs. The information was received through bats. Mrs. Bates says that Ransford - Mrs. Brought by Bates'eldest son - who was preparing dinner for Colishaw to take to his work when Colishaw arrived home - \""
+  },
+  "42": {
+   "sim": 0.554,
+   "chrf": 51.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What reason did Mrs. Bates have to tell you that?\" interrupted Price."
+  },
+  "43": {
+   "sim": 0.935,
+   "chrf": 56.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh, well, to tell you the truth,\" replied Mitchington, \"I asked her a few questions about what happened while Ransford was at home.\" \"Once I found out he was there, I naturally wanted to know everything as much as I could.\""
+  },
+  "44": {
+   "sim": 0.502,
+   "chrf": 23.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Okay?\" asked Price."
+  },
+  "45": {
+   "sim": 0.854,
+   "chrf": 48.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Collishaw, I mean, he had a stove on so he could take his food to work,\" continued Mitchington. \"Mrs. Bates had some work to do at home. Ransford went upstairs to the Colishaw house. He came downstairs and said he would stay a while. Kolisha went to talk to his friend Ponti before he left. Then Ransford Mrs. He asked Bates something - I forgot what - and she had a little something that Kolisha didn't have at home, and he went to the next house to get it. So - you understand? - Ransford was alone, with a tin bottle at the Collishaw house!"
+  },
+  "46": {
+   "sim": 0.64,
+   "chrf": 44.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Price, who was listening intently, continued to stare at the inspector."
+  },
+  "47": {
+   "sim": 0.955,
+   "chrf": 53.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"You already suspect Ransford!\" he said."
+  },
+  "48": {
+   "sim": 0.745,
+   "chrf": 64.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mitchington nodded his head."
+  },
+  "49": {
+   "sim": 0.854,
+   "chrf": 48.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"How will it be?\" he replied, almost pleading. \"I'm telling you! How will it be? Without a doubt this man has been poisoned - I am sure. And - there were those rumours - it was pointless to deny that they were centred in Ransford. Ransford got that chance this morning!"
+  },
+  "50": {
+   "sim": 0.887,
+   "chrf": 40.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Price half-jokingly said, \"It is not fair to argue that Ransford deliberately took poisoned medicine to bottle Collishaw's tin!\" \"That's not possible, Mitchington.\""
+  },
+  "51": {
+   "sim": 0.732,
+   "chrf": 42.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Mitchington extended his arms."
+  },
+  "52": {
+   "sim": 0.777,
+   "chrf": 33.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Well, here it is!\" he said. \"As I say, its dubious origins cannot be denied. If I am sure that the rumor that Colishaw said it fell on Ransford's ears, why - \""
+  },
+  "53": {
+   "sim": 0.542,
+   "chrf": 50.3,
+   "ratio": 1.4,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What is being done about that autopsy?\" asked Price."
+  },
+  "54": {
+   "sim": 0.976,
+   "chrf": 77.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Dr. Coates and Dr. Everest are going to do it this afternoon,\" replied Mitchington. The coroner went to them as soon as I said so."
+  },
+  "55": {
+   "sim": 0.72,
+   "chrf": 46.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"They'll have to call a specialist from London,\" Price said. \"However, you cannot do anything for sure until the result is known. Don't tell anyone. I'll come by your place and ask if Coates can say anything concrete."
+  },
+  "56": {
+   "sim": 0.753,
+   "chrf": 60.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Once Mitchington was out, Price spent the rest of the afternoon brainstorming, speculating, and devising plots. If Ransford had actually eliminated this man, who knew something, it would be certain that Ransford was the one who killed Brayden."
+  },
+  "57": {
+   "sim": 0.857,
+   "chrf": 62.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He went to the police station at five o'clock. Mitchington took him alone."
+  },
+  "58": {
+   "sim": 0.967,
+   "chrf": 76.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Coates says there is no doubt about it!\" he whispered. \"Poison! Hydrocyanic acid!"
+  }
+ }
+}
