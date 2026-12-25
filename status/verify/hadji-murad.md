@@ -172,7 +172,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Oh, oh, it was a breakthrough by Metternich, which made us uncomfortable..."
 
-### அத்தியாயம் 20, பத்தி 61 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
+### அத்தியாயம் 21, பத்தி 61 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
 
 **English:** “How did you find that out?”
 
@@ -180,7 +180,7 @@
 
 **தமிழ் சொல்வது (back-translation):** How did you know?
 
-### அத்தியாயம் 24, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 25, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “Why? Are your people having a spree on their own?”
 
@@ -188,7 +188,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Why? Do your people drink and stare at themselves?
 
-### அத்தியாயம் 24, பத்தி 39 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 25, பத்தி 39 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “But however did it all happen?”
 
@@ -196,7 +196,7 @@
 
 **தமிழ் சொல்வது (back-translation):** But how did this happen?
 
-### அத்தியாயம் 24, பத்தி 55 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+### அத்தியாயம் 25, பத்தி 55 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “You’re all cutthroats!⁠ ⁠… I hate it! You’re cutthroats, really,” and she got up.
 

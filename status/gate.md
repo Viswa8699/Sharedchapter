@@ -1,5 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-25
+- ✅ **அடங்காத டார்சன்** (tarzan-the-untamed) published: 1588 paragraphs, 4 still suspect
+- ✅ **டார்சனின் காட்டுக் கதைகள்** (jungle-tales-of-tarzan) published: 1030 paragraphs, 7 still suspect
+- ✅ **எல்லையோர வீடு** (the-house-on-the-borderland) published: 712 paragraphs, 5 still suspect
+- ✅ **தட்டையுலகம்** (flatland) published: 412 paragraphs, 3 still suspect
+- ✅ **நலமாக வாழும் அறிவியல்** (the-science-of-being-well) published: 251 paragraphs, 3 still suspect
+
 ## 2026-12-24
 - ✅ **மூன்று போர்வீரர்கள்** (the-three-musketeers) published: 8124 paragraphs, 130 still suspect
 - ✅ **வேக்ஃபீல்டின் பாதிரியார்** (the-vicar-of-wakefield) published: 405 paragraphs, 6 still suspect

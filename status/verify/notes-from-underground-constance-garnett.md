@@ -36,7 +36,7 @@
 
 **தமிழ் சொல்வது (back-translation):** And, what is worse, the root cause of everything is that it was all in accordance with the natural basic laws of intense feeling and inertia which was the direct result of those laws. As a result, one was not only unable to change, but also unable to do anything. Thus, as a result of intense feeling, it is not the reason why one is a rascal; it may have been a comfort to the rascal once he realized that he is in fact a rascal. Enough. I said a lot of stupid things, but what did I explain? How do you explain the experience? But I'll explain it to you. I'll get to the bottom of it! That's why I've taken my pen...
 
-### அத்தியாயம் 11, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
+### அத்தியாயம் 15, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
 
 **English:** “And the remuneration?”
 
@@ -44,7 +44,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Salary?
 
-### அத்தியாயம் 11, பத்தி 36 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.20)
+### அத்தியாயம் 15, பத்தி 36 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.20)
 
 **English:** “Don’t disturb yourself, that would be quite out of place here.”
 
@@ -52,7 +52,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Dont bother yourself, it will be irrelevant here.
 
-### அத்தியாயம் 12, பத்தி 2 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
+### அத்தியாயம் 16, பத்தி 2 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
 
 **English:** “You are a scoundrel,” a thought flashed through my mind, “if you laugh at this now.”
 
@@ -60,7 +60,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "You're a rascal," I thought, "if you'll laugh at this now."
 
-### அத்தியாயம் 12, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
+### அத்தியாயம் 16, பத்தி 7 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
 
 **English:** We set off. There was a perfect whirl in my head.
 
@@ -68,7 +68,7 @@
 
 **தமிழ் சொல்வது (back-translation):** We left. I had a perfect cycle in my head.
 
-### அத்தியாயம் 13, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 17, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “Nasty, in what way?”
 
@@ -76,7 +76,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Bad, in what way?
 
-### அத்தியாயம் 13, பத்தி 118 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
+### அத்தியாயம் 17, பத்தி 118 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** That remark sent a pang to my heart. It was not what I was expecting.
 
@@ -84,7 +84,7 @@
 
 **தமிழ் சொல்வது (back-translation):** The comment made me cringe. And it wasn't what I was expecting.
 
-### அத்தியாயம் 15, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 19, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** And it went off all right; all this was uttered very easily, unconstrainedly and complacently.
 
@@ -92,7 +92,7 @@
 
 **தமிழ் சொல்வது (back-translation):** It was all done right; it was all spoken with great ease, without interruption, and with contentment.
 
-### அத்தியாயம் 15, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
+### அத்தியாயம் 19, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** But at this point I stopped short, and in great confusion, indeed.
 
@@ -100,7 +100,7 @@
 
 **தமிழ் சொல்வது (back-translation):** But at this point I suddenly stopped and was really in a big mess.
 
-### அத்தியாயம் 15, பத்தி 34 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
+### அத்தியாயம் 19, பத்தி 34 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
 
 **English:** “It shall be so,” I said, “I give you my word of honour, it shall be!”
 

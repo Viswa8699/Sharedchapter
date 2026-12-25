@@ -44,7 +44,7 @@
 
 சோதித்த பத்திகள் 1344, சந்தேகம் 66, bot தானே சரிசெய்தது 32, இன்னும் சந்தேகம் 40.
 
-### அத்தியாயம் 2, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
+### அத்தியாயம் 3, பத்தி 20 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
 
 **English:** “Then is thy grand-dam not over kind to thee, I take it?”
 
@@ -52,7 +52,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "So your grandfather was not kind to you, was he?"
 
-### அத்தியாயம் 2, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.27)
+### அத்தியாயம் 3, பத்தி 22 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.27)
 
 **English:** “Doth she mistreat thee?”
 
@@ -60,7 +60,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Does she treat you badly?
 
-### அத்தியாயம் 2, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
+### அத்தியாயம் 3, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** “It is a quaint and marvellous thought! Thy pardon, I had not meant to laugh. But thy good Nan and thy Bet shall have raiment and lackeys enow, and that soon, too: my cofferer shall look to it. No, thank me not; ’tis nothing. Thou speakest well; thou hast an easy grace in it. Art learned?”
 
@@ -68,7 +68,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "It's a strange and wonderful thought!" Sorry, I didn't mean to laugh. But your good grandmother and your son will now get clothes and servants, and that too soon: my cashier will take care of it. No, thank you, it's nothing. You speak well; there is an easy beauty in it. Have you learned art?
 
-### அத்தியாயம் 2, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 3, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “We lads of Offal Court do strive against each other with the cudgel, like to the fashion of the ’prentices, sometimes.”
 
@@ -76,7 +76,7 @@
 
 **தமிழ் சொல்வது (back-translation):** We in the Off-court sometimes fight each other with sticks, as do the trainees.
 
-### அத்தியாயம் 2, பத்தி 61 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
+### அத்தியாயம் 3, பத்தி 61 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
 
 **English:** “What dost thou make of this?”
 
@@ -84,7 +84,7 @@
 
 **தமிழ் சொல்வது (back-translation):** What do you think of this?
 
-### அத்தியாயம் 2, பத்தி 72 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
+### அத்தியாயம் 3, பத்தி 72 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
 
 **English:** The soldier brought his halberd to a present-arms and said mockingly⁠—
 
@@ -92,7 +92,7 @@
 
 **தமிழ் சொல்வது (back-translation):** The player put down his spear and said sarcastically -
 
-### அத்தியாயம் 3, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+### அத்தியாயம் 4, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “Take thou that, till the morrow come and I build thee a gibbet!”
 
@@ -100,7 +100,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Take it until tomorrow, and I'll set you a gallows!"
 
-### அத்தியாயம் 4, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 5, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “It jumpeth with my own conviction, sire, that thou hast divined aright.”
 
@@ -108,7 +108,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Sir, I am sure, according to my own conviction, that you have guessed correctly."
 
-### அத்தியாயம் 4, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
+### அத்தியாயம் 5, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.34)
 
 **English:** “Now mark ye all: we will try him further.”
 
@@ -116,7 +116,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Now listen up, everyone: We're going to investigate him further.
 
-### அத்தியாயம் 4, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 5, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “I have no knowledge of this tongue, so please your majesty.”
 
@@ -124,7 +124,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "I don't know anything about this language, please do as you please."
 
-### அத்தியாயம் 5, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
+### அத்தியாயம் 6, பத்தி 44 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
 
 **English:** “Plainly, what dost thou think?”
 
@@ -132,7 +132,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Clearly, what do you think?
 
-### அத்தியாயம் 9, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 10, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “Tarry! There’s fine mummeries here. Mar them not till thou’st enjoyed them: then let thy hand be heavy as thou wilt. Stand forth, lad. Now say thy foolery again, an thou’st not forgot it. Name thy name. Who art thou?”
 
@@ -140,7 +140,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Stop! There are good jokes here. Remember them until you enjoy them: then let your hand be as heavy as you want. Come out, boy. Now repeat your stupidity, if you haven't forgotten it. Say your name. Who are you?
 
-### அத்தியாயம் 9, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 10, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
 **English:** “Know’st thou who it was thou laid thy cudgel on?”
 
@@ -148,7 +148,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Do you know who you put your stick towards?"
 
-### அத்தியாயம் 9, பத்தி 50 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
+### அத்தியாயம் 10, பத்தி 50 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** “God-a-mercy!” exclaimed Canty. He roused his family, and hoarsely commanded, “Up with ye all and fly⁠—or bide where ye are and perish!”
 
@@ -156,7 +156,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Oh my God!" cried Candy. He woke his family and ordered them in a hoarse voice, "Everyone, get up and fly away - or perish from where you are!"
 
-### அத்தியாயம் 11, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 12, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “Not too fast, friend. Thou art needlessly rough, methinks. What is the lad to thee?”
 
@@ -164,7 +164,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Don't go too fast, my friend. I think you're being unnecessarily rude. What happened to you, boy?
 
-### அத்தியாயம் 11, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 12, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “Boldly said, and I believe thee, whether thy small headpiece be sound or cracked, my boy. But whether this scurvy ruffian be thy father or no, ’tis all one, he shall not have thee to beat thee and abuse, according to his threat, so thou prefer to bide with me.”
 
@@ -172,7 +172,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "You're right, I believe it, my son, whether your helmet is right or broken. "It doesn't matter if this bad guy is your father or not, he won't beat you up, so you want to be with me."
 
-### அத்தியாயம் 11, பத்தி 29 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
+### அத்தியாயம் 12, பத்தி 29 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
 
 **English:** “What’s amiss?”
 
@@ -180,7 +180,7 @@
 
 **தமிழ் சொல்வது (back-translation):** What's the problem?
 
-### அத்தியாயம் 12, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
+### அத்தியாயம் 13, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
 
 **English:** “Collect thy scattered wits⁠—bethink thee⁠—take time, man.”
 
@@ -188,7 +188,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Gather your scattered knowledge - think about yourself - and take your time, man.
 
-### அத்தியாயம் 13, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.21)
+### அத்தியாயம் 14, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.21)
 
 **English:** “Wilt deign to deliver thy commands?”
 
@@ -196,7 +196,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Are you selling to fulfill your orders?
 
-### அத்தியாயம் 13, பத்தி 38 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 14, பத்தி 38 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “Rise, lad. Who art thou. What wouldst have?”
 
@@ -204,7 +204,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Get up, young man. Who you are What do you want?
 
-### அத்தியாயம் 13, பத்தி 41 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
+### அத்தியாயம் 14, பத்தி 41 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
 
 **English:** “My whipping-boy?”
 
@@ -212,7 +212,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Is he the boy who buys my feet?
 
-### அத்தியாயம் 13, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
+### அத்தியாயம் 14, பத்தி 46 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** “ ’Tis strange how my memory doth wanton with me these days,” said Tom. “But mind it not⁠—I mend apace⁠—a little clue doth often serve to bring me back again the things and names which had escaped me. (And not they, only, forsooth, but e’en such as I ne’er heard before⁠—as this lad shall see.) Give thy business speech.”
 
@@ -220,7 +220,7 @@
 
 **தமிழ் சொல்வது (back-translation):** It's strange how my memory has been chasing me lately, said Tom. "But don't worry - I'll be fine soon enough - even a little clue will help me recall things and names I've missed. (Not only those, but things I've never heard of before - like this young man watching) Do your job.
 
-### அத்தியாயம் 14, பத்தி 54 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+### அத்தியாயம் 15, பத்தி 54 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “If thou canst say aught in thy behalf, speak.”
 
@@ -228,7 +228,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "If you can say anything for yourself, say it."
 
-### அத்தியாயம் 14, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 15, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** Another blush followed this unregal outburst, and he covered his indecorum as well as he could by adding⁠—
 
@@ -236,7 +236,7 @@
 
 **தமிழ் சொல்வது (back-translation):** This outburst of statelessness was followed by another of redness, and he hid his immorality as best he could -
 
-### அத்தியாயம் 14, பத்தி 60 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
+### அத்தியாயம் 15, பத்தி 60 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** “It enrageth me that a man should be hanged upon such idle, harebrained evidence!”
 
@@ -244,7 +244,7 @@
 
 **தமிழ் சொல்வது (back-translation):** To execute someone on such a stupid testimony, it's not something that comes to my mind.
 
-### அத்தியாயம் 14, பத்தி 75 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
+### அத்தியாயம் 15, பத்தி 75 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.29)
 
 **English:** “Have these confessed?”
 
@@ -252,7 +252,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Did they agree?
 
-### அத்தியாயம் 16, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
+### அத்தியாயம் 17, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.43)
 
 **English:** “Who art thou? What is thy business here?”
 
@@ -260,7 +260,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Who're you? What is the work here?
 
-### அத்தியாயம் 16, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
+### அத்தியாயம் 17, பத்தி 57 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
 
 **English:** A tinker shrieked out a suggestion⁠—
 
@@ -268,7 +268,7 @@
 
 **தமிழ் சொல்வது (back-translation):** A repair worker mooted an idea -
 
-### அத்தியாயம் 16, பத்தி 62 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
+### அத்தியாயம் 17, பத்தி 62 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
 
 **English:** “Robe him!”
 
@@ -276,7 +276,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Hit him with a stick!
 
-### அத்தியாயம் 17, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.12)
+### அத்தியாயம் 18, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.12)
 
 **English:** “What dost thou mean?”
 
@@ -284,7 +284,7 @@
 
 **தமிழ் சொல்வது (back-translation):** What are you saying?
 
-### அத்தியாயம் 17, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 18, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “Come, play not thy merry game of madman so far, mate; use it for thy amusement, not thy hurt. An’ I tell him this, he will scorch thee finely for it.”
 
@@ -292,7 +292,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Come on, don't play your crazy game, buddy; use it for your fun, not for your hurt. If I tell him this, he will shoot you. "
 
-### அத்தியாயம் 19, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.25)
+### அத்தியாயம் 20, பத்தி 8 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.25)
 
 **English:** “Who art thou?”
 
@@ -300,7 +300,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Who are you?
 
-### அத்தியாயம் 19, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
+### அத்தியாயம் 20, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.23)
 
 **English:** “I am an archangel!”
 
@@ -308,7 +308,7 @@
 
 **தமிழ் சொல்வது (back-translation):** I am the High Commissioner!
 
-### அத்தியாயம் 21, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
+### அத்தியாயம் 22, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
 
 **English:** “Unhand me, thou foolish creature; it was not I that bereaved thee of thy paltry goods.”
 
@@ -316,7 +316,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Leave me, you ignorant creature; I have not taken away your little possessions."
 
-### அத்தியாயம் 23, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 24, பத்தி 14 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “Nought else, good sir⁠—I tell thee ’twas but a jest.”
 
@@ -324,7 +324,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Nothing else, good sir - I tell you it's a joke."
 
-### அத்தியாயம் 23, பத்தி 21 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 24, பத்தி 21 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “This jest of thine hath a name, in law⁠—wot you what it is?”
 
@@ -332,7 +332,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Legally, this joke of yours has a name, and you know what it is?"
 
-### அத்தியாயம் 24, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
+### அத்தியாயம் 25, பத்தி 18 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.30)
 
 **English:** “And whom dost thou imagine thyself to be?”
 
@@ -340,7 +340,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Who do you think you are?
 
-### அத்தியாயம் 26, பத்தி 40 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
+### அத்தியாயம் 27, பத்தி 40 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.31)
 
 **English:** “And prithee who made him so?”
 
@@ -348,7 +348,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Who changed him like this?
 
-### அத்தியாயம் 30, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
+### அத்தியாயம் 31, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.49)
 
 **English:** “Largess, largess!” The cry fell upon an unheeding ear.
 
@@ -356,7 +356,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "More, more!" cried a voice, falling on an unguarded ear.
 
-### அத்தியாயம் 31, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
+### அத்தியாயம் 32, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** The Lord Protector reflected a moment or two in perplexity, then he said, with grave respectfulness⁠—
 

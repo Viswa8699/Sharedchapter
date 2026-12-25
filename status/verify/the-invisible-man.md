@@ -55,7 +55,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Hal, you do your job, I do mine," said Mrs. Hal.
 
-### அத்தியாயம் 8, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
+### அத்தியாயம் 9, பத்தி 17 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.36)
 
 **English:** “Peewit,” said a peewit, very remote.
 
@@ -63,7 +63,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Beavit," said one of the beavits, who was far away.
 
-### அத்தியாயம் 8, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 9, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “I’m-off-my-blooming-chump,” said Mr. Marvel. “It’s no good. It’s fretting about them blarsted boots. I’m off my blessed blooming chump. Or it’s spirits.”
 
@@ -71,7 +71,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "I have given up my foolishness," said Mr. Marlowe said. "This is not right. She worries about those crazy boots. I've let go of my stupidity. Or it is spirits.
 
-### அத்தியாயம் 8, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
+### அத்தியாயம் 9, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
 **English:** “But where are yer?”
 
@@ -79,7 +79,7 @@
 
 **தமிழ் சொல்வது (back-translation):** But where are you?
 
-### அத்தியாயம் 8, பத்தி 54 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
+### அத்தியாயம் 9, பத்தி 54 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.33)
 
 **English:** “You’re quite right, and it’s not quite assimilated into the system.”
 
@@ -87,7 +87,7 @@
 
 **தமிழ் சொல்வது (back-translation):** You are absolutely right, it is not yet fully integrated into the system.
 
-### அத்தியாயம் 8, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 9, பத்தி 59 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
 **English:** “I tell you, the whole business fairly beats me,” said Mr. Marvel.
 
@@ -95,7 +95,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "This whole business is making me very tired," said Mr. Marlowe said.
 
-### அத்தியாயம் 10, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 11, பத்தி 6 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** Cuss turned the pages over with a face suddenly disappointed. “I’m⁠—dear me! It’s all cipher, Bunting.”
 
@@ -103,7 +103,7 @@
 
 **தமிழ் சொல்வது (back-translation):** Gus flipped through the pages in disappointment. 'Oh damn! It's all gesture, bunting. "
 
-### அத்தியாயம் 11, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 12, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
 **English:** “Mr. Cuss, I s’pose,” said Hall. “Can you hear⁠—anything?”
 
@@ -111,7 +111,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Mr. Gus, I think, "Hall said. Do you have anything you want?
 
-### அத்தியாயம் 12, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
+### அத்தியாயம் 13, பத்தி 23 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.42)
 
 **English:** “I haven’t the nerve and strength for the sort of thing you want.”
 
@@ -119,7 +119,7 @@
 
 **தமிழ் சொல்வது (back-translation):** I dont have the courage or the strength to do the things you need.
 
-### அத்தியாயம் 12, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 13, பத்தி 31 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “It’s devilish hard,” said Mr. Marvel.
 
@@ -127,7 +127,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "It's very difficult," Mr. Marlowe said.
 
-### அத்தியாயம் 12, பத்தி 32 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
+### அத்தியாயம் 13, பத்தி 32 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
 
 **English:** This was quite ineffectual. He tried another tack.
 
@@ -135,7 +135,7 @@
 
 **தமிழ் சொல்வது (back-translation):** It was very ineffective. He tried another approach.
 
-### அத்தியாயம் 13, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
+### அத்தியாயம் 14, பத்தி 4 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
 
 **English:** “Just seasonable weather for the time of year,” said the mariner, taking no denial.
 
@@ -143,7 +143,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "It's typical weather at this time of year," Malumi said, adding that he did not deny it.
 
-### அத்தியாயம் 13, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
+### அத்தியாயம் 14, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.47)
 
 **English:** “And some extraordinary things out of ’em,” said the mariner.
 
@@ -151,7 +151,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "There are some extraordinary things about them," Malumi said.
 
-### அத்தியாயம் 13, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
+### அத்தியாயம் 14, பத்தி 13 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.52)
 
 **English:** “There’s some extraordinary things in newspapers, for example,” said the mariner.
 
@@ -159,7 +159,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "There are some unusual things in the newspapers, for example," Malumi said.
 
-### அத்தியாயம் 13, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
+### அத்தியாயம் 14, பத்தி 15 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
 **English:** “In this newspaper,” said the mariner.
 
@@ -167,7 +167,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "This is the newspaper," said the malumi.
 
-### அத்தியாயம் 13, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
+### அத்தியாயம் 14, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.48)
 
 **English:** “Iping’s the place he started at,” said the mariner.
 
@@ -175,7 +175,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "He started in Iping," said Malumi.
 
-### அத்தியாயம் 13, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 14, பத்தி 33 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “It’s enough, ain’t it?” said the mariner.
 
@@ -183,7 +183,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "That's enough, isn't it?" said Malumi.
 
-### அத்தியாயம் 13, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 14, பத்தி 35 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “All!” said the mariner. “Why!⁠—ain’t it enough?”
 
@@ -191,7 +191,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Everyone!" said Malumi. "Why! - Isn't that enough?
 
-### அத்தியாயம் 13, பத்தி 37 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 14, பத்தி 37 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “I should think it was enough,” said the mariner. “I should think it was enough.”
 
@@ -199,7 +199,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "I think that's enough," Malumi said. "I think that's enough."
 
-### அத்தியாயம் 13, பத்தி 39 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
+### அத்தியாயம் 14, பத்தி 39 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
 
 **English:** “Ain’t one of a sort enough for you?” asked the mariner. “No, thank heaven, as one might say, he didn’t.”
 
@@ -207,7 +207,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Isn't one enough for you?" asked Malumi. "No, thank God, he didn't come."
 
-### அத்தியாயம் 13, பத்தி 41 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
+### அத்தியாயம் 14, பத்தி 41 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.44)
 
 **English:** “He’s got a tremenjous advantage, certainly,” said Mr. Marvel. “And⁠—well⁠ ⁠…”
 
@@ -215,7 +215,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "He certainly has a great advantage," said Mr. Marlowe said. "And..."
 
-### அத்தியாயம் 13, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
+### அத்தியாயம் 14, பத்தி 42 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
 
 **English:** “You’re right,” said the mariner. “He has.”
 
@@ -223,7 +223,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "You're right," Malumi said. "He's right."
 
-### அத்தியாயம் 13, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
+### அத்தியாயம் 14, பத்தி 47 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
 **English:** “Indeed!” said the mariner. “And may I ask⁠—”
 
@@ -231,7 +231,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Of course!" said Malumi. "And can I ask you?
 
-### அத்தியாயம் 13, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
+### அத்தியாயம் 14, பத்தி 49 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.35)
 
 **English:** “Indeed!” said the mariner.
 
@@ -239,7 +239,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "Of course!" said Malumi.
 
-### அத்தியாயம் 13, பத்தி 53 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.27)
+### அத்தியாயம் 14, பத்தி 53 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.27)
 
 **English:** “But it’s in the paper,” said the mariner.
 
@@ -247,7 +247,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "But it's in the press," Malumi said.
 
-### அத்தியாயம் 13, பத்தி 64 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
+### அத்தியாயம் 14, பத்தி 64 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.46)
 
 **English:** “Silly devil!” said the mariner, legs wide apart, elbows akimbo, watching the receding figure. “I’ll show you, you silly ass⁠—hoaxing me! It’s here⁠—on the paper!”
 
@@ -255,7 +255,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "What a stupid devil!" said Malumi, looking at the figure that was retreating with its legs wide apart and hands raised. "I'll show you, you idiot! You're cheating on me! Look at the paper!
 
-### அத்தியாயம் 17, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
+### அத்தியாயம் 18, பத்தி 30 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.51)
 
 **English:** “For instance, would it be a breach of faith if⁠—? No.”
 
@@ -263,7 +263,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "For example, would that be treachery? No. "
 
-### அத்தியாயம் 18, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
+### அத்தியாயம் 19, பத்தி 5 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.39)
 
 **English:** “You’re rather liable to that sort of thing.”
 
@@ -271,7 +271,7 @@
 
 **தமிழ் சொல்வது (back-translation):** You will be exposed to such things.
 
-### அத்தியாயம் 22, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
+### அத்தியாயம் 23, பத்தி 43 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.40)
 
 **English:** “What happened when you went out into the strand?”
 
@@ -279,7 +279,7 @@
 
 **தமிழ் சொல்வது (back-translation):** What happened when you went to the beach?
 
-### அத்தியாயம் 23, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
+### அத்தியாயம் 24, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
 
 **English:** “But that hangs up your plans a little.”
 

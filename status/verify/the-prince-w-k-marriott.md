@@ -37,7 +37,7 @@
 
 சோதித்த பத்திகள் 205, சந்தேகம் 1, bot தானே சரிசெய்தது 0, இன்னும் சந்தேகம் 1.
 
-### அத்தியாயம் 26, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
+### அத்தியாயம் 27, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
 
 **English:** Virtu contro al Furore Prendera l’arme, e fia il combatter corto: Che l’antico valore Negli italici cuor non e ancor morto.
 

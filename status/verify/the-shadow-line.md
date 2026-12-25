@@ -94,7 +94,7 @@
 
 **English:** Returning on the poop I approached Gambril. His face, set with hollow shadows in the light, looked awful, finally silenced. I asked him how he felt, but hardly expected an answer. Therefore, I was astonished at his comparative loquacity.
 
-**தமிழ்:** கழிவறைக்குத் திரும்பிய நான் காம்ப்ரைலை அணுகினேன். வெளிச்சத்தில் வெற்று நிழல்களால் அமைந்த அவரது முகம் பயங்கரமாக இருந்தது, இறுதியாக அமைதியானது. அவர் எப்படி உணர்கிறார் என்று கேட்டேன், ஆனால் ஒரு பதிலை எதிர்பார்க்கவில்லை. எனவே, அவரது ஒப்பீட்டுப் பேச்சுத் திறமையைக் கண்டு நான் ஆச்சரியப்பட்டேன்.
+**தமிழ்:** பின்தளத்திற்குத் திரும்பிய நான் காம்ப்ரைலை அணுகினேன். வெளிச்சத்தில் வெற்று நிழல்களால் அமைந்த அவரது முகம் பயங்கரமாக இருந்தது, இறுதியாக அமைதியானது. அவர் எப்படி உணர்கிறார் என்று கேட்டேன், ஆனால் ஒரு பதிலை எதிர்பார்க்கவில்லை. எனவே, அவரது ஒப்பீட்டுப் பேச்சுத் திறமையைக் கண்டு நான் ஆச்சரியப்பட்டேன்.
 
 **தமிழ் சொல்வது (back-translation):** Returning to the restroom, I approached the compressor. His face, blank shadows in the light, was terrifying, and finally became calm. I asked how he was feeling, but didn't expect an answer. So, I was surprised by his comparative oratorical skills.
 

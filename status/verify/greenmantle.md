@@ -20,7 +20,7 @@
 | chapter 12 | Four Missionaries See Light in Their Mission | நான்கு மிஷனரிகள் தங்கள் பணியில் ஒளியைக் காண்கிறார்கள் | Four missionaries find light in their mission | 0.97 |
 | chapter 13 | I Move in Good Society | நல்ல சமுதாயத்தில் நான் வாழ்கிறேன் | I live in a good community. | 0.61 |
 | chapter 14 | The Lady of the Mantilla | மண்டிலா பெண்மணி | Mandila Woman | 0.71 |
-| chapter 15 | An Embarrassed Toilet | சங்கடமான கழிவறை | uncomfortable toilet | 0.77 |
+| chapter 15 | An Embarrassed Toilet | சங்கடமான உடை அலங்காரம் | uncomfortable toilet | 0.77 |
 | chapter 16 | The Battered Caravanserai | அடிபட்டுக் கிடக்கும் சத்திரக்காரர் | The underdog | 0.21 ⚠️ |
 | chapter 17 | Trouble by the Waters of Babylon | பாபிலோனின் நீர்ப் பிரச்னை | The Water Problem of Babylon | 0.71 |
 | chapter 18 | Sparrows on the Housetops | வீட்டு கூரையில் குருவிகள் | Sparrows on the roof of the house | 0.90 |

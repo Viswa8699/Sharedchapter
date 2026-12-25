@@ -103,7 +103,7 @@
 
 **தமிழ் சொல்வது (back-translation):** "No, no!" said the king. "She runs very fast with a lot of fear. You can try to catch a Bandersnatch! But if you wish, I will write a note about her - she is a dear good creature, "he said to himself slowly as he opened his note book. "Do you write the word" "creator" "with a double e?"
 
-### அத்தியாயம் 11, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
+### அத்தியாயம் 12, பத்தி 11 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.38)
 
 **English:** Which do you think it was?
 
