@@ -121,9 +121,15 @@ def gutenberg_parts():
             t = clean(re.sub(r"<br\s*/?>|</span>", " ", m.group(1)))
             t = re.sub(r"^p\. ?[0-9ivxlc]+\s*(?=[A-Z])", "", t)
             t = re.sub(r"(?i)^chapter\s+[0-9ivxlc]+\b\s*[.:—–-]*\s*(?=\S)", "", t).strip(); t = re.sub(r"\s+([.,])", r"\1", t).rstrip(".")      # "CHAPTER I. START IN LIFE" -> "START IN LIFE"
-            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|bibliography|preface|introduction|foreword|transcriber.s notes?:?)\.?", t):
+            t = re.sub(r"\s*ToC$", "", t)
+            rest = b[m.end():end]
+            if re.fullmatch(r"(?i)(chapter\s+)?[0-9ivxlc]+", t):      # a bare number: the real title is the next small heading
+                n2 = re.match(r'(?:\s|<br\s*/?>|</?div[^>]*>|<a [^>]*>\s*</a>)*<(h[2-6]|p)\b([^>]*)>(.*?)</\1>', rest, re.S)
+                if n2 and (n2.group(1) != "p" or "center" in n2.group(2)) and 0 < len(clean(n2.group(3))) < 120:
+                    t, rest = clean(re.sub(r"<br\s*/?>", " ", n2.group(3))).rstrip("."), rest[n2.end():]
+            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|bibliography|preface|(editor.s |translator.s )?preface|introduction|introductory note|introduction and analysis|persons of the dialogue|notes and references|publisher.s note|list of illustrations|foreword|transcriber.s notes?:?)\.?", t):
                 continue
-            out.append((t, b[m.end():end]))
+            out.append((t, rest))
         return out
 
     def words(h):
