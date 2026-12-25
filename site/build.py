@@ -3,7 +3,7 @@ import glob, html, json, os, re, shutil, datetime
 import hashlib as _hl
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from extras import SW, make_epub
+from extras import SW
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
@@ -273,7 +273,7 @@ def build():
 <p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
 <h1>{e(b['title_ta'])}</h1><a class="stars" id="rating" href="#reviews" hidden></a><p class="by">{e(b['author_ta'])}{f" · <i>{e(b['title_en'])}</i>" if b['title_en'] else " · தமிழ் மூல நூல்"}</p>
 <p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div>
-<div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{BASE}{bpath}{b['slug']}.epub" download>📘 EPUB (Kindle / Play Books)</a></div></div></div>
+<div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{REPO}/releases/download/epubs/{b['slug']}.epub" rel="nofollow">📘 EPUB (Kindle / Play Books)</a></div></div></div>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{(" – இலவசப் பகிர்வு அனுமதியுடன், நன்றி" if "Madurai" in source_name(b) else " (CC BY-SA)") if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
@@ -329,15 +329,13 @@ def build():
     lbody = ('<h1>என் நூலகம்</h1>'
              '<div id="mylib" class="mylib"></div>')
     open(os.path.join(OUT, "library", "index.html"), "w", encoding="utf-8").write(page("என் நூலகம் – Shared Chapter", "நீங்கள் படிக்கும் நூல்கள்.", "/library/", shell(lbody, "lib")))
-    # installable app + offline reading + EPUB downloads
+    # installable app + offline reading (EPUBs: site/epubs.py puts them in the "epubs" release)
     json.dump({"name": "Shared Chapter – தமிழ் நூல்கள்", "short_name": "Shared Chapter", "lang": "ta", "start_url": BASE + "/", "scope": BASE + "/",
                "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "background_color": "#05080f", "theme_color": "#0a0f1c",
                "icons": [{"src": BASE + "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
                          {"src": BASE + "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
               open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
     open(os.path.join(OUT, "sw.js"), "w").write(SW.replace("__V__", ASSET_V))
-    for b in books:
-        make_epub(b, os.path.join(OUT, "books", b["slug"], b["slug"] + ".epub"), ROOT, SITE_URL)
 
     # privacy policy (needed for Google sign-in)
     os.makedirs(os.path.join(OUT, "privacy"), exist_ok=True)
