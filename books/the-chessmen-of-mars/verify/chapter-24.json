@@ -1,0 +1,205 @@
+{
+ "chapter": 24,
+ "paras": 26,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.21,
+ "mean_sim": 0.73,
+ "paras_detail": {
+  "1": {
+   "sim": 0.665,
+   "chrf": 57.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "If people who are interested in such things, want to try the game, I give the rules of the game of Jetton, which John Carter gave me. The game can be played just as well as the game of mars, by writing the names and moves of various cards on pieces of paper and pasting them onto ordinary chess cards."
+  },
+  "2": {
+   "sim": 0.95,
+   "chrf": 69.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Board: A square board with one hundred alternating black and orange squares."
+  },
+  "3": {
+   "sim": 0.711,
+   "chrf": 59.9,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Paws: From left to right of each player, in the first row of the row that stands on the board."
+  },
+  "4": {
+   "sim": 0.942,
+   "chrf": 79.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Warrior: Two feathers; two straight gaps in any direction or combination."
+  },
+  "5": {
+   "sim": 0.81,
+   "chrf": 69.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Patwar: Two feathers; two transverse spaces in any direction or combination."
+  },
+  "6": {
+   "sim": 0.972,
+   "chrf": 88.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Dwar: Three feathers; three spaced straight in any direction or combination."
+  },
+  "7": {
+   "sim": 0.668,
+   "chrf": 63.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Flyer: Three-bladed propeller; three-position diagonal in any direction or combination; and can pass over intermediate pieces."
+  },
+  "8": {
+   "sim": 0.502,
+   "chrf": 48.3,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "Head: Ten-pointed head; three spaces in any direction; may be straight or transverse or compound."
+  },
+  "9": {
+   "sim": 0.672,
+   "chrf": 37.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Princess: A crown with only one jewel; equivalent to chieftainship, but may go beyond the intermediate pods."
+  },
+  "10": {
+   "sim": 0.413,
+   "chrf": 57.1,
+   "ratio": 1.94,
+   "why": [],
+   "back": "Description: See above.",
+   "old_ta": "விமானப் பயணக் குறிப்பு: மேலே பார்க்கவும்.",
+   "old_sim": 0.258,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.869,
+   "chrf": 23.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Dwar: Look up."
+  },
+  "12": {
+   "sim": 0.314,
+   "chrf": 16.7,
+   "ratio": 1.44,
+   "why": [
+    "meaning"
+   ],
+   "back": "Badhwar: Look up."
+  },
+  "13": {
+   "sim": 0.32,
+   "chrf": 9.2,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "Veeran: Look up."
+  },
+  "14": {
+   "sim": 0.809,
+   "chrf": 74.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Second row from left to right:"
+  },
+  "15": {
+   "sim": 0.819,
+   "chrf": 60.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Thot: The warrior on horseback is two-feathered; two spaced, one straight and the other diagonally across in any direction."
+  },
+  "16": {
+   "sim": 0.629,
+   "chrf": 63.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Bantens (eight of them): a feather; a spot, forward, lateral, or diagonal, but not backward."
+  },
+  "17": {
+   "sim": 0.406,
+   "chrf": 13.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Dovat: Look up."
+  },
+  "18": {
+   "sim": 0.948,
+   "chrf": 62.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The game is played by a player with twenty black pieces and his opponent with twenty orange pieces. It is thought to reflect the battle between the black race in the south and the yellow race in the north. On Mars, the board is typically set up so that black cards are played from the south and orange cards are played from the north."
+  },
+  "19": {
+   "sim": 0.751,
+   "chrf": 48.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The game is won when either player places any dice on the same square with the opponent's princess or one player captures the other player."
+  },
+  "20": {
+   "sim": 0.777,
+   "chrf": 50.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The game is drawn when the opponent's head is knocked down by an injury other than the head's or when both sides are three or fewer of equal value and neither side hits five in the next ten moves."
+  },
+  "21": {
+   "sim": 0.872,
+   "chrf": 52.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The princess must not move to the threatened square, and she must not pick up a resistance wound. He has the right to move ten places at any time during the game. This move is called \"escaping.\""
+  },
+  "22": {
+   "sim": 0.926,
+   "chrf": 54.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "No two pieces can be on the same square except for the final move of the game, which is capturing the princess."
+  },
+  "23": {
+   "sim": 0.686,
+   "chrf": 57.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "If a player, while moving in the correct order, places one of his pawns on the square occupied by the opponent's pawn, the opponent's pawn is deemed to have been depleted and is removed from play."
+  },
+  "24": {
+   "sim": 0.751,
+   "chrf": 71.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The moves are explained. Straight moves mean north, south, east, or west; diagonal moves mean northeast, southeast, southwest, or northwest. A dwarf may move three places straight north, or one place north and two places east, or use any similar combination of straight moves, but may not pass the same square twice in one move. This example illustrates compositional moves."
+  },
+  "25": {
+   "sim": 0.949,
+   "chrf": 62.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The first move may be decided by consensus of both players; after the first play the winner of the previous play may make the first move if they wish, or instruct their opponent to make the first move."
+  },
+  "26": {
+   "sim": 0.849,
+   "chrf": 42.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Gambling: Martians gamble in many ways on Jetton. The end of the game shows who owns the main stake; but they set a price for each coin's value and pay the value to the opponent when a player loses each coin."
+  }
+ }
+}

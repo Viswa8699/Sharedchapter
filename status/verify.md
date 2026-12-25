@@ -7,6 +7,7 @@
 | [முப்பத்தொன்பது படிகள்](verify/39-steps.md) | 712 | 49 | 44 | 0 | 0.81 |
 | [813](verify/813.md) | 5120 | 179 | 87 | 105 | 0.80 |
 | [கிறிஸ்துமஸ் கரோல்](verify/a-christmas-carol.md) | 712 | 7 | 3 | 3 | 0.84 |
+| [ஒரு வாக்குமூலம்](verify/a-confession.md) | 215 | 3 | 1 | 2 | 0.85 |
 | [ஆர்தர் மன்னரின் அரசவையில் ஒரு அமெரிக்கன்](verify/a-connecticut-yankee-in-king-arthurs-court.md) | 1900 | 77 | 38 | 47 | 0.78 |
 | [சின்ன இளவரசி](verify/a-little-princess.md) | 1724 | 19 | 8 | 12 | 0.84 |
 | [செவ்வாய் கிரக இளவரசி](verify/a-princess-of-mars.md) | 1031 | 9 | 4 | 6 | 0.80 |
@@ -55,6 +56,7 @@
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
 | [தட்டையுலகம்](verify/flatland.md) | 412 | 15 | 12 | 3 | 0.83 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
+| [நட்பும் முதுமையும்](verify/friendship-and-old-age.md) | 144 | 6 | 3 | 4 | 0.83 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
 | [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 60 | 0.80 |
@@ -144,6 +146,7 @@
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
+| [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 20 | 0.77 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
@@ -171,6 +174,7 @@
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
+| [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
@@ -219,6 +223,7 @@
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
+| [சரதுஷ்டிரன் இவ்வாறு கூறினான்](verify/thus-spake-zarathustra.md) | 3472 | 289 | 134 | 187 | 0.74 |
 | [துவியா, செவ்வாயின் இளவரசி](verify/thuvia-maid-of-mars.md) | 1294 | 69 | 37 | 37 | 0.74 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
@@ -229,4 +234,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 320007 | 8173 | 4028 | 4153 | |
+| **மொத்தம்** | 327036 | 8543 | 4215 | 4375 | |

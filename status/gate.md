@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **சரதுஷ்டிரன் இவ்வாறு கூறினான்** (thus-spake-zarathustra) held back: 187 of 3472 paragraphs still suspect (5.4%); chapter 52: words repeated: எனக்காக ஒரு தெளிவான வானம், பனி தாங்கிய க…
+- ⏸️ **செவ்வாயின் சதுரங்க வீரர்கள்** (the-chessmen-of-mars) held back: chapter 23: words repeated: "என்ன சொல்கிறாய்?" என்று ஹீலியம் தாராவை …
+- ✅ **மந்திர நகரம்** (the-magic-city) published: 1794 paragraphs, 9 still suspect
+- ✅ **நட்பும் முதுமையும்** (friendship-and-old-age) published: 144 paragraphs, 4 still suspect
+- ✅ **ஒரு வாக்குமூலம்** (a-confession) published: 215 paragraphs, 2 still suspect
+
+## 2026-12-25
 - ⏸️ **தந்தை கோரியோ** (father-goriot) held back: chapter 2: words repeated: மிகவும் தீவிரமாக யோசித்த பிறகு, இரண்டு வ…
 - ✅ **பளிங்கு மூடி** (the-crystal-stopper) published: 2878 paragraphs, 43 still suspect
 - ✅ **கடிகாரத்தின் எட்டு அடிகள்** (the-eight-strokes-of-the-clock) published: 2237 paragraphs, 54 still suspect
