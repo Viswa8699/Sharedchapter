@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
 ஏலக்காய் | slug=yelakkaai | title=ஏலக்காய் | author=பூவை எஸ். ஆறுமுகம் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
-வாழ்க்கை நலம் | slug=vaazhkkai-nalam | title=வாழ்க்கை நலம் | author=குன்றக்குடி அடிகளார் | genre=சுய முன்னேற்றம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 நாலடியார் - செய்யுளும் செய்திகளும் | slug=naaladiyaar | title=நாலடியார் | author=ரா. சீனிவாசன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 நமக்கு நாமே உதவி | slug=namakku-naame-udhavi | title=நமக்கு நாமே உதவி | author=எஸ். நவராஜ் செல்லையா | genre=சுய முன்னேற்றம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
