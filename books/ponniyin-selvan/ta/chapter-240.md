@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 240
+chapter: 40
 title_en: ""
 title_ta: "இரும்பு நெஞ்சு இளகியது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/இரும்பு நெஞ்சு இளகியது!"

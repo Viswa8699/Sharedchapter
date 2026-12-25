@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 246
+chapter: 46
 title_en: ""
 title_ta: "மீண்டும் கொள்ளிடக்கரை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மீண்டும் கொள்ளிடக்கரை"

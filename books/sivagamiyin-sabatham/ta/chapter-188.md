@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 188
+chapter: 88
 title_en: ""
 title_ta: "28 - விழாவும் விபரீதமும்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/விழாவும் விபரீதமும்"

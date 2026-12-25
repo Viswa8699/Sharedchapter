@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 120
+chapter: 20
 title_en: ""
 title_ta: "மண்டோதரி புலம்புறு படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/மண்டோதரி புலம்புறு படலம்"

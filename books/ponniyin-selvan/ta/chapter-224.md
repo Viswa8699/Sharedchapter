@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 224
+chapter: 24
 title_en: ""
 title_ta: "உயிர் ஊசலாடியது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/உயிர் ஊசலாடியது!"

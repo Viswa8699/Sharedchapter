@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 112
+chapter: 12
 title_en: ""
 title_ta: "பல ஊர்ப் பிரயாணங்கள்"
 source_page: "என் சரித்திரம்/111 பல ஊர்ப் பிரயாணங்கள்"

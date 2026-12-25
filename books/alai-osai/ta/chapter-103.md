@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 103
+chapter: 3
 title_en: ""
 title_ta: "படிகள் பிழைத்தன!"
 source_page: "அலை ஓசை/பிரளயம்/படிகள் பிழைத்தன!"

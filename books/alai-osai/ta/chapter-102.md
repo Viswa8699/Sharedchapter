@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 102
+chapter: 2
 title_en: ""
 title_ta: "ரமாமணியின் தோல்வி"
 source_page: "அலை ஓசை/பிரளயம்/ரமாமணியின் தோல்வி"

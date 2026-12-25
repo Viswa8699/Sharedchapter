@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 272
+chapter: 72
 title_en: ""
 title_ta: "\"வாளுக்கு வாள்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வாளுக்கு வாள்!"

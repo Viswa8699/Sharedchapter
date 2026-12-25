@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 129
+chapter: 29
 title_en: ""
 title_ta: "நிமித்தக்காரன்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/நிமித்தக்காரன்"

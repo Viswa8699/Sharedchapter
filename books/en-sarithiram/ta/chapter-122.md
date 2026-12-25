@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 122
+chapter: 22
 title_en: ""
 title_ta: "மணிமேகலைப் பதிப்பு ஆரம்பம்"
 source_page: "என் சரித்திரம்/121 மணிமேகலைப் பதிப்பு ஆரம்பம்"

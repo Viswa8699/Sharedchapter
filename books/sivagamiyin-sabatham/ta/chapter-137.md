@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 137
+chapter: 37
 title_en: ""
 title_ta: "34 - இந்தப் பெண் யார்?"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/இந்தப் பெண் யார்?"

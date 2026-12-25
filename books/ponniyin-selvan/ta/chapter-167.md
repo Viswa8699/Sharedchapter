@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 167
+chapter: 67
 title_en: ""
 title_ta: "மனித வேட்டை"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/மனித வேட்டை"

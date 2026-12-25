@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "நன்றி இல் செல்வம்"
 source_page: "திருக்குறள், மூலம்/நன்றி இல் செல்வம்"

@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "குறிப்பு அறிதல்"
 source_page: "திருக்குறள், மூலம்/குறிப்பு அறிதல்."

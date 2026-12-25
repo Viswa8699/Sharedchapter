@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "பயனற்ற பிரயாணம்"
 source_page: "என் சரித்திரம்/110 பயனற்ற பிரயாணம்"

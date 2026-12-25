@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 166
+chapter: 66
 title_en: ""
 title_ta: "06 - ஏகாம்பரர் சந்நிதி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/ஏகாம்பரர் சந்நிதி"

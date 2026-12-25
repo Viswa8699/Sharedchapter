@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 113
+chapter: 13
 title_en: ""
 title_ta: "இருளில் ஒரு குரல்"
 source_page: "அலை ஓசை/பிரளயம்/இருளில் ஒரு குரல்"

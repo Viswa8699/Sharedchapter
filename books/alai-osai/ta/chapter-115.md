@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 115
+chapter: 15
 title_en: ""
 title_ta: "சீமந்த புத்திரி"
 source_page: "அலை ஓசை/பிரளயம்/சீமந்த புத்திரி"

@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 121
+chapter: 21
 title_en: ""
 title_ta: "மணிமேகலை ஆராய்ச்சி"
 source_page: "என் சரித்திரம்/120 மணிமேகலை ஆராய்ச்சி"

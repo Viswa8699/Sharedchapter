@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "அழியா மதில்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/அழியா மதில்"

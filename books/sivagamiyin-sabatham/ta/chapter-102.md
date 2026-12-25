@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 102
+chapter: 2
 title_en: ""
 title_ta: "54 - சபை கலைந்தது"
 source_page: "சிவகாமியின் சபதம்/காஞ்சி முற்றுகை/சபை கலைந்தது"

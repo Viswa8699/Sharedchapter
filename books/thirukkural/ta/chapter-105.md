@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 105
+chapter: 5
 title_en: ""
 title_ta: "நல்குரவு"
 source_page: "திருக்குறள், மூலம்/நல்குரவு"

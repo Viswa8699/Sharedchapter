@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 125
+chapter: 25
 title_en: ""
 title_ta: "கடவுளின் கருணை"
 source_page: "அலை ஓசை/பிரளயம்/கடவுளின் கருணை"

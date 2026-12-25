@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 116
+chapter: 16
 title_en: ""
 title_ta: "\"மரணமே! வா!\""
 source_page: "அலை ஓசை/பிரளயம்/\"மரணமே! வா!\""

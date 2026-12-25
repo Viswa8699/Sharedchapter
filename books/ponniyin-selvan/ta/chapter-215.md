@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 215
+chapter: 15
 title_en: ""
 title_ta: "தூமகேது மறைந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/தூமகேது மறைந்தது!"

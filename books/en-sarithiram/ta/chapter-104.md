@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "சுப்பிரமணிய தேசிகர் வியோகம்"
 source_page: "என் சரித்திரம்/103 சுப்பிரமணிய தேசிகர் வியோகம்"

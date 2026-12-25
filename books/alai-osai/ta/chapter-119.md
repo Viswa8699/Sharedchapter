@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 119
+chapter: 19
 title_en: ""
 title_ta: "ராகவன் கோபம்"
 source_page: "அலை ஓசை/பிரளயம்/ராகவன் கோபம்"

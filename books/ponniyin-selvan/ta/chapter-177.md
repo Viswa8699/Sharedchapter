@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 177
+chapter: 77
 title_en: ""
 title_ta: "மீண்டும் வைத்தியர் மகன்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/மீண்டும் வைத்தியர் மகன்"

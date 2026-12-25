@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 229
+chapter: 29
 title_en: ""
 title_ta: "வானதியின் பிரவேசம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வானதியின் பிரவேசம்"

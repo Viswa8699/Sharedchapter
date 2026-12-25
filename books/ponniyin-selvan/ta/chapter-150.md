@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 150
+chapter: 50
 title_en: ""
 title_ta: "கஜேந்திர மோட்சம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/கஜேந்திர மோட்சம்"

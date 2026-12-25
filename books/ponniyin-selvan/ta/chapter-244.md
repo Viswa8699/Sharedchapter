@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 244
+chapter: 44
 title_en: ""
 title_ta: "பாயுதே தீ!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/பாயுதே தீ!"

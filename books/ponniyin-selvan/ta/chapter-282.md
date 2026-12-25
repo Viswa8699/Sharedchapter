@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 282
+chapter: 82
 title_en: ""
 title_ta: "சாலையில் சந்திப்பு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/சாலையில் சந்திப்பு"

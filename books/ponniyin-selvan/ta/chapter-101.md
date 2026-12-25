@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "\"நான் குற்றவாளி!\""
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/நான் குற்றவாளி!"

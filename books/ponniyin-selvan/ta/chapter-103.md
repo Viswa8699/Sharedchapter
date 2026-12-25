@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 103
+chapter: 3
 title_en: ""
 title_ta: "சிறைக் கப்பல்"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/சிறைக் கப்பல்"

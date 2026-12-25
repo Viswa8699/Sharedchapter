@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 112
+chapter: 12
 title_en: ""
 title_ta: "கோடிக்கரையில்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/கோடிக்கரையில்"

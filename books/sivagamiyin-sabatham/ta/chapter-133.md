@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 133
+chapter: 33
 title_en: ""
 title_ta: "30 - \"சிவகாமி எங்கே?\""
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/\"சிவகாமி எங்கே?\""

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 295
+chapter: 95
 title_en: ""
 title_ta: "முடிவுரை"
 source_page: "பொன்னியின் செல்வன்/முடிவுரை"

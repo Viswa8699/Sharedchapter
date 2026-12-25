@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 180
+chapter: 80
 title_en: ""
 title_ta: "20 - நிலவில் நண்பர்கள்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/நிலவில் நண்பர்கள்"

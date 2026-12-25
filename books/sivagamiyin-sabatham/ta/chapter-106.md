@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "03 - உடன்படிக்கை"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/உடன்படிக்கை"

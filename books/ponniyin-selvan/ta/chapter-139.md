@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 139
+chapter: 39
 title_en: ""
 title_ta: "ஒற்றனுக்கு ஒற்றன்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/ஒற்றனுக்கு ஒற்றன்"

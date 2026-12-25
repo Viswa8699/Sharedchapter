@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 169
+chapter: 69
 title_en: ""
 title_ta: "09 - யுத்த பேரிகை"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/யுத்த பேரிகை"

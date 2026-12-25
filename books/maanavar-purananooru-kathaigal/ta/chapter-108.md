@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "கன்றை நோக்கிய கறவைப் பசு"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/கன்றை நோக்கிய கறவைப் பசு"

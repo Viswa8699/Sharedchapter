@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 134
+chapter: 34
 title_en: ""
 title_ta: "31 - புலிகேசி ஓட்டம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/புலிகேசி ஓட்டம்"

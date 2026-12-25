@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 166
+chapter: 66
 title_en: ""
 title_ta: "நாய் குரைத்தது!"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/நாய் குரைத்தது!"

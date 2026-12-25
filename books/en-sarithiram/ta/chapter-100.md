@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "மகிழ்ச்சியும் வருத்தமும்"
 source_page: "என் சரித்திரம்/99 மகிழ்ச்சியும் வருத்தமும்"

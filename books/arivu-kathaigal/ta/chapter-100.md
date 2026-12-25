@@ -1,6 +1,6 @@
 ---
 book: "arivu-kathaigal"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "எப்போது புத்தி வரும்"
 source_page: "அறிவுக் கதைகள்/எப்போது புத்தி வரும்"

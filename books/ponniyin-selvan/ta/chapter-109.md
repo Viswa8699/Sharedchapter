@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 109
+chapter: 9
 title_en: ""
 title_ta: "சுழிக் காற்று"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/சுழிக் காற்று"

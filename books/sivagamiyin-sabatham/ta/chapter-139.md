@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 139
+chapter: 39
 title_en: ""
 title_ta: "36 - சத்ருக்னன் வரலாறு"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சத்ருக்னன் வரலாறு"

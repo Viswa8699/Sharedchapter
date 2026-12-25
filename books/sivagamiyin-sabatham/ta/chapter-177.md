@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 177
+chapter: 77
 title_en: ""
 title_ta: "17 - உறங்கா இரவு"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/உறங்கா இரவு"

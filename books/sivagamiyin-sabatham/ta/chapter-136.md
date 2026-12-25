@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 136
+chapter: 36
 title_en: ""
 title_ta: "33 - இருள் சூழ்ந்தது"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/இருள் சூழ்ந்தது"

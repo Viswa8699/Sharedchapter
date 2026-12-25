@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "பெற்ற நாளினும் பெரிது மகிழ்ந்தாள்"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/பெற்ற நாளினும் பெரிது மகிழ்ந்தாள்"

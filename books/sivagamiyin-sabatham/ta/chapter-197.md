@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 197
+chapter: 97
 title_en: ""
 title_ta: "37 - சத்ருக்னன் பீதி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/சத்ருக்னன் பீதி"

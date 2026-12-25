@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 201
+chapter: 1
 title_en: ""
 title_ta: "காதலும் பழியும்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/காதலும் பழியும்"

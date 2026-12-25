@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 156
+chapter: 56
 title_en: ""
 title_ta: "வானதிக்கு அபாயம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வானதிக்கு அபாயம்"

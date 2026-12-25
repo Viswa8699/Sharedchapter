@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 198
+chapter: 98
 title_en: ""
 title_ta: "38 - பயங்கரக் குகை"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பயங்கரக் குகை"

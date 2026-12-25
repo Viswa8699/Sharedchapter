@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "பொங்கிய உள்ளம்"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/பொங்கிய உள்ளம்"

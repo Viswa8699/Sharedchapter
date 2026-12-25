@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 169
+chapter: 69
 title_en: ""
 title_ta: "வேல் முறிந்தது!"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/வேல் முறிந்தது!"

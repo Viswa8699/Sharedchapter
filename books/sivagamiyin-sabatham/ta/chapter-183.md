@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 183
+chapter: 83
 title_en: ""
 title_ta: "23 - சீன யாத்திரீகர்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/சீன யாத்திரீகர்"

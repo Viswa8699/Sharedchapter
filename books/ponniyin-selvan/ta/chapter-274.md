@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 274
+chapter: 74
 title_en: ""
 title_ta: "'திருவயிறு உதித்த தேவர்'"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/திருவயிறு உதித்த தேவர்"

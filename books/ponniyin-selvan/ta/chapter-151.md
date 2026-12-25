@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 151
+chapter: 51
 title_en: ""
 title_ta: "ஆனைமங்கலம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/ஆனைமங்கலம்"

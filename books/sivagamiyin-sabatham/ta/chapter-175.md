@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 175
+chapter: 75
 title_en: ""
 title_ta: "15 - குலச்சிறையார்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/குலச்சிறையார்"

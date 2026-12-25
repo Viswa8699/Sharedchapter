@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 194
+chapter: 94
 title_en: ""
 title_ta: "கடம்பூரில் கலக்கம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/கடம்பூரில் கலக்கம்"

@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 107
+chapter: 7
 title_en: ""
 title_ta: "“கயல் மீன் கொடி”"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/“கயல் மீன் கொடி”"

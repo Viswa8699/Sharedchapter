@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "உடைந்த படகு"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/உடைந்த படகு"

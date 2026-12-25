@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 130
+chapter: 30
 title_en: ""
 title_ta: "27 - வெற்றி வீரர்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வெற்றி வீரர்"

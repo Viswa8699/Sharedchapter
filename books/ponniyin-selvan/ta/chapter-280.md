@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 280
+chapter: 80
 title_en: ""
 title_ta: "நெடுமரம் சாய்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நெடுமரம் சாய்ந்தது!"

@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 112
+chapter: 12
 title_en: ""
 title_ta: "தந்தியின் மர்மம்"
 source_page: "அலை ஓசை/பிரளயம்/தந்தியின் மர்மம்"

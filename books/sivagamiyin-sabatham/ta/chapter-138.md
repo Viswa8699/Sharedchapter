@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 138
+chapter: 38
 title_en: ""
 title_ta: "35 - கலங்கிய குளம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/கலங்கிய குளம்"

@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 113
+chapter: 13
 title_en: ""
 title_ta: "மூலபல வதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/மூலபல வதைப் படலம்"

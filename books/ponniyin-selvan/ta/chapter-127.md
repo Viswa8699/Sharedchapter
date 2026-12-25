@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 127
+chapter: 27
 title_en: ""
 title_ta: "மதுராந்தகத் தேவர்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/மதுராந்தகத் தேவர்"

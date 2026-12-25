@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 112
+chapter: 12
 title_en: ""
 title_ta: "கேடயம் தா"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/கேடயம் தா"

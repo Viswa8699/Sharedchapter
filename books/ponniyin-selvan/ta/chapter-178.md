@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 178
+chapter: 78
 title_en: ""
 title_ta: "பல்லக்கு ஏறும் பாக்கியம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பல்லக்கு ஏறும் பாக்கியம்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 181
+chapter: 81
 title_en: ""
 title_ta: "இளவரசியின் அவசரம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/இளவரசியின் அவசரம்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 137
+chapter: 37
 title_en: ""
 title_ta: "அநிருத்தரின் பிரார்த்தனை"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/அநிருத்தரின் பிரார்த்தனை"

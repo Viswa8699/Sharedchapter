@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "கயமை"
 source_page: "திருக்குறள், மூலம்/கயமை"

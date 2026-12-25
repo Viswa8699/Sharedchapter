@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 129
+chapter: 29
 title_en: ""
 title_ta: "26 - கர்வ பங்கம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/கர்வ பங்கம்"

@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "மருத்துமலைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/மருத்துமலைப் படலம்"

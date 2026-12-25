@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 121
+chapter: 21
 title_en: ""
 title_ta: "நினைந்தவர் புலம்பல்"
 source_page: "திருக்குறள், மூலம்/நினைந்தவர் புலம்பல்"

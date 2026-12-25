@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 271
+chapter: 71
 title_en: ""
 title_ta: "\"ஒரு நாள் இளவரசர்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/ஒரு நாள் இளவரசர்!"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 112
+chapter: 12
 title_en: ""
 title_ta: "09 - யுத்த நிறுத்தம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/யுத்த நிறுத்தம்"

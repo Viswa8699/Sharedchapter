@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 255
+chapter: 55
 title_en: ""
 title_ta: "விடுதலைக்குத் தடை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/விடுதலைக்குத் தடை"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 109
+chapter: 9
 title_en: ""
 title_ta: "06 - பிக்ஷுவின் செய்தி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/பிக்ஷுவின் செய்தி"

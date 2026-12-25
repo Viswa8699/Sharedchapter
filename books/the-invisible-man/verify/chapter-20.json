@@ -1,144 +1,396 @@
 {
  "chapter": 20,
- "paras": 19,
+ "paras": 55,
  "suspect_before": 0,
  "fixed": 0,
  "suspect_after": 0,
- "median_ratio": 1.21,
- "mean_sim": 0.823,
+ "median_ratio": 1.23,
+ "mean_sim": 0.827,
  "paras_detail": {
   "1": {
-   "sim": 0.793,
-   "chrf": 55.4,
-   "ratio": 1.15,
-   "why": [],
-   "back": "\"When I first went down, I had unexpected difficulty because I could not see my feet; in fact I stumbled twice, and there was an unusual discomfort in holding the trough. However, I was able to walk the level path somewhat well, as I did not look down."
-  },
-  "2": {
-   "sim": 0.863,
-   "chrf": 53.7,
-   "ratio": 1.3,
-   "why": [],
-   "back": "\"My mood, as I say, was one of ecstasy. I felt in the city of the blind, with padded feet and noisy clothes, as a sighted man does. I enjoyed the feeling of being a funny stimulus, of startling people, of patting men on the back, of throwing people's hats wrong, and generally of rejoicing in my extraordinary goodness."
-  },
-  "3": {
-   "sim": 0.844,
-   "chrf": 43.1,
-   "ratio": 1.1,
-   "why": [],
-   "back": "As soon as I entered Great Portland Street (I was staying near the big clothes store there), I heard a noise. It was as if someone had hit back hard. Looking back, one was holding a basket of soda-water siphons, looking at it in amazement. Though the blow was strong, I could not bear to see something that surprised him, so I laughed out loud. \"\" \"There's a devil in the basket,\" \"I said, and I immediately snatched it from his hand.\" He immediately let it go and I lifted that entire weight in the air."
-  },
-  "4": {
-   "sim": 0.861,
-   "chrf": 54.7,
-   "ratio": 1.22,
-   "why": [],
-   "back": "\"But a stupid taxi driver, who was standing outside a public hostel, suddenly rushed for it and his fingers hit me below the ear with unbearable violence. I hit the taxi driver hard and pushed him down, then, with the noise of the screams and the sound of feet around me, people came out of the shops, vehicles were stopped, I realized what I had done for myself, cursed my stupidity, and retreated against a shop window to escape the chaos. In a second I'll be stuck in a crowd and will inevitably be found out. I pushed a meat shopkeeper, luckily he did not turn to look at the emptiness that pushed him, and hid behind the taxi driver's four-wheeler. I don't know how they ended the matter. I went straight across the road, and it was delightfully clear, and without worrying about which way I went, I plunged into the afternoon crowd of Oxford Street, which the incident had given me, for fear of being found out."
-  },
-  "5": {
-   "sim": 0.7,
-   "chrf": 53.1,
-   "ratio": 1.21,
-   "why": [],
-   "back": "I tried to enter the crowd, but I couldn't because they were so close and in an instant my heels were trampled. I went to the sewer, the rigor of which was painful to my legs, and immediately the shaft of a crawling horse-drawn cart struck me hard under my shoulder bone, reminding me that I was already severely injured. I stumbled out of the horse-cart's path, avoided a gallop with a convulsive motion, and stayed behind the horse-cart. A happy thought saved me, and as it went slowly I followed it with trepidation and wonder at the turn of my adventure. There was not only trembling, but also trembling. It was a bright January day, and I was completely naked, frozen in the thin mud that covered the road. Now I don't think I'm still bound by the weather and its effects, whether it seems silly to me or not, frankly."
-  },
-  "6": {
-   "sim": 0.625,
-   "chrf": 46.5,
-   "ratio": 1.04,
-   "why": [],
-   "back": "Suddenly, I had a great idea. I ran and got into the rental car. Numb with trembling, frightened, and with symptoms of a cold, and with injuries to the lower part of my back drawing my attention, I slowly made my way through Oxford Street and past Tottenham Court Road. It was a completely different mood from the one I had been in ten minutes earlier. This is truly a loss! The only thought that occupied me was how I could get out of this mess."
-  },
-  "7": {
-   "sim": 0.88,
-   "chrf": 54.9,
-   "ratio": 1.26,
-   "why": [],
-   "back": "\"We passed a hair shop. Then a tall woman with five or six yellow-listed books guided my cart. I jumped out just in time to escape from him. I missed the railway van by a very short distance. I sped down the road to Bloomsbury Square. I thought of crossing the museum and heading north to enter a quiet area. I was now shivering in the bitter cold. The strangeness of my situation disturbed me greatly. So I slowed down as I ran. A small white dog came out of the office of the Pharmaceutical Society in the northern corner of the square and ran towards me, nose down."
-  },
-  "8": {
-   "sim": 0.897,
-   "chrf": 48.2,
-   "ratio": 1.09,
-   "why": [],
-   "back": "\"I have never felt it before, but the nose to a dog's mind is like the eye to a man's seeing. Dogs sense the smell of a man as he moves, and humans sense his gaze. This animal started barking, jumping, and it showed me very clearly that it knew me. I crossed Great Russell Street and walked a short distance down Montague Street before realizing what I was running towards, as I looked over my shoulder."
-  },
-  "9": {
-   "sim": 0.923,
-   "chrf": 55.5,
-   "ratio": 1.1,
-   "why": [],
-   "back": "\"Then I heard a musical noise and saw many people in red shirts marching down the street from Russell Square, carrying the banner of the Salvation Army. I thought I would not be able to penetrate the crowd, as they were chanting on the road and making fun of me on the pavement. Scared to go far from home again, I reached a dead end that very moment, climbing the white-painted stairs of a house opposite the fences of the museum, and stood there until the crowd had passed. Fortunately, the dog also stopped at the sound of the band, hesitated, wagged its tail, and ran back to Bloomsbury Square."
-  },
-  "10": {
-   "sim": 0.706,
-   "chrf": 35.8,
+   "sim": 0.855,
+   "chrf": 48.1,
    "ratio": 1.23,
    "why": [],
-   "back": "A band came, singing loudly a song called'When will we see his face?'with delirious derision. It seemed an endless time for me as the crowd's wave swept past me on the sidewalk. The drums were beating and \"That, that, that,\" and at that moment I didn't notice two boys standing on the handlebar next to me. \"Look at them,\" said one. \"What do you see?\" asked the other. \"Why - those footprints - are blank. It's like you're walking on mud. \""
+   "back": "Kemp sat quietly for a moment, looking out the window at the back of the headless figure. Then, moved by a thought, he got up, took the headless man by the hand, and pulled him out of sight."
   },
-  "11": {
-   "sim": 0.812,
-   "chrf": 47.7,
-   "ratio": 1.19,
+  "2": {
+   "sim": 0.944,
+   "chrf": 44.0,
+   "ratio": 1.93,
    "why": [],
-   "back": "I looked down and the young men stood, gasping at the mud tracks I had left on the newly whitewashed steps. The passers-by pushed and shoved them, but their confused wit prevailed. 'That, that, that, when, that, let us see his face, that, that.'' A barefoot man has gone up those steps, or I don't know anything,'said one. He never came down again. His leg was bleeding. '"
+   "back": "\"You're tired,\" he said, \"and when I sit down, you walk. Give me a chair. \""
   },
-  "12": {
-   "sim": 0.844,
-   "chrf": 46.9,
-   "ratio": 1.01,
+  "3": {
+   "sim": 0.96,
+   "chrf": 62.1,
+   "ratio": 1.46,
    "why": [],
-   "back": "The thickest part of the crowd has already passed. \"Look, Ted,\" the younger detective said with a look of surprise, pointing straight at my feet. I looked down and immediately saw their silhouette painted on the mud splashes. At one point, I stopped."
+   "back": "He positioned himself between the Griffin and a nearby window."
   },
-  "13": {
-   "sim": 0.914,
-   "chrf": 53.6,
-   "ratio": 1.08,
+  "4": {
+   "sim": 0.827,
+   "chrf": 43.3,
+   "ratio": 1.48,
    "why": [],
-   "back": "\"Why, it is rum,\" said the elder. \"Hurry! It's like a spirit of a foot, isn't it?'he hesitated, and went on, stretching out his hand. One man stopped to see what he was holding, followed by a woman. He would have touched me in another second. And then I realized what I had to do. I took a step, and the boy stepped back with a surprise, and I quickly walked to the next house's porch. But the little boy was sharp-eyed enough to follow the movement, and when I came down the stairs and onto the pavement, he recovered from his momentary surprise and shouted that the paws had gone over the wall."
+   "back": "After a pause Griffin sat quietly, then he abruptly continued:"
   },
-  "14": {
-   "sim": 0.707,
-   "chrf": 38.6,
-   "ratio": 1.3,
-   "why": [],
-   "back": "\"They hurried around and found my new footprints glistening on the staircase and the corridor below. 'What's the matter?'asked one. \"Feet! Look at! The legs are running! '"
-  },
-  "15": {
-   "sim": 0.714,
-   "chrf": 49.3,
-   "ratio": 1.02,
-   "why": [],
-   "back": "Everyone on the road ran after the Salvation Army except for three people who were following me. The attack not only stopped me, but also them. There was a vortex of surprise and questions. I pushed a young man down and walked on, and the next second there were six or seven surprised people following my footsteps around Russell Square. There was no time to explain, otherwise the whole crowd would have come after me."
-  },
-  "16": {
-   "sim": 0.828,
-   "chrf": 59.7,
+  "5": {
+   "sim": 0.883,
+   "chrf": 61.8,
    "ratio": 1.28,
    "why": [],
-   "back": "Twice I went round the round corners, three times I crossed the road and came back on my own. As my feet warmed and dried, the wet marks began to fade. I finally had room to breathe, and I cleaned my feet by rubbing them with my hands, so I was completely free. The last thing I saw of the chase was probably a small group of a dozen people, who were studying with endless confusion the slowly drying footprints that had come from a puddle in Tavistock Square, a trail that was as lonely and incomprehensible to them as Crusoe's lonely discovery."
+   "back": "\"I had already left the Cheseilstow cottage,\" he said, \"when it happened. It was in December last year. I had rented a room in London, a large room with no furniture in a large, poorly managed inn in a slum near Great Portland Street. The room was soon filled with the equipment he had bought for me with the money; the work was going smoothly and successfully. It was as if I was coming out of a bush and suddenly faced with a meaningless tragedy. I went to bury him. My mind was still on this research and I did not take a single finger to save his character. I remember the funeral, the cheap funeral, the low ceremony, the windy, snowy hillside, and his old college friend - an old, black, crooked-faced, nose-clenching cold - who played the ceremony instead."
   },
-  "17": {
-   "sim": 0.904,
-   "chrf": 55.1,
-   "ratio": 1.21,
+  "6": {
+   "sim": 0.91,
+   "chrf": 53.9,
+   "ratio": 1.14,
    "why": [],
-   "back": "The run warmed me up somewhat, and I ventured more boldly into the maze of often-untravelled roads here. My back was now very stiff and painful, my tonsils were aching from the taxi driver's fingers, and the skin of my neck was scratched from his nails; my legs were very sore, and I walked lame because of a small cut on one leg. I saw a blind man approaching me at the right moment, and I ran lame, afraid of his subtle instincts. Once or twice there were chance encounters, and I took the people by surprise, and in their ears sounded unpredictable curses. Then came something calm and serene against my face, and a thin curtain of snowballs fell, falling slowly across the square. I was cold, and I couldn't avoid the occasional sneeze as much as I could. And every dog in sight, with its pointed snout and curious sniff, was a horror to me."
+   "back": "\"I remember walking back to the empty house, through what was once a village, now repaired by jerry builders and transformed into an ugly replica of the city. Every lane of the roads eventually leads into tainted fields, ending in piles of garbage and wet weeds. I remember being a thin black figure on a slippery, shiny pavement, with the strange detachment I felt from the filthy dignity and the shabby business of the place."
   },
-  "18": {
-   "sim": 0.878,
-   "chrf": 63.5,
-   "ratio": 1.26,
-   "why": [],
-   "back": "\"Then men and boys came running, first one, then the others, shouting as they ran. It is a fire. They ran in the direction of my dormitory, and looked back down a street where black smoke was billowing above the roofs and telephone poles. It was my dorm burning; my clothes, my equipment, all my resources, except my checkbook and three sets of mementos, were there, waiting for me on Great Portland Street. It was burning! I had burned my boats - if a man had ever burned one! The place was burned to the ground."
-  },
-  "19": {
-   "sim": 0.946,
-   "chrf": 61.6,
+  "7": {
+   "sim": 0.87,
+   "chrf": 48.8,
    "ratio": 1.36,
    "why": [],
-   "back": "The invisible man paused for a moment and thought. Kemp looked out the window nervously. \"Yes?\" he said. \"Tell me."
+   "back": "\"I am not at all upset with my father. He seemed to me to be a victim of his own senseless emotionalism. I was supposed to attend his funeral at the current bar, but that wasn't really my affair."
+  },
+  "8": {
+   "sim": 0.803,
+   "chrf": 53.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "But while driving through the High Street, I got my old life back for a place, as I met the woman I had known for ten years. Our eyes met."
+  },
+  "9": {
+   "sim": 0.856,
+   "chrf": 56.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Something prompted me to turn around and talk to her. He is very ordinary."
+  },
+  "10": {
+   "sim": 0.747,
+   "chrf": 52.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Visiting those old places was like a dream. I didn't feel alone or out of the world. I appreciated that my sympathy had diminished, but I thought it was due to the general stupidity of things. Re-entering my room seemed like a redemption of reality. There were things I knew and things I loved. There were instruments and experiments waiting to be done. Now there is no difficulty except in planning the details."
+  },
+  "11": {
+   "sim": 0.857,
+   "chrf": 63.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Kemp, I'll tell you, sooner or later, all the complicated processes. We don't need to go into that now. Often, they are written in code in books that the tramp has hidden, to save some of the gaps I chose to remember. We need to find him. We need to get those books back. But the important step is to place the translucent material between the two radiation centers of some kind of aether resonance that needs to reduce the refractive index, which I will tell you about in detail later. No, not those Randjen vibrations - I don't know if the rest of mine have been described. But they are quite obvious. I needed two small dynamos, which I worked with a cheap gas engine. My first experiment was with a white woolen cloth. It was the strangest thing in the world to see it in a flash of soft and white lights, and then to see it fade into a puff of smoke."
+  },
+  "12": {
+   "sim": 0.858,
+   "chrf": 54.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I couldn't believe I did it. I put my hand in the void, where it was solid as ever. I felt uncomfortable with it and threw it on the floor. I had some difficulty in finding it again."
+  },
+  "13": {
+   "sim": 0.841,
+   "chrf": 54.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"It was a strange experience. A voice came from behind me. Looking back, a lean white cat, very dirty, was on the lid of the tank outside the window. A thought came to my mind. I said,'Everything is ready. ' I went to the window and opened it and called out slowly. It came in, and it was swooning - sin, it was starving - and I gave it some milk. All my food items were in the shelf in the corner of the room. Then it began to smell all over the room, as if it were with the intention of making itself feel at home. The invisible cloth made it a little sad; it must have seen the cloth spit! But I made it sit comfortably on the pillow of my bed. And I gave it butter to wash it down."
+  },
+  "14": {
+   "sim": 0.58,
+   "chrf": 56.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Did you process her?"
+  },
+  "15": {
+   "sim": 0.917,
+   "chrf": 56.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I have dealt with her. But giving a cat a drug is no joke, Kemp! That process failed."
+  },
+  "16": {
+   "sim": 0.928,
+   "chrf": 24.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Fail!\""
+  },
+  "17": {
+   "sim": 0.829,
+   "chrf": 44.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Two things. These are nails and pigments, what is it? - It is located at the back of the cat's eye. Do you know?"
+  },
+  "18": {
+   "sim": 0.738,
+   "chrf": 24.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Tabtum.\""
+  },
+  "19": {
+   "sim": 0.743,
+   "chrf": 45.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes, that's the case. It didn't go away. After giving her the blood-whitening product, I did a few other things for her. Then I gave the animal an opium. I put her and the pillow she was sleeping on over the instrument. After everything else had disappeared, she had two little spirits in her eyes."
+  },
+  "20": {
+   "sim": 0.537,
+   "chrf": 4.3,
+   "ratio": 4.33,
+   "why": [],
+   "back": "\"It's different!"
+  },
+  "21": {
+   "sim": 0.88,
+   "chrf": 54.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"And I can't explain it to you. She was bound and gagged, so I kept her safe; but she was still unconscious when she awoke, and screamed miserably like a cat, and someone knocked on the door. It was an old lady from downstairs who suspected I had dismembered the body - an old woman who was drunk and had only one white cat in the world to look after. I immediately took chloroform, applied it and opened the door. 'Did you hear the cat?'she asked. 'Is that my cat?'' Not here,'I said very politely. She was a little suspicious, and tried to pass me and reach into the room; to her it was strange - the bare walls, the curtainless windows, a small cot, the gas engine vibrating, the fury of radioactive spots, and the slight, terrible gust of chloroform in the air. She was finally satisfied and went back."
+  },
+  "22": {
+   "sim": 0.889,
+   "chrf": 48.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"How long has it been?\" asked Kemp."
+  },
+  "23": {
+   "sim": 0.86,
+   "chrf": 52.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Three or four hours - cat. The bones, muscle fibers, and fat were gone, and so were the tips of the colored hairs. As I say, the back of the eye, the hard, shiny thing, is not going away at all."
+  },
+  "24": {
+   "sim": 0.866,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "It's nighttime outside, long before the business is done. Nothing was to be seen except for the faint eyes and claws. I stopped the gas engine and patted the unconscious animal. Then, tired, I went to bed on an invisible pillow. It was hard to sleep. I did not sleep thinking about weak, aimless things, thinking about experimenting over and over again, or dreaming wildly about things growing and fading away like mist around me. Everything, even the ground on which I stood, disappeared. So I came to that sick, horrible dream that someone has. At about two o'clock, the cat began to howl about the room. I tried to talk it down and calm it down, then decided to put it out. I still remember the shock when I hit the lamp - only the round eyes shone green - but nothing close to them. I would have given it milk, but I had none. It was not quiet, just sitting and screaming at the door. I thought I could grab it and push it out the window, but it didn't catch on and disappeared. Then the screaming began in different parts of the room. I finally opened the window and made a noise. I think it finally came out. After that, I never saw it again."
+  },
+  "25": {
+   "sim": 0.854,
+   "chrf": 44.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Then - God knows why - I fell asleep thinking about my father's funeral and the barren hillside that was a windy day. Feeling sleep was useless, I locked my door and wandered the morning streets."
+  },
+  "26": {
+   "sim": 0.886,
+   "chrf": 43.0,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"You didn't say an invisible cat roams free!\" said Kemp."
+  },
+  "27": {
+   "sim": 0.917,
+   "chrf": 67.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"If it had not been killed,\" said the invisible man. Why not be killed?"
+  },
+  "28": {
+   "sim": 0.947,
+   "chrf": 46.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Why not?\" Kemp said. \"I don't want to interrupt.\""
+  },
+  "29": {
+   "sim": 0.846,
+   "chrf": 54.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"It could have been killed,\" said the man, who was not visible. \"I know it was alive after four days, and had landed in a ditch in Great Ditchfield Street; for there was a crowd around the place, trying to see where the meow was coming from.\""
+  },
+  "30": {
+   "sim": 0.874,
+   "chrf": 50.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He was silent for more than a minute. Then he suddenly began to speak:"
+  },
+  "31": {
+   "sim": 0.908,
+   "chrf": 67.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I remember that morning before the changeover very clearly. I should have gone to Great Portland Street. I remember the barracks on Albany Street and the cavalry coming out, and finally I reached the top of Primrose Hill. It was a sunny day in January - one of those sunny, frosty days that preceded snow this year. My tired brain tried to work out the layout of the place and devise a plan of action."
+  },
+  "32": {
+   "sim": 0.877,
+   "chrf": 56.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I was surprised at how uncertain it seemed to reach my prize, even though it was within my reach. I was actually very tired; the intense stress of nearly four years of continuous work had deprived me of any emotional strength. I was numb, and I tried in vain to regain the enthusiasm of my first investigations and the zeal of discovery that had made even the fall of my father's grey hair possible. Nothing seemed to matter. I clearly saw that it was a temporary state of mind due to overwork and lack of sleep, and I could restore my energy with medication or rest."
+  },
+  "33": {
+   "sim": 0.84,
+   "chrf": 54.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I could only think clearly that I had to finish the job somehow; the constant thought made me even more nervous. Soon, I was almost out of money. I looked up at the hillside, the children were playing, the girls were looking at them, and I tried to think of what wonderful benefits an invisible man could have in the world. After a while I crawled home, got some food and a large amount of strychnine, and went to sleep with my clothes on the unbuckled cot. Strychnine is a great tonic, Kemp said, that can reduce a man's physical fatigue."
+  },
+  "34": {
+   "sim": 0.802,
+   "chrf": 33.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"It's a devil,\" Kemp said. \"It's ancient rock cut stones in a bottle.\""
+  },
+  "35": {
+   "sim": 0.732,
+   "chrf": 32.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I woke up very excited and irritated. Do you know?"
+  },
+  "36": {
+   "sim": 0.859,
+   "chrf": 35.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I know things.\""
+  },
+  "37": {
+   "sim": 0.87,
+   "chrf": 54.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A knock sounded on the door. It's my home. He was an elderly Polish Jew wearing a grey coat with rusty cowhide shoes. I had been teasing a cat at night, and he was sure - the old woman's tongue was working. He insisted on knowing everything. The laws against animal slaughter in this country are very strict - he can be punished. I refused the cat. Then the vibration of the small gas engine was felt throughout the house, he said. That's true, of course. A sudden fear arose in my mind that he might enter the room around me, wearing German-silver glasses, and take away something of my secret. I tried to stay between him and the center of the instrument I had set up, which got him more interested. What was I doing? Why am I always alone and secretive? Is it legal? Is it dangerous? I only paid the regular rent. His was always the most respected house - in a bad neighborhood. All of a sudden my anger was gone. I told him to leave. He began to protest, and mused about his right to enter. In a second I grabbed him by the neck and pulled him; something tore, and he spun and went on his own path. I opened the door and sat down."
+  },
+  "38": {
+   "sim": 0.628,
+   "chrf": 50.4,
+   "ratio": 1.66,
+   "why": [],
+   "back": "He made a noise outside, which I ignored, and after a while he was gone."
+  },
+  "39": {
+   "sim": 0.664,
+   "chrf": 43.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"But it was a disaster. I don't know what he will do or what he has the power to do. Moving to new quarters would cause delays; in total there was only twenty pounds left in the world, mostly in the bank - and I didn't have the means to buy it. Disappear! It's inevitable. Then there will be an investigation, and my room will be ransacked."
+  },
+  "40": {
+   "sim": 0.835,
+   "chrf": 55.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I was very angry and active, thinking that my work would be exposed or interrupted at the peak. I hurried out with my three reference books, my cheque book - which the vagrant now has - and sent them from the nearest post office to the office for letters and parcels in Great Portland Street. I tried to walk away. Once inside, I saw my landlord calmly walk upstairs; I think he heard the door close. You would have laughed if you saw him jump to the ground and take a break while I chased him. He stared at me as I passed him, and I slammed the door and shook the house. I heard him come slowly up my stairs, hesitate, and walk down. I immediately started my preparations."
+  },
+  "41": {
+   "sim": 0.783,
+   "chrf": 40.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "All that happened that night and all that night. As I sat in the daze of the blood-transfusing drug, I heard the doorbell ringing again and again. It stopped, the footsteps came, and came again, and the knocking began again. There was an attempt to put something under the door - a blue piece of paper. I got up and quickly opened the door. \"\" \"Right now?\" \"I asked.\""
+  },
+  "42": {
+   "sim": 0.854,
+   "chrf": 54.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"That's my landlord, with an eviction notice or something like that. He held it in my hand and seemed to have something strange in my hands, I think, and raised his eyes to my face."
+  },
+  "43": {
+   "sim": 0.936,
+   "chrf": 47.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"He paused for a moment. Then he let down the candle, made some sort of indescribable scream, wrote together, and stumbled down the dark path to the stairs. I closed the door and went to the window. It was then that I realised his horror. . . My face was white - like a white stone."
+  },
+  "44": {
+   "sim": 0.792,
+   "chrf": 41.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But it was all very exciting. I didn't expect this pain. One whole night of unbearable pain, sickness, and drowsiness. My whole body was burnt, though my skin was burnt; yet I lay there, still in fear of death. Now I know how the cat was bitten, and I killed it by anesthetizing it. Luckily, I was alone in my room and no one noticed. Sometimes I cried and cried and talked. But I held on to it. ... I woke up numb and lethargic in the dark."
+  },
+  "45": {
+   "sim": 0.787,
+   "chrf": 59.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The pain is gone. I thought I was killing myself, and I didn't care. I shall never forget that dawn, that curious horror when I saw my hands turned like cloudy glass, and they grew clear and thin. Despite having my transparent eyelids closed, I saw through them the morbid disorganization of my room. My organs became glass, bones and arteries faded, and the little white veins disappeared for the last time. I gritted my teeth and stayed there till the end. In the end, only the dead ends of the fingernails were pale white, and my fingers had some acid-stained brown staining."
+  },
+  "46": {
+   "sim": 0.91,
+   "chrf": 64.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I had a tough time climbing up. At first I was as impotent as a child - I walked with legs that I could not see. I was weak and very hungry. I went and looked at nothing in my shaving glass, only the faint pigment behind the retina of my eyes, which was fainter than mist. I had to hold the table and press my forehead against the glass."
+  },
+  "47": {
+   "sim": 0.586,
+   "chrf": 58.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "It was only through the earnest effort of the mind that I pulled myself back to the instrument and completed the process."
+  },
+  "48": {
+   "sim": 0.857,
+   "chrf": 49.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I slept early, closed my eyes with a cloth so that they would not shine, and woke up in the afternoon to the sound of someone knocking. My strength is back. I sat up and heard a noise. I suddenly got up, and without making as much noise as possible, I began to disassemble the links of my instrument and spread it throughout the room, to destroy the marks of its organization. After a while the tapping resumed, first the voice of my landlord, then the voices of the other two. I answered them as long as I had time. The invisibility cloak and pillow came in handy, and I opened the window and threw them over the lid of the reservoir. As the door opened, a loud banging sound was heard. Someone attacked it with the intention of breaking the lock. But the firm screws I had screwed in a few days earlier held him back. It made me angry and upset. I began to tremble, and I began to do things in a hurry."
+  },
+  "49": {
+   "sim": 0.737,
+   "chrf": 53.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I tore together some papers, hay, baking paper, etc. in the middle of the room and turned on the gas. Heavy banging began to occur on the door. I don't have any fire. In anger, I banged my hands against the wall. I turned off the gas again, stepped out of the window over the tank lid, slowly opened the door latch, and sat down safely and out of sight. But I was angry. They broke a board, I saw. The next second they broke the bolts'stables and stood in the way of the open door. It was the landlord and his two step-sons, all strong young men of three or four years of age. Behind them, an old woman came from the lower floor."
+  },
+  "50": {
+   "sim": 0.89,
+   "chrf": 59.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "You can imagine their surprise at finding the room empty. One of the young men immediately rushed to the window, opened it, and looked out. His sharp eyes and his thick beard were a foot away from my face. I had an idea to hit his stupid face, but I held my hand. He looked at me. The others saw him. The old man went and peeped under the bed, and then they all rushed towards the cupboard. They had to argue for a long time in Yiddish and Cockney English. They decided that I was not responding to them and that their imagination had deceived them. When I sat outside the window and looked at these four people, my anger was replaced by an extraordinary joy - because the old woman looked around me suspiciously like a cat and tried to understand the riddle of my behavior."
+  },
+  "51": {
+   "sim": 0.81,
+   "chrf": 56.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The old man, as far as I could tell, agreed with the old woman that I was an animal expert. His sons protested in slurred English that I was an electrician and talked about dynamos and radiators. They were all nervous because I had arrived, but I later found out that they had locked the door and left. The old woman peered through the closet and under the bed, and one of the young men opened the register and peered into the chimney. A dealer who stayed with me, who shared the room opposite the meat shopkeeper, came upstairs, took him in and told him unrelated things."
+  },
+  "52": {
+   "sim": 0.887,
+   "chrf": 45.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Radiators, it seemed to me, would tell me more about myself than they would if they were in the hands of someone well-educated. Noticing this, I entered the room, leaned a small dynamo against the other one it was standing on, and smashed both instruments. When I tried to explain why they had crashed, I left the room and slowly walked downstairs."
+  },
+  "53": {
+   "sim": 0.796,
+   "chrf": 47.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I went into a saloon and waited for them to come down. They were still speculating and arguing. Disappointed that there were no'horrors'and confused as to how they approached me legally. Then I slipped away again with a matchbox, and set my pile of papers and garbage on fire. I put the chairs and beds on top of it. I took the gas to the site through an Indian rubber pipe, said goodbye from the room, and left one last time."
+  },
+  "54": {
+   "sim": 0.851,
+   "chrf": 35.4,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"You've set the house on fire!\" Kemp said."
+  },
+  "55": {
+   "sim": 0.667,
+   "chrf": 60.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I set fire to the house. That was the only way to hide my trace - it was no doubt insured. I slowly screwed the latch of the front door and went out into the street. I was invisible, and I was only now beginning to feel the extraordinary benefit that my passing had given me. My head was already full of plans for the wildest and most wonderful things I could do now with impunity."
   }
  }
 }

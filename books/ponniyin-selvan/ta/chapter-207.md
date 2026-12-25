@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 207
+chapter: 7
 title_en: ""
 title_ta: "நந்தி முழுகியது"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நந்தி முழுகியது"

@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 109
+chapter: 9
 title_en: ""
 title_ta: "பத்துப்பாட்டுப் பதிப்பு"
 source_page: "என் சரித்திரம்/108 பத்துப்பாட்டுப் பதிப்பு"

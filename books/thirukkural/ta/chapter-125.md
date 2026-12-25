@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 125
+chapter: 25
 title_en: ""
 title_ta: "நெஞ்சொடு கிளத்தல்"
 source_page: "திருக்குறள், மூலம்/நெஞ்சொடு கிளத்தல்"

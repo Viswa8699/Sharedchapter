@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 225
+chapter: 25
 title_en: ""
 title_ta: "மகிழ்ச்சியும், துயரமும்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மகிழ்ச்சியும், துயரமும்"

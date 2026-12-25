@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 285
+chapter: 85
 title_en: ""
 title_ta: "சீனத்து வர்த்தகர்கள்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/சீனத்து வர்த்தகர்கள்"

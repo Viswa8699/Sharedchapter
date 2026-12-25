@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 202
+chapter: 2
 title_en: ""
 title_ta: "\"நீ என் சகோதரி!\""
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/நீ என் சகோதரி!"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 165
+chapter: 65
 title_en: ""
 title_ta: "05 - மாமல்லரின் பயம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/மாமல்லரின் பயம்"

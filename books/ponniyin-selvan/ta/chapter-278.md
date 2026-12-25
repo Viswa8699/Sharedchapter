@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 278
+chapter: 78
 title_en: ""
 title_ta: "விபரீத விளைவு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/விபரீத விளைவு"

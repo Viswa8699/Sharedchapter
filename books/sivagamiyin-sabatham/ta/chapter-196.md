@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 196
+chapter: 96
 title_en: ""
 title_ta: "36 - \"வெற்றி அல்லது மரணம்\""
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/\"வெற்றி அல்லது மரணம்\""

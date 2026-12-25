@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 123
+chapter: 23
 title_en: ""
 title_ta: "20 - காபாலிகர் குகை"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/காபாலிகர் குகை"

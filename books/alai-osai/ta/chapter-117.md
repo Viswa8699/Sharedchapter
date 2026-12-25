@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 117
+chapter: 17
 title_en: ""
 title_ta: "பிழைத்த அகதி"
 source_page: "அலை ஓசை/பிரளயம்/பிழைத்த அகதி"

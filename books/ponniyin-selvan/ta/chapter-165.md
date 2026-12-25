@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 165
+chapter: 65
 title_en: ""
 title_ta: "இருட்டில் இரு கரங்கள்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/இருட்டில் இரு கரங்கள்"

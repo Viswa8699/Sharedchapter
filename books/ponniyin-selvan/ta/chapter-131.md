@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 131
+chapter: 31
 title_en: ""
 title_ta: "தாயும் மகனும்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/தாயும் மகனும்"

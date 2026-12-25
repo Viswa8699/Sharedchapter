@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 292
+chapter: 92
 title_en: ""
 title_ta: "வஸந்தம் வந்தது"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வஸந்தம் வந்தது"

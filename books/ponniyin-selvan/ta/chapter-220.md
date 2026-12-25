@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 220
+chapter: 20
 title_en: ""
 title_ta: "யானை எறிந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/யானை எறிந்தது!"

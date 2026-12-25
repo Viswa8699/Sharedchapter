@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 115
+chapter: 15
 title_en: ""
 title_ta: "அலர் அறிவுறுத்தல்"
 source_page: "திருக்குறள், மூலம்/அலர் அறிவுறுத்தல்"

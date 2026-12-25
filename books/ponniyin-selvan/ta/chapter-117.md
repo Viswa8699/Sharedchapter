@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 117
+chapter: 17
 title_en: ""
 title_ta: "பூங்குழலியின் திகில்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/பூங்குழலியின் திகில்"

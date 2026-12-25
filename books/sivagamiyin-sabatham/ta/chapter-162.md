@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 162
+chapter: 62
 title_en: ""
 title_ta: "02 - மானவன்மன்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/மானவன்மன்"

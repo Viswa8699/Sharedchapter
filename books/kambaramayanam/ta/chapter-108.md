@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "மாயா சீதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/மாயா சீதைப் படலம்"

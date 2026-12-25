@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 172
+chapter: 72
 title_en: ""
 title_ta: "12 - நெடுமாறன்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/நெடுமாறன்"

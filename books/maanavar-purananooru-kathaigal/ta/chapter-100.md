@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "“சுட்டுக் குவி”"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/“சுட்டுக் குவி”"

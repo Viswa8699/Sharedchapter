@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 133
+chapter: 33
 title_en: ""
 title_ta: "ஊடல் உவகை"
 source_page: "திருக்குறள், மூலம்/ஊடல் உவகை"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 149
+chapter: 49
 title_en: ""
 title_ta: "வானதிக்கு நேர்ந்தது"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வானதிக்கு நேர்ந்தது"

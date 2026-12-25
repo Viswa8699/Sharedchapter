@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "\"ஆபத்துதவிகள்\""
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/ஆபத்துதவிகள்"

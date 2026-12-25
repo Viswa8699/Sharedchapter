@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 239
+chapter: 39
 title_en: ""
 title_ta: "பாண்டிமாதேவி"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/பாண்டிமாதேவி"

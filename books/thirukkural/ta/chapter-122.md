@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 122
+chapter: 22
 title_en: ""
 title_ta: "கனவு நிலை உரைத்தல்"
 source_page: "திருக்குறள், மூலம்/கனவு நிலை உரைத்தல்"

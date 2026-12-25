@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 117
+chapter: 17
 title_en: ""
 title_ta: "கம்பர் செய்தியும் ஸேதுபதி ஸம்மானமும்"
 source_page: "என் சரித்திரம்/116 கம்பர் செய்தியும் ஸேதுபதி ஸம்மானமும்"

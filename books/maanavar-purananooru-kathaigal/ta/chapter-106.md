@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "அருவிலை நல்லணி"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/அருவிலை நல்லணி"

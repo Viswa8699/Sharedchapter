@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 259
+chapter: 59
 title_en: ""
 title_ta: "\"சமய சஞ்சீவி\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/சமய சஞ்சீவி"

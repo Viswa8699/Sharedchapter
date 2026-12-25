@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 113
+chapter: 13
 title_en: ""
 title_ta: "10 - வாக்கு யுத்தம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வாக்கு யுத்தம்"

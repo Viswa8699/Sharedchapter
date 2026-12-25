@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 217
+chapter: 17
 title_en: ""
 title_ta: "வானதியின் சபதம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வானதியின் சபதம்"

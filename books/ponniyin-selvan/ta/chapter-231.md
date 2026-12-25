@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 231
+chapter: 31
 title_en: ""
 title_ta: "கோஷம் எழுந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/கோஷம் எழுந்தது!"

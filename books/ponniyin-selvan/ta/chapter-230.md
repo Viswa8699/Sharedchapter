@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 230
+chapter: 30
 title_en: ""
 title_ta: "\"நில் இங்கே!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நில் இங்கே!"

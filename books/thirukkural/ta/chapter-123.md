@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 123
+chapter: 23
 title_en: ""
 title_ta: "பொழுது கண்டு இரங்கல்"
 source_page: "திருக்குறள், மூலம்/பொழுது கண்டு இரங்கல்"

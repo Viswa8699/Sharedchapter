@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 107
+chapter: 7
 title_en: ""
 title_ta: "இரவு அச்சம்"
 source_page: "திருக்குறள், மூலம்/இரவு அச்சம்"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 160
+chapter: 60
 title_en: ""
 title_ta: "57 - இராஜகுல தர்மம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/இராஜகுல தர்மம்"

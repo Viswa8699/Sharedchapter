@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 162
+chapter: 62
 title_en: ""
 title_ta: "பயங்கர நிலவறை"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பயங்கர நிலவறை"

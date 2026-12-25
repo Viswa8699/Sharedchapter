@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 186
+chapter: 86
 title_en: ""
 title_ta: "26 - நீலகேசி உதயம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/நீலகேசி உதயம்"

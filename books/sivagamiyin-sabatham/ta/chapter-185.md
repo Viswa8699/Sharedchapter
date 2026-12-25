@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 185
+chapter: 85
 title_en: ""
 title_ta: "25 - மகேந்திரர் சொன்னார்!"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/மகேந்திரர் சொன்னார்!"

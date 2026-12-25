@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 273
+chapter: 73
 title_en: ""
 title_ta: "கோட்டைக் காவல்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/கோட்டைக் காவல்"

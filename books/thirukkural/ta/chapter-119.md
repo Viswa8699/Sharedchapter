@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 119
+chapter: 19
 title_en: ""
 title_ta: "பசப்புறு பருவரல்"
 source_page: "திருக்குறள், மூலம்/பசப்புறு பருவரல்"

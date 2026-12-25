@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 127
+chapter: 27
 title_en: ""
 title_ta: "24 - அட்டூழியம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/அட்டூழியம்"

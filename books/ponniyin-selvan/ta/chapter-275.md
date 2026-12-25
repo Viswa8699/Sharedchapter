@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 275
+chapter: 75
 title_en: ""
 title_ta: "தியாகப் போட்டி"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/தியாகப் போட்டி"

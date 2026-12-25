@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 105
+chapter: 5
 title_en: ""
 title_ta: "கொள்கை மறவாத குமரன்"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/கொள்கை மறவாத குமரன்"

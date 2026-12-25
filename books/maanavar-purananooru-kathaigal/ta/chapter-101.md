@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "“பிந்தி வந்தார்”"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/“பிந்தி வந்தார்”"

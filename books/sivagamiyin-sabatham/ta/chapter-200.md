@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 200
+chapter: 0
 title_en: ""
 title_ta: "40 - கொந்தளிப்பு"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/கொந்தளிப்பு"

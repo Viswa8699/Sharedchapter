@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "பிரமாத்திரப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/பிரமாத்திரப் படலம்"

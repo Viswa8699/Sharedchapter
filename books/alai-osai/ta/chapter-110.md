@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "என் சொர்க்கம்"
 source_page: "அலை ஓசை/பிரளயம்/என் சொர்க்கம்"

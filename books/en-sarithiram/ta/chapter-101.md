@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "சிந்தாமணி வெளியானது"
 source_page: "என் சரித்திரம்/100 சிந்தாமணி வெளியானது"

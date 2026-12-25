@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "ஒரே மகன்"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/ஒரே மகன்"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 117
+chapter: 17
 title_en: ""
 title_ta: "14 - \"வாழி நீ மயிலே!\""
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/\"வாழி நீ மயிலே!\""

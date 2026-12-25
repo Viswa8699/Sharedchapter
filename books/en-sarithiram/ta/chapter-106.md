@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "பத்துப்பாட்டின் நல்ல பிரதிகள்"
 source_page: "என் சரித்திரம்/105 பத்துப்பாட்டின் நல்ல பிரதிகள்"

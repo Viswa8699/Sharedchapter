@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 221
+chapter: 21
 title_en: ""
 title_ta: "ஏமாந்த யானைப் பாகன்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/ஏமாந்த யானைப் பாகன்"

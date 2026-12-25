@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 121
+chapter: 21
 title_en: ""
 title_ta: "வீடணன் முடி சூட்டு படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/வீடணன் முடி சூட்டு படலம்"

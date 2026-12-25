@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 125
+chapter: 25
 title_en: ""
 title_ta: "22 - புலிகேசி ஆக்ஞை"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/புலிகேசி ஆக்ஞை"

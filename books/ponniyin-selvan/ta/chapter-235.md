@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 235
+chapter: 35
 title_en: ""
 title_ta: "இறுதிக் கட்டம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/இறுதிக் கட்டம்"

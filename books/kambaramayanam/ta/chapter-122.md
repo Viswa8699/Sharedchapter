@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 122
+chapter: 22
 title_en: ""
 title_ta: "பிராட்டி திருவடி தொழுத படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/பிராட்டி திருவடி தொழுத படலம்"

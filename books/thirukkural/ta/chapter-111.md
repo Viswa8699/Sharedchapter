@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "புணர்ச்சி மகிழ்தல்"
 source_page: "திருக்குறள், மூலம்/புணர்ச்சி மகிழ்தல்"

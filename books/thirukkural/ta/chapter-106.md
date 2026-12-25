@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "இரவு"
 source_page: "திருக்குறள், மூலம்/இரவு"

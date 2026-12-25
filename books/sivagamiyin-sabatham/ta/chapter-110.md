@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "07 - மகேந்திர ஜாலங்கள்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/மகேந்திர ஜாலங்கள்"

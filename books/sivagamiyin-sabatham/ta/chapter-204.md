@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 204
+chapter: 4
 title_en: ""
 title_ta: "44 - கடைசி பரிசு"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/கடைசி பரிசு"

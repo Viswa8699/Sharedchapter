@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 157
+chapter: 57
 title_en: ""
 title_ta: "வானதி சிரித்தாள்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வானதி சிரித்தாள்"

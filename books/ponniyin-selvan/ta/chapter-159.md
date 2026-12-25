@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 159
+chapter: 59
 title_en: ""
 title_ta: "பாட்டனும், பேரனும்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பாட்டனும், பேரனும்"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 182
+chapter: 82
 title_en: ""
 title_ta: "22 - பவளமல்லி மலர்ந்தது"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பவளமல்லி மலர்ந்தது"

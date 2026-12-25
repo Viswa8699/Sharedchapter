@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 187
+chapter: 87
 title_en: ""
 title_ta: "குற்றச் சாட்டு"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/குற்றச் சாட்டு"

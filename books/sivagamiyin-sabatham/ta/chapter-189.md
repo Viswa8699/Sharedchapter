@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 189
+chapter: 89
 title_en: ""
 title_ta: "29 - தேசத்துரோகி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/தேசத்துரோகி"

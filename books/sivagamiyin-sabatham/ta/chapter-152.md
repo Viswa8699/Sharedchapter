@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 152
+chapter: 52
 title_en: ""
 title_ta: "49 - பிக்ஷுவின் வருகை"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/பிக்ஷுவின் வருகை"

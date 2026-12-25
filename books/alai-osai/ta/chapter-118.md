@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 118
+chapter: 18
 title_en: ""
 title_ta: "ராகவன் துயரம்"
 source_page: "அலை ஓசை/பிரளயம்/ராகவன் துயரம்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 281
+chapter: 81
 title_en: ""
 title_ta: "நண்பர்கள் பிரிவு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நண்பர்கள் பிரிவு"

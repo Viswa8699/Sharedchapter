@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 105
+chapter: 5
 title_en: ""
 title_ta: "02 - யானைப் பாலம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/யானைப் பாலம்"

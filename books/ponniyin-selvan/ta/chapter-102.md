@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 102
+chapter: 2
 title_en: ""
 title_ta: "யானை மிரண்டது!"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/யானை மிரண்டது!"

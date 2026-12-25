@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 185
+chapter: 85
 title_en: ""
 title_ta: "பாதாளப் பாதை"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பாதாளப் பாதை"

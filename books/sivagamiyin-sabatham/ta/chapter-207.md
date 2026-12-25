@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 207
+chapter: 7
 title_en: ""
 title_ta: "47 - சிறுத்தொண்டர்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/சிறுத்தொண்டர்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 288
+chapter: 88
 title_en: ""
 title_ta: "சிற்பத்தின் உட்பொருள்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/சிற்பத்தின் உட்பொருள்"

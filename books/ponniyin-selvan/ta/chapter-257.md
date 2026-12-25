@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 257
+chapter: 57
 title_en: ""
 title_ta: "பினாகபாணியின் வேலை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/பினாகபாணியின் வேலை"

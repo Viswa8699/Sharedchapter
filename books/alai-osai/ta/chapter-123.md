@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 123
+chapter: 23
 title_en: ""
 title_ta: "ராகவனும் தாரிணியும்"
 source_page: "அலை ஓசை/பிரளயம்/ராகவனும் தாரிணியும்"

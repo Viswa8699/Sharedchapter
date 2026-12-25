@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 178
+chapter: 78
 title_en: ""
 title_ta: "18 - தமக்கையும் தம்பியும்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/தமக்கையும் தம்பியும்"

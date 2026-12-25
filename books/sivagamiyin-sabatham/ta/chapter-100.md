@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "52 - பயங்கரச் செய்தி"
 source_page: "சிவகாமியின் சபதம்/காஞ்சி முற்றுகை/பயங்கரச் செய்தி"

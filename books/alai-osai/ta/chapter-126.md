@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 126
+chapter: 26
 title_en: ""
 title_ta: "\"பாக்கியசாலி சீதா!\""
 source_page: "அலை ஓசை/பிரளயம்/\"பாக்கியசாலி சீதா!\""

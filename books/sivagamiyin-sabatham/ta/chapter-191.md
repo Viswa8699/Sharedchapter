@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 191
+chapter: 91
 title_en: ""
 title_ta: "31 - பிக்ஷுவின் சபதம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பிக்ஷுவின் சபதம்"

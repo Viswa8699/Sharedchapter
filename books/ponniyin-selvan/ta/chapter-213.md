@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 213
+chapter: 13
 title_en: ""
 title_ta: "கண் திறந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/கண் திறந்தது!"

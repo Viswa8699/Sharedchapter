@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "பட்டாபியின் வெற்றி"
 source_page: "அலை ஓசை/பிரளயம்/பட்டாபியின் வெற்றி"

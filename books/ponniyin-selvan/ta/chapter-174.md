@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 174
+chapter: 74
 title_en: ""
 title_ta: "பூங்குழலியின் ஆசை"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பூங்குழலியின் ஆசை"

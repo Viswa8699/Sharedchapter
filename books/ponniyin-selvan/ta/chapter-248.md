@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 248
+chapter: 48
 title_en: ""
 title_ta: "\"விடை கொடுங்கள்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/விடை கொடுங்கள்!"

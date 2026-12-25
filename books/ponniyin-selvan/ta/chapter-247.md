@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 247
+chapter: 47
 title_en: ""
 title_ta: "மலைக் குகையில்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மலைக் குகையில்"

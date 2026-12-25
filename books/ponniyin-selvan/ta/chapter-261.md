@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 261
+chapter: 61
 title_en: ""
 title_ta: "கருத்திருமன் கதை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/கருத்திருமன் கதை"

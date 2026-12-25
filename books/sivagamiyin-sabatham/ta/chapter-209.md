@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 209
+chapter: 9
 title_en: ""
 title_ta: "49 - பட்டணப் பிரவேசம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பட்டணப் பிரவேசம்"

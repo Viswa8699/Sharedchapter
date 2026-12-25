@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 121
+chapter: 21
 title_en: ""
 title_ta: "18 - \"புலிகேசிக்குத் தெரியுமா?\""
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/\"புலிகேசிக்குத் தெரியுமா?\""

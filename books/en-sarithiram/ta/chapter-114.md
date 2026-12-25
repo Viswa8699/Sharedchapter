@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 114
+chapter: 14
 title_en: ""
 title_ta: "ஹிருதயாலய மருதப்பத் தேவர்"
 source_page: "என் சரித்திரம்/113 ஹிருதயாலய மருதப்பத் தேவர்"

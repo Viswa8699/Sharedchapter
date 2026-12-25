@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 155
+chapter: 55
 title_en: ""
 title_ta: "நந்தி வளர்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/நந்தி வளர்ந்தது!"

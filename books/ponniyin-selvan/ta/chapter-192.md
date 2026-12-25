@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 192
+chapter: 92
 title_en: ""
 title_ta: "சக்கரவர்த்தியின் கோபம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/சக்கரவர்த்தியின் கோபம்"

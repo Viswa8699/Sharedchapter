@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 286
+chapter: 86
 title_en: ""
 title_ta: "அப்பர் கண்ட காட்சி"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/அப்பர் கண்ட காட்சி"

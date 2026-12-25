@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 134
+chapter: 34
 title_en: ""
 title_ta: "வானதி"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வானதி"

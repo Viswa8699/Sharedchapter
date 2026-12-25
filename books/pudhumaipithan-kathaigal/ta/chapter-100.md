@@ -1,6 +1,6 @@
 ---
 book: "pudhumaipithan-kathaigal"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "புதுமைப்பித்தன் நூல் : முன்னுரைகள்"
 source_page: "புதுமைப்பித்தன் கதைகள், முழுவதும்/முன்னுரைகள்"

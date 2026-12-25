@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "அதிகாயன் வதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/அதிகாயன் வதைப் படலம்"

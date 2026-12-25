@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 163
+chapter: 63
 title_en: ""
 title_ta: "மணிமேகலை"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/மணிமேகலை"

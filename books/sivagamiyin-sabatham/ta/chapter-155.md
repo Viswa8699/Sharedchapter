@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 155
+chapter: 55
 title_en: ""
 title_ta: "52 - வளையற்காரன்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வளையற்காரன்"

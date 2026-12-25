@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 119
+chapter: 19
 title_en: ""
 title_ta: "\"ஐயோ! பிசாசு!\""
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/ஐயோ! பிசாசு!"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 242
+chapter: 42
 title_en: ""
 title_ta: "காரிருள் சூழ்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/காரிருள் சூழ்ந்தது!"

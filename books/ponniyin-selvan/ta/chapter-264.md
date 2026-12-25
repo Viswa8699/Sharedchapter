@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 264
+chapter: 64
 title_en: ""
 title_ta: "நிச்சயதார்த்தம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நிச்சயதார்த்தம்"

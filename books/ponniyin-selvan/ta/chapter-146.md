@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 146
+chapter: 46
 title_en: ""
 title_ta: "\"வேளை நெருங்கிவிட்டது!\""
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வேளை நெருங்கிவிட்டது!"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 279
+chapter: 79
 title_en: ""
 title_ta: "வடவாறு திரும்பியது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வடவாறு திரும்பியது!"

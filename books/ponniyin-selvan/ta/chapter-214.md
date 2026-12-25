@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 214
+chapter: 14
 title_en: ""
 title_ta: "மண்டபம் விழுந்தது"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மண்டபம் விழுந்தது"

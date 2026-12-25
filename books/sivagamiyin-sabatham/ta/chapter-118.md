@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 118
+chapter: 18
 title_en: ""
 title_ta: "15 - \"நமனை அஞ்சோம்!\""
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/\"நமனை அஞ்சோம்!\""

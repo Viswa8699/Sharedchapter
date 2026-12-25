@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 147
+chapter: 47
 title_en: ""
 title_ta: "44 - நள்ளிரவுப் பிரயாணம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/நள்ளிரவுப் பிரயாணம்"

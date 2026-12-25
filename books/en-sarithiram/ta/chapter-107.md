@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 107
+chapter: 7
 title_en: ""
 title_ta: "நல்ல சகுனம்"
 source_page: "என் சரித்திரம்/106 நல்ல சகுனம்"

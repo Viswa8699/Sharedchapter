@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 118
+chapter: 18
 title_en: ""
 title_ta: "புறநானூற்று ஆராய்ச்சி"
 source_page: "என் சரித்திரம்/117 புறநானூற்று ஆராய்ச்சி"

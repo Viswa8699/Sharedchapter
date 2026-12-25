@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 234
+chapter: 34
 title_en: ""
 title_ta: "\"வேளை வந்து விட்டது!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வேளை வந்து விட்டது!"

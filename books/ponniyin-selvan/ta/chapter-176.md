@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 176
+chapter: 76
 title_en: ""
 title_ta: "சிரிப்பும் நெருப்பும்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/சிரிப்பும் நெருப்பும்"

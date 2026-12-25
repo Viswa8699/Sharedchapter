@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 203
+chapter: 3
 title_en: ""
 title_ta: "43 - புத்தர் சந்நிதி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/புத்தர் சந்நிதி"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 158
+chapter: 58
 title_en: ""
 title_ta: "கெடிலக் கரையில்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/கெடிலக் கரையில்"

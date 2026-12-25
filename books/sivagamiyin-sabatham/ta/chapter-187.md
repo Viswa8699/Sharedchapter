@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 187
+chapter: 87
 title_en: ""
 title_ta: "27 - இதயக் கனல்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/இதயக் கனல்"

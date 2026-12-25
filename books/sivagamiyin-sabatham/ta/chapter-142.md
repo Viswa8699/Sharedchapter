@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 142
+chapter: 42
 title_en: ""
 title_ta: "39 - சகோதரர்கள்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சகோதரர்கள்"

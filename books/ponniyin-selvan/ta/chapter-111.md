@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "அபய கீதம்"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/அபய கீதம்"

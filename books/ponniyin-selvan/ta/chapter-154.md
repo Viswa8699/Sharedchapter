@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 154
+chapter: 54
 title_en: ""
 title_ta: "நந்தி மண்டபம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/நந்தி மண்டபம்"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 148
+chapter: 48
 title_en: ""
 title_ta: "45 - மகேந்திரர் அந்தரங்கம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/மகேந்திரர் அந்தரங்கம்"

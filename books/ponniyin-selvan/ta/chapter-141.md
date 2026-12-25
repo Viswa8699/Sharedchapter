@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 141
+chapter: 41
 title_en: ""
 title_ta: "இரு சிறைகள்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/இரு சிறைகள்"

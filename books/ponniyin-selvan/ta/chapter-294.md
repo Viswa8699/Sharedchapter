@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 294
+chapter: 94
 title_en: ""
 title_ta: "மலர் உதிர்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மலர் உதிர்ந்தது!"

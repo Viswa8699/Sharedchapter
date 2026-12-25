@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "கண்டனப் புயல்"
 source_page: "என் சரித்திரம்/107 கண்டனப் புயல்"

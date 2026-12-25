@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 104
+chapter: 4
 title_en: ""
 title_ta: "உழவு"
 source_page: "திருக்குறள், மூலம்/உழவு"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 254
+chapter: 54
 title_en: ""
 title_ta: "மணிமேகலை கேட்ட வரம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மணிமேகலை கேட்ட வரம்"

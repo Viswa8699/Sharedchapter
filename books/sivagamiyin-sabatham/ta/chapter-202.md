@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 202
+chapter: 2
 title_en: ""
 title_ta: "42 - ரஞ்சனியின் வஞ்சம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/ரஞ்சனியின் வஞ்சம்"

@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 119
+chapter: 19
 title_en: ""
 title_ta: "மூன்று துக்கச் செய்திகள்"
 source_page: "என் சரித்திரம்/118 மூன்று துக்கச் செய்திகள்"

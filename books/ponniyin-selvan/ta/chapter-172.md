@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 172
+chapter: 72
 title_en: ""
 title_ta: "இராஜோபசாரம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/இராஜோபசாரம்"

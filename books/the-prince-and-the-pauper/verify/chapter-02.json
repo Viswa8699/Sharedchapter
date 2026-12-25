@@ -1,572 +1,116 @@
 {
  "chapter": 2,
- "paras": 75,
- "suspect_before": 9,
- "fixed": 4,
- "suspect_after": 6,
- "median_ratio": 1.21,
- "mean_sim": 0.749,
+ "paras": 15,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.14,
+ "mean_sim": 0.863,
  "paras_detail": {
   "1": {
-   "sim": 0.938,
-   "chrf": 57.4,
-   "ratio": 1.11,
+   "sim": 0.641,
+   "chrf": 23.6,
+   "ratio": 1.17,
    "why": [],
-   "back": "Tom woke up hungry, walked hungry, but his thoughts were drowned in the shadowy glow of nightmares. He wandered here and there in the city, not even noticing where he was going or what was happening around him. People pushed him, some spoke harshly to him, but all this was not noticed by the deep-thinking boy. Slowly he was at the Temple Bar, which was the farthest from home he had ever been in that direction. He paused and thought for a moment, then plunged back into his imagination and went out to the walls of London. The Strand was then considered a street, not a country road, but a tight construction; for, on one side of it were houses in somewhat close order, but on the other side were scattered only a few large buildings, which were the palaces of the rich nobles, and which had vast and beautiful lands extending to the river - those lands now being closely filled with brick and stone."
+   "back": "We will pass a few years."
   },
   "2": {
-   "sim": 0.811,
-   "chrf": 52.0,
-   "ratio": 1.21,
-   "why": [],
-   "back": "He found the present village of Charding, where he rested on a beautiful cross erected by a king who had been in mourning in former times; then, on a quiet, beautiful road, passed the majestic palace of the great cardinal, and proceeded to the most formidable and majestic palace that was far away - Westminster. To his surprise, he looked up at the huge pile of stones, the wide wings, the winding towers and bastions, the grand stone gateway with gold-plated bars and the magnificent array of huge granite lions and other symbols and symbols of the English royal family. Has his soul's desire finally been fulfilled? Here, in fact, was the palace of a king. If heaven wills it, can he now trust to see a prince - the prince of flesh and blood?"
-  },
-  "3": {
-   "sim": 0.86,
-   "chrf": 49.1,
-   "ratio": 1.08,
-   "why": [],
-   "back": "On either side of the gilded entrance stood a living statue - an erect, stately, immobile man in arms, covered from head to foot with a gilded steel mantle. There were many folk and townspeople waiting for a chance to catch a glimpse of the royal family at a respectable distance. Spectacular horse-drawn carriages, with wonderful men in them and wonderful servants outside, passed through the many majestic gateways that penetrated the royal palace."
-  },
-  "4": {
-   "sim": 0.904,
-   "chrf": 46.4,
-   "ratio": 1.23,
-   "why": [],
-   "back": "Tom, the poor boy in tattered clothes, walked slowly and reluctantly past the guards with a vibrant heart and a growing confidence. Then the sight of him through the gold bars made him scream in joy. Inside was a handsome brown, stocky boy, full of games and exercises. All his clothes were made of beautiful silk and fine fabrics, which were accentuated by jewels. He had a small jewelled sword and dagger at his waist; beautiful buskins with red heels were at his feet; and on his head was a beautiful red hat, with dangling feathers tied with a large gilded gem. There were many handsome gentlemen standing by him - undoubtedly his servants. Oh! He was a prince - a prince, a living prince, a true prince - without question; the prayer of the poor boy's heart was at last fulfilled."
-  },
-  "5": {
-   "sim": 0.931,
-   "chrf": 54.6,
-   "ratio": 1.16,
-   "why": [],
-   "back": "Tom's breathing was fast and short in excitement, and his eyes widened in surprise and delight. Everything in his mind immediately gave way to a single desire: the desire to get closer to the prince and see him in a good, eager way. He put his face against the bars of the gate, not knowing what he was going to do. The next moment a soldier pulled him away in a rude manner and made him run around in a crowd of folk-lovers and London idlers. The soldier said..."
-  },
-  "6": {
-   "sim": 0.751,
-   "chrf": 32.4,
-   "ratio": 1.42,
-   "why": [],
-   "back": "\"Young beggar, pay attention to your behavior!\""
-  },
-  "7": {
-   "sim": 0.765,
-   "chrf": 38.3,
-   "ratio": 0.97,
-   "why": [],
-   "back": "The crowd laughed in derision; but the prince, with a red face in anger, and a spark in his eye, rushed to the door and shouted loudly -"
-  },
-  "8": {
-   "sim": 0.657,
-   "chrf": 53.3,
-   "ratio": 1.44,
-   "why": [],
-   "back": "\"How dare you use a poor boy like that? How dare you use the king, the lowest citizen of my father, in this way? Open the doors and let him in!"
-  },
-  "9": {
-   "sim": 0.914,
-   "chrf": 61.8,
-   "ratio": 1.4,
-   "why": [],
-   "back": "You should have seen the unbelieving crowd then taking off their hats. You must have heard them shout, \"Long live the Prince of Wales!\""
-  },
-  "10": {
-   "sim": 0.705,
-   "chrf": 37.5,
-   "ratio": 0.84,
-   "why": [],
-   "back": "In old clothes, when the prince of poverty entered to shake hands with the prince of unlimited wealth, the warriors opened the doors with their spears and offered arms again."
-  },
-  "11": {
-   "sim": 0.938,
-   "chrf": 84.8,
-   "ratio": 1.32,
-   "why": [],
-   "back": "Edward Tudor said..."
-  },
-  "12": {
-   "sim": 0.732,
-   "chrf": 42.4,
-   "ratio": 1.32,
-   "why": [],
-   "back": "\"You are tired and hungry; you are sick and tired. Come with me. \""
-  },
-  "13": {
-   "sim": 0.91,
-   "chrf": 57.7,
+   "sim": 0.899,
+   "chrf": 67.1,
    "ratio": 1.25,
    "why": [],
-   "back": "Half a dozen personnel immediately came forward - not sure what; surely they had intended to interrupt. But they were pushed aside with a royal gesture, standing motionless where they were, like so many idols. Edward took Tom into a rich man's house in the palace, which he called his cabinet. At his behest, a party is brought to Tom that he has never seen before, only in books. The prince, with the prince's gentle and genial nature, sent the servants away so that his humble host would not be embarrassed by their important presence; he then sat down beside Tom and asked questions as he ate."
+   "back": "The city of London is one thousand five hundred years old and was a major city at that time. It was home to a hundred thousand people - some think twice that. The streets were very narrow, winding and dirty, especially in the area where Tom Candy lived, which was not far from London Bridge. The houses were wooden, with the second floor extending over the first floor, and the third floor extending out beyond the second. The higher the houses grew, the wider they became. They were skeletons of strong cross-basins, with solid material coated between them. The beams were painted red, blue, or black according to the owner's preference, giving the houses a more elegant look. The windows were small, glazed with small diamond-shaped mirrors, and they opened outward at hinges like doors."
   },
-  "14": {
-   "sim": 0.423,
-   "chrf": 37.3,
-   "ratio": 1.08,
-   "why": [],
-   "back": "What is your name, child?"
-  },
-  "15": {
-   "sim": 0.637,
-   "chrf": 27.8,
-   "ratio": 1.22,
-   "why": [],
-   "back": "\"Tom Candy, if you like, sir.\""
-  },
-  "16": {
-   "sim": 0.71,
-   "chrf": 39.4,
-   "ratio": 1.42,
-   "why": [],
-   "back": "\"This is strange. Where do you live?"
-  },
-  "17": {
-   "sim": 0.952,
-   "chrf": 63.3,
-   "ratio": 0.97,
-   "why": [],
-   "back": "\"In the city, please, sir. Off Court at Pudding Lane. \""
-  },
-  "18": {
-   "sim": 0.786,
-   "chrf": 42.6,
-   "ratio": 1.55,
-   "why": [],
-   "back": "\"Court! This is another strange one. Do you have parents?"
-  },
-  "19": {
-   "sim": 0.613,
-   "chrf": 43.7,
-   "ratio": 1.27,
-   "why": [],
-   "back": "I have a mother, and likewise a grandfather, who are very precious to me, and God forgive me if I am wrong - and twin sisters, me and Bette."
-  },
-  "20": {
-   "sim": 0.504,
-   "chrf": 22.8,
-   "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"So your grandfather was not kind to you, was he?\""
-  },
-  "21": {
-   "sim": 0.852,
-   "chrf": 43.1,
-   "ratio": 1.48,
-   "why": [],
-   "back": "\"She doesn't belong to anyone else, so please continue your worship. She has an evil heart and does evil things all her life."
-  },
-  "22": {
-   "sim": 0.268,
-   "chrf": 21.6,
-   "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "Does she treat you badly?"
-  },
-  "23": {
-   "sim": 0.772,
-   "chrf": 30.2,
-   "ratio": 1.26,
-   "why": [],
-   "back": "\"Sometimes she holds her hand down while she's asleep or drunk; but when she's clear-minded, she'll beat me up nicely.\""
-  },
-  "24": {
-   "sim": 0.975,
-   "chrf": 65.3,
-   "ratio": 1.1,
-   "why": [],
-   "back": "A fierce look appeared in the eyes of the little prince, and he cried out -"
-  },
-  "25": {
-   "sim": 0.583,
-   "chrf": 20.3,
-   "ratio": 1.0,
-   "why": [],
-   "back": "\"What! Did you hit?"
-  },
-  "26": {
-   "sim": 0.822,
-   "chrf": 53.5,
-   "ratio": 1.4,
-   "why": [],
-   "back": "\"Oh, yes, please, I am pleased with you, sir.\""
-  },
-  "27": {
-   "sim": 0.7,
-   "chrf": 30.3,
+  "3": {
+   "sim": 0.828,
+   "chrf": 60.5,
    "ratio": 1.16,
    "why": [],
-   "back": "\"Hooray! You are very weak and small. Listen: Before nightfall, she will rush to the tower. My father is the king."
+   "back": "The house where Tom's father lived was above a small pit called Offal Court in Pudding Lane. It was small, dilapidated, and weak, but it was full of miserably poor families. The tribe of Kandy lived in a room on the third floor. Mother and father had some sort of bed in the corner; but Tom, his grandmother, and his two sisters, Bette and I, were not restrained - they were alone all over the floor, and could sleep wherever they pleased. There were the remains of one or two blankets, and some of the oldest and dirtiest haystacks, but these cannot properly be called beds, for they were not arranged; they were thrown over the legs as a common heap, and were chosen from the whole at night for the services in the morning."
   },
-  "28": {
-   "sim": 0.678,
-   "chrf": 26.8,
-   "ratio": 1.29,
+  "4": {
+   "sim": 0.839,
+   "chrf": 63.2,
+   "ratio": 1.15,
    "why": [],
-   "back": "\"Actually, you haven't noticed her low level, sir. The tower is only for adults."
+   "back": "Bette and I are fifteen-year-old twins. They were good-hearted women, impure, dressed in rags, and lacking in deep knowledge. Their mother was just like them. But both father and grandmother are deadly. They got drunk whenever they could, and then fought with each other or with anyone else who came in the way; they always cursed, whether drunk or sober; John Canty was a thief, and his mother a beggar. They made children beggars, but failed to make them thieves. Among the deadly mob that lived in the house was a good old priest, whom the king had driven out of the house with a pension of some money, and who took the children alone and taught them the right ways in secret. Father Andrew taught Tom some Latin, and to read and write; he would have done the same for the girls, but they were afraid of their friends'ridicule, for they could not tolerate their strange talent."
   },
-  "29": {
-   "sim": 0.727,
-   "chrf": 31.9,
-   "ratio": 1.28,
-   "why": [],
-   "back": "\"That's true. And I didn't think about it. I will think what punishment I can give her. Does your father love you?"
-  },
-  "30": {
-   "sim": 0.506,
-   "chrf": 42.1,
-   "ratio": 1.18,
-   "why": [],
-   "back": "\"Gamer is no more than candy, sir.\""
-  },
-  "31": {
-   "sim": 0.686,
-   "chrf": 43.3,
-   "ratio": 1.41,
-   "why": [],
-   "back": "\"The parents are the same. Mine is not a puppet. He strikes with a heavy hand, yet saves me: he does not always save me with his tongue, so to speak. How does your mother treat you?"
-  },
-  "32": {
-   "sim": 0.777,
-   "chrf": 39.5,
-   "ratio": 1.27,
-   "why": [],
-   "back": "\"She is good, sir, and will not give me any grief or pain. And me and Bette are both like her."
-  },
-  "33": {
-   "sim": 0.757,
-   "chrf": 57.8,
-   "ratio": 1.26,
-   "why": [],
-   "back": "How old are these?"
-  },
-  "34": {
-   "sim": 0.813,
-   "chrf": 36.1,
-   "ratio": 1.26,
-   "why": [],
-   "back": "\"Fifteen, if you like, sir.\""
-  },
-  "35": {
-   "sim": 0.935,
-   "chrf": 51.2,
-   "ratio": 1.06,
-   "why": [],
-   "back": "\"My sister Elizabeth, fourteen years old, and my cousin Jane Grey, my age, are full of beauty and grace; but my sister Mary, with a sad face - see: do your sisters forbid their servants to smile, lest sin consume their souls?\""
-  },
-  "36": {
-   "sim": 0.944,
-   "chrf": 54.1,
-   "ratio": 1.36,
-   "why": [],
-   "back": "\"Are they? Oh, you think they have servants, sir?"
-  },
-  "37": {
-   "sim": 0.757,
-   "chrf": 47.8,
-   "ratio": 0.96,
-   "why": [],
-   "back": "The little prince looked at the poor boy for a moment, then said:"
-  },
-  "38": {
-   "sim": 0.653,
-   "chrf": 49.0,
-   "ratio": 1.39,
-   "why": [],
-   "back": "\"Why not? Who helps them change clothes at night? Who will dress them when they wake up? '"
-  },
-  "39": {
-   "sim": 0.727,
-   "chrf": 35.2,
-   "ratio": 1.24,
-   "why": [],
-   "back": "\"No sir. Do you want them to take off their clothes and sleep like animals?"
-  },
-  "40": {
-   "sim": 0.842,
-   "chrf": 36.7,
-   "ratio": 1.54,
-   "why": [],
-   "back": "\"Their clothes! Do they have only one garment?"
-  },
-  "41": {
-   "sim": 0.788,
-   "chrf": 30.7,
-   "ratio": 1.2,
-   "why": [],
-   "back": "\"Oh, well, what if there is more? They don't really have two bodies. '"
-  },
-  "42": {
-   "sim": 0.528,
-   "chrf": 39.4,
-   "ratio": 1.23,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"It's a strange and wonderful thought!\" Sorry, I didn't mean to laugh. But your good grandmother and your son will now get clothes and servants, and that too soon: my cashier will take care of it. No, thank you, it's nothing. You speak well; there is an easy beauty in it. Have you learned art?",
-   "old_ta": "\"இது ஒரு வினோதமான மற்றும் அற்புதமான எண்ணம்! மன்னிக்கவும், நான் சிரிக்க வேண்டும் என்று நினைக்கவில்லை. ஆனால் உங்கள் நல்ல பாட்டியும் உங்கள் கணவரும் விரைவில் ஆடைகளை வாங்கி சேர்ப்பார்கள்; என் காசாளர் அதைக் கவனிப்பார். வேண்டாம், நன்றி; அது ஒன்றுமில்லை. நீங்கள் நன்றாகப் பேசுகிறீர்கள்; அதில் ஒரு எளிதான அழகு இருக்கிறது. நீங்கள் படித்தவரா?\"",
-   "old_sim": 0.428,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
-  },
-  "43": {
-   "sim": 0.952,
-   "chrf": 63.9,
-   "ratio": 1.41,
-   "why": [],
-   "back": "\"I don't know whether I am or not, sir. The good priest, called Father Andrew, out of his mercy, taught me from his books."
-  },
-  "44": {
-   "sim": 0.655,
-   "chrf": 26.1,
-   "ratio": 1.04,
-   "why": [],
-   "back": "Do you know Latin?"
-  },
-  "45": {
-   "sim": 0.767,
-   "chrf": 44.4,
-   "ratio": 2.18,
-   "why": [],
-   "back": "\"But it is too little, sir, I doubt it.\""
-  },
-  "46": {
-   "sim": 0.764,
-   "chrf": 40.4,
-   "ratio": 1.37,
-   "why": [],
-   "back": "\"Watch out, young man: it will be hard at first. The Greek language is still difficult; but none of these, and I suppose no other language, will be difficult for Elizabeth and my cousin. You know what those women are talking about! But tell me about your off-court. Do you have a happy life there?"
-  },
-  "47": {
-   "sim": 0.698,
-   "chrf": 41.3,
-   "ratio": 1.44,
-   "why": [],
-   "back": "\"In fact, yes, to please yourself, save when you are hungry. There will be prank-and-judgment shows, and monkeys - oh, what curious creatures! And how boldly to dress! - And in the plays they play, they scream and fight until all the players are killed, which is very beautiful to see and costs only a penny - but the penny is very hard to find, please pay your obeisance. \"",
-   "old_ta": "உண்மையில், ஆம், உங்களை மகிழ்விக்கிறேன், பசியாக இருக்கும்போது சேமிக்கவும். குத்து-மற்றும்-ஜூடி நிகழ்ச்சிகள் உள்ளன, குரங்குகள் - ஓ, என்ன ஒரு வினோதமான உயிரினங்கள்! மேலும் தைரியமாக உடையணிந்து! - மேலும் அவர்கள் விளையாடும் நாடகங்களில், விளையாடுபவர்கள் அனைவரும் கொல்லப்படும் வரை கத்துகிறார்கள், சண்டையிடுகிறார்கள், அதைப் பார்ப்பதற்கு அழகாக இருக்கிறது, ஆனால் ஒரு காசு மட்டுமே செலவாகும் - இருப்பினும் ஒரு காசு கிடைப்பது மிகவும் கடினம், தயவுசெய்து உங்களை மகிழ்விக்கவும்.",
-   "old_sim": 0.441,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
-  },
-  "48": {
-   "sim": 0.945,
-   "chrf": 82.0,
-   "ratio": 1.33,
-   "why": [],
-   "back": "\"Tell me more."
-  },
-  "49": {
-   "sim": 0.471,
-   "chrf": 33.8,
-   "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
-   "back": "We in the Off-court sometimes fight each other with sticks, as do the trainees."
-  },
-  "50": {
-   "sim": 0.874,
-   "chrf": 37.2,
-   "ratio": 1.11,
-   "why": [],
-   "back": "The prince's eyes lit up. He said -"
-  },
-  "51": {
-   "sim": 0.776,
-   "chrf": 38.5,
-   "ratio": 1.35,
-   "why": [],
-   "back": "\"Marriage, I don't like it. Tell me more. \""
-  },
-  "52": {
-   "sim": 0.632,
-   "chrf": 33.4,
-   "ratio": 1.34,
-   "why": [],
-   "back": "\"We are racing, sir, trying to see which of us is the fastest.\""
-  },
-  "53": {
-   "sim": 0.739,
-   "chrf": 11.0,
-   "ratio": 1.0,
-   "why": [],
-   "back": "\"I want that. Let's talk. \""
-  },
-  "54": {
-   "sim": 0.85,
-   "chrf": 45.3,
-   "ratio": 1.09,
-   "why": [],
-   "back": "\"In the summer, sir, we walk and swim in the canals and on the river bank, each one soaking his neighbor in the water, bathing, jumping, screaming, rolling...\""
-  },
-  "55": {
-   "sim": 0.718,
-   "chrf": 35.9,
-   "ratio": 1.33,
-   "why": [],
-   "back": "\"I will even need my Father's kingdom, but I must enjoy it once! Go, Preeti!"
-  },
-  "56": {
-   "sim": 0.898,
-   "chrf": 50.1,
-   "ratio": 1.12,
-   "why": [],
-   "back": "\"We dance and sing about the Maypole on the Cheapside; we play in the sand, and each one envelops his neighbour; sometimes we make mud-bangers - oh, that beautiful mud has no greater delight anywhere in the world! - Thank you for your greeting, we are rolling well in the mud. \""
-  },
-  "57": {
-   "sim": 0.661,
-   "chrf": 26.0,
+  "5": {
+   "sim": 0.902,
+   "chrf": 50.0,
    "ratio": 1.07,
    "why": [],
-   "back": "\"Oh, Preeti, don't say anything more, it's so great! If I dress like you, and only once play in the mud, and if no one rebukes or stops me, I may even give up the crown! \""
+   "back": "Offal Court was like another honeycomb, like the Kandy house. There, drunkenness, rioting, and fighting were daily occurrences, continuing almost all night every night. There, beheading was as common as starving. But little Tom was not sad. He had a hard time, but he didn't know it. It was the time for all the off-court boys, so he thought it was the right and convenient thing to do. He knew that when he came home empty-handed at night, his father would scold him first, and when he finished beating him, the horrible grandmother would do it again and make it worse, and at night his starving mother would hide from him by taking any piece of junk or a loaf she could find, and she would often be caught in that kind of betrayal and beaten by her husband."
   },
-  "58": {
-   "sim": 0.735,
-   "chrf": 20.7,
-   "ratio": 1.09,
-   "why": [],
-   "back": "\"If I could dress like you once, dear sir, once -\""
-  },
-  "59": {
-   "sim": 0.645,
-   "chrf": 38.4,
-   "ratio": 1.36,
-   "why": [],
-   "back": "\"Oh, you like this? If so, so be it. Get rid of your rags and put on these fancy clothes, young man! It is a short pleasure, but it will not be less intense for it. We'll enjoy it while we can and change again before anyone bothers us."
-  },
-  "60": {
-   "sim": 0.791,
-   "chrf": 49.2,
-   "ratio": 1.14,
-   "why": [],
-   "back": "Moments later, Tom welcomed the Prince of Wales by garlanding his luxurious and scattered belongings. He entertained the prince of the poor by dressing him in the lavish clothes of the royal family. The two stood side by side in front of a large mirror, and lo, a miracle occurred: no change was made! They looked at each other, then at the mirror, then at each other again. Finally, the Prince, who was perplexed, said:"
-  },
-  "61": {
-   "sim": 0.229,
-   "chrf": 40.7,
-   "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "What do you think of this?"
-  },
-  "62": {
-   "sim": 0.638,
-   "chrf": 27.4,
-   "ratio": 1.14,
-   "why": [],
-   "back": "\"Ah, thank you for the greeting, I need not reply. \"I wish one of my graduates wouldn't say that.\"",
-   "old_ta": "\"ஆஹா, வணக்கத்திற்குரியவரே, நீங்கள் கேட்டுக் கொண்டதற்கு நான் பதில் சொல்லத் தேவையில்லை. எனது பட்டதாரிகளில் ஒருவர் இந்த விஷயத்தைப் பேசுவது பொருத்தமற்றது.\"",
-   "old_sim": 0.53,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
-  },
-  "63": {
-   "sim": 0.676,
-   "chrf": 41.8,
-   "ratio": 1.23,
-   "why": [],
-   "back": "\"And then I'll tell you what it is. You have the same hair, the same eyes, the same voice and style, the same figure and appearance, the same face and facial expressions, as I have. We came out naked, and no one can tell who you are, no one can tell who Prince Wales is. Now that I'm dressed the way you were, it seems I can feel more than the horrible soldier made you feel - ask, is this a wound on your arm?"
-  },
-  "64": {
-   "sim": 0.822,
-   "chrf": 43.0,
-   "ratio": 0.98,
-   "why": [],
-   "back": "\"Yes; but it is a small matter, and the poor armed for your worship -"
-  },
-  "65": {
-   "sim": 0.919,
-   "chrf": 49.6,
-   "ratio": 1.29,
-   "why": [],
-   "back": "\"Peace! It is a shameful act, terrible! \"cried the little prince, striking the ground with his bare feet. \"The king must not take a step until I return!\" This is a command!"
-  },
-  "66": {
-   "sim": 0.923,
-   "chrf": 54.1,
-   "ratio": 1.04,
-   "why": [],
-   "back": "In a second, he came to the door, snatched an item of national importance lying on the table, and flew into the palace grounds with his banner tied in rags, a hot face, and bright eyes. When he reached the great gate, he grabbed the bars, tried to shake them off, and shouted -"
-  },
-  "67": {
-   "sim": 0.714,
-   "chrf": 23.0,
-   "ratio": 0.88,
-   "why": [],
-   "back": "\"Open! Open the doors!"
-  },
-  "68": {
-   "sim": 0.796,
-   "chrf": 39.3,
-   "ratio": 1.04,
-   "why": [],
-   "back": "The soldier who had harassed Tom immediately obeyed; and when the prince entered, choked with royal fury, the soldier put a ringing in his ear and sent him back to the road, and he said -"
-  },
-  "69": {
-   "sim": 0.786,
-   "chrf": 29.5,
-   "ratio": 1.43,
-   "why": [],
-   "back": "\"Behold, son of a beggar, take what you have, for you have given me to his highness!\"",
-   "old_ta": "\"அடேய் பிச்சையன், இவனிடமிருந்து எனக்குக் கிடைத்ததை எடுத்துக்கொள்!\"",
-   "old_sim": 0.404,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
-  },
-  "70": {
-   "sim": 0.82,
-   "chrf": 47.6,
-   "ratio": 1.01,
-   "why": [],
-   "back": "The crowd erupted in laughter. The prince lifted himself from the mud and shouted furiously at the guard."
-  },
-  "71": {
-   "sim": 0.893,
-   "chrf": 59.3,
-   "ratio": 0.94,
-   "why": [],
-   "back": "\"I am the Prince of Wales, and my person is sacred; you will be executed for laying hands on me!\""
-  },
-  "72": {
-   "sim": 0.402,
-   "chrf": 20.5,
-   "ratio": 0.89,
-   "why": [
-    "meaning"
-   ],
-   "back": "The player put down his spear and said sarcastically -"
-  },
-  "73": {
-   "sim": 0.811,
-   "chrf": 42.0,
-   "ratio": 1.08,
-   "why": [],
-   "back": "\"Salute to your gracious Majesty.\" Then angrily - \"Go, you crazy bitch!\""
-  },
-  "74": {
-   "sim": 0.765,
-   "chrf": 52.2,
+  "6": {
+   "sim": 0.965,
+   "chrf": 62.3,
    "ratio": 1.22,
    "why": [],
-   "back": "Here the mocking crowd surrounded the poor prince, chased him far down the road, and shouted and shouted at him -"
+   "back": "No, Tom's life was going well enough, especially during the summer. He begged only so much as to save himself, as the laws against begging were severe and the penalties were heavy; so he spent his time listening to the good father Andrew's beautiful old stories and legends about giants and fairies, dwarves and ghosts, and enchanting castles, and beautiful kings and princes. His head was full of these wonderful things, and he spent many nights lying in the dark on his scarce and painful straw, tired, hungry, and in pain from the blows, expressing his imagination and soon forgetting his pains and agonies in tasteful paintings of the charmed life of a prince brought up in a royal palace. A desire began to haunt him day and night over time: it was to see a real prince with his own eyes. He once spoke of it to his off-court mates, but they made fun of him and mocked him mercilessly, and he was happy to keep his dream to himself thereafter."
   },
-  "75": {
-   "sim": 0.888,
-   "chrf": 39.6,
-   "ratio": 0.91,
+  "7": {
+   "sim": 0.954,
+   "chrf": 44.6,
+   "ratio": 1.12,
    "why": [],
-   "back": "\"The way to his royal glory! Way to go Prince of Wales!"
+   "back": "He often read the priest's old books and had him read them in detail. His dreams and readings brought him some changes over time. His dream was of humans so elegant that he wanted to be sad about his old clothes and dirt, and to be clean and well dressed. He continued to enjoy playing in the mud, but instead of playing for fun on the Thames, he began to see more value in its cleanliness and purity."
+  },
+  "8": {
+   "sim": 0.953,
+   "chrf": 66.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Tom could always see something going on at the Maypole and Markets in Cheapside; occasionally he had the opportunity to watch the military parade when some famous unfortunate was taken captive by land or boat to the Tower, along with others who were in London. One summer day, Tom saw poor Ann Askew and three men in a fire in Smithfield, and heard a former bishop preach a sermon to them, which did not interest him. Yes, Tom's life as a whole was varied and pleasant enough."
+  },
+  "9": {
+   "sim": 0.84,
+   "chrf": 50.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Over time, Tom's reading and dreaming about Prince Life had a strong influence on him. He started acting like a prince without his knowledge. His speech and mannerisms became curiously formal and courtly. This brought rapture and amusement to his closest friends. But Tom began to influence these young men day by day; and in time, they came to admire him as a high man. He knows a lot! He can do and say amazing things! Also, he is very deep and intelligent! The boys reported Tom's comments and Tom's performances to their elders; they also began to discuss Tom Candy and regarded him as a very talented and unusual creature. The full grown brought their problems to Tom for resolution and were often amazed at his wit and wisdom. In fact, he has become a hero to everyone who knew him, but except for his family - they were the only ones who saw nothing of him."
+  },
+  "10": {
+   "sim": 0.883,
+   "chrf": 62.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Privately, shortly afterwards, Tom arranged a court! He is the prince; his special companions are the guards, the servants, the horsemen, the nobles and the ladies in waiting, and the royal family. The dummy prince was welcomed daily with elaborate rituals that Tom borrowed from his romantic readings; daily the great affairs of the Mimic Kingdom were discussed in the royal court, and daily his Mimic superior issued orders to his fictional armies, fleets, and viceroyalties."
+  },
+  "11": {
+   "sim": 0.823,
+   "chrf": 50.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "After that, he would go out in his rags and ask for some money, eat his poor food, take his usual hands and bully, then stretch himself on the unclean straw in his hand and start his empty boasts in his dreams."
+  },
+  "12": {
+   "sim": 0.881,
+   "chrf": 47.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "However, his desire to see a real prince in person at least once grew day by day, week by week, and eventually became the only desire of his life, overshadowing all other desires."
+  },
+  "13": {
+   "sim": 0.807,
+   "chrf": 53.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "One day in January, while begging as usual, he wandered around Mincing Lane and Little East Cheap, barefoot and shivering in the cold, looking out of the kitchen windows and longing for the terrible pork loaves and other deadly inventions on display - because he thought they were delicacies fit for fairies; that is, because he had never had the good fortune to buy and eat them. It was raining; the atmosphere was dull; it was a sad day. Tom came home very wet, tired, and hungry at night, and his father and grandmother could not help but feel sorry for his miserable condition - as was their custom; so they immediately scolded him severely and sent him to bed. For a long time his pain and hunger, and the fighting in the building, kept him from sleeping; but at last his thoughts went to distant lands, and he slept with the jewelled princes, who lived in great palaces, and servants bowed before them or flew to carry out their orders. As usual, he dreamed of being a prince."
+  },
+  "14": {
+   "sim": 0.786,
+   "chrf": 49.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "His royal majesty illumined him all that night; he was accompanied by great nobles and ladies, in the light of the lights, breathing perfumes, drinking delicious music, and responding to the reverential salutations of the shining crowd to give way to him, with a smile here, and a nod there from his princely court."
+  },
+  "15": {
+   "sim": 0.947,
+   "chrf": 61.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "When he awoke in the morning and saw the misery around him, his dream had the usual effect - it multiplied the filthiness of his surroundings a thousandfold. Then came the bitterness, heartache, and tears."
   }
  }
 }

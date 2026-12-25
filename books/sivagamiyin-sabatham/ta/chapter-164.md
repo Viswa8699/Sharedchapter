@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 164
+chapter: 64
 title_en: ""
 title_ta: "04 - நாவுக்கரசர்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/நாவுக்கரசர்"

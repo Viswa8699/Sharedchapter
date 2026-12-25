@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 123
+chapter: 23
 title_en: ""
 title_ta: "மீட்சிப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/மீட்சிப் படலம்"

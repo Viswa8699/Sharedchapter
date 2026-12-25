@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 190
+chapter: 90
 title_en: ""
 title_ta: "\"சோழர் குல தெய்வம்\""
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/சோழர் குல தெய்வம்"

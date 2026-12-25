@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 159
+chapter: 59
 title_en: ""
 title_ta: "56 - மகேந்திரர் கோரிக்கை"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/மகேந்திரர் கோரிக்கை"

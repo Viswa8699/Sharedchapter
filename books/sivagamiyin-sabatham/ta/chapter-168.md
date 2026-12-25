@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 168
+chapter: 68
 title_en: ""
 title_ta: "08 - வானமாதேவி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/வானமாதேவி"

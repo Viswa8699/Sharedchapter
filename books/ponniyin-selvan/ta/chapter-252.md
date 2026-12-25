@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 252
+chapter: 52
 title_en: ""
 title_ta: "துர்பாக்கியசாலி"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/துர்பாக்கியசாலி"

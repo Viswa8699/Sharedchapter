@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 141
+chapter: 41
 title_en: ""
 title_ta: "38 - வாதாபி மார்க்கம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வாதாபி மார்க்கம்"

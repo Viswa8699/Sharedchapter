@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 128
+chapter: 28
 title_en: ""
 title_ta: "25 - வேஷதாரி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வேஷதாரி"

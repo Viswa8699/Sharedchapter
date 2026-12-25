@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 157
+chapter: 57
 title_en: ""
 title_ta: "54 - விபரீதம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/விபரீதம்"

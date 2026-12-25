@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 115
+chapter: 15
 title_en: ""
 title_ta: "வானரர் களம் காண் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/வானரர் களம் காண் படலம்"

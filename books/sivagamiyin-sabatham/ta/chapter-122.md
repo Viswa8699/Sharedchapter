@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 122
+chapter: 22
 title_en: ""
 title_ta: "19 - சுரங்க வழி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சுரங்க வழி"

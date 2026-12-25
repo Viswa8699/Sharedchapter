@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 122
+chapter: 22
 title_en: ""
 title_ta: "கொல்லுப்பட்டறை"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/கொல்லுப்பட்டறை"

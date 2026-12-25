@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 161
+chapter: 61
 title_en: ""
 title_ta: "அரண்ய வீடு"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/அரண்ய வீடு"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 176
+chapter: 76
 title_en: ""
 title_ta: "16 - அரண்மனைப் பூங்கா"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/அரண்மனைப் பூங்கா"

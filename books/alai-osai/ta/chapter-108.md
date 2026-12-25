@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "டைரக்டர் சியாம சுந்தர்"
 source_page: "அலை ஓசை/பிரளயம்/டைரக்டர் சியாம சுந்தர்"

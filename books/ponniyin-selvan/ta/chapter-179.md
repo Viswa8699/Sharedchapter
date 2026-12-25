@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 179
+chapter: 79
 title_en: ""
 title_ta: "அநிருத்தரின் ஏமாற்றம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/அநிருத்தரின் ஏமாற்றம்"

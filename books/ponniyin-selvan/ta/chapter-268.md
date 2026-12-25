@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 268
+chapter: 68
 title_en: ""
 title_ta: "\"ஐயோ, பிசாசு!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/ஐயோ, பிசாசு!"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 144
+chapter: 44
 title_en: ""
 title_ta: "41 - அஜந்தா குகையில்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/அஜந்தா குகையில்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 206
+chapter: 6
 title_en: ""
 title_ta: "கடல் பொங்கியது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/கடல் பொங்கியது!"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 267
+chapter: 67
 title_en: ""
 title_ta: "\"உண்மையைச் சொல்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/உண்மையைச் சொல்!"

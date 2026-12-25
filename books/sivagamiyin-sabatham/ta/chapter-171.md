@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 171
+chapter: 71
 title_en: ""
 title_ta: "11 - கனவும் கற்பனையும்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/கனவும் கற்பனையும்"

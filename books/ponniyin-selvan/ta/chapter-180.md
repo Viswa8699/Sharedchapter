@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 180
+chapter: 80
 title_en: ""
 title_ta: "ஊமையும் பேசுமோ?"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/ஊமையும் பேசுமோ?"

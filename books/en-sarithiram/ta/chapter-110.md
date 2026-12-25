@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "சிலப்பதிகார ஆராய்ச்சி"
 source_page: "என் சரித்திரம்/109 சிலப்பதிகார ஆராய்ச்சி"

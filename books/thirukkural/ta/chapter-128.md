@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 128
+chapter: 28
 title_en: ""
 title_ta: "குறிப்பு அறிவுறுத்தல்"
 source_page: "திருக்குறள், மூலம்/குறிப்பு அறிவுறுத்தல்"

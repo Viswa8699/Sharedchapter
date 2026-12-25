@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 132
+chapter: 32
 title_en: ""
 title_ta: "29 - காற்றும் நின்றது!"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/காற்றும் நின்றது!"

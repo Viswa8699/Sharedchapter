@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 119
+chapter: 19
 title_en: ""
 title_ta: "16 - புலிகேசியின் புறப்பாடு"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/புலிகேசியின் புறப்பாடு"

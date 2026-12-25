@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 107
+chapter: 7
 title_en: ""
 title_ta: "04 - வேங்கி தூதன்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வேங்கி தூதன்"

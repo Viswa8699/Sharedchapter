@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 205
+chapter: 5
 title_en: ""
 title_ta: "45 - சிம்மக் கொடி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/சிம்மக் கொடி"

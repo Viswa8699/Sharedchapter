@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 140
+chapter: 40
 title_en: ""
 title_ta: "37 - புலிகேசியும் சிவகாமியும்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/புலிகேசியும் சிவகாமியும்"

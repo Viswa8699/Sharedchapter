@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 170
+chapter: 70
 title_en: ""
 title_ta: "மணிமேகலையின் அந்தரங்கம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/மணிமேகலையின் அந்தரங்கம்"

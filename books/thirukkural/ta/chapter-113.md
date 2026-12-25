@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 113
+chapter: 13
 title_en: ""
 title_ta: "காதல் சிறப்பு உரைத்தல்"
 source_page: "திருக்குறள், மூலம்/காதல் சிறப்பு உரைத்தல்"

@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 102
+chapter: 2
 title_en: ""
 title_ta: "“காதல் நன் மரம்”"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/“காதல் நன் மரம்”"

@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 127
+chapter: 27
 title_en: ""
 title_ta: "அவர் வயின் விதும்பல்"
 source_page: "திருக்குறள், மூலம்/அவர் வயின் விதும்பல்"

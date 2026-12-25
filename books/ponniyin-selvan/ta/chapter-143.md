@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 143
+chapter: 43
 title_en: ""
 title_ta: "பிரம்மாவின் தலை"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/பிரம்மாவின் தலை"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 186
+chapter: 86
 title_en: ""
 title_ta: "இராஜ தரிசனம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/இராஜ தரிசனம்"

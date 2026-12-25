@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 108
+chapter: 8
 title_en: ""
 title_ta: "05 - காஞ்சி ஒற்றன்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/காஞ்சி ஒற்றன்"

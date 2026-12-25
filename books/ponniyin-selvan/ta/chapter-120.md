@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 120
+chapter: 20
 title_en: ""
 title_ta: "ஓடத்தில் மூவர்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/ஓடத்தில் மூவர்"

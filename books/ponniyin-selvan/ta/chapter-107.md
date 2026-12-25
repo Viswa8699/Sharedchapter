@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 107
+chapter: 7
 title_en: ""
 title_ta: "கப்பல் வேட்டை"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/கப்பல் வேட்டை"

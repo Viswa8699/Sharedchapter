@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 136
+chapter: 36
 title_en: ""
 title_ta: "முதன்மந்திரி வந்தார்!"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/முதன்மந்திரி வந்தார்!"

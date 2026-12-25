@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 204
+chapter: 4
 title_en: ""
 title_ta: "மூன்று குரல்கள்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மூன்று குரல்கள்"

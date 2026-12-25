@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "08 - யோக மண்டபம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/யோக மண்டபம்"

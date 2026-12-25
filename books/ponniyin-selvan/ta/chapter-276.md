@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 276
+chapter: 76
 title_en: ""
 title_ta: "வானதியின் திருட்டுத்தனம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வானதியின் திருட்டுத்தனம்"

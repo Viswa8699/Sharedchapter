@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 167
+chapter: 67
 title_en: ""
 title_ta: "07 - கண்ணனின் கவலை"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/கண்ணனின் கவலை"

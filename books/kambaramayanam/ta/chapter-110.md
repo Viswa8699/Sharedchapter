@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 110
+chapter: 10
 title_en: ""
 title_ta: "இந்திரசித்து வதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/இந்திரசித்து வதைப் படலம்"

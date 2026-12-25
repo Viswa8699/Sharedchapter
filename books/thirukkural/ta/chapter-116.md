@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 116
+chapter: 16
 title_en: ""
 title_ta: "பிரிவு ஆற்றாமை"
 source_page: "திருக்குறள், மூலம்/பிரிவு ஆற்றாமை"

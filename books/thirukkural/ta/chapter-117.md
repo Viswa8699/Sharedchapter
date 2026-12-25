@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 117
+chapter: 17
 title_en: ""
 title_ta: "படர் மெலிந்து இரங்கல்"
 source_page: "திருக்குறள், மூலம்/படர் மெலிந்து இரங்கல்"

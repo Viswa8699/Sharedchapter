@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 131
+chapter: 31
 title_en: ""
 title_ta: "புலவி"
 source_page: "திருக்குறள், மூலம்/புலவி"

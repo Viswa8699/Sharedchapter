@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 175
+chapter: 75
 title_en: ""
 title_ta: "அம்பு பாய்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/அம்பு பாய்ந்தது!"

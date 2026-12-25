@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 238
+chapter: 38
 title_en: ""
 title_ta: "குரங்குப் பிடி!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/குரங்குப் பிடி!"

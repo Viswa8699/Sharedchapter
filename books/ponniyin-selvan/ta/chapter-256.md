@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 256
+chapter: 56
 title_en: ""
 title_ta: "வானதியின் யோசனை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/வானதியின் யோசனை"

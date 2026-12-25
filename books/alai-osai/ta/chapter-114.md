@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 114
+chapter: 14
 title_en: ""
 title_ta: "நரக வாசல் திறந்தது!"
 source_page: "அலை ஓசை/பிரளயம்/நரக வாசல் திறந்தது!"

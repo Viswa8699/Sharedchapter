@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "கங்காபாயின் கதை"
 source_page: "அலை ஓசை/பிரளயம்/கங்காபாயின் கதை"

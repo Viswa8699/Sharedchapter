@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "அதிர்ச்சிக்குமேல் அதிர்ச்சி"
 source_page: "அலை ஓசை/பிரளயம்/அதிர்ச்சிக்குமேல் அதிர்ச்சி"

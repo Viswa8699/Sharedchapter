@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 142
+chapter: 42
 title_en: ""
 title_ta: "பசும் பட்டாடை"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/பசும் பட்டாடை"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 173
+chapter: 73
 title_en: ""
 title_ta: "13 - அகக் கண்காட்சி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/அகக் கண்காட்சி"

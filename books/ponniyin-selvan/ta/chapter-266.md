@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 266
+chapter: 66
 title_en: ""
 title_ta: "பினாகபாணியின் வஞ்சம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/பினாகபாணியின் வஞ்சம்"

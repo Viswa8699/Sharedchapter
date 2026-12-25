@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "பண்பு உடைமை"
 source_page: "திருக்குறள், மூலம்/பண்பு உடைமை"

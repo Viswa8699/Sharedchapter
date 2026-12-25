@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 109
+chapter: 9
 title_en: ""
 title_ta: "ஆனந்தக் கண்ணிர்"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/ஆனந்தக் கண்ணிர்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 250
+chapter: 50
 title_en: ""
 title_ta: "நந்தினியின் மறைவு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நந்தினியின் மறைவு"

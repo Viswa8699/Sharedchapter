@@ -1,577 +1,293 @@
 {
  "chapter": 13,
- "paras": 78,
- "suspect_before": 6,
- "fixed": 2,
- "suspect_after": 4,
- "median_ratio": 1.14,
- "mean_sim": 0.754,
+ "paras": 40,
+ "suspect_before": 1,
+ "fixed": 0,
+ "suspect_after": 1,
+ "median_ratio": 1.17,
+ "mean_sim": 0.762,
  "paras_detail": {
   "1": {
-   "sim": 0.676,
-   "chrf": 58.1,
-   "ratio": 0.99,
-   "why": [],
-   "back": "The same morning, Tom wakes Candy from a deep sleep and opens his eyes in the dark. He paused for a few moments to examine the confused thoughts and impressions, and to get some sense out of them; then suddenly he burst out in a boisterous but safe voice."
-  },
-  "2": {
-   "sim": 0.603,
-   "chrf": 39.7,
-   "ratio": 1.21,
-   "why": [],
-   "back": "\"I see everything, I see everything! Now thank God, I'm finally awake! Come on, happy! Hide, hide! Oh, me! Race! Shake off your straw and rush to me, until I pour into your hopeless ears the wildest mad dream that the night spirits have conjured up to amaze the human soul! ... Oh, I say! Race!"
-  },
-  "3": {
-   "sim": 0.743,
-   "chrf": 74.4,
-   "ratio": 1.27,
-   "why": [],
-   "back": "A faint figure appeared at his side, and a voice said -"
-  },
-  "4": {
-   "sim": 0.209,
-   "chrf": 12.5,
-   "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "Are you selling to fulfill your orders?"
-  },
-  "5": {
-   "sim": 0.659,
-   "chrf": 26.9,
-   "ratio": 1.14,
-   "why": [],
-   "back": "\"Orders? ... Oh, what a voice I know! You speak - who am I?"
-  },
-  "6": {
-   "sim": 0.743,
-   "chrf": 48.8,
-   "ratio": 1.4,
-   "why": [],
-   "back": "\"Are you? In fact, last night you were the Prince of Wales; today you are my most excellent ruler and the King of England, Edward. \""
-  },
-  "7": {
-   "sim": 0.854,
-   "chrf": 49.9,
-   "ratio": 1.21,
-   "why": [],
-   "back": "Tom buried his head in the pillows, muttering in agony."
-  },
-  "8": {
-   "sim": 0.845,
-   "chrf": 35.9,
-   "ratio": 1.24,
-   "why": [],
-   "back": "\"Oh, this is not a dream! Rest in peace, dear sir - leave me alone with my sorrows."
-  },
-  "9": {
-   "sim": 0.886,
-   "chrf": 57.7,
-   "ratio": 1.19,
-   "why": [],
-   "back": "Tom fell asleep again, and after a while he had a pleasant dream. Thinking it was summer, he was playing alone on a beautiful meadow called Goodman's Fields when the dwarf, only a foot tall, with a long red moustache and a hunchback, suddenly appeared to him and said, \"Dig that log.\" He did so, and found twelve bright new coins - a wonderful wealth! But this is not the limit, for the dwarf said,"
-  },
-  "10": {
-   "sim": 0.809,
-   "chrf": 56.3,
-   "ratio": 1.24,
-   "why": [],
-   "back": "\"I know you. You are a good boy and worthy; your sufferings will end, for the day of your reward has come. Dig here every seventh day, and you will always find the same treasure, twelve bright new coins. Don't tell anyone - keep the secret."
-  },
-  "11": {
-   "sim": 0.943,
-   "chrf": 50.9,
-   "ratio": 1.43,
-   "why": [],
-   "back": "Then the dwarf disappeared, and Tom flew to the court of Offal with his gift. Then he said to himself, \"Every night I will give a penny to my father; he will think that I am begging for it, and it will gladden his heart, and I will not be beaten any more. The good priest who taught me every week would have a penny; Mom, me, and Bet would have four others. We are free from hunger and rags, and now from fear, distress, and cruel cruelty."
-  },
-  "12": {
-   "sim": 0.798,
-   "chrf": 43.1,
+   "sim": 0.678,
+   "chrf": 32.3,
    "ratio": 0.94,
    "why": [],
-   "back": "In his dream he came to his dirty house gasping for breath, but with a grateful wink, he dropped four pennies on his mother's lap and screamed."
+   "back": "The two friends were now having a heavy sleep. The king said:"
   },
-  "13": {
-   "sim": 0.767,
-   "chrf": 44.7,
-   "ratio": 1.43,
-   "why": [],
-   "back": "\"They are for you! All of them, every one! - For you, me, and Bette - what is received honestly, seeks no one's favor, is not stolen! \""
-  },
-  "14": {
-   "sim": 0.807,
-   "chrf": 46.8,
-   "ratio": 1.0,
-   "why": [],
-   "back": "The happy and surprised mother took him to her breast."
-  },
-  "15": {
-   "sim": 0.661,
-   "chrf": 20.9,
-   "ratio": 1.11,
-   "why": [],
-   "back": "\"It is time - does His Majesty want to get up?\""
-  },
-  "16": {
-   "sim": 0.884,
-   "chrf": 52.1,
-   "ratio": 0.91,
-   "why": [],
-   "back": "Aha! That was not the answer he had hoped for. The dream was over - he was awake."
-  },
-  "17": {
-   "sim": 0.861,
-   "chrf": 53.6,
-   "ratio": 1.14,
-   "why": [],
-   "back": "He opened his eyes - the first lord of the bedroom, dressed in fancy clothes, was kneeling by his bed. The happy dream was gone - the poor boy realized that he was still a prisoner and a king. The room was filled with courtiers in purple robes - the colour of mourning - and the king's noble servants. Tom got up on the couch and watched this beautiful crowd from the heavy silk screens."
-  },
-  "18": {
-   "sim": 0.83,
-   "chrf": 45.9,
-   "ratio": 1.02,
-   "why": [],
-   "back": "The important work of dressmaking began. Each courtier knelt, paid their respects, and expressed their condolences for the king's loss. The dressing continued. First, the chief horseman took a shirt and gave it to the first lord of the Buckhounds. He gave it to the second gentleman of the bedroom. He gave it to the chief ranger of Windsor Forest. He gave it to Stoll's third groomsman. He gave it to the royal chancellor of the Duchy of Lancaster. He handed it to the head of the wardrobe. He gave it to the King-at-Arms of Narroi. He gave it to the guard of the tower. He gave it to the chief overseer of the house. He gave it to the hereditary Grand Diaper. He gave it to the Lord High Naval Officer of England. He gave it to the Archbishop of Canterbury. He gave it to the first lord of the bedroom. He took what was left and threw it at Tom. The poor, surprised boy remembered that he was carrying buckets when it caught fire."
-  },
-  "19": {
-   "sim": 0.836,
-   "chrf": 57.2,
-   "ratio": 1.05,
-   "why": [],
-   "back": "Each garment had to be subjected to this slow and solemn process when it was his turn; as a result Tom was very tired of the ritual; and in that fatigue, a certain sense of gratitude swept through him as he last saw how his long silk bag was coming down the line. He realized that the matter was over. But he was soon happy. When the First Lord of the Bedchamber had bought the bag and was about to wrap Tom's feet in it, he suddenly had a shy look on his face and with a surprised look, muttered, \"Look, Lord!\" and immediately returned the items to the hands of the Archbishop of Canterbury. The Archbishop frowned, then blushed, and handed the bag to the high naval chief, muttering, \"Look, Lord!\" The Chief of the Navy gave the bag to the Hereditary Grand Diaperer, and there was not even enough breath in his body to ejaculate, \"Look, Lord!\" The bag moved back in line, and the Chief Steward of the Household, the Keeper of the Tower, the King-at-Arms of Narroi, the Master of the Wardrobe, the Royal Chancellor of the Duchy of Lancaster, the Third Master of the Stole, the Chief Ranger of Windsor Forest, the Second Gentleman of the Bedchamber, the First Lord of the Buckhounds - always that surprised and terrified \"Look! Look! \"with a shout - finally reaching the hands of the waiting chief horseman. He looked at her with a pale face for a moment, what was the cause of this distress, and then said in a hoarse voice, \"My life, a take from a trash-point is gone! - To the tower with the chief guard of the king's bag! \"he murmured. After that, he leaned on the shoulder of the First Lord of the Buckhounds to regather his lost power until the new bag, with no damaged laces, could be brought in."
-  },
-  "20": {
-   "sim": 0.723,
-   "chrf": 47.4,
-   "ratio": 1.07,
-   "why": [],
-   "back": "All things have an end. Accordingly, in time Tom Candy got into a position to get up from bed. The right officer poured water, the right officer arranged for a wash, the right officer stood nearby with a towel, and slowly Tom emerged from the purifier safe and ready to serve the king of hair. When he finally came out of the master's hands, he was wearing a beautiful look, a purple satin robe and tunic, and a purple feather hat. He now moved majestically towards his breakfast-room in the midst of the court-meeting; as he passed, they retreated, his path clear, and they fell to their knees."
-  },
-  "21": {
-   "sim": 0.87,
-   "chrf": 49.0,
-   "ratio": 1.14,
-   "why": [],
-   "back": "After breakfast, he was escorted to the throne room with royal honours in the presence of his grand officers and his bodyguards, consisting of fifty paten pensioners carrying golden-plated axes. There he dealt with matters of state. His \"uncle,\" Lord Hertford, stood near the throne to give instructions to the royal mind."
-  },
-  "22": {
-   "sim": 0.859,
-   "chrf": 65.3,
-   "ratio": 1.11,
-   "why": [],
-   "back": "A group of famous men, mentioned by the late king as his executors, came to ask Tom's approval for some of their actions - a form, but not a complete form, as there was no guardian yet. The Archbishop of Canterbury reported on the mandate of the board of executors concerning the funerals of His Majesty the Late, and completed reading the signatures of the executors, which were: The Archbishop of Canterbury; The Lord Chancellor of England; William Lord St John; John Lord Russell; Edward Earl of Hertford; John Viscount Lisle; Cuthbert Bishop of Durham -"
-  },
-  "23": {
-   "sim": 0.942,
-   "chrf": 58.2,
-   "ratio": 1.01,
-   "why": [],
-   "back": "Tom didn't notice - the previous clause of the document confused him. At this moment he turned and whispered to Lord Hertford -"
-  },
-  "24": {
-   "sim": 0.768,
-   "chrf": 29.9,
-   "ratio": 1.07,
-   "why": [],
-   "back": "He said, \"On what day should the burial take place?\""
-  },
-  "25": {
-   "sim": 0.805,
-   "chrf": 52.4,
-   "ratio": 1.02,
-   "why": [],
-   "back": "\"The sixteenth of the month, Lord.\""
-  },
-  "26": {
-   "sim": 0.613,
-   "chrf": 44.9,
-   "ratio": 1.53,
-   "why": [],
-   "back": "\"This is a strange stupidity. Will he continue?"
-  },
-  "27": {
-   "sim": 0.782,
-   "chrf": 50.7,
-   "ratio": 1.14,
-   "why": [],
-   "back": "Sin, he was new to the customs of the royal family; he was in the habit of seeing the dead at the Offal Court being carried off on a different sort of journey. However, Lord Hertford calmed his mind in a word or two."
-  },
-  "28": {
-   "sim": 0.79,
-   "chrf": 50.7,
-   "ratio": 0.93,
-   "why": [],
-   "back": "A secretary of state put forward the council's order to meet at eleven o'clock tomorrow to receive the foreign ambassadors, and sought the king's approval."
-  },
-  "29": {
-   "sim": 0.97,
-   "chrf": 61.5,
+  "2": {
+   "sim": 0.729,
+   "chrf": 41.0,
    "ratio": 1.36,
    "why": [],
-   "back": "Tom turned a curious glance towards Hertford, who whispered -"
+   "back": "\"Remove these torn clothes\" - that is, his clothes."
   },
-  "30": {
-   "sim": 0.772,
-   "chrf": 47.4,
-   "ratio": 1.06,
-   "why": [],
-   "back": "\"The king will approve. They come to testify to the spirit of their royal masters about the great calamity that has struck your mercy and the kingdom of England. \""
-  },
-  "31": {
-   "sim": 0.853,
-   "chrf": 51.6,
-   "ratio": 1.1,
-   "why": [],
-   "back": "Tom did as he was told. Another secretary began reading a preface on the family expenses of the late king. It was £28,000 in the last six months - a sum that left Tom Condie breathless; he gasped again when the fact appeared that £20,000 of this money was still due; and he gasped again when it appeared that the king's treasury was almost empty and that his thousand and two hundred servants were desperately short of money to pay their salaries. Tom spoke with excited concern -"
-  },
-  "32": {
-   "sim": 0.818,
-   "chrf": 36.7,
-   "ratio": 0.92,
-   "why": [],
-   "back": "\"We are going to be like dogs, that is clear. It is better that we build a small house and leave the servants free. They will not work, and do what is depressing and humiliating to the soul, and will be like a toy, without any use. They have no brains or hands. I remember a small house opposite the Billings Gate fish market - \""
-  },
-  "33": {
-   "sim": 0.739,
-   "chrf": 35.9,
-   "ratio": 1.11,
-   "why": [],
-   "back": "Tom's hand clenched, his idiotic speech stopped, and his face turned red; but there was no sign on his face that the strange speech had been noticed or cared for."
-  },
-  "34": {
-   "sim": 0.885,
-   "chrf": 49.9,
-   "ratio": 1.12,
-   "why": [],
-   "back": "According to a secretary's report, the late king had arranged in his will for Lord Hertford to be given the title of Lord Lord, his brother Sir Thomas to be raised to the peerage of Seymour, as well as Hertford's son to be raised to the peerage and similar promotions for other great servants of the royal family. Therefore, the committee decided to hold a meeting on 16 February to confer and confirm these honours. In the interim, the late king did not make written grants of property in support of these honours. The committee, therefore, knowing his personal preferences in the matter, decided to grant \"500 pounds of land\" to Lord Seymour, \"800 pounds to Hertford's son, and 300 pounds of land\" in the lands falling vacant of the next bishop. \" These lands were granted, as His present Majesty had a preference."
-  },
-  "35": {
-   "sim": 0.946,
-   "chrf": 56.1,
-   "ratio": 1.11,
-   "why": [],
-   "back": "Tom, before he wasted all this money, had something to say about whether it was right to pay the debts of the dead king in the first place. But a timely touch by the clever Hertford prevented his folly; and he gave the king's assent without comment, but with much vexation. While he thought for a moment about the ease with which he could perform strange and brilliant miracles, a happy thought crossed his mind: Why not make his mother the Duchess of Offelcourt and give her an estate? But a sad thought immediately removed it: a king in his name only, and these senior soldiers and great nobles were his masters; for them his mother was but a creature of a diseased mind; they would hear his plan with incredulous ears, and then call for a doctor."
-  },
-  "36": {
-   "sim": 0.767,
-   "chrf": 57.1,
-   "ratio": 1.16,
-   "why": [],
-   "back": "The boring chores were getting boring. Petitions on public affairs were read, declarations, patents, and all manner of wordy, repetitive, and tedious documents were read; and at last Tom sighed bitterly and murmured to himself, \"What have I done wrong, why does the good God take me from the fields, from the free air, from the sunshine, confine me here, and make me a king, and thus persecute me?\" Then his poor confused head nodded briefly and then hung on his shoulders; and the work of the empire came to a standstill because of that noble factor, the lack of stabilizing power. There was silence around the sleeping child, and the wise men of the kingdom stopped their counsels."
-  },
-  "37": {
-   "sim": 0.844,
-   "chrf": 56.7,
-   "ratio": 1.15,
-   "why": [],
-   "back": "Early in the morning, Tom, with the permission of his guards, Hertford and St. John, spent an hour merrily with Lady Elizabeth and the young Lady Jane Grey; yet the princesses'minds were somewhat contained by the heavy assault which had fallen upon the royal family; and at the close of the visit his \"elder sister\" - who was afterwards called \"Blood Mother\" in history - froze him with a vigorous interview, which had a merit in her eyes, to say the least. He had his moments, and then a slim boy of about twelve was admitted into his presence, whose clothes, except for his snow-turban and the laces around his wrists, were black - doublets, hoses, and all. There was no sign of grief except for a purple ribbon knot on his shoulder. He hesitated, bowed his head, and went forward barefoot, falling to one knee in front of Tom. Tom sat motionless and stared at him for a moment. Then he said,"
-  },
-  "38": {
-   "sim": 0.523,
-   "chrf": 17.3,
-   "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Get up, young man. Who you are What do you want?"
-  },
-  "39": {
-   "sim": 0.775,
-   "chrf": 47.4,
-   "ratio": 1.09,
-   "why": [],
-   "back": "The boy stood up, gracefully relaxed, but a look of concern was on his face. He said -"
-  },
-  "40": {
-   "sim": 0.724,
-   "chrf": 40.7,
-   "ratio": 1.32,
-   "why": [],
-   "back": "\"My lord, you must remember me. I am your slave boy. \""
-  },
-  "41": {
-   "sim": 0.298,
-   "chrf": 12.2,
-   "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
-   "back": "Is he the boy who buys my feet?"
-  },
-  "42": {
-   "sim": 0.793,
-   "chrf": 54.5,
-   "ratio": 1.02,
-   "why": [],
-   "back": "\"That is your mercy. I am Humphrey-Humphrey Marlowe. \""
-  },
-  "43": {
-   "sim": 0.83,
-   "chrf": 49.4,
-   "ratio": 1.2,
-   "why": [],
-   "back": "Tom thought he should have told him about one of his guards. The situation was very complicated. What should he do? - Should he pretend that he knows this young man and then betray every word that he has never heard of him before? No, it won't be fixed. Then an idea occurred to him: It was very likely that such accidents would happen more often, for his friends Hertford and St. John, being members of the executive council, would often come to his side; and it was better for him to devise a plan of his own to meet the needs of such emergencies. Yes, that's a smart way to go - he'll train with this young man and see what kind of success he can achieve. So he confusedly rubbed his forehead for a minute or two, and then said -"
-  },
-  "44": {
-   "sim": 0.677,
-   "chrf": 47.6,
-   "ratio": 1.4,
-   "why": [],
-   "back": "\"Now I seem to remember you somewhat - but my knowledge is blocked by suffering and fades away -\""
-  },
-  "45": {
-   "sim": 0.703,
-   "chrf": 45.7,
-   "ratio": 1.4,
-   "why": [],
-   "back": "\"Oh, my sinful master!\" cried the whipping boy, in a fit of rage; and he said to himself, \"Indeed, as they say - his mind is gone - oh, sinful soul! But if misfortune takes hold of me, how can I forget! They said that no one should think that something is wrong with him."
-  },
-  "46": {
-   "sim": 0.461,
-   "chrf": 35.2,
+  "3": {
+   "sim": 0.821,
+   "chrf": 40.5,
    "ratio": 1.24,
-   "why": [
-    "meaning"
-   ],
-   "back": "It's strange how my memory has been chasing me lately, said Tom. \"But don't worry - I'll be fine soon enough - even a little clue will help me recall things and names I've missed. (Not only those, but things I've never heard of before - like this young man watching) Do your job."
-  },
-  "47": {
-   "sim": 0.814,
-   "chrf": 43.1,
-   "ratio": 1.33,
    "why": [],
-   "back": "\"It is a small matter, my lord, but I speak of it, if it be pleasing to your mercy. Two days have passed, and your Majesty has failed three times in your Greek - in the morning lessons - do you remember?"
+   "back": "Hendon hid the boy without resistance, put him to bed, then looked around the room and said to himself sadly, \"He took my bed like he did before, what to do?\" The little king saw his confusion and resolved it with a word. He said in his sleep:"
   },
-  "48": {
-   "sim": 0.73,
-   "chrf": 26.2,
-   "ratio": 1.16,
+  "4": {
+   "sim": 0.747,
+   "chrf": 38.1,
+   "ratio": 1.18,
    "why": [],
-   "back": "\"Yes, I think so. (This is no big lie - I intervened in Greek, I didn't miss three times, but I did miss forty.) Yes, I remember it, now - tell me. \""
+   "back": "\"You sleep by the door and guard it.\" In a second he was out of his misery and deep in sleep."
   },
-  "49": {
-   "sim": 0.592,
-   "chrf": 33.8,
-   "ratio": 1.23,
+  "5": {
+   "sim": 0.878,
+   "chrf": 42.0,
+   "ratio": 1.35,
    "why": [],
-   "back": "\"The master was angry because he had mentioned such a bad and stupid job and promised that he would beat me up well for it - and -\""
+   "back": "\"Dear, he must have been born a king!\" murmured Hendon, \"he has done a wonderful job of playing the part.\""
   },
-  "50": {
-   "sim": 0.769,
-   "chrf": 29.4,
-   "ratio": 1.33,
-   "why": [],
-   "back": "\"Why do you have to be whipped?\" asked Tom, surprised. \"Why should he whip you for my mistakes?\""
-  },
-  "51": {
-   "sim": 0.685,
-   "chrf": 41.1,
-   "ratio": 1.19,
-   "why": [],
-   "back": "\"Ah, your kindness is once again forgotten. He always beats me up when you fail in lessons."
-  },
-  "52": {
-   "sim": 0.744,
-   "chrf": 42.5,
-   "ratio": 1.6,
-   "why": [],
-   "back": "\"True, true - I forgot. You teach me personally - if I fail, he argues, your office is not well done, and - \""
-  },
-  "53": {
-   "sim": 0.848,
-   "chrf": 53.1,
-   "ratio": 1.09,
-   "why": [],
-   "back": "\"Oh, my Lord, what are these words? I, the humblest of your servants, dare to teach you."
-  },
-  "54": {
-   "sim": 0.625,
-   "chrf": 35.8,
-   "ratio": 1.55,
-   "why": [],
-   "back": "\"Then what is it that you are accused of?\" What is the riddle? Am I really crazy or are you? Explain - speak.",
-   "old_ta": "\"அப்படியானால் உன் மீது என்ன குற்றம் சாட்டப்படுகிறது? இது என்ன புதிர்? நான் உண்மையிலேயே பைத்தியமாகிவிட்டேனா அல்லது நீங்களா? விளக்குங்கள் - வெளிப்படையாகச் சொல்லுங்கள்.\"",
-   "old_sim": 0.454,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
-  },
-  "55": {
-   "sim": 0.683,
-   "chrf": 37.5,
+  "6": {
+   "sim": 0.836,
+   "chrf": 51.3,
    "ratio": 0.99,
    "why": [],
-   "back": "\"But, King, there is nothing to simplify. No one can attack the holy person of the Prince of Wales. So, if he makes a mistake, I am the one who attacks them. It is right and fair, since it is my duty and my livelihood."
+   "back": "Then he lay down on the floor across the door and said contentedly -"
   },
-  "56": {
-   "sim": 0.759,
-   "chrf": 40.8,
-   "ratio": 1.27,
+  "7": {
+   "sim": 0.694,
+   "chrf": 39.9,
+   "ratio": 1.17,
    "why": [],
-   "back": "Tom looked at the boy in silence, and thought to himself, \"Look, this is a wonderful thing - a very strange and curious business; I wonder why you didn't hire my assistant to comb and decorate my hair - God! They will do this, and I will accept my rods into my body, and I will thank God for this change. \"Then he said aloud -"
+   "back": "\"I have been ill for seven years; to blame it on him would be an act of ingratitude.\""
   },
-  "57": {
-   "sim": 0.551,
-   "chrf": 21.6,
-   "ratio": 0.96,
+  "8": {
+   "sim": 0.859,
+   "chrf": 43.6,
+   "ratio": 1.01,
    "why": [],
-   "back": "\"Poor fellow, have you taken the step as promised?\""
+   "back": "He fell asleep when the morning light came on. At noon he rose, opened the body of his unconscious prisoner one by one, and measured it with a thread. When the king had finished his work, he got up because of the cold and asked what he was doing."
   },
-  "58": {
-   "sim": 0.7,
-   "chrf": 44.8,
-   "ratio": 1.06,
-   "why": [],
-   "back": "\"No, King, I wish you well, for this very day my sentence was imposed, and since the time of mourning has come upon us, perhaps it may be revoked; I do not know, so I dared to come here and remind you of your gracious promise to intercede on my behalf.\""
-  },
-  "59": {
-   "sim": 0.841,
-   "chrf": 59.4,
-   "ratio": 1.27,
-   "why": [],
-   "back": "\"With the master? To save you from being whipped?"
-  },
-  "60": {
-   "sim": 0.654,
-   "chrf": 42.4,
-   "ratio": 1.28,
-   "why": [],
-   "back": "\"Ah, you remember!"
-  },
-  "61": {
-   "sim": 0.572,
-   "chrf": 19.7,
-   "ratio": 1.43,
-   "why": [],
-   "back": "\"You know my memories. Keep your mind calm - your back will be free of injury - and I'll take care of it."
-  },
-  "62": {
-   "sim": 0.796,
-   "chrf": 41.3,
+  "9": {
+   "sim": 0.754,
+   "chrf": 31.6,
    "ratio": 1.22,
    "why": [],
-   "back": "\"Oh, thank you, my good Lord!\" cried the boy, falling to his knees again. \"Perhaps I have gone too far now; but -\""
+   "back": "\"Well, Lord,\" said Hendon; \"I have a job outside, but will be back soon; you sleep again - you need it. Well - I'll wrap my head around you too - you'll be warm soon."
   },
-  "63": {
-   "sim": 0.865,
-   "chrf": 49.7,
-   "ratio": 1.17,
-   "why": [],
-   "back": "Tom found Master Humphrey reluctant and encouraged him to continue, saying that he was in a \"permissive mood.\""
-  },
-  "64": {
-   "sim": 0.77,
-   "chrf": 43.4,
-   "ratio": 1.17,
-   "why": [],
-   "back": "\"So I say it openly because it is close to my heart. You are no longer the Prince of Wales, but the King. You can arrange things as you please, and no one can stop you; so it is not fair that you trouble yourself with boring studies, but burn your books and turn your mind to things that are not troublesome. Then I will perish, and my orphan sisters will be with me! \""
-  },
-  "65": {
-   "sim": 0.436,
-   "chrf": 12.6,
+  "10": {
+   "sim": 0.859,
+   "chrf": 40.4,
    "ratio": 1.14,
    "why": [],
-   "back": "\"Damage? How is Preeti?",
-   "old_ta": "\"அழிந்துவிட்டதா? ப்ரீத்தி எப்படி?\"",
-   "old_sim": 0.352,
-   "old_why": [
-    "meaning"
-   ],
-   "fixed": true
+   "back": "By the time the talk was over, the king was back in the dream world. Miles slowly slipped out and re-entered the same softly. In thirty or forty minutes, he was dressed in a full old boy's suit, in cheap cloth, with worn-out markings; but elegant, and appropriate for the time of year. He sat down, started checking what he had bought, and was muttering to himself -"
   },
-  "66": {
-   "sim": 0.718,
-   "chrf": 30.9,
-   "ratio": 1.52,
+  "11": {
+   "sim": 0.865,
+   "chrf": 50.8,
+   "ratio": 1.33,
    "why": [],
-   "back": "\"My job is on my back, my dear chief! If it were just that, I would starve. If you stop studying, my office is gone, and you don't need to work in submission. Don't send me back!"
+   "back": "\"A long purse will get the best people, but when one doesn't have a long purse, one should be content with what a short purse can do.\""
   },
-  "67": {
-   "sim": 0.803,
-   "chrf": 48.1,
-   "ratio": 1.22,
-   "why": [],
-   "back": "Tom was heartbroken by this tragic tragedy. He said with the perfect royal burst of his generosity -"
-  },
-  "68": {
-   "sim": 0.726,
-   "chrf": 38.3,
-   "ratio": 1.06,
-   "why": [],
-   "back": "\"You don't have to worry anymore, young man. Your office will remain in you and your dynasty forever. \"He said, lightly striking the boy's shoulder with the bottom of his sword. \"Wake up, Humphrey Marlowe, hereditary Grand Whipping-boy of the English Royal Family! Take the grief away - I'll go back to my books and read for you to triple your pay, and your office business will grow so much stronger."
-  },
-  "69": {
-   "sim": 0.813,
-   "chrf": 65.5,
-   "ratio": 1.19,
-   "why": [],
-   "back": "A grateful Humphrey responded emotionally."
-  },
-  "70": {
-   "sim": 0.774,
-   "chrf": 42.0,
-   "ratio": 1.49,
-   "why": [],
-   "back": "\"Thank you, Your Majesty, for the luxurious life of this prince far surpasses the dreams of fortune that are dear to my heart. I will be happy all my life, and after me all of Marklow's family will be happy. \""
-  },
-  "71": {
-   "sim": 0.927,
-   "chrf": 52.8,
-   "ratio": 0.99,
-   "why": [],
-   "back": "Tom was witty enough to realize that a young man would be useful to him. He encouraged Humphrey to speak up, and he did not hesitate. He was happy to believe that he was helping Tom with his \"treatment\" because once Tom had recalled various details of his experiences and adventures to Tom's sick mind in the royal schoolroom and outside the palace, Tom was able to \"recall\" those situations clearly. At the end of an hour, Tom was flooded with the most valuable information about persons and things connected with the court; and so he resolved to obtain daily knowledge from this source; for this, if the King of England were not conversing with others, Humphrey would order the entry of the royal family into the room whenever he came. Soon after Humphrey's dismissal, Lord Hertford arrived, further troubling Tom."
-  },
-  "72": {
-   "sim": 0.611,
-   "chrf": 32.3,
-   "ratio": 0.8,
-   "why": [],
-   "back": "The nobles, fearing that some people might have misreported the king's ill health, thought it best to begin the king's public dinners a day or two later. His healthy complexion, brisk walk, and carefully guarded calm demeanor will soothe the public mind. This is better than any other program."
-  },
-  "73": {
-   "sim": 0.869,
-   "chrf": 44.4,
-   "ratio": 1.05,
-   "why": [],
-   "back": "Later, the Lord very carefully, under the thin guise of \"recalling\" what Tom already knew, advised him the proper procedures for the lavish event; but he was glad that Tom did not need much help in this - he was using Humphrey in that direction, for Humphrey had said that he would begin to dine in public in a few days; he had received this from the lively whispers of the court. However, Tom kept these facts to himself."
-  },
-  "74": {
-   "sim": 0.765,
-   "chrf": 50.6,
-   "ratio": 1.11,
-   "why": [],
-   "back": "The Earl, seeing that the king's memory was so improved, dared to make some experiments, apparently in a casual manner, to find out how far its correction had progressed. The results were happy, in some places - where Humphry's tracks were - and overall my Lord was very pleased and encouraged. He was really very encouraged and he spoke in a confident voice -"
-  },
-  "75": {
-   "sim": 0.778,
-   "chrf": 40.2,
-   "ratio": 0.99,
-   "why": [],
-   "back": "\"Now, King, if you would tax your memory a little more, I hope it would solve the riddle of the great seal - the loss of yesterday, though nothing today, whose term of service ended with the life of our late Lord. Thank you for your kindness to investigate?"
-  },
-  "76": {
-   "sim": 0.951,
-   "chrf": 64.4,
+  "12": {
+   "sim": 0.903,
+   "chrf": 64.6,
    "ratio": 1.1,
    "why": [],
-   "back": "Tom was at sea - a great seal was something he was completely unfamiliar with. After a moment's hesitation, he looked up innocently and asked -"
+   "back": "\"There was a woman in our town, who lived in our town -\""
   },
-  "77": {
-   "sim": 0.868,
-   "chrf": 39.8,
+  "13": {
+   "sim": 0.645,
+   "chrf": 42.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I think he has moved something - I should sing a little more in a low voice; it is not good to disturb his sleep, for he has a journey ahead of him, and he is very tired, sin... This dress is... This is good enough... One stitch here, one more there, and it'll be fine. It's still good, a couple of stitches is okay, and so is... These are very good and firm and will keep his little feet warm and dry. This will be a different new thing for him, because he has walked barefoot in winter and summer. The thread is like bread, and a penny is enough food for a year, and such a bold big needle is available for free, just for love. Now I'll have the ghost time to get it unbuckled!"
+  },
+  "14": {
+   "sim": 0.894,
+   "chrf": 61.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He did the same. He tried to push the thread through the eye, as humans have always done, and perhaps will do forever, at the end of time - holding the needle still, the opposite of a woman's way. Many times the thread missed the target, sometimes went to one side of the needle, sometimes to the other, sometimes doubled over the cord; but he was patient, because he had experienced these things before, when he was a warrior. He finally succeeded, taking the garment he had been waiting for in the interim on his lap, and began his work."
+  },
+  "15": {
+   "sim": 0.861,
+   "chrf": 50.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The rent for the inn has been paid - including the upcoming breakfast - and there is enough money to buy a couple of donkeys, cover the necessary expenses for these two or three days, and meet the numerous expenses that await us at Hendon Hall."
+  },
+  "16": {
+   "sim": 0.612,
+   "chrf": 67.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"She loved her husband -\""
+  },
+  "17": {
+   "sim": 0.664,
+   "chrf": 42.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"My body! I've got the needle under the nail! ... It doesn't matter - it's not a novelty - but it's not a convenience. ... We'll be happy there, baby, never doubt it! Your troubles will disappear there, as will your sad mood."
+  },
+  "18": {
+   "sim": 0.905,
+   "chrf": 55.2,
    "ratio": 1.0,
    "why": [],
-   "back": "\"How was it, my lord?\""
+   "back": "\"She loved her beloved husband, but another man -\""
   },
-  "78": {
-   "sim": 0.85,
-   "chrf": 45.8,
-   "ratio": 1.32,
+  "19": {
+   "sim": 0.861,
+   "chrf": 37.3,
+   "ratio": 0.98,
    "why": [],
-   "back": "The Earl began to mutter to himself, almost imperceptibly, \"Oh, his wits are flying again! - It was a false sense of wisdom that drew him to test his intelligence \"- then he began to talk about other things tactfully, with the intention of removing that unfortunate label from Tom's thoughts - and the purpose was easily accomplished."
+   "back": "\"These are big stitches!\" he exclaimed, lifting the garment, \"these have a majesty and majesty which makes these small, gnarly stitches of the tailor look so trivial and ordinary.\""
+  },
+  "20": {
+   "sim": 0.882,
+   "chrf": 46.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"She loved her beloved husband, but he loved another woman -\""
+  },
+  "21": {
+   "sim": 0.695,
+   "chrf": 39.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The marriage was over - a good job, and it was done quickly. Now I will wake him up, dress him, pour out for him, and feed him, and then we will rush to the market near Tabart inn in the south - get up, my lord! He didn't answer,'What, my lord! ' - Surely I will defile his holy body with a touch, for his sleep is deaf to speech. What! \"he said."
+  },
+  "22": {
+   "sim": 0.65,
+   "chrf": 29.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When he opened the lid, the boy was not there!"
+  },
+  "23": {
+   "sim": 0.875,
+   "chrf": 58.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He was startled and gasped for a moment; he also noticed that for the first time the torn clothing of his guard was missing; then he became angry, frantic, and began to shout for the innkeeper. At that time a servant entered with breakfast."
+  },
+  "24": {
+   "sim": 0.7,
+   "chrf": 39.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The lamp, you devil's organ, or your time has come!\" roared the fighter, and he shouted a terrible slogan at the waiter, so that the waiter could not speak in fear and surprise at that moment. Where is that boy?"
+  },
+  "25": {
+   "sim": 0.637,
+   "chrf": 48.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The man gave the desired information in irregular and tremulous terms."
+  },
+  "26": {
+   "sim": 0.732,
+   "chrf": 47.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"You are not far from the place, and there a young man came running, and said,'It is your wish that you should come and meet in person, at the end of the bridge on the southwark side. ' I brought him here; and when he had woken the young man up and told him the news, the young man murmured a little for being disturbed'so soon ', but immediately put on his rags and went with the young man, only saying that it was better that you had come in person, and that it was not right to send a stranger - that was all. \""
+  },
+  "27": {
+   "sim": 0.669,
+   "chrf": 27.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"You're an idiot! - A fool, easily deceived - destroy your race! But it might not be bad. Perhaps the boy was not harmed. I'll go and get him. Prepare for the meal. Stay! The bedsheets were laid out as if someone were laying down - was that a coincidence?"
+  },
+  "28": {
+   "sim": 0.587,
+   "chrf": 37.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I don't know, sir. I saw the young man playing with them - the young man came for the young man."
+  },
+  "29": {
+   "sim": 0.709,
+   "chrf": 39.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Thousands of deaths! This was clearly done to deceive me - a waste of time. Listen! Is that the only young man?"
+  },
+  "30": {
+   "sim": 0.94,
+   "chrf": 74.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Alone, your worship.\""
+  },
+  "31": {
+   "sim": 0.851,
+   "chrf": 16.8,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"Art?"
+  },
+  "32": {
+   "sim": 0.727,
+   "chrf": 19.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Of course, to your praise.\""
+  },
+  "33": {
+   "sim": 0.291,
+   "chrf": 37.1,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "Gather your scattered knowledge - think about yourself - and take your time, man."
+  },
+  "34": {
+   "sim": 0.986,
+   "chrf": 84.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "After a moment's thought, the servant said:"
+  },
+  "35": {
+   "sim": 0.785,
+   "chrf": 45.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"When he came, no one came with him; but now I remember that when the two entered the crowd of the bridge, a man who looked like a rowdy jumped from the place where he was near; and when he joined them -\""
+  },
+  "36": {
+   "sim": 0.845,
+   "chrf": 36.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"So what? - Tell it out! \"interrupted Hendon, who was impatient."
+  },
+  "37": {
+   "sim": 0.815,
+   "chrf": 46.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Then the crowd surrounded them, and I did not see any more, and my master called me, and he was angry because a connection ordered by the clerk had been forgotten, although I testify to all the saints that to blame me for the mistake is like putting an unborn child to judgment for sins.\""
+  },
+  "38": {
+   "sim": 0.636,
+   "chrf": 33.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Don't look at me, you idiot! Your insanity drives me crazy! Wait! Where are you flying? Can't you just be quiet for a minute? Did they go to Southwark?"
+  },
+  "39": {
+   "sim": 0.595,
+   "chrf": 42.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"However, to your salutation - because, as I said before, to that detestable company, the unborn child is by no means infallible -\""
+  },
+  "40": {
+   "sim": 0.814,
+   "chrf": 50.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Is the art still here? Still wondering! Disappear, or I'll suffocate you! \"the servant said. Hendon followed him, passed him, and went down two steps, saying, \"He is the brother, he is his son.\" I have lost you, my sinful little mad master - it is a bitter thought - I loved you so much! No no! The book and the bell testify, I will plunder the land until I find you again. The child who sinned, here is his breakfast - mine too, but I am not hungry now; so, let the rats eat it - speed, speed! That was the word! \"he said to himself several times as he sped through the noisy crowd on the bridge - and he held it fast, thinking it was a particularly happy thought -\" he murmured, but he went - he went, yes, because he thought Miles Hendon had heard, good boy - he wouldn't have done it for anybody else, I know that well. \""
   }
  }
 }

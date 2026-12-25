@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 184
+chapter: 84
 title_en: ""
 title_ta: "பொக்கிஷ நிலவறையில்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பொக்கிஷ நிலவறையில்"

@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 118
+chapter: 18
 title_en: ""
 title_ta: "இராமன் தேர் ஏறு படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/இராமன் தேர் ஏறு படலம்"

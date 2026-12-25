@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 226
+chapter: 26
 title_en: ""
 title_ta: "படைகள் வந்தன!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/படைகள் வந்தன!"

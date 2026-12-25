@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 140
+chapter: 40
 title_en: ""
 title_ta: "வானதியின் மாறுதல்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/வானதியின் மாறுதல்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 277
+chapter: 77
 title_en: ""
 title_ta: "\"நானே முடி சூடுவேன்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நானே முடி சூடுவேன்!"

@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "நாகபாசப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/நாகபாசப் படலம்"

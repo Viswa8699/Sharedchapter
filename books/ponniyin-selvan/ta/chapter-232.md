@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 232
+chapter: 32
 title_en: ""
 title_ta: "சந்தேக விபரீதம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/சந்தேக விபரீதம்"

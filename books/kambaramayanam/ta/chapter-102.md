@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 102
+chapter: 2
 title_en: ""
 title_ta: "படைத் தலைவர் வதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/படைத் தலைவர் வதைப் படலம்"

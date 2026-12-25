@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 190
+chapter: 90
 title_en: ""
 title_ta: "30 - வாதாபிப் பெரும் போர்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/வாதாபிப் பெரும் போர்"

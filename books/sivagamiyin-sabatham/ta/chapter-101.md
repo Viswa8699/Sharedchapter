@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 101
+chapter: 1
 title_en: ""
 title_ta: "53 - பாரவி இட்ட தீ"
 source_page: "சிவகாமியின் சபதம்/காஞ்சி முற்றுகை/பாரவி இட்ட தீ"

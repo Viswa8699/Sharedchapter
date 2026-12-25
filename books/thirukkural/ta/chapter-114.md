@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 114
+chapter: 14
 title_en: ""
 title_ta: "நானுத் துறவு உரைத்தல்"
 source_page: "திருக்குறள், மூலம்/நானுத் துறவு உரைத்தல்"

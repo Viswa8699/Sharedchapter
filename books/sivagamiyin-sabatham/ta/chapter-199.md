@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 199
+chapter: 99
 title_en: ""
 title_ta: "39 - வாதாபி தகனம்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/வாதாபி தகனம்"

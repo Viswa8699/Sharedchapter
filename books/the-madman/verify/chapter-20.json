@@ -1,39 +1,60 @@
 {
  "chapter": 20,
- "paras": 4,
+ "paras": 7,
  "suspect_before": 0,
  "fixed": 0,
  "suspect_after": 0,
- "median_ratio": 1.25,
- "mean_sim": 0.796,
+ "median_ratio": 1.18,
+ "mean_sim": 0.884,
  "paras_detail": {
   "1": {
-   "sim": 0.804,
-   "chrf": 48.1,
-   "ratio": 0.88,
+   "sim": 0.983,
+   "chrf": 58.7,
+   "ratio": 0.98,
    "why": [],
-   "back": "I have seen a face with a thousand faces, and a face sealed in a mold."
+   "back": "The good god and the evil god met on the top of the mountain."
   },
   "2": {
-   "sim": 0.75,
-   "chrf": 41.4,
-   "ratio": 1.55,
+   "sim": 0.961,
+   "chrf": 46.6,
+   "ratio": 1.15,
    "why": [],
-   "back": "I have seen a face that could not see the ugliness behind it, and I had to raise the outward appearance of the face so that I could not see the beauty."
+   "back": "The good God said, \"Brother, have a good day.\""
   },
   "3": {
-   "sim": 0.727,
-   "chrf": 49.2,
-   "ratio": 1.28,
+   "sim": 0.89,
+   "chrf": 38.5,
+   "ratio": 0.96,
    "why": [],
-   "back": "I've seen an old face with lots of lines and a smooth face with all things sculpted."
+   "back": "The evil god did not respond."
   },
   "4": {
-   "sim": 0.902,
-   "chrf": 48.4,
-   "ratio": 1.4,
+   "sim": 0.68,
+   "chrf": 50.5,
+   "ratio": 1.2,
    "why": [],
-   "back": "I know faces because I see through the fabric woven by my eye and I see the truth beneath it."
+   "back": "God said, \"You are in a bad mood today.\""
+  },
+  "5": {
+   "sim": 0.829,
+   "chrf": 55.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes,\" said the Evil God, \"lately I have been mistreated like you, called by your name, and treated like you, and this is sad to me.\""
+  },
+  "6": {
+   "sim": 0.974,
+   "chrf": 75.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The good God said, \"I also have been mistaken for you and called by your name.\""
+  },
+  "7": {
+   "sim": 0.871,
+   "chrf": 60.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "The evil god left, cursing the stupidity of man."
   }
  }
 }

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 103
+chapter: 3
 title_en: ""
 title_ta: "55 - முற்றுகை தொடங்கியது"
 source_page: "சிவகாமியின் சபதம்/காஞ்சி முற்றுகை/முற்றுகை தொடங்கியது"

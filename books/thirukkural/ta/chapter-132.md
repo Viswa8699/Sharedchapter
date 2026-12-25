@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 132
+chapter: 32
 title_en: ""
 title_ta: "புலவி நுணுக்கம்"
 source_page: "திருக்குறள், மூலம்/புலவி நுணுக்கம்"

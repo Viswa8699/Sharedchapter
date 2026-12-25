@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 114
+chapter: 14
 title_en: ""
 title_ta: "ஆந்தையின் குரல்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/ஆந்தையின் குரல்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 287
+chapter: 87
 title_en: ""
 title_ta: "பட்டாபிஷேகப் பரிசு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/பட்டாபிஷேகப் பரிசு"

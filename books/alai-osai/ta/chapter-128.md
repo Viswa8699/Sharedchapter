@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 128
+chapter: 28
 title_en: ""
 title_ta: "லலிதாவின் மன்னி"
 source_page: "அலை ஓசை/பிரளயம்/லலிதாவின் மன்னி"

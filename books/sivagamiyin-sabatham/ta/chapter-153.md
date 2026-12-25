@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 153
+chapter: 53
 title_en: ""
 title_ta: "50 - சிவகாமியின் சபதம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சிவகாமியின் சபதம்"

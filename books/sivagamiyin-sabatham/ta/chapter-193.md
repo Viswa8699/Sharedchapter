@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 193
+chapter: 93
 title_en: ""
 title_ta: "33 - மந்திராலோசனை"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/மந்திராலோசனை"

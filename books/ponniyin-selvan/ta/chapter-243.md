@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 243
+chapter: 43
 title_en: ""
 title_ta: "\"நான் கொன்றேன்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/நான் கொன்றேன்!"

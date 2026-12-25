@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 147
+chapter: 47
 title_en: ""
 title_ta: "இருளில் ஓர் உருவம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/இருளில் ஓர் உருவம்"

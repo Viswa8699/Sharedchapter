@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 131
+chapter: 31
 title_en: ""
 title_ta: "28 - பட்டிக்காட்டுப் பெண்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/பட்டிக்காட்டுப் பெண்"

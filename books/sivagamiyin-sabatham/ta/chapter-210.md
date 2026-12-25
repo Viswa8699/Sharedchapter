@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 210
+chapter: 10
 title_en: ""
 title_ta: "50 - தலைவன் தாள்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/தலைவன் தாள்"

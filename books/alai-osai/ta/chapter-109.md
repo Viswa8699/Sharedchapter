@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 109
+chapter: 9
 title_en: ""
 title_ta: "சீதாவின் பிரார்த்தனை"
 source_page: "அலை ஓசை/பிரளயம்/சீதாவின் பிரார்த்தனை"

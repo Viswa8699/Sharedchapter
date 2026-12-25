@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 210
+chapter: 10
 title_en: ""
 title_ta: "மக்கள் குதூகலம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மக்கள் குதூகலம்"

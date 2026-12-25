@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 197
+chapter: 97
 title_en: ""
 title_ta: "நீர் விளையாட்டு"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/நீர் விளையாட்டு"

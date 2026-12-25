@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 100
+chapter: 0
 title_en: ""
 title_ta: "ரஜினிபூர் ராஜகுமாரி"
 source_page: "அலை ஓசை/பிரளயம்/ரஜினிபூர் ராஜகுமாரி"

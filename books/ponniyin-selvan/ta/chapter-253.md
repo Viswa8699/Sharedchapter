@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 253
+chapter: 53
 title_en: ""
 title_ta: "குந்தவையின் கலக்கம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/குந்தவையின் கலக்கம்"

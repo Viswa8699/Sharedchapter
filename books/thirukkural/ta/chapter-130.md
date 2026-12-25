@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 130
+chapter: 30
 title_en: ""
 title_ta: "நெஞ்சொடு புலத்தல்"
 source_page: "திருக்குறள், மூலம்/நெஞ்சொடு புலத்தல்"

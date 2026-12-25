@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 245
+chapter: 45
 title_en: ""
 title_ta: "மலையமான் துயரம்"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மலையமான் துயரம்"

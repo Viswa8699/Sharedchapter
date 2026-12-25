@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 105
+chapter: 5
 title_en: ""
 title_ta: "பேய்ச் சிரிப்பு"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/பேய்ச் சிரிப்பு"

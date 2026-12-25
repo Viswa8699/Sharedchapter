@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 126
+chapter: 26
 title_en: ""
 title_ta: "காலாமுகர்கள்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/காலாமுகர்கள்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 106
+chapter: 6
 title_en: ""
 title_ta: "'கலபதி'யின் மரணம்"
 source_page: "பொன்னியின் செல்வன்/சுழற்காற்று/கலபதியின் மரணம்"

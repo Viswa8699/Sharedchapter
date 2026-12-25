@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 154
+chapter: 54
 title_en: ""
 title_ta: "51 - ஜயஸ்தம்பம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/ஜயஸ்தம்பம்"

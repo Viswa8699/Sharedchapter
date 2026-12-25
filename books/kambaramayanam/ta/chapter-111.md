@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 111
+chapter: 11
 title_en: ""
 title_ta: "இராவணன் சோகப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/இராவணன் சோகப் படலம்"

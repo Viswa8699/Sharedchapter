@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 146
+chapter: 46
 title_en: ""
 title_ta: "43 - புலிகேசியின் வாக்குறுதி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/புலிகேசியின் வாக்குறுதி"
