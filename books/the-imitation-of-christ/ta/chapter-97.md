@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 97
 title_en: "That we ought to lay open our necessities to Christ and to require His Grace"
-title_ta: "நாம் நம்முடைய தேவைகளை கிறிஸ்துவிடம் திறந்து, அவருடைய அருளை வேண்ட வேண்டும்."
+title_ta: "நம் தேவைகளைக் கிறிஸ்துவிடம் சொல்லுதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நாம் நம்முடைய தேவைகளை கிறிஸ்துவிடம் திறந்து, அவருடைய அருளை வேண்ட வேண்டும்.
+# நம் தேவைகளைக் கிறிஸ்துவிடம் சொல்லுதல்
 
 சீடனின் குரல்
 

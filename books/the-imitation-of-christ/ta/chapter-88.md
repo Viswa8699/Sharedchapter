@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 88
 title_en: "Of the examination of conscience, and purpose of amendment"
-title_ta: "மனசாட்சியின் பரிசோதனை, திருத்தத்தின் நோக்கம்"
+title_ta: "மனசாட்சியை ஆராய்தல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மனசாட்சியின் பரிசோதனை, திருத்தத்தின் நோக்கம்
+# மனசாட்சியை ஆராய்தல்
 
 அன்பின் குரல்
 

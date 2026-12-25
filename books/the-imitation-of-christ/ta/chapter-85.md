@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 85
 title_en: "That it is profitable to Communicate often"
-title_ta: "அடிக்கடி தொடர்புகொள்வது லாபகரமானது."
+title_ta: "அடிக்கடி நற்கருணை பெறுதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அடிக்கடி தொடர்புகொள்வது லாபகரமானது.
+# அடிக்கடி நற்கருணை பெறுதல்
 
 சீடனின் குரல்
 

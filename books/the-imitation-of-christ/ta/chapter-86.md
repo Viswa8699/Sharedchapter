@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 86
 title_en: "That many good gifts are bestowed upon those who Communicate devoutly"
-title_ta: "பக்தியுடன் உரையாடுபவர்களுக்கு பல நல்ல பரிசுகள் வழங்கப்படுகின்றன."
+title_ta: "பக்தியோடு பெறுவோர்க்கு வரும் நன்மைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பக்தியுடன் உரையாடுபவர்களுக்கு பல நல்ல பரிசுகள் வழங்கப்படுகின்றன.
+# பக்தியோடு பெறுவோர்க்கு வரும் நன்மைகள்
 
 சீடனின் குரல்
 

@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 98
 title_en: "Of fervent love and vehement desire of receiving Christ"
-title_ta: "கிறிஸ்துவை பெறும் தீவிர அன்பு மற்றும் தீவிர ஆசை"
+title_ta: "கிறிஸ்துவை ஏற்கும் தீவிர அன்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கிறிஸ்துவை பெறும் தீவிர அன்பு மற்றும் தீவிர ஆசை
+# கிறிஸ்துவை ஏற்கும் தீவிர அன்பு
 
 சீடனின் குரல்
 

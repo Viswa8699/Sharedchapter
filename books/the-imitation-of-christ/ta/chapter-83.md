@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 83
 title_en: "With how great reverence Christ must be received"
-title_ta: "கிறிஸ்து எவ்வளவு பெரிய பக்தியுடன் ஏற்றுக்கொள்ளப்பட வேண்டும்"
+title_ta: "பயபக்தியோடு கிறிஸ்துவை ஏற்றல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கிறிஸ்து எவ்வளவு பெரிய பக்தியுடன் ஏற்றுக்கொள்ளப்பட வேண்டும்
+# பயபக்தியோடு கிறிஸ்துவை ஏற்றல்
 
 சீடனின் குரல்
 

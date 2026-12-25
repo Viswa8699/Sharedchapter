@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 95
 title_en: "Of the fervent desire of certain devout persons to receive the Body and Blood of Christ"
-title_ta: "கிறிஸ்துவின் உடலையும் இரத்தத்தையும் பெற சில பக்தர்களின் தீவிர விருப்பம்"
+title_ta: "பக்தர்களின் பெரும் ஆவல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கிறிஸ்துவின் உடலையும் இரத்தத்தையும் பெற சில பக்தர்களின் தீவிர விருப்பம்
+# பக்தர்களின் பெரும் ஆவல்
 
 சீடனின் குரல்
 

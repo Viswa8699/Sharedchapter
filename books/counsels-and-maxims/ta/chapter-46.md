@@ -2,13 +2,13 @@
 book: "counsels-and-maxims"
 chapter: 46
 title_en: "— WORLDLY FORTUNE.—"
-title_ta: "— உலக விதியியல்.—"
+title_ta: "உலகியல் விதி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# — உலக விதியியல்.—
+# உலகியல் விதி
 
 பிரிவு 47.
 

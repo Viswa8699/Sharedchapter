@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 91
 title_en: "That Holy Communion is not lightly to be omitted"
-title_ta: "அந்தப் புனித நற்கருணை எளிதில் கைவிடப்படக் கூடியதல்ல."
+title_ta: "நற்கருணையைத் தவிர்க்காதே"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அந்தப் புனித நற்கருணை எளிதில் கைவிடப்படக் கூடியதல்ல.
+# நற்கருணையைத் தவிர்க்காதே
 
 அன்பின் குரல்
 

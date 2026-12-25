@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 93
 title_en: "That he who is about to Communicate with Christ ought to prepare himself with great diligence"
-title_ta: "கிறிஸ்துவுடன் தொடர்பு கொள்ளப் போகிறவர் மிகுந்த கவனத்துடன் தன்னைத் தயார்படுத்திக் கொள்ள வேண்டும்."
+title_ta: "நற்கருணைக்குத் தயாராகுதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கிறிஸ்துவுடன் தொடர்பு கொள்ளப் போகிறவர் மிகுந்த கவனத்துடன் தன்னைத் தயார்படுத்திக் கொள்ள வேண்டும்.
+# நற்கருணைக்குத் தயாராகுதல்
 
 அன்பின் குரல்
 

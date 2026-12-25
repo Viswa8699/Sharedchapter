@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 89
 title_en: "Of the oblation of Christ upon the cross, and of resignation of self"
-title_ta: "சிலுவையில் கிறிஸ்து அர்ப்பணிக்கப்பட்டதையும், தன்னையே அர்ப்பணித்ததையும் குறிக்கும்."
+title_ta: "சிலுவையில் கிறிஸ்துவின் பலி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சிலுவையில் கிறிஸ்து அர்ப்பணிக்கப்பட்டதையும், தன்னையே அர்ப்பணித்ததையும் குறிக்கும்.
+# சிலுவையில் கிறிஸ்துவின் பலி
 
 அன்பின் குரல்
 

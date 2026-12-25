@@ -2,13 +2,13 @@
 book: "counsels-and-maxims"
 chapter: 21
 title_en: "— OUR RELATION TO OTHERS.—"
-title_ta: "— பிறருடன் நம் உறவு.—"
+title_ta: "மற்றவர்களோடு நம் உறவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# — பிறருடன் நம் உறவு.—
+# மற்றவர்களோடு நம் உறவு
 
 பிரிவு 21.
 

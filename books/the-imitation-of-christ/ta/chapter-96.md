@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 96
 title_en: "That the grace of devotion is acquired by humility and self-denial"
-title_ta: "பணிவு மற்றும் சுய மறுப்பு ஆகியவற்றின் மூலம் பக்தியின் அருள் பெறப்படுகிறது."
+title_ta: "தாழ்மையால் வரும் பக்தி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பணிவு மற்றும் சுய மறுப்பு ஆகியவற்றின் மூலம் பக்தியின் அருள் பெறப்படுகிறது.
+# தாழ்மையால் வரும் பக்தி
 
 அன்பின் குரல்
 

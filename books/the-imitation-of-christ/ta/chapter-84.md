@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 84
 title_en: "That the greatness and charity of God is shown to men in the Sacrament"
-title_ta: "திருமுழுக்கு சடங்கின் மூலம் கடவுளின் மகத்துவமும், கருணையும் மனிதர்களுக்கு காட்டப்படுகிறது."
+title_ta: "திருவருட்சாதனத்தில் கடவுளின் அன்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திருமுழுக்கு சடங்கின் மூலம் கடவுளின் மகத்துவமும், கருணையும் மனிதர்களுக்கு காட்டப்படுகிறது.
+# திருவருட்சாதனத்தில் கடவுளின் அன்பு
 
 சீடனின் குரல்
 

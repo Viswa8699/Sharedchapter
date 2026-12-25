@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 94
 title_en: "That the devout soul ought with the whole heart to yearn after union with Christ in the Sacrament"
-title_ta: "பக்தியுள்ள ஆன்மா முழு மனதுடன் திருவருட்சாதனத்தில் கிறிஸ்துவுடன் இணைவதற்கு ஏங்க வேண்டும்."
+title_ta: "கிறிஸ்துவோடு இணைய ஏங்குதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பக்தியுள்ள ஆன்மா முழு மனதுடன் திருவருட்சாதனத்தில் கிறிஸ்துவுடன் இணைவதற்கு ஏங்க வேண்டும்.
+# கிறிஸ்துவோடு இணைய ஏங்குதல்
 
 சீடனின் குரல்
 

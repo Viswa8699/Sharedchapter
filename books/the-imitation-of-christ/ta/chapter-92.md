@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 92
 title_en: "That the Body and Blood of Christ and the Holy Scriptures are most necessary to a faithful soul"
-title_ta: "கிறிஸ்துவின் உடலும் இரத்தமும், பரிசுத்த வேதாகமமும் விசுவாசமுள்ள ஆன்மாவுக்கு மிகவும் அவசியமானவை."
+title_ta: "கிறிஸ்துவின் உடலும் வேத வாக்கும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கிறிஸ்துவின் உடலும் இரத்தமும், பரிசுத்த வேதாகமமும் விசுவாசமுள்ள ஆன்மாவுக்கு மிகவும் அவசியமானவை.
+# கிறிஸ்துவின் உடலும் வேத வாக்கும்
 
 சீடனின் குரல்
 

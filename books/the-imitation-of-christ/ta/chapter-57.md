@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 57
 title_en: "Of seeking divine help, and the confidence of obtaining grace"
-title_ta: "தெய்வீக உதவியை நாடுதல், அருள் பெறுதல் என்ற நம்பிக்கை"
+title_ta: "தெய்வ உதவியை நாடுதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தெய்வீக உதவியை நாடுதல், அருள் பெறுதல் என்ற நம்பிக்கை
+# தெய்வ உதவியை நாடுதல்
 
 "என் மகனே, கஷ்ட காலத்தில் நான் தான் உனக்கு அரணாக இருப்பேன்.(1) உனக்கு நல்ல நேரம் இல்லாதபோது என்னிடம் வா.
 

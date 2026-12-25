@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 87
 title_en: "Of the dignity of this Sacrament, and of the office of the priest"
-title_ta: "இந்த திருவருட்சாதனத்தின் மாண்பு மற்றும் குருவின் பதவி குறித்து"
+title_ta: "திருவருட்சாதனத்தின் மாண்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இந்த திருவருட்சாதனத்தின் மாண்பு மற்றும் குருவின் பதவி குறித்து
+# திருவருட்சாதனத்தின் மாண்பு
 
 அன்பின் குரல்
 

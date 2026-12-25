@@ -2,13 +2,13 @@
 book: "the-imitation-of-christ"
 chapter: 35
 title_en: "Of the proving of the true lover"
-title_ta: "உண்மையான காதலன் நிரூபிக்கப்படுதல்"
+title_ta: "உண்மை அன்பருக்குச் சோதனை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உண்மையான காதலன் நிரூபிக்கப்படுதல்
+# உண்மை அன்பருக்குச் சோதனை
 
 "மகனே, நீ இன்னும் உன் அன்பில் வலிமையும் விவேகமும் கொண்டவனாக இல்லை."
 
