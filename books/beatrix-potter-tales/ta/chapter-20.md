@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 20
 title_en: "The Tale of Johnny Town-Mouse"
-title_ta: "ஜானி டவுன்-எலி கதை"
+title_ta: "நகரத்து எலி ஜானியின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜானி டவுன்-எலி கதை
+# நகரத்து எலி ஜானியின் கதை
 
 நிழலில் ஈசாப்புக்கு
 

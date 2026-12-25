@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 1
 title_en: "The Tale of Peter Rabbit"
-title_ta: "பீட்டர் ராபிட்டின் கதை"
+title_ta: "பீட்டர் முயலின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பீட்டர் ராபிட்டின் கதை
+# பீட்டர் முயலின் கதை
 
 ஒரு காலத்தில் ஃபிளாப்ஸி, மாப்ஸி, காட்டன்டெயில், பீட்டர் என நான்கு குட்டி முயல்கள் இருந்தன.
 

@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 9
 title_en: "The Story of a Fierce Bad Rabbit"
-title_ta: "கடுஞ்சிறிய கெட்ட முயலின் கதை"
+title_ta: "பொல்லாத முயலின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கடுஞ்சிறிய கெட்ட முயலின் கதை
+# பொல்லாத முயலின் கதை
 
 இது ஒரு கொடூரமான கெட்ட முயல்; அதன் காட்டு முடிகளையும், நகங்களையும், சுருண்டுபோன வாலும் பாருங்கள்.
 

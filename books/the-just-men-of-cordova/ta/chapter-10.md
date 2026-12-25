@@ -2,13 +2,13 @@
 book: "the-just-men-of-cordova"
 chapter: 10
 title_en: "A Policeman’s Business"
-title_ta: "காவல்துறையின் தொழில்"
+title_ta: "ஒரு காவலரின் வேலை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காவல்துறையின் தொழில்
+# ஒரு காவலரின் வேலை
 
 அந்த நேரத்தில் சோம்ர்ஸ் டவுனில் ஜாகோப்ஸ் என்ற சிறிய மனிதர் ஒருவர் வசித்து வந்தார்.
 

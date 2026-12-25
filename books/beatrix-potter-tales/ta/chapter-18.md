@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 18
 title_en: "The Tale of Mr. Tod"
-title_ta: "திரு. டாட் கதை"
+title_ta: "திரு. டாடின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திரு. டாட் கதை
+# திரு. டாடின் கதை
 
 உல்வாவைச் சேர்ந்த ஃபிரான்சிஸ் வில்லியம் ஒரு நாள்!
 

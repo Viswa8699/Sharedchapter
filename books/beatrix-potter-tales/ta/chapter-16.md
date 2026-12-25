@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 16
 title_en: "The Tale of Mrs. Tittlemouse"
-title_ta: "திருமதி குட்டி எலி கதை"
+title_ta: "திருமதி டிட்டில்மவுஸின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திருமதி குட்டி எலி கதை
+# திருமதி டிட்டில்மவுஸின் கதை
 
 நெல்லியின் சிறு புத்தகம்
 

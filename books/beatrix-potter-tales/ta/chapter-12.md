@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 12
 title_en: "The Tale of Jemima Puddle-Duck"
-title_ta: "ஜெமிமா புடில்-டக் கதை"
+title_ta: "ஜெமிமா வாத்தின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஜெமிமா புடில்-டக் கதை
+# ஜெமிமா வாத்தின் கதை
 
 ரால்புக்கும் பெட்ஸிக்கும் பண்ணை வீடு கதை
 

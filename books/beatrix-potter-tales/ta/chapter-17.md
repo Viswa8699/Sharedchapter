@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 17
 title_en: "The Tale of Timmy Tiptoes"
-title_ta: "தி டேல் ஆஃப் டிம்மி டிப்டோஸ்"
+title_ta: "டிம்மி டிப்டோஸின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி டேல் ஆஃப் டிம்மி டிப்டோஸ்
+# டிம்மி டிப்டோஸின் கதை
 
 மோனிகா உட்பட பல அறியப்படாத சிறிய நண்பர்களுக்காக.
 

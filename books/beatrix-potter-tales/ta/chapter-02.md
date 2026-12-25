@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 2
 title_en: "The Tale of Squirrel Nutkin"
-title_ta: "அணில் நட்வினின் கதை"
+title_ta: "அணில் நட்கினின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அணில் நட்வினின் கதை
+# அணில் நட்கினின் கதை
 
 இது ஒரு வால் பற்றிய கதை-ஒரு சிறிய சிவப்பு அணிலுக்குச் சொந்தமான வால், அதன் பெயர் நட்ரின்.
 

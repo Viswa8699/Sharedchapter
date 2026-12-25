@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 6
 title_en: "The Tale of Mrs. Tiggy-Winkle"
-title_ta: "திருமதி. டிக்கி-விங்கிள் கதை"
+title_ta: "திருமதி டிக்கி-விங்கிளின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திருமதி. டிக்கி-விங்கிள் கதை
+# திருமதி டிக்கி-விங்கிளின் கதை
 
 நியூலேண்ட்ஸின் நிஜமான சின்ன லூசிக்கு
 

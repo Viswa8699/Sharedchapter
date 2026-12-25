@@ -2,13 +2,13 @@
 book: "beatrix-potter-tales"
 chapter: 14
 title_en: "The Tale of the Flopsy Bunnies"
-title_ta: "மடிமடி முயல்களின் கதை"
+title_ta: "ஃப்ளாப்ஸி முயல்குட்டிகளின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மடிமடி முயல்களின் கதை
+# ஃப்ளாப்ஸி முயல்குட்டிகளின் கதை
 
 திரு. மெக்ரிகர் & பீட்டர் & பெஞ்சமின் ஆகியோரின் அனைத்து சிறு நண்பர்களுக்கும்
 

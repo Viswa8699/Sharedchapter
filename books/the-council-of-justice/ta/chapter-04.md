@@ -2,13 +2,13 @@
 book: "the-council-of-justice"
 chapter: 4
 title_en: "The Red Bean"
-title_ta: "செங்கடலை"
+title_ta: "சிவப்பு அவரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செங்கடலை
+# சிவப்பு அவரை
 
 உள் சபை, செந்நூறு விவகாரங்களை நிர்வகிக்கும் ஆண்களுக்கு அவசர அழைப்பு விடுத்தது.
 
