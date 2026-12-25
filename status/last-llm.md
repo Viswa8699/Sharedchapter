@@ -3,7 +3,10 @@ llama_kv_cache_iswa: using full-size SWA cache (ref: https://github.com/ggml-org
 442 empty tokens forbidden (scan 0s)
     broken letters, retrying
     broken letters, retrying
-chapter 31: 2 paragraphs, 0 already done
-  para 1/2: 1421 words -> 2347 tokens in 364s (6.5 tok/s), total 6.1 min
-  para 2/2: 600 words -> 1031 tokens in 162s (6.4 tok/s), total 8.8 min
-done chapter 31: 2 paragraphs, complete=True, 8.8 min
+chapter 7: 2 paragraphs, 0 already done
+    broken letters, retrying
+    broken letters, retrying
+    still wrong, going sentence by sentence
+  para 1/2: 1615 words -> 3409 tokens in 681s (5.0 tok/s), total 11.4 min
+  para 2/2: 462 words -> 689 tokens in 140s (4.9 tok/s), total 13.7 min
+done chapter 7: 2 paragraphs, complete=True, 13.7 min
