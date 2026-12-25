@@ -169,9 +169,11 @@
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 0 | 0.77 |
 | [விசித்திரத் தொழில்களின் சங்கம்](verify/the-club-of-queer-trades.md) | 1049 | 25 | 11 | 16 | 0.81 |
+| [வளைந்த மெழுகுவர்த்தியின் துப்பு](verify/the-clue-of-the-twisted-candle.md) | 2048 | 116 | 99 | 20 | 0.82 |
 | [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
 | [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 0 | 0.75 |
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
+| [சிவப்பு வட்டம்](verify/the-crimson-circle.md) | 2311 | 63 | 26 | 39 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
@@ -201,6 +203,7 @@
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
+| [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
@@ -273,4 +276,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 371078 | 9961 | 4822 | 4553 | |
+| **மொத்தம்** | 377341 | 10185 | 4966 | 4639 | |

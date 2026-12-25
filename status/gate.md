@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **நால்வரின் சட்டம்** (the-law-of-the-four-just-men) published: 1904 paragraphs, 27 still suspect
+- ✅ **வளைந்த மெழுகுவர்த்தியின் துப்பு** (the-clue-of-the-twisted-candle) published: 2048 paragraphs, 20 still suspect
+- ✅ **சிவப்பு வட்டம்** (the-crimson-circle) published: 2311 paragraphs, 39 still suspect
+
+## 2026-12-25
 - ✅ **வெள்ளைப் படை** (the-white-company) published: 2451 paragraphs, 57 still suspect
 
 ## 2026-12-25

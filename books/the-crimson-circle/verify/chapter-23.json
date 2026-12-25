@@ -1,0 +1,461 @@
+{
+ "chapter": 23,
+ "paras": 62,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.24,
+ "mean_sim": 0.801,
+ "paras_detail": {
+  "1": {
+   "sim": 0.956,
+   "chrf": 65.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You are a fool, sir, a fool. I thought you were a smart detective, but you're an idiot!"
+  },
+  "2": {
+   "sim": 0.685,
+   "chrf": 40.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Mr. Freund was in a very aggressive mood, and the layer of fine notes on his desk provided the reason."
+  },
+  "3": {
+   "sim": 0.875,
+   "chrf": 50.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "It was an unspeakable pain to the stingy Harvey to see so much good money go out of him, and if his eyes were to stray from the accumulation of that wealth, they would immediately return again."
+  },
+  "4": {
+   "sim": 0.776,
+   "chrf": 31.9,
+   "ratio": 0.81,
+   "why": [],
+   "back": "It's hard to get Derrick Yale angry."
+  },
+  "5": {
+   "sim": 0.869,
+   "chrf": 54.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Perhaps I am,\" he said, \"but I must conduct my own business in my own way, Mr. Freund, if I think the woman can get me into the Crimson Circle - I think so - I'll hire her."
+  },
+  "6": {
+   "sim": 0.798,
+   "chrf": 33.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Remember what I said,\" said Friant, shaking his fingers at the detective, \"and the girl is not the gang.\" You know he's the one calling for money, buddy!"
+  },
+  "7": {
+   "sim": 0.815,
+   "chrf": 53.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"If so, she will be arrested immediately,\" said the other. \"Trust me, sir. Freund, I don't want to lose these sheets, but if they are taken by the Crimson Circle, I am responsible, not you. My job is to save your life and to turn the Circle's sense of revenge from you to me. '"
+  },
+  "8": {
+   "sim": 0.906,
+   "chrf": 45.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Very well, very well,\" said Mr. Freund hastened to add, \"Yale, you're right to see it. I don't think you are any less knowledgeable than I thought you were. Do as you please, \"he said. He touched the notes warmly, put them in a long envelope, and with every sign of reluctance, gave them to the detective, who put the package in his pocket."
+  },
+  "9": {
+   "sim": 0.791,
+   "chrf": 67.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I think there is no news about Brabazon? The porter had robbed me of over two thousand pounds, which I had foolishly invested in one of Marley's worst businesses."
+  },
+  "10": {
+   "sim": 0.957,
+   "chrf": 68.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The detective opened the door and asked, \"Do you know anything about Marl?\""
+  },
+  "11": {
+   "sim": 0.276,
+   "chrf": 49.8,
+   "ratio": 1.49,
+   "why": [
+    "meaning"
+   ],
+   "back": "I only know that he is a bad man.",
+   "old_ta": "\"அவர் ஒரு கள்ளச் சதிகாரர் என்பது மட்டுமே எனக்குத் தெரியும்.\"",
+   "old_sim": 0.195,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.938,
+   "chrf": 62.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Do you know anything about him that is not well known?\" asked Yale patiently. About where he came from?"
+  },
+  "13": {
+   "sim": 0.892,
+   "chrf": 61.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I believe he came from France,\" said Freund. \"I don't know much about him. In fact, it was James Beardmore who introduced me. There were some stories of his involvement in land scams in France and his imprisonment there, but I don't pay much attention to rumours. He was useful to me, and I made a considerable amount of money from most of my investments with him."
+  },
+  "14": {
+   "sim": 0.864,
+   "chrf": 54.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Another smiled. In that situation, he thought, the broken man might forgive the erring Marl for the losses that would follow."
+  },
+  "15": {
+   "sim": 0.754,
+   "chrf": 67.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "When he returned to his office, he found Barr waiting with Jack Beardmore."
+  },
+  "16": {
+   "sim": 0.863,
+   "chrf": 57.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He did not expect a visit from a young man, and surmised that Talia Drummond was the real attraction, and he cunningly apologised for her absence."
+  },
+  "17": {
+   "sim": 0.715,
+   "chrf": 42.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I'm a lady. I sent Drummond home, see, \"he said. \"I don't want a woman to interfere in the proceedings this afternoon. There may be some difficult tasks."
+  },
+  "18": {
+   "sim": 0.887,
+   "chrf": 48.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He watched Jack Beardmore closely."
+  },
+  "19": {
+   "sim": 0.41,
+   "chrf": 38.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "I hope you are ready for it."
+  },
+  "20": {
+   "sim": 0.829,
+   "chrf": 56.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I'll be disappointed if it doesn't,\" Jack said cheerfully."
+  },
+  "21": {
+   "sim": 0.787,
+   "chrf": 62.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"What is your plan?\" he asked."
+  },
+  "22": {
+   "sim": 0.841,
+   "chrf": 61.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I go to my room a few minutes before the ambassador arrives. I will lock both the doors, one in the corridor and the other in this outer office. For this door, I'll put the key on your side and tell you to lock me inside. Of course, my intention is to prevent a surprise. Once you hear a knock, and you hear me get up and walk to the door and open it, you know the visitor has arrived, and when the door closes again, I want you to wait outside in the hallway."
+  },
+  "23": {
+   "sim": 0.603,
+   "chrf": 53.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "He nodded."
+  },
+  "24": {
+   "sim": 0.935,
+   "chrf": 77.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It seems simple,\" he said. He walked to the window, looked out, and waved a handkerchief, and Yale recognized it."
+  },
+  "25": {
+   "sim": 0.801,
+   "chrf": 77.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I see that you have taken the necessary precautions. How many do you have?"
+  },
+  "26": {
+   "sim": 0.782,
+   "chrf": 51.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I think there will be eighty,\" said Mr. Bar said quietly, \"They will surround the place.\""
+  },
+  "27": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Yale nodded."
+  },
+  "28": {
+   "sim": 0.906,
+   "chrf": 58.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"We must remember,\" he said, \"that the Crimson Circle may send a lay district messenger, and if so, of course, to follow him. I am determined that money should go into the hands of the head of the Crimson Circle - it is necessary. \""
+  },
+  "29": {
+   "sim": 0.62,
+   "chrf": 53.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I totally agree,\" said Barr, \"but I think that the great man, or whoever he is, will not come automatically. May I visit your office?"
+  },
+  "30": {
+   "sim": 0.846,
+   "chrf": 48.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He entered the room and looked around. A light came through the window. There was a cupboard in one corner, the door of which he opened. There was nothing but a line that was hung on it."
+  },
+  "31": {
+   "sim": 0.753,
+   "chrf": 46.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"If you don't mind,\" the inspector bar said almost politely, \"you stay in the office outside. Thank you, I'll close the door. I would be annoyed if I went unnoticed."
+  },
+  "32": {
+   "sim": 0.844,
+   "chrf": 49.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Yale left the office smiling, and Mr. He shut the door. He opened the second door and looked out the hallway. After a while they heard him close it too."
+  },
+  "33": {
+   "sim": 0.914,
+   "chrf": 47.9,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"You can come in,\" he said, \"I've seen everything I need.\""
+  },
+  "34": {
+   "sim": 0.949,
+   "chrf": 55.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The room was simple yet comfortably furnished. There was a large fireplace, but it was cold that day and the fire did not burn."
+  },
+  "35": {
+   "sim": 0.9,
+   "chrf": 44.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I didn't expect him to go up the chimney,\" Yale joked, as he observed the detective's observation, \"I'll always be on fire in this office; I'm one of those boiling men who stays cool.\""
+  },
+  "36": {
+   "sim": 0.906,
+   "chrf": 48.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Curious to observe the search, Jack picked up the deadly small handgun lying on the detective's desk and carefully examined it."
+  },
+  "37": {
+   "sim": 0.982,
+   "chrf": 84.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Be careful, that trigger is a little sensitive,\" Yale said."
+  },
+  "38": {
+   "sim": 0.972,
+   "chrf": 72.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He took the envelope containing the notes from his pocket and placed it near the weapon. Then he looked at his watch."
+  },
+  "39": {
+   "sim": 0.947,
+   "chrf": 68.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Now I think if I want to be safe we should go to the other office and lock the door,\" he said."
+  },
+  "40": {
+   "sim": 0.805,
+   "chrf": 36.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He knocked on the door with his words and went into the hallway."
+  },
+  "41": {
+   "sim": 0.914,
+   "chrf": 59.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"It's very exciting,\" Jack whispered. He felt that whispering was the appropriate tone for that exciting moment."
+  },
+  "42": {
+   "sim": 0.742,
+   "chrf": 31.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Hopefully it won't be too hectic,\" Yale said."
+  },
+  "43": {
+   "sim": 0.909,
+   "chrf": 62.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "They went to the outer office, returned the key to him, and sat down - Jack was sitting unconsciously in Talia Drummond's chair, a fact that came as a shock to him."
+  },
+  "44": {
+   "sim": 0.872,
+   "chrf": 49.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He wondered if she belonged to the Crimson Circle? Look, he felt it. Jack gnashed his teeth; he could not and would not believe the testimony of his own eyes, or even his own knowledge. Her influence did not diminish, but it was growing stronger. She is a private person, and if she is guilty -"
+  },
+  "45": {
+   "sim": 0.586,
+   "chrf": 50.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He looked up, and Barre's eyes were on him."
+  },
+  "46": {
+   "sim": 0.85,
+   "chrf": 56.8,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"I'm not pretending that I'm acting psychologically,\" the detective said slowly, \"but I have an idea that you're thinking about Talia Drummond.\""
+  },
+  "47": {
+   "sim": 0.734,
+   "chrf": 43.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I was,\" the young man admitted. \"Mr. See, you think she's really bad looking?"
+  },
+  "48": {
+   "sim": 0.842,
+   "chrf": 36.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Do you think she stole Freund's Buddha, if you mean that, it is not a matter of opinion, I am sure.\""
+  },
+  "49": {
+   "sim": 0.77,
+   "chrf": 23.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Jack's not there. He knew that the foolish man could not convince the girl that she was guilty. He knows it's crazy."
+  },
+  "50": {
+   "sim": 0.84,
+   "chrf": 39.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"You better be quiet inside.\" It was Yale's voice, and Bar nodded."
+  },
+  "51": {
+   "sim": 0.878,
+   "chrf": 59.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "After that, they were silent. They heard him moving here and there in the room, and then he was silent too, for the time was approaching. Inspector Barr took the watch from his pocket and placed it on the table; hands pointing to the thirty-fifth hour. Now the messenger would come, and he was listening carefully, with his head tilted forward, but there was no sound of attack."
+  },
+  "52": {
+   "sim": 0.86,
+   "chrf": 31.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Now a noise was heard in Yale's room, a strange noise like Yale was sitting heavy."
+  },
+  "53": {
+   "sim": 0.584,
+   "chrf": 23.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He suddenly jumped."
+  },
+  "54": {
+   "sim": 0.346,
+   "chrf": 33.0,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "What is that noise?"
+  },
+  "55": {
+   "sim": 0.819,
+   "chrf": 38.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Everything will be fine,\" Yale's voice said, \"I've stumbled onto something. Keep calm. \""
+  },
+  "56": {
+   "sim": 0.764,
+   "chrf": 88.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "They sat for another five minutes, and then Barr called out:"
+  },
+  "57": {
+   "sim": 0.43,
+   "chrf": 19.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Yael, are you okay?\""
+  },
+  "58": {
+   "sim": 0.724,
+   "chrf": 23.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "There's been no reply."
+  },
+  "59": {
+   "sim": 0.651,
+   "chrf": 47.6,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Yael!\" he called even louder. \"Do you hear me?\" \"\"",
+   "old_ta": "\"யேல்!\" என்று அவர் உரக்கக் கூப்பிட்டார். \"உங்களுக்குக் கேட்கிறதா?\"",
+   "old_sim": 0.524,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "60": {
+   "sim": 0.857,
+   "chrf": 38.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "No response, the door rapidly opened and locked, and with Jack behind, he rushed into the room."
+  },
+  "61": {
+   "sim": 0.786,
+   "chrf": 64.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "What they saw may have even paralyzed an officer more experienced than Inspector Barr."
+  },
+  "62": {
+   "sim": 0.926,
+   "chrf": 59.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The figure of Derrick Yale stretched out on the ground, wrist bound with handcuffs, ankle bound, towel wrapped over his face. The window was open and there was a strong smell of ether and chloroform. The money on the table was missing. Three seconds later, an elderly postman walked out of the building's hallway with his letter bag on his shoulder, leaving the police who were monitoring the house to question him."
+  }
+ }
+}

@@ -1,0 +1,883 @@
+{
+ "chapter": 11,
+ "paras": 116,
+ "suspect_before": 11,
+ "fixed": 9,
+ "suspect_after": 3,
+ "median_ratio": 1.25,
+ "mean_sim": 0.783,
+ "paras_detail": {
+  "1": {
+   "sim": 0.872,
+   "chrf": 51.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Superintendent Manches had a small office in Scotland Yard. He complained that it was not a private office and every officer of the police department would come and sit there when he had time. On the afternoon of Miss Holland's surprise adventure, a plainclothes man from \"D\" Division, Mr. Holland, calls a very frightened, talkative, tearful, and painfully sorry housekeeper. He was taken to the mansions room. A police officer with twenty years of experience could not fully comprehend the mood, and Mr. Manches didn't think much of it."
+  },
+  "2": {
+   "sim": 0.889,
+   "chrf": 43.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Please shut up,\" he said, using his usual polite vernacular, \"and if I answer a few questions, you will have many troubles. Are you Lady Bartholomew's maid? '"
+  },
+  "3": {
+   "sim": 0.871,
+   "chrf": 41.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, sir,\" said Mary Ann, with tears in her eyes."
+  },
+  "4": {
+   "sim": 0.89,
+   "chrf": 52.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"And you were found trying to pawn a gold safe, which is Lady Bartholomew's property?\""
+  },
+  "5": {
+   "sim": 0.546,
+   "chrf": 24.6,
+   "ratio": 0.78,
+   "why": [
+    "meaning"
+   ],
+   "back": "The maid said she could not breathe when she told her that she had made a mistake."
+  },
+  "6": {
+   "sim": 0.862,
+   "chrf": 50.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes sir, but he almost gave it to me, sir, I haven't been paid for two months, sir, but he can give that foreigner thousands of pounds at once, sir, but he can't give money to his poor servants - no, he can't. I wonder what Sir William would think, especially if he knew about my headscarf and tobacco box, and I was going to get my rights, because he was Mr. If you can give a big man like Kara thousands of dollars, he can give me - \""
+  },
+  "7": {
+   "sim": 0.591,
+   "chrf": 40.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Manzus shook his head."
+  },
+  "8": {
+   "sim": 0.67,
+   "chrf": 52.6,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Take her to the jail cells,\" he said briefly, and they took her away, she being the screaming, pathetic figure of an amateur thief."
+  },
+  "9": {
+   "sim": 0.635,
+   "chrf": 48.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Monsus was with D in three minutes. X. And he had adjusted the woman's incoherent speech to fit the order.",
+   "old_ta": "மூன்று நிமிடங்களில் மான்சுஸ் டிஎக்ஸ் உடன் சேர்ந்து அந்தப் பெண்ணின் தொடர்பற்ற பேச்சைக் கட்டுப்படுத்தி ஒழுங்குக்குக் கொண்டு வந்தார்.",
+   "old_sim": 0.492,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.568,
+   "chrf": 47.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"This is important,\" said டி.எக்ஸ்; \"bring Abigail.\""
+  },
+  "11": {
+   "sim": 0.717,
+   "chrf": 30.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Is that...? \"The officer asked."
+  },
+  "12": {
+   "sim": 0.602,
+   "chrf": 33.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Skivy - hired slave - hired helpers,\" says டி.எக்ஸ். He was impatient."
+  },
+  "13": {
+   "sim": 0.936,
+   "chrf": 45.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "They brought her to the T. X. A state of near collapse.",
+   "old_ta": "அவர்கள் அவரை டிஎக்ஸ்-க்கு அழைத்து வந்தனர், அப்போது அவர் கிட்டத்தட்ட மயக்க நிலையில் இருந்தார்.",
+   "old_sim": 0.412,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.973,
+   "chrf": 74.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Bring her a cup of tea,\" said the wise chief. \"Mary Ann, sit down and forget all your troubles.\""
+  },
+  "15": {
+   "sim": 0.9,
+   "chrf": 60.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Oh, sir, I have never been in this position before,\" she said, sitting down on the chair they had for her."
+  },
+  "16": {
+   "sim": 0.777,
+   "chrf": 39.5,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"You've been very tired, then,\" said T. X. \"Now listen to me.",
+   "old_ta": "\"அப்படியானால் உங்களுக்கு மிகவும் சோர்வான நேரம் இருந்தது,\" என்று டி.எக்ஸ் கூறினார். \"இப்போது கேளுங்கள்—\"",
+   "old_sim": 0.52,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.637,
+   "chrf": 26.0,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"I have been honorable -\""
+  },
+  "18": {
+   "sim": 0.865,
+   "chrf": 57.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Forget it!\" said W. X. He said exhaustingly. \"Listen! Lady Bartholomew and her husband, Mr. If you tell me the whole truth about the money you gave Kara... \""
+  },
+  "19": {
+   "sim": 0.942,
+   "chrf": 71.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Two thousand pounds - two separate thousands and according to all accounts -\""
+  },
+  "20": {
+   "sim": 0.781,
+   "chrf": 32.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"If you tell the truth, I will reduce a great crime and release you.\""
+  },
+  "21": {
+   "sim": 0.893,
+   "chrf": 59.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It took him a long time to convince her to remove the ego that was creeping into her speech. There were gaps in her story, which he filled. This is usually a believable story. Lady Bartholomew had lost money and borrowed from Kara. She had given her husband's father a box of tobacco given to him by a Sir as a surety for his service. It was \"blue and gold, and foreign words in diamonds.\" On the question of how much Lady Bartholomew had borrowed, Abigail was very vague. All he knew was that My Lady had repaid two thousand pounds, and that she was still very sad because Kara had refused to return the box (\"in a state\" was the phrase the woman used)."
+  },
+  "22": {
+   "sim": 0.885,
+   "chrf": 51.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "There were terrible scenes in Bartholomew's family, of distress and more, the main break-up coming when Belinda Mary came home from school in France."
+  },
+  "23": {
+   "sim": 0.885,
+   "chrf": 59.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Miss Bartholomew is at home. Where is he? \"he asked."
+  },
+  "24": {
+   "sim": 0.885,
+   "chrf": 55.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Here the woman was more obscure than before. She thought the young woman was gone again, and Mrs. Belinda was very upset anyway. Mrs. Belinda saw Dr. Williams and advised that her mother leave for a change."
+  },
+  "25": {
+   "sim": 0.684,
+   "chrf": 31.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Belinda looks like a mature young person,\" டி.எக்ஸ் said. \"He is Mr. Have you seen Kara?"
+  },
+  "26": {
+   "sim": 0.796,
+   "chrf": 35.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, no,\" the woman explained. \"Belinda Amma is not like that. Belinda Amma was a woman, and there was no such woman."
+  },
+  "27": {
+   "sim": 0.687,
+   "chrf": 62.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"How old is this interesting young lady?\" டி.எக்ஸ். He asked curiously."
+  },
+  "28": {
+   "sim": 0.924,
+   "chrf": 50.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"She is nineteen,\" said the woman, and the commissioner was embarrassed to see Belinda with small plaid frocks and long braids, and had also imagined her as a small girl with thin legs and a short nose."
+  },
+  "29": {
+   "sim": 0.929,
+   "chrf": 50.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He gave a short lecture on the sacred rights of property, gave the woman three months'wages, which she was to pay - he had no doubt of the legality of her claim - and sent her back home, taking the box and advising her to leave."
+  },
+  "30": {
+   "sim": 0.788,
+   "chrf": 42.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "After the woman left, D. X sat down to think about the situation. He may see Kara, and since Kara expressed her regret and was probably in a humble mood, he may compensate. He may not give in again. Monsus waited, T. X accompanied him back to his small office."
+  },
+  "31": {
+   "sim": 0.717,
+   "chrf": 45.3,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"I don't know what to make of this,\" he said, frustrated."
+  },
+  "32": {
+   "sim": 0.73,
+   "chrf": 36.5,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"If you tell me what Kara's purpose is, I can tell you a solution,\" said Monsuz."
+  },
+  "33": {
+   "sim": 0.754,
+   "chrf": 76.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "D. X. He shook his head."
+  },
+  "34": {
+   "sim": 0.867,
+   "chrf": 36.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"That's what I couldn't give you,\" he said."
+  },
+  "35": {
+   "sim": 0.733,
+   "chrf": 36.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He sat down at the Manchess table and lit a cigar."
+  },
+  "36": {
+   "sim": 0.807,
+   "chrf": 59.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I have a good heart to see him around,\" he said after a while."
+  },
+  "37": {
+   "sim": 0.724,
+   "chrf": 34.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Can you call him?\" asked Manches. His phone goes straight to his bedroom."
+  },
+  "38": {
+   "sim": 0.87,
+   "chrf": 55.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He showed a small phone that was in a corner of the room."
+  },
+  "39": {
+   "sim": 0.819,
+   "chrf": 39.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Oh, did he ask the commissioner to turn on the wire?\" he said, walking toward the phone."
+  },
+  "40": {
+   "sim": 0.852,
+   "chrf": 48.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "He briefly touched the receiver and, while about to pick it up, changed his mind."
+  },
+  "41": {
+   "sim": 0.915,
+   "chrf": 53.7,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I don't think,\" he said, \"I'll go and see him tomorrow. He refused me the confidence which he had given me in the case of Lady Bartholomew, out of his hatred of Lexmann, which I did not believe I could successfully obtain. \""
+  },
+  "42": {
+   "sim": 0.79,
+   "chrf": 54.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"I think you will never give up hope of seeing Mr. Lexman again,\" said a smiling Manchess, busy setting up a new suction."
+  },
+  "43": {
+   "sim": 0.864,
+   "chrf": 50.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "before the T. X. There was a knock on the door and a uniformed guard entered. He saluted D. X.",
+   "old_ta": "டி.எக்ஸ் பதில் சொல்வதற்குள் கதவைத் தட்டும் சத்தம் கேட்டது, சீருடை அணிந்த காவலர் ஒருவர் உள்ளே நுழைந்தார். அவர் டி.எக்ஸிற்கு வணக்கம் தெரிவித்தார்.",
+   "old_sim": 0.497,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "44": {
+   "sim": 0.913,
+   "chrf": 63.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"I have received an urgent letter from your office, sir. I thought you were here."
+  },
+  "45": {
+   "sim": 0.923,
+   "chrf": 61.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He gave the letter to the commissioner. D. X picked it up and looked at the address typed in. It was marked \"urgent\" and \"handwritten.\" He took the thin, steel-paper knife from the table and tore the envelope. The letter had three or four pages of manuscript, and unlike the envelope, it was handwritten."
+  },
+  "46": {
+   "sim": 0.87,
+   "chrf": 83.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"My dear D. X., \"it began, and the handwriting was familiar."
+  },
+  "47": {
+   "sim": 0.75,
+   "chrf": 51.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "On seeing the commissioner, Manchess saw the confused wrinkles accumulating on his superior's forehead, looked up in surprise at the curving of the eyebrows and the opening of the mouth, turned hurriedly to the last page to read the handwriting, and then:"
+  },
+  "48": {
+   "sim": 0.675,
+   "chrf": 48.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Howling Apples!\" டி.எக்ஸ். He said taking a breath. \"It's from John Lexman!\""
+  },
+  "49": {
+   "sim": 0.932,
+   "chrf": 75.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "His hand trembled as he turned the closely written pages. The letter was dated that afternoon. It has no address other than \"London.\""
+  },
+  "50": {
+   "sim": 0.901,
+   "chrf": 59.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My dear D. X., \"it began,\" I have no doubt that this letter will cause you a little shock, for most of my friends will have hoped that I will not return. Fortunately or unfortunately, that is not the case. I may wish it for myself - but I'm not going to take a very dark view because I'm really happy with the idea that I'm going to meet you again. Sorry if this letter is unrelated, but I just got this moment back and I'm writing from the Charing Cross Hotel. I'm not staying here, but I'll give you my address later. The crossing was very severe, so forgive me if my letter was a bit out of touch. You will be sad to hear that my dear wife has died. He died six months ago in a foreign country. I don't want to talk too much about it, so forgive me if I don't tell you anything more. \""
+  },
+  "51": {
+   "sim": 0.759,
+   "chrf": 60.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The main purpose of this letter to you is an official matter. I think I am still subject to punishment and tonight I have decided to surrender to the authorities. You once had a very fine assistant, Superintendent Manches, and if it is convenient for you, as I hope, I shall entrust myself to him tonight at 10:15. Anyway, my dear T. X., I do not want to mix you up in my affairs, and if you will allow me to do this work through Manches, I shall be much obliged to you."
+  },
+  "52": {
+   "sim": 0.948,
+   "chrf": 48.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I know that no great punishment awaits me, for my pardon was signed the night before I escaped. I don't have to tell you much, because there aren't many things I want to recall from the last couple of years. We suffered a lot and death very kindly separated my beloved from me."
+  },
+  "53": {
+   "sim": 0.916,
+   "chrf": 55.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Do you see Kara these days?\""
+  },
+  "54": {
+   "sim": 0.709,
+   "chrf": 63.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tell Manasseh that I will be there between ten and eleven o'clock, and if he gives instructions to the officer on duty in the hall, I will come straight to his room."
+  },
+  "55": {
+   "sim": 0.612,
+   "chrf": 25.3,
+   "ratio": 0.67,
+   "why": [],
+   "back": "With love, my dear friend, I,"
+  },
+  "56": {
+   "sim": 0.603,
+   "chrf": 14.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Your faithful,"
+  },
+  "57": {
+   "sim": 0.986,
+   "chrf": 80.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"John Lexman.\""
+  },
+  "58": {
+   "sim": 0.665,
+   "chrf": 48.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "DX read the letter twice, his eyes welling up."
+  },
+  "59": {
+   "sim": 0.722,
+   "chrf": 51.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Sin,\" he said softly, handing the letter to Manasseh. \"It's clear that he wants to see you because he's afraid to take advantage of my friendship. I'll be here anyway. \""
+  },
+  "60": {
+   "sim": 0.78,
+   "chrf": 56.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"What is going to be the formality?\" asked Monsus."
+  },
+  "61": {
+   "sim": 0.753,
+   "chrf": 58.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"There will be no formality,\" the other quickly added. I will obtain the necessary apology from the Home Secretary, indeed I have already been promised in writing."
+  },
+  "62": {
+   "sim": 0.776,
+   "chrf": 53.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He walked back to the hall, his mind filled with the important events of the day. It was a harsh February evening, and the street was raining stones, and the penetrating east wind blew through his thick coat. On such doors, which afforded protection from the harshest elements, the ruins of humanity clinging to the west end of London gathered for a scream, like a moth burnt by the fire that was destroying it."
+  },
+  "63": {
+   "sim": 0.525,
+   "chrf": 16.7,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "D. X. He was very compassionate towards people.",
+   "old_ta": "டிஎக்ஸ் மனித நேயத்தில் மிகுந்த ஈடுபாடு கொண்டவர்.",
+   "old_sim": 0.397,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "64": {
+   "sim": 0.886,
+   "chrf": 48.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "All his experiences in the criminal world, his disappointments and disappointments, had not dampened his compassion for his unfortunate fellow men. On such nights, he would pay for a bed if, by chance, he found a pile of garbage at his own doorstep in a quivering state while returning to the office late."
+  },
+  "65": {
+   "sim": 0.901,
+   "chrf": 53.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He derived some sort of speculative enthusiasm from this custom in his own unique style. If the door was empty, he considered himself the winner, and if anyone stood safely in the deep recesses that are the hallmark of old Georgian houses on this historic road, he would lose up to a shilling."
+  },
+  "66": {
+   "sim": 0.755,
+   "chrf": 49.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "As he approached the door of his office, he looked ahead into the semi-darkness."
+  },
+  "67": {
+   "sim": 0.868,
+   "chrf": 41.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I lost,\" he said, taking off his gloves to look for a coin in his pocket."
+  },
+  "68": {
+   "sim": 0.68,
+   "chrf": 40.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Someone was standing at the entrance, but he seemed very respectful. Seal was a dwarf, motherly figure with a leather coat and a ridiculous hat."
+  },
+  "69": {
+   "sim": 0.638,
+   "chrf": 50.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Hello,\" he said, surprised. He said, \"Are you trying to get in?\""
+  },
+  "70": {
+   "sim": 0.874,
+   "chrf": 42.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I am Mr. I want to see Meredith, \"said the visitor, who often repeated the ugly source of his wealth and justified himself by saying that he had seen better days."
+  },
+  "71": {
+   "sim": 0.633,
+   "chrf": 27.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Your wish will be fulfilled,\" said T. X. Hard.",
+   "old_ta": "\"உங்கள் விருப்பம் நிறைவேற்றப்படும்,\" என்று டி.எக்ஸ். கவலையுடன் கூறினார்.",
+   "old_sim": 0.424,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "72": {
+   "sim": 0.706,
+   "chrf": 43.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He opened the heavy door, walked across the carpet-free lane - no luxuries in government offices - and pointed the way on the stairs leading to his office room on the first floor."
+  },
+  "73": {
+   "sim": 0.788,
+   "chrf": 48.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He turned on all the lights and looked at the visitor, who was as comfortable as the owner of the house."
+  },
+  "74": {
+   "sim": 0.654,
+   "chrf": 35.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Good man,\" thought D. X., \"but was slightly outweighed by lorquets and sealskin.\"",
+   "old_ta": "\"ஒரு நல்ல வகை,\" என்று டி.எக்ஸ். நினைத்தார், \"ஆனால் லோர்கெட்டுகள் மற்றும் சீல்ஸ்கின் கொண்டு சற்று அதிகமாக உள்ளது.\"",
+   "old_sim": 0.484,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.842,
+   "chrf": 50.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You must forgive me for coming to see you at this hour,\" she began, understatedly, \"but as my dear father often said,'Hopi sit que mal y pense.'\"\" \""
+  },
+  "76": {
+   "sim": 0.621,
+   "chrf": 33.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Is your dear dad in the florist business?\" asked T. X. he asked with a laugh. \"Sit down, Mom."
+  },
+  "77": {
+   "sim": 0.63,
+   "chrf": 39.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Mrs. Cassly, \"the woman said, sitting down with a smile. \"He was in the newspaper hanging business. But when we say there is no other way, there is no other way, it is a compulsion."
+  },
+  "78": {
+   "sim": 0.57,
+   "chrf": 44.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"What devil is driving you, Mrs. Casely? \"he asked. டி.எக்ஸ், not quite understanding the purpose of the visit."
+  },
+  "79": {
+   "sim": 0.804,
+   "chrf": 37.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I could be wrong,\" the woman began, lips pursed, \"and two blacks can never be white.\""
+  },
+  "80": {
+   "sim": 0.597,
+   "chrf": 38.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Not everything that glitters is gold,\" said டி.எக்ஸ் wearily. \"Can you tell me your work, Mrs. Kasli? I am very hungry. \""
+  },
+  "81": {
+   "sim": 0.678,
+   "chrf": 45.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well, the point is, sir,\" said Mrs. Casely, stopping her intellectual talk, and coming to the usual house-hold; \"I have a young lady with me, who is the respectable lady I have dealt with. I know the meaning of respect, and I can tell you, I have accepted professional porters and been a housekeeper for a doctor."
+  },
+  "82": {
+   "sim": 0.692,
+   "chrf": 49.6,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"You are a good talker,\" he said. டி.எக்ஸ் He said with a smile. \"What about this young lady of yours? What is your address?"
+  },
+  "83": {
+   "sim": 0.963,
+   "chrf": 60.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "86A Marylebone Road, said the woman."
+  },
+  "84": {
+   "sim": 0.554,
+   "chrf": 22.9,
+   "ratio": 2.54,
+   "why": [],
+   "back": "D. X. He stood up."
+  },
+  "85": {
+   "sim": 0.954,
+   "chrf": 79.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes?\" he said quickly. What about your young lady?"
+  },
+  "86": {
+   "sim": 0.687,
+   "chrf": 53.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"He works, as far as I know,\" said the colloquial landlord, \"and there is a certain Mr. Kara is in the typing business. He came to me four months ago."
+  },
+  "87": {
+   "sim": 0.723,
+   "chrf": 41.4,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"Don't worry about when she got to you,\" he said. He was impatient. Did you get any message from the woman?"
+  },
+  "88": {
+   "sim": 0.487,
+   "chrf": 41.0,
+   "ratio": 1.06,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Well, the point is, sir,\" said Mrs. Gasly, in a tone that was very secretive and that she intended to convey to any police officer who had anything to say, \"this young lady said to me,'If I don't come by 8 o'clock any night, you should go டி.எக்ஸ்.க்கு and tell him - '!\""
+  },
+  "89": {
+   "sim": 0.714,
+   "chrf": 42.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "She paused playfully."
+  },
+  "90": {
+   "sim": 0.741,
+   "chrf": 29.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes, yes,\" he said. X. Quickly, \"In God's name, go, lady.\"",
+   "old_ta": "\"ஆமாம், ஆமாம்,\" என்று டி.எக்ஸ். விரைவாகக் கூறினார், \"தயவுசெய்து தொடருங்கள், பெண்ணே.\"",
+   "old_sim": 0.479,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "91": {
+   "sim": 0.865,
+   "chrf": 50.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Tell him,\" said Mrs. Causley, \"Belinda Marie...\""
+  },
+  "92": {
+   "sim": 0.73,
+   "chrf": 10.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "He suddenly jumped."
+  },
+  "93": {
+   "sim": 0.849,
+   "chrf": 57.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Belinda Marie!\" he sighed, \"Belinda Marie!\" he saw it all in a second. The woman, who was working in Kara's house and knew modern Greek, was there for a purpose. Kara had something for her mother that was so important that he wouldn't give it up, and she was accepting of this method of getting that something. Mrs. Gasly was grunting, but her voice was only a faint sound to him. The fact that Belinda Marie had thought of him gave a strange light to his heart."
+  },
+  "94": {
+   "sim": 0.61,
+   "chrf": 30.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Only as a guard, of course,\" said his authoritative little voice. \"Maybe!\" says the human டி.எக்ஸ். He said it was a challenge."
+  },
+  "95": {
+   "sim": 0.821,
+   "chrf": 53.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "He telephoned Manches and gave him some instructions."
+  },
+  "96": {
+   "sim": 0.814,
+   "chrf": 52.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You stay here,\" he ordered the startled Mrs. Casley; \"I'm going to make some inquiries.\""
+  },
+  "97": {
+   "sim": 0.961,
+   "chrf": 73.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Kara was at home, but was in bed. T. said that this extraordinary man regularly went to bed early and that it was his custom to receive visitors in his guarded room. X remembered. He was admitted almost immediately and found Kara smoking in bed wearing her silk dress. The heat of the room was unbearable even on that dark February night."
+  },
+  "98": {
+   "sim": 0.854,
+   "chrf": 54.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It's a pleasant surprise,\" said Kara, sitting up; \"I think you might not like my Deshpille.\""
+  },
+  "99": {
+   "sim": 0.627,
+   "chrf": 86.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "D. X. He came straight to the point.",
+   "old_ta": "டி.எக்ஸ். நேரடியாக விஷயத்திற்கு வந்தார்.",
+   "old_sim": 0.239,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "100": {
+   "sim": 0.996,
+   "chrf": 82.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Where is Miss Holland?\" he asked."
+  },
+  "101": {
+   "sim": 0.93,
+   "chrf": 63.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Miss Holland?\" Kara's eyebrows revealed her surprise. \"What an extraordinary question to ask me, my dear fellow! I don't know how these people use their evenings - at his house, or at the theatre, or at a cinema palace. \""
+  },
+  "102": {
+   "sim": 0.598,
+   "chrf": 66.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "She is not at home, said டி.எக்ஸ், and \"I have reason to believe that she is not leaving this house.\""
+  },
+  "103": {
+   "sim": 0.968,
+   "chrf": 87.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What a suspicious person you are, Mr. Meredith! \"Kara rang the bell, and Fisher came in with a cup of coffee on a plate."
+  },
+  "104": {
+   "sim": 0.908,
+   "chrf": 60.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Fisher,\" Kara said slowly. \"Mr. Holland, I want to know where Miss Holland is. Meredith is interested. You know more about her movements than I do, can you tell him please?"
+  },
+  "105": {
+   "sim": 0.947,
+   "chrf": 55.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"As far as I know, sir,\" said Fisher politely, \"she left the house at about 1: 30 p.m., her usual time. She sent me out five hours early when she sent me a message, and when I came back her hat and coat were missing, so I think she was gone too."
+  },
+  "106": {
+   "sim": 0.62,
+   "chrf": 61.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Did you see her go?\" டி.எக்ஸ் asked."
+  },
+  "107": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The man shook his head."
+  },
+  "108": {
+   "sim": 0.857,
+   "chrf": 39.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No, sir, I very rarely see the lady coming or going. The young woman is not restricted and roams around freely as she pleases. I think I'm right, sir, \"he said, turning to Kara."
+  },
+  "109": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Kara nodded."
+  },
+  "110": {
+   "sim": 0.882,
+   "chrf": 46.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"You can find her at home.\""
+  },
+  "111": {
+   "sim": 0.66,
+   "chrf": 31.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He waved his finger at DX."
+  },
+  "112": {
+   "sim": 0.781,
+   "chrf": 46.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"What a dog you are,\" he said sarcastically, \"I must hide the beauties of my house, as we do in the East, especially when an impulsive guard is on the prowl.\""
+  },
+  "113": {
+   "sim": 0.55,
+   "chrf": 39.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "D. X. He was deliberately mocking. There is no point in bothering here. After some jostling and general stuff, he left. She is Mrs. Causley found that Manchess was giving a completely false account of the famous criminals he had arrested."
+  },
+  "114": {
+   "sim": 0.704,
+   "chrf": 62.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I can only suggest that you go home,\" said டி.எக்ஸ். \"I am sending a police officer with you who will come and report to me, but most likely the lady has returned. He may have had difficulty getting a bus on such a night."
+  },
+  "115": {
+   "sim": 0.817,
+   "chrf": 54.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A detective from Scotland Yard was called in, accompanied by Mrs. Causley returned to his residence on an important matter. D. X. He looked at his watch. Call at ten o'clock."
+  },
+  "116": {
+   "sim": 0.832,
+   "chrf": 37.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Whatever happens, I'll have to see the old Lexman,\" he said. \"Ask the best in the field to be ready to help in an emergency. Today I will have more work."
+  }
+ }
+}
