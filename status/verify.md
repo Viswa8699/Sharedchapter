@@ -185,6 +185,7 @@
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
+| [தங்க முக்கோணம்](verify/the-golden-triangle.md) | 3000 | 93 | 42 | 57 | 0.81 |
 | [புத்தரின் நற்செய்தி](verify/the-gospel-of-buddha.md) | 1593 | 49 | 28 | 0 | 0.81 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
@@ -241,6 +242,7 @@
 | [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [ஃபாதர் பிரவுனின் ரகசியம்](verify/the-secret-of-father-brown.md) | 1209 | 19 | 8 | 12 | 0.83 |
+| [சாரெக்கின் ரகசியம்](verify/the-secret-of-sarek.md) | 3114 | 75 | 22 | 54 | 0.82 |
 | [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
 | [டார்சனின் மகன்](verify/the-son-of-tarzan.md) | 1389 | 24 | 15 | 12 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
@@ -276,4 +278,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 377341 | 10185 | 4966 | 4639 | |
+| **மொத்தம்** | 383455 | 10353 | 5030 | 4750 | |

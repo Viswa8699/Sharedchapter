@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **தங்க முக்கோணம்** (the-golden-triangle) held back: chapter 1: words repeated: "மூலதனம். ஆனால் அது ஒரு மோசமான நிமிடம், …
+- ✅ **சாரெக்கின் ரகசியம்** (the-secret-of-sarek) published: 3114 paragraphs, 54 still suspect
+
+## 2026-12-25
 - ✅ **நால்வரின் சட்டம்** (the-law-of-the-four-just-men) published: 1904 paragraphs, 27 still suspect
 - ✅ **வளைந்த மெழுகுவர்த்தியின் துப்பு** (the-clue-of-the-twisted-candle) published: 2048 paragraphs, 20 still suspect
 - ✅ **சிவப்பு வட்டம்** (the-crimson-circle) published: 2311 paragraphs, 39 still suspect
