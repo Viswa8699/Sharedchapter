@@ -1,52 +1,13 @@
-# Add book: the-beetle
+# Add book: the-three-impostors
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 67 paragraphs, complete=True
-done chapter 2: 21 paragraphs, complete=True
-done chapter 3: 44 paragraphs, complete=True
-done chapter 4: 17 paragraphs, complete=True
-done chapter 5: 87 paragraphs, complete=True
-done chapter 6: 21 paragraphs, complete=True
-done chapter 7: 58 paragraphs, complete=True
-done chapter 8: 13 paragraphs, complete=True
-done chapter 9: 35 paragraphs, complete=True
-done chapter 10: 84 paragraphs, complete=True
-done chapter 11: 43 paragraphs, complete=True
-done chapter 12: 70 paragraphs, complete=True
-done chapter 13: 143 paragraphs, complete=True
-done chapter 14: 146 paragraphs, complete=True
-done chapter 15: 57 paragraphs, complete=True
-done chapter 16: 111 paragraphs, complete=True
-done chapter 17: 16 paragraphs, complete=True
-done chapter 18: 141 paragraphs, complete=True
-done chapter 19: 85 paragraphs, complete=True
-done chapter 20: 60 paragraphs, complete=True
-done chapter 21: 138 paragraphs, complete=True
-done chapter 22: 209 paragraphs, complete=True
-done chapter 23: 51 paragraphs, complete=True
-done chapter 24: 9 paragraphs, complete=True
-done chapter 25: 51 paragraphs, complete=True
-done chapter 26: 26 paragraphs, complete=True
-done chapter 27: 43 paragraphs, complete=True
-done chapter 28: 112 paragraphs, complete=True
-done chapter 29: 135 paragraphs, complete=True
-done chapter 30: 30 paragraphs, complete=True
-done chapter 31: 28 paragraphs, complete=True
-done chapter 32: 24 paragraphs, complete=True
-done chapter 33: 54 paragraphs, complete=True
-done chapter 34: 78 paragraphs, complete=True
-done chapter 35: 33 paragraphs, complete=True
-done chapter 36: 37 paragraphs, complete=True
-done chapter 37: 79 paragraphs, complete=True
-done chapter 38: 46 paragraphs, complete=True
-done chapter 39: 71 paragraphs, complete=True
-done chapter 40: 55 paragraphs, complete=True
-done chapter 41: 89 paragraphs, complete=True
-done chapter 42: 61 paragraphs, complete=True
-done chapter 43: 94 paragraphs, complete=True
-done chapter 44: 84 paragraphs, complete=True
-done chapter 45: 28 paragraphs, complete=True
-done chapter 46: 88 paragraphs, complete=True
-done chapter 47: 28 paragraphs, complete=True
-done chapter 48: 16 paragraphs, complete=True
-meta: {'title_ta': 'வண்டு', 'author_ta': 'ரிச்சர்ட் மார்ஷ்', 'about': '1897 ஆம் ஆண்டில் பீட்டில் வெளியிடப்பட்டது, அதே ஆண்டில் தான் டிராகுலாவும் வெளிவந்தது - அந்த ஆண்டில் பீட்டில் ஆறு மடங்கு அதிகமாக விற்பனையானது. டிராகுலாவைப் போலவே, இந்த நாவலும் ஒரு பழங்கால திகில் கதையின் தீய மர்மங்களில் மூழ்கியுள்ளது: இந்த விஷயத்தில், பழிவாங்கத் துடிக்கும் ஒரு மர்மமான பண்டைய எகிப்திய உயிரினம் பற்றியது. இந்த கதை, ஒரு குழு நடுத்தர வர்க்க விக்டோரியர்களின் தொடர்ச்சியான பார்வைகளின் மூலம் சொல்லப்படுகிறது, அவர்கள் அந்த உயிரினத்தின் சதித்திட்டத்தில் சிக்கிக் கொள்கிறார்கள். எகிப்திய மனிதன் வேடத்தில், அந்த உயிரினம் லண்டனில் ஒரு பிரபலமான பாராளுமன்ற உறுப்பினருக்கு எதிராக பழிவாங்க வருகிறது. அது மற்ற விஷயங்களாகவும், பெண்களாகவும் மாறக்கூடியது என்றும், அது மனதைக் கட்டுப்படுத்தி ஹிப்னாடிஸத்தைப் பயன்படுத்தும் என்றும், அது பழிவாங்க எதையும் செய்யத் தயங்காது என்றும் அவர்கள் விரைவில் கண்டுபிடிக்கிறார்கள். கதாநாயகர்கள் விரைவில் துரத்தல் காட்சிகள், நிலத்தடி ஆய்வகங்கள், இரகசிய வழிபாட்டு முறைகள் மற்றும் பலவற்றின் சுழலில் சிக்கி, அந்த உயிரினத்தை முறியடிக்க ஓடுகிறார்கள். ஸ்டோக்கரின் நாவலைப் போல பீட்டில் நீடித்த புகழைப் பெறவில்லை என்றாலும், இது விக்டோரியன் பரபரப்புவாத புனைகதையின் ஒரு விசித்திரமான மற்றும் தனித்துவமான பகுதியாக உள்ளது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 25 paragraphs, complete=True
+done chapter 2: 32 paragraphs, complete=True
+done chapter 3: 88 paragraphs, complete=True
+done chapter 4: 172 paragraphs, complete=True
+done chapter 5: 45 paragraphs, complete=True
+done chapter 6: 23 paragraphs, complete=True
+done chapter 7: 142 paragraphs, complete=True
+done chapter 8: 68 paragraphs, complete=True
+done chapter 9: 24 paragraphs, complete=True
+meta: {'title_ta': 'மூன்று போலிக்காரர்கள்', 'author_ta': 'ஆர்தர் மேக்கன்', 'about': 'லண்டனில் இரண்டு சோம்பேறிகள் தெருக்களில் உலாவிக் கொண்டிருக்கும்போது, தப்பி ஓடும் ஒரு மனிதன் தவறவிட்ட நாணயத்தை எடுக்கிறார்கள். ஒவ்வொரு முறையும் வெவ்வேறு மாறுவேடத்தில் வரும் மூன்று நபர்களை அவர்கள் சந்திக்கிறார்கள், அவர்கள் கவர்ச்சியான கதைகளைச் சொல்கிறார்கள். அவர்களுடன் வேலை செய்ததற்காக வருத்தப்படும், மதிப்புமிக்க நாணயத்துடன் தப்பி ஓடிய ஒரு கண்ணாடி அணிந்த மனிதனை அவர்கள் தேடுவது போல் தெரிகிறது... இந்த நாவல் ஒரு கோதிக் திகில் கிளாசிக் ஆகும், மேலும் இது ஒரு தொடர் நாவல் வடிவில் உள்ளது, ஒவ்வொரு அத்தியாயமும் மூன்று மோசடி நபர்களில் ஒருவரால் சொல்லப்பட்ட கதையைக் கொண்டுள்ளது. இதில் "பிளாக் சீல் நாவல்" மற்றும் "வெள்ளை பவுடர் நாவல்" ஆகியவை உள்ளன, இவை பரவலாக தொகுக்கப்பட்ட பிரபலமான கதைகள்.'}
+wrong-script paragraphs left: 1
