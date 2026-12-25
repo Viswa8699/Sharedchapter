@@ -131,12 +131,15 @@ def gutenberg_parts():
             t = re.sub(r"\s*ToC$", "", t)
             rest = b[m.end():end]
             sec = re.match(r"(?i)(section \d+)\.\s+(?=\S.{40})", t)          # the heading holds the first sentence too
-            if sec: t, rest = sec[1], f"<p>{html.escape(t[sec.end():])}.</p>" + rest
+            if sec:
+                first, t = html.escape(t[sec.end():]), sec[1]
+                p1 = re.match(r"\s*(?:</?div[^>]*>\s*)*<p[^>]*>\s*(?=[a-z])", rest)          # printed as a heading, but the sentence runs on
+                rest = f"<p>{first} " + rest[p1.end():] if p1 else f"<p>{first}.</p>" + rest
             if re.fullmatch(r"(?i)(chapter\s+)?[0-9ivxlc]+", t):      # a bare number: the real title is the next small heading
                 n2 = re.match(r'(?:\s|<br\s*/?>|</?div[^>]*>|<a [^>]*>\s*</a>)*<(h[2-6]|p)\b([^>]*)>(.*?)</\1>', rest, re.S)
                 if n2 and (n2.group(1) != "p" or "center" in n2.group(2)) and 0 < len(clean(n2.group(3))) < 120:
                     t, rest = clean(re.sub(r"<br\s*/?>", " ", n2.group(3))).rstrip("."), rest[n2.end():]
-            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|bibliography|preface|(editor.s |translator.s )?preface|introduction|introductory note|introduction and analysis|persons of the dialogue|notes and references|publisher.s note|list of illustrations|foreword|transcriber.s notes?:?)\.?", t):
+            if re.fullmatch(r"(?i)(contents|table of contents|index|footnotes|bibliography|preface|(editor.s |translator.s )?preface|introduction|introductory note|introduction and analysis|persons of the dialogue|notes and references|publisher.s note|list of illustrations|foreword|transcriber.s notes?:?|pronunciation|table of reference|abbreviations in .*|glossary of .*|remarks on the illustrations.*|partial list of contributors|by [a-z. ]+)\.?", t):
                 continue
             out.append((t, rest))
         return out
@@ -192,10 +195,21 @@ def text_parts():
     return [(t, "".join(f"<p>{html.escape(p_)}</p>" for p_ in ps)) for t, ps in out]
 
 
+def under_100(items):
+    """File names have two digits: in a book of very many short chapters join neighbours, the second title kept inside the text."""
+    size = lambda h: len(re.sub(r"<[^>]+>", " ", h).split())
+    items = [(t, h, 1) for t, h in items]
+    while len(items) > 99:
+        i = min((i for i in range(len(items) - 1) if items[i][2] + items[i + 1][2] == 2), key=lambda i: size(items[i][1]) + size(items[i + 1][1]))
+        (t, h, _), (t2, h2, _) = items[i:i + 2]
+        items[i:i + 2] = [(t, h + f"<p>{html.escape(t2)}</p>" + h2, 2)]
+    return [(t, h) for t, h, _ in items]
+
+
 os.makedirs(f"books/{slug}/en", exist_ok=True)
 os.makedirs(f"books/{slug}/work", exist_ok=True)
 chapters = []
-items = text_parts() if TXT else gutenberg_parts() if GUT else files
+items = text_parts() if TXT else under_100(gutenberg_parts()) if GUT else files
 for f in items:
     if TXT or GUT:
         ch_title, body = f
@@ -213,7 +227,7 @@ for f in items:
     body = re.sub(r'<p\b[^>]*epub:type="(?:[^"]*\s)?(?:title|subtitle|z3998:subtitle|ordinal|z3998:ordinal)(?:\s[^"]*)?"[^>]*>.*?</p>', "", body, flags=re.S)
     paras = [p for p in (clean(x) for x in re.findall(r"<p[^>]*>(.*?)</p>", body, re.S)) if p]
     if GUT:
-        paras = [p for p in (re.sub(r"\s*\[(?:\d+[a-z]?|[A-Z*†])\]", "", p).strip() for p in paras if not re.match(r"\[(?:\d+[a-z]?|[A-Z*†])\]|Footnote|\[Illustration", p)) if p]
+        paras = [p for p in (re.sub(r"\s*(?:\[(?:\d+[a-z]?|[A-Z*†])\]|\{\d+\})|(?<=[a-z][.,;:!?])\d+(?=\s|$)", "", p).strip() for p in paras if not re.match(r"Note -->|\d+ \(return\)|\d+ \(|\{\d+\}|\[(?:\d+[a-z]?|[A-Z*†])\]|Footnote|\[Illustration", p)) if p]
         if not chapters and any(re.match(r"By\b|CONTENTS$", p) for p in [ch_title] + paras[:10]):   # title page / contents before the first chapter
             k = next((i for i, p in enumerate(paras) if len(p.split()) > 25), 0)
             paras = paras[k:]
