@@ -1,0 +1,846 @@
+{
+ "chapter": 12,
+ "paras": 117,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.15,
+ "mean_sim": 0.814,
+ "paras_detail": {
+  "1": {
+   "sim": 0.875,
+   "chrf": 55.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Two or three mornings after I finished dinner and was brushing my hat in the consulting room getting ready to start my morning tour, Adolphus came to the door to announce that two adults were waiting in the operating room. I told him to bring them in, and a moment later Thorndike entered with Jervis. They seemed unusually large in that small room, especially Thorndike, but I had no time to think about the event, for as soon as he shook my hand, he began to explain the purpose of their visit at once."
+  },
+  "2": {
+   "sim": 0.97,
+   "chrf": 64.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Berkeley, we have come to ask you for a favor,\" he said; \"and we ask you to do us a great service for the benefit of your friends, the Bellinghams.\""
+  },
+  "3": {
+   "sim": 0.762,
+   "chrf": 42.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"You know I'll be happy,\" I said warmly. \"What's the matter?"
+  },
+  "4": {
+   "sim": 0.953,
+   "chrf": 58.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Let me explain. As you may or may not know, police have collected all the bones found and placed them in the morgue at Woodford, where they are to be viewed by coroners. Now, it has become necessary for me to have information that is more concrete and reliable than what I can get from the newspapers. It would be normal for me to go down and check them myself, but there are circumstances that I wish my connection to the case hadn't leaked out. As a result, I cannot go in person and, for the same reason, cannot send Jervis. On the other hand, now that it is openly stated that the police think it is John Bellingham's bones, it would seem perfectly normal for you, as Godfrey Bellingham's doctor, to go to see them on his behalf. \""
+  },
+  "5": {
+   "sim": 0.573,
+   "chrf": 30.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I like it,\" I said. \"I may give up anything, but how do I manage it? It will take a full day off and take care of everything necessary for training."
+  },
+  "6": {
+   "sim": 0.671,
+   "chrf": 60.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I think it can be dealt with,\" said Thorndike; \"this matter is very important for two reasons. One, the hearing starts tomorrow and someone must be there to monitor the proceedings on Godfrey's behalf; the other, our client has received a notice from Hearst's attorneys that the application will be heard in the court of wills in a few days. \""
+  },
+  "7": {
+   "sim": 0.631,
+   "chrf": 27.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Is this a little strange?\" I asked."
+  },
+  "8": {
+   "sim": 0.551,
+   "chrf": 48.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It certainly indicates that more action has been taken than we understand.\" But you see the importance of this issue. This hearing will be a sort of rehearsal for the court of wills, and it is vital that we have the opportunity to assess the administration.",
+   "old_ta": "\"நிச்சயமாக, நாங்கள் புரிந்துகொண்டதை விட அதிக நடவடிக்கைகள் நடந்திருப்பதை இது காட்டுகிறது. ஆனால் இந்த விவகாரத்தின் முக்கியத்துவத்தை நீங்கள் பார்க்கிறீர்கள். இந்த விசாரணை, உயில் நீதிமன்றத்திற்கான ஒரு மாதிரி ஒத்திகை போன்றது, மேலும் நிர்வாகத்தை மதிப்பிடுவதற்கான வாய்ப்பு நமக்கு இருப்பது மிகவும் அவசியம்.\"",
+   "old_sim": 0.526,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "9": {
+   "sim": 0.584,
+   "chrf": 29.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes, I understand. But how do we go about doing this exercise?"
+  },
+  "10": {
+   "sim": 0.419,
+   "chrf": 13.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "We are arranging an alternative for you."
+  },
+  "11": {
+   "sim": 0.714,
+   "chrf": 59.9,
+   "ratio": 0.92,
+   "why": [],
+   "back": "By a medical agent?"
+  },
+  "12": {
+   "sim": 0.928,
+   "chrf": 53.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes,\" said Jervis, \"Turcival will find us a man; in fact, he has done it.\" I saw him this morning; there is a man in town waiting to bargain for a medical practice, and he will do the job for two guineas. A very reliable man. Tell him I'll run to Adam Street and make a deal with him."
+  },
+  "13": {
+   "sim": 0.676,
+   "chrf": 39.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Very well. You appoint a temporary steward, and I will be ready to leave for Woodford when he arrives."
+  },
+  "14": {
+   "sim": 0.868,
+   "chrf": 45.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Wonderful!\" said Thorndike. \"It's like a huge weight has been lifted off my mind. If you come and smoke with us this evening, we can talk about our campaign plan and let you know what information we need."
+  },
+  "15": {
+   "sim": 0.877,
+   "chrf": 36.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I promised myself to arrive at King's Bench Walk as early as eight-thirty, and my two friends left me, and I had to begin my short excursions with great enthusiasm."
+  },
+  "16": {
+   "sim": 0.814,
+   "chrf": 48.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It is amazing how things present different aspects from different perspectives; it is amazing how biased our assessments of life's conditions and circumstances are. For example, for a city worker - a simple baker or tailor, a year-round worker in a building - a holiday at Hampstead Heath is a real voyage of discovery; while for a sailor, the varied view of the wider world is a normal matter of daily work."
+  },
+  "17": {
+   "sim": 0.975,
+   "chrf": 66.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "So, I reflected when I took my place on the train in Liverpool Street the next day. There was a time when a train ride to the borders of Epping Forest could have been a thrilling experience; now, after idling away in the small world of Fetter Lane, it was a great adventure."
+  },
+  "18": {
+   "sim": 0.892,
+   "chrf": 60.0,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The forced inactivity of the train journey was conducive to thinking, and I had to think a lot. There have been important changes in my outlook in the last few weeks. New interests arose, new friendships developed, and above all, that high influence entered into my life, which, for good or ill, according to my fortune, continued to colour and permeate it to its end. A few days of easy labor in the reading room, the home comforts of the milk store, and pleasant walks on the London streets back home had created a new world - a world dominated by the kind personality of Ruth Bellingham. Thus, as I lay leaning against a lightless tube in the corner of the coach, the events of the immediate past, together with the complex events of the coming future, occupied me, aside from the present work of reviewing the remains collected in the Woodford mortuary, and as the train approached Stratford, the odours of the soap and bone-fertiliser factories penetrating the open window (by the natural association of thoughts) brought me back to the object of my search."
+  },
+  "19": {
+   "sim": 0.857,
+   "chrf": 62.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I was not clear what the exact purpose of the visit was; but I knew that I was acting as a representative of Thorndike and was proud of the idea. But I have no definite idea what kind of light my investigations are going to throw on the complexities of the Bellingham case. With a view to firming up the procedure in my mind, I took Thordike's written instructions out of my pocket and read them carefully. They were very thorough and clear, giving ample room for my inexperience in medico-legal matters: -"
+  },
+  "20": {
+   "sim": 0.437,
+   "chrf": 29.4,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "Don't pretend to make small inquiries or provoke ideas in any way.",
+   "old_ta": "மிகச் சிறிய விஷயங்களை ஆராய்வது போலவோ அல்லது எந்த வகையிலும் கருத்துக்களைத் தூண்டுவது போலவோ தோன்ற வேண்டாம்.",
+   "old_sim": 0.311,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "21": {
+   "sim": 0.733,
+   "chrf": 53.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Make sure that all bones from each area are present, and if not, which bones are missing."
+  },
+  "22": {
+   "sim": 0.93,
+   "chrf": 62.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Measure the maximum length of the main bones and compare them to the bones on opposite sides."
+  },
+  "23": {
+   "sim": 0.979,
+   "chrf": 69.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Examine the bones based on the age, sex, and muscle development of the deceased."
+  },
+  "24": {
+   "sim": 0.852,
+   "chrf": 57.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Look for constitutional disease, localized disease of bone or nearby structures, old or recent injuries, and any symptoms that are different from normal or typical."
+  },
+  "25": {
+   "sim": 0.87,
+   "chrf": 40.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Note whether or not Adipocere is present, and if so, its position."
+  },
+  "26": {
+   "sim": 0.777,
+   "chrf": 62.6,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Watch for any remnants of muscle cords, ligaments, or other soft structures."
+  },
+  "27": {
+   "sim": 0.675,
+   "chrf": 50.6,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Examine the sit-up hand and answer the question about whether it is before or after death."
+  },
+  "28": {
+   "sim": 0.802,
+   "chrf": 61.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Estimate the likely duration of immersion, and note changes due to the nature of the water or mud (e.g., mineral or organic staining)."
+  },
+  "29": {
+   "sim": 0.841,
+   "chrf": 61.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Confirm the circumstances (immediate and remote) under which the bones were found and the names of the individuals involved in those circumstances."
+  },
+  "30": {
+   "sim": 0.802,
+   "chrf": 69.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Record all information in writing as soon as possible, and if circumstances permit, make plans and maps immediately."
+  },
+  "31": {
+   "sim": 0.822,
+   "chrf": 54.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Maintain a motionless exterior: Listen attentively but without interest; ask as few questions as possible; and follow up any inquiry with what you find on your spot."
+  },
+  "32": {
+   "sim": 0.81,
+   "chrf": 40.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "These were the instructions I was given. When I thought I was going to see some bones, they looked very hard. In fact, the more I read them, the more I doubted whether I was qualified for the job."
+  },
+  "33": {
+   "sim": 0.817,
+   "chrf": 50.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "As I approached the morgue, it became clear that some of Thorndike's instructions were not superfluous. A police sergeant was in charge of the place, and he looked suspiciously at me coming in; and about six people, apparently newspaper reporters, circled the entrance like a flock of foxes. Mr. I submitted the order of the coroner that Marchmont had received, and the sergeant read it so that the newspaper reporters would not look over my shoulder."
+  },
+  "34": {
+   "sim": 0.877,
+   "chrf": 38.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "The door was opened, and I entered with three brave reporters, as my certificates were satisfactory, but the sergeant promptly ejected and locked them in, and brought me in, observing my actions with a shrewd but very uncomfortable curiosity."
+  },
+  "35": {
+   "sim": 0.888,
+   "chrf": 47.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The bones were stacked on a large table and covered with a cloth. The sergeant slowly turned the cloth over and looked closely at my face to see how I felt. I think my insensitive behaviour must have disappointed him, for it only seemed to me that the bones were an old \"skeleton of students.\" The police surgeon had stacked all of the bones in the correct anatomical order (the sergeant informed me); yet, to make sure that none of them were missing, I counted them carefully. Also, I checked the list that Thorndike gave me."
+  },
+  "36": {
+   "sim": 0.721,
+   "chrf": 38.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I think you've found the left hamstring,\" I mentioned, noticing that it wasn't on the list."
+  },
+  "37": {
+   "sim": 0.952,
+   "chrf": 63.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes,\" said the sergeant; \"it was seen last evening in a large pond called Baldwin's Pond, in the Sand Pit plain, near Little Monk Wood.\""
+  },
+  "38": {
+   "sim": 0.787,
+   "chrf": 37.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Is it here?\" I asked."
+  },
+  "39": {
+   "sim": 0.64,
+   "chrf": 38.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The answer was, \"In the forest on the way to Loudun.\""
+  },
+  "40": {
+   "sim": 0.881,
+   "chrf": 52.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I noted one thing (the sergeant seemed upset at me for saying it), and then I began to look at the bones in general before delving into them in detail. Since they were in the same position as they were, they would have looked better if they had been rubbed clean, and they would have been easier to test. It was difficult to determine whether their reddish yellow colour was a true stain or was simply smeared on the surface. Anyway, since it affected everything in the same way, I thought it was an interesting feature and took note of it. They had many traces of existence in the various pools from which they were recovered, but they did not greatly help me determine how long they had been submerged. Of course, they were covered with mud, and in some places small strands of pond plants clung to them; but these facts only gave a vague measure of the time."
+  },
+  "41": {
+   "sim": 0.875,
+   "chrf": 55.8,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Some clues were actually more informative. For example, a dry egg block of a common pond snail with several bones was attached, and a cavity of the right shoulder bone (\"infraspinus fossa\") had a group of tubes constructed of the mud of the red river worm. The remains provided evidence of a considerable period of immersion, and that it may have been a month or two after this, as they could have been deposited on the bones only after all the flesh had disappeared. Incidentally, their distribution showed the position of the bones, and although this does not seem to be of importance in the present case, I have carefully noted the position of each adjacent body and illustrated their position by rough drawings."
+  },
+  "42": {
+   "sim": 0.733,
+   "chrf": 33.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The sergeant observed my actions with a bored laugh."
+  },
+  "43": {
+   "sim": 0.916,
+   "chrf": 55.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You make the usual inventory, sir,\" he said, \"as if you were going to put them up for auction. I don't think the snail eggs are of much help in identifying it. And, all that has already been done, \"he added as I picked up the measuring tape."
+  },
+  "44": {
+   "sim": 0.872,
+   "chrf": 54.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"No doubt,\" I replied; \"but my business is to make independent observations, and if necessary to check others.\" I measured each of the main bones individually and compared the bones of the opposite sides. The similarity in the dimensions and general characteristics of the bones left little doubt that they were all parts of the same skeleton. This result was confirmed by the presence of coarse tissue at the head of the right femur and the corresponding tissue in the cavity of the right pelvis. Upon completing my measurements, I examined each bone very carefully to see if there were any signs that were specific to Thorndyke. But I had the same negative results. They were sad and depressing in nature."
+  },
+  "45": {
+   "sim": 0.874,
+   "chrf": 60.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "When I closed my notebook and straightened my back, the sergeant said cheerfully, \"Okay, sir, what do you think about this?\" \"Whose bones are these? Do you think Mr. Bellingham has it?"
+  },
+  "46": {
+   "sim": 0.915,
+   "chrf": 57.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I am very sorry to say whose bones these are,\" I replied. One is just like the other, you know."
+  },
+  "47": {
+   "sim": 0.813,
+   "chrf": 51.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Perhaps,\" he admitted; \"but with so many measurements and notes, I thought you might have come to a firm conclusion.\" Obviously he was disappointed in me; I was disappointed in myself when I compared Thorndike's detailed instructions with the meagre results of my studies. Because what did my findings amount to? And how far did the investigation progress with the few inputs I had in my notebook?"
+  },
+  "48": {
+   "sim": 0.897,
+   "chrf": 54.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The bones looked like those of a human. But, there was no significant muscle growth; he was over thirty, but I couldn't tell how old he was. I estimated his height to be approximately five feet eight inches, but my measurements will provide data for a more accurate estimate by Thorndyke. Beyond this, the bones were very unusual. There were no signs of disease, whether local or general, no signs of old or recent injuries, no deviations from the normal or usual condition; and the way the body was decomposed was very careful, with not a scratch on any individual surface. There was no trace of adipocerein (a special wax- or soap-like substance commonly found on slowly decomposing bodies in humid conditions); and the only trace of soft structures was a faint sign of dried glue on the ligament at the tip of the right elbow."
+  },
+  "49": {
+   "sim": 0.82,
+   "chrf": 53.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The officer concerned, after finishing an exhibition, was changing clothes like a showman when he heard a loud knock on the door of the mortuary. When the officer had finished stretching the cloth with great precision, he took me to the salon, turned the key, and let three men in. When they went in, he left the door open and told me to leave. But the appearance of the newcomers inspired me to stay. One of them was a local policeman, who was clearly in charge; the second was a labourer, who was very wet and muddy, carrying a small sack; and the third, I thought, was a professional brother."
+  },
+  "50": {
+   "sim": 0.726,
+   "chrf": 47.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The guard continued to open the door."
+  },
+  "51": {
+   "sim": 0.797,
+   "chrf": 54.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Is there anything else I can do for you, sir?\" he asked politely."
+  },
+  "52": {
+   "sim": 0.943,
+   "chrf": 50.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Is he a divisional surgeon?\" I asked."
+  },
+  "53": {
+   "sim": 0.967,
+   "chrf": 67.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes. I am the divisional surgeon, \"replied the newcomer. \"Do you want anything from me?\""
+  },
+  "54": {
+   "sim": 0.862,
+   "chrf": 56.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"This is the one,\" said the sergeant, \"who is the medical expert who has received permission from the coroner to examine the body. He acts for the family of the deceased - that is, Mr. For their family, \"Bellingham said in response to an inquiring view from the surgeon."
+  },
+  "55": {
+   "sim": 0.841,
+   "chrf": 72.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I saw it,\" said the latter. \"Well, I understand that they have found other parts of the torso, including the ribs that were missing from the other part. Is that so, Davis?"
+  },
+  "56": {
+   "sim": 0.908,
+   "chrf": 51.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, sir,\" the guard replied. Inspector Badger says that all the ribs and the neck bones are here."
+  },
+  "57": {
+   "sim": 0.979,
+   "chrf": 68.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"This inspector appears to be an anatomist,\" I remarked."
+  },
+  "58": {
+   "sim": 0.927,
+   "chrf": 55.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The sergeant smiled. \"He is a sharp-witted gentleman, Mr Badger. He arrived here early this morning, spent a long time looking at the bones, keeping notes in his pocket and checking them. I think he knew something, but he was very secretive about it."
+  },
+  "59": {
+   "sim": 0.871,
+   "chrf": 64.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Here the sergeant suddenly gasped - perhaps in contrast to his own conduct and perhaps that of his superior."
+  },
+  "60": {
+   "sim": 0.876,
+   "chrf": 44.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"These new bones can be put on the table,\" the police surgeon said. \"Take off the cloth and do not shoot them like coal. Pay attention. \""
+  },
+  "61": {
+   "sim": 0.811,
+   "chrf": 49.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The worker took the bones out of the wet mud basket one by one, then placed them on the table, and the surgeon set them in their correct relationship positions."
+  },
+  "62": {
+   "sim": 0.827,
+   "chrf": 53.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It is a fine piece of work,\" he said; \"there is nothing of your clownish cutting. The bones are clearly separated at the joints. The person who did this must have had anatomical knowledge, otherwise he would have been a butcher, which is not impossible. He has used his knife with extraordinary skill, and notice that each hand is removed along with the shoulder, as if a butcher were removing the shoulder of a ram. Are there any bones in the bag?"
+  },
+  "63": {
+   "sim": 0.81,
+   "chrf": 44.1,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"No, sir,\" replied the worker, who had finished wiping his hands on the back of his trousers; \"that is all.\""
+  },
+  "64": {
+   "sim": 0.806,
+   "chrf": 32.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "During the final polishing of the bones, the surgeon took a deep look at the bones and said:"
+  },
+  "65": {
+   "sim": 0.86,
+   "chrf": 63.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"The investigator is right. All the bones of the neck are intact. It's very strange. Don't you think so?"
+  },
+  "66": {
+   "sim": 0.441,
+   "chrf": 11.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You say..."
+  },
+  "67": {
+   "sim": 0.91,
+   "chrf": 46.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"It seems that this strange murderer has caused himself such great trouble without any reason. For example, there are neck bones. Instead of cutting the neck, the skull should be separated. Then, the manner of dividing the torso; the twelfth ribs had just arrived, but the vertebra to which they belonged, was attached to the lower half. Imagine how much trouble he would have had without cutting or cutting the bones. This is very unusual. And it's very interesting. Handle with care."
+  },
+  "68": {
+   "sim": 0.819,
+   "chrf": 51.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He took the chest bone very carefully - for it was covered with wet mud - and handed it to me, saying:"
+  },
+  "69": {
+   "sim": 0.451,
+   "chrf": 34.4,
+   "ratio": 0.7,
+   "why": [
+    "meaning"
+   ],
+   "back": "This is the definitive proof we have."
+  },
+  "70": {
+   "sim": 0.762,
+   "chrf": 43.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"You mean,\" I asked, \"that the fusion of two parts forms a separate substance, and constitutes the skeleton of an old man?\""
+  },
+  "71": {
+   "sim": 0.735,
+   "chrf": 56.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes, that is the obvious recommendation, which is confirmed by the placement of the bones in the ribs. I checked these bones, and you can tell Inspector Davis that they're all here."
+  },
+  "72": {
+   "sim": 0.853,
+   "chrf": 46.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Sir, do you want to write it down?\" the guard asked. Inspector Badger said that everything had to be put in writing."
+  },
+  "73": {
+   "sim": 0.934,
+   "chrf": 60.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "When the surgeon picked up his pocketbook and selected a suitable piece of paper, he asked: \"Did you make any comment about the height of the deceased?\""
+  },
+  "74": {
+   "sim": 0.916,
+   "chrf": 59.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Yes, I thought he was about five feet eight inches\" (here I caught the sergeant's eye, who looked at me with a familiar mischievous look)."
+  },
+  "75": {
+   "sim": 0.84,
+   "chrf": 55.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I did it at five-and-a-half,\" said the police surgeon; \"but we shall know only after looking at the bones of the lower limb. Where was this gang found, Davis?"
+  },
+  "76": {
+   "sim": 0.817,
+   "chrf": 38.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The Inspector is now gone, sir, at the pool, which is a little way off the road at Lord's Bush.\""
+  },
+  "77": {
+   "sim": 0.856,
+   "chrf": 49.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"It doesn't matter where he goes,\" the sergeant interrupted. You answer questions and then look at your work."
+  },
+  "78": {
+   "sim": 0.852,
+   "chrf": 47.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The sergeant's sternness gave me a hint, which I immediately set into motion. It was clear that the police, although friendly to my colleague, wanted to treat me as an intruder and keep me away from \"unknown\" people as much as possible. So, I thanked my colleague and the sergeant for their hospitality. I walked quickly from there, guiding them until they met for questioning. Then I found a hiding place where I could see the door to the morgue. Within seconds I saw Constable Davis come out and walk down the road."
+  },
+  "79": {
+   "sim": 0.886,
+   "chrf": 53.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "When he had gone as far as I wanted, I noticed that his figure was rapidly diminishing, and then I followed him. The route went straight from the village, entering the forested area within half a mile. Here I increased my speed and approached him, and it was good that I did so, for suddenly he went off the road and onto a green track, where I did not see him for some time. Still faster, I saw him again as he turned into a narrow path, the path entered a beech forest, where there were interspersed thick holly trees, I followed him for a few minutes, gradually reducing the distance between us, and suddenly a rhythmic sound like the sound of a pump fell into my ear. Soon the men's voices were heard, and the guard left the path and went into the forest."
+  },
+  "80": {
+   "sim": 0.701,
+   "chrf": 54.0,
+   "ratio": 0.89,
+   "why": [],
+   "back": "I now advanced very carefully, trying to find the search party by the sound of the pump, and when I did, I made a little circuit so that I could come right opposite the direction in which the guard appeared."
+  },
+  "81": {
+   "sim": 0.738,
+   "chrf": 47.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "With the pump running noisily, I stepped into a small opening between the trees and looked at the place. At the center of the opening was a small pool, no more than a dozen yards wide. A car was parked nearby. The small two-wheeler was used to carry equipment that was lying on the ground nearby. It had a large tank (now filled with water), a shovel, a sieve, and a portable pump. The latter was connected by a long tube. There were three people besides the guard, one of them operating the handle of the pump, the other looking superficially at a piece of paper the guard had given him. When I arrived, he suddenly stood up and looked at me with an apparent disgust."
+  },
+  "82": {
+   "sim": 0.795,
+   "chrf": 52.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Hello, sir!\" he said. \"You can't come here.\""
+  },
+  "83": {
+   "sim": 0.749,
+   "chrf": 58.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Now, when I saw that I was actually here, I clearly realized that this was a mistake and I dared to point out this misconception."
+  },
+  "84": {
+   "sim": 0.894,
+   "chrf": 56.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Well, I can't let you stay here. Our business is privately run."
+  },
+  "85": {
+   "sim": 0.982,
+   "chrf": 77.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I know what your business is, Inspector Badger.\""
+  },
+  "86": {
+   "sim": 0.676,
+   "chrf": 30.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh, is that so?\" he asked, looking at me with a wry smile. \"I think I know what you mean. But none of you should spy on us now, so you better get out of here. \""
+  },
+  "87": {
+   "sim": 0.859,
+   "chrf": 64.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I thought it best not to disappoint him immediately, and accordingly, after explaining who I was, I showed him the coroner's permission, which he read with annoyance."
+  },
+  "88": {
+   "sim": 0.792,
+   "chrf": 48.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It is all right, sir,\" he said, handing the paper back to me, \"but it does not empower you to spy on the actions of the police. Any remains we find will be placed in the morgue, where you can look at them to your satisfaction; but you cannot stay here and entertain us. \""
+  },
+  "89": {
+   "sim": 0.867,
+   "chrf": 56.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "I had no definite object in observing the inspector's actions; but the sergeant's imprudent note aroused my interest, and it was Mr. Further fuelled by Badger's apparent desire to eliminate me. Also, while we were talking, the pump stopped (the muddy floor of the pool was now fully exposed) and the inspector's assistant handled the shovel impatiently."
+  },
+  "90": {
+   "sim": 0.882,
+   "chrf": 58.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Now I tell you, Inspector,\" I said, insisting, \"is it your political move to allow an authorized representative of the family facilities to verify any statement you make from now on by saying that you refused?\""
+  },
+  "91": {
+   "sim": 0.798,
+   "chrf": 38.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"What are you saying?\" he asked."
+  },
+  "92": {
+   "sim": 0.952,
+   "chrf": 47.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"If you could find any recognisable bone as part of Mr Bellingham's body, that fact would be of more importance to his family than any other. You know, there's a valuable asset and a hard will. \""
+  },
+  "93": {
+   "sim": 0.764,
+   "chrf": 42.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I don't know, and I don't think it will be of any use now\" (I don't know either); \"but if you make a big deal out of the subject of the search, I can't refuse. You must not interfere in our way, that is all."
+  },
+  "94": {
+   "sim": 0.798,
+   "chrf": 55.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Upon hearing of this decision, his plainclothes officer-like assistant took out his shovel and descended into the mud at the bottom of the pool. He leaned against the weeds that floated by the water. The inspector watched him anxiously and warned him from time to time to \"watch where you tread\"; the worker left the pump and leaned forward from the edge of the mud, and I and the guard watched from their seats. The search was futile for some time. The seeker bent down and picked up what turned out to be a piece of decayed wood; then the remains of a Jain who had died long ago were found, examined and discarded. Suddenly the man leaned over the edge of a small pond left in one of the deep ditches, peered into the mud and stood up."
+  },
+  "95": {
+   "sim": 0.897,
+   "chrf": 45.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Sir, there's something like a bone here,\" he sang aloud."
+  },
+  "96": {
+   "sim": 0.669,
+   "chrf": 52.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Then don't keep it on,\" said the inspector. \"Put your shovel in the mud you saw and bring it to the sieve.\""
+  },
+  "97": {
+   "sim": 0.784,
+   "chrf": 50.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The man followed the instructions, and when he came ashore with a large pile of mud and slush on his shovel, we all piled onto the sieve. The inspector took the sieve and placed it on the tank, telling the guard and the worker to \"help.\" That means they have to stand close around the tank and pull me out completely. In fact, they did it quite effectively with his help. Because when the mud poured by the mud-sieve was poured on the sieve, the four men bent over it and hid it from view. Only after first bending on one side and then on the other, when the sieve was submerged in water and shaken back and forth, could I see it once in a while and notice that it was gradually dissolving."
+  },
+  "98": {
+   "sim": 0.803,
+   "chrf": 38.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Now the explorer took the sieve out of the water and leaned closer to see what was inside. However, the study did not produce conclusive results, as it was accompanied by a succession of suspicious days."
+  },
+  "99": {
+   "sim": 0.844,
+   "chrf": 44.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Finally the officer got up, turned to me with a kind but insidious smile, and extended the sieve for my examination."
+  },
+  "100": {
+   "sim": 0.924,
+   "chrf": 58.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I want to see what we found, doctor?\" he said."
+  },
+  "101": {
+   "sim": 0.945,
+   "chrf": 59.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "I thanked him and stood on the sieve. It contained debris such as sticks, bone leaves, weeds, pond snails, dead shells, and freshwater mussels, which could be filtered out of the mud of an old pond; but these were accompanied by three small bones, which at first glance shocked me until I saw what they were."
+  },
+  "102": {
+   "sim": 0.556,
+   "chrf": 37.1,
+   "ratio": 0.78,
+   "why": [],
+   "back": "The investigator looked at me and said, \"Hmm?\""
+  },
+  "103": {
+   "sim": 0.984,
+   "chrf": 70.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Yes,\" I replied. \"Very interesting.\""
+  },
+  "104": {
+   "sim": 0.776,
+   "chrf": 34.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I think they must be human bones; right?\""
+  },
+  "105": {
+   "sim": 0.687,
+   "chrf": 13.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Of course I must say that,\" I replied."
+  },
+  "106": {
+   "sim": 0.936,
+   "chrf": 63.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Now,\" said the inspector, \"can you tell immediately which finger those bones belong to?\""
+  },
+  "107": {
+   "sim": 0.728,
+   "chrf": 48.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I suppressed a smile (because I was expecting this question), and replied:"
+  },
+  "108": {
+   "sim": 0.938,
+   "chrf": 70.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I can say with certainty that they do not belong to any finger. They are the bones of the big toe of the left foot. \""
+  },
+  "109": {
+   "sim": 0.661,
+   "chrf": 23.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The investigator's jaw hung out."
+  },
+  "110": {
+   "sim": 0.59,
+   "chrf": 37.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"They are a couple!\" he murmured. \"Hmmm. I thought they were a little fat."
+  },
+  "111": {
+   "sim": 0.852,
+   "chrf": 51.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I hope,\" I said, \"if you go through the mud where the rest of this leg came from, you'll find it.\""
+  },
+  "112": {
+   "sim": 0.917,
+   "chrf": 48.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The man in plain clothes picked up the sieve to save time and immediately acted on what I said. After the mud at the bottom of the pool was poured into the sieve twice, the entire skeleton of the foot came to light."
+  },
+  "113": {
+   "sim": 0.916,
+   "chrf": 58.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Now I think you're happy,\" said the inspector, when I checked the bones and found they were all intact."
+  },
+  "114": {
+   "sim": 0.787,
+   "chrf": 46.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I would have been happier if I had known what you were looking for in this pool,\" I replied. \"You're not looking for a foot, are you?\""
+  },
+  "115": {
+   "sim": 0.861,
+   "chrf": 53.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I was just looking to see if I could find anything,\" he replied. \"I will keep searching until I find the whole body. I will go through all the streams and ponds here, except Connaught Water. I will leave that last because it will be a case of the boat giving way and it is not possible than in small ponds. Maybe the head is there; it is deeper than anything else. \""
+  },
+  "116": {
+   "sim": 0.92,
+   "chrf": 50.4,
+   "ratio": 0.88,
+   "why": [],
+   "back": "It now occurred to me that, having learned all I had to learn, I might leave the inspector to continue his studies without being embarrassed by my presence. So, I thanked him for his help and left on my way."
+  },
+  "117": {
+   "sim": 0.954,
+   "chrf": 58.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "As I returned to the shady lane, I thought deeply about the officer's actions. My examination of the deformed hand concluded that the finger was probably removed after or shortly before death, but most likely only after. Someone else had reached the same conclusion and had given his opinion to Inspector Badger; it was clear that the gentleman was very upset about the missing finger. But when the hand was found in Sidcup, why was he looking for it here? What did he expect to learn from it when he found it? There is no sign of a finger, or at least of its bones specifically; and the purpose of the present research is to determine the identity of the person whose remains these bones are. There was something mysterious about the matter, and Inspector Badger seemed to have some secret information. But what information could he have? And where could he get it? These were questions I could not answer, and when I arrived at the simple inn where the trial was to take place, I had the idea of preparing for the trial, as well as fortifying myself by having a simple lunch."
+  }
+ }
+}

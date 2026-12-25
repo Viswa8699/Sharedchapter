@@ -179,6 +179,7 @@
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
 | [ஓஸின் மரகத நகரம்](verify/the-emerald-city-of-oz.md) | 1743 | 36 | 22 | 14 | 0.83 |
 | [மந்திரக் கோட்டை](verify/the-enchanted-castle.md) | 2290 | 27 | 18 | 10 | 0.84 |
+| [ஓசிரிஸின் கண்](verify/the-eye-of-osiris.md) | 2228 | 53 | 25 | 31 | 0.82 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 0 | 0.78 |
 | [முன்னோடி](verify/the-forerunner.md) | 216 | 3 | 2 | 1 | 0.84 |
@@ -219,6 +220,7 @@
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
+| [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
@@ -280,4 +282,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 389368 | 10498 | 5101 | 4833 | |
+| **மொத்தம்** | 392913 | 10577 | 5137 | 4880 | |

@@ -1,0 +1,765 @@
+{
+ "chapter": 4,
+ "paras": 106,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.2,
+ "mean_sim": 0.819,
+ "paras_detail": {
+  "1": {
+   "sim": 0.857,
+   "chrf": 52.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "My meditations brought me to the end of Fetter Lane, ten minutes late, on a circuitous route. There, I entered an operating room, rapidly advancing with my eyebrows curled, as if I had been released from a worrying lawsuit, replacing my somewhat ambivalent mood with the awareness of a fussy practitioner. But there was only one patient waiting and he greeted me with a challenging face when I walked in."
+  },
+  "2": {
+   "sim": 0.789,
+   "chrf": 19.3,
+   "ratio": 2.1,
+   "why": [],
+   "back": "\"So you're here?\" she asked."
+  },
+  "3": {
+   "sim": 0.761,
+   "chrf": 36.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You are quite right, Miss Oman,\" I replied; \"in fact, you have summarized the matter. What do you want me to do? '"
+  },
+  "4": {
+   "sim": 0.903,
+   "chrf": 64.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Nothing,\" was the reply. \"My medical advisor is a woman; but I am Mr. I have brought a note from Bellingham. Here it is, \"she said, pushing the envelope into my hand."
+  },
+  "5": {
+   "sim": 0.839,
+   "chrf": 36.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I looked at the note. My patient had a few nights of feeling unwell and one day was very upset. \"Can I get you something to sleep with for the night?\" he concluded."
+  },
+  "6": {
+   "sim": 0.916,
+   "chrf": 64.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I thought for a few moments. One is not prepared to prescribe sleeping pills to unknown patients, but still, insomnia is a very distressing condition. Eventually I was able to cope temporarily with a moderate amount of bromide and decided to call in energetic measures if needed."
+  },
+  "7": {
+   "sim": 0.828,
+   "chrf": 45.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"He should take this one immediately, Miss Oman,\" I said as I handed her the bottle, \"and then I'll see how he is.\""
+  },
+  "8": {
+   "sim": 0.877,
+   "chrf": 59.5,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I hope he will be glad to see you,\" she replied, \"because he is alone tonight and very bored. Bellingham's mother had gone out. But I must remind you that he is a poor man and that he takes care of his expenses himself. You must forgive me for mentioning this."
+  },
+  "9": {
+   "sim": 0.881,
+   "chrf": 43.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I am very much obliged to you, Miss Oman,\" I replied. \"I don't need to see him, but I want to go in and have a conversation.\""
+  },
+  "10": {
+   "sim": 0.793,
+   "chrf": 35.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes, it will do him good. You're right, but it seems that it's not in the right time, \"Miss Oman said and left quickly.",
+   "old_ta": "\"ஆம், அது அவருக்கு நல்லது செய்யும். உங்கள் கருத்துக்கள் சரியே, ஆனால் சரியான நேரத்திற்கு வருவது அதில் இல்லை\" என்று கூறிவிட்டு மிஸ் ஓமன் அங்கிருந்து விரைந்து சென்றார்.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.731,
+   "chrf": 40.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Miss Oman was ahead of me at half past eight as I walked up the dimly lit grand staircase of the house on Nevils Court. He led me into the room. Mr. had something to eat. Bellingham leaned back in his chair and stared at the empty oven. He was excited when I walked in, but he looked very depressed."
+  },
+  "12": {
+   "sim": 0.923,
+   "chrf": 50.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I don't want to drag you out after your day's work is done,\" he said, \"and I'm so glad to see you.\""
+  },
+  "13": {
+   "sim": 0.661,
+   "chrf": 41.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You can't get me out. I heard you were alone, so I came over to chat for a while."
+  },
+  "14": {
+   "sim": 0.771,
+   "chrf": 33.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You are very kind indeed,\" he said heartily. \"But I fear that you may not like me being with you. A man who is too absorbed in his own affairs cannot be a good friend."
+  },
+  "15": {
+   "sim": 0.838,
+   "chrf": 51.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If you want to be alone, I shouldn't disturb you,\" I said, with a sudden fear that I was being interrupted."
+  },
+  "16": {
+   "sim": 0.861,
+   "chrf": 39.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Oh, you won't disturb me,\" he replied, and added with a laugh: \"If I'm not afraid to make you bored, I'll ask you to let me talk to you about my troubles.\""
+  },
+  "17": {
+   "sim": 0.879,
+   "chrf": 54.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You won't bore me,\" I said. \"In general, it will be interesting to share their experiences without the difficulties of others. You know, especially for a doctor,'man is the complete study of man. '"
+  },
+  "18": {
+   "sim": 0.731,
+   "chrf": 56.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Mr. \"You make me feel like a germ,\" Bellingham said with a kind of grumpy laugh. \"However, if you want to see me through your microscope, I will come on stage for your study, even if my actions do not provide the material for your psychological studies. My poor brother is God, and he pulls the strings of this infernal clown play from his unknown grave, so that I may be afraid. \""
+  },
+  "19": {
+   "sim": 0.745,
+   "chrf": 52.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He paused for a moment and stared at the sieve for a moment, as if he had forgotten my presence. Then he looked up and continued:"
+  },
+  "20": {
+   "sim": 0.797,
+   "chrf": 59.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"It is a curious story, Doctor - a very curious story. You know one part of it - the middle. I will tell you from the beginning, and you will know what I know then; for no one knows the end. It's written in the rule book, no doubt, but the page hasn't flipped yet."
+  },
+  "21": {
+   "sim": 0.808,
+   "chrf": 61.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The confusion started with my father's death. He was a simple village priest, a widower with two children (my brother John and I). He sent us both to Oxford, after which John went to the Foreign Office, and I was to go to church. But I suddenly discovered that this was impossible because my views on religion had changed, while my father had come into considerable property. Now, since he wanted the estate to be divided equally between my brother and me, I did not need to do any work for a living. Archaeology was already the passion of my life, and I decided to devote myself henceforth to my favourite study, in which I followed a family course; for my father was a serious student of ancient oriental history, and John, as you know, was a keen Egyptian explorer."
+  },
+  "22": {
+   "sim": 0.874,
+   "chrf": 64.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Then my father died suddenly and left no will. He had intended to write a will, but he put it off until after the passage of time. My brother inherited almost the entire property, as almost all of it was in the form of land and estate. However, respecting my father's wishes, he ordered that I be paid five hundred rupees a year, which was one-fourth of the annual income. I insisted on paying him a lump sum, but he refused. Instead, he instructed his attorney to pay me a sum of money in quarterly installments for the rest of his life; it was understood that upon his death, the entire estate should go to me, or if I died first, to my daughter Ruth. Then, you know, he suddenly disappeared, and the circumstances said that he was dead, and there was no evidence that he was alive, and his lawyer - Mr. Jellicoe - was unable to continue paying the amount. On the other hand, the will was impossible to execute because there was no conclusive evidence that my brother had died."
+  },
+  "23": {
+   "sim": 0.93,
+   "chrf": 84.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You say that circumstances suggested that your brother was dead. What are those circumstances?"
+  },
+  "24": {
+   "sim": 0.938,
+   "chrf": 60.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Importantly, his sudden and complete disappearance. As you may recall, his belongings were unclaimed at the railway station; and, an even more suspicious incident took place. My brother was receiving a pension from the Department of Foreign Affairs, for which he had to apply in person, or if abroad, submit proof that he was alive on the date the payment was due. Now, he was very orderly in this matter; in fact, he was not allowed to appear in person or produce the necessary documents by his agent, Mr. Neither shipment to Jellicoe is known to have failed. But from the moment of his mysterious disappearance to the present day, there is no information about him. \""
+  },
+  "25": {
+   "sim": 0.859,
+   "chrf": 44.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"It is a very uncomfortable situation for you,\" I said, \"but I think it will not be much trouble to obtain the leave of the court to confirm the death and prove the matters relating to the will.\""
+  },
+  "26": {
+   "sim": 0.766,
+   "chrf": 50.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Mr. Bellingham said with a sort of grumpy face, \"I hope you're right,\" he said. \"But it didn't really help me. Mr. Jellicoe, having waited a reasonable time when my brother would arrive, took a very unusual, but, I think, very proper step in this situation; he called me and the other concerned men into his office and informed us of the arrangements in the will. They were very unusual arrangements. I was shocked to hear them. And what is even more annoying is that I am sure my sinful brother thought that everything was done perfectly safely and simply."
+  },
+  "27": {
+   "sim": 0.898,
+   "chrf": 43.5,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"They usually do,\" I said, a little vaguely."
+  },
+  "28": {
+   "sim": 0.898,
+   "chrf": 67.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I think they will,\" said Mr. Bellingham said; \"But the sinner John has done very bad things in his will, and I am sure he has utterly defeated his own intentions. Because we are an old London family. The house in Queen Square, where my brother lived nominally but actually kept his collections, has been occupied by us for many generations, and most members of the Bellingham family are buried in the nearby St George's Cemetery, although some members of the family are buried in other church cemeteries in the neighbourhood. Now, my brother - he was an unmarried man - had a strong sense of family traditions, and he stipulated in his will that he be buried with his ancestors in St. George's Cemetery, or at least, in one of his native country cemeteries. But instead of simply expressing the will and ordering his executors to perform it, he made it a condition affecting the operation of the will."
+  },
+  "29": {
+   "sim": 0.703,
+   "chrf": 33.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"In what way will this affect?\" I asked."
+  },
+  "30": {
+   "sim": 0.888,
+   "chrf": 68.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"On a very important point,\" said Mr. Bellingham responded. \"Most of the property he bequeathed me, or if I predeceased him, would go to my daughter Ruth. But the will was subject to the condition I had set out - that he be buried in a certain place - and if that condition was not fulfilled, the greater part of the property would go to my half-brother, George Hurst."
+  },
+  "31": {
+   "sim": 0.811,
+   "chrf": 49.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"But in that case,\" I said, \"none of you can inherit property, since you cannot create the body.\""
+  },
+  "32": {
+   "sim": 0.76,
+   "chrf": 55.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I'm not so sure,\" he replied. \"If my brother dies, it will be very certain that he is not buried in St. George's Church or any other place mentioned, and this fact can be easily proved by showing the registers. So if he were allowed to die, almost the entire estate would be turned over to Hearst."
+  },
+  "33": {
+   "sim": 0.543,
+   "chrf": 50.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Who is the enforcer?\" I asked."
+  },
+  "34": {
+   "sim": 0.882,
+   "chrf": 52.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Ah!\" he exclaimed, \"there is another problem. There are two executors; one is Jellicoe, the other is Hurst or me, whichever is the main beneficiary. But none of us can be executors until the court decides who among us are the main beneficiaries."
+  },
+  "35": {
+   "sim": 0.744,
+   "chrf": 49.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"But who will apply to the court? I thought it was the work of executioners. '"
+  },
+  "36": {
+   "sim": 0.945,
+   "chrf": 62.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "You're right, that's Hurst's difficulty. We were discussing this when you called yesterday and it was a very heated discussion, \"he added with a rueful smile. \"Look, Jellicoe naturally refuses to move on this matter alone. He says that he should have the support of the other executor. But Hurst is not the other executor at the moment; neither am I. But we are both co-performers, because the duty comes to one or the other of us anyway."
+  },
+  "37": {
+   "sim": 0.835,
+   "chrf": 57.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's a complicated situation,\" I said."
+  },
+  "38": {
+   "sim": 0.857,
+   "chrf": 54.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"That is so; and this problem has elicited a curious idea from Hurst. He points out that the property should be available to him, as the conditions for burial were not met. And he proposes a small arrangement. That means I will be supporting him and Jellicoe in their application for permission to acknowledge death and administer the will. And he will give me four hundred rupees a year for the rest of his life. This arrangement will be perfect in all circumstances."
+  },
+  "39": {
+   "sim": 0.505,
+   "chrf": 49.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "With what does he say that?",
+   "old_ta": "\"அவர் எதைத்தான் அப்படி சொல்கிறார்?\"",
+   "old_sim": 0.391,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "40": {
+   "sim": 0.831,
+   "chrf": 39.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What he means is that if the body is ever found in the future and arrangements can be made for burial, he should keep the property and give me four hundred rupees a year,\" Bellingham said, looking at me angrily."
+  },
+  "41": {
+   "sim": 0.591,
+   "chrf": 37.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"This guy seems to know how to make a deal,\" I said."
+  },
+  "42": {
+   "sim": 0.785,
+   "chrf": 50.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "His position was that if this body was not found, he would lose four hundred a year for the rest of my life, and if it was found, he should win."
+  },
+  "43": {
+   "sim": 0.818,
+   "chrf": 20.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I know you declined the offer?\""
+  },
+  "44": {
+   "sim": 0.947,
+   "chrf": 55.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes; very strongly, my daughter agrees with me; but I don't know if I did the right thing. I think a man should think twice before burning his boats."
+  },
+  "45": {
+   "sim": 0.869,
+   "chrf": 56.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You are talking about this. Have you spoken to Jellicoe?"
+  },
+  "46": {
+   "sim": 0.939,
+   "chrf": 64.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes, I went to see him today. He is a cautious man and does not recommend any course to me. But I think he disliked my refusal; in fact, he remarked that a bird in the hand was more valuable than two in the bush, especially when the location of the bush was unknown."
+  },
+  "47": {
+   "sim": 0.72,
+   "chrf": 58.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Do you think he will file a petition in court without your permission?\""
+  },
+  "48": {
+   "sim": 0.78,
+   "chrf": 54.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"He doesn't want to; but if Hurst persuades him, I think he'll have to do it. And, since Hearst is an interested party, he may apply on his own account, and he may apply after I decline; at least, that is Jellicoe's opinion. \""
+  },
+  "49": {
+   "sim": 0.814,
+   "chrf": 56.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The matter is very perplexing,\" I said, \"especially when you remember that your brother had a lawyer to advise him. Mr. Didn't Jellicoe point out to him how ridiculous those rules were? '"
+  },
+  "50": {
+   "sim": 0.871,
+   "chrf": 54.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes, he did. He tells me that he begged my brother to write a will that would cover the matter in a reasonable format. But John wouldn't listen to him. Damn, that old man! He will be persistent at any time."
+  },
+  "51": {
+   "sim": 0.916,
+   "chrf": 58.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Hurst's proposal is still open?"
+  },
+  "52": {
+   "sim": 0.699,
+   "chrf": 45.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No, thank you for my anger. I flatly refused and sent him back hard. I'm afraid I'm wrong; I was very surprised and even angered when Hearst suggested the idea. Do you remember, my brother was last seen alive in Hurst's house - but you remember, I must not talk like that, and you must not disturb me about my messy things when you come to a friendly conversation, though I have given you a fair warning."
+  },
+  "53": {
+   "sim": 0.793,
+   "chrf": 47.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh, but you were very interesting. You don't realize how interested I am in your case. \""
+  },
+  "54": {
+   "sim": 0.914,
+   "chrf": 57.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Mr. Bellingham laughed a little too hard. \"My case!\" he repeated. \"You speak as if I were some rare and bizarre criminal madman. However, I'm glad you find me funny. It is more than I can imagine. \""
+  },
+  "55": {
+   "sim": 0.719,
+   "chrf": 60.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I didn't say I was funny; I said I was interesting. I hold you in deep respect as the central figure of a thrilling drama. I'm not the only person who sees you in that light. Do you remember when I talked to you about Dr. Thornton?"
+  },
+  "56": {
+   "sim": 0.883,
+   "chrf": 19.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, I certainly do.\""
+  },
+  "57": {
+   "sim": 0.805,
+   "chrf": 45.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well, strangely enough, I met him this afternoon, and we talked for a long time in his room. I freely mentioned that I had introduced you. Did I make a mistake?"
+  },
+  "58": {
+   "sim": 0.888,
+   "chrf": 73.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"No. Certainly not. Why don't you tell him? Did he remember my horrible case, as you call it?"
+  },
+  "59": {
+   "sim": 0.697,
+   "chrf": 27.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"He will take care of all the details very well. He will be very interested to know how the case is going."
+  },
+  "60": {
+   "sim": 0.746,
+   "chrf": 40.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It's the same for me,\" Mr. Bellingham said."
+  },
+  "61": {
+   "sim": 0.818,
+   "chrf": 34.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Shall I tell him what you told me tonight?\" That would make him very curious, \"I asked."
+  },
+  "62": {
+   "sim": 0.646,
+   "chrf": 45.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mr. Bellingham thought for a moment, staring at the empty sieve. Then he looked up and said slowly:"
+  },
+  "63": {
+   "sim": 0.809,
+   "chrf": 41.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"And I don't know why I'm doing this. It is not a secret; if it is secret, I have no monopoly on it. No; if he wants to ask about it, tell him."
+  },
+  "64": {
+   "sim": 0.778,
+   "chrf": 52.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You need not be afraid of what he says,\" I said. \"He is very transparent; facts may mean more to him than they do to us. He can give one or two useful pointers."
+  },
+  "65": {
+   "sim": 0.819,
+   "chrf": 58.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh, I'm not going to brainstorm with him,\" Mr. Bellingham said quickly, with some anger. \"I am not someone who goes around asking for free professional advice. Please understand, doctor. \""
+  },
+  "66": {
+   "sim": 0.847,
+   "chrf": 29.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Yes,\" I replied. \"I didn't say that. Miss Bellingham is coming in? The door was ajar. \""
+  },
+  "67": {
+   "sim": 0.946,
+   "chrf": 53.5,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Yes, I expect it to be my girl; but don't run away. Aren't you afraid of her? \"he added as I hurriedly took off my hat."
+  },
+  "68": {
+   "sim": 0.727,
+   "chrf": 18.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't know,\" I replied. She is a very classy young woman."
+  },
+  "69": {
+   "sim": 0.846,
+   "chrf": 53.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Mr. Bellingham yawned with a laugh, and at that moment his daughter entered the room; although she had her old black dress on and an even worse handbag, her appearance and demeanor seemed to me to fully justify my explanation."
+  },
+  "70": {
+   "sim": 0.781,
+   "chrf": 32.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Come in, Miss Bellingham,\" I said. She shook his hand and respectfully said, \"You know your dad yawned and I left. So I have some uses. My speech is a perfect antidote for sleeplessness."
+  },
+  "71": {
+   "sim": 0.978,
+   "chrf": 68.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Miss Bellingham smiled. \"I think I'm driving you away,\" he said."
+  },
+  "72": {
+   "sim": 0.704,
+   "chrf": 23.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"No,\" I replied. \"My work is done, that's all.\""
+  },
+  "73": {
+   "sim": 0.79,
+   "chrf": 40.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Sit down, doctor,\" said Mr. Bellingham said, \"Let Ruth taste the medicine. She'll be embarrassed if you run away once she's inside."
+  },
+  "74": {
+   "sim": 0.734,
+   "chrf": 32.9,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Well, I shouldn't keep you awake too long,\" I said."
+  },
+  "75": {
+   "sim": 0.947,
+   "chrf": 66.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, I will let you know if I fall asleep,\" he replied, smiling; and with this understanding I sat down again - not unwillingly."
+  },
+  "76": {
+   "sim": 0.756,
+   "chrf": 32.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "At that moment, Miss Oman came in a small plate and I could not think of anything she could do for me."
+  },
+  "77": {
+   "sim": 0.882,
+   "chrf": 37.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"You'll have toast and cocoa while it's still hot, won't you?\" she pleaded."
+  },
+  "78": {
+   "sim": 0.84,
+   "chrf": 59.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Yes, I will, Phyllis, thank you,\" replied Miss Bellingham. \"I'm just going to take my hat off,\" he said and left the room, followed by a surprisingly transformed unmarried woman."
+  },
+  "79": {
+   "sim": 0.89,
+   "chrf": 45.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "She returned almost immediately, and ate her thrift, while Mr. Bellingham was yawning deeply, and her father confounded me:"
+  },
+  "80": {
+   "sim": 0.87,
+   "chrf": 52.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You were late tonight. Did the Shepherd Kings cause any trouble?"
+  },
+  "81": {
+   "sim": 0.903,
+   "chrf": 64.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No,\" she replied; \"but I thought I could finish them. So I went to the Ormond Street library on my way home and finished them."
+  },
+  "82": {
+   "sim": 0.969,
+   "chrf": 66.4,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"So are they ready for stuffing now?\""
+  },
+  "83": {
+   "sim": 0.905,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "When she replied, \"Yes,\" she caught my surprised eye (because a Stuffed Shepherd King is undoubtedly a surprise event) and laughed softly."
+  },
+  "84": {
+   "sim": 0.811,
+   "chrf": 42.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"We should not talk like this before Dr. Berkeley, or you will salt both of us.\" My father is just my work, \"she explained to me."
+  },
+  "85": {
+   "sim": 0.973,
+   "chrf": 51.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"So you're a taxidermist?\" I asked."
+  },
+  "86": {
+   "sim": 0.771,
+   "chrf": 32.7,
+   "ratio": 0.71,
+   "why": [],
+   "back": "She hurriedly put down the cup that was in her mouth and quietly smiled."
+  },
+  "87": {
+   "sim": 0.703,
+   "chrf": 30.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I think my father has cheated you by talking to you out of respect. He will apologise and make amends. \""
+  },
+  "88": {
+   "sim": 0.868,
+   "chrf": 61.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"\" \"Doctor, if you see,\" \"said Mr. Bellingham,\" \"Ruth is a literary explorer -\""
+  },
+  "89": {
+   "sim": 0.823,
+   "chrf": 53.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh, don't call me a seeker!\" protested Mrs. Bellingham. \"It says lady seeker in police station. Say investigator."
+  },
+  "90": {
+   "sim": 0.749,
+   "chrf": 47.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Well, investigator or investigator, if you like. He searches for notes and bibliographies in the museum for those who write books. He searches everything written on a particular topic, then, when he reaches a breaking point with the facts, he goes to his client and dumps him or her, and finally he dumps the magazine."
+  },
+  "91": {
+   "sim": 0.697,
+   "chrf": 55.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"What disgusting words!\" said his daughter. \"However, that is what it means. I am the literary dwarf, the food-gatherer for the literary lions. Is that clear?"
+  },
+  "92": {
+   "sim": 0.829,
+   "chrf": 41.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"You're right. But I still don't understand stuffed Shepherd Kings."
+  },
+  "93": {
+   "sim": 0.808,
+   "chrf": 40.8,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Oh, it is not the shepherd kings, it is the teacher! It was the ambiguity of my father's speech. The situation is this: A respected high priest wrote an article about Father Joseph - \""
+  },
+  "94": {
+   "sim": 0.846,
+   "chrf": 47.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"\" \"Nothing is known of him,\" \"Mr. Bellingham interrupted,\" \"and he was trapped by a specialist who knew of him, and then he was shirt-\""
+  },
+  "95": {
+   "sim": 0.823,
+   "chrf": 61.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"There's nothing like it,\" said Mrs. Bellingham. \"He knew what the respected high priests needed to know; but the expert knew more. So the high priest appointed me to collect literature on the state of Egypt at the end of the seventeenth dynasty, which I have finished; and to-morrow I will go and lay hold of him, as my father says, and then - \""
+  },
+  "96": {
+   "sim": 0.83,
+   "chrf": 57.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"After that,\" Mr. Bellingham interrupted, \"the High Priest will rush in and strike the expert with all the marks and short hair of the Shepherd Kings, Seikwenen-Ra, and the Seventeenth Dynasty.\" Oh, and there will be wigs on the green, I can tell you that."
+  },
+  "97": {
+   "sim": 0.843,
+   "chrf": 44.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes, I expect there will be a little conflict,\" said Miss Bellingham. Thus putting the matter aside, he was refreshing his father with a big yawn when he excitedly attacked Toast."
+  },
+  "98": {
+   "sim": 0.902,
+   "chrf": 46.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I looked at her with a secret admiration and a deep and growing interest. She was a very beautiful woman, though she had a pale complexion, tired eyes, and a pale, almost tired face; and her appearance had a purpose, strength, and character which distinguished her from ordinary women. I noticed this when I occasionally looked at her and stole away or turned to answer a remark made to me; and I also noticed that her speech, though it had a general tinge of melancholy, was not without some kind of ludicrous, even subversive humour. She is certainly an intriguing young woman, but also very curiosity-provoking."
+  },
+  "99": {
+   "sim": 0.697,
+   "chrf": 54.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "When she had finished eating her meal, she put aside the plate, and opening an old handbag,"
+  },
+  "100": {
+   "sim": 0.855,
+   "chrf": 46.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Do you have any interest in Egyptian history?\" We are very interested in this. I know this is a family problem. \""
+  },
+  "101": {
+   "sim": 0.843,
+   "chrf": 44.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't know much about that,\" I replied. Medical courses are very involved and not much time can be devoted to general reading."
+  },
+  "102": {
+   "sim": 0.711,
+   "chrf": 56.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Of course,\" she said. \"You can't specialize in everything. But if you want to see how the literary fox is treated, I'll show you my notes."
+  },
+  "103": {
+   "sim": 0.898,
+   "chrf": 63.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I eagerly accepted the offer (I am afraid, not out of pure curiosity about the subject) and she brought out of her bag four blue-encrusted quarto notebooks, each dealing with one of the four dynasties from the fourteenth to the seventeenth century. When I saw the neat and orderly areas they were filled with, we discussed the nuances of the difficult and confusing times they had mentioned, Mr. We gradually lowered our voices as Bellingham's eyes closed and his head leaned against the back of the chair. We had just reached the critical reign of Ephesians II, when a loud snore was heard in the quiet of the room, and it made us both laugh silently."
+  },
+  "104": {
+   "sim": 0.775,
+   "chrf": 40.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Your speech has worked,\" she whispered. I also stealthily took off my hat, and both of us moved slowly to the door on our toes. She opened the door without a sound. Upon coming out, she let go of her sarcastic style and said something very serious:"
+  },
+  "105": {
+   "sim": 0.895,
+   "chrf": 57.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"It was a very kind thing for you to come and see him tonight. You did him a great favor and I am very grateful. Good night!"
+  },
+  "106": {
+   "sim": 0.798,
+   "chrf": 28.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She shook my hand and spoke very kindly to me, and I went up the stairs in that joyful voice, and I did not understand how I could feel that joy."
+  }
+ }
+}

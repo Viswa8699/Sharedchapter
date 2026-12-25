@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **மூலையில் அமர்ந்த முதியவர்** (the-old-man-in-the-corner) published: 1317 paragraphs, 16 still suspect
+- ✅ **ஓசிரிஸின் கண்** (the-eye-of-osiris) published: 2228 paragraphs, 31 still suspect
+
+## 2026-12-25
 - ✅ **புலியின் பற்கள்** (the-teeth-of-the-tiger) published: 4430 paragraphs, 70 still suspect
 - ✅ **நீர் மந்திரம்** (wet-magic) published: 1483 paragraphs, 13 still suspect
 
