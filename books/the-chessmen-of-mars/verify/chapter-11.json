@@ -3,7 +3,7 @@
  "paras": 41,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.743,
  "paras_detail": {
@@ -282,10 +282,9 @@
    "sim": 0.282,
    "chrf": 14.4,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "Kake hesitated."
+   "why": [],
+   "back": "Kake hesitated.",
+   "reviewed": true
   },
   "39": {
    "sim": 0.788,

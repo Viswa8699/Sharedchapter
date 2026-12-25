@@ -3,7 +3,7 @@
  "paras": 136,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.832,
  "paras_detail": {
@@ -787,10 +787,9 @@
    "sim": 0.49,
    "chrf": 53.5,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "Perhaps, after all, this is one of the absurd statements that people have made here."
+   "why": [],
+   "back": "Perhaps, after all, this is one of the absurd statements that people have made here.",
+   "reviewed": true
   },
   "112": {
    "sim": 0.776,

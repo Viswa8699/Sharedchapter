@@ -3,7 +3,7 @@
  "paras": 125,
  "suspect_before": 6,
  "fixed": 4,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.814,
  "paras_detail": {
@@ -87,10 +87,9 @@
    "sim": 0.262,
    "chrf": 9.7,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
-   "back": "I am afraid of trials."
+   "why": [],
+   "back": "I am afraid of trials.",
+   "reviewed": true
   },
   "12": {
    "sim": 0.661,
@@ -807,10 +806,9 @@
    "sim": 0.503,
    "chrf": 26.1,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"If something unfortunate happens, this will be the last backup,\" he said."
+   "why": [],
+   "back": "\"If something unfortunate happens, this will be the last backup,\" he said.",
+   "reviewed": true
   },
   "112": {
    "sim": 0.679,

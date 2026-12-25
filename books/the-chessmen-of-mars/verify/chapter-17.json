@@ -3,7 +3,7 @@
  "paras": 80,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.723,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.488,
    "chrf": 32.4,
    "ratio": 1.52,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"No,\" Duran replied, and Duran had no idea who or what he was referring to."
+   "why": [],
+   "back": "\"No,\" Duran replied, and Duran had no idea who or what he was referring to.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.874,
@@ -348,10 +347,9 @@
    "sim": 0.422,
    "chrf": 26.2,
    "ratio": 1.5,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Let's bring them to justice,\" Duran insisted."
+   "why": [],
+   "back": "\"Let's bring them to justice,\" Duran insisted.",
+   "reviewed": true
   },
   "49": {
    "sim": 0.697,

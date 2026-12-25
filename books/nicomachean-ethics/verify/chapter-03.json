@@ -3,7 +3,7 @@
  "paras": 97,
  "suspect_before": 8,
  "fixed": 4,
- "suspect_after": 6,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.783,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.544,
    "chrf": 51.8,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "First, their common characteristic is that they must coincide with the right cause, which we will accept here, leaving aside for future discussion the question of what this right cause is and how it relates to other specialties.",
    "old_ta": "முதலாவதாக, அவை சரியான காரணத்துடன் ஒத்துப்போக வேண்டும் என்பது அவற்றின் பொதுவான பண்பு, அதை நாம் இங்கே கருத்தில் கொள்வோம், இந்த சரியான காரணம் என்ன, அது மற்ற சிறப்புகளுடன் எவ்வாறு தொடர்புடையது என்ற கேள்வியை எதிர்கால விவாதத்திற்காக ஒதுக்கி வைப்போம்.",
    "old_sim": 0.382,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.712,
@@ -222,25 +221,23 @@
    "sim": 0.456,
    "chrf": 31.1,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "So, if the thing done is doable by the righteous or the moderate, it is called righteous or moderate; but if the person doing it is not doable by the righteous or the moderate, he is not called righteous or moderate."
+   "why": [],
+   "back": "So, if the thing done is doable by the righteous or the moderate, it is called righteous or moderate; but if the person doing it is not doable by the righteous or the moderate, he is not called righteous or moderate.",
+   "reviewed": true
   },
   "31": {
    "sim": 0.501,
    "chrf": 46.4,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "It is correct to say that one becomes reasonable by doing what is reasonable and moderate by doing what is moderate, but without doing so he is never likely to become good.",
    "old_ta": "ஒருவர் நியாயமாக நடந்துகொள்வதன் மூலம் நியாயமானவராகவும், மிதவாதம் செய்வதன் மூலம் மிதவாதியாகவும் மாறுகிறார், ஆனால் அவ்வாறு செய்யாமல் இருந்தால் அவர் ஒருபோதும் நல்லவராக மாற வாய்ப்பில்லை என்று சொல்வது சரியானது.",
    "old_sim": 0.352,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "32": {
    "sim": 0.863,
@@ -294,10 +291,9 @@
    "sim": 0.507,
    "chrf": 41.9,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "Thus, we have found out what species goodness is; but we want to know not only what kind of skill it is, but also what kind of skill it is."
+   "why": [],
+   "back": "Thus, we have found out what species goodness is; but we want to know not only what kind of skill it is, but also what kind of skill it is.",
+   "reviewed": true
   },
   "39": {
    "sim": 0.792,
@@ -694,10 +690,9 @@
    "sim": 0.465,
    "chrf": 18.7,
    "ratio": 0.51,
-   "why": [
-    "meaning"
-   ],
-   "back": "This is the best way we can achieve the average."
+   "why": [],
+   "back": "This is the best way we can achieve the average.",
+   "reviewed": true
   },
   "95": {
    "sim": 0.722,
@@ -717,10 +712,9 @@
    "sim": 0.499,
    "chrf": 46.1,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
-   "back": "So much so, that in all cases the neutrality is to be admired, but we must sometimes lean towards the excess and sometimes towards the less; for in this way we can very easily attain neutrality and do what is right."
+   "why": [],
+   "back": "So much so, that in all cases the neutrality is to be admired, but we must sometimes lean towards the excess and sometimes towards the less; for in this way we can very easily attain neutrality and do what is right.",
+   "reviewed": true
   }
  }
 }

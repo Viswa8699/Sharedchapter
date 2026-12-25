@@ -3,7 +3,7 @@
  "paras": 134,
  "suspect_before": 7,
  "fixed": 7,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.806,
  "paras_detail": {
@@ -601,16 +601,15 @@
    "sim": 0.48,
    "chrf": 36.8,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Abba Corio watched this beautiful fight with a calm smile and listened as if he had found a cure for all of life's miseries.",
    "old_ta": "வாழ்க்கையின் அனைத்து துயரங்களுக்கும் ஒரு மருந்தைக் கண்டுபிடித்தது போல, அப்பா கோரியோட் அமைதியான புன்னகையுடன் இந்த அழகான சண்டையைப் பார்த்துக்கொண்டிருந்தார்.",
    "old_sim": 0.403,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "82": {
    "sim": 0.808,

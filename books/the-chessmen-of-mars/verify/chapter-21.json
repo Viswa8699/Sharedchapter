@@ -3,7 +3,7 @@
  "paras": 71,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -360,16 +360,15 @@
    "sim": 0.531,
    "chrf": 22.1,
    "ratio": 1.03,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Why didn't you tell me your concerns?\" asked O'Dar. Is this faith?",
    "old_ta": "\"உன் அச்சங்களை என்னிடம் ஏன் தெரிவிக்கவில்லை?\" என்று ஓ-டார் கேட்டார். \"இதுதான் விசுவாசமா?\"",
    "old_sim": 0.474,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "51": {
    "sim": 0.692,

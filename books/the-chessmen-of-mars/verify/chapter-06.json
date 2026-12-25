@@ -3,7 +3,7 @@
  "paras": 79,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.27,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -262,10 +262,9 @@
    "sim": 0.501,
    "chrf": 46.9,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "Cake did what he was told, and then Lute addressed the woman."
+   "why": [],
+   "back": "Cake did what he was told, and then Lute addressed the woman.",
+   "reviewed": true
   },
   "37": {
    "sim": 0.654,
@@ -376,16 +375,15 @@
    "sim": 0.545,
    "chrf": 56.7,
    "ratio": 1.53,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"How strange!\" said Keck. \"All the Galdan will like the same things and hate the same things. If I find something new and love it, I know all the Caldanes will love it. This is how I know that Ludo will love your song. You see, we are all alike.",
    "old_ta": "\"எவ்வளவு விசித்திரமானது!\" என்று கெக் கூறினார். \"எல்லா கால்டான்களும் ஒரே மாதிரியான விஷயங்களை விரும்புவார்கள், ஒரே மாதிரியான விஷயங்களை வெறுப்பார்கள். நான் புதிதாக ஒன்றைக் கண்டுபிடித்து அதை விரும்பினால், கால்டான்கள் அனைவரும் அதை விரும்புவார்கள் என்று எனக்குத் தெரியும். உங்கள் பாட்டை லூட் விரும்புவார் என்று எனக்குத் தெரியும். நாம் அனைவரும் ஒரே மாதிரியானவர்கள் என்பதைப் பாருங்கள்.\"",
    "old_sim": 0.309,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "53": {
    "sim": 0.704,

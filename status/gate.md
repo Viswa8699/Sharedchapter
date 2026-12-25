@@ -5,6 +5,13 @@
 - ✅ **இரண்டாவது காட்டுப் புத்தகம்** (the-second-jungle-book) published: 1044 paragraphs, 27 still suspect
 - ⏸️ **புத்தரின் நற்செய்தி** (the-gospel-of-buddha) held back: chapter 16: words repeated: "உண்மையிலே, இன்பம், இன்பம், இன்பம், இன்ப…; chapter 26: words repeated: "சமணர்களே, பிறக்காத, தோன்றாத, உருவாக்கப்…
 - ✅ **ஜாதகக் கதைகள்** (jataka-tales) published: 373 paragraphs, 0 still suspect
+- ✅ **செவ்வாயின் சதுரங்க வீரர்கள்** (the-chessmen-of-mars) published: 1404 paragraphs, 0 still suspect
+
+## 2026-12-25
+- ✅ **தந்தை கோரியோ** (father-goriot) published: 1834 paragraphs, 0 still suspect
+
+## 2026-12-25
+- ✅ **நிகோமாக்கிய அறவியல்** (nicomachean-ethics) published: 1488 paragraphs, 0 still suspect
 
 ## 2026-12-25
 - ⏸️ **குடியரசு** (the-republic) held back: 236 of 4308 paragraphs still suspect (5.5%)

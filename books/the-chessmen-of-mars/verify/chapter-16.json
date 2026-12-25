@@ -3,7 +3,7 @@
  "paras": 60,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.787,
  "paras_detail": {
@@ -284,16 +284,15 @@
    "sim": 0.542,
    "chrf": 28.6,
    "ratio": 1.69,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Go ahead!\" shouted Duran. \"You'll have to tell us about her after we get to work.\"",
    "old_ta": "\"முன்னே செல்லுங்கள்!\" என்று துரான் கூறினார். \"நாம் வேலைக்குச் சென்ற பிறகு அவளைப் பற்றி நீங்கள் எங்களிடம் சொல்ல வேண்டும்.\"",
    "old_sim": 0.488,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "41": {
    "sim": 0.812,

@@ -3,7 +3,7 @@
  "paras": 50,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.768,
  "paras_detail": {
@@ -53,16 +53,15 @@
    "sim": 0.546,
    "chrf": 26.8,
    "ratio": 1.66,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Hey, oh-dar, they won't get into your custody, but old Galot, the I-gos won't escape.\"",
    "old_ta": "\"ஏய், ஓ-டார், அவர்கள் உன் காவலுக்குத் தப்பித்துவிட்டார்கள், ஆனால் புத்திசாலியான வயதான காலட், ஐ-கோஸ் தப்பவில்லை.\"",
    "old_sim": 0.487,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.714,
@@ -305,10 +304,9 @@
    "sim": 0.501,
    "chrf": 17.7,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Okay?\" asked Zedd's voice. \"What's your problem? Say it!"
+   "why": [],
+   "back": "\"Okay?\" asked Zedd's voice. \"What's your problem? Say it!",
+   "reviewed": true
   },
   "42": {
    "sim": 0.759,

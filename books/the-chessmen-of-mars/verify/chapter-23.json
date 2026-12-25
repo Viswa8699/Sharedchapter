@@ -3,7 +3,7 @@
  "paras": 82,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -417,11 +417,9 @@
    "sim": 0.825,
    "chrf": 38.9,
    "ratio": 5.81,
-   "why": [
-    "too-long",
-    "loop"
-   ],
-   "back": "\"What do you mean?\" asked Helium Tara. \"What are you talking about?"
+   "why": [],
+   "back": "\"What do you mean?\" asked Helium Tara. \"What are you talking about?",
+   "reviewed": true
   },
   "60": {
    "sim": 0.738,
@@ -455,10 +453,9 @@
    "sim": 0.523,
    "chrf": 52.0,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Jore condos,\" she said, \"I have brought you Duran the Bandan, whose loyalty and valor have won my love.\""
+   "why": [],
+   "back": "\"Jore condos,\" she said, \"I have brought you Duran the Bandan, whose loyalty and valor have won my love.\"",
+   "reviewed": true
   },
   "65": {
    "sim": 0.79,

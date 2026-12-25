@@ -3,7 +3,7 @@
  "paras": 141,
  "suspect_before": 5,
  "fixed": 4,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.08,
  "mean_sim": 0.836,
  "paras_detail": {
@@ -1017,10 +1017,9 @@
    "sim": 0.357,
    "chrf": 9.3,
    "ratio": 1.56,
-   "why": [
-    "meaning"
-   ],
-   "back": "If so, let's get started."
+   "why": [],
+   "back": "If so, let's get started.",
+   "reviewed": true
   }
  }
 }

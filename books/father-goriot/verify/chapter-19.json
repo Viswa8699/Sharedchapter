@@ -3,7 +3,7 @@
  "paras": 90,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.848,
  "paras_detail": {
@@ -508,16 +508,15 @@
    "sim": 0.423,
    "chrf": 30.9,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "எம்.இ.பி. Besant saw the Duchess, and a surprise appeared to her, not without her desire.",
    "old_ta": "எம்.இ.பி.பி.யு.எஸ்.இ.யான்ட் டச்சஸைக் கண்டார், மேலும், தன்னால் முடிந்த போதிலும், அவரிடமிருந்து ஒரு ஆச்சரியக் குரல் வெளிப்பட்டது.",
    "old_sim": 0.337,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "73": {
    "sim": 0.751,
