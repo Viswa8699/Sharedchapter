@@ -1,5 +1,4 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-அண்ணா சில நினைவுகள் | slug=anna-sila-ninaivugal | title=அண்ணா சில நினைவுகள் | author=கருணானந்தம் | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 மாணவர்களுக்கு நபிகள் நாயகம் வரலாறு | slug=maanavargalukku-nabigal | title=மாணவர்களுக்கு நபிகள் நாயகம் வரலாறு | author=முல்லை முத்தையா | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தமிழியக்கம் | slug=thamizhiyakkam | title=தமிழியக்கம் | author=பாரதிதாசன் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
