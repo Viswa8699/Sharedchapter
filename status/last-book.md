@@ -1,12 +1,32 @@
-# Add book: the-eight-strokes-of-the-clock
+# Add book: the-house-on-the-borderland
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 331 paragraphs, complete=True
-done chapter 2: 364 paragraphs, complete=True
-done chapter 3: 244 paragraphs, complete=True
-done chapter 4: 279 paragraphs, complete=True
-done chapter 5: 254 paragraphs, complete=True
-done chapter 6: 225 paragraphs, complete=True
-done chapter 7: 306 paragraphs, complete=True
-done chapter 8: 234 paragraphs, complete=True
-meta: {'title_ta': 'கடிகாரத்தின் எட்டு முழக்கங்கள்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'சலிப்பான வாழ்க்கையிலிருந்து தப்பிக்க முயலும் ஹார்டென்ஸ் டேனியல், மர்மமான இளவரசர் ரெனின் (அல்லது நாம் ஆர்சென் லுபின் என்று சொல்ல வேண்டுமா?) என்பவரை சந்திக்கிறாள். அவர் எட்டு மர்மங்களைத் தீர்க்க அவளுடைய உதவியை நாடுகிறார், அதில் ஒன்று அவளுடைய வீட்டிற்கு மிக நெருக்கமானது. இந்த ஜோடியின் பயணங்கள் அவர்களை வடக்கு பிரான்ஸ் முழுவதும் அழைத்துச் செல்கின்றன. அவர்கள் உண்மையான அன்பின் பாதையை எளிதாக்கவும், திருடர்களையும் கொலைகாரர்களையும் நீதியின் முன் நிறுத்தவும், இறுதியில் ஹார்டென்ஸின் இதயத்திற்கு மிகவும் பிரியமான ஒன்றை மீட்டெடுக்கவும் உதவுகிறார்கள். "தி எயிட் ஸ்ட்ரோக்ஸ் ஆஃப் தி க்ளாக்" என்பது வேறு எந்த பெயரிலும் ஆர்சென் லுபின் நாவலாகும், இதை மாரிஸ் லெப்லாங்க் ஒரு தொடக்கக் குறிப்பில் ஒப்புக்கொள்கிறார். கதாபாத்திரத்தின் வரலாற்றின் ஆரம்ப நாட்களில் அமைக்கப்பட்ட இந்த மர்மங்களின் தொகுப்பு, உன்னதமான லுபின் நாவலின் அடையாளங்களைக் கொண்டுள்ளது: ஒரு தீவிரமான ஈர்க்கும் விருப்பம், தர்க்கத்தின் பிரகாசமான தாவல்கள் மற்றும் சட்டம் நீதியை வழங்க முடியும் என்ற ஒரு தெளிவற்ற நம்பிக்கை. இந்த ஆங்கில மொழிபெயர்ப்பு 1922 இல் பிரான்சில் தொடராக வெளியிடப்பட்ட அதே ஆண்டில் வெளியிடப்பட்டது; அது ஒரு வருடம் கழித்து அங்கு நாவல் வடிவத்தில் வெளியிடப்பட்டது.'}
+done chapter 1: 70 paragraphs, complete=True
+done chapter 2: 29 paragraphs, complete=True
+done chapter 3: 18 paragraphs, complete=True
+done chapter 4: 12 paragraphs, complete=True
+done chapter 5: 39 paragraphs, complete=True
+done chapter 6: 46 paragraphs, complete=True
+done chapter 7: 25 paragraphs, complete=True
+done chapter 8: 25 paragraphs, complete=True
+done chapter 9: 16 paragraphs, complete=True
+done chapter 10: 15 paragraphs, complete=True
+done chapter 11: 26 paragraphs, complete=True
+done chapter 12: 43 paragraphs, complete=True
+done chapter 13: 16 paragraphs, complete=True
+done chapter 14: 18 paragraphs, complete=True
+done chapter 15: 44 paragraphs, complete=True
+done chapter 16: 24 paragraphs, complete=True
+done chapter 17: 28 paragraphs, complete=True
+done chapter 18: 27 paragraphs, complete=True
+done chapter 19: 17 paragraphs, complete=True
+done chapter 20: 15 paragraphs, complete=True
+done chapter 21: 21 paragraphs, complete=True
+done chapter 22: 24 paragraphs, complete=True
+done chapter 23: 5 paragraphs, complete=True
+done chapter 24: 18 paragraphs, complete=True
+done chapter 25: 38 paragraphs, complete=True
+done chapter 26: 10 paragraphs, complete=True
+done chapter 27: 38 paragraphs, complete=True
+done chapter 28: 5 paragraphs, complete=True
+meta: {'title_ta': 'எல்லைப்புற வீடு', 'author_ta': 'வில்லியம் ஹோப் ஹாட்ஜ்சன்', 'about': 'எல்லைப்புறத்தில் உள்ள வீடு பல வழிகளில் தனித்துவமானது. கதையே ஒரு இரட்டை-சட்டக் கதையாகும்: தொகுதியின் ஆசிரியர் மர்மமான சூழ்நிலையில் அவர் கண்டறிந்த கையெழுத்துப் பிரதியை வழங்குகிறார், இரண்டு மீனவர்களின் கணக்கை விவரிக்கிறார், அவர்கள் ஒரு தனிமையானவரின் தொலைதூர வீட்டில் நடந்த பிரபஞ்ச பேய்க்கான கை எழுதப்பட்ட கணக்கைக் கண்டுபிடித்தனர். கூடுதலாக, இந்த நாவல் திகில் புனைகதை இயற்கைக்கு அப்பாற்பட்ட, உளவியல் பேய்களின் கோதிக் பாணியிலிருந்து விலகி, மிகவும் யதார்த்தமான, அறிவியல் புனைகதை/பிரபஞ்ச திகில் கருப்பொருள்களுக்குச் சென்ற ஆரம்பகால எடுத்துக்காட்டுகளில் ஒன்றாகும். அந்த தனிமையானவர், மற்ற நிகழ்வுகளுடன், அரக்கர்கள் மற்றும் மூத்த கடவுள்களால் நிரப்பப்பட்ட ஒரு மர்மமான மீத்தேய உலகத்திற்கு கொண்டு செல்லப்படுகிறார்; மேலும் அவர் காலம் மற்றும் சூரிய மண்டலம் முழுவதும் பயணிக்கும்போது அவரது வீடு அரக்கர்களின் படைகளின் தாக்குதல்களைத் தாங்குகிறது. இந்த புத்தகம் எச். பி. லவ்கிராஃப்ட் மீது மிகவும் செல்வாக்கு செலுத்தியது, அவர் தனது படைப்புகளில் பிரபஞ்ச திகில் கருப்பொருள்களுக்காக பிரபலமானவர். லவ்கிராஃப்ட் மிகவும் தொந்தரவாகக் கண்ட ஒரு அக்கறையற்ற, மற்றும் தீய, பிரபஞ்சம் என்ற கருத்து இந்த மிக விசித்திரமான நாவலில் முன்னணியில் உள்ளது.'}
 wrong-script paragraphs left: 0
