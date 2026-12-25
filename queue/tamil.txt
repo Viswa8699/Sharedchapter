@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-இளைஞர்களுக்கு தந்தை பெரியார் வரலாறு | slug=thandhai-periyar-varalaaru | title=இளைஞர்களுக்கு தந்தை பெரியார் வரலாறு | author=நாரா. நாச்சியப்பன் | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அழகர் கோயில் | slug=azhagar-koyil | title=அழகர் கோயில் | author=தொ. பரமசிவன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 நாள் மலர்கள், தொ. பரமசிவன் | slug=naal-malargal | title=நாள் மலர்கள் | author=தொ. பரமசிவன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தெய்வங்களும் சமூக மரபுகளும் | slug=dheivangalum-samooga-marabugalum | title=தெய்வங்களும் சமூக மரபுகளும் | author=தொ. பரமசிவன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
