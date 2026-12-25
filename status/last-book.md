@@ -1,10 +1,14 @@
-# Add book: the-club-of-queer-trades
+# Add book: the-secret-of-father-brown
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 206 paragraphs, complete=True
-done chapter 2: 164 paragraphs, complete=True
-done chapter 3: 146 paragraphs, complete=True
-done chapter 4: 202 paragraphs, complete=True
-done chapter 5: 140 paragraphs, complete=True
-done chapter 6: 191 paragraphs, complete=True
-meta: {'title_ta': 'குரூர வியாபாரிகள் சங்கம்', 'author_ta': 'ஜி. கே. செஸ்டர்டன்', 'about': 'சார்லஸ் ஸ்வின்பர்ன் மற்றும் அவரது நண்பர், தனியார் துப்பறியும் நிபுணர் ரூபர்ட் கிராண்ட், மேஜர் பிரவுன் அந்த காலை அவருக்கு நடந்த விஷயங்களை விவரிக்கும்போது திடுக்கிடுகிறார்கள். ரூபர்ட்டின் சகோதரரும், முன்னாள் நீதிபதியுமான பேசில் கிராண்ட்டுடன் சேர்ந்து, அவர்கள் தங்கள் விசாரணையைத் தீவிரமாகத் தொடங்குகிறார்கள். ஆனால், எதிராளி குயின் டிரேட்ஸ் கிளப்பின் உறுப்பினர் என்பதை அவர்கள் கண்டுபிடிக்கிறார்கள். ஆறு சிறுகதைகளின் மூலம், கிளப்பின் ரகசியங்கள் ஆச்சரியமான வழிகளில் வெளிச்சத்திற்கு வருகின்றன. குயின் டிரேட்ஸ் கிளப் என்பது ஜி. கே. செஸ்டர்டனின் ஆரம்பகால படைப்புகளில் ஒன்றாகும், இது முதலில் 1904 இல் ஹார்பர்ஸ் வீக்லியில் தொடராக வெளியிடப்பட்டது, பின்னர் 1905 இல் ஒரு நாவலாகத் தொகுக்கப்பட்டது. சமீபத்திய ஆண்டுகளில் இது பிபிசியால் ஆறு பகுதிகள் கொண்ட வானொலி நாடகமாக தயாரிக்கப்பட்டது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 40 paragraphs, complete=True
+done chapter 2: 150 paragraphs, complete=True
+done chapter 3: 162 paragraphs, complete=True
+done chapter 4: 131 paragraphs, complete=True
+done chapter 5: 135 paragraphs, complete=True
+done chapter 6: 134 paragraphs, complete=True
+done chapter 7: 130 paragraphs, complete=True
+done chapter 8: 132 paragraphs, complete=True
+done chapter 9: 162 paragraphs, complete=True
+done chapter 10: 33 paragraphs, complete=True
+meta: {'title_ta': 'தந்தை பிரவுனின் ரகசியம்', 'author_ta': 'ஜி. கே. செஸ்டர்டன்', 'about': 'ஃபாதர் பிரவுன் தனது நான்காவது கதைத் தொகுப்பில் மீண்டும் வருகிறார், மேலும் அவரது உதவியாளர் ஃப்ளாம்போவும் மீண்டும் வருகிறார், இருப்பினும் தொகுப்பின் ஆரம்பத்திலும் முடிவிலும் உள்ள இரண்டு கதைச் சட்டங்களில் மட்டுமே. இடைப்பட்ட பத்து கதைகளில், ஃபாதர் பிரவுன் தனியாக இருக்கிறார், மேலும் கண்ணாடிகள், தங்கத்தால் செய்யப்பட்ட தங்க மீன்கள் மற்றும் ஒரு கவச உடை போன்ற பல்வேறு பொருட்களை உள்ளடக்கிய மர்மங்களை ஆராய்கிறார். எப்போதும் போல, அவரது விசாரணைகள் தீமையின் தன்மை, ஒரு மோசடி செய்பவரின் இயற்கைக்கு அப்பாற்பட்ட சித்தரிப்புக்கும் உண்மைக்கும் இடையிலான வேறுபாடுகள் மற்றும் திருடர்கள் மற்றும் கொலைகாரர்கள் தங்கள் செயல்களுக்காக வருந்த வாய்ப்புகள் பற்றியும் விளக்க ஒரு வாய்ப்பை வழங்குகின்றன.'}
+wrong-script paragraphs left: 1
