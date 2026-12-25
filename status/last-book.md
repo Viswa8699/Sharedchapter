@@ -1,13 +1,17 @@
-# Add book: the-three-impostors
+# Add book: in-the-days-of-the-comet
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 25 paragraphs, complete=True
-done chapter 2: 32 paragraphs, complete=True
-done chapter 3: 88 paragraphs, complete=True
-done chapter 4: 172 paragraphs, complete=True
-done chapter 5: 45 paragraphs, complete=True
-done chapter 6: 23 paragraphs, complete=True
-done chapter 7: 142 paragraphs, complete=True
-done chapter 8: 68 paragraphs, complete=True
-done chapter 9: 24 paragraphs, complete=True
-meta: {'title_ta': 'மூன்று போலிக்காரர்கள்', 'author_ta': 'ஆர்தர் மேக்கன்', 'about': 'லண்டனில் இரண்டு சோம்பேறிகள் தெருக்களில் உலாவிக் கொண்டிருக்கும்போது, தப்பி ஓடும் ஒரு மனிதன் தவறவிட்ட நாணயத்தை எடுக்கிறார்கள். ஒவ்வொரு முறையும் வெவ்வேறு மாறுவேடத்தில் வரும் மூன்று நபர்களை அவர்கள் சந்திக்கிறார்கள், அவர்கள் கவர்ச்சியான கதைகளைச் சொல்கிறார்கள். அவர்களுடன் வேலை செய்ததற்காக வருத்தப்படும், மதிப்புமிக்க நாணயத்துடன் தப்பி ஓடிய ஒரு கண்ணாடி அணிந்த மனிதனை அவர்கள் தேடுவது போல் தெரிகிறது... இந்த நாவல் ஒரு கோதிக் திகில் கிளாசிக் ஆகும், மேலும் இது ஒரு தொடர் நாவல் வடிவில் உள்ளது, ஒவ்வொரு அத்தியாயமும் மூன்று மோசடி நபர்களில் ஒருவரால் சொல்லப்பட்ட கதையைக் கொண்டுள்ளது. இதில் "பிளாக் சீல் நாவல்" மற்றும் "வெள்ளை பவுடர் நாவல்" ஆகியவை உள்ளன, இவை பரவலாக தொகுக்கப்பட்ட பிரபலமான கதைகள்.'}
-wrong-script paragraphs left: 1
+done chapter 1: 19 paragraphs, complete=True
+done chapter 2: 124 paragraphs, complete=True
+done chapter 3: 194 paragraphs, complete=True
+done chapter 4: 273 paragraphs, complete=True
+done chapter 5: 153 paragraphs, complete=True
+done chapter 6: 130 paragraphs, complete=True
+done chapter 7: 125 paragraphs, complete=True
+done chapter 8: 67 paragraphs, complete=True
+done chapter 9: 22 paragraphs, complete=True
+done chapter 10: 172 paragraphs, complete=True
+done chapter 11: 79 paragraphs, complete=True
+done chapter 12: 41 paragraphs, complete=True
+done chapter 13: 18 paragraphs, complete=True
+meta: {'title_ta': 'வால் நட்சத்திரத்தின் நாட்களில்', 'author_ta': 'ஹெச். ஜி. வெல்ஸ்', 'about': '1906-ஆம் ஆண்டு முதன்முதலில் வெளியிடப்பட்ட "இன் தி டேஸ் ஆஃப் தி காமெட்" (In the Days of the Comet), எச். ஜி. வெல்ஸின் "அறிவியல் காதல்" நாவல்களில் ஒன்றாகும். இது ஒரு பெரிய வால் நட்சத்திரம் பூமியுடன் மோதியதை சித்தரிக்கும் அறிவியல் புனைகதை என்றாலும், வழக்கத்தை விட வெல்ஸின் சமூக விமர்சனம் மற்றும் கூர்மையான கருத்துகளுக்கு அதிக முக்கியத்துவம் கொடுக்கப்பட்டுள்ளது. கதையின் முக்கிய அம்சம், ஒரு கோபுரத்தில் இருக்கும் வயதானவர் எழுதும் நினைவுக் குறிப்பு போல அமைக்கப்பட்டுள்ளது. இது, காதலில் ஏமாற்றமடைந்த ஒரு மகிழ்ச்சியற்ற இளைஞனாக கதை சொல்லியவரால் தொடங்குகிறது. 19-ஆம் நூற்றாண்டின் பிற்பகுதியில் இருந்த கொடிய வேலை மற்றும் சமூக நிலைமைகள் சில விவரங்களுடன் விவரிக்கப்பட்டுள்ளன. வால் நட்சத்திரம் தாக்கிய பிறகு, அது பரப்பும் பச்சை நிற ஆவிகளின் விளைவுகள், இரண்டாம் மற்றும் மூன்றாம் பாகங்களின் மையப் புள்ளிகளாக உள்ளன. அவை எப்படியோ மனித உணர்வை மாற்றுகின்றன. இதன் மூலம் அவர்கள் தங்கள் முந்தைய நடத்தைகளின் குறைபாடுகளையும், சமூக கட்டமைப்புகளின் சமத்துவமின்மையையும் உடனடியாக உணர்கிறார்கள். இந்த புதிய உணர்வுடன், மனிதகுலம் உலகை மாற்றியமைக்கத் தொடங்குகிறது. "இன் தி டேஸ் ஆஃப் தி காமெட்" வெளியானபோது, அது பலதார மணக் கொள்கையை ஆதரித்து, கதை சொல்லியவர் மகிழ்ச்சியான நான்கு பேர் உறவில் இருப்பது போன்ற கருத்துக்களைக் கூறியதால், ஒருவித அதிர்ச்சியையும், சர்ச்சையையும் ஏற்படுத்தியது. வெல்ஸ் ஆரம்பகால உறுப்பினராக இருந்த முற்போக்கான ஃபேபியன் சொசைட்டியே கூட, புத்தகத்தின் முடிவால் கொதிப்படைந்தது.'}
+wrong-script paragraphs left: 0
