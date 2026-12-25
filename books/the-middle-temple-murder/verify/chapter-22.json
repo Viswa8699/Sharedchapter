@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.804,
  "paras_detail": {
@@ -137,16 +137,15 @@
    "sim": 0.544,
    "chrf": 65.9,
    "ratio": 1.55,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Sparko clapped his fingers and patted his flatting-pad. He was thinking hard.",
    "old_ta": "ஸ்பார்கோ மேசையில் இருந்த மை ஒற்றும் அட்டையின் மீது விரல்களால் தாளம் தட்டினார். அவர் ஆழ்ந்து யோசித்துக்கொண்டிருந்தார்.",
    "old_sim": 0.385,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "20": {
    "sim": 0.951,

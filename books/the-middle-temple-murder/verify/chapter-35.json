@@ -3,7 +3,7 @@
  "paras": 45,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.773,
  "paras_detail": {
@@ -283,10 +283,9 @@
    "sim": 0.361,
    "chrf": 34.1,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
-   "back": "Sparko turned to Myrst."
+   "why": [],
+   "back": "Sparko turned to Myrst.",
+   "reviewed": true
   },
   "40": {
    "sim": 0.848,

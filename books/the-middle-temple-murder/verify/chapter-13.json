@@ -3,7 +3,7 @@
  "paras": 97,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.28,
  "mean_sim": 0.823,
  "paras_detail": {
@@ -375,25 +375,23 @@
    "sim": 0.251,
    "chrf": 20.2,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "Is that completely true of you?"
+   "why": [],
+   "back": "Is that completely true of you?",
+   "reviewed": true
   },
   "54": {
    "sim": 0.369,
    "chrf": 56.5,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Absolutely true - absolutely true.",
    "old_ta": "\"மிகவும் உண்மை - முற்றிலும் உண்மை.\"",
    "old_sim": 0.297,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "55": {
    "sim": 0.907,

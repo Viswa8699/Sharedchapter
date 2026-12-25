@@ -3,7 +3,7 @@
  "paras": 40,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.742,
  "paras_detail": {
@@ -94,10 +94,9 @@
    "sim": 0.325,
    "chrf": 33.1,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
-   "back": "The woman subjected Sparko to a critical examination once again."
+   "why": [],
+   "back": "The woman subjected Sparko to a critical examination once again.",
+   "reviewed": true
   },
   "13": {
    "sim": 0.753,

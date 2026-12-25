@@ -3,7 +3,7 @@
  "paras": 69,
  "suspect_before": 6,
  "fixed": 3,
- "suspect_after": 6,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.706,
  "paras_detail": {
@@ -32,16 +32,15 @@
    "sim": 0.478,
    "chrf": 63.3,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Sparko slowly turned around, carefully examining him for the first time since Myrst's entry. The inspection lasted several seconds; then Sparko spoke.",
    "old_ta": "ஸ்பார்கோ மெதுவாகத் திரும்பினார், மியர்ஸ்ட் நுழைந்த பிறகு முதல் முறையாக அவரை கவனமாகப் பார்த்தார். அந்தப் பார்வை சில விநாடிகள் நீடித்தது; பின்னர் ஸ்பார்கோ பேசினார்.",
    "old_sim": 0.384,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "5": {
    "sim": 0.975,
@@ -138,16 +137,15 @@
    "sim": 0.508,
    "chrf": 37.1,
    "ratio": 1.5,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Can you arrange for me to be there when it's removed?\" asked Sparko. \"You can - are you sure?\" It's okay, Rathbari. Now I am leaving and if you get any information you will phone me or come and meet me and similarly I will also phone you.",
    "old_ta": "\"அது நடக்கும்போது நான் அங்கு இருக்க ஏற்பாடு செய்ய முடியுமா?\" என்று ஸ்பார்கோ கேட்டார். \"உன்னால் உறுதியாகச் சொல்ல முடியுமா? பரவாயில்லை ராத்பரி. நான் கிளம்புகிறேன், ஏதாவது தகவல் கிடைத்தால் நீ எனக்கு போன் செய் அல்லது வந்துவிடு, நானும் உனக்கு போன் செய்கிறேன்.\"",
    "old_sim": 0.436,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "19": {
    "sim": 0.595,
@@ -223,25 +221,23 @@
    "sim": 0.367,
    "chrf": 31.7,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Meaning?\" asked Sparko briefly."
+   "why": [],
+   "back": "\"Meaning?\" asked Sparko briefly.",
+   "reviewed": true
   },
   "30": {
    "sim": 0.513,
    "chrf": 32.6,
    "ratio": 1.37,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Mr. Creder turned one of his sharp eyes towards his viewer. He was dry.",
    "old_ta": "திரு. க்ரீடர் தனது பார்வையாளரை நோக்கி தனது ஒரு பிரகாசமான கண்ணை திருப்பினார். அவர் வறண்டு இருமினார்.",
    "old_sim": 0.401,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "31": {
    "sim": 0.676,
@@ -387,10 +383,9 @@
    "sim": 0.324,
    "chrf": 42.8,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "Sparko looked at the retired philatelist."
+   "why": [],
+   "back": "Sparko looked at the retired philatelist.",
+   "reviewed": true
   },
   "52": {
    "sim": 0.754,
@@ -431,10 +426,9 @@
    "sim": 0.488,
    "chrf": 34.0,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Thousands!\" said Mr. Kreider responded with condescension."
+   "why": [],
+   "back": "\"Thousands!\" said Mr. Kreider responded with condescension.",
+   "reviewed": true
   },
   "58": {
    "sim": 0.859,

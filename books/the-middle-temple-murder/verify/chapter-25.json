@@ -3,7 +3,7 @@
  "paras": 33,
  "suspect_before": 8,
  "fixed": 8,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.724,
  "paras_detail": {
@@ -257,16 +257,15 @@
    "sim": 0.523,
    "chrf": 44.8,
    "ratio": 1.45,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Very nice,\" said the owner. \"Go on.\" But Sparko intervened.",
    "old_ta": "\"மிகவும் நல்லது,\" என்று உரிமையாளர் கூறினார். \"தொடர்ந்து போங்கள்.\" ஆனால் ஸ்பார்கோ குறுக்கிட்டார்.",
    "old_sim": 0.458,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "32": {
    "sim": 0.843,

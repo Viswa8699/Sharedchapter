@@ -3,7 +3,7 @@
  "paras": 50,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.78,
  "paras_detail": {
@@ -88,16 +88,15 @@
    "sim": 0.315,
    "chrf": 35.5,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Sparko waved at his fellow designer.",
    "old_ta": "ஸ்பார்கோ தனது சக வடிவமைப்பாளரை நோக்கி விரல் காட்டினார்.",
    "old_sim": 0.229,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "13": {
    "sim": 0.861,

@@ -3,7 +3,7 @@
  "paras": 53,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.748,
  "paras_detail": {
@@ -137,16 +137,15 @@
    "sim": 0.523,
    "chrf": 32.8,
    "ratio": 1.32,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The owner of the house was thinking. He was not skilled in narration and had a feel for the subject.",
    "old_ta": "அந்த வீட்டுக்காரர் யோசித்துக் கொண்டிருந்தார். அவருக்கு விவரணையில் திறமை இல்லை என்பதை அவர் உணர்ந்தார்.",
    "old_sim": 0.467,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "20": {
    "sim": 0.816,
@@ -166,10 +165,9 @@
    "sim": 0.474,
    "chrf": 44.3,
    "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
-   "back": "Outside, in almost perceptible darkness, Bretton held Sparko's hand. \"Who is that man?\" he asked. \"Can you imagine, Sparko?\""
+   "why": [],
+   "back": "Outside, in almost perceptible darkness, Bretton held Sparko's hand. \"Who is that man?\" he asked. \"Can you imagine, Sparko?\"",
+   "reviewed": true
   },
   "23": {
    "sim": 0.74,

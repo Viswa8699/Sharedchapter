@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **மிடில் டெம்பிள் கொலை** (the-middle-temple-murder) published: 2149 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **நான்கு இறகுகள்** (the-four-feathers) published: 2082 paragraphs, 24 still suspect
 - ⏸️ **மிடில் டெம்பிள் கொலை** (the-middle-temple-murder) held back: 80 of 2149 paragraphs still suspect (3.7%)
 

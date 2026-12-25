@@ -3,7 +3,7 @@
  "paras": 59,
  "suspect_before": 6,
  "fixed": 2,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.749,
  "paras_detail": {
@@ -39,16 +39,15 @@
    "sim": 0.353,
    "chrf": 19.7,
    "ratio": 1.34,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Just a pile of empty words,\" Sparko replied.",
    "old_ta": "\"வெறும் வெற்றுப் பேச்சு\" என்று ஸ்பார்கோ பதிலளித்தார்.",
    "old_sim": 0.295,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "6": {
    "sim": 0.902,
@@ -193,10 +192,9 @@
    "sim": 0.35,
    "chrf": 16.0,
    "ratio": 1.63,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"It's like digging up a buried body,\" Sparko said."
+   "why": [],
+   "back": "\"It's like digging up a buried body,\" Sparko said.",
+   "reviewed": true
   },
   "26": {
    "sim": 0.687,
@@ -349,10 +347,9 @@
    "sim": 0.341,
    "chrf": 11.8,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "Mairste was silent."
+   "why": [],
+   "back": "Mairste was silent.",
+   "reviewed": true
   },
   "48": {
    "sim": 0.679,
@@ -372,10 +369,9 @@
    "sim": 0.364,
    "chrf": 19.6,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "Myrst extended his arms."
+   "why": [],
+   "back": "Myrst extended his arms.",
+   "reviewed": true
   },
   "51": {
    "sim": 0.972,
@@ -395,10 +391,9 @@
    "sim": 0.379,
    "chrf": 30.6,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "The senior officer intervened."
+   "why": [],
+   "back": "The senior officer intervened.",
+   "reviewed": true
   },
   "54": {
    "sim": 0.93,

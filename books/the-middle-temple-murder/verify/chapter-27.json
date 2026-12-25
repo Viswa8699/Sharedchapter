@@ -3,7 +3,7 @@
  "paras": 42,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.741,
  "paras_detail": {
@@ -109,10 +109,9 @@
    "sim": 0.274,
    "chrf": 21.4,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
-   "back": "Sparko is tight."
+   "why": [],
+   "back": "Sparko is tight.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.82,
@@ -279,10 +278,9 @@
    "sim": 0.307,
    "chrf": 21.3,
    "ratio": 0.81,
-   "why": [
-    "meaning"
-   ],
-   "back": "Sparko acted hesitantly."
+   "why": [],
+   "back": "Sparko acted hesitantly.",
+   "reviewed": true
   },
   "40": {
    "sim": 0.895,

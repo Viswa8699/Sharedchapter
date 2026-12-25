@@ -3,7 +3,7 @@
  "paras": 53,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.807,
  "paras_detail": {
@@ -361,10 +361,9 @@
    "sim": 0.535,
    "chrf": 32.0,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"How do I do that?\" asked Sparko."
+   "why": [],
+   "back": "\"How do I do that?\" asked Sparko.",
+   "reviewed": true
   },
   "52": {
    "sim": 0.984,
