@@ -22,6 +22,7 @@
 | [அவான்லியாவின் அன்னே](verify/anne-of-avonlea.md) | 1727 | 36 | 20 | 17 | 0.81 |
 | [கிரீன் கேபிள்ஸின் அன்னே](verify/anne-of-green-gables.md) | 1802 | 19 | 13 | 6 | 0.83 |
 | [தீவின் அன்னே](verify/anne-of-the-island.md) | 1769 | 37 | 18 | 21 | 0.81 |
+| [அரேபிய இரவுகள்](verify/arabian-nights.md) | 1820 | 13 | 9 | 4 | 0.84 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
 | [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 42 | 0.79 |
@@ -79,6 +80,7 @@
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
 | [இந்திய தேவதைக் கதைகள்](verify/indian-fairy-tales.md) | 977 | 12 | 5 | 8 | 0.85 |
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
+| [ஜாதகக் கதைகள்](verify/jataka-tales.md) | 373 | 2 | 2 | 0 | 0.87 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
@@ -164,6 +166,7 @@
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
+| [புத்தரின் நற்செய்தி](verify/the-gospel-of-buddha.md) | 1593 | 49 | 28 | 23 | 0.81 |
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
@@ -210,6 +213,7 @@
 | [நலமாக வாழும் அறிவியல்](verify/the-science-of-being-well.md) | 251 | 7 | 4 | 3 | 0.85 |
 | [கடல் பருந்து](verify/the-sea-hawk.md) | 2795 | 95 | 52 | 0 | 0.78 |
 | [கடல்-ஓநாய்](verify/the-sea-wolf.md) | 2148 | 54 | 34 | 26 | 0.80 |
+| [இரண்டாவது காட்டுப் புத்தகம்](verify/the-second-jungle-book.md) | 1044 | 50 | 27 | 27 | 0.79 |
 | [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
 | [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
@@ -244,4 +248,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 341043 | 9161 | 4449 | 4796 | |
+| **மொத்தம்** | 345873 | 9275 | 4515 | 4850 | |
