@@ -42,6 +42,7 @@
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
+| [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 20 | 0.81 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
 | [உரைகள்](verify/discourses-george-long.md) | 459 | 12 | 6 | 6 | 0.82 |
@@ -181,6 +182,7 @@
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
 | [மனித இயந்திரம்](verify/the-human-machine.md) | 98 | 0 | 0 | 0 | 0.82 |
 | [பசித்த கற்கள்](verify/the-hungry-stones.md) | 966 | 13 | 8 | 6 | 0.84 |
+| [கிறிஸ்துவைப் பின்பற்றுதல்](verify/the-imitation-of-christ.md) | 673 | 43 | 12 | 31 | 0.81 |
 | [ஃபாதர் பிரவுனின் ஐயங்கள்](verify/the-incredulity-of-father-brown.md) | 1141 | 14 | 8 | 8 | 0.84 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
@@ -240,6 +242,7 @@
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [வில்லோ மரங்களில் காற்று](verify/the-wind-in-the-willows.md) | 918 | 16 | 11 | 6 | 0.83 |
 | [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 11 | 0.84 |
+| [வாழ்க்கையின் ஞானம்](verify/the-wisdom-of-life.md) | 256 | 25 | 4 | 22 | 0.83 |
 | [நில்ஸின் அற்புதப் பயணம்](verify/the-wonderful-adventures-of-nils.md) | 3171 | 61 | 41 | 23 | 0.82 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 7 | 0.86 |
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
@@ -257,4 +260,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 353278 | 9427 | 4579 | 4364 | |
+| **மொத்தம்** | 354568 | 9520 | 4601 | 4437 | |
