@@ -1,17 +1,12 @@
-# Add book: the-casebook-of-sherlock-holmes
+# Add book: the-eight-strokes-of-the-clock
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 222 paragraphs, complete=True
-done chapter 3: 169 paragraphs, complete=True
-done chapter 4: 257 paragraphs, complete=True
-done chapter 5: 226 paragraphs, complete=True
-done chapter 6: 191 paragraphs, complete=True
-done chapter 7: 151 paragraphs, complete=True
-done chapter 8: 253 paragraphs, complete=True
-done chapter 9: 163 paragraphs, complete=True
-done chapter 10: 175 paragraphs, complete=True
-done chapter 11: 95 paragraphs, complete=True
-done chapter 12: 199 paragraphs, complete=True
-done chapter 13: 154 paragraphs, complete=True
-meta: {'title_ta': 'ஷெர்லாக் ஹோம்ஸின் வழக்குப் புத்தகம்', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': '1927-ஆம் ஆண்டு வெளியிடப்பட்ட ஷெர்லாக் ஹோம்ஸ் கதைகளின் தொகுப்பு, ஆர்தர் கோனன் டாயில் எழுதிய ஷெர்லாக் ஹோம்ஸ் கதைகளின் இறுதித் தொகுப்பாகும். இதில் உள்ள அனைத்து கதைகளும் அக்டோபர் 1921 முதல் ஏப்ரல் 1927 வரை தி ஸ்ட்ராண்ட் இதழில் வெளிவந்தவை. வழக்கம்போல, இந்த மர்மக் கதைகள் அனைத்தும் ஹோம்ஸின் நண்பர் டாக்டர் ஜான் வாட்சன் எழுதியதாகக் கூறப்படுகிறது. ஆனால், இந்தத் தொகுப்பில் மூன்று கதைகள் மட்டும் மாறுபட்ட கண்ணோட்டத்தில் இருந்து சொல்லப்பட்டுள்ளன: "தி அட்வென்ச்சர் ஆஃப் தி மஸாரின் ஸ்டோன்" கதை மூன்றாம் நபரின் பார்வையில் சொல்லப்படுகிறது, ஏனெனில் இது வாட்சன் அதிகம் தோன்றாத ஒரு நாடகத்திலிருந்து எடுக்கப்பட்டது; மேலும் "தி அட்வென்ச்சர் ஆஃப் தி பிளான்ச்டு சோல்ஜர்" மற்றும் "தி அட்வென்ச்சர் ஆஃப் தி லயன்ஸ் மேன்" ஆகிய இரண்டு கதைகளும் ஹோம்ஸால் சொல்லப்படுகின்றன, பிந்தையது அவர் துப்பறியும் நிபுணராக ஓய்வு பெற்ற பிறகு நடக்கிறது.'}
+done chapter 1: 331 paragraphs, complete=True
+done chapter 2: 364 paragraphs, complete=True
+done chapter 3: 244 paragraphs, complete=True
+done chapter 4: 279 paragraphs, complete=True
+done chapter 5: 254 paragraphs, complete=True
+done chapter 6: 225 paragraphs, complete=True
+done chapter 7: 306 paragraphs, complete=True
+done chapter 8: 234 paragraphs, complete=True
+meta: {'title_ta': 'கடிகாரத்தின் எட்டு முழக்கங்கள்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'சலிப்பான வாழ்க்கையிலிருந்து தப்பிக்க முயலும் ஹார்டென்ஸ் டேனியல், மர்மமான இளவரசர் ரெனின் (அல்லது நாம் ஆர்சென் லுபின் என்று சொல்ல வேண்டுமா?) என்பவரை சந்திக்கிறாள். அவர் எட்டு மர்மங்களைத் தீர்க்க அவளுடைய உதவியை நாடுகிறார், அதில் ஒன்று அவளுடைய வீட்டிற்கு மிக நெருக்கமானது. இந்த ஜோடியின் பயணங்கள் அவர்களை வடக்கு பிரான்ஸ் முழுவதும் அழைத்துச் செல்கின்றன. அவர்கள் உண்மையான அன்பின் பாதையை எளிதாக்கவும், திருடர்களையும் கொலைகாரர்களையும் நீதியின் முன் நிறுத்தவும், இறுதியில் ஹார்டென்ஸின் இதயத்திற்கு மிகவும் பிரியமான ஒன்றை மீட்டெடுக்கவும் உதவுகிறார்கள். "தி எயிட் ஸ்ட்ரோக்ஸ் ஆஃப் தி க்ளாக்" என்பது வேறு எந்த பெயரிலும் ஆர்சென் லுபின் நாவலாகும், இதை மாரிஸ் லெப்லாங்க் ஒரு தொடக்கக் குறிப்பில் ஒப்புக்கொள்கிறார். கதாபாத்திரத்தின் வரலாற்றின் ஆரம்ப நாட்களில் அமைக்கப்பட்ட இந்த மர்மங்களின் தொகுப்பு, உன்னதமான லுபின் நாவலின் அடையாளங்களைக் கொண்டுள்ளது: ஒரு தீவிரமான ஈர்க்கும் விருப்பம், தர்க்கத்தின் பிரகாசமான தாவல்கள் மற்றும் சட்டம் நீதியை வழங்க முடியும் என்ற ஒரு தெளிவற்ற நம்பிக்கை. இந்த ஆங்கில மொழிபெயர்ப்பு 1922 இல் பிரான்சில் தொடராக வெளியிடப்பட்ட அதே ஆண்டில் வெளியிடப்பட்டது; அது ஒரு வருடம் கழித்து அங்கு நாவல் வடிவத்தில் வெளியிடப்பட்டது.'}
 wrong-script paragraphs left: 0
