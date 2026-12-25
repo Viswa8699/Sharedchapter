@@ -1,43 +1,31 @@
-# Add book: the-leavenworth-case
+# Add book: the-paradise-mystery
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 74 paragraphs, complete=True
-done chapter 2: 10 paragraphs, complete=True
-done chapter 3: 239 paragraphs, complete=True
-done chapter 4: 74 paragraphs, complete=True
-done chapter 5: 76 paragraphs, complete=True
-done chapter 6: 26 paragraphs, complete=True
-done chapter 7: 55 paragraphs, complete=True
-done chapter 8: 193 paragraphs, complete=True
-done chapter 9: 73 paragraphs, complete=True
-done chapter 10: 89 paragraphs, complete=True
-done chapter 11: 45 paragraphs, complete=True
-done chapter 12: 50 paragraphs, complete=True
-done chapter 13: 64 paragraphs, complete=True
-done chapter 14: 110 paragraphs, complete=True
-done chapter 15: 60 paragraphs, complete=True
-done chapter 16: 36 paragraphs, complete=True
-done chapter 17: 100 paragraphs, complete=True
-done chapter 18: 56 paragraphs, complete=True
-done chapter 19: 51 paragraphs, complete=True
-done chapter 20: 34 paragraphs, complete=True
-done chapter 21: 84 paragraphs, complete=True
-done chapter 22: 171 paragraphs, complete=True
-done chapter 23: 81 paragraphs, complete=True
-done chapter 24: 91 paragraphs, complete=True
-done chapter 25: 85 paragraphs, complete=True
-done chapter 26: 108 paragraphs, complete=True
-done chapter 27: 38 paragraphs, complete=True
-done chapter 28: 63 paragraphs, complete=True
-done chapter 29: 21 paragraphs, complete=True
-done chapter 30: 56 paragraphs, complete=True
-done chapter 31: 91 paragraphs, complete=True
-done chapter 32: 202 paragraphs, complete=True
-done chapter 33: 28 paragraphs, complete=True
-done chapter 34: 211 paragraphs, complete=True
-done chapter 35: 76 paragraphs, complete=True
-done chapter 36: 25 paragraphs, complete=True
-done chapter 37: 38 paragraphs, complete=True
-done chapter 38: 40 paragraphs, complete=True
-done chapter 39: 34 paragraphs, complete=True
-meta: {'title_ta': 'லீவன்வொர்த் வழக்கு', 'author_ta': 'அன்னா கேத்தரின் கிரீன்', 'about': 'ஹொரேஷியோ லீவன்வொர்த், ஒரு செல்வந்தரும், விதவையானதும், கொடையாளருமானவர், மேரி மற்றும் எலினோர் என்ற தனது இரண்டு அழகான அனாதை சகோதரிகளையும் வளர்க்கிறார். அந்த உறவினர்களில் ஒருவரான மேரி, அவரது நியமிக்கப்பட்ட வாரிசு. லீவன்வொர்த் மர்மமான சூழ்நிலையில் கொலை செய்யப்படுகிறார், அப்போது மனமுடைந்த அந்த உறவினர்களுக்கு ஆதரவளிக்க ஒரு இளம் வழக்கறிஞர் அழைக்கப்படுகிறார். மரண விசாரணை நீதிமன்றத்தில், குற்றவாளி அந்த குடும்பத்தைச் சேர்ந்தவராக மட்டுமே இருக்க முடியும் என்பது தெளிவாகிறது - ஆனால் யாரையும் குற்றவாளியாக நிரூபிக்க எந்த உறுதியான ஆதாரமும் கிடைக்கவில்லை. புலனாய்வு செய்யும் துப்பறியும் அதிகாரி தோண்டத் தோண்ட, வழக்கறிஞர் ரேமண்ட் மேலும் ஆழமாக சிக்கிக் கொள்கிறார். லீவன்வொர்த் வழக்கு அன்னா கேத்தரின் கிரீனின் முதல் நாவல், மேலும் இது விரைவில் அதிகம் விற்பனையான நாவலாக மாறியது. மர்ம நாவல்களை எழுதிய ஆரம்பகால பெண்களில் ஒருவரான கிரீன், சட்ட விவரங்களை திறமையாக கையாண்டது அவரது நற்பெயரை உயர்த்தியது மற்றும் இந்த நாவல் பரவலாக பாராட்டப்படக் காரணமாயிற்று. "நான் லீவன்வொர்த் வழக்கை படித்திருக்கிறேனா?" என்று வில்க்கி காலின்ஸ் கிரீனின் அமெரிக்க பதிப்பாளருக்கு எழுதினார், "நான் அதை ஒரே அமர்வில் முழுவதுமாகப் படித்து முடித்தேன்." லீவன்வொர்த் வழக்கு எபெனெசர் கிரைஸ் என்ற கதாபாத்திரத்தின் வாழ்க்கையைத் தொடங்கியதற்காகவும் குறிப்பிடத்தக்கது, அவர் முதல் "தொடர்" துப்பறியும் அதிகாரிகளில் ஒருவர், அவரது மிகவும் பிரபலமான ஆங்கிலேய பிரதிநிதியான ஷெர்லாக் ஹோம்ஸுக்கு பல ஆண்டுகளுக்கு முன்பு. அவர் கிரீனின் பிற்கால மர்மக் கதைகளில் ஒரு டஜன் கதைகளில் தோன்றுகிறார்.'}
-wrong-script paragraphs left: 0
+done chapter 1: 60 paragraphs, complete=True
+done chapter 2: 73 paragraphs, complete=True
+done chapter 3: 64 paragraphs, complete=True
+done chapter 4: 67 paragraphs, complete=True
+done chapter 5: 51 paragraphs, complete=True
+done chapter 6: 43 paragraphs, complete=True
+done chapter 7: 33 paragraphs, complete=True
+done chapter 8: 56 paragraphs, complete=True
+done chapter 9: 59 paragraphs, complete=True
+done chapter 10: 61 paragraphs, complete=True
+done chapter 11: 81 paragraphs, complete=True
+done chapter 12: 58 paragraphs, complete=True
+done chapter 13: 86 paragraphs, complete=True
+done chapter 14: 70 paragraphs, complete=True
+done chapter 15: 66 paragraphs, complete=True
+done chapter 16: 56 paragraphs, complete=True
+done chapter 17: 97 paragraphs, complete=True
+done chapter 18: 47 paragraphs, complete=True
+done chapter 19: 48 paragraphs, complete=True
+done chapter 20: 66 paragraphs, complete=True
+done chapter 21: 56 paragraphs, complete=True
+done chapter 22: 64 paragraphs, complete=True
+done chapter 23: 60 paragraphs, complete=True
+done chapter 24: 90 paragraphs, complete=True
+done chapter 25: 73 paragraphs, complete=True
+done chapter 26: 62 paragraphs, complete=True
+done chapter 27: 50 paragraphs, complete=True
+meta: {'title_ta': 'சொர்க்க மர்மம்', 'author_ta': 'ஜே. எஸ். ஃப்ளெட்சர்', 'about': 'விரியசெஸ்டர் கதீட்ரல் தேவாலயத்திற்கு அருகில் "சொர்க்கம்" என்று உள்ளூரில் அழைக்கப்படும் அழகான மற்றும் பழமையான தோட்டம் உள்ளது. ஒரு நாள் காலையில், உள்ளூரில் அறியப்படாத ஒரு நபர், கதீட்ரல் கோபுரத்திலிருந்து அந்தத் தோட்டத்திற்குள் குதித்து இறந்து விடுகிறார். கதீட்ரல் க்ளோஸில் உள்ள மருத்துவப் பயிற்சியிலிருந்து புதிதாக பணிநீக்கம் செய்யப்பட்ட இளம் மருத்துவர் பெம்பர்டன் பிரைஸ் சம்பவ இடத்திற்கு அழைக்கப்படுகிறார். அவரை பணிநீக்கம் செய்த மூத்த மருத்துவரை கொந்தளிப்பான நிலையில் பார்த்த அவர், தனக்கு மட்டுமே தெரிந்த உண்மைகளை எவ்வாறு தனக்கு சாதகமாக மாற்றலாம் என்று விரைவாகக் கணக்கிடுகிறார் - மேலும் அவர் வெல்ல உறுதியாக இருக்கும் பரிசு, அவரது முன்னாள் முதலாளியின் அழகான வார்டு ஆகும். தி பாரடைஸ் மர்மத்தின் கதை, பொற்கால குற்றப் புனைகதைகளில் டிடெக்ஷன் கிளப் பின்னர் விதிக்க முயன்ற விதிகளுக்கு முழுமையாக இணங்காமல் இருக்கலாம், ஆனால் ஜே. எஸ். பிளெட்சர் ஒவ்வொரு திருப்பத்திலும் ஆழமடையும் ஒரு திருப்திகரமான மர்மத்தை இன்னும் உருவாக்குகிறார்.'}
+wrong-script paragraphs left: 1
