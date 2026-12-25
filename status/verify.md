@@ -43,6 +43,7 @@
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
 | [துணிச்சலான கேப்டன்கள்](verify/captains-courageous.md) | 1309 | 14 | 3 | 11 | 0.75 |
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
+| [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 78 | 0.78 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
 | [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
@@ -169,6 +170,7 @@
 | [வண்டு](verify/the-beetle.md) | 3116 | 179 | 65 | 0 | 0.77 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [கறுப்பு முகமூடி](verify/the-black-mask.md) | 1219 | 51 | 22 | 32 | 0.79 |
+| [நீலக் கோட்டை](verify/the-blue-castle.md) | 1521 | 31 | 19 | 14 | 0.81 |
 | [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
@@ -304,4 +306,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 435813 | 12024 | 5810 | 5344 | |
+| **மொத்தம்** | 439218 | 12171 | 5883 | 5436 | |

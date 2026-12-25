@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **கேட்ரியோனா** (catriona) held back: 78 of 1884 paragraphs still suspect (4.1%)
+- ✅ **நீலக் கோட்டை** (the-blue-castle) published: 1521 paragraphs, 14 still suspect
+
+## 2026-12-25
 - ✅ **பயங்கர டார்சான்** (tarzan-the-terrible) published: 1429 paragraphs, 3 still suspect
 - ✅ **ஆர்டன் வீடு** (the-house-of-arden) published: 2044 paragraphs, 14 still suspect
 

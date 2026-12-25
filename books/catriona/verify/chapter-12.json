@@ -1,0 +1,622 @@
+{
+ "chapter": 12,
+ "paras": 81,
+ "suspect_before": 10,
+ "fixed": 5,
+ "suspect_after": 7,
+ "median_ratio": 1.26,
+ "mean_sim": 0.732,
+ "paras_detail": {
+  "1": {
+   "sim": 0.769,
+   "chrf": 49.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It would be exactly between one and two o'clock; (as I said) the moon was hidden; a strong wind, carrying a heavy cloud mass, suddenly began to blow from the west; and we set sail on a night as dark as a fugitive or murderer could wish. The whiteness of the path led us to the sleepy town of Bratton, from where we passed Picardy, near the gallows of two thieves, my old friend. After a short distance, we turned a lamp in the upper window of the lochante into a useful beacon. With that, but many times wrong, trudging the harvest, stumbling, falling over the banks, we went across the country, and finally succeeded in the patchy, muddy moorland they call Figate Wince. Here, under a thorny plant, we spent the rest of that night and slept."
+  },
+  "2": {
+   "sim": 0.918,
+   "chrf": 56.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The day called us at about five o'clock. It was a beautiful morning, the strong winds from the west were still blowing, but the clouds had all been swept away to Europe. Alan was already sitting and laughing to himself. It was the first time I had seen my friend since we broke up, and I saw him happy. He was still wearing the same big coat, but (newly) he was now wearing a pair of knitted boots above the knee. These were no doubt made for disguise; but he looked very much out of place, for he promised that the day would be hot."
+  },
+  "3": {
+   "sim": 0.493,
+   "chrf": 32.6,
+   "ratio": 1.07,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Davey,\" he said, \"how beautiful is it today? It's like one day. This is a big change from the bottom of my hay war; I've probably done one thing I've ever done while you were sleeping rough there."
+  },
+  "4": {
+   "sim": 0.708,
+   "chrf": 26.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What is that?\" I asked."
+  },
+  "5": {
+   "sim": 0.843,
+   "chrf": 26.5,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Oh, I just prayed,\" he said."
+  },
+  "6": {
+   "sim": 0.696,
+   "chrf": 49.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Where are my nobles, as you call them?\" I asked."
+  },
+  "7": {
+   "sim": 0.659,
+   "chrf": 39.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Goode kens,\" he says; \"the brief and detailed meaning of it is, we must take advantage of their opportunities.\" \"Davey, raise the soles of your feet!\" War, Fortune, once again about it! We want to go for a nice walk.",
+   "old_ta": "\"நல்லது,\" என்று அவர் கூறுகிறார்; \"சுருக்கமாகவும் விரிவாகவும் சொல்ல வேண்டுமென்றால், நாம் அவர்களுக்கு ஒரு வாய்ப்பை எடுத்துக் கொள்ள வேண்டும். டேவி, உன் கால்களை உயர்த்து! அதிவேகமாக செல், அதிர்ஷ்டமே, மீண்டும் ஒருமுறை! நாம் ஒரு அழகான நடைப்பயணம் செல்லப் போகிறோம்.\"",
+   "old_sim": 0.457,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.8,
+   "chrf": 47.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "So we headed east along the coast, toward the place where the salt pans were smoking near the Esk Gate. There was no doubt a casual glow over Arthur's seat and the lush green Pentlands; and the sweetness of the day seemed to have made Alan sit on the thorn bushes."
+  },
+  "9": {
+   "sim": 0.769,
+   "chrf": 43.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It seems a bit like a camel to me to leave Scotland on a day like this,\" he says, \"It sticks in my mind; I think I might as well stay here.\""
+  },
+  "10": {
+   "sim": 0.787,
+   "chrf": 32.1,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"Yes, but you won't, Alan,\" I said."
+  },
+  "11": {
+   "sim": 0.858,
+   "chrf": 45.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"No, France is a good place too,\" he explained; \"but it is not one in some way. I'm sure it's a little rough, but it's not Scotland. I feel good when I am there, but I long for Scottish idiots and the smell of Scottish peat. \""
+  },
+  "12": {
+   "sim": 0.491,
+   "chrf": 27.4,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If you only have a complaint about it, that's no big deal,\" I said."
+  },
+  "13": {
+   "sim": 0.578,
+   "chrf": 27.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Anyway, I don't like complaining, I'm fresh out of that ghost hay war,\" he said."
+  },
+  "14": {
+   "sim": 0.867,
+   "chrf": 42.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Aren't you tired of untying your haystack?\" I asked.",
+   "old_ta": "\"அப்படியானால் நீங்கள் உங்கள் வைக்கோல் போருக்கு சோர்வடையவில்லையா?\" என்று நான் கேட்டேன்.",
+   "old_sim": 0.548,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.636,
+   "chrf": 38.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't believe Wherry's claim,\" he said. \"I am not a man who gets off so easily; but I love to float in the air and fly high above my head. I once wanted to hear Laverack sing, rather than the sound of a black Douglas (wasn't it?) mouse. Davey, the place was perfect for hiding, I agree. It was muddy from dawn to dusk. Some days (or nights, I don't know how to distinguish one from the other) seemed like a long winter to me."
+  },
+  "16": {
+   "sim": 0.533,
+   "chrf": 34.1,
+   "ratio": 1.64,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"How do you know when it's time to start your meeting?\" I asked.",
+   "old_ta": "\"உங்கள் சந்திப்பு எப்போது என்று உங்களுக்கு எப்படித் தெரியும்?\" என்று நான் கேட்டேன்.",
+   "old_sim": 0.478,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.583,
+   "chrf": 45.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The good man brought me meat, a drop of bread, and a candle-wage to eat it, about eleven o'clock,\" he said. \"So, once I swallow a little, it will be time to go to the forest. I lay there, very tired, Davey, \"he says, putting his hand on my shoulder,\" and I guessed that two hours - unless Charlie Stewart came and told me to do his duty - would be enough to go back to that terrible haystack. It was a difficult task, and thank God I got through it!"
+  },
+  "18": {
+   "sim": 0.735,
+   "chrf": 30.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What have you done?\" I asked."
+  },
+  "19": {
+   "sim": 0.616,
+   "chrf": 41.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"The confidence,\" he said, \"was playing the best I could. When I play on knucklephones, I have an extraordinarily good hand at knucklephones, but it's a bad thing to play with no one to compliment you. And I will sing. \""
+  },
+  "20": {
+   "sim": 0.824,
+   "chrf": 50.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What are they about?\" I ask."
+  },
+  "21": {
+   "sim": 0.85,
+   "chrf": 48.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Oh, about the deer and the heather,\" he says, \"and about the ancient chiefs, who have all been with it a long time, and what songs there are in general. I'll read thinking I have pipes. I played some fine fountains, and I thought I played them very well; I swore once that I could hear their key! But the great thing is, it's over."
+  },
+  "22": {
+   "sim": 0.598,
+   "chrf": 36.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "After that he took me back to my adventures, which he repeatedly asked very specifically and with extraordinary authorization, occasionally scolding me for being \"a strange ship's steward.\""
+  },
+  "23": {
+   "sim": 0.675,
+   "chrf": 38.5,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"So you were afraid of Sim Fraser?\" he once asked."
+  },
+  "24": {
+   "sim": 0.597,
+   "chrf": 13.6,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"I really was!\" I shouted."
+  },
+  "25": {
+   "sim": 0.476,
+   "chrf": 48.3,
+   "ratio": 1.32,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I would have been, Davey,\" he said. \"He is a terrible man indeed.\" But it is only right to give the commander his due; and I can tell you that he is very respected on the battlefield.",
+   "old_ta": "\"அப்படியானால் நானும் இருந்திருப்பேன் டேவி,\" என்று அவர் கூறினார். \"நிச்சயமாக அவர் ஒரு பயங்கரமான மனிதர். ஆனால் அந்தப் பிசாசுக்குரியதைச் செய்வது சரியானது; போர்க்களத்தில் அவர் மிகவும் மரியாதைக்குரியவர் என்று நான் உங்களுக்குச் சொல்ல முடியும்.\"",
+   "old_sim": 0.413,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "26": {
+   "sim": 0.959,
+   "chrf": 49.2,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Is he that brave?\" I asked."
+  },
+  "27": {
+   "sim": 0.898,
+   "chrf": 65.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Hero!\" he said. He is as brave as my steel sword."
+  },
+  "28": {
+   "sim": 0.574,
+   "chrf": 27.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "My story of the fight made him furious."
+  },
+  "29": {
+   "sim": 0.517,
+   "chrf": 39.3,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Think about that!\" he shouted. \"I showed you that trick in Corrinaghi too. Three times - three times the weapons were snatched! What you've learned is a drag on my reputation! Here, stand up, get out with your iron; don't walk a step from here until you've done your job and made me proud too. \""
+  },
+  "30": {
+   "sim": 0.66,
+   "chrf": 38.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Alan,\" I said, \"this is the height of summer. There is no time for sword fighting."
+  },
+  "31": {
+   "sim": 0.834,
+   "chrf": 55.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I can't say no to that,\" he admitted. \"But three times, my friend! You're standing there like a haystack, running to get your own sword, like a puppy running with a towel! David, this Duncansby man must be something extraordinary! He may be extraordinarily talented. If I had time, I would come straight back and try to hit him. The man must be a patron."
+  },
+  "32": {
+   "sim": 0.636,
+   "chrf": 20.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Oh, you fool,\" I said, \"you forgot that I did this.\""
+  },
+  "33": {
+   "sim": 0.764,
+   "chrf": 42.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No,\" he said, \"only three times!\""
+  },
+  "34": {
+   "sim": 0.789,
+   "chrf": 43.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"When you think I'm incompetent,\" I cried."
+  },
+  "35": {
+   "sim": 0.555,
+   "chrf": 37.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well, I've never heard of such a thing,\" he said."
+  },
+  "36": {
+   "sim": 0.794,
+   "chrf": 37.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I promise you one thing, Alan,\" I said. \"Next time we meet, I will learn better. You don't have to carry the shame of a friend you can't hit. \""
+  },
+  "37": {
+   "sim": 0.688,
+   "chrf": 25.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Well, next time!\" he says. \"I want to know when it is.\""
+  },
+  "38": {
+   "sim": 0.793,
+   "chrf": 51.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Well, Alan, I had some thoughts about that too,\" I said; \"that's my plan. It is my opinion that one should be called a lawyer."
+  },
+  "39": {
+   "sim": 0.563,
+   "chrf": 26.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"That's a tired industry, Davey,\" says Allen, \"that's a bad industry. You'd rather have a king's coat. '"
+  },
+  "40": {
+   "sim": 0.701,
+   "chrf": 34.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"That will surely be the way we meet,\" I shouted. \"But since you are in the line of King Levi and I am in the line of King Geordi, we will have a beautiful meeting.\""
+  },
+  "41": {
+   "sim": 0.851,
+   "chrf": 51.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"It makes some sense,\" he admitted."
+  },
+  "42": {
+   "sim": 0.835,
+   "chrf": 47.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then,\" I continued, \"it would be a more suitable profession for a gentleman who has been thrice disarmed. But here's the thing: One of the best colleges for that kind of learning - and my cousin Pilrick did his studies at - is Leyden College in Holland. Now, what do you say, Alan? Can't the Royal Ecossais trainee take leave, cross the corridor, and call the lad? \""
+  },
+  "43": {
+   "sim": 0.869,
+   "chrf": 59.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Well, I think he can do it!\" he shouted. \"Look, I have a good relationship with my colonel, Count Drummond-Melfort; and, more importantly, I have a cousin of my lieutenant-colonel in the Scots-Dutch army. Nothing could be better than that I should have leave to see Lieutenant-Colonel Stewart of Halkett. And Lord Melford, who writes books like Caesar, would be very happy if he could take advantage of my observations."
+  },
+  "44": {
+   "sim": 0.866,
+   "chrf": 54.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Is Lord Melford then a writer?\" I asked, for I thought more of the noblemen who write books, than I did of the soldiers, as Alan did."
+  },
+  "45": {
+   "sim": 0.722,
+   "chrf": 53.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That's Dave,\" he said. \"One might think that a colonel would have something else to look after. But what can I say to make songs?"
+  },
+  "46": {
+   "sim": 0.959,
+   "chrf": 66.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Well, then,\" said I, \"all that remains is that you should give me an address to write to in France; and I will send you my address as soon as I am in Leyden.\""
+  },
+  "47": {
+   "sim": 0.684,
+   "chrf": 45.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It is best to entrust me to the charge of my master,\" he said, \"Charles Stewart, of Ardzail, Esquire, in the town of Melunce, Isle of France. It may take a long time or a short time, but it will eventually get to me."
+  },
+  "48": {
+   "sim": 0.873,
+   "chrf": 43.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Musselsburg had a haddock for breakfast. I was very amused when I heard Alan speak. His coat and boots were very unusual on this hot morning. Perhaps there was an explanation, but it is possible that Alan took it up as a business, or as a hobby. He made the good wife of the house speak some words of praise about the boiling of our haddock fish; and throughout our stay, he kept talking to her about the cold in his stomach. He described the symptoms and what he was suffering from. And he listened intently to everything the old grandmothers told him about what could cure the cold."
+  },
+  "49": {
+   "sim": 0.829,
+   "chrf": 54.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "We left Musselburgh before the first nine Pennycoaches left Edinburgh, and (as Allen put it) it was a collision we could have avoided. The wind was still high, but very gentle, and the sun was bright, and Alan began to suffer accordingly. From Prestonpans he took me alone to the Gladsmuir Grounds, where he occupied himself with more than was necessary to describe the conditions of the battle. From there, at his old pace, we drove to Kakansi. Mrs. Although the herring was building buses at Cadell's house, it seemed a desert-like back-country half-filled with ruined houses; but the bar was clean, and Alan, now in heat, drank a bottle of wine, and went on to new fortunes with an old story of a cold stomach, and now the signs were all different."
+  },
+  "50": {
+   "sim": 0.855,
+   "chrf": 46.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I sat and watched; it seemed to my mind that I had never heard him say three important words to any woman, but he was always teasing, mocking, and personally mocking them, and displayed remarkable energy and passion for the subject. When the good wife (by chance) was called, I mentioned this to her."
+  },
+  "51": {
+   "sim": 0.671,
+   "chrf": 42.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What do you want?\" he asks. \"A man should always treat women well; he should tell them some story to make the lambs rejoice over their sin.\" David, you have to learn to look at this; you have to get the basics of this, it's like a business. Now, if this had been a young girl, or somehow prettier, she wouldn't have heard of my belly, David. But they are too old to look for the Joes, and so they remain doctors. Why? What do I know? I think they will be just as God created them. But a man, I suppose, would be a clown who wouldn't care. \""
+  },
+  "52": {
+   "sim": 0.627,
+   "chrf": 40.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Here, the man who had been lucky enough to return walked away from me as if he were in a hurry to resume what he had been talking about earlier. The woman began to relate the story of the death of one of her own brothers at Aberlady's, who had died of illness, from Alan's stomach some time before. Sometimes it was boring, sometimes boring and worse, because he spoke so softly. As a result, I was deep in thought, staring out of the window at the road, barely noticing what I saw. If anyone had seen it, I would have left."
+  },
+  "53": {
+   "sim": 0.573,
+   "chrf": 41.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"We give him a hot bath,\" said the good wife, \"and a hot bandage on his feet, and water of hyssop and pennyroyal for him, and a well-cleaned sulfur ointment for the horse."
+  },
+  "54": {
+   "sim": 0.776,
+   "chrf": 37.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Sir,\" I interrupted very quietly, \"a friend of mine has died at home.\""
+  },
+  "55": {
+   "sim": 0.635,
+   "chrf": 32.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It doesn't matter,\" Alan replies, as if it were a small matter. Then he said, \"You were saying, Mother?\"; and the tired wife continued.",
+   "old_ta": "\"அது ஒரு பொருட்டே இல்லை\" என்று ஆலன் பதிலளித்தார். \"நீங்கள் சொல்லிக் கொண்டிருந்தது என்ன?\" என்று அவர் கேட்டார்; சோர்வடைந்த மனைவி தொடர்ந்து பேசினாள்.",
+   "old_sim": 0.483,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "56": {
+   "sim": 0.851,
+   "chrf": 42.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "However, he now offered her half a crown and she was to leave after the change."
+  },
+  "57": {
+   "sim": 0.952,
+   "chrf": 62.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Is he the one with the red head?\" asked Alan."
+  },
+  "58": {
+   "sim": 0.83,
+   "chrf": 42.9,
+   "ratio": 2.29,
+   "why": [],
+   "back": "\"You have it,\" I said."
+  },
+  "59": {
+   "sim": 0.739,
+   "chrf": 43.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What did I tell you in the forest?\" he cried. \"It's strange that he's still here! Did he come in his way?"
+  },
+  "60": {
+   "sim": 0.577,
+   "chrf": 12.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I saw the way he went,\" I said."
+  },
+  "61": {
+   "sim": 0.715,
+   "chrf": 40.5,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"Did he join the mob?\" he asked."
+  },
+  "62": {
+   "sim": 0.856,
+   "chrf": 40.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Go straight,\" I said, \"not looking to the right or to the left.\""
+  },
+  "63": {
+   "sim": 0.499,
+   "chrf": 31.4,
+   "ratio": 1.34,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"That's even more bizarre,\" Allen said. \"I've got it in my head that we should keep doing something, Davey. But where? - Hey! It's like old times, \"he exclaims."
+  },
+  "64": {
+   "sim": 0.913,
+   "chrf": 51.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"However, the fact that we now have money in our pockets is a big difference,\" I said."
+  },
+  "65": {
+   "sim": 0.849,
+   "chrf": 48.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Another big difference is that Mr. Balfour, \"he says,\" now we are being chased by the dog. They're tracking; they're totally screeching, David. It's a bad business, don't worry about it. \"He was thinking deeply, with a look that I knew well."
+  },
+  "66": {
+   "sim": 0.638,
+   "chrf": 37.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I mean, Lucky,\" he asked the good wife, \"do you have a back road outside this coin shop?\""
+  },
+  "67": {
+   "sim": 0.774,
+   "chrf": 63.1,
+   "ratio": 1.7,
+   "why": [],
+   "back": "She told him where it was and where it had gone."
+  },
+  "68": {
+   "sim": 0.838,
+   "chrf": 47.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, sir,\" he says to me, \"I think this will be the shortest route for us. Behold, I bid you farewell, my dear lady; I shall not forget the cinnamon water that was given to you. \""
+  },
+  "69": {
+   "sim": 0.736,
+   "chrf": 36.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "We walked out through the woman's lettuce garden and through a junction between fields. Alan looked at each side. He sat down, realizing that we were in a small rural ditch, out of sight of people."
+  },
+  "70": {
+   "sim": 0.619,
+   "chrf": 37.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Now for a suggestion on war, Davey,\" he said. \"But above all, a little lesson for you. If I were you, what would your old wife think of us? We just walked out the back door. What does she think now? A nice, jovial, friendly, a little rude man, suffering from stomach ache, sin! He was very concerned about his good brother. David, man, try to be smart!"
+  },
+  "71": {
+   "sim": 0.961,
+   "chrf": 56.2,
+   "ratio": 2.12,
+   "why": [],
+   "back": "\"I'll try, Alan,\" I said."
+  },
+  "72": {
+   "sim": 0.832,
+   "chrf": 39.4,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Now about him, the red-headed one,\" he says; \"did he run fast or slow?\""
+  },
+  "73": {
+   "sim": 0.662,
+   "chrf": 50.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Between and between,\" I said."
+  },
+  "74": {
+   "sim": 0.801,
+   "chrf": 48.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Isn't there any urgency about the man?\" he asked."
+  },
+  "75": {
+   "sim": 0.769,
+   "chrf": 30.0,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"There's no sign of that,\" I said."
+  },
+  "76": {
+   "sim": 0.505,
+   "chrf": 43.3,
+   "ratio": 1.49,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Mmm!\" said Alan, \"That's strange. Didn't see anything about them on Vince this morning; he's just passed us and doesn't seem to be looking, but he's right here on our road! Davey, Davey, I have a doubt. I think they're not looking for you, I think they're looking for me; I think they know exactly where they're going. \""
+  },
+  "77": {
+   "sim": 0.615,
+   "chrf": 40.9,
+   "ratio": 2.3,
+   "why": [],
+   "back": "\"Do they know?\" I asked."
+  },
+  "78": {
+   "sim": 0.714,
+   "chrf": 41.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I think Andy Scougal sold me - he or his friend may have handled part of the affair - or Charlie's clerk may have called, and that would be a pity, says Allen; \"and if you ask me about my innermost personal belief, I think Gillen's heads will be smashed in the sand.\""
+  },
+  "79": {
+   "sim": 0.747,
+   "chrf": 35.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Alan,\" I shouted, \"if you were there, there would be a lot of people. That would be a small service to break heads."
+  },
+  "80": {
+   "sim": 0.734,
+   "chrf": 48.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "That would be a satisfaction anyway, says Allen. \"But hold on a little, hold on a little; I have been thinking - I hope I have one more chance, thanks to this beautiful west wind. This is how it is, Davey. I had not made a deal with this man, Skaggle, until dusk. But, \"he says,\" if I get some wind from the west, I hope to be there long enough, \"he says,\" and you will lie down behind the island of Fitra. Now if your nobles know the place, they will know the time. Do you see me coming, Davey? Thanks to Johnny Cobb and the other red-coated gomorals, I know this country like the palm of my hand; and if you're up for another little run with Alan Breck, we can return to the shore, and through Drelton, back to the coast. If the ship is there, we will try to board it. If she's not there, I'll have to return to my tired hay war. But I think your nobles will keep on whistling their thumbs no matter what. \""
+  },
+  "81": {
+   "sim": 0.832,
+   "chrf": 44.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I believe there is some chance of this,\" I said. \"Alan, you keep doing this!\""
+  }
+ }
+}
