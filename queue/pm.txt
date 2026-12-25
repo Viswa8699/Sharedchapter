@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0540.html | slug=washingtonil-thirumanam | title=வாஷிங்டனில் திருமணம் | author=சாவி | genre=புதினம் | keep=^முன்னுரை;^ஷி$;^ங்$;^ட$;^னி$;^ல்$;^தி$;^ரு$;^ம$;^ண$;^ம்$ | hidden=1
 pmuni0606.html | slug=vedha-viththu | title=வேத வித்து | author=சாவி | genre=புதினம் | skip=^நன்றி | hidden=1
 pmuni0643.html | slug=visiri-vaazhai | title=விசிறி வாழை | author=சாவி | genre=புதினம் | keep=^விசிறி;^குருத்து | hidden=1
 pmuni0872.html | slug=vathsalaiyin-vaazhkkai | title=வத்ஸலையின் வாழ்க்கை | author=சாவி | genre=சிறுகதைகள் | hidden=1
