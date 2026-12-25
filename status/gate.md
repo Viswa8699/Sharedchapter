@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **லார்ட் டோனியின் மனைவி** (lord-tonys-wife) published: 1825 paragraphs, 32 still suspect
+- ✅ **31 நியூ இன் மர்மம்** (the-mystery-of-31-new-inn) published: 1666 paragraphs, 16 still suspect
+
+## 2026-12-25
 - ✅ **எல் டொராடோ** (el-dorado) published: 2859 paragraphs, 29 still suspect
 - ✅ **இருவர் சண்டை** (the-duel) published: 979 paragraphs, 8 still suspect
 

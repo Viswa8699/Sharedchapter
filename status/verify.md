@@ -99,6 +99,7 @@
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
 | [பின்னோக்கிய பார்வை](verify/looking-backward.md) | 868 | 13 | 10 | 4 | 0.83 |
 | [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 3 | 0.81 |
+| [லார்ட் டோனியின் மனைவி](verify/lord-tonys-wife.md) | 1825 | 45 | 17 | 32 | 0.81 |
 | [மேடம் பொவாரி](verify/madame-bovary.md) | 2747 | 56 | 34 | 26 | 0.82 |
 | [மைவாவின் பழி](verify/maiwas-revenge.md) | 401 | 12 | 9 | 4 | 0.79 |
 | [அமைதியின் மாட்சிமை; தனிப்பட்ட பிரச்சினைகளும் சாத்தியங்களும்](verify/majesty-of-calmness.md) | 102 | 0 | 0 | 0 | 0.84 |
@@ -222,6 +223,7 @@
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
+| [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
@@ -284,4 +286,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 396751 | 10649 | 5173 | 4917 | |
+| **மொத்தம்** | 400242 | 10726 | 5209 | 4965 | |

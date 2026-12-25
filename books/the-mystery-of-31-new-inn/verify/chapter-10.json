@@ -1,0 +1,936 @@
+{
+ "chapter": 10,
+ "paras": 131,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.19,
+ "mean_sim": 0.823,
+ "paras_detail": {
+  "1": {
+   "sim": 0.822,
+   "chrf": 51.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "At nine o'clock the next morning, we were riding around Albert Beach in a horse-drawn carriage, with a horse's bell. Thorndike seemed enthusiastic, but the sheer experience of the noontime tap prevented fluent conversation. As a precaution, he had my notebook in his pocket before he left, and once or twice picked it up and looked at its pages; but he made no mention of the object of our search, and the few notes he made would seem to indicate that his thoughts were on other things."
+  },
+  "2": {
+   "sim": 0.725,
+   "chrf": 46.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "On reaching Waxall station, we got off and immediately went to the bridge connecting Upper Kennington Lane with Harleyford Road."
+  },
+  "3": {
+   "sim": 0.806,
+   "chrf": 59.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Here, this is our starting point,\" said Thorndike. \"The house is about three hundred yards from this place - four hundred and twenty feet. We have to go to the place where we will make a new road in about two hundred feet. Now, are you ready? If we keep the same pace, we can keep every step right."
+  },
+  "4": {
+   "sim": 0.856,
+   "chrf": 54.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "We both started off together at a good pace, coming out with military discipline, taking each step and counting aloud. As we took the ninety-fourth step, I noticed Thorndike nodding toward the road a little farther away. As we approached I looked at it carefully and if I looked at the order and the pale colour of the surface, it was easily visible that it had recently been re-plated with metal."
+  },
+  "5": {
+   "sim": 0.797,
+   "chrf": 59.8,
+   "ratio": 0.88,
+   "why": [],
+   "back": "We stood at four hundred and twenty paces, and Thorndike returned to me triumphantly with a smile."
+  },
+  "6": {
+   "sim": 0.686,
+   "chrf": 48.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"That's not a bad rating, Jervis,\" he said. \"If I'm not mistaken, it will be your house. No other street or private road is visible."
+  },
+  "7": {
+   "sim": 0.836,
+   "chrf": 46.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He made a short turn a few dozen yards away, which appeared to be the entrance to a mews or courtyard, and was covered by two large wooden gates."
+  },
+  "8": {
+   "sim": 0.582,
+   "chrf": 27.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Yes,\" I replied, \"this is the place, no doubt; but, by God!\" Do you know?"
+  },
+  "9": {
+   "sim": 0.539,
+   "chrf": 43.8,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "I pointed to a bill that was attached to the door, and from that distance I could see that it said \"Rent.\"",
+   "old_ta": "கேட்ல ஒட்டின ஒரு பில்லை சுட்டிக்காட்டினேன், அதுல “வாடகைக்கு”னு எழுதின மாதிரி இந்த தூரத்துல இருந்து எனக்கு தெரிஞ்சது.",
+   "old_sim": 0.429,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.913,
+   "chrf": 68.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Here is a new and startling, and totally unexpected development,\" said Thorndike, as we stared at the bill; it stated that \"these premises, including the shed and workshops,\" \"are to be let or otherwise,\" \"and referred inquiries to Messrs. Ribody Brothers, house-agents and assessors, Upper Kennington Lane. \"The question is, should we make some inquiry to the agent, or get the keys and see the inside of the house? I would like to do both, especially the latter first, if Messrs. Ribody Brothers would entrust us with the keys. \""
+  },
+  "11": {
+   "sim": 0.879,
+   "chrf": 69.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "We proceeded on the route to the address given. On entering the office, Thorndike made his request - which was a bit of a surprise to the clerk; for Thorndike was not the kind of person normally associated with horse stables and workshops. However, there was no difficulty, but as the clerk was sorting out the keys that were hanging from a hook, he said:"
+  },
+  "12": {
+   "sim": 0.858,
+   "chrf": 44.6,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"I think this place is very dirty. The house is not yet clean; it is as it was when the brokers took away the furniture. \""
+  },
+  "13": {
+   "sim": 0.919,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Has the last tenant been sold?\" asked Thorndyke."
+  },
+  "14": {
+   "sim": 0.786,
+   "chrf": 61.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "'Oh damn! He had to leave unexpectedly to pursue some business ventures in Germany."
+  },
+  "15": {
+   "sim": 0.951,
+   "chrf": 60.1,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"I hope he paid the rent,\" said Thorndike."
+  },
+  "16": {
+   "sim": 0.92,
+   "chrf": 55.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, yes. You can believe that. But Mr. I should say that Weiss - that's his name - is a bit of a comfortable man. He seemed to have a lot of money, but he always paid in notes. I don't think he had a bank account in this country. It hasn't been more than six or seven months since he's been here, and I think he didn't know a lot of people in England, because when he first arrived he paid us in cash instead of notes. \""
+  },
+  "17": {
+   "sim": 0.904,
+   "chrf": 55.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I think you said his name was Weiss. It is H. Isn't it possible to be Weiss?"
+  },
+  "18": {
+   "sim": 0.758,
+   "chrf": 58.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I believe that. But I'll be able to tell you soon. \"He opened a cupboard and looked through what looked like a book of receipt forms. \"Yes, yes. Do you know him, sir?"
+  },
+  "19": {
+   "sim": 0.944,
+   "chrf": 57.3,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I was introduced to Mr. H. a few years ago. Weiss knows that. He was from Bremen, I remember."
+  },
+  "20": {
+   "sim": 0.972,
+   "chrf": 72.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"This is Mr. Weiss has gone back to Hamburg, \"the clerk said."
+  },
+  "21": {
+   "sim": 0.847,
+   "chrf": 38.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Ah,\" said Thorndike, \"then it cannot be the same person. My friend was a handsome man, he had a beard, a red nose, and he wore glasses."
+  },
+  "22": {
+   "sim": 0.906,
+   "chrf": 56.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"He is that person. You described him exactly, \"said the clerk, who seemed easily satisfied with the subject of the description."
+  },
+  "23": {
+   "sim": 0.897,
+   "chrf": 65.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh!\" said Thorndike; \"what a small world it is. Do you have any reference to his address in Hamburg?"
+  },
+  "24": {
+   "sim": 0.922,
+   "chrf": 47.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"No,\" the clerk replied. \"We have not handed over the house yet, but we have collected the rent. Mr. Weiss's housekeeper still has the key to the door. He did not leave for Hamburg for another week. So he has the key to call every day and see if any letters have arrived."
+  },
+  "25": {
+   "sim": 0.931,
+   "chrf": 73.1,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Of course,\" said Thorndike. I wonder if he still has the same housekeeper."
+  },
+  "26": {
+   "sim": 0.653,
+   "chrf": 39.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"This woman is from Germany,\" replied the clerk, \"and her name is very bad. It's like Shalibang. \""
+  },
+  "27": {
+   "sim": 0.658,
+   "chrf": 29.9,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Shallu. That's the woman. Beautiful woman, with no hair on her brow, and a kind of curve in her left eye."
+  },
+  "28": {
+   "sim": 0.813,
+   "chrf": 55.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"That is very strange, sir,\" said the clerk. \"The name is the same, and she's a nice, nice girl with remarkably thin eyebrows, you remember, after what you said. But it can't be just one person. I have seen her only a few times, and that too not for a minute or so; but I am sure she has no eye defect. So, see sir, she cannot be the same person. You can dye your hair or wear a wig or paint your face; but an eyesight deficiency is an eyesight deficiency. The eye cannot be faked."
+  },
+  "29": {
+   "sim": 0.619,
+   "chrf": 26.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He smiled softly. \"I think not; maybe, someone can find a corrective mirror eye. Is this the key?"
+  },
+  "30": {
+   "sim": 0.829,
+   "chrf": 58.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, sir. The key, which is larger, belongs to the wicket at the front gate. Another is the key that opens the side door latch. The key to the front door is with Shalibang Amma. \""
+  },
+  "31": {
+   "sim": 0.86,
+   "chrf": 44.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Thank you,\" said Thorndike. He took the wooden labeled keys and we turned to the mysterious house, discussing what the clerk had said."
+  },
+  "32": {
+   "sim": 0.801,
+   "chrf": 37.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "A young man who could get along with others very easily, noted Thorndike. \"He seemed quite happy to adapt the stereotypical atmosphere of office work with a bit of dialogue. I was very happy to please him."
+  },
+  "33": {
+   "sim": 0.689,
+   "chrf": 23.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"He doesn't have much to say, though,\" I said."
+  },
+  "34": {
+   "sim": 0.928,
+   "chrf": 65.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Thorndike looked at me in surprise. \"I don't know what you want, Jervis, if you don't expect ordinary strangers to present you with ready-made evidence, fully classified, with all the assumptions and implications. He seemed to me to be a very instructive young man."
+  },
+  "35": {
+   "sim": 0.996,
+   "chrf": 84.4,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"What did you learn from him?\" I asked."
+  },
+  "36": {
+   "sim": 0.789,
+   "chrf": 58.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Oh, come on Jervis,\" he protested; \"is that a fair question under our present arrangement?\" However, I will mention a few things. About six or seven months ago, Mr. H. Weiss is known to have descended from Cloud to Kennington Lane, and now he has ascended from Kennington Lane to Clouds. And that's useful information. Mrs. We also learn that Shaliba is in England; if that doesn't mean an interesting aftermath, it could be of little significance. \""
+  },
+  "37": {
+   "sim": 0.849,
+   "chrf": 69.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "38": {
+   "sim": 0.854,
+   "chrf": 60.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I should leave you to ponder the facts in your leisure time; but you will have noticed the obvious reason why they have been left behind. They are repairing a major chink in their armour. One of them was discreet enough to give this address to a reporter - perhaps a foreign correspondent. Now, because they don't want to leave any trace, they can't give their new address to the post office and send their letters, and on the other hand, a letter left in the box might make a connection that helps them find them. Also, it can be a kind of letter that they don't want to fall into the wrong hands. They would not have given this address except in some strange circumstances."
+  },
+  "39": {
+   "sim": 0.917,
+   "chrf": 31.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"No, if they take this house for crime, I don't think so.\""
+  },
+  "40": {
+   "sim": 0.846,
+   "chrf": 66.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Right. And there is another fact that you may have gathered from the comments of our young friend."
+  },
+  "41": {
+   "sim": 0.849,
+   "chrf": 69.7,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "42": {
+   "sim": 0.673,
+   "chrf": 58.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"A controllable blink is a very valuable asset for a person who wants to avoid being identified.\""
+  },
+  "43": {
+   "sim": 0.627,
+   "chrf": 51.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes, I did see it. The man seemed to think it was absolutely certain."
+  },
+  "44": {
+   "sim": 0.671,
+   "chrf": 42.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Most people would think so; especially with that kind of eye dissection. We can all narrow our eyes in the direction of our nose, but normal humans can't turn their eyes to each other. I think that whether or not one has a different eye defect will be accepted as a complete denial of identity. But here we are. \""
+  },
+  "45": {
+   "sim": 0.947,
+   "chrf": 69.1,
+   "ratio": 0.86,
+   "why": [],
+   "back": "He inserted the key into the wicket of the great gate, and when we entered the closed way, he locked it from the inside."
+  },
+  "46": {
+   "sim": 0.962,
+   "chrf": 50.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Why did you lock us up?\" I asked, because the wicket had a latch."
+  },
+  "47": {
+   "sim": 0.93,
+   "chrf": 57.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Because,\" he replied, \"now if there is anyone on the premises, we know who it is. Only someone other than ourselves has the key."
+  },
+  "48": {
+   "sim": 0.705,
+   "chrf": 34.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "His answer surprised me a little. I just looked at him."
+  },
+  "49": {
+   "sim": 0.86,
+   "chrf": 56.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"It's a strange situation, Thorndike. I haven't thought about that. She may actually come home while we're here; in fact, she may be indoors at this time. \""
+  },
+  "50": {
+   "sim": 0.854,
+   "chrf": 37.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I don't think so,\" he said. \"Mr. We don't want Weiss to be too cautious, because I think he's a very good person who is very aware of any situation. If she comes, we better not be seen. I think we should take a look around the house first. And that's what's important to us. If the woman comes while we're here, she can look around the house and take care of us. So let's leave the horse stable last. '"
+  },
+  "51": {
+   "sim": 0.75,
+   "chrf": 40.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When I was here earlier, Smt. We walked to the side door entrance where Shalibam had allowed me to. I closed the door with the latch, and as I entered, I quickly opened the door and rushed into the hall. I followed him. He went straight to the front door. There, he opened the locker and began to examine the letterbox very carefully. It's a little big box. A good quality lock was fitted. Also, a wire sieve was fitted to see what was inside."
+  },
+  "52": {
+   "sim": 0.905,
+   "chrf": 49.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"We're lucky, Jervis,\" said Thorndike. \"Our visit is at a very happy time. There is a letter in the box. \""
+  },
+  "53": {
+   "sim": 0.85,
+   "chrf": 29.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well,\" I said, \"we can't take it out; it wouldn't be fair to take it that way.\""
+  },
+  "54": {
+   "sim": 0.87,
+   "chrf": 63.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I do not know,\" he replied, \"whether I am prepared to give immediate assent to any of those proposals; but I do not wish to interfere with someone else's letter, even if that person is a murderer. Perhaps we can get the information we want from the outside of the envelope."
+  },
+  "55": {
+   "sim": 0.841,
+   "chrf": 53.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He took a small flashlight from his pocket. It was equipped with a bullseye. When the button was pressed, the lamp threw the light through the window. The letter was facing upwards at the bottom of the box, so the address could be easily read."
+  },
+  "56": {
+   "sim": 0.753,
+   "chrf": 52.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Hearn Dr. H. Weiss, \"read Thorndike aloud. \"If you look at the German seal, the postage stamp, Darmstadt. Do you notice that'Herne Doctor'is printed and the others are written? What do you think about that?"
+  },
+  "57": {
+   "sim": 0.842,
+   "chrf": 68.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't know. Do you think he is really a medical professional?"
+  },
+  "58": {
+   "sim": 0.912,
+   "chrf": 49.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Perhaps we would do well to conclude our investigation and then discuss the impact of the facts so that we are not disturbed. The sender's name may be on the envelope. If not, I'll open the lock and take the letter out. Do you have any detectives?"
+  },
+  "59": {
+   "sim": 0.915,
+   "chrf": 49.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Yes; I still carry my pocketcase because of the habit.\""
+  },
+  "60": {
+   "sim": 0.681,
+   "chrf": 54.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I took the little box out of my pocket, and took out of it a connected instrument made of thick silver wire, and screwed the two parts together, and gave the finished instrument to Thorndike; who passed the thin wire through the sieve, and returned the letter skillfully."
+  },
+  "61": {
+   "sim": 0.947,
+   "chrf": 66.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Ha!\" he said, as the light fell on the back of the envelope with deep satisfaction, \"we have been saved from the necessity of stealing - or borrowing - unauthorized money -'Johann Schnitzler, Darmstadt.'That is really what we want. If necessary, the German police can do the rest."
+  },
+  "62": {
+   "sim": 0.777,
+   "chrf": 49.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "He handed me back my lab, pocketed his lamp, unlocked the door, and walked back through the dark, stinking hallway."
+  },
+  "63": {
+   "sim": 0.99,
+   "chrf": 72.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Do you know the name of Johann Schnitzler?\" he asked."
+  },
+  "64": {
+   "sim": 0.83,
+   "chrf": 64.2,
+   "ratio": 0.93,
+   "why": [],
+   "back": "I replied that I did not recall ever having heard that name before."
+  },
+  "65": {
+   "sim": 0.731,
+   "chrf": 56.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I don't know either,\" he said; \"but I think we can make a wise guess as to what his profession will be.\" As you saw, the words'Herne Doctor'were printed on the envelope, and the rest of the address had to be handwritten. It is a common assumption that he is a person who usually sends letters to medical professionals, and the style of the envelope and the lettering is commercial - it is not engraved, it is printed - so we can assume that he is involved in some business. Now, what is a potential trade?"
+  },
+  "66": {
+   "sim": 0.885,
+   "chrf": 52.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"He may be a toolmaker or a pharmaceutical manufacturer; most likely the latter, since Germany has an extensive pharmaceutical and chemical industry, and Mr. Drugs seemed to have more use than Weiss's tools. '"
+  },
+  "67": {
+   "sim": 0.892,
+   "chrf": 52.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, you are right; but we shall look for him when we get home. Now let's take a look at the bedroom, if you remember which room it is."
+  },
+  "68": {
+   "sim": 0.96,
+   "chrf": 61.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"It was on the first floor,\" I said, \"and the door I entered was at the top of the stairs.\""
+  },
+  "69": {
+   "sim": 0.716,
+   "chrf": 44.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "We climbed two floors and when we reached the landing I stopped."
+  },
+  "70": {
+   "sim": 0.899,
+   "chrf": 40.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"This is the door,\" I said, and while turning the handle, Thorndike took my hand."
+  },
+  "71": {
+   "sim": 0.768,
+   "chrf": 38.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Just a minute, Jervis,\" he said. What do you think about this?"
+  },
+  "72": {
+   "sim": 0.85,
+   "chrf": 46.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He pointed to a spot at the bottom of the door. There were four screw holes of good size, if you look closely. They were neatly closed with putti and wrapped with knotting. Also, they were invisible, as they resembled the colour of woodwork."
+  },
+  "73": {
+   "sim": 0.651,
+   "chrf": 26.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Clearly,\" I replied, \"there was a screwdriver, but it seems a strange place to screw it.\""
+  },
+  "74": {
+   "sim": 0.888,
+   "chrf": 50.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Certainly not,\" replied Thorndike. \"If you look up, you'll see there's another one above the door, and with the lock in the middle, they must have been very useful. But one or two things might surprise you. First, you'll notice that the bolts have been recently fixed because the paint covering them is as dirty as the rest of the door. Secondly, seeing that they have been removed and that it could not be so inconvenient to remove them, the person who performed them may have assumed that their presence might appear significant, while deftly and carefully plugging screw holes might not be so obvious."
+  },
+  "75": {
+   "sim": 0.865,
+   "chrf": 72.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Then, they were on the outside of the door - which is an unusual position for bedroom locks - and they were a considerable size. They were long and thick."
+  },
+  "76": {
+   "sim": 0.953,
+   "chrf": 72.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I can see that they were long by the position of the screw holes; but how do you know what their thickness is?\""
+  },
+  "77": {
+   "sim": 0.846,
+   "chrf": 61.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Depending on the size of the holes in the door jamb, these holes have been very carefully filled with wooden plugs. But you can identify their diameter, which is the diameter of the bolts, which is not in the proportions that a normal bedroom door would have. I will show you a lamp. \""
+  },
+  "78": {
+   "sim": 0.878,
+   "chrf": 37.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He turned on his lamp in the dark corner, and I could see clearly the large holes where the bolts were fixed, and how neatly they were closed."
+  },
+  "79": {
+   "sim": 0.876,
+   "chrf": 50.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"There was a second door, I remember,\" I said. \"Let's see if it was protected in the same way.\""
+  },
+  "80": {
+   "sim": 0.763,
+   "chrf": 47.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "We walked through the empty room, and while trampling over the empty boards there were sad echoes, we rapidly opened the other door. Also, there were identical screw holes at the top and bottom, showing that this was also made securely and that these screws were as sturdy as any."
+  },
+  "81": {
+   "sim": 0.667,
+   "chrf": 37.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Thorndike left the door with a small brief."
+  },
+  "82": {
+   "sim": 0.667,
+   "chrf": 47.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"If we have any doubts about what is going on in this house, the traces of these large bonds will be enough to resolve them,\" he said."
+  },
+  "83": {
+   "sim": 0.953,
+   "chrf": 56.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"They were probably there before Weiss,\" I said. He arrived only seven months ago and there is no date on the screw holes."
+  },
+  "84": {
+   "sim": 0.756,
+   "chrf": 62.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"That is absolutely true. But, in the recent instance, when you combine the facts that they were eliminated, that very careful steps have been taken to destroy any traces of their existence, and that they would have been indispensable to the commission of the crime that is almost certainly committed here, it seems overly cautious to look for other explanations. \""
+  },
+  "85": {
+   "sim": 0.91,
+   "chrf": 53.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"But,\" I objected, \"if Graves were really imprisoned, wouldn't he be able to break the window and call for help?\""
+  },
+  "86": {
+   "sim": 0.717,
+   "chrf": 40.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"The window is facing the courtyard, as you can see; but I hope it will be safe.\""
+  },
+  "87": {
+   "sim": 0.934,
+   "chrf": 77.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He pulled the large, old-fashioned shutters out of their recesses and closed them."
+  },
+  "88": {
+   "sim": 0.871,
+   "chrf": 48.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Yes, here we are.\" He pointed to the four screw holes at the corners of the shutters, picked up his lamp again, and looked inside the shutters."
+  },
+  "89": {
+   "sim": 0.635,
+   "chrf": 53.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"The nature of the lockdown is very visible,\" he said. \"An iron rod passed right through the upper and lower parts, and was secured by a stable and lock. When the shutters are closed, you can see the mark made by the wire. When the bars were fixed and locked and the cages were installed, the cell was as safe as a cell in Newgate for a prisoner without instruments."
+  },
+  "90": {
+   "sim": 0.869,
+   "chrf": 47.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "We looked at each other without speaking for a while; Mr. H. I think that if Weiss had seen our faces, he would have wanted to go to a place that was even farther away than Hamburg."
+  },
+  "91": {
+   "sim": 0.825,
+   "chrf": 42.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It is a deadly thing, Jervis,\" said Thorndike, for a long time, in a calm, yet gentle voice with a bad omen. \"This is a despicable, merciless, blood-sucking crime. This is totally inexcusable to me and no excuse of any kind. Perhaps it has failed. Mr. Graves may even be alive now. My most important job will be to make sure he is alive or not. If he were not alive, I would take it as a sacred duty to lay my hand on the man who caused his death."
+  },
+  "92": {
+   "sim": 0.695,
+   "chrf": 71.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "I looked at the Tharandike with a certain awe. In the quiet unemotional tone of his voice, in his calm manner, in the stone-like calm of his face, there was something more impressive, more destined than the harshest threats or the most passionate denunciations. I felt that in those softly spoken words he had announced the doom of the villain who had escaped."
+  },
+  "93": {
+   "sim": 0.625,
+   "chrf": 65.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He turned away from the window and looked around the empty room. Having discovered the bonds, it seemed to have exhausted all the information it had to offer."
+  },
+  "94": {
+   "sim": 0.754,
+   "chrf": 41.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"A thousand sins,\" I said, \"before they take away the furniture, we cannot look around.\" \"Maybe there's a clue to the identity of the scoundrel.\""
+  },
+  "95": {
+   "sim": 0.729,
+   "chrf": 61.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes,\" replied Thorndike; \"there is not much information to gather here, I am afraid. I see that they have taken the small pieces of garbage that were on the floor and put them under the sieve. There seems to be nothing else, so let's go back and look at the other rooms."
+  },
+  "96": {
+   "sim": 0.812,
+   "chrf": 47.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He put the trash bag in his stick and spread it on the stove. It was so hopeless to see, because it was like a garbage can that could be thrown out of any cluttered room during a transfer. But Thorndike had it properly checked and carefully examined every item, including receipts from local merchants and empty paper bags, before putting them away. Another blade of his stick scattered large packages of crumpled papers and brought to light an object he had picked up in a fit of curiosity. It was a piece of a pair of glasses that appeared to have been trampled and crushed, as the side glass was twisted and bent, and the glass had broken into pieces."
+  },
+  "97": {
+   "sim": 0.798,
+   "chrf": 49.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"This should give us a clue,\" he said. \"It will most likely belong to Weiss or Graves, as it seems that Mrs. Shalibam does not wear glasses. Let's see if we can find the rest. '"
+  },
+  "98": {
+   "sim": 0.642,
+   "chrf": 50.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "We both carefully rubbed our sticks between the garbage, spread it on the stove and removed the pieces of paper that had become crumpled. As a result of our search, we found the second lens of the mirror. Its glass was badly cracked, though less than the other. I picked up two small sticks, and the tailor looked at the thorn with deep interest before putting them in the cupboard."
+  },
+  "99": {
+   "sim": 0.84,
+   "chrf": 54.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"We will consider them now,\" he said. \"Let's finish the glasses first. You see that the left mirror is in some way a concave cylindrical lens. We can figure it out from the remaining pieces and we can measure the curve when we bring them home, it will be easier if we collect a few more pieces and glue them together. The right eye is ordinary glass; it is very visible. So these will belong to your patient Jervis. You said you had a trembling iris in your right eye, I think?"
+  },
+  "100": {
+   "sim": 0.839,
+   "chrf": 27.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes,\" I replied. \"Of course, these are his glasses.\""
+  },
+  "101": {
+   "sim": 0.785,
+   "chrf": 56.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"They are strange laws,\" he continued. \"If they were made in this country, we can trace their originator. But we need to collect as many pieces of glass as we can."
+  },
+  "102": {
+   "sim": 0.875,
+   "chrf": 46.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Once again we searched through the debris and finally succeeded in recovering seven or eight small pieces of broken glass that Thorndike had kept on the mantelshelf near the small sticks."
+  },
+  "103": {
+   "sim": 0.805,
+   "chrf": 53.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"By chance, Thorndike,\" I said, taking the latter and examining them afresh, \"what are these? Can you do anything with these?"
+  },
+  "104": {
+   "sim": 0.938,
+   "chrf": 75.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He looked at them for a few moments and then replied:"
+  },
+  "105": {
+   "sim": 0.751,
+   "chrf": 56.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I don't think I can tell you what they are. Find out for yourself, and you'll find it very helpful to do so. They are very specific sensing objects according to the situation. But be careful of their specifics. Both are parts of a smooth, thick cord. There is a long, thin stick - about six inches long - and a thick strip about three inches long. A small red paper is pasted on the end of the long stick; it appears to be part of the label with a decorative border. The other end of the stick is broken. The central part of the short, thick stick is artificially enlarged so that it fits over the other as a lid or sheath. Carefully note those facts and try to think about what they mean; what the use would be of an item of this kind. Once you've made sure of that, you'll have learned something new about the subject. Now, let us continue our investigations. Here's a very important thing. \"He took a small, wide-mouthed bottle, held it up to my gaze, and continued:\" Notice the E sticking out inside and the name on the label :'Fox, Russell Street, Covent Garden.'\""
+  },
+  "106": {
+   "sim": 0.992,
+   "chrf": 66.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I don't know Mr. Fox.\""
+  },
+  "107": {
+   "sim": 0.876,
+   "chrf": 45.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"In that case, he is a dealer in'make-up'items, which I can tell you is for theatre or whatever. And, I leave you to ponder what role this bottle plays in our current investigation. Nothing seems to be interesting in this El Dorado except for the screw. This is about the same size as the screws that were attached to the doors. I don't think it's worth trying and opening any holes; we can't learn anything new. \""
+  },
+  "108": {
+   "sim": 0.785,
+   "chrf": 50.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He got up, shoved the discarded garbage back down the sieve, collected the items from the mantlepiece, carefully handed over the glass and glass pieces in the tin box that always seemed to be in his pocket, and wrapped the large items in his handkerchief."
+  },
+  "109": {
+   "sim": 0.844,
+   "chrf": 54.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"A poor collection,\" he commented, returning the box and handkerchief to his pocket, \"although not as bad as I feared. Perhaps, if we pay close attention to them, even these little things that go unnoticed can tell us something worth learning. Can we go to the next room?"
+  },
+  "110": {
+   "sim": 0.849,
+   "chrf": 48.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "We went to the landing and entered the front room. Based on experience, we headed straight for the fireplace. But in the pile of garbage there, there was nothing that Thorndike's keen eye could see with interest. We simply rummaged around the room, poring over empty shelves, scouring corners on the floor and margins, but found no trace of any object or remains of the dead. As I looked around, I stood by the window and looked out at the street, and Thorndike called out to me sharply:"
+  },
+  "111": {
+   "sim": 0.674,
+   "chrf": 56.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Jervis, get away from the window! Have you forgotten that Mrs. Shaliba may also be in the circuit at this time?"
+  },
+  "112": {
+   "sim": 0.71,
+   "chrf": 39.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "In fact I had completely forgotten about the matter and now it seems an impossibility. I replied to it."
+  },
+  "113": {
+   "sim": 0.911,
+   "chrf": 58.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I do not agree with your opinion,\" replied Thorndike. \"We heard that she was coming here looking for letters. Maybe she comes every day, or maybe even more often. There's a lot at stake, remember, and they may not feel as safe as they think. Weiss must have seen what you thought of the case and must have experienced some uncomfortable moments wondering what you were going to do. In fact, fear of you may have driven them away from that neighborhood, and we can assume that they are very eager to receive that letter and cut off the last link that bound them to this house."
+  },
+  "114": {
+   "sim": 0.713,
+   "chrf": 43.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I suppose it is,\" I admitted; \"if the lady sees me by the window when she passes this way and recognizes me, she will surely feel that something is wrong.\""
+  },
+  "115": {
+   "sim": 0.938,
+   "chrf": 56.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Rat!\" said Thorndike. \"She will smell a whole flock of foxes, and Mr. H. Weiss will be more cautious than he always has been. Let's go look at the other rooms; there's nothing here. '"
+  },
+  "116": {
+   "sim": 0.799,
+   "chrf": 58.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "We went to the next floor. Only one room had signs of recent use. The loft rooms were unused, and the kitchen and ground floor rooms offered nothing that seemed remarkable to Thorndike. We then went out through the side door and went through the covered passage in the back yard. The workshops were built with rusty locks that looked like they had not been disturbed for months. The horse stables were empty, temporarily cleaned, the horse carriage parking lot was empty, and there was no sign of recent use except for a half-budged spagbrush. We turned back through the covered passage, and when I was about to close the side door that Thorndike had left open, he stopped me."
+  },
+  "117": {
+   "sim": 0.93,
+   "chrf": 59.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Let us see the hall once more before we leave,\" he said; and, walking slowly ahead of me, he went over to the front door, where, taking his lamp, he threw a beam of light into the letterbox."
+  },
+  "118": {
+   "sim": 0.892,
+   "chrf": 64.7,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"Have you received any more letters?\" I asked."
+  },
+  "119": {
+   "sim": 0.742,
+   "chrf": 32.4,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"Is there anything else?\" he asked again. \"Look after yourself.\""
+  },
+  "120": {
+   "sim": 0.755,
+   "chrf": 42.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I leaned over and looked through the grille at the bright interior; then I let out a surprise."
+  },
+  "121": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.72,
+   "why": [],
+   "back": "The box was empty."
+  },
+  "122": {
+   "sim": 0.756,
+   "chrf": 32.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "Thorndike looked at me with a terrible smile. \"I think we got stuck unexpectedly, Jervis,\" he said."
+  },
+  "123": {
+   "sim": 0.727,
+   "chrf": 48.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"That's weird,\" I replied. \"I didn't hear any door opening or closing; did you?\""
+  },
+  "124": {
+   "sim": 0.917,
+   "chrf": 54.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"No; I have not heard any noise; so I doubt she would have heard. She would have heard our voices, and perhaps she would be watching closely now. I wonder if she saw you at the window. But whether she sees it or not, we have to be very careful. None of us should return directly to the temple, it is better for us to part after returning the keys, I will watch you out of sight and see if anyone follows you. What are you going to do?"
+  },
+  "125": {
+   "sim": 0.879,
+   "chrf": 55.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"If you don't like me, I can run to Kensington and have lunch at Hornby's. I said I'd call as soon as I had an hour or so."
+  },
+  "126": {
+   "sim": 0.848,
+   "chrf": 53.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Okay. Do the same; be careful if anyone follows you. I have to go to Guildford this afternoon. In this situation, I would not return home, but send a telegram to Bolton, board a train at Vauxhall, and change at a small station where I could observe the platform. Be as careful as you can. Remember to avoid being followed by anyone who knows you for who you are, and above all, do not pretend to be connected to the King's Bench Walk, No. V.A."
+  },
+  "127": {
+   "sim": 0.867,
+   "chrf": 60.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Thus anticipating our immediate movements, we both emerged together from the wicket, held it back, and walked quickly towards the agents of the house, where a qualified office-man obtained the keys without any notice. As we came out of the office, I stood motionless, and we both looked down the street."
+  },
+  "128": {
+   "sim": 0.841,
+   "chrf": 40.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"No one is being seen as suspicious at this time,\" said Thorndike, \"Which way do you think you're going?\""
+  },
+  "129": {
+   "sim": 0.752,
+   "chrf": 47.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I think,\" I replied, \"my best plan is to get out of the circuit as soon as possible, by taking a taxi or bus.\" If I go along Ravenston Street to Kennington Park Road, catch a bus that will take me to the Mansion House, where I can transfer to Kennington. I'll go ahead and see if any other bus or taxi is following me."
+  },
+  "130": {
+   "sim": 0.909,
+   "chrf": 60.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes,\" said Thorndike, \"it seems like a good plan. I will walk with you and make sure you get a fair chance."
+  },
+  "131": {
+   "sim": 0.806,
+   "chrf": 54.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "We walked briskly down the street and went along Ravenston Street to Kennington Park Road. A bus was steadily approaching from the south, and we stood on that corner waiting for it. Many people passed us in different directions, but no one paid much attention to us, although we did pay close attention to them, especially the women. The bus then slowly moved forward. I immediately climbed the staircase to the roof, where I sat and watched the scene from the back. No one else boarded the bus as it went off the road, and no taxi or other passenger vehicle was in sight. I continued to watch the guard at the Thorntag corner and noticed that no one was trying to overtake the bus. My colleague then turned to Vauxhall, waving to me, and making sure that no taxi or emergency passenger was in sight, I decided that our precautions were unnecessary and sat down in a slightly more comfortable position."
+  }
+ }
+}
