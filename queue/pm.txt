@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0840_01.html,pmuni0840_02.html | slug=moolak-kanal | title=மூலக் கனல் | author=நா. பார்த்தசாரதி | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | keep=^அத்தியாயம்;^முன்னுரை;^முடிவுரை | hidden=1
 pmuni0656_01.html,pmuni0656_02.html,pmuni0656_03.html,pmuni0658_01.html,pmuni0658_02.html | slug=mani-pallavam | title=மணிபல்லவம் | author=நா. பார்த்தசாரதி | genre=வரலாற்றுப் புதினம் | parts=முதல் பருவம்;இரண்டாம் பருவம்;மூன்றாம் பருவம்;நான்காம் பருவம்;ஐந்தாம் பருவம் | hidden=1
 pmuni0519.html | slug=verukku-neer | title=வேருக்கு நீர் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
 pmuni0547.html | slug=karippu-manigal | title=கரிப்பு மணிகள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
