@@ -63,6 +63,7 @@
 | [கடின காலங்கள்](verify/hard-times.md) | 2215 | 90 | 47 | 50 | 0.78 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
+| [பெண்கள் நாடு](verify/herland.md) | 1384 | 22 | 15 | 7 | 0.83 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
 | [இந்திய சுயராஜ்யம்](verify/hind-swaraj.md) | 361 | 11 | 3 | 8 | 0.84 |
 | [அவரது கடைசி வணக்கம்](verify/his-last-bow.md) | 1430 | 50 | 21 | 31 | 0.81 |
@@ -126,12 +127,13 @@
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சைலஸ் மார்னர்](verify/silas-marner.md) | 813 | 22 | 16 | 12 | 0.81 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
+| [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
 | [அடங்காத டார்சன்](verify/tarzan-the-untamed.md) | 1588 | 11 | 8 | 4 | 0.86 |
 | [டர்பர்வில் குடும்பத்து டெஸ்](verify/tess-of-the-durbervilles.md) | 3223 | 68 | 32 | 40 | 0.80 |
-| [ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்](verify/the-adventures-of-huckleberry-finn.md) | 2176 | 149 | 71 | 92 | 0.77 |
+| [ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்](verify/the-adventures-of-huckleberry-finn.md) | 2176 | 149 | 71 | 0 | 0.77 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
@@ -159,7 +161,9 @@
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 0 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
+| [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
+| [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
@@ -213,10 +217,11 @@
 | [துவியா, செவ்வாயின் இளவரசி](verify/thuvia-maid-of-mars.md) | 1294 | 69 | 37 | 37 | 0.74 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
+| [பன்னிரண்டு ஆண்டுகள் அடிமையாக](verify/twelve-years-a-slave.md) | 915 | 12 | 3 | 9 | 0.82 |
 | [அடிமைத்தனத்திலிருந்து விடுதலை](verify/up-from-slavery.md) | 604 | 10 | 4 | 6 | 0.87 |
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [செல்வத்திற்கான வழி](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 306859 | 7843 | 3856 | 4072 | |
+| **மொத்தம்** | 312309 | 7931 | 3901 | 4026 | |

@@ -1,0 +1,881 @@
+{
+ "chapter": 14,
+ "paras": 124,
+ "suspect_before": 1,
+ "fixed": 0,
+ "suspect_after": 1,
+ "median_ratio": 1.23,
+ "mean_sim": 0.848,
+ "paras_detail": {
+  "1": {
+   "sim": 0.857,
+   "chrf": 44.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The city of Vienna was once ruled by a noble. He is very gentle and humble. He will leave his subjects unattended even if they break the laws. In particular, he never enforced a law despite it being in place. The law was that if a man lived with a woman who was not his wife, he would be sentenced to death. Due to the unkindness of the lord, this law was completely ignored. The solemn institution of marriage was overlooked. Parents of young women in Vienna complained daily to the nobleman that their daughters were living apart from their protection and with single men."
+  },
+  "2": {
+   "sim": 0.754,
+   "chrf": 55.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The good lord was grieved at the increasing evil among his subjects; but he thought that his people, who had hitherto loved him, would think him a tyrant if he should change himself from the generosity he had hitherto shown to the severe strictness required to prevent this misconduct; and he resolved, therefore, to appoint another to exercise his power to the full, and to abstain for a time from his lordship. This way, he can enforce the law against these dishonorable lovers without making any mistake by his own drastic action."
+  },
+  "3": {
+   "sim": 0.738,
+   "chrf": 47.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Angelo, who had been acclaimed a saint in Vienna for his austere and strict life, was chosen by the nobleman as the person most worthy to take on this important responsibility; when the nobleman communicated his plan to his chief advisor Aeschylus, Aeschylus said:"
+  },
+  "4": {
+   "sim": 0.962,
+   "chrf": 54.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"If any man in Vienna is worthy of so great a favour and honour, it is Lord Angelo.\""
+  },
+  "5": {
+   "sim": 0.762,
+   "chrf": 39.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Now the lord had left Vienna, saying that he would travel to Poland. In his absence, he appointed Angelo as the lord's representative. But this departure of Prabhu was only a pretence. Because he dressed like a monk and looked like a saint, he returned to Vienna to secretly observe Angelo's activities."
+  },
+  "6": {
+   "sim": 0.87,
+   "chrf": 55.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "While Angelo was invested with his newfound dignity, a gentleman named Claudio seduced a young girl from her parents. For this crime, Claudio was arrested and imprisoned, according to the orders of the new lord. According to the old law, which had long been ignored, Angelo sentenced Claudio to death. Great effort was made for the pardon of young Claudio, and the good old lord Aeschylus interceded for them."
+  },
+  "7": {
+   "sim": 0.905,
+   "chrf": 48.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Alas!\" said he, \"this man whom I wished to save had an honourable father, for whom I beg pardon of this young man.\""
+  },
+  "8": {
+   "sim": 0.907,
+   "chrf": 45.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Angelo replied, \"It should not be their fear, until the law is made a toy to frighten the birds of prey, and the customs have made it harmless, and it has become their shelter.\" Sir, he must die. \""
+  },
+  "9": {
+   "sim": 0.925,
+   "chrf": 46.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Claudio's friend Lucio visited him in prison. Claudio then said to him, \"Lucio, please do me a favor. Go to my sister Isabel, who has offered to join the monastery of St. Clare today, and make her know the danger of my situation; beg her to be friendly with the strict delegate; ask her to go to Angelo. I have great confidence in her, for she can speak well and be good at persuading others; and there is a kind of dispassionate speech in the sorrow of youth that will appeal to men. \""
+  },
+  "10": {
+   "sim": 0.892,
+   "chrf": 42.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Claudio's sister Isabel, as she was called, entered the congregation as a nun that day, and after passing her training period as a nun, she was questioning a nun about the rules of the congregation when she heard Lucio's voice, who upon entering the house said, \"Peace be upon this place!\""
+  },
+  "11": {
+   "sim": 0.891,
+   "chrf": 38.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Who is speaking?\" asked Isabel."
+  },
+  "12": {
+   "sim": 0.943,
+   "chrf": 63.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It is a man's voice,\" the nun replied. \"Go to him, gentle Isabel, and learn his work; you may, I may not. After you have put on the veil, you must not speak to men, but only in the presence of the abbot; you must not show your face if you speak, or speak if you show your face. \""
+  },
+  "13": {
+   "sim": 0.637,
+   "chrf": 27.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You don't have any other offers?\" asked Isabel."
+  },
+  "14": {
+   "sim": 0.871,
+   "chrf": 45.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Are these not enough?\" asked the nun."
+  },
+  "15": {
+   "sim": 0.712,
+   "chrf": 34.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes, indeed,\" said Isabel. I do not wish to be excessive, but rather to have a strict control over the Fraternity, over the suffragans of St. Clare."
+  },
+  "16": {
+   "sim": 0.949,
+   "chrf": 62.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Again they heard Lucio's voice, and the nun said, \"He calls again.\" Please answer him. \""
+  },
+  "17": {
+   "sim": 0.943,
+   "chrf": 49.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Isabel then went to Lucio and, in response to his greeting, said, \"Peace and prosperity! Who is calling? \"he asked."
+  },
+  "18": {
+   "sim": 0.887,
+   "chrf": 47.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Lucio then saluted her and said, \"Congratulations Virgo, if you are a virgin, the roses on your cheeks proclaim that she is no less than you! Can you take me to Isabel, the new lady of this place, and also the beautiful sister of her sorrowful brother Claudio? \""
+  },
+  "19": {
+   "sim": 0.959,
+   "chrf": 62.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why her unhappy brother?\" asked Isabel, \"I am that Isabel, his sister.\""
+  },
+  "20": {
+   "sim": 0.908,
+   "chrf": 58.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Beautiful and gentle lady,\" he replied, \"your brother is receiving you warmly through me; he is in prison.\""
+  },
+  "21": {
+   "sim": 0.727,
+   "chrf": 31.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"What is the matter with me?\" asked Isabel."
+  },
+  "22": {
+   "sim": 0.968,
+   "chrf": 66.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Lucio then told her that Claudio had been imprisoned for seducing a young woman. \"Ah,\" she said, \"I am afraid it is my cousin Juliet.\""
+  },
+  "23": {
+   "sim": 0.968,
+   "chrf": 66.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Juliet and Isabel were not cousins, but they remembered their friendship in school days and called each other cousins; Isabel knew Juliet loved Claudio, and she feared that she had been led astray by her affection for him."
+  },
+  "24": {
+   "sim": 0.936,
+   "chrf": 45.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"She is,\" Lucio replied."
+  },
+  "25": {
+   "sim": 0.919,
+   "chrf": 61.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Why, then, should my brother not marry Juliet?\" asked Isabel."
+  },
+  "26": {
+   "sim": 0.928,
+   "chrf": 57.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Lucio replied that Claudio would happily marry Juliette, but that the nobleman had been condemned to death for his crime. \"If you have mercy by your beautiful prayer to soften Angelo,\" he said, \"it is my matter between you and your poor brother.\""
+  },
+  "27": {
+   "sim": 0.929,
+   "chrf": 48.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh!\" said Isabel, \"what ability have I to do him good? I suspect I don't have the strength to move Angelo. \""
+  },
+  "28": {
+   "sim": 0.773,
+   "chrf": 49.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Our doubts are treacherous,\" Lucio said, \"and we often lose sight of the good things we can win by being afraid to try them. Go to the Angel of the Lord! Men give like gods when virgin women sue and kneel and weep."
+  },
+  "29": {
+   "sim": 0.763,
+   "chrf": 45.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I'll see what I can do,\" Isabel said. \"I will, but I will go to Angelo after I have informed the abbot of the matter. Hand me over to my brother. I will send him my message of victory shortly."
+  },
+  "30": {
+   "sim": 0.821,
+   "chrf": 32.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Isabel rushed to the palace, knelt before Angelo, and said, \"I am a tragic lover of your majesty, if you will ask me.\""
+  },
+  "31": {
+   "sim": 0.81,
+   "chrf": 59.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Well, what is your dress?\" asked Angelo."
+  },
+  "32": {
+   "sim": 0.736,
+   "chrf": 45.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "He then filed his petition for his brother's life in the most emotional terms."
+  },
+  "33": {
+   "sim": 0.868,
+   "chrf": 61.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "But Angelo said, \"Virgin, there is no remedy for this; your brother has been condemned and must die.\""
+  },
+  "34": {
+   "sim": 0.93,
+   "chrf": 42.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Oh, a severe law!\" said Isabel. \"I had a brother then. God bless your highness! \"she said and left."
+  },
+  "35": {
+   "sim": 0.771,
+   "chrf": 43.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "But Lucio, who was with him, said, \"Don't end this; go back to him, beg him, kneel down before him, and hang on his cloak.\" You are very cold; if you need a needle, you cannot wish it away with a more docile tongue. \""
+  },
+  "36": {
+   "sim": 0.788,
+   "chrf": 43.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Isabel knelt down again and begged for mercy."
+  },
+  "37": {
+   "sim": 0.946,
+   "chrf": 50.8,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"He has been sentenced,\" Angelo said. \"It was too late.\""
+  },
+  "38": {
+   "sim": 0.897,
+   "chrf": 47.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Too late!\" said Isabel. \"Why not! I can call a word back again and again. Believe it, my lord, no ceremony that is due to the great ones, the crown of the king, the appointed sword, the pin of the staff of the commander, the robe of the judge, is as well suited to them as to mercy, with a good mercy."
+  },
+  "39": {
+   "sim": 0.694,
+   "chrf": 27.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"You go,\" Angelo said."
+  },
+  "40": {
+   "sim": 0.617,
+   "chrf": 53.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "But Isbell continued to plead; she said: \"If my brother were like you and you were like him, you would have failed like him, but he would not have been so strict as you. If I had your power, if you were Isbell, I would go to heaven. Should it be so? No, I'm telling you what it's like to be a judge and a prisoner."
+  },
+  "41": {
+   "sim": 0.892,
+   "chrf": 51.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Be happy, honest maid!\" said Angelo, \"it is according to the law, not I, but your brother that punishes. If he was my cousin, my brother, or my son, this is what would have happened to him. He must die tomorrow. '"
+  },
+  "42": {
+   "sim": 0.789,
+   "chrf": 54.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Tomorrow?\" asked Isabel. \"Oh, it's so sudden! Leave him, leave him. He was not prepared for death. Even for our kitchens, we cut the chicken in season; will we give less to heaven than we give to our health? Well, well, my lord, think that no one died for my brother's crime, though many did. So you should be the first to give this punishment and the first to suffer it. Go to your own heart, my lord; knock there, and ask what your heart knows to be equal to my brother's fault; if it confesses a crime as natural as his, do not let it express a thought against my brother's life! \""
+  },
+  "43": {
+   "sim": 0.895,
+   "chrf": 47.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Her last words impressed Angelou more than any she had ever said before. Because Isabel's beauty had caused a sense of guilt in his heart. As if it were Claudio's fault, he began to have thoughts of dishonorable love. A struggle of the mind drove him away from Isabel. But she called him back: \"My lord, please come back. Ask how I'm going to bribe you. Please come back!"
+  },
+  "44": {
+   "sim": 0.902,
+   "chrf": 31.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"How! Will you bribe me? \"Angelo wondered, seeing that he had thought he was being bribed."
+  },
+  "45": {
+   "sim": 0.91,
+   "chrf": 56.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes,\" said Isabel, \"such gifts as heaven itself will share with you; not treasures of gold, nor those gleaming stones, which they think are worth rich or poor, but true prayers which will go to heaven before sunrise - prayers from preserved souls, prayers from fasting virgins, whose minds are devoted to nothing.\""
+  },
+  "46": {
+   "sim": 0.854,
+   "chrf": 76.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well, come to me tomorrow,\" said Angelo."
+  },
+  "47": {
+   "sim": 0.943,
+   "chrf": 53.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "For a time she left him with the happy hope that her brother's life had been spared, that she might be heard from again, and that she might at last overcome his harshness. As she leaves, she says, \"May heaven protect your dignity! Heaven save your dignity! \"she said. When Angelo heard this, he said in his heart, \"Amen, I shall be saved from thee and from thy virtues.\" Then, frightened by his evil thoughts, he asked, \"What is this?\" What is this I want to hear her and enjoy looking into her eyes, do I love her? What am I dreaming about? A cunning enemy of mankind, he casts a bait along with the saints to capture a saint. An immoral woman can never arouse my anger, but this virtuous woman subdues me. Until now, when men wanted to, I smiled and looked at them in amazement."
+  },
+  "48": {
+   "sim": 0.871,
+   "chrf": 46.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "That night, guilt reigned supreme in Angelo's mind. He suffered more than the prisoner he had severely punished. Because the good lord met him while he was in prison. He came dressed as a saint and taught the young man the way to heaven. He preached words of forgiveness and peace. But a feeling of unshakable guilt prevailed in Angelo's mind. Now he wanted to make Isabel deviate from the path of honesty and dignity. And yet, he was heartbroken and horrified at his deliberate crime. But in the end, his bad thoughts prevailed. He offered to bribe her and decided to seduce the woman. He thought that she could not avoid it even with such a precious gift as her brother's life."
+  },
+  "49": {
+   "sim": 0.939,
+   "chrf": 40.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When Isabel arrived in the morning, Angelo wanted her to come to him alone; while there, he offered to give up her virginity and take her brother's life if Juliet betrayed her as she had done to Claudio."
+  },
+  "50": {
+   "sim": 0.899,
+   "chrf": 54.5,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Because,\" he said, \"I love you, Isabel.\""
+  },
+  "51": {
+   "sim": 0.978,
+   "chrf": 53.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"My brother,\" said Isabel, \"loved Juliet very much, but you tell me he will die for her.\""
+  },
+  "52": {
+   "sim": 0.814,
+   "chrf": 46.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But,\" said Angelo, \"if you agree to meet me secretly at night, as Juliet did at night when she left her father's house to go to Clavio's, Clavio will not die.\""
+  },
+  "53": {
+   "sim": 0.893,
+   "chrf": 43.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Isabel was surprised to hear him say that he was tempted to make the same mistake as he had made in punishing her brother, and said, \"I am ready to sacrifice myself for my poor brother; that is, if I am sentenced to death, I will put on my sharp whipping-wounds as rubies and not lie down on my bed, as long as I have suffered that pain, and give myself to this shame.\" Furthermore, she told him that she believed he said these words to test her virtue."
+  },
+  "54": {
+   "sim": 0.901,
+   "chrf": 50.0,
+   "ratio": 1.76,
+   "why": [],
+   "back": "But he said, \"My words reveal my purpose, trust me on my honor.\""
+  },
+  "55": {
+   "sim": 0.833,
+   "chrf": 52.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Isabel, who was heartbroken to hear him use the word honor to express such disrespectful intentions, said, \"Ha! The slightest honor is the most creditable; and the most pernicious is the motive. I'll let you know, Angelo, look for it! Give me an apology letter for my brother, or I'll tell the world who you are! \""
+  },
+  "56": {
+   "sim": 0.898,
+   "chrf": 64.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Who will believe you, Isabel?\" asked Angelo; \"my spotless name, the stern discipline of my life, my promise against you, will outweigh your accusation. Submit to my will and rescue your brother, or he will die tomorrow. For you, say what you can, and my false wish will outweigh your true story. Answer me tomorrow. \""
+  },
+  "57": {
+   "sim": 0.917,
+   "chrf": 50.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Who am I to complain? Who would believe me if I said this? \"Isabel said, walking toward the dark prison where her brother was being held. When she arrived, her brother was engaged in a devotional conversation with the lord. The nobleman also met Juliet with the monk's costume and made these two guilty lovers realize their mistake. A grief-stricken Juliet tearfully and with genuine regret, confessed that she was more at fault than Claudio. Because it was on her own accord that she gave in to Claudio's humiliating demands."
+  },
+  "58": {
+   "sim": 0.932,
+   "chrf": 69.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When Isabel entered the room where Claudio was confined, she said, \"May there be peace, mercy, and good fellowship!\""
+  },
+  "59": {
+   "sim": 0.695,
+   "chrf": 48.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Who is that?\" asked the disguised lord. \"Come in; the offer is welcome.\""
+  },
+  "60": {
+   "sim": 0.922,
+   "chrf": 81.4,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"My business is to speak a word or two with Claudio,\" said Isabel."
+  },
+  "61": {
+   "sim": 0.667,
+   "chrf": 53.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The lord then left them together and asked the abbot, who was in charge of the prisoners, to seat himself where he could listen to their conversation."
+  },
+  "62": {
+   "sim": 0.988,
+   "chrf": 74.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Now, sister, what comfort is there?\" said Claudio."
+  },
+  "63": {
+   "sim": 0.916,
+   "chrf": 58.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Isabel told him to prepare for death the next day."
+  },
+  "64": {
+   "sim": 0.674,
+   "chrf": 50.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Is there no other way?\" asked Claudio."
+  },
+  "65": {
+   "sim": 0.906,
+   "chrf": 52.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, brother,\" replied Isabel, \"there is one; but if you agree to it, he will strip you of your dignity and leave you naked.\""
+  },
+  "66": {
+   "sim": 0.845,
+   "chrf": 64.6,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Let me know the matter,\" said Claudio."
+  },
+  "67": {
+   "sim": 0.932,
+   "chrf": 57.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Oh, I fear for you, Claudio!\" replied his sister; \"I tremble whether you wish to live, and whether you value your perpetual dignity more than the addition of six or seven winters to your life! Did you dare to die? The sense of death is more in the fear itself, and the poor beetle we trample on feels a pain similar to that of a giant dying. \""
+  },
+  "68": {
+   "sim": 0.857,
+   "chrf": 53.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Why do you give me this shame?\" said Claudio. \"Do you think I can get a remedy from a flower-like softness? If I were to die, I would come as a bride to the darkness and embrace it in my arms."
+  },
+  "69": {
+   "sim": 0.81,
+   "chrf": 42.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"My brother spoke,\" said Isabel; \"and there my father's grave gave a voice!\" Yes, you must die; but do you think that Claudio, this holy representative of the apparition, will save your life if I give you my virginity? If my life is the only one, I will give it openly like a needle for your release!"
+  },
+  "70": {
+   "sim": 0.982,
+   "chrf": 60.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Thank you, dear Isabel,\" Claudio said."
+  },
+  "71": {
+   "sim": 0.875,
+   "chrf": 65.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Be ready to die tomorrow,\" Isabel said."
+  },
+  "72": {
+   "sim": 0.789,
+   "chrf": 47.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Death is a terrible thing,\" Claudio said."
+  },
+  "73": {
+   "sim": 0.769,
+   "chrf": 34.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Life is disgusting,\" his sister replied."
+  },
+  "74": {
+   "sim": 0.95,
+   "chrf": 51.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "But when thoughts of death now overcame Claudio's fortitude and struck him with the terrors that criminals know only at the moment of death, he cried out: \"My dear sister, let me live! The sin you commit to save a brother's life is by nature a virtue. \""
+  },
+  "75": {
+   "sim": 0.7,
+   "chrf": 41.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"O believer! Thief! Would you save your sister's life to save her honor? Oh, oh, oh! I thought you had so much dignity, my brother, that if you had twenty heads, you would have handed them all over before your sister could succumb to such shame."
+  },
+  "76": {
+   "sim": 0.915,
+   "chrf": 57.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"No, listen to me, Isabel!\" said Claudio."
+  },
+  "77": {
+   "sim": 0.781,
+   "chrf": 55.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "But the entry of the nobleman interrupted what he would have said to justify his weakness to live in the face of the shame of his virtuous sister; he said:"
+  },
+  "78": {
+   "sim": 0.833,
+   "chrf": 40.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Claudio, I heard what you and your sister were talking about. Angelo had no intention of ruining her; he said it to test her virtue. She kept the fact of her honour in mind and gave him a kind rebuff that he was not very happy with. There is no hope of His forgiving you; so spend your time in prayer and prepare for death."
+  },
+  "79": {
+   "sim": 0.925,
+   "chrf": 48.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Claudio then regretted his weakness and said, \"I beg your pardon my sister! I'm going to sue to get rid of it because I have a great love of life. \" Claudio rested, overwhelmed with shame and grief for his mistake."
+  },
+  "80": {
+   "sim": 0.742,
+   "chrf": 63.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The lord, now alone with Isabel, praised her virtuous resolve, saying, \"The hand that made you beautiful has also made you good.\""
+  },
+  "81": {
+   "sim": 0.884,
+   "chrf": 56.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh,\" said Isabel, \"how the good lord is deceived in Angelo! If he ever comes back and I can talk to him, I'll find his government. \"Isabel didn't know that she was just making the discovery that she had threatened."
+  },
+  "82": {
+   "sim": 0.657,
+   "chrf": 40.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The Lord replied: \"That would not be a great mistake; but as it stands, Angelo will deny your charge; so listen carefully to my suggestions. You can very honestly do a poor wronged woman the good she deserves, rescue your brother from an angry law, do no offense to your own kind heart, and make the absentee lord very happy, if he ever returns to inquire about the matter."
+  },
+  "83": {
+   "sim": 0.76,
+   "chrf": 43.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Isabel said that she was willing to do anything he wanted, but it should not be wrong."
+  },
+  "84": {
+   "sim": 0.709,
+   "chrf": 51.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Charity is brave, it never fears,\" said the nobleman: and he asked her if she had ever heard of Frederick's sister, Marianne, the great warrior who had died by drowning in the sea."
+  },
+  "85": {
+   "sim": 0.855,
+   "chrf": 63.7,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I have heard of the woman, said Isabel, and good words were spoken of her name."
+  },
+  "86": {
+   "sim": 0.823,
+   "chrf": 52.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"This lady,\" said the lord, \"is Angelo's wife; but the dowry for her marriage was on the ship where her brother died, and notice how great a blow this was to the poor woman!\" For, not only had he lost a most noble and illustrious brother, who had always been kind and natural to her, but in the ruin of his fortune he had also lost the love of her husband Angelo, who pretended to find some shame in this honourable lady (the real reason being the loss of her dowry), and had left her in tears, and had not wiped a drop of his consolation. His unreasonable unkindness must have tempered her love, but it made it more unruly, like a block in the stream, and Marianne loved her cruel husband with the fullest continuity of her first affection."
+  },
+  "87": {
+   "sim": 0.733,
+   "chrf": 47.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Prabhu then went on to reveal his plan more clearly. That is, Isabel must go to Lord Angelo and agree to come to him at midnight, as he wishes; she will thereby receive the promised pardon; and Mariana must go to the appointment instead of him and entrust herself to Isabel in the dark."
+  },
+  "88": {
+   "sim": 0.679,
+   "chrf": 36.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You need not be afraid of this, dear daughter,\" said the false monk, \"Angelo, her husband, it is not wrong to associate them in this way.\""
+  },
+  "89": {
+   "sim": 0.895,
+   "chrf": 37.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Isabel, pleased with the plan, set out to do as he said; and to convey their idea to Mariana. Before this, he had met the distressed woman in his disguise, giving her religious teachings and loving comfort. It was then that he learned of her tragic story from her; now, he saw her as a holy person, and offered to guide him in this endeavor."
+  },
+  "90": {
+   "sim": 0.781,
+   "chrf": 54.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "After the interview with Angelo, when Isabel returned to Mariana's house, where the Duke had arranged to meet her, he said: \"You met at the right time. What message is there from this good representative?"
+  },
+  "91": {
+   "sim": 0.951,
+   "chrf": 56.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Isabel told of how she ended the affair. \"Angelo,\" he said, \"has a garden enclosed by a brick wall, and on the west side of it is a vineyard, and there is a gate to that vineyard.\" Then he showed the nobleman and Mariana the two keys that Angelo had given her; and he said: \"This big key opens the door to the vineyard; this other is a small door that goes from the vineyard to the garden. I promised to call him in the middle of the night and received a reassuring word from him for my brother's life. I marked the place carefully and cautiously; and he whispered and very guiltyly showed me the way twice."
+  },
+  "92": {
+   "sim": 0.739,
+   "chrf": 39.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"No other marks are agreed between you and Mariana, and Mariana must abide by it,\" said the Lord."
+  },
+  "93": {
+   "sim": 0.881,
+   "chrf": 52.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"No, I won't go with anyone,\" said Isabel, \"I can only go when it's dark. I have told him that my time will be short, for I have reminded him that a servant is coming with me and that servant is hoping for my brother."
+  },
+  "94": {
+   "sim": 0.774,
+   "chrf": 31.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The lord praised her prudent management, to which Mariana said, \"When you leave Angelo, be gentle and courteous to him, and remember my brother!\""
+  },
+  "95": {
+   "sim": 0.851,
+   "chrf": 54.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Mariana was taken to the appointed place by Isbell that night. As he had thought, Isbel was happy that he had saved her brother's life and her honor through this trick. But Prabhu was not satisfied that his brother's life was safe. So at midnight he went back to the jail. His doing so was good for Claudio, otherwise Claudio would have been beheaded that night. Immediately after Prabhu entered the jail, he received an order from the cruel deputy commissioner to cut Claudio's head off and send it to him by five in the morning. But the lord persuaded the steward to postpone Claudio's execution and to deceive Angelo by sending him the head of a man who had died that morning in prison. Urging the lord to make the steward agree to this, the lord suspected that the lord was not greater than he thought. He showed the letter to the lord, which was handwritten by the lord and had his seal on it. When the lord saw it, he decided that there must be some secret order from the lord to this saint. So he agreed to let Claudio go. He then cut off the dead man's head and took it to Angelo."
+  },
+  "96": {
+   "sim": 0.858,
+   "chrf": 59.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The lord then wrote a letter to Angelo in his own name, stating that some accident had stopped his journey, and that he should be in Vienna by the next morning, where he should meet him at the entrance of the city and hand over his authority; and the lord ordered that if any of his subjects wished to complain against injustice, they should declare that they should show their petitions in the street when they entered the city."
+  },
+  "97": {
+   "sim": 0.972,
+   "chrf": 63.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Early in the morning Isabel arrived at the prison, where the nobleman, who was waiting for her, thought it best to tell her that, for some secret reason, Claudio had been beheaded; so, when Isabel asked if Angelo had sent a pardon for her brother, he said:"
+  },
+  "98": {
+   "sim": 0.878,
+   "chrf": 75.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Angelo freed Claudio from this world. His head was cut off and sent to the deputy."
+  },
+  "99": {
+   "sim": 0.914,
+   "chrf": 35.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "The sister, who was in great sorrow, cried out, \"O sorrowful Claudio, sorrowful Isabel, a world in peril, a very deadly Angelo!\""
+  },
+  "100": {
+   "sim": 0.744,
+   "chrf": 44.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The monk in appearance consoled her and when she calmed down a bit, he introduced her to the possibility of the Lord's return. He also told her how she should present her complaint against Angelo; he advised her not to be afraid even if the reason seemed to go against her for a while. Having given Isabel enough advice, he next went to Mariana and advised her how to act as well."
+  },
+  "101": {
+   "sim": 0.854,
+   "chrf": 52.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The lord then stripped off his monastic robes and, in his own royal robes, entered the city of Vienna amidst a joyous crowd of his faithful subjects who had gathered to welcome his arrival. There Angelo met him and handed over his authority in a formal form. There Isabel, coming like a petitioner, said:"
+  },
+  "102": {
+   "sim": 0.904,
+   "chrf": 51.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Righteous, noble! I am the sister of a Claudio. He lost his head for seducing a young woman. I appealed to Lord Angelo to forgive my brother. I don't need to tell you how I prayed, how I knelt, how he restrained me, how I responded; because it was too long. This is the lowly conclusion to which I now begin to ascribe with sorrow and pain. Angelo did not want to release my brother, but I submitted to his dishonorable love; after much discussion within myself my sister's conscience won over my virtue, and I submitted to his. But the next morning, Angelo broke his promise and ordered the head of my sinful brother!"
+  },
+  "103": {
+   "sim": 0.82,
+   "chrf": 40.8,
+   "ratio": 0.83,
+   "why": [],
+   "back": "The Duke did not believe her story; Angelo claimed that the grief over the death of his brother, who was a victim according to the law, had dissolved his feelings."
+  },
+  "104": {
+   "sim": 0.941,
+   "chrf": 57.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Now another lover, named Mariana, came; and Mariana said, \"O noble prince, as light comes from heaven, as truth from breath, as knowledge in truth, and as truth in goodness, I am this man's wife. My lord, Isabel's words are false. The night she said she was with Angelo, I was with him that night in the garden house. If this is true, let me come in safely, or else let me be a marble monument here forever. \""
+  },
+  "105": {
+   "sim": 0.863,
+   "chrf": 54.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Later, Isabel complained to Friar Lodowick about the truth she had told him. That was the name that Prabhu had given in his disguise. Both Isabel and Mariana obeyed his instructions in what he said. The lord wished to prove Isabel's innocence openly before the city of Vienna; but Angelo did not think it was such a reason that they differed in story, and he hoped that he could, from their contradictory testimonies, absolve himself of Isabel's guilt; and he accepted the appearance of an offended innocence, saying:"
+  },
+  "106": {
+   "sim": 0.853,
+   "chrf": 53.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I have laughed so far; but, my lord, my patience is touching here, and I realize that these poor, distracted women are the instruments of some great one, who directs them. My lord, give me the means to discover this habit."
+  },
+  "107": {
+   "sim": 0.76,
+   "chrf": 56.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, with all my heart,\" said the Lord, \"punish them to the limit of your will. You are Lord Aeschylus, sit with Lord Angelo, and give him your pains to find out this abuse; I have sent for the friar, and when he comes, do whatever seems best to you in any punishment. I will leave you for a while, but I will not disturb you, Lord Angelo, until you have well decided upon this scandal. \"The Lord then departed, and Angelo was very glad to be appointed judge and arbitrator in his own cause. But the lord was not there only when he had taken off his royal robes and was dressed in the monastic robes; he again revealed himself to Angelo and Aeschylus in that disguise. The good old Aeschylus, thinking Angelo wrongly accused, asked the supposed saint, \"Sir, did you provoke these women to slander Lord Angelo?\""
+  },
+  "108": {
+   "sim": 0.947,
+   "chrf": 50.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He replied: \"Where is the Duke? He is the one who should listen to me. \""
+  },
+  "109": {
+   "sim": 0.501,
+   "chrf": 46.4,
+   "ratio": 1.49,
+   "why": [
+    "meaning"
+   ],
+   "back": "Aeschylus said: \"The Lord is with us, and we will listen to you. Speak with justice. \""
+  },
+  "110": {
+   "sim": 0.783,
+   "chrf": 56.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Bravely, at least,\" replied the monk; he then blamed the nobleman for leaving Isabelle's cause in the hands of her accuser. He was also very outspoken about the many corrupt practices he observed while in Vienna as an observer. Escalus, therefore, threatened torture for speaking out against the state and condemning the nobleman's conduct, and ordered him to be taken to prison. Then, to the astonishment of all present and to Angelo's utter confusion, the said monk shed his disguise, and when they saw it, they knew it was the Lord."
+  },
+  "111": {
+   "sim": 0.811,
+   "chrf": 57.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The Lord addressed Isabel first. He said to her, \"Isabel, come here. Your saint is now your prince. But I haven't given up on my passion yet. I am still devoted to your service. \""
+  },
+  "112": {
+   "sim": 0.831,
+   "chrf": 57.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Oh, forgive me,\" said Isabel, \"for I, your slave, have employed and persecuted your unknown sovereign.\""
+  },
+  "113": {
+   "sim": 0.841,
+   "chrf": 33.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He replied that since Claudio had not told her he was alive, it was necessary to apologize to her for not preventing her brother's death; that was, to test her virtue again first."
+  },
+  "114": {
+   "sim": 0.865,
+   "chrf": 45.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Angelo now knew that the lord had been a secret witness to his misdeeds, and he said: \"My lord, it would be more my fault than my fault to think that I could be ignorant, for I feel that your mercy, like divine power, has seen my actions. Good Prince, let my shame no longer last, but let me confess my temptation. Immediate punishment and death are the only mercy I ask for."
+  },
+  "115": {
+   "sim": 0.93,
+   "chrf": 50.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The Duke replied: \"Angelo, your faults are manifest. We condemn you in the same place where Claudio died, and we join him in the same haste; and we also make you a widow, Marianne, to buy you a better husband for his property."
+  },
+  "116": {
+   "sim": 0.97,
+   "chrf": 51.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"My dear Lord,\" said Mariana, \"I need no other, no better man than you!\" Then, just as Isabel begged for Claudio's life, so did this kind wife of an ungrateful husband beg for Angelo's life; and she said: \"Gentle my lord, my good Lord! Dear Isabel, stand by me! Give me your knees and my whole life, and I will give you my whole life to serve you!"
+  },
+  "117": {
+   "sim": 0.558,
+   "chrf": 32.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The Duke said: \"You are persuading her without any justification. If Isbell begs for mercy, her brother's spirit will break her ground and carry her out in fear."
+  },
+  "118": {
+   "sim": 0.89,
+   "chrf": 44.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Mariana said further: \"Isabel, dear Isabel, please kneel next to me, raise your hand, and say nothing! I'll tell you everything. They say that great people are shaped from mistakes and get much better by being a little bad most of the time. My husband will be the same. Oh, Isabel! Won't you give me a knee? '"
+  },
+  "119": {
+   "sim": 0.805,
+   "chrf": 45.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The lord then said, \"He is dying for Claudio.\" But the good lord was very happy, for his own Isabel, who had expected all kind and honourable acts from him, knelt before him and said, \"Very generous sir, please, look upon this man who has been punished, as my brother lived. I think his actions were ruled by an honest attitude until he saw me. Because that is how it is, he must not die! There was justice in his action for my brother's death. \""
+  },
+  "120": {
+   "sim": 0.853,
+   "chrf": 52.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The best answer he could give to this noble petitioner concerning the life of his enemy was that the lord summoned Claudio from his prison. Claudio, suspicious of her fate, presented her with this living, miserable brother. And he said to Isabel, \"Isabel, give me your hand. I forgive Claudio for your beauty. Say,'You shall be my relative, and he shall be my brother.'\""
+  },
+  "121": {
+   "sim": 0.867,
+   "chrf": 45.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "At this point Lord Angelo felt that he was safe; and noticing that his eyes were a little brighter, the Lord said:"
+  },
+  "122": {
+   "sim": 0.93,
+   "chrf": 55.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, Angelo, see that you love your wife; her value has won you forgiveness. Mariana, I'm so happy for you! Love her, Angelo! I accepted her, and I know her virtue."
+  },
+  "123": {
+   "sim": 0.922,
+   "chrf": 48.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Angelo was dressed in a small power when he remembered how hard his heart was, and realized how sweet mercy was."
+  },
+  "124": {
+   "sim": 0.949,
+   "chrf": 60.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The Duke ordered Claudio to marry Juliette, and Isabel herself to accept him back, as his virtue and high conduct had won the prince's heart. Isabel was free to marry because she did not wear a veil; and the friendly favours which the noble duke had done for her, while hiding in the disguise of a simple monk, made her accept with gratitude the honour bestowed upon her; and when she became duchess of Vienna, the fine example of virtuous Isabel effected a complete reformation among the young women of the city, and no one fell into the breach of Claudio's repentant wife Juliet, who had been reformed since that time. The more kind-hearted duke ruled for a long time with his beloved Isabel, the happiest of husbands and princes."
+  }
+ }
+}

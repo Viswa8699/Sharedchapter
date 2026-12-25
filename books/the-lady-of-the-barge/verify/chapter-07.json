@@ -1,0 +1,991 @@
+{
+ "chapter": 7,
+ "paras": 138,
+ "suspect_before": 5,
+ "fixed": 1,
+ "suspect_after": 4,
+ "median_ratio": 1.24,
+ "mean_sim": 0.806,
+ "paras_detail": {
+  "1": {
+   "sim": 0.855,
+   "chrf": 52.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "A man came slowly over the old stone bridge. He turned his gaze away from the dark river with the silent boats and was content with the dim lights of the small town on the other side. He walked with the painful, forced gait of a man who had walked a long way. The coat and knee-length trousers he was wearing were rusty and very worn. But on reaching the end of the bridge, he bravely stepped out into the bars lined up opposite the harbour."
+  },
+  "2": {
+   "sim": 0.935,
+   "chrf": 59.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He passed a modest beer shop, Queen Anne, without stopping. After a glance at the Royal George and the Trusty Anchor, he went to where the golden emblem, the Golden Key, was. It was the best house in Riverstone, patronised by the nobility. He mended his old ways, entered with a majestic look and walked boldly into the coffee room."
+  },
+  "3": {
+   "sim": 0.9,
+   "chrf": 67.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The room was empty, but a bright fire gave a pleasant change to the cool October air outside. He pulled a chair, put his feet on the fender, and exposed his torn legs to the fire, when a waiter who had entered his room came and stood aggressively in the doorway."
+  },
+  "4": {
+   "sim": 0.971,
+   "chrf": 73.7,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Brandy and water,\" said the stranger; \"it is hot.\""
+  },
+  "5": {
+   "sim": 0.831,
+   "chrf": 41.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Coffee room for the adults staying at home,\" said the waiter."
+  },
+  "6": {
+   "sim": 0.912,
+   "chrf": 59.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The stranger took his feet off the fender, slowly got up, and walked towards him. He was short and thin, but there was something menacing about his attitude and something menacing about his brown eyes, so that the other, though he hated badly dressed people, retreated embarrassedly."
+  },
+  "7": {
+   "sim": 0.81,
+   "chrf": 50.1,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Hot brandy and water,\" repeated the stranger; \"that's a lot too. Are you listening?"
+  },
+  "8": {
+   "sim": 0.751,
+   "chrf": 31.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The man slowly walked back."
+  },
+  "9": {
+   "sim": 0.78,
+   "chrf": 47.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Stop!\" said the other, with authority. \"What is the name of the owner of the house here?\""
+  },
+  "10": {
+   "sim": 0.726,
+   "chrf": 41.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Mullet,\" said the friend, angrily."
+  },
+  "11": {
+   "sim": 0.868,
+   "chrf": 54.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Send him to me,\" said the other, sitting down in his seat; \"and you, my friend, behave more civilly, or you will have worse consequences.\""
+  },
+  "12": {
+   "sim": 0.898,
+   "chrf": 57.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He kept stirring the log on fire with his foot, and sparks went up through the chimney. The door opened and the landlord entered the room with the waiter behind, but he was still quietly watching the burning fire."
+  },
+  "13": {
+   "sim": 0.949,
+   "chrf": 71.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What do you want?\" asked the landlord in a deep voice."
+  },
+  "14": {
+   "sim": 0.791,
+   "chrf": 32.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "The stranger narrowed his face, looked at him, and smiled."
+  },
+  "15": {
+   "sim": 0.742,
+   "chrf": 26.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Send out your fat bastard,\" he said softly."
+  },
+  "16": {
+   "sim": 0.699,
+   "chrf": 40.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The owner of the house heard his voice and looked closely; then gestured back to the man, closed the door, and quietly stared at the visitor."
+  },
+  "17": {
+   "sim": 0.875,
+   "chrf": 45.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"You didn't expect me to be there, Rogers,\" he said."
+  },
+  "18": {
+   "sim": 0.972,
+   "chrf": 76.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My name is Mullet,\" said the other, sternly. What do you want?"
+  },
+  "19": {
+   "sim": 0.933,
+   "chrf": 64.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, Mulletta?\" asked the other, surprised. \"I think I made a mistake. I thought you were my old shipmate, Captain Rogers. It was my stupidest mistake, and I have no doubt Rogers would have been executed years ago. You didn't have a brother named Rogers, did you? '"
+  },
+  "20": {
+   "sim": 0.792,
+   "chrf": 33.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I repeat, what do you want?\" he asked, and walked over to him."
+  },
+  "21": {
+   "sim": 0.874,
+   "chrf": 51.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Because you are so good,\" said the other. I need new clothes, food, better shelter, and my pockets full of money."
+  },
+  "22": {
+   "sim": 0.816,
+   "chrf": 43.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If so, you better go look for the stuff,\" Mullett said. You wont find them here."
+  },
+  "23": {
+   "sim": 0.718,
+   "chrf": 48.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes!\" said the other. \"Well, well, about fifteen years ago my old shipmate Rogers had a hundred guinea prize on his head. I'll see if it's still available. \""
+  },
+  "24": {
+   "sim": 0.901,
+   "chrf": 57.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You will not be satisfied even if I give you a hundred guineas,\" said the innkeeper, suppressing his desire."
+  },
+  "25": {
+   "sim": 0.878,
+   "chrf": 37.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's like reading a book,\" the stranger said cheerfully. What a man he is!"
+  },
+  "26": {
+   "sim": 0.844,
+   "chrf": 56.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He stepped back as he spoke, put his hand into his pocket, and took out a long pistol, when the innkeeper, a large-figured man, moved towards him."
+  },
+  "27": {
+   "sim": 0.992,
+   "chrf": 81.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Keep your distance,\" he said in a sharp, quick voice."
+  },
+  "28": {
+   "sim": 0.894,
+   "chrf": 58.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The innkeeper, not the least disturbed by the gun, turned quietly, rang the bell, and called for some wine. He then took out a chair and motioned for the other to do the same. They sat in silence until the bemused waiter left the room again. The stranger raised his mug."
+  },
+  "29": {
+   "sim": 0.828,
+   "chrf": 61.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"My old friend Captain Rogers,\" he said sadly, \"may he never get his punishment!\""
+  },
+  "30": {
+   "sim": 0.835,
+   "chrf": 41.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Which prison are you from?\" asked Mullet, sternly."
+  },
+  "31": {
+   "sim": 0.846,
+   "chrf": 49.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"My life,\" said the other, \"I have wandered many times in search of Captain Rogers - I have even forgotten where I went last, but I have walked two hundred and eighty miles from London to see your ugly figure again; now I have found it, and I am going to stay here. Give me some money. \""
+  },
+  "32": {
+   "sim": 0.93,
+   "chrf": 66.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Without a word, the innkeeper took some gold and silver from his pocket and placed it on the table, pushing it to his side."
+  },
+  "33": {
+   "sim": 0.756,
+   "chrf": 29.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Enough, take this,\" said the other; \"from now on it will be half. Are you listening? Half of it! I'm looking to get it from here. \""
+  },
+  "34": {
+   "sim": 0.803,
+   "chrf": 55.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He sat back in his chair, facing the other's disgust with his steady gaze, and turned his pistol."
+  },
+  "35": {
+   "sim": 0.896,
+   "chrf": 48.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"A good safe harbour after our many voyages,\" he continued. \"We'll be shipmates, ship friends, and you won't have a mate as long as Nick Gunn is alive. Oh Lord! Remember the Dutch ship and the fat-shamed fellow?"
+  },
+  "36": {
+   "sim": 0.841,
+   "chrf": 59.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I forgot about that,\" said the other, who was still looking at him firmly. \"A lot of things I've forgotten. For fifteen years I lived a decent, honest life. Pray to God for your sinful soul and pray that the devil in me may not be awakened again."
+  },
+  "37": {
+   "sim": 0.763,
+   "chrf": 41.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Fifteen years is a great sleep,\" said Gan, indifferently; \"what a blessing it is that I am with you to remind you of your old memories! What, you must be so happy, my friend; be like an honest innkeeper! Oh! Who is that girl?"
+  },
+  "38": {
+   "sim": 0.79,
+   "chrf": 41.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He got up and wrapped a flat bow, and the eighteen-year-old girl went to the innkeeper after hesitating for a while at the door."
+  },
+  "39": {
+   "sim": 0.94,
+   "chrf": 44.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I'm busy, my dear,\" he said, a little sternly."
+  },
+  "40": {
+   "sim": 0.834,
+   "chrf": 61.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Our business is done,\" said Gunn, with another curt, \"is this your daughter, Roque-Mulletta?\""
+  },
+  "41": {
+   "sim": 0.863,
+   "chrf": 72.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"My step-daughter,\" was the reply."
+  },
+  "42": {
+   "sim": 0.581,
+   "chrf": 41.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Kannan bowed again with one hand on his chest, which did not have two fingers."
+  },
+  "43": {
+   "sim": 0.862,
+   "chrf": 54.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"One of your father's old friends,\" he said softly; \"who has been through hard times; I hope your tender heart will take pleasure in hearing that your good father has asked me - for a time - to make his house my home.\""
+  },
+  "44": {
+   "sim": 0.856,
+   "chrf": 48.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Any friend of my father's can receive me, sir,\" said the woman, chuckling. She saw the strange-looking guest from the innkeeper, and sensing something tight in the air, paid him a small obeisance and left the room."
+  },
+  "45": {
+   "sim": 0.917,
+   "chrf": 63.4,
+   "ratio": 2.02,
+   "why": [],
+   "back": "\"You insist on staying here, then?\" said Mullet, after a moment."
+  },
+  "46": {
+   "sim": 0.843,
+   "chrf": 47.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Gunn replied, \"You think I'm more scared now than ever, Captain? You should know me better than I know you. \""
+  },
+  "47": {
+   "sim": 0.935,
+   "chrf": 59.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Life is sweet,\" said another."
+  },
+  "48": {
+   "sim": 0.767,
+   "chrf": 44.4,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Yes,\" Gunn agreed, \"you will share things with me so I can have it safely with you.\""
+  },
+  "49": {
+   "sim": 0.814,
+   "chrf": 45.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No,\" said the other quietly. \"I could have a better reason.\""
+  },
+  "50": {
+   "sim": 0.587,
+   "chrf": 38.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Don't sing any songs,\" said Gan rudely. \"And be happy, old brave warrior. Be what a man who has met an old friend should be and never lose him again."
+  },
+  "51": {
+   "sim": 0.909,
+   "chrf": 61.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "He looked at his man expectantly, and again put his hand into his pocket, but the innkeeper's face was worried, and he looked down at the fire."
+  },
+  "52": {
+   "sim": 0.74,
+   "chrf": 63.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Look what fifteen years of honest, decent life has done for us, the intruder laughed."
+  },
+  "53": {
+   "sim": 0.905,
+   "chrf": 67.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The other man made no reply, got up slowly, and walked towards the door without saying a word."
+  },
+  "54": {
+   "sim": 0.713,
+   "chrf": 41.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Homeowner,\" he shouted, and Gunn lowered his crippled hand sharply onto the table."
+  },
+  "55": {
+   "sim": 0.463,
+   "chrf": 29.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The waiter turned to look at him."
+  },
+  "56": {
+   "sim": 0.886,
+   "chrf": 47.6,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Send me dinner,\" said Gunn; \"send me a lot of the best food you have, and prepare a room. It has to be the best. \""
+  },
+  "57": {
+   "sim": 0.77,
+   "chrf": 51.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The door slowly closed, and after a while the suspicious George came in and arranged a big party. Kun, after scolding him for his slow and uncomfortable actions, pulled his chair to the table and served food to someone who could barely satisfy his hunger. He finally finished eating, smoked for a while, spread his legs on the fender and after sitting down, rang a candle and asked to be taken to his room."
+  },
+  "58": {
+   "sim": 0.748,
+   "chrf": 39.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The actions he took upon entering were only a small compliment to the host. He closed the door only after piercing every corner and questioning Dhruvi. Not satisfied, he slid a chair under the door handle, put his pistol under the pillow, and fell into a deep sleep."
+  },
+  "59": {
+   "sim": 0.87,
+   "chrf": 64.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Although tired, he was active the next morning. Breakfast was ready for him in the coffee room, and his forehead was stained. He walked into the hall, then after trying several doors entered a small saloon where his host and daughter were sitting for breakfast, and with an easy determination pulled a chair to the table. The innkeeper helped him without saying a word, but the woman's hand trembled in his sight, and he offered her some coffee."
+  },
+  "60": {
+   "sim": 0.887,
+   "chrf": 25.6,
+   "ratio": 2.04,
+   "why": [],
+   "back": "\"I slept on a soft bed, like the bed I always sleep on,\" he said."
+  },
+  "61": {
+   "sim": 0.846,
+   "chrf": 41.6,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"I hope you slept well,\" the woman said politely."
+  },
+  "62": {
+   "sim": 0.955,
+   "chrf": 51.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Like a child,\" said Gunn, worriedly; \"conscience was easy. Oh, mullet?"
+  },
+  "63": {
+   "sim": 0.908,
+   "chrf": 58.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The innkeeper nodded and continued to eat. The other, after a couple of remarks, followed him, occasionally looking with kind recognition at the beauty of the woman seated at the head of the table."
+  },
+  "64": {
+   "sim": 0.917,
+   "chrf": 57.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"A sweet woman,\" he remarked at the end of the meal, as she withdrew; \"is it so, that she has no mother?\""
+  },
+  "65": {
+   "sim": 0.842,
+   "chrf": 48.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"No, Mom,\" the other repeated."
+  },
+  "66": {
+   "sim": 0.559,
+   "chrf": 55.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Kannan sighed and nodded his head."
+  },
+  "67": {
+   "sim": 0.83,
+   "chrf": 30.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's very sad,\" he said. \"She has no mother, no guardian. Damn, does she know this? Well, she has to find a husband."
+  },
+  "68": {
+   "sim": 0.843,
+   "chrf": 51.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He looked down as he spoke, saw rusty clothes and broken shoes, put his hand in his pocket, and patted his hand; then, after a look at the host, he went out to change his clothes. The innkeeper, with a puzzled face, saw him going to the riverbank, then bowed his head and returned home to work on fixing the books of account."
+  },
+  "69": {
+   "sim": 0.881,
+   "chrf": 55.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "An hour later, Gunn came back in new clothes from head to toe and offered to help him. Mullett hesitated, but did not object; he did not join in the ecstasy his new partner expressed on seeing the profit. Gunn put some more gold in his new pockets, leaned back in a chair, called George loudly, and asked him to get him some drinks."
+  },
+  "70": {
+   "sim": 0.788,
+   "chrf": 58.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Within a month, the intruder had become the virtual leader of the goldmine. The legal owner's resistance grew weaker and weaker, and even the slightest objection from his side, the rude Gunn indirectly hinted at his past and threats against his future, which he could not ignore for the sake of his daughter. Her health began to fail, and Joan watched with puzzled horror the development of a situation that was about to become unbearable."
+  },
+  "71": {
+   "sim": 0.686,
+   "chrf": 61.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Kannan's arrogance knows no bounds. The maids began to tremble at his humble smile or at worse, at his freedom, and the men were horrified at his impure temper. After ten years of service, George was brutally dismissed, refusing to accept dismissal from his hands and appealing to his master. The innkeeper confirmed it, and despite the presence of the maiden, his daughter fenced weakly with misty eyes when she appealed to him in anger."
+  },
+  "72": {
+   "sim": 0.84,
+   "chrf": 55.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The man was rude to my friend,\" he said, heartbroken."
+  },
+  "73": {
+   "sim": 0.74,
+   "chrf": 32.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If he behaves rudely, it will be punished by Mr. Gunn is the reason, \"said John, exasperated."
+  },
+  "74": {
+   "sim": 0.464,
+   "chrf": 30.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Kannan laughed."
+  },
+  "75": {
+   "sim": 0.842,
+   "chrf": 40.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh, my dear, I love you so much!\" he cried, slapping his leg. \"You are a brave woman. I'm going to give you a good chance. You asked George to stay here, and he'll stay here for a favor. \""
+  },
+  "76": {
+   "sim": 0.369,
+   "chrf": 13.6,
+   "ratio": 1.33,
+   "why": [
+    "meaning"
+   ],
+   "back": "The woman was shocked."
+  },
+  "77": {
+   "sim": 0.887,
+   "chrf": 42.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Who is the master here?\" she asked, looking at her father completely."
+  },
+  "78": {
+   "sim": 0.857,
+   "chrf": 51.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "Mullet laughed with some degree of anxiety."
+  },
+  "79": {
+   "sim": 0.914,
+   "chrf": 62.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"This is business,\" he said, trying to be light-hearted, \"and women don't understand this. Gunn is valuable to me, and George needs to get out."
+  },
+  "80": {
+   "sim": 0.717,
+   "chrf": 34.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Go,\" said Gunn, \"unless you beg him not to.\""
+  },
+  "81": {
+   "sim": 0.911,
+   "chrf": 66.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The woman looked at her father again, but he turned his head and tapped her foot on the ground. Then in confusion, like tears, she walked out of the room, carefully putting her dress away as Gunn held the door for her."
+  },
+  "82": {
+   "sim": 0.855,
+   "chrf": 58.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"A good woman,\" said Gunn, his thin lips working; \"a good spirit.\" It would be sweet to break it, but she doesn't know who is the master here. \""
+  },
+  "83": {
+   "sim": 0.852,
+   "chrf": 49.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"She's still young,\" the other man said hurriedly."
+  },
+  "84": {
+   "sim": 0.626,
+   "chrf": 45.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "If she saw me like that again, Gunn said, I would make her old soon. \"Yes, I will chase the whole group out into the street, and I will chase her out with them, and that is my choice. I would lie in my bed, shivering, and think of her trembling in a closet."
+  },
+  "85": {
+   "sim": 0.906,
+   "chrf": 50.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "His voice rose, his hands clasped, but he remained at a distance, watching the other man carefully. The innkeeper's face became angular, and the forehead became wet. For a moment something caught his eye; the next moment he sat down again in his chair, and touched his jaw with anxiety."
+  },
+  "86": {
+   "sim": 0.779,
+   "chrf": 49.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I must speak,\" said Gunn, looking at him with great satisfaction, \"you will be executed, and your money will go to the king. What do you think will happen to her then?"
+  },
+  "87": {
+   "sim": 0.837,
+   "chrf": 74.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Another one laughed nervously."
+  },
+  "88": {
+   "sim": 0.808,
+   "chrf": 40.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"The golden eggs must be stopped,\" he said, bravely."
+  },
+  "89": {
+   "sim": 0.683,
+   "chrf": 38.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Don't think too much about it,\" said Gunn in a stern voice. \"You know, I'm not a person who ever gets angry.\""
+  },
+  "90": {
+   "sim": 0.896,
+   "chrf": 52.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Come, come. We'll be friends, \"Mullett said;\" the girl is young and has done what she thought she would. \""
+  },
+  "91": {
+   "sim": 0.749,
+   "chrf": 57.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He looked at the other almost pleadingly, his voice trembling. Gan lifted himself up, looked at him with contented derision, and left the room without saying a word."
+  },
+  "92": {
+   "sim": 0.879,
+   "chrf": 55.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Relations at the Golden Key Inn continued to deteriorate. Gan occupied the place, and his lowly countenance hung over it like a shadow. Appealing to the innkeeper also proved futile; his health rapidly deteriorated and he reluctantly refused to intervene. Gunn hired servants of his choice - brave maids and foul-mouthed men. Older customers stopped coming to the Golden Key Inn, whose bedrooms were empty. The maids were reluctant to even take a command from Joan, and the men talked to her intimately. In the midst of all this, the innkeeper complained of dizziness once or twice and went into convulsions."
+  },
+  "93": {
+   "sim": 0.845,
+   "chrf": 47.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Joan flew towards Gunns to escape his cruel advances and found him lying in a heap behind the door of her small office. She screamed for help in fear. Some servants were gathering and looking at him in a foolish way. One person made a cruel joke. Gan, pushing through the crowd, flipped the numb body over with his foot, cursing simply, and ordered him to carry it upstairs."
+  },
+  "94": {
+   "sim": 0.666,
+   "chrf": 47.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Joan, kneeling by the bedside, was holding only that meaningless hand until the astrologer arrived. That was the only way to protect her from the deadly faces of Gan and his disciples. Even Kan was taken aback, and the news of the innkeeper's death at that moment did little to satisfy his intentions."
+  },
+  "95": {
+   "sim": 0.626,
+   "chrf": 52.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The therapist is short on words and has few accomplishments, but under his treatment, the innkeeper recovers after a long hiatus. His eyes were half-closed and he looked around in bewilderment. He chased the gunmen away and questioned the doctor. The answers were vague and in Latin. Freedom from all kinds of noise and disturbances was insisted upon, and Joan was appointed nurse with quick assistance."
+  },
+  "96": {
+   "sim": 0.898,
+   "chrf": 49.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Help arrived later that day in the form of an elderly woman. Many benefited from his spartan treatment of patients, on a quiet road. He began his rule by punching the sick man's pillows, thereby bringing him to consciousness, first tasting him from the bottle, and then giving him the medicine."
+  },
+  "97": {
+   "sim": 0.568,
+   "chrf": 48.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "After the first rally, the Xatrik slowly began to falter. He barely understood what was said to him, and it was a pity for the viewer to see his fear of gaining the favor of the all-powerful Gunn in his emotional gaps. His strength was reduced and he needed help to turn him on the bed, his strong hands always trembling and swaying over the blanket.",
+   "old_ta": "முதல் பேரணிக்குப் பிறகு சத்திரக்காரர் மெதுவாக பலவீனமடையத் தொடங்கினார். அவருக்கு என்ன சொல்லப்படுகிறது என்பதைப் புரிந்துகொள்வது அரிதாக இருந்தது, மேலும் சர்வ வல்லமை படைத்த கன்னிடம் நல்லெண்ணத்தைப் பெற அவர் உணர்வு நிலைக்கு வரும் இடைவெளிகளில் அவர் காட்டும் கூச்சமான கவலை பார்ப்பவர்களுக்கு பரிதாபமாக இருந்தது. அவரது வலிமை குறைந்து, அவரை படுக்கையில் சாய்க்க உதவி தேவைப்படும் நிலை வந்தது, மேலும் அவரது பெரிய தசைப்பிடிப்புள்ள கைகள் எப்போதும் நடுங்கிக் கொண்டும் போர்வையின் மீது அமைதியற்றுக் கொண்டும் இருந்தன.",
+   "old_sim": 0.482,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "98": {
+   "sim": 0.817,
+   "chrf": 63.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Joan, overcome with grief and fear, cared for him diligently. Her stepmother's strength was a byword in the town, and many of the emergency citizens had felt the strength of her arm. The increasing lawlessness of the house depressed her, and Kann's rude attentions were more persistent than ever. She ate in the sick room and divided her time between the room and herself."
+  },
+  "99": {
+   "sim": 0.561,
+   "chrf": 55.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Kanne was in a difficult position. With Mullet dead, his power was ended, and his dreams of wealth were shattered. He was determined to multiply his wealth immediately and interviewed the surgeon. The surgeon was silent, and the nurse was happy and terrified."
+  },
+  "100": {
+   "sim": 0.84,
+   "chrf": 40.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I'll give him four days,\" she said quietly; \"four lucky days, but he may slip up at any moment.\""
+  },
+  "101": {
+   "sim": 0.733,
+   "chrf": 45.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "One day after the four days, at the time John left the room, Gunn entered the room for a casual conversation. The innkeeper's eyes were open, and, importantly, he was sane."
+  },
+  "102": {
+   "sim": 0.468,
+   "chrf": 28.8,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"You are deceiving the one who is going to be executed anyway,\" roared Gan. I'm going to confirm one piece of information."
+  },
+  "103": {
+   "sim": 0.848,
+   "chrf": 73.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Another, with great effort, turned his heavy head and fixed his eyes on him longingly."
+  },
+  "104": {
+   "sim": 0.906,
+   "chrf": 42.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Mercy!\" he whispered. Give me some time for her!"
+  },
+  "105": {
+   "sim": 0.696,
+   "chrf": 40.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I think you should cut your cable,\" Gunn said. \"Where is your money? Where's your savings, Kanchan?"
+  },
+  "106": {
+   "sim": 0.789,
+   "chrf": 47.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mullet closed his eyes. He slowly opened his eyes again and tried to think. Khan looked at him. When he spoke, his speech was hard and difficult."
+  },
+  "107": {
+   "sim": 0.945,
+   "chrf": 56.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Come tonight,\" he murmured softly. \"Give me time - I will make your fortune. But the nurse is watching."
+  },
+  "108": {
+   "sim": 0.795,
+   "chrf": 37.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I'll take care of her,\" said Gan, smiling. \"But tell me now, or you'll be the first to die.\""
+  },
+  "109": {
+   "sim": 0.608,
+   "chrf": 35.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"John, can you take a part too?\" asked the innkeeper."
+  },
+  "110": {
+   "sim": 0.889,
+   "chrf": 53.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Yes, yes,\" said Gunn, hurrying."
+  },
+  "111": {
+   "sim": 0.928,
+   "chrf": 55.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The innkeeper tried to lift himself up on the bed, then fell down again, exhausted, when he heard Joan's footsteps on the stairs. Gunn gave him a cruel warning look, blocking the woman's progress at the door and trying to bow to her. Joan came in pale and trembling, kneeling by the bedside, holding her father's hand in hers and crying. The innkeeper gave a thin moan, and a tremor spread through his body."
+  },
+  "112": {
+   "sim": 0.921,
+   "chrf": 52.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "It was nearly an hour after midnight. Nick Gunn took off his shoes and slowly walked to the landing site. The sick room door was partially open, allowing some light to be seen, but otherwise everything was in darkness. He moved in and looked around."
+  },
+  "113": {
+   "sim": 0.917,
+   "chrf": 53.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The nurse was sitting on a high oak chair near the fire. He leaned back in his seat, his disorganized head hanging down to his chest. There was a mirror on the small oak table by his side, and a candle on the high mantlepiece spread a sickly light. Gunn entered the room and found the sick man asleep, shaking him severely."
+  },
+  "114": {
+   "sim": 0.895,
+   "chrf": 71.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The innkeeper opened his eyes and stared at him."
+  },
+  "115": {
+   "sim": 0.85,
+   "chrf": 42.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Get up, you fool,\" Gunn shook him again."
+  },
+  "116": {
+   "sim": 0.532,
+   "chrf": 32.6,
+   "ratio": 0.84,
+   "why": [
+    "meaning"
+   ],
+   "back": "Another man stood up and whispered something. And then he moved a little."
+  },
+  "117": {
+   "sim": 0.969,
+   "chrf": 64.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"That nurse,\" he whispered."
+  },
+  "118": {
+   "sim": 0.758,
+   "chrf": 28.2,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"She is safe now,\" Gunn said. I have confirmed it."
+  },
+  "119": {
+   "sim": 0.861,
+   "chrf": 44.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He slowly walked across the room, stood in front of the unconscious woman, looked at her, and lifted her up in a chair. Her head fell on her hands with fatigue."
+  },
+  "120": {
+   "sim": 0.667,
+   "chrf": 32.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Dead?\" whispered Mallet, with a frightened look."
+  },
+  "121": {
+   "sim": 0.862,
+   "chrf": 31.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"He was on drugs,\" Gunn said. \"Now speak up, be enthusiastic.\""
+  },
+  "122": {
+   "sim": 0.94,
+   "chrf": 62.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The innkeeper's eyes went back to the direction of the nurse."
+  },
+  "123": {
+   "sim": 0.939,
+   "chrf": 60.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Those men,\" he whispered; \"are servants.\""
+  },
+  "124": {
+   "sim": 0.597,
+   "chrf": 24.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You've been sleeping heavily,\" he said, for a moment. \"They cannot be awakened even on the last day. Speak now, my dear!"
+  },
+  "125": {
+   "sim": 0.945,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I have to take care of Joan,\" said the father."
+  },
+  "126": {
+   "sim": 0.463,
+   "chrf": 36.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Kannan waved his tight hand at him."
+  },
+  "127": {
+   "sim": 0.633,
+   "chrf": 34.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"My money - it is,\" said the other. Vote for me in your truth - John."
+  },
+  "128": {
+   "sim": 0.553,
+   "chrf": 50.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Ah, ah,\" cried the Gun; \"how many more times?\" I will marry her and she will get what I choose to give her. Open your mouth, you idiot! Contracting is not for you. Where is it?"
+  },
+  "129": {
+   "sim": 0.984,
+   "chrf": 77.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He bent over, but Mullet, exhausted by his efforts, closed his eyes again and turned his head halfway."
+  },
+  "130": {
+   "sim": 0.53,
+   "chrf": 54.0,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Where is it, Saturn?\" said Ghanam, between his teeth."
+  },
+  "131": {
+   "sim": 0.932,
+   "chrf": 53.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Mullet opened his eyes again, looked around the room in horror, and said slowly. Gunn, gasping for breath, slid his ear close to his mouth, and the next instant his neck was caught in the grip of Riverstone's strongman, and a hand like an iron rod clasped him to his back on the bed."
+  },
+  "132": {
+   "sim": 0.731,
+   "chrf": 39.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Oh!\" said a loud voice in his ear. \"I am for you - Captain Rogers has come to serve you, and you can now tell everyone you know his name. Kattu, the child of hell. Katto! \""
+  },
+  "133": {
+   "sim": 0.616,
+   "chrf": 45.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He got up on the bed and, with a sudden movement, threw the other man behind his back. Kannan's eyes started from his head and he was pounding like a man in a trance."
+  },
+  "134": {
+   "sim": 0.927,
+   "chrf": 67.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I thought you were a sharp man, Gunn,\" said Rogers, in the same hot whisper, loosening his grip a little; \"you are very innocent, you hunting dog!\" When you first threatened me, I decided to kill you. Then you threatened my daughter. I wish you had nine lives, I could take them all. Keep calm!"
+  },
+  "135": {
+   "sim": 0.933,
+   "chrf": 53.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He looked over his shoulder at the silent nurse and placed his weight on the figure curled up on the bed."
+  },
+  "136": {
+   "sim": 0.709,
+   "chrf": 55.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"You have sedated the witch, good shooter,\" he continued. \"Tomorrow morning, shooter, they'll find you dead in your room, and if one of the trash cans you brought into my house is charged with murder, that's even better. They will leave when I am well. As you can see, shooter, I already feel a little stronger and I hope to be back in a month."
+  },
+  "137": {
+   "sim": 0.942,
+   "chrf": 60.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He turned his face away and stared at the door for a moment. Then he rose slowly, took the dead man in his arms, and slowly and carefully carried him to his room, and laid him in a heap on the floor. Quickly and noiselessly putting on the dead man's shoes, he turned his pockets, picked up a rug, and placed a guinea pig on the floor. Then he carefully descended, leaving a small door open at the back. A dog barked hysterically, and he hurried back to his room. The nurse was still sleeping near the fire."
+  },
+  "138": {
+   "sim": 0.848,
+   "chrf": 58.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "She woke up in the morning with her eyes shivering in the cold. Captain Rogers, jealous of his reputation, rekindled the fire, measured the amount of medicine the sick man needed to take, and threw it away. Captain Rogers watched with half-closed eyes as the preparations went on in this daze. He then turned his face to the wall and waited for the inevitable alarm."
+  }
+ }
+}

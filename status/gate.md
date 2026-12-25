@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **ஷேக்ஸ்பியர் கதைகள்** (tales-from-shakespeare) published: 1460 paragraphs, 7 still suspect
+- ✅ **பன்னிரண்டு ஆண்டுகள் அடிமையாக** (twelve-years-a-slave) published: 915 paragraphs, 9 still suspect
+- ✅ **பெண்கள் நாடு** (herland) published: 1384 paragraphs, 7 still suspect
+- ✅ **படகுப் பெண்மணி** (the-lady-of-the-barge) published: 1610 paragraphs, 22 still suspect
+- ✅ **தூங்கும் பள்ளத்தாக்கின் கதை** (the-legend-of-sleepy-hollow) published: 81 paragraphs, 1 still suspect
+
+## 2026-12-25
 - ✅ **ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்** (the-adventures-of-huckleberry-finn) published: 2176 paragraphs, 0 still suspect
 
 ## 2026-12-25
