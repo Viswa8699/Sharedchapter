@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-இந்தியப் பெருங்கடல் | slug=indhiya-perungadal | title=இந்தியப் பெருங்கடல் | author=அ. கி. மூர்த்தி | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 ஈரோட்டுத் தாத்தா | slug=eerottu-thaatha | title=ஈரோட்டுத் தாத்தா | author=நாரா. நாச்சியப்பன் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 குருகுலப் போராட்டம் | slug=gurukula-poraattam | title=குருகுலப் போராட்டம் | author=நாரா. நாச்சியப்பன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 இளைஞர்களுக்கு தந்தை பெரியார் வரலாறு | slug=thandhai-periyar-varalaaru | title=இளைஞர்களுக்கு தந்தை பெரியார் வரலாறு | author=நாரா. நாச்சியப்பன் | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
