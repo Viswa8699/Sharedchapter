@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **தேநீர்ப் புத்தகம்** (the-book-of-tea) published: 117 paragraphs, 0 still suspect
+- ✅ **பீட்டர் முயலும் நண்பர்களும்** (beatrix-potter-tales) published: 1324 paragraphs, 17 still suspect
+- ✅ **நீதியின் சபை** (the-council-of-justice) published: 1718 paragraphs, 21 still suspect
+- ✅ **கார்டோபாவின் நீதிமான்கள்** (the-just-men-of-cordova) published: 2106 paragraphs, 17 still suspect
+
+## 2026-12-25
 - ✅ **கிறிஸ்துவைப் பின்பற்றுதல்** (the-imitation-of-christ) published: 673 paragraphs, 0 still suspect
 
 ## 2026-12-25

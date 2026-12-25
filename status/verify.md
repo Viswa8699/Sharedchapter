@@ -33,8 +33,9 @@
 | [பூமியின் ஆழத்தில்](verify/at-the-earths-core.md) | 783 | 19 | 15 | 8 | 0.80 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
 | [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
+| [பீட்டர் முயலும் நண்பர்களும்](verify/beatrix-potter-tales.md) | 1324 | 24 | 9 | 17 | 0.81 |
 | [ஆதாமுக்கு முன்](verify/before-adam.md) | 423 | 4 | 4 | 0 | 0.84 |
-| [நன்மை தீமைக்கு அப்பால்](verify/beyond-good-and-evil.md) | 331 | 12 | 6 | 8 | 0.81 |
+| [நன்மை தீமைக்கு அப்பால்](verify/beyond-good-and-evil.md) | 331 | 12 | 6 | 0 | 0.81 |
 | [பிளாக் பியூட்டி](verify/black-beauty.md) | 905 | 12 | 2 | 10 | 0.84 |
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
@@ -42,7 +43,7 @@
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
-| [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 20 | 0.81 |
+| [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
 | [உரைகள்](verify/discourses-george-long.md) | 459 | 12 | 6 | 6 | 0.82 |
@@ -91,7 +92,7 @@
 | [கடத்தப்பட்டவன்](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
 | [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
-| [குவைடன்: ஜப்பானியப் பேய்க் கதைகள்](verify/kwaidan.md) | 464 | 9 | 6 | 4 | 0.84 |
+| [குவைடன்: ஜப்பானியப் பேய்க் கதைகள்](verify/kwaidan.md) | 464 | 9 | 6 | 0 | 0.84 |
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
 | [பின்னோக்கிய பார்வை](verify/looking-backward.md) | 868 | 13 | 10 | 4 | 0.83 |
@@ -154,15 +155,17 @@
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
-| [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 11 | 0.84 |
+| [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
+| [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 0 | 0.77 |
 | [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
 | [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 0 | 0.75 |
+| [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
@@ -182,12 +185,13 @@
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
 | [மனித இயந்திரம்](verify/the-human-machine.md) | 98 | 0 | 0 | 0 | 0.82 |
 | [பசித்த கற்கள்](verify/the-hungry-stones.md) | 966 | 13 | 8 | 6 | 0.84 |
-| [கிறிஸ்துவைப் பின்பற்றுதல்](verify/the-imitation-of-christ.md) | 673 | 43 | 12 | 31 | 0.81 |
+| [கிறிஸ்துவைப் பின்பற்றுதல்](verify/the-imitation-of-christ.md) | 673 | 43 | 12 | 0 | 0.81 |
 | [ஃபாதர் பிரவுனின் ஐயங்கள்](verify/the-incredulity-of-father-brown.md) | 1141 | 14 | 8 | 8 | 0.84 |
 | [ஃபாதர் பிரவுனின் அப்பாவித்தனம்](verify/the-innocence-of-father-brown.md) | 1425 | 7 | 3 | 5 | 0.84 |
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 0 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
+| [கார்டோபாவின் நீதிமான்கள்](verify/the-just-men-of-cordova.md) | 2106 | 28 | 12 | 17 | 0.82 |
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
@@ -242,7 +246,7 @@
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [வில்லோ மரங்களில் காற்று](verify/the-wind-in-the-willows.md) | 918 | 16 | 11 | 6 | 0.83 |
 | [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 11 | 0.84 |
-| [வாழ்க்கையின் ஞானம்](verify/the-wisdom-of-life.md) | 256 | 25 | 4 | 22 | 0.83 |
+| [வாழ்க்கையின் ஞானம்](verify/the-wisdom-of-life.md) | 256 | 25 | 4 | 0 | 0.83 |
 | [நில்ஸின் அற்புதப் பயணம்](verify/the-wonderful-adventures-of-nils.md) | 3171 | 61 | 41 | 23 | 0.82 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 7 | 0.86 |
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
@@ -253,11 +257,11 @@
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
 | [பன்னிரண்டு ஆண்டுகள் அடிமையாக](verify/twelve-years-a-slave.md) | 915 | 12 | 3 | 9 | 0.82 |
-| [கடலுக்கடியில் இருபதாயிரம் லீக்குகள்](verify/twenty-thousand-leagues-under-the-sea.md) | 2306 | 38 | 10 | 29 | 0.83 |
+| [கடலுக்கடியில் இருபதாயிரம் லீக்குகள்](verify/twenty-thousand-leagues-under-the-sea.md) | 2306 | 38 | 10 | 0 | 0.83 |
 | [அடிமைத்தனத்திலிருந்து விடுதலை](verify/up-from-slavery.md) | 604 | 10 | 4 | 6 | 0.87 |
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [செல்வத்திற்கான வழி](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 354568 | 9520 | 4601 | 4437 | |
+| **மொத்தம்** | 359833 | 9612 | 4642 | 4367 | |

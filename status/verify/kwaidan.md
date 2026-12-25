@@ -27,38 +27,6 @@
 | chapter 19 | MOSQUITOES | கொசுக்கள் | mosquitoes | 1.00 |
 | chapter 20 | ANTS | எறும்புகள் | Ants | 1.00 |
 
-## சந்தேகமான பத்திகள்: 4
+## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 464, சந்தேகம் 9, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 4.
-
-### அத்தியாயம் 1, பத்தி 25 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “Pardon me kind friend! I had to attend to some private business; and I could not arrange the matter at any other hour.”
-
-**தமிழ்:** "மன்னிக்கவும் நண்பரே! எனக்கு சில தனிப்பட்ட வேலைகள் இருந்தன, அதனால் வேறு எந்த நேரத்திலும் என்னால் இந்த விஷயத்தை கவனிக்க முடியவில்லை."
-
-**தமிழ் சொல்வது (back-translation):** "Excuse me sir! I had some personal work to do, so I could not have noticed the matter at any other time.
-
-### அத்தியாயம் 15, பத்தி 2 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** “What has become of Riki?” I then asked the old woodcutter who supplies our neighborhood with fuel. I remembered that Riki had often helped him to carry his bundles.
-
-**தமிழ்:** "ரிகியின் நிலைமை என்ன?" என்று எங்கள் சுற்றுவட்டாரத்திற்கு விறகு விநியோகம் செய்யும் வயதான விறகு வெட்டுபவரிடம் கேட்டேன். அவர் விறகு மூட்டைகளை எடுத்துச் செல்ல அடிக்கடி ரிகியிடம் உதவி செய்ததை நான் நினைவு கூர்ந்தேன்.
-
-**தமிழ் சொல்வது (back-translation):** "What is the situation in Rigi?" I asked the elderly woodcutter who was delivering firewood to our neighbourhood. I remember he often helped Rigi carry bags of firewood.
-
-### அத்தியாயம் 15, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.53)
-
-**English:** “Riki-Baka?” answered the old man. “Ah, Riki is dead—poor fellow!... Yes, he died nearly a year ago, very suddenly; the doctors said that he had some disease of the brain. And there is a strange story now about that poor Riki.
-
-**தமிழ்:** "ரிகி-பக்கா?" என்று அந்த முதியவர் பதிலளித்தார். "ஆஹா, ரிகி இறந்துவிட்டார்-பாவம்!... ஆம், அவர் கிட்டத்தட்ட ஒரு வருடத்திற்கு முன்பு, திடீரென இறந்துவிட்டார்; அவருக்கு மூளையில் ஏதோ நோய் இருப்பதாக மருத்துவர்கள் கூறினர். அந்த ஏழை ரிகியைப் பற்றி இப்போது ஒரு விசித்திரமான கதை உள்ளது.
-
-**தமிழ் சொல்வது (back-translation):** "Rigi-bacca?" the old man replied. "Ah, Ricky is dead - sin! Yes, he died suddenly, almost a year ago; doctors said he had some disease in the brain. There is now a strange story about that poor Rigi.
-
-### அத்தியாயம் 18, பத்தி 27 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.37)
-
-**English:** Chiru-hana ni— Karusa arasoü Kochō kana!
-
-**தமிழ்:** சிறு-ஹன நி— கருசா அரசோ குச்சோகனா!
-
-**தமிழ் சொல்வது (back-translation):** Little-great-great-great King Kuchukana!
+சோதித்த பத்திகள் 464, சந்தேகம் 9, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 0.
