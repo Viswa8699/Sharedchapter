@@ -1,35 +1,18 @@
-# Add book: catriona
+# Add book: the-house-of-arden
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 62 paragraphs, complete=True
-done chapter 2: 86 paragraphs, complete=True
-done chapter 3: 45 paragraphs, complete=True
-done chapter 4: 95 paragraphs, complete=True
-done chapter 5: 48 paragraphs, complete=True
-done chapter 6: 39 paragraphs, complete=True
-done chapter 7: 76 paragraphs, complete=True
-done chapter 8: 74 paragraphs, complete=True
-done chapter 9: 46 paragraphs, complete=True
-done chapter 10: 81 paragraphs, complete=True
-done chapter 11: 36 paragraphs, complete=True
-done chapter 12: 81 paragraphs, complete=True
-done chapter 13: 54 paragraphs, complete=True
-done chapter 14: 43 paragraphs, complete=True
-done chapter 15: 64 paragraphs, complete=True
-done chapter 16: 41 paragraphs, complete=True
-done chapter 17: 71 paragraphs, complete=True
-done chapter 18: 52 paragraphs, complete=True
-done chapter 19: 86 paragraphs, complete=True
-done chapter 20: 64 paragraphs, complete=True
-done chapter 21: 72 paragraphs, complete=True
-done chapter 22: 43 paragraphs, complete=True
-done chapter 23: 73 paragraphs, complete=True
-done chapter 24: 52 paragraphs, complete=True
-done chapter 25: 48 paragraphs, complete=True
-done chapter 26: 32 paragraphs, complete=True
-done chapter 27: 55 paragraphs, complete=True
-done chapter 28: 70 paragraphs, complete=True
-done chapter 29: 53 paragraphs, complete=True
-done chapter 30: 131 paragraphs, complete=True
-done chapter 31: 11 paragraphs, complete=True
-meta: {'title_ta': 'கேட்ரியோனா', 'author_ta': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன்', 'about': 'ராபர்ட் லூயிஸ் ஸ்டீவன்சன், டேவிட் பால்ஃபர் கதையைத் தொடர்கிறார், இது கடத்தப்பட்ட இடத்தில் இருந்து நேரடியாகத் தொடங்குகிறது. கடத்தப்பட்ட கதையுடன் ஒப்பிடும்போது, கேட்ரியோனா ஒரு எளிய அதிரடி சாகசக் கதையை விட, பழக்கவழக்கங்கள், அரசியல் மற்றும் காதல் கலந்த நகைச்சுவை கதையாகும். இருப்பினும், ஸ்டீவன்சனின் தனித்துவமான சாகசங்கள், சிறைவாசங்கள் மற்றும் துணிச்சலான தப்பித்தல்கள் இதில் இன்னும் உள்ளன. டேவிட் பால்ஃபர் என்ற கதாப்பாத்திரம், அப்பின் கொலை வழக்கில் தனது பங்கு, ஜேம்ஸ் ஆஃப் தி க்ளென்ஸின் மீதான அடுத்தடுத்த விசாரணை, உயர் சமூகத்தில் வாழ்க்கை மற்றும் டேவிட்டின் காதலியான கேட்ரியோனாவின் தந்தை ஜேம்ஸ் மெக்ரிகோர் டிரம்மண்டின் சூழ்ச்சிகள் ஆகியவற்றைக் கையாள முயற்சிக்கிறார், இது அவரது சொந்த ஆபத்துக்கு வழிவகுக்கிறது.'}
+done chapter 1: 201 paragraphs, complete=True
+done chapter 2: 268 paragraphs, complete=True
+done chapter 3: 135 paragraphs, complete=True
+done chapter 4: 75 paragraphs, complete=True
+done chapter 5: 141 paragraphs, complete=True
+done chapter 6: 182 paragraphs, complete=True
+done chapter 7: 97 paragraphs, complete=True
+done chapter 8: 132 paragraphs, complete=True
+done chapter 9: 123 paragraphs, complete=True
+done chapter 10: 146 paragraphs, complete=True
+done chapter 11: 159 paragraphs, complete=True
+done chapter 12: 112 paragraphs, complete=True
+done chapter 13: 136 paragraphs, complete=True
+done chapter 14: 137 paragraphs, complete=True
+meta: {'title_ta': 'ஆர்டன் இல்லம்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'எடித் நெஸ்பிட் பிரிட்டனில் விக்டோரியன் காலத்தின் பிற்பகுதியிலும் எட்வர்டியன் காலத்தின் முற்பகுதியிலும் பிரபலமான குழந்தைகளுக்கான எழுத்தாளராக இருந்தார். அவர் ஒரு நூற்றாண்டுக்கு முன்பு எழுதினாலும், அவருடைய புத்தகங்கள் இன்றும் பிரபலமாக உள்ளன, மேலும் பொதுவாக இன்னும் அச்சில் உள்ளன. தி ஹவுஸ் ஆஃப் ஆர்டன் 1908 இல் வெளியிடப்பட்டது. ஃபைவ் சில்ட்ரன் அண்ட் இட் போன்ற அவரது மற்ற, ஒருவேளை நன்கு அறியப்பட்ட கதைகளைப் போலவே, இந்த கதையும் அக்காலத்தின் சாதாரண குழந்தைகளை எடுத்து அற்புதமான சாகசங்களுக்குள் தள்ளுகிறது. இந்த புத்தகத்தில், எட்ரெட் மற்றும் எல்ஃபிரிடா என்ற இரண்டு குழந்தைகள், முறையே 10 மற்றும் 12 வயதுடையவர்கள், சாக்சன் பெயர்களைக் கொண்டுள்ளனர். தொலைதூர உறவினர் இறந்ததால், இளம் எட்ரெட் இப்போது ஆர்டனின் பிரபுவாகிறார் என்பதை அவர்கள் கண்டுபிடிக்கிறார்கள். அந்த எஸ்டேட்டில் கொஞ்சம் பணம், சிதிலமடைந்த கோட்டை மற்றும் ஒரு இணைக்கப்பட்ட வீடு மட்டுமே உள்ளது. ஆர்டனின் பிரபு மற்றும் புதைக்கப்பட்ட புதையல் பற்றிய ஒரு புராணக்கதையை ஒரு பழைய பணியாளர் அவர்களுக்குக் கூறுகிறார். இயற்கையாகவே அவர்கள் புதையலைக் கண்டுபிடிக்க ஆவலாக இருக்கிறார்கள், அது கோட்டையை மீட்டெடுக்க அவர்களுக்கு உதவக்கூடும். அவர்கள் ஹவுஸின் சின்னமான ஒரு வெள்ளை எலி அல்லது "மௌல்டிவார்ப்பை" வரவழைக்க ஒரு வழியைக் கண்டுபிடிக்கிறார்கள், அது புதையலைத் தேடி காலத்தின் ஊடாக மீண்டும் பயணிக்க உதவுகிறது.'}
 wrong-script paragraphs left: 1
