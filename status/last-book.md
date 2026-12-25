@@ -1,16 +1,16 @@
-# Add book: herland
+# Add book: the-lady-of-the-barge
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 144 paragraphs, complete=True
-done chapter 2: 106 paragraphs, complete=True
-done chapter 3: 138 paragraphs, complete=True
-done chapter 4: 123 paragraphs, complete=True
-done chapter 5: 117 paragraphs, complete=True
-done chapter 6: 102 paragraphs, complete=True
-done chapter 7: 104 paragraphs, complete=True
+done chapter 1: 161 paragraphs, complete=True
+done chapter 2: 144 paragraphs, complete=True
+done chapter 3: 124 paragraphs, complete=True
+done chapter 4: 167 paragraphs, complete=True
+done chapter 5: 133 paragraphs, complete=True
+done chapter 6: 106 paragraphs, complete=True
+done chapter 7: 138 paragraphs, complete=True
 done chapter 8: 109 paragraphs, complete=True
-done chapter 9: 119 paragraphs, complete=True
-done chapter 10: 127 paragraphs, complete=True
-done chapter 11: 100 paragraphs, complete=True
-done chapter 12: 95 paragraphs, complete=True
-meta: {'title_ta': 'ஹெர்லாண்ட்', 'author_ta': 'சார்லட் பெர்கின்ஸ் கில்மேன்', 'about': 'மூன்று ஆண் ஆராய்ச்சியாளர்கள் பெண்கள் மட்டுமே வாழும் ஒரு புராண நிலத்தை அடைய புறப்படுகிறார்கள், மேலும் அந்த புராணங்கள் உண்மை என்று அறிந்து ஆச்சரியப்படுகிறார்கள். மலைகளில் மறைந்திருக்கும் இந்த நாடு ஒரு பெண்ணிய சொர்க்கம். இங்கு ஆண்களோ, போரோ, வறுமையோ, குற்றமோ இல்லை. குடியிருப்பாளர்கள் பயிரிடப்பட்ட காடுகளிலிருந்து கிடைக்கும் உணவை உண்டு உயிர் வாழ்கிறார்கள், தூய்மையான வீடுகளையும் சாலைகளையும் பராமரிக்கிறார்கள், மேலும் பாலின வேறுபாடு இல்லாமல் கருத்தரித்தல் மூலம் இனப்பெருக்கம் செய்கிறார்கள். முக்கிய கதாபாத்திரங்கள் ஆண்களாக இருந்தாலும், சமூகம் மற்றும் பெண்மை பற்றிய அவர்களின் கருத்துக்கள் நகைச்சுவையாக எவ்வாறு தலைகீழாக மாறுகின்றன என்பதை நமக்குக் காட்டுவதே அவர்களின் பங்கு. சார்லோட் பெர்கின்ஸ் கில்மேன் ஒரு வெளிப்படையான ஆர்வலர் மற்றும் வாக்குரிமை ஆர்வலர், அவர் தற்போது "தி எல்லோ வால்பேப்பர்" என்ற சிறுகதைக்காக மிகவும் பிரபலமானவர். ஒரு எழுத்தாளராக, அவர் வியக்கத்தக்க வகையில் பல படைப்புகளை உருவாக்கியவர். அவர் தி ஃபாரென்னர் என்ற மாத இதழை நிறுவினார், அதில் அவர் ஒவ்வொரு கட்டுரை, கதை மற்றும் கவிதையையும் தனிப்பட்ட முறையில் எழுதினார். அவர் விளம்பரங்கள் எதுவும் செய்யாமல் இருக்கத் தேர்ந்தெடுத்ததால், இதழை அச்சிடுவதற்கான செலவை அவரே ஏற்றுக்கொண்டார். அக்காலத்திய பல பெண்கள் வெளியீடுகளுக்கு மாறாக, கில்மேன் சம உரிமைகளுக்காக வாதிட்டார் மற்றும் பெண்களுக்கான சமூகப் பாத்திரங்களை விரிவுபடுத்தினார். முதலில் 1915 இல் தி ஃபாரென்னரில் தொடர்ச்சியாக வெளியிடப்பட்ட ஹெர்லாண்ட், பல தசாப்தங்களுக்குப் பிறகு ஒரு தனி படைப்பாக மறுபதிப்பு செய்யப்பட்டது. மூவிங் தி மவுண்டன் மற்றும் வித் ஹெர் இன் அவர்லாண்ட் ஆகியவற்றுடன் கில்மேனின் யூடோபியன் முத்தொகுப்பில் இது இரண்டாவது படைப்பாகும்.'}
+done chapter 9: 153 paragraphs, complete=True
+done chapter 10: 157 paragraphs, complete=True
+done chapter 11: 149 paragraphs, complete=True
+done chapter 12: 69 paragraphs, complete=True
+meta: {'title_ta': 'கப்பல் பெண்', 'author_ta': 'டபிள்யூ. டபிள்யூ. ஜேக்கப்ஸ்', 'about': 'டபிள்யூ. டபிள்யூ. ஜேக்கப்ஸ் சிறுகதைகளைத் தொடர்ந்து எழுதி வந்தவர். அவருடைய கதைகள் பொதுவாக நகைச்சுவையாகவும், கடற்படை சம்பந்தப்பட்டவையாகவும் இருந்தன, ஆனால் அவை அவ்வாறு மட்டுமே இருக்கவில்லை. இந்தத் தொகுப்பில் அவருடைய மிகவும் பிரபலமான சில சிறுகதைகள் உள்ளன. அவற்றில் "தி மங்கீஸ் பா" என்ற கதை இயற்கைக்கு அப்பாற்பட்ட சக்தியைக் கொண்டது. இதில் ஒரு குரங்கின் கை அதன் உரிமையாளருக்கு மூன்று வரங்களை வழங்குகிறது, ஆனால் அதற்கு அதிக விலை கொடுக்க வேண்டியிருக்கும்.'}
 wrong-script paragraphs left: 0
