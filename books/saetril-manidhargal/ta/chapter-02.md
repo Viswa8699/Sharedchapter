@@ -2,12 +2,12 @@
 book: "saetril-manidhargal"
 chapter: 2
 title_en: ""
-title_ta: "சேற்றில் மனிதர்கள்"
+title_ta: "அத்தியாயம் 1"
 source_page: "pmuni0619.html"
 part: ""
 ---
 
-# சேற்றில் மனிதர்கள்
+# அத்தியாயம் 1
 
 வரப்புயர.. ...குடியுயர
 

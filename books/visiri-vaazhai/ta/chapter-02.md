@@ -2,12 +2,12 @@
 book: "visiri-vaazhai"
 chapter: 2
 title_en: ""
-title_ta: "விசிறி வாழை - குருத்து ஒன்று"
+title_ta: "குருத்து ஒன்று"
 source_page: "pmuni0643.html"
 part: ""
 ---
 
-# விசிறி வாழை - குருத்து ஒன்று
+# குருத்து ஒன்று
 
 ராஜா!......
 

@@ -2,12 +2,12 @@
 book: "vathsalaiyin-vaazhkkai"
 chapter: 7
 title_en: ""
-title_ta: "அத்தியாயம் 6"
+title_ta: "வத்ஸலையின் வாழ்க்கை – 6"
 source_page: "pmuni0872.html"
 part: ""
 ---
 
-# அத்தியாயம் 6
+# வத்ஸலையின் வாழ்க்கை – 6
 
 வத்ஸலை சொன்ன வரலாறு ஒரு கதை போலிருந்தது.
 

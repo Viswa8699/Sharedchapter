@@ -2,12 +2,12 @@
 book: "abitha"
 chapter: 9
 title_en: ""
-title_ta: "அபிதா - 9"
+title_ta: "அத்தியாயம் 9"
 source_page: "pmuni0533.html"
 part: ""
 ---
 
-# அபிதா - 9
+# அத்தியாயம் 9
 
 அபிதா எப்பவோ தயாராயாச்சு.
 

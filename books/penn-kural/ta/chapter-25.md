@@ -2,12 +2,12 @@
 book: "penn-kural"
 chapter: 25
 title_en: ""
-title_ta: "கனி"
+title_ta: "கனி – 6"
 source_page: "pmuni0924_02.html"
 part: "பாகம் 2"
 ---
 
-# கனி
+# கனி – 6
 
 “சுசீலா!” என்று மெதுவான குரலில் அவன் அழைத்தான்.
 

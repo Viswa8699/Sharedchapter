@@ -2,12 +2,12 @@
 book: "janani"
 chapter: 1
 title_en: ""
-title_ta: "தபஸ்"
+title_ta: "தபஸ் (முன்னுரை)"
 source_page: "pmuni0537.html"
 part: ""
 ---
 
-# தபஸ்
+# தபஸ் (முன்னுரை)
 
 நண்ப,
 
