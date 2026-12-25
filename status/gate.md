@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **குடியரசு** (the-republic) published: 4308 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ✅ **சரதுஷ்டிரன் இவ்வாறு கூறினான்** (thus-spake-zarathustra) published: 3472 paragraphs, 0 still suspect
 
 ## 2026-12-25

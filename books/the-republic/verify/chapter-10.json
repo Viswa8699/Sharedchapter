@@ -3,7 +3,7 @@
  "paras": 318,
  "suspect_before": 25,
  "fixed": 8,
- "suspect_after": 19,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.793,
  "paras_detail": {
@@ -32,10 +32,9 @@
    "sim": 0.321,
    "chrf": 19.1,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "What u say?"
+   "why": [],
+   "back": "What u say?",
+   "reviewed": true
   },
   "5": {
    "sim": 0.765,
@@ -90,10 +89,9 @@
    "sim": 0.421,
    "chrf": 15.1,
    "ratio": 1.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "If so, it's probably something I'd be aware of."
+   "why": [],
+   "back": "If so, it's probably something I'd be aware of.",
+   "reviewed": true
   },
   "13": {
    "sim": 0.644,
@@ -315,16 +313,15 @@
    "sim": 0.439,
    "chrf": 46.0,
    "ratio": 1.45,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Now, in the light of the examples just given, suppose we are investigating who is this mimic?",
    "old_ta": "இப்போது வழங்கப்பட்ட உதாரணங்களின் வெளிச்சத்தில், இந்த பிரதிபலிப்பவர் யார் என்று நாம் விசாரிக்கிறோம் என்று வைத்துக்கொள்வோம்.",
    "old_sim": 0.376,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "44": {
    "sim": 0.669,
@@ -351,10 +348,9 @@
    "sim": 0.759,
    "chrf": 28.5,
    "ratio": 0.5,
-   "why": [
-    "too-short"
-   ],
-   "back": "Another carpenter's job?"
+   "why": [],
+   "back": "Another carpenter's job?",
+   "reviewed": true
   },
   "48": {
    "sim": 1.0,
@@ -402,10 +398,9 @@
    "sim": 0.325,
    "chrf": 45.3,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "Why is to so?"
+   "why": [],
+   "back": "Why is to so?",
+   "reviewed": true
   },
   "55": {
    "sim": 0.864,
@@ -550,10 +545,9 @@
    "sim": 0.321,
    "chrf": 19.1,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "What u say?"
+   "why": [],
+   "back": "What u say?",
+   "reviewed": true
   },
   "75": {
    "sim": 0.851,
@@ -678,10 +672,9 @@
    "sim": 0.334,
    "chrf": 7.1,
    "ratio": 0.46,
-   "why": [
-    "meaning"
-   ],
-   "back": "No."
+   "why": [],
+   "back": "No.",
+   "reviewed": true
   },
   "93": {
    "sim": 0.841,
@@ -848,10 +841,9 @@
    "sim": 0.23,
    "chrf": 51.3,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "What is"
+   "why": [],
+   "back": "What is",
+   "reviewed": true
   },
   "117": {
    "sim": 0.863,
@@ -1003,16 +995,15 @@
    "sim": 0.426,
    "chrf": 33.0,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Now you tell me, I invite you, don't we show that we care about something three times farther from the truth?",
    "old_ta": "இப்போது சொல்லுங்கள், நான் உங்களை அழைக்கிறேன், உண்மைக்கு மூன்று மடங்கு தூரமான விஷயத்தில் அக்கறை காட்டுவது போல நம்மிடம் ஏதேனும் காட்டப்படுகிறதா?",
    "old_sim": 0.376,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "138": {
    "sim": 0.794,
@@ -1025,19 +1016,17 @@
    "sim": 0.408,
    "chrf": 19.7,
    "ratio": 0.76,
-   "why": [
-    "meaning"
-   ],
-   "back": "In which field of human beings does reflection take place?"
+   "why": [],
+   "back": "In which field of human beings does reflection take place?",
+   "reviewed": true
   },
   "140": {
    "sim": 0.321,
    "chrf": 19.1,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "What u say?"
+   "why": [],
+   "back": "What u say?",
+   "reviewed": true
   },
   "141": {
    "sim": 0.701,
@@ -1092,10 +1081,9 @@
    "sim": 0.381,
    "chrf": 15.3,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
-   "back": "Of course."
+   "why": [],
+   "back": "Of course.",
+   "reviewed": true
   },
   "149": {
    "sim": 0.916,
@@ -1268,10 +1256,9 @@
    "sim": 0.277,
    "chrf": 16.0,
    "ratio": 0.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "What is left?"
+   "why": [],
+   "back": "What is left?",
+   "reviewed": true
   },
   "173": {
    "sim": 0.935,
@@ -1486,10 +1473,9 @@
    "sim": 0.547,
    "chrf": 32.2,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "Yes, of course, if that's what you mean by consequence."
+   "why": [],
+   "back": "Yes, of course, if that's what you mean by consequence.",
+   "reviewed": true
   },
   "203": {
    "sim": 0.782,
@@ -1753,10 +1739,9 @@
    "sim": 0.176,
    "chrf": 3.1,
    "ratio": 1.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "If so, ask."
+   "why": [],
+   "back": "If so, ask.",
+   "reviewed": true
   },
   "240": {
    "sim": 0.462,
@@ -1930,10 +1915,9 @@
    "sim": 0.544,
    "chrf": 71.4,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "Yes, he said, there is fairness in that."
+   "why": [],
+   "back": "Yes, he said, there is fairness in that.",
+   "reviewed": true
   },
   "265": {
    "sim": 0.879,
@@ -1974,10 +1958,9 @@
    "sim": 0.296,
    "chrf": 15.5,
    "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
-   "back": "Yes, it is not possible."
+   "why": [],
+   "back": "Yes, it is not possible.",
+   "reviewed": true
   },
   "271": {
    "sim": 0.888,
@@ -2193,10 +2176,9 @@
    "sim": 0.492,
    "chrf": 16.4,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "And should not we act against the wrongdoers?"
+   "why": [],
+   "back": "And should not we act against the wrongdoers?",
+   "reviewed": true
   },
   "302": {
    "sim": 0.794,
@@ -2216,10 +2198,9 @@
    "sim": 0.274,
    "chrf": 17.7,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "That's my hope."
+   "why": [],
+   "back": "That's my hope.",
+   "reviewed": true
   },
   "305": {
    "sim": 0.732,
