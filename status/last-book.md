@@ -1,24 +1,21 @@
-# Add book: beatrix-potter-tales
+# Add book: the-just-men-of-cordova
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 37 paragraphs, complete=True
-done chapter 2: 58 paragraphs, complete=True
-done chapter 3: 105 paragraphs, complete=True
-done chapter 4: 58 paragraphs, complete=True
-done chapter 5: 42 paragraphs, complete=True
-done chapter 6: 62 paragraphs, complete=True
-done chapter 7: 121 paragraphs, complete=True
-done chapter 8: 34 paragraphs, complete=True
-done chapter 9: 14 paragraphs, complete=True
-done chapter 10: 14 paragraphs, complete=True
-done chapter 11: 38 paragraphs, complete=True
-done chapter 12: 62 paragraphs, complete=True
-done chapter 13: 122 paragraphs, complete=True
-done chapter 14: 57 paragraphs, complete=True
-done chapter 15: 64 paragraphs, complete=True
-done chapter 16: 72 paragraphs, complete=True
-done chapter 17: 48 paragraphs, complete=True
-done chapter 18: 156 paragraphs, complete=True
-done chapter 19: 125 paragraphs, complete=True
-done chapter 20: 35 paragraphs, complete=True
-meta: {'title_ta': 'குறுகியக் கதை', 'author_ta': 'பீட்ரிக்ஸ் பாட்டர்', 'about': 'பீட்ரிக்ஸ் பாட்டரின் கதைகள், அவர் வாழ்ந்த லேக் டிஸ்ட்ரிக்ட் கிராமப்புறத்தில் வசிக்கும் விலங்குகளைப் பற்றியவை. அவர் ஒரு குறும்புக்கார முயலைப் பற்றிய எளிய கதையுடன் தொடங்கினார், அது ஒரு இளம் நண்பருக்காக எழுதப்பட்டது. ஒன்பது வருடங்கள் கழித்து, 1902 இல் "பீட்டர் ராபிட்டின் கதை" என்ற தலைப்பில், அவரது வாட்டர்கலர் ஓவியங்களுடன் வெளியிடப்பட்டது. இதன் வெற்றி அடுத்த மூன்று தசாப்தங்களில் இந்தத் தொடரில் மேலும் இருபத்தி இரண்டு புத்தகங்கள் வெளியிட வழிவகுத்தது. அதில் விவரிக்கப்பட்டுள்ள உயிரினங்கள், பீட்ரிக்ஸ் வாழ்ந்த விலங்கு சமூகத்தைப் பிரதிபலிக்கும் வேலைகளைக் கொண்டிருந்தன. அவர் கதைகள், அந்த உயிரினங்கள் வாழும் பரந்த உலகின் ஆபத்துகளைக் காட்டுவதிலிருந்து அரிதாகவே விலகுகின்றன, அதேபோல் அவை முழுமையாக மகிழ்ச்சியான முடிவைக் கொண்டிருப்பதும் அரிது. இருப்பினும், இது இருந்தபோதிலும் - அல்லது ஒருவேளை இதன் காரணமாகவும் இருக்கலாம் - கடந்த நூற்றாண்டில் குழந்தைகள் மற்றும் பெற்றோர்கள் மத்தியில் உலகளவில் பிரபலமாக உள்ளன. இந்த கதைகள் பல முறை மொழிபெயர்க்கப்பட்டுள்ளன, மேலும் தொலைக்காட்சி, திரைப்படம், நாடகம் மற்றும் பாலே உட்பட புதிய வடிவங்களில் தொடர்ந்து வழங்கப்படுகின்றன. அவரது புத்தகங்களின் வெற்றியும் அதனுடன் தொடர்புடைய உரிம ஒப்பந்தங்களும் பீட்ரிக்ஸ் பாட்டரை லேக் டிஸ்ட்ரிக்ட்டில் பெரிய நிலப்பரப்புகளை வாங்க அனுமதித்தன, அவை பின்னர் புதிய பிரிட்டிஷ் தேசிய பூங்காக்களின் அமைப்பின் ஒரு பகுதியாக மாறியது. இயற்கையின் மீதான அவரது அன்பு மற்றும் அந்த இடத்தின் மீதான ஈர்ப்பு, அவரை மரப்பயிர் சாகுபடி மற்றும் பிற உள்ளூர் மரபுகளுக்கு வழிவகுத்தது, மேலும் அவர் வாட்டர்கலர் ஓவியங்களில் தனது திறமைகளைப் பயன்படுத்தி அந்தப் பகுதியின் பூஞ்சைகளை அறிவியல் பூர்வமாக ஆவணப்படுத்த முடிந்தது. இந்தத் தொகுப்பில் அமெரிக்க பொது களத்தில் உள்ள இருபத்தி இரண்டு "கதை" புத்தகங்கள் உள்ளன.'}
+done chapter 1: 180 paragraphs, complete=True
+done chapter 2: 168 paragraphs, complete=True
+done chapter 3: 120 paragraphs, complete=True
+done chapter 4: 99 paragraphs, complete=True
+done chapter 5: 138 paragraphs, complete=True
+done chapter 6: 66 paragraphs, complete=True
+done chapter 7: 130 paragraphs, complete=True
+done chapter 8: 67 paragraphs, complete=True
+done chapter 9: 122 paragraphs, complete=True
+done chapter 10: 113 paragraphs, complete=True
+done chapter 11: 111 paragraphs, complete=True
+done chapter 12: 195 paragraphs, complete=True
+done chapter 13: 111 paragraphs, complete=True
+done chapter 14: 163 paragraphs, complete=True
+done chapter 15: 105 paragraphs, complete=True
+done chapter 16: 119 paragraphs, complete=True
+done chapter 17: 99 paragraphs, complete=True
+meta: {'title_ta': 'நீதிமான்கள் கோர்டோவா', 'author_ta': 'எட்கர் வாலஸ்', 'about': '"ஜஸ்ட் மென் ஆஃப் கார்டோவா" என்ற நாவல், "நான்கு நீதிமான்கள்" தொடரின் மூன்றாவது நாவல் ஆகும். உயர்குடி உயர் நிதி மற்றும் குதிரைப் பந்தய உலகில் குற்றவாளிகளின் தவறுகளை நீக்க நீதிமான்கள் முயல்கின்றனர். லண்டனைச் சேர்ந்த பிரபல நிதி நிறுவனரான கர்னல் பிளாக், தனது முதலீட்டு கூட்டாளர்களின் மரணத்தால் உயர்ந்துள்ளார். டாக்டர் பிளாக்கின் சக ஊழியரான டாக்டர் எஸ்லி, உயிரிழப்பவரின் உடலில் எந்த தடயமும் இல்லாமல் போகும் ஒரு கொடிய விஷத்தை வாங்கியுள்ளார் என்பதை நீதிமான்கள் விரைவில் கண்டுபிடிக்கிறார்கள். எனவே அவர்கள் தங்கள் பணியில் உதவ நான்காவது நீதிமானை நியமிக்கிறார்கள். நீதிமான்களின் பல எச்சரிக்கைகள் இருந்தபோதிலும், கர்னல் பிளாக் தனது கொலை வழக்குகளைத் தொடர்கிறார். இப்போது நான்கு நீதிமான்களாக இருக்கும் அவர்கள் அவரைத் தடுக்க முடியுமா? எட்கர் வாலஸ், "தி ஜஸ்ட் மென் ஆஃப் கார்டோவா" நாவலை, "தி கவுன்சில் ஆஃப் ஜஸ்டிஸ்" நாவலுக்குப் பிறகு ஒன்பது வருடங்கள் கழித்து எழுதினார். அந்த நேரத்தில், வாலஸ் வாசிப்பாளர்களிடையே பெருகிய முறையில் பிரபலமாகி இருந்தார் - உண்மையில், இங்கிலாந்தில் விற்பனையாகும் அனைத்து புத்தகங்களில் கால் பங்கையும் அவரே எழுதியதாக அவரது பதிப்பாளர்களில் ஒருவர் கூறினார்.'}
 wrong-script paragraphs left: 0
