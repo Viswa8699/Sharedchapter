@@ -2,12 +2,12 @@
 book: "dhamma-padham-tamil"
 chapter: 29
 title_en: ""
-title_ta: "⁠ அனுபந்தம்-III"
+title_ta: "அனுபந்தம் 3"
 source_page: "தம்ம பதம்/அனுபந்தம்-III"
 part: ""
 ---
 
-# ⁠ அனுபந்தம்-III
+# அனுபந்தம் 3
 
 அனுபந்தம் மூன்று
 

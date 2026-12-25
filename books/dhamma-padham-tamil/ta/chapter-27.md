@@ -2,12 +2,12 @@
 book: "dhamma-padham-tamil"
 chapter: 27
 title_en: ""
-title_ta: "⁠ அனுபந்தம்-I"
+title_ta: "அனுபந்தம் 1"
 source_page: "தம்ம பதம்/அனுபந்தம்-I"
 part: ""
 ---
 
-# ⁠ அனுபந்தம்-I
+# அனுபந்தம் 1
 
 அனுபந்தம் ஒன்று
 

@@ -2,12 +2,12 @@
 book: "thaaimathi"
 chapter: 11
 title_en: ""
-title_ta: "﻿ 11. புத்தகம்!"
+title_ta: "புத்தகம்!"
 source_page: "தாய்மதி/011"
 part: ""
 ---
 
-# ﻿ 11. புத்தகம்!
+# புத்தகம்!
 
 11. பந்தம்!
 

@@ -2,14 +2,12 @@
 book: "bharathidasan-kathai-paadalgal"
 chapter: 10
 title_en: ""
-title_ta: "﻿மதத்தை விடு!"
+title_ta: "மதத்தை விடு!"
 source_page: "பாரதிதாசன் கதைப் பாடல்கள்/﻿மதத்தை விடு!"
 part: ""
 ---
 
-# ﻿மதத்தை விடு!
-
-﻿8 மதத்தை விடு!
+# மதத்தை விடு!
 
 தெ
 ருவறைச் சன்னல் தன்னைத்

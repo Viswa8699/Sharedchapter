@@ -2,12 +2,12 @@
 book: "dhamma-padham-tamil"
 chapter: 28
 title_en: ""
-title_ta: "⁠ அனுபந்தம்-II"
+title_ta: "அனுபந்தம் 2"
 source_page: "தம்ம பதம்/அனுபந்தம்-II"
 part: ""
 ---
 
-# ⁠ அனுபந்தம்-II
+# அனுபந்தம் 2
 
 அனுபந்தம் இரண்டு
 

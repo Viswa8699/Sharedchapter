@@ -2,12 +2,12 @@
 book: "ulaga-viduthalai-veerargal"
 chapter: 12
 title_en: ""
-title_ta: "12. நாசர்"
+title_ta: "நாசர்"
 source_page: "உலக வரலாற்றில் விடுதலை வீரர்கள்/எகிப்து விடுதலை வீரன்"
 part: ""
 ---
 
-# 12. நாசர்
+# நாசர்
 
 எகிப்து விடுதலை
 வீரன் நாசர்!

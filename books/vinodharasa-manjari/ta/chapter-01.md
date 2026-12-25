@@ -2,12 +2,12 @@
 book: "vinodharasa-manjari"
 chapter: 1
 title_en: ""
-title_ta: "1.தெய்வங் கொள்கை"
+title_ta: "தெய்வங் கொள்கை"
 source_page: "விநோதரசமஞ்சரி/1.தெய்வங் கொள்கை"
 part: ""
 ---
 
-# 1.தெய்வங் கொள்கை
+# தெய்வங் கொள்கை
 
 1. தெய்வம் கொள்கை
 

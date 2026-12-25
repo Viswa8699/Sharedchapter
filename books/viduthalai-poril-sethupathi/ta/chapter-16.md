@@ -9,8 +9,6 @@ part: ""
 
 # இணைப்பு 5
 
-CONSULTATIONS : Tarmilnadu Archives, Madras.
-
 I. Military Consultations :
 Volumes : 42, 42B, 43, 75, 128, 129, 136, 143, 155, 158,
 174, 182, 183, 184, 185, 185В, 186. 187, 188,

@@ -2,12 +2,12 @@
 book: "mohenjo-daro"
 chapter: 18
 title_en: ""
-title_ta: "இதன்கண் எடுத்தாளப் பெற்ற மேற்கோள் நூல்கள்"
+title_ta: "மேற்கோள் நூல்கள்"
 source_page: "மொஹெஞ்சொ-தரோ அல்லது சிந்துவெளி நாகரிகம்/இதன்கண் எடுத்தாளப் பெற்ற மேற்கோள் நூல்கள்"
 part: ""
 ---
 
-# இதன்கண் எடுத்தாளப் பெற்ற மேற்கோள் நூல்கள்
+# மேற்கோள் நூல்கள்
 
 1. Sir JOhn Marshall’s “Mohenjo-Daro and the Indus Civilization”, VoLs 1-3.
 

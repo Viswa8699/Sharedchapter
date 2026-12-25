@@ -5,12 +5,16 @@ ap = argparse.ArgumentParser(); ap.add_argument("--publish", default=""); a = ap
 DROP = {"diwan-lodabada-singh-bahadur": [1, 2, 3, 4], "kollimalai-kullan": [1], "aval-oru-mohanam": [1], "thaai-gorky": [1, 2, 3], "samuthira-kathaigal": [14, 15], "tamil-thatha-uvesa": [65],
     "chera-mannar-varalaru": [2, 3, 4], "maaveerar-marudhupandiyar": [15, 18, 19], "aagayamum-boomiyumaai": [16], "eechampaai": [1], "oru-kottukku-veliye": [2], "oru-sathiyathin-azhugai": [13], "kaagidha-uravu": [12], "kutram-paarkkil": [18],
     "neruppu-thadayangal": [1], "paalaippura": [1, 2], "moottam": [12], "achame-naragam": [17], "thungabathirai": [18], "needhidevan-mayakkam": [1], "komalathin-kobam": [1, 9], "pullin-idhazhgal": [1],
-    "romapuri-pandian": [3, 4, 5], "andaman-kaidhi": [1, 2], "nizhal-mugangal": [38, 39], "othai-veedu": [1, 36, 37], "sethupathi-mannar-varalaru": [45], "sivagangai-seemai": [1, 16], "maanaavaaripoo": [35], "navakaali-yaathirai": [1], "enadhu-naadaga-vaazhkai": [1]}   # essays by other hands, blurbs, imprint pages
+    "romapuri-pandian": [3, 4, 5], "andaman-kaidhi": [1, 2], "nizhal-mugangal": [38, 39], "othai-veedu": [1, 36, 37], "sethupathi-mannar-varalaru": [45], "sivagangai-seemai": [1, 16], "maanaavaaripoo": [35], "navakaali-yaathirai": [1], "enadhu-naadaga-vaazhkai": [1],
+    "dan-breen-thodarum-payanam": [28, 29, 30], "kumari-selvaa": [5], "pavazha-paspam": [7], "enadhu-kathaigalin-kathaigal": [1], "sanga-kaala-vallalgal": [10]}   # essays by other hands, blurbs, imprint pages
 pub = {x for x in a.publish.split(",") if x}
-ZW = re.compile("[\ufeff\u200b\u200e\u200f\u00ad]")
+ZW = re.compile("[\ufeff\u2060\u200b\u200e\u200f\u00ad]")
 word = "அத்தியாயம்"
 def tidy(t, n):
     t = ZW.sub("", t).replace("{", "").replace("}", "")
+    if "/" in t and not re.search(r"/\s*\d", t): t = t.split("/", 1)[1]
+    if re.search(r"[^\d\s→./-]", t) and "→" in t: t = t.replace("→", "")
+    t = re.sub(r'^\s*"\s+', "", t)
     t = re.sub(r"^\s*\d+\s*\.\s*", "", t).strip() or t.strip()
     if re.fullmatch(r"[\d.\s]+", t): t = f"{word} {int(re.search(r'[0-9]+', t).group())}"
     return re.sub(r"\s+", " ", t)
