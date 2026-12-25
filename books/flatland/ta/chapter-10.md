@@ -2,13 +2,13 @@
 book: "flatland"
 chapter: 10
 title_en: "Of the Universal Colour Bill"
-title_ta: "உலகவழிக் குவளை"
+title_ta: "அனைவருக்கும் வண்ணச் சட்டம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உலகவழிக் குவளை
+# அனைவருக்கும் வண்ணச் சட்டம்
 
 ஆனால் இதற்கிடையில் அறிவுசார் கலைகள் வேகமாக சிதைந்து கொண்டிருந்தன.
 

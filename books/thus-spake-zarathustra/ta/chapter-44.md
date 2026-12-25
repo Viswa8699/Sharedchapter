@@ -2,13 +2,13 @@
 book: "thus-spake-zarathustra"
 chapter: 44
 title_en: "Manly Prudence"
-title_ta: "ஆண்மையுடைந்த விவேகம்"
+title_ta: "மனிதனுக்கான விவேகம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆண்மையுடைந்த விவேகம்
+# மனிதனுக்கான விவேகம்
 
 உயரம் அல்ல, சரிவுதான் பயங்கரமானது!
 

@@ -2,13 +2,13 @@
 book: "thus-spake-zarathustra"
 chapter: 36
 title_en: "The Sublime Ones"
-title_ta: "உன்னதங்கள்"
+title_ta: "உன்னதமானவர்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உன்னதங்கள்
+# உன்னதமானவர்கள்
 
 அமைதியே என் கடலின் அடிப்பகுதி: அதில் நகைச்சுவையான அரக்கர்கள் மறைந்திருப்பார்கள் என்று யார் நினைப்பார்கள்!
 

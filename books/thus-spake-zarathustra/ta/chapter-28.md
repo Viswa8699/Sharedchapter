@@ -2,13 +2,13 @@
 book: "thus-spake-zarathustra"
 chapter: 28
 title_en: "The Virtuous"
-title_ta: "அறம்"
+title_ta: "அறவோர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அறம்
+# அறவோர்
 
 இடி மற்றும் வானில் வானவேடிக்கை போன்ற உணர்வுகளால் சோம்பேறித்தனமான மற்றும் தூக்க கலக்கமான புலன்களுடன் பேச வேண்டும்.
 

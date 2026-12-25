@@ -2,13 +2,13 @@
 book: "the-eight-strokes-of-the-clock"
 chapter: 8
 title_en: "At the Sign of Mercury"
-title_ta: "புதன் சிக்னையில்"
+title_ta: "மெர்க்குரி சின்னக் கடையில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# புதன் சிக்னையில்
+# மெர்க்குரி சின்னக் கடையில்
 
 மேடம் டேனியல், லா ரான்சியர், பாசிகோர்ட் அருகே.
 

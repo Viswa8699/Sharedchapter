@@ -2,13 +2,13 @@
 book: "twelve-years-a-slave"
 chapter: 24
 title_en: "Appendix"
-title_ta: "இணைப்பு"
+title_ta: "பின்னிணைப்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இணைப்பு
+# பின்னிணைப்பு
 
 அதிகாரம் 375.
 

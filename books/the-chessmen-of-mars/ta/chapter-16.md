@@ -2,13 +2,13 @@
 book: "the-chessmen-of-mars"
 chapter: 16
 title_en: "The Old Man of the Pits"
-title_ta: "குழித் தாத்தா"
+title_ta: "பாதாளத்துக் கிழவர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# குழித் தாத்தா
+# பாதாளத்துக் கிழவர்
 
 "நான் உன்னை கைவிட மாட்டேன், கெக்," என்று ஹீலியத்தின் தாரா எளிமையாகக் கூறினார்.
 

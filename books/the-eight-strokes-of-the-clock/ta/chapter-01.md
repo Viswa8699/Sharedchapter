@@ -2,13 +2,13 @@
 book: "the-eight-strokes-of-the-clock"
 chapter: 1
 title_en: "On the Top of the Tower"
-title_ta: "கோபுரத்தின் உச்சி"
+title_ta: "கோபுரத்தின் உச்சியில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கோபுரத்தின் உச்சி
+# கோபுரத்தின் உச்சியில்
 
 ஹோர்டென்ஸ் டேனியல் தனது ஜன்னலை சிறிது திறந்து வைத்துக்கொண்டு, மெதுவாகக் கூறினார்:
 

@@ -2,13 +2,13 @@
 book: "the-eight-strokes-of-the-clock"
 chapter: 4
 title_en: "The Telltale Film"
-title_ta: "கதை சொல்லும் திரைப்படம்"
+title_ta: "காட்டிக்கொடுத்த திரைப்படம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கதை சொல்லும் திரைப்படம்
+# காட்டிக்கொடுத்த திரைப்படம்
 
 "பட்லராக நடிக்கும் அந்த மனிதரைப் பாருங்கள்," என்று செர்ஜ் ரெனின் கூறினார்.
 

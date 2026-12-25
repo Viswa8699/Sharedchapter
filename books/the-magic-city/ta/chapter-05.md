@@ -2,13 +2,13 @@
 book: "the-magic-city"
 chapter: 5
 title_en: "On the Carpet"
-title_ta: "விரிப்பில்"
+title_ta: "கம்பளத்தின் மேல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# விரிப்பில்
+# கம்பளத்தின் மேல்
 
 இளவரசி என்பது லூசி மட்டுமே.
 

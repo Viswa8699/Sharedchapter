@@ -2,13 +2,13 @@
 book: "how-to-succeed"
 chapter: 20
 title_en: "\"SAND.\""
-title_ta: "\"மணல்.\""
+title_ta: "மன உரம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# "மணல்."
+# மன உரம்
 
 "தோல்வி" என்று இனி ஒருபோதும் சொல்லாதீர்கள். -ரிச்சிலியூ.
 

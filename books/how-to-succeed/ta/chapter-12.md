@@ -2,13 +2,13 @@
 book: "how-to-succeed"
 chapter: 12
 title_en: "THOROUGHNESS"
-title_ta: "கடுமை"
+title_ta: "முழுமையாகச் செய்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கடுமை
+# முழுமையாகச் செய்
 
 முழுமையாகச் செய்வதில்தான் சிறப்பாகச் செய்வது அடங்கியுள்ளது. - பாரசீக பழமொழி.
 
