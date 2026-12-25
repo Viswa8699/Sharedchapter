@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **புலியின் பற்கள்** (the-teeth-of-the-tiger) published: 4430 paragraphs, 70 still suspect
+- ✅ **நீர் மந்திரம்** (wet-magic) published: 1483 paragraphs, 13 still suspect
+
+## 2026-12-25
 - ✅ **தங்க முக்கோணம்** (the-golden-triangle) published: 3000 paragraphs, 57 still suspect
 
 ## 2026-12-25

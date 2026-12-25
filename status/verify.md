@@ -248,6 +248,7 @@
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
 | [புதையல் தேடும் குழந்தைகள்](verify/the-story-of-the-treasure-seekers.md) | 1300 | 45 | 29 | 17 | 0.83 |
+| [புலியின் பற்கள்](verify/the-teeth-of-the-tiger.md) | 4430 | 121 | 57 | 70 | 0.80 |
 | [மூன்று போர்வீரர்கள்](verify/the-three-musketeers.md) | 8124 | 224 | 103 | 130 | 0.80 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
@@ -275,7 +276,8 @@
 | [அடிமைத்தனத்திலிருந்து விடுதலை](verify/up-from-slavery.md) | 604 | 10 | 4 | 6 | 0.87 |
 | [வால்டன்](verify/walden.md) | 496 | 9 | 4 | 6 | 0.83 |
 | [செல்வத்திற்கான வழி](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
+| [நீர் மந்திரம்](verify/wet-magic.md) | 1483 | 24 | 14 | 13 | 0.82 |
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 383455 | 10353 | 5030 | 4750 | |
+| **மொத்தம்** | 389368 | 10498 | 5101 | 4833 | |
