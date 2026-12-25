@@ -130,5 +130,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add books status
           git commit -m "Verification bot: check and repair translations" || exit 0
-          for i in 1 2 3 4; do git pull --rebase -X theirs && git push && break; sleep $((i*10)); done
+          ok=; for i in $(seq 1 20); do git pull --rebase -X theirs && git push && { ok=1; break; }; sleep $((RANDOM%15+3)); done
+          [ -n "$ok" ] || { echo "results could not be saved"; exit 1; }
           gh workflow run deploy.yml --repo ${{ github.repository }} || true
