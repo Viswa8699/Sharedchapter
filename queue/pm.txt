@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0619.html | slug=saetril-manidhargal | title=சேற்றில் மனிதர்கள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
 pmuni0691.html | slug=kodugalum-kolangalum | title=கோடுகளும் கோலங்களும் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | hidden=1
 pmuni0923_01.html,pmuni0923_02.html | slug=paadhaiyil-padhindha-adigal | title=பாதையில் பதிந்த அடிகள் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | hidden=1
 pmuni0924_01.html,pmuni0924_02.html | slug=penn-kural | title=பெண் குரல் | author=ராஜம் கிருஷ்ணன் | genre=புதினம் | parts=பாகம் 1;பாகம் 2 | merge=^[\[*+#‘“"\'★(-] | hidden=1
