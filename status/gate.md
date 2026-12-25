@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **லெவன்வொர்த் வழக்கு** (the-leavenworth-case) published: 3058 paragraphs, 89 still suspect
+- ✅ **மூன்று ஏமாற்றுக்காரர்கள்** (the-three-impostors) published: 619 paragraphs, 14 still suspect
+
+## 2026-12-25
 - ✅ **பிம்பர்னல் அணி** (the-league-of-the-scarlet-pimpernel) published: 1680 paragraphs, 37 still suspect
 - ✅ **குதிரை வண்டி மர்மம்** (the-mystery-of-a-hansom-cab) published: 2396 paragraphs, 56 still suspect
 

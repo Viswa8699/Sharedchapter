@@ -210,6 +210,7 @@
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
+| [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
@@ -257,6 +258,7 @@
 | [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
 | [புதையல் தேடும் குழந்தைகள்](verify/the-story-of-the-treasure-seekers.md) | 1300 | 45 | 29 | 17 | 0.83 |
 | [புலியின் பற்கள்](verify/the-teeth-of-the-tiger.md) | 4430 | 121 | 57 | 70 | 0.80 |
+| [மூன்று ஏமாற்றுக்காரர்கள்](verify/the-three-impostors.md) | 619 | 19 | 8 | 14 | 0.82 |
 | [மூன்று போர்வீரர்கள்](verify/the-three-musketeers.md) | 8124 | 224 | 103 | 130 | 0.80 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
@@ -288,4 +290,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 404318 | 10877 | 5278 | 5058 | |
+| **மொத்தம்** | 407995 | 11019 | 5332 | 5161 | |

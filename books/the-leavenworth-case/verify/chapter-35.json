@@ -1,0 +1,559 @@
+{
+ "chapter": 35,
+ "paras": 76,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 2,
+ "median_ratio": 1.2,
+ "mean_sim": 0.798,
+ "paras_detail": {
+  "1": {
+   "sim": 0.653,
+   "chrf": 22.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"No latch, no ring to give room for doubt!\"",
+   "old_ta": "\"சந்தேகத்திற்கு இடமளிக்க எந்த பிணைப்பும் இல்லை!\"",
+   "old_sim": 0.37,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.779,
+   "chrf": 33.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"But it's a shame! Oh, Iago, that's pathetic, Iago. \""
+  },
+  "3": {
+   "sim": 0.55,
+   "chrf": 58.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Before leaving R.I., Mr. One sentence that Kris spoke prepared me for her next move.",
+   "old_ta": "ஆர்-ஐ விட்டுப் புறப்படுவதற்கு முன்பு திரு. கிரைஸ் பேசிய ஒரு வாக்கியம், அவரது அடுத்த நகர்வுக்கு என்னை தயார்படுத்தியது.",
+   "old_sim": 0.464,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.952,
+   "chrf": 71.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"The clue to the murder lies in the paper on which the confession was written. Find out whose desk or portfolio this particular sheet was taken from and you will find the double murderer, \"he had said."
+  },
+  "5": {
+   "sim": 0.853,
+   "chrf": 50.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "As a result, I was not surprised when I visited his house early the next morning and found him sitting in front of a table. The table had a woman's writing desk and a pile of paper. I was surprised until I was told that the table was Eleanor's. Then I was surprised. \"What,\" I said, \"are you still not satisfied that she is innocent?\""
+  },
+  "6": {
+   "sim": 0.847,
+   "chrf": 57.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes; but one must be perfect. No conclusion is valuable without a thorough and thorough investigation. Why, \"he shouted, turning his eyes indifferently to the fireman,\" Mr. Even I have been looking into Clavering's possessions, though the confession bears on its face proof that he could not have written it. It's not enough to look for evidence where you expect to find it. You have to look for it somewhere you don't look for it sometimes. Now, \"he said, pulling the table before him,\" I do not expect to find anything criminal here; but it is in the midst of possibilities; it is enough for a detective. \""
+  },
+  "7": {
+   "sim": 0.837,
+   "chrf": 42.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Did you see Leavenworth Miss this morning?\" I asked, and he served his purpose by dumping tableware on the table."
+  },
+  "8": {
+   "sim": 0.801,
+   "chrf": 49.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Yes; without it I could not buy what I wanted. She was very polite, gave me the table with her hand and never objected. Of course, she didn't know what I was looking for; perhaps, she thought, I wanted to make sure that the letter she had talked so much about wasn't in it. But if she knew the truth, it would make little difference. There is nothing on this table that we want."
+  },
+  "9": {
+   "sim": 0.959,
+   "chrf": 58.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Is she well; has she heard of Hannah's sudden death?\" I asked with my unquenchable anxiety."
+  },
+  "10": {
+   "sim": 0.932,
+   "chrf": 53.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, she feels the way you expect her to. But let's see what's here, \"he said, pushing away the table and pulling the pile of paper I had already mentioned to him. \"I found this pile, as you see, on the shelf of the library desk at Miss Mary Leavenworth's house on Fifth Avenue. If I'm not mistaken, this is the clue we need."
+  },
+  "11": {
+   "sim": 0.697,
+   "chrf": 15.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But...\""
+  },
+  "12": {
+   "sim": 0.96,
+   "chrf": 75.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"But this paper is square, while the paper of the confession is in the size and shape of a business note? I know; but do you remember that the sheet used in the confession was cut. Let's compare the quality. '"
+  },
+  "13": {
+   "sim": 0.913,
+   "chrf": 58.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He took the confession out of his pocket and the sheet from the pile before him, compared them carefully, and then gave them to my study. At first glance, they were the same color."
+  },
+  "14": {
+   "sim": 0.908,
+   "chrf": 59.2,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Hold them to the light,\" he said."
+  },
+  "15": {
+   "sim": 0.86,
+   "chrf": 21.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I did so; both of them looked exactly the same."
+  },
+  "16": {
+   "sim": 0.885,
+   "chrf": 52.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Now let's compare the verdict.\" He said, placing the two sheets on the table and putting the edges of the two sheets together. The lines of one sheet corresponded to those of the other; the question was settled."
+  },
+  "17": {
+   "sim": 0.812,
+   "chrf": 49.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "His victory was assured. \"I was convinced of that,\" he said. The moment I opened the cupboard and saw the pile of papers, I knew the end had come."
+  },
+  "18": {
+   "sim": 0.713,
+   "chrf": 46.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"But,\" I object in my old quarrelsome mood, \"is there no room for doubt? This article is a very simple one. Every family on this street could easily have samples in their library."
+  },
+  "19": {
+   "sim": 0.769,
+   "chrf": 54.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"It's not like that,\" he said. \"It is of a script size and is not in use now. Mr. Leavenworth used it to write his manuscript, or so I suspect it would have been in his library. But, if you are still not convinced, let us see what can be done, \"said the man, jumping up, taking the confession to the window, looking at it here and there, finally finding out what he wanted, and coming back, putting it before me, pointing to a line a little heavier than the other lines, the other almost indistinguishable and too blurred to distinguish. \"Such errors often remain in multiple sheets of paper,\" he said. \"If we can find the same half-sheet from which this was taken, I can prove to you that it will remove every doubt,\" said the man, picking up the one above and counting the sheets rapidly. There were only eight. \"It may have been taken from this,\" he said; but, looking closely at the line, he found that it was steadily diverging. \"Hmmm! That's not right! \"he said."
+  },
+  "20": {
+   "sim": 0.68,
+   "chrf": 57.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The remainder of the paper, about twelve half-notes, was undisturbed. Mr. Grace tapped her fingers on the table, a wrinkle appearing on her face. \"Such a beautiful thing, if only it could have been done!\" he said longingly. Suddenly he picked up the next half-mark. \"Count the sheet,\" he said, stretching it out to me, and he himself lifted another."
+  },
+  "21": {
+   "sim": 0.83,
+   "chrf": 58.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "I did as I was asked. \"Twelve.\""
+  },
+  "22": {
+   "sim": 0.76,
+   "chrf": 42.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He counted it down. \"Take the rest,\" he said."
+  },
+  "23": {
+   "sim": 0.935,
+   "chrf": 51.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I counted the sheets on the next page; twelve. He stopped counting the ones next to it and said, \"Eleven!\""
+  },
+  "24": {
+   "sim": 0.991,
+   "chrf": 78.3,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"Count again,\" I suggested."
+  },
+  "25": {
+   "sim": 0.918,
+   "chrf": 60.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He counted again and quietly put them aside. \"I was wrong,\" he said."
+  },
+  "26": {
+   "sim": 0.673,
+   "chrf": 46.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "But he was not discouraged. He took another half-cup and did the same thing, but it was in vain. He lost his temper, took a deep breath, threw it on the table and looked up. \"Hello!\" he shouted, \"What's the matter?\""
+  },
+  "27": {
+   "sim": 0.974,
+   "chrf": 75.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"There are only eleven sheets in this package,\" I said, putting it in his hand."
+  },
+  "28": {
+   "sim": 0.61,
+   "chrf": 43.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "His enthusiasm was immediately evident. I could not resist his interest because I was oppressed. \"Oh, it's beautiful!\" he said. \"Oh, it's beautiful! Look! The light inside and the darkness outside are both perfectly in tune with what is on this Anna's sheet. What do you think now? Do you need any other proof?"
+  },
+  "29": {
+   "sim": 0.546,
+   "chrf": 29.3,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"The most skeptical one should bow down before this,\" I replied."
+  },
+  "30": {
+   "sim": 0.852,
+   "chrf": 44.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Out of respect for my feelings, he went back. \"I owe it to myself to be grateful, despite the seriousness of the discovery that has been made,\" he said. \"It is very elegant, very elegant, and solid. I declare myself amazed at the completion of this matter. But what a lady! \"he suddenly shouted with great admiration. \"What a genius she is! What a trick! What talent! It is almost pathetic to trap a woman who has done this - she took a cloth from the bottom of the pile, cut it into a different shape, and then, remembering that the woman did not know how to write, she wrote what she had to say in coarse, flat letters, like Hannah. Wonderful! Or if someone else had noticed it, besides me. \"And, beaming with excitement, he looked at the chandelier above as a reflection of his own wisdom."
+  },
+  "31": {
+   "sim": 0.576,
+   "chrf": 37.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Heartbroken, I let him go."
+  },
+  "32": {
+   "sim": 0.902,
+   "chrf": 53.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Could she have done better?\" he asked. \"In the circumstances she was in, could she have done better? I don't think so; it was a dangerous thing for Hannah to learn to write after she left here. No, she could not have handled the situation."
+  },
+  "33": {
+   "sim": 0.765,
+   "chrf": 56.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Mr. Grice,\" I interrupted here, and could not bear it any longer; \"did you have an appointment with Miss Mary Leavenworth this morning?\""
+  },
+  "34": {
+   "sim": 0.909,
+   "chrf": 56.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No,\" he said; \"it is not within my present intention to do so. I doubt she knew I was at her house. A lowly servant girl would be a very valuable assistant to the detective. I didn't need to pay my respects to the mistress, since Molly was right next to me."
+  },
+  "35": {
+   "sim": 0.631,
+   "chrf": 61.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Mr. Grace, \"I asked, and after a moment of his calm self-congratulation, and after my quiet self-control, he said,\" Now what are you going to do? \" You have followed your trace to the end and are satisfied. Such knowledge is the precursor of action."
+  },
+  "36": {
+   "sim": 0.775,
+   "chrf": 45.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Hmmm! Let's see, \"he replied, going to his personal desk and pulling out the box of documents he had no chance of seeing while in R. \"Let us first examine these papers, and see if they contain any reference that can help us.\" He said, and began to pull out some twelve sheets of paper torn from Eleanor's diary and to flip them over."
+  },
+  "37": {
+   "sim": 0.815,
+   "chrf": 51.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "While he was doing this, I had an opportunity to examine the contents of the box. Mrs. They were just as Belden had expected of me - Mary and Mr. A marriage certificate and half a dozen or so letters between Clavering and her. While looking at the certificate, Mr. A little statement from Chris made me squirm and look up."
+  },
+  "38": {
+   "sim": 0.671,
+   "chrf": 30.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"What is that?\" I asked."
+  },
+  "39": {
+   "sim": 0.852,
+   "chrf": 53.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He thrust the pages of Eleanor's diary into my hand. \"Go ahead,\" he said. \"Most of them. It is a repetition of what you have already heard from Belden, but told from a different point of view; but part of it, if I am not mistaken, gives way to an explanation of a murder that we have not yet had. Start from scratch; you won't get bored."
+  },
+  "40": {
+   "sim": 0.773,
+   "chrf": 55.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Bored! Eleanor's feelings and thoughts were boredom during that tense time."
+  },
+  "41": {
+   "sim": 0.816,
+   "chrf": 46.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Using my self-righteousness, spreading the leaves in their order, I began:"
+  },
+  "42": {
+   "sim": 0.733,
+   "chrf": 46.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "R, July 6, E"
+  },
+  "43": {
+   "sim": 0.603,
+   "chrf": 39.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"You'll realize, after two days of them going there,\" Mr. Chris explained."
+  },
+  "44": {
+   "sim": 0.908,
+   "chrf": 48.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Today a gentleman introduced us in Piazza. I couldn't help but mention him. First, he exemplifies the finest masculine beauty I have ever seen. Secondly, Mary, who is very talkative when she talks about gentlemen, said nothing when I asked how her appearance and speech affected her, in our private room. This may be because he was an Englishman; and she knew as well as I did Uncle's hatred of that country. But I'm not happy with it, either way. Her experience with Charlie Somerville has made me suspicious. What if the story of last summer was repeated here, with an Englishman as the hero! But I'm not going to let that be my only option. Uncle will be back in a few days, after which all contact with anyone who knows that we cannot be united with any one family and race must be stopped. Mr. I doubt I would have thought twice about all this if Clavering had not displayed such intense and uncontrollable admiration when he introduced Mary."
+  },
+  "45": {
+   "sim": 0.772,
+   "chrf": 56.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "July 8. An old story is being re-told. Mary Mr. Not only does she submit to Clavering's attentions, but she also encourages them. Today she played the piano for two hours and sang her favorite songs, and tonight - but I won't let go of every trivial situation that comes into my sight; it's not worth it for me. Yet, how can I close my eyes when the happiness of so many people I love is in question!"
+  },
+  "46": {
+   "sim": 0.886,
+   "chrf": 41.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"July 11. Mr. If Clavering was not completely in love with Mary, he was close to it. He is so handsome that he is so dignified that one cannot make fun of him in this irresponsible manner."
+  },
+  "47": {
+   "sim": 0.894,
+   "chrf": 53.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "July 13. Mary's beauty blossomed like a rose. She looked absolutely stunning in a red and silver dress tonight. I think her smile is the sweetest I have ever seen, including Mr. I'm sure Clavering agrees with me; he never left her tonight. But it wasn't easy to read her mind. Of course, it doesn't seem like she's unmindful of her good looks, strong knowledge, and devoted affection. But isn't Charlie deceiving us by making us believe that she is in love with Somerville? For her, I am afraid that shyness and smile do not come out so easily. Wouldn't it be wise, given the circumstances, to say that I believe?"
+  },
+  "48": {
+   "sim": 0.918,
+   "chrf": 55.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "July 17. My heart! This evening Mary came to my room, fell on my side and buried her face in my lap, completely startling me. 'Oh, Eleanor, Eleanor!'she murmured, and trembled with a cry so happy to me. But when I tried to lift her head to my chest, she slipped from my hands, lifted herself in her old subdued pride posture, and raised a hand to impose silence, and left the room in a huff. There is only one explanation for this. Mr. Clavering has expressed her feelings, and she is filled with that reckless joy that makes her not realize the existence of obstacles that were hitherto considered insurmountable in its first wave. When will Uncle come?"
+  },
+  "49": {
+   "sim": 0.814,
+   "chrf": 53.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "July 18. I don't think Uncle was already home when I wrote the above. He arrived unexpectedly on the last train and entered my room while I was taking my diary. With a little concern, he took me in his arms and then asked about Mary. I nodded and replied in a hesitant manner that she was in her room. Immediately his love was disturbed, and leaving me, he rushed to her room, where she was found by Mr. I later learned that she was in deep thought, wearing Clavering's family ring on her finger. After that, I don't know what happened. A sad scene, I am afraid, because this morning Mary is not feeling well and Uncle is very sad and strict."
+  },
+  "50": {
+   "sim": 0.901,
+   "chrf": 52.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Midday We are a happy family! Uncle, Mr. He refuses to think about Clavering for a moment, even demanding that he be fired immediately and unconditionally. I found this very sad. Realizing the situation, but secretly rebelling against a prejudice that was destined to separate the two irrelevant to each other, I sought Uncle's presence after breakfast this morning to plead their cause. But he immediately stopped me, saying,'You're the last person to try to get this marriage going, Eleanor. ' I was scared and asked why. 'Because by doing so you are working entirely for your own benefit.'I became more and more anxious and begged him to explain himself. \"\" \"What I mean is, if Mary disobeys me by marrying this Englishman, I will disinherit her and replace her name with yours in my will and my love,\" \"he said.\""
+  },
+  "51": {
+   "sim": 0.779,
+   "chrf": 59.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"For a moment, everything was floating in front of my eyes. \"\" \"You can't make me look so miserable!\" \"I pleaded.\" 'If Mary is firm in her present resolution, I will make you my heir,'he declared, and without saying a word, he left the room sternly. What can I do but kneel down and pray! Of all the people in this miserable house, I am the most miserable. Let's change her! But I will not be called upon to do it; Mary will be Mr. He will give up the clavering. \""
+  },
+  "52": {
+   "sim": 0.768,
+   "chrf": 48.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Look at that!\" he said. Chris said. \"And what do you think of this?\" Is it not clear what Mary's motive was for this murder? But go on; let us hear what happened next. \""
+  },
+  "53": {
+   "sim": 0.766,
+   "chrf": 47.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I continued writing. The next entry was written on July 19, and it read:"
+  },
+  "54": {
+   "sim": 0.73,
+   "chrf": 55.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I said the right thing. After a long struggle with her uncle's unwavering willpower, Mary decided to marry Mr. He agreed to fire Clevering. I was in the room when he announced his decision, and I will never forget seeing the satisfied pride he felt when our uncle carried him in his arms and called him his true heart. He is obviously very concerned about this matter and I am very relieved that things have ended very satisfactorily. But Mary? What is disappointing about her behavior? I can't say. I only know that a powerful contraction took hold of me when she turned to me and asked if I was satisfied now. But I overcame my feelings and extended my hand. She didn't buy it."
+  },
+  "55": {
+   "sim": 0.809,
+   "chrf": 56.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "July 26. How long the days are! The shadow of our late case still hangs over me; I cannot shake it off. Wherever I go, Mr. It seems as if I see the despairing face of Clavering. How does Mary maintain her happiness? If she doesn't love him, I think how much respect she feels for his deception will keep her from at least letting him be light."
+  },
+  "56": {
+   "sim": 0.593,
+   "chrf": 29.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My mother is back. Nothing I said could stop him."
+  },
+  "57": {
+   "sim": 0.901,
+   "chrf": 60.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "July 28. Everything is revealed. Mary Mr. She is only nominally separated from Clavering; she still cherishes the idea of marrying him one day. That fact was revealed to me in a strange way, and it is not necessary to mention it here; it is confirmed by Mary. 'I respect the man,'she says,'and I have no intention of giving him up.'' Why don't you tell Uncle then?'I asked. Her only response was a bitter smile and a small -'Do it yourself. '"
+  },
+  "58": {
+   "sim": 0.734,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "July 30. Late night Although completely exhausted, I must write before my blood runs cold. Mary is a wife. I had just returned from seeing her married to Henry Clavering. It is strange that I am able to write without trembling, when my whole soul is a sort of emotion of anger and agitation. But I'll tell you the truth. I left my room for a few minutes this morning, and when I came back I had a note from Mary on my desk. She is Mrs. She had said she was going to take Belden to the car and would be back in a few hours. She is Mr. I had every reason to go and meet Clavering, and I only stopped to put on my hat. \""
+  },
+  "59": {
+   "sim": 0.88,
+   "chrf": 46.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "There the diary ended."
+  },
+  "60": {
+   "sim": 0.762,
+   "chrf": 58.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"She may have been interrupted by Mary at this time,\" said Mr. Chris explained. \"But we have found out one thing we wanted to know. If Mary marries against his wishes, Mr. Huffman is forced to replace Mary with Eleanor. Leavenworth threatened. She married, and to avoid the consequences of her action she - \""
+  },
+  "61": {
+   "sim": 0.851,
+   "chrf": 32.6,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"Don't say anything more,\" I replied, finally convinced. \"It's very clear.\""
+  },
+  "62": {
+   "sim": 0.294,
+   "chrf": 12.7,
+   "ratio": 1.53,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. Chris stood up."
+  },
+  "63": {
+   "sim": 0.93,
+   "chrf": 60.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"But he who wrote these words is saved,\" I continued, trying to hold on to the only comfort I had left. No one who reads this diary will dare to suggest that she is capable of committing a crime."
+  },
+  "64": {
+   "sim": 0.908,
+   "chrf": 44.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Of course not; the diary effectively settles the matter.\""
+  },
+  "65": {
+   "sim": 0.755,
+   "chrf": 48.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I tried to be manly enough to be happy with her release and forget about everything else. But I didn't succeed in that. \"But Mary, her cousin, almost her sister, is missing,\" I murmured."
+  },
+  "66": {
+   "sim": 0.779,
+   "chrf": 59.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Mr. Grice inserted his hands into the pocket and showed, for the first time, some evidence of some secret disturbance. \"Yes, I am afraid she is; I am truly afraid she is.\" Then after a pause, I felt a thrill of vague hope at the moment: \"Such a fascinating creature! This is a pity, this is definitely a pity! I'm saying that because I've stirred the matter up now, I almost regret that we won so well. Strange, but true. If only there was a little hole out of it, \"he murmured. \"But no. The thing is as clear as ABC. \"Suddenly he got up, and began to walk very thoughtfully on the ground, throwing his gaze here and there, and everywhere, except at me, though now, and then, I believe, all he saw was my face."
+  },
+  "67": {
+   "sim": 0.91,
+   "chrf": 44.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Mr. Raymond, would it be a great pity for you if Mary Leavenworth were arrested on a murder charge? \"he asked. He was silent for a while in front of a tank where two or three fish were swimming slowly."
+  },
+  "68": {
+   "sim": 0.754,
+   "chrf": 40.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes,\" I said, \"that would be a very great sorrow.\""
+  },
+  "69": {
+   "sim": 0.804,
+   "chrf": 54.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But this is what you have to do,\" he said, strangely without the usual decision-making skills. As an honest officer who was trusted to bring Mr. Leavenworth's killer to the attention of the proper authorities, I must do this."
+  },
+  "70": {
+   "sim": 0.799,
+   "chrf": 32.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Again, a strange hope arose in my heart because of his strange behavior."
+  },
+  "71": {
+   "sim": 0.877,
+   "chrf": 52.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I must think, then, of my reputation as a detective. I am not rich or famous enough to forget all that such success can bring me. However beautiful she may be, I must pass it by somehow. \"But even as he said this, he was still thoughtful, looking with a purpose into the muddy depths of the pitiful tank in front of him, in which I expected the charmed fish to rise out of the water and return his gaze. What was in his mind?"
+  },
+  "72": {
+   "sim": 0.886,
+   "chrf": 62.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "After a while he turned around and the hesitation was completely gone. \"Mr. Raymond, come here at three o'clock. I have my report ready for the Superintendent. I want to show it to you first, so don't disappoint me. \""
+  },
+  "73": {
+   "sim": 0.626,
+   "chrf": 39.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "There was something about his expression that made me ask him a question. \"Are you sure?\" I asked."
+  },
+  "74": {
+   "sim": 0.807,
+   "chrf": 34.8,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes,\" he replied, but with a strange tone and a strange gesture."
+  },
+  "75": {
+   "sim": 0.934,
+   "chrf": 57.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Are you going to make the arrest you're talking about?\""
+  },
+  "76": {
+   "sim": 0.681,
+   "chrf": 68.5,
+   "ratio": 1.69,
+   "why": [],
+   "back": "Come at three o'clock!"
+  }
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "chapter": 21,
+ "paras": 84,
+ "suspect_before": 7,
+ "fixed": 4,
+ "suspect_after": 3,
+ "median_ratio": 1.22,
+ "mean_sim": 0.809,
+ "paras_detail": {
+  "1": {
+   "sim": 0.861,
+   "chrf": 48.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"True, I speak of dreams, which are children of a lazy brain that they are nothing but useless imagination.\""
+  },
+  "2": {
+   "sim": 0.859,
+   "chrf": 53.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "For a moment I was struck with superstitious fear; then, my natural disbelief establishing itself, I looked up and said:"
+  },
+  "3": {
+   "sim": 0.838,
+   "chrf": 44.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You mean to say that all this happened the night before the actual event?\""
+  },
+  "4": {
+   "sim": 0.835,
+   "chrf": 61.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "He bent his head. \"Just for a warning,\" he declared."
+  },
+  "5": {
+   "sim": 0.766,
+   "chrf": 50.3,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"But you don't seem to take it that way, do you?\""
+  },
+  "6": {
+   "sim": 0.947,
+   "chrf": 42.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"No; I am prone to terrible dreams. The next day, Mr. I never thought of it as superstition until I saw Leavenworth's corpse. '"
+  },
+  "7": {
+   "sim": 0.487,
+   "chrf": 46.2,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "I am not surprised that you behaved strangely during the trial."
+  },
+  "8": {
+   "sim": 0.902,
+   "chrf": 54.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Ah, sir,\" he replied with a slow, sad smile; \"whatever my dream of this murder and its process, no one knows what I have suffered in my efforts not to say more than I actually know.\""
+  },
+  "9": {
+   "sim": 0.921,
+   "chrf": 39.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"So, do you believe your dream foretold the murder and the truth?\""
+  },
+  "10": {
+   "sim": 0.706,
+   "chrf": 2.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "11": {
+   "sim": 0.809,
+   "chrf": 35.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It is sad that the killer could have said little about how he escaped, let alone how he got into a house so securely locked up.\"",
+   "old_ta": "\"கொலையாளி எப்படி நுழைந்தார் என்பதைப் பற்றி சொல்லாமல், அவர் எப்படி தப்பித்தார் என்பதைச் சொல்லாமல், அது இன்னும் கொஞ்சம் தூரம் சென்றிருக்க வேண்டும், அப்போது அது எவ்வளவு பாதுகாப்பாகப் பூட்டப்பட்டிருந்த ஒரு வீட்டிற்குள் நுழைந்தார் என்பதைச் சொல்லியிருக்க வேண்டும், அது வருத்தமளிக்கிறது.\"",
+   "old_sim": 0.482,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.93,
+   "chrf": 64.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "His face turned red. \"That would have been convenient,\" he repeated. \"And it would have been better if I had been told where Hannah was and why a stranger and a gentleman dared to commit such a crime.\""
+  },
+  "13": {
+   "sim": 0.734,
+   "chrf": 48.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "When I saw that he was irritated, I stopped my sarcasm. \"Why do you say a stranger?\" I asked; \"do you know who all come to that house, who are acquaintances of the family, and who are strangers?\""
+  },
+  "14": {
+   "sim": 0.939,
+   "chrf": 67.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"I know the faces of their friends, and Henry Clavering is not among that number; but -\""
+  },
+  "15": {
+   "sim": 0.847,
+   "chrf": 35.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Mr. Have you been with Leavenworth when he was not at home, for example, when he was away? \"I interrupted."
+  },
+  "16": {
+   "sim": 0.591,
+   "chrf": 40.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No.\" But this refusal came with some restrictions."
+  },
+  "17": {
+   "sim": 0.851,
+   "chrf": 19.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I think he was used to not being home, though?\""
+  },
+  "18": {
+   "sim": 0.807,
+   "chrf": 4.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "19": {
+   "sim": 0.946,
+   "chrf": 62.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Can you tell me where he and the women were last July?\""
+  },
+  "20": {
+   "sim": 0.846,
+   "chrf": 62.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Yes, sir; they went to R. They went to the famous waterfall you know. Wow, \"he said, seeing the change in my face,\" do you think he met them there? \""
+  },
+  "21": {
+   "sim": 0.844,
+   "chrf": 66.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I looked at him for a moment, then, rising until it was my turn, stood equal to him, and said:"
+  },
+  "22": {
+   "sim": 0.802,
+   "chrf": 67.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You are hiding something, Mr. Harwell; you have more knowledge of this man than you have ever told me. What is it?"
+  },
+  "23": {
+   "sim": 0.717,
+   "chrf": 59.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He seemed surprised at my intrusion, but replied: \"I know nothing more about the man than I have already informed you; but\" - and there was a frown on his face, \"if you are determined to pursue the matter\" - and stopped with a probing look."
+  },
+  "24": {
+   "sim": 0.88,
+   "chrf": 54.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I am determined to find out everything I can about Henry Clavering,\" was my firm reply."
+  },
+  "25": {
+   "sim": 0.91,
+   "chrf": 59.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Well, then,\" he said, \"that is all I can tell you. A few days before Henry Clavering was murdered, Mr. He wrote a letter to Leavenworth, which I have some reason to believe had a significant effect on the house. \"And, with his hands clasped, the secretary quietly waited for my next question."
+  },
+  "26": {
+   "sim": 0.992,
+   "chrf": 76.0,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"How do you know?\" I asked."
+  },
+  "27": {
+   "sim": 0.947,
+   "chrf": 57.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I opened it by mistake. Mr. I was in the habit of reading Leavenworth's business letters, and since they came from someone who was not used to writing to him, this was not a mark that would normally distinguish personal matters."
+  },
+  "28": {
+   "sim": 0.685,
+   "chrf": 50.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Have you seen the name Clavering?"
+  },
+  "29": {
+   "sim": 0.995,
+   "chrf": 92.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I did; Henry Ritchie Clavering.\""
+  },
+  "30": {
+   "sim": 0.886,
+   "chrf": 57.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Did you read the letter?\" Now I was shaking."
+  },
+  "31": {
+   "sim": 0.967,
+   "chrf": 81.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The secretary did not respond."
+  },
+  "32": {
+   "sim": 0.81,
+   "chrf": 52.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Mr. Harwell,\" I repeated, \"this is not the time to eat false soft food. Did you read the letter?"
+  },
+  "33": {
+   "sim": 0.821,
+   "chrf": 46.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I did; but I did it in haste, with a conscience.\""
+  },
+  "34": {
+   "sim": 0.713,
+   "chrf": 29.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"However, do you remember the general trend?\"",
+   "old_ta": "\"எனினும், அதன் பொதுவான போக்கு உங்களுக்கு நினைவிருக்கிறதா?\"",
+   "old_sim": 0.325,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.882,
+   "chrf": 46.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Mr. He complained something about the treatment he was being given by one of Leavenworth's sister's daughters. I don't remember anything more than that. \""
+  },
+  "36": {
+   "sim": 0.577,
+   "chrf": 22.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Which sister is the daughter?"
+  },
+  "37": {
+   "sim": 0.726,
+   "chrf": 51.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "No names were mentioned."
+  },
+  "38": {
+   "sim": 0.564,
+   "chrf": 26.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"But you guessed it.\""
+  },
+  "39": {
+   "sim": 0.898,
+   "chrf": 57.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"No, sir; I did not do that. I forced myself to forget everything."
+  },
+  "40": {
+   "sim": 0.93,
+   "chrf": 54.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"And you say it had an effect on the family?\""
+  },
+  "41": {
+   "sim": 0.751,
+   "chrf": 47.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Now I can see it happened.\" None of them looked the same as before.",
+   "old_ta": "\"அவை முன்பு இருந்ததைப் போலவே இல்லை என்பதை இப்போது என்னால் பார்க்க முடிகிறது.\"",
+   "old_sim": 0.321,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "42": {
+   "sim": 0.941,
+   "chrf": 53.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Mr. Harwell said, \"I continued vigorously;\" Mr. When you were questioned whether you had received any letter from Leavenworth that seemed to be related to the tragedy, you denied having seen any; what was it like?"
+  },
+  "43": {
+   "sim": 0.879,
+   "chrf": 49.3,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Mr. Raymond, you are a gentleman; women are to be respected with chivalry; Mr. Even if you thought that the letter complaining about the conduct received from one of Leavenworth's sister's daughters was a suspicious circumstance to be taken into account by a coroner's jury, do you think you were able to mention it at the time? '"
+  },
+  "44": {
+   "sim": 0.643,
+   "chrf": 34.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I nodded my head. I cannot deny that this is impossible.",
+   "old_ta": "நான் தலையை ஆட்டினேன். என்னால் அதை மறுக்க முடியல.",
+   "old_sim": 0.519,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "45": {
+   "sim": 0.874,
+   "chrf": 44.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What made me think that the letter was important? I don't know anybody named Henry Richie Clavering. \""
+  },
+  "46": {
+   "sim": 0.663,
+   "chrf": 45.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"But it seems you are. I remember you hesitating before answering."
+  },
+  "47": {
+   "sim": 0.924,
+   "chrf": 59.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"That is true; but I should not hesitate now, if I were asked the same question again.\""
+  },
+  "48": {
+   "sim": 0.836,
+   "chrf": 40.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "After these words there was silence, and I went round and round the room two or three times."
+  },
+  "49": {
+   "sim": 0.758,
+   "chrf": 39.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It's very imaginative,\" I said, and laughed, trying to shake off the superstitious fear that his words had aroused."
+  },
+  "50": {
+   "sim": 0.85,
+   "chrf": 44.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He nodded his head and agreed. \"I know,\" he said. \"I am pragmatist by day light, and like you I feel the weakness of the charge based on the dream of a poor, hard-working secretary. That is why I preferred not to speak; but, Mr. Raymond, \"he said. His long, thin hand fell on my arm with a nervous twitch that almost gave me an electric shock. \"Mr. Until Leavenworth's killer confesses to his crime, I am sure he will be the man of my dreams. \""
+  },
+  "51": {
+   "sim": 0.836,
+   "chrf": 45.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I took a long breath. For a moment her hope was mine; and when the thought arose in me that Eleanor might be delivered from guilt and plunged into a new shame and deep abyss of suffering, a feeling of relief and wonderful pain surrounded me."
+  },
+  "52": {
+   "sim": 0.812,
+   "chrf": 47.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"He now walks freely through the streets,\" continued the secretary, as if to say to himself; \"he has dared even to enter the house he so badly insulted; but justice is justice, and sooner or later something will happen that will prove how important that wonderful instinct I have acquired; the voice that calls out,'True, true,'is more than the empty words of a rapt brain; it is justice that calls, to make the guilty look.\""
+  },
+  "53": {
+   "sim": 0.696,
+   "chrf": 39.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I looked at him surprised. Does he know that the judicial authorities are already on the hunt for the same clavering? I didn't think so from his point of view, but it seemed worth a try."
+  },
+  "54": {
+   "sim": 0.879,
+   "chrf": 55.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You speak with strange confidence,\" I said; \"but you are bound to be disappointed. As far as we know, Mr. Clavering was a man of honor."
+  },
+  "55": {
+   "sim": 0.849,
+   "chrf": 50.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He took his hat off the table. \"I do not want to condemn him; I do not even want to repeat his name. I'm not stupid, sir. Raymond. I have spoken so frankly to you as to explain the unfortunate betrayal of last night; I hope you will regard what I have told you as confidential, and at the same time believe me that I have behaved as best I can under the circumstances. \""
+  },
+  "56": {
+   "sim": 0.938,
+   "chrf": 55.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Of course,\" I replied. Then, with a sudden impulse to test the accuracy of his story, I asked if there was any way to confirm that he had said he had this dream at the given time: that is, before the murder, not after."
+  },
+  "57": {
+   "sim": 0.932,
+   "chrf": 46.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, sir. I know I had it the night before Leavenworth died; but I cannot prove it."
+  },
+  "58": {
+   "sim": 0.837,
+   "chrf": 47.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Didn't you talk to anyone about it the next morning?\""
+  },
+  "59": {
+   "sim": 0.563,
+   "chrf": 10.7,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Oh, sir, I can't do that.\""
+  },
+  "60": {
+   "sim": 0.783,
+   "chrf": 30.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"But it must have made you unworthy of the job, and it must have affected you very much.\""
+  },
+  "61": {
+   "sim": 0.828,
+   "chrf": 45.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"No, no, no. No job is not for me,\" was his bitter reply."
+  },
+  "62": {
+   "sim": 0.812,
+   "chrf": 54.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I trust you,\" I replied, remembering how hard he had worked the past few days. \"But you must have shown some signs of having spent an uncomfortable night. Do you remember someone talking to you about your appearance the next morning?"
+  },
+  "63": {
+   "sim": 0.905,
+   "chrf": 61.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Mr. Leavenworth could have done that; no one else is likely to notice. \"There was sadness in that voice, and my voice was soft as I said it:"
+  },
+  "64": {
+   "sim": 0.909,
+   "chrf": 58.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I will not be at home tonight, Mr. Harwell; I don't know when I'll be back there either. I cannot be in Miss Leavenworth's presence for some time for personal reasons, and if you cannot bring it here, I trust you to continue the work we have undertaken without my assistance. \""
+  },
+  "65": {
+   "sim": 0.985,
+   "chrf": 80.4,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"I can do that.\""
+  },
+  "66": {
+   "sim": 0.85,
+   "chrf": 52.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Then I'll be expecting you tomorrow evening.\""
+  },
+  "67": {
+   "sim": 0.887,
+   "chrf": 48.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "As he went on saying, \"All right, sir,\" it was as if a sudden thought had struck him. \"Sir,\" said he, \"are you willing to tell me what you know about this man, since we do not wish to return to the subject, and I have a natural curiosity about him?\" You believe he is a man of honor; Mr. Raymond, do you know him?"
+  },
+  "68": {
+   "sim": 0.623,
+   "chrf": 51.0,
+   "ratio": 1.93,
+   "why": [],
+   "back": "I know what his name is and where he lives."
+  },
+  "69": {
+   "sim": 0.335,
+   "chrf": 28.7,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "Where is it?"
+  },
+  "70": {
+   "sim": 0.77,
+   "chrf": 68.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "He is an Englishman in London."
+  },
+  "71": {
+   "sim": 0.894,
+   "chrf": 53.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Ah!\" he murmured with a strange tone."
+  },
+  "72": {
+   "sim": 0.422,
+   "chrf": 89.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Why do you say that?"
+  },
+  "73": {
+   "sim": 0.82,
+   "chrf": 54.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He bit his lip, looked down, then up, finally looked into my eyes, then back, \"I used an exclamation mark because I was nervous,\" he said, pressing down."
+  },
+  "74": {
+   "sim": 0.74,
+   "chrf": 57.7,
+   "ratio": 1.73,
+   "why": [],
+   "back": "Are you startled?"
+  },
+  "75": {
+   "sim": 0.896,
+   "chrf": 46.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes; you say he is an Englishman. Mr. Leavenworth had a very fierce hostility towards the British. That is one of his unique qualities. He will avoid meeting the British as much as he can. '"
+  },
+  "76": {
+   "sim": 0.282,
+   "chrf": 13.4,
+   "ratio": 0.94,
+   "why": [
+    "meaning"
+   ],
+   "back": "It's my way of thinking."
+  },
+  "77": {
+   "sim": 0.971,
+   "chrf": 59.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You know,\" continued the secretary, \"Mr. Leavenworth was a man who took his prejudices to the limit. He had a rabid hatred of the English race. If he knew that the letter I referred to was from an Englishman, it is doubtful that he would have read it. He would say that it was better to see his dead daughter than to marry an Englishman."
+  },
+  "78": {
+   "sim": 0.854,
+   "chrf": 48.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "I turned away in a hurry to hide the impact this announcement had on me."
+  },
+  "79": {
+   "sim": 0.691,
+   "chrf": 54.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"You think I'm exaggerating,\" he said. \"Mr. Ask Willie. \""
+  },
+  "80": {
+   "sim": 0.857,
+   "chrf": 54.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No,\" I replied. I have no reason to think so."
+  },
+  "81": {
+   "sim": 0.892,
+   "chrf": 52.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"He may have had some reason to hate the English, whom we do not know,\" continued the secretary. The secretary moved on, saying, \"He spent some time in Liverpool when he was a young man, and had many opportunities of studying their customs and character.\""
+  },
+  "82": {
+   "sim": 0.828,
+   "chrf": 42.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "But now it's my turn to take him into custody. \"Mr. Harwell, you'll have to forgive me. You have been Mr. for a long time. You have been in close friendship with Leavenworth. If one of his sister's daughters wanted to marry someone of that background, do you think his prejudice would have been enough to prevent the marriage altogether?"
+  },
+  "83": {
+   "sim": 0.973,
+   "chrf": 35.0,
+   "ratio": 2.57,
+   "why": [],
+   "back": "\"I do.\""
+  },
+  "84": {
+   "sim": 0.75,
+   "chrf": 42.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "I came back. I knew what I wanted, and there was no reason to drag the interview any further."
+  }
+ }
+}
