@@ -3,7 +3,7 @@
  "paras": 62,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.758,
  "paras_detail": {
@@ -381,10 +381,9 @@
    "sim": 0.504,
    "chrf": 15.2,
    "ratio": 1.47,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Me?\" said Price, surprised. \"I just know!\" \"\""
+   "why": [],
+   "back": "\"Me?\" said Price, surprised. \"I just know!\" \"\"",
+   "reviewed": true
   },
   "54": {
    "sim": 0.685,

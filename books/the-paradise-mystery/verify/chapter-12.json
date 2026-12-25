@@ -3,7 +3,7 @@
  "paras": 58,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.777,
  "paras_detail": {
@@ -269,16 +269,15 @@
    "sim": 0.495,
    "chrf": 26.5,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"What's the matter?\" asked Price. What is truth?",
    "old_ta": "\"என்ன விஷயம்?\" என்று பிரைஸ் கேட்டார். \"உண்மையாக என்ன இருக்கிறது?\"",
    "old_sim": 0.44,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "38": {
    "sim": 0.883,
@@ -298,10 +297,9 @@
    "sim": 0.453,
    "chrf": 24.7,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What kind of weird stuff?\" asked Price. \"Don't be afraid to speak up! - No one else asked but me. \""
+   "why": [],
+   "back": "\"What kind of weird stuff?\" asked Price. \"Don't be afraid to speak up! - No one else asked but me. \"",
+   "reviewed": true
   },
   "41": {
    "sim": 0.769,
@@ -391,10 +389,9 @@
    "sim": 0.542,
    "chrf": 50.3,
    "ratio": 1.4,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What is being done about that autopsy?\" asked Price."
+   "why": [],
+   "back": "\"What is being done about that autopsy?\" asked Price.",
+   "reviewed": true
   },
   "54": {
    "sim": 0.976,

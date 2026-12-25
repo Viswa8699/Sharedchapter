@@ -3,7 +3,7 @@
  "paras": 64,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.24,
  "mean_sim": 0.765,
  "paras_detail": {
@@ -60,16 +60,15 @@
    "sim": 0.472,
    "chrf": 26.9,
    "ratio": 1.37,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Well, why?\" asked Price again. \"I haven't seen it yet.\"",
    "old_ta": "\"சரி, ஏன்?\" என்று பிரைஸ் மீண்டும் கேட்டார். \"இதுவரை எதுவும் தெரியவில்லை.\"",
    "old_sim": 0.42,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "9": {
    "sim": 0.762,
@@ -166,10 +165,9 @@
    "sim": 0.371,
    "chrf": 16.9,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Are you a little secret?\" asked Price."
+   "why": [],
+   "back": "\"Are you a little secret?\" asked Price.",
+   "reviewed": true
   },
   "23": {
    "sim": 0.883,

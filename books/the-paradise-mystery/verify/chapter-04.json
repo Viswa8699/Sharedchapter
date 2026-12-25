@@ -3,7 +3,7 @@
  "paras": 67,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.781,
  "paras_detail": {
@@ -410,10 +410,9 @@
    "sim": 0.293,
    "chrf": 14.3,
    "ratio": 0.89,
-   "why": [
-    "meaning"
-   ],
-   "back": "He picked up the items one by one, and finally nodded."
+   "why": [],
+   "back": "He picked up the items one by one, and finally nodded.",
+   "reviewed": true
   },
   "59": {
    "sim": 0.935,

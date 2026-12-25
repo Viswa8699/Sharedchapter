@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **பாரடைஸ் மர்மம்** (the-paradise-mystery) published: 1697 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **பாரடைஸ் மர்மம்** (the-paradise-mystery) held back: 67 of 1697 paragraphs still suspect (3.9%)
 - ✅ **வில்லா ரோஸில்** (at-the-villa-rose) published: 1838 paragraphs, 25 still suspect
 

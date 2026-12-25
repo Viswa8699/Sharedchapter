@@ -3,7 +3,7 @@
  "paras": 73,
  "suspect_before": 7,
  "fixed": 5,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.722,
  "paras_detail": {
@@ -151,10 +151,9 @@
    "sim": 0.49,
    "chrf": 30.7,
    "ratio": 1.55,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What do you think of a man?\" asked Price."
+   "why": [],
+   "back": "\"What do you think of a man?\" asked Price.",
+   "reviewed": true
   },
   "22": {
    "sim": 0.812,
@@ -425,16 +424,15 @@
    "sim": 0.433,
    "chrf": 23.1,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"That's it,\" Price replied. I am not a person who backs down easily.",
    "old_ta": "\"ஆமாம்,\" என்று பதிலளித்தார் பிரைஸ். \"நான் எளிதில் பின்வாங்கிவிடும் மனிதன் அல்ல.\"",
    "old_sim": 0.348,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "60": {
    "sim": 0.855,
@@ -514,10 +512,9 @@
    "sim": 0.443,
    "chrf": 56.1,
    "ratio": 1.53,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"It won't be the last, anyway,\" Price interrupted. I assure you!"
+   "why": [],
+   "back": "\"It won't be the last, anyway,\" Price interrupted. I assure you!",
+   "reviewed": true
   },
   "69": {
    "sim": 0.724,

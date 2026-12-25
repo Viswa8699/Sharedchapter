@@ -3,7 +3,7 @@
  "paras": 64,
  "suspect_before": 5,
  "fixed": 1,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.736,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.35,
    "chrf": 36.4,
    "ratio": 0.9,
-   "why": [
-    "meaning"
-   ],
-   "back": "Price came out and pointed at Close."
+   "why": [],
+   "back": "Price came out and pointed at Close.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.715,
@@ -118,10 +117,9 @@
    "sim": 0.516,
    "chrf": 55.9,
    "ratio": 0.86,
-   "why": [
-    "meaning"
-   ],
-   "back": "He went back in the direction Price had indicated, and Price went out again and called out to him."
+   "why": [],
+   "back": "He went back in the direction Price had indicated, and Price went out again and called out to him.",
+   "reviewed": true
   },
   "17": {
    "sim": 0.915,
@@ -225,10 +223,9 @@
    "sim": 0.277,
    "chrf": 42.1,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What Warner?\" asked Price quietly. Did something happen?"
+   "why": [],
+   "back": "\"What Warner?\" asked Price quietly. Did something happen?",
+   "reviewed": true
   },
   "32": {
    "sim": 0.829,
@@ -248,16 +245,15 @@
    "sim": 0.413,
    "chrf": 20.0,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Price grabbed Warner's hand and shook it.",
    "old_ta": "பிரைஸ் வார்னரின் கையைப் பிடித்துக் கொண்டு அதை உதறினார்.",
    "old_sim": 0.319,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "35": {
    "sim": 0.762,
@@ -333,10 +329,9 @@
    "sim": 0.522,
    "chrf": 49.4,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "Werner turned and made a route through the cypress trees. He led Price to the base of the Great Wall. There, on a wide corridor that ran along the corner of the wall and the crosswalk, lay the body of a man curled up and curiously twisted. Before he reached the spot, Price knew who it was from a single glance - the body of the man who had come snuggly and incognito to Ransford's door."
+   "why": [],
+   "back": "Werner turned and made a route through the cypress trees. He led Price to the base of the Great Wall. There, on a wide corridor that ran along the corner of the wall and the crosswalk, lay the body of a man curled up and curiously twisted. Before he reached the spot, Price knew who it was from a single glance - the body of the man who had come snuggly and incognito to Ransford's door.",
+   "reviewed": true
   },
   "46": {
    "sim": 0.713,

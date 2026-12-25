@@ -3,7 +3,7 @@
  "paras": 86,
  "suspect_before": 6,
  "fixed": 3,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.782,
  "paras_detail": {
@@ -53,10 +53,9 @@
    "sim": 0.498,
    "chrf": 35.5,
    "ratio": 1.23,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"No! - Of course it is not! \"confirmed Price. \"Oh my God, I know that!\""
+   "why": [],
+   "back": "\"No! - Of course it is not! \"confirmed Price. \"Oh my God, I know that!\"",
+   "reviewed": true
   },
   "8": {
    "sim": 0.996,
@@ -300,16 +299,15 @@
    "sim": 0.528,
    "chrf": 52.4,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I came here to do you a service,\" Price replied. \"It's up to you whether you take it or not.\" You can know you're at risk. Colishaw was the one who mentioned, as you asked in my rooms yesterday, that he could say something definitive about the Breadon affair if he wanted to.",
    "old_ta": "\"உனக்கு ஒரு உதவி செய்ய நான் இங்கே வந்திருக்கிறேன்,\" என்று பிரைஸ் பதிலளித்தார். \"நீ இதை எடுத்துக்கொள்ள விரும்புகிறாயா இல்லையா என்பது உன் விருப்பம். நீ ஆபத்தில் இருக்கிறாய் என்பதை நீ தெரிந்து கொள்வது நல்லது. கொலிஷா தான் அந்த நபர். அவன் விரும்பினால் பிரேடன் விவகாரம் பற்றி உறுதியாக ஏதாவது சொல்ல முடியும் என்று நேற்று என் அறையில் நீ கேட்டாய் அல்லவா?\"",
    "old_sim": 0.473,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "43": {
    "sim": 0.988,
@@ -371,10 +369,9 @@
    "sim": 0.532,
    "chrf": 34.7,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"He won't do it yet,\" Price said. \"But I am afraid that he will come out with all this in the trial court. The truth is - he suspects - about the former connection because of one or the other. Whether you knew anything about Brayden or not, he thinks you covered up the truth."
+   "why": [],
+   "back": "\"He won't do it yet,\" Price said. \"But I am afraid that he will come out with all this in the trial court. The truth is - he suspects - about the former connection because of one or the other. Whether you knew anything about Brayden or not, he thinks you covered up the truth.",
+   "reviewed": true
   },
   "52": {
    "sim": 0.593,
@@ -407,10 +404,9 @@
    "sim": 0.469,
    "chrf": 48.0,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "If you know anything about the Brayden affair, why not reveal it, and let the matter rest, \"Price said. \"That's the end of the matter."
+   "why": [],
+   "back": "If you know anything about the Brayden affair, why not reveal it, and let the matter rest, \"Price said. \"That's the end of the matter.",
+   "reviewed": true
   },
   "56": {
    "sim": 0.747,

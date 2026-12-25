@@ -3,7 +3,7 @@
  "paras": 56,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.716,
  "paras_detail": {
@@ -60,10 +60,9 @@
    "sim": 0.506,
    "chrf": 26.2,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Oh! There! \"said Price, surprised. \"Oh, God, no! It's too dark even during the day! Why should I go there?"
+   "why": [],
+   "back": "\"Oh! There! \"said Price, surprised. \"Oh, God, no! It's too dark even during the day! Why should I go there?",
+   "reviewed": true
   },
   "9": {
    "sim": 0.735,
@@ -83,10 +82,9 @@
    "sim": 0.31,
    "chrf": 21.7,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "Price continued despite his attempts to be carefree."
+   "why": [],
+   "back": "Price continued despite his attempts to be carefree.",
+   "reviewed": true
   },
   "12": {
    "sim": 0.77,
@@ -379,16 +377,15 @@
    "sim": 0.545,
    "chrf": 36.5,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Do you understand?\" asked Price, almost indifferently. \"You know, you're smarter than I am. I'll throw up if I know what it means!",
    "old_ta": "“உனக்குப் புரிந்ததா?” என்று பிரைஸ் ஏறக்குறைய அலட்சியமாக கேட்டான். “உனக்குப் புரிந்திருந்தால், என்னை விட நீ ரொம்ப புத்திசாலி. எனக்கு என்ன அர்த்தம்னு தெரிஞ்சா தூக்கிப் போட்டுடுங்க!”",
    "old_sim": 0.475,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "54": {
    "sim": 0.757,
@@ -401,10 +398,9 @@
    "sim": 0.438,
    "chrf": 54.5,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Class! That man! \"exclaimed Price, who was thinking of possible developments."
+   "why": [],
+   "back": "\"Class! That man! \"exclaimed Price, who was thinking of possible developments.",
+   "reviewed": true
   },
   "56": {
    "sim": 0.695,

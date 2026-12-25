@@ -3,7 +3,7 @@
  "paras": 43,
  "suspect_before": 3,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.749,
  "paras_detail": {
@@ -150,16 +150,15 @@
    "sim": 0.534,
    "chrf": 39.8,
    "ratio": 1.66,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"You're a complete encyclopedia about this place,\" Price said, laughing. \"I think you know every pipe and karkhael!\"",
    "old_ta": "\"இந்த இடத்தைப் பற்றி உங்களுக்கு எல்லாம் தெரியும்\" என்று பிரைஸ் சிரித்தார். \"இந்த இடத்தின் ஒவ்வொரு இடமும், ஒவ்வொரு கோபுரமும் உங்களுக்குத் தெரியும் என்று நினைக்கிறேன்!\"",
    "old_sim": 0.48,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "21": {
    "sim": 0.599,
