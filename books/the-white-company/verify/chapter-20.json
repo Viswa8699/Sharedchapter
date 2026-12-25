@@ -1,0 +1,735 @@
+{
+ "chapter": 20,
+ "paras": 100,
+ "suspect_before": 6,
+ "fixed": 3,
+ "suspect_after": 3,
+ "median_ratio": 1.22,
+ "mean_sim": 0.74,
+ "paras_detail": {
+  "1": {
+   "sim": 0.942,
+   "chrf": 74.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When the prince's council assembled, Alleyne and Ford were in the outer hall, where they were soon surrounded by a noisy group of English youths of their own rank, eager to hear the latest news from England."
+  },
+  "2": {
+   "sim": 0.966,
+   "chrf": 67.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"How is the old man at Windsor?\" asked one."
+  },
+  "3": {
+   "sim": 0.765,
+   "chrf": 57.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "How is good Queen Philippa?"
+  },
+  "4": {
+   "sim": 0.818,
+   "chrf": 55.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"How did you see Dame Alice Perrers?\" asked a third.",
+   "old_ta": "\"அப்படியானால் ஏலிஸ் பெர்ரர்ஸை எப்படிப் பார்த்தீர்கள்?\" என்று மூன்றாவதாக ஒருவர் கேட்டார்.",
+   "old_sim": 0.505,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.806,
+   "chrf": 51.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Whatt, shut up!\" shouted a tall young man, grabbing the last speaker by the neck and shaking him alarmingly. \"The prince will cut off your head for those words.\""
+  },
+  "6": {
+   "sim": 0.762,
+   "chrf": 49.0,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"God is good! Who else but a small child would miss this? \"said another. It is as empty as a beggar's purse."
+  },
+  "7": {
+   "sim": 0.661,
+   "chrf": 47.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Empty as an Englishman, my friend,\" shouted the first speaker. \"What has become of the spirit of the one who serves the table and his spooks?\" They don't put wooden tables anymore. '",
+   "old_ta": "\"ஒரு ஆங்கிலேயர் போல காலியாக இருக்கிறது, நண்பரே,\" என்று முதல் பேச்சாளர் கூறினார். \"மேஜை பரிமாறுபவர்களுக்கும், அவரது துப்புரவாளர்களுக்கும் என்னதான் ஆவி பிடித்துவிட்டது? அவர்கள் இன்னும் மரச்சட்டங்களை வைக்கவில்லை.\"",
+   "old_sim": 0.471,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.686,
+   "chrf": 38.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, God! If a man were to make himself a freeman and become a hero, Humphrey, you would at least be a bannerman, \"said another, laughing."
+  },
+  "9": {
+   "sim": 0.787,
+   "chrf": 41.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"If you had drunk yourself,\" cried an upset Humphrey, \"and had a brain like an old man's, you would have been the first nobleman in the land.\" \"But what is the state of England, my boys of Loring?\""
+  },
+  "10": {
+   "sim": 0.881,
+   "chrf": 44.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I take it to be the same as when you were last, maybe a little less noisy there,\" said Ford."
+  },
+  "11": {
+   "sim": 0.936,
+   "chrf": 43.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Young Solomon, why is there so little noise?\""
+  },
+  "12": {
+   "sim": 0.639,
+   "chrf": 19.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Ah, it is your genius to find it.\""
+  },
+  "13": {
+   "sim": 0.812,
+   "chrf": 47.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Party! Here comes a paladin, his shoes still smeared with Hampshire mud. He says that since we are out of the country, the noise will be less."
+  },
+  "14": {
+   "sim": 0.582,
+   "chrf": 63.7,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"They are very quick in these areas,\" he said, turning to Fort Allen."
+  },
+  "15": {
+   "sim": 0.828,
+   "chrf": 51.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"How can we take this, sir?\" asked the angry squire."
+  },
+  "16": {
+   "sim": 0.736,
+   "chrf": 30.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"You can take it for granted,\" said Ford, nonchalantly."
+  },
+  "17": {
+   "sim": 0.577,
+   "chrf": 35.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Here, brave!\" said the other."
+  },
+  "18": {
+   "sim": 0.891,
+   "chrf": 36.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Sir, I admire your honesty,\" said Ford."
+  },
+  "19": {
+   "sim": 0.826,
+   "chrf": 50.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Don't be silly, Humphrey,\" said the tall squire, smiling. \"I don't think you get much respect from this gentleman. The tongue is sharp in Hampshire, sir. \""
+  },
+  "20": {
+   "sim": 0.829,
+   "chrf": 35.4,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"Swords?\" \"\""
+  },
+  "21": {
+   "sim": 0.641,
+   "chrf": 37.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Hmmm! And we can prove it. The Vabres du Tournoi will be held over two days, when we will see if your javelin is as fast as your intellect."
+  },
+  "22": {
+   "sim": 0.81,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, Roger Harcombe,\" cried a fat, bull-necked young man. His square shoulders and large limbs showed extraordinary personal strength. \"You are going through the matter very lightly. We can't get close to that easily. Lord Loring has given his evidence; but we know nothing of his servants, except that one of them has a snarling tongue. How are you, young man? \"he said, placing his heavy hand on Alain's shoulder."
+  },
+  "23": {
+   "sim": 0.506,
+   "chrf": 20.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Young man, what about me?"
+  },
+  "24": {
+   "sim": 0.726,
+   "chrf": 47.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Mamma! This is my mother's page. Come on. Your chin will turn red, your arm will become stiff, before you see your mother again."
+  },
+  "25": {
+   "sim": 0.777,
+   "chrf": 94.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "If my hand is not hard, it is ready."
+  },
+  "26": {
+   "sim": 0.8,
+   "chrf": 54.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Are you ready? Ready for what? To the hem of my womans dress?"
+  },
+  "27": {
+   "sim": 0.541,
+   "chrf": 28.1,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Are you ready to punish the extreme, sir?\" shouted Aline, with her eyes shining."
+  },
+  "28": {
+   "sim": 0.661,
+   "chrf": 27.6,
+   "ratio": 0.97,
+   "why": [],
+   "back": "And what a beautiful colour! And what a soft voice! The eyes of a shy young woman, the hair of a three-year-old! Look! \"the fat officer said, coarsely combing the young man's golden curly hair."
+  },
+  "29": {
+   "sim": 0.847,
+   "chrf": 53.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"You are deliberately provoking a fight,\" said the young man, who was white with anger."
+  },
+  "30": {
+   "sim": 0.837,
+   "chrf": 21.5,
+   "ratio": 0.81,
+   "why": [],
+   "back": "\"Then what?\" he said."
+  },
+  "31": {
+   "sim": 0.641,
+   "chrf": 37.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Why, you are doing as a folk rascal, not as a gentle nobleman. You've been brought up badly and educated badly. I am serving a master who can show you how to do such things."
+  },
+  "32": {
+   "sim": 0.733,
+   "chrf": 27.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"How could he do that, you pinky?\""
+  },
+  "33": {
+   "sim": 0.815,
+   "chrf": 50.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"He will not speak loudly, or act clumsily, but will be more gentle than usual. He will say,'Sir, it would be an honour for me to commit a small-arms act against you, not for my own glory or advancement, but for the glory of my chief and the establishment of chivalry.'Then he will pull his glove thus, and throw it on the ground; or, if he thinks he has to come into contact with a rude person, he may throw it in his face - as I do now! \""
+  },
+  "34": {
+   "sim": 0.638,
+   "chrf": 32.6,
+   "ratio": 0.74,
+   "why": [],
+   "back": "When Alleyn's gentle nature turned into a flame from the causeless attack, he threw his glove full force into the opponent's face. When he saw it and looked derisively at his opponent's face, the whole assembly was stirred and the audience gathered.",
+   "old_ta": "அலேயின், ஒரு காரணமும் இல்லாமல் ஏற்பட்ட தாக்குதலால் அமைதியான இயல்பு தீய தீர்மானமாக மாறியதால், தனது கையுறையை முழு பலத்துடன் எதிராளியின் முகத்தில் வீசினார். மண்டபத்தின் அனைத்துப் பகுதிகளிலிருந்தும் சிறுவர்கள் மற்றும் பக்கங்கள் ஓடி வந்தன, இறுக்கமாக அசைந்தாடும் கூட்டம் விவாதிப்பாளர்களைச் சூழ்ந்தது.",
+   "old_sim": 0.511,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.648,
+   "chrf": 32.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"This is what your life is for!\" said the rowdy, his face contorted in anger."
+  },
+  "36": {
+   "sim": 0.579,
+   "chrf": 47.8,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"If you can take it,\" Alain replied."
+  },
+  "37": {
+   "sim": 0.746,
+   "chrf": 34.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Good boy!\" whispered Ford. \"Don't let this go.\""
+  },
+  "38": {
+   "sim": 0.902,
+   "chrf": 60.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I will see justice,\" said Norbury, Sir Oliver's silent assistant."
+  },
+  "39": {
+   "sim": 0.741,
+   "chrf": 56.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You brought this upon yourself, John Tranter,\" said the tall squire, who was called Roger Harcombe. \"You must always be tormented by new taxes. But it would be a shame if it went any further. The young man has shown a perfect spirit."
+  },
+  "40": {
+   "sim": 0.65,
+   "chrf": 32.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But one step! One blow! \"some of the older horsemen shouted. \"There has to be an end to this.\""
+  },
+  "41": {
+   "sim": 0.809,
+   "chrf": 38.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No; Tranter put his hand on his head first,\" said Harcombe. \"What are you saying, sir? Let the matter be so. \""
+  },
+  "42": {
+   "sim": 0.886,
+   "chrf": 58.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"My name is known in these parts,\" said Tranter proudly, \"and I can leave one that can stain another. Let him take his glove and say he made a mistake."
+  },
+  "43": {
+   "sim": 0.772,
+   "chrf": 50.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I shall see him first in the devil's claws,\" whispered Fort."
+  },
+  "44": {
+   "sim": 0.841,
+   "chrf": 47.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Young lord, do you understand?\" said the peacemaker. \"If you say you acted in anger and haste, our friend will forget the matter.\""
+  },
+  "45": {
+   "sim": 0.72,
+   "chrf": 35.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I can't say that,\" Aline replied."
+  },
+  "46": {
+   "sim": 0.749,
+   "chrf": 46.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Young Lord, when new warriors from England come among us, it is our custom to try them in some way. If a man has a new horse or a new spear and thinks it might fail in its time of need, he will not try it in peacetime. How appropriate, then, to test our comrades in arms."
+  },
+  "47": {
+   "sim": 0.855,
+   "chrf": 44.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"If it's honorable, I'll get out,\" Norbury murmured in Alleyn's ear. \"That man is a famous swordsman, far superior to your strength.\""
+  },
+  "48": {
+   "sim": 0.772,
+   "chrf": 43.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When Ettrickson arrived, it came from strong Saxon blood that was slowly heated but could not be cooled easily. The sign of danger that Norsbury displayed was the only thing needed to make his determination difficult."
+  },
+  "49": {
+   "sim": 0.774,
+   "chrf": 49.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I came here after my master,\" he said, \"and I saw every man here as an Englishman and a friend. This gentleman gave me a rude reception and if I had replied to him in the same mood, he should be the one to thank. I take the gauntlet; but, of course, I will do what I did, until he first apologizes to me for what he said and did."
+  },
+  "50": {
+   "sim": 0.86,
+   "chrf": 52.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Tranter shrugged his shoulders. \"You did your best to save him, Harcomb,\" he said. We better get a solution right away."
+  },
+  "51": {
+   "sim": 0.469,
+   "chrf": 14.4,
+   "ratio": 2.23,
+   "why": [],
+   "back": "\"So I'll tell you,\" Alain shouted."
+  },
+  "52": {
+   "sim": 0.633,
+   "chrf": 39.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The assembly will not be dissolved until the feast is over,\" said a grey-haired official. You have two hours clear."
+  },
+  "53": {
+   "sim": 0.417,
+   "chrf": 54.6,
+   "ratio": 0.75,
+   "why": [],
+   "back": "Is that the place?"
+  },
+  "54": {
+   "sim": 0.602,
+   "chrf": 22.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"There is no one in the shed at this time.\""
+  },
+  "55": {
+   "sim": 0.836,
+   "chrf": 53.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No; it must not be within the court premises, or it may seriously strike all concerned if it falls on the prince's ears.\""
+  },
+  "56": {
+   "sim": 0.751,
+   "chrf": 50.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"There is a quiet place by the river,\" said one young man. We must pass through the chapel, through the arsenal wall, past the chapel of St. Remy, and through the Rue des Abbotres."
+  },
+  "57": {
+   "sim": 0.716,
+   "chrf": 48.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Go ahead!\" cried Tranter, and by special orders of their masters the whole assembly, except those in their positions, gathered in the open. The unfortunate ones were squeezed into small windows and looked up their necks as far as they could see the crowd."
+  },
+  "58": {
+   "sim": 0.848,
+   "chrf": 55.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Near the bank of the Garonne, there was a small green meadow. On one side of it was a high wall of a saint's garden, and on the other was an orchard with thick branches of apple trees without leaves. The river ran deep and fast up to the steep bank; but it had few boats, and the ships were anchored far away in the center of the river. Here the two warriors rolled up their swords and stripped off their double cloaks, as neither had any defensive armour. The fight with the majestic formality was not yet in vogue, but the rude and sudden confrontations were as usual, as the angry young men went out with their arms around their waists. In such fights, and in formal games of sloping court, Tranter had earned a name for strength and skill, which caused Norbury to issue his Goodwill Warning. On the other hand, Aline had used her weapons in constant training and practice every day for months, and with an inherently sharp eye and quick hands, she could no longer be a normal swordsman. They seemed a strange pair as they drew nearer to each other: Trantor was dark, fat, and stocky, with a hairy chest and hands like wire, and Aline was a model of beauty and grace, with her blonde hair and skin as white as a woman's. To most it seemed an unequal fight; but some, and they were very experienced, saw something in the young man's fixed grey eye and cautious step that made the result doubtful."
+  },
+  "59": {
+   "sim": 0.818,
+   "chrf": 43.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Stop, sir, stop!\" shouted Norbury, before taking a step. \"This gentleman has a sword that can be used with both hands, and it is a foot longer than our friend's legs.\""
+  },
+  "60": {
+   "sim": 0.41,
+   "chrf": 52.9,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"Take mine, Alain,\" said Fort."
+  },
+  "61": {
+   "sim": 0.775,
+   "chrf": 26.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"No, friends,\" he replied, \"I feel my own responsibilities and obligations. We may have to work for our Lord in the monastery!"
+  },
+  "62": {
+   "sim": 0.789,
+   "chrf": 51.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Tranter's great sword was actually a great advantage to him. He kept his feet close, bent his knees outward, and stood ready for a swift attack inward or a bounce outward. He held his weapon straight in front of him, with his blade held straight so he could bring it down with a single blow, or he could turn the heavy blade and protect his head and body. Further protection was with a wide and powerful cuff across the handle, and it was provided with a deep and narrow slit in which a skilled swordsman could grab his opponent's blade, quickly twist his wrist and slice it. On the other hand, Alain had to rely on his sharp eye and nimble foot for his defense - as his sword, though sharp as a demon stone, had a light and graceful texture with a short, sloping knob and conical steel."
+  },
+  "63": {
+   "sim": 0.7,
+   "chrf": 52.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Trantor knew his strength well and did not fail to use it immediately. When his opponent came towards him, he suddenly leapt forward and struck him with a whistling cut. If he hadn't come back lightly, it would have cut him in two. Being so close, the cut tore his shirt sleeve. Quick as a leopard, Alain leapt in with a charge, but Tranter, as agile as he was strong, had already redeemed himself and stopped it with the movement of his heavy sword. Again he made an attack that left the audience gasping for breath, and again Alain slipped through it so quickly and swiftly that he sent back two lightning-fast strikes that the other could not deal with. They were so close to each other that Alain could not turn from the next cut, which knocked down his sword, and touched his forehead, blood dripping down his eyes and cheeks. He jumped beyond the sword and both men stood gasping for breath, while the crowd of young soldiers clapped and cheered."
+  },
+  "64": {
+   "sim": 0.833,
+   "chrf": 57.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Roger Hurcomb said, \"Bravely attacked on both sides!\" \"You have both won respect through this meeting, and it would be a sin and a shame to allow this to continue any further.\""
+  },
+  "65": {
+   "sim": 0.948,
+   "chrf": 71.3,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"You've done enough, Edrickson,\" said Norbury."
+  },
+  "66": {
+   "sim": 0.794,
+   "chrf": 41.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You've handled yourself well,\" shouted the many old squires."
+  },
+  "67": {
+   "sim": 0.827,
+   "chrf": 56.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"For me, I have no desire to kill this young man,\" said Tranter, wiping his hot forehead."
+  },
+  "68": {
+   "sim": 0.55,
+   "chrf": 36.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Does this gentleman want to apologise for misusing me?\" asked Alin."
+  },
+  "69": {
+   "sim": 0.603,
+   "chrf": 15.5,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"No, I'm not.\""
+  },
+  "70": {
+   "sim": 0.691,
+   "chrf": 43.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"So please protect yourself!\" he said, and the two vats collided once again. Alain pressed to stay within full range of the heavy sword. At the same time Tranter continued to retreat to make room to make one of his dangerous cuts. A blow blocked by three parts took the blood off Alain's left shoulder, but at the same time he lightly wounded Trantor's thigh. The next instant, his sword entered the dangerous place, and a sharp explosion was heard on the ground, and only a rusty piece fifteen inches long remained of his weapon."
+  },
+  "71": {
+   "sim": 0.905,
+   "chrf": 72.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Your life is in my hands!\" said Trantor with a bitter smile."
+  },
+  "72": {
+   "sim": 0.483,
+   "chrf": 20.7,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"No, no, he surrendered!\" several voices shouted."
+  },
+  "73": {
+   "sim": 0.909,
+   "chrf": 64.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Another sword!\" shouted Ford."
+  },
+  "74": {
+   "sim": 0.661,
+   "chrf": 47.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"No, sir,\" said Harcombe, \"that is not usual.\""
+  },
+  "75": {
+   "sim": 0.811,
+   "chrf": 44.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Throw down the handle of your sword, Edrickson,\" Norbury shouted."
+  },
+  "76": {
+   "sim": 0.642,
+   "chrf": 32.5,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"Never!\" said Aline. \"Do you want to apologize, sir?\""
+  },
+  "77": {
+   "sim": 0.422,
+   "chrf": 12.9,
+   "ratio": 2.25,
+   "why": [],
+   "back": "\"You're listening to this, you're crazy.\""
+  },
+  "78": {
+   "sim": 0.671,
+   "chrf": 51.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Beware again!\" shouted the young man, and he leapt with such intense aggression that he could make up for the deficiency of his weapon. He could see that his opponent was gasping for breath, like a man who was dizzy from exhaustion. This is the right time for a clean life and fast physical strength. Trantor continued to backtrack, always looking for time for the last cut. Alain continued to advance, his sharp end now in his opponent's face, now on his neck, now on his chest, still stabbing and punching to get past the steel line that had covered him. However, his experienced opponent was well aware that such efforts could not last long. Let him rest a moment, his death has come. He needs to rest! The flesh and blood cannot withstand that pressure. Already the punches were less intense, the leg was not ready, although the excitement did not subside in the fixed grey eyes. Tricky and wary from years of fighting, Tranter knew his chance had come. He shrugged off the weak weapon against him, swung his large dagger, turned to get a fine cut, and disappeared into the waters of the Garonne River."
+  },
+  "79": {
+   "sim": 0.756,
+   "chrf": 55.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Both sides, the fighters and the spectators, were so serious about the matter that they had all but forgotten about the steep bank and the fast calm stream. When Trantor, who had retreated before the other's fiery pace, was very near, a general outcry warned of his danger. That last spring, he believed, would have brought the fight to a bloody end, lifting him off the edge, and he found himself in a frozen stream eight feet deep in a second. Once or twice his choked face and clenched fingers broke through the calm green water and went outward in a swirl of the current. The sword sheaths, apple branches, and belts thrown at him by his friends were all wasted. Alain put down his broken sword and stood trembling in every limb, his anger turning to pity in an instant. The drowning man came to the surface for the third time, green-skinned water plants in his hands, his eyes turned to the shore in despair. Their gaze fell on Alain, and he could not bear the silent pleading he read in them. In a second he too was in the coronet with a powerful blow for his latent enemy."
+  },
+  "80": {
+   "sim": 0.685,
+   "chrf": 47.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "However, the current was fast and strong. Being a good swimmer, the task that Alina was setting for herself was not easy. Grabbing the trunter, pulling it by the hair, was a matter of seconds, but lifting his head above the water and getting out of the stream was another matter. He did not seem to have advanced an inch despite swimming a hundred times. Finally, when joy and glory arose from the shore, they slowly made their way into the clear, stagnant water. Ford then threw a rope, made of twelve interlocking bands of swordsticks, into their hands. Pulling three times with eager hands, the two soldiers, wet and pale-faced, were pulled ashore, lying breathless on the grass."
+  },
+  "81": {
+   "sim": 0.885,
+   "chrf": 49.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "John Tranter was the first person to come to his senses. Because although he was in the water for a long time, he did nothing in the fierce battle with the current. He stumbled and got up, and looked at the rescuer who had lifted him up. He smiled lightly at the greetings and compliments from the groups around him."
+  },
+  "82": {
+   "sim": 0.797,
+   "chrf": 51.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I am very much obliged to you, sir,\" said Trantor, but he was not very friendly. \"Honestly, if it weren't for you I'd be in the river now because I was born in Warwickshire, it's a dry county and there are very few swimmers in those areas.\""
+  },
+  "83": {
+   "sim": 0.787,
+   "chrf": 37.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Don't thank me,\" Aline replied. \"Give me your hand to get up, Ford.\""
+  },
+  "84": {
+   "sim": 0.912,
+   "chrf": 81.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The river has been my enemy, said Tranter, but it has been a good friend to you, for it has saved your life today."
+  },
+  "85": {
+   "sim": 0.39,
+   "chrf": 15.8,
+   "ratio": 1.34,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Let it be so,\" replied Alain."
+  },
+  "86": {
+   "sim": 0.635,
+   "chrf": 50.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "But all is well now, said Harcombe, and there is no bitterness, which is more than I once expected. Our young friend Bartox has rightfully earned his right as a kind and honest craftsman of the Squires Guild. Here's your double, Trantor."
+  },
+  "87": {
+   "sim": 0.839,
+   "chrf": 46.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Look at me, my poor sword lying at the foot of the Garonne!\" said the servant."
+  },
+  "88": {
+   "sim": 0.754,
+   "chrf": 40.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Here, throw what you have in your hand, Edrickson,\" Norbury shouted. \"Throw a piece of clothing over your shoulders, even if you have one.\""
+  },
+  "89": {
+   "sim": 0.71,
+   "chrf": 29.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Now let's go back to the monastery!\" many people said."
+  },
+  "90": {
+   "sim": 0.727,
+   "chrf": 47.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Just a minute, sir,\" Alain cried, leaning on Ford's shoulder. The sword he had taken was broken, and he was still holding it in his right hand. \"My ears may have been a little muffled by the water, and perhaps what I said escaped me, but I have not yet asked for forgiveness for having insulted myself in this gentleman's hall.\""
+  },
+  "91": {
+   "sim": 0.822,
+   "chrf": 44.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"What! Are you still continuing the fight? \"asked Tranter."
+  },
+  "92": {
+   "sim": 0.703,
+   "chrf": 34.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why not, sir? I will start such things late, but once I start, I will continue till I am alive."
+  },
+  "93": {
+   "sim": 0.661,
+   "chrf": 45.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Oh bhai! You don't have too much of anything, because you're white as marble, \"Harcombe said candidly. \"Sir, take my blood, and let it fall, for you have come out of it very well.\""
+  },
+  "94": {
+   "sim": 0.677,
+   "chrf": 61.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"No,\" said Aline, \"this quarrel is not of my own making; but, now that I am here, I swear to you that I will never leave this place until I have achieved what I came for: so, please forgive me, or choose another one and come again.\""
+  },
+  "95": {
+   "sim": 0.734,
+   "chrf": 57.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The young warrior was white and pale from his hard work on land and in the water. Though drenched and stained, with a drop of blood on his white shoulder and another on his forehead, there was a certain determination in his appearance and face. The dull and foolish mind of his opponent trembled before the fire and intensity of the higher spiritual nature."
+  },
+  "96": {
+   "sim": 0.811,
+   "chrf": 37.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I don't think you took it too badly,\" he said embarrassedly. \"It's just a joke we play on each other, and if you have to take it that way, I'm sorry for that.\""
+  },
+  "97": {
+   "sim": 0.736,
+   "chrf": 38.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I am sorry too, then,\" said Aline, kindly, \"and here I am, putting my hand to it.\""
+  },
+  "98": {
+   "sim": 0.845,
+   "chrf": 46.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The horn without meat has been blown three times,\" said Hurcomb, who was all chatting in groups from the floor. \"I don't know what the prince's cook will say or think. On my truth! Master Ford, your friend should have a cup of wine here, for he has drunk the Caron water deeply. I don't think from his handsome face that he would be so cunning about it."
+  },
+  "99": {
+   "sim": 0.868,
+   "chrf": 40.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Faith,\" said Ford, \"this wind of Bordeaux has made our Turtledove a game. A gentle or respectful young man never left Hampshire."
+  },
+  "100": {
+   "sim": 0.729,
+   "chrf": 49.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"His master was also, as I understand it, a very gentle and respectful gentleman,\" said Harcombe; \"although I do not think either of them was a very safe man to play with.\""
+  }
+ }
+}

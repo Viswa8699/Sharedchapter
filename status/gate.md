@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **வெள்ளைப் படை** (the-white-company) published: 2451 paragraphs, 57 still suspect
+
+## 2026-12-25
 - ✅ **சர் நைஜல்** (sir-nigel) published: 2261 paragraphs, 31 still suspect
 - ✅ **மைவாவின் பழி** (maiwas-revenge) published: 401 paragraphs, 4 still suspect
 
