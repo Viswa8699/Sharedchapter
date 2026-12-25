@@ -1,26 +1,23 @@
-# Add book: the-house-of-the-seven-gables
+# Add book: the-outlaw-of-torn
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 5 paragraphs, complete=True
-done chapter 2: 38 paragraphs, complete=True
-done chapter 3: 18 paragraphs, complete=True
-done chapter 4: 52 paragraphs, complete=True
-done chapter 5: 40 paragraphs, complete=True
-done chapter 6: 62 paragraphs, complete=True
-done chapter 7: 47 paragraphs, complete=True
-done chapter 8: 55 paragraphs, complete=True
-done chapter 9: 56 paragraphs, complete=True
-done chapter 10: 18 paragraphs, complete=True
-done chapter 11: 27 paragraphs, complete=True
-done chapter 12: 32 paragraphs, complete=True
-done chapter 13: 41 paragraphs, complete=True
-done chapter 14: 95 paragraphs, complete=True
-done chapter 15: 45 paragraphs, complete=True
-done chapter 16: 49 paragraphs, complete=True
-done chapter 17: 35 paragraphs, complete=True
-done chapter 18: 50 paragraphs, complete=True
-done chapter 19: 28 paragraphs, complete=True
-done chapter 20: 62 paragraphs, complete=True
-done chapter 21: 50 paragraphs, complete=True
-done chapter 22: 32 paragraphs, complete=True
-meta: {'title_ta': 'ஏழு மாடிக் கூரை வீடு', 'author_ta': 'நாதனியேல் ஹாவ்தோர்ன்', 'about': 'ஹெப்சிபா பின்சோன் ஒரு கண்ணியமான ஆனால் வறிய பெண். அவர் ஏழு மாடிக் கட்டடத்தின் மாளிகையில் வசிக்கிறார். அந்த மாளிகை ஒரு இருண்ட வரலாற்றைக் கொண்டது, அது அவருடைய பூர்வீக வீடு. அவர் கொலைக் குற்றத்திற்காக முப்பது வருட தண்டனை அனுபவித்து வரும் அவருடைய சகோதரர் கிளிஃபோர்டு மற்றும் ஹோல்கிரேவ் என்ற ஒரு வாடகைதாரருடன் வசிக்கிறார். ஹோல்கிரேவ் அவருடைய குடும்ப வரலாற்றைப் பற்றி ஒரு புத்தகம் எழுதி வருகிறார். வெகு காலத்திற்கு முன்பு, மேத்யூ மௌலே என்பவர் அந்த நிலத்தை வைத்திருந்தார். அந்த நிலத்தின் மீதுதான் பின்னர் அந்த மாளிகை கட்டப்பட்டது. ஆனால் பின்சோன் குடும்பத்தை நிறுவிய கொல்னல் பின்சோன், அந்த நிலத்தை தவறாக அபகரித்துக்கொண்டார். மௌலே சூனியக்காரர் என்று குற்றம் சாட்டப்பட்டு மரண தண்டனை விதிக்கப்பட்டார். மரண தண்டனை நிறைவேற்றப்படுவதற்கு முன்பு, மௌலே குடும்பத்தின் மீது ஒரு சாபத்தை விதித்தார். அந்த சாபம் ஹெப்சிபா வரை அவர்களைத் தொடர்ந்து வந்துள்ளது. ஹெப்சிபா இப்போது ஒரு வயதான திருமணமாகாத பெண். அவர் இருண்ட, பூஞ்சை பிடித்த வீட்டில் வசித்து வருகிறார். மேலும் வாழ்க்கையை நடத்த மிகவும் கஷ்டப்படுகிறார். ஆனால் ஹெப்சிபாவின் வாய்ப்புகள் கணிசமாக பிரகாசமடைகின்றன. தொலைதூர உறவினரான ஃபோபி என்ற ஒரு புத்திசாலியான இளம் பெண் சிறிது காலம் தங்குவதற்காக வருகிறாள். அவள் மாளிகையின் ஒரு பக்க அறையில் ஒரு சிறிய கடையை அமைத்து நடத்த உதவுகிறாள். இருவரும் அந்த துரதிர்ஷ்டவசமான வீட்டில் தங்கள் வியாபாரத்தைத் தொடங்கவும், ஒதுங்கிய கிளிஃபோர்டை கவனித்துக் கொள்ளவும் வேலை செய்யும்போது, ஒரு விசித்திரமான மர்மம் வெளிப்படுகிறது. ஹாவ்தோர்ன் ஏழு மாடிக் கட்டடத்தின் மாளிகையை சித்தரிக்கும்போது, மாசசூசெட்ஸின் சேலத்தில் உள்ள டர்னர்-இங்கர்சோல் மாளிகையை அடிப்படையாகக் கொண்டார். அந்த மாளிகை அவருடைய ஒன்றுவிட்ட சகோதரருக்கு சொந்தமானது. பின்சோன் குடும்பமும் ஒரு உண்மையான குடும்பம். நாவலாசிரியர் தாமஸ் பின்சானின் மூதாதையர்கள் - ஹாவ்தோர்ன் நாவலை எழுதியபோது இது அவருக்குத் தெரியாது. நாவல் வெற்றி பெற்றபோது, அவர்களில் சிலர் மரக்கட்டைப் பெட்டியிலிருந்து வெளியே வந்து ஒரு தொடர்பைக் கூறும்போது அவர் விரும்பத்தகாத ஆச்சரியமடைந்தார். நாவல் வெளியானதும் நல்ல வரவேற்பைப் பெற்றது. லாங்ஃபெல்லோ மற்றும் மெல்வில் போன்ற சமகாலத்தவர்களிடமிருந்து பாராட்டைப் பெற்றது. இது அமெரிக்க இலக்கியத்தின் ஒரு உன்னதமான படைப்பாக மாறியுள்ளது. இது பெரும்பாலும் பள்ளிகளில் தி ஸ்கார்லெட் லெட்டருடன் கற்பிக்கப்படுகிறது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 24 paragraphs, complete=True
+done chapter 2: 16 paragraphs, complete=True
+done chapter 3: 58 paragraphs, complete=True
+done chapter 4: 38 paragraphs, complete=True
+done chapter 5: 124 paragraphs, complete=True
+done chapter 6: 66 paragraphs, complete=True
+done chapter 7: 119 paragraphs, complete=True
+done chapter 8: 42 paragraphs, complete=True
+done chapter 9: 118 paragraphs, complete=True
+done chapter 10: 103 paragraphs, complete=True
+done chapter 11: 55 paragraphs, complete=True
+done chapter 12: 127 paragraphs, complete=True
+done chapter 13: 101 paragraphs, complete=True
+done chapter 14: 109 paragraphs, complete=True
+done chapter 15: 87 paragraphs, complete=True
+done chapter 16: 33 paragraphs, complete=True
+done chapter 17: 41 paragraphs, complete=True
+done chapter 18: 113 paragraphs, complete=True
+done chapter 19: 128 paragraphs, complete=True
+meta: {'title_ta': 'டார்ன் அவுட்லா', 'author_ta': 'எட்கர் ரைஸ் பரோஸ்', 'about': '13ஆம் நூற்றாண்டில் இங்கிலாந்தில், டார்ன் நார்மன் என்பவர் தனது தந்தையிடமிருந்து வாள்வீச்சு கலையில் பயிற்சி பெறுகிறார். அவரது தந்தை ஒரு பிரெஞ்சு வாள்வீச்சு நிபுணர், அவர் மனக்கசப்புடன் இருந்ததால், டார்ன் ஆங்கிலேயர்களை வெறுக்கக் கற்றுக்கொள்கிறார். அவர் பாதிரியார் கிளாட் என்பவருடன் நட்புறவு கொள்கிறார், அவர் ஏழைகளையும் பலவீனமானவர்களையும் மதிக்கக் கற்றுக்கொடுக்கிறார். அவர் பருவ வயதை அடையும்போது, பிரபுக்களை அச்சுறுத்தும் மற்றும் ஏழைகளைப் பாதுகாக்கும் ஒரு குழுவின் சக்திவாய்ந்த தலைவரான "டார்ன் பிசாசு" என்று அறியப்படுகிறார். ஆனால் அவரது புகழ் வளர வளர, அவர் ஒரு பிரபுவின் மகளைக் காதலிக்கும்போது, தனது செயல்களைப் பற்றி அவர் மேலும் மேலும் முரண்படுகிறார். எட்கர் ரைஸ் பர்ரோஸ் எழுதிய இரண்டு வரலாற்று நாவல்களில் டார்ன் அவுட்லாவும் ஒன்றாகும், மேலும் அவரது வாழ்நாளில் வெளியிடப்பட்ட ஒரே நாவல் இதுதான்.'}
+wrong-script paragraphs left: 1
