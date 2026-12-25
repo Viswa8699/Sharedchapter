@@ -1,23 +1,40 @@
-# Add book: the-secret-of-sarek
+# Add book: the-old-man-in-the-corner
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 9 paragraphs, complete=True
-done chapter 2: 83 paragraphs, complete=True
-done chapter 3: 215 paragraphs, complete=True
-done chapter 4: 208 paragraphs, complete=True
-done chapter 5: 212 paragraphs, complete=True
-done chapter 6: 200 paragraphs, complete=True
-done chapter 7: 151 paragraphs, complete=True
-done chapter 8: 152 paragraphs, complete=True
-done chapter 9: 144 paragraphs, complete=True
-done chapter 10: 152 paragraphs, complete=True
-done chapter 11: 194 paragraphs, complete=True
-done chapter 12: 115 paragraphs, complete=True
-done chapter 13: 222 paragraphs, complete=True
-done chapter 14: 209 paragraphs, complete=True
-done chapter 15: 198 paragraphs, complete=True
-done chapter 16: 257 paragraphs, complete=True
-done chapter 17: 64 paragraphs, complete=True
-done chapter 18: 128 paragraphs, complete=True
-done chapter 19: 201 paragraphs, complete=True
-meta: {'title_ta': 'சரேக்கின் ரகசியம்', 'author_ta': 'மாரிஸ் லெப்லாங்க்', 'about': 'திரைப்படம் பார்க்கும்போது, வெரோனிக் டி ஹெர்கெமோன்ட் ஒரு காட்சியில் பின்னணியில் இருந்த ஒரு குடிசையின் பக்கவாட்டில் மர்மமான முறையில் எழுதப்பட்டிருந்த தனது குழந்தை பருவ அடையாளத்தை கவனிக்கிறாள். திரைப்பட படப்பிடிப்பு நடந்த இடத்திற்கு அவள் சென்றது மர்மத்தை அதிகப்படுத்துகிறது, ஆனால் நீண்ட காலமாக தொலைந்துபோன உறவுகள் மற்றும் பண்டைய வரலாற்றிலிருந்து ஒரு பெரிய ரகசியம் பற்றிய மேலும் தடயங்களையும் வழங்குகிறது: அந்த ரகசியத்தை அவிழ்க்க ஒரு குறிப்பிட்ட மனிதனின் சேவைகள் தேவைப்படும். "தி சீக்ரெட் ஆஃப் சாரெக்" 1919 இல் அசல் பிரெஞ்சு மொழியிலும், 1920 இல் இந்த ஆங்கில மொழிபெயர்ப்பிலும் வெளியிடப்பட்டது. இது மாரிஸ் லெப்லாங்கின் முதல் ஆர்சென் லுபின் நாவல், இது முதலாம் உலகப் போருக்குப் பிறகு எழுதப்பட்டது, மேலும் லெப்லாங்கின் மீது இதன் தாக்கம் தெளிவாகத் தெரிகிறது: இந்த நாவல் முந்தைய படைப்புகளை விட மிகவும் இருண்ட தொனியில் உள்ளது, மேலும் லுபினின் பிரபலமான கலகலப்பான வசீகரமும் நீர்த்துப் போகிறது. இதன் விளைவாக இது ஒரு உன்னதமான திகில் கதையாகும், இது இந்தத் தொடருக்கு ஒரு புதிய பரிமாணத்தை அளிக்கிறது.'}
+done chapter 1: 41 paragraphs, complete=True
+done chapter 2: 56 paragraphs, complete=True
+done chapter 3: 16 paragraphs, complete=True
+done chapter 4: 44 paragraphs, complete=True
+done chapter 5: 43 paragraphs, complete=True
+done chapter 6: 20 paragraphs, complete=True
+done chapter 7: 26 paragraphs, complete=True
+done chapter 8: 69 paragraphs, complete=True
+done chapter 9: 24 paragraphs, complete=True
+done chapter 10: 86 paragraphs, complete=True
+done chapter 11: 49 paragraphs, complete=True
+done chapter 12: 57 paragraphs, complete=True
+done chapter 13: 33 paragraphs, complete=True
+done chapter 14: 26 paragraphs, complete=True
+done chapter 15: 41 paragraphs, complete=True
+done chapter 16: 27 paragraphs, complete=True
+done chapter 17: 25 paragraphs, complete=True
+done chapter 18: 38 paragraphs, complete=True
+done chapter 19: 16 paragraphs, complete=True
+done chapter 20: 33 paragraphs, complete=True
+done chapter 21: 16 paragraphs, complete=True
+done chapter 22: 44 paragraphs, complete=True
+done chapter 23: 38 paragraphs, complete=True
+done chapter 24: 12 paragraphs, complete=True
+done chapter 25: 53 paragraphs, complete=True
+done chapter 26: 18 paragraphs, complete=True
+done chapter 27: 23 paragraphs, complete=True
+done chapter 28: 57 paragraphs, complete=True
+done chapter 29: 28 paragraphs, complete=True
+done chapter 30: 25 paragraphs, complete=True
+done chapter 31: 27 paragraphs, complete=True
+done chapter 32: 50 paragraphs, complete=True
+done chapter 33: 33 paragraphs, complete=True
+done chapter 34: 26 paragraphs, complete=True
+done chapter 35: 88 paragraphs, complete=True
+done chapter 36: 9 paragraphs, complete=True
+meta: {'title_ta': 'மூலை முதியவர்', 'author_ta': 'பரோனெஸ் ஓர்சி', 'about': 'ஒரு பத்திரிகையாளரான பாலி பர்டன், தேநீர் அருந்தும்போது ஒரு வயதான மனிதருடன் ஒரே மேசையில் அமர்ந்திருக்கிறார். காவல்துறையினரை குழப்பத்தில் ஆழ்த்திய பரபரப்பான உள்ளூர் குற்றங்களில் அவருக்கு ஆர்வம் உள்ளது. அவர் அங்கு சென்றிருந்த காலத்தில், அந்த வயதானவர் தனது குற்றங்களைத் தீர்க்கும் முறைகளை விளக்குகிறார். அந்த முறைகள் முக்கியமாக செய்தித்தாள் கணக்குகளைப் படித்தல், குற்ற நிகழ்வு இடங்களுக்குச் சென்று பார்வையிடுதல், நீதிமன்ற அவைகளைக் கவனித்தல் மற்றும் தர்க்கரீதியான அனுமானம் ஆகியவற்றின் அடிப்படையில் அமைந்தவை. அவர் அடிக்கடி குற்றவாளிகளின் பக்கம் நிற்கிறார், மேலும் தனது கண்டுபிடிப்புகளை காவல்துறையிடம் தெரிவிக்க மறுக்கிறார், இது வாசகரை அவரது கடந்த காலத்தைப் பற்றி ஊகிக்க வழிவகுக்கிறது. இந்த நாவல் அமெரிக்காவில் "தி மேன் இன் தி கார்னர்" என்ற பெயரில் வெளியிடப்பட்டது, மேலும் இது முன்பு பத்திரிகைகளில் தொடராக வெளிவந்த சிறுகதைகளை அடிப்படையாகக் கொண்டது.'}
 wrong-script paragraphs left: 1
