@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0579_01.html,pmuni0579_02.html | slug=vallikannan-kathaigal | title=வல்லிக்கண்ணன் கதைகள் | author=வல்லிக்கண்ணன் | genre=சிறுகதைகள் | parts=பாகம் 1;பாகம் 2 | hidden=1
 pmuni0631.html | slug=chinna-sankaran-kathai | title=சின்னச் சங்கரன் கதை | author=சுப்பிரமணிய பாரதியார் | genre=சிறுகதைகள் | skip=^முற்றிற்று | hidden=1
 pmuni0632.html | slug=gnaana-radham | title=ஞானரதம் | author=சுப்பிரமணிய பாரதியார் | genre=புனைவு | hidden=1
 pmuni0385_01.html,pmuni0385_02.html | slug=maandharukkul-oru-dheivam | title=மாந்தருக்குள் ஒரு தெய்வம் | author=கல்கி | genre=வாழ்க்கை வரலாறு | parts=பாகம் 1;பாகம் 2 | skip=^அமரர் கல்கி | merge=^கவர்னர் ஜெனரலாகவும்;^யிருந்தார்கள்;^உட்படுத்திக்;^என்று எண்ணிப்;^-$ | hidden=1
