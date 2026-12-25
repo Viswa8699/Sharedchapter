@@ -1,39 +1,29 @@
-# Add book: the-moon-pool
+# Add book: tarzan-the-terrible
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 55 paragraphs, complete=True
-done chapter 2: 38 paragraphs, complete=True
-done chapter 3: 53 paragraphs, complete=True
-done chapter 4: 43 paragraphs, complete=True
-done chapter 5: 75 paragraphs, complete=True
-done chapter 6: 86 paragraphs, complete=True
-done chapter 7: 42 paragraphs, complete=True
-done chapter 8: 55 paragraphs, complete=True
-done chapter 9: 48 paragraphs, complete=True
-done chapter 10: 107 paragraphs, complete=True
-done chapter 11: 100 paragraphs, complete=True
-done chapter 12: 23 paragraphs, complete=True
-done chapter 13: 48 paragraphs, complete=True
-done chapter 14: 96 paragraphs, complete=True
-done chapter 15: 79 paragraphs, complete=True
-done chapter 16: 137 paragraphs, complete=True
-done chapter 17: 50 paragraphs, complete=True
-done chapter 18: 55 paragraphs, complete=True
-done chapter 19: 101 paragraphs, complete=True
-done chapter 20: 105 paragraphs, complete=True
-done chapter 21: 90 paragraphs, complete=True
-done chapter 22: 76 paragraphs, complete=True
-done chapter 23: 89 paragraphs, complete=True
-done chapter 24: 53 paragraphs, complete=True
-done chapter 25: 42 paragraphs, complete=True
-done chapter 26: 100 paragraphs, complete=True
-done chapter 27: 82 paragraphs, complete=True
-done chapter 28: 62 paragraphs, complete=True
-done chapter 29: 39 paragraphs, complete=True
-done chapter 30: 45 paragraphs, complete=True
-done chapter 31: 57 paragraphs, complete=True
-done chapter 32: 62 paragraphs, complete=True
-done chapter 33: 64 paragraphs, complete=True
-done chapter 34: 79 paragraphs, complete=True
-done chapter 35: 74 paragraphs, complete=True
-meta: {'title_ta': 'நிலா குளம்', 'author_ta': 'ஏ. மெரிட்', 'about': 'சந்திர குளம் (The Moon Pool) நாவல் வடிவில், முன்பு வெளியிடப்பட்ட இரண்டு சிறுகதைகளின் கலவை மற்றும் திருத்தம் ஆகும்: "சந்திர குளம்" மற்றும் "சந்திர குளத்தின் வெற்றி". முதலில் ஆல்-ஸ்டோரி வீக்லியில் தொடர்கதையாக வெளிவந்த மெரிட், இந்த நாவலை ஒரு அறிவியல் மறுஉருவாக்கமாக வடிவமைக்கும் சுவாரஸ்யமான தேர்வை மேற்கொண்டார். மேலும், இந்த முற்றிலும் அற்புதமான படைப்புக்கு நம்பகத்தன்மையை வழங்க, கற்பனையான விஞ்ஞானிகளின் அடிக்குறிப்புகளையும் சேர்த்துள்ளார். இதில், சாகச தாவரவியலாளர் வில்லியம் டி. குட்வின், தெற்கு பசிபிக் தீவில் உள்ள ஒரு மர்மமான கோயில் இடிபாடுகளுக்கு இரையான தனது நண்பர் த்ரோக்மோர்டினுக்கு உதவ ஒரு தேடலை மேற்கொள்கிறார். தொடர்ச்சியான தற்செயல் நிகழ்வுகள் குட்வினுக்கு துணையாக வரும் சாகசக்காரர்களின் வண்ணமயமான குழுவை வழங்குகின்றன, அவர்கள் விரைவில் ஒரு மர்மமான எதிர்கால பாதாள உலகத்தில் தங்களைக் காண்கிறார்கள். சந்திர குளம் என்பது லாஸ்ட் வேர்ல்ட் வகையின் ஒரு முக்கியமான படைப்பாகும், ஏனெனில் இது ஹெச். பி. லவ்கிராஃப்ட் மீது ஒரு குறிப்பிடத்தக்க தாக்கத்தை ஏற்படுத்தியது - லவ்கிராஃப்ட்டின் "தி கால் ஆஃப் சித்துலு" என்ற சிறுகதையில் சந்திர குளத்தின் குறிப்புகள் காணப்படுகின்றன, மேலும் லவ்கிராஃப்ட்டின் ஆர்\'லேயில் மெரிட்டின் நான்-மாடோலின் குறிப்புகள் காணப்படுகின்றன. இன்று, சந்திர குளம் ஒரு காகித சஞ்சிகை உன்னதமான படைப்பாகும், இது அந்த சகாப்தத்தின் பல காகித சஞ்சிகை சாகச படைப்புகளின் சிறப்பம்சங்களாக இருந்த பல கருப்பொருள்கள், உருவகங்கள் மற்றும் ஆர்க்கிடைப்களைக் கொண்டுள்ளது.'}
-wrong-script paragraphs left: 0
+done chapter 1: 47 paragraphs, complete=True
+done chapter 2: 70 paragraphs, complete=True
+done chapter 3: 46 paragraphs, complete=True
+done chapter 4: 94 paragraphs, complete=True
+done chapter 5: 42 paragraphs, complete=True
+done chapter 6: 65 paragraphs, complete=True
+done chapter 7: 58 paragraphs, complete=True
+done chapter 8: 54 paragraphs, complete=True
+done chapter 9: 40 paragraphs, complete=True
+done chapter 10: 94 paragraphs, complete=True
+done chapter 11: 69 paragraphs, complete=True
+done chapter 12: 54 paragraphs, complete=True
+done chapter 13: 82 paragraphs, complete=True
+done chapter 14: 71 paragraphs, complete=True
+done chapter 15: 66 paragraphs, complete=True
+done chapter 16: 37 paragraphs, complete=True
+done chapter 17: 43 paragraphs, complete=True
+done chapter 18: 70 paragraphs, complete=True
+done chapter 19: 45 paragraphs, complete=True
+done chapter 20: 38 paragraphs, complete=True
+done chapter 21: 59 paragraphs, complete=True
+done chapter 22: 56 paragraphs, complete=True
+done chapter 23: 50 paragraphs, complete=True
+done chapter 24: 56 paragraphs, complete=True
+done chapter 25: 23 paragraphs, complete=True
+meta: {'title_ta': 'டார்சன் தி டெரிபிள்', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'ஆப்பிரிக்கக் காட்டில் குரங்குகளால் வளர்க்கப்பட்ட புகழ்பெற்ற டார்சன், கடத்தப்பட்ட தனது மனைவி ஜேனைத் தேடி வரும்போது, பால்-உல்-டோன் என்ற ஆபத்தான நிலத்தில் தன்னைக் காண்கிறான். அங்கு டார்சன் காட்டுமிராண்டித்தனமான டைனோசர்கள் மற்றும் சக்திவாய்ந்த வரலாற்றுக்கு முந்தைய உயிரினங்கள் உட்பட புதிய சவால்களையும் ஆபத்துகளையும் எதிர்கொள்கிறான். இந்த ஆபத்தான உலகில் அவன் பயணிக்கும்போது, டார்சன் வெவ்வேறு பழங்குடி குழுக்களுக்கிடையேயான மோதல்களிலும், நிலப்பரப்பில் உள்ள நகரங்களின் சதித்திட்டங்களிலும் சிக்கிக் கொள்கிறான். டார்சன் விரோத சக்திகளுடன் போராடி, இந்த சிக்கலான அதிகார இயக்கவியலை வழிநடத்தும் போது, வாசகர்கள் சஸ்பென்ஸ் மற்றும் கண்டுபிடிப்புகளின் ஒரு ரோலர்-கோஸ்டர் சவாரிக்கு அழைத்துச் செல்லப்படுகிறார்கள். டார்சன் தி அன்டேம்டு நிகழ்வுகளிலிருந்து தொடர்ந்து, டார்சன் தி டெரிபிள் முதலில் 1921 இல் ஆர்கோசி ஆல்-ஸ்டோரி வீக்லியில் ஏழு பகுதிகள் கொண்ட தொடராக வெளியிடப்பட்டது, பின்னர் ஏ. சி. மெக்லர்க் & கோவால் புத்தகமாக வெளியிடப்பட்டது. சாகசம், காதல் மற்றும் ஆதி மோதல்களின் கலவையுடன் எட்கர் ரைஸ் பர்ரோஸின் கற்பனைத்திறன் மிக்க கதை சொல்லலுக்கு ஒரு சான்றாக நிற்கும் இந்த நாவல், டார்சன் தொடரின் சிறந்த படைப்பாக சிலரால் கருதப்படுகிறது.'}
+wrong-script paragraphs left: 5
