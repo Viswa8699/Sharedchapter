@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0748.html | slug=thaayaar-kodutha-dhanam | title=தாயார் கொடுத்த தனம் | author=நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை | genre=தன் வரலாறு | hidden=1
 pmuni0647.html | slug=thamizhar-valartha-azhagu-kalaigal | title=தமிழர் வளர்த்த அழகுக் கலைகள் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
 pmuni0648.html | slug=bouthamum-thamizhum | title=பௌத்தமும் தமிழும் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
 pmuni1034.html | slug=naan-kandadhum-kettadhum | title=நான் கண்டதும் கேட்டதும் | author=உ. வே. சாமிநாதையர் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
