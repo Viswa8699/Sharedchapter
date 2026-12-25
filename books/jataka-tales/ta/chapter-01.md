@@ -2,13 +2,13 @@
 book: "jataka-tales"
 chapter: 1
 title_en: "I. THE MONKEY AND THE CROCODILE"
-title_ta: "இ. குரங்கும் முதையும்"
+title_ta: "குரங்கும் முதலையும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இ. குரங்கும் முதையும்
+# குரங்கும் முதலையும்
 
 ஆற்றங்கரையில் உள்ள ஒரு பெரிய மரத்தில் ஒரு குரங்கு வாழ்ந்து வந்தது.
 

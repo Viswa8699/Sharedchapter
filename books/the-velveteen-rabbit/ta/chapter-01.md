@@ -2,13 +2,13 @@
 book: "the-velveteen-rabbit"
 chapter: 1
 title_en: "THE Velveteen Rabbit"
-title_ta: "வெல்வெட்டீன் முயல்"
+title_ta: "வெல்வெட் முயல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வெல்வெட்டீன் முயல்
+# வெல்வெட் முயல்
 
 தி வெல்வெட்டீன் ராபிட் என்ற நூலிலிருந்து பிரான்செஸ்கோ பியாங்கோவுக்கு
 

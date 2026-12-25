@@ -2,13 +2,13 @@
 book: "jataka-tales"
 chapter: 9
 title_en: "IX. THE FOOLISH, TIMID RABBIT"
-title_ta: "IX. முட்டாள், கோழை முயல்"
+title_ta: "பயந்த முட்டாள் முயல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# IX. முட்டாள், கோழை முயல்
+# பயந்த முட்டாள் முயல்
 
 ஒரு காலத்தில், ஒரு முயல் ஒரு பனை மரத்தின் கீழ் தூங்கிக் கொண்டிருந்தது.
 

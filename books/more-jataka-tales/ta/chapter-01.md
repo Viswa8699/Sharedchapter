@@ -2,13 +2,13 @@
 book: "more-jataka-tales"
 chapter: 1
 title_en: "RUDYARD KIPLING"
-title_ta: "ரூயார்ட் கிப்ளிங்"
+title_ta: "முன்னுரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ரூயார்ட் கிப்ளிங்
+# முன்னுரை
 
 அவரது அழைப்பிற்கு வரும் அனைத்து குழந்தைகளின் பெயரிலும்
 

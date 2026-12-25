@@ -2,13 +2,13 @@
 book: "the-second-jungle-book"
 chapter: 16
 title_en: "THE OUTSONG"
-title_ta: "தி அவுட்சோங்"
+title_ta: "விடைபெறும் பாடல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி அவுட்சோங்
+# விடைபெறும் பாடல்
 
 [மீண்டும் மெசுவாவின் கதவருகே வரும் வரை, மோக்லி காட்டுக்குள் தனக்கு பின்னால் கேட்ட பாடல் இது.]
 

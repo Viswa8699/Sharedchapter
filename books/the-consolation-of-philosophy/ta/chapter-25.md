@@ -2,13 +2,13 @@
 book: "the-consolation-of-philosophy"
 chapter: 25
 title_en: "True Nobility"
-title_ta: "உண்மைக் குணம்"
+title_ta: "உண்மையான உயர்குணம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உண்மைக் குணம்
+# உண்மையான உயர்குணம்
 
 "மீண்டும், எவ்வளவு தவறான, எவ்வளவு கீழ்த்தரமான விஷயம், பெருமை என்பது! சோகக் கவிஞர் நன்றாகக் கூறுகிறார்:
 
