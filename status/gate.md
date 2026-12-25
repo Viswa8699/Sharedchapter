@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **வால்நட்சத்திர நாட்களில்** (in-the-days-of-the-comet) published: 1417 paragraphs, 22 still suspect
+- ✅ **நிலாக் குளம்** (the-moon-pool) published: 2410 paragraphs, 24 still suspect
+
+## 2026-12-25
 - ✅ **திரு. பாலியின் கதை** (the-history-of-mr-polly) published: 1918 paragraphs, 0 still suspect
 
 ## 2026-12-25

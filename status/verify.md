@@ -83,6 +83,7 @@
 | [வெற்றி பெறுவது எப்படி](verify/how-to-succeed.md) | 970 | 16 | 11 | 5 | 0.85 |
 | [ஹன்டிங்டவர்](verify/huntingtower.md) | 1376 | 100 | 55 | 0 | 0.75 |
 | [நான் பழி தீர்ப்பேன்](verify/i-will-repay.md) | 1893 | 44 | 18 | 30 | 0.80 |
+| [வால்நட்சத்திர நாட்களில்](verify/in-the-days-of-the-comet.md) | 1417 | 43 | 24 | 22 | 0.80 |
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
 | [இந்திய தேவதைக் கதைகள்](verify/indian-fairy-tales.md) | 977 | 12 | 5 | 8 | 0.85 |
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
@@ -164,7 +165,7 @@
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
-| [வண்டு](verify/the-beetle.md) | 3116 | 179 | 65 | 130 | 0.77 |
+| [வண்டு](verify/the-beetle.md) | 3116 | 179 | 65 | 0 | 0.77 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [கறுப்பு முகமூடி](verify/the-black-mask.md) | 1219 | 51 | 22 | 32 | 0.79 |
 | [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
@@ -197,7 +198,7 @@
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [பெரும் ஆள்மாறாட்டம்](verify/the-great-impersonation.md) | 2380 | 72 | 34 | 41 | 0.80 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
-| [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 149 | 0.74 |
+| [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 0 | 0.74 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [ஏழு முகடுகள் கொண்ட வீடு](verify/the-house-of-the-seven-gables.md) | 937 | 14 | 11 | 3 | 0.79 |
@@ -231,6 +232,7 @@
 | [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [மிடில் டெம்பிள் கொலை](verify/the-middle-temple-murder.md) | 2149 | 120 | 52 | 0 | 0.76 |
+| [நிலாக் குளம்](verify/the-moon-pool.md) | 2410 | 48 | 31 | 24 | 0.80 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
@@ -300,4 +302,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 428513 | 11899 | 5736 | 5560 | |
+| **மொத்தம்** | 432340 | 11990 | 5791 | 5327 | |
