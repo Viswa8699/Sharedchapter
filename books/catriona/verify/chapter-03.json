@@ -3,7 +3,7 @@
  "paras": 45,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.27,
  "mean_sim": 0.773,
  "paras_detail": {
@@ -81,10 +81,9 @@
    "sim": 0.448,
    "chrf": 23.1,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Give me your napkin, baby,\" she says, \"and I'll show you your strange one.\""
+   "why": [],
+   "back": "\"Give me your napkin, baby,\" she says, \"and I'll show you your strange one.\"",
+   "reviewed": true
   },
   "12": {
    "sim": 0.768,
@@ -173,16 +172,15 @@
    "sim": 0.5,
    "chrf": 39.4,
    "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I believe the Wrangler's word,\" said Mr. Balfour said, \"I consider that a guarantee against all dangers.\"",
    "old_ta": "\"இது குறித்து ராங்கீலரின் வாக்கு எனக்குக் கிடைத்துள்ளது,\" என்று திரு. பால்ஃபர் கூறினார், \"இதை நான் அனைத்து ஆபத்துகளுக்கும் எதிரான உத்தரவாதமாகக் கருதுகிறேன்.\"",
    "old_sim": 0.439,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "24": {
    "sim": 0.835,

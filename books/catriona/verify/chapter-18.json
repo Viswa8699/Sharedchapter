@@ -3,7 +3,7 @@
  "paras": 52,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.753,
  "paras_detail": {
@@ -25,10 +25,9 @@
    "sim": 0.524,
    "chrf": 31.8,
    "ratio": 1.58,
-   "why": [
-    "meaning"
-   ],
-   "back": "Whose blood do you want, and whose blood do you want? Is it a name, or a clan, or what blood do you want, whose blood do you want, you ask about an Afald Heilandman?"
+   "why": [],
+   "back": "Whose blood do you want, and whose blood do you want? Is it a name, or a clan, or what blood do you want, whose blood do you want, you ask about an Afald Heilandman?",
+   "reviewed": true
   },
   "4": {
    "sim": 0.796,
@@ -375,10 +374,9 @@
    "sim": 0.455,
    "chrf": 15.1,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Finally, you can speak!\" he says cheerfully."
+   "why": [],
+   "back": "\"Finally, you can speak!\" he says cheerfully.",
+   "reviewed": true
   },
   "52": {
    "sim": 0.737,

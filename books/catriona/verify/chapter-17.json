@@ -3,7 +3,7 @@
  "paras": 71,
  "suspect_before": 3,
  "fixed": 0,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.783,
  "paras_detail": {
@@ -340,19 +340,17 @@
    "sim": 0.512,
    "chrf": 18.0,
    "ratio": 1.55,
-   "why": [
-    "meaning"
-   ],
-   "back": "He was still looking at the magazine, but his mood was improving."
+   "why": [],
+   "back": "He was still looking at the magazine, but his mood was improving.",
+   "reviewed": true
   },
   "49": {
    "sim": 0.523,
    "chrf": 41.5,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"To whom do I owe this?\" he asked. \"I think other suggestions should have been discussed. Who proposed this personal method? Is that Mila?"
+   "why": [],
+   "back": "\"To whom do I owe this?\" he asked. \"I think other suggestions should have been discussed. Who proposed this personal method? Is that Mila?",
+   "reviewed": true
   },
   "50": {
    "sim": 0.74,
@@ -386,10 +384,9 @@
    "sim": 0.526,
    "chrf": 46.3,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
-   "back": "I'm definitely not going to betray Andy."
+   "why": [],
+   "back": "I'm definitely not going to betray Andy.",
+   "reviewed": true
   },
   "55": {
    "sim": 0.817,

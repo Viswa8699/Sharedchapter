@@ -3,7 +3,7 @@
  "paras": 48,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.785,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.423,
    "chrf": 24.7,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
-   "back": "The man smelled a kind of hyacinth snuff, which I did not like very much."
+   "why": [],
+   "back": "The man smelled a kind of hyacinth snuff, which I did not like very much.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.596,
@@ -229,10 +228,9 @@
    "sim": 0.491,
    "chrf": 30.1,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Hey, I just got the melody of it? Is this the song you played on the blower?"
+   "why": [],
+   "back": "\"Hey, I just got the melody of it? Is this the song you played on the blower?",
+   "reviewed": true
   },
   "32": {
    "sim": 0.813,

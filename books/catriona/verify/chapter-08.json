@@ -3,7 +3,7 @@
  "paras": 74,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.751,
  "paras_detail": {
@@ -235,10 +235,9 @@
    "sim": 0.471,
    "chrf": 62.9,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Ha, Balfour,\" he says, and then, repeating it, \"Balfour, Balfour!\""
+   "why": [],
+   "back": "\"Ha, Balfour,\" he says, and then, repeating it, \"Balfour, Balfour!\"",
+   "reviewed": true
   },
   "34": {
    "sim": 0.579,
@@ -384,25 +383,23 @@
    "sim": 0.463,
    "chrf": 30.9,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Certainly not, Balfour,\" said he; \"I think I was quite fit to be engaged in any affair, as with an old wife or as with a little child!\" I would tell it to the Master and bring him by the coat.",
    "old_ta": "\"நிச்சயமாக இல்லை, பால்ஃபர்,\" என்று அவர் கூறினார்; \"ஒரு வயதான மனைவியுடன் அல்லது ஒரு சிறு குழந்தையுடன் சேர்ந்து வாழ்வதற்கு நான் மிகவும் தகுதியானவன் என்று நினைக்கிறேன்! நான் அதை மாஸ்டரிடம் சொல்லி, அவரையே சண்டையிடுவேன்!\"",
    "old_sim": 0.378,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "55": {
    "sim": 0.549,
    "chrf": 46.2,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Mr. If you knew the nature of Simon's quarrel with me, you would be more mixed up in such matters, \"I said."
+   "why": [],
+   "back": "\"Mr. If you knew the nature of Simon's quarrel with me, you would be more mixed up in such matters, \"I said.",
+   "reviewed": true
   },
   "56": {
    "sim": 0.868,

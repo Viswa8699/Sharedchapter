@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **கேட்ரியோனா** (catriona) published: 1884 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **கேட்ரியோனா** (catriona) held back: 78 of 1884 paragraphs still suspect (4.1%)
 - ✅ **நீலக் கோட்டை** (the-blue-castle) published: 1521 paragraphs, 14 still suspect
 

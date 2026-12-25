@@ -3,7 +3,7 @@
  "paras": 70,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.797,
  "paras_detail": {
@@ -228,16 +228,15 @@
    "sim": 0.427,
    "chrf": 18.6,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I was patient, but it was too much.",
    "old_ta": "நான் நிறைய பொறுமையா தாங்கிக்கிட்டேன், ஆனா இது ரொம்ப ஓவராயிடுச்சு.",
    "old_sim": 0.218,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "33": {
    "sim": 0.791,

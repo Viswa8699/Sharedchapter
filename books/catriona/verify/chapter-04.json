@@ -3,7 +3,7 @@
  "paras": 95,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.795,
  "paras_detail": {
@@ -333,10 +333,9 @@
    "sim": 0.545,
    "chrf": 30.9,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
-   "back": "I noticed that he did not record this response."
+   "why": [],
+   "back": "I noticed that he did not record this response.",
+   "reviewed": true
   },
   "48": {
    "sim": 0.875,
@@ -426,10 +425,9 @@
    "sim": 0.467,
    "chrf": 38.7,
    "ratio": 0.85,
-   "why": [
-    "meaning"
-   ],
-   "back": "Is there no one else in the area?"
+   "why": [],
+   "back": "Is there no one else in the area?",
+   "reviewed": true
   },
   "61": {
    "sim": 0.795,
@@ -630,16 +628,15 @@
    "sim": 0.536,
    "chrf": 31.4,
    "ratio": 1.67,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I don't think I'm going to trap you,\" he said.",
    "old_ta": "\"உங்களை சிக்க வைக்க வேண்டும் என்று நான் நினைக்கவில்லை,\" என்று அவர் கூறினார்.",
    "old_sim": 0.476,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "89": {
    "sim": 0.681,

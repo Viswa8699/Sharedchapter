@@ -3,7 +3,7 @@
  "paras": 81,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.29,
  "mean_sim": 0.823,
  "paras_detail": {
@@ -123,16 +123,15 @@
    "sim": 0.471,
    "chrf": 28.4,
    "ratio": 1.53,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Honestly, I sat like a bum,\" I said.",
    "old_ta": "\"உண்மையாகவே, நான் உட்கார்ந்து ஒரு முட்டாள் போல இருந்தேன்,\" என்று நான் சொன்னேன்.",
    "old_sim": 0.356,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "18": {
    "sim": 0.877,
