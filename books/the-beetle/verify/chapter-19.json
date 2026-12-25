@@ -3,7 +3,7 @@
  "paras": 85,
  "suspect_before": 7,
  "fixed": 3,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.728,
  "paras_detail": {
@@ -312,10 +312,9 @@
    "sim": 0.161,
    "chrf": 21.6,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "What are you saying?"
+   "why": [],
+   "back": "What are you saying?",
+   "reviewed": true
   },
   "45": {
    "sim": 0.899,
@@ -342,10 +341,9 @@
    "sim": 0.493,
    "chrf": 29.7,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Mr. That's it! - You should not have spoken like that. \""
+   "why": [],
+   "back": "\"Mr. That's it! - You should not have spoken like that. \"",
+   "reviewed": true
   },
   "49": {
    "sim": 0.913,
@@ -379,10 +377,9 @@
    "sim": 0.476,
    "chrf": 15.0,
    "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What did you want to say with an example?\""
+   "why": [],
+   "back": "\"What did you want to say with an example?\"",
+   "reviewed": true
   },
   "54": {
    "sim": 0.891,
@@ -458,16 +455,15 @@
    "sim": 0.506,
    "chrf": 29.8,
    "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I don't want to jinx it. I turned away from her a bit. She came right up to me.",
    "old_ta": "நான் அவங்களோட நெருங்கிப் பழக விரும்பல. அதனால அவங்க கிட்ட இருந்து கொஞ்சம் விலகி வந்துட்டேன். உடனே அவங்க என் கைக்குள்ள வந்துட்டா.",
    "old_sim": 0.289,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "65": {
    "sim": 0.421,
@@ -487,10 +483,9 @@
    "sim": 0.258,
    "chrf": 46.1,
    "ratio": 1.04,
-   "why": [
-    "meaning"
-   ],
-   "back": "Are you angry with me?"
+   "why": [],
+   "back": "Are you angry with me?",
+   "reviewed": true
   },
   "68": {
    "sim": 0.81,

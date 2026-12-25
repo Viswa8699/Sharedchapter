@@ -3,7 +3,7 @@
  "paras": 55,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.769,
  "paras_detail": {
@@ -144,16 +144,15 @@
    "sim": 0.456,
    "chrf": 32.7,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "At this point, I can't answer that question. He continued triumphantly:",
    "old_ta": "தற்சமயம், என்னைப் பொறுத்தவரை, இந்தக் கேள்விக்கு பதில் சொல்ல முடியாது. அவர் வெற்றிப் போக்கில் தொடர்ந்தார்:",
    "old_sim": 0.266,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "21": {
    "sim": 0.766,
@@ -236,10 +235,9 @@
    "sim": 0.362,
    "chrf": 14.5,
    "ratio": 0.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who is it?"
+   "why": [],
+   "back": "Who is it?",
+   "reviewed": true
   },
   "33": {
    "sim": 0.976,
@@ -315,10 +313,9 @@
    "sim": 0.302,
    "chrf": 20.9,
    "ratio": 0.84,
-   "why": [
-    "meaning"
-   ],
-   "back": "What happened then?"
+   "why": [],
+   "back": "What happened then?",
+   "reviewed": true
   },
   "44": {
    "sim": 0.787,
@@ -345,10 +342,9 @@
    "sim": 0.169,
    "chrf": 5.0,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "Is there a tie?"
+   "why": [],
+   "back": "Is there a tie?",
+   "reviewed": true
   },
   "48": {
    "sim": 0.783,

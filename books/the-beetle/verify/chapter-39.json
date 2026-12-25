@@ -3,7 +3,7 @@
  "paras": 71,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.2,
  "mean_sim": 0.79,
  "paras_detail": {
@@ -284,10 +284,9 @@
    "sim": 0.498,
    "chrf": 34.6,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
-   "back": "As soon as we sat down, she started talking immediately, without us making any gestures."
+   "why": [],
+   "back": "As soon as we sat down, she started talking immediately, without us making any gestures.",
+   "reviewed": true
   },
   "41": {
    "sim": 0.623,

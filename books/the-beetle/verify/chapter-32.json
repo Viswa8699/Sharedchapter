@@ -3,7 +3,7 @@
  "paras": 24,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.727,
  "paras_detail": {
@@ -73,16 +73,15 @@
    "sim": 0.477,
    "chrf": 40.5,
    "ratio": 1.39,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "And you have chosen a unique career - one in which one does not expect much of childhood.",
    "old_ta": "\"மேலும் நீங்கள் ஒரு தனித்துவமான தொழிலைத் தேர்ந்தெடுத்துள்ளீர்கள்-இதில் ஒருவர் இளமையைப் பற்றி அதிகம் கவலைப்படுவதில்லை.\"",
    "old_sim": 0.42,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.885,
@@ -123,10 +122,9 @@
    "sim": 0.344,
    "chrf": 33.2,
    "ratio": 1.03,
-   "why": [
-    "meaning"
-   ],
-   "back": "You can be sure of that."
+   "why": [],
+   "back": "You can be sure of that.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.833,

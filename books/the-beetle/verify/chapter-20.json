@@ -3,7 +3,7 @@
  "paras": 60,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.721,
  "paras_detail": {
@@ -214,10 +214,9 @@
    "sim": 0.367,
    "chrf": 23.7,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
-   "back": "In a way, isnt that a positive for him?"
+   "why": [],
+   "back": "In a way, isnt that a positive for him?",
+   "reviewed": true
   },
   "31": {
    "sim": 0.781,
@@ -307,16 +306,15 @@
    "sim": 0.543,
    "chrf": 53.1,
    "ratio": 1.36,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Dear Lyndon, I can't tell you how grateful I am to have given you your advice, but I can only repeat that, unfortunately, nothing like this can be done.\"",
    "old_ta": "\"எனது அன்பான லிண்டன், உங்கள் ஆலோசனையை வழங்கியதற்கு நான் உங்களுக்கு எவ்வளவு நன்றியுள்ளவனாக இருக்கிறேன் என்பதை என்னால் சொல்ல முடியாது, ஆனால் துரதிர்ஷ்டவசமாக, இது போன்ற எந்தவொரு விஷயமும் சாத்தியமில்லை என்பதை மட்டுமே என்னால் மீண்டும் கூற முடியும்.\"",
    "old_sim": 0.302,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "44": {
    "sim": 0.866,
@@ -412,10 +410,9 @@
    "sim": 0.364,
    "chrf": 31.3,
    "ratio": 2.03,
-   "why": [
-    "meaning"
-   ],
-   "back": "The prophecy shocked me a little."
+   "why": [],
+   "back": "The prophecy shocked me a little.",
+   "reviewed": true
   },
   "57": {
    "sim": 0.626,

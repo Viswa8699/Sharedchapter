@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **திரு. பாலியின் கதை** (the-history-of-mr-polly) published: 1918 paragraphs, 0 still suspect
+
+## 2026-12-25
+- ✅ **வண்டு** (the-beetle) published: 3116 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **வண்டு** (the-beetle) held back: 130 of 3116 paragraphs still suspect (4.2%)
 - ⏸️ **திரு. பாலியின் கதை** (the-history-of-mr-polly) held back: 149 of 1918 paragraphs still suspect (7.8%)
 

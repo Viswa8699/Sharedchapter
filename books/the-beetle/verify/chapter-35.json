@@ -3,7 +3,7 @@
  "paras": 33,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.758,
  "paras_detail": {
@@ -39,10 +39,9 @@
    "sim": 0.393,
    "chrf": 9.8,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "As I walked away, he interrupted me."
+   "why": [],
+   "back": "As I walked away, he interrupted me.",
+   "reviewed": true
   },
   "6": {
    "sim": 0.735,

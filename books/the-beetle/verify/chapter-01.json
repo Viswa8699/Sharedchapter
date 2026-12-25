@@ -3,7 +3,7 @@
  "paras": 67,
  "suspect_before": 8,
  "fixed": 3,
- "suspect_after": 6,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.71,
  "paras_detail": {
@@ -52,10 +52,9 @@
    "sim": 0.547,
    "chrf": 21.6,
    "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
-   "back": "While I was thinking about what to do, a man from the street came up to me."
+   "why": [],
+   "back": "While I was thinking about what to do, a man from the street came up to me.",
+   "reviewed": true
   },
   "7": {
    "sim": 0.782,
@@ -123,10 +122,9 @@
    "sim": 0.275,
    "chrf": 10.0,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "He expressed many regrets."
+   "why": [],
+   "back": "He expressed many regrets.",
+   "reviewed": true
   },
   "16": {
    "sim": 0.636,
@@ -139,16 +137,15 @@
    "sim": 0.424,
    "chrf": 41.3,
    "ratio": 1.75,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Why, give them another warning - let them know you won't be fooled!\"",
    "old_ta": "\"ஏன், அவர்களுக்கு இன்னொரு எச்சரிக்கை கொடுங்கள்-நீங்கள் ஏமாற்றப்பட மாட்டீர்கள் என்பதை அவர்களுக்குத் தெரியப்படுத்துங்கள்!\"",
    "old_sim": 0.28,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "18": {
    "sim": 0.768,
@@ -266,10 +263,9 @@
    "sim": 0.216,
    "chrf": 7.1,
    "ratio": 0.87,
-   "why": [
-    "meaning"
-   ],
-   "back": "Good man, right?"
+   "why": [],
+   "back": "Good man, right?",
+   "reviewed": true
   },
   "35": {
    "sim": 0.638,
@@ -282,10 +278,9 @@
    "sim": 0.478,
    "chrf": 37.7,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I tell you, some poor people are worse than the officials - they have no vision! They think they own the houses, yes they do. Oh, what a wonderful world!"
+   "why": [],
+   "back": "\"I tell you, some poor people are worse than the officials - they have no vision! They think they own the houses, yes they do. Oh, what a wonderful world!",
+   "reviewed": true
   },
   "37": {
    "sim": 0.831,
@@ -347,10 +342,9 @@
    "sim": 0.276,
    "chrf": 26.5,
    "ratio": 1.53,
-   "why": [
-    "meaning"
-   ],
-   "back": "Where is it?"
+   "why": [],
+   "back": "Where is it?",
+   "reviewed": true
   },
   "46": {
    "sim": 0.866,

@@ -3,7 +3,7 @@
  "paras": 43,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.764,
  "paras_detail": {
@@ -137,10 +137,9 @@
    "sim": 0.339,
    "chrf": 13.0,
    "ratio": 0.79,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who is it?"
+   "why": [],
+   "back": "Who is it?",
+   "reviewed": true
   },
   "20": {
    "sim": 0.872,
@@ -243,10 +242,9 @@
    "sim": 0.339,
    "chrf": 13.0,
    "ratio": 0.79,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who is it?"
+   "why": [],
+   "back": "Who is it?",
+   "reviewed": true
   },
   "34": {
    "sim": 0.878,
@@ -315,10 +313,9 @@
    "sim": 0.255,
    "chrf": 21.5,
    "ratio": 0.99,
-   "why": [
-    "meaning"
-   ],
-   "back": "I don't understand what Marbury Lyndon sees in that painting; it is a man like me who worships the ground on which he sets his feet."
+   "why": [],
+   "back": "I don't understand what Marbury Lyndon sees in that painting; it is a man like me who worships the ground on which he sets his feet.",
+   "reviewed": true
   }
  }
 }

@@ -3,7 +3,7 @@
  "paras": 70,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.808,
  "paras_detail": {
@@ -277,10 +277,9 @@
    "sim": 0.287,
    "chrf": 31.2,
    "ratio": 0.82,
-   "why": [
-    "meaning"
-   ],
-   "back": "How do you know?"
+   "why": [],
+   "back": "How do you know?",
+   "reviewed": true
   },
   "40": {
    "sim": 0.719,

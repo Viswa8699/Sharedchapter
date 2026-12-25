@@ -3,7 +3,7 @@
  "paras": 78,
  "suspect_before": 6,
  "fixed": 4,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.747,
  "paras_detail": {
@@ -226,10 +226,9 @@
    "sim": 0.161,
    "chrf": 21.6,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "What are you saying?"
+   "why": [],
+   "back": "What are you saying?",
+   "reviewed": true
   },
   "31": {
    "sim": 0.795,
@@ -325,10 +324,9 @@
    "sim": 0.528,
    "chrf": 25.1,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"He tried to enter my cupboard when I entered. Needless to say, I went ahead to catch him. But I couldn't. \""
+   "why": [],
+   "back": "\"He tried to enter my cupboard when I entered. Needless to say, I went ahead to catch him. But I couldn't. \"",
+   "reviewed": true
   },
   "44": {
    "sim": 0.748,
@@ -439,16 +437,15 @@
    "sim": 0.526,
    "chrf": 18.6,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "What is he going to use them for?",
    "old_ta": "\"அவர் அவற்றைப் பயன்படுத்தி என்ன பயன் பெற முடியும்?\"",
    "old_sim": 0.437,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "60": {
    "sim": 0.687,

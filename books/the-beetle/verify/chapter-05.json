@@ -3,7 +3,7 @@
  "paras": 87,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.809,
  "paras_detail": {
@@ -311,10 +311,9 @@
    "sim": 0.549,
    "chrf": 21.7,
    "ratio": 0.87,
-   "why": [
-    "meaning"
-   ],
-   "back": "He paused for a moment - his sarcasm seemed to take me completely by surprise."
+   "why": [],
+   "back": "He paused for a moment - his sarcasm seemed to take me completely by surprise.",
+   "reviewed": true
   },
   "44": {
    "sim": 0.919,
@@ -530,10 +529,9 @@
    "sim": 0.504,
    "chrf": 23.0,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Are you for me or for you?\" - At least he'll send me to jail. \""
+   "why": [],
+   "back": "\"Are you for me or for you?\" - At least he'll send me to jail. \"",
+   "reviewed": true
   },
   "75": {
    "sim": 0.902,

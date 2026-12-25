@@ -3,7 +3,7 @@
  "paras": 135,
  "suspect_before": 8,
  "fixed": 2,
- "suspect_after": 7,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.786,
  "paras_detail": {
@@ -116,25 +116,23 @@
    "sim": 0.512,
    "chrf": 15.4,
    "ratio": 0.84,
-   "why": [
-    "meaning"
-   ],
-   "back": "Now he has reached a conclusion."
+   "why": [],
+   "back": "Now he has reached a conclusion.",
+   "reviewed": true
   },
   "17": {
    "sim": 0.5,
    "chrf": 47.1,
    "ratio": 1.47,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I think that's the way I went - I'm pretty sure that's the way it is.",
    "old_ta": "\"நான் சென்ற வழி இதுதான் என்று நினைக்கிறேன்- அது கிட்டத்தட்ட அதுதான் என்று உறுதியாக நம்புகிறேன்.\"",
    "old_sim": 0.447,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "18": {
    "sim": 0.766,
@@ -252,19 +250,17 @@
    "sim": 0.384,
    "chrf": 26.5,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "My head was spinning with the question."
+   "why": [],
+   "back": "My head was spinning with the question.",
+   "reviewed": true
   },
   "35": {
    "sim": 0.161,
    "chrf": 21.6,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
-   "back": "What are you saying?"
+   "why": [],
+   "back": "What are you saying?",
+   "reviewed": true
   },
   "36": {
    "sim": 0.833,
@@ -277,10 +273,9 @@
    "sim": 0.47,
    "chrf": 39.8,
    "ratio": 0.94,
-   "why": [
-    "meaning"
-   ],
-   "back": "I will not let them go astray."
+   "why": [],
+   "back": "I will not let them go astray.",
+   "reviewed": true
   },
   "38": {
    "sim": 0.826,
@@ -356,10 +351,9 @@
    "sim": 0.47,
    "chrf": 40.8,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
-   "back": "I'm trying another route - I might have better luck in the back."
+   "why": [],
+   "back": "I'm trying another route - I might have better luck in the back.",
+   "reviewed": true
   },
   "49": {
    "sim": 0.901,
@@ -897,10 +891,9 @@
    "sim": 0.547,
    "chrf": 29.4,
    "ratio": 1.63,
-   "why": [
-    "meaning"
-   ],
-   "back": "He looks sick to me."
+   "why": [],
+   "back": "He looks sick to me.",
+   "reviewed": true
   },
   "126": {
    "sim": 0.749,

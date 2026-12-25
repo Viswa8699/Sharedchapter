@@ -3,7 +3,7 @@
  "paras": 146,
  "suspect_before": 10,
  "fixed": 4,
- "suspect_after": 8,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.772,
  "paras_detail": {
@@ -116,10 +116,9 @@
    "sim": 0.367,
    "chrf": 13.7,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
-   "back": "Why not?"
+   "why": [],
+   "back": "Why not?",
+   "reviewed": true
   },
   "17": {
    "sim": 0.479,
@@ -244,19 +243,17 @@
    "sim": 0.461,
    "chrf": 35.0,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "For your own good, it's best to keep it as far away as you can."
+   "why": [],
+   "back": "For your own good, it's best to keep it as far away as you can.",
+   "reviewed": true
   },
   "35": {
    "sim": 0.374,
    "chrf": 54.4,
    "ratio": 2.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "They all seem to have been deceived."
+   "why": [],
+   "back": "They all seem to have been deceived.",
+   "reviewed": true
   },
   "36": {
    "sim": 0.781,
@@ -639,10 +636,9 @@
    "sim": 0.241,
    "chrf": 19.5,
    "ratio": 2.08,
-   "why": [
-    "meaning"
-   ],
-   "back": "I despise you!"
+   "why": [],
+   "back": "I despise you!",
+   "reviewed": true
   },
   "90": {
    "sim": 0.568,
@@ -711,16 +707,15 @@
    "sim": 0.319,
    "chrf": 35.5,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Of course, it is still better.",
    "old_ta": "\"நிச்சயமாக அது இன்னும் நல்ல நிலையில் உள்ளது.\"",
    "old_sim": 0.261,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "100": {
    "sim": 0.784,
@@ -872,10 +867,9 @@
    "sim": 0.38,
    "chrf": 17.1,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You are a liar, Athartan.\""
+   "why": [],
+   "back": "\"You are a liar, Athartan.\"",
+   "reviewed": true
   },
   "121": {
    "sim": 0.932,
@@ -923,10 +917,9 @@
    "sim": 0.346,
    "chrf": 14.3,
    "ratio": 0.9,
-   "why": [
-    "meaning"
-   ],
-   "back": "To put it in his own words, I think I was \"frozen in shock.\""
+   "why": [],
+   "back": "To put it in his own words, I think I was \"frozen in shock.\"",
+   "reviewed": true
   },
   "128": {
    "sim": 0.806,
@@ -946,16 +939,15 @@
    "sim": 0.418,
    "chrf": 13.5,
    "ratio": 0.91,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Thanks - I dont plan to take a break.",
    "old_ta": "\"நன்றி-நான் ஓய்வெடுக்க நினைக்கவில்லை.\"",
    "old_sim": 0.337,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "131": {
    "sim": 0.669,

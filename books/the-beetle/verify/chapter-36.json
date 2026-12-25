@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.08,
  "mean_sim": 0.751,
  "paras_detail": {
@@ -80,10 +80,9 @@
    "sim": 0.438,
    "chrf": 48.3,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who is the great man you are referring to?"
+   "why": [],
+   "back": "Who is the great man you are referring to?",
+   "reviewed": true
   },
   "11": {
    "sim": 0.964,
@@ -117,10 +116,9 @@
    "sim": 0.369,
    "chrf": 32.7,
    "ratio": 1.4,
-   "why": [
-    "meaning"
-   ],
-   "back": "About what?"
+   "why": [],
+   "back": "About what?",
+   "reviewed": true
   },
   "16": {
    "sim": 0.857,

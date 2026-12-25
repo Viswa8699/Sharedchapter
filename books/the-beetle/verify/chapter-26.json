@@ -3,7 +3,7 @@
  "paras": 26,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 5,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.721,
  "paras_detail": {
@@ -53,16 +53,15 @@
    "sim": 0.54,
    "chrf": 44.3,
    "ratio": 1.08,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I can't imagine my father being angry. There may be some men who cannot control their anger, but they will not be like Dad. He always talks about the greatness and high race of the Lindons, but it is hard to imagine him in his moments of anger as less noble than the chief of the Lindons. I shall not attempt to portray his language - but his remarks consisted chiefly of scolding Paul, praising the Lindens, and giving me orders.",
    "old_ta": "கோபத்தில் இருக்கும் அப்பாவைப் பற்றி என்னால் ஒரு யோசனை கொடுக்க முடியாது. கோபம் வரும்போது நன்றாக இருக்கும் ஆண்களும் இருக்கலாம், ஆனால் அப்பாவைப் பற்றி அப்படி நினைக்க முடியாது. அவர் எப்போதும் லிண்டன் குடும்பத்தின் பெருமை மற்றும் உயர்ந்த குடிப்பழக்கத்தைப் பற்றி பேசுகிறார், ஆனால் லிண்டன் குடும்பத் தலைவரை விட குறைந்த குடிப்பழக்கம் கொண்டவராக அவர் கோபப்படும்போது இருப்பதை நினைத்துப் பார்க்கவே முடியாது. அவருடைய வார்த்தைகளை நான் விவரிக்க முயற்சிக்க மாட்டேன் - ஆனால் அவருடைய கருத்துக்கள் பெரும்பாலும் பாலைத் திட்டுவது, லிண்டன் குடும்பத்தைப் புகழ்வது மற்றும் எனக்குக் கட்டளைகள் விடுவது போன்றவையாகவே இருக்கும்.",
    "old_sim": 0.41,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.746,
@@ -89,16 +88,15 @@
    "sim": 0.481,
    "chrf": 31.9,
    "ratio": 1.01,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "My advice is to stay calm. Perhaps, because I was a little white and Dad was very upset at himself for forgetting, I believe I was just as normal.",
    "old_ta": "நான் அமைதியாக இருக்க வேண்டும் என்பதே எனக்குக் கொடுக்கப்பட்ட அறிவுரை. ஒருவேளை, நான் கொஞ்சம் வெள்ளையாக இருப்பதால், அப்பா தன்னை மறந்துவிட்டதற்காக மிகவும் வருத்தப்பட்டாலும், நான் பொதுவாக எப்படி இருப்பேனோ அப்படியே இருந்தேன் என்று நம்புகிறேன்.",
    "old_sim": 0.412,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "12": {
    "sim": 0.658,
@@ -125,34 +123,31 @@
    "sim": 0.505,
    "chrf": 34.3,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Dear father! Do you think I should spend the rest of my life in the salon?"
+   "why": [],
+   "back": "\"Dear father! Do you think I should spend the rest of my life in the salon?",
+   "reviewed": true
   },
   "16": {
    "sim": 0.546,
    "chrf": 25.0,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"What! Don't talk to me like that! What the - I don't like it!",
    "old_ta": "\"என்ன, இப்படித் துணிச்சலாகப் பேசுகிறாயா! என்னிடம் இப்படிப் பேசக் கூடாதே! நான் சும்மா இருக்க மாட்டேன்!\"",
    "old_sim": 0.463,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "17": {
    "sim": 0.547,
    "chrf": 25.0,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I'll tell you, Dad, if you're not careful, you'll get arthritis again.\""
+   "why": [],
+   "back": "\"I'll tell you, Dad, if you're not careful, you'll get arthritis again.\"",
+   "reviewed": true
   },
   "18": {
    "sim": 0.513,

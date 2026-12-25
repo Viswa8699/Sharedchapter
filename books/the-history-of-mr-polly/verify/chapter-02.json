@@ -3,7 +3,7 @@
  "paras": 97,
  "suspect_before": 9,
  "fixed": 6,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.738,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.51,
    "chrf": 30.0,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"He's overweight,\" said Mr. Bali. \"Go on, man; let's get some more.\"",
    "old_ta": "\"அவன் கொஞ்சம் அதிகமாகவே குடித்திருக்கிறான்,\" என்று திரு. பாலி கூறினார். \"போ, ஓ' மனிதனே; இன்னும் கொஞ்சம் குடிக்கலாம்.\"",
    "old_sim": 0.451,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.668,
@@ -89,10 +88,9 @@
    "sim": 0.334,
    "chrf": 12.0,
    "ratio": 1.85,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"It's a worry!\" said Mr. Bali said."
+   "why": [],
+   "back": "\"It's a worry!\" said Mr. Bali said.",
+   "reviewed": true
   },
   "12": {
    "sim": 0.848,
@@ -105,10 +103,9 @@
    "sim": 0.475,
    "chrf": 24.5,
    "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"It's good to be in the church,\" said Fr. Bali."
+   "why": [],
+   "back": "\"It's good to be in the church,\" said Fr. Bali.",
+   "reviewed": true
   },
   "14": {
    "sim": 0.86,
@@ -620,10 +617,9 @@
    "sim": 0.52,
    "chrf": 28.3,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You'll have to take a show, O'man,\" said Mr. Bali."
+   "why": [],
+   "back": "\"You'll have to take a show, O'man,\" said Mr. Bali.",
+   "reviewed": true
   },
   "83": {
    "sim": 0.704,

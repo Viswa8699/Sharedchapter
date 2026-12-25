@@ -3,7 +3,7 @@
  "paras": 28,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.706,
  "paras_detail": {
@@ -87,10 +87,9 @@
    "sim": 0.142,
    "chrf": 20.1,
    "ratio": 1.04,
-   "why": [
-    "meaning"
-   ],
-   "back": "What kind of crap?"
+   "why": [],
+   "back": "What kind of crap?",
+   "reviewed": true
   },
   "12": {
    "sim": 0.639,
