@@ -198,6 +198,7 @@
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
+| [ஏழு முகடுகள் கொண்ட வீடு](verify/the-house-of-the-seven-gables.md) | 937 | 14 | 11 | 3 | 0.79 |
 | [எல்லையோர வீடு](verify/the-house-on-the-borderland.md) | 712 | 8 | 4 | 5 | 0.83 |
 | [சாவி இல்லாத வீடு](verify/the-house-without-a-key.md) | 2899 | 30 | 20 | 12 | 0.84 |
 | [மனித இயந்திரம்](verify/the-human-machine.md) | 98 | 0 | 0 | 0 | 0.82 |
@@ -227,12 +228,13 @@
 | [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
 | [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
-| [மிடில் டெம்பிள் கொலை](verify/the-middle-temple-murder.md) | 2149 | 120 | 52 | 80 | 0.76 |
+| [மிடில் டெம்பிள் கொலை](verify/the-middle-temple-murder.md) | 2149 | 120 | 52 | 0 | 0.76 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
 | [குதிரை வண்டி மர்மம்](verify/the-mystery-of-a-hansom-cab.md) | 2396 | 90 | 39 | 56 | 0.78 |
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
+| [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
@@ -296,4 +298,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 415761 | 11353 | 5498 | 5290 | |
+| **மொத்தம்** | 423479 | 11496 | 5575 | 5281 | |

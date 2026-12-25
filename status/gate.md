@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **ஏழு முகடுகள் கொண்ட வீடு** (the-house-of-the-seven-gables) published: 937 paragraphs, 3 still suspect
+- ✅ **டோர்னின் கொள்ளையன்** (the-outlaw-of-torn) published: 1502 paragraphs, 15 still suspect
+
+## 2026-12-25
 - ✅ **மிடில் டெம்பிள் கொலை** (the-middle-temple-murder) published: 2149 paragraphs, 0 still suspect
 
 ## 2026-12-25
