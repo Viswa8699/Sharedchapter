@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **தங்க முக்கோணம்** (the-golden-triangle) published: 3000 paragraphs, 57 still suspect
+
+## 2026-12-25
 - ⏸️ **தங்க முக்கோணம்** (the-golden-triangle) held back: chapter 1: words repeated: "மூலதனம். ஆனால் அது ஒரு மோசமான நிமிடம், …
 - ✅ **சாரெக்கின் ரகசியம்** (the-secret-of-sarek) published: 3114 paragraphs, 54 still suspect
 
