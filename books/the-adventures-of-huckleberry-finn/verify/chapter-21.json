@@ -3,7 +3,7 @@
  "paras": 54,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.733,
  "paras_detail": {
@@ -277,16 +277,15 @@
    "sim": 0.475,
    "chrf": 24.2,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"No, you are not the only one who has been misused from a high position.",
    "old_ta": "\"இல்லை, நீங்கள் மட்டும் தான் உயர் பதவியில் இருந்து தவறாகப் பயன்படுத்தப்பட்டவர் அல்ல.\"",
    "old_sim": 0.395,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "40": {
    "sim": 0.515,
@@ -341,10 +340,9 @@
    "sim": 0.324,
    "chrf": 15.4,
    "ratio": 0.87,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who are you?"
+   "why": [],
+   "back": "Who are you?",
+   "reviewed": true
   },
   "48": {
    "sim": 0.693,

@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ✅ **ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்** (the-adventures-of-huckleberry-finn) published: 2176 paragraphs, 0 still suspect
+
+## 2026-12-25
 - ⏸️ **ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்** (the-adventures-of-huckleberry-finn) held back: 92 of 2176 paragraphs still suspect (4.2%)
 - ✅ **வெற்றி பெறுவது எப்படி** (how-to-succeed) published: 970 paragraphs, 5 still suspect
 - ✅ **பசித்த கற்கள்** (the-hungry-stones) published: 966 paragraphs, 6 still suspect

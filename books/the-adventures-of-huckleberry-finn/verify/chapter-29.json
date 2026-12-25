@@ -3,7 +3,7 @@
  "paras": 48,
  "suspect_before": 6,
  "fixed": 2,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.746,
  "paras_detail": {
@@ -136,10 +136,9 @@
    "sim": 0.492,
    "chrf": 37.3,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "Were you there last night or the day before?"
+   "why": [],
+   "back": "Were you there last night or the day before?",
+   "reviewed": true
   },
   "19": {
    "sim": 0.988,
@@ -152,10 +151,9 @@
    "sim": 0.307,
    "chrf": 15.1,
    "ratio": 1.59,
-   "why": [
-    "meaning"
-   ],
-   "back": "Be honest now - dont lie."
+   "why": [],
+   "back": "Be honest now - dont lie.",
+   "reviewed": true
   },
   "21": {
    "sim": 0.672,
@@ -287,10 +285,9 @@
    "sim": 0.375,
    "chrf": 23.7,
    "ratio": 2.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "I'm kind of shy, I'd say:"
+   "why": [],
+   "back": "I'm kind of shy, I'd say:",
+   "reviewed": true
   },
   "40": {
    "sim": 0.581,
@@ -309,10 +306,9 @@
    "sim": 0.549,
    "chrf": 42.8,
    "ratio": 1.51,
-   "why": [
-    "meaning"
-   ],
-   "back": "The king turns on me and says:"
+   "why": [],
+   "back": "The king turns on me and says:",
+   "reviewed": true
   },
   "42": {
    "sim": 0.579,

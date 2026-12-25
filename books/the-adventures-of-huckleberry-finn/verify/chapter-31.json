@@ -3,7 +3,7 @@
  "paras": 89,
  "suspect_before": 5,
  "fixed": 3,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.765,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.451,
    "chrf": 55.1,
    "ratio": 1.44,
-   "why": [
-    "meaning"
-   ],
-   "back": "In the evening - an hour or two before sunset."
+   "why": [],
+   "back": "In the evening - an hour or two before sunset.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.446,
@@ -97,10 +96,9 @@
    "sim": 0.447,
    "chrf": 37.0,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"I will not drink in the morning,\" he warned."
+   "why": [],
+   "back": "\"I will not drink in the morning,\" he warned.",
+   "reviewed": true
   },
   "14": {
    "sim": 0.936,
@@ -413,16 +411,15 @@
    "sim": 0.392,
    "chrf": 31.3,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Oh! I have never seen an old plaster like that clean.",
    "old_ta": "அட! அந்த மாதிரி பழைய பிளிஸ்டர் சுத்தமா சுத்தமா இருக்கா!",
    "old_sim": 0.297,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "58": {
    "sim": 0.788,

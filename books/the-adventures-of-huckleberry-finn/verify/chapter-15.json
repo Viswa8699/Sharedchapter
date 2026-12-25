@@ -3,7 +3,7 @@
  "paras": 52,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.771,
  "paras_detail": {
@@ -276,10 +276,9 @@
    "sim": 0.524,
    "chrf": 26.2,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Good luck! Please tell me what they are doing there!"
+   "why": [],
+   "back": "\"Good luck! Please tell me what they are doing there!",
+   "reviewed": true
   },
   "39": {
    "sim": 0.869,

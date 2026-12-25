@@ -3,7 +3,7 @@
  "paras": 30,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.812,
  "paras_detail": {
@@ -179,10 +179,9 @@
    "sim": 0.417,
    "chrf": 18.3,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
-   "back": "Warning. The problem is emerging. Watch carefully."
+   "why": [],
+   "back": "Warning. The problem is emerging. Watch carefully.",
+   "reviewed": true
   },
   "26": {
    "sim": 1.0,

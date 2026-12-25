@@ -3,7 +3,7 @@
  "paras": 42,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.811,
  "paras_detail": {
@@ -18,10 +18,9 @@
    "sim": 0.274,
    "chrf": 14.3,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who is it?"
+   "why": [],
+   "back": "Who is it?",
+   "reviewed": true
   },
   "3": {
    "sim": 0.891,
@@ -188,10 +187,9 @@
    "sim": 0.226,
    "chrf": 21.6,
    "ratio": 0.83,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Raanjhanaa? What is it?"
+   "why": [],
+   "back": "\"Raanjhanaa? What is it?",
+   "reviewed": true
   },
   "27": {
    "sim": 0.86,

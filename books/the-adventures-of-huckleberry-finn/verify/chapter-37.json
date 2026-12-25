@@ -3,7 +3,7 @@
  "paras": 71,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.788,
  "paras_detail": {
@@ -129,10 +129,9 @@
    "sim": 0.549,
    "chrf": 50.3,
    "ratio": 1.03,
-   "why": [
-    "meaning"
-   ],
-   "back": "What can he do with it?"
+   "why": [],
+   "back": "What can he do with it?",
+   "reviewed": true
   },
   "18": {
    "sim": 0.793,

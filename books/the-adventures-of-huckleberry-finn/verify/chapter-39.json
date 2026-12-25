@@ -3,7 +3,7 @@
  "paras": 50,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.778,
  "paras_detail": {
@@ -297,10 +297,9 @@
    "sim": 0.411,
    "chrf": 21.0,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Oh, you idiot, don't you see what I'm thinking?\""
+   "why": [],
+   "back": "\"Oh, you idiot, don't you see what I'm thinking?\"",
+   "reviewed": true
   },
   "42": {
    "sim": 0.906,

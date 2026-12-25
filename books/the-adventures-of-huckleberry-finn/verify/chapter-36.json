@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.78,
  "paras_detail": {
@@ -346,10 +346,9 @@
    "sim": 0.549,
    "chrf": 45.4,
    "ratio": 1.44,
-   "why": [
-    "meaning"
-   ],
-   "back": "I knew what it would be like; I was expecting it. I didn't know what to do; I couldn't have done it if I had known, because the black man walked in and said:"
+   "why": [],
+   "back": "I knew what it would be like; I was expecting it. I didn't know what to do; I couldn't have done it if I had known, because the black man walked in and said:",
+   "reviewed": true
   },
   "49": {
    "sim": 0.599,
@@ -390,16 +389,15 @@
    "sim": 0.513,
    "chrf": 21.1,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"What's the reason for that? Did you just sing the way you know?",
    "old_ta": "\"என்னடா அதுக்கு காரணம்? உனக்குத் தெரிஞ்ச மாதிரி இப்போ பாட்டு பாடினது இல்லையா?\"",
    "old_sim": 0.44,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "55": {
    "sim": 0.903,

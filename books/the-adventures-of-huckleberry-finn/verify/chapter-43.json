@@ -3,7 +3,7 @@
  "paras": 48,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.22,
  "mean_sim": 0.799,
  "paras_detail": {
@@ -256,10 +256,9 @@
    "sim": 0.375,
    "chrf": 22.6,
    "ratio": 0.98,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Oh my God, I'm scared to live in a place like this.\""
+   "why": [],
+   "back": "\"Oh my God, I'm scared to live in a place like this.\"",
+   "reviewed": true
   },
   "37": {
    "sim": 0.78,

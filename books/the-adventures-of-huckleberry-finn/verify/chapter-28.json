@@ -3,7 +3,7 @@
  "paras": 100,
  "suspect_before": 6,
  "fixed": 5,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.21,
  "mean_sim": 0.766,
  "paras_detail": {
@@ -282,10 +282,9 @@
    "sim": 0.333,
    "chrf": 27.6,
    "ratio": 1.5,
-   "why": [
-    "meaning"
-   ],
-   "back": "Whose seat is it?"
+   "why": [],
+   "back": "Whose seat is it?",
+   "reviewed": true
   },
   "39": {
    "sim": 0.81,

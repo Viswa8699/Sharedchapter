@@ -3,7 +3,7 @@
  "paras": 49,
  "suspect_before": 4,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.23,
  "mean_sim": 0.784,
  "paras_detail": {
@@ -109,10 +109,9 @@
    "sim": 0.388,
    "chrf": 11.9,
    "ratio": 1.82,
-   "why": [
-    "meaning"
-   ],
-   "back": "Has anyone sent them a message?"
+   "why": [],
+   "back": "Has anyone sent them a message?",
+   "reviewed": true
   },
   "16": {
    "sim": 0.928,
@@ -285,10 +284,9 @@
    "sim": 0.359,
    "chrf": 24.5,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"How are you, Pilgrim?\""
+   "why": [],
+   "back": "\"How are you, Pilgrim?\"",
+   "reviewed": true
   },
   "40": {
    "sim": 0.661,

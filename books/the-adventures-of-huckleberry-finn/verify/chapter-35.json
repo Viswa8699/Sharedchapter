@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.26,
  "mean_sim": 0.776,
  "paras_detail": {
@@ -283,10 +283,9 @@
    "sim": 0.386,
    "chrf": 9.2,
    "ratio": 1.45,
-   "why": [
-    "meaning"
-   ],
-   "back": "You are a brave little dog!"
+   "why": [],
+   "back": "You are a brave little dog!",
+   "reviewed": true
   },
   "40": {
    "sim": 0.583,
