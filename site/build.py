@@ -56,6 +56,18 @@ def cover_file(b):
     return next((f for f in ("cover.svg", "cover.jpg") if os.path.exists(os.path.join(ROOT, "books", b["slug"], f))), None)
 
 
+def put_cover(src, dst):
+    """Web copy of a cover: at most 600 px, to save room (GitHub Pages holds 1 GB). The full picture stays in books/ and in the EPUB."""
+    try:
+        from PIL import Image
+    except ImportError:
+        Image = None
+    if Image and src.endswith(".jpg"):
+        im = Image.open(src).convert("RGB"); im.thumbnail((600, 600), Image.LANCZOS)
+        im.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
+        if os.path.getsize(dst) < os.path.getsize(src): return
+    shutil.copy(src, dst)
+
 def cover_svg(b, k=0):
     if cover_file(b):
         return f'<img src="{BASE}/books/{b["slug"]}/{cover_file(b)}" alt="{e(b["title_ta"])} அட்டைப்படம்" loading="lazy">'
@@ -257,7 +269,7 @@ def build():
             og = f'<meta property="og:image" content="{SITE_URL}/books/{b["slug"]}/{ogf}"><meta name="twitter:card" content="summary_large_image">'
         for f in ("cover.svg", "cover.png", "cover.jpg"):
             src = os.path.join(ROOT, "books", b["slug"], f)
-            if os.path.exists(src): shutil.copy(src, bdir)
+            if os.path.exists(src): put_cover(src, os.path.join(bdir, f))
         bpath = f"/books/{b['slug']}/"
         chl = "".join(f'<li><a href="{BASE}{bpath}{c["n"]}/" data-ch="{b["slug"]}/{c["n"]}"><span class="no">{c["n"]}</span><span class="ct">{e(c["title"])}<small>{e(c["title_en"])}</small></span><span class="mins">{max(1, round(c["words"]/120))} நிமி.</span></a></li>' for c in b["chapters"])
         yt = f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} ஒலிப்புத்தகமாகக் கேளுங்கள்</a>' if b.get("youtube") else ""
@@ -303,13 +315,7 @@ def build():
             body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a>
 <div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>
 {f'<a class="ytb" href="{e(b["youtube"])}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if b.get("youtube") else ""}<button class="rbtn" id="tts" aria-label="வாசித்துக் காட்டு" title="வாசித்துக் காட்டு">🔊</button><button class="rbtn" id="aa" aria-label="வாசிப்பு அமைப்புகள்" aria-expanded="false">Aa</button>
-<div class="panel" id="panel" hidden>
-<p>பின்னணி</p><div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div>
-<p>எழுத்து அளவு</p><div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="fsv"></span><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div>
-<p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.5">நெருக்கம்</button><button data-l="1.75">இயல்பு</button><button data-l="2.1">விசாலம்</button></div>
-<p>படிக்கும் முறை</p><div class="seg" id="flow"><button data-w="page">பக்கம் பக்கமாக</button><button data-w="scroll">கீழே உருட்டு</button></div>
-<p>எழுத்து வகை</p><div class="seg" id="ff"><button data-f="serif">அச்சு</button><button data-f="sans">எளிய</button></div>
-</div></header>
+</header>
 <div class="prog"><i id="pbar"></i></div>
 <article class="text" id="text" data-key="{b['slug']}/{c['n']}" data-book="{b['slug']}" data-title="{e(c['title'])}">
 <p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
