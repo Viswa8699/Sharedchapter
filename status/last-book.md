@@ -1,5 +1,50 @@
-# Add book: the-velveteen-rabbit
+# Add book: twenty-thousand-leagues-under-the-sea
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 90 paragraphs, complete=True
-meta: {'title_ta': 'வெல்வெட்டீன் முயல்', 'author_ta': 'மார்கரி வில்லியம்ஸ் பியாங்கோ', 'about': 'பொம்மைகள் -- சிறுகதை'}
+done chapter 1: 21 paragraphs, complete=True
+done chapter 2: 23 paragraphs, complete=True
+done chapter 3: 44 paragraphs, complete=True
+done chapter 4: 39 paragraphs, complete=True
+done chapter 5: 34 paragraphs, complete=True
+done chapter 6: 77 paragraphs, complete=True
+done chapter 7: 68 paragraphs, complete=True
+done chapter 8: 54 paragraphs, complete=True
+done chapter 9: 27 paragraphs, complete=True
+done chapter 10: 111 paragraphs, complete=True
+done chapter 11: 37 paragraphs, complete=True
+done chapter 12: 45 paragraphs, complete=True
+done chapter 13: 40 paragraphs, complete=True
+done chapter 14: 65 paragraphs, complete=True
+done chapter 15: 32 paragraphs, complete=True
+done chapter 16: 25 paragraphs, complete=True
+done chapter 17: 31 paragraphs, complete=True
+done chapter 18: 52 paragraphs, complete=True
+done chapter 19: 53 paragraphs, complete=True
+done chapter 20: 79 paragraphs, complete=True
+done chapter 21: 106 paragraphs, complete=True
+done chapter 22: 44 paragraphs, complete=True
+done chapter 23: 63 paragraphs, complete=True
+done chapter 24: 31 paragraphs, complete=True
+done chapter 25: 60 paragraphs, complete=True
+done chapter 26: 65 paragraphs, complete=True
+done chapter 27: 79 paragraphs, complete=True
+done chapter 28: 68 paragraphs, complete=True
+done chapter 29: 107 paragraphs, complete=True
+done chapter 30: 26 paragraphs, complete=True
+done chapter 31: 65 paragraphs, complete=True
+done chapter 32: 53 paragraphs, complete=True
+done chapter 33: 47 paragraphs, complete=True
+done chapter 34: 15 paragraphs, complete=True
+done chapter 35: 71 paragraphs, complete=True
+done chapter 36: 41 paragraphs, complete=True
+done chapter 37: 51 paragraphs, complete=True
+done chapter 38: 63 paragraphs, complete=True
+done chapter 39: 48 paragraphs, complete=True
+done chapter 40: 20 paragraphs, complete=True
+done chapter 41: 65 paragraphs, complete=True
+done chapter 42: 40 paragraphs, complete=True
+done chapter 43: 17 paragraphs, complete=True
+done chapter 44: 54 paragraphs, complete=True
+done chapter 45: 41 paragraphs, complete=True
+done chapter 46: 9 paragraphs, complete=True
+meta: {'title_ta': 'இருபதாயிரம் கடல்வழிப் பயணங்கள்', 'author_ta': 'ஜூல்ஸ் வெர்ன்', 'about': 'அறிவியல் புனைவு'}
 wrong-script paragraphs left: 0
