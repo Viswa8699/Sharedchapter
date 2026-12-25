@@ -1,0 +1,982 @@
+{
+ "chapter": 29,
+ "paras": 135,
+ "suspect_before": 8,
+ "fixed": 2,
+ "suspect_after": 7,
+ "median_ratio": 1.14,
+ "mean_sim": 0.786,
+ "paras_detail": {
+  "1": {
+   "sim": 0.872,
+   "chrf": 46.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. Holt looked like he was in someone else's clothes. He looked very thin, tired, and in poor health. He was hanging like a toy, like a dress someone had given him. I was ashamed to think that I had a part in getting him out of bed. He was very weak and bloodless. I wouldn't have been surprised if he had collapsed on the road. I had noticed that he had to eat as much as he could before we left - the thought of starvation he had said was terrible! - And I used to bring Prandi the flask in case of an accident, but despite all that, I couldn't hide the fact that he was more comfortable in bed than in the wobbly carriage."
+  },
+  "2": {
+   "sim": 0.783,
+   "chrf": 39.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It was not a pleasant journey. There was a sense of security in the way Sydney showed it to me, which I hated instinctively - it was like a caring, and concerned nurse looking at me as if she were looking at an abusive and disobedient child. The conversation has clearly slowed down. I tended to insult Sydney, as she seemed ready to mock me. As a result, most of his comments were made by Mr. They were towards the hold."
+  },
+  "3": {
+   "sim": 0.82,
+   "chrf": 45.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "After what seemed to me to be an endless journey, the taxi stopped. I was happy with the thought that it was going to end. Sydney stretched her head out the window. There was a small conversation with the driver."
+  },
+  "4": {
+   "sim": 0.79,
+   "chrf": 41.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"It's'Amersmith Workshop, it's a big place, sir - which part of it do you like?'\"\" \""
+  },
+  "5": {
+   "sim": 0.916,
+   "chrf": 58.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Sydney appealed to Mr. Holt. He held his head out of the window when it was his turn - he barely recognised the environment around us."
+  },
+  "6": {
+   "sim": 0.91,
+   "chrf": 61.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"We've come the other way - this is not the way I went; I went through Hammersmith - and went to the general ward; I don't see it here.\""
+  },
+  "7": {
+   "sim": 0.829,
+   "chrf": 64.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Sydney spoke to the taxi driver."
+  },
+  "8": {
+   "sim": 0.98,
+   "chrf": 79.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Driver, where is the casual ward?\""
+  },
+  "9": {
+   "sim": 0.988,
+   "chrf": 74.5,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"That's the other end, sir.\""
+  },
+  "10": {
+   "sim": 0.988,
+   "chrf": 86.9,
+   "ratio": 2.38,
+   "why": [],
+   "back": "\"Then take us there.\""
+  },
+  "11": {
+   "sim": 0.898,
+   "chrf": 55.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "He took us there. Sydney then approached Mr. Holt again."
+  },
+  "12": {
+   "sim": 0.64,
+   "chrf": 16.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Can I send a taxi driver? Or are you too tired to walk?"
+  },
+  "13": {
+   "sim": 0.901,
+   "chrf": 51.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Thanks, I'm walking fine - I think this exercise will do me good.\""
+  },
+  "14": {
+   "sim": 0.756,
+   "chrf": 34.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "So the taxi driver was fired - a reason we - especially me - regretted later. Mr. Holt pointed in the direction. He pointed to a door in front of us."
+  },
+  "15": {
+   "sim": 0.925,
+   "chrf": 59.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It is the entrance leading into the common ward, and above it, the window from which the man threw the stone. I turned the way I came and went to the right. \"We went to the right. \"I reached this corner.\" We had reached a corner. Mr. Holt looked around, trying to remember the way he had gone. It seemed as if many roads converged at that spot, so he may have wandered in any one of several directions."
+  },
+  "16": {
+   "sim": 0.512,
+   "chrf": 15.4,
+   "ratio": 0.84,
+   "why": [
+    "meaning"
+   ],
+   "back": "Now he has reached a conclusion."
+  },
+  "17": {
+   "sim": 0.5,
+   "chrf": 47.1,
+   "ratio": 1.47,
+   "why": [
+    "meaning"
+   ],
+   "back": "I think that's the way I went - I'm pretty sure that's the way it is.",
+   "old_ta": "\"நான் சென்ற வழி இதுதான் என்று நினைக்கிறேன்- அது கிட்டத்தட்ட அதுதான் என்று உறுதியாக நம்புகிறேன்.\"",
+   "old_sim": 0.447,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "18": {
+   "sim": 0.766,
+   "chrf": 51.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "He gave the direction with a bit of a skeptical attitude and we followed him. The path he chose seemed to lead nowhere. We didn't get very far from the gates of the workshop, but we encountered something like chaos. There were large barren lands before and behind us. Brick-making efforts seemed to have been made at some distant time - irregular piles of yellow bricks were found. From time to time, there were large weather-stained boards proclaiming, \"This desirable land is to be let out for building purposes.\" The road was incomplete. There was no footpath, only uneven bare land suitable for a footpath. As far as I could judge, it seemed to be simply lost outside and being swallowed up by the wilderness of the \"desirable land\" in the distance. There were enough houses in the near distance - houses of some sort. But they were on other roads. On the right side where we actually were, at the end, was a row of unadorned corpses, but only two buildings were in habitable condition. One was opposite the other - and there was a distance of perhaps fifty yards between them. I saw them more than I had ever seen them. Much to Holt's excitement. He moved quickly and stood in front of a building to our left, which was the closer of the two."
+  },
+  "19": {
+   "sim": 0.893,
+   "chrf": 54.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"This is the house!\" he said."
+  },
+  "20": {
+   "sim": 0.821,
+   "chrf": 56.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "He seemed almost excited - I admit I was stressed. No one could imagine a worse apartment. It is new, but one of the worst, temporarily built houses that looks old. It may have been built a year or two earlier, but either by neglect, or the poverty of the construction, or a combination of both, it was in danger of collapse. I think it would have been very expensive if it was a small space, two stories high, and thirty pounds a year! The windows had certainly not been washed since the house was built - all the windows on the upper floor were cracked or broken. The only sign of habitation was a curtain behind the window of the room on the ground floor. There are no curtains. A low wall was in front, which was once covered with something in the form of an iron handle - a rusty piece of metal was still at one end; but, with only a foot between it and the building, it was practically built over the road - it is unclear whether the wall was created to ensure personal safety, or simply for decoration."
+  },
+  "21": {
+   "sim": 0.807,
+   "chrf": 43.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"This is the house!\" repeated Mr. Holt, who now seemed more excited than ever."
+  },
+  "22": {
+   "sim": 0.76,
+   "chrf": 44.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Sydney saw it from top to bottom - it appealed to her aesthetic sense, though it did not appeal to mine."
+  },
+  "23": {
+   "sim": 0.44,
+   "chrf": 83.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Are you sure?"
+  },
+  "24": {
+   "sim": 0.744,
+   "chrf": 6.2,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"I know for sure.\""
+  },
+  "25": {
+   "sim": 0.932,
+   "chrf": 38.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"It looks empty.\""
+  },
+  "26": {
+   "sim": 0.801,
+   "chrf": 50.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "That night it seemed empty to me - that's why I went in it looking for shelter."
+  },
+  "27": {
+   "sim": 0.846,
+   "chrf": 26.8,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"What window was your door?\""
+  },
+  "28": {
+   "sim": 0.725,
+   "chrf": 55.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"This is it.\" Holt pointed to the window on the ground floor - it was covered with a curtain. \"When I first saw it there was no sign of a curtain, and the law was up - that was what caught my eye.\""
+  },
+  "29": {
+   "sim": 0.791,
+   "chrf": 32.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Sidney once again thoroughly surveyed the site from roof to foundation, and then Mr. He looked at Holt."
+  },
+  "30": {
+   "sim": 0.93,
+   "chrf": 56.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Are you sure this is the house?\" It can be embarrassing if you are proven wrong. I'm going to knock on the door, and if you find out that that mysterious acquaintance of yours doesn't live here, maybe it's hard to get an explanation. \""
+  },
+  "31": {
+   "sim": 0.889,
+   "chrf": 41.9,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"I know for sure that this is the house - of course! I know - I feel it here - I feel it here."
+  },
+  "32": {
+   "sim": 0.896,
+   "chrf": 42.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Mr. Holt touched his chest and forehead. His behaviour was strange. He was shaken. A fever flashed in his eyes. Sidney stared at him in silence for a moment. Then he focused on me."
+  },
+  "33": {
+   "sim": 0.74,
+   "chrf": 17.0,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Can I trust your ability to protect your mind?\""
+  },
+  "34": {
+   "sim": 0.384,
+   "chrf": 26.5,
+   "ratio": 0.97,
+   "why": [
+    "meaning"
+   ],
+   "back": "My head was spinning with the question."
+  },
+  "35": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "36": {
+   "sim": 0.833,
+   "chrf": 30.9,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"What I'm saying is, I'm going to knock on that door, and somehow I'm going to open it. When I opened it, Mr. As Holt told you, some bizarre things are likely to happen. While the house may be ordinary on the outside, it may not be so ordinary on the inside. You may be in a situation where your awareness needs to be very high."
+  },
+  "37": {
+   "sim": 0.47,
+   "chrf": 39.8,
+   "ratio": 0.94,
+   "why": [
+    "meaning"
+   ],
+   "back": "I will not let them go astray."
+  },
+  "38": {
+   "sim": 0.826,
+   "chrf": 55.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"If that's the case. I understand that you are proposing to come in with me."
+  },
+  "39": {
+   "sim": 0.694,
+   "chrf": 31.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Surely I have come - what do you think I have come for?\" What a stupid speech. \""
+  },
+  "40": {
+   "sim": 0.832,
+   "chrf": 44.7,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"I hope you will consider this little adventure a foolish one until it is over.\""
+  },
+  "41": {
+   "sim": 0.811,
+   "chrf": 49.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "It goes without saying that I hated his boldness - Sidney Atherton, whom I had held in check since I was a child, had held me in check since I was a little child, and it was a little annoying that he spoke in such a tight-lipped mood - but I did not like his demeanor, or his words, or Mr. I am forced to admit that I was very impressed by Holt's behaviour, or something else. I had little idea what was going to happen, or what horrors lay in store for the horrible-looking house. But Mr. Holt's story was so amazing that what I had experienced the night before was still new, and, now that I was closer to the unknown person - the capital letter U! - it appeared in a form before me, though it was daylight, and I was not prepared for it - honestly!"
+  },
+  "42": {
+   "sim": 0.91,
+   "chrf": 54.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "It was the worst looking front door I'd ever seen - it matched the rest of the place perfectly. The paint was dry; the woodwork was scratched and grooved; the flooring was rusty red. When Sydney took it in hand, I had a little rebellion. When he lowered it like a sharp rat, I thought the door would open and something terrible would be about to hit. Nothing happened; the door did not move - nothing happened. Sydney waited a second or two, then knocked again; another second or two, then another tap. There was no sign that anyone had noticed our presence. Sydney Mr. He turned back to Holt."
+  },
+  "43": {
+   "sim": 0.621,
+   "chrf": 37.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The place looks empty."
+  },
+  "44": {
+   "sim": 0.803,
+   "chrf": 35.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Mr. Holt was in a very unusual state of distress - I was uncomfortable seeing him."
+  },
+  "45": {
+   "sim": 0.755,
+   "chrf": 38.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You don't know - you can't tell; there's someone out there listening and noticing.\""
+  },
+  "46": {
+   "sim": 0.696,
+   "chrf": 65.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "I'm giving them another chance."
+  },
+  "47": {
+   "sim": 0.822,
+   "chrf": 33.7,
+   "ratio": 0.72,
+   "why": [],
+   "back": "Sydney knocked on the door. The noise could be heard up to half a mile away. But it was not heard from inside the house. Sydney went down."
+  },
+  "48": {
+   "sim": 0.47,
+   "chrf": 40.8,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "I'm trying another route - I might have better luck in the back."
+  },
+  "49": {
+   "sim": 0.901,
+   "chrf": 52.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He showed the way to the place behind, Mr. Holt and I followed in line. There the place looked even worse than before. There were two rooms in the back on the ground floor that were empty - no doubt they were empty and we peered into them without difficulty. One seemed to combine a kitchen and a laundry room, while the other was for a salon. Neither contained a single piece of furniture, nor any sign of human habitation. Sydney commented on the matter."
+  },
+  "50": {
+   "sim": 0.749,
+   "chrf": 32.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Not only was no one living in these beautiful flats, but no one seemed to be living in them,\" he said."
+  },
+  "51": {
+   "sim": 0.836,
+   "chrf": 40.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "In my opinion, Mr. Holt's excitement grew with each second. Sydney, for some reason, did not notice - perhaps because he thought that doing so would make things worse. Mr. There was even a curious change in Holt's voice - he spoke in a sort of tremulous, mispronounced voice."
+  },
+  "52": {
+   "sim": 0.764,
+   "chrf": 43.6,
+   "ratio": 0.9,
+   "why": [],
+   "back": "I only saw the front room."
+  },
+  "53": {
+   "sim": 0.91,
+   "chrf": 49.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Very well; so, very soon, you will see that front room again.\""
+  },
+  "54": {
+   "sim": 0.834,
+   "chrf": 56.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Sidney tapped his fingers on the glass panels of the back door. He tried the handle; when it refused to move, he shook it hard. He bowed at the dirty windows - and though he succeeded in attracting attention, it was in utter vain. Then Mr. He turned to Holt - half-jokingly."
+  },
+  "55": {
+   "sim": 0.876,
+   "chrf": 53.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I call you to witness that I have used all legal means to obtain the favorable attention of your mysterious friend. So, if I try to do something a little illegal, I beg you to forgive me. True, you already had the window open; but, in my case, it will be open soon."
+  },
+  "56": {
+   "sim": 0.703,
+   "chrf": 47.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "I was told that he took a knife from his pocket and, with the knife open, pushed the grip back - as robbers do. Then he raised the law."
+  },
+  "57": {
+   "sim": 0.882,
+   "chrf": 58.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Look!\" he said. \"What did I say? - Now, my dear Marjorie, I first went in, and found Mr. If Holt goes in after me, we'll be in a position to open the door for you."
+  },
+  "58": {
+   "sim": 0.563,
+   "chrf": 40.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I immediately discovered his plan."
+  },
+  "59": {
+   "sim": 0.97,
+   "chrf": 80.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No, Mr. Atherton; you will go in first, and I will go in after you, through the window - before Mr. Holt. I don't want to wait for you to open the door. \""
+  },
+  "60": {
+   "sim": 0.842,
+   "chrf": 51.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Sidney raised his hands and opened his eyes, as if I were hopeless. But I don't think I should be abandoned, and I don't think I should wait for their will. They searched the house, saying they would open the door. So Sydney climbed first, and I climbed second - it was not a difficult task, as the window ledge was three feet below the ground - Mr. Holt was the last to climb. We went straight in, and Sydney put her hand over her mouth and screamed."
+  },
+  "61": {
+   "sim": 0.744,
+   "chrf": 39.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Is anybody home? If someone wants to see him, will he please come this way?"
+  },
+  "62": {
+   "sim": 0.908,
+   "chrf": 50.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "His words were heard in the deserted rooms as a strange echo. Suddenly I realized that if there was someone in the house who was acting rude, it would be difficult to explain our presence. However, no one responded. While I waited for Sydney to make the next move, she turned my attention to Mr. Holt turned his back."
+  },
+  "63": {
+   "sim": 0.703,
+   "chrf": 35.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Hello, Holt, what's the matter? Don't be so stupid, my friend!"
+  },
+  "64": {
+   "sim": 0.843,
+   "chrf": 46.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Mr. Something is not right with Holt. He trembled and trembled all over his body as if he had been struck by a stroke. It was as if every muscle in his body was pounding at the same time. A stern look came over his face, which was not a good one to look at. He was difficult to talk to."
+  },
+  "65": {
+   "sim": 0.689,
+   "chrf": 31.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I'm well. \"It's nothing.\""
+  },
+  "66": {
+   "sim": 0.886,
+   "chrf": 43.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Oh, you mean it's nothing? If so, would you put it down yourself? Where is that brandy? \"I gave the vial to Sydney. \"Here, swallow this.\""
+  },
+  "67": {
+   "sim": 0.739,
+   "chrf": 40.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mr. Sydney handed over the clean spirit trophy without any bargaining. Holt frowned. It had no effect on him, except that it gave some colour to his grey cheeks. Sydney looked at him with a meaning that I could not understand."
+  },
+  "68": {
+   "sim": 0.734,
+   "chrf": 35.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Listen to me, my son. Don't try to fool me with your stupid tricks. If you do, don't fool yourself into thinking I'll only see you as dangerous. I have this. \"He showed me the revolver I had given him from his father. \"Don't think I won't use it even if Linden misses.\""
+  },
+  "69": {
+   "sim": 0.845,
+   "chrf": 34.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mr. I don't understand why he addressed Holt with such pressure. But Mr. Holt is not angry at all - he has suddenly become more like a toy than a human. Sydney was staring at him, and he wanted her gaze to penetrate his soul."
+  },
+  "70": {
+   "sim": 0.895,
+   "chrf": 55.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Please, Mr. Come before me, Holt, and give way to this mysterious apartment that claims you had a remarkable experience. \""
+  },
+  "71": {
+   "sim": 0.619,
+   "chrf": 22.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "He asked me about me."
+  },
+  "72": {
+   "sim": 0.745,
+   "chrf": 48.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Have you brought a revolver?"
+  },
+  "73": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I was startled."
+  },
+  "74": {
+   "sim": 0.403,
+   "chrf": 24.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Is it a ripple? What an idea! - How ridiculous you are!"
+  },
+  "75": {
+   "sim": 0.78,
+   "chrf": 55.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Sydney said something so rude and unnecessary that it was something Daddy shouldn't have done, even in his most violent moments."
+  },
+  "76": {
+   "sim": 0.678,
+   "chrf": 56.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I'd rather be stupid than dress like a fool.\" I was so angry that I didn't know what to say - he continued before I could say it. \"Keep your eyes and ears open; do not be surprised at what you see or hear. Stay close to me. Please be the master of as many of your senses as you can."
+  },
+  "77": {
+   "sim": 0.632,
+   "chrf": 36.6,
+   "ratio": 0.86,
+   "why": [],
+   "back": "And I have no idea what that means. I felt that there was nothing to worry about. But I had a feeling something was going to happen. I know Sydney well enough to be one of the last people to make noise without reason - and when there really is no reason, it's unlikely that he thinks there is."
+  },
+  "78": {
+   "sim": 0.9,
+   "chrf": 57.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "As Sydney had wished, Mr. Holt gave the way - or, rather, directed the door of the room in front of the house. The door was closed. Sydney tapped a board. Everything was quiet. He struck again."
+  },
+  "79": {
+   "sim": 0.804,
+   "chrf": 36.9,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Is there anyone inside?\" he asked."
+  },
+  "80": {
+   "sim": 0.843,
+   "chrf": 57.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Still getting no response, he pulled the handle. The door was locked."
+  },
+  "81": {
+   "sim": 0.852,
+   "chrf": 39.4,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"The first sign that a man exists - the doors do not lock automatically. Either way, someone or something may have been in the place at some point."
+  },
+  "82": {
+   "sim": 0.715,
+   "chrf": 49.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Holding the handle of the bed firmly, he used all his strength to shake it - just as he had shaken the door at the back. The place was so weakly built that even the walls trembled."
+  },
+  "83": {
+   "sim": 0.878,
+   "chrf": 45.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Inside! If there's someone in there! - If you don't open this door, I will. \""
+  },
+  "84": {
+   "sim": 0.715,
+   "chrf": 27.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "There's been no reply."
+  },
+  "85": {
+   "sim": 0.674,
+   "chrf": 42.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Let it be so! - I am going to continue my brave life of violating the established order of law, and if I can get permission one way, I can get it another way.\""
+  },
+  "86": {
+   "sim": 0.956,
+   "chrf": 60.7,
+   "ratio": 0.9,
+   "why": [],
+   "back": "He pushed with all his might, putting his right shoulder towards the door. Sydney was big, strong, and the door was weak. After a while, the lock collapsed on the continuous pressure and the door opened. Sydney whistled."
+  },
+  "87": {
+   "sim": 0.632,
+   "chrf": 30.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If so! - It seems to me that your story may not really be a pure love story as you thought, Mr. Hold on. \""
+  },
+  "88": {
+   "sim": 0.807,
+   "chrf": 30.1,
+   "ratio": 0.86,
+   "why": [],
+   "back": "The room was pretending to be someone's. It also showed that someone had been there recently. There was a kind of strange old man, who looked at his luggage, and it seemed that someone was still there. A foul smell was emanating from the nose. Sydney shared the same thought with me."
+  },
+  "89": {
+   "sim": 0.879,
+   "chrf": 51.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Of course it's a beautiful perfume! Let's shed some more light on this and see what causes it. Stay here, Marjorie, until I tell you."
+  },
+  "90": {
+   "sim": 0.623,
+   "chrf": 49.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "When I looked out the window, I saw nothing strange about the curtain that was covering it. But it must have been made of an unusually thick material, because the room was strangely dark inside. Sidney entered with the intention of pulling the curtain up, but stopped as soon as he took two steps."
+  },
+  "91": {
+   "sim": 0.806,
+   "chrf": 39.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "92": {
+   "sim": 0.829,
+   "chrf": 39.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"That was it,\" said Mr. Holt, in a voice that was quite different from his own, and that was hard to identify."
+  },
+  "93": {
+   "sim": 0.688,
+   "chrf": 59.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Is that it? - What do you mean by that?"
+  },
+  "94": {
+   "sim": 0.491,
+   "chrf": 7.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"That bird!\""
+  },
+  "95": {
+   "sim": 0.901,
+   "chrf": 41.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Upon hearing his voice, Sydney was in a strange excitement at the same time."
+  },
+  "96": {
+   "sim": 0.703,
+   "chrf": 34.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh that! - If, then, this time, you have not figured out the how, why, and why of that beautiful magic trick, I will allow you to write a donkey with a big, big A. \""
+  },
+  "97": {
+   "sim": 0.863,
+   "chrf": 44.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He rushed inside the room - his attempts to light up did not achieve the immediate success he had hoped for."
+  },
+  "98": {
+   "sim": 0.615,
+   "chrf": 33.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What is the problem with this? There is no rope! How to pull it up? - What is it?"
+  },
+  "99": {
+   "sim": 0.874,
+   "chrf": 41.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "He stopped speaking to Sydney in the middle of the sentence. Standing next to me at the door, Mr. Holt suddenly began to tremble. I held his hand, afraid he would fall. There was a very unusual look on his face. His eyes were wide and it was as if he were horrified at what he saw in front of him. There were sweat pearls on his forehead."
+  },
+  "100": {
+   "sim": 0.702,
+   "chrf": 15.3,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's here!\" he shouted."
+  },
+  "101": {
+   "sim": 0.951,
+   "chrf": 49.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "And I don't know what exactly happened. But as he spoke, he heard the sound of wings from the room. Immediately it recalled what I had experienced the night before - and, thinking so, a very unpleasant confusion arose. Sydney swore a big oath as if she was mad with rage."
+  },
+  "102": {
+   "sim": 0.923,
+   "chrf": 42.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"If you don't go up, you will go down.\""
+  },
+  "103": {
+   "sim": 0.818,
+   "chrf": 48.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Since a rope was not available, I think he grabbed the glass from below and pulled it down - it fell to the ground with the cylinder. The whole room was bright. I hurried inside. Sydney was standing by the window, a confused look on his face, as if it would have been fun in any other situation. He had his father's pistol in his hand and was looking around the room, not quite understanding what he was looking for."
+  },
+  "104": {
+   "sim": 0.929,
+   "chrf": 54.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Marjorie!\" he said. Do you hear anything?"
+  },
+  "105": {
+   "sim": 0.801,
+   "chrf": 45.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Of course I did. That's what I heard last night - it really scared me."
+  },
+  "106": {
+   "sim": 0.837,
+   "chrf": 50.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh, is that so? If so, - \"he must have completely forgotten my presence in the excitement, for he used very bad words,\" there will be a little discussion when I find it. It could not have left the room - I knew the creature was here; not only did I hear it, but I felt it rubbing against my face. - Hold on, come in and close that door. \""
+  },
+  "107": {
+   "sim": 0.864,
+   "chrf": 59.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Mr. Holt raised his hands, as if he were trying to make a forward move - but he was rooted to the spot where he stood."
+  },
+  "108": {
+   "sim": 0.825,
+   "chrf": 22.1,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"I can't!\" he shouted."
+  },
+  "109": {
+   "sim": 0.927,
+   "chrf": 37.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You can't! - Why?"
+  },
+  "110": {
+   "sim": 0.782,
+   "chrf": 13.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"That will not allow me.\""
+  },
+  "111": {
+   "sim": 0.453,
+   "chrf": 40.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "What wont stop you?"
+  },
+  "112": {
+   "sim": 0.491,
+   "chrf": 7.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"That bird!\""
+  },
+  "113": {
+   "sim": 0.853,
+   "chrf": 43.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Sidney moved until he was nearer. He looked at her with curious eyes. I was behind him. I heard him murmuring - maybe to me."
+  },
+  "114": {
+   "sim": 0.796,
+   "chrf": 38.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh! As I thought it would be! The beggar has been hypnotized!"
+  },
+  "115": {
+   "sim": 0.753,
+   "chrf": 53.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "And then he said it out loud."
+  },
+  "116": {
+   "sim": 0.993,
+   "chrf": 86.0,
+   "ratio": 2.05,
+   "why": [],
+   "back": "\"Can you see it now?\""
+  },
+  "117": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "118": {
+   "sim": 0.897,
+   "chrf": 61.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Where?"
+  },
+  "119": {
+   "sim": 0.981,
+   "chrf": 78.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Behind you.\""
+  },
+  "120": {
+   "sim": 0.814,
+   "chrf": 41.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Mr. As Holt spoke, I heard the ringing sound again near me. Sydney seemed to hear it too - he turned so fast that he would have thrown me around."
+  },
+  "121": {
+   "sim": 0.863,
+   "chrf": 65.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I'm sorry Marjorie, but this is the nature of an unparalleled experience - did you hear anything then?\""
+  },
+  "122": {
+   "sim": 0.876,
+   "chrf": 43.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I did it - clearly; it was about an inch or two closer to my face.\""
+  },
+  "123": {
+   "sim": 0.932,
+   "chrf": 55.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "We looked around us, then at each other - nothing else was to be seen. Sydney laughed suspiciously."
+  },
+  "124": {
+   "sim": 0.586,
+   "chrf": 40.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"This is an unusual thing. I don't want to say that I have visions of something inside me, or that I suspect my brain has gone haywire. But it's kind of weird. I believe there is some trick to this; it is no doubt very simple if one knows how it is done - but it is difficult to find. - Do you think our friend there is acting something?"
+  },
+  "125": {
+   "sim": 0.547,
+   "chrf": 29.4,
+   "ratio": 1.63,
+   "why": [
+    "meaning"
+   ],
+   "back": "He looks sick to me."
+  },
+  "126": {
+   "sim": 0.749,
+   "chrf": 43.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"He seems to be unwell. He also appears to be hypnotized. If he was hypnotized, it must have been by a trick - that's what makes me suspicious, because this is the first apparent case of hypnotism I've encountered."
+  },
+  "127": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "128": {
+   "sim": 0.845,
+   "chrf": 49.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"That,\" Sydney whispered in my ear, \"is the voice and style of a hypnotized man, but on the other hand, a hypnotized person usually only responds to the hypnotist - that's another aspect of our strange friend that arouses my suspicion.\" Then, in a loud voice, \"Don't be stupid there - come on in.\""
+  },
+  "129": {
+   "sim": 0.88,
+   "chrf": 46.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Once again, Mr. Holt made a futile attempt to do what he was told to do. It was painful to watch him - he was like a weak, scared, stumbling child who would come but would not come."
+  },
+  "130": {
+   "sim": 0.966,
+   "chrf": 27.0,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"I can't.\""
+  },
+  "131": {
+   "sim": 0.585,
+   "chrf": 28.5,
+   "ratio": 0.82,
+   "why": [],
+   "back": "\"What, what, what! This is a godman's booth, are you trying to trick me into thinking I am some occultist? Listen to me - come into the room. \"",
+   "old_ta": "\"என்ன, என்ன, என்ன! என்ன, என்ன! இது ஒரு சாமான் பூட்டாவில் நடக்கும் நாடகம் என்று நினைக்கிறாயா? நான் ஒரு நிபுணத்துவ மந்திரவாதி என்று என்னை நம்புகிறாயா? நான் சொல்வதைக் கேள் - அறைக்குள் வா.\"",
+   "old_sim": 0.545,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "132": {
+   "sim": 0.821,
+   "chrf": 44.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Mr. Holt repeated the miserable fight he had done before; this time lasting longer than before, but the result was the same."
+  },
+  "133": {
+   "sim": 0.799,
+   "chrf": 21.0,
+   "ratio": 1.9,
+   "why": [],
+   "back": "\"I can't!\" he shouted."
+  },
+  "134": {
+   "sim": 0.798,
+   "chrf": 37.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Then I will tell you - I will carry you! If I carry you, you probably won't find yourself as helpless as I think you are. \""
+  },
+  "135": {
+   "sim": 0.872,
+   "chrf": 46.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Sydney moved forward to carry out his threat. When he did, there was a strange change in Mr. Holt's behavior."
+  }
+ }
+}

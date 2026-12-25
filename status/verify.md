@@ -164,6 +164,7 @@
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
+| [வண்டு](verify/the-beetle.md) | 3116 | 179 | 65 | 130 | 0.77 |
 | [கருப்பு அம்பு](verify/the-black-arrow.md) | 1936 | 72 | 37 | 38 | 0.78 |
 | [கறுப்பு முகமூடி](verify/the-black-mask.md) | 1219 | 51 | 22 | 32 | 0.79 |
 | [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
@@ -196,6 +197,7 @@
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [பெரும் ஆள்மாறாட்டம்](verify/the-great-impersonation.md) | 2380 | 72 | 34 | 41 | 0.80 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
+| [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 149 | 0.74 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
 | [ஏழு முகடுகள் கொண்ட வீடு](verify/the-house-of-the-seven-gables.md) | 937 | 14 | 11 | 3 | 0.79 |
@@ -298,4 +300,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 423479 | 11496 | 5575 | 5281 | |
+| **மொத்தம்** | 428513 | 11899 | 5736 | 5560 | |

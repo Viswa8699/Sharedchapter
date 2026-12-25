@@ -1,0 +1,634 @@
+{
+ "chapter": 19,
+ "paras": 85,
+ "suspect_before": 7,
+ "fixed": 3,
+ "suspect_after": 5,
+ "median_ratio": 1.18,
+ "mean_sim": 0.728,
+ "paras_detail": {
+  "1": {
+   "sim": 0.852,
+   "chrf": 69.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Dora Grayling stood at the doorstep."
+  },
+  "2": {
+   "sim": 0.845,
+   "chrf": 58.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I told your servant that he need not bother to guide me - I have come without my aunt. I hope I did not interrupt."
+  },
+  "3": {
+   "sim": 0.726,
+   "chrf": 43.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "She was confused; I was about to tell her. She came into the room, with twinkling eyes, and bright joy - a sight that would make even a normal young woman look attractive."
+  },
+  "4": {
+   "sim": 0.424,
+   "chrf": 22.1,
+   "ratio": 1.97,
+   "why": [],
+   "back": "\"Am I being biased? - I hope I interrupt. \""
+  },
+  "5": {
+   "sim": 0.811,
+   "chrf": 47.1,
+   "ratio": 0.91,
+   "why": [],
+   "back": "She extended her hand, and I was still a dozen feet away, and I didn't run towards it right away, she shook her head and put a small mouth towards me."
+  },
+  "6": {
+   "sim": 0.546,
+   "chrf": 16.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"What's your problem? - Are you sick?"
+  },
+  "7": {
+   "sim": 0.778,
+   "chrf": 42.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I was not feeling well - I was sick. I was sick, but it wasn't like I was sick. Any person with common sense would have realized it in a second. At the same time I am not going to admit anything to her."
+  },
+  "8": {
+   "sim": 0.473,
+   "chrf": 25.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Thank you - I'm fine."
+  },
+  "9": {
+   "sim": 0.616,
+   "chrf": 35.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If I were you, I would have tried to recover completely; perhaps even a slight lapse in that direction would have done you much good.\""
+  },
+  "10": {
+   "sim": 0.803,
+   "chrf": 36.6,
+   "ratio": 0.78,
+   "why": [],
+   "back": "\"I'm afraid I'm not one of those people, didn't I tell you last night?\""
+  },
+  "11": {
+   "sim": 0.858,
+   "chrf": 44.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I'm sure you said something like that - it's great that you remember. Did you forget something else you told me last night?"
+  },
+  "12": {
+   "sim": 0.839,
+   "chrf": 36.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You cannot expect me to always be fresh, remembering all the mistakes my tongue has made.\""
+  },
+  "13": {
+   "sim": 0.824,
+   "chrf": 28.7,
+   "ratio": 0.72,
+   "why": [],
+   "back": "\"Thanks. That's enough. Have a nice day. \""
+  },
+  "14": {
+   "sim": 0.867,
+   "chrf": 48.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "She turned back as if she was going."
+  },
+  "15": {
+   "sim": 0.889,
+   "chrf": 86.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Miss Grayling!"
+  },
+  "16": {
+   "sim": 0.421,
+   "chrf": 12.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Mr. That's it?"
+  },
+  "17": {
+   "sim": 0.892,
+   "chrf": 49.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's the matter? - What was I saying now?"
+  },
+  "18": {
+   "sim": 0.79,
+   "chrf": 67.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Last night you invited me to come and see you this morning - was that one of those stupid things your tongue did?\""
+  },
+  "19": {
+   "sim": 0.847,
+   "chrf": 51.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The engagement has faded from my memory - it is a fact - and my face has betrayed it."
+  },
+  "20": {
+   "sim": 0.741,
+   "chrf": 34.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Did you forget?\" her cheeks turned red; her eyes twinkled. \"Forgive me for not understanding something as general as that. It never has to be acted out."
+  },
+  "21": {
+   "sim": 0.958,
+   "chrf": 67.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "She was halfway to the door, and I stopped her - I had to do it by holding her by the shoulder."
+  },
+  "22": {
+   "sim": 0.857,
+   "chrf": 51.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Miss Grayling! - You are being harsh with me."
+  },
+  "23": {
+   "sim": 0.751,
+   "chrf": 46.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I think so. Is there anything harder than being disturbed by an unwanted, unexpected guest?"
+  },
+  "24": {
+   "sim": 0.879,
+   "chrf": 60.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Now you are even more difficult. If you knew what I went through after last night's conversation, you would be merciful in your strength. \""
+  },
+  "25": {
+   "sim": 0.608,
+   "chrf": 13.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Surely? - What did you experience?"
+  },
+  "26": {
+   "sim": 0.86,
+   "chrf": 45.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I hesitated. I definitely didn't want to tell her what I had experienced. There were other reasons, but I didn't want to seem madder than I admitted - and I didn't have enough credibility to immediately make up a simple story about my midnight visitor's actions that would have made the narrator claim to be completely sane. So I coped - or tried to."
+  },
+  "27": {
+   "sim": 0.62,
+   "chrf": 45.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "One thing - I have no sleep."
+  },
+  "28": {
+   "sim": 0.807,
+   "chrf": 47.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "I didn't sleep a single second. When I went to bed, I said, \"I've been in pain all night.\" That awful dream came to me - the dream of the man who is awake. The nameless figure continued to appear before my feverish eyes. I have often laughed at stories about ghosts - and here I am. My feelings were not made any sweeter by the firm conviction that if I had retained the natural disposition of a scientific observer, I could have solved the mystery of my oriental friend, and that his example of the genus Copridae could be punctured with a great needle - a piece of terrible cork. It was painful to think that he and I were playing a game of prank - a game in which civilization had proved a failure."
+  },
+  "29": {
+   "sim": 0.843,
+   "chrf": 65.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "She could not have seen all this on my face; but she saw something - for her sight was delicate."
+  },
+  "30": {
+   "sim": 0.836,
+   "chrf": 40.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You're so tired.\" She seemed to be searching her mind for a reason. \"You were worried.\" She looked around the big lab. \"Did you spend the night in this witch's cave?\""
+  },
+  "31": {
+   "sim": 0.699,
+   "chrf": 1.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Good.\""
+  },
+  "32": {
+   "sim": 0.83,
+   "chrf": 21.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "33": {
+   "sim": 0.703,
+   "chrf": 52.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The single word she uttered had a great meaning. Uninvited, she sat on a large chair, a huge old chair made of shagreen leather, in which she could seat even half a dozen people. In it she was modest, a pleasant reminder, and looked alive and a bit modern, like the women of long ago. Her dove-colored eyes seemed to feel more than they intended to show."
+  },
+  "34": {
+   "sim": 0.731,
+   "chrf": 23.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"How could you forget that I told you that I should come?\" - Did you say that on purpose?"
+  },
+  "35": {
+   "sim": 0.749,
+   "chrf": 43.5,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Of course I said that.\""
+  },
+  "36": {
+   "sim": 0.558,
+   "chrf": 16.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "So how could you forget?"
+  },
+  "37": {
+   "sim": 0.818,
+   "chrf": 21.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"I have not forgotten.\""
+  },
+  "38": {
+   "sim": 0.577,
+   "chrf": 32.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Don't lie. - There is something - tell me what it is. - Have I come too soon?"
+  },
+  "39": {
+   "sim": 0.632,
+   "chrf": 24.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Nothing like that - you can come soon.\""
+  },
+  "40": {
+   "sim": 0.812,
+   "chrf": 49.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Thanks. When you express a compliment, no matter how nice it is, sometimes, you have to make it seem like you really mean it. This is the beginning - I know it's the beginning, but I want you to come to lunch after that. I told Auntie I would bring you back with me."
+  },
+  "41": {
+   "sim": 0.958,
+   "chrf": 59.8,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"You are far better for me than I deserve.\""
+  },
+  "42": {
+   "sim": 0.794,
+   "chrf": 53.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Maybe.\" A tone came into her voice, almost pitiful. \"I think some men find women more than they deserve. I don't know why. I think that makes them happy. It's strange. \"There was a different tone - a dryness. Have you forgotten why I came?"
+  },
+  "43": {
+   "sim": 0.65,
+   "chrf": 30.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Not even a little bit - I'm not that terrible looking. You came to see my sweet idea of killing my friends as a chart. The truth is, I'm not in the mood right now - I'm already over-explaining it."
+  },
+  "44": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "45": {
+   "sim": 0.899,
+   "chrf": 49.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Well, one thing is for sure, it's killing Lessingham's cat.\""
+  },
+  "46": {
+   "sim": 0.896,
+   "chrf": 53.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Lessingham Iyer's cat?\""
+  },
+  "47": {
+   "sim": 0.826,
+   "chrf": 54.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Then it nearly killed Percy Woodville."
+  },
+  "48": {
+   "sim": 0.493,
+   "chrf": 29.7,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Mr. That's it! - You should not have spoken like that. \""
+  },
+  "49": {
+   "sim": 0.913,
+   "chrf": 46.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"This is a fact. It's a question of something small, something that happened in the wrong place, and if something like a miracle hadn't happened, he would have died. \""
+  },
+  "50": {
+   "sim": 0.838,
+   "chrf": 38.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I wish you wouldn't get involved in things like this - I don't like them.\""
+  },
+  "51": {
+   "sim": 0.507,
+   "chrf": 15.9,
+   "ratio": 2.67,
+   "why": [],
+   "back": "I looked."
+  },
+  "52": {
+   "sim": 0.837,
+   "chrf": 40.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"You hate them? - I thought you were going to come see a painting. \""
+  },
+  "53": {
+   "sim": 0.476,
+   "chrf": 15.0,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"What did you want to say with an example?\""
+  },
+  "54": {
+   "sim": 0.891,
+   "chrf": 47.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Well, at least you killed another cat.\""
+  },
+  "55": {
+   "sim": 0.831,
+   "chrf": 40.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Do you think I would have been idle when a cat was killed for my education?\""
+  },
+  "56": {
+   "sim": 0.869,
+   "chrf": 48.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It doesn't necessarily have to be a cat, but something must have been killed - otherwise, how would you explain the death-defying qualities of that kind of weapon?\""
+  },
+  "57": {
+   "sim": 0.962,
+   "chrf": 71.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Can you imagine that I came here to see something being killed?\""
+  },
+  "58": {
+   "sim": 0.833,
+   "chrf": 50.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Then why did you come?\""
+  },
+  "59": {
+   "sim": 0.751,
+   "chrf": 52.0,
+   "ratio": 0.86,
+   "why": [],
+   "back": "I don't know what the question was, but as soon as it was released, she went red with anger."
+  },
+  "60": {
+   "sim": 0.798,
+   "chrf": 51.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Because I was stupid.\""
+  },
+  "61": {
+   "sim": 0.652,
+   "chrf": 30.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I was startled. Maybe she woke up in the morning feeling unwell, or I woke up - or both of us. Look, she's attacking me with a hammer and an iron hook for nothing, as far as I can see."
+  },
+  "62": {
+   "sim": 0.688,
+   "chrf": 47.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"You are happy to satirize at my expense.\""
+  },
+  "63": {
+   "sim": 0.584,
+   "chrf": 19.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't want to be bold. If you find me, it will be very painful."
+  },
+  "64": {
+   "sim": 0.506,
+   "chrf": 29.8,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "I don't want to jinx it. I turned away from her a bit. She came right up to me.",
+   "old_ta": "நான் அவங்களோட நெருங்கிப் பழக விரும்பல. அதனால அவங்க கிட்ட இருந்து கொஞ்சம் விலகி வந்துட்டேன். உடனே அவங்க என் கைக்குள்ள வந்துட்டா.",
+   "old_sim": 0.289,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "65": {
+   "sim": 0.421,
+   "chrf": 12.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Mr. That's it?"
+  },
+  "66": {
+   "sim": 0.983,
+   "chrf": 83.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Miss Grayling.\""
+  },
+  "67": {
+   "sim": 0.258,
+   "chrf": 46.1,
+   "ratio": 1.04,
+   "why": [
+    "meaning"
+   ],
+   "back": "Are you angry with me?"
+  },
+  "68": {
+   "sim": 0.81,
+   "chrf": 47.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Why should I be like that? If you want to laugh at my stupidity, you're perfectly reasonable."
+  },
+  "69": {
+   "sim": 0.992,
+   "chrf": 89.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But you are not stupid.\""
+  },
+  "70": {
+   "sim": 0.61,
+   "chrf": 11.4,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No? - You are not making a joke. \""
+  },
+  "71": {
+   "sim": 0.922,
+   "chrf": 51.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You're not stupid - you know you're not stupid; my only foolishness was that I pretended you were stupid.\""
+  },
+  "72": {
+   "sim": 0.787,
+   "chrf": 40.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"It's very good that you are saying this. But I'm afraid I'm an uninteresting host. While you may not need an example, there may be other things you find amusing."
+  },
+  "73": {
+   "sim": 0.456,
+   "chrf": 15.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Why are you so mean to me?\"",
+   "old_ta": "\"ஏன் என்னை இப்படி அவமதிக்கிறாய்?\"",
+   "old_sim": 0.314,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "74": {
+   "sim": 0.496,
+   "chrf": 14.4,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"I will never undress you!\"",
+   "old_ta": "\"நான் உன்னை எப்பவுமே மதிக்க மாட்டேன்!\"",
+   "old_sim": 0.247,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.597,
+   "chrf": 33.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You know what you always hate? Sometimes it's like hating yourself."
+  },
+  "76": {
+   "sim": 0.889,
+   "chrf": 86.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Miss Grayling!"
+  },
+  "77": {
+   "sim": 0.488,
+   "chrf": 4.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes! Yes! Yes! \"he said."
+  },
+  "78": {
+   "sim": 0.617,
+   "chrf": 48.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Above all, it is natural."
+  },
+  "79": {
+   "sim": 0.863,
+   "chrf": 47.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You talk like I would if I were a child and you were an adult - oh, don't know what. Mr. Atherton, I'm sorry to have to leave you. I really enjoyed your visit. I hope I don't seem to bother you too much. \""
+  },
+  "80": {
+   "sim": 0.659,
+   "chrf": 48.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "She entered the room quickly - \"fast\" was the right word! She left the room before I could stop her. I caught her on the way."
+  },
+  "81": {
+   "sim": 0.876,
+   "chrf": 51.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Miss Grayling, I beg you -\""
+  },
+  "82": {
+   "sim": 0.654,
+   "chrf": 41.5,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Please don't beg me, Mr. Andaradan. \"She turned to me, motionless. \"I want to leave the same way I came in, but if I can't, can I ask you not to speak to me between this place and the street?\""
+  },
+  "83": {
+   "sim": 0.722,
+   "chrf": 26.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "I also understood the signal. I took her into the hallway, and she didn't say a word - she quietly swept the dust off my house."
+  },
+  "84": {
+   "sim": 0.59,
+   "chrf": 35.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "I have created a lot of confusion. I realized it when I stood at the top of the stairs and watched her go four miles; I didn't even dare call for a horse-drawn carriage."
+  },
+  "85": {
+   "sim": 0.581,
+   "chrf": 41.9,
+   "ratio": 0.92,
+   "why": [],
+   "back": "It began to seem to me that another step up the river, at least, might be advisable - I was returning home with the intention of putting on my clothes when a taxi arrived and old Lyndon got off it."
+  }
+ }
+}

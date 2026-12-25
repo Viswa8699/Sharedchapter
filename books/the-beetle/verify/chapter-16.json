@@ -1,0 +1,806 @@
+{
+ "chapter": 16,
+ "paras": 111,
+ "suspect_before": 4,
+ "fixed": 2,
+ "suspect_after": 3,
+ "median_ratio": 1.26,
+ "mean_sim": 0.764,
+ "paras_detail": {
+  "1": {
+   "sim": 0.894,
+   "chrf": 46.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I took him to Helicon for dinner. All the way to the taxi, he kept telling Marjorie the story of how he asked her to marry him - and when we got to the club, he still hadn't finished it. There was the usual crowd of partygoers, but we got a small table, and in a corner of the room, he started talking again before we had anything to eat. There were so many people screaming, it was as if they were talking at the same time, the band was playing, and the Helicon dinner band was not a piano, so Percy didn't quite own it, but given his speech technique, he spoke as loud as he could civilly - the noise increased as he spoke. But Percy is a strange man."
+  },
+  "2": {
+   "sim": 0.97,
+   "chrf": 74.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I don't know how many times I tried to tell her - over and over again.\""
+  },
+  "3": {
+   "sim": 0.62,
+   "chrf": 5.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Now is it?\" \"\""
+  },
+  "4": {
+   "sim": 0.774,
+   "chrf": 35.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Yes, I thought of talking about it every time I met her, but I couldn't do it, you know?\""
+  },
+  "5": {
+   "sim": 0.505,
+   "chrf": 38.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "How was it?"
+  },
+  "6": {
+   "sim": 0.675,
+   "chrf": 58.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Why, just as I had come to say,'Miss Linden, may I offer you the gift of my love -'\"",
+   "old_ta": "\"ஏன், நான் சொல்ல வந்ததைப் போலவே, 'லிண்டன் அம்மா, நான் உங்களுக்கு என் அன்பின் பரிசை வழங்கலாமா—' \"",
+   "old_sim": 0.445,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.49,
+   "chrf": 23.2,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "Is this how you always wanted to start?"
+  },
+  "8": {
+   "sim": 0.745,
+   "chrf": 36.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Well, not always - once like that, and then again like that. The truth is, I memorized a short text, but I didn't have a chance to repeat it, so I decided to say whatever I wanted."
+  },
+  "9": {
+   "sim": 0.931,
+   "chrf": 65.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"What did you say?\""
+  },
+  "10": {
+   "sim": 0.704,
+   "chrf": 29.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Well, nothing - you know, I'm not going there. When I was thinking about how I was going to cope, I would have asked,'Do you want a big-sleeved dress or a short-sleeved dress or a big hat or a short-sleeved hat or something like that? '"
+  },
+  "11": {
+   "sim": 0.692,
+   "chrf": 9.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Now will you?\""
+  },
+  "12": {
+   "sim": 0.899,
+   "chrf": 55.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes, I had to answer, and by the time I did, the opportunity had passed.\" Percy was polishing his glasses. \"I tried to go there so many times that she often choked me, so I couldn't help but think that she suspected what I was looking for.\""
+  },
+  "13": {
+   "sim": 0.666,
+   "chrf": 79.0,
+   "ratio": 1.75,
+   "why": [],
+   "back": "Do you think she did?"
+  },
+  "14": {
+   "sim": 0.924,
+   "chrf": 57.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"She should have done it. Once I followed her down the Piccadilly and pushed her into a glove shop in Burlington Arcade. I thought of proposing to her right there - I had been up all night dreaming about her, and I was so frustrated."
+  },
+  "15": {
+   "sim": 0.663,
+   "chrf": 60.2,
+   "ratio": 1.59,
+   "why": [],
+   "back": "And you proposed?"
+  },
+  "16": {
+   "sim": 0.784,
+   "chrf": 51.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The woman behind the counter bought me a dozen gloves. When they came home, they were three sizes too big for me. I think she thought I was going to cheat on her for buying the glove - she went out and left me there. When she left, she loaded me with a lot of things - I couldn't escape. She looked at me with her blessed eyes. I think it was a mirror eye."
+  },
+  "17": {
+   "sim": 0.89,
+   "chrf": 63.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Miss Linden's glove or the glove girl?"
+  },
+  "18": {
+   "sim": 0.73,
+   "chrf": 37.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Girl. A cart was sent to his house with a lot of green tires and he said I ordered it. I won't forget that day. Besides, I've never been to the arcade, and I don't want to. \""
+  },
+  "19": {
+   "sim": 0.726,
+   "chrf": 60.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"You have given Miss Linden the wrong impression.\""
+  },
+  "20": {
+   "sim": 0.794,
+   "chrf": 46.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't know. I was always having bad thoughts about her. She once said that I was not old enough to marry and that I was unmarried because she saw it in my face."
+  },
+  "21": {
+   "sim": 0.504,
+   "chrf": 61.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Under the circumstances, it was very difficult."
+  },
+  "22": {
+   "sim": 0.796,
+   "chrf": 30.3,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Serious trouble.\" Percy sighed again. \"I don't regret if I hadn't gone this far. There is no one who thinks I will go away so soon, but if I ever do, I will go away very cruelly."
+  },
+  "23": {
+   "sim": 0.962,
+   "chrf": 50.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Look what I'm telling you, Percy - have a drink!\""
+  },
+  "24": {
+   "sim": 0.435,
+   "chrf": 21.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I don't drink alcohol - you know.\""
+  },
+  "25": {
+   "sim": 0.483,
+   "chrf": 37.6,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "You say your heart is broken, and at the same time you are a follower of the prohibition laws - if your heart is truly broken, you will abandon the prohibition laws.",
+   "old_ta": "\"உங்கள் இதயம் உடைந்துவிட்டதாகவும், அதே மூச்சில் நீங்கள் மதுவிலக்கு கடைபிடிப்பதாகவும் பேசுகிறீர்கள்-உண்மையில் உங்கள் இதயம் உடைந்துவிட்டால், நீங்கள் மதுவிலக்கு கொள்கையை கைவிடுவீர்கள்.\"",
+   "old_sim": 0.395,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "26": {
+   "sim": 0.818,
+   "chrf": 39.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You think so?\" \"\""
+  },
+  "27": {
+   "sim": 0.876,
+   "chrf": 39.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Because you'll always end up like the broken men, swallowing at least a magnum.\""
+  },
+  "28": {
+   "sim": 0.833,
+   "chrf": 33.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Percy nodded."
+  },
+  "29": {
+   "sim": 0.607,
+   "chrf": 24.9,
+   "ratio": 1.86,
+   "why": [],
+   "back": "I always get sick from drinking - but I try once."
+  },
+  "30": {
+   "sim": 0.779,
+   "chrf": 38.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He tried it once - he made a good start by drinking the glass the waiter had just filled, empty in one go. And then he was depressed again."
+  },
+  "31": {
+   "sim": 0.956,
+   "chrf": 75.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Tell me, Percy, honest Indian! - Do you really love her?"
+  },
+  "32": {
+   "sim": 0.822,
+   "chrf": 35.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Do you love her?\" his eyes widened. \"Didn't I tell you I loved her?\""
+  },
+  "33": {
+   "sim": 0.827,
+   "chrf": 38.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I know you're telling me, but it's easy to say things like this. How is this love you speak of so much?"
+  },
+  "34": {
+   "sim": 0.83,
+   "chrf": 30.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Do you feel anything? - Anyway - that's also without a way. If you look inside me, you will know. \""
+  },
+  "35": {
+   "sim": 0.787,
+   "chrf": 39.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Okay. Is that so? If she falls in love with another man, what kind of feelings would you have for him?"
+  },
+  "36": {
+   "sim": 0.484,
+   "chrf": 30.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Does she like someone else?"
+  },
+  "37": {
+   "sim": 0.654,
+   "chrf": 21.6,
+   "ratio": 2.12,
+   "why": [],
+   "back": "\"I say, let's keep it.\""
+  },
+  "38": {
+   "sim": 0.74,
+   "chrf": 30.5,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I think she will. I think that's it. I don't know why I am being such a fool. \" Then he poured some more wine into his glass. \"He's lucky, whoever he is. I want to tell him. \""
+  },
+  "39": {
+   "sim": 0.839,
+   "chrf": 36.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"You want to tell him that?\""
+  },
+  "40": {
+   "sim": 0.673,
+   "chrf": 34.4,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"He's a very happy-go-lucky guy, you know.\""
+  },
+  "41": {
+   "sim": 0.738,
+   "chrf": 47.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Perhaps - but his luck may be bad luck for you. Would you be willing to hand him over without a word?"
+  },
+  "42": {
+   "sim": 0.991,
+   "chrf": 84.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"If she loves him.\""
+  },
+  "43": {
+   "sim": 0.768,
+   "chrf": 91.6,
+   "ratio": 1.78,
+   "why": [],
+   "back": "But you say you love her."
+  },
+  "44": {
+   "sim": 0.986,
+   "chrf": 82.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Of course I do.\""
+  },
+  "45": {
+   "sim": 0.679,
+   "chrf": 20.6,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Well, what if?"
+  },
+  "46": {
+   "sim": 0.815,
+   "chrf": 47.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You must not think that I should not want to see her happy, because I love her and I am not an animal! I love seeing her happy more than anything in the world."
+  },
+  "47": {
+   "sim": 0.827,
+   "chrf": 53.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I see - even if it's happy with someone else? - I'm afraid my philosophy is not the same as yours. If I loved Miss Linden and she loved Jones, I'm afraid I shouldn't think that way about Jones."
+  },
+  "48": {
+   "sim": 0.196,
+   "chrf": 16.3,
+   "ratio": 1.0,
+   "why": [
+    "meaning"
+   ],
+   "back": "What do you want?"
+  },
+  "49": {
+   "sim": 0.848,
+   "chrf": 48.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Murder. - Percy, you come home with me - we've started the night together, let's finish it together - I'll show you one of the best ideas for killing, and it'll be on a scale you've never dreamed of. I want to use it to show him what I think of Jones - once he's introduced to it, he'll know what I feel about him."
+  },
+  "50": {
+   "sim": 0.917,
+   "chrf": 36.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Percy left without saying a word to me. He wasn't drinking much, but he was having too much, and he was getting emotional. I put him in a taxi. We went briskly on the Piccadilly."
+  },
+  "51": {
+   "sim": 0.772,
+   "chrf": 44.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He was silent, sitting as if he had seen him before, with a look of uncharacteristic sadness on his face. I asked the taxi driver to go through Lowndes Square. As we passed the apostle's shop, I stopped him. I showed the place to Woodville."
+  },
+  "52": {
+   "sim": 0.963,
+   "chrf": 66.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Look, Percy, that's Lessingham's house! - That was the house of the man who went with Marjorie!"
+  },
+  "53": {
+   "sim": 0.876,
+   "chrf": 49.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Yes.\" The words came slowly from him, each one with an unnecessary strain. \"Because he gave a speech. - I want to make a speech. - One day I will give a talk."
+  },
+  "54": {
+   "sim": 0.9,
+   "chrf": 62.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Because he gave a speech - only that, nothing else! When a man speaks with the tongue of an apostle, he can seduce any woman in the land. Hello, who is it? - Lessingham, is that you?"
+  },
+  "55": {
+   "sim": 0.875,
+   "chrf": 60.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I thought I saw or had seen someone or something walk up the stairs, into the shadow of the doorway, and disappear as if I didn't want to be seen. No one answered when I called. I called again."
+  },
+  "56": {
+   "sim": 0.566,
+   "chrf": 76.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Dont be shy, my friend!"
+  },
+  "57": {
+   "sim": 0.877,
+   "chrf": 47.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I jumped out of the taxi, crossed the corridor, and climbed the stairs. Surprisingly, there was no one at the door. It seemed unbelievable, but the place was empty. I probed myself with my hands, and held on to the emptiness, as the blind man's frown played. I took a step or two down."
+  },
+  "58": {
+   "sim": 0.775,
+   "chrf": 44.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Apparently, there is a void - nature hates it. - I mean, driver, don't you see someone coming up the stairs? \""
+  },
+  "59": {
+   "sim": 0.921,
+   "chrf": 48.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I thought I did, sir - I can swear I did.\""
+  },
+  "60": {
+   "sim": 0.718,
+   "chrf": 15.3,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Me too. - It's very strange. \""
+  },
+  "61": {
+   "sim": 0.67,
+   "chrf": 46.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Whoever came, they have gone into the house, sir.\""
+  },
+  "62": {
+   "sim": 0.801,
+   "chrf": 50.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't know how. We must have heard the door opening, and if we hadn't seen it - we must have seen it, it wasn't that dark. - I think I should ring the bell and investigate. \""
+  },
+  "63": {
+   "sim": 0.88,
+   "chrf": 48.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"If I were you I wouldn't have done it, you jump in and I'll deal. This is Mr. Lessingham - The Great Mr. Lessingham. \""
+  },
+  "64": {
+   "sim": 0.824,
+   "chrf": 58.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I believe the cab driver thought I was drunk and that I was not respectable enough to introduce the great man, Lessing."
+  },
+  "65": {
+   "sim": 0.745,
+   "chrf": 46.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Wake up! Do you know that I believe there is some mystery in this place? I am sure. I feel as if something strange is in my presence - I cannot see, touch, or hear it."
+  },
+  "66": {
+   "sim": 0.578,
+   "chrf": 15.5,
+   "ratio": 1.69,
+   "why": [],
+   "back": "The taxi driver leaned over and started to push me."
+  },
+  "67": {
+   "sim": 0.742,
+   "chrf": 20.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Come in, sir, we'll agree.\""
+  },
+  "68": {
+   "sim": 0.906,
+   "chrf": 61.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "I jumped in, and we got along - but not very far. By the time we were a dozen yards away, I was out again, without asking the driver to stop. He stopped the car with regret."
+  },
+  "69": {
+   "sim": 0.854,
+   "chrf": 45.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Okay, sir, now what is the problem? You'll hurt yourself before you're done, and then you'll blame me."
+  },
+  "70": {
+   "sim": 0.846,
+   "chrf": 40.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I saw a black cat lurking in the shadow of the railway track. That cat is my target. The creature may have been unusually sleep-deprived, or slow, or stupid, or even stupid - the cat is hardly intelligent! Anyway, I let it grab onto my neck, not trying to escape."
+  },
+  "71": {
+   "sim": 0.882,
+   "chrf": 45.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "As soon as we entered my lab, I put the cat in my glass case. Percy looked up."
+  },
+  "72": {
+   "sim": 0.43,
+   "chrf": 11.7,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Why do you keep it?"
+  },
+  "73": {
+   "sim": 0.796,
+   "chrf": 39.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Dear Percy, this is what you are going to see soon. You're going to be a lawmaker - someone just like you! - It is going to be a witness to a very important experiment. On a smaller scale, I am going to demonstrate the operation of a large-scale force that I plan to use for my motherland. \""
+  },
+  "74": {
+   "sim": 0.752,
+   "chrf": 35.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "He showed no signs of wanting to. He leaned back in a chair and began his monotonous repetition."
+  },
+  "75": {
+   "sim": 0.899,
+   "chrf": 43.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I hate cats! - Leave it! - I'll always be sad if there's a cat in the room. \""
+  },
+  "76": {
+   "sim": 0.774,
+   "chrf": 44.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Stupidity - that's your fancy talk! All you need is a taste of whiskey - you'll be as excited as a cricket."
+  },
+  "77": {
+   "sim": 0.891,
+   "chrf": 35.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I don't want to drink any more! - I've been drinking a lot already!"
+  },
+  "78": {
+   "sim": 0.684,
+   "chrf": 37.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "I didn't listen to him. I poured two large doses of wine into two jugs. Not knowing what he was doing, he ended up drinking more than half of what I gave him in one gulp. He placed the cup on the table and bowed with his hands over his head."
+  },
+  "79": {
+   "sim": 0.946,
+   "chrf": 67.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"What would Marjorie think of me if I were here?\""
+  },
+  "80": {
+   "sim": 0.65,
+   "chrf": 37.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Think about that? - Nothing. Why think about you when she has so many things to do?"
+  },
+  "81": {
+   "sim": 0.785,
+   "chrf": 28.1,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"I'm very sick! I'll be drunk and faint before I finish!"
+  },
+  "82": {
+   "sim": 0.861,
+   "chrf": 46.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Then drink, but please, do not be a lifeless drunkard, and do not fear death. Be excited, Percy! \"I tapped him on the shoulder - almost making him fall off the chair to the floor. \"I'm going to show you the little experiment I was just talking about! Do you see that cat?"
+  },
+  "83": {
+   "sim": 0.919,
+   "chrf": 53.2,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Of course I see it! The beast! - It's better to let it go!"
+  },
+  "84": {
+   "sim": 0.918,
+   "chrf": 60.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Why should I leave it? Do you know whose cat it is? The cat belonged to Paul Lessingham."
+  },
+  "85": {
+   "sim": 0.653,
+   "chrf": 57.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Paul Lessing's?"
+  },
+  "86": {
+   "sim": 0.888,
+   "chrf": 68.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Yes, Paul Lessingham - the man who made the speech - was the man Marjorie went with."
+  },
+  "87": {
+   "sim": 0.655,
+   "chrf": 71.5,
+   "ratio": 1.89,
+   "why": [],
+   "back": "How do you know it was his?"
+  },
+  "88": {
+   "sim": 0.917,
+   "chrf": 62.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I don't know what it is, but I believe it is - I choose to believe it! - I want to believe it is! - It was outside his house, so it was his cat - this is how I argue. I can't take Lessingham into the box, so I'll take his cat instead."
+  },
+  "89": {
+   "sim": 0.455,
+   "chrf": 6.7,
+   "ratio": 0.67,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "90": {
+   "sim": 0.791,
+   "chrf": 45.8,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"You'll see. You will see how happy it is."
+  },
+  "91": {
+   "sim": 0.718,
+   "chrf": 61.9,
+   "ratio": 1.95,
+   "why": [],
+   "back": "It doesnt seem happy."
+  },
+  "92": {
+   "sim": 0.635,
+   "chrf": 24.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "There are all kinds of ways we can pretend to be happy - and that's the way it is."
+  },
+  "93": {
+   "sim": 0.845,
+   "chrf": 48.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The creature behaved like a mad cat, bumping itself against the glass prison walls, jumping back and forth, side to side, screaming in anger or fear or both. Perhaps it foretold what was to come - the knowledge of what we call the lower animals cannot be measured."
+  },
+  "94": {
+   "sim": 0.77,
+   "chrf": 26.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's a fun way to do it.\""
+  },
+  "95": {
+   "sim": 0.821,
+   "chrf": 56.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Some of us have some other fun ways to go besides cats. Now, pay attention! Watch out for this little toy - you've seen something like this before. It is a coil gun; you pull the coil - you put the shells in the tube - release the coil - the bomb explodes. I open this safe built into the wall. It's a letter lock, and the add-on now is'whiskey'- a reference to you, see. You'll notice that the safe is made solid - it's airtight, fireproof, the outer casing is triple-coated hole-bearing steel - what's inside is valuable - to me! - and most dangerous - I pity the thief who came to steal in ignorance. Look inside - it's full of balls - glass balls, each in its own little unique nest; light as feathers; transparent - you can see through them. Here are some small pills. They do not contain dynamite, cordite, or anything like that, yet, with a fair field and no mercy, they can do more damage than all man-made explosives combined. Take one - you say your heart is broken! - press it under your nose - it just needs a gentle push - and in no time, you'll be in the land where they say there are no broken hearts."
+  },
+  "96": {
+   "sim": 0.644,
+   "chrf": 27.9,
+   "ratio": 1.8,
+   "why": [],
+   "back": "He went back."
+  },
+  "97": {
+   "sim": 0.788,
+   "chrf": 42.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"And I don't know what you mean. I don't want that. Take it away. \""
+  },
+  "98": {
+   "sim": 0.59,
+   "chrf": 30.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Think twice - this opportunity will not come again."
+  },
+  "99": {
+   "sim": 0.91,
+   "chrf": 41.5,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"I'm telling you I don't want that.\""
+  },
+  "100": {
+   "sim": 0.647,
+   "chrf": 14.0,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Surely? - Think!"
+  },
+  "101": {
+   "sim": 0.792,
+   "chrf": 43.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Of course I know!\""
+  },
+  "102": {
+   "sim": 0.849,
+   "chrf": 44.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Then the cat will take it.\""
+  },
+  "103": {
+   "sim": 0.642,
+   "chrf": 47.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Let the poor animal go!\""
+  },
+  "104": {
+   "sim": 0.718,
+   "chrf": 41.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The sin is going to the land where the beast is - near and far. Please, take another look. Look what I'm doing with this toy gun. I pull the scroll back; I insert this little glass bomb inside; I pump the barrel of the gun through the opening of the glass case that holds the apostle's cat - you'll notice that it fits very closely, and all in all, it's good for us. - I'm going to release the scroll. - Please take care. - Watch the outcome. \""
+  },
+  "105": {
+   "sim": 0.403,
+   "chrf": 38.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Attharadan, let the beast go!\""
+  },
+  "106": {
+   "sim": 0.835,
+   "chrf": 44.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"The animal is gone! I released the coil - the shells were ejected - it hit the roof of the glass case - it broke on contact - look! The cat is dead - it too has nine lives. You realize how peaceful it is - how peaceful it is! Now let's hope it's really happy. The cat I have chosen to trust, Paul Lessingham's cat, has calmed down; in the morning I will return it to him with my respectful greetings. If I don't send it, he will lose it. Think about! Think of a huge bomb, which we would call Atherton's magic gas, fired from a one hundred and twenty-ton gun and exploding at a certain height above the opponent's head. If managed correctly, within a second, a hundred thousand soldiers - maybe more! - will fall dead, as if struck by lightning from the sky. Isn't that like a weapon, sir? '"
+  },
+  "107": {
+   "sim": 0.611,
+   "chrf": 18.1,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I'm sick! I need to get out of here! I shouldn't have come here!"
+  },
+  "108": {
+   "sim": 0.931,
+   "chrf": 69.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "That's all Woodville has to say."
+  },
+  "109": {
+   "sim": 0.907,
+   "chrf": 55.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Oh! - You are increasing your information stock every second, and these days, when a Member of Parliament is expected to know everything, information is all that is needed. Empty your glass, buddy - it's time for you!"
+  },
+  "110": {
+   "sim": 0.72,
+   "chrf": 48.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I gave him his mug. He absorbed the rest of it completely. Then, in a drunken rage, he threw the mug from his hand. I had placed the second bomb carelessly about a foot from the edge of the table. The heavy mug hit the table, causing it to roll over. I was on that side. I moved forward to stop its movement, but I was too late. Before I could reach the iceberg, it crashed from the edge of the table to the ground at Woodville's feet. When it crashed, he was looking down, wondering in his stupor what was happening - because I was screaming and making a noise in my attempt to stop the impending disaster. At that moment, the spirit from the broken shell entered the air and fell on his face. I rushed to him, snatched his numb body off the ground, and dragged it, staggering, towards the door that opened into the courtyard. I opened the door and let him out."
+  },
+  "111": {
+   "sim": 0.895,
+   "chrf": 51.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "When I did, I was confronted by a man standing outside. He is Lessingham's mysterious Egyptian-Arab friend - my morning visitor."
+  }
+ }
+}

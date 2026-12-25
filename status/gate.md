@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **வண்டு** (the-beetle) held back: 130 of 3116 paragraphs still suspect (4.2%)
+- ⏸️ **திரு. பாலியின் கதை** (the-history-of-mr-polly) held back: 149 of 1918 paragraphs still suspect (7.8%)
+
+## 2026-12-25
 - ✅ **ஏழு முகடுகள் கொண்ட வீடு** (the-house-of-the-seven-gables) published: 937 paragraphs, 3 still suspect
 - ✅ **டோர்னின் கொள்ளையன்** (the-outlaw-of-torn) published: 1502 paragraphs, 15 still suspect
 
