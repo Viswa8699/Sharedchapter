@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0648.html | slug=bouthamum-thamizhum | title=பௌத்தமும் தமிழும் | author=மயிலை சீனி. வேங்கடசாமி | genre=வரலாறு | merge=^[\[*+#‘“"\'★(-] | hidden=1
 pmuni1034.html | slug=naan-kandadhum-kettadhum | title=நான் கண்டதும் கேட்டதும் | author=உ. வே. சாமிநாதையர் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
 pmuni0721.html | slug=arivu-kathaigal-nooru | title=அறிவுக் கதைகள் நூறு | author=கி. ஆ. பெ. விசுவநாதம் | genre=சிறுவர் கதைகள் | skip=^பதிப்புரை | merge=^[‘“"] | hidden=1
 pmuni0786.html | slug=pennin-perumai | title=பெண்ணின் பெருமை | author=திரு. வி. கலியாணசுந்தரனார் | genre=கட்டுரைகள் | merge=^[\[*+#‘“"\'★(-] | hidden=1
