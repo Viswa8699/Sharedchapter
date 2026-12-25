@@ -1,6 +1,5 @@
 # Tamil books from Project Madurai (public domain / nationalised authors only), top line first. Run pm.yml with mode=queue.
 # Format: <files, comma list in order> | slug=... | title=... | author=... | genre=... | year=... | parts=<part names ; separated> | skip=<titles to leave out, ; separated>
-pmuni0654.html | slug=sugunasundari | title=சுகுணசுந்தரி சரித்திரம் | author=மாயூரம் வேதநாயகம் பிள்ளை | genre=புதினம் | skip=^Preface | hidden=1
 pmuni0718.html | slug=paarvathi-ba | title=பார்வதி பி.ஏ. | author=கா. ந. அண்ணாதுரை | genre=புதினம் | hidden=1
 pmuni0697.html | slug=annavin-naangu-kathaigal | title=அண்ணாவின் நான்கு கதைகள் | author=கா. ந. அண்ணாதுரை | genre=சிறுகதைகள் | hidden=1
 pmuni0716.html | slug=ettu-naatkal | title=எட்டு நாட்கள் | author=கா. ந. அண்ணாதுரை | genre=கட்டுரைகள் | hidden=1
