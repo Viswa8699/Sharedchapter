@@ -124,6 +124,15 @@ def bad(t):
 
 
 def translate(text, sents=None):
+    if sents and len(sents) > 1 and len(text) > 1800:   # a page-long paragraph does not fit the context: groups of whole sentences
+        groups, n = [[]], 0
+        for x in sents:
+            if groups[-1] and sum(map(len, groups[-1])) + len(x) > 1200: groups.append([])
+            groups[-1].append(x)
+        parts = []
+        for g in groups:
+            y, m = translate(" ".join(g), g); parts.append(y); n += m
+        return " ".join(parts), n
     t, n = ask(text, 0.01)
     for temp in (0.3, 0.6):
         if not bad(t):
