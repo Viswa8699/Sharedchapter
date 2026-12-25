@@ -20,8 +20,20 @@ jobs:
       - run: python site/build.py
       - uses: actions/upload-pages-artifact@v3
         with: {path: _site}
+  epubs:   # EPUB files live in the "epubs" release, not on Pages; a failure here does not stop the site
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python site/epubs.py
+        env:
+          GH_TOKEN: ${{ github.token }}
   deploy:
-    needs: build
+    needs: [build, epubs]
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
