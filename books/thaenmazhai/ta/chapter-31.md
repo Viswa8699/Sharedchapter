@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 31
 title_en: ""
-title_ta: "⁠ வன்னிய வீரன்"
+title_ta: "வன்னிய வீரன்"
 source_page: "தேன்மழை/037"
 part: ""
 ---
 
-# ⁠ வன்னிய வீரன்
-
-வன்னிய வீரன்
+# வன்னிய வீரன்
 
 தொண்டை நாடு
 

@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 36
 title_en: ""
-title_ta: "⁠ விருந்து"
+title_ta: "விருந்து"
 source_page: "தேன்மழை/043"
 part: ""
 ---
 
-# ⁠ விருந்து
-
-விருந்து
+# விருந்து
 
 (சந்த விருத்தம்)
 

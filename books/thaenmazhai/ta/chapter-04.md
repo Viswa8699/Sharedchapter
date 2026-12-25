@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 4
 title_en: ""
-title_ta: "⁠ முல்லை"
+title_ta: "முல்லை"
 source_page: "தேன்மழை/005"
 part: ""
 ---
 
-# ⁠ முல்லை
-
-முல்லை
+# முல்லை
 
 (வண்ணம்)
 

@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 3
 title_en: ""
-title_ta: "⁠ காடு"
+title_ta: "காடு"
 source_page: "தேன்மழை/004"
 part: ""
 ---
 
-# ⁠ காடு
-
-காடு
+# காடு
 
 (கிளிக்கண்ணி)
 

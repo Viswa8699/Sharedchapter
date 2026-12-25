@@ -2,12 +2,12 @@
 book: "thaenmazhai"
 chapter: 26
 title_en: ""
-title_ta: "⁠ அகலியை"
+title_ta: "அகலியை"
 source_page: "தேன்மழை/030"
 part: ""
 ---
 
-# ⁠ அகலியை
+# அகலியை
 
 அகலிகை
 

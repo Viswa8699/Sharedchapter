@@ -2,12 +2,12 @@
 book: "thaenmazhai"
 chapter: 10
 title_en: ""
-title_ta: "⁠ போலி உடுப்பு"
+title_ta: "போலி உடுப்பு"
 source_page: "தேன்மழை/011"
 part: ""
 ---
 
-# ⁠ போலி உடுப்பு
+# போலி உடுப்பு
 
 போலி உடும்பு
 

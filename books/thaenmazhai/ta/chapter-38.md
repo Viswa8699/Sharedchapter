@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 38
 title_en: ""
-title_ta: "⁠ சொல்லாதே"
+title_ta: "சொல்லாதே"
 source_page: "தேன்மழை/045"
 part: ""
 ---
 
-# ⁠ சொல்லாதே
-
-சொல்லாதே !
+# சொல்லாதே
 
 (சிந்து)
 

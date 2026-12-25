@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 35
 title_en: ""
-title_ta: "⁠ கொய்யாக் கனி"
+title_ta: "கொய்யாக் கனி"
 source_page: "தேன்மழை/042"
 part: ""
 ---
 
-# ⁠ கொய்யாக் கனி
-
-கொய்யாக் கனி
+# கொய்யாக் கனி
 
 (கும்மி)
 

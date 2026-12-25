@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 2
 title_en: ""
-title_ta: "⁠ முகில்"
+title_ta: "முகில்"
 source_page: "தேன்மழை/003"
 part: ""
 ---
 
-# ⁠ முகில்
-
-முகில்
+# முகில்
 
 (கானல் வரி சந்தம்)
 

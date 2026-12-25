@@ -2,14 +2,12 @@
 book: "thaenmazhai"
 chapter: 6
 title_en: ""
-title_ta: "⁠ இளவேனில்"
+title_ta: "இளவேனில்"
 source_page: "தேன்மழை/007"
 part: ""
 ---
 
-# ⁠ இளவேனில்
-
-இளவேனில்
+# இளவேனில்
 
 (சிந்து)
 
