@@ -1,0 +1,1814 @@
+{
+ "chapter": 10,
+ "paras": 251,
+ "suspect_before": 11,
+ "fixed": 5,
+ "suspect_after": 8,
+ "median_ratio": 1.12,
+ "mean_sim": 0.753,
+ "paras_detail": {
+  "1": {
+   "sim": 0.765,
+   "chrf": 69.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Arsène Lubin, what is your real opinion of Inspector Miniard?\""
+  },
+  "2": {
+   "sim": 0.536,
+   "chrf": 41.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The highest one, my dear friend."
+  },
+  "3": {
+   "sim": 0.683,
+   "chrf": 15.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Is it too high? So why not pass up the opportunity to make fun of him?"
+  },
+  "4": {
+   "sim": 0.881,
+   "chrf": 55.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It is a bad habit; I am sorry for that. But what can be said? This is the world order. Here is a good detective, here is a good crowd of men, who stand up for law and order, who protect us from the Apache tribes, who risk their lives for honest people like you; but we have nothing to offer them in return, only scoffs and mockery. This is ridiculous!"
+  },
+  "5": {
+   "sim": 0.634,
+   "chrf": 51.4,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Bravo, Lubin! You speak like a respectable taxpayer!"
+  },
+  "6": {
+   "sim": 0.665,
+   "chrf": 61.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What else can I be? I may have bizarre ideas about other people's property; but I assure you it's very different when mine is at stake. By God, I must not touch what belongs to me! If I do, I will be punished! Aha! This is my pocket, my money, my watch... Don't touch it! I have the soul of a conservative, my dear friend, the instinct of a retired businessman and due respect for every kind of tradition and authority. That is why Kanimart inspires in me great gratitude and respect."
+  },
+  "7": {
+   "sim": 0.35,
+   "chrf": 16.9,
+   "ratio": 1.35,
+   "why": [
+    "meaning"
+   ],
+   "back": "But isnt that a great compliment?",
+   "old_ta": "\"ஆனால் அதிக பாராட்டு இல்லையா?\"",
+   "old_sim": 0.298,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.642,
+   "chrf": 48.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"There are many compliments. Beyond the bravado that comes naturally to all gentlemen in the criminal investigation industry, Kanimozhi possesses the very best qualities: Decision, insight and judgment. I have seen him work. Above all, he is an important person. Do you know the story of Edith Swan-Neck, it was called that?"
+  },
+  "9": {
+   "sim": 0.533,
+   "chrf": 33.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "I know what everyone knows."
+  },
+  "10": {
+   "sim": 0.708,
+   "chrf": 54.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"That means you don't know anything about it. Well, that work, I think, was the work I planned most wisely, with the greatest care, and with the greatest precaution. I plunged it into the greatest darkness and mystery. It required the skill of a great general to accomplish it. It was a regular chess game, played according to strict scientific and mathematical rules. But Kanimozhi pulled the strings in the end. Thanks to him, today in the Quai des Orfèvres they know the truth. That is not a very common fact, I assure you."
+  },
+  "11": {
+   "sim": 0.872,
+   "chrf": 42.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"May I hear it?\""
+  },
+  "12": {
+   "sim": 0.849,
+   "chrf": 41.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Of course... One day... When I have time... But tonight Brunelli is dancing in the opera theatre; if he doesn't see me in my tent... \""
+  },
+  "13": {
+   "sim": 0.745,
+   "chrf": 46.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I don't meet Lubin very often. He agrees, with difficulty, when he is comfortable. Little by little, through some snippets, some snippets, some convictions, I was able to get different incidents. And I was able to piece together all the details of the story."
+  },
+  "14": {
+   "sim": 0.713,
+   "chrf": 41.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The main points are well known, I am only stating facts."
+  },
+  "15": {
+   "sim": 0.854,
+   "chrf": 53.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Three years earlier, when the train from Brest reached Rennes, the door of a goods train had been broken down. The carriage had been booked by a wealthy Brazilian named Colonel Sparmiento. He was travelling in the same train with his wife. It had full curtains. One of the boxes was broken open and the curtain was missing."
+  },
+  "16": {
+   "sim": 0.972,
+   "chrf": 65.7,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Colonel Sparmiento initiated proceedings against the railway company, demanding serious damages not only for the stolen tapestry, but also for the loss of value of the entire collection due to theft."
+  },
+  "17": {
+   "sim": 0.828,
+   "chrf": 56.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Police began investigation. The company offered a large reward. Two weeks later, authorities uncovered a torn-up letter in the mail, revealing that the theft was under the direction of Arsene Lubin and that a package was due to leave for the United States the next day. That same evening, the curtain was found in a box kept in the clerestory of the Gare Saint-Lazare."
+  },
+  "18": {
+   "sim": 0.765,
+   "chrf": 56.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "As a result, the project failed. Lupin felt that disappointment so much that he expressed his disgust in a letter to Colonel Sparmiento, which ended with the following words, which were clearly understood by anyone:"
+  },
+  "19": {
+   "sim": 0.663,
+   "chrf": 38.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Just carrying one shows my good character. Next time I'll take twelve. Verbum juice. \""
+  },
+  "20": {
+   "sim": 0.975,
+   "chrf": 35.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"A. L. \""
+  },
+  "21": {
+   "sim": 0.936,
+   "chrf": 55.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Colonel Sparmiento lived for some months in a house at the end of a small estate at the corner of the Rue de la Fiesanderie and the Rue Dufresnoy. He is dark-haired and dark-skinned, slightly plump, broad-shouldered, and always dressed in nice and quiet clothes. He married a very beautiful but gentle English lady, who was very upset with the curtain business. At first she begged her husband to sell them at whatever price he could. The Colonel is very stubborn and persistent and will not give up what he has the right to describe as a woman's fantasies. He didn't sell anything, but he doubled down on his precautions and made every move that made a theft attempt impossible."
+  },
+  "22": {
+   "sim": 0.907,
+   "chrf": 60.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "At first, he confined his observation to the front of the garden, enclosing the ground floor and all the windows on the first floor overlooking Rue Dufresnoy Street. Next, he employed the services of a company that had a special focus on protecting private homes from burglary. Every window in the hallway where the curtains hung was fitted with invisible burglar alarms, the status of which was known only to him. These, at the minimum touch, turned on all the electrical lights and sounded the entire system of bells and cymbals."
+  },
+  "23": {
+   "sim": 0.957,
+   "chrf": 61.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "In addition, the insurance companies he applied to refused to issue policies for a substantial amount of money until he agreed to have three people, provided by the companies and paid for by him, stay on the ground floor of his house each night. For this they chose three former detectives, who were trusted, and all of them hated Lupin like poison. As for the servants, the colonel had known them for years and was willing to testify for them."
+  },
+  "24": {
+   "sim": 0.776,
+   "chrf": 54.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "After taking these steps and making arrangements to protect the house like a fortress, the Colonel held a grand house-warming ceremony, which was like a private spectacle, in which he invited members of his two guilds, and a certain number of women, journalists, art lovers and critics."
+  },
+  "25": {
+   "sim": 0.919,
+   "chrf": 62.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "As they passed the garden gate, they felt as if they were entering a prison. Three private detectives, posted at the bottom of the stairs, heard every visitor's invitation and looked at him here and there with suspicion, and it seemed to him that they were going to search his pockets or take his fingerprints."
+  },
+  "26": {
+   "sim": 0.837,
+   "chrf": 52.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Welcoming the guests on the first floor, the colonel smiled and apologized. He seemed pleased at the opportunity to explain the arrangements he had invented to ensure the safety of the gallows. His wife, beautiful young and beautiful, pale and curvy in complexion, with a sad and gentle countenance, and with a melancholy countenance often exhibited by those threatened by fate, stood by him."
+  },
+  "27": {
+   "sim": 0.845,
+   "chrf": 59.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "When all the guests arrived, the gates of the garden and the doors of the hall were closed. Then everyone entered the middle hall, which passed through two steel doors, the windows of which were protected by iron bars with large shutters. Twelve curtains were kept here only."
+  },
+  "28": {
+   "sim": 0.87,
+   "chrf": 66.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "They were unrivalled works of art and represented the story of the Norman invasion, taking inspiration from the famous Bayeux tapestry, thought to have been created by Queen Matila. They were ordered by a descendant of an armed man on William the Conqueror's train in the fourteenth century; were killed by the famous royal weaver Jehan Cosette; and were found five hundred years later, in an old Breton estate-house. On hearing this, the colonel had made a deal for fifty thousand francs. They were worth ten times as much."
+  },
+  "29": {
+   "sim": 0.839,
+   "chrf": 55.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "But the most unusual and fortunately recovered of the twelve gallows in the set was the one stolen by Arsène Lubin, as Queen Matila did not handle the matter. It depicted Edith Swan-Neck on the Hastings battlefield, searching among the dead for the body of her lover Harold, the last of the Saxon kings."
+  },
+  "30": {
+   "sim": 0.951,
+   "chrf": 54.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The guests were overwhelmed with excitement at the tapestry, the simple beauty of the design, the faded colours, the lively composition of the figures, and the tragic tragedy of the scene. Poor Edith Swan-Neck stood there, drooping like an overweight lily. Her white gown revealed the stripes of her lethargic figure. Her long, narrow arms were extended in a gesture of fear and pleading. There could be nothing sadder than her face, with its most melancholy and hopeless smiles."
+  },
+  "31": {
+   "sim": 0.681,
+   "chrf": 44.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"A heart-warming smile,\" said one of the reviewers, while others observed him with respect. \"A very beautiful smile, that too, that reminds me of the smile of Madu Spermiento, Colonel.\""
+  },
+  "32": {
+   "sim": 0.622,
+   "chrf": 28.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "As the opinion seemed to be accepted, he expanded his opinion further:"
+  },
+  "33": {
+   "sim": 0.735,
+   "chrf": 44.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Other similarities, such as the beautiful curve of the neck, the sleekness of the hands, immediately struck me... And there was something about the image and the general mood... \""
+  },
+  "34": {
+   "sim": 0.853,
+   "chrf": 56.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"You are absolutely right,\" said the colonel, \"and I confess that it was this resemblance that made me decide to buy the gallows. And there was one more reason, which was, by the most curious coincidence, my wife's name is Edith. From then on I called her Edith Swan-Neck. \"The colonel added with a laugh,\" I hope this coincidence will stop and my dear Edith will not have to go in search of the body of her true lover, as was her example. \""
+  },
+  "35": {
+   "sim": 0.88,
+   "chrf": 62.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He smiled at these words, but his laughter was nowhere to be heard; and we see the same uneasy silence in all the details of the evening that emerged within the next few days. Those standing near him did not know what to say. One of them tried to joke:"
+  },
+  "36": {
+   "sim": 0.983,
+   "chrf": 63.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Isn't your name Harold, Colonel?\""
+  },
+  "37": {
+   "sim": 0.87,
+   "chrf": 50.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No, thank you,\" he continued cheerfully. \"No, that is not my name; I am not like the Saxon king.\""
+  },
+  "38": {
+   "sim": 0.856,
+   "chrf": 47.4,
+   "ratio": 0.95,
+   "why": [],
+   "back": "All agreed that when the colonel had finished speaking, the first alarm sounded from the windows - the right or middle window: there is disagreement on this point - with a short and sharp sound that sounded only once. After the alarm bell rang, Mrs. Sparmiento grabbed her husband's hand and screamed in horror. He shouted:"
+  },
+  "39": {
+   "sim": 0.959,
+   "chrf": 83.8,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"What's the matter? What does this mean?"
+  },
+  "40": {
+   "sim": 0.98,
+   "chrf": 74.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The guests stood motionless, their eyes glancing out the windows. The Colonel repeated:"
+  },
+  "41": {
+   "sim": 0.863,
+   "chrf": 62.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"What does it mean? I don't understand. No one knows where the bell is set except me... \""
+  },
+  "42": {
+   "sim": 0.861,
+   "chrf": 59.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "At that moment, once again, the unanimous testimony was that at that moment there suddenly surrounded a complete darkness, followed by the frenzied noise of all the bells and all the peals of thunder from the top and bottom of the house, in every room and every window."
+  },
+  "43": {
+   "sim": 0.932,
+   "chrf": 60.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "For a few seconds a stupid confusion, a mad fear, reigned. The women were crying. The men beat the closed doors with their fists. They were in a hurry and fought. People were trampled to the ground and trampled underfoot. It was like a panic crowd, terrified by the threatening flames or the exploding bomb. And, above the noise of the shouting, the Colonel's voice rose, and he shouted:"
+  },
+  "44": {
+   "sim": 0.818,
+   "chrf": 34.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Stay calm! Don't move! Everything's gonna be okay. The switch is in that corner. Wait a bit. Here it is! \"he said."
+  },
+  "45": {
+   "sim": 0.821,
+   "chrf": 59.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He pushed away his guests and reached a corner of the art gallery; at once, the light bulb went on again, while the clang of bells stopped."
+  },
+  "46": {
+   "sim": 0.896,
+   "chrf": 51.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Then, suddenly, a strange sight met his eyes in the light. Two women were drowned. Mrs. Sparmiento, with her knees bent to the floor, as she hung on to her husband's arm, appeared to be half-alive, pale in the face. The men looked pale, their neckbands loose, and they looked like they were fighting battles."
+  },
+  "47": {
+   "sim": 0.475,
+   "chrf": 21.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"There are curtains!\" one person shouted."
+  },
+  "48": {
+   "sim": 0.759,
+   "chrf": 59.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "There was great surprise that the disappearance of the hoists must have been the natural consequence and the only plausible explanation for the incident. But nothing moved. Some valuable pictures hung on the walls were still there. Furthermore, detectives did not see anyone enter or attempt to enter, although the same sound echoed throughout the house and all rooms were plunged into darkness."
+  },
+  "49": {
+   "sim": 0.937,
+   "chrf": 48.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"And,\" said the colonel, \"the alarms are only in the windows of the gallery. Only I know how they work; I haven't set them up yet. '"
+  },
+  "50": {
+   "sim": 0.854,
+   "chrf": 46.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The people laughed aloud at the way they were frightened, but they laughed inconsolably and almost shyly, for each of them realized the absurdity of their behavior. Their only thought was to get out of that house - in that house, no matter what you wanted to say, the situation was a painful worry."
+  },
+  "51": {
+   "sim": 0.954,
+   "chrf": 57.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "However, the two journalists stayed behind; the colonel joined them after helping Edith and handing her over to the maids. The three of them, along with detectives, found nothing of any interest. Then the colonel called for some champagne; and as a result, it was only much later - ten minutes after three in the morning, to be exact - that the journalists left, the colonel went to his room, and the detectives went to the room reserved for them on the ground floor."
+  },
+  "52": {
+   "sim": 0.769,
+   "chrf": 40.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "They took turns guarding, first awake, then looking around the garden, occasionally visiting the art gallery."
+  },
+  "53": {
+   "sim": 0.845,
+   "chrf": 47.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "These orders were carried out with great care, except when sleep prevailed from five to seven in the morning, and men stopped their excursions. But it is a bright day outside. And if they had heard the sound of the bell ringing at all, would they not have been awakened?"
+  },
+  "54": {
+   "sim": 0.758,
+   "chrf": 55.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "However, when one of them opened the door of the gallery and opened the shutters twenty minutes after seven, all twelve curtains were missing."
+  },
+  "55": {
+   "sim": 0.944,
+   "chrf": 65.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The man and others were later charged with not alerting immediately and starting their own investigations before informing the colonel. But this inexcusable delay cannot be said to have prevented the action of the police. In any case, the colonel was not told until eight-thirty. He was dressed and ready to go out. The news did not make him feel too sad, or at least, he was able to control his emotion. But the effort must have been too much for him, for he suddenly slumped back into a chair and, for a few moments, went into the usual despair and agony that was so painful to behold in a man of his firm appearance."
+  },
+  "56": {
+   "sim": 0.898,
+   "chrf": 56.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He recovered himself, restrained himself, went into the art gallery, looked at the bare walls, then sat down at a table and hurriedly wrote a letter, putting it in an envelope and sealing it."
+  },
+  "57": {
+   "sim": 0.815,
+   "chrf": 45.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"There,\" he said. \"I am in a hurry. ... I have an important job. ... Here is a letter to the Commissioner of Police. \"When he saw that the detectives had their eyes on him, he added,\" I am giving the Commissioner my views... Let me tell you about a doubt I have. ... He has to continue. ... And I'll do what I can. \"..."
+  },
+  "58": {
+   "sim": 0.859,
+   "chrf": 39.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "He ran away from home, and detectives later remembered his excited gestures."
+  },
+  "59": {
+   "sim": 0.9,
+   "chrf": 77.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "A few minutes later, the police commissioner arrived. He was given a letter, which contained the following words:"
+  },
+  "60": {
+   "sim": 0.729,
+   "chrf": 57.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I have lost patience. Stealing those curtains made perfect the accident I had been trying to cover up for the past year. I bought them as a speculation and hoped to get a million francs, thanks to the hype about them. Somehow, an American gave me six hundred thousand francs. It was a rescue for me. This means complete destruction."
+  },
+  "61": {
+   "sim": 0.916,
+   "chrf": 58.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I hope she will forgive the grief that I cause my beloved wife. Her name will be on my lips at the last moment."
+  },
+  "62": {
+   "sim": 0.628,
+   "chrf": 53.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "எம்.எம்.ஈ Sparmiento was informed. He was stunned and stunned when investigations were launched and attempts made to trace the Colonel's movements."
+  },
+  "63": {
+   "sim": 0.883,
+   "chrf": 48.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "In the evening, a phone call came from Ville d'Avray. After a train passed, a group of railway workers discovered the body of a man lying at the entrance to the tunnel. The body was highly decomposed; there was no human face. There are no papers in the packets. But the commentary was identical to the Colonel's."
+  },
+  "64": {
+   "sim": 0.963,
+   "chrf": 70.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Ma. Sparmiento arrived at Ville d'Avray at seven o'clock in the evening by motor car. He was taken to a room at the railway station. When the cloth covering the room was removed, Edith recognized the body of her husband, Edith Swan-Neck."
+  },
+  "65": {
+   "sim": 0.754,
+   "chrf": 49.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "In this situation, Lubin did not receive the good news that he usually does in the press."
+  },
+  "66": {
+   "sim": 0.908,
+   "chrf": 50.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Let him take care of himself,\" said one leading writer, summing up the general opinion. \"Even if he makes many such mistakes, he will lose the popularity he has had so far. We do not need him, except when Lupin is doing criminal activities at the expense of foreign conglomerates'promoters, German aristocrats, banks and financial institutions. Above all, there should be no killings! We can tolerate a thief, but not a murderer! He must be held responsible for this death, even if he is not directly guilty. His hands are stained with blood; the weapons in his shield are stained with red... \""
+  },
+  "67": {
+   "sim": 0.951,
+   "chrf": 58.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The public's anger and disgust were compounded by the grief caused by Edith's pale face. The guests gave their version of the incident the night before, without leaving out any important detail; a legend immediately developed around the beautiful Englishwoman, and the legend had a tragic character indeed, due to the popular story of the swan-necked heroine."
+  },
+  "68": {
+   "sim": 0.91,
+   "chrf": 51.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The manner in which the theft was carried out was of astonishing skill. The public could not help but marvel at what they saw. The police explained it in a way. Detectives noticed the first stage. That is, one of the three windows of the gallery was open. There is no doubt that Lubin and his associates entered through this window. This seemed a very plausible idea. Yet, how did they first climb the garden fence and pass by without anyone noticing? Secondly, they passed through the garden, placing the ladder on the edges of the flowerbed, and went without any trace? Third, how did they get in without ringing a bell and without lighting the lamps, and without opening the windows and shutters?"
+  },
+  "69": {
+   "sim": 0.756,
+   "chrf": 53.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Police alleged that the three detectives were complicit. The judge in charge of the case questioned them at length, asking about their personal lives, and formally stating that they were beyond suspicion. As for the curtains, there is no hope of their recovery."
+  },
+  "70": {
+   "sim": 0.796,
+   "chrf": 41.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "It was at that time that the chief inspector, Kanimozhi, returned from India. He went in search of Lupin, based on several credible sources provided by Lupin's former associates. Feeling betrayed again by his permanent enemy, he fully believed that Lupin had sent him to this foolish work only to eliminate him during the work of sewing curtains. He asks for two weeks leave and meets Mrs. Sparmiento, promising to avenge her husband."
+  },
+  "71": {
+   "sim": 0.83,
+   "chrf": 47.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Edith had reached a point where even revenge did not relieve the victim of her pain. She dismissed all three detectives at the funeral and employed only a detective and an old cook. Seeing a large group of employees was like being reminded of the past. Unconcerned by what happened, she left her room intact and left Kanimard free to act as he wished."
+  },
+  "72": {
+   "sim": 0.9,
+   "chrf": 56.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He settled into his apartment on the ground floor and immediately began the most meticulous investigations. He started the investigation afresh, questioned people in the precinct, surveyed the location of the rooms, and set each burglar alarm to ring thirty and forty times."
+  },
+  "73": {
+   "sim": 0.906,
+   "chrf": 60.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "When the fortnight was over, he sought an extension of leave. The then head of the detective service, M. Dudois came to see him. He was then sitting on the top of a ladder on a stepwell. That day, the chief inspector admitted that all his searches had been futile."
+  },
+  "74": {
+   "sim": 0.614,
+   "chrf": 55.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Two days later, M. Duduys called again, and he found that Kanimart was in a very deep thought. Newspapers piled up in front of him. Finally, in response to his superior's urgent questions, the chief inspector murmured:",
+   "old_ta": "இரண்டு நாட்களுக்குப் பிறகு, எம். டுடோயிஸ் மீண்டும் அழைத்தார், கனிமார்ட் மிகவும் சிந்தனையுடன் இருப்பதை அவர் கண்டார். அவருக்கு முன்னால் செய்தித்தாள்கள் குவிந்து கிடந்தன. இறுதியாக, அவரது மேலதிகாரியின் அவசரக் கேள்விகளுக்குப் பதிலளிக்கும் விதமாக, தலைமை ஆய்வாளர் முணுமுணுத்தார்:",
+   "old_sim": 0.472,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "75": {
+   "sim": 0.738,
+   "chrf": 37.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I know nothing, my lord, nothing; but a perplexing thought strikes me. ... But it looks really bad. ... Not only that, it doesn't explain things. ... Instead, it confuses them... \""
+  },
+  "76": {
+   "sim": 0.897,
+   "chrf": 20.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Then...?"
+  },
+  "77": {
+   "sim": 0.817,
+   "chrf": 46.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I beg you, sir, be a little patient... Let me go on my way. But if I give you a phone call, one day or another, suddenly, you have to get into a taxi without a minute's delay. It means I have found the secret."
+  },
+  "78": {
+   "sim": 0.749,
+   "chrf": 84.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Forty-eight hours have passed. Then, one morning, M. The Doudois received a telegram:"
+  },
+  "79": {
+   "sim": 0.968,
+   "chrf": 78.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I'm going to Lille."
+  },
+  "80": {
+   "sim": 0.541,
+   "chrf": 40.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Kanimart.\""
+  },
+  "81": {
+   "sim": 0.633,
+   "chrf": 52.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Why does he want to go to Lilly?\" the chief detective wondered."
+  },
+  "82": {
+   "sim": 0.553,
+   "chrf": 49.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The day passed without any news, and the next day passed just as well. But M. The Doodois had full confidence in Minard. He knows who his man is, and he knows that the old detective is not one to cheer himself up for no reason. If Minaret \"does something rashly,\" it means that he has valid reasons for doing so."
+  },
+  "83": {
+   "sim": 0.916,
+   "chrf": 82.7,
+   "ratio": 0.91,
+   "why": [],
+   "back": "In fact, on the evening of that second day, M. Dudois was called to the telephone."
+  },
+  "84": {
+   "sim": 0.692,
+   "chrf": 50.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Is that you, sir?\""
+  },
+  "85": {
+   "sim": 0.527,
+   "chrf": 32.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Is Kanimart talking?\" \"\""
+  },
+  "86": {
+   "sim": 0.627,
+   "chrf": 39.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The two began cautiously, confirming each other's identities. Once his mind was at peace on the matter, Kanimart hastily continued:"
+  },
+  "87": {
+   "sim": 0.779,
+   "chrf": 33.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Master, ten people at once. Please come too. \""
+  },
+  "88": {
+   "sim": 0.439,
+   "chrf": 85.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Where are you?"
+  },
+  "89": {
+   "sim": 0.917,
+   "chrf": 57.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"On the ground floor of the house. But I will wait for you at the entrance to the garden."
+  },
+  "90": {
+   "sim": 0.801,
+   "chrf": 25.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I will come right away. You have to come by taxi, right?"
+  },
+  "91": {
+   "sim": 0.916,
+   "chrf": 69.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Yes, sir, stop the taxi fifty yards from the house. When you whistle, I let you in."
+  },
+  "92": {
+   "sim": 0.694,
+   "chrf": 63.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Things went as per the arrangements made by Kanimozhi. After midnight, when all the lights on the upper floors were off, he entered the street and asked M. He went to meet the Tudois. An emergency consultation was held. The officers surrounded themselves as Kanimart had ordered. Then the chief and the chief inspector turned together, and passed the garden noiselessly, covering themselves with every precaution:"
+  },
+  "93": {
+   "sim": 0.912,
+   "chrf": 68.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Well, what is this about?\" said M. Dudois asked. \"What does all this mean? In my words, we look like a pair of conspirators!"
+  },
+  "94": {
+   "sim": 0.707,
+   "chrf": 55.2,
+   "ratio": 0.97,
+   "why": [],
+   "back": "But Kanimozhi did not laugh. His chief had never seen him in such a disturbed state, nor heard him speak in such a rousing voice."
+  },
+  "95": {
+   "sim": 0.647,
+   "chrf": 44.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Is there any news, Kanimart?\""
+  },
+  "96": {
+   "sim": 0.854,
+   "chrf": 56.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes sir, this time... But I couldn't believe it. But I'm not mistaken: I know the real truth. This may be impossible for you, but it is the truth, the whole truth, and nothing but the truth."
+  },
+  "97": {
+   "sim": 0.836,
+   "chrf": 50.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He wiped away the drops of sweat from his forehead and went to M. After Dudois had asked one more question, he settled himself down and began drinking a glass of water:"
+  },
+  "98": {
+   "sim": 0.926,
+   "chrf": 50.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Lupin has often done better than me...\""
+  },
+  "99": {
+   "sim": 0.672,
+   "chrf": 58.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Cavani, Kanimart,\" said M. Dudois interrupted. \"Why don't you come straight to the point? Tell me in two words what happened."
+  },
+  "100": {
+   "sim": 0.791,
+   "chrf": 49.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"No, sir,\" replied the chief inspector, \"it is necessary for you to know the different stages through which I have passed. Excuse me, but I think it is very important. \"And he repeated:\" Sir, I have often outperformed you and outplayed you many times. But, I have always fared badly in this competition... So far... I have had experience of his style of play and have known his tactics. Now, in the case of curtains, I thought to keep two issues within me from the beginning. First, Lupin, who had not made a move without knowing what he was moving for, knew that Colonel Sparmiento had run out of money and that losing the curtains could drive him to suicide. However, Lupin, who hates the idea of bloodshed, stole the curtains."
+  },
+  "101": {
+   "sim": 0.784,
+   "chrf": 54.0,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"They are worth five or six hundred thousand francs,\" said M. Dudois said."
+  },
+  "102": {
+   "sim": 0.584,
+   "chrf": 50.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"No, sir, I tell you once more, whatever happens, Lubin will not take life, or cause the death of another, no matter what happens in this world, even if it happens a million times. That's the first thing. Second, what was the confusion about that evening, during the Newborn's feast? Obviously, don't you think, in the short term, that the work should be wrapped up in some kind of atmosphere of anxiety and fear, and the doubt should be diverted from the truth, otherwise it would have been easily doubted. . . You don't seem to understand, do you, sir?"
+  },
+  "103": {
+   "sim": 0.58,
+   "chrf": 17.6,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"As I promised, I will not!\""
+  },
+  "104": {
+   "sim": 0.732,
+   "chrf": 49.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"To be honest,\" said Kanimart, \"it's not that simple. When I put the issue in my mind in those same words, I did not understand it clearly myself. ... But I felt I was on the right track. ... Yes, there is no doubt that Lubin wanted to divert suspicions... He wanted them back for himself, Lubin, you notice... So the real person involved in the business must be unknown."
+  },
+  "105": {
+   "sim": 0.613,
+   "chrf": 36.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"A union,\" said M. said. Thudhuis. An associate, who had been seen roaming among the audience where the alarm was rung by the police, hid inside the house after the party was over.",
+   "old_ta": "\"ஒரு கூட்டாளி,\" என்று எம். டுடோயிஸ் கூறினார். \"கூட்டாளியாக, பார்வையாளர்களிடையே நகர்ந்து, அலாரங்களை இயக்கியவர்கள்... விருந்து முடிந்த பிறகு வீட்டில் மறைந்திருக்க முடிந்தது.\"",
+   "old_sim": 0.506,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "106": {
+   "sim": 0.592,
+   "chrf": 36.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Master, you are getting hot, you are getting hot! It is unlikely that the carpets were stolen, as no one could enter the house secretly. Someone must have been in the house. If one takes a list of those invited and investigates the background of each one, one can find out... \""
+  },
+  "107": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "108": {
+   "sim": 0.897,
+   "chrf": 55.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, sir, there is a'but '. That is, the three detectives had the list when the guests arrived, and they had it after the guests left. Now sixty-three people came, and sixty-three people went. Look here..."
+  },
+  "109": {
+   "sim": 0.89,
+   "chrf": 35.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"So you think you are a servant?\""
+  },
+  "110": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "111": {
+   "sim": 0.936,
+   "chrf": 57.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Detectives?\""
+  },
+  "112": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "113": {
+   "sim": 0.922,
+   "chrf": 50.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"But still... But still, \"said the impatient chief,\" if the robbery had been committed from within... \""
+  },
+  "114": {
+   "sim": 0.674,
+   "chrf": 47.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"That is undeniable,\" declared the explorer, his enthusiasm approaching boiling point. \"And there's no doubt about it. All my inquiries yielded the same assurance. And as my faith gradually became more convinced, one day, I made a startling suggestion: In theory and in fact, the robbery could only have been carried out with the help of an accomplice who stayed at the house. But there is no partner!"
+  },
+  "115": {
+   "sim": 0.721,
+   "chrf": 29.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"That's ridiculous,\" said Dutois."
+  },
+  "116": {
+   "sim": 0.685,
+   "chrf": 53.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Very absurd,\" said Kanimart. But the moment I uttered that absurd sentence, the truth appeared before my eyes."
+  },
+  "117": {
+   "sim": 0.596,
+   "chrf": 7.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"What?"
+  },
+  "118": {
+   "sim": 0.738,
+   "chrf": 41.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, so dim, so incomplete, but true enough! If that clue guides me, I'll find the way. Are you following me, boss?"
+  },
+  "119": {
+   "sim": 0.65,
+   "chrf": 24.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "M. The Dudhois sat quietly. The same thing happened to him in Kanimart. He quipped:",
+   "old_ta": "எம். டுடோயிஸ் அமைதியாக அமர்ந்திருந்தார். கனிமார்டில் நிகழ்ந்த அதே நிகழ்வு அவரிடமும் நிகழ்ந்தது தெளிவாகத் தெரிந்தது. அவர் முணுமுணுத்தார்:",
+   "old_sim": 0.524,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "120": {
+   "sim": 0.915,
+   "chrf": 44.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"If there are no guests, no staff or any of the personal detectives, then there is no one else...\""
+  },
+  "121": {
+   "sim": 0.595,
+   "chrf": 24.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Yes sir, there is one more thing...\""
+  },
+  "122": {
+   "sim": 0.544,
+   "chrf": 47.6,
+   "ratio": 1.02,
+   "why": [
+    "meaning"
+   ],
+   "back": "M. Doudois began as if shocked; and, in a voice that expressed his excitement:"
+  },
+  "123": {
+   "sim": 0.619,
+   "chrf": 40.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"But, look here, it's ridiculous.\""
+  },
+  "124": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "125": {
+   "sim": 0.56,
+   "chrf": 66.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Think for yourself!"
+  },
+  "126": {
+   "sim": 0.82,
+   "chrf": 47.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Go, master: say what is on your mind.\""
+  },
+  "127": {
+   "sim": 0.449,
+   "chrf": 15.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"What are you thinking of? What are you going to say?"
+  },
+  "128": {
+   "sim": 0.636,
+   "chrf": 8.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Go, sir."
+  },
+  "129": {
+   "sim": 0.481,
+   "chrf": 29.9,
+   "ratio": 1.22,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"This is not possible! How could Spermiando be an ally of Lubin?"
+  },
+  "130": {
+   "sim": 0.501,
+   "chrf": 24.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Kanimart let out a small laugh."
+  },
+  "131": {
+   "sim": 0.811,
+   "chrf": 52.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "You're right, Arsene was with Lubin! ... It explains everything. That night, while the three detectives were sleeping downstairs, Colonel Spermiento gave them champagne, possibly adulterated, and the colonel lowered the hanging ropes and passed out through his bedroom window. The room is on the second floor and faces another street, as the ground floor windows were covered with a wall so no one could observe."
+  },
+  "132": {
+   "sim": 0.81,
+   "chrf": 56.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "M. Dudois thought for a moment and shrugged his shoulders:"
+  },
+  "133": {
+   "sim": 0.638,
+   "chrf": 38.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"This is ridiculous!\" he repeated."
+  },
+  "134": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "135": {
+   "sim": 0.826,
+   "chrf": 55.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Why? Had Colonel Arsène been an ally of Lubin, he would not have committed suicide after achieving his victory. '"
+  },
+  "136": {
+   "sim": 0.87,
+   "chrf": 66.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Who said he committed suicide?"
+  },
+  "137": {
+   "sim": 0.611,
+   "chrf": 33.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Why, he died on the way!"
+  },
+  "138": {
+   "sim": 0.823,
+   "chrf": 32.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "I told you, Lupin has no death."
+  },
+  "139": {
+   "sim": 0.66,
+   "chrf": 46.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"However, it was authentic enough. Also, the MTE. Sperminento identified the body."
+  },
+  "140": {
+   "sim": 0.744,
+   "chrf": 43.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I thought you were going to say that. That argument bothered me. Suddenly, there were three men ahead of me, one missing: first, Arsène Lubin, the Cracksman; second, Colonel Sperminando, his partner; and third, a dead man. Save us! This is so much fun!"
+  },
+  "141": {
+   "sim": 0.596,
+   "chrf": 62.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Kanimart took a bundle of newspapers, unzipped it, and handed one to Mr. He gave to the Doodois:"
+  },
+  "142": {
+   "sim": 0.744,
+   "chrf": 69.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Do you remember, Mr. Chairman, the last time you were here, I was looking through the papers. . . If something hadn't happened during that period, I wanted to see if it could have an impact on this case and corroborate my assumption. Please read this paragraph."
+  },
+  "143": {
+   "sim": 0.934,
+   "chrf": 89.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "M. Dudois took the paper and read aloud:"
+  },
+  "144": {
+   "sim": 0.919,
+   "chrf": 54.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Our Lille reporter informs us that a curious incident occurred in that city. The body of an unidentified man has gone missing from a local mortuary. He had thrown himself under the wheels of a steam tram the day before. No one could explain the reason for the demise."
+  },
+  "145": {
+   "sim": 0.793,
+   "chrf": 43.3,
+   "ratio": 1.69,
+   "why": [],
+   "back": "M. Dudois asked, as he was thinking:"
+  },
+  "146": {
+   "sim": 0.829,
+   "chrf": 37.6,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"If that's so... Do you believe... ? \""
+  },
+  "147": {
+   "sim": 0.906,
+   "chrf": 62.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I have just arrived from Lille,\" replied Kanimart, \"and there is no doubt in my mind that I have inquired. The body was removed the same night Colonel Sparmiento arrived for his house-building ceremony. It was taken directly to Ville d'Avray by motor car; and the car remained near the railway line until evening. \""
+  },
+  "148": {
+   "sim": 0.6,
+   "chrf": 33.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"So near the subway,\" said M. Dudois said."
+  },
+  "149": {
+   "sim": 0.718,
+   "chrf": 32.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"On the other side, chief.\""
+  },
+  "150": {
+   "sim": 0.906,
+   "chrf": 37.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"So, the body found was the body of Colonel Sparmiento in his uniform.\""
+  },
+  "151": {
+   "sim": 0.481,
+   "chrf": 8.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"You're right, sir."
+  },
+  "152": {
+   "sim": 0.809,
+   "chrf": 63.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"So Colonel Sperminento is not dead?\""
+  },
+  "153": {
+   "sim": 0.772,
+   "chrf": 31.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"No one has died more than you and I, my lord.\""
+  },
+  "154": {
+   "sim": 0.716,
+   "chrf": 47.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"But why is it so difficult? Why was one curtain stolen, followed by its recovery, followed by the theft of twelve curtains? Why this house? Why the disruption? Why all this? Kanimart, your story will not be picked up."
+  },
+  "155": {
+   "sim": 0.554,
+   "chrf": 50.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"This is only because you, the chief, like me, stopped half way. While this story is strange, we still have a long way to go. There is still a long way to go in an unlikely and surprising direction. Why dont Remember that we are talking about Arsene Lupin. To him, we must always look for the impossible and the amazing, must we not? Shouldn't we always go straight for the crazy guesses? When I say crazy, I use the wrong word. On the contrary, everything is very logical and simple enough for even a child to understand. Partners will only betray you. If it is so easy and natural for you to work for yourself, with your own hands, within your own facility, why hire associates?"
+  },
+  "156": {
+   "sim": 0.81,
+   "chrf": 50.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"What are you saying? ... What u say? ... What are you saying? \"he said. The dudois shouted in a sort of song-like voice and an increasingly confused tone with each separate utterance."
+  },
+  "157": {
+   "sim": 0.438,
+   "chrf": 21.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Kanimart laughed again."
+  },
+  "158": {
+   "sim": 0.659,
+   "chrf": 37.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Master, this is choking you, isn't it? It surprised me as well, the day you came to see me here and the idea began to grow in me. I was startled. But I have experience with my clients. I know what he can do. . . But this one, no, it was actually a little too tight!"
+  },
+  "159": {
+   "sim": 0.782,
+   "chrf": 49.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"This is not possible! This is not possible! \"he said. Dudois said in a low voice."
+  },
+  "160": {
+   "sim": 0.691,
+   "chrf": 49.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Rather, O leader, it is more possible, more logical, and more natural. It is like being incarnated three times of the same person. A schoolboy would solve the problem in a minute, by a simple elimination process. Remove the dead man: Sparramento and Lubin will be left. Remove Sparmento... \""
+  },
+  "161": {
+   "sim": 0.927,
+   "chrf": 45.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"There's still Lupin,\" the chief detective murmured."
+  },
+  "162": {
+   "sim": 0.81,
+   "chrf": 52.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes, sir, Lupin is a simple name consisting of five letters and two syllables. Lupin is derived from Brazil. Lupine is life after death. Lupin was replaced as Colonel Sparramento for the last six months. Traveling to Brittany, he heard of the discovery of the Twelve Curtains, bought them, and planned to steal the best of them, turning himself and Sparamento into a target of attention. Next, before the eyes of the audience, he arranges for a noisy match to be called between Lupin and Sparmento or Sparmento and Lupin, devises plots, frightens the guests to the house party, and when everything is ready, arranges for Lupin to steal Sparmento's curtains, and for Sparmento, Lupin's victim, to disappear from sight, unquestioned, unrepentant by friends, unmerciful by the people, and take the profits of the deception... \""
+  },
+  "163": {
+   "sim": 0.715,
+   "chrf": 71.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Kanimart stopped, looked into the leader's eyes, and concluded in a voice that emphasized the importance of his words:"
+  },
+  "164": {
+   "sim": 0.558,
+   "chrf": 9.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He left his sorrowful wife."
+  },
+  "165": {
+   "sim": 0.794,
+   "chrf": 60.9,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Miss. Sparmiento! Do you really believe that? . . ? \""
+  },
+  "166": {
+   "sim": 0.763,
+   "chrf": 39.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Leave it at that!\" said the chief inspector. \"People don't build an entire business like this without looking to their future... Sure profit."
+  },
+  "167": {
+   "sim": 0.534,
+   "chrf": 39.6,
+   "ratio": 1.26,
+   "why": [
+    "meaning"
+   ],
+   "back": "But it seems to me that the profit is in selling the curtains that Lubin makes in the United States or elsewhere.",
+   "old_ta": "\"ஆனால் லாபம், எனக்குத் தோன்றுகிறது, அமெரிக்காவிலோ அல்லது வேறு இடத்திலோ லுபின் செயல்படுத்தும் திரைச்சீலைகள் விற்பனையில் உள்ளது.\"",
+   "old_sim": 0.483,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "168": {
+   "sim": 0.793,
+   "chrf": 65.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"First of all, yes. But Colonel Spermiento could also make a good deal of that sale. And it can do better. So there is something more."
+  },
+  "169": {
+   "sim": 0.519,
+   "chrf": 75.2,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Want something more?"
+  },
+  "170": {
+   "sim": 0.874,
+   "chrf": 57.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"You forget, Vanga-chairman, that Colonel Sparmiento was the victim of an important robbery, and although he is dead, his widow is still there. So his widow will get the money."
+  },
+  "171": {
+   "sim": 0.668,
+   "chrf": 81.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "What money?"
+  },
+  "172": {
+   "sim": 0.882,
+   "chrf": 52.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"What is money? Give her the money! Insurance money, of course!"
+  },
+  "173": {
+   "sim": 0.54,
+   "chrf": 65.7,
+   "ratio": 1.28,
+   "why": [
+    "meaning"
+   ],
+   "back": "M. The Dude was stunned. The whole business suddenly became clear to him with its true meaning. He quipped:"
+  },
+  "174": {
+   "sim": 0.841,
+   "chrf": 43.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"That's true! ... That's true! ... The colonel had his curtains insured."
+  },
+  "175": {
+   "sim": 0.519,
+   "chrf": 19.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"That's it! That is not for nothing. \""
+  },
+  "176": {
+   "sim": 0.83,
+   "chrf": 44.7,
+   "ratio": 0.67,
+   "why": [],
+   "back": "\"How much?"
+  },
+  "177": {
+   "sim": 0.886,
+   "chrf": 93.8,
+   "ratio": 0.84,
+   "why": [],
+   "back": "Eight hundred thousand francs."
+  },
+  "178": {
+   "sim": 0.871,
+   "chrf": 92.0,
+   "ratio": 0.6,
+   "why": [],
+   "back": "Eight hundred thousand?"
+  },
+  "179": {
+   "sim": 0.801,
+   "chrf": 70.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Right. in five different companies."
+  },
+  "180": {
+   "sim": 0.802,
+   "chrf": 49.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"And did Mrs. Sparmiento have any money?\""
+  },
+  "181": {
+   "sim": 0.914,
+   "chrf": 61.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Yesterday she received one hundred and fifty thousand francs, and today two hundred thousand francs, when I was away. The remaining amount is due this week."
+  },
+  "182": {
+   "sim": 0.737,
+   "chrf": 21.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"But it's really bad! You should have done this... \""
+  },
+  "183": {
+   "sim": 0.816,
+   "chrf": 53.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What is it sir? First, they took advantage of my absence to settle accounts with the companies. After I got back, I only heard about it when I met with an insurance manager I knew and pulled him out and talked to him."
+  },
+  "184": {
+   "sim": 0.952,
+   "chrf": 73.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The chief detective was silent for a while, not knowing what to say. Then he quipped:"
+  },
+  "185": {
+   "sim": 0.375,
+   "chrf": 15.5,
+   "ratio": 0.62,
+   "why": [
+    "meaning"
+   ],
+   "back": "What a man!"
+  },
+  "186": {
+   "sim": 0.67,
+   "chrf": 76.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Kanimart nodded his head:"
+  },
+  "187": {
+   "sim": 0.726,
+   "chrf": 44.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Yes, sir, he is a very errant man, but he cannot help saying it, he is very clever. For four or five weeks, no one even suspected that he had, in some way, done what Colonel Sperminto did to make his plan succeed. All the anger, all the investigation, should be concentrated on Lupin only. Left with no choice, the people had to face only a beautiful, famous woman, Edith Swan-Neck, a sad, miserable, poor widow. The insurance company bosses were happy to put something in her hand to alleviate her poverty and grief. That was what was needed, and that is what happened."
+  },
+  "188": {
+   "sim": 0.872,
+   "chrf": 49.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The two were close, not taking their eyes off each other's faces."
+  },
+  "189": {
+   "sim": 0.639,
+   "chrf": 36.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The President asked:"
+  },
+  "190": {
+   "sim": 0.673,
+   "chrf": 88.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Who is that woman?"
+  },
+  "191": {
+   "sim": 0.849,
+   "chrf": 46.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Sonia Grichnoff.\""
+  },
+  "192": {
+   "sim": 0.714,
+   "chrf": 47.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Sonia Grichnoff?"
+  },
+  "193": {
+   "sim": 0.715,
+   "chrf": 43.7,
+   "ratio": 0.85,
+   "why": [],
+   "back": "Yes, the Russian woman I arrested when she stole the crown last year helped Lupin escape."
+  },
+  "194": {
+   "sim": 0.44,
+   "chrf": 83.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Are you sure?"
+  },
+  "195": {
+   "sim": 0.846,
+   "chrf": 47.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Of course. Like others, I was deceived by Lubbins's machinations and did not care much for her. But when I got to know what role she was playing, I remembered. She is Sonia, of course, but disguised as an Englishwoman; Sonia, a very innocent-looking, and at the same time very cunning actress; Sonia, who will not hesitate to die for Lubin's love. \""
+  },
+  "196": {
+   "sim": 0.588,
+   "chrf": 38.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"A good catch, Kanimart,\" said M. Dudois said in praise."
+  },
+  "197": {
+   "sim": 0.735,
+   "chrf": 53.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Master, I have something better for you!\""
+  },
+  "198": {
+   "sim": 0.609,
+   "chrf": 26.4,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Is that true? What? \"he said."
+  },
+  "199": {
+   "sim": 0.918,
+   "chrf": 62.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Lupin's old foster mother."
+  },
+  "200": {
+   "sim": 0.417,
+   "chrf": 32.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Victor?"
+  },
+  "201": {
+   "sim": 0.807,
+   "chrf": 53.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Matt. She's been here since Sparmiento started acting as a widow; she's the cook. \""
+  },
+  "202": {
+   "sim": 0.726,
+   "chrf": 50.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Oh!\" he said. Dudois said. My congratulations Kanimart!"
+  },
+  "203": {
+   "sim": 0.746,
+   "chrf": 59.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Master, I have something for you, and it is much better than that!\""
+  },
+  "204": {
+   "sim": 0.711,
+   "chrf": 54.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "M. The Doudois gave a start. The inspector's hand gripped his arm, trembling in excitement."
+  },
+  "205": {
+   "sim": 0.524,
+   "chrf": 28.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"What are you saying, Kanimart?\""
+  },
+  "206": {
+   "sim": 0.816,
+   "chrf": 56.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"If I had not given you anything more attractive than Sonia and Victoria, do you think I would have brought you here at this time, sir?\" Aha! They would have been here!"
+  },
+  "207": {
+   "sim": 0.686,
+   "chrf": 33.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"You mean...?\" said M., sensing the nervousness of the principal inspector. The Dude finally whispered."
+  },
+  "208": {
+   "sim": 0.693,
+   "chrf": 29.2,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"You guessed right, boss!\""
+  },
+  "209": {
+   "sim": 0.425,
+   "chrf": 9.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Did he come?"
+  },
+  "210": {
+   "sim": 0.604,
+   "chrf": 12.2,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"He has come.\""
+  },
+  "211": {
+   "sim": 0.571,
+   "chrf": 48.6,
+   "ratio": 2.25,
+   "why": [],
+   "back": "Are you hiding?"
+  },
+  "212": {
+   "sim": 0.747,
+   "chrf": 44.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Not even a little bit. He is just in disguise. He is the servant. \""
+  },
+  "213": {
+   "sim": 0.583,
+   "chrf": 47.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "This time, M. The Doudois did not say a word, nor made any gesture. Lubin's bravery confused him."
+  },
+  "214": {
+   "sim": 0.547,
+   "chrf": 20.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Kanimozhi laughed."
+  },
+  "215": {
+   "sim": 0.817,
+   "chrf": 60.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"It is no longer a triple, but a quadruple incarnation. Edith Swan-Neck may have been mistaken. The master's presence was necessary; and he dared to return. For three weeks, he was with me during my interrogation, quietly following the progress."
+  },
+  "216": {
+   "sim": 0.476,
+   "chrf": 17.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Do you know him?"
+  },
+  "217": {
+   "sim": 0.916,
+   "chrf": 47.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No one can identify him. He has the ability to change his face and change his body sizes so that no one can recognize him. Besides, I don't doubt it. But this evening, as I watched Sonia in the shadow of the stairs, I heard Victoire call the servant,'Dearie. ' A light was shining on me. 'Deary!'she was the one who always called him that. I knew where I was."
+  },
+  "218": {
+   "sim": 0.541,
+   "chrf": 48.2,
+   "ratio": 1.19,
+   "why": [
+    "meaning"
+   ],
+   "back": "M. The Doudois seemed perplexed by the presence of the enemy, who was often chased and always unable to touch."
+  },
+  "219": {
+   "sim": 0.791,
+   "chrf": 41.9,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"We caught him this time,\" he said, biting his teeth. \"We have taken him; we cannot escape from him any longer.\""
+  },
+  "220": {
+   "sim": 0.895,
+   "chrf": 69.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"No, sir, he cannot: neither he nor the two women.\""
+  },
+  "221": {
+   "sim": 0.506,
+   "chrf": 86.5,
+   "ratio": 1.82,
+   "why": [],
+   "back": "Where are they?"
+  },
+  "222": {
+   "sim": 0.784,
+   "chrf": 75.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Sonia and Vigoyer are on the second floor; Lubin is on the third."
+  },
+  "223": {
+   "sim": 0.491,
+   "chrf": 38.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "M. Doudois was suddenly nervous:"
+  },
+  "224": {
+   "sim": 0.779,
+   "chrf": 74.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Why, it was through the windows of one of those platforms that the curtains passed when they disappeared!\""
+  },
+  "225": {
+   "sim": 0.511,
+   "chrf": 6.6,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"Yes sir.\""
+  },
+  "226": {
+   "sim": 0.876,
+   "chrf": 40.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"If so, Lubin can escape. The windows face the street Rue Dufresnoy. \""
+  },
+  "227": {
+   "sim": 0.743,
+   "chrf": 66.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Of course they will, sir; but I have taken precautions. As soon as you arrived, I sent four of our men to keep watch under the windows in the Rue Dufresnoy area. They have strict instructions to shoot if anyone appears to be approaching the windows and descending. The first is empty bullets to shoot, the next is ball bullets."
+  },
+  "228": {
+   "sim": 0.813,
+   "chrf": 66.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Good one! You've thought of everything. We will wait here; immediately after sunrise... \""
+  },
+  "229": {
+   "sim": 0.62,
+   "chrf": 33.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What is it sir? Are you not concerned about the impatient one? Are rules, regulations, and legal working hours all necessary? Maybe he didn't treat us with the respect we deserved, and just slipped away? Maybe he did something to us, the Lupin trick? No, no, we don't want any crap! We have caught him; let us catch him at once; do not delay a moment! \""
+  },
+  "230": {
+   "sim": 0.573,
+   "chrf": 49.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "In a fit of rage, Kanimart went out, walked across the garden, and then returned with half a dozen men."
+  },
+  "231": {
+   "sim": 0.841,
+   "chrf": 46.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It's okay, sir. I told them that people in the Rue Dufresnoy area should take out their pistols and point them at the windows. Come on. \""
+  },
+  "232": {
+   "sim": 0.483,
+   "chrf": 53.3,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "These cautionary and merry-go-rounds did not take place without a certain amount of noise, which had to be heard by those in the house. M. Doudois felt his hand had been forced. He decided to act:"
+  },
+  "233": {
+   "sim": 0.976,
+   "chrf": 55.2,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"Come on then,\" he said."
+  },
+  "234": {
+   "sim": 0.913,
+   "chrf": 64.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "And that didn't take long. The eight of them, Browning with pistols in hand, without much warning, climbed the stairs eager to surprise Lubin before he could organize his defense."
+  },
+  "235": {
+   "sim": 0.734,
+   "chrf": 45.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Open the door!\" shouted Minyard, who rushed to Mrs. Sparmiento's bedroom door."
+  },
+  "236": {
+   "sim": 0.681,
+   "chrf": 44.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "A guard broke it with his shoulder."
+  },
+  "237": {
+   "sim": 0.853,
+   "chrf": 71.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "There was no one in the room, and no one in Victor's bedroom."
+  },
+  "238": {
+   "sim": 0.711,
+   "chrf": 39.8,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"They're all on the floor!\" shouted Kanimart. \"They have gone upstairs to the loft. Now be careful!"
+  },
+  "239": {
+   "sim": 0.775,
+   "chrf": 56.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Eight people ran up to the third floor. To Kanimart's surprise, he found the door to the attic open and the attic empty. The other rooms were empty."
+  },
+  "240": {
+   "sim": 0.737,
+   "chrf": 34.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Blow them up!\" he cursed. What happened to them?"
+  },
+  "241": {
+   "sim": 0.81,
+   "chrf": 56.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "But the boss called him. M went back to the second floor. Dutois noticed that one of the windows was not lowered but simply pushed down:"
+  },
+  "242": {
+   "sim": 0.673,
+   "chrf": 40.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"There,\" he said to Minard, \"that is the path they took, the path of the curtains. This is what I told you: Ru Dufresnoy... \""
+  },
+  "243": {
+   "sim": 0.652,
+   "chrf": 47.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But our men would have shot them,\" said Kanimart, biting his teeth in anger. The street is being protected."
+  },
+  "244": {
+   "sim": 0.714,
+   "chrf": 64.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "They should have gone before the street was secured."
+  },
+  "245": {
+   "sim": 0.748,
+   "chrf": 36.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The three of them were in his room when I called you!\""
+  },
+  "246": {
+   "sim": 0.994,
+   "chrf": 96.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"They must have gone while you were waiting for me in the garden.\""
+  },
+  "247": {
+   "sim": 0.849,
+   "chrf": 41.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"But why? Why? Why did they need to take out all the insurance money and leave today, maybe tomorrow or the next day or the next week?"
+  },
+  "248": {
+   "sim": 0.672,
+   "chrf": 59.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Yes, there was a reason; Kanimart realized it when he saw a letter on the table that had been sent to him. He opened the letter and read it. The letter was in the style of testimonials we would give to those in our service who were satisfied."
+  },
+  "249": {
+   "sim": 0.779,
+   "chrf": 58.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I, the undersigned, hereby certify that Arsène Lubin, gentleman-robber, former colonel, former man of all jobs, former pinam, named Miniard, exhibited the best qualities during his stay in this house. He was exemplary in his conduct, fully committed and attentive; and, without a trace, he foiled a part of my schemes, saving the insurance companies four and a half hundred thousand francs. I congratulate him; and I am ready to forgive him for his mistake, such as not expecting the downstairs phone to communicate with the phone in Sonia Kritchnoff's bedroom and, when he telephoned the chief detective, phoning me at the same time to leave as quickly as I could. It was an unforgivable mistake, one that should not be allowed to obscure the attractiveness of his services or detract from the merits of his success."
+  },
+  "250": {
+   "sim": 0.81,
+   "chrf": 76.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Having said this, I beg him to accept the honour of my admiration and my true friendship."
+  },
+  "251": {
+   "sim": 0.734,
+   "chrf": 18.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Arsen Lubin\""
+  }
+ }
+}

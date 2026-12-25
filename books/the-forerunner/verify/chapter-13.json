@@ -1,0 +1,52 @@
+{
+ "chapter": 13,
+ "paras": 5,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.772,
+ "paras_detail": {
+  "1": {
+   "sim": 0.808,
+   "chrf": 49.0,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Once the elders of the city of Aradus came before the king and requested him to ban all liquor and drugs within their city."
+  },
+  "2": {
+   "sim": 0.787,
+   "chrf": 45.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The king ignored them and went out laughing at them."
+  },
+  "3": {
+   "sim": 0.883,
+   "chrf": 82.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Then the elders departed in disappointment."
+  },
+  "4": {
+   "sim": 0.635,
+   "chrf": 48.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "They met the chief trustee at the gate of the palace. The chief officer of the lord noticed that they were in distress and he understood their situation.",
+   "old_ta": "அரண்மனையின் வாசலில் அவர்கள் பிரபுவைச் சந்தித்தனர். பிரபு அவர்கள் கஷ்டப்படுகிறார்கள் என்பதை உணர்ந்து அவர்களின் நிலையைப் புரிந்துகொண்டார்.",
+   "old_sim": 0.533,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.749,
+   "chrf": 52.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Then he said, \"Friends, if you had seen the king drunk, he would have granted your request.\""
+  }
+ }
+}

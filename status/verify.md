@@ -77,6 +77,7 @@
 | [ஹன்டிங்டவர்](verify/huntingtower.md) | 1376 | 100 | 55 | 0 | 0.75 |
 | [நான் பழி தீர்ப்பேன்](verify/i-will-repay.md) | 1893 | 44 | 18 | 30 | 0.80 |
 | [இன்பினிட்டுடன் இசை; அல்லது, அமைதி, சக்தி, மற்றும் நிறைவின் முழுமை](verify/in-tune-with-the-infinite.md) | 426 | 2 | 1 | 1 | 0.85 |
+| [இந்திய தேவதைக் கதைகள்](verify/indian-fairy-tales.md) | 977 | 12 | 5 | 8 | 0.85 |
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
@@ -151,6 +152,7 @@
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 20 | 0.77 |
+| [ஆர்சென் லூபினின் வாக்குமூலங்கள்](verify/the-confessions-of-arsene-lupin.md) | 2490 | 75 | 30 | 49 | 0.79 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [கடிகாரத்தின் எட்டு அடிகள்](verify/the-eight-strokes-of-the-clock.md) | 2237 | 78 | 27 | 54 | 0.80 |
 | [பிடிபடாத பிம்பர்னல்](verify/the-elusive-pimpernel.md) | 1985 | 37 | 17 | 21 | 0.82 |
@@ -158,6 +160,7 @@
 | [மந்திரக் கோட்டை](verify/the-enchanted-castle.md) | 2290 | 27 | 18 | 10 | 0.84 |
 | [நிலவில் முதல் மனிதர்கள்](verify/the-first-men-in-the-moon.md) | 1411 | 62 | 25 | 42 | 0.78 |
 | [கடவுள்களின் உணவு](verify/the-food-of-the-gods.md) | 1832 | 97 | 42 | 0 | 0.78 |
+| [முன்னோடி](verify/the-forerunner.md) | 216 | 3 | 2 | 1 | 0.84 |
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
@@ -198,6 +201,7 @@
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 0 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
+| [குடியரசு](verify/the-republic.md) | 4308 | 318 | 97 | 236 | 0.78 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
 | [ஓஸுக்குப் போகும் பாதை](verify/the-road-to-oz.md) | 1240 | 18 | 8 | 12 | 0.83 |
@@ -216,6 +220,7 @@
 | [மூன்று போர்வீரர்கள்](verify/the-three-musketeers.md) | 8124 | 224 | 103 | 130 | 0.80 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
+| [வெல்வெட் முயல்](verify/the-velveteen-rabbit.md) | 88 | 1 | 0 | 1 | 0.87 |
 | [வேக்ஃபீல்டின் பாதிரியார்](verify/the-vicar-of-wakefield.md) | 405 | 11 | 5 | 6 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் பயணங்கள்](verify/the-voyages-of-doctor-dolittle.md) | 1654 | 19 | 8 | 14 | 0.84 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
@@ -239,4 +244,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 332964 | 8752 | 4315 | 4501 | |
+| **மொத்தம்** | 341043 | 9161 | 4449 | 4796 | |

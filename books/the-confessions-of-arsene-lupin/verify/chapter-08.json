@@ -1,0 +1,2036 @@
+{
+ "chapter": 8,
+ "paras": 283,
+ "suspect_before": 11,
+ "fixed": 5,
+ "suspect_after": 7,
+ "median_ratio": 1.15,
+ "mean_sim": 0.798,
+ "paras_detail": {
+  "1": {
+   "sim": 0.78,
+   "chrf": 53.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"I wish you all the best for the marriage of Monsieur Arsène Lubin with Mademoiselle Angélique de Sarceau-Vendôme, Princesse de Bourbon-Gonde, and for the wedding in the church of Saint-Clotilde...\""
+  },
+  "2": {
+   "sim": 0.91,
+   "chrf": 69.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"The Duc de Sarceau-Vendôme, is honoured to inform you of the marriage of his daughter, Angélique, Princesse de Bourbon-Gonde, to Monsieur Arsène Lubin, and to request...\""
+  },
+  "3": {
+   "sim": 0.93,
+   "chrf": 72.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Jean Duc de Sarceau-Vendôme could not finish reading the invitations he held in his trembling hand. His long, lean body trembled with trembling, fading into rage:"
+  },
+  "4": {
+   "sim": 0.857,
+   "chrf": 58.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Look at that!\" he said, gasping for breath, handing the two letters to his daughter. \"This is what our friends talk about! This is what was being talked about in Paris since yesterday! What do you say to that awful shame, Angelique? Your sin, what would your mother have said if she were alive?"
+  },
+  "5": {
+   "sim": 0.946,
+   "chrf": 52.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Angelique was tall and slender like her father, and was as lean and angular as him. She was thirty-three years old, always dressed in black, shy and aloof, with a head proportionately small for her height, and a nose that narrowed on both sides to make it appear to protest against austerity. Yet it cannot be said that she was not beautiful, for her eyes were very beautiful, tender, intense, proud, and a little sad: eyes that were pitiful to forget at a glance."
+  },
+  "6": {
+   "sim": 0.8,
+   "chrf": 50.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "She blushed when she heard the words of her father, that she was the victim. But because she loved him, she said, despite his harshness and his injustice and tyranny, he treated her harshly:"
+  },
+  "7": {
+   "sim": 0.812,
+   "chrf": 26.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Dad, this was probably meant as a joke, and we don't need to take this into consideration!\""
+  },
+  "8": {
+   "sim": 0.944,
+   "chrf": 72.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"A joke? Why, everyone is gossiping about it! A dozen magazines have published the disturbing announcement this morning, with satirical comments. They quote our lineage, our ancestors, our glorious dead. They pretend to take the matter seriously... \""
+  },
+  "9": {
+   "sim": 0.894,
+   "chrf": 62.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"However, no one could believe..."
+  },
+  "10": {
+   "sim": 0.856,
+   "chrf": 56.9,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Definitely not. But that does not prevent it from being the epitome of Paris."
+  },
+  "11": {
+   "sim": 0.76,
+   "chrf": 76.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "All this will be forgotten by tomorrow."
+  },
+  "12": {
+   "sim": 0.778,
+   "chrf": 53.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Tomorrow, my lady, people will remember that Angélique de Sarceau-Vendôme's name was misused. How much better it would be if I could find out the name of that brave rascal... \""
+  },
+  "13": {
+   "sim": 0.878,
+   "chrf": 50.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "At that moment, the nobleman's assistant, Hyacinthe, came in and told him that Monsieur Le Duc had to talk on the phone. Still angry, he put the receiver down and began:",
+   "old_ta": "அந்த நேரத்தில், பிரபுவின் உதவியாளர் ஹயாசிந்த் உள்ளே வந்து, தொலைபேசியில் பிரபுவை அழைப்பதாகக் கூறினார். இன்னும் கோபத்துடன், அவர் தொலைபேசியை கீழே வைத்துவிட்டு முனகினார்:",
+   "old_sim": 0.51,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.862,
+   "chrf": 44.3,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Okay? Who's that? Yes, I speak Duc de Sarceau-Vendôme."
+  },
+  "15": {
+   "sim": 0.868,
+   "chrf": 42.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "A voice answered:"
+  },
+  "16": {
+   "sim": 0.911,
+   "chrf": 63.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I want to apologize to you, mensieur Le Duc, and also to Mrs. Angelique. It was my secretary's fault. '"
+  },
+  "17": {
+   "sim": 0.821,
+   "chrf": 87.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Your secretary?"
+  },
+  "18": {
+   "sim": 0.965,
+   "chrf": 69.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, the invitations are just a rough draft, which I thought I should submit to you. Unfortunately, my secretary thought... \""
+  },
+  "19": {
+   "sim": 0.836,
+   "chrf": 64.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"But, tell me, sir, who are you?\""
+  },
+  "20": {
+   "sim": 0.804,
+   "chrf": 57.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What, honourable duke, don't you know my voice? Your future son-in-law's voice?"
+  },
+  "21": {
+   "sim": 0.879,
+   "chrf": 43.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What!\" \"\""
+  },
+  "22": {
+   "sim": 0.774,
+   "chrf": 21.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Arsen Lubin.\""
+  },
+  "23": {
+   "sim": 0.735,
+   "chrf": 45.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "The Duke sat down on a chair. His face was reddened with anger."
+  },
+  "24": {
+   "sim": 0.768,
+   "chrf": 20.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Arsene Lubin... It is him... Arsene Lubin..."
+  },
+  "25": {
+   "sim": 1.0,
+   "chrf": 82.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "Angelique gave a smile:"
+  },
+  "26": {
+   "sim": 0.911,
+   "chrf": 35.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Look, Dad, this is just a joke, a hoax.\""
+  },
+  "27": {
+   "sim": 0.579,
+   "chrf": 42.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "But the lord's anger rose again, and he began to walk around, waving his hands."
+  },
+  "28": {
+   "sim": 0.791,
+   "chrf": 32.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I'm going to the police. Don't let this man fool me! If there is still law in the country, it should be stopped!"
+  },
+  "29": {
+   "sim": 0.711,
+   "chrf": 78.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Hayasundar entered the room again. He brought two visiting cards."
+  },
+  "30": {
+   "sim": 0.555,
+   "chrf": 32.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Sodhi? The leprosy? I don't know them. \""
+  },
+  "31": {
+   "sim": 0.909,
+   "chrf": 71.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"They are both journalists, mensieur Le Duc.\""
+  },
+  "32": {
+   "sim": 0.719,
+   "chrf": 88.5,
+   "ratio": 1.65,
+   "why": [],
+   "back": "What do they want?"
+  },
+  "33": {
+   "sim": 0.916,
+   "chrf": 23.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"They want to talk to Monsieur le Duc about the wedding...\""
+  },
+  "34": {
+   "sim": 0.562,
+   "chrf": 31.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Get them out!\" said the lord. \"Get them out! Tell the guard not to allow such people into the house anymore."
+  },
+  "35": {
+   "sim": 0.867,
+   "chrf": 38.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Please, Daddy...\" Angelique dared to say."
+  },
+  "36": {
+   "sim": 0.861,
+   "chrf": 66.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"For your sake, shut up! If you had agreed to marry one of your relatives when I wanted you, this would not have happened. \""
+  },
+  "37": {
+   "sim": 0.899,
+   "chrf": 60.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "That same evening, one of the two reporters printed on the front page of his newspaper a fictitious story about his visit to the Sarceau-Vendoz family mansion on the Rue de Varennes, and cheerfully described the old nobleman's angry protests."
+  },
+  "38": {
+   "sim": 0.82,
+   "chrf": 59.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The next morning, another newspaper published an interview claiming that Arsène Lubin had been interviewed in an opera hall. Arsène Lubin responded in a letter to the editorial board as follows:"
+  },
+  "39": {
+   "sim": 0.919,
+   "chrf": 57.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "I fully share the anger that my future father-in-law expresses. The sending of the invitations was a major anomaly, and I am not responsible for it, but I want to make a public apology for it. Why, sir, the date of the marriage has not yet been decided. My bride's father says it was early May. She and I think it's too late to wait six weeks!"
+  },
+  "40": {
+   "sim": 0.795,
+   "chrf": 67.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "What gave the affair a special interest and increased the happiness of the family friends beyond measure was the well-known character of the nobleman: his arrogance and the uncompromising character of his ideas and policies. Duke Jean was the last of the descendants of the Barons de Charso, the most ancient family of Brittany; he was a direct descendant of that Charso, and when Charso married a Vendôme, Louis XV refused to accept the new title imposed on him after ten years in prison in the Bastille; and he did not renounce any of the prejudices of the old regime. In his youth, he followed the Comte de Chambord into exile. In his old age, he refused to take a seat in the Chamber on the pretext that a charso could only sit with his peers."
+  },
+  "41": {
+   "sim": 0.835,
+   "chrf": 54.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The incident had angered him. Nothing could calm him down. He cursed Lubin with harsh words, threatened him with all sorts of punishments, and surrounded his daughter:"
+  },
+  "42": {
+   "sim": 0.864,
+   "chrf": 56.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"There, if you are married! ... You had a lot of opportunities. Your three cousins, Mazzy, d'Emboise, and Garches, are well-drunk noblemen, related to noble families, and well-off; they are still eager to marry you. Why do you refuse them? Ah, because she is a dreamer, and an emotional one; and her relatives are too fat, or too thin, or too coarse for her.... \""
+  },
+  "43": {
+   "sim": 0.845,
+   "chrf": 63.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "In fact, she is a dreamer. Left alone from childhood, she read all the heroic adventure books, all the old-fashioned colourless romances, which were scattered about in the ancestral presses; and she saw her life as a fairy tale in which beautiful virgins are always happy, while others wait till death for the bridegroom who never comes. Why should she marry one of her half-brothers, with only her money as the goal, that is, the millions she inherited from her mother? She may have been an old virgin and was dreaming."
+  },
+  "44": {
+   "sim": 0.675,
+   "chrf": 15.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "She replied:"
+  },
+  "45": {
+   "sim": 0.728,
+   "chrf": 31.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You'll make yourself sick, Dad. Forget about this stupid thing. \""
+  },
+  "46": {
+   "sim": 0.701,
+   "chrf": 52.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "But how could he forget? Each morning, a needle punch renewed his wound. For three days, Angelek received a wonderful bouquet of flowers, on which Arsene Lubin's card was pricked. Prabhu couldn't make it to his club, but a friend approached him:"
+  },
+  "47": {
+   "sim": 0.606,
+   "chrf": 23.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Today was good!"
+  },
+  "48": {
+   "sim": 0.367,
+   "chrf": 59.4,
+   "ratio": 1.45,
+   "why": [
+    "meaning"
+   ],
+   "back": "What was it?"
+  },
+  "49": {
+   "sim": 0.783,
+   "chrf": 65.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why, your nephew is the latest news! You didn't see it? Here, read for yourself :'M. Arsène Lubin has petitioned the Council of State for permission to add his wife's name to his own and henceforth be known as Lubin de Sarceau-Vendôme. '"
+  },
+  "50": {
+   "sim": 0.908,
+   "chrf": 58.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The next day he read:"
+  },
+  "51": {
+   "sim": 0.752,
+   "chrf": 55.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "As a young bride, she will be called Prince of Bourbon-Gonde, eldest son of Lubins de Sarceau-Vendôme, since she has received the title and arms of Bourbon-Gonde, of which she is the heir, by an undated decree of Charles X."
+  },
+  "52": {
+   "sim": 0.856,
+   "chrf": 57.2,
+   "ratio": 0.62,
+   "why": [],
+   "back": "The next day, an advertisement."
+  },
+  "53": {
+   "sim": 0.596,
+   "chrf": 38.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"At Messrs. Great Linen Warehouse எம்.எல்.எல்.இ. The costumes of de Sarzo-Vendome are on display. Each item is எல்.எஸ்.வி. denoted by the initials. \""
+  },
+  "54": {
+   "sim": 0.689,
+   "chrf": 59.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Later a description magazine published a photo shoot: Prabhu, his daughter and his son-in-law are sitting at a table and playing auction-bridge with three hands."
+  },
+  "55": {
+   "sim": 0.668,
+   "chrf": 40.8,
+   "ratio": 0.79,
+   "why": [],
+   "back": "And the date was announced with much fanfare as May 4."
+  },
+  "56": {
+   "sim": 0.786,
+   "chrf": 48.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Details of the marriage contract were given. Lubin was not interested. Newspapers reported that she was willing to sign the dowry with her eyes closed, without knowing the details."
+  },
+  "57": {
+   "sim": 0.76,
+   "chrf": 39.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "All this drove the old nobleman mad. His hatred for Lubin was out of line. Although this was unusual, he called the police officer, who advised him to be cautious:"
+  },
+  "58": {
+   "sim": 0.807,
+   "chrf": 51.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"We know the gentleman's ways; he uses one of his favourite tricks. Sorry, Messier le Duc, but he's'feeding'you. Don't fall into the trap. '"
+  },
+  "59": {
+   "sim": 0.592,
+   "chrf": 45.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What trick? What is the trap? \"asked Prabhu anxiously."
+  },
+  "60": {
+   "sim": 0.497,
+   "chrf": 35.0,
+   "ratio": 0.89,
+   "why": [
+    "meaning"
+   ],
+   "back": "He is provoking you, scaring you, and trying to get you to do something you refuse to do sober.",
+   "old_ta": "\"அவர் உங்களை மனநிலை பிறழ்ந்து செயல்படச் செய்து, உங்களை மிரட்டி, நீங்கள் நிதானமாகச் செய்ய மறுக்கும் ஒரு செயலைச் செய்ய வைப்பார்.\"",
+   "old_sim": 0.376,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "61": {
+   "sim": 0.734,
+   "chrf": 34.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Still, எம்.ஆர்சென் Lubin can't believe I'll give him my daughter's hand!\""
+  },
+  "62": {
+   "sim": 0.748,
+   "chrf": 40.6,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"No, but he believes you're going to make a mistake, and to put it mildly, a mistake.\""
+  },
+  "63": {
+   "sim": 0.183,
+   "chrf": 17.0,
+   "ratio": 0.8,
+   "why": [
+    "meaning"
+   ],
+   "back": "What is wrong?"
+  },
+  "64": {
+   "sim": 0.645,
+   "chrf": 16.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"It's the same mistake he tells you to make.\""
+  },
+  "65": {
+   "sim": 0.832,
+   "chrf": 60.7,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"So you think, mensieur le préfet...?\""
+  },
+  "66": {
+   "sim": 0.842,
+   "chrf": 65.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The best thing you can do, mensieur le duc, is to go home, or, if all this fuss worries you, to go to the countryside and stay there quietly, and not make yourself feel bad.\""
+  },
+  "67": {
+   "sim": 0.616,
+   "chrf": 50.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "This conversation increased the old lord's fear. Lubin appeared to him as a terrible person who used evil methods and had allies in every sector of society. The main goal was to be discreet."
+  },
+  "68": {
+   "sim": 0.706,
+   "chrf": 41.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "From that moment on, life became unbearable. The lord was more angry and calm than before. He refused to leave the door open to all his old friends and to three of Angélique's lovers, Cousins de Mussey, d'Emboise and de Carches. They did not speak to each other, as they competed with each other. It is their custom to take turns calling each week."
+  },
+  "69": {
+   "sim": 0.831,
+   "chrf": 50.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "For whatever reason, he did not fire his servant and his horseman. But, fearing contact with the creatures of Arsen Lupin, he did not dare to fill their places. Furthermore, his confidant Hyacint, who had been in his service for over forty years, had to do the hard work of the horse stables and kitchen himself."
+  },
+  "70": {
+   "sim": 0.905,
+   "chrf": 56.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Come on, Daddy,\" said Angelique. \"I really don't understand what you are afraid of. No one can force me into this ridiculous marriage."
+  },
+  "71": {
+   "sim": 0.985,
+   "chrf": 76.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Well, of course, that's not what I'm afraid of.\""
+  },
+  "72": {
+   "sim": 0.727,
+   "chrf": 38.0,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"What then?\" \"\""
+  },
+  "73": {
+   "sim": 0.824,
+   "chrf": 65.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"How can you say that? A robbery! A robbery! A violent act! There is no doubt that the villain is plotting something; and there is no doubt that we are surrounded by spies. \""
+  },
+  "74": {
+   "sim": 0.985,
+   "chrf": 78.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "One afternoon, he received a newspaper with the following paragraph marked with a red pencil:"
+  },
+  "75": {
+   "sim": 0.892,
+   "chrf": 62.3,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The marriage contract is to be signed this evening at the Sarso-Vendome town hall. It will be a very private ceremony and only a few special friends will be present to wish the happy couple. Mrs. M. de Charceau-Vendôme, Prince de La Rochefoucault-Limours and the Comte de Chartres, on behalf of which he had the honour of acting as witnesses to the treaty, and his friends, the two gentlemen, the chief of the police and the governor of the prison of Santé, were appointed by M. Arsène Lubin will introduce."
+  },
+  "76": {
+   "sim": 0.698,
+   "chrf": 57.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Ten minutes later, Prabhu sent his servant, Hayasind, to the post office with three urgent messages. At four o'clock, in the presence of Angélique, he saw three relatives: Mussy, plump, fat, pale-faced; d'Emboise, lean, fresh-coloured, and shy: Carcès, short, lean, and of unhealthy appearance: all three, at this time, old unmarried, without any peculiarity in dress or appearance."
+  },
+  "77": {
+   "sim": 0.623,
+   "chrf": 60.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The meeting was a brief one. Prabhu had laid out his entire campaign plan, a defensive campaign, of which he presented the first phase in explicit terms:"
+  },
+  "78": {
+   "sim": 0.769,
+   "chrf": 58.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Angelique and I will be leaving Paris tonight for our destination in Brittany. I hope you and my three nephews will help us escape. You, D'Emboise, must come in your car, hood closed, and pick us up. You, Massy, must bring your big motor car and carefully carry the luggage with Hyacinth. You, Garces, must go to the Carré d'Orléans and book our berths in the sleeping compartment for Vance on the 10:40 train. Is it over?"
+  },
+  "79": {
+   "sim": 0.765,
+   "chrf": 43.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The entire day passed without any incident. After dinner, the lord told Hyacinth to take a box and a large cupboard so that no mistakes could be made. Hyacinthe and Angelique's maid were to accompany them."
+  },
+  "80": {
+   "sim": 0.786,
+   "chrf": 53.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "At nine o'clock the other servants went to bed, as their master had ordered. At ten o'clock and ten minutes, Prabhu, who was finishing his chores, heard a motor horn. The man who opened the gates, the lord standing near the window, recognized the lantollet of d'Emboise."
+  },
+  "81": {
+   "sim": 0.85,
+   "chrf": 56.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Tell him I will come down at once,\" he said to Hyacinth, \"and let Mademoiselle know.\""
+  },
+  "82": {
+   "sim": 0.686,
+   "chrf": 68.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Within minutes, Hayasind left his room, as he did not return. But he was attacked on landing by two masked men who gagged him before he could raise an alarm and tied him up. One of the men said to him, in a low voice:"
+  },
+  "83": {
+   "sim": 0.912,
+   "chrf": 67.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Take this as a first warning, mensieur le duc. If you are determined to leave Paris and refuse your consent, this will be a very serious matter."
+  },
+  "84": {
+   "sim": 0.945,
+   "chrf": 88.2,
+   "ratio": 0.87,
+   "why": [],
+   "back": "The same man said to his companion:"
+  },
+  "85": {
+   "sim": 0.745,
+   "chrf": 36.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Look after him. I will take care of the young woman."
+  },
+  "86": {
+   "sim": 0.751,
+   "chrf": 30.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "At that moment, the other two accomplices caught up with the woman's maid; at the same time, Angelique, with a gag on her mouth, collapsed onto a sofa in her bedroom."
+  },
+  "87": {
+   "sim": 0.816,
+   "chrf": 46.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "She put the flask of salt near her nose, and immediately regained consciousness; and when she opened her eyes, a young man in evening dress, with a smile and a friendly face, leaned down beside her."
+  },
+  "88": {
+   "sim": 0.694,
+   "chrf": 40.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Excuse me, my dear. It was all so sudden, and the behaviour was a bit strange. But circumstances often drive us to do things that our conscience does not like. Please forgive me. \""
+  },
+  "89": {
+   "sim": 0.853,
+   "chrf": 59.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He took her hand very gently and put a wide gold ring on the woman's finger."
+  },
+  "90": {
+   "sim": 0.901,
+   "chrf": 70.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"There, now we are assured. Never forget the man who gave you this ring. He doesn't want you to run away from him. He also requests to stay in Paris and await evidence of her devotion. Have faith in him."
+  },
+  "91": {
+   "sim": 0.889,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "She said all this with so much intensity and respect, with so much authority and reverence, that she could not resist. Their eyes met. He quipped:"
+  },
+  "92": {
+   "sim": 0.868,
+   "chrf": 49.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Your eyes are so beautiful! It would be heaven to live with those eyes on one another. Now shut them down... \""
+  },
+  "93": {
+   "sim": 0.879,
+   "chrf": 50.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He retreated. His friends followed him. The car drove off, and the house on Rue de Varenne was silent. Angélique then regained full consciousness and called the servants."
+  },
+  "94": {
+   "sim": 0.819,
+   "chrf": 51.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "They found Prabhu, the lady's maid, Hyacinth, and the porter and his wife tightly bound. The nobleman's purse and many of his jewels, tie pins, pearl studs, watch, and other valuable ornaments were missing."
+  },
+  "95": {
+   "sim": 0.817,
+   "chrf": 43.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Police were immediately informed. The next morning, it was revealed that D'Emboise had been stabbed by his own driver while leaving his home in his car the previous evening, and left half-dead, the man having been thrown into a no-movement street. Both Massey and Garches received a phone message from the lord, which cancelled their visit."
+  },
+  "96": {
+   "sim": 0.892,
+   "chrf": 61.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The following week, without bothering further about the police investigation, disobeying the summons of the investigating judge, and without even reading Arsène Lubin's letters to the press about the \"Varennes flight,\" the lord, his daughter, and his servant secretly took a slow train to Vannes and, one evening, reached the old feudal castle, which rises in the territory of Sarceau. The lord immediately organised a defence with the help of Breton farmers, who were the real medieval landlords. On the fourth day, Mussy arrived; on the fifth, Garces; and on the seventh, d'Emboise, his wound was no more severe than expected."
+  },
+  "97": {
+   "sim": 0.779,
+   "chrf": 47.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The Lord delayed for two days to inform those around him, as Lupin held out and the escape was successful. He communicated the second part of his plan to Angelique, in the presence of three relatives, by dictatorial order, in the following stern words:"
+  },
+  "98": {
+   "sim": 0.862,
+   "chrf": 59.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"All this trouble makes me very sad. I have entered into a struggle with this man, and you have seen his bravery; the struggle is killing me. I want to end this somehow. The only way to do that, Angelique, is to accept the hand of one of your relatives and release me from all responsibility. By the end of a month, you should be the wife of Mussy, Garches, or d'Emboise. You have a free choice. Make your decision."
+  },
+  "99": {
+   "sim": 0.877,
+   "chrf": 56.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Angelique cried for four days and begged her father, but to no avail. She felt that he would be adamant and that she would have to end up submitting to his wishes. She agreed:"
+  },
+  "100": {
+   "sim": 0.617,
+   "chrf": 30.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Do whatever you want. I don't want anything. So I may not like one as much as the other."
+  },
+  "101": {
+   "sim": 0.935,
+   "chrf": 62.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "A new debate then began, as the duke wanted to force her to make her own choice. She stood firm. Reluctantly, and for financial reasons, he suggested the name d'Emboise."
+  },
+  "102": {
+   "sim": 0.602,
+   "chrf": 56.5,
+   "ratio": 0.85,
+   "why": [],
+   "back": "The sanctions were issued without delay."
+  },
+  "103": {
+   "sim": 0.878,
+   "chrf": 52.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "From that moment on, the watch was doubled in and around the castle, as Lubin was silent and could not but warn the Duc de Sarceau-Vendôme when his press campaign was abruptly stopped. It was clear that the enemy was preparing to attack and would attempt to oppose the marriage with one of his characteristic moves."
+  },
+  "104": {
+   "sim": 0.913,
+   "chrf": 60.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "However, nothing happened: nothing happened two days before the ceremony, the day before, and the morning after. The wedding took place in the mayor's office, followed by a religious ceremony in the church; it was all over."
+  },
+  "105": {
+   "sim": 0.622,
+   "chrf": 40.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Until then, Prabhu had been breathing freely. Not caring about his daughter's grief, his son-in-law felt a little discomfort and, not caring about the uncomfortable silence, rubbed his hands in an air of joy, as if he had won a wonderful victory:"
+  },
+  "106": {
+   "sim": 0.598,
+   "chrf": 43.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"The bridge will come down on them,\" he told Hayazind, \"and tell them to let everyone in. We have nothing to fear from the rascal. \""
+  },
+  "107": {
+   "sim": 0.897,
+   "chrf": 64.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "After the wedding breakfast, he served wine to the peasants and joined them in playing the drums. They danced and sang."
+  },
+  "108": {
+   "sim": 0.924,
+   "chrf": 58.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "At three o'clock he returned to the rooms on the ground floor. It was time for his afternoon nap. He went to the guard room at the end of the room. But as soon as he had set his foot in the doorway, he suddenly stopped and said:"
+  },
+  "109": {
+   "sim": 0.971,
+   "chrf": 87.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What are you doing here, d'Emboise? Is this a joke?"
+  },
+  "110": {
+   "sim": 0.963,
+   "chrf": 65.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "D'Emboise was standing before him, dressed as a Breton fisherman in a dirty jacket and trousers that were torn, sewn up, and too big for him."
+  },
+  "111": {
+   "sim": 0.794,
+   "chrf": 54.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "The king was surprised. He looked at the face he knew with surprise. At the same time, it evoked memories of the distant past in his brain. Then he suddenly went to one of the windows overlooking the castle terrace and called out:"
+  },
+  "112": {
+   "sim": 0.986,
+   "chrf": 43.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Angelique!\""
+  },
+  "113": {
+   "sim": 0.623,
+   "chrf": 22.4,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"What?\" she asked."
+  },
+  "114": {
+   "sim": 0.785,
+   "chrf": 70.7,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Where is your husband?"
+  },
+  "115": {
+   "sim": 0.848,
+   "chrf": 44.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Look there, Daddy,\" Angélique said, pointing to D'Emboyes, who was reading with a cigarette."
+  },
+  "116": {
+   "sim": 0.528,
+   "chrf": 23.6,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "Overwhelmed, Prabhu fell on a chair and had a huge tremor of fear."
+  },
+  "117": {
+   "sim": 0.657,
+   "chrf": 15.3,
+   "ratio": 1.95,
+   "why": [],
+   "back": "\"Oh, I'm going to go crazy!\""
+  },
+  "118": {
+   "sim": 0.784,
+   "chrf": 47.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "But the man who was disguised as a fisherman knelt before him."
+  },
+  "119": {
+   "sim": 0.688,
+   "chrf": 28.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Look at me. Don't you know me? I am your brother's son. I'll be playing here. You can call me Jacotnu. Think for a moment. Look at this thread."
+  },
+  "120": {
+   "sim": 0.784,
+   "chrf": 50.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Yes, yes,\" said the lord, \"I recognize you.\" This is Jacques. But there is another...",
+   "old_ta": "\"ஆமாம், ஆமாம்,\" என்று திணறியபடி பிரபு கூறினார், \"நான் உங்களை அடையாளம் கண்டுகொள்கிறேன். இது ஜாக்ஸ். ஆனால் மற்றவர்...\"",
+   "old_sim": 0.527,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "121": {
+   "sim": 0.944,
+   "chrf": 56.2,
+   "ratio": 1.59,
+   "why": [],
+   "back": "He placed his hands on his head:"
+  },
+  "122": {
+   "sim": 0.883,
+   "chrf": 54.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"However, no, it can not be... Explain it to yourself. . . I don't understand. . . I don't want to understand. . . \""
+  },
+  "123": {
+   "sim": 0.769,
+   "chrf": 70.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "An interval, during which the newcomer closed the window and closed the door leading to the next room, then came up to the old nobleman, touched him gently on the shoulder, and, waking him from his sleep, spoke as follows, without any further preface, as if to condense any explanation which was not absolutely necessary:"
+  },
+  "124": {
+   "sim": 0.818,
+   "chrf": 53.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Four years ago, in the eleventh year of my voluntary exile, I settled in the southernmost part of Algeria, and while on a hunting trip organized by a great Arab leader, I met a man. I was very impressed by his kind nature, charming demeanor, great talent, indomitable courage, humor, and deep heart. The Comte d'Andrésy was my guest for six weeks. After he left, we kept up an occasional correspondence. I often saw his name in newspapers, social and sports columns. He was about to return, and three months ago as I was preparing to receive him, one evening while I was riding a horse, two of my Arab assistants pounced on me, gagged me, blindfolded me, and took me for a whole week along the desert roads to a bay on the coast, where five people were waiting for them. I was immediately loaded onto a small steamboat, which anchored without delay. I was not told anything about who the men were and what their motive was in kidnapping me. They locked me in a narrow room, secured by a large door, and let me light through a small window. I learned this morning that Angelique was married."
+  },
+  "125": {
+   "sim": 0.801,
+   "chrf": 55.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The old man did not say a word. He listened more and more nervously, looking into the eyes of the stranger. At times, the thought of the warnings given to him by the police chief returned to his mind:"
+  },
+  "126": {
+   "sim": 0.798,
+   "chrf": 31.0,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"They take care of you, Monsieur Le Duc, they take care of you.\""
+  },
+  "127": {
+   "sim": 0.719,
+   "chrf": 57.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "He said in a low voice:"
+  },
+  "128": {
+   "sim": 0.848,
+   "chrf": 39.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Talk... Finish your story... All of this is terrifying. I still don't understand... I am nervous... \""
+  },
+  "129": {
+   "sim": 0.858,
+   "chrf": 56.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The stranger continued:"
+  },
+  "130": {
+   "sim": 0.876,
+   "chrf": 61.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Sad to say, the story has been put together with ease and is summarised in a few sentences. It went like this: The Comte d'Andrassy remembered many things that had happened during his stay with me, and the stupid things I had said to him. First, I am your brother's son, but you have seen me relatively little, for I left Sarzo as a young child, and our relationship was thereafter limited to a few weeks when I was here fifteen years ago, when I proposed marriage to my cousin Angelique; secondly, having left the past behind, I received no letters; and finally, there was a certain physical resemblance between D'Andrassy and myself which could be exaggerated to such an extent as to be very remarkable. His plan was built on those three things. He bribed my Arab servants to give me a warning if I left Algeria. He then returned to Paris, said my name, looked like me, came to see you, was invited to your house once every two weeks, and lived under my name, making it one of the many aliases he used to hide his true identity. Three months ago, as he says in his letters,'when the apple was ripe ', he began to send a series of reports to the press; at the same time, fearing that some newspaper would tell me in Algeria what was going on in my name in Paris, he had my servants attack me and I was kidnapped by his accomplices. As for you, I don't need to explain further, uncle. \""
+  },
+  "131": {
+   "sim": 0.932,
+   "chrf": 54.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The Duc de Sarceau-Vendôme was shaken by nervous exhaustion. The terrible truth, which he refused to open his eyes, took on for him the repulsive face of the enemy in its naked appearance. He took hold of his nephew's hands and said, sternly and despairingly:"
+  },
+  "132": {
+   "sim": 0.701,
+   "chrf": 9.9,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Is that Lubin?\""
+  },
+  "133": {
+   "sim": 0.974,
+   "chrf": 80.0,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Yes, uncle."
+  },
+  "134": {
+   "sim": 0.695,
+   "chrf": 28.5,
+   "ratio": 0.75,
+   "why": [],
+   "back": "And I gave my daughter to him!"
+  },
+  "135": {
+   "sim": 0.917,
+   "chrf": 53.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes uncle, for having stolen my name, Yacques d'Emboise, from me and having stolen your daughter from you. Angelique is the married wife of Arsène Lubin; that too, at your behest. This letter in his handwriting is a testimony to that. He turned your life upside down, leaving you floundering, completely ruining your waking hours and dream nights, ransacking your townhouse, and at one point, you came here in fear and took refuge. Then, thinking that you could avoid his tricks and robbery, you asked your daughter to choose one of her three cousins as her husband, Mussy, d'Emboise, or Garces."
+  },
+  "136": {
+   "sim": 0.587,
+   "chrf": 40.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But why did he choose it over the others?"
+  },
+  "137": {
+   "sim": 0.685,
+   "chrf": 37.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "You are the one who chose him, uncle."
+  },
+  "138": {
+   "sim": 0.852,
+   "chrf": 46.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"For some reason... Because he had the highest income... \""
+  },
+  "139": {
+   "sim": 0.868,
+   "chrf": 52.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"No, not without some reason, but on the sly, diligent, and very wise advice of your servant Hyacinth.\""
+  },
+  "140": {
+   "sim": 0.421,
+   "chrf": 30.3,
+   "ratio": 1.64,
+   "why": [],
+   "back": "The prince gave an introduction:"
+  },
+  "141": {
+   "sim": 0.456,
+   "chrf": 51.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"What! Is Hayacinthe an ally?"
+  },
+  "142": {
+   "sim": 0.814,
+   "chrf": 63.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "No, it is not about Arsène Lubin, but about someone he believes to be d'Embouche, who promised to give him one hundred thousand francs within a week after the wedding."
+  },
+  "143": {
+   "sim": 0.854,
+   "chrf": 65.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Oh, wow! ... He planned everything, foresaw everything... \""
+  },
+  "144": {
+   "sim": 0.688,
+   "chrf": 42.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Guess everything,\" said the uncle, \"from trying to pre-empt his life to avoid suspicion, to concealing an injury sustained in your service.\""
+  },
+  "145": {
+   "sim": 0.68,
+   "chrf": 41.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"But why?\" \"Why all these lowly tricks?\"",
+   "old_ta": "\"ஆனால் எதற்காக? ஏன் இத்தனை கீழ்த்தரமான தந்திரங்கள்?\"",
+   "old_sim": 0.395,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "146": {
+   "sim": 0.856,
+   "chrf": 52.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Angelique has a fortune of eleven million francs. Your lawyer in Paris was to hand over the bonds to the impostor d'Emboise the following week. He must get them immediately and disappear. But this morning you yourself were to present your nephew with a wedding gift of five million francs worth of pear-stock. He has arranged to hand it over to one of his associates tonight at nine o'clock outside the fort, near the great oak tree. There, we can bargain them tomorrow morning in Brussels."
+  },
+  "147": {
+   "sim": 0.759,
+   "chrf": 55.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "The Duc de Sarceau-Vendôme rose from his seat and ran furiously through the room:"
+  },
+  "148": {
+   "sim": 0.618,
+   "chrf": 28.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"At nine o'clock tonight?\" he said. \"Let's look at that. . . Let's look at it. . . Before that I will call the guards here... \""
+  },
+  "149": {
+   "sim": 0.818,
+   "chrf": 70.6,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Arsène Lubin laughs at the gendarmes."
+  },
+  "150": {
+   "sim": 0.651,
+   "chrf": 29.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "We will send word to Paris."
+  },
+  "151": {
+   "sim": 0.881,
+   "chrf": 59.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes, but what about the five hundred thousand francs? ... Worse, uncle, that corruption? ... Think about it: your daughter, Angélique de Sarceau-Vendôme, married the conman, the thief. ... No, no, it will never happen."
+  },
+  "152": {
+   "sim": 0.664,
+   "chrf": 14.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"So what?\" he said."
+  },
+  "153": {
+   "sim": 0.781,
+   "chrf": 20.9,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"What...?"
+  },
+  "154": {
+   "sim": 0.689,
+   "chrf": 37.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The son-in-law got up, went to the gun shelf, picked up a pistol, and placed it on the table in front of the nobleman:"
+  },
+  "155": {
+   "sim": 0.686,
+   "chrf": 54.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Not far away in Algheria, on the edge of the desert, when we come face to face with a wild animal, we do not call the police. We take out our gun and shoot the wild animal. Otherwise, the beast will tear us to pieces. \""
+  },
+  "156": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "157": {
+   "sim": 0.602,
+   "chrf": 55.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"What I mean is, there, I got into the habit of not using guards. This is the shortest way of delivering justice, but it is the best way, believe me, in this case today, it is the only way. Once the animal is killed, you and I will bury it in a corner, out of sight and out of sight."
+  },
+  "158": {
+   "sim": 0.9,
+   "chrf": 35.2,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"Angelique?\""
+  },
+  "159": {
+   "sim": 0.768,
+   "chrf": 72.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "We'll tell her later."
+  },
+  "160": {
+   "sim": 0.81,
+   "chrf": 91.6,
+   "ratio": 0.85,
+   "why": [],
+   "back": "What will become of her?"
+  },
+  "161": {
+   "sim": 0.962,
+   "chrf": 84.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"She will be my wife, the wife of the real d'Emboise. I will leave her tomorrow and return to Algeria. The divorce will be granted in two months."
+  },
+  "162": {
+   "sim": 0.59,
+   "chrf": 40.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "The king asked, pale and stared, with a frowning jaw. He quipped:",
+   "old_ta": "அரசர் வெளிறிப்போய், வெறித்துப் பார்த்தபடி, பிதுங்கிய தாடையுடன் கேட்டார்:",
+   "old_sim": 0.547,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "163": {
+   "sim": 0.825,
+   "chrf": 34.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Are you sure his associates on the boat won't tell him you escaped?\""
+  },
+  "164": {
+   "sim": 0.748,
+   "chrf": 41.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There is no tomorrow.\""
+  },
+  "165": {
+   "sim": 0.803,
+   "chrf": 6.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"So...?"
+  },
+  "166": {
+   "sim": 0.85,
+   "chrf": 48.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"So tonight at nine o'clock, on the way to the Great Oak Tree, Arsène Lubin will follow the old fortifications and take the patrol route that goes around the ruins of the church. I will be there, in ruins."
+  },
+  "167": {
+   "sim": 0.857,
+   "chrf": 58.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I will be there too,\" said the Duc de Sarceau-Vendôme, silently putting down a pistol."
+  },
+  "168": {
+   "sim": 0.624,
+   "chrf": 49.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "It's been five hours. Prabhu talked to his son-in-law for a while, checking the weapons, and loading new bullets. Then, when night came, he led d'Embois through the darkened passages to his bedroom and hid him in a nearby cupboard."
+  },
+  "169": {
+   "sim": 0.72,
+   "chrf": 56.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Nothing happened until dinner. The lord forced himself to remain silent during the meal. From time to time, he stole a glimpse of his nephew, and was surprised to see the resemblance between him and the real d'Emboise. The colour, the facial structure, the haircut were all the same. However, the sight of the eye was different, in this case sharper and brighter; and the lord discovered small details which had been unnoticed until then, and proved the man's fraud."
+  },
+  "170": {
+   "sim": 0.755,
+   "chrf": 58.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "After the party, the party was over. It's eight o'clock. Prabhu went to his room and released his son-in-law. Ten minutes later, under cover of darkness, they entered the ruins with a gun."
+  },
+  "171": {
+   "sim": 0.94,
+   "chrf": 69.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Meanwhile, Angélique, accompanied by her husband, had gone to the rooms where she was staying on the ground floor of the tower on the left. Her husband stood at the entrance to the room and said:"
+  },
+  "172": {
+   "sim": 0.895,
+   "chrf": 39.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going for a little walk, Angelique. Can I come to you when I get back?"
+  },
+  "173": {
+   "sim": 0.992,
+   "chrf": 68.5,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Yes,\" she replied."
+  },
+  "174": {
+   "sim": 0.96,
+   "chrf": 55.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He left her and went up to the first floor. It was the place he was assigned. He was alone when he locked the door, opened a window without making a sound, and looked out. A shadow appeared at the base of the tower, which was a hundred feet or so below him. He whistled, and a soft whistle was heard in response."
+  },
+  "175": {
+   "sim": 0.934,
+   "chrf": 62.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "He then took a thick leather bag from a cupboard and wrapped all the papers in a black cloth. Then he sat down at the table and wrote:"
+  },
+  "176": {
+   "sim": 0.793,
+   "chrf": 54.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I am glad you have my news, for I think it is unsafe to leave the fort with that large bond. Here they are. You'll be on your motorcycle in Paris, just in time to catch the morning train, where you'll hand the bonds over to Z; he'll bargain them immediately."
+  },
+  "177": {
+   "sim": 0.971,
+   "chrf": 54.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"A. L."
+  },
+  "178": {
+   "sim": 0.532,
+   "chrf": 62.8,
+   "ratio": 1.37,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"பி.எஸ். - When you pass the big oak tree, tell our men that I am coming. There are some instructions to give them. But everything is going well. No one here has the slightest doubt."
+  },
+  "179": {
+   "sim": 0.896,
+   "chrf": 73.7,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He tied the letter to the parcel and lowered both of them through the window with a long rope:"
+  },
+  "180": {
+   "sim": 0.905,
+   "chrf": 41.6,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Good,\" he said. \"It's okay. It's like a weight has been lifted off my mind. \""
+  },
+  "181": {
+   "sim": 0.783,
+   "chrf": 50.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He waited a few more minutes, turned around on both sides of the room and smiled at the portraits of the two majestic elders hung on the wall."
+  },
+  "182": {
+   "sim": 0.863,
+   "chrf": 56.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Horace de Sarceau-Vendôme, Marshal of France. . . And you are a great man. . . I salute you both. Lubin de Sarzo-Vendome will prove himself worthy of you."
+  },
+  "183": {
+   "sim": 0.907,
+   "chrf": 61.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Finally, when the time came, he took off his hat and went down. But, when she reached the ground floor, Angelique came out of her room, and said with a tinge of distress:"
+  },
+  "184": {
+   "sim": 0.797,
+   "chrf": 42.9,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"I say... If you don't mind... I think you'd better do it... \""
+  },
+  "185": {
+   "sim": 0.854,
+   "chrf": 39.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "After that, she said nothing more, went back inside, and left a scene of reckless terror in her husband's mind."
+  },
+  "186": {
+   "sim": 0.826,
+   "chrf": 43.1,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"She's in a bad mood,\" he said to himself. Marriage is not for her."
+  },
+  "187": {
+   "sim": 0.884,
+   "chrf": 43.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "He went out, lighting a cigarette, but not emphasizing an incident that should have attracted him:"
+  },
+  "188": {
+   "sim": 0.924,
+   "chrf": 50.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Poor Angelique! This can only happen in a divorce..."
+  },
+  "189": {
+   "sim": 0.823,
+   "chrf": 45.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The night was dark outside, and the sky was overcast."
+  },
+  "190": {
+   "sim": 0.713,
+   "chrf": 64.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The servants were closing the windows of the fort. There is no light in the windows, because Prabhu is used to going to bed soon after dinner."
+  },
+  "191": {
+   "sim": 0.579,
+   "chrf": 37.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Lubin passed the guard's shelter, stepped over the suspension bridge, and said:"
+  },
+  "192": {
+   "sim": 0.807,
+   "chrf": 44.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Open the door. I am going to take a breath, and I will be back soon. \""
+  },
+  "193": {
+   "sim": 0.697,
+   "chrf": 56.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The guard track was on the right and went through one of the old fortifications. The fort was surrounded by a large second enclosure. It remained until it ended at a retreat gate that was almost demolished. The park, which ran along the side of a cliff and then followed the side of a deep valley, was surrounded on the left by thick bushes."
+  },
+  "194": {
+   "sim": 0.683,
+   "chrf": 40.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What a wonderful place to attack the enemy!\" he said. \"A place that can be targeted!\" \"\""
+  },
+  "195": {
+   "sim": 0.891,
+   "chrf": 46.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "He thought he heard a noise. But no, it was a rustle of leaves. But a stone rolled down the slopes and crashed into the rock's rugged crest. But, strangely, nothing bothered him. A rough sea breeze blew over the landscape; he eagerly filled it with his lungs:"
+  },
+  "196": {
+   "sim": 0.627,
+   "chrf": 45.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "How great it is to be still young, one of the old aristocrats, and worth millions of dollars! he thought. What more could a man want?"
+  },
+  "197": {
+   "sim": 0.912,
+   "chrf": 65.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "A short distance away, against the darkness, he saw the still-dark exterior of the church, the ruins of which were higher than the path. Some raindrops began to fall, and he heard a clock strike nine. He increased his speed. There was a short descent; then the track rose again. Suddenly, he stopped once again."
+  },
+  "198": {
+   "sim": 0.731,
+   "chrf": 32.6,
+   "ratio": 1.77,
+   "why": [],
+   "back": "A hand gripped his arm."
+  },
+  "199": {
+   "sim": 0.743,
+   "chrf": 46.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He turned back and tried to free himself."
+  },
+  "200": {
+   "sim": 0.715,
+   "chrf": 31.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "But as he was tapping against the tree, someone came out of the tree and said, \"Shhh! Don't say a word! \"he said."
+  },
+  "201": {
+   "sim": 0.945,
+   "chrf": 42.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He identified his wife Angelique:"
+  },
+  "202": {
+   "sim": 0.992,
+   "chrf": 65.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What's the matter?\" he asked."
+  },
+  "203": {
+   "sim": 0.888,
+   "chrf": 54.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "She whispered very slowly, so much so that he could not hear the words properly:"
+  },
+  "204": {
+   "sim": 0.892,
+   "chrf": 54.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"They are waiting for you... They are there, in ruins, with their guns... \""
+  },
+  "205": {
+   "sim": 0.883,
+   "chrf": 44.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Who?"
+  },
+  "206": {
+   "sim": 0.694,
+   "chrf": 22.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"Just be still. . . Listen. . . \""
+  },
+  "207": {
+   "sim": 0.764,
+   "chrf": 47.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "They stood motionless for a while; then she said:"
+  },
+  "208": {
+   "sim": 0.921,
+   "chrf": 40.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"They are not moving. . . Maybe they didn't hear me. . . We will go back. . . \""
+  },
+  "209": {
+   "sim": 0.928,
+   "chrf": 21.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But. . . \""
+  },
+  "210": {
+   "sim": 0.99,
+   "chrf": 80.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Come with me.\""
+  },
+  "211": {
+   "sim": 0.772,
+   "chrf": 42.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "She spoke very sternly, so he obeyed her without asking any questions. But suddenly she was afraid."
+  },
+  "212": {
+   "sim": 0.922,
+   "chrf": 31.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Run! ... They're coming! ... I know for sure!"
+  },
+  "213": {
+   "sim": 0.912,
+   "chrf": 47.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Indeed, they heard footsteps."
+  },
+  "214": {
+   "sim": 0.709,
+   "chrf": 56.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Then, quickly, still holding his hand, he pulled him, with inexorable energy, along a crossroad, following its turns without hesitation, despite the darkness and thorns. Soon they reached the suspension bridge."
+  },
+  "215": {
+   "sim": 0.868,
+   "chrf": 64.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She placed her hand on his arm. The gatekeeper touched his hat. They crossed the courtyard and entered the fort; she led him to the corner tower where the two had their lodgings."
+  },
+  "216": {
+   "sim": 0.923,
+   "chrf": 51.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Come here,\" she said."
+  },
+  "217": {
+   "sim": 0.862,
+   "chrf": 52.2,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Can I go to your room?\""
+  },
+  "218": {
+   "sim": 0.97,
+   "chrf": 35.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "219": {
+   "sim": 0.863,
+   "chrf": 76.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Two maids were waiting for her. Their mistress ordered them to go to their bedroom on the third floor."
+  },
+  "220": {
+   "sim": 0.825,
+   "chrf": 46.7,
+   "ratio": 0.7,
+   "why": [],
+   "back": "Immediately, the door of the outer chamber was knocked; a voice was heard:"
+  },
+  "221": {
+   "sim": 0.986,
+   "chrf": 43.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Angelique!\""
+  },
+  "222": {
+   "sim": 0.725,
+   "chrf": 37.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Is that you, Daddy?\" she asked, holding back her nervousness."
+  },
+  "223": {
+   "sim": 0.97,
+   "chrf": 91.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes. Is your husband here?"
+  },
+  "224": {
+   "sim": 0.661,
+   "chrf": 24.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "We just got in."
+  },
+  "225": {
+   "sim": 0.94,
+   "chrf": 67.3,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Tell him I want to talk to him. Tell him to come to my room. That's important. \""
+  },
+  "226": {
+   "sim": 0.92,
+   "chrf": 47.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Well, Dad, I'll send him to you.\""
+  },
+  "227": {
+   "sim": 0.816,
+   "chrf": 64.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "She asked for a few seconds, then went back to the room where her husband was and said:"
+  },
+  "228": {
+   "sim": 0.805,
+   "chrf": 34.9,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"My father will still be there,\" he said firmly."
+  },
+  "229": {
+   "sim": 0.82,
+   "chrf": 35.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He moved as if to leave:"
+  },
+  "230": {
+   "sim": 0.812,
+   "chrf": 41.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"If so, if he wants to talk to me...\""
+  },
+  "231": {
+   "sim": 0.965,
+   "chrf": 61.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"My father is not alone,\" she said, hurrying to block his way."
+  },
+  "232": {
+   "sim": 0.716,
+   "chrf": 86.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Who is with him?"
+  },
+  "233": {
+   "sim": 0.988,
+   "chrf": 78.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"His nephew, Jacques d'Emboise.\""
+  },
+  "234": {
+   "sim": 0.871,
+   "chrf": 46.6,
+   "ratio": 0.89,
+   "why": [],
+   "back": "There was silence for a moment. Unable to understand his wife's mood, he looked at her with a sort of surprise. But without talking about it,"
+  },
+  "235": {
+   "sim": 0.796,
+   "chrf": 33.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Ah, then, is the old d'Emboise there?\" he laughed. \"Is there any smoke in the fire? If not, then definitely not... \""
+  },
+  "236": {
+   "sim": 0.916,
+   "chrf": 53.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"My father knows everything,\" she said. \"I just heard the conversation between them. His son-in-law has read some of the letters. At first I was reluctant to tell you. Then I thought it was my duty... \""
+  },
+  "237": {
+   "sim": 0.683,
+   "chrf": 48.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He was new to her. But he was immediately struck by the strangeness of the situation and burst out laughing:"
+  },
+  "238": {
+   "sim": 0.841,
+   "chrf": 49.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What the? Didn't my friends on the ship burn my letters? And they let their prisoner escape too? Stupid! Oh, when you don't look at everything yourself! ... It's okay, it's very funny. ... D'empoise versus d'empoise. ... Oh, what if I'm no longer an unknown? What if D'Emboise confused me with himself?"
+  },
+  "239": {
+   "sim": 0.909,
+   "chrf": 53.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He turned to a wash table, grabbed a towel, dipped it in a basin and applied soap, and in a blink of an eye, wiped off the makeup on his face and changed his hair:"
+  },
+  "240": {
+   "sim": 0.806,
+   "chrf": 39.5,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"That's it,\" he said, as he appeared to Angelique on the night of the theft in Paris. This will make it much more comfortable for me to discuss with my uncle."
+  },
+  "241": {
+   "sim": 0.948,
+   "chrf": 60.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Where are you going?\" she cried, pushing herself against the door."
+  },
+  "242": {
+   "sim": 0.479,
+   "chrf": 26.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Why join the adults?"
+  },
+  "243": {
+   "sim": 0.69,
+   "chrf": 44.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "You must not pass!"
+  },
+  "244": {
+   "sim": 0.476,
+   "chrf": 71.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Why not?"
+  },
+  "245": {
+   "sim": 0.593,
+   "chrf": 52.6,
+   "ratio": 1.96,
+   "why": [],
+   "back": "What if they kill you?"
+  },
+  "246": {
+   "sim": 0.704,
+   "chrf": 71.6,
+   "ratio": 1.8,
+   "why": [],
+   "back": "Kill me?"
+  },
+  "247": {
+   "sim": 0.827,
+   "chrf": 44.6,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"They want to kill you... They think you should hide your body somewhere... Who knows?"
+  },
+  "248": {
+   "sim": 0.831,
+   "chrf": 52.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well,\" he said, \"from their point of view they are absolutely right. But if I don't go to them, they will come here. The door won't stop them. . . I don't think it will stop you. So, it's best to get it done."
+  },
+  "249": {
+   "sim": 0.533,
+   "chrf": 34.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Follow me,\" the Englishman ordered."
+  },
+  "250": {
+   "sim": 0.864,
+   "chrf": 51.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "She took the lamp that illuminated the room, went into her bedroom, pushed away the shelf that moved easily through the hidden wheels, and pulled back the old curtain that had been hung, saying:"
+  },
+  "251": {
+   "sim": 0.932,
+   "chrf": 70.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Here is a door that has not been used for many years. My father believes the key is lost. I have that. Open the door with this. A staircase in the wall will take you to the base of the tower. You just pull the latch of another door and you are free."
+  },
+  "252": {
+   "sim": 0.923,
+   "chrf": 56.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "He could not believe his ears. Suddenly, he understood the meaning of Angelique's entire behavior. Before that sad, ordinary, but wonderfully gentle face, he stood for a moment hesitant, almost shy. He wasn't smiling. Respect mixed with remorse and kindness overwhelmed him."
+  },
+  "253": {
+   "sim": 0.997,
+   "chrf": 84.4,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Why are you saving me?\" he whispered."
+  },
+  "254": {
+   "sim": 0.99,
+   "chrf": 86.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"You are my husband.\""
+  },
+  "255": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.31,
+   "why": [],
+   "back": "He protested:"
+  },
+  "256": {
+   "sim": 0.864,
+   "chrf": 37.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No, no... I stole that marriage. My marriage is not recognized by law."
+  },
+  "257": {
+   "sim": 0.704,
+   "chrf": 48.3,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"My father did not want any controversy,\" he said."
+  },
+  "258": {
+   "sim": 0.821,
+   "chrf": 52.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Right,\" he replied, \"right. I had predicted it before; that is why I had your cousin d'Emboise close by. When I pass away, he becomes your husband. This is the man you married in the eyes of men. '"
+  },
+  "259": {
+   "sim": 0.755,
+   "chrf": 66.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "You are the one I married in the eyes of the church."
+  },
+  "260": {
+   "sim": 0.872,
+   "chrf": 57.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Church! The Church! There are ways to fix things with the church. . . Your marriage may be annulled."
+  },
+  "261": {
+   "sim": 0.717,
+   "chrf": 41.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Under what pretext can we allow it?\""
+  },
+  "262": {
+   "sim": 0.874,
+   "chrf": 59.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He was silent, thinking of all the things he had not considered, all the things that were trivial and absurd to him, but serious to her, and he repeated them several times:"
+  },
+  "263": {
+   "sim": 0.763,
+   "chrf": 55.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"This is terrible... This is terrible... I should have waited earlier..."
+  },
+  "264": {
+   "sim": 0.845,
+   "chrf": 49.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Suddenly, an idea occurred to him, and he clapped his hands."
+  },
+  "265": {
+   "sim": 0.893,
+   "chrf": 47.6,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Here, here! I am hand in glove with one of the key figures in the Vatican. The Pope doesn't deny me anything. I will have an appointment, and prompted by my requests, the Holy Father... \""
+  },
+  "266": {
+   "sim": 0.881,
+   "chrf": 50.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "Her plan was so witty and her joy so sincere that Angelique could not help but smile; and she said:"
+  },
+  "267": {
+   "sim": 0.837,
+   "chrf": 53.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I am your wife in Gods eyes."
+  },
+  "268": {
+   "sim": 0.796,
+   "chrf": 52.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She gave him a look of no contempt, no animosity, no anger; he felt that in her mind, she had failed to see him rather than him, that she had thought him guilty, that she remembered only her husband, and that she had thought only of the priest who had restrained her until the hour of death."
+  },
+  "269": {
+   "sim": 0.866,
+   "chrf": 50.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He took a step towards her and looked at her more closely. At first, she didn't open her eyes. But she was red. He had never seen such a pitiful face, so full of modesty and dignity. As he told her that first evening in Paris:"
+  },
+  "270": {
+   "sim": 0.909,
+   "chrf": 68.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Oh, your eyes... The peace and sadness of your eyes... The beauty of your eyes!"
+  },
+  "271": {
+   "sim": 0.647,
+   "chrf": 38.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "She shook her head and said:"
+  },
+  "272": {
+   "sim": 0.953,
+   "chrf": 25.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Go away... Go... \""
+  },
+  "273": {
+   "sim": 0.836,
+   "chrf": 55.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "In her confused mood, he had an instant intuition of the deep feelings that stirred her, which she herself was unaware of. He suddenly represented the virgin woman, who he felt had the romantic power of imagination, the insatiable longings, the delving into old-world books, as someone special, a rude hero, a romantic hero, in that extraordinary moment, as a result of their unconventional encounters. One evening, despite all the obstacles, the world-famous adventurer, already exalted in song and story, exalted by his bravery, came to her and put a magic ring on her finger: a mystical and emotional engagement, as in the days of piracy and Hernani. ... He was on the verge of succumbing to a rousing stimulus, and, touched by a great emotion, said:"
+  },
+  "274": {
+   "sim": 0.864,
+   "chrf": 53.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"We're going to go together! ... Let's fly! ... You are my bride... My wife. ... Let us share my dangers, my sorrows, and my joys. ... It will be a strange, vigorous, proud, wonderful life... \""
+  },
+  "275": {
+   "sim": 0.85,
+   "chrf": 29.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "But Angelique lifted her eyes again, and the purity and nobility of her eyes made her blush. She is not fit to face such words."
+  },
+  "276": {
+   "sim": 0.349,
+   "chrf": 18.1,
+   "ratio": 1.54,
+   "why": [
+    "meaning"
+   ],
+   "back": "He quipped:"
+  },
+  "277": {
+   "sim": 0.668,
+   "chrf": 25.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Excuse me... I'm a bad person. I have ruined your life... \""
+  },
+  "278": {
+   "sim": 0.812,
+   "chrf": 55.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"No,\" she replied. \"Instead, you have shown me where my real life is.\""
+  },
+  "279": {
+   "sim": 0.908,
+   "chrf": 42.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "She asked for an explanation. But she opened the door and showed him the way. They could not speak anything more. He went out without saying a word and bowed low."
+  },
+  "280": {
+   "sim": 0.918,
+   "chrf": 75.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "A month later, Arsène Lubin's legal wife, Angélique de Sarceau-Vendôme, Princesse de Bourbon-Grande, wore a veil and buried herself within the walls of the Visitation Convent under the name Sister Marie-Auguste."
+  },
+  "281": {
+   "sim": 0.694,
+   "chrf": 64.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "On the day of the ceremony, the headmistress of the monastery received a heavily sealed reliquary containing a letter, which contained the following words:"
+  },
+  "282": {
+   "sim": 0.652,
+   "chrf": 64.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Sister Marie-Augustine for the poor."
+  },
+  "283": {
+   "sim": 0.902,
+   "chrf": 54.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Five hundred notes of one thousand francs were attached to the letter."
+  }
+ }
+}

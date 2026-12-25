@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-25
+- ⏸️ **குடியரசு** (the-republic) held back: 236 of 4308 paragraphs still suspect (5.5%)
+- ✅ **ஆர்சென் லூபினின் வாக்குமூலங்கள்** (the-confessions-of-arsene-lupin) published: 2490 paragraphs, 49 still suspect
+- ✅ **இந்திய தேவதைக் கதைகள்** (indian-fairy-tales) published: 977 paragraphs, 8 still suspect
+- ✅ **முன்னோடி** (the-forerunner) published: 216 paragraphs, 1 still suspect
+- ✅ **வெல்வெட் முயல்** (the-velveteen-rabbit) published: 88 paragraphs, 1 still suspect
+
+## 2026-12-25
 - ⏸️ **நிகோமாக்கிய அறவியல்** (nicomachean-ethics) held back: 54 of 1488 paragraphs still suspect (3.6%)
 - ✅ **ஷெர்லாக் ஹோம்ஸின் வழக்கேடு** (the-casebook-of-sherlock-holmes) published: 2260 paragraphs, 38 still suspect
 - ✅ **மஞ்சள் அரசன்** (the-king-in-yellow) published: 1901 paragraphs, 34 still suspect
