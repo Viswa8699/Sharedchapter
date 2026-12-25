@@ -1,49 +1,16 @@
-# Add book: the-blue-castle
+# Add book: wet-magic
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 45 paragraphs, complete=True
-done chapter 2: 12 paragraphs, complete=True
-done chapter 3: 40 paragraphs, complete=True
-done chapter 4: 14 paragraphs, complete=True
-done chapter 5: 31 paragraphs, complete=True
-done chapter 6: 27 paragraphs, complete=True
-done chapter 7: 43 paragraphs, complete=True
-done chapter 8: 40 paragraphs, complete=True
-done chapter 9: 27 paragraphs, complete=True
-done chapter 10: 27 paragraphs, complete=True
-done chapter 11: 118 paragraphs, complete=True
-done chapter 12: 6 paragraphs, complete=True
-done chapter 13: 20 paragraphs, complete=True
-done chapter 14: 28 paragraphs, complete=True
-done chapter 15: 36 paragraphs, complete=True
-done chapter 16: 14 paragraphs, complete=True
-done chapter 17: 24 paragraphs, complete=True
-done chapter 18: 41 paragraphs, complete=True
-done chapter 19: 59 paragraphs, complete=True
-done chapter 20: 62 paragraphs, complete=True
-done chapter 21: 72 paragraphs, complete=True
-done chapter 22: 10 paragraphs, complete=True
-done chapter 23: 24 paragraphs, complete=True
-done chapter 24: 14 paragraphs, complete=True
-done chapter 25: 52 paragraphs, complete=True
-done chapter 26: 38 paragraphs, complete=True
-done chapter 27: 132 paragraphs, complete=True
-done chapter 28: 26 paragraphs, complete=True
-done chapter 29: 23 paragraphs, complete=True
-done chapter 30: 21 paragraphs, complete=True
-done chapter 31: 33 paragraphs, complete=True
-done chapter 32: 15 paragraphs, complete=True
-done chapter 33: 10 paragraphs, complete=True
-done chapter 34: 22 paragraphs, complete=True
-done chapter 35: 31 paragraphs, complete=True
-done chapter 36: 6 paragraphs, complete=True
-done chapter 37: 28 paragraphs, complete=True
-done chapter 38: 76 paragraphs, complete=True
-done chapter 39: 21 paragraphs, complete=True
-done chapter 40: 60 paragraphs, complete=True
-done chapter 41: 8 paragraphs, complete=True
-done chapter 42: 59 paragraphs, complete=True
-done chapter 43: 13 paragraphs, complete=True
-done chapter 44: 9 paragraphs, complete=True
-done chapter 45: 4 paragraphs, complete=True
-meta: {'title_ta': 'நீலக் கோட்டை', 'author_ta': 'எல். எம். மாண்ட்கோமெரி', 'about': 'எல். எம். மாண்ட்கோமெரி ஒருவேளை இளைஞர் புனைகதை எழுத்தாளராக, குறிப்பாக அவரது "ஆன் ஆஃப் கிரீன் கேபிள்ஸ்" தொடரின் மூலம் மிகவும் பிரபலமானவர். ஆனால் பெரியவர்களுக்கான நாவல்களில், "தி ப்ளூ காஸில்" மிகவும் பிரபலமானது. வாலன்சி ஸ்டிர்லிங்கின் கிராமப்புற ஒன்ராறியோ நகரத்தில், திருமணம் என்பது ஒரு இளம் பெண்ணின் மிக முக்கியமான சாதனை என்று கருதப்படுகிறது. ஆனால் 20 வயதின் பிற்பகுதியில் இருக்கும் வாலன்சிக்கு, எந்தவொரு வரன்களிடமிருந்தும் ஒரு துளியும் ஆர்வம் இருந்ததில்லை. இதனுடன், தனது தாயுடன் அவர் அனுபவிக்கும் ஒடுக்குமுறை நிறைந்த வீட்டு வாழ்க்கையையும் சேர்த்துப் பார்த்தால், வாலன்சியின் துயரம் முழுமையடைகிறது. சிறிது நிவாரணம் பெற, அவர் தனது கற்பனையில் ஒரு மாய உலகத்தை உருவாக்குகிறார் - அவரது "ப்ளூ காஸில்" - அது அன்பு மற்றும் அழகால் நிறைந்தது. இருப்பினும், இது கூட அவரது மார்பு வலியை ஒரு தீவிர நோயின் அறிகுறியாக நிரூபிக்கும்போது அவருக்கு ஆதரவளிக்கத் தவறிவிடுகிறது. இந்த அதிர்ச்சிகரமான கண்டுபிடிப்பு வாலன்சியின் ஊக்கமளிக்கும் வாசிப்புடன் இணைந்து, அவரது வாழ்க்கையைத் திரும்பப் பெறத் தூண்டுகிறது - இது அவரது உறவினர்களுக்கு பெரும் அதிர்ச்சியை ஏற்படுத்துகிறது. மனம் தளராத வாலன்சி, முன்பு கற்பனை செய்து கூட பார்க்க முடியாத உறவுகளில் புதிய மதிப்பையும் சுதந்திரத்தையும் காண்கிறாள், அவை ஆச்சரியமான திருப்பங்களையும் மாற்றங்களையும் கொண்டு வருகின்றன.'}
+done chapter 1: 119 paragraphs, complete=True
+done chapter 2: 136 paragraphs, complete=True
+done chapter 3: 142 paragraphs, complete=True
+done chapter 4: 85 paragraphs, complete=True
+done chapter 5: 87 paragraphs, complete=True
+done chapter 6: 115 paragraphs, complete=True
+done chapter 7: 178 paragraphs, complete=True
+done chapter 8: 117 paragraphs, complete=True
+done chapter 9: 128 paragraphs, complete=True
+done chapter 10: 155 paragraphs, complete=True
+done chapter 11: 119 paragraphs, complete=True
+done chapter 12: 102 paragraphs, complete=True
+meta: {'title_ta': 'ஈர மாயாஜாலம்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': 'ஈ. நெஸ்பிட் குழந்தைகளுக்காக வெளியிட்ட கடைசி நாவல் வெட் மேஜிக். இது முதலில் 1912 ஆம் ஆண்டில் தி ஸ்ட்ராண்ட் இதழில் தொடராக வெளியிடப்பட்டது, பின்னர் 1913 இல் புத்தகமாக வெளிவந்தது. புத்தகத்தில், நான்கு சகோதரர்களும் சகோதரிகளும் கடற்கரைக்கு விடுமுறைக்குச் செல்கிறார்கள். ரயிலில் பயணம் செய்கையில், அவர்கள் தங்கும் கடலோர நகரத்திற்கு அருகில் ஒரு கடல் கன்னி இருப்பதாகக் கேள்விப்பட்டு, அதைப் பற்றிப் படிக்க ஆவலாக இருக்கிறார்கள். மேலும் இந்த புராண உயிரினத்தைத் தேடுவதில் தங்களுக்குள் ஒப்புக்கொள்கிறார்கள். ஆனால் அவர்கள் அங்கு வந்ததும், கடல் கன்னி பிடிக்கப்பட்டு உள்ளூர் கண்காட்சியில் ஒரு சர்க்கஸில் காட்சிக்கு வைக்கப்பட்டுள்ளதை அவர்கள் கண்டுபிடிக்கிறார்கள். மூத்த குழந்தைகள் கடலில் மற்றொரு கடல் கன்னியைச் சந்தித்த பிறகு, அவள் தங்களுக்கு உதவ கெஞ்சுகிறாள். பிடிபட்டவளை விடுவிக்க தங்களால் முடிந்ததைச் செய்ய வேண்டும் என்று அவர்கள் ஒப்புக்கொள்கிறார்கள். இது அவர்களை விசித்திரமான சாகசங்களுக்கு அழைத்துச் செல்கிறது. வெட் மேஜிக் நெஸ்பிட்டின் தனித்துவமான வசீகரத்தையும் நகைச்சுவையையும் கொண்டிருந்தாலும், அவரது மற்ற புத்தகங்களைப் போல இது வரவேற்பைப் பெறவில்லை, மேலும் இது அடிக்கடி மறுபதிப்பு செய்யப்படவில்லை.'}
 wrong-script paragraphs left: 0
