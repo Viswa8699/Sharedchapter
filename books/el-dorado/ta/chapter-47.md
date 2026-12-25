@@ -2,13 +2,13 @@
 book: "el-dorado"
 chapter: 47
 title_en: "The Chapel of the Holy Sepulchre"
-title_ta: "புனித கல்லறையின் தேவாலயம்"
+title_ta: "புனிதக் கல்லறைத் தேவாலயம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# புனித கல்லறையின் தேவாலயம்
+# புனிதக் கல்லறைத் தேவாலயம்
 
 அவளுடைய துயரத்தின் மீது சார்ஜெண்ட்டின் குரல் உடைந்தது.
 

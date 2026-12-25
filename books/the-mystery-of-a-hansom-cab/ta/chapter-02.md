@@ -2,13 +2,13 @@
 book: "the-mystery-of-a-hansom-cab"
 chapter: 2
 title_en: "What the Argus Said"
-title_ta: "அர்கஸ் சொன்னது"
+title_ta: "ஆர்கஸ் பத்திரிகை சொன்னது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அர்கஸ் சொன்னது
+# ஆர்கஸ் பத்திரிகை சொன்னது
 
 பின்வரும் அறிக்கை 28 ஜூலை 18 சனிக்கிழமையன்று ஆர்கஸ் நாளிதழில் வெளியானது-
 
