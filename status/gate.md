@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **ஹென்ட்ஸாவின் ரூபர்ட்** (rupert-of-hentzau) published: 2121 paragraphs, 46 still suspect
+- ✅ **கருப்பு துலிப்** (the-black-tulip) published: 2786 paragraphs, 67 still suspect
+
+## 2026-12-26
 - ✅ **ஆர்தர் அரசரும் வீரர்களும்** (king-arthur-and-his-knights) published: 1378 paragraphs, 11 still suspect
 - ✅ **நெடுங்கால் அப்பா** (daddy-long-legs) published: 1005 paragraphs, 19 still suspect
 - ✅ **உண்மையின் வலிமை** (the-power-of-truth) published: 213 paragraphs, 2 still suspect

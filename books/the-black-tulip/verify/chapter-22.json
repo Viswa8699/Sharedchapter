@@ -1,0 +1,632 @@
+{
+ "chapter": 22,
+ "paras": 87,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.19,
+ "mean_sim": 0.823,
+ "paras_detail": {
+  "1": {
+   "sim": 0.876,
+   "chrf": 49.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "The night was very pleasant for Cornelius, although he was very disturbed. He thought that every second, Rosa's soft voice was calling to him. Then he got up and went to the door, looked through the window pane, but there was no one behind it, and the hall was empty."
+  },
+  "2": {
+   "sim": 0.908,
+   "chrf": 52.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "No doubt Rosa saw too, but happier than he, he noticed the tulip; before his eyes was the noble flower, a miracle of a miracle, not only unknown, but not even thought possible until then."
+  },
+  "3": {
+   "sim": 0.961,
+   "chrf": 71.3,
+   "ratio": 0.9,
+   "why": [],
+   "back": "What would the world say if it heard that the black tulip had been found, that it was, and that it had been found by the prisoner Van Baerle?"
+  },
+  "4": {
+   "sim": 0.893,
+   "chrf": 62.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "How Cornelius would have refused his freedom in exchange for his tulip!"
+  },
+  "5": {
+   "sim": 0.938,
+   "chrf": 60.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The day came without any news; the tulip had not yet bloomed."
+  },
+  "6": {
+   "sim": 0.888,
+   "chrf": 49.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "That day turned into night. The night came, and with it Rosa, happy and excited like a bird."
+  },
+  "7": {
+   "sim": 0.993,
+   "chrf": 76.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well?\" asked Cornelius."
+  },
+  "8": {
+   "sim": 0.832,
+   "chrf": 40.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"All is well, all is well. Without a doubt, our tulips will bloom tonight."
+  },
+  "9": {
+   "sim": 0.894,
+   "chrf": 49.5,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"And will it blossom black?\""
+  },
+  "10": {
+   "sim": 0.71,
+   "chrf": 23.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Black color.\""
+  },
+  "11": {
+   "sim": 0.791,
+   "chrf": 54.7,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"Without any other color.\""
+  },
+  "12": {
+   "sim": 0.513,
+   "chrf": 32.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Without a drop.\""
+  },
+  "13": {
+   "sim": 0.894,
+   "chrf": 43.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh, God! My dear Rosa, I have dreamed all night, first of you, then of what we are to do \"(Rosa was incredulous),\" and I have dreamed. \""
+  },
+  "14": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "15": {
+   "sim": 0.893,
+   "chrf": 39.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Well, I'll tell you what I've decided now. If you know for sure that a tulip once in bloom will be completely black, you should look for a messenger."
+  },
+  "16": {
+   "sim": 0.244,
+   "chrf": 29.0,
+   "ratio": 1.38,
+   "why": [
+    "meaning"
+   ],
+   "back": "If there is nothing more, I have an ambassador on standby.",
+   "old_ta": "\"அதைவிட அதிகமாக இல்லை என்றால், நான் ஒரு தூதரை தயார் நிலையில் வைத்திருக்கிறேன்.\"",
+   "old_sim": 0.186,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "17": {
+   "sim": 0.718,
+   "chrf": 79.3,
+   "ratio": 2.23,
+   "why": [],
+   "back": "Is he safe?"
+  },
+  "18": {
+   "sim": 0.724,
+   "chrf": 50.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The one to whom I am going to answer is one of my lovers."
+  },
+  "19": {
+   "sim": 0.865,
+   "chrf": 28.6,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"I don't think so, Jacob.\""
+  },
+  "20": {
+   "sim": 0.654,
+   "chrf": 41.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, keep quiet, he is the rower of the Lowestine, a twenty-five-year-old intelligent young man.\""
+  },
+  "21": {
+   "sim": 0.45,
+   "chrf": 3.5,
+   "ratio": 0.6,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "22": {
+   "sim": 0.846,
+   "chrf": 67.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Be quiet,\" said Rosa, laughing, \"he is still underage, and you have set the limit from twenty-six to twenty-eight.\""
+  },
+  "23": {
+   "sim": 0.816,
+   "chrf": 56.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Well, do you think you can trust this young man?\""
+  },
+  "24": {
+   "sim": 0.763,
+   "chrf": 51.2,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"If I say so, he will throw himself into the Vaal or the Meuse.\""
+  },
+  "25": {
+   "sim": 0.871,
+   "chrf": 69.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Well, Rosa, this young man may be in Harlem in ten hours; you give me paper and pencil, and maybe pen and ink will be better, and I will write, or on second thought, you will write, because if I am a poor prisoner, people, like your father, will see that there is a plot in it. You will write to the president of the Horticultural Society, and I hope he will come."
+  },
+  "26": {
+   "sim": 0.39,
+   "chrf": 26.8,
+   "ratio": 1.25,
+   "why": [
+    "meaning"
+   ],
+   "back": "But what if he delays?"
+  },
+  "27": {
+   "sim": 0.887,
+   "chrf": 60.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Well, suppose he is a day or two late; but that is not possible. A tulip enthusiast like him would not delay an hour, a minute, even a second to see the eighth wonder of the world. But, as I said, even if he is a day or two late, the tulip will still be in its full glory. Once the President has seen and drawn up the protocol, everything will be in order; you will just keep a copy of the protocol and hand over the tulip to him. Aha! If we could have carried it ourselves, Rosa, it would not have left my hands, but in yours; but this is a dream, and we must not count it, \"continued Cornelius, with a sigh,\" and the eyes of strangers will see it until the last flower. After all, Rosa, before the president sees it, no one should see it. Oh ho! If anyone sees the black tulip, it will be stolen."
+  },
+  "28": {
+   "sim": 0.83,
+   "chrf": 21.4,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Oh!\" he said."
+  },
+  "29": {
+   "sim": 0.738,
+   "chrf": 35.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Didn't you tell me what you found out from your boyfriend Jacob?\" People don't steal a penny, why not a million? '"
+  },
+  "30": {
+   "sim": 0.915,
+   "chrf": 70.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I will watch; be quiet.\""
+  },
+  "31": {
+   "sim": 0.86,
+   "chrf": 48.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"But what if it opens while you're here?\""
+  },
+  "32": {
+   "sim": 0.794,
+   "chrf": 35.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"This bizarre little thing could actually do such a trick,\" Rosa said."
+  },
+  "33": {
+   "sim": 0.899,
+   "chrf": 41.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"What if you find it open when you come back?\""
+  },
+  "34": {
+   "sim": 0.648,
+   "chrf": 2.5,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"Okay?"
+  },
+  "35": {
+   "sim": 0.818,
+   "chrf": 54.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Oh, Rosa, whenever it opens, remember not to waste a second getting to know the president."
+  },
+  "36": {
+   "sim": 0.534,
+   "chrf": 57.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"In assessing yourself. Yes, I understand."
+  },
+  "37": {
+   "sim": 0.905,
+   "chrf": 61.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Rosa sighed, but without any bitter emotion, rather like a woman understanding her weakness and accustoming herself to it."
+  },
+  "38": {
+   "sim": 0.789,
+   "chrf": 58.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Meinheer van Baerle, I am returning to your tulip flower, and I will send you a message as soon as it opens, and the messenger will leave immediately upon giving the message.\""
+  },
+  "39": {
+   "sim": 0.93,
+   "chrf": 56.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Rosa, Rosa, I don't know what I would compare you to under the sun.\""
+  },
+  "40": {
+   "sim": 0.834,
+   "chrf": 59.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Compare me to the black tulip, I promise I'll be very proud. Good night, until we meet again, Meinheer Cornelius."
+  },
+  "41": {
+   "sim": 0.941,
+   "chrf": 73.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Oh, say,'Good night, my friend.'\"\" \""
+  },
+  "42": {
+   "sim": 0.836,
+   "chrf": 50.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Good night, my friend,\" Rosa said, slightly relieved."
+  },
+  "43": {
+   "sim": 0.877,
+   "chrf": 53.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Say, \"My dear friend.\""
+  },
+  "44": {
+   "sim": 0.83,
+   "chrf": 72.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Oh, my friend..."
+  },
+  "45": {
+   "sim": 0.946,
+   "chrf": 63.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Very dear friend, I beg you, say'very dear ', Rosa, very dear\""
+  },
+  "46": {
+   "sim": 0.914,
+   "chrf": 67.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Very dear, yes, very dear,\" said Rosa, with a beating heart, forgetting herself in the joy."
+  },
+  "47": {
+   "sim": 0.949,
+   "chrf": 56.8,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Now that you have said,'Very dear,'dear Rosa, also say,'Very happy':'Be happier and more blessed than the man under the sun ever was.'\" Rosa, I don't have just one thing."
+  },
+  "48": {
+   "sim": 0.673,
+   "chrf": 28.2,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"What is that?\" he asked."
+  },
+  "49": {
+   "sim": 0.902,
+   "chrf": 58.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Your cheek, your new cheek, your soft, rose-colored cheek. Oh Rosa, give me according to your own will, not by chance. Aaah! \"he said."
+  },
+  "50": {
+   "sim": 0.914,
+   "chrf": 71.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The prisoner's prayer ended in a sigh of ecstasy; his lips met those of the maiden, not by chance or ruse, but as Saint-Brieux had been to meet Julie's lips a hundred years later."
+  },
+  "51": {
+   "sim": 0.793,
+   "chrf": 14.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Rosa ran away."
+  },
+  "52": {
+   "sim": 0.927,
+   "chrf": 55.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Cornelius put his heart to his lips and pinned his face to the wicket at the door."
+  },
+  "53": {
+   "sim": 0.931,
+   "chrf": 61.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He was overwhelmed with joy and happiness. He opened the window and looked long and wide at the cloudless arch of the sky and the moon shining like silver in the double stream of water that flowed from far beyond the mountains. He filled his lungs with pure, sweet air, while his brain dwelt on happy thoughts, and his heart overflowed with gratitude and religious feeling."
+  },
+  "54": {
+   "sim": 0.868,
+   "chrf": 52.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"My Lord, You have always looked after me from on high,\" he said, falling to his knees. His shining eyes were looking up at the stars: \"Forgive me for I doubted your presence in these last days, for you hid your face from my sight for a moment behind the clouds, O merciful God, and ever merciful Father! But today, this evening, and tonight, I see you again in the mirror of your heavenly abode with your wonderful glory, and more clearly in the mirror of my grateful heart."
+  },
+  "55": {
+   "sim": 0.6,
+   "chrf": 27.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "The poor patient's health was restored; the miserable prisoner was again at liberty."
+  },
+  "56": {
+   "sim": 0.951,
+   "chrf": 65.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "At one part of the night Cornelius, with a heart full of joy and gladness, was looking at the stars from his window, and listening to every sound."
+  },
+  "57": {
+   "sim": 0.517,
+   "chrf": 38.4,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "Then he looked from time to time at the reception,"
+  },
+  "58": {
+   "sim": 0.94,
+   "chrf": 67.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Down there,\" he said, \"Rosa is watching as I do, waiting every minute; beneath Rosa's eyes, there is the mysterious flower, which lives, expands, and opens, and perhaps Rosa is holding the trunk of the tulip plant between her tender fingers at this moment. Touch it gently, Rosa. Perhaps she touches its expanding bowl with her lips. Touch carefully, Rosa, your lips are burning. Yes, perhaps at this moment the two objects of my dearest love are hurting each other under the eye of heaven."
+  },
+  "59": {
+   "sim": 0.785,
+   "chrf": 49.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "At this moment, a star shone in the southern sky, piercing the entire horizon and falling on the castle of Loevestein."
+  },
+  "60": {
+   "sim": 0.676,
+   "chrf": 39.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Cornelius felt a stir in his body."
+  },
+  "61": {
+   "sim": 0.978,
+   "chrf": 50.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Ah!\" he said, \"this is the heaven that sends a soul to my flower.\""
+  },
+  "62": {
+   "sim": 0.758,
+   "chrf": 60.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "As he had guessed correctly, at about the same time the prisoner heard in the cellar the faint footsteps of an angel, the rustle of a gown, and a well-known voice, which said to him -"
+  },
+  "63": {
+   "sim": 0.982,
+   "chrf": 73.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Cornelius, my friend, my dearest friend, most happy friend, come, come quickly.\""
+  },
+  "64": {
+   "sim": 0.921,
+   "chrf": 52.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Cornelius went with a puff out of the window towards the door, and his lips met those of Rosa, and she kissed him and said, -"
+  },
+  "65": {
+   "sim": 0.96,
+   "chrf": 67.1,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"It's open, it's black, here it is\""
+  },
+  "66": {
+   "sim": 0.923,
+   "chrf": 59.9,
+   "ratio": 1.85,
+   "why": [],
+   "back": "\"What! Is it here? \"exclaimed Cornelius."
+  },
+  "67": {
+   "sim": 0.784,
+   "chrf": 34.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, yes, we must take some small risks to give ourselves a great deal of pleasure; see, get this.\""
+  },
+  "68": {
+   "sim": 0.814,
+   "chrf": 51.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She raised the dark lamp she had lit in the intervening time to the same height as the sieve with one hand, while holding the magnificent tulip to the same height with the other."
+  },
+  "69": {
+   "sim": 0.769,
+   "chrf": 33.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Cornelius let out a scream and was knocked unconscious."
+  },
+  "70": {
+   "sim": 0.918,
+   "chrf": 49.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Oh!\" he murmured, \"my God, my God, you have rewarded me for my innocence and imprisonment by allowing two flowers to grow near the window of my prison cell!\""
+  },
+  "71": {
+   "sim": 0.96,
+   "chrf": 68.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The tulip was beautiful, splendid, and majestic; its stem was more than eighteen inches high; it emerged from four green leaves, which were smooth and straight as the ends of an iron spear; the flower was black and bright as a jet stone."
+  },
+  "72": {
+   "sim": 0.915,
+   "chrf": 63.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Rosa, said Cornelius, almost gasping,'Rosa, don't delay a moment longer in writing the letter. '"
+  },
+  "73": {
+   "sim": 0.974,
+   "chrf": 63.6,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"My dear Cornelius, it is written,\" said Rosa."
+  },
+  "74": {
+   "sim": 0.607,
+   "chrf": 16.3,
+   "ratio": 0.62,
+   "why": [],
+   "back": "\"Is it true?"
+  },
+  "75": {
+   "sim": 0.804,
+   "chrf": 44.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"When the tulip flower bloomed, I wrote it myself, not wanting to lose a second. Here's the letter, tell me if you like it."
+  },
+  "76": {
+   "sim": 0.961,
+   "chrf": 69.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Cornelius took the letter and read it, in the most advanced handwriting since the last little note he received from Rosa, as follows:"
+  },
+  "77": {
+   "sim": 0.873,
+   "chrf": 51.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"President of Mainehir, the black tulip is about to be opened, maybe in ten minutes. Once it is open, I will send an ambassador to you, asking you to come and take it away yourself from the castle at Lowestane. I am the daughter of the jailer Gryphus, and I am a prisoner like my father's prisoners. So, I cannot bring you this wonderful flower. That is why I am begging you to come and get it yourself."
+  },
+  "78": {
+   "sim": 0.732,
+   "chrf": 35.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I wish it were called Rosa parlensis.\""
+  },
+  "79": {
+   "sim": 0.874,
+   "chrf": 57.8,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"It is open; it is completely black; come, Meinherr President, come."
+  },
+  "80": {
+   "sim": 0.912,
+   "chrf": 61.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I am proud to be your humble servant,"
+  },
+  "81": {
+   "sim": 0.813,
+   "chrf": 35.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Rosa Griffos."
+  },
+  "82": {
+   "sim": 0.914,
+   "chrf": 59.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"That's all, dear Rosa, that's all. Your letter is appreciated! I couldn't have written it with such beautiful simplicity. You will give the team all the information you need. Only then will they know how the tulip was raised, how much care and concern, and how many sleepless nights were spent. But don't waste a minute now. The Messenger! Messenger!"
+  },
+  "83": {
+   "sim": 0.8,
+   "chrf": 68.0,
+   "ratio": 0.74,
+   "why": [],
+   "back": "What is the name of the president?"
+  },
+  "84": {
+   "sim": 0.841,
+   "chrf": 61.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Give me that letter, and I will guide it. Oh, he is very famous: he is Meinheer van Sistens, the city president of Haarlem; give it to me, Rosa, give it to me."
+  },
+  "85": {
+   "sim": 0.963,
+   "chrf": 84.5,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Cornelius wrote the address with a trembling hand."
+  },
+  "86": {
+   "sim": 0.744,
+   "chrf": 71.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Meinheer Peter Van Sistens, Burgomaster and President of the Harlem Horticultural Society.\""
+  },
+  "87": {
+   "sim": 0.953,
+   "chrf": 54.1,
+   "ratio": 0.95,
+   "why": [],
+   "back": "\"Now, Rosa, go, go,\" said Cornelius, \"and let us ask for the protection of God, who has taken care of us for so long.\""
+  }
+ }
+}

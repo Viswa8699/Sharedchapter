@@ -1,0 +1,904 @@
+{
+ "chapter": 10,
+ "paras": 123,
+ "suspect_before": 5,
+ "fixed": 4,
+ "suspect_after": 4,
+ "median_ratio": 1.24,
+ "mean_sim": 0.782,
+ "paras_detail": {
+  "1": {
+   "sim": 0.833,
+   "chrf": 62.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. At nine o'clock at night, the same day that Rosendil witnessed the tragedy of the hunting lodge, he reached Strelcha without any mishap from Genta. He could have arrived earlier, but he wisely did not allow the people of the city to enter the cramped suburbs until darkness had caught up with him. The city gates were not closed at sunset, as in the days of Duke Michael's governorship, and Rudolf passed through them without difficulty. Fortunately, the night was fine where we were, and it was wet and stormy in Strelcha; so that there were few people on the streets, and he was able to open the door of my house unnoticed. Here, of course, a danger arose. None of my servants were secretive; only my wife, who was trusted by the queen herself, knew Rudolf, and she did not expect to see him, as she was unaware of recent events. Rudolf felt threatened and regretted the absence of his loyal assistant, who might have given him the way. The rain gave him an excuse to wrap a cloth around his face and raise his coat collar to his ears, while the wind speed lowered his hat above his eyes, only as a natural precaution against getting lost. Hiding from curious eyes, he pulled the gavel before my door, and upon alighting from the horse, struck the bell. When the steward arrived, a strange hoarse voice, half suffocated by the folds of cloth, heard the countess, and attributed my message. The man hesitated, thinking that perhaps, he could leave the stranger open the door and leave the contents of the hall to his mercy. If his visitor proved to be a gentleman, he murmured an apology, closed the door and went in search of his mistress. At that time, his description of the timely visitor had stimulated my wife's sharp intellect; she had heard from me that Rudolf had once come face to face from Strelza to the hunting lodge; a large man, his face wrapped in a cloth and his hat above his eyes, had come with a personal message, Mr. Rosendil told her of the possibility of a visit. Helga never admits to being clever, but she finds out from me what she wants to know, and I suspect she successfully hides the little things I think are better left unknown in her wife's discretion. Being able to deal with me like this, she was equally able to deal with the attendant. She very calmly put aside her embroidery."
+  },
+  "2": {
+   "sim": 0.744,
+   "chrf": 39.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes,\" she said, \"I know the man. Didn't you leave him in the rain? \"She was worried that Rudolph's face might not be exposed for long in the light of the hall lights."
+  },
+  "3": {
+   "sim": 0.801,
+   "chrf": 53.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The servant apologized in a stuttering manner, explaining his fear of our possessions and his inability to distinguish social status on a dark night. Helga impatiently interrupted him, shouting, \"What nonsense!\" She ran downstairs quickly and opened the door - but only a short distance away. Mr. The first sight of Rasendil confirmed her suspicion; in an instant, she said, she knew his eyes."
+  },
+  "4": {
+   "sim": 0.881,
+   "chrf": 64.8,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"So are you?\" she cried. \"My foolish servant has left you in the rain! Please come in. Oh, but your horse! \"she said, turning to the grieving servant, who had followed her downstairs. \"Take the baron's horse to the stable,\" she said."
+  },
+  "5": {
+   "sim": 0.891,
+   "chrf": 63.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I will send someone right away, my lady.\""
+  },
+  "6": {
+   "sim": 0.611,
+   "chrf": 44.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No, no, take it yourself - take it immediately. I take care of Prabhu."
+  },
+  "7": {
+   "sim": 0.901,
+   "chrf": 60.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "With some hesitation and regret, the fat man went out into the storm. Rudolf backed away and let him go, then he quickly entered, realizing he was alone in the hall with Helga. With a finger to his lips, he quickly led him to a small salon on the ground floor, which I used as an office or business space. It looked out onto the street, and it heard the rain crashing into the wide glass panes of the window. Rudolf turned to her with a smile, bowed, and kissed her hand."
+  },
+  "8": {
+   "sim": 0.868,
+   "chrf": 43.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What lord, my dear countess?\" he asked."
+  },
+  "9": {
+   "sim": 0.734,
+   "chrf": 39.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"He won't listen,\" she said, shrugging her shoulders. \"Tell me why you came here and what happened.\""
+  },
+  "10": {
+   "sim": 0.884,
+   "chrf": 41.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "He summarized everything he knew to her. She bravely hid her fear when she heard that she might meet Rupert at the inn and immediately asked Rudolf what he wanted from her."
+  },
+  "11": {
+   "sim": 0.891,
+   "chrf": 45.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Can I go out of the house and come back into the house, if necessary, without anyone noticing?\" he asked."
+  },
+  "12": {
+   "sim": 0.804,
+   "chrf": 77.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "The door would be locked at night, and only Fritz and the butler would have the keys."
+  },
+  "13": {
+   "sim": 0.798,
+   "chrf": 59.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mr. Rasendil's gaze drifted to the window of the room."
+  },
+  "14": {
+   "sim": 0.654,
+   "chrf": 34.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I didn't grow up so fat that I couldn't go there,\" he said. \"So we should not disturb the attendant. He will speak, you know."
+  },
+  "15": {
+   "sim": 0.596,
+   "chrf": 51.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I'm going to sit here all night and kick everyone in the room out."
+  },
+  "16": {
+   "sim": 0.49,
+   "chrf": 22.3,
+   "ratio": 1.39,
+   "why": [
+    "meaning"
+   ],
+   "back": "If I'm wrong about my job, I'll have to come back when the alarm goes off."
+  },
+  "17": {
+   "sim": 0.706,
+   "chrf": 39.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Is that your job?\" she asked, stepping back a bit."
+  },
+  "18": {
+   "sim": 0.942,
+   "chrf": 62.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Yes,\" he said. \"Don't ask what it is, Countess. It is in the service of the Queen. \""
+  },
+  "19": {
+   "sim": 0.729,
+   "chrf": 54.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I would do anything and everything for the Queen, just like the Brits did.\""
+  },
+  "20": {
+   "sim": 0.979,
+   "chrf": 83.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He took her hand and pressed it in a friendly and encouraging manner."
+  },
+  "21": {
+   "sim": 0.888,
+   "chrf": 42.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"May I then give my orders?\" he asked with a smile."
+  },
+  "22": {
+   "sim": 0.821,
+   "chrf": 20.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"They must obey.\""
+  },
+  "23": {
+   "sim": 0.663,
+   "chrf": 31.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Then a separate room reserved for you, a dry towel, a small dinner, this room.\""
+  },
+  "24": {
+   "sim": 0.924,
+   "chrf": 61.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "While he was still speaking, the housekeeper turned the handle of the door. My wife flew across the room and opened the door, and while Rudolf was looking back, she asked the man to bring her some cold meat or something that could be prepared as soon as possible."
+  },
+  "25": {
+   "sim": 0.857,
+   "chrf": 62.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Come with me now,\" she said to Rudolph, and the servant was gone."
+  },
+  "26": {
+   "sim": 0.914,
+   "chrf": 59.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "She took him to my changing-room, where he got dry clothes; then she saw that dinner was ready, and ordered a bedroom to be prepared, and told the servant that she had work with the lord, and that he need not be awake if she came in more than eleven o'clock, and sent him away, telling Rudolf that the way was open for him to return to the saloon. He came and spoke, praising her courage and face; I think she was worthy of his praise. He hurriedly ate dinner; then they talked, and Rudolf was smoking his cigar. It was eleven o'clock. It's not time yet. My wife opened the door and looked out. The hall was dark, the door locked, and the key in the servant's hand. She closed the door again and slowly closed it. When twelve o'clock struck, Rudolf got up and dimmed the light. Then he noiselessly opened the shutters, lifted the window and looked out."
+  },
+  "27": {
+   "sim": 0.835,
+   "chrf": 57.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Lock the door again when I'm gone,\" he whispered. \"If I come back, if I knock like this, you'll open the door for me.\""
+  },
+  "28": {
+   "sim": 0.69,
+   "chrf": 46.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"In God's name, be careful,\" she murmured, and took hold of his hand."
+  },
+  "29": {
+   "sim": 0.945,
+   "chrf": 60.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He nodded reassuringly, and, with his foot resting on the window sill, sat there for a while, listening. The storm was as severe as ever, and the street was deserted. He closed his face again and went down the aisle. She watched as his tall figure walked briskly, until a turn in the road obscured it. Then, after closing the window and the shutters, she awoke and prayed for him, for me, and for her beloved mistress, the Queen. Because she knows that dangerous work is coming that night, and she doesn't know who it will threaten or destroy."
+  },
+  "30": {
+   "sim": 0.74,
+   "chrf": 55.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Looking for Rupert of Hentza, Mr. From the moment I left my house at midnight in the Resend, every hour, almost every moment, brought its incident in the fast-paced drama that decided the issues of our fate. What we did is told; now Rupert was returning to the city, and the queen, in her restless vigil, was meditating with the determination that she should be taken to Strelza in a few hours. Both sides were active even at midnight. Because, no matter how carefully and efficiently Rudolf planned, he fought an opponent who never missed a chance, who had found a suitable and useful tool in the same boyar, who was a con man, and if there was ever a con man in the world, he was a cunning con man. From beginning to end, our fault was that we underestimated this person, and the price we paid for it was too high."
+  },
+  "31": {
+   "sim": 0.91,
+   "chrf": 55.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "To my wife and Rudolf, the street seemed lifeless. When she saw him, she left. But from the first second he came, she had seen everything, until she saw him and closed the window. On both ends of my house, there are stretches formed by the large windows of the main salon and dining room. These protruding walls create shadows. In the shadow of one of them - I don't know which one, it's not important - a man saw everything that was going on; if he had been somewhere else, Rudolf would have seen him. If we had not been engrossed in our own games, we would no doubt have known that when Rupert was not at his house, Riesenheim and Bauer would order a watch on my house; for whichever of us found his way into town, there we would be the first to join. In fact, he did not fail to take this precaution. He had seen the king only once, but Mr. The spy, who had never seen Rosendahl, was so dark that night that he did not know who had come. But he thought right to serve his boss by following in the footsteps of the tall man who had mysteriously arrived and secretly left the suspicious house. Accordingly, when Rudolf turned the corner and closed Helga's window, a small, bulky figure carefully emerged from the shadow, and went in the direction of the storm behind Rudolf. The pair, the watcher and the tracked, met nowhere, and occasionally a police constable was on patrol very reluctantly. Even they were few and far between, and most were more concerned with sheltering in a safe place within a wall and thereby getting themselves a couple of plates, than with tending to pedestrians. The couple went away. Now Rudolf returned to Königstraße. On his return, Bauer, who must have been about a hundred yards away (because he could not start until the shutters were closed) increased his pace and reduced the distance between them to about seventy yards. He probably thought it was a safe distance, as the wind speed and the sound of rain together obscured the sound of footsteps, and the night was so bad."
+  },
+  "32": {
+   "sim": 0.726,
+   "chrf": 48.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "But Boyer was a townspeople and Rudolf was born in the village of Rosendahl and trained in the woods, so he had a keen ear. Suddenly he nodded his head; I knew very well that he had been carefully awakened. He did not stop, nor did he slow down: if he did, his suspicion would be revealed to his pursuer; but he slowed his pace a little, crossing the road opposite the place where house 19 was, so that there was more space between his steps. His steps moved slowly, and his steps too; their sound did not come near; his pursuer could not get close to him. Now, a person walking around on such a night, not because another person is fooling around in front of him, has another reason for his action, which may be unknown at first glance. Rudolf Raczendyl thought that, and his brain was busy finding it."
+  },
+  "33": {
+   "sim": 0.773,
+   "chrf": 53.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Then he had an idea. Forgetting the precautions he had followed so far, he suddenly stood on the pavement, deep in thought. Was it Rupert who followed him? Something gave him the opportunity, as if Rupert had followed him, as if Rupert had planned such an attack, as if Rupert had been prepared for a fearless attack from the front or a shameless shot from the rear, and as if he had been indifferent to any opportunity. Mr. Razendil thought there was no better way to deal with his opponent than to be frank. They may have a fair fight, and if he falls the lamp will be seized and carried away by the hand of Zapth or by mine; if he wins Rupert, the letter will be his; a second will destroy it and secure it for the queen. I think he would not have thought, in the fury which this quarrel would cause the police, how he could have escaped arrest; if he had thought so, he might have declared himself openly who he was, and, laughing at their astonishment at his king-like appearance, have trusted us to escape the clutches of the law. When there was a moment to destroy the letter, what was all that, was there a moment to destroy the letter? He turned completely around anyway and began walking straight towards Boyer, his hand on the revolver in his coat pocket."
+  },
+  "34": {
+   "sim": 0.778,
+   "chrf": 57.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The Bauar saw him coming and must have known that he was suspected or discovered. Immediately the cunning man, with his head between his shoulders, began to walk briskly down the street, whistling and walking. Rudolf was now standing motionless in the middle of the road, wondering who the man was: Ruperta, deliberately changing her gait, or the accomplice, or above all, a person innocent of our secret and indifferent to our plans. The pauper whistled slowly, rubbing his feet in the mud carelessly. He is now Mr. Almost opposite to where Rasendil stood. Rudolf almost believed that the man had come his way: he was going to confirm the determination. Brave play was always his preference and delight; he shared this quality with Rupert of Hentza, and for this reason, I think, he had a strange secret preference for his dishonest opponent. Now he suddenly walked towards the Bauhar and spoke to him in his natural voice, while partially removing the cloth that had covered the towel from his face, but not completely."
+  },
+  "35": {
+   "sim": 0.871,
+   "chrf": 61.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You're out for a night like this, my friend.\""
+  },
+  "36": {
+   "sim": 0.729,
+   "chrf": 54.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Though startled by the unexpected challenge, Bouwer did not lose his wits. I don't know if he recognized Rudolf immediately; I think he must have at least suspected the truth."
+  },
+  "37": {
+   "sim": 0.698,
+   "chrf": 45.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"A boy who has nowhere to go, and has to go out late and early, sir,\" he said, stopping his footsteps and looking up with that honest foolish look that fooled me."
+  },
+  "38": {
+   "sim": 0.649,
+   "chrf": 34.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I'm talking about Mr. I explained to Rosenthal in great detail; if Bauer knew or could guess who his rival was, Mr. Razendil will be ready for that showdown."
+  },
+  "39": {
+   "sim": 0.879,
+   "chrf": 42.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Is there no place to go?\" asked Rudolf, sadly. \"How? But anyway, you or someone else should not be walking down the street tonight. Come, I'll get you a bed. Come with me, and I will find you a good place to stay, my son. \""
+  },
+  "40": {
+   "sim": 0.614,
+   "chrf": 54.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Bowyer retreated. He did not understand the meaning of this step. His eye, which went up the street, showed that his thoughts had turned to flight. Rudolf gave no time to implement such an idea. Retaining the character of a kindly kindness, he passed his left hand through Bouyer's right hand, and said:"
+  },
+  "41": {
+   "sim": 0.849,
+   "chrf": 44.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I am a Christian, and you will have a bed tonight, my son, as long as I am alive it is certain. Come with me Devil, this is not the weather for idle!"
+  },
+  "42": {
+   "sim": 0.836,
+   "chrf": 56.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Carrying weapons was prohibited in Strelza. Bauer had no desire to get into trouble with the police, and he did not intend to do anything more than spy; he was therefore without any weapons, and he was a child in Rudolf's clutches. Mr. He had no choice but to obey Rosendiel's insistence and the two of them began walking along Königstraße. The Bauer whistle ceased, and did not return; but from time to time Rudolf murmured a cheerful song slowly, his fingers beating time on the Bauer handle. Soon they crossed the road. Bauer's slow steps suggested that he was not happy to switch sides, but he could not avoid it."
+  },
+  "43": {
+   "sim": 0.814,
+   "chrf": 46.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Yes, you go where I am going,\" Rudolf said encouragingly; he smiled a little at the man's face."
+  },
+  "44": {
+   "sim": 0.852,
+   "chrf": 60.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "They both walked; soon they reached the small numbers at the station end of Königstraße. Rudolf began to look at the storefronts."
+  },
+  "45": {
+   "sim": 0.643,
+   "chrf": 33.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"It's dark,\" he said. \"Young man, can you find out what the nineteenth is?\""
+  },
+  "46": {
+   "sim": 0.872,
+   "chrf": 54.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "A smile broke out on his face as he spoke. The shot missed the target exactly. Bauer was a cunning rascal, but his nerves were not under proper control, and his hand trembled under Rudolf's arm."
+  },
+  "47": {
+   "sim": 0.997,
+   "chrf": 81.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Nineteen, sir?\" he stammered."
+  },
+  "48": {
+   "sim": 0.558,
+   "chrf": 31.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes, ten. You and I are going there. I hope we get what we want there."
+  },
+  "49": {
+   "sim": 0.552,
+   "chrf": 37.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Baur seemed confused: he did not know how to understand or deal with this audacious attack.",
+   "old_ta": "பௌவர் குழப்பமடைந்ததாகத் தோன்றியது: இந்தத் துணிச்சலான தாக்குதலை எப்படிப் புரிந்துகொள்வது அல்லது சமாளிப்பது என்று அவருக்குத் தெரியவில்லை.",
+   "old_sim": 0.492,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "50": {
+   "sim": 0.938,
+   "chrf": 54.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Ah, this is it,\" said Rudolf, with great satisfaction. When they arrived at the old mother Holff's little shop, she said, \"Isn't that a nine and a half on the door, my son?\" Ah, Holff! Yes, that's the name. Please ring the bell. My hands are at work."
+  },
+  "51": {
+   "sim": 0.832,
+   "chrf": 46.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Rudolf's hands were actually clasping; one was holding Boyer's hand, now no longer a friendly pressure, but an iron grip; in the other, the prisoner was looking at the revolver he had so far concealed."
+  },
+  "52": {
+   "sim": 0.643,
+   "chrf": 39.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Did you see?\" asked Rudolph, cheerfully. \"You want to call me, right? They will be startled if I shoot them. \"The movement of the barrel of the gun told Boyer the direction of the shot."
+  },
+  "53": {
+   "sim": 0.798,
+   "chrf": 31.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"The bell has not rung,\" Bauer said sadly."
+  },
+  "54": {
+   "sim": 0.818,
+   "chrf": 28.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Ah, so you're knocking?\""
+  },
+  "55": {
+   "sim": 0.87,
+   "chrf": 9.7,
+   "ratio": 1.87,
+   "why": [],
+   "back": "\"I think so.\""
+  },
+  "56": {
+   "sim": 0.6,
+   "chrf": 44.3,
+   "ratio": 0.71,
+   "why": [],
+   "back": "In what way, my friend?"
+  },
+  "57": {
+   "sim": 0.68,
+   "chrf": 24.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I don't know,\" he said."
+  },
+  "58": {
+   "sim": 0.713,
+   "chrf": 45.5,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"I don't know either. Can't you guess?"
+  },
+  "59": {
+   "sim": 0.796,
+   "chrf": 29.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"No, I don't know anything about that.\""
+  },
+  "60": {
+   "sim": 0.873,
+   "chrf": 60.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, we have to try. You knock, and - listen, my son. You have to guess right. Do you understand?"
+  },
+  "61": {
+   "sim": 0.614,
+   "chrf": 37.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"How can I guess?\" asked Boyer, proudly."
+  },
+  "62": {
+   "sim": 0.634,
+   "chrf": 46.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Actually, I don't know,\" Rudolph smiled. \"But I don't like waiting, and if the door doesn't open in two minutes, I'll wake the good guys with a gunshot. Have you seen? You look good, don't you? \"The tap moved again. Rasendill's point was pointed out and explained."
+  },
+  "63": {
+   "sim": 0.864,
+   "chrf": 55.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Bauer submitted under powerful duress. He raised his hand, first loudly, then slowly, knocking on the door with his fingers. The gentle tapping was repeated five times in quick succession. It was clear that he was expected, as the chain was unrolled with a subdued sound without any sound of footsteps. Then he heard the sound of the latch carefully being re-laid into its cavity. As it moved rapidly inside, a slit in the door opened. At the same moment Rudolf's hand slipped from Bauer's. With a quick movement he caught the back of the colleague's neck and hurled him swiftly onto the road, where, having lost his footing, he fell face down to the ground. Rudolf threw himself at the door: it opened, he was inside, and in a second he closed the door, pushed the latch back in, and left the boyar outside in the sewer. He then returned with his hand still in the grip of the gun. I know he believed he could see Rupert Hentza's face from a foot away."
+  },
+  "64": {
+   "sim": 0.882,
+   "chrf": 55.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Neither Ruperto nor Riesenheim, nor even the old grandmother, approached him: a tall, beautiful, fair-skinned woman faced him with an oil lamp in her hand. He did not know her, but I could have told him that she was Rosa, the youngest child of the old Holff mother, for I had often seen her riding with the king in the city of Zenda, before the old lady moved her residence to Strelza. The woman in fact seemed to follow in the king's footsteps, and he joked about her apparent attempts to get his attention and the tired glances of her large black eyes. But it was the rule for famous persons to evoke such queer feelings, and the king thought little of her as much as any mistress, who found a mischievous pleasure in their half-imagined devotion to her - which, on many occasions, began with a paradox that the king was blissfully unaware of, the bold figure she made at her coronation and her beautiful bravery in the Black Michael affair. Their worshippers did not come close enough to realize the change in their idol."
+  },
+  "65": {
+   "sim": 0.923,
+   "chrf": 53.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Half of Rosa's affection, at least, was due to the man who now stood opposite her. The man looked at her in amazement at the dim light of the strong-smelling oil lamps. The lamp was about to shake and fall from her hand when she saw him, for the piece she was wearing had come off and his face was fully visible. Fear, joy, and excitement competed with each other in her eyes."
+  },
+  "66": {
+   "sim": 0.866,
+   "chrf": 36.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"King!\" she whispered in surprise. \"No, but -\" she said, looking at his face in surprise."
+  },
+  "67": {
+   "sim": 0.783,
+   "chrf": 28.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Don't you have a beard?\" asked Rudolph, touching his jaw. \"Can kings ever be as cruel as others?\" Her face was still confused and suspicious. He leaned over to her and said slowly:"
+  },
+  "68": {
+   "sim": 0.504,
+   "chrf": 27.6,
+   "ratio": 1.31,
+   "why": [
+    "meaning"
+   ],
+   "back": "Perhaps I am not too worried about being known right away.",
+   "old_ta": "\"ஒருவேளை நான் உடனடியாக அறியப்பட வேண்டும் என்று மிகவும் கவலைப்படவில்லை.\"",
+   "old_sim": 0.327,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "69": {
+   "sim": 0.679,
+   "chrf": 46.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She was red with joy at the confidence he had in her."
+  },
+  "70": {
+   "sim": 0.839,
+   "chrf": 43.1,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"I must recognize you everywhere I look,\" she whispered, looking up at him once with those big black eyes. \"Everywhere you look, you are the King of Majesty.\""
+  },
+  "71": {
+   "sim": 0.823,
+   "chrf": 36.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Then you can help me, can't you?\""
+  },
+  "72": {
+   "sim": 0.98,
+   "chrf": 80.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"With my life.\""
+  },
+  "73": {
+   "sim": 0.917,
+   "chrf": 80.2,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"No, no, my dear young lady, with a little information. Whose house is this?"
+  },
+  "74": {
+   "sim": 0.968,
+   "chrf": 55.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"My mother's.\""
+  },
+  "75": {
+   "sim": 0.473,
+   "chrf": 14.1,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Aha! Will she rent accommodation?"
+  },
+  "76": {
+   "sim": 0.817,
+   "chrf": 55.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "The woman was upset that he had approached her so carefully. \"Tell me what you want to know,\" she said simply."
+  },
+  "77": {
+   "sim": 0.838,
+   "chrf": 30.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Who is here?"
+  },
+  "78": {
+   "sim": 0.616,
+   "chrf": 37.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"My lord is the lord of Lausau-Riesenheim.\""
+  },
+  "79": {
+   "sim": 0.659,
+   "chrf": 47.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "What is he doing?"
+  },
+  "80": {
+   "sim": 0.723,
+   "chrf": 18.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He lies on his bed and moans, his injured hand hurting."
+  },
+  "81": {
+   "sim": 0.88,
+   "chrf": 35.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Isn't there anyone else here?\""
+  },
+  "82": {
+   "sim": 0.808,
+   "chrf": 54.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She looked around cautiously and lowered her voice to a low growl as she answered:"
+  },
+  "83": {
+   "sim": 0.686,
+   "chrf": 42.0,
+   "ratio": 1.96,
+   "why": [],
+   "back": "\"No, not now - don't talk to anyone else.\""
+  },
+  "84": {
+   "sim": 0.79,
+   "chrf": 70.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "I came looking for a friend of mine, Rudolph said. \"I want to see him alone. It is not easy for a king to see the people alone."
+  },
+  "85": {
+   "sim": 0.509,
+   "chrf": 8.8,
+   "ratio": 2.42,
+   "why": [],
+   "back": "\"What are you going to say?\""
+  },
+  "86": {
+   "sim": 0.885,
+   "chrf": 74.3,
+   "ratio": 2.07,
+   "why": [],
+   "back": "\"Well, you know who I mean.\""
+  },
+  "87": {
+   "sim": 0.91,
+   "chrf": 43.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Yes. No, he is gone, but he has gone in search of you."
+  },
+  "88": {
+   "sim": 0.516,
+   "chrf": 37.1,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Look for me! Blake take it! \"How do you know, my dear?\"",
+   "old_ta": "\"என்னைத் தேடவா! பிளேக் உன்னைத் தேடி வந்திருக்கட்டும்! அது உனக்கு எப்படித் தெரியும், என் அழகே?\"",
+   "old_sim": 0.456,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "89": {
+   "sim": 0.626,
+   "chrf": 37.6,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"The priest told me.\""
+  },
+  "90": {
+   "sim": 0.313,
+   "chrf": 19.1,
+   "ratio": 0.93,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Ah, Boyer!\" \"Who is Boyer?\" \"\"",
+   "old_ta": "\"ஆஹா, பாயர்! பாயர் யாரு?\"",
+   "old_sim": 0.229,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "91": {
+   "sim": 0.763,
+   "chrf": 68.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"The man who knocked on the door. Why did you throw him out?"
+  },
+  "92": {
+   "sim": 0.722,
+   "chrf": 52.7,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You must be alone with me, of course. So, does Boyer tell you his master's secrets? \""
+  },
+  "93": {
+   "sim": 0.742,
+   "chrf": 51.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She acknowledged his joke with a fake laugh. The king was happy to see that she had won his admirers."
+  },
+  "94": {
+   "sim": 0.949,
+   "chrf": 64.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well, where has this stupid Count gone to meet me?\" asked Rudolf, lightly."
+  },
+  "95": {
+   "sim": 0.813,
+   "chrf": 23.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You didn't see him?\" \"\""
+  },
+  "96": {
+   "sim": 0.63,
+   "chrf": 63.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"No; I came straight from the Senda fort.\""
+  },
+  "97": {
+   "sim": 0.797,
+   "chrf": 44.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"But,\" she cried, \"he expected to see you in the hunting lodge. Ahhhh, now I remember! Lord Riesenheim was very sad to learn of his cousin's departure when he returned."
+  },
+  "98": {
+   "sim": 0.838,
+   "chrf": 52.4,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"Oh, he's gone! I just realized! He has brought Count Rupert of Riesenheim a message from me."
+  },
+  "99": {
+   "sim": 0.927,
+   "chrf": 56.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Did they miss each other, Your Majesty?\""
+  },
+  "100": {
+   "sim": 0.854,
+   "chrf": 45.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You are right, my dear young lady. In my words it is very disturbing! \"In this comment, Rudolf did not say anything more, nothing more than he felt. \"But when will you see the Count of Hentza?\" he continued."
+  },
+  "101": {
+   "sim": 0.791,
+   "chrf": 53.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Very early in the morning, my good king, seven or eight o'clock.\""
+  },
+  "102": {
+   "sim": 0.943,
+   "chrf": 54.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Rudolf approached her and took two gold coins from his pocket."
+  },
+  "103": {
+   "sim": 0.996,
+   "chrf": 70.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I don't want money, Your Majesty,\" she murmured."
+  },
+  "104": {
+   "sim": 0.96,
+   "chrf": 80.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh, make a hole in them and hang it around your neck.\""
+  },
+  "105": {
+   "sim": 0.85,
+   "chrf": 63.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Ah, yes: yes, give them to me,\" she said, extending her hand and calling out eagerly."
+  },
+  "106": {
+   "sim": 0.959,
+   "chrf": 71.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Will you earn them?\" he asked, playfully placing them out of her reach."
+  },
+  "107": {
+   "sim": 0.855,
+   "chrf": 44.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"How?"
+  },
+  "108": {
+   "sim": 0.892,
+   "chrf": 37.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"When I get to eleven, just as the bauer knocks, you get ready to open.\""
+  },
+  "109": {
+   "sim": 0.963,
+   "chrf": 62.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes, I will be there.\""
+  },
+  "110": {
+   "sim": 0.708,
+   "chrf": 26.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I don't want to tell anyone that I was here tonight. Can you assure me?"
+  },
+  "111": {
+   "sim": 0.894,
+   "chrf": 49.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"My mother?\""
+  },
+  "112": {
+   "sim": 0.962,
+   "chrf": 28.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "113": {
+   "sim": 0.616,
+   "chrf": 43.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Luisa - not even the Count of Riesenheim?\""
+  },
+  "114": {
+   "sim": 0.566,
+   "chrf": 27.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Don't tell anyone about this. It is a very personal matter, and Ruschenheim was not aware of it."
+  },
+  "115": {
+   "sim": 0.627,
+   "chrf": 30.8,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I will do whatever you say. But Boyer knows. \""
+  },
+  "116": {
+   "sim": 0.583,
+   "chrf": 34.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"True,\" Rudolph said. \"The boy knows. Well, let's look at the beer."
+  },
+  "117": {
+   "sim": 0.856,
+   "chrf": 53.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "He turned back to the door as he spoke. Suddenly, the woman bent down, took his hand and kissed it."
+  },
+  "118": {
+   "sim": 0.819,
+   "chrf": 61.2,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"I am ready to die for you,\" she murmured."
+  },
+  "119": {
+   "sim": 0.956,
+   "chrf": 60.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Poor child!\" he said softly. I believe that he did not want to profit, even in the service of the Queen, from the poor foolish love of the Queen. He placed his hand on the door, but paused for a moment and said:"
+  },
+  "120": {
+   "sim": 0.559,
+   "chrf": 60.9,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"If Boyar comes, you have not told me anything. Remember, there is nothing! I threatened you, but you didn't say anything to me. '"
+  },
+  "121": {
+   "sim": 0.724,
+   "chrf": 39.9,
+   "ratio": 1.62,
+   "why": [],
+   "back": "He will tell them, You were here."
+  },
+  "122": {
+   "sim": 0.846,
+   "chrf": 38.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It cannot be avoided; they do not know when I shall return. Good night. \""
+  },
+  "123": {
+   "sim": 0.77,
+   "chrf": 48.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Rudolf opened the door, closed it behind him in a hurry, and entered. When Boyer returns home, he should have known the news of his arrival; but if he stops Boyer, the woman's silence is firm. He stood outside, watching intently, searching the darkness with curious eyes."
+  }
+ }
+}
