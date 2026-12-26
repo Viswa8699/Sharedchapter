@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **வெள்ளை இரவுகள்** (white-nights) published: 1165 paragraphs, 12 still suspect
+- ✅ **ஜப்பானியத் தேவதைக் கதைகள்** (japanese-fairy-tales) published: 1401 paragraphs, 3 still suspect
+
+## 2026-12-26
 - ✅ **சன்னிபுரூக் பண்ணையின் ரெபெக்கா** (rebecca-of-sunnybrook-farm) published: 1239 paragraphs, 4 still suspect
 - ✅ **மஞ்சள் அறையின் மர்மம்** (the-mystery-of-the-yellow-room) published: 1721 paragraphs, 25 still suspect
 

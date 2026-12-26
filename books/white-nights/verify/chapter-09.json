@@ -1,0 +1,711 @@
+{
+ "chapter": 9,
+ "paras": 98,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.2,
+ "mean_sim": 0.842,
+ "paras_detail": {
+  "1": {
+   "sim": 0.976,
+   "chrf": 81.5,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Vasya pressed his friend's hands with tears."
+  },
+  "2": {
+   "sim": 0.781,
+   "chrf": 42.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Just be still, Arkady,\" he said, \"the matter is over. I'm not done yet, so that's okay; if I'm not done, I'm not done, and you don't need to go. I will tell him everything and I will go myself. I am silent now, I am completely silent; you are not the only one who should go. But listen..."
+  },
+  "3": {
+   "sim": 0.89,
+   "chrf": 58.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Vasya, my dear son,\" cried Arkady Ivanovich with joy, \"I felt what you said. I am glad you thought things through and got yourself back. But whatever happens to you, whatever happens to you, I am with you, remember that. I see that what I have spoken to Yulian Mastakovich concerns you - I will not say a word, not a word, you must say to him. You have to go tomorrow... Oh no, you better not go, you will be writing here, I will get to know about this work, whether it is very urgent or not, whether it should be completed on time or not, what happens if you do not complete it on time. And then I'll come back to you. You know, you know! There is still hope; if the work is not urgent - it will be okay. If Yulian Mastokovich does not remember, everything will be saved. \""
+  },
+  "4": {
+   "sim": 0.899,
+   "chrf": 70.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Vasya shook his head suspiciously. But his grateful eyes did not leave his friend's face."
+  },
+  "5": {
+   "sim": 0.936,
+   "chrf": 64.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Enough, enough, I am very weak, very tired,\" he sighed. \"And I don't want to think about it. Let's talk about something else. I also won't write now; did you know that I will only finish two short pages to reach the end of a paragraph? Listen... I have long wanted to ask you how you know me so well."
+  },
+  "6": {
+   "sim": 0.97,
+   "chrf": 69.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Tears fell from Vasya's eyes and fell on Arkady's hand."
+  },
+  "7": {
+   "sim": 0.62,
+   "chrf": 43.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If you knew how much I loved you, you wouldn't ask -- yeah!\""
+  },
+  "8": {
+   "sim": 0.952,
+   "chrf": 64.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes, yes, Arkady, I don't know that because I don't know why you are so fond of me. Yes, Arkady, you know, even your love is killing me? You know, how many times, especially when I think of you in bed (I always think of you when I sleep), I burst into tears, and my heart skips a beat at the thought... That thought.... Well, there's nothing I can do to take my heart away from you, and nothing I can do to repay you, for you to be so dear to me."
+  },
+  "9": {
+   "sim": 0.893,
+   "chrf": 54.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Vasya, you know what kind of person you are! Why, how sad you are now, \"Arkady said, his heart aching at the moment, as he recalled the scene on the street the day before."
+  },
+  "10": {
+   "sim": 0.864,
+   "chrf": 59.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Do you think I should be silent? But I was never so calm and happy! Do you know... Listen, I want to tell you everything, but I'm afraid to hurt you.... You are constantly scolding me and irritating me; I am afraid.... Now look at how I'm shaking, I don't know why. And that's what I want to say. I feel like I've never known myself before - yeah! Yes, I started to understand others yesterday as well. I don't feel or appreciate anything completely, bro. My heart... It was difficult.... Ask how it happened, I did no good to anyone, no good to anyone in the world, because I couldn't -- I wasn't even pleasant to look at.... But everyone is doing me a favor! You, at the beginning: You think I don't see it? I said nothing; I said nothing. \""
+  },
+  "11": {
+   "sim": 0.753,
+   "chrf": 49.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Just be still, Vasya!\"",
+   "old_ta": "\"சும்மா இரு வாஸ்யா!\"",
+   "old_sim": 0.311,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "12": {
+   "sim": 0.799,
+   "chrf": 51.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Oh, Arshad! Everything is fine, \"Vashya interrupted, unable to speak through tears. \"I spoke to you yesterday about Yulian Mastakovich. You know how strict and severe he is, and you have come to rebuke him; but he spoke to me yesterday in a joking manner, and showed his affection and kind heart, which he hides from everyone.... \""
+  },
+  "13": {
+   "sim": 0.908,
+   "chrf": 49.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Come on, Vasya, that alone shows that you deserve good luck.\""
+  },
+  "14": {
+   "sim": 0.903,
+   "chrf": 53.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, Arshad! How I longed to finish all this... No, I'll be ruining my good fortune! I think so! Oh, that's not it, \"said Vasya, looking at the pile of urgent work on the table of Arkadi,\" it is nothing, it is just written on paper.... That's stupid! That's over.... I went to see them today, Arkasha; I didn't go in. I was sad and disappointed. I just stood at the door. She was playing the piano, I asked. See, Arkady, \"he said, lowering his voice,\" I dare not go in. \""
+  },
+  "15": {
+   "sim": 0.679,
+   "chrf": 39.7,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"What's the matter, Vaisya? Why do you look so strange?"
+  },
+  "16": {
+   "sim": 0.941,
+   "chrf": 73.1,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Oh, nothing, I am a little sick; my legs are trembling; it is because I was sitting last night. Yes! Everything looks green in front of my eyes. It's here, here."
+  },
+  "17": {
+   "sim": 0.847,
+   "chrf": 54.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He pointed to his heart. He fell down. When he regained consciousness, Arcadi tried to take forceful measures. He forced her to go to bed. Nothing helped to convince Vasya. He shed tears, folded his hands, wanted to write, and was determined to finish two pages. Arcadi had him sit down to work so as not to excite him."
+  },
+  "18": {
+   "sim": 0.931,
+   "chrf": 50.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You know,\" said Vasya, sitting in his place, \"I have an idea. There is hope. \""
+  },
+  "19": {
+   "sim": 0.955,
+   "chrf": 53.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He smiled at Arkady, his pale face shining with the light of hope."
+  },
+  "20": {
+   "sim": 0.9,
+   "chrf": 57.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I will take him back tomorrow for what he did the other day. I'd be lying about the rest. It was burnt, it was dipped in water, and I would say I lost it.... In fact, I didn't finish it; I can't lie. Let me explain, you know, what? I will explain to him about it. I'll tell him how I couldn't. I will tell him about my love; he has recently got married and he will understand me. I will do everything, of course, with respect, in silence; he will see my tears and be moved by it.... \""
+  },
+  "21": {
+   "sim": 0.835,
+   "chrf": 48.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Yes, of course you have to go, you have to go and explain to him.... But it doesn't have to be a nightmare! Why are you crying? In fact, Vasya, you scare me a lot."
+  },
+  "22": {
+   "sim": 0.864,
+   "chrf": 62.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes, I will. But now let me write, let me write, Arkasha. I'm not bothering anyone, let alone writing!"
+  },
+  "23": {
+   "sim": 0.74,
+   "chrf": 54.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Arkady threw himself on the bed. He has no faith in Vasya, not even a shred of faith. \"Vasya is capable of anything, but why apologize? कैसा हैं? It's not important. Vashya does not fulfill his duties, Vashya feels guilty in his own eyes, feels ungrateful for fate, Vashya is crushed, overwhelmed with joy, and thinks that he does not deserve it; in fact, he is trying to find an excuse to hang his head on the matter, and he does not recover from the unexpected event that happened the day before; that is what it is, \"Arkady Ivanovich thought. \"I have to save him. I need to calm him down. He will be his own ruin. \"He thought, thought, and decided to go to Yulian Mastokovich the very next day and tell him all about it."
+  },
+  "24": {
+   "sim": 0.82,
+   "chrf": 43.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Vashya was writing. Arkady Ivanovich was tired and began to think again, only waking up at dawn."
+  },
+  "25": {
+   "sim": 0.582,
+   "chrf": 32.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, God! Again! \"he shouted at Wazia, and Wazia was still writing."
+  },
+  "26": {
+   "sim": 0.953,
+   "chrf": 64.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Arkady rushed to him, grabbed him, forced him to the bed. Vasya was laughing: his eyes were closing with sleep. He couldn't speak."
+  },
+  "27": {
+   "sim": 0.967,
+   "chrf": 66.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I wanted to go to bed,\" he said. \"You know, Arkady, I have an idea; I'll finish it. I made my pen faster! I can't keep it up any longer; wake me up at eight. \""
+  },
+  "28": {
+   "sim": 0.863,
+   "chrf": 49.4,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He fell asleep without finishing the sentence and slept peacefully."
+  },
+  "29": {
+   "sim": 0.859,
+   "chrf": 59.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Mawra,\" Arkady Ivanovich said to Mawra, who had come with the tea, \"tell him to get up in an hour.\" Don't wake him up for any reason! Let him sleep for ten hours if he can. Do you understand?"
+  },
+  "30": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I understand, sir.\""
+  },
+  "31": {
+   "sim": 0.842,
+   "chrf": 57.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Don't bring food, don't bring firewood, don't make noise, you will have bad consequences. If he asks about me, tell him I've gone into the office - do you understand?"
+  },
+  "32": {
+   "sim": 0.832,
+   "chrf": 52.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I understand, I bless you, sir; let him sleep, I welcome him! I'm happy that my elders sleep well and I take good care of their belongings. You blamed me, about the broken cup, it wasn't me, the poor cat broke it, I should have noticed her. 'Shhh, you're the mess,'I said."
+  },
+  "33": {
+   "sim": 0.263,
+   "chrf": 11.1,
+   "ratio": 0.93,
+   "why": [
+    "meaning"
+   ],
+   "back": "Just be, just be!"
+  },
+  "34": {
+   "sim": 0.893,
+   "chrf": 60.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Arkady Ivanovich followed Mavra to the kitchen, asked for the key and locked her there, then went to the office. On the way, Yulian thought about how to express herself in front of Mastokovich, whether it would be appropriate, or inappropriate. He entered the office reluctantly, and inquired reluctantly if His Majesty was there; when he received the reply that he was not there and would not be, Arkady Ivanovich thought to go to his house at once, but thought very discreetly that if Yulian Mastakovich had not come to the office, he would certainly have been working at home. He was there. It seemed to him that the hour was running out. Indirectly, he inquired about the work entrusted to Shumko, but no one knew anything about this. It was only known that Yulian Mastakovich gave him some special assignments, but no one knows what they were. Finally, the clock struck three and Arkady Ivanovich hurriedly left, eager to go home. A clerk at the salon met him and told him that Vasily Petrovich Shumkov had arrived at about one o'clock and asked if Yulian Mastakovitch was here. Hearing this, Arkady Ivanovich picked up a piece of ice and rushed home in a panic."
+  },
+  "35": {
+   "sim": 0.909,
+   "chrf": 65.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Shumkov was at home. He was walking in the room with violent enthusiasm. Arkady saw Ivanovich once and immediately restrained himself, reflected, and rushed to hide his emotion. He sat down to his papers without saying a word. It was as if he was avoiding his friend's questions, was getting disturbed by them, was thinking about some project within himself, and decided to hide his decision because he could not count on his friend's affection any more. This struck Arkady, and his heart ached with a sharp and oppressive pain. He sat down on the bed and began to flip through the pages of some book, the only book he had, keeping his eye on the poor wasi. But Wasiya remained stubbornly silent, wrote, and did not raise his head. Several hours passed and Arkady's grief reached a critical point. Finally, at eleven o'clock, Vasya raised his head and looked at Arkady with a fixed, blank look. Archie was waiting. Two or three minutes passed; Vasya did not speak."
+  },
+  "36": {
+   "sim": 0.783,
+   "chrf": 58.2,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Vaasya!\" shouted Arkady."
+  },
+  "37": {
+   "sim": 0.518,
+   "chrf": 14.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "Wasiya did not respond."
+  },
+  "38": {
+   "sim": 0.926,
+   "chrf": 48.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Vasya!\" he repeated, and jumped out of bed, \"Vasya, what's the matter? What? \"he said."
+  },
+  "39": {
+   "sim": 0.818,
+   "chrf": 63.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Vasya raised his eyes and looked at him again with the same frown."
+  },
+  "40": {
+   "sim": 0.698,
+   "chrf": 56.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"He is in a delirious state!\" said Arkady, trembling with fear. He took a bottle of water, woke up Wasiya, poured some water on his head, wetted his forehead, and rubbed his hands with his hands - Wasiya came to his senses. \"Wasiya, Wasiya!\" cried Arkady, unable to hold back his tears. \"Wasiya, save yourself, wake yourself up, wake yourself up!\" he could not say anything more, but held him tightly in his hands. A look of repression passed over Wasia's face; he rubbed his forehead, and, fearing that his head would explode, he held his head."
+  },
+  "41": {
+   "sim": 0.85,
+   "chrf": 47.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I don't know what the problem is,\" he concluded. \"I feel I am being torn apart. Come on, everything will be fine! Leave, Arkady; do not regret it, \"he repeated, looking at him with sad, tired eyes. \"Why are you so worried? Come on! \""
+  },
+  "42": {
+   "sim": 0.916,
+   "chrf": 40.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You, you comfort me!\" cried Arkady, his heart torn. \"Vasya,\" he said finally, \"get some sleep and rest, okay? Don't let it bother you! Then you will do well. \""
+  },
+  "43": {
+   "sim": 0.953,
+   "chrf": 57.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Yes, yes,\" said Vasya, \"of course, I will lie down, that's all right. Yes! I thought I had finished, but now I changed my mind, yes.... \""
+  },
+  "44": {
+   "sim": 0.905,
+   "chrf": 36.2,
+   "ratio": 1.73,
+   "why": [],
+   "back": "Also, Arkady took him to bed."
+  },
+  "45": {
+   "sim": 0.887,
+   "chrf": 56.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Vasya, listen,\" he said firmly, \"we have to end this matter. Tell me what you were thinking."
+  },
+  "46": {
+   "sim": 0.874,
+   "chrf": 57.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh!\" said Vasya, rolling over on the other side with his feeble hand, and making a fuss."
+  },
+  "47": {
+   "sim": 0.891,
+   "chrf": 71.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Come, Vasya, come, change your mind. And I don't want to hurt you. I can't be silent anymore. You won't sleep until you change your mind, I know.",
+   "old_ta": "\"வா வா வஸ்யா, முடிவெடு. உன்னை காயப்படுத்த எனக்கு விருப்பமில்லை. இனி நான் அமைதியாக இருக்க முடியாது. முடிவெடுத்தால் தான் தூங்குவாய், எனக்கு தெரியும்.\"",
+   "old_sim": 0.493,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "48": {
+   "sim": 0.822,
+   "chrf": 57.3,
+   "ratio": 2.16,
+   "why": [],
+   "back": "\"Do what you like, do what you like,\" Vasya repeated mysteriously."
+  },
+  "49": {
+   "sim": 0.817,
+   "chrf": 79.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"He will give up,\" thought Arkady Ivanovich."
+  },
+  "50": {
+   "sim": 0.853,
+   "chrf": 57.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Vasya, look at me,\" he said, \"remember what I say, tomorrow I will save you; tomorrow I will decide your fate! What do I say, your destiny? You have scared me so much Vasya, that I am using your words. Indeed, indeed! This is just plain stupid, garbage! You don't want to lose the favor of Yulian Mastakovich -- if you love, you like. No no! You won't miss it, you'll see it. I am --"
+  },
+  "51": {
+   "sim": 0.938,
+   "chrf": 80.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Arkady Ivanovich would have said more, but Vasya stopped him. He sat up in bed, put both hands around Arkady Ivanovich's neck and kissed him."
+  },
+  "52": {
+   "sim": 0.902,
+   "chrf": 65.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Enough,\" he said in a weak voice, \"Enough! Don't talk about it anymore!"
+  },
+  "53": {
+   "sim": 0.966,
+   "chrf": 89.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Again he turned his face to the wall."
+  },
+  "54": {
+   "sim": 0.754,
+   "chrf": 44.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Oh!\" thought Arkady, \"Oh! What happened to him? He was completely lost. What's going on in his mind? He will bring destruction on himself. \""
+  },
+  "55": {
+   "sim": 0.855,
+   "chrf": 60.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Arkady looked at him with disappointment."
+  },
+  "56": {
+   "sim": 0.654,
+   "chrf": 43.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"If he gets sick,\" Arcadi thought, \"maybe that's best. His suffering will pass with the disease, and that may be the best way to end this whole thing. But what nonsense am I talking. Oh, my God!"
+  },
+  "57": {
+   "sim": 0.927,
+   "chrf": 59.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Meanwhile, Vasya seemed to be sleeping. Arkady Ivanovich was relieved. \"Good sign,\" he thought. He decided to sit next to her all night. But Vasya was restless; he flopped down on the bed, opening his eyes for a moment. Finally, fatigue prevailed and he slept like a dead man. At about two in the morning, Arkady Ivanovich put his elbow on the table and began to sleep in the chair!"
+  },
+  "58": {
+   "sim": 0.952,
+   "chrf": 54.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He had a strange, disturbing dream. He often thought that he was not sleeping and that Vasya was still lying in bed. But strangely, he thought that Vasya was acting and that she was cheating on him, that she was getting up, hiding, looking at him from the window and stealing near the writing desk. Arkady felt a burning pain in his chest; he was sad, sad, and depressed to see Vasya hiding, not believing in himself. He grabbed her, called out, and tried to carry her to bed. Vasya was still screaming in his arms, and he lay lifeless on the bed. He opened his eyes and stood up; Vasya was sitting at the table in front of him, writing."
+  },
+  "59": {
+   "sim": 0.879,
+   "chrf": 48.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Unable to believe his senses, Arkady climbed onto the bed and looked; Vasya was not there. Arkady woke up horrified, still in the grip of his dream. Vasya did not move; he continued to write. Arkady watched in horror as Vasya moved the dry pen over the paper, turned over the blank pages, and filled the paper as quickly and as efficiently as he could. \"No, it's not a faint,\" Arkady Ivanovich thought, his whole body trembling."
+  },
+  "60": {
+   "sim": 0.962,
+   "chrf": 65.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Vasya, Vasya, speak to me,\" he said, holding his shoulder and crying. But Vasya did not speak; he continued to scribble on the paper with a dry pen as before."
+  },
+  "61": {
+   "sim": 0.897,
+   "chrf": 55.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I finally turned the pen on fast,\" he said, without looking at Arkady."
+  },
+  "62": {
+   "sim": 0.951,
+   "chrf": 67.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Arkady grabbed his hand and snatched the pen."
+  },
+  "63": {
+   "sim": 0.722,
+   "chrf": 54.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "A murmur appeared in Vasya's voice. He dropped his hand, and raised his eyes to Arkady; then, with a look of distress and weariness, he touched his hand to his forehead, desiring to shake off a heavy burden that was pressing down on his whole body, and slowly, as if absorbed in thought, he leaned his head against his chest."
+  },
+  "64": {
+   "sim": 0.968,
+   "chrf": 84.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Vasya, Vasya!\" cried Arkady in despair. \"Wow!"
+  },
+  "65": {
+   "sim": 0.918,
+   "chrf": 52.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "A minute later Vasya saw him, his large blue eyes welling with tears, his pale, delicate face revealing endless suffering. He was something."
+  },
+  "66": {
+   "sim": 0.79,
+   "chrf": 44.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"What is it?\" asked Arkady, leaning towards him."
+  },
+  "67": {
+   "sim": 0.876,
+   "chrf": 60.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Why, why are they doing this to me?\" whispered Vasya. \"Why? What did I do?"
+  },
+  "68": {
+   "sim": 0.556,
+   "chrf": 41.2,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Wha, what? What are u scared about? What? \"he said, wringing his hands."
+  },
+  "69": {
+   "sim": 0.837,
+   "chrf": 57.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Why are they sending me as a warrior?\" asked Vasya, looking straight at his friend's face. \"Why? What did I do?"
+  },
+  "70": {
+   "sim": 0.93,
+   "chrf": 50.8,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Arkady's hair stood up in fear; he could not believe his ears. He stood still, as if half-alive."
+  },
+  "71": {
+   "sim": 0.847,
+   "chrf": 50.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "After a minute, he adjusted himself. \"Nothing, just a minute,\" he said to himself, with a pale face and quivering blue lips, and quickly put on his outer garments. He wanted to go straight to the doctor. Vasya called him at the same time. Arcadi rushed to him and embraced him in her arms, as a mother would when her child is snatched away."
+  },
+  "72": {
+   "sim": 0.769,
+   "chrf": 64.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Arghadi, arghadi, don't tell anyone! Don't tell anyone, you hear? This is my problem, and I must bear it alone."
+  },
+  "73": {
+   "sim": 0.569,
+   "chrf": 25.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What is this? Hang on to you, Vasya, hang on to you!"
+  },
+  "74": {
+   "sim": 0.941,
+   "chrf": 71.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Vasya sighed, and tears slowly rolled down his cheeks."
+  },
+  "75": {
+   "sim": 0.856,
+   "chrf": 39.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Why did you kill her? What is her crime? \"he asked in a choked voice. Sin is mine, and sin is mine!"
+  },
+  "76": {
+   "sim": 0.842,
+   "chrf": 43.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "He remained silent for a while."
+  },
+  "77": {
+   "sim": 0.78,
+   "chrf": 48.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"My dear, my dear! I'm going, my dear! \"he murmured, shaking his hapless head. Arcadi would have gotten up, pulled himself up, and run to the doctor. \"Let's go, it's time,\" Vasya called out, as Arcadi's last movement did. \"Let's go, brother; I am ready. You show the way. \"He stopped and looked at Arcadi with a low and desperate face."
+  },
+  "78": {
+   "sim": 0.924,
+   "chrf": 60.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Vasya, please don't follow me! Wait for me here. I will come back to you straight, straight, \"Arkady Ivanovich said, losing his head, plucking out his hat and running to the doctor. Vasya sat down immediately, and he was silent and sage; but there was a flicker of some desperate resolve in his eye. Arkady turned around, grabbed the open penknife from the table, and ran out of the apartment, seeing the poor man for the last time."
+  },
+  "79": {
+   "sim": 0.847,
+   "chrf": 31.3,
+   "ratio": 0.75,
+   "why": [],
+   "back": "Eight o'clock. The room was lit for a while."
+  },
+  "80": {
+   "sim": 0.751,
+   "chrf": 59.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He didn't find anyone. He was running for an hour. When he inquired from the housekeeper that there were no resident doctors in the building, all the doctors with the addresses he had given, had gone out either for their work or personal matters. There was one who saw patients. He asked the servant, who had reported that Neftedevich had called, in great detail who he was, where he came from, and what the matter was. And he ended by saying that he could not go, that he had a lot of work to do, and that he had to take patients like that to the hospital."
+  },
+  "81": {
+   "sim": 0.882,
+   "chrf": 58.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Then Arkadi, tired and distraught, and utterly bewildered by this turn, cursed all the doctors on earth and ran home in great horror at Vasya. He ran into the box. Maura, as if there was no problem, was rubbing the floor, breaking trees and preparing to burn the stove. He went into the room; there was no trace of Vasya, and he went out."
+  },
+  "82": {
+   "sim": 0.814,
+   "chrf": 52.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Which way? Where is Where will the poor boy go? \"said Arkady, frozen in fear. He started to investigate Mawra. She didn't know anything, she hadn't seen or heard him go out, God bless him! Nefteyevich rushed to Artemiev."
+  },
+  "83": {
+   "sim": 0.735,
+   "chrf": 47.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "He felt that he had to be there for some reason."
+  },
+  "84": {
+   "sim": 0.863,
+   "chrf": 57.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It was ten o'clock when he arrived. They had not expected him, had not known anything, had not heard anything. He stood before them, frightened and disturbed, and asked where Vasya was. The mother's legs relaxed; she leaned back on the sofa. Lisanka was horrified and began to ask what had happened. What can he say? Arkady Ivanovich got rid of it as best he could, concocted an unbelievable story, and fled, leaving them in confusion and worry. He rushed to his department so that he would not be late and informed them that action could be taken immediately. It seemed to him that on the way Vasya would be at the house of Yulian Mastakovich. That is more likely than anything: Arcadi thought of it first, even before Artemiev. When he drove the car to the hon. member's door, he thought he would stop, but immediately told the driver to go straight. He decided to try to find out if anything had happened in the office and if he was not there, he should report Vashya to the honourable minister's office. And someone should know about it."
+  },
+  "85": {
+   "sim": 0.899,
+   "chrf": 65.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Once inside the waiting room, he was surrounded by fellow writers. Most of them were young men of his own standing. In one voice they began to ask him what had happened to Vasya. At the same time they all told him that Vasya had become mentally deranged and that they wanted to send him as a soldier for neglecting his work. Arkady Ivanovich, responding to them from all directions, or rather, without giving a direct answer to anyone, rushed into the inner room. On the way, he learned that Vasya was in the separate room of Yulian Mastakovich, and that everyone was there, and that Esper Ivanovich also went there. He was stopped on the way. One of the senior writers asked who he was and what he wanted. Without distinguishing the person, he said something about Vasya and went straight into the room. He heard the voice of Yulian Mastakovich from inside. \"Where are you going?\" he asked. Arkady Ivanovich was almost in despair; he was about to turn back, but through the open door he saw his sinful Vasya. He pushed open the door and entered the room. Yulian Mastakovich was so upset that everyone seemed to be in a state of confusion and bewilderment. All the important people were standing around him and talking, but no decision was taken. Vashya was standing at a distance. Arcadi's heart broke when he saw him. Vasya fainted, raised his head, and stood before a new officer like a new soldier, with his legs together and his hands clasped. He saw Yulian Mastakovich face to face. Arcadi was immediately noticed, and one who knew they were staying together, mentioned the matter to his highness. Arkady was led to him. He tried to answer the questions put to him, looked up at Yulian Mastakovich, saw genuine compassion on his face, and began to tremble and cry like a child. He did more, he took hold of the hand given to His Highness, and, soaked with tears, Yulian Mastakovitch took it in haste, and waved it in the air, and said, \"Come, my dear friend, come! I see that you have a good heart. \" Arkady looked at everyone with a pleading look as he cried. It seemed to him that they were all brothers of his beloved Vasya, and that they were all weeping and worrying about him. \"How did it happen? How did it happen? \"asked Yulian Mastakovich. What made him go mad?"
+  },
+  "86": {
+   "sim": 0.836,
+   "chrf": 51.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Arkady Ivanovitch could only express \"Gratitude!\""
+  },
+  "87": {
+   "sim": 0.728,
+   "chrf": 64.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Everyone was amazed at his answer, and it seemed strange and unbelievable to everyone that a man could become moody because of gratitude. Arcadi explained as best he could."
+  },
+  "88": {
+   "sim": 0.702,
+   "chrf": 53.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "'Oh damn! What a pity! \"said Yulian Mastokovich at last. \"The task entrusted to him is not important, not urgent. It is not worth it for a man to commit suicide for that! Well, take him! At this point Yulian Mastokovich turned back to Arkady Ivanovich and began to question him again. \"He begs,\" he said, showing Wasiya, \"not to tell a woman about this. Who is she - his fiancée, I think?"
+  },
+  "89": {
+   "sim": 0.929,
+   "chrf": 61.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Arkady began to explain. Meanwhile, Vasya seemed to be thinking about something. It was as if he was using his memory to the fullest in an attempt to recall something important that was much needed at this time. From time to time he looked around with a sad face, as if hoping that someone would remind him that he had forgotten. He looked at the ark. Suddenly a glimmer of hope appeared in his eyes; he moved his left leg forward and took three steps as efficiently as he could, as if tapping his right foot as the players moved forward in response to their officer's call. Everyone was waiting for what would happen."
+  },
+  "90": {
+   "sim": 0.914,
+   "chrf": 83.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I have a physical defect, I am small and weak, and I am not fit for military service, Your Majesty,\" he said abruptly."
+  },
+  "91": {
+   "sim": 0.83,
+   "chrf": 56.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Everyone in the room felt a pain in their hearts, and Yulian Mastakovich's character was determined, and tears welled up in his eyes."
+  },
+  "92": {
+   "sim": 0.902,
+   "chrf": 55.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Take him out,\" he said, waving his hands."
+  },
+  "93": {
+   "sim": 0.807,
+   "chrf": 61.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Welcome!\" said Vasya in a low voice; he turned to his left and left the room. All those who were concerned about his fate followed him. Arcadi pushed behind the others and left. They made Vasya sit in the waiting room until the train that was ordered to take him to the hospital arrived. He sat quietly and looked very worried. He nodded as if saying goodbye to the people he recognized. He looked around at the door every minute, ready to leave when the time came. A close circle formed around him; they all nodded and wept. Many of them were very impressed by his story, which was suddenly known. Some discussed his health, others expressed compassion and high opinion of Vasya, saying that he was a very quiet, modest youth, and that he was very optimistic; people described what efforts he made to learn, how eager he was to acquire knowledge, and how he worked to educate himself. \"He rose from a low position by his own efforts,\" one remarked. They spoke with emotion of His Majesty's affection for him. Some of them got down to explain why the idea of Vasya being sent as a soldier came to him because he had not finished his work. They claimed that the poor man was of a recently military-serviced class and had only obtained his first rank through the good offices of Yulian Mastakovich, who possessed the intelligence to detect his talent, his ingenuity, and the rare softness of his mind. In fact, there were a lot of ideas and theories."
+  },
+  "94": {
+   "sim": 0.739,
+   "chrf": 60.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "One of Vashya's closest aides seemed very upset. He is not very young, about thirty years old. He was pale, shivering all over his body, and laughing awkwardly, perhaps because some scandalous affair or terrible scene was both frightening and at the same time somewhat amusing to the outside observer. He kept going round the circle around Vashya, who was so dwarfed that he stood on his toes and held everyone's button - that is, those with whom he felt entitled to take such liberties - and kept saying that he knew how it happened, that it was not easy, that it was an important matter, and that he could not leave it unchecked; then he stood on his toes again, whispered in someone's ear, shook his head two or three times again, and went around again. Finally it all worked out. The porter arrived, and an attendant from the hospital went to Vashya and told him that it was time to leave. Vashya got up in a huff and went with them, looking around him. He was looking for someone."
+  },
+  "95": {
+   "sim": 0.928,
+   "chrf": 46.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Vasya, Vasya!\" cried Arkady Ivanovich. Vasya stood up. Arkady held her close. Both of them hugged each other tightly. It was sad to see them. What a terrible calamity that brought tears to their eyes! Why were they crying? What's their problem? Why don't they understand each other?"
+  },
+  "96": {
+   "sim": 0.856,
+   "chrf": 56.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Here, here, buy! Take care of this. \"Shumkov thrust a sheet of paper into Arkady's hand. \"They will take it away from me. Bring it after me; bring it... Take care of it.... \"Vashya couldn't finish and they called him. He ran down in a hurry, nodded to each one, and waved goodbye to each one. His face was ashen. He was eventually loaded into the wagon and taken away. Arcadi hurriedly opened the sheet: it was Lisa's black curly hair, from which Vasya had never parted. Warm tears welled up in Arkady's eyes: \"Oh, you sin Lisa!"
+  },
+  "97": {
+   "sim": 0.889,
+   "chrf": 67.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "When office hours were over, he went to Artemiev's. No need to explain what happened there! Though the beloved Vasya could not understand what had happened, Pedya, even little Pedya went to a corner, covered his face with his little hands, and wept in the fullness of his childlike mind. When Arkady returned home, it was very late in the evening. When he reached the Neva River, he stood still for a minute, and turned a sharp gaze into the thick, smoky frost in the distance, which was suddenly red with the last purple and blood-red light of sunset, and still smouldering on the foggy horizon.... The whole city was at night, and the vast plain of the Neva, swollen with frozen snow, shone with a variety of traps of glistening snowflakes in the last strips of the sun. It was twenty degrees of freezing. A cloud of frozen steam hung around the galloping horses and the people in a hurry. The compressed atmosphere trembled with the slightest sound, and from all the roofs on either side of the river, pillars of smoke rose like giants, and floated in the cold sky, which intertwined, and it seemed as if new buildings were rising above the old, and a new city was forming in the air.... The whole world, with all its inhabitants, strong and weak, with all their dwellings, the refuges of the poor or the golden palaces of convenience of the powerful of this world, was like a dream at that twilight, like a wonderful fairyland, which would disappear on its own accord, and vaporize in the blue sky. A strange thought came to poor Vasya's isolated friend. He started, and his heart seemed to fill with a hot rush of blood at that instant, triggered by a powerful, overriding feeling, of which he had never before been aware. Only now did he understand all the troubles and why his poor Vasya was out of his mind, unable to bear his happiness. His lips quivered, his eyes lit up, he went pale, and there was a clear vision of something new."
+  },
+  "98": {
+   "sim": 0.751,
+   "chrf": 58.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He became sad and depressed, and completely lost his joy. He hated his old place of residence - he moved into a new one. He didn't want to see Artemievs, and he really couldn't. Two years later he met Lysanka in church. She was married at the time; a wet nurse walked beside her with a small child. They greeted each other and for a long time did not speak anything about the past. Lisa said, thank God, she is happy, she is not in a bad state, her husband is a kind man, and she loves him.... But suddenly in the middle of a sentence her eyes filled with tears, her voice trembling, she turned and leaned against the church aisle to hide her sorrow."
+  }
+ }
+}
