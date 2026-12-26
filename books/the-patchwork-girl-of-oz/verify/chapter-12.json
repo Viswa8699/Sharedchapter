@@ -1,0 +1,907 @@
+{
+ "chapter": 12,
+ "paras": 126,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.26,
+ "mean_sim": 0.816,
+ "paras_detail": {
+  "1": {
+   "sim": 0.844,
+   "chrf": 52.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Soon, the entire guests were gathered on the yellow brick paved road, with beautiful but dangerous plants inaccessible distance. The Shaggy Man looked at one person first and then at the other, who seemed very happy and curious."
+  },
+  "2": {
+   "sim": 0.645,
+   "chrf": 53.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I have seen strange things since I came to the land of Oz,\" he said, \"but I have never seen anything more strange than these adventurers. We can sit down for a while, talk, and make acquaintances."
+  },
+  "3": {
+   "sim": 0.878,
+   "chrf": 65.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Haven't you always lived in the land of Oz?\" the little boy asked."
+  },
+  "4": {
+   "sim": 0.916,
+   "chrf": 68.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No; I lived in the great, outer world. But I came here once with Dorothy, and Osma let me stay."
+  },
+  "5": {
+   "sim": 0.687,
+   "chrf": 51.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"How are you, Oz?\" asked Scrobes. How beautiful is this country and the climate here?"
+  },
+  "6": {
+   "sim": 0.701,
+   "chrf": 61.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Though it is a national story, it is the best country in the world and I am happy every minute I live in it,\" said the man with the moustache. But tell me something about yourself."
+  },
+  "7": {
+   "sim": 0.89,
+   "chrf": 50.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Ojo told the story of his visit to the crooked witch's house, how he met the mirror cat there, how the patchwork girl came to life, and the terrible accident that Anck Nanki and Margolot had. He said he set out to find five different items the magician needed to give life to the marble figures, one of which he needed was three strands of wooly cat tail hair."
+  },
+  "8": {
+   "sim": 0.749,
+   "chrf": 64.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"We found Wussy,\" explained the boy, \"he agreed to give us all three hairs; but we could not pull them out. So Wussy had to be brought with us."
+  },
+  "9": {
+   "sim": 0.817,
+   "chrf": 51.0,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"I understand,\" replied the man with the long hair, who was listening to the story with interest. \"But maybe because I'm big and strong, I can pull those three hairs off the tail hair that Woosey has.\""
+  },
+  "10": {
+   "sim": 0.909,
+   "chrf": 55.1,
+   "ratio": 2.13,
+   "why": [],
+   "back": "\"Try it if you like it,\" said Woozie."
+  },
+  "11": {
+   "sim": 0.843,
+   "chrf": 47.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "So, the hairpin man tried it, but the woose tail hair didn't come out even after pulling it as far as he could. So he sat down again and wiped his hairy face with a piece of silk cloth."
+  },
+  "12": {
+   "sim": 0.748,
+   "chrf": 58.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"That's not the point. If you can hold the wussy until you get the other items you need, you can take the animal and its three hairs to the crooked magician and ask him to find a way to extract them. What other things do you need to find?"
+  },
+  "13": {
+   "sim": 0.914,
+   "chrf": 66.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"One,\" said Ojo, \"is a clover with six leaves.\""
+  },
+  "14": {
+   "sim": 0.762,
+   "chrf": 60.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"You should find it in the fields around the Emerald City,\" said the man. \"There is a law against plucking six-leaf clover grasses, but I think Osma can buy you one.\""
+  },
+  "15": {
+   "sim": 0.962,
+   "chrf": 65.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Thank you,\" Ojo replied. Next is the left wing of the yellow butterfly."
+  },
+  "16": {
+   "sim": 0.914,
+   "chrf": 55.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You'll have to go to Winkie Country for that,\" declared the Shaggy Man. I have never seen any butterflies there, but it is yellow ooze country, ruled by my good friend, Tin Woodman."
+  },
+  "17": {
+   "sim": 0.951,
+   "chrf": 72.8,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"Oh! I have heard of him! \"exclaimed Ojo. He will be a wonderful man."
+  },
+  "18": {
+   "sim": 0.837,
+   "chrf": 45.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"He is such a person, his heart is so kind. I hope that Tin Woodman will do everything he can to save your aunt and poor Margolot. \""
+  },
+  "19": {
+   "sim": 0.802,
+   "chrf": 57.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Next thing I need to find,\" said the little boy, \"is a cup of water from the dark well.\""
+  },
+  "20": {
+   "sim": 0.893,
+   "chrf": 58.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Of course! Well, that's pretty hard, \"said the bald man, scratching his left ear in confusion. \"I have never heard of the dark well; have you?\""
+  },
+  "21": {
+   "sim": 0.679,
+   "chrf": 37.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"No,\" he said."
+  },
+  "22": {
+   "sim": 0.729,
+   "chrf": 41.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Do you know where one is?\" the bald man asked."
+  },
+  "23": {
+   "sim": 0.956,
+   "chrf": 50.8,
+   "ratio": 2.04,
+   "why": [],
+   "back": "\"I couldn't imagine it,\" Ojo said."
+  },
+  "24": {
+   "sim": 0.596,
+   "chrf": 35.5,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Then we will have to ask the puppy.\""
+  },
+  "25": {
+   "sim": 0.62,
+   "chrf": 26.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Sorghum coward!\" \"But of course, sir, a doll knows nothing.\"",
+   "old_ta": "\"பயமுறுத்தும் பொம்மை! ஆனால் நிச்சயமாக, ஐயா, ஒரு பொம்மைக்கு எதுவும் தெரியாது.\"",
+   "old_sim": 0.542,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "26": {
+   "sim": 0.63,
+   "chrf": 32.6,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I agree that most toys aren't like that,\" the bearded man replied. \"But this doll that I am talking about is very clever. Oz claims to have the best brain in the land."
+  },
+  "27": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"Better than mine?\" asked Scraps."
+  },
+  "28": {
+   "sim": 0.939,
+   "chrf": 51.9,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Better than mine?\" the glass cat echoed. \"My colours are pink. You can see their work."
+  },
+  "29": {
+   "sim": 0.716,
+   "chrf": 61.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well, you can't see the brain activity of the pooch, but they do a lot of smart thinking,\" said Shaggy Man. \"If anyone knows where the dark well is, it is my friend Puchandi.\""
+  },
+  "30": {
+   "sim": 0.975,
+   "chrf": 70.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Where does he live?\" asked Ojo."
+  },
+  "31": {
+   "sim": 0.876,
+   "chrf": 66.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He has a magnificent castle in the Wingee Country near his friend Tin Woodman's palace, and is often seen in the Emerald City, where he visits Dorothy at the royal palace."
+  },
+  "32": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Then we will ask him about the dark well,\" said Ojo."
+  },
+  "33": {
+   "sim": 0.871,
+   "chrf": 72.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"But what else does this crooked magician want?\" asked the old man."
+  },
+  "34": {
+   "sim": 0.821,
+   "chrf": 54.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "A drop of oil from the body of a living man."
+  },
+  "35": {
+   "sim": 0.836,
+   "chrf": 48.9,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Oh, but there is nothing like that.\""
+  },
+  "36": {
+   "sim": 0.927,
+   "chrf": 59.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"That is what I thought too,\" replied Ojo; \"but the crooked magician said that if it were not available, it would not be needed for the recipe, so I should search until I found it.\""
+  },
+  "37": {
+   "sim": 0.786,
+   "chrf": 48.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Good luck to you,\" said the man with the grim face, shaking his head suspiciously; \"but I think it will be a difficult task for you to extract a drop of oil from the body of a living man. There is blood in the body, but no oil."
+  },
+  "38": {
+   "sim": 0.88,
+   "chrf": 44.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I have cotton,\" said Scraps, with a little dance."
+  },
+  "39": {
+   "sim": 0.8,
+   "chrf": 55.9,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I don't doubt it,\" the rude man replied admiringly. \"You are a regular comforter and are as sweet as a stitched cloth. You just don't have dignity. '"
+  },
+  "40": {
+   "sim": 0.873,
+   "chrf": 45.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I don't like dignity,\" Scraps shouted, throwing a pebble up and trying to catch it as it fell. \"Half fools, all wise men are noble, and I am neither.\""
+  },
+  "41": {
+   "sim": 0.948,
+   "chrf": 37.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"She's crazy,\" said the glass cat."
+  },
+  "42": {
+   "sim": 0.452,
+   "chrf": 18.0,
+   "ratio": 1.57,
+   "why": [],
+   "back": "The man with the curly hair smiled."
+  },
+  "43": {
+   "sim": 0.935,
+   "chrf": 55.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"She's kind of happy,\" he said. \"Dorothy will be happy to see her, and I'm sure Scarecrow will love her very much. Did you say you were traveling to the city of emeralds?"
+  },
+  "44": {
+   "sim": 0.934,
+   "chrf": 63.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes,\" Ojo replied. Initially, I thought the best place to go was because the six-leaf clover could be found there."
+  },
+  "45": {
+   "sim": 0.625,
+   "chrf": 63.0,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I am coming with you,\" said the old man, \"and I will show you the way.\""
+  },
+  "46": {
+   "sim": 0.677,
+   "chrf": 34.1,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Thank you,\" Ojo said. I hope this will not cause you any difficulty."
+  },
+  "47": {
+   "sim": 0.811,
+   "chrf": 65.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"No,\" said the other, \"I'm not going anywhere in particular. I have been a rower all my life and though Osma has given me beautiful rooms in his palace, I get the urge to roam around once in a while, so I start roaming around the country. This time I have been away from the Emerald City for several weeks, and now after meeting you and your friends, I hope it will be of interest to take you to the City of Oz and introduce you to my friends."
+  },
+  "48": {
+   "sim": 0.857,
+   "chrf": 46.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"That would be great,\" the boy said gratefully."
+  },
+  "49": {
+   "sim": 0.776,
+   "chrf": 52.4,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"I hope your friends aren't polite,\" Scraps said."
+  },
+  "50": {
+   "sim": 0.941,
+   "chrf": 64.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Some are, some are not,\" he replied; \"but I never criticize my friends. If they are real friends, they can be anything to me."
+  },
+  "51": {
+   "sim": 0.833,
+   "chrf": 34.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"That makes some sense,\" Scraps nodded. \"Come quickly, let's go to the Emerald City while we still can.\" She jumped and ran down the street, then turned back to wait for them."
+  },
+  "52": {
+   "sim": 0.614,
+   "chrf": 37.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"The distance from the emerald city is very long,\" said the man with the muffled voice. \"So we cannot go there today or tomorrow. So we will travel slowly. I am an old traveler and have realized that rushing can't get anything done. My motto is'go slow '. If you can't slow down, slow down as much as you can."
+  },
+  "53": {
+   "sim": 0.969,
+   "chrf": 79.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "After walking a short distance along a road paved with yellow bricks, Ojo said he was hungry and wanted to eat some bread and cheese. He offered a portion of the food to the Shaggy Man, who thanked him but refused to accept it."
+  },
+  "54": {
+   "sim": 0.838,
+   "chrf": 33.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"When I start my journey,\" he said, \"I carry enough food for weeks. Now maybe we can eat and go, but we're staying anyway. '"
+  },
+  "55": {
+   "sim": 0.973,
+   "chrf": 75.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Saying this, he took a bottle from his pocket and shook a tablet the size of Ojo's fingernail out of it."
+  },
+  "56": {
+   "sim": 0.568,
+   "chrf": 60.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"That,\" declared the short man, who was smoking a cigarette, \"is a complete meal, in condensed form. The invention of Vogel-Buck, the great professor of the Royal College of Athletics. It has soup, fish, roast meat, salad, apple-tumblings, ice cream, and chocolate drippings, all boiled to this small size so you can carry and swallow comfortably when you're hungry."
+  },
+  "57": {
+   "sim": 0.945,
+   "chrf": 79.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I'm square,\" said Woozie. \"Give me one, please.\""
+  },
+  "58": {
+   "sim": 0.775,
+   "chrf": 45.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "So Shaky Man gave Woozy a pill in his bottle, which the beast ate in a blink of an eye."
+  },
+  "59": {
+   "sim": 0.824,
+   "chrf": 42.2,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"You've just had a dinner with six different types of food,\" said the Shaggy Man."
+  },
+  "60": {
+   "sim": 0.598,
+   "chrf": 51.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Shhh!\" said the needle, in disgust. \"I want to taste something. There is no fun in eating like this."
+  },
+  "61": {
+   "sim": 0.696,
+   "chrf": 49.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"One must eat only to live,\" replied the old man, \"and that pill is equal to a bag of other foods.\""
+  },
+  "62": {
+   "sim": 0.861,
+   "chrf": 48.8,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"I don't like this. I want something to chew on and taste, \"murmured Woozie."
+  },
+  "63": {
+   "sim": 0.721,
+   "chrf": 42.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"My sin, you are very wrong,\" said the man with the thick voice, with a look of regret. \"Imagine how tired your jaw would be chewing such a large meal, and if it wasn't shrunk to the size of a small pill, you could swallow it in an instant.\""
+  },
+  "64": {
+   "sim": 0.906,
+   "chrf": 60.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Chewing is not boring; it's fun,\" said Woozie. \"I always chew when I catch bees. Give me some bread and cheese, Ojo. \""
+  },
+  "65": {
+   "sim": 0.787,
+   "chrf": 62.8,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"No, no! You've already had a big dinner! \"the hairdresser protested."
+  },
+  "66": {
+   "sim": 0.788,
+   "chrf": 55.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Perhaps,\" replied Woozie; \"but I think I'll cheat myself by eating some bread and cheese. I may not be hungry because I ate everything you gave me, but I consider this food thing a matter of taste, and I want to feel what goes into me."
+  },
+  "67": {
+   "sim": 0.901,
+   "chrf": 53.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Ojo gave the animal what it wanted, but Shaggy Man combed his hair and said that there was no animal as stubborn or hard to convince as Woozie."
+  },
+  "68": {
+   "sim": 0.832,
+   "chrf": 52.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "At that moment a footstep was heard, and as they looked up, a live recording instrument was in front of them. From the moment Ojo and his companions saw the machine it seemed to have gone through many adventures, as all the varnish of its wooden box was damaged, pitted, and scratched giving it a primitive and demure appearance."
+  },
+  "69": {
+   "sim": 0.746,
+   "chrf": 26.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh!\" asked Ojo, looking surprised, \"What is the matter with you?\""
+  },
+  "70": {
+   "sim": 0.82,
+   "chrf": 41.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Nothing,\" the recorder replied in a sad, melancholy voice. \"Since I left you, enough stuff has been thrown at me to fill a supermarket and set up half a dozen discount sales tables.\""
+  },
+  "71": {
+   "sim": 0.84,
+   "chrf": 76.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Are you so depressed that you can't play?\" asked Scraps."
+  },
+  "72": {
+   "sim": 0.696,
+   "chrf": 30.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No; I can make more delicious music. A great record is ready now, \"the soundtrack further said with delight."
+  },
+  "73": {
+   "sim": 0.933,
+   "chrf": 44.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"That's pretty bad,\" Ojo said. \"We don't object to you being a machine, but we hate you as a music maker.\""
+  },
+  "74": {
+   "sim": 0.682,
+   "chrf": 35.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Then why was I found?\" the machine asked in an angry voice."
+  },
+  "75": {
+   "sim": 0.703,
+   "chrf": 53.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "They looked at each other, but no one could answer the curious question. Finally, the man with the long hair said:"
+  },
+  "76": {
+   "sim": 0.776,
+   "chrf": 60.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I want to hear the phonograph being played."
+  },
+  "77": {
+   "sim": 0.969,
+   "chrf": 83.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Ojo sighed. \"We have been very happy since we met you,\" he said."
+  },
+  "78": {
+   "sim": 0.755,
+   "chrf": 35.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I know it. But sometimes a little suffering makes us feel even more joy. Bonnie, tell me what this record you have is like?"
+  },
+  "79": {
+   "sim": 0.806,
+   "chrf": 47.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"It is a popular song, sir. Ordinary people in all civilized countries are very happy to hear this."
+  },
+  "80": {
+   "sim": 0.56,
+   "chrf": 35.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "It is the barbarism of civilized people that is dangerous."
+  },
+  "81": {
+   "sim": 0.7,
+   "chrf": 43.2,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I'm happy,\" the recorder explained. \"Ask me. I know this song will be a rare treat for you. This made a writer rich as a writer. It is called'My Lulu '."
+  },
+  "82": {
+   "sim": 0.76,
+   "chrf": 39.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Then the music started. Strange, vibrant sounds are the following words from a man sung through his nose with great emotional fervor:"
+  },
+  "83": {
+   "sim": 0.807,
+   "chrf": 30.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Ah, I want lulu, black lulu; ah, I want lu-lu, lu-lu, lu-lu, lu! Wow, I want a lulu, a black lulu, and nobody else likes loo-loo, loo! \""
+  },
+  "84": {
+   "sim": 0.484,
+   "chrf": 20.6,
+   "ratio": 1.11,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Here, stop!\" said the man, with a frown, and he stood up at once, \"Why do you speak so boldly?\"",
+   "old_ta": "\"இதோ-அதை நிறுத்து!\" என்று கூச்சத்துடன் குரல் கொடுத்தார் அந்த முரட்டு மனிதர். \"இப்படி ஒரு துணிச்சலா?\"",
+   "old_sim": 0.371,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "85": {
+   "sim": 0.857,
+   "chrf": 66.0,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"This is the latest popular song,\" declared the phonograph in a sad voice."
+  },
+  "86": {
+   "sim": 0.767,
+   "chrf": 70.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Popular song?"
+  },
+  "87": {
+   "sim": 0.849,
+   "chrf": 57.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Yes. The reticent can remember words, and those who do not know music can whistle or sing. It makes a popular song popular, and the time comes when it takes over all other songs. '"
+  },
+  "88": {
+   "sim": 0.805,
+   "chrf": 54.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"That time is not yet upon us,\" said the Shaggy Man sternly: \"I am a singer too, and I do not want to be suffocated by any lullaby like your coal-black one. I will separate you all and scatter your bodies all over the country to show kindness to the people you might meet if you were allowed to run free and play. After I had done this painful duty, I"
+  },
+  "89": {
+   "sim": 0.748,
+   "chrf": 41.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "But by the time he could add, the recording device had spun as fast as it could with its four table legs and was speeding down the road, and soon it was completely out of their sight."
+  },
+  "90": {
+   "sim": 0.731,
+   "chrf": 54.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The man with the braided hair seemed content to sit down again. \"Somebody else will save me the trouble of scattering that soundtrack,\" he said; \"such a musical instrument cannot last long in the land of Oz. After you have rested, friends, we can go on our way."
+  },
+  "91": {
+   "sim": 0.884,
+   "chrf": 58.3,
+   "ratio": 0.98,
+   "why": [],
+   "back": "In the afternoon, the travelers found themselves in a lonely and uninhabited part of the country. The country began to look like a desert, with fields not even cultivated. The yellow brick road seemed neglected and was unbalanced and difficult to walk on. Shrubs had grown on both sides of the path, while large boulders were scattered in abundance."
+  },
+  "92": {
+   "sim": 0.883,
+   "chrf": 57.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "But this did not stop Ojo and his friends from continuing to travel, they entertained the journey with jokes and happy conversations. In the evening they reached a crystal spring gushing out of a high rock on the roadside, and near this spring was a makeshift hut. The man with the peak hair stood here and said:"
+  },
+  "93": {
+   "sim": 0.85,
+   "chrf": 56.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It is good to spend the night here, there is shade for the head and good water to drink. The road from here is very bad; we shall have to travel on a very bad track; so we shall wait until morning before we can start it. \""
+  },
+  "94": {
+   "sim": 0.899,
+   "chrf": 48.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "They agreed to that. Ojo took some brushwood from the hut and put it in the oven. The fire made Scraps happy. She started dancing in front of the fire. Ojo then warned her that she would set herself on fire. The patchwork girl was then at a respectable distance from the flames. But Woozie lay down in front of the fire like a big dog and enjoyed its heat."
+  },
+  "95": {
+   "sim": 0.928,
+   "chrf": 56.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Shaggy Man ate one of his pills for dinner, but Ojo found his bread and cheese meal the most satisfying. He also gave a piece to Woosie."
+  },
+  "96": {
+   "sim": 0.762,
+   "chrf": 50.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "When they faced the glare of the fire, surrounded by darkness, and sat in a circle on the floor of the room, with no furniture in the place, Ojo said to the old man:"
+  },
+  "97": {
+   "sim": 0.752,
+   "chrf": 70.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Won't you tell a story?"
+  },
+  "98": {
+   "sim": 0.861,
+   "chrf": 58.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I don't know how to tell stories,\" he replied; \"but I sing like a bird.\""
+  },
+  "99": {
+   "sim": 0.853,
+   "chrf": 50.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Crow or crow?\" asked the mirror cat."
+  },
+  "100": {
+   "sim": 0.912,
+   "chrf": 42.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It's like a bird. I will prove it. I write and sing. I'm not telling anyone I'm a poet. A book could be written. Don't tell me you know how to sing. Or you can ask to be recorded for that terrible phonograph. There is no time for public welfare. So I'm going to sing this little song for your joy."
+  },
+  "101": {
+   "sim": 0.807,
+   "chrf": 45.0,
+   "ratio": 0.82,
+   "why": [],
+   "back": "They were amused, and listened with interest as Shaggy Man sang the following lyrics in a not-so-flattering melody:"
+  },
+  "102": {
+   "sim": 0.885,
+   "chrf": 50.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I will sing the song of Osland, where wonderful creatures live, and every valley is full of fruits, flowers, and shady halls, where magic is a science and no one is surprised if some wonderful thing happens before his eyes."
+  },
+  "103": {
+   "sim": 0.898,
+   "chrf": 50.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Our ruler is a seductress, and the fairies wish to please her; she always has her magic scepter to fulfill orders, to make her people happy, for her heart is kind and true, and all she wants to do is help the poor and needy."
+  },
+  "104": {
+   "sim": 0.889,
+   "chrf": 42.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Then there is Princess Dorothy, sweet as a rose, a girl from Kansas, where I don't think fairies grow; then a brainy little cobra, with a body full of straw, whose wise words amaze us all."
+  },
+  "105": {
+   "sim": 0.799,
+   "chrf": 43.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I will not forget Nick Sapper, the woodworker with the silver ingots, whose tender heart thinks it is a very terrible sin to kill time, and Professor Vogel-Buck, the old man, who is very proud of himself and who seems to be very big to everyone."
+  },
+  "106": {
+   "sim": 0.803,
+   "chrf": 37.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Jack Pumpkinhead is a dear old friend who may be called a fool, but rose to fame riding a magical horse; the Pumpkin is a wonderful horse, made of wood, but it performs many of the most amazing feats any carnivorous horse can perform."
+  },
+  "107": {
+   "sim": 0.803,
+   "chrf": 50.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Now I introduce an animal that everyone loves - the cowardly lion trembling in fear,'Often when he roars, he does the bravest things any lion can do, because he knows that cowardice is not right. '"
+  },
+  "108": {
+   "sim": 0.737,
+   "chrf": 33.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Tikhok is a dog - he is a toy, he is fun to watch - he is a toy when he talks and walks, he has a big stomach for food; but since we are feeding him other kinds of meat, the tiger will not even want to eat a baby."
+  },
+  "109": {
+   "sim": 0.84,
+   "chrf": 43.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "It is difficult to list all the strange creatures that this noble land has got; my song will be so long that you will soon grow weary; but pay attention when I mention a clever yellow hen and nine beautiful little piglets living in a golden pen."
+  },
+  "110": {
+   "sim": 0.693,
+   "chrf": 47.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Search the world - travel from coast to coast - and no other country can boast of such a bizarre population in the making; now our rare museum includes a glass cat, a cricketshell, and - finally but not least - a crazy patchwork lass."
+  },
+  "111": {
+   "sim": 0.848,
+   "chrf": 42.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Ojo was very happy to hear the song. He clapped his hands in appreciation of the singer's talent. Scraps likewise clapped her fingers and cheered. But it didn't make any noise. The cat gently pounded the ground with its glass-like paws - so as not to break. Woozy, who was sleeping, woke up to hear what was the noise."
+  },
+  "112": {
+   "sim": 0.837,
+   "chrf": 48.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I rarely sing in public and am afraid that maybe they will ask me to start a band,\" said Shaggy Man, who was happy to know that his effort was appreciated. \"The voice, now a little out of practice; it may be rusty.\""
+  },
+  "113": {
+   "sim": 0.866,
+   "chrf": 71.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Tell me,\" said the patchwork woman, curiously, \"do all those strange people you mention really live in the land of Oz?\""
+  },
+  "114": {
+   "sim": 0.881,
+   "chrf": 53.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"They are each one. I forgot one thing: Dorothy's pink kitten."
+  },
+  "115": {
+   "sim": 0.925,
+   "chrf": 47.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh my God!\" exclaimed Bungle, sitting up in surprise, \"Is that a pink kitten? How hideous! Is that glass? \"he asked."
+  },
+  "116": {
+   "sim": 0.922,
+   "chrf": 40.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, just a normal kitten.\""
+  },
+  "117": {
+   "sim": 0.746,
+   "chrf": 44.5,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"It can't be that big a deal. I have pink in my brain, and you can see them."
+  },
+  "118": {
+   "sim": 0.953,
+   "chrf": 52.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Dorothy's kitten is pink all over - even the brain - except for the blue eyes. The name is Eureka. The favourite in the royal palace, \"said the bustling man."
+  },
+  "119": {
+   "sim": 0.921,
+   "chrf": 39.2,
+   "ratio": 1.48,
+   "why": [],
+   "back": "The glass cat seemed irritated."
+  },
+  "120": {
+   "sim": 0.934,
+   "chrf": 56.2,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"Do you think a pink kitten - normal meat - looks as good as I do?\" she asked."
+  },
+  "121": {
+   "sim": 0.589,
+   "chrf": 50.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Can't say. Everyone has a different taste, you know, \"the haired man yawned again. \"But a word of advice: make friends with Yureka and you'll be well-respected in the palace.\""
+  },
+  "122": {
+   "sim": 0.995,
+   "chrf": 88.6,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"I am solid now; solid glass.\""
+  },
+  "123": {
+   "sim": 0.897,
+   "chrf": 57.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You don't understand,\" said the Shaggy Man again, with a sly grin. \"Anyway, be friends with Pink Kitten and you'll be fine. If the pink kitten hates you, watch out for the breakers."
+  },
+  "124": {
+   "sim": 0.946,
+   "chrf": 46.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Will someone break the glass cat in the royal palace?\""
+  },
+  "125": {
+   "sim": 0.71,
+   "chrf": 45.2,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Perhaps. You can't say. I advise you to grumble softly and look polite - if you can. Now I'm going to sleep. \""
+  },
+  "126": {
+   "sim": 0.811,
+   "chrf": 47.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Bungle took Shaggy Man's advice very carefully, so that his brain stayed awake even after the others had gone to sleep."
+  }
+ }
+}

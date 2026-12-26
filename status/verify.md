@@ -249,6 +249,7 @@
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
+| [வாடகைக்கு வந்தவர்](verify/the-lodger.md) | 2068 | 43 | 16 | 29 | 0.83 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
@@ -258,6 +259,7 @@
 | [சோரோவின் முத்திரை](verify/the-mark-of-zorro.md) | 2252 | 47 | 27 | 23 | 0.80 |
 | [அதிசய ஓஸ் தேசம்](verify/the-marvelous-land-of-oz.md) | 1406 | 45 | 25 | 23 | 0.80 |
 | [பாலன்ட்ரேயின் வாரிசு](verify/the-master-of-ballantrae.md) | 1244 | 36 | 22 | 0 | 0.80 |
+| [உலகத்தின் அதிபதி](verify/the-master-of-the-world.md) | 978 | 20 | 9 | 11 | 0.82 |
 | [காஸ்டர்பிரிட்ஜின் மேயர்](verify/the-mayor-of-casterbridge.md) | 2397 | 50 | 30 | 24 | 0.81 |
 | [ஷெர்லாக் ஹோம்ஸின் நினைவுக் குறிப்புகள்](verify/the-memoirs-of-sherlock-holmes.md) | 2188 | 72 | 25 | 55 | 0.81 |
 | [மிடில் டெம்பிள் கொலை](verify/the-middle-temple-murder.md) | 2149 | 120 | 52 | 0 | 0.76 |
@@ -269,7 +271,7 @@
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
-| [காலம் மறந்த மனிதர்கள்](verify/the-people-that-time-forgot.md) | 369 | 5 | 4 | 2 | 0.80 |
+| [ஓஸின் ஒட்டுத்துணிப் பெண்](verify/the-patchwork-girl-of-oz.md) | 1791 | 34 | 15 | 22 | 0.83 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [விஷ மண்டலம்](verify/the-poison-belt.md) | 561 | 10 | 8 | 3 | 0.82 |
 | [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 0 | 0.70 |
@@ -336,4 +338,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 475311 | 13099 | 6360 | 5713 | |
+| **மொத்தம்** | 476919 | 13122 | 6356 | 5736 | |

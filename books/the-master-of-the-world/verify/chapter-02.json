@@ -1,0 +1,556 @@
+{
+ "chapter": 2,
+ "paras": 77,
+ "suspect_before": 3,
+ "fixed": 0,
+ "suspect_after": 3,
+ "median_ratio": 1.18,
+ "mean_sim": 0.8,
+ "paras_detail": {
+  "1": {
+   "sim": 0.958,
+   "chrf": 76.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "On April twenty-seven, having left Washington the night before, I arrived in Raleigh, the state capital of North Carolina."
+  },
+  "2": {
+   "sim": 0.804,
+   "chrf": 59.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Two days ago, the head of the Central Police called me to his room. He waited for me with some impatience. \"John Strack,\" he said, \"are you the man who has proved his devotion and skill to me on many occasions?\""
+  },
+  "3": {
+   "sim": 0.944,
+   "chrf": 73.6,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Mr. Ward said, \"I replied with a salutation,\" I cannot promise success or even ability, but as to devotion, I assure you it is yours. \""
+  },
+  "4": {
+   "sim": 0.727,
+   "chrf": 39.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I don't doubt it,\" the chairman replied. \"I'll ask you a more precise question instead: Have you always loved puzzles? Are you interested in getting into mysteries, as I already knew you?"
+  },
+  "5": {
+   "sim": 0.992,
+   "chrf": 82.2,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"I am, Mr. Ward. \""
+  },
+  "6": {
+   "sim": 0.581,
+   "chrf": 31.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Good, Strack; if so, ask.\""
+  },
+  "7": {
+   "sim": 0.836,
+   "chrf": 52.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The fifty-year-old Mr. Ward, who was of great energy and knowledge, perfectly handled the important position he was holding. He had entrusted me with difficult assignments many times, which I had successfully completed, and it had earned his trust. However, over the past few months, he saw no occasion for my services. So I waited impatiently for what he was going to say. I have no doubt that the questions he asks represent a serious and important task for me."
+  },
+  "8": {
+   "sim": 0.725,
+   "chrf": 44.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"You know what happened in the Blurridge Hills near Morganton,\" he said."
+  },
+  "9": {
+   "sim": 0.685,
+   "chrf": 45.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Of course, Mr. Ward, the events reported from there are unique enough to pique anyone's interest. \""
+  },
+  "10": {
+   "sim": 0.496,
+   "chrf": 48.3,
+   "ratio": 1.01,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"They are unique, remarkable, Strack. There's no doubt about it. But as long as these events about Great Erie do not continue to endanger the people there, they are also cause for questioning, if not a precursor to a mysterious, terrible disaster. \""
+  },
+  "11": {
+   "sim": 0.952,
+   "chrf": 43.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Sir, this is something to be feared.\""
+  },
+  "12": {
+   "sim": 0.881,
+   "chrf": 68.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"So, we need to know what's inside that mountain, Strack. If we are helpless in the face of a great force of nature, we must be warned in time of the danger that threatens people. '"
+  },
+  "13": {
+   "sim": 0.882,
+   "chrf": 44.6,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"It is the duty of the authorities to know what is happening inside, Mr. Ward, \"I replied."
+  },
+  "14": {
+   "sim": 0.323,
+   "chrf": 46.1,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"True stroke; but it presents great difficulties. All report that the steep slopes of Great Eyre cannot be measured and its interior cannot be reached. But has anyone tried it in ideal conditions with scientific instruments? I have my doubts, and I hope that the determined effort will succeed."
+  },
+  "15": {
+   "sim": 0.918,
+   "chrf": 60.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Nothing is impossible, Mr. Ward; all we are facing here is a question of cost. \""
+  },
+  "16": {
+   "sim": 0.556,
+   "chrf": 46.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"We should not consider costs to reassure an entire population or protect against disaster. I would like to give you another suggestion. Perhaps this great iri is not as inaccessible as it seems. Perhaps a group of evil people are hiding there, and they can access it by means known only to them."
+  },
+  "17": {
+   "sim": 0.923,
+   "chrf": 61.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"What! Do you suspect that they are robbers?"
+  },
+  "18": {
+   "sim": 0.784,
+   "chrf": 63.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Perhaps I am wrong, Strack; there were natural causes for these strange sights and sounds. Well, that's what we'll have to decide, as soon as possible."
+  },
+  "19": {
+   "sim": 0.88,
+   "chrf": 40.0,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"I want to ask you a question.\""
+  },
+  "20": {
+   "sim": 0.71,
+   "chrf": 64.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Go ahead, Strack.\""
+  },
+  "21": {
+   "sim": 0.618,
+   "chrf": 58.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If, after visiting Great Eyre, we know the source of these events, and if there is indeed a crater there, and an eruption is imminent, can we prevent it?\""
+  },
+  "22": {
+   "sim": 0.886,
+   "chrf": 64.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"No, Strack; but we can estimate the degree of danger. If any volcano in Allegany threatens North Carolina with a disaster like Martinique's, and is buried beneath the huge explosions of Mont Bélie, these people must leave their homes. \""
+  },
+  "23": {
+   "sim": 0.947,
+   "chrf": 44.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Sir, I hope there will be no danger so widespread.\""
+  },
+  "24": {
+   "sim": 0.727,
+   "chrf": 61.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I don't think so, Strack; it seems to me impossible that there is a functioning volcano in the Plurridge Range. Our Appalachian Mountain system is not volcanic in origin. But all these events cannot be without basis. In short, we have decided to conduct a rigorous investigation of the events of Strake, Great Eyrie, to collect all the evidence, and to question people in the towns and farms. To do this, we have chosen as agent a person in whom we have full confidence; that agent is you, Strack. \""
+  },
+  "25": {
+   "sim": 0.909,
+   "chrf": 55.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"Good! I'm ready, Mr. Ward, \"I shouted,\" make sure I don't ignore anything to bring you the full information. \""
+  },
+  "26": {
+   "sim": 0.692,
+   "chrf": 44.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I know that, Strack, and I add that I consider you to be well suited for the job. I hope you have a wonderful opportunity to practice and satisfy your favorite curiosity."
+  },
+  "27": {
+   "sim": 0.756,
+   "chrf": 22.0,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"You are right, sir.\""
+  },
+  "28": {
+   "sim": 0.566,
+   "chrf": 37.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"You have the freedom to react to the situation. If, in terms of expenses, it seems reasonable to organize an expensive climbing group, you have complete freedom."
+  },
+  "29": {
+   "sim": 0.945,
+   "chrf": 63.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"I will act as if I were the best, Mr. Ward. \""
+  },
+  "30": {
+   "sim": 0.858,
+   "chrf": 41.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I would caution you to be very careful. The people nearby are already very excited. It's better that you move secretly. Say nothing about the doubts I have told you. Above all, avoid provoking new panic."
+  },
+  "31": {
+   "sim": 0.734,
+   "chrf": 35.5,
+   "ratio": 0.63,
+   "why": [],
+   "back": "\"I understand.\""
+  },
+  "32": {
+   "sim": 0.891,
+   "chrf": 53.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You will be recognized with the mayor of Morganton who can help you. Once again, be meticulous, Strack, and don't introduce yourself to anyone except those who are absolutely essential to your work. You have often given proof of your intelligence and address; I am sure you will succeed this time."
+  },
+  "33": {
+   "sim": 0.899,
+   "chrf": 52.4,
+   "ratio": 1.79,
+   "why": [],
+   "back": "I only asked him, \"When should I start?\""
+  },
+  "34": {
+   "sim": 0.973,
+   "chrf": 75.4,
+   "ratio": 0.64,
+   "why": [],
+   "back": "\"Tomorrow.\""
+  },
+  "35": {
+   "sim": 0.83,
+   "chrf": 61.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Tomorrow I will leave Washington; the day after that I will be in Morganton."
+  },
+  "36": {
+   "sim": 0.523,
+   "chrf": 25.7,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "How little did I doubt what was to come!"
+  },
+  "37": {
+   "sim": 0.911,
+   "chrf": 47.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "I returned to my house at once and made the necessary arrangements for departure; I was at Raleigh the next evening. I spent the night there and arrived at Morganton railway station at noon the next day."
+  },
+  "38": {
+   "sim": 0.919,
+   "chrf": 62.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Morganton is a small town built on layers of the Jurassic period, which are particularly rich in coal. Its mines give it some prosperity. It also has a large number of undesirable mineral water bodies, so the season here attracts many visitors. Around Morganton, there is a rich agricultural country with vast grain fields. It is in the middle of marshes, covered with mosses and reeds. Evergreen forests grow tall on the slopes of the hill. Most of the Allegany Valleys lack abundant natural gas wells, a source of precious natural energy, light, and heat. There are numerous villages and farms that stretch to the borders of the hill forests. If the tremors of nature lasted as far as Pleasant Garden and Morganton, and if Great Airey really proved to be a volcano, many thousands of people were threatened."
+  },
+  "39": {
+   "sim": 0.954,
+   "chrf": 62.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The Mayor of Morganton, Mr. Elias Smith, a tall man, strong and enterprising, forty years of age or older, and of a health that exceeds that of all the physicians of the two Americas. He was also a master of hunting bears and leopards, these animals can still be seen in the wild valleys and mighty forests of the Allegany Range."
+  },
+  "40": {
+   "sim": 0.902,
+   "chrf": 55.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Lord Smith was a large landowner, owning several farms in the neighbourhood. Even his distant tenants often visited him. In fact, when his office work did not allow him to stay at his home in Morganton, he was exploring the surrounding country, attracted by the hunter's instincts."
+  },
+  "41": {
+   "sim": 0.836,
+   "chrf": 56.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I immediately went to Smith Saheb's house. He was expecting me, because he had received the telegram. He welcomed me very openly, without any formalities. He had a pipe in his mouth and a glass of brandy on the table. A servant brought another glass, and I had to get my host drunk and have fun before we could start our conversation."
+  },
+  "42": {
+   "sim": 0.847,
+   "chrf": 36.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Mr. Ward sent, \"he told me in a choked voice. \"Good, sir. We will drink to the health of the ward."
+  },
+  "43": {
+   "sim": 0.892,
+   "chrf": 66.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "I synchronized the glasses with him and drank in honor of the police chief."
+  },
+  "44": {
+   "sim": 0.889,
+   "chrf": 38.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Now,\" asked Elias Smith, \"what worries him?\""
+  },
+  "45": {
+   "sim": 0.885,
+   "chrf": 53.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Upon hearing this, I informed the mayor of Morganton of the reason and purpose of my visit to North Carolina. I promised that my chief would give me full authority and all financial and other assistance to solve this riddle and to free the neighbourhood from the concern for Great Eyrie."
+  },
+  "46": {
+   "sim": 0.775,
+   "chrf": 58.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Elias Smith listened to me without saying a word, but not without occasionally filling his mug and mine. The close attention he gave me while he was smoking a pipe was unquestionable. Sometimes I saw his cheeks turn red and his eyes glittered beneath his eyebrows. It was clear that the Chief Justice of Morganton was worried about the Great Eyre, and he would be as eager as I to find out the cause of these events."
+  },
+  "47": {
+   "sim": 0.904,
+   "chrf": 61.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When I had finished my conversation, Elias Smith looked at me in silence for a few moments. Then he said softly, \"So, in Washington, they want to know what the Great Eyrie is hiding inside its enclosure?\""
+  },
+  "48": {
+   "sim": 0.913,
+   "chrf": 33.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Yes, Smith sir.\""
+  },
+  "49": {
+   "sim": 0.708,
+   "chrf": 8.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "\"You too?"
+  },
+  "50": {
+   "sim": 0.973,
+   "chrf": 35.0,
+   "ratio": 2.57,
+   "why": [],
+   "back": "\"I do.\""
+  },
+  "51": {
+   "sim": 0.574,
+   "chrf": 23.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I am, sir. Strack. \""
+  },
+  "52": {
+   "sim": 0.652,
+   "chrf": 22.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He and I had the same interest."
+  },
+  "53": {
+   "sim": 0.804,
+   "chrf": 48.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"As a landowner, you'll understand that I have a great interest in stories about Great Eyrie, and as a mayor, I want to protect my citizens,\" he added, knocking ash from his tobacco bag."
+  },
+  "54": {
+   "sim": 0.88,
+   "chrf": 62.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Double reason,\" I commented, \"to induce you to find out the cause of these extraordinary events! Without a doubt, my dear Mr. Smith, they would have seemed inexplicable to you and a threat to your people."
+  },
+  "55": {
+   "sim": 0.892,
+   "chrf": 60.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Unexplainable, of course, Mr. Struck. Because, to me, I don't believe that Great Eyrie can be a volcano; the Alleganies are nowhere of volcanic origin. I have never yet seen in our immediate county any geological traces of scoria, or lava, or any explosive rock. So, I don't think Morganton can be threatened from such a source. \""
+  },
+  "56": {
+   "sim": 0.958,
+   "chrf": 61.2,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"You really don't think so, Mr. Smith?\""
+  },
+  "57": {
+   "sim": 0.807,
+   "chrf": 4.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Of course.\""
+  },
+  "58": {
+   "sim": 0.7,
+   "chrf": 35.8,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"But these are the earthquakes that are felt in the periphery!\""
+  },
+  "59": {
+   "sim": 0.764,
+   "chrf": 43.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes, these tremors! These tremors! \"said Mr. Smith nodded and repeated; \"But first, are you sure there were these tremors?\" When the flames became more intense, I was in Wilden, less than a mile from Great Airey. There was certainly a gust of wind, but I felt no trembling on the ground."
+  },
+  "60": {
+   "sim": 0.915,
+   "chrf": 59.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"But Mr. In the reports sent to the ward - \""
+  },
+  "61": {
+   "sim": 0.794,
+   "chrf": 56.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Statements made under the impulse of tension,\" the mayor of Morganton interrupted. I did not say anything about an earthquake in my area."
+  },
+  "62": {
+   "sim": 0.929,
+   "chrf": 48.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But what about the flames that clearly rose up on the crest?\""
+  },
+  "63": {
+   "sim": 0.686,
+   "chrf": 60.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes, about them, Mr. Strack, that's different. I saw them; I saw with my own eyes, and certainly the clouds reflected them for miles. And there were definitely noises coming from the crater of Great Eyre, and the crackling sound was like a huge boiler letting off steam. \""
+  },
+  "64": {
+   "sim": 0.477,
+   "chrf": 55.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Do you have reliable evidence of this?"
+  },
+  "65": {
+   "sim": 0.622,
+   "chrf": 28.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Yes, the testimony that my ears have heard."
+  },
+  "66": {
+   "sim": 0.785,
+   "chrf": 51.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Amid this din, Shri. Smith, did you believe that you heard a sound that is considered the greatest of all phenomena, like the sound of huge wings beating?"
+  },
+  "67": {
+   "sim": 0.716,
+   "chrf": 52.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I thought so, Mr. Stragg; but what a great bird this could be, which flew so fast after the fire was out, and which wings could make such terrible sounds. So, I seriously question whether this should not be a figment of my imagination. Will the great Airy be a haven for the unknown monsters of the sky! Wouldn't they have long flown above their large stone nests? In short, there is a mystery in all of this that has yet to be solved."
+  },
+  "68": {
+   "sim": 0.787,
+   "chrf": 32.7,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"But if you'll come help me, we'll sort it out, Mr. Smith.\""
+  },
+  "69": {
+   "sim": 0.786,
+   "chrf": 63.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Of course, Mr. Strack; tomorrow we can start our campaign."
+  },
+  "70": {
+   "sim": 0.832,
+   "chrf": 52.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "At that word, the mayor and I parted. I went to a hotel and set up a shelter that would last me indefinitely. After the meal, Mr. After writing to the ward, in the afternoon, Mr. I saw Smith again, and arranged to leave Morganton with him at dawn."
+  },
+  "71": {
+   "sim": 0.852,
+   "chrf": 51.2,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Our first objective was to trek with the help of two experienced guides. They climbed the high peaks of Mount Mitchell and Plurridge. However, they never attempted Great Eyrie, knowing that inaccessible rocks protected it on all sides. Also, Great Eyrie did not attract the attention of tourists before the recent shocking incidents. Mr. Smith personally knew the two mentors to be courageous, capable, and reliable. They would go over any obstacle; we were determined to follow them wherever they went."
+  },
+  "72": {
+   "sim": 0.799,
+   "chrf": 36.9,
+   "ratio": 0.85,
+   "why": [],
+   "back": "Furthermore, Mr. Smith finally noted that entering Great Eyrie was not as difficult as it had been."
+  },
+  "73": {
+   "sim": 0.903,
+   "chrf": 26.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Why?\" I asked."
+  },
+  "74": {
+   "sim": 0.796,
+   "chrf": 53.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Because a large block has recently broken off the mountain, perhaps leaving a walkable path or a passageway."
+  },
+  "75": {
+   "sim": 0.812,
+   "chrf": 53.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"That would be a good opportunity for you, Mr. Smith."
+  },
+  "76": {
+   "sim": 0.712,
+   "chrf": 38.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Tomorrow, Mr. Strack, we'll find out all about it."
+  },
+  "77": {
+   "sim": 0.72,
+   "chrf": 40.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"It will be like that until tomorrow.\""
+  }
+ }
+}

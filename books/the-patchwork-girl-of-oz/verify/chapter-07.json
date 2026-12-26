@@ -1,0 +1,781 @@
+{
+ "chapter": 7,
+ "paras": 110,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.86,
+ "paras_detail": {
+  "1": {
+   "sim": 0.91,
+   "chrf": 60.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Ojo had never traveled before. So, he only knows that the path down the mountain passes into the open-air Manskin country, where the largest number of people live. Scraps is completely new and should know nothing about the land of Oz. At the same time the glass cat admitted that she had never been far from the witch's house. There was only one road ahead of them, at the beginning, so they could not lose their way. For a while they walked through the dense forest with quiet contemplation, each one fascinated by the significance of the adventure they were undertaking."
+  },
+  "2": {
+   "sim": 0.958,
+   "chrf": 59.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Suddenly, the patchwork girl smiled. It was funny to watch her laugh, because her cheeks were curled, her nose was drooping, her silver button eyes were flashing, and the edges of her mouth curled up in a funny way."
+  },
+  "3": {
+   "sim": 0.852,
+   "chrf": 40.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Did anything make you happy?\" asked Ojo, who was sad and unhappy to think of his uncle's sad state."
+  },
+  "4": {
+   "sim": 0.835,
+   "chrf": 59.4,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Yes,\" she replied. \"I like your world because it is a strange world, and life is still strange in it. I am here, made from an old bed sheet, meant to be a slave to Margolot, free as air by an accident that none of you expected. I enjoy life and see the world, and the woman who made me stands helpless like a log. If that's not funny enough to laugh at, I don't know what else is."
+  },
+  "5": {
+   "sim": 0.939,
+   "chrf": 41.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"You haven't seen the world fully yet, my poor, innocent scraps,\" said the cat. The world is not just the trees around us."
+  },
+  "6": {
+   "sim": 0.899,
+   "chrf": 49.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"But they are part of this; aren't they beautiful trees?\" asked Scraps. She nodded until her brown thread curl flew into the air. \"Beautiful ferns, wildflowers and soft green algae can be seen growing among them. Even if the rest of your world is half this beautiful, I'll be happy to be alive."
+  },
+  "7": {
+   "sim": 0.875,
+   "chrf": 61.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I don't know what the rest of the world looks like, but I want to know,\" said the cat."
+  },
+  "8": {
+   "sim": 0.837,
+   "chrf": 55.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I have never left the forest,\" said Ojo; \"the trees seem dark and sad to me, and the wild flowers seem lonely. Places where there are no trees and where a lot of people can live together would be nice."
+  },
+  "9": {
+   "sim": 0.906,
+   "chrf": 56.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I think any of the people we're going to meet will be as nice as me,\" said the patchwork girl. \"Everyone I have ever seen is pale, colourless skin and wears blue clothes, just like the country they live in, while I have many beautiful colours - face, body and clothes. That's why I'm bright and happy, Ojo, while you're blue and sad."
+  },
+  "10": {
+   "sim": 0.905,
+   "chrf": 53.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I think I'm wrong for giving you so many different brains,\" the boy observed. \"Maybe, as the magician said, you're taking too much, so they might not agree with you.\""
+  },
+  "11": {
+   "sim": 0.918,
+   "chrf": 62.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What are you doing with my brain?\" asked Scraps."
+  },
+  "12": {
+   "sim": 0.883,
+   "chrf": 54.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Plenty,\" Ojo replied. \"Old Margolot only wanted to give you a few - enough to keep you going - but when she didn't, I added a lot of the best I could find in the magician's wardrobe.\""
+  },
+  "13": {
+   "sim": 0.897,
+   "chrf": 49.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Thank you,\" the woman said, dancing in front of Ojo, then turning back. If a few brains are good, many brains will be better."
+  },
+  "14": {
+   "sim": 0.726,
+   "chrf": 50.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"But they must be equal,\" said the boy, \"and I have no time to be careful. If you look at the way you are behaving, I think the medicine is mixed up. \""
+  },
+  "15": {
+   "sim": 0.83,
+   "chrf": 51.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Scraps doesn't have enough brains to hurt her, so don't worry,\" said the cat. It was very beautiful and scenic. \"The only brain to consider is mine, and it will be pink. You can see it working."
+  },
+  "16": {
+   "sim": 0.892,
+   "chrf": 46.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "After a long walk, they came to a small stream that ran slowly along the path. There Ojo sat down to rest and eat what was in his basket. The magician had given him a piece of bread and a lump of cheese. He took a little from the bread. It was as big as it had ever been. It was the same with the cheese: no matter how many pieces he took, it was the same."
+  },
+  "17": {
+   "sim": 0.895,
+   "chrf": 49.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Ah,\" he said, nodding his head wisely; \"it is a magic. Dr. Bippt has conjured bread and cheese so that no matter how much I eat, it will last me the rest of my journey."
+  },
+  "18": {
+   "sim": 0.86,
+   "chrf": 52.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Why are you putting these things in your mouth?\" asked Scraps, surprised. \"Do you need more stuffing? So why not use cotton like I have stuffed?"
+  },
+  "19": {
+   "sim": 0.863,
+   "chrf": 49.0,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I don't need anything like that,\" Ojo said."
+  },
+  "20": {
+   "sim": 0.67,
+   "chrf": 29.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "But isnt there supposed to be a mouth to speak with?"
+  },
+  "21": {
+   "sim": 0.864,
+   "chrf": 40.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Just to eat,\" the boy replied. If I eat without putting food in my mouth, I will starve myself and die of starvation."
+  },
+  "22": {
+   "sim": 0.943,
+   "chrf": 69.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Oh, I don't know,\" she said. \"Give me some.\""
+  },
+  "23": {
+   "sim": 0.952,
+   "chrf": 47.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Ojo gave her some bread, and she kept it in her mouth."
+  },
+  "24": {
+   "sim": 0.885,
+   "chrf": 74.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What next?\" she asked, unable to speak."
+  },
+  "25": {
+   "sim": 0.846,
+   "chrf": 48.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Chew,\" said the boy."
+  },
+  "26": {
+   "sim": 0.794,
+   "chrf": 58.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Scripps tried it. Her pearls could not chew the bread. There is no opening beyond her mouth. Unable to swallow, she threw away the bread and smiled."
+  },
+  "27": {
+   "sim": 0.928,
+   "chrf": 51.2,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I'll get hungry, I'll starve, I won't be able to eat,\" she said."
+  },
+  "28": {
+   "sim": 0.729,
+   "chrf": 62.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I can't,\" said the cat; \"but I'm not so stupid as to try. Can't you understand that you and I are not made like these poor people who are high? '"
+  },
+  "29": {
+   "sim": 0.737,
+   "chrf": 47.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Why should I understand that or something?\" the woman asked. \"Don't make me shatter my head by asking me about things I don't know, please let me find out for myself.\""
+  },
+  "30": {
+   "sim": 0.644,
+   "chrf": 43.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "With this she crossed the stream and came back again and pleased herself."
+  },
+  "31": {
+   "sim": 0.995,
+   "chrf": 95.0,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Be careful, or you'll fall into the water,\" warned Ojo."
+  },
+  "32": {
+   "sim": 0.584,
+   "chrf": 5.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"It's okay.\""
+  },
+  "33": {
+   "sim": 0.838,
+   "chrf": 46.0,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"If you get wet, you can't walk. Your colours will fade, \"he said."
+  },
+  "34": {
+   "sim": 0.942,
+   "chrf": 68.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Don't my colours run away when I run?\" she asked."
+  },
+  "35": {
+   "sim": 0.798,
+   "chrf": 46.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I don't mean that. If they get wet, the red, green, yellow, and purple colors of your patches will overlap and become a duller color - meaning that no color will be lost."
+  },
+  "36": {
+   "sim": 0.706,
+   "chrf": 45.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"If so,\" said the lady of the daithal, \"I will be careful, for I will not be beautiful if I spoil my wonderful colours.\""
+  },
+  "37": {
+   "sim": 0.792,
+   "chrf": 50.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Bah!\" said the glass cat, mockingly, \"such colours are not beautiful; they are ugly and tasteless. Please note, I have no body color. I'm translucent, but you can see my beautiful red heart and my beautiful pink brain at work."
+  },
+  "38": {
+   "sim": 0.79,
+   "chrf": 63.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Go-go-go!\" screamed Scraps, dancing and laughing. \"Your terrible green eyes, Miss Bungle! You can't see your eyes, but we can, and I notice that you're very proud of the little bit of colour you have. Go, Miss Bungle, go-go-go! If there were all the colours and many colours, like you and I are, you would be very arrogant about anything. \"She jumped on the cat and came back, and the startled Bungle approached a tree to escape her. This made Scraps laugh more than ever before, she said:"
+  },
+  "39": {
+   "sim": 0.666,
+   "chrf": 37.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oops! The cat removes the shoe with him. She has a bare foot, but she doesn't care, so what good is that to you? '"
+  },
+  "40": {
+   "sim": 0.917,
+   "chrf": 72.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh, my dear, Ojo,\" said the cat; \"don't you think this creature is a little mad?\""
+  },
+  "41": {
+   "sim": 0.799,
+   "chrf": 61.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Maybe,\" he replied with a puzzled look."
+  },
+  "42": {
+   "sim": 0.847,
+   "chrf": 35.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"If she keeps insulting me, I'll take the button off her eye,\" said the cat."
+  },
+  "43": {
+   "sim": 0.754,
+   "chrf": 41.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Don't fight,\" the boy pleaded, and stood up to continue the journey. We will be good friends, as happy and as lively as possible, because we may encounter a lot of trouble along the way."
+  },
+  "44": {
+   "sim": 0.868,
+   "chrf": 59.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "When they reached the edge of the forest, it was close to sunset. A beautiful landscape was spread out in front of them. There were vast blue fields stretching for miles over the valley. Beautiful blue domed houses dotted the valley. But there was no house near where they stood. At the point where the path leaves the forest, there was a small house covered with the leaves of trees. Before that, a dwarf man was standing with an axe in his hand. He was very surprised when Ojo, Scraps, and the mirror cat came out of the woods. But when the patchwork girl came closer, he sat down on a bench and smiled so much that he could not speak for a long time."
+  },
+  "45": {
+   "sim": 0.816,
+   "chrf": 51.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "This man is a woodcutter. He lived alone in the small house. He had a thick blue moustache. His blue eyes were full of joy. Her blue clothes were very old and worn out."
+  },
+  "46": {
+   "sim": 0.745,
+   "chrf": 48.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Oh!\" cried the woodcutter, when he had ceased to laugh. \"Who would have thought that such a funny clown would live in the land of Oz? Where did you come from, you crazy bitch?"
+  },
+  "47": {
+   "sim": 0.936,
+   "chrf": 50.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You mean me?\" the patchwork woman asked."
+  },
+  "48": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Of course,\" he replied."
+  },
+  "49": {
+   "sim": 0.762,
+   "chrf": 39.2,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"You are misrepresenting my ancestry. I am not a mad blanket; I am a repaired blanket, \"she said."
+  },
+  "50": {
+   "sim": 0.699,
+   "chrf": 46.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Nothing,\" he replied, laughing. \"My grandmother would call it a crazy blanket if she stitched all this together, but I never thought a garbage can would come to life like this.\""
+  },
+  "51": {
+   "sim": 0.963,
+   "chrf": 39.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It was just magic powder,\" Ojo explained."
+  },
+  "52": {
+   "sim": 0.953,
+   "chrf": 60.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, then you are from the crooked magician on the mountain. I know, maybe, because - look, there's a glass cat. But the magician gets into trouble for this; it is against the law for anyone to perform magic except for the good Glinda and the royal magician of Oz. If you - or the items - or the glasses, or the noseglasses, or the crazy blankets, or whatever you are, you go near the Emerald City, you will be arrested."
+  },
+  "53": {
+   "sim": 0.743,
+   "chrf": 38.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"We'll go there anyway,\" she announced, sitting on the bench and waving her doll legs."
+  },
+  "54": {
+   "sim": 0.712,
+   "chrf": 34.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "If any of us rests, we shall surely be arrested, and there will be no further result, for we cannot rest."
+  },
+  "55": {
+   "sim": 0.633,
+   "chrf": 31.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I understand,\" said the woodcutter, and nodded; \"you are a madman, and mad as you are, this blanket.\""
+  },
+  "56": {
+   "sim": 0.855,
+   "chrf": 56.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"She's really crazy,\" said the mirror cat. \"But it is not surprising when you remember how many different things she is made of. As for me, I am made of pure glass - except for my jewel-like heart and beautiful pink brain. Have you looked into my brain, stranger? You can see they work."
+  },
+  "57": {
+   "sim": 0.882,
+   "chrf": 71.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"I can,\" replied the woodcutter; \"but I do not know that they achieve much. A glass cat is a useless item, but a patchwork girl is very useful. She makes me laugh, and laughter is the best thing in life. There was once a woodcutter, a friend of mine, who was all tin, and I would laugh every time I saw him."
+  },
+  "58": {
+   "sim": 0.834,
+   "chrf": 42.3,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Are you cutting a tin of wood?\" asked Ojo. \"This is strange!\""
+  },
+  "59": {
+   "sim": 0.951,
+   "chrf": 62.8,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"My friend was not always a tin man,\" said the man, \"but he used the axe carelessly and cut himself badly. Whenever he lost an arm or a leg, he replaced it with tin, so that after a while he became a full tin man. \""
+  },
+  "60": {
+   "sim": 0.906,
+   "chrf": 62.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Can he cut the wood then?\" asked the boy."
+  },
+  "61": {
+   "sim": 0.86,
+   "chrf": 67.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"He could have done it if he had not got rust on his tin joints. But one day he met Dorothy in the forest and went with her to the Emerald City. There he became very wealthy. He is now one of Princess Osma's favourites. And she has made him emperor of the yellow-colored country of the Wingis. \""
+  },
+  "62": {
+   "sim": 0.955,
+   "chrf": 55.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Who is Dorothy?\" asked the patchwork woman."
+  },
+  "63": {
+   "sim": 0.885,
+   "chrf": 69.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"A little girl who lived in Kansas, but is now the Princess of Oz. They say she is Osma's best friend and lives with her in the royal palace."
+  },
+  "64": {
+   "sim": 0.756,
+   "chrf": 49.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Is the doroti made of tin?\" asked Ojo."
+  },
+  "65": {
+   "sim": 0.614,
+   "chrf": 31.9,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"Is she as box office laggard as I am?\" asked Scraps."
+  },
+  "66": {
+   "sim": 0.876,
+   "chrf": 58.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No,\" said the man; \"Dorothy is a normal person, just the way I am. I know of no one but one Tin Man, the Tin Woodman Nick Sapper; and there can be only one Patchwork Girl, since any wizard who has seen you refuses to make another like you."
+  },
+  "67": {
+   "sim": 0.836,
+   "chrf": 39.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"We'll go to Wingis country so we'll see Tin Woodman,\" said the boy."
+  },
+  "68": {
+   "sim": 0.789,
+   "chrf": 54.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why?\" asked the woodcutter."
+  },
+  "69": {
+   "sim": 0.995,
+   "chrf": 88.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"To get the left wing of the yellow butterfly.\""
+  },
+  "70": {
+   "sim": 0.98,
+   "chrf": 78.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It is a long journey,\" declared the man, \"and you must pass through the lonely parts of Oz and cross the rivers and pass through the dark forests before you can get there.\""
+  },
+  "71": {
+   "sim": 0.597,
+   "chrf": 36.4,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I'm fine,\" said Scrobes. I have an opportunity to see this country."
+  },
+  "72": {
+   "sim": 0.863,
+   "chrf": 48.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You're crazy. Get into a suitcase and hide; or give yourself to a little girl to play with. Travellers will face trouble, which is why I am at home."
+  },
+  "73": {
+   "sim": 0.819,
+   "chrf": 42.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The woodcutter then invited everyone to his small hut to stay overnight, but they left him wanting to leave quickly and continued on the path that was now wide and clear."
+  },
+  "74": {
+   "sim": 0.902,
+   "chrf": 75.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "They expected to reach some other houses before darkness fell, but the twilight was short, and Ojo soon began to fear that they had made a mistake by leaving the woodcutter behind."
+  },
+  "75": {
+   "sim": 0.695,
+   "chrf": 42.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I don't know the route exactly,\" he said at last. \"You know, Scraps?\" \"\""
+  },
+  "76": {
+   "sim": 0.734,
+   "chrf": 57.8,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"No,\" replied the girl who was sewing the silk, and she was holding the boy's hand tightly so that he could guide her."
+  },
+  "77": {
+   "sim": 0.944,
+   "chrf": 66.8,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"I can see,\" said the glass cat. \"My eyes are better than yours, and my brain is pink too\""
+  },
+  "78": {
+   "sim": 0.92,
+   "chrf": 58.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Don't worry about your pink brain,\" Ojo said hastily; \"you'll be the only one to run ahead and show us the way. Wait a minute, I'll tie you a rope; then you can lead us."
+  },
+  "79": {
+   "sim": 0.954,
+   "chrf": 70.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He took a rope from his pocket and tied it around the cat's neck, after which the creature guided them along the path. They had been walking for about an hour when a blue light appeared in front of them."
+  },
+  "80": {
+   "sim": 0.921,
+   "chrf": 49.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Good! A house has been found, \"cried Ojo. \"When we reached it, the good people welcomed us and gave us a place to stay for the night.\" But no matter how far they walked, it was as if the light was not coming on, so after a while the cat suddenly stopped, \"he said."
+  },
+  "81": {
+   "sim": 0.938,
+   "chrf": 45.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I think the light is also travelling, so we cannot continue. But there's a house right across the street here, so why go any farther? '"
+  },
+  "82": {
+   "sim": 0.785,
+   "chrf": 52.8,
+   "ratio": 0.76,
+   "why": [],
+   "back": "Where is home, Bungle?"
+  },
+  "83": {
+   "sim": 0.939,
+   "chrf": 47.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Right here next to us, Scraps.\""
+  },
+  "84": {
+   "sim": 0.979,
+   "chrf": 77.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Ojo could now see a small house near the path. It was dark and quiet, but the boy was tired and wanted to rest, so he went to the door and knocked."
+  },
+  "85": {
+   "sim": 0.735,
+   "chrf": 38.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Who is that?\" a voice called from inside."
+  },
+  "86": {
+   "sim": 0.825,
+   "chrf": 54.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I'm out of luck Ojo, I've got Miss Scraps Patchwork and Glassgate with me,\" he replied."
+  },
+  "87": {
+   "sim": 0.99,
+   "chrf": 67.4,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"What do you want?\" the voice asked."
+  },
+  "88": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"A place to sleep,\" said Ojo."
+  },
+  "89": {
+   "sim": 0.927,
+   "chrf": 50.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Come in; but don't make a noise, you must go straight to bed,\" the voice replied."
+  },
+  "90": {
+   "sim": 0.952,
+   "chrf": 59.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Ojo opened the door and entered. It was dark inside. He couldn't see anything. But the cat cried out, \"Why, there is no one here!\""
+  },
+  "91": {
+   "sim": 0.853,
+   "chrf": 76.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It must be,\" said the boy. Someone spoke to me."
+  },
+  "92": {
+   "sim": 0.943,
+   "chrf": 58.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I see everything in the room,\" the cat replied, \"there is no one else but us. But here are three beds, all ready, so we can go to sleep."
+  },
+  "93": {
+   "sim": 0.944,
+   "chrf": 54.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"What is sleep?\" asked the patchwork woman."
+  },
+  "94": {
+   "sim": 0.972,
+   "chrf": 73.4,
+   "ratio": 1.71,
+   "why": [],
+   "back": "\"This is what you do when you go to bed,\" Ojo said."
+  },
+  "95": {
+   "sim": 0.89,
+   "chrf": 42.8,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"But why are you going to bed?\" the patchwork woman continued."
+  },
+  "96": {
+   "sim": 0.909,
+   "chrf": 45.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Here, here! You're too loud, \"the voice they heard earlier screamed. \"Strangers, keep quiet, go to bed.\""
+  },
+  "97": {
+   "sim": 0.958,
+   "chrf": 64.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "The cat, which was capable of seeing in the dark, looked around sharply looking for the owner of the voice, but could not find anyone, although the voice seemed to be nearby. It was as if he had bent his back a little and was afraid. Then it whispered to Ojo: \"Come!\" and led him to a bed."
+  },
+  "98": {
+   "sim": 0.909,
+   "chrf": 63.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The boy touched the bed with his hands. It was big and soft. There were feather pillows and lots of blankets. So he took off his shoes and hat and went into bed. The cat then led Scraps to another bed. The woman working on the silk was confused and did not know what to do with it."
+  },
+  "99": {
+   "sim": 0.931,
+   "chrf": 44.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Lie down and be quiet,\" the cat warned."
+  },
+  "100": {
+   "sim": 0.625,
+   "chrf": 83.4,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Can't I sing?\" asked Scrobes."
+  },
+  "101": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "102": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"Can't I whistle?\" asked Scraps."
+  },
+  "103": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"No.\""
+  },
+  "104": {
+   "sim": 0.968,
+   "chrf": 72.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Can I dance until morning if I want to?\" asked Scraps."
+  },
+  "105": {
+   "sim": 0.886,
+   "chrf": 61.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You must be quiet,\" said the cat in a low voice."
+  },
+  "106": {
+   "sim": 0.875,
+   "chrf": 55.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't want to,\" the patchwork girl replied, as usual, in a loud voice. \"What right have you to do this to me?\" If I want to speak, or scream, or whistle - \""
+  },
+  "107": {
+   "sim": 0.827,
+   "chrf": 52.2,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Before she could say anything more, an invisible hand gripped her firmly and pushed her out the door. The door was tightly closed and she fell and was rolling on the road. When she got up and tried to open the door, it was locked."
+  },
+  "108": {
+   "sim": 0.959,
+   "chrf": 77.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What happened to the scraps?\" asked Ojo."
+  },
+  "109": {
+   "sim": 0.818,
+   "chrf": 63.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It's okay. Let's go to sleep, or something will happen to us, \"the mirror cat replied."
+  },
+  "110": {
+   "sim": 0.966,
+   "chrf": 64.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "So Ojo lay down on his bed and fell asleep, and he was so tired that he did not wake up until daylight."
+  }
+ }
+}
