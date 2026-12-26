@@ -1,56 +1,10 @@
-# Add book: from-the-earth-to-the-moon
+# Add book: out-of-times-abyss
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 40 paragraphs, complete=True
-done chapter 2: 28 paragraphs, complete=True
-done chapter 3: 11 paragraphs, complete=True
-done chapter 4: 33 paragraphs, complete=True
-done chapter 5: 15 paragraphs, complete=True
-done chapter 6: 14 paragraphs, complete=True
-done chapter 7: 62 paragraphs, complete=True
-done chapter 8: 35 paragraphs, complete=True
-done chapter 9: 46 paragraphs, complete=True
-done chapter 10: 28 paragraphs, complete=True
-done chapter 11: 30 paragraphs, complete=True
-done chapter 12: 31 paragraphs, complete=True
-done chapter 13: 36 paragraphs, complete=True
-done chapter 14: 17 paragraphs, complete=True
-done chapter 15: 15 paragraphs, complete=True
-done chapter 16: 17 paragraphs, complete=True
-done chapter 17: 8 paragraphs, complete=True
-done chapter 18: 39 paragraphs, complete=True
-done chapter 19: 18 paragraphs, complete=True
-done chapter 20: 102 paragraphs, complete=True
-done chapter 21: 101 paragraphs, complete=True
-done chapter 22: 27 paragraphs, complete=True
-done chapter 23: 11 paragraphs, complete=True
-done chapter 24: 12 paragraphs, complete=True
-done chapter 25: 29 paragraphs, complete=True
-done chapter 26: 20 paragraphs, complete=True
-done chapter 27: 13 paragraphs, complete=True
-done chapter 28: 12 paragraphs, complete=True
-done chapter 29: 16 paragraphs, complete=True
-done chapter 30: 61 paragraphs, complete=True
-done chapter 31: 105 paragraphs, complete=True
-done chapter 32: 59 paragraphs, complete=True
-done chapter 33: 91 paragraphs, complete=True
-done chapter 34: 90 paragraphs, complete=True
-done chapter 35: 88 paragraphs, complete=True
-done chapter 36: 80 paragraphs, complete=True
-done chapter 37: 74 paragraphs, complete=True
-done chapter 38: 49 paragraphs, complete=True
-done chapter 39: 10 paragraphs, complete=True
-done chapter 40: 11 paragraphs, complete=True
-done chapter 41: 51 paragraphs, complete=True
-done chapter 42: 44 paragraphs, complete=True
-done chapter 43: 72 paragraphs, complete=True
-done chapter 44: 70 paragraphs, complete=True
-done chapter 45: 19 paragraphs, complete=True
-done chapter 46: 36 paragraphs, complete=True
-done chapter 47: 69 paragraphs, complete=True
-done chapter 48: 101 paragraphs, complete=True
-done chapter 49: 48 paragraphs, complete=True
-done chapter 50: 60 paragraphs, complete=True
-done chapter 51: 56 paragraphs, complete=True
-done chapter 52: 42 paragraphs, complete=True
-meta: {'title_ta': 'பூமியிலிருந்து நிலவு வரை; மேலும், நிலவைச் சுற்றி', 'author_ta': 'ஜூல்ஸ் வெர்ன்', 'about': 'அறிவியல் புனைவு'}
-wrong-script paragraphs left: 5
+done chapter 1: 83 paragraphs, complete=True
+done chapter 2: 24 paragraphs, complete=True
+done chapter 3: 104 paragraphs, complete=True
+done chapter 4: 113 paragraphs, complete=True
+done chapter 5: 118 paragraphs, complete=True
+done chapter 6: 117 paragraphs, complete=True
+meta: {'title_ta': 'காலத்தின் ஆழத்திலிருந்து', 'author_ta': 'எட்கர் ரைஸ் பர்ரோஸ்', 'about': 'அறிவியல் புனைவு'}
+wrong-script paragraphs left: 0
