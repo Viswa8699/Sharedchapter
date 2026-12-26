@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-தமிழ்ச் சொல்லாக்கம் | slug=thamizh-sollaakkam | title=தமிழ்ச் சொல்லாக்கம் | author=சுரதா | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அருள்நெறி முழக்கம் | slug=arulneri-muzhakkam | title=அருள்நெறி முழக்கம் | author=குன்றக்குடி அடிகளார் | genre=ஆன்மிகம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கம்பன் கண்ட ஆட்சியில் அரசியல் சமூகம் | slug=kamban-kanda-aatchi | title=கம்பன் கண்ட ஆட்சியில் அரசியல் சமூகம் | author=குன்றக்குடி அடிகளார் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 குறட்செல்வம் | slug=kural-selvam | title=குறட்செல்வம் | author=குன்றக்குடி அடிகளார் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
