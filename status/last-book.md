@@ -1,30 +1,56 @@
-# Add book: the-sleeper-awakes
+# Add book: from-the-earth-to-the-moon
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 3 paragraphs, complete=True
-done chapter 2: 74 paragraphs, complete=True
-done chapter 3: 65 paragraphs, complete=True
-done chapter 4: 20 paragraphs, complete=True
-done chapter 5: 138 paragraphs, complete=True
-done chapter 6: 15 paragraphs, complete=True
-done chapter 7: 83 paragraphs, complete=True
-done chapter 8: 74 paragraphs, complete=True
-done chapter 9: 94 paragraphs, complete=True
-done chapter 10: 37 paragraphs, complete=True
-done chapter 11: 47 paragraphs, complete=True
-done chapter 12: 120 paragraphs, complete=True
-done chapter 13: 97 paragraphs, complete=True
-done chapter 14: 13 paragraphs, complete=True
-done chapter 15: 20 paragraphs, complete=True
-done chapter 16: 82 paragraphs, complete=True
-done chapter 17: 54 paragraphs, complete=True
-done chapter 18: 21 paragraphs, complete=True
-done chapter 19: 105 paragraphs, complete=True
-done chapter 20: 54 paragraphs, complete=True
-done chapter 21: 123 paragraphs, complete=True
-done chapter 22: 38 paragraphs, complete=True
-done chapter 23: 81 paragraphs, complete=True
-done chapter 24: 28 paragraphs, complete=True
-done chapter 25: 64 paragraphs, complete=True
-done chapter 26: 45 paragraphs, complete=True
-meta: {'title_ta': 'தூங்குபவன் விழித்தெழுவான்; தூங்குபவன் விழித்தெழுவான் திருத்தப்பட்ட பதிப்பு', 'author_ta': 'ஹெச். ஜி. (ஹெர்பர்ட் ஜார்ஜ்) வெல்ஸ்', 'about': 'அறிவியல் புனைவு'}
-wrong-script paragraphs left: 0
+done chapter 1: 40 paragraphs, complete=True
+done chapter 2: 28 paragraphs, complete=True
+done chapter 3: 11 paragraphs, complete=True
+done chapter 4: 33 paragraphs, complete=True
+done chapter 5: 15 paragraphs, complete=True
+done chapter 6: 14 paragraphs, complete=True
+done chapter 7: 62 paragraphs, complete=True
+done chapter 8: 35 paragraphs, complete=True
+done chapter 9: 46 paragraphs, complete=True
+done chapter 10: 28 paragraphs, complete=True
+done chapter 11: 30 paragraphs, complete=True
+done chapter 12: 31 paragraphs, complete=True
+done chapter 13: 36 paragraphs, complete=True
+done chapter 14: 17 paragraphs, complete=True
+done chapter 15: 15 paragraphs, complete=True
+done chapter 16: 17 paragraphs, complete=True
+done chapter 17: 8 paragraphs, complete=True
+done chapter 18: 39 paragraphs, complete=True
+done chapter 19: 18 paragraphs, complete=True
+done chapter 20: 102 paragraphs, complete=True
+done chapter 21: 101 paragraphs, complete=True
+done chapter 22: 27 paragraphs, complete=True
+done chapter 23: 11 paragraphs, complete=True
+done chapter 24: 12 paragraphs, complete=True
+done chapter 25: 29 paragraphs, complete=True
+done chapter 26: 20 paragraphs, complete=True
+done chapter 27: 13 paragraphs, complete=True
+done chapter 28: 12 paragraphs, complete=True
+done chapter 29: 16 paragraphs, complete=True
+done chapter 30: 61 paragraphs, complete=True
+done chapter 31: 105 paragraphs, complete=True
+done chapter 32: 59 paragraphs, complete=True
+done chapter 33: 91 paragraphs, complete=True
+done chapter 34: 90 paragraphs, complete=True
+done chapter 35: 88 paragraphs, complete=True
+done chapter 36: 80 paragraphs, complete=True
+done chapter 37: 74 paragraphs, complete=True
+done chapter 38: 49 paragraphs, complete=True
+done chapter 39: 10 paragraphs, complete=True
+done chapter 40: 11 paragraphs, complete=True
+done chapter 41: 51 paragraphs, complete=True
+done chapter 42: 44 paragraphs, complete=True
+done chapter 43: 72 paragraphs, complete=True
+done chapter 44: 70 paragraphs, complete=True
+done chapter 45: 19 paragraphs, complete=True
+done chapter 46: 36 paragraphs, complete=True
+done chapter 47: 69 paragraphs, complete=True
+done chapter 48: 101 paragraphs, complete=True
+done chapter 49: 48 paragraphs, complete=True
+done chapter 50: 60 paragraphs, complete=True
+done chapter 51: 56 paragraphs, complete=True
+done chapter 52: 42 paragraphs, complete=True
+meta: {'title_ta': 'பூமியிலிருந்து நிலவு வரை; மேலும், நிலவைச் சுற்றி', 'author_ta': 'ஜூல்ஸ் வெர்ன்', 'about': 'அறிவியல் புனைவு'}
+wrong-script paragraphs left: 5
