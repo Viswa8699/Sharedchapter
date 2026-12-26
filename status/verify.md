@@ -109,6 +109,7 @@
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
 | [டார்சனின் காட்டுக் கதைகள்](verify/jungle-tales-of-tarzan.md) | 1030 | 15 | 9 | 7 | 0.82 |
+| [டேவிட் மட்டும்](verify/just-david.md) | 1776 | 32 | 20 | 14 | 0.83 |
 | [அப்படியே சொன்ன கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 8 | 0.81 |
 | [கடத்தப்பட்டவன்](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
 | [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
@@ -147,6 +148,7 @@
 | [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
+| [பழைய தக்காணக் கதைகள்](verify/old-deccan-days.md) | 918 | 46 | 8 | 39 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
 | [சுதந்திரம் பற்றி](verify/on-liberty.md) | 123 | 2 | 0 | 2 | 0.82 |
 | [காலத்தின் பாதாளத்திலிருந்து](verify/out-of-times-abyss.md) | 559 | 4 | 3 | 1 | 0.82 |
@@ -358,4 +360,4 @@
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 503152 | 13788 | 6674 | 6112 | |
+| **மொத்தம்** | 508412 | 13906 | 6728 | 6180 | |

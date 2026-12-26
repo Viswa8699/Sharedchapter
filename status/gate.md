@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ⏸️ **பழைய தக்காணக் கதைகள்** (old-deccan-days) held back: 39 of 918 paragraphs still suspect (4.2%)
+- ✅ **டேவிட் மட்டும்** (just-david) published: 1776 paragraphs, 14 still suspect
+
+## 2026-12-26
 - ✅ **மேக்ஸ் கராடோஸ்** (max-carrados) published: 2128 paragraphs, 63 still suspect
 - ✅ **துப்பறிவாளர் மார்ட்டின் ஹியூவிட்** (martin-hewitt-investigator) published: 1071 paragraphs, 12 still suspect
 - ✅ **எல்லாம் அறிந்த மனிதன்** (the-man-who-knew) published: 1916 paragraphs, 26 still suspect
