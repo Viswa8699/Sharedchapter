@@ -272,6 +272,7 @@
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
 | [ஓஸின் ஒட்டுத்துணிப் பெண்](verify/the-patchwork-girl-of-oz.md) | 1791 | 34 | 15 | 22 | 0.83 |
+| [காலம் மறந்த மனிதர்கள்](verify/the-people-that-time-forgot.md) | 369 | 5 | 4 | 2 | 0.80 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
 | [விஷ மண்டலம்](verify/the-poison-belt.md) | 561 | 10 | 8 | 3 | 0.82 |
 | [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 0 | 0.70 |
@@ -301,6 +302,8 @@
 | [ஃபாதர் பிரவுனின் ரகசியம்](verify/the-secret-of-father-brown.md) | 1209 | 19 | 8 | 12 | 0.83 |
 | [சாரெக்கின் ரகசியம்](verify/the-secret-of-sarek.md) | 3114 | 75 | 22 | 54 | 0.82 |
 | [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
+| [பாடும் எலும்பு](verify/the-singing-bone.md) | 1555 | 26 | 15 | 12 | 0.82 |
+| [விழித்தெழுந்த உறங்குபவன்](verify/the-sleeper-awakes.md) | 1595 | 27 | 12 | 16 | 0.82 |
 | [டார்சனின் மகன்](verify/the-son-of-tarzan.md) | 1389 | 24 | 15 | 12 | 0.80 |
 | [டாக்டர் டூலிட்டிலின் கதை](verify/the-story-of-doctor-dolittle.md) | 729 | 17 | 9 | 10 | 0.84 |
 | [மந்திரத் தாயத்தின் கதை](verify/the-story-of-the-amulet.md) | 2382 | 49 | 32 | 23 | 0.81 |
@@ -317,6 +320,7 @@
 | [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
 | [அமைதிப் பாதை](verify/the-way-of-peace.md) | 223 | 2 | 1 | 1 | 0.85 |
 | [வெள்ளைப் படை](verify/the-white-company.md) | 2451 | 104 | 49 | 57 | 0.77 |
+| [வில்லோ மரங்கள்](verify/the-willows.md) | 326 | 1 | 0 | 1 | 0.84 |
 | [வில்லோ மரங்களில் காற்று](verify/the-wind-in-the-willows.md) | 918 | 16 | 11 | 6 | 0.83 |
 | [ஃபாதர் பிரவுனின் ஞானம்](verify/the-wisdom-of-father-brown.md) | 1151 | 23 | 11 | 11 | 0.84 |
 | [வாழ்க்கையின் ஞானம்](verify/the-wisdom-of-life.md) | 256 | 25 | 4 | 0 | 0.83 |
@@ -338,4 +342,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 476919 | 13122 | 6356 | 5736 | |
+| **மொத்தம்** | 483624 | 13250 | 6427 | 5804 | |

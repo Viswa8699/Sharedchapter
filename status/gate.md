@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **பாடும் எலும்பு** (the-singing-bone) published: 1555 paragraphs, 12 still suspect
+- ✅ **விழித்தெழுந்த உறங்குபவன்** (the-sleeper-awakes) published: 1595 paragraphs, 16 still suspect
+- ✅ **வில்லோ மரங்கள்** (the-willows) published: 326 paragraphs, 1 still suspect
+
+## 2026-12-26
 - ✅ **வாடகைக்கு வந்தவர்** (the-lodger) published: 2068 paragraphs, 29 still suspect
 - ✅ **உலகத்தின் அதிபதி** (the-master-of-the-world) published: 978 paragraphs, 11 still suspect
 - ✅ **ஓஸின் ஒட்டுத்துணிப் பெண்** (the-patchwork-girl-of-oz) published: 1791 paragraphs, 22 still suspect
