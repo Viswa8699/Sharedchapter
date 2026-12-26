@@ -2,13 +2,13 @@
 book: "the-man-who-knew"
 chapter: 4
 title_en: "The Accountant at the Bank"
-title_ta: "வங்கி கணக்காளர்"
+title_ta: "வங்கியின் கணக்காளர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வங்கி கணக்காளர்
+# வங்கியின் கணக்காளர்
 
 மே நட்டல் தனது குழப்பத்தை ஒரு கடிதத்தில் வெளிப்படுத்தினார்:
 

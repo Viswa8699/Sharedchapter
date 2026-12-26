@@ -2,13 +2,13 @@
 book: "the-power-of-truth"
 chapter: 3
 title_en: "People who Live in Air Castles"
-title_ta: "காற்று அரண்மனையில் வாழும் மக்கள்"
+title_ta: "ஆகாயக் கோட்டைகளில் வாழ்பவர்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காற்று அரண்மனையில் வாழும் மக்கள்
+# ஆகாயக் கோட்டைகளில் வாழ்பவர்கள்
 
 காற்று அரண்மனையில் வாழும் மக்கள்
 

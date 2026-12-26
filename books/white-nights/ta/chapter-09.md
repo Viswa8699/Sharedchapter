@@ -2,13 +2,13 @@
 book: "white-nights"
 chapter: 9
 title_en: "A FAINT HEART, PART 3"
-title_ta: "மயங்கிய இதயம், பாகம் 3"
+title_ta: "பலவீனமான இதயம், பகுதி 3"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மயங்கிய இதயம், பாகம் 3
+# பலவீனமான இதயம், பகுதி 3
 
 வாஸ்யா தன் நண்பனின் கைகளை கண்ணீருடன் அழுத்தினான்.
 

@@ -2,13 +2,13 @@
 book: "the-power-of-truth"
 chapter: 1
 title_en: "The Power of Truth"
-title_ta: "உண்மையின் சக்தி"
+title_ta: "உண்மையின் வலிமை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உண்மையின் சக்தி
+# உண்மையின் வலிமை
 
 வில்லியம் ஜார்ஜ் ஜோர்டான்
 

@@ -2,13 +2,13 @@
 book: "the-power-of-truth"
 chapter: 7
 title_en: "The Things that Come too Late"
-title_ta: "காலம் கடந்த விஷயங்கள்"
+title_ta: "காலம் கடந்து வருபவை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காலம் கடந்த விஷயங்கள்
+# காலம் கடந்து வருபவை
 
 தாமதமாக வரும் விஷயங்கள்
 
