@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-ஆழ்கடலில் சில ஆணிமுத்துகள் | slug=aazhkadalil-aanimuthukkal | title=ஆழ்கடலில் சில ஆணிமுத்துகள் | author=சுந்தர சண்முகனார் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 இயல் தமிழ் இன்பம் | slug=iyal-thamizh-inbam | title=இயல் தமிழ் இன்பம் | author=சுந்தர சண்முகனார் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கடவுள் வழிபாட்டு வரலாறு | slug=kadavul-vazhipaattu-varalaaru | title=கடவுள் வழிபாட்டு வரலாறு | author=சுந்தர சண்முகனார் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கருத்துக் கண்காட்சி | slug=karuthu-kankaatchi | title=கருத்துக் கண்காட்சி | author=சுந்தர சண்முகனார் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
