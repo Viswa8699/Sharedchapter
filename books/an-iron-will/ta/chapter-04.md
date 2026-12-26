@@ -2,13 +2,13 @@
 book: "an-iron-will"
 chapter: 4
 title_en: "WILL POWER IN ITS RELATION TO HEALTH AND DISEASE"
-title_ta: "உடல்நலம் மற்றும் நோய்களுடன் மன உறுதி"
+title_ta: "உடல்நலமும் நோயும் மன உறுதியும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உடல்நலம் மற்றும் நோய்களுடன் மன உறுதி
+# உடல்நலமும் நோயும் மன உறுதியும்
 
 I.
 
