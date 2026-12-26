@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-பாரதியாரின் பல்வகைப் பாடல்கள் | slug=bharathi-palvagai-paadalgal | title=பாரதியாரின் பல்வகைப் பாடல்கள் | author=சுப்பிரமணிய பாரதியார் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 பாரதியாரின் தனிப்பாடல்கள் | slug=bharathi-thanippaadalgal | title=பாரதியாரின் தனிப்பாடல்கள் | author=சுப்பிரமணிய பாரதியார் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அகமும் புறமும் | slug=agamum-puramum | title=அகமும் புறமும் | author=அ. ச. ஞானசம்பந்தன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அரசியர் மூவர் | slug=arasiyar-moovar | title=அரசியர் மூவர் | author=அ. ச. ஞானசம்பந்தன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
