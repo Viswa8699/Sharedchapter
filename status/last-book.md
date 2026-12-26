@@ -1,19 +1,29 @@
-# Add book: white-nights
+# Add book: just-david
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 57 paragraphs, complete=True
-done chapter 2: 61 paragraphs, complete=True
-done chapter 3: 84 paragraphs, complete=True
-done chapter 4: 55 paragraphs, complete=True
-done chapter 5: 92 paragraphs, complete=True
-done chapter 6: 21 paragraphs, complete=True
-done chapter 7: 172 paragraphs, complete=True
-done chapter 8: 141 paragraphs, complete=True
-done chapter 9: 98 paragraphs, complete=True
-done chapter 10: 40 paragraphs, complete=True
-done chapter 11: 133 paragraphs, complete=True
-done chapter 12: 50 paragraphs, complete=True
-done chapter 13: 81 paragraphs, complete=True
-done chapter 14: 17 paragraphs, complete=True
-done chapter 15: 63 paragraphs, complete=True
-meta: {'title_ta': 'வெள்ளிரவு மற்றும் பிற கதைகள்', 'author_ta': 'ஃபியோதர் தஸ்தயேவ்ஸ்கி'}
-wrong-script paragraphs left: 0
+done chapter 1: 84 paragraphs, complete=True
+done chapter 2: 78 paragraphs, complete=True
+done chapter 3: 77 paragraphs, complete=True
+done chapter 4: 94 paragraphs, complete=True
+done chapter 5: 76 paragraphs, complete=True
+done chapter 6: 100 paragraphs, complete=True
+done chapter 7: 68 paragraphs, complete=True
+done chapter 8: 81 paragraphs, complete=True
+done chapter 9: 64 paragraphs, complete=True
+done chapter 10: 80 paragraphs, complete=True
+done chapter 11: 60 paragraphs, complete=True
+done chapter 12: 49 paragraphs, complete=True
+done chapter 13: 72 paragraphs, complete=True
+done chapter 14: 64 paragraphs, complete=True
+done chapter 15: 82 paragraphs, complete=True
+done chapter 16: 58 paragraphs, complete=True
+done chapter 17: 66 paragraphs, complete=True
+done chapter 18: 104 paragraphs, complete=True
+done chapter 19: 66 paragraphs, complete=True
+done chapter 20: 51 paragraphs, complete=True
+done chapter 21: 48 paragraphs, complete=True
+done chapter 22: 26 paragraphs, complete=True
+done chapter 23: 76 paragraphs, complete=True
+done chapter 24: 55 paragraphs, complete=True
+done chapter 25: 97 paragraphs, complete=True
+meta: {'title_ta': 'ஜஸ்ட் டேவிட்', 'author_ta': 'எலினோர் எச். (எலினோர் ஹோட்ஜ்மேன்) போர்ட்டர்', 'about': 'அனாதைகள் -- சிறுகதை'}
+wrong-script paragraphs left: 1
