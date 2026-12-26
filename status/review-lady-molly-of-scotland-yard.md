@@ -1,3 +1,3 @@
 # Review list: lady-molly-of-scotland-yard
 
-0 sentences flagged in 1 chapters. Fix one by adding it to books/lady-molly-of-scotland-yard/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.
+0 sentences flagged in 12 chapters. Fix one by adding it to books/lady-molly-of-scotland-yard/fixes.json as "chapter": {"para.sentence": "தமிழ்"}.

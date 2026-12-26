@@ -2,13 +2,13 @@
 book: "the-mystery-of-the-yellow-room"
 chapter: 17
 title_en: "The Inexplicable Gallery"
-title_ta: "விளக்க முடியாத கலைக்கூடம்"
+title_ta: "விளங்காத நடைகூடம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# விளக்க முடியாத கலைக்கூடம்
+# விளங்காத நடைகூடம்
 
 (ஜோசப் ரூலெட்டாபில்லின் குறிப்பேட்டிலிருந்து எடுக்கப்பட்டது, தொடர்ச்சி)
 

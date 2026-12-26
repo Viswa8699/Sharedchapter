@@ -2,13 +2,13 @@
 book: "the-mystery-of-the-yellow-room"
 chapter: 16
 title_en: "Strange Phenomenon of the Dissociation of Matter"
-title_ta: "பொருளின் பிரிதலின் விசித்திர நிகழ்வு"
+title_ta: "பொருள் மறையும் விசித்திரம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பொருளின் பிரிதலின் விசித்திர நிகழ்வு
+# பொருள் மறையும் விசித்திரம்
 
 (ஜோசப் ரூலெட்டாபில்லே குறிப்பேட்டிலிருந்து எடுக்கப்பட்டது, தொடர்ச்சி)
 
