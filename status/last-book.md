@@ -1,37 +1,35 @@
-# Add book: the-black-tulip
+# Add book: king-arthur-and-his-knights
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 77 paragraphs, complete=True
-done chapter 2: 120 paragraphs, complete=True
-done chapter 3: 134 paragraphs, complete=True
-done chapter 4: 144 paragraphs, complete=True
-done chapter 5: 38 paragraphs, complete=True
-done chapter 6: 43 paragraphs, complete=True
-done chapter 7: 118 paragraphs, complete=True
-done chapter 8: 84 paragraphs, complete=True
-done chapter 9: 47 paragraphs, complete=True
-done chapter 10: 77 paragraphs, complete=True
-done chapter 11: 113 paragraphs, complete=True
-done chapter 12: 36 paragraphs, complete=True
-done chapter 13: 40 paragraphs, complete=True
-done chapter 14: 54 paragraphs, complete=True
-done chapter 15: 85 paragraphs, complete=True
-done chapter 16: 79 paragraphs, complete=True
-done chapter 17: 103 paragraphs, complete=True
-done chapter 18: 113 paragraphs, complete=True
-done chapter 19: 68 paragraphs, complete=True
-done chapter 20: 115 paragraphs, complete=True
-done chapter 21: 130 paragraphs, complete=True
-done chapter 22: 87 paragraphs, complete=True
-done chapter 23: 72 paragraphs, complete=True
-done chapter 24: 61 paragraphs, complete=True
-done chapter 25: 99 paragraphs, complete=True
-done chapter 26: 132 paragraphs, complete=True
-done chapter 27: 115 paragraphs, complete=True
-done chapter 28: 93 paragraphs, complete=True
-done chapter 29: 87 paragraphs, complete=True
-done chapter 30: 68 paragraphs, complete=True
-done chapter 31: 46 paragraphs, complete=True
-done chapter 32: 58 paragraphs, complete=True
-done chapter 33: 50 paragraphs, complete=True
-meta: {'title_ta': 'கருப்புத் துலிப்', 'author_ta': 'அலெக்சாண்டர் டூமாஸ்', 'about': 'துலிப் மேனியா 1634-1637 -- புனைவு'}
-wrong-script paragraphs left: 3
+done chapter 1: 44 paragraphs, complete=True
+done chapter 2: 37 paragraphs, complete=True
+done chapter 3: 30 paragraphs, complete=True
+done chapter 4: 12 paragraphs, complete=True
+done chapter 5: 60 paragraphs, complete=True
+done chapter 6: 48 paragraphs, complete=True
+done chapter 7: 54 paragraphs, complete=True
+done chapter 8: 54 paragraphs, complete=True
+done chapter 9: 37 paragraphs, complete=True
+done chapter 10: 53 paragraphs, complete=True
+done chapter 11: 43 paragraphs, complete=True
+done chapter 12: 80 paragraphs, complete=True
+done chapter 13: 49 paragraphs, complete=True
+done chapter 14: 2 paragraphs, complete=True
+done chapter 15: 5 paragraphs, complete=True
+done chapter 16: 35 paragraphs, complete=True
+done chapter 17: 38 paragraphs, complete=True
+done chapter 18: 32 paragraphs, complete=True
+done chapter 19: 47 paragraphs, complete=True
+done chapter 20: 46 paragraphs, complete=True
+done chapter 21: 23 paragraphs, complete=True
+done chapter 22: 46 paragraphs, complete=True
+done chapter 23: 51 paragraphs, complete=True
+done chapter 24: 65 paragraphs, complete=True
+done chapter 25: 55 paragraphs, complete=True
+done chapter 26: 59 paragraphs, complete=True
+done chapter 27: 84 paragraphs, complete=True
+done chapter 28: 71 paragraphs, complete=True
+done chapter 29: 52 paragraphs, complete=True
+done chapter 30: 39 paragraphs, complete=True
+done chapter 31: 5 paragraphs, complete=True
+meta: {'title_ta': 'ஆர்தர் மன்னரும் வீரர்களும்', 'author_ta': 'ஹோவர்ட் பைல்', 'about': 'நாட்டுப்புறவியல் -- இங்கிலாந்து'}
+wrong-script paragraphs left: 0
