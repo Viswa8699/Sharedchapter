@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-முல்லைக்காடு | slug=mullaikkaadu | title=முல்லைக்காடு | author=பாரதிதாசன் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கவிஞர் பேசுகிறார் | slug=kavignar-pesugiraar | title=கவிஞர் பேசுகிறார் | author=பாரதிதாசன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 ஒரு மாமரமும் மரங்கொத்திப் பறவைகளும் | slug=oru-maamaramum | title=ஒரு மாமரமும் மரங்கொத்திப் பறவைகளும் | author=சு. சமுத்திரம் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 சமுத்திரம் கட்டுரைகள் | slug=samuthiram-katturaigal | title=சமுத்திரம் கட்டுரைகள் | author=சு. சமுத்திரம் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
