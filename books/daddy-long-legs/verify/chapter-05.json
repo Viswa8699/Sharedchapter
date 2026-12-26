@@ -1,0 +1,666 @@
+{
+ "chapter": 5,
+ "paras": 89,
+ "suspect_before": 8,
+ "fixed": 3,
+ "suspect_after": 7,
+ "median_ratio": 1.25,
+ "mean_sim": 0.774,
+ "paras_detail": {
+  "1": {
+   "sim": 0.945,
+   "chrf": 41.7,
+   "ratio": 0.9,
+   "why": [],
+   "back": "March 26"
+  },
+  "2": {
+   "sim": 0.357,
+   "chrf": 39.6,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. டி.-எல்.-எல். Smith,"
+  },
+  "3": {
+   "sim": 0.856,
+   "chrf": 52.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Sir: You are not answering any question; you are not showing the slightest interest in what I am doing. You are the worst of all those bad trustees, and the reason you care for me is because of your sense of duty, not because I care about you."
+  },
+  "4": {
+   "sim": 0.775,
+   "chrf": 56.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "I don't know anything about you. And I don't even know your name. It is one of the most boring characters in the script about an item. I have no doubt that you are throwing my letters in the trash without reading them. From now on, I will only write about work."
+  },
+  "5": {
+   "sim": 0.858,
+   "chrf": 51.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "I had a retest last week for Latin and Geometry. I have passed both and am now free without any conditions."
+  },
+  "6": {
+   "sim": 0.771,
+   "chrf": 51.3,
+   "ratio": 0.85,
+   "why": [],
+   "back": "The Faithful Jerusha Abbott"
+  },
+  "7": {
+   "sim": 0.905,
+   "chrf": 44.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "April 2"
+  },
+  "8": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "9": {
+   "sim": 0.552,
+   "chrf": 19.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I am an animal."
+  },
+  "10": {
+   "sim": 0.939,
+   "chrf": 57.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Please forget that awful letter I wrote you last week - I was so lonely, miserable, and sore that night I wrote it. Unbeknownst to me, I was suffering from tonsillitis, fever, and many other things. I am in the hospital now and have been here for six days; this is the first time they have allowed me to sit and hand over a pen and paper. The head nurse is very strict. But I'm thinking about it all the time, and I won't be healed until you forgive me."
+  },
+  "11": {
+   "sim": 0.818,
+   "chrf": 50.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "This is a picture of what I look like, I'm bound around my head like a rabbit's ear."
+  },
+  "12": {
+   "sim": 0.584,
+   "chrf": 30.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Are you guilty of all this? I have a swollen gland under my tongue. I have studied physiology for years, but I have never heard of glands under the tongue. What are you reading!"
+  },
+  "13": {
+   "sim": 0.836,
+   "chrf": 42.2,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I can no longer write; I find myself sitting for long periods of time, trembling with my hands and feet. Forgive me for being so ungrateful and rude. I was brought up very poorly."
+  },
+  "14": {
+   "sim": 0.921,
+   "chrf": 75.4,
+   "ratio": 0.71,
+   "why": [],
+   "back": "With love, Judy Abbott"
+  },
+  "15": {
+   "sim": 0.703,
+   "chrf": 18.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Health Center April 4"
+  },
+  "16": {
+   "sim": 0.858,
+   "chrf": 33.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "17": {
+   "sim": 0.845,
+   "chrf": 44.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Last evening at dark, as I sat on the couch watching the rain, I felt very bored with life in a big company. Then a nurse came with a long white box addressed to me. The box was filled with lots of beautiful pink rose buds. More importantly, it had a card. It had a small, humorous handwritten message of respect (but it showed a great deal of character). \"Thank you, Dad. If you want to know how much baby you are, I was so happy I just lay down and cried."
+  },
+  "18": {
+   "sim": 0.896,
+   "chrf": 48.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Now that I know for sure that you have read my letters, I will make them more interesting. That's why you can wrap them in red tape and put them in a safe. But please just take that awful letter and throw it away. I don't even think you've ever read it."
+  },
+  "19": {
+   "sim": 0.829,
+   "chrf": 62.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Thank you for making a very sick, heartbroken, and miserable new student happy. You may have a lot of loving family and friends, and you may not know what it's like to be alone. But I know."
+  },
+  "20": {
+   "sim": 0.803,
+   "chrf": 58.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "Farewell - I promise I won't be nasty anymore, because now I know you're a real person; and I promise I won't bother you with any questions."
+  },
+  "21": {
+   "sim": 0.619,
+   "chrf": 7.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "You don't like women?"
+  },
+  "22": {
+   "sim": 0.86,
+   "chrf": 48.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Forever yours, Judy."
+  },
+  "23": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "8th hour, Monday"
+  },
+  "24": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "25": {
+   "sim": 0.84,
+   "chrf": 40.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "I hope you're not the trustee sitting on that frog? It exploded - I was told - with a loud bang, so that perhaps he was a fat trustee."
+  },
+  "26": {
+   "sim": 0.719,
+   "chrf": 52.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Do you remember the small shutters near the laundry windows at John Greer's house, with the nets over them? Every spring as the frogs begin to hatch, we would collect the frogs and keep them in those window holes; occasionally they would come into the laundry room and cause a delightful stir on the days when the laundry was done. We were severely punished for these actions, but despite all the demoralization, the frogs were collected."
+  },
+  "27": {
+   "sim": 0.732,
+   "chrf": 55.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "One day - well, I don't want to bore you with the details - but somehow, a very thick, large, juicy cart climbed up one of the big leather chairs in the trustees'room, and that afternoon at the trustees'meeting - but I can tell you for sure that you were there and you remember the rest?"
+  },
+  "28": {
+   "sim": 0.758,
+   "chrf": 33.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Looking back with a certain amount of composure, I would say that the punishment was deserved and it was enough."
+  },
+  "29": {
+   "sim": 0.714,
+   "chrf": 60.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I don't know why I am in such a recollective mood, except that spring and the re-emergence of chariots evoke the old gathering mood. The only thing that stops me from starting a collection is that there is no rule against it."
+  },
+  "30": {
+   "sim": 0.808,
+   "chrf": 49.1,
+   "ratio": 1.64,
+   "why": [],
+   "back": "Thursday After Church"
+  },
+  "31": {
+   "sim": 0.916,
+   "chrf": 69.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "What do you think is my favorite book? For now, that is; I change every three days. Wuthering Heights. Emily Brontë was very young when she wrote it, and Howarth was never out of church. He had never known any men in his life; how could he imagine a man like Heathcliff?"
+  },
+  "32": {
+   "sim": 0.872,
+   "chrf": 55.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "I couldn't do it, I'm too young, I've never been outside of the John Creer mental asylum - I've had every opportunity in the world. Sometimes I am afraid that I am not a genius. If I didn't come off as a great writer, Dad, would you be so disappointed? In spring when everything is so beautiful, green and sunny, it seems that I have to leave the lessons and run away to play with the weather. There are so many adventures in the fields! Living as books is more entertaining than writing books."
+  },
+  "33": {
+   "sim": 0.286,
+   "chrf": 2.2,
+   "ratio": 0.64,
+   "why": [
+    "meaning"
+   ],
+   "back": "Aiyyo!"
+  },
+  "34": {
+   "sim": 0.701,
+   "chrf": 49.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "It was a whirring sound. It called Sally, Julia, and (for a moment of disgust) Senior, who was across the hall. It was caused by a Puran: worse than this. I was just finishing the last sentence and thinking about what to say next - suddenly! It fell off the roof and landed on my side. I slid two cups from the tea table as I tried to escape. Sally hit it with a comb over my hair - which I can no longer use - and destroyed the front, but escaped from the back fifty feet under the shelf."
+  },
+  "35": {
+   "sim": 0.577,
+   "chrf": 20.2,
+   "ratio": 0.6,
+   "why": [],
+   "back": "The dormitory is very fruitful and the native ivy plant is a common pest everywhere."
+  },
+  "36": {
+   "sim": 0.979,
+   "chrf": 69.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "Friday, 9: 30 p.m."
+  },
+  "37": {
+   "sim": 0.924,
+   "chrf": 59.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "What a mess! I didn't hear the bell ring this morning, and then my shoe lace snapped while I was hurrying to get dressed, and the collar button on my neck fell off. It was late for breakfast and the first hour of recitation. I forgot to carry any absorbent paper and my pound pen leaked. The professor and I had a disagreement over the small matter of the logarithm in trigonometry. After looking it over, he knew it was right. We had lamb curry and pie-plant for lunch - neither of which we liked; they were like eating in a mental asylum. The post only brought me bills (I must say I don't receive anything else; my family is not a scribe). There was an unexpected writing lesson in English class this afternoon. This is it:"
+  },
+  "38": {
+   "sim": 0.858,
+   "chrf": 40.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "I didn't ask for anything else, and I didn't refuse anything else. I gave it what it had; the mighty merchant smiled."
+  },
+  "39": {
+   "sim": 0.766,
+   "chrf": 48.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Brazil? He pushed a button, but he didn't lift me up: But, Mom, is there anything else we can show you today?"
+  },
+  "40": {
+   "sim": 0.844,
+   "chrf": 67.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It's a poem. I don't know who wrote it or what it means. When we arrived it was printed on blackboard and we were ordered to comment on it. When I read the first verse I thought I had an idea - Vallabh Merchant is a deity who distributes blessings in place of good deeds - but when I came to the second verse and saw him spin a button, it seemed a blasphemous assumption and I hurriedly changed my mind. The rest of the classroom was in the same position; we sat for three-quarters of an hour with blank paper and empty minds. Being educated is exhausting!"
+  },
+  "41": {
+   "sim": 0.781,
+   "chrf": 39.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "But that day didn't come. And worse is to come."
+  },
+  "42": {
+   "sim": 0.906,
+   "chrf": 60.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "We couldn't play golf because it was raining, so we had to go to the gym. The woman next to me hit my elbow with the Indian club. When I got home, the box with my new blue spring dress had arrived, and the skirt was so tight that I couldn't sit down. On Friday, the day of the sweep, the servant mixed up all the papers on my desk. The dessert had tombstone (vanilla flavoured milk and gelatin). We were put in the chapel to hear a woman's speech twenty minutes later than usual. Then - while I was reading \"Portrait of a Lady\" with a great sense of relief - a woman named Ackerley, with a floury face, deadly, unrelenting fool, who sits next to me in Latin because her name begins with the letter A (Mrs. Lippett would have preferred I had been named Zabriskie), came in to ask if Monday's lesson was starting at paragraph 69 or 70, and she had an hour. She just left."
+  },
+  "43": {
+   "sim": 0.639,
+   "chrf": 42.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Have you ever heard of such depressing incidents? It is not wrong to say that one gets courage only when one faces great difficulties in life. Anyone can face a crisis and face a great tragedy with courage. But I think it takes a lot of courage to laugh at the small things."
+  },
+  "44": {
+   "sim": 0.892,
+   "chrf": 53.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "This is the character I am going to develop. I'm going to pretend that life is a game. I have to play it as efficiently and fairly as I can. Whether I lose or not, I will shake my shoulders and laugh."
+  },
+  "45": {
+   "sim": 0.691,
+   "chrf": 56.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Anyway, I'm going to be patient. You won't hear me complaining anymore, Dad, because Julia is wearing silk stockings and insects are falling off the wall."
+  },
+  "46": {
+   "sim": 0.874,
+   "chrf": 43.0,
+   "ratio": 1.69,
+   "why": [],
+   "back": "Forever yours, Judy."
+  },
+  "47": {
+   "sim": 0.773,
+   "chrf": 37.6,
+   "ratio": 2.25,
+   "why": [],
+   "back": "Answer quickly."
+  },
+  "48": {
+   "sim": 0.892,
+   "chrf": 30.2,
+   "ratio": 0.62,
+   "why": [],
+   "back": "May 27"
+  },
+  "49": {
+   "sim": 0.725,
+   "chrf": 73.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Daddy-Long-Lex, Esq."
+  },
+  "50": {
+   "sim": 0.79,
+   "chrf": 54.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Respected Sir, I have received a letter from Mrs. Lippett. He believes that I am disciplined and good at studies. Since I have no other place this summer, he will allow me to come back to the archive and work on my food until college opens."
+  },
+  "51": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I'd rather die than go back."
+  },
+  "52": {
+   "sim": 0.789,
+   "chrf": 52.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Your faithful one, Jerusha Abbott"
+  },
+  "53": {
+   "sim": 0.643,
+   "chrf": 56.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Ser Daddy-Jambus-Langes"
+  },
+  "54": {
+   "sim": 0.206,
+   "chrf": 12.5,
+   "ratio": 1.05,
+   "why": [
+    "meaning"
+   ],
+   "back": "You're a rock!"
+  },
+  "55": {
+   "sim": 0.368,
+   "chrf": 28.6,
+   "ratio": 1.11,
+   "why": [
+    "meaning"
+   ],
+   "back": "I'm very happy about the farm because I've never been on a farm in my life and I don't want to go back to John Greer and wash the dishes. Something bad is likely to happen, because I've lost my mane at other times and I'm afraid that one day I'll explode and break every cup and plate in the house."
+  },
+  "56": {
+   "sim": 0.588,
+   "chrf": 26.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Sorry, I can't write you a letter. I'm in French class, so I can't message you. I'm afraid the professor is going to call me right away."
+  },
+  "57": {
+   "sim": 0.808,
+   "chrf": 56.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "He did it!"
+  },
+  "58": {
+   "sim": 0.409,
+   "chrf": 17.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Rest, I love you so much. Judy"
+  },
+  "59": {
+   "sim": 0.923,
+   "chrf": 30.2,
+   "ratio": 0.62,
+   "why": [],
+   "back": "May 30"
+  },
+  "60": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "61": {
+   "sim": 0.751,
+   "chrf": 57.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Have you ever seen this complex? (This is a rhetorical question. Don't let this annoy you.) It's a paradise in May. All the bushes are in bloom, and the trees are very beautiful young green - even the old pine trees are new and fresh. The lawn is lined with yellow dandelions and hundreds of women in blue, white and pink dresses. Everyone is happy and carefree because the holidays are coming up and, looking forward to it, the exams don't matter."
+  },
+  "62": {
+   "sim": 0.876,
+   "chrf": 48.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Isn't that a happy state of mind? Daddy! I'm the happiest of all! Because I am no longer in a mental asylum; I am no longer anyone's maid, typist, or accountant (I should have been for you)."
+  },
+  "63": {
+   "sim": 0.823,
+   "chrf": 48.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "I am sorry for all my past mistakes."
+  },
+  "64": {
+   "sim": 0.901,
+   "chrf": 45.1,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I am sorry that I ever behaved so bravely to Mrs. Lippett."
+  },
+  "65": {
+   "sim": 0.969,
+   "chrf": 81.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I'm sorry I slapped Freddie Perkins."
+  },
+  "66": {
+   "sim": 0.913,
+   "chrf": 41.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "I am very sorry for putting salt in the sugar bowl."
+  },
+  "67": {
+   "sim": 0.416,
+   "chrf": 10.8,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "Forgive me for frowning in front of the faithful.",
+   "old_ta": "நான் டிரஸ்டிங்க்கிட்ட முகத்தை சுளிச்சுக்கிட்டு இருந்ததெல்லாம் ரொம்ப தப்பு, அதெல்லாம் நான் மறந்துட்டேன்.",
+   "old_sim": 0.309,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "68": {
+   "sim": 0.811,
+   "chrf": 58.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "I'm going to be nice, sweet, and kind to everyone because I'm so happy. This summer I'm going to be a better writer by writing, by writing, by writing. Isn't that a high standard? Oh, I'm making a beautiful character! It sags a little under cold and frost, but it grows faster when the sun shines."
+  },
+  "69": {
+   "sim": 0.764,
+   "chrf": 46.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "It's the same for everyone. I do not subscribe to the view that suffering, sorrow, and disappointment develop moral strength. Happy people are those who are overflowing with kindness. I don't believe in human enemies. (Good word! I just found out.) You're not anti-human, are you, Dad?"
+  },
+  "70": {
+   "sim": 0.567,
+   "chrf": 42.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I started to tell you the campus paragraph. You come in with a little whiz and I want to show you the hammer:"
+  },
+  "71": {
+   "sim": 0.95,
+   "chrf": 70.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"\" \"That is the library.\" This is the gas plant, Dad. The Gothic building to your left is the gymnasium, and the Tudor Romanesque New Hospital is next to it. '"
+  },
+  "72": {
+   "sim": 0.541,
+   "chrf": 46.4,
+   "ratio": 1.6,
+   "why": [
+    "meaning"
+   ],
+   "back": "Oh, I know how to explain anything to people. That's what I've done all my life, and that's what I've been doing here all day. I have been honest.",
+   "old_ta": "அட, எனக்கு இது எல்லாம் நல்லா தெரியும். நான் வாழ்நாள் முழுக்க அனாதை இல்லத்துல இதையே பண்ணிட்டு இருந்தேன், இங்கயும் நாள் முழுக்க அதையே பண்ணிட்டு இருக்கேன்.",
+   "old_sim": 0.45,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "73": {
+   "sim": 0.755,
+   "chrf": 21.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It's a man too!"
+  },
+  "74": {
+   "sim": 0.938,
+   "chrf": 58.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "And it's a great experience. I've never spoken to a male before (except for occasional trustees, who don't count). Sorry, Dad, I didn't mean to hurt your feelings when I was abusing the trustees. I don't think you are really one of them. You accidentally fell on the board. The trustee, such a one, is fat and pompous and kind. He taps someone's head and wears a gold watch chain."
+  },
+  "75": {
+   "sim": 0.749,
+   "chrf": 47.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Even if it looks like a June Pug, it will still be considered a portrait of any trustee other than yourself."
+  },
+  "76": {
+   "sim": 0.74,
+   "chrf": 34.7,
+   "ratio": 1.56,
+   "why": [],
+   "back": "However - to be continued:"
+  },
+  "77": {
+   "sim": 0.849,
+   "chrf": 59.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I was walking, talking, and having tea with a man. That too with a very high person - Mr. Julia of the house. Jervis Pendleton; in short, her uncle (in longer words, he's as tall as you). Being in town on business, he decided to run away to college and visit his sister's daughter. He is her father's younger brother, but she does not know him that well. He had apparently seen her when she was a child and decided he did not like her and had not noticed her since."
+  },
+  "78": {
+   "sim": 0.803,
+   "chrf": 49.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Anyway, he was sitting perfectly in the salon with the hat, the stick, and the gloves; Julia and Sally were with the seventh hour recitals, and they could not stop it. So Julia hurried into my room, took him around the premises, and begged him to hand her over when the seventh hour was over. Since I didn't care much for the Pendletons, I agreed, but out of curiosity."
+  },
+  "79": {
+   "sim": 0.826,
+   "chrf": 41.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "But he was a very good man. He is a real man - not a Pendleton type. We were very happy; I have wanted an uncle ever since. Are you my uncle? I believe that they are greater than the grandmothers."
+  },
+  "80": {
+   "sim": 0.922,
+   "chrf": 49.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Dad, Mr. Pendleton reminds me of you as much as you did twenty years ago. We have never met, but I know you well!"
+  },
+  "81": {
+   "sim": 0.811,
+   "chrf": 32.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He is tall, lean, and has a black face with many stripes. Laughter is not obvious, but wrinkles can appear on the margins of the mouth. He has the ability to make you feel like you've known him for a long time. Very friendly."
+  },
+  "82": {
+   "sim": 0.92,
+   "chrf": 56.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "We walked all over the campus, from the square to the playground; then he said he was weak and needed to have some tea. He said he'd go to the College Inn - which is off campus near Pine Walk. I told Julia and Sally to go back, but she said she didn't like her sister's daughters drinking too much tea; it made them nervous. So we ran and ate tea, muffins, jam and ice cream and cake at a small table on the balcony. The inn was comfortably empty, as the end of the month and payments were low."
+  },
+  "83": {
+   "sim": 0.893,
+   "chrf": 54.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "And we were very happy! But he had to run to the train as soon as he got back, and he could not see Julia properly. She was angry with me for letting him go; he seems to have been an unusually rich and desirable uncle. It was a relief to me to know that he was rich, for tea and other things cost sixty cents."
+  },
+  "84": {
+   "sim": 0.843,
+   "chrf": 52.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "This morning (Monday), Julia, Sally, and I received three boxes of chocolates by express mail. What do you think on it? We buy sweets from a human!"
+  },
+  "85": {
+   "sim": 0.615,
+   "chrf": 39.3,
+   "ratio": 1.31,
+   "why": [],
+   "back": "I started to feel like a girl, not a baby.",
+   "old_ta": "நான் ஒரு பெண் குழந்தை மாதிரி உணர்றேன், ஒரு அநாதைப் பிள்ளை மாதிரி இல்ல.",
+   "old_sim": 0.529,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "86": {
+   "sim": 0.753,
+   "chrf": 45.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "I wish one day you'd come and have tea and see if I like you. But am I scared? But I know I will be there."
+  },
+  "87": {
+   "sim": 0.655,
+   "chrf": 71.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Ben! I give you my compliments."
+  },
+  "88": {
+   "sim": 0.867,
+   "chrf": 54.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "'Jamais je ne dubliye.'Judy"
+  },
+  "89": {
+   "sim": 0.452,
+   "chrf": 53.7,
+   "ratio": 1.25,
+   "why": [
+    "meaning"
+   ],
+   "back": "PS. I looked in the mirror this morning and there was a new temple. Before that, I had never seen it. It's very strange. Where do you think it came from?"
+  }
+ }
+}

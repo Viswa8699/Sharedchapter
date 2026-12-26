@@ -1,0 +1,562 @@
+{
+ "chapter": 2,
+ "paras": 75,
+ "suspect_before": 4,
+ "fixed": 4,
+ "suspect_after": 1,
+ "median_ratio": 1.24,
+ "mean_sim": 0.82,
+ "paras_detail": {
+  "1": {
+   "sim": 0.756,
+   "chrf": 33.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "215 Ferguson Hall September 24"
+  },
+  "2": {
+   "sim": 0.938,
+   "chrf": 38.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Dear kind trustee who sends orphans to college,"
+  },
+  "3": {
+   "sim": 0.797,
+   "chrf": 57.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I'm here! Yesterday I traveled for four hours by train. It's a funny feeling, isn't it? I have never travelled here before."
+  },
+  "4": {
+   "sim": 0.892,
+   "chrf": 62.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "College is the biggest, most confusing place - I always get lost when I leave my room. When I am less confused, I will write you an explanation and also tell you about my lessons. Classes don't start until Monday morning, which is Saturday night. But I wanted to write a letter to introduce myself to you first."
+  },
+  "5": {
+   "sim": 0.589,
+   "chrf": 55.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "It seems strange to write a letter to someone you don't know. I find it strange to write letters - I have never written more than three or four in my life, so if these are not sample letters, please ignore this one."
+  },
+  "6": {
+   "sim": 0.946,
+   "chrf": 63.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Before I left yesterday morning, Mrs. Lippett and I had a very serious talk. He told me how to behave all my life, especially with the kind gentleman who was helping me so much. I have to be very respectful."
+  },
+  "7": {
+   "sim": 0.954,
+   "chrf": 45.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "How can you be respectful to someone who thinks he should be called John Smith? Why not choose a name that has a bit of personality? I may write a loving hitching-post or a letter to dear clothes."
+  },
+  "8": {
+   "sim": 0.873,
+   "chrf": 52.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I was thinking about you a lot this summer; to have someone care for me after all these years makes me feel like I've found a family. Now I feel like I belong to someone, and that's a very comfortable feeling. However, when I think of you, I must say that there are very few things for my imagination to work on. There are only three things I know:"
+  },
+  "9": {
+   "sim": 0.673,
+   "chrf": 52.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "I. You are high."
+  },
+  "10": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "II. You are rich."
+  },
+  "11": {
+   "sim": 0.791,
+   "chrf": 32.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "III. You don't like women."
+  },
+  "12": {
+   "sim": 0.867,
+   "chrf": 49.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "I love you Mr. I guess you could call a woman a hater. But it would be a shame. Or dear Mr. You can call it rich, but it will be a shame, as if money is the only thing that matters about you. In addition, being rich is a very external trait. Maybe you won't be rich for the rest of your life; a lot of smart people get beat up and screwed over on Wall Street. But at least you'll be taller for the rest of your life! So I've decided to call you dear Dad - Long Legs. I hope you don't mind. It is a personal pet name, which we use as a nickname for Mrs. We won't tell Libby."
+  },
+  "13": {
+   "sim": 0.875,
+   "chrf": 53.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Ten o'clock strikes in two minutes. Our day is divided according to the time of the hour. We eat, sleep, and study depending on the time of the bell. That's very exciting; I always feel like a fire horse. Here it is! The light was switched off. Good night."
+  },
+  "14": {
+   "sim": 0.758,
+   "chrf": 45.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "Note the precision with which I follow the rules, due to the training I received at the John Creer Home."
+  },
+  "15": {
+   "sim": 0.735,
+   "chrf": 40.3,
+   "ratio": 0.56,
+   "why": [],
+   "back": "With love, Jerusha Abbott"
+  },
+  "16": {
+   "sim": 0.663,
+   "chrf": 64.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Mr. Daddy-Long - for Lex Smith"
+  },
+  "17": {
+   "sim": 0.909,
+   "chrf": 62.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "October 1"
+  },
+  "18": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "19": {
+   "sim": 0.856,
+   "chrf": 61.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I love college, and I love you for sending me - I'm so, so happy, and I'm so excited every second I can't sleep. You can't imagine how different it is from the John Greer House. I never dreamed there would be a place like this in the world. I feel sorry for all the people who are not women and cannot come here; I am sure the college you went to as a child could not have been this good."
+  },
+  "20": {
+   "sim": 0.802,
+   "chrf": 53.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Before the new hospital was built, my room was in a tower. It was once an epidemic ward. There are three other girls on the same floor of the tower - a senior student who wears glasses and asks to be quiet all the time, and two new students, Sally McBride and Julia Rutledge Pendleton. Sally has red hair and a shrunken nose, and is very friendly; Julia comes from one of New York's first families, and she still doesn't notice me. They are both in the same room, and the senior student and I are in separate rooms. New students usually don't get separate rooms; they're very rare, but I got one without asking. I don't think the registrar thinks a woman who has been brought up decently should be invited to the room with a destitute child. And there are some benefits!"
+  },
+  "21": {
+   "sim": 0.927,
+   "chrf": 57.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "My room is in the northwest corner with two windows with a view. After eighteen years of living in a ward with twenty roommates, it is comforting to be alone. This was my first opportunity to introduce Jerusha Abbott. And I think she likes it."
+  },
+  "22": {
+   "sim": 0.593,
+   "chrf": 41.0,
+   "ratio": 1.81,
+   "why": [],
+   "back": "Are you thinking of yourself that way?",
+   "old_ta": "நீ என்ன நினைச்சுட்டு இருக்க?",
+   "old_sim": 0.276,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "23": {
+   "sim": 0.858,
+   "chrf": 91.0,
+   "ratio": 2.14,
+   "why": [],
+   "back": "Tuesday's"
+  },
+  "24": {
+   "sim": 0.809,
+   "chrf": 52.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "They are organizing a new basketball team, which I have a chance to join. I am small but very fast, active and strong. When others leap in the air, I can slip under their feet and catch the ball. It's great fun to practice - in the afternoon the trees in the playground are all red and yellow with the smell of burnt leaves, and everyone is laughing and screaming. These are the happiest women I have ever seen - and I am the happiest of them all!"
+  },
+  "25": {
+   "sim": 0.687,
+   "chrf": 40.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I wrote a big letter and said I could tell you everything I learned (Lippett said I'd let you know), but by the last hour, I'd be on the playground in ten minutes. Don't you want me to buy a team place?"
+  },
+  "26": {
+   "sim": 0.966,
+   "chrf": 72.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Always yours, Jerusha Abbott"
+  },
+  "27": {
+   "sim": 0.7,
+   "chrf": 12.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Note. (9 p.m.)"
+  },
+  "28": {
+   "sim": 0.726,
+   "chrf": 46.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Sally McBride opened my door and stepped in. This is what he said:"
+  },
+  "29": {
+   "sim": 0.58,
+   "chrf": 20.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's hard for me to think about being away from home. Is that the case with you? '"
+  },
+  "30": {
+   "sim": 0.694,
+   "chrf": 44.1,
+   "ratio": 1.81,
+   "why": [],
+   "back": "I said no to a little laughing; I thought I'd somehow manage. At least I have escaped the disease of nostalgia when away from home! I've never heard of anyone being sick in a mental hospital, you know?"
+  },
+  "31": {
+   "sim": 0.898,
+   "chrf": 58.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "October 10"
+  },
+  "32": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "33": {
+   "sim": 0.541,
+   "chrf": 57.8,
+   "ratio": 1.78,
+   "why": [],
+   "back": "Have you ever heard of Michelangelo?"
+  },
+  "34": {
+   "sim": 0.83,
+   "chrf": 66.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He was a famous artist who lived in Italy during the Middle Ages. Everyone in English literature knew about him. The whole class laughed, because I thought he would be a chief messenger. He looks like an ambassador, doesn't he? The problem with college is that you're expected to know a lot of things you never learned. At times it is very uncomfortable. But now, when women talk about things I've never heard of, I just keep quiet and look through the encyclopedia."
+  },
+  "35": {
+   "sim": 0.859,
+   "chrf": 50.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "I made a big mistake on the first day. Someone mentioned Maurice Maeterlinck, and I asked if he was a freshman. The joke spread throughout the college. However, I am only as smart as the classmates - a little more than they are!"
+  },
+  "36": {
+   "sim": 0.767,
+   "chrf": 65.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Would you like to know how I decorated my room? It is like a symphony in brown and yellow. The wall was brown, and I bought yellow denim curtains and pillows and a mahogany desk (second-hand for three dollars) and a cane chair and a brown carpet with ink stains in the middle. I have a chair in that place."
+  },
+  "37": {
+   "sim": 0.878,
+   "chrf": 56.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The windows are high; one cannot see out of the normal seat. But I unzipped the glass behind the table, cushioned the top, and moved it against the window. This is the perfect height for a window seat. You can pull out the drawers like steps and climb up. It's very comfortable!"
+  },
+  "38": {
+   "sim": 0.747,
+   "chrf": 60.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Sally McBride Sr. helped me select items at the auction. He has lived in a house all his life and knows about decorating. You can't imagine how much fun it would be to shop and retail with a real five-dollar bill - you've never had more than a few cents in your life. Dad, I definitely appreciate that gift."
+  },
+  "39": {
+   "sim": 0.787,
+   "chrf": 74.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Sally is the most entertaining person in the world - Julia Rutledge Pendleton at least. It is strange what kind of composition the registrar can make in the case of roommates. Sally thinks everything is fun - even failing - and Julia is bored with it all. She never makes the slightest effort to be coy. She believes that if you are a Pendleton, that fact alone will admit you to heaven without any further examination. Julia and I were born enemies."
+  },
+  "40": {
+   "sim": 0.56,
+   "chrf": 27.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "You're so patient waiting to see what I'm up to now, right?",
+   "old_ta": "இப்ப நான் என்ன கத்துக்கறேன்னு தெரிஞ்சுக்க நீ ரொம்ப பொறுமையா காத்துட்டு இருந்தேன்னு நினைக்கிறேன்.",
+   "old_sim": 0.513,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "41": {
+   "sim": 0.955,
+   "chrf": 71.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I. Latin: Second Punic War. Hannibal and his troops camped at Lake Trasimenes last night. They prepared an ambush for the Romans, and this morning a battle took place at the Fourth Jam. The Romans retreated."
+  },
+  "42": {
+   "sim": 0.998,
+   "chrf": 82.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "II. French: 24 pages of Three Musketeers and Third Conjugation, irregular verbs."
+  },
+  "43": {
+   "sim": 0.812,
+   "chrf": 47.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "III. Geometry: The rollers are finished; now the cones are done."
+  },
+  "44": {
+   "sim": 0.781,
+   "chrf": 55.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "IV. English: Reading the description. My style improves daily with clarity and conciseness."
+  },
+  "45": {
+   "sim": 0.975,
+   "chrf": 65.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "V. Physiology: Reached the digestive tract. The bile and pancreas are next. Yours, on the way to education,"
+  },
+  "46": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Jerusha Abbott"
+  },
+  "47": {
+   "sim": 0.828,
+   "chrf": 41.1,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Later reference. I hope you never drink, Daddy? This can have negative consequences for your liver.",
+   "old_ta": "பி.எஸ். நீ ஒருபோதும் குடிக்கவே கூடாது, அப்பா? அது உன் லிவருக்கு ரொம்ப கெடுதல்.",
+   "old_sim": 0.487,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "48": {
+   "sim": 0.856,
+   "chrf": 93.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Wednesday's"
+  },
+  "49": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "50": {
+   "sim": 0.893,
+   "chrf": 77.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "I changed my name."
+  },
+  "51": {
+   "sim": 0.82,
+   "chrf": 51.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "I'm still'Jerusha'on the schedule, but'Judy'everywhere else. It's too bad you're giving yourself the only nickname you ever had, right? I didn't create Judy. Freddie Perkins called me that before he could speak clearly."
+  },
+  "52": {
+   "sim": 0.93,
+   "chrf": 55.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "In choosing the names of the children, Smt. I wish Lippett was a little more clever. He gets the last names from the phone book - you can see Abbott on the front page - and he takes the Christian names from everywhere; he got Jerusha from a cemetery. I always hated it; but I really like Judy. It's a silly name. It belongs to a girl who is not me - a sweet little blue-eyed girl who is all family and happy with life without any worries. How good would that be? No matter what my faults are, no one can accuse me of being spoiled by my family! But it's so much fun to pretend I'm spoiled. In the future, please always call me Judy."
+  },
+  "53": {
+   "sim": 0.713,
+   "chrf": 40.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Do you know one? I have a pair of gloves for my kids. There were earlier children's gloves taken from the Christmas tree, but not the actual five-finger gloves. That's why I take it out and wear it often. That's the only way to get to class."
+  },
+  "54": {
+   "sim": 0.832,
+   "chrf": 47.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "(It's dinner time.) Goodbye.)"
+  },
+  "55": {
+   "sim": 0.899,
+   "chrf": 88.0,
+   "ratio": 2.17,
+   "why": [],
+   "back": "Friday's"
+  },
+  "56": {
+   "sim": 0.735,
+   "chrf": 56.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "What do you think, Dad? The English teacher said that my last paper was an unusual innovation. What he said is true. Those were his words. It seems impossible because I've been training for eighteen years, doesn't it? The purpose of John Creer Home (you know, heartily agree) was to turn ninety-seven orphans into ninety-seven twins."
+  },
+  "57": {
+   "sim": 0.899,
+   "chrf": 47.2,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The extraordinary artistic talent I display was developed at an early age by painting limestone images of Mrs. Lippett on a wooden door."
+  },
+  "58": {
+   "sim": 0.711,
+   "chrf": 53.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I hope I won't hurt your feelings when I criticize my childhood home. But you have the upper hand, I know, and if I'm too brave, you can always stop paying for your checks. It is not a civilised thing to say - but you cannot expect me to have any morals; a destitute home is not a training school for young girls."
+  },
+  "59": {
+   "sim": 0.834,
+   "chrf": 55.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "You know, Dad, being tough in college isn't work. It's the game. Half the time I don't know what the women are talking about; their jokes seem to relate to a past shared by everyone else but me. I am a stranger in this world, and I do not understand the language. And that's a bad feeling. And that's been the case all my life. In high school, girls would stand in groups and watch me. I was weird and different, and everyone knew that. I could feel'John Creer Home'written all over my face. Then some good-hearted people will come and say something civil. I hated every one of them - especially the good-hearted ones."
+  },
+  "60": {
+   "sim": 0.799,
+   "chrf": 60.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "No one here knows that I was brought up in a mental asylum. I told Sally McBride that my mom and dad had died and a kind old gentleman was sending me off to college, and that's true so far. I don't want you to think I'm a coward, but I want to be like other women, and that horrible home that surrounded my childhood was the big difference. If I could shake it off and wipe those memories away, I think I'd be as desirable as any other woman. I don't believe there is any real, intrinsic difference, do you?"
+  },
+  "61": {
+   "sim": 0.799,
+   "chrf": 82.5,
+   "ratio": 1.81,
+   "why": [],
+   "back": "Anyway, Sally McBride likes me!"
+  },
+  "62": {
+   "sim": 0.907,
+   "chrf": 63.3,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Forever yours, Judy Abbott (you're Jerusha.)"
+  },
+  "63": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Saturday morning"
+  },
+  "64": {
+   "sim": 0.739,
+   "chrf": 40.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I just finished reading this letter, it is very sad. But I have an important exam on Monday morning, I have to repeat the geometry lesson, and I have a cold and cough, don't you know?"
+  },
+  "65": {
+   "sim": 0.874,
+   "chrf": 88.0,
+   "ratio": 2.5,
+   "why": [],
+   "back": "Sunday's"
+  },
+  "66": {
+   "sim": 0.854,
+   "chrf": 50.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "I forgot to post this yesterday, so I'll add a furious backstory. There was a bishop this morning, what do you think he said?"
+  },
+  "67": {
+   "sim": 0.949,
+   "chrf": 70.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "'The most beneficial promise we have in the Bible is this, \"You will always have the poor with you.\" They were put here to keep us charitable. '"
+  },
+  "68": {
+   "sim": 0.883,
+   "chrf": 71.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The poor, please note, is a kind of useful domestic animal. If I hadn't grown up to be a perfect woman, I should have gone after the service and told him what I thought."
+  },
+  "69": {
+   "sim": 0.918,
+   "chrf": 58.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "October 25"
+  },
+  "70": {
+   "sim": 0.886,
+   "chrf": 48.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Dear Dad - Long-legged,"
+  },
+  "71": {
+   "sim": 0.802,
+   "chrf": 56.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I'm on the basketball team, and you can tell by the injury on my left shoulder. It was blue and black with orange stripes. Julia Pendleton tried out for the team, but she did not get a place. Jolly!"
+  },
+  "72": {
+   "sim": 0.336,
+   "chrf": 16.0,
+   "ratio": 1.87,
+   "why": [
+    "meaning"
+   ],
+   "back": "Do you understand what I'm thinking?",
+   "old_ta": "என்னோட மனசுல என்ன மாதிரியான எண்ணம் இருக்குன்னு உங்களுக்குத் தெரியுதுல.",
+   "old_sim": 0.275,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "73": {
+   "sim": 0.836,
+   "chrf": 44.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "College is getting better every day. I love the girls, the teachers, the classes, the campus, and the food. We eat ice cream twice a week, but not corn starch."
+  },
+  "74": {
+   "sim": 0.848,
+   "chrf": 48.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "You think you'll only answer me once a month, right? But I've been writing to you a lot! But I'm so happy about these new adventures, that I'll definitely talk to someone; you're the only one I know. Take a little patience in my zeal; I will soon set it all right. If you don't like my letters, you can always throw the trash. I promise not to write another letter until mid-November."
+  },
+  "75": {
+   "sim": 0.876,
+   "chrf": 38.1,
+   "ratio": 0.78,
+   "why": [],
+   "back": "Your beloved, Judy Abbott"
+  }
+ }
+}

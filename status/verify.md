@@ -56,6 +56,7 @@
 | [சட்ட மறுப்பு](verify/civil-disobedience.md) | 51 | 2 | 2 | 0 | 0.85 |
 | [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
+| [நெடுங்கால் அப்பா](verify/daddy-long-legs.md) | 1005 | 35 | 21 | 19 | 0.82 |
 | [இறந்தவர்களின் பணம்](verify/dead-mens-money.md) | 1343 | 17 | 13 | 4 | 0.82 |
 | [தக்காணத்துப் பாட்டி கதைகள்](verify/deccan-nursery-tales.md) | 94 | 3 | 2 | 1 | 0.83 |
 | [தம்மபத, ஒரு பாடல்களின் தொகுப்பு; பௌத்தர்களின் நியமன நூல்களில் ஒன்று](verify/dhammapada.md) | 414 | 6 | 4 | 2 | 0.84 |
@@ -110,6 +111,7 @@
 | [அப்படியே சொன்ன கதைகள்](verify/just-so-stories.md) | 756 | 14 | 7 | 8 | 0.81 |
 | [கடத்தப்பட்டவன்](verify/kidnapped.md) | 1463 | 50 | 26 | 28 | 0.79 |
 | [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
+| [ஆர்தர் அரசரும் வீரர்களும்](verify/king-arthur-and-his-knights.md) | 1378 | 28 | 19 | 11 | 0.79 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [குவைடன்: ஜப்பானியப் பேய்க் கதைகள்](verify/kwaidan.md) | 464 | 9 | 6 | 0 | 0.84 |
 | [ஸ்காட்லாந்து யார்டின் லேடி மோலி](verify/lady-molly-of-scotland-yard.md) | 1869 | 22 | 11 | 12 | 0.83 |
@@ -279,6 +281,7 @@
 | [விஷ மண்டலம்](verify/the-poison-belt.md) | 561 | 10 | 8 | 3 | 0.82 |
 | [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 0 | 0.70 |
 | [மறைந்திருக்கும் சக்தி](verify/the-power-house.md) | 551 | 11 | 6 | 6 | 0.83 |
+| [உண்மையின் வலிமை](verify/the-power-of-truth.md) | 213 | 2 | 0 | 2 | 0.85 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [இளவரசியும் கர்டியும்](verify/the-princess-and-curdie.md) | 917 | 26 | 11 | 15 | 0.79 |
@@ -335,7 +338,7 @@
 | [துவியா, செவ்வாயின் இளவரசி](verify/thuvia-maid-of-mars.md) | 1294 | 69 | 37 | 37 | 0.74 |
 | [ஓஸின் டிக்-டாக்](verify/tik-tok-of-oz.md) | 1479 | 37 | 18 | 20 | 0.81 |
 | [கால இயந்திரம்](verify/time-machine.md) | 307 | 4 | 1 | 0 | 0.82 |
-| [துப்பறியும் டாம் சாயர்](verify/tom-sawyer-detective.md) | 508 | 37 | 16 | 23 | 0.77 |
+| [துப்பறியும் டாம் சாயர்](verify/tom-sawyer-detective.md) | 508 | 37 | 16 | 0 | 0.77 |
 | [புதையல் தீவு](verify/treasure-island.md) | 1396 | 14 | 6 | 10 | 0.81 |
 | [பன்னிரண்டு ஆண்டுகள் அடிமையாக](verify/twelve-years-a-slave.md) | 915 | 12 | 3 | 9 | 0.82 |
 | [கடலுக்கடியில் இருபதாயிரம் லீக்குகள்](verify/twenty-thousand-leagues-under-the-sea.md) | 2306 | 38 | 10 | 0 | 0.83 |
@@ -346,4 +349,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 487574 | 13349 | 6474 | 5860 | |
+| **மொத்தம்** | 490170 | 13414 | 6514 | 5869 | |

@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **ஆர்தர் அரசரும் வீரர்களும்** (king-arthur-and-his-knights) published: 1378 paragraphs, 11 still suspect
+- ✅ **நெடுங்கால் அப்பா** (daddy-long-legs) published: 1005 paragraphs, 19 still suspect
+- ✅ **உண்மையின் வலிமை** (the-power-of-truth) published: 213 paragraphs, 2 still suspect
+
+## 2026-12-26
 - ✅ **துப்பறியும் டாம் சாயர்** (tom-sawyer-detective) published: 508 paragraphs, 0 still suspect
 
 ## 2026-12-26
