@@ -40,10 +40,12 @@
 | [ஆதாமுக்கு முன்](verify/before-adam.md) | 423 | 4 | 4 | 0 | 0.84 |
 | [நன்மை தீமைக்கு அப்பால்](verify/beyond-good-and-evil.md) | 331 | 12 | 6 | 0 | 0.81 |
 | [பிளாக் பியூட்டி](verify/black-beauty.md) | 905 | 12 | 2 | 10 | 0.84 |
+| [பிரிகேடியர் ஜெரார்டின் சாகசங்கள்](verify/brigadier-gerard.md) | 1281 | 29 | 13 | 17 | 0.82 |
 | [கண்டிட்](verify/candide.md) | 709 | 22 | 12 | 13 | 0.82 |
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
 | [துணிச்சலான கேப்டன்கள்](verify/captains-courageous.md) | 1309 | 14 | 3 | 11 | 0.75 |
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
+| [பேய்களைத் தேடும் கார்னாக்கி](verify/carnacki-the-ghost-finder.md) | 733 | 13 | 9 | 5 | 0.81 |
 | [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 0 | 0.78 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
@@ -92,6 +94,7 @@
 | [ஜேன் ஐர்](verify/jane-eyre.md) | 4041 | 120 | 43 | 84 | 0.81 |
 | [ஜாதகக் கதைகள்](verify/jataka-tales.md) | 373 | 2 | 2 | 0 | 0.87 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
+| [மனித குமாரன் இயேசு](verify/jesus-the-son-of-man.md) | 1502 | 12 | 4 | 10 | 0.85 |
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
 | [டார்சனின் காட்டுக் கதைகள்](verify/jungle-tales-of-tarzan.md) | 1030 | 15 | 9 | 7 | 0.82 |
@@ -223,7 +226,7 @@
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
-| [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 59 | 0.79 |
+| [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 0 | 0.79 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
@@ -310,4 +313,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 443949 | 12288 | 5936 | 5432 | |
+| **மொத்தம்** | 449866 | 12388 | 5986 | 5430 | |

@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **பிரிகேடியர் ஜெரார்டின் சாகசங்கள்** (brigadier-gerard) published: 1281 paragraphs, 17 still suspect
+- ✅ **பேய்களைத் தேடும் கார்னாக்கி** (carnacki-the-ghost-finder) published: 733 paragraphs, 5 still suspect
+- ✅ **மனித குமாரன் இயேசு** (jesus-the-son-of-man) published: 1502 paragraphs, 10 still suspect
+
+## 2026-12-26
 - ✅ **கடைசி மொஹிகன்** (the-last-of-the-mohicans) published: 2123 paragraphs, 59 still suspect
 
 ## 2026-12-25
