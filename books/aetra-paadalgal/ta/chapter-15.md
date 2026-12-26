@@ -2,12 +2,12 @@
 book: "aetra-paadalgal"
 chapter: 15
 title_en: ""
-title_ta: "﻿ நெல் அளக்க"
+title_ta: "நெல் அளக்க"
 source_page: "ஏற்றப் பாடல்களும் தொழிற் பாடல்களும்/018"
 part: ""
 ---
 
-# ﻿ நெல் அளக்க
+# நெல் அளக்க
 
 நெல் அளக்க
 சி

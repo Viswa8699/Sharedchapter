@@ -2,12 +2,12 @@
 book: "bharathikkuppin-urainadai"
 chapter: 21
 title_en: ""
-title_ta: "20. பலவித தடைகள்"
+title_ta: "பலவித தடைகள்"
 source_page: "பாரதிக்குப்பின் தமிழ் உரைநடை/021"
 part: ""
 ---
 
-# 20. பலவித தடைகள்
+# பலவித தடைகள்
 
 20. பலவித நடைகள்
 

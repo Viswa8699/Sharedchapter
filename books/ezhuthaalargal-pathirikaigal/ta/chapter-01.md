@@ -2,14 +2,12 @@
 book: "ezhuthaalargal-pathirikaigal"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "முன்னுரை"
 source_page: "எழுத்தாளர்கள் பத்திரிகைகள்-அன்றும் இன்றும்/001"
 part: ""
 ---
 
-# 001 →
-
-முன்னுரை
+# முன்னுரை
 
 முதலில் நான் வாசகன். அப்புறம் தான் எழுத்தாளன்.
 

@@ -2,12 +2,12 @@
 book: "bharathikkuppin-urainadai"
 chapter: 4
 title_en: ""
-title_ta: "4. வ.வெ.சு. அய்யர்"
+title_ta: "வ.வெ.சு. அய்யர்"
 source_page: "பாரதிக்குப்பின் தமிழ் உரைநடை/004"
 part: ""
 ---
 
-# 4. வ.வெ.சு. அய்யர்
+# வ.வெ.சு. அய்யர்
 
 ﻿4. வ. வெ. சு. அய்யர்
 

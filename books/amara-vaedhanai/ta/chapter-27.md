@@ -2,12 +2,12 @@
 book: "amara-vaedhanai"
 chapter: 27
 title_en: ""
-title_ta: "எக்ஸ் ?"
+title_ta: "எக்ஸ்?"
 source_page: "அமர வேதனை/028"
 part: ""
 ---
 
-# எக்ஸ் ?
+# எக்ஸ்?
 
 அறியாப் பொருளை
 'எக்ஸ்'எனக் கொள்வோம்

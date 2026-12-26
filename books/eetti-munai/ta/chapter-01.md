@@ -2,12 +2,12 @@
 book: "eetti-munai"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "பகுதி 1"
 source_page: "ஈட்டி முனை/001"
 part: ""
 ---
 
-# 001 →
+# பகுதி 1
 
 தி
 ங்களொடும் செழும்பரிதி தன்னோடும்

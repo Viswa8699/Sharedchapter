@@ -2,12 +2,12 @@
 book: "bharathikkuppin-urainadai"
 chapter: 5
 title_en: ""
-title_ta: "5. வ. ரா."
+title_ta: "வ. ரா."
 source_page: "பாரதிக்குப்பின் தமிழ் உரைநடை/005"
 part: ""
 ---
 
-# 5. வ. ரா.
+# வ. ரா.
 
 ﻿5. வ. ரா.
 
