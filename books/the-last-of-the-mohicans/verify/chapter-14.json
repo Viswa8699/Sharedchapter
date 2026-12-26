@@ -3,7 +3,7 @@
  "paras": 98,
  "suspect_before": 14,
  "fixed": 3,
- "suspect_after": 12,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.738,
  "paras_detail": {
@@ -11,10 +11,9 @@
    "sim": 0.196,
    "chrf": 9.1,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "Who's there?"
+   "why": [],
+   "back": "Who's there?",
+   "reviewed": true
   },
   "2": {
    "sim": 0.521,
@@ -125,10 +124,9 @@
    "sim": 0.497,
    "chrf": 29.3,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
-   "back": "There is no chance of any homeless people like us in this sad forest."
+   "why": [],
+   "back": "There is no chance of any homeless people like us in this sad forest.",
+   "reviewed": true
   },
   "18": {
    "sim": 0.878,
@@ -148,10 +146,9 @@
    "sim": 0.511,
    "chrf": 45.5,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Are you alive?\" asked a harsh, quick voice, as if it were a challenge from another world, emerging from that lonely and holy place."
+   "why": [],
+   "back": "\"Are you alive?\" asked a harsh, quick voice, as if it were a challenge from another world, emerging from that lonely and holy place.",
+   "reviewed": true
   },
   "21": {
    "sim": 0.95,
@@ -185,61 +182,55 @@
    "sim": 0.28,
    "chrf": 10.2,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"I'm going to get out of there and go to sleep.\"",
    "old_ta": "\"நான் கண்டுபிடிப்பிலிருந்து வருகிறேன், நான் தூங்கப் போகிறேன்.\"",
    "old_sim": 0.185,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "26": {
    "sim": 0.115,
    "chrf": 19.3,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "Are you an officer of the king?"
+   "why": [],
+   "back": "Are you an officer of the king?",
+   "reviewed": true
   },
   "27": {
    "sim": 0.396,
    "chrf": 26.5,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "Without a doubt, my friend; you are holding me for a province! I am the chief of the hunters (Hayward knows very well that the other is from a regiment); here, with me, are the ladies of the commander of the fort. Aha! Have you heard of this? I take them captive near the other fort and take them to the commander."
+   "why": [],
+   "back": "Without a doubt, my friend; you are holding me for a province! I am the chief of the hunters (Hayward knows very well that the other is from a regiment); here, with me, are the ladies of the commander of the fort. Aha! Have you heard of this? I take them captive near the other fort and take them to the commander.",
+   "reviewed": true
   },
   "28": {
    "sim": 0.434,
    "chrf": 27.6,
    "ratio": 1.17,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Hello, mom! I am waiting for you, \"said the young soldier, touching his hat nicely;\" but - war is luck! You will find that our commander is a soldier and is good with women."
+   "why": [],
+   "back": "\"Hello, mom! I am waiting for you, \"said the young soldier, touching his hat nicely;\" but - war is luck! You will find that our commander is a soldier and is good with women.",
+   "reviewed": true
   },
   "29": {
    "sim": 0.505,
    "chrf": 19.7,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"This is the character of the warriors,\" said Cora with her self-confidence. \"Go on, my friend; I wish you more happy duty.\""
+   "why": [],
+   "back": "\"This is the character of the warriors,\" said Cora with her self-confidence. \"Go on, my friend; I wish you more happy duty.\"",
+   "reviewed": true
   },
   "30": {
    "sim": 0.727,
    "chrf": 51.6,
    "ratio": 1.17,
-   "why": [
-    "letters"
-   ],
-   "back": "The soldier expressed a humble and humble admiration for her civility; and Hayward said, \"Good night, comrade,\" and they advanced purposefully, the sentry wandering on the shore of the silent pool, not the least suspecting that the enemy might have such courage, and muttering to himself those words which, as the women watched, had, perhaps, come to his mind, from his own distant and beautiful memories of France: \"Vive le vin, vive l'amour,\" etc., etc."
+   "why": [],
+   "back": "The soldier expressed a humble and humble admiration for her civility; and Hayward said, \"Good night, comrade,\" and they advanced purposefully, the sentry wandering on the shore of the silent pool, not the least suspecting that the enemy might have such courage, and muttering to himself those words which, as the women watched, had, perhaps, come to his mind, from his own distant and beautiful memories of France: \"Vive le vin, vive l'amour,\" etc., etc.",
+   "reviewed": true
   },
   "31": {
    "sim": 0.786,
@@ -594,10 +585,9 @@
    "sim": 0.347,
    "chrf": 7.3,
    "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Babe! - Who? \"I am!"
+   "why": [],
+   "back": "\"Babe! - Who? \"I am!",
+   "reviewed": true
   },
   "81": {
    "sim": 0.993,
@@ -610,10 +600,9 @@
    "sim": 0.444,
    "chrf": 21.0,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"You have more wind than the enemy of France; stop!\" Where do I make you a friend of the devil? No no! Fire, comrades, fire!"
+   "why": [],
+   "back": "\"You have more wind than the enemy of France; stop!\" Where do I make you a friend of the devil? No no! Fire, comrades, fire!",
+   "reviewed": true
   },
   "83": {
    "sim": 0.853,
@@ -688,10 +677,9 @@
    "sim": 0.503,
    "chrf": 32.4,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Attack the settlements!\" shouted a curious man who seemed to be directing the enemy's actions."
+   "why": [],
+   "back": "\"Attack the settlements!\" shouted a curious man who seemed to be directing the enemy's actions.",
+   "reviewed": true
   },
   "93": {
    "sim": 0.661,

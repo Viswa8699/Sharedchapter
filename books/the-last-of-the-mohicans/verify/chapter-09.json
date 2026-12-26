@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.794,
  "paras_detail": {
@@ -52,16 +52,15 @@
    "sim": 0.416,
    "chrf": 39.9,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Damn! Your time is really nearing its end! But get up, and come with me; I will take you to a place where all other sounds will be eliminated except your own. \"",
    "old_ta": "\"பாவம்! உங்கள் காலம் உண்மையில் நிறைவடையப் போயிருந்தது! ஆனால் எழுந்து என்னுடன் வாருங்கள்; உங்கள் பாடல்களைத் தவிர மற்ற அனைத்து ஒலிகளும் நீக்கப்படும் இடத்திற்கு நான் உங்களை அழைத்துச் செல்வேன்.\"",
    "old_sim": 0.352,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "7": {
    "sim": 0.8,

@@ -3,7 +3,7 @@
  "paras": 94,
  "suspect_before": 6,
  "fixed": 3,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.15,
  "mean_sim": 0.784,
  "paras_detail": {
@@ -59,34 +59,31 @@
    "sim": 0.305,
    "chrf": 14.0,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "How does the order say?",
    "old_ta": "\"ஆர்டர் சொல்வதா?\"",
    "old_sim": 0.122,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.543,
    "chrf": 45.8,
    "ratio": 1.56,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Success,\" said the other, his voice so near that it was audible in a loud whisper."
+   "why": [],
+   "back": "\"Success,\" said the other, his voice so near that it was audible in a loud whisper.",
+   "reviewed": true
   },
   "9": {
    "sim": 0.485,
    "chrf": 29.7,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Go well,\" replied the watchman, who threw the pistol from the assault over his shoulder; \"you go well in the morning, menceur!\""
+   "why": [],
+   "back": "\"Go well,\" replied the watchman, who threw the pistol from the assault over his shoulder; \"you go well in the morning, menceur!\"",
+   "reviewed": true
   },
   "10": {
    "sim": 0.626,
@@ -99,10 +96,9 @@
    "sim": 0.334,
    "chrf": 19.5,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"We really need to be vigilant! We have a watchman who, I am sure, never sleeps!"
+   "why": [],
+   "back": "\"We really need to be vigilant! We have a watchman who, I am sure, never sleeps!",
+   "reviewed": true
   },
   "12": {
    "sim": 0.87,

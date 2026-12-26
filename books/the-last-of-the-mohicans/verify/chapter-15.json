@@ -3,7 +3,7 @@
  "paras": 69,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.797,
  "paras_detail": {
@@ -291,16 +291,15 @@
    "sim": 0.483,
    "chrf": 9.6,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Can I help you with this?\"",
    "old_ta": "\"இந்த விஷயத்தில் நான் உங்களுக்கு ஏதாவது உதவி செய்ய வேண்டுமா?\"",
    "old_sim": 0.432,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "42": {
    "sim": 0.886,
@@ -341,10 +340,9 @@
    "sim": 0.48,
    "chrf": 19.7,
    "ratio": 0.99,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Sir,\" he said, \"joi boku de bisori a-bah! - Woo est set interbreit?"
+   "why": [],
+   "back": "\"Sir,\" he said, \"joi boku de bisori a-bah! - Woo est set interbreit?",
+   "reviewed": true
   },
   "48": {
    "sim": 0.59,

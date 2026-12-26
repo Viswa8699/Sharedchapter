@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.792,
  "paras_detail": {
@@ -11,10 +11,9 @@
    "sim": 0.499,
    "chrf": 33.1,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "Go on your way: you must not go into this oasis without I punishing you for this injury."
+   "why": [],
+   "back": "Go on your way: you must not go into this oasis without I punishing you for this injury.",
+   "reviewed": true
   },
   "2": {
    "sim": 0.892,
@@ -307,10 +306,9 @@
    "sim": 0.429,
    "chrf": 50.2,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Stop!\" interrupted Hayward, \"it is not enough - we have to think of some other plan - but I have every reason to believe that the impudent one has deceived me.\""
+   "why": [],
+   "back": "\"Stop!\" interrupted Hayward, \"it is not enough - we have to think of some other plan - but I have every reason to believe that the impudent one has deceived me.\"",
+   "reviewed": true
   },
   "44": {
    "sim": 0.896,
@@ -491,16 +489,15 @@
    "sim": 0.422,
    "chrf": 37.7,
    "ratio": 1.16,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Having observed his movements with observation, Hayward inadvertently pulled one of his legs out of the harness while he held out a hand, looking at the razor skin of his envelopes.",
    "old_ta": "அவரது அசைவுகளைக் கூர்ந்து கவனித்த ஹேவர்ட், கவனக்குறைவாக அவரது கால்களில் ஒன்றைத் தாடையிலிருந்து வெளியே எடுத்தார், அதே நேரத்தில் அவர் தனது உறைகளின் கரடித் தோலைப் பார்த்தார்.",
    "old_sim": 0.354,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "70": {
    "sim": 0.814,

@@ -3,7 +3,7 @@
  "paras": 51,
  "suspect_before": 2,
  "fixed": 0,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.773,
  "paras_detail": {
@@ -53,10 +53,9 @@
    "sim": 0.409,
    "chrf": 17.0,
    "ratio": 1.7,
-   "why": [
-    "meaning"
-   ],
-   "back": "Four of us are fine, but one is injured!"
+   "why": [],
+   "back": "Four of us are fine, but one is injured!",
+   "reviewed": true
   },
   "8": {
    "sim": 0.761,
@@ -167,10 +166,9 @@
    "sim": 0.394,
    "chrf": 8.0,
    "ratio": 0.82,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Little one.\""
+   "why": [],
+   "back": "\"Little one.\"",
+   "reviewed": true
   },
   "24": {
    "sim": 0.893,

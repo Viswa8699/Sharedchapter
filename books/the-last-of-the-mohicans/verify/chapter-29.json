@@ -3,7 +3,7 @@
  "paras": 88,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.808,
  "paras_detail": {
@@ -519,10 +519,9 @@
    "sim": 0.359,
    "chrf": 35.3,
    "ratio": 1.21,
-   "why": [
-    "meaning"
-   ],
-   "back": "I have been gone many days."
+   "why": [],
+   "back": "I have been gone many days.",
+   "reviewed": true
   },
   "72": {
    "sim": 0.819,

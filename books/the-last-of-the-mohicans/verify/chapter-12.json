@@ -3,7 +3,7 @@
  "paras": 65,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.807,
  "paras_detail": {
@@ -46,16 +46,15 @@
    "sim": 0.479,
    "chrf": 21.1,
    "ratio": 1.78,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Destroy these warlets! Don't give a damn minko a drop!",
    "old_ta": "\"வெர்லெட்களை ஒழித்துக்கட்டுங்கள்! சபிக்கப்பட்ட மிங்கோவுக்கு ஒரு துளியும் இடமளிக்காதீர்கள்!\"",
    "old_sim": 0.366,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "7": {
    "sim": 0.864,
