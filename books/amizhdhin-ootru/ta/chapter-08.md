@@ -3,7 +3,7 @@ book: "amizhdhin-ootru"
 chapter: 8
 title_en: ""
 title_ta: "கொட்டு!"
-source_page: "அமிழ்தின் ஊற்று/﻿﻿கொட்டு!"
+source_page: "அமிழ்தின் ஊற்று/கொட்டு!"
 part: ""
 ---
 

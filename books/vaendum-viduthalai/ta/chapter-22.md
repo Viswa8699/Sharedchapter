@@ -3,7 +3,7 @@ book: "vaendum-viduthalai"
 chapter: 22
 title_en: ""
 title_ta: "தேசியம் பேசும் திருடர்கள்"
-source_page: "வேண்டும் விடுதலை/﻿﻿தேசியம் பேசும் திருடர்கள்"
+source_page: "வேண்டும் விடுதலை/தேசியம் பேசும் திருடர்கள்"
 part: ""
 ---
 

@@ -3,7 +3,7 @@ book: "amizhdhin-ootru"
 chapter: 4
 title_en: ""
 title_ta: "மழலை"
-source_page: "அமிழ்தின் ஊற்று/﻿மழலை"
+source_page: "அமிழ்தின் ஊற்று/மழலை"
 part: ""
 ---
 

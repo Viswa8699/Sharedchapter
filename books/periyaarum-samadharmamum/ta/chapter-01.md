@@ -2,12 +2,12 @@
 book: "periyaarum-samadharmamum"
 chapter: 1
 title_en: ""
-title_ta: "01 →"
+title_ta: "இவர்தான் பெரியார்"
 source_page: "பெரியாரும் சமதர்மமும்/01"
 part: ""
 ---
 
-# 01 →
+# இவர்தான் பெரியார்
 
 1. இவர்தான் பெரியார்
 

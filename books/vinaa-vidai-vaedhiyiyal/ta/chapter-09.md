@@ -2,12 +2,12 @@
 book: "vinaa-vidai-vaedhiyiyal"
 chapter: 9
 title_en: ""
-title_ta: "9. படிகம்"
+title_ta: "படிகம்"
 source_page: "அறிவியல் வினா விடை-வேதியியல்/படிகம்"
 part: ""
 ---
 
-# 9. படிகம்
+# படிகம்
 
 1. படிகம் என்றால் என்ன?
 
