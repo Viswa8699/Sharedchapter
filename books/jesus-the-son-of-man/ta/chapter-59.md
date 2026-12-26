@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 59
 title_en: "John at Patmos"
-title_ta: "பத்மா தீவில் யோவான்"
+title_ta: "பத்மு தீவில் யோவான்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பத்மா தீவில் யோவான்
+# பத்மு தீவில் யோவான்
 
 இன்னும் ஒரு முறை அவரைப் பற்றிப் பேசுகிறேன்.
 

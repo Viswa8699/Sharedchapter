@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 31
 title_en: "THE END"
-title_ta: "முடிந்தது"
+title_ta: "முடிவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# முடிந்தது
+# முடிவு
 
 அம்மா, நான் போக வேண்டிய நேரம் வந்துவிட்டது; நான் போகிறேன்.
 

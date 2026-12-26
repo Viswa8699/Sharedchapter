@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 17
 title_en: "THE RAINY DAY"
-title_ta: "மழை நாள்"
+title_ta: "மழைநாள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மழை நாள்
+# மழைநாள்
 
 காட்டின் கருப்பு விளிம்பில் சாம்பல் மேகங்கள் வேகமாக திரண்டு வருகின்றன.
 

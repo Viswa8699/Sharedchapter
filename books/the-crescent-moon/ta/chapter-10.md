@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 10
 title_en: "DEFAMATION"
-title_ta: "தூற்றுதல்"
+title_ta: "அவதூறு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தூற்றுதல்
+# அவதூறு
 
 ஏன் கண்ணீர் வருகிறது, என் குழந்தையே?
 

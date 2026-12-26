@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 33
 title_en: "THE FIRST JASMINES"
-title_ta: "முதல் ஜாஸ்மின்கள்"
+title_ta: "முதல் மல்லிகைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# முதல் ஜாஸ்மின்கள்
+# முதல் மல்லிகைகள்
 
 ஆஹா, இந்த மல்லிகைகள், இந்த வெள்ளை மல்லிகைகள்!
 

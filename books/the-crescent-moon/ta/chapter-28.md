@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 28
 title_en: "AUTHORSHIP"
-title_ta: "ஆசிரியர்"
+title_ta: "எழுத்தாளர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆசிரியர்
+# எழுத்தாளர்
 
 அப்பா நிறைய புக்கு எழுதுறாருன்னு சொல்றீங்க, ஆனா அவர் என்ன எழுதுறாருன்னு எனக்குப் புரியல.
 

@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 21
 title_en: "THE FLOWER-SCHOOL"
-title_ta: "பூ-பள்ளி"
+title_ta: "பூக்களின் பள்ளி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பூ-பள்ளி
+# பூக்களின் பள்ளி
 
 வானத்தில் புயல் மேகங்கள் இடி முழங்கி ஜூன் மாத மழை பொழியும் போது,
 

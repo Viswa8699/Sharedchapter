@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 30
 title_en: "Levi, a Disciple"
-title_ta: "லெவி, ஒரு சீடர்"
+title_ta: "சீடர் லேவி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# லெவி, ஒரு சீடர்
+# சீடர் லேவி
 
 ஒரு நாள் மாலை நேரத்தில் அவர் என் வீட்டின் அருகே சென்றபோது, என் ஆன்மா எனக்குள் துடிப்பது போல் இருந்தது.
 

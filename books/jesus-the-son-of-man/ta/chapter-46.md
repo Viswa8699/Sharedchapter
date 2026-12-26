@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 46
 title_en: "Benjamin the Scribe"
-title_ta: "பெஞ்சமின் எழுத்தர்"
+title_ta: "எழுத்தர் பென்யமீன்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பெஞ்சமின் எழுத்தர்
+# எழுத்தர் பென்யமீன்
 
 இயேசு ரோமுக்கும் யூதேயாவுக்கும் எதிரியாக இருந்தார் என்று கூறப்படுகிறது.
 

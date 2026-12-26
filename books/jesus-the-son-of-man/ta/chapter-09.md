@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 9
 title_en: "Rafca the Bride of Cana"
-title_ta: "ரஃப்கா கானாவின் மணப்பெண்"
+title_ta: "கானாவின் மணப்பெண் ரஃப்கா"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ரஃப்கா கானாவின் மணப்பெண்
+# கானாவின் மணப்பெண் ரஃப்கா
 
 அவர் மக்களுக்குத் தெரிந்ததற்கு முன்பே இது நடந்தது.
 

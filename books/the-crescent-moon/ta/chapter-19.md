@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 19
 title_en: "THE SAILOR"
-title_ta: "செல்லும் மாலுமி"
+title_ta: "மாலுமி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# செல்லும் மாலுமி
+# மாலுமி
 
 படகோட்டி மதுவின் படகு ராஜ்குஞ்சின் கப்பல்துறையில் நிறுத்தப்பட்டுள்ளது.
 

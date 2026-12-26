@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 7
 title_en: "THE BEGINNING"
-title_ta: "ஆரம்பம்"
+title_ta: "தொடக்கம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஆரம்பம்
+# தொடக்கம்
 
 "நான் எங்கிருந்து வந்தேன், என்னை எங்கிருந்து அழைத்து வந்தீர்கள்?" என்று குழந்தை தன் தாயிடம் கேட்டது.
 

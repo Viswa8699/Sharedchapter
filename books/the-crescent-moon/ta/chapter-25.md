@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 25
 title_en: "SUPERIOR"
-title_ta: "சூப்பீரியர்"
+title_ta: "மேலானவன்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சூப்பீரியர்
+# மேலானவன்
 
 அம்மா, உங்க குழந்தை ரொம்ப முட்டாள்! ரொம்ப குழந்தை மாதிரி நடந்துக்கறா!
 

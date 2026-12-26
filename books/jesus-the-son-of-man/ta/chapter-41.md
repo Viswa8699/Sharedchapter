@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 41
 title_en: "Mary Magdalene"
-title_ta: "மரியாள் மகதலேனா"
+title_ta: "மகதலேனா மரியாள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மரியாள் மகதலேனா
+# மகதலேனா மரியாள்
 
 அவரது வாய் மாதுளையின் இதயம் போலவும், அவரது கண்களில் நிழல்கள் ஆழமாகவும் இருந்தன.
 

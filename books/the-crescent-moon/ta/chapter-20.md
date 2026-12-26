@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 20
 title_en: "THE FURTHER BANK"
-title_ta: "த ஃபர்தர் பேங்க்"
+title_ta: "அக்கரை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# த ஃபர்தர் பேங்க்
+# அக்கரை
 
 ஆற்றின் மறுபக்கம் போக எனக்கு ரொம்ப ஆசையா இருக்கு.
 

@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 32
 title_en: "THE RECALL"
-title_ta: "நினைவு"
+title_ta: "திரும்பி வா"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நினைவு
+# திரும்பி வா
 
 அவள் சென்றபோது இரவு இருண்டிருந்தது, அவர்கள் தூங்கினார்கள்.
 

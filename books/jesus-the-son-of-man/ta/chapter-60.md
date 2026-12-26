@@ -2,13 +2,13 @@
 book: "jesus-the-son-of-man"
 chapter: 60
 title_en: "Peter"
-title_ta: "பீட்டர்"
+title_ta: "பேதுரு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பீட்டர்
+# பேதுரு
 
 ஒருமுறை கப்பர்னஹூமில் என் ஆண்டவரும் தலைவருமானவர் இவ்வாறு கூறினார்:
 

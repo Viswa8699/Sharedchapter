@@ -2,13 +2,13 @@
 book: "the-crescent-moon"
 chapter: 29
 title_en: "THE WICKED POSTMAN"
-title_ta: "தி விக்கெட் போஸ்ட்மேன்"
+title_ta: "பொல்லாத தபால்காரர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி விக்கெட் போஸ்ட்மேன்
+# பொல்லாத தபால்காரர்
 
 ஏன் அம்மா, தரையில சும்மா அமைதியா உட்கார்ந்து இருக்கீங்க?
 
