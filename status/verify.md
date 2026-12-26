@@ -18,6 +18,7 @@
 | [ஆக்னஸ் கிரே](verify/agnes-grey.md) | 988 | 41 | 7 | 0 | 0.81 |
 | [ஆலிஸின் விந்தையான உலக சாகசங்கள்](verify/alices-adventures-in-wonderland.md) | 791 | 21 | 10 | 13 | 0.83 |
 | [ஆலன் குவாட்டர்மெயின்](verify/allan-quatermain.md) | 1101 | 20 | 10 | 10 | 0.82 |
+| [இரும்பு மனவுறுதி](verify/an-iron-will.md) | 232 | 5 | 3 | 3 | 0.82 |
 | [கன்பூசியஸின் நெறிமுறைகள் (சீனப் பாரம்பரிய நூல்களிலிருந்து)](verify/analects.md) | 216 | 8 | 6 | 2 | 0.76 |
 | [ஆண்டர்சனின் தேவதைக் கதைகள்](verify/andersens-fairy-tales.md) | 954 | 18 | 11 | 9 | 0.83 |
 | [அவான்லியாவின் அன்னே](verify/anne-of-avonlea.md) | 1727 | 36 | 20 | 17 | 0.81 |
@@ -72,7 +73,7 @@
 | [தட்டையுலகம்](verify/flatland.md) | 412 | 15 | 12 | 3 | 0.83 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [நட்பும் முதுமையும்](verify/friendship-and-old-age.md) | 144 | 6 | 3 | 4 | 0.83 |
-| [பூமியிலிருந்து நிலவுக்கு](verify/from-the-earth-to-the-moon.md) | 2221 | 100 | 35 | 69 | 0.78 |
+| [பூமியிலிருந்து நிலவுக்கு](verify/from-the-earth-to-the-moon.md) | 2221 | 100 | 35 | 0 | 0.78 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
 | [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 60 | 0.80 |
@@ -127,6 +128,7 @@
 | [மனத்திறன்](verify/mental-efficiency.md) | 95 | 1 | 1 | 0 | 0.84 |
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
+| [மைக்கேல் ஸ்ட்ரோகாஃப்](verify/michael-strogoff.md) | 2436 | 47 | 17 | 34 | 0.83 |
 | [சரியான எண்ணத்தின் அதிசயம்](verify/miracle-of-right-thought.md) | 1208 | 55 | 20 | 0 | 0.81 |
 | [மேலும் ஜாதகக் கதைகள்](verify/more-jataka-tales.md) | 390 | 2 | 1 | 0 | 0.89 |
 | [மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்](verify/mr-standfast.md) | 1940 | 57 | 35 | 27 | 0.80 |
@@ -160,6 +162,7 @@
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
 | [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
 | [அறிவும் உணர்ச்சியும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
+| [பால்ட்பேட்டின் ஏழு சாவிகள்](verify/seven-keys-to-baldpate.md) | 1911 | 77 | 35 | 46 | 0.77 |
 | [அவள்](verify/she.md) | 1251 | 45 | 22 | 19 | 0.80 |
 | [வாழ்க்கை குறுகியதா?](verify/shortness-of-life.md) | 25 | 0 | 0 | 0 | 0.84 |
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
@@ -324,4 +327,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 461541 | 12795 | 6207 | 5605 | |
+| **மொத்தம்** | 466120 | 12924 | 6262 | 5619 | |

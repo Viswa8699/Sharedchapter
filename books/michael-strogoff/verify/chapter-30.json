@@ -1,0 +1,723 @@
+{
+ "chapter": 30,
+ "paras": 100,
+ "suspect_before": 4,
+ "fixed": 1,
+ "suspect_after": 3,
+ "median_ratio": 1.13,
+ "mean_sim": 0.801,
+ "paras_detail": {
+  "1": {
+   "sim": 0.891,
+   "chrf": 68.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "All the members of the council moved forward at the same time. The Tsar's envoy arrived in Irkutsk! If these officials had not considered the improbability of this fact for a moment, they would certainly not have believed what they heard."
+  },
+  "2": {
+   "sim": 0.664,
+   "chrf": 35.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The Grand Duke quickly went to his assistant. \"This messenger!\" he said."
+  },
+  "3": {
+   "sim": 0.893,
+   "chrf": 44.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A man came in. He looked tired. He was wearing a torn Siberian peasant's robe. It had many holes in it. He wore a mask on his head. A recently healed scar had disfigured his face. It was evident that the man had made a long and painful journey; if he saw the position of the shoe, it seemed that he had walked part of it."
+  },
+  "4": {
+   "sim": 0.95,
+   "chrf": 55.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"His Majesty the Grand Duke?\" he asked."
+  },
+  "5": {
+   "sim": 0.671,
+   "chrf": 36.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The Grand Duke went to him and asked, \"Are you Sir King's Ambassador?\""
+  },
+  "6": {
+   "sim": 0.62,
+   "chrf": 14.4,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Yes, sir."
+  },
+  "7": {
+   "sim": 0.843,
+   "chrf": 29.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Are you coming?\""
+  },
+  "8": {
+   "sim": 0.982,
+   "chrf": 80.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"From Moscow.\""
+  },
+  "9": {
+   "sim": 0.756,
+   "chrf": 75.2,
+   "ratio": 2.11,
+   "why": [],
+   "back": "Have you left Moscow?"
+  },
+  "10": {
+   "sim": 0.734,
+   "chrf": 15.6,
+   "ratio": 0.82,
+   "why": [],
+   "back": "July 15."
+  },
+  "11": {
+   "sim": 0.549,
+   "chrf": 57.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "What is your name?"
+  },
+  "12": {
+   "sim": 0.987,
+   "chrf": 86.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Michael Strogoff.\""
+  },
+  "13": {
+   "sim": 0.904,
+   "chrf": 62.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It was Ivan Okeref. He took the position of the man whom he believed he had weakened. There was no one who knew him, either the Grand Duke or in Irkutsk, and he did not even hide his appearance. Since he was in a position to prove his pretentious identity, no one could have any reason to doubt him. So, sustained by his iron will, he came to hasten the treason and massacre that were the main objectives of the invasion."
+  },
+  "14": {
+   "sim": 0.762,
+   "chrf": 57.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "After Okaref responded, the Grand Duke signed a retreat for all his officers. He and the fake Michael Strogoff were the only people in the room."
+  },
+  "15": {
+   "sim": 0.865,
+   "chrf": 50.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The Grand Duke looked at Ivan Okeref with intense attention for a few moments. Then he asked, \"Were you in Moscow on July 15?\""
+  },
+  "16": {
+   "sim": 0.95,
+   "chrf": 74.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Yes, your Majesty; and on the night of the 14th I saw His Majesty the Tsar in the New Palace.\""
+  },
+  "17": {
+   "sim": 0.895,
+   "chrf": 58.0,
+   "ratio": 1.82,
+   "why": [],
+   "back": "\"Have you received any letter from the Tsar?\""
+  },
+  "18": {
+   "sim": 0.978,
+   "chrf": 75.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Here it is.\""
+  },
+  "19": {
+   "sim": 0.806,
+   "chrf": 46.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Ivan Ogreff handed the emperor's letter to the Grand Duke, which was almost a fine-sized roll of paper."
+  },
+  "20": {
+   "sim": 0.736,
+   "chrf": 42.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Is this the situation you were given the letter for?\""
+  },
+  "21": {
+   "sim": 0.916,
+   "chrf": 53.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"No, Lord, but I have torn the envelope and it is better to hide it from the Emir's soldiers.\""
+  },
+  "22": {
+   "sim": 0.995,
+   "chrf": 93.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Were you taken prisoner by the Tartars?\""
+  },
+  "23": {
+   "sim": 0.942,
+   "chrf": 56.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Yes, Lord, I was their prisoner for many days,\" answered Ogreff. As the date of the letter shows, I left Moscow on July 15 and, after a journey of seventy-nine days, reached Irkutsk only on October 2. That's the reason. \""
+  },
+  "24": {
+   "sim": 0.913,
+   "chrf": 56.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The Grand Duke took the letter, spread it out, and identified the Tsar's handwriting with the decisive formula, which was handwritten by his brother. There can be no doubt about the authenticity of this letter or the identity of the courier. Although Ogreff's face initially caused the Grand Duke some disbelief, he did not reveal it and it soon disappeared."
+  },
+  "25": {
+   "sim": 0.857,
+   "chrf": 53.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The Grand Duke, who had been speechless for a few minutes, slowly read the letter, feeling the full meaning of it. \"Michael Strokhoff, do you know what's in this letter?\" he asked."
+  },
+  "26": {
+   "sim": 0.895,
+   "chrf": 63.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Yes, to your highness. I might have had to destroy it to prevent its falling into the hands of the Tartars, and if that had been the case, I would have liked to bring its contents to your excellency. \""
+  },
+  "27": {
+   "sim": 0.827,
+   "chrf": 56.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Do you know that this letter asks us all to die rather than abandon this city?\""
+  },
+  "28": {
+   "sim": 0.882,
+   "chrf": 32.8,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"I know.\""
+  },
+  "29": {
+   "sim": 0.793,
+   "chrf": 47.6,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"You know that it also gives me information about the movements of the regiments that were used to repel the combined assault of the army, don't you?\""
+  },
+  "30": {
+   "sim": 0.861,
+   "chrf": 50.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes, to your highness, but those moves failed.\""
+  },
+  "31": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "32": {
+   "sim": 0.801,
+   "chrf": 70.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "I do not want to mention anything other than the important cities of the two Siberias, Ichim, Omsk, and Tomsk, which have been successively occupied by the soldiers of Feofar-Khan."
+  },
+  "33": {
+   "sim": 0.918,
+   "chrf": 50.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"But was there a fight? Did our Cossacks not meet the Tartars?"
+  },
+  "34": {
+   "sim": 0.792,
+   "chrf": 18.4,
+   "ratio": 0.55,
+   "why": [],
+   "back": "\"Many times, Lord.\""
+  },
+  "35": {
+   "sim": 0.346,
+   "chrf": 17.7,
+   "ratio": 1.16,
+   "why": [
+    "meaning"
+   ],
+   "back": "Were they driven away?"
+  },
+  "36": {
+   "sim": 0.77,
+   "chrf": 51.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "They did not have sufficient forces to resist the enemy."
+  },
+  "37": {
+   "sim": 0.445,
+   "chrf": 18.1,
+   "ratio": 0.63,
+   "why": [],
+   "back": "Where were the clashes?",
+   "old_ta": "\"எங்கே இந்த மோதல்கள் நடந்தன?\"",
+   "old_sim": 0.388,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "38": {
+   "sim": 0.819,
+   "chrf": 53.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"In Golivan, in Tomsk.\" So far, Okarev had spoken the truth, but, hoping to exaggerate the defeats and disturb Irkutsk's defenders, he added, \"And a third time before Krasnoyarsk.\""
+  },
+  "39": {
+   "sim": 0.84,
+   "chrf": 50.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What about this last engagement?\" asked the Grand Duke, the words barely coming out of his tight lips."
+  },
+  "40": {
+   "sim": 0.759,
+   "chrf": 44.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"It is more than an engagement, Lord,\" replied O'Griff; \"it is a battle.\""
+  },
+  "41": {
+   "sim": 0.435,
+   "chrf": 5.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Is it a war?"
+  },
+  "42": {
+   "sim": 0.836,
+   "chrf": 63.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Twenty thousand Russians from the border provinces and the Tobolsk government fought against one hundred and fifty thousand Tartars, and despite their courage, they were defeated."
+  },
+  "43": {
+   "sim": 0.821,
+   "chrf": 38.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"You lie!\" said the Grand Duke, trying to control his curiosity, but to no avail."
+  },
+  "44": {
+   "sim": 0.797,
+   "chrf": 46.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I tell the truth, my lord,\" replied Ivan Okeref, sharply. \"I was at the Battle of Krasnoyarsk, and that's where I was taken prisoner!\""
+  },
+  "45": {
+   "sim": 0.866,
+   "chrf": 51.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The Grand Duke calmed down and made him realize through a remarkable gesture that he did not doubt the authenticity of the ogref. \"On what day did the Battle of Krasnoyarsk take place?\" he asked."
+  },
+  "46": {
+   "sim": 0.812,
+   "chrf": 39.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"September 2.\""
+  },
+  "47": {
+   "sim": 0.885,
+   "chrf": 70.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Now all the Tartar forces are concentrated here?\""
+  },
+  "48": {
+   "sim": 0.812,
+   "chrf": 2.3,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Everything.\""
+  },
+  "49": {
+   "sim": 0.276,
+   "chrf": 26.4,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "Do you value them?"
+  },
+  "50": {
+   "sim": 0.771,
+   "chrf": 54.9,
+   "ratio": 0.76,
+   "why": [],
+   "back": "About four thousand men."
+  },
+  "51": {
+   "sim": 0.746,
+   "chrf": 55.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "With the same purpose as before, Oggreff has committed another exaggeration in his assessment of the Tartar army."
+  },
+  "52": {
+   "sim": 0.918,
+   "chrf": 61.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I should not expect any help from the western regions,\" asked the Grand Duke."
+  },
+  "53": {
+   "sim": 0.76,
+   "chrf": 36.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, your Majesty, before the winter is over by any means.\""
+  },
+  "54": {
+   "sim": 0.969,
+   "chrf": 64.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, listen to this, Michael Strogoff. Even if I expect no help from the East or the West, and even if these barbarians were six hundred thousand people, I would never give up Irkutsk!"
+  },
+  "55": {
+   "sim": 0.784,
+   "chrf": 57.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Okarefe's evil eye narrowed slightly. The traitor thought to himself that the Tsar's brother had not considered the consequences of treason."
+  },
+  "56": {
+   "sim": 0.623,
+   "chrf": 45.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The emperor, being in a nervous mood, had a hard time keeping his cool when he heard the news of the disaster. He walked back and forth in the room, with Oggreff looking at him as a victim waiting for revenge. He stood near the windows, watched the fires in the Tartar camp, and heard the sound of ice floes washing down the Ankara River."
+  },
+  "57": {
+   "sim": 0.849,
+   "chrf": 53.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He went a quarter of an hour without asking any more questions. Then he took the letter, read a portion again, and said, \"You know whom I have warned in this letter, and whom I should beware of?\""
+  },
+  "58": {
+   "sim": 0.62,
+   "chrf": 14.4,
+   "ratio": 0.71,
+   "why": [],
+   "back": "\"Yes, sir."
+  },
+  "59": {
+   "sim": 0.959,
+   "chrf": 66.2,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"He will try to enter the city of Irkutsk in disguise; he will gain my trust and betray the city to the Tartars.\""
+  },
+  "60": {
+   "sim": 0.889,
+   "chrf": 36.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"You know, I also know that Ivan has personally ordered the revenge of the brother of Ogref Tsar, your Majesty.\""
+  },
+  "61": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "62": {
+   "sim": 0.79,
+   "chrf": 47.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "The Grand Duke is said to have imposed a humiliating demotion on the officer concerned."
+  },
+  "63": {
+   "sim": 0.887,
+   "chrf": 60.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes, I remember. But it is a testament to his worth that he was a villain who could later turn against his country and lead an invasion of the barbarians. \""
+  },
+  "64": {
+   "sim": 0.608,
+   "chrf": 27.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"He really wanted you to be warned, King, about Ivan Okerefe's criminal activities against you,\" Okerefe said."
+  },
+  "65": {
+   "sim": 0.968,
+   "chrf": 72.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Yes; the letter informs me of that.\""
+  },
+  "66": {
+   "sim": 0.913,
+   "chrf": 59.7,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"And His Majesty himself spoke to me of this, saying that I should be on my guard above all else against the traitor.\""
+  },
+  "67": {
+   "sim": 0.677,
+   "chrf": 55.8,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Did you meet him?"
+  },
+  "68": {
+   "sim": 0.878,
+   "chrf": 63.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Yes, your highness, after the Battle of Krasnoyarsk. If he had guessed that I was the one who brought the letter to your Excellency in which his plans were revealed, I could not have escaped so easily."
+  },
+  "69": {
+   "sim": 0.922,
+   "chrf": 52.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No; you will be lost!\" replied the Grand Duke. So how did you escape?"
+  },
+  "70": {
+   "sim": 0.558,
+   "chrf": 25.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"By jumping into the ryach.\""
+  },
+  "71": {
+   "sim": 0.844,
+   "chrf": 47.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "How did you get into Irkutsk?"
+  },
+  "72": {
+   "sim": 0.771,
+   "chrf": 42.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"During the raid to drive out a Tartar force this evening, I was mixed up with the defenders of the city, exposed myself, and immediately taken before your Majesty.\""
+  },
+  "73": {
+   "sim": 0.86,
+   "chrf": 59.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Good Michael Strogoff,\" replied the Grand Duke. \"You have shown courage and passion in your difficult task. And I won't forget you. Do you want to ask for some help?"
+  },
+  "74": {
+   "sim": 0.774,
+   "chrf": 41.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"If you are not allowed to fight for your highness, no one will,\" Oggreff replied."
+  },
+  "75": {
+   "sim": 0.905,
+   "chrf": 55.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"So be it, Strogoff. From this day forward, I will join you to me, and you will be lodged in the palace. \""
+  },
+  "76": {
+   "sim": 0.824,
+   "chrf": 44.8,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"His wish is that Ivan Okereff should come to your highness under a false name?\""
+  },
+  "77": {
+   "sim": 0.633,
+   "chrf": 40.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Thank you for knowing him, we will expose him and make him die under the whip. Go! \"he said."
+  },
+  "78": {
+   "sim": 0.765,
+   "chrf": 66.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Ockriff gave a military salute and retired without forgetting that he was the Captain of the Ambassadors of the Saar."
+  },
+  "79": {
+   "sim": 0.713,
+   "chrf": 48.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "O'Kerriff had so far successfully performed his unqualified role. He had been given the full confidence of the Grand Duke. He can betray it at any time. He would stay in the palace. He will be secretive in all actions for the safety of the city. He thus had the situation in his hands. No one knows him in Irkutsk, and no one can take away his mask. So he decided to work without delay."
+  },
+  "80": {
+   "sim": 0.907,
+   "chrf": 58.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The time is, of course, near. The city would have to be captured before the Russians arrived from the north and east, which would take only a few days. The Tartars, once the leaders of Irkutsk, would not find it easy to take it back from them. In any case, although they were to abandon it later, they would not do so until they had rolled it under the feet of the Grand Duke's chief Feoffer-Khan, before they had completely destroyed it."
+  },
+  "81": {
+   "sim": 0.81,
+   "chrf": 52.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Ivan Ogreff, who had all the facilities to see, observe and act, occupied himself with a tour of the palace the next day. He was received everywhere with warm greetings from officials, soldiers, and citizens. This ambassador of the Tsar was for them a link that connected them to the empire."
+  },
+  "82": {
+   "sim": 0.81,
+   "chrf": 60.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Okareff narrated many fictionalized accounts of his journey with a conviction that never failed. Then, with his known tact, he spoke of the seriousness of the situation, as he had spoken to the Grand Duke, exaggerating the success of the Tartars and the number of barbarian forces, without paying much attention to it at first. According to him, the expected aids would not be sufficient and it was feared that if they ever arrived, the battle under the Irkutsk walls would be as dangerous as the battles of Golivan, Tomsk and Krasnoyarsk."
+  },
+  "83": {
+   "sim": 0.722,
+   "chrf": 55.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Okareff was not very free in these manoeuvres. He wanted them to gradually sink into the minds of the Irkutsk defenders. He only acted as if he was answering questions reluctantly when they were asked too much. He always said that they should fight to the last man and blow up the city rather than surrender!"
+  },
+  "84": {
+   "sim": 0.855,
+   "chrf": 53.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "These false reports could have done more harm, but the Irkutsk fortress and the people were too patriotic to be swayed. Of all the soldiers and civilians who were confined in this isolated city on the border of the Asian world, not one dreamed of surrender. The hatred of the Russians for these barbarians was immeasurable."
+  },
+  "85": {
+   "sim": 0.826,
+   "chrf": 58.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "No one suspected the disgusting role played by Ivan Okeref; no one guessed that the fake ambassador of the Tsar was a traitor. When Ogreff arrived in Irkutsk, frequent contact with Vasily Fedor, one of the city's brave defenders, happened quite naturally. We know how worried this unfortunate father was. If his daughter Nadia Fedor left Russia on the date specified in the last letter he received from Riga, what happened to her? Was she still trying to cross the occupied provinces, or was she ever captured as a prisoner? Vasily Fedor's concern was relieved only when he had the opportunity to fight the Tartars - opportunities that came to him very rarely. The same evening that the fake ambassador arrived, Vasily Fedor went to the governor-general's palace and told Ogreff of all his concerns about her, knowing the circumstances of his daughter's departure from European Russia. Ogreff did not know Nadia, although he had met her at Ichim on the day she was with Michael Strogoff; but at the time, he paid her no more attention than the two reporters at the post office; he was therefore unable to give Vasily Fedor any news of his daughter."
+  },
+  "86": {
+   "sim": 0.801,
+   "chrf": 44.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"But at what time did your daughter leave Russia?\" asked Okerf."
+  },
+  "87": {
+   "sim": 0.86,
+   "chrf": 55.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"At the same time you did,\" Fedor replied."
+  },
+  "88": {
+   "sim": 0.852,
+   "chrf": 51.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I left Moscow on July 15."
+  },
+  "89": {
+   "sim": 0.683,
+   "chrf": 40.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Nadya must have left Moscow at that time too. His letter made that clear to me."
+  },
+  "90": {
+   "sim": 0.888,
+   "chrf": 38.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Was she in Moscow on July 15?"
+  },
+  "91": {
+   "sim": 0.926,
+   "chrf": 47.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Yes, of course, by that date.\""
+  },
+  "92": {
+   "sim": 0.871,
+   "chrf": 49.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"It was impossible for her then - but no, I'm wrong - I was messing up the dates. Unfortunately, your daughter may have crossed the borders, and the only hope you can have is that she learned the news about the invasion of Tartar!"
+  },
+  "93": {
+   "sim": 0.887,
+   "chrf": 52.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Dad's head fell off! He knew Nadia and knew very well that nothing could stop her from leaving. Ivan Okarev had deliberately committed a heinous act. In a word he may have comforted Fedor. Although Nadia had crossed the border under the circumstances we know, Fedor would have concluded unequivocally that Nadia was not exposed to the dangers of invasion, and that she was still in the European part of the empire, if we compare the date of her daughter's presence in Nizhny-Novgorod and the date of the proclamation banning anyone from leaving."
+  },
+  "94": {
+   "sim": 0.772,
+   "chrf": 64.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Ockreff, a man who was never affected by the sufferings of others, may have said the word in a manner that was in keeping with his nature. He didn't say that. Fedor was heartbroken and retired. His last hope was dashed in that interview."
+  },
+  "95": {
+   "sim": 0.844,
+   "chrf": 58.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Over the next two days, 3 and 4 October, the Grand Duke often spoke to the pretender, Michael Strogoff. He made her repeat everything she had asked of the Imperial Cabinet in the New Palace. O'Kerriff was prepared for all these questions and answered them without hesitation. He deliberately did not hide the fact that the Tsar's government was completely surprised by the invasion, that the rebellion had been prepared in great secrecy, that the Tatars already dominated the territory along the Ob River, and that no necessary arrangements had been made in the Russian provinces to send the troops necessary to repel the invaders to Siberia."
+  },
+  "96": {
+   "sim": 0.811,
+   "chrf": 54.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Ivan Okref, being completely independent in his movements, began to study Irkutsk, the position of its fortifications, their weak points, hoping that he could benefit later with his observations if he was prevented from carrying out his treasonous act. He specifically inspected the Bolchaya Gate, which he wanted to hand over."
+  },
+  "97": {
+   "sim": 0.745,
+   "chrf": 50.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Twice at night he reached the ice-cliffs of this gate. He walked back and forth without fear of being discovered by the besiegers. The nearest positions of the besiegers were at least a mile from the forts. He thought no one recognized him until he saw a shadow moving outside the mound. Sangare had risked her life to contact Ivan Okerefe."
+  },
+  "98": {
+   "sim": 0.856,
+   "chrf": 53.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Those who had been besieged for two days enjoyed a lull. The Tartars had not accustomed them to that peace since the siege began. This was on the orders of Okarefe. Feoffer-Khan's lieutenant wanted to put on hold all attempts to take the city by force. He hoped that the surveillance of the besieged would decrease. In any case, several thousand Tartars were kept on standby at outposts. Whenever Okaref called the besieged to attack, he expected its defenders to leave the gate."
+  },
+  "99": {
+   "sim": 0.916,
+   "chrf": 51.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "He cannot delay in doing this now. All must end when the Russian forces are in sight of Irkutsk. The preparations for the ogref had been made and this evening a note from the top of the mound fell into Sangare's hands."
+  },
+  "100": {
+   "sim": 0.886,
+   "chrf": 49.7,
+   "ratio": 0.81,
+   "why": [],
+   "back": "The next day, between 5 and 6 October, at two o'clock in the morning, during the period of darkness, Ivano Ogareff decided to hand over Irkutsk."
+  }
+ }
+}

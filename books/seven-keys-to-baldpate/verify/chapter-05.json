@@ -1,0 +1,877 @@
+{
+ "chapter": 5,
+ "paras": 120,
+ "suspect_before": 7,
+ "fixed": 3,
+ "suspect_after": 4,
+ "median_ratio": 1.28,
+ "mean_sim": 0.764,
+ "paras_detail": {
+  "1": {
+   "sim": 0.648,
+   "chrf": 46.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Smiling from the tears,\" said Mr. Maggie said. \"What caused this change?\" \"Not the business house, I know, because I passed it last evening.\"",
+   "old_ta": "\"கண்ணீரில் இருந்து புன்னகையில்,\" என்று சிறுமியின் கையைப் பிடித்துக் கொண்டு திரு. மேகி கூறினார். \"எது இந்த மாற்றத்தை ஏற்படுத்தியது? வணிக நிறுவனம் அல்ல, எனக்குத் தெரியும், நான் அதை நேற்று மாலை கடந்து சென்றேன்.\"",
+   "old_sim": 0.497,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.699,
+   "chrf": 45.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No, I can't even think of the company,\" the woman laughed. I love the sight of the sunshine on a winter morning, of a baldpat monk walking briskly up a hill, looking with wheel-like eyes at a little girl who had once bought postcards."
+  },
+  "3": {
+   "sim": 0.695,
+   "chrf": 41.2,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"If you are, Mr. Do you know Peters? \"asked Maggie."
+  },
+  "4": {
+   "sim": 0.909,
+   "chrf": 58.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What's his name? I had never met him in private life - he was a monk when I knew him. I came to Baldpate in the summer, sent his cards home, and dreamt of his love story when I saw the light of his cottage at night from my window. Mr. I am very happy to have met Peters informally."
+  },
+  "5": {
+   "sim": 0.855,
+   "chrf": 48.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "She extended her hand, but Peters, who had long been wary of women, could not hold his hand as he picked up the breakfast plates himself. \"How are you?\" he murmured and ran to the door, narrowly avoiding a major accident with the large woman on the way."
+  },
+  "6": {
+   "sim": 0.847,
+   "chrf": 70.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Mr. Peters rarely meets people of your race in winter, \"Maggie apologized,\" and you must forgive his rudeness. This gentleman, \"he said, referring to the professor, who rose -\" a distinguished member of a certain university, Thaddeus Bolton, has fled to Baldpate to escape the press of America. He is also Mr. Bland, he's hiding the scars of a broken heart from the world here. But let us not go into details."
+  },
+  "7": {
+   "sim": 0.758,
+   "chrf": 36.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "The woman smiled. \"You?\" she asked."
+  },
+  "8": {
+   "sim": 0.697,
+   "chrf": 45.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"William Hallowell Maggie,\" he said, bowing his head politely. \"I have a small collection of stories that describe the reasons I am here, which you can choose from later. Don't tell the real story, it's almost flawless."
+  },
+  "9": {
+   "sim": 0.843,
+   "chrf": 49.5,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I am very glad to have met you all,\" said the woman. \"We will be the best of friends no doubt. Because Mom and I have come to the Baldpate Inn to stay."
+  },
+  "10": {
+   "sim": 0.894,
+   "chrf": 55.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mr. Bland opened his usual narrow eyes wide and carefully stroked his beard, which had grown back one day. Professor Bolton blinked his eyes in surprise. Mr. Maggie smiled."
+  },
+  "11": {
+   "sim": 0.775,
+   "chrf": 39.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm glad to hear that,\" he said."
+  },
+  "12": {
+   "sim": 0.873,
+   "chrf": 54.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"My name is,\" the woman continued, \"Mary Norton.\" May I introduce my mother, Mrs. Norton?"
+  },
+  "13": {
+   "sim": 0.604,
+   "chrf": 31.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The old woman apparently accepted the customs of her community. The parents of such a beautiful girl behaved in such a way that Mr. Maggie was upset again."
+  },
+  "14": {
+   "sim": 0.925,
+   "chrf": 48.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I am very glad to have met you all,\" she said in a hoarse voice. \"What a beautiful morning after the storm, isn't it? It is like the sun shining. \""
+  },
+  "15": {
+   "sim": 0.797,
+   "chrf": 41.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"If I approach you like this,\" said Norton Miss, \"some explanation must be given to you.\" \"I am ready to say why I am here - but this thing should not leak out. I can trust you, I know that for sure."
+  },
+  "16": {
+   "sim": 0.743,
+   "chrf": 53.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mr. Maggie set up the chairs, and the two women sat down in front of the fire."
+  },
+  "17": {
+   "sim": 0.742,
+   "chrf": 41.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Baldbatt's robbers, he said, looking at the two men indifferently, \"have a separate code of decency, the first rule of which is not to betray a friend.\""
+  },
+  "18": {
+   "sim": 0.914,
+   "chrf": 59.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Wonderful!\" the woman laughed. \"You said, I believe, that Professor Bolton is running away from the press. I run for the press - to get their attention - to get them to give me some much-needed publicity for a woman in my profession. I'm an actress. The name I gave you is not my stage name. And you probably know that. I have hired a gentleman to keep me as far as possible in front of the public. I know it's scary, but it's like bread and butter to me. That gentleman, my press agent, made the present plan - a mysterious disappearance."
+  },
+  "19": {
+   "sim": 0.739,
+   "chrf": 46.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "She stopped and looked at the others. Mr. Maggie looked at her. The youthful glow on her cheek did not tell him the story of grease paint; her natural demeanor did not indicate anything stage-related. he thought."
+  },
+  "20": {
+   "sim": 0.794,
+   "chrf": 36.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I'm going to be completely missing for a while,\" she continued. \"Journalists often say,'The earth swallowed me up.\" I am still in Patpet. My press agent got the key. My message in the paper will be met with tears - at least, I hope so. Don't you see the headlines -'Beautiful actress is invisible '. \"She blushed. \"You know, every girl who comes here is beautiful.\""
+  },
+  "21": {
+   "sim": 0.724,
+   "chrf": 37.8,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"But that will not be true of you, dear,\" said Mrs. Norton, carefully caressing her hideous blonde hair."
+  },
+  "22": {
+   "sim": 0.736,
+   "chrf": 53.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Your mother takes the words out of my mouth,\" Mr. Maggie smiled. \"They will oppose it and allow newspapers to reveal the truth from time to time. This will be one such occasion."
+  },
+  "23": {
+   "sim": 0.836,
+   "chrf": 48.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Which part of Ireland are you from?\" the woman laughed. She was a little embarrassed at her mother's apparent admiration. \"Well, if all this is left out, this will be the headline. When the last clue is out and my news agent is in the same position, I am appearing in a new play, as a popular actress. Broadway fame is built on such superficial things."
+  },
+  "24": {
+   "sim": 0.738,
+   "chrf": 59.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"We all wish you success, I am sure.\" Mr. Maggie searched in vain for the name and fame of the \"actress.\" At this time of such delay, he wondered if anyone could try for publicity on such an obvious, worn-out track. That's not possible. The answer is simple. Another fable is being created out of whole cloth under the roof of Baldpate Inn. We have a New York newspaper, he continued, but so far there is no news of your sad demise."
+  },
+  "25": {
+   "sim": 0.731,
+   "chrf": 57.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Wouldn't it be a little out of line if they didn't fall into it?\" asked the old woman."
+  },
+  "26": {
+   "sim": 0.932,
+   "chrf": 71.7,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Fall for it,\" Professor Bolton repeated, not in a questioning manner, but in the mood of a scientist about to add a new and rare specimen to his wine jar."
+  },
+  "27": {
+   "sim": 0.753,
+   "chrf": 48.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"If they don't accept my demise as the right news, it will be very disappointing. But there is certainly no harm in having this experiment, \"the woman explained."
+  },
+  "28": {
+   "sim": 0.585,
+   "chrf": 26.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"The press is very intelligent, in their own way. But if you look closely, they each have gold bricks. I think he's good. I believe that it will be so. \" Blunt said sarcastically."
+  },
+  "29": {
+   "sim": 0.825,
+   "chrf": 62.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Thank you,\" she said. \"You are very kind. I understand that you are here because of an unfortunate - more than likely - love affair?"
+  },
+  "30": {
+   "sim": 0.769,
+   "chrf": 47.4,
+   "ratio": 1.41,
+   "why": [],
+   "back": "Mr. Bland combed her dark, oily hair back from her forehead, and protested with a smile, \"Oh, like this -\""
+  },
+  "31": {
+   "sim": 0.736,
+   "chrf": 51.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Arabella,\" said Mr. Maggie said, \"Her name is. The aesthetics of history and mythology were consigned to oblivion on seeing her."
+  },
+  "32": {
+   "sim": 0.748,
+   "chrf": 28.1,
+   "ratio": 1.36,
+   "why": [],
+   "back": "I shall soon forget, said Bland."
+  },
+  "33": {
+   "sim": 0.744,
+   "chrf": 35.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"You are unworthy of this, I am sure,\" the woman replied sternly. \"Now, mother, I think it is better that we choose our rooms -\""
+  },
+  "34": {
+   "sim": 0.73,
+   "chrf": 52.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "She stopped. Because Elijah Quimby came in through the dining room door and was staring at the group in front of the fire. Novelist Shri. Maggie's face reflected what seemed to be \"mixed emotions\" and she did not hesitate for a moment."
+  },
+  "35": {
+   "sim": 0.705,
+   "chrf": 44.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Okay,\" said Mr. He pulled the trigger. He entered the room. \"Mr. Maggie, \"he said,\" Mr. In the letter from Bentley, you asked for permission to stay at the Batpete Inn. There's no mention of bringing your group of friends. \""
+  },
+  "36": {
+   "sim": 0.592,
+   "chrf": 43.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"These are not friends I brought,\" Maggie explained. \"These are just a few amateur monks who go around from time to time. All have individual lock-keys. And I'm sure you have all the certificates to check."
+  },
+  "37": {
+   "sim": 0.799,
+   "chrf": 31.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "Mr. Quimby looked up in surprise."
+  },
+  "38": {
+   "sim": 0.841,
+   "chrf": 54.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Is the world crazy?\" he asked. \"If people behave like July, who will think it is July? The bar is closed, I tell you. It's not running. \""
+  },
+  "39": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "Professor Bolton rose from his chair."
+  },
+  "40": {
+   "sim": 0.748,
+   "chrf": 61.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Then you're kimpi,\" he said in a sweet tone. \"It was nice to meet you at last. My old friend John Bentley has often spoken of you. I have received a letter from him. \"He pulled the guard aside and took an envelope from his pocket. Both of them spoke in a low voice."
+  },
+  "41": {
+   "sim": 0.607,
+   "chrf": 42.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Quickly, the woman in corduroy called Mr. She turned to Maggie. She whispered, a tinge of concern in her voice:"
+  },
+  "42": {
+   "sim": 0.728,
+   "chrf": 54.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Please support me. I am afraid I will need your help."
+  },
+  "43": {
+   "sim": 0.594,
+   "chrf": 63.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"What's the matter?\" asked Maggie."
+  },
+  "44": {
+   "sim": 0.718,
+   "chrf": 34.6,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I don't think I have any right to be here. But I must be here. \""
+  },
+  "45": {
+   "sim": 0.583,
+   "chrf": 45.7,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Your key?",
+   "old_ta": "\"ஆனா உங்க சாவி?\"",
+   "old_sim": 0.33,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "46": {
+   "sim": 0.792,
+   "chrf": 45.0,
+   "ratio": 1.92,
+   "why": [],
+   "back": "I'm afraid my press agent stole it."
+  },
+  "47": {
+   "sim": 0.63,
+   "chrf": 41.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "About that old-fashioned advertising strategy, Mr. A scornful speech rose to Maggie's lips, but she looked into his eyes before he could speak. That conversation never came up. Because there was anxiety, fear and sorrow in their deepest minds, which he saw as he saw them in the midst of tears at the station."
+  },
+  "48": {
+   "sim": 0.584,
+   "chrf": 48.9,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"It's okay,\" he said very gently, \"I'm ready to help you.\""
+  },
+  "49": {
+   "sim": 0.54,
+   "chrf": 36.6,
+   "ratio": 1.48,
+   "why": [
+    "meaning"
+   ],
+   "back": "Kimbi Mr. He stood on top of the plate. \"How are you?\" he asked."
+  },
+  "50": {
+   "sim": 0.968,
+   "chrf": 89.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Call Andy Rutter and ask about me,\" replied Bland, in the tone of one who preferred war to peace."
+  },
+  "51": {
+   "sim": 0.84,
+   "chrf": 56.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I am Mr. I work for Bentley, \"Quimby said. \"The router has no power here. I understand that he will not be the manager next season. However, the professor wants you to stay here. He says he is responsible. \"Mr. Bland was stumped by the unexpected supporter. \"About you?\" said Quimby to the women."
+  },
+  "52": {
+   "sim": 0.985,
+   "chrf": 82.1,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Why -\" began Miss Norton."
+  },
+  "53": {
+   "sim": 0.776,
+   "chrf": 58.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Absolutely right,\" Mr. Maggie said. \"They are from Hal Bentley, like me. He has kept them in my care. I will answer them. \"He looked at the woman's eyes; they thanked her."
+  },
+  "54": {
+   "sim": 0.839,
+   "chrf": 62.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. Quimby nodded his head like one in a dream."
+  },
+  "55": {
+   "sim": 0.791,
+   "chrf": 49.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"All this is beyond me - far beyond,\" he thought. \"I have never heard of anything like this happening. I'm all about it Mr. I'm going to write to Bentley and I think I'll have to keep you here until he tells me. I think he should come here if he can."
+  },
+  "56": {
+   "sim": 0.599,
+   "chrf": 44.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I am glad there are more,\" said Mr. Maggie said, looking happy to think that the last time Bentley cars were in Florida."
+  },
+  "57": {
+   "sim": 0.638,
+   "chrf": 57.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Come on,\" said Miss Norton, rising, \"come on, let's go ahead and pick out a suit. There is a room I had a few years ago - you can see the monk's hut from the windows. That's right, Mr. Maggie, would you send Mr. Peters to us? He might help us settle down."
+  },
+  "58": {
+   "sim": 0.726,
+   "chrf": 29.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Ah,\" said Mr. Maggie murmured, \"I need to talk to Peters. Frankly, I think I'll have a problem. The Bastide monk would not consent to women - \""
+  },
+  "59": {
+   "sim": 0.815,
+   "chrf": 54.3,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Don't acknowledge the women,\" Mrs. Norton shouted, her green eyes twinkling. \"Why not, I should know?\" \"\""
+  },
+  "60": {
+   "sim": 0.658,
+   "chrf": 46.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"My dear mother,\" said Mr. Maggie replied, \"Only the echo responds, it simply repeats'why not? ' However, that is the situation. Mr. Peters did not like women. To this day, I think he is not particularly happy with the examples he has encountered. She even wrote a book that says that women are responsible for all the world's ills."
+  },
+  "61": {
+   "sim": 0.948,
+   "chrf": 82.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Oh, you idiot!\" cried Mrs. Norton."
+  },
+  "62": {
+   "sim": 0.835,
+   "chrf": 51.2,
+   "ratio": 1.7,
+   "why": [],
+   "back": "\"It's delicious!\" the woman laughed."
+  },
+  "63": {
+   "sim": 0.758,
+   "chrf": 58.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I'll ask Peter to serve you,\" Maggie said. \"I would appeal to his brave side. But I have to slow down. It's his first day as our chef, and you know how essential a good first impression is with a new chef. I would appeal to his good nature."
+  },
+  "64": {
+   "sim": 0.595,
+   "chrf": 43.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"No,\" she said. \"Don't insist on us in any way, or he may use his right as a cook and leave. Ignore us. We will be our own slaves."
+  },
+  "65": {
+   "sim": 0.641,
+   "chrf": 54.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I ignore you,\" said Mr. Maggie cried out. \"What Herculean tasks did you set yourself. \"I am not his equal.\" He picked up their travel bags and led them upstairs. \"When I am awake,\" he said, \"I am a submissive myself.\"",
+   "old_ta": "\"உன்னை நான் கண்டுகொள்ளவே மாட்டேன்,\" என்று திரு. மேகி கத்தினார். \"என்ன மாதிரியான பெரிய வேலைகளை நீ சொல்கிறாய். நான் அந்த வேலைக்குத் தகுதியானவன் இல்லை.\" அவர் அவர்களுடைய பயணப் பைகளை எடுத்துக்கொண்டு மாடிக்கு வழி காட்டினார். \"நான் எழுந்தவுடன் வேலை செய்யத் தயார்,\" என்று அவர் கூறினார்.",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "66": {
+   "sim": 0.755,
+   "chrf": 61.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "The woman chose the seventeenth suite, which was at the other end of the corridor from Maggie's apartments. This is the same room I had years ago - at least two or three years ago, she said. \"Isn't this stupid? All the furniture is piled up in one place."
+  },
+  "67": {
+   "sim": 0.903,
+   "chrf": 73.1,
+   "ratio": 1.92,
+   "why": [],
+   "back": "\"It's even colder,\" said Mrs. Norton. \"My land, I wish I was near my own fire.\""
+  },
+  "68": {
+   "sim": 0.812,
+   "chrf": 58.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I will make you regret your words, Mrs. Norton, \"Maggie shouted. He opened the windows, took off his coat, and went to work fixing furniture. The woman actively eased his work with her smile. Mrs. Norton continued to interrupt. When he had distributed the furniture, he took the logs and put his hand into the fire. Then he stood, his black hair parted, his hands dirty, but his heart very happy in front of the woman in the position."
+  },
+  "69": {
+   "sim": 0.644,
+   "chrf": 73.5,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"I hope you weren't expecting the scholarship,\" she said, laughing."
+  },
+  "70": {
+   "sim": 0.671,
+   "chrf": 56.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I do,\" he said, coming closer and speaking in the supervisor's inaudible voice. \"I want to get a scholarship on this - are you really acting?\""
+  },
+  "71": {
+   "sim": 0.841,
+   "chrf": 61.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "She looked at him."
+  },
+  "72": {
+   "sim": 0.901,
+   "chrf": 87.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Once,\" he said, \"when I was sixteen, I appeared in an amateur play at school. That was my first and last appearance on stage."
+  },
+  "73": {
+   "sim": 0.674,
+   "chrf": 49.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Thank you, Mom,\" said Mr. Maggie said, as did the servant she was supposed to do. He looked for the number seven. There he changed himself to look again, after which he went to the office."
+  },
+  "74": {
+   "sim": 0.886,
+   "chrf": 62.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Mr. Bland was reading a New York newspaper before the fire. Quimby had been taking extra chairs from the small card room and salon to the right and left of the hotel's front door. He was now standing near the large chair on which Professor Boulton was sitting, engaged in conversation with the gentleman."
+  },
+  "75": {
+   "sim": 0.914,
+   "chrf": 67.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes,\" he said, \"I lived in Reutten for three years and in New York for five. It took me eight years - eight years to realize the truth."
+  },
+  "76": {
+   "sim": 0.964,
+   "chrf": 89.5,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I heard about it from John Bentley,\" the professor said softly."
+  },
+  "77": {
+   "sim": 0.879,
+   "chrf": 45.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Bentley sir,\" replied Quimby, \"has been of great help to me.\" \"When the money ran out, he gave me this job. The Quimby family once owned a lot of land in Baldpate Hill. All of that happened in eight years. I wonder if it took me all these years to find out."
+  },
+  "78": {
+   "sim": 0.492,
+   "chrf": 40.8,
+   "ratio": 1.3,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If I'm not brave, Quimby,\" Maggie said, \"what do you want to find?\""
+  },
+  "79": {
+   "sim": 0.907,
+   "chrf": 59.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What I wanted, the railwaymen did not want,\" replied Quimby bitterly, \"was what it was - the safety of the public. I found a new rail link, which was a big improvement over the old one. I had an idea when I did it - the idea of serving the world - you know. Oh my god, what a joke! I sold all the Quimby lands, went to Rutan to put it up, and then to New York. Not one of the railwaymen admitted that it was a breakthrough, a great breakthrough - and not one fought like madmen to prevent me putting it where the public saw it. They don't want the cost of change. '"
+  },
+  "80": {
+   "sim": 0.862,
+   "chrf": 49.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Mr. Quimby looked at the snowy expanse of sunshine."
+  },
+  "81": {
+   "sim": 0.888,
+   "chrf": 66.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Eight years,\" he repeated, \"I have fought and pleaded. No, I begged - that was the word - I begged. You will be surprised to know the names of some men who kept me waiting in their private offices and looked at me with derision on their shiny desks. They all rejected me. Some of them played me like a fish. They sent me to the other ends of the same big game and I think they laughed their hands off for knowing how hopeless it was. Oh, they made a big fool of me."
+  },
+  "82": {
+   "sim": 0.969,
+   "chrf": 66.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You may have put some of your joints down at your own expense,\" the professor said."
+  },
+  "83": {
+   "sim": 0.918,
+   "chrf": 68.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Didn't I try?\" cried Quimby. \"Do you think they will allow me? No, the public can see them and hear them everywhere. Once, I thought I had convinced someone. It was in Rutten - the suburban railway. \"Mr. There was an uproar when Bland dropped his paper on the floor. \"The old Henry Thornhill was the head of the road - I think he still is - but young Hayden and a colleague named David Kendrick were running it. Kendrick was on my side - he almost caught Hayden. They are going to allow me to set up a track section on my own initiative. Then something happened. Maybe you remember. Kendrick disappeared into the night - he has not been seen since."
+  },
+  "84": {
+   "sim": 0.982,
+   "chrf": 82.7,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I remember,\" said the professor, softly."
+  },
+  "85": {
+   "sim": 0.861,
+   "chrf": 52.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Hayden has rejected me,\" Quimby continued. \"All the money is gone. So I returned to Upper Azkuan - the keeper of an inn overseeing the property my father had - a property I had squandered for the chance to save human lives. Everything is like a dream now - those eight years. Sometimes, it drives me crazy when I think it took me eight years to figure this out. I'm going to fix things. \""
+  },
+  "86": {
+   "sim": 0.954,
+   "chrf": 69.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He moved away, and the men were silent for a while. Then the professor spoke very softly:"
+  },
+  "87": {
+   "sim": 0.57,
+   "chrf": 38.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Damn, he thought of his dream of service and then came of age at Balkhpet.\""
+  },
+  "88": {
+   "sim": 0.752,
+   "chrf": 60.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Both of them are Mr. They joined Bland near the fire. Mr. Maggie had completely forgotten about the idea of working. The complex web of events that surrounded him left him dazed and dazed. He looked at the dressmaker and the university scholar and asked himself if they were real or if he was still sleeping in a room on a side street in New York waiting for Jeffrey's happy arrival. Still confused, he asked himself if the creature that had just come at him through the dining room door was real - the hairy Hermit of Baldpate, again with his market basket in his hand, his coat tied up to his jaw, like the figure from the old print."
+  },
+  "89": {
+   "sim": 0.65,
+   "chrf": 40.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Well, all is well in the kitchen,\" the monk announced cheerfully. \"I can't ignore it. All the best to you, gentlemen - come on. \""
+  },
+  "90": {
+   "sim": 0.739,
+   "chrf": 70.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Good-bye?\" shouted the professor."
+  },
+  "91": {
+   "sim": 0.888,
+   "chrf": 48.6,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"God, he is leaving us,\" said Mr. Bland almost cried."
+  },
+  "92": {
+   "sim": 0.518,
+   "chrf": 23.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"That's not possible,\" he said. Maggie."
+  },
+  "93": {
+   "sim": 0.778,
+   "chrf": 60.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"It must be,\" said the Pat-bat's monk, shaking his head. \"I want to stay with you, and I would have stayed if they hadn't come. But here they are - the saying goes, when the women open the door and come in, I'll fly out the window."
+  },
+  "94": {
+   "sim": 0.68,
+   "chrf": 43.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"But, Peters,\" Maggie pleaded, \"you won't leave us in such a predicament, will you?\""
+  },
+  "95": {
+   "sim": 0.898,
+   "chrf": 54.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Sorry,\" Peters replied, \"I can please men, but I can't please women. Once I tried to please someone - but the bitter memories of the past haunt me. I have been living in a hut to escape sexual relations and now it would not be appropriate for me to stay here. I must go. I don't want to go like a dog, but I feel compelled to go. \""
+  },
+  "96": {
+   "sim": 0.844,
+   "chrf": 57.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Peters,\" Mr. Maggie said, \"I'm surprised. After you've promised to stay here! You know - you can collect valuable data for your book. Stay here. These women won't bother you. I swear to them that I will never ask you about a love affair you have not had - not even get close to you. And we'll pay you beyond the greedy dreams of a Broadway chef. Isn't it, gentleman?"
+  },
+  "97": {
+   "sim": 0.751,
+   "chrf": 57.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "Others nodded. Mr. Peters'health became very weak."
+  },
+  "98": {
+   "sim": 0.796,
+   "chrf": 69.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Okay,\" he began. \"I-\" His eyes were on the stairs. Mr. Maggie looked in that direction, too, and the station girl was smiling. She no longer wore the coat and hat, and the absence of the latter revealed the glory of the golden hair that instantly rivaled the sunshine in that empty room."
+  },
+  "99": {
+   "sim": 0.848,
+   "chrf": 61.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, Peters,\" she said, \"you must not go. And we can't allow that. Mom and I will go. \""
+  },
+  "100": {
+   "sim": 0.833,
+   "chrf": 56.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She continued to laugh at the startled Peters. Suddenly he spoke in a firm voice:"
+  },
+  "101": {
+   "sim": 0.811,
+   "chrf": 56.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"No, don't do that. I'm right here. \"Then he looked at Maggie and began to whisper in the gentleman's ear:\" Oh, we're all the same. We decide, decide, then one of them looks at us and that's it. I had a friend who advertised for the wife and was a friend until, at least, she advertised. He received ninety-two responses, including seventy from married men advising against the move. He tells me,'I have recovered. ' 'I don't.'Did he do what he said? No. I will die a week after marrying a widow to see if what the seventy said is true. I am near death. I walk around the wooden operating machine. If you give me some money, I will go to the village and buy things for lunch. \""
+  },
+  "102": {
+   "sim": 0.515,
+   "chrf": 45.5,
+   "ratio": 1.15,
+   "why": [
+    "meaning"
+   ],
+   "back": "With pleasure, Mr. Maggi guided the monk and then went to the place where the woman was standing at the foot of the staircase."
+  },
+  "103": {
+   "sim": 0.795,
+   "chrf": 44.8,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I promised him, he's broken-hearted, that you wouldn't ask him any questions. He knows he has no conscience. \""
+  },
+  "104": {
+   "sim": 0.726,
+   "chrf": 58.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"It's too bad he behaved like this, isn't it?\" she smiled. \"Every good saint is a broken hearted one. I certainly wouldn't bother him. I came to get water."
+  },
+  "105": {
+   "sim": 0.776,
+   "chrf": 57.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The two of them went to the kitchen, picked up a bucket, and filled it with ice water from the pump at the back of the inn. Mr. entered again. Maggie said thoughtfully:"
+  },
+  "106": {
+   "sim": 0.588,
+   "chrf": 58.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Who would have thought that a week ago, I would be climbing the wide stairs of a summer hotel carrying a bucket of water for a white-skinned woman?"
+  },
+  "107": {
+   "sim": 0.755,
+   "chrf": 43.2,
+   "ratio": 1.89,
+   "why": [],
+   "back": "They stood for a while at the landing site."
+  },
+  "108": {
+   "sim": 0.813,
+   "chrf": 62.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Horatio, there are more things in heaven and earth than novelists can dream of,\" the woman smiled. Mr. Maggie began to speak. Did he identify him as the Magi of light fiction? It seemed impossible; they had read his books, but they barely remembered his name. Her face suddenly became a worried look. She came close. \"I couldn't help wondering which side you were on,\" she said."
+  },
+  "109": {
+   "sim": 0.595,
+   "chrf": 60.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Which side?\" asked Maggie."
+  },
+  "110": {
+   "sim": 0.962,
+   "chrf": 78.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why, about this,\" she replied, waving her hand toward the office below."
+  },
+  "111": {
+   "sim": 0.542,
+   "chrf": 69.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I don't understand,\" he said. Maggie objected."
+  },
+  "112": {
+   "sim": 0.887,
+   "chrf": 73.7,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Let's not be stupid,\" she replied. \"You know what brought me here. I know what brought you here. There are three sides, only one of which is honest. I really hope you will be on that side."
+  },
+  "113": {
+   "sim": 0.354,
+   "chrf": 21.9,
+   "ratio": 1.71,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"As I promised,\" Maggie began."
+  },
+  "114": {
+   "sim": 0.928,
+   "chrf": 70.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You know,\" she continued, \"this morning I saw the great mayor of Reutten in the village. He was accompanied by his shadow, Lou Max. Look - you had the first key, Mr. Bland was second, the professor third, and I had the fourth key. The mayor has the fifth key, of course. He will come soon. \""
+  },
+  "115": {
+   "sim": 0.65,
+   "chrf": 41.5,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"The Mayor,\" Mr. Maggie said, choking up. \"I really don't understand what you mean. I came here to work."
+  },
+  "116": {
+   "sim": 0.722,
+   "chrf": 64.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Very well,\" said the woman, sternly, \"if you wish it so.\" They came to the door of the seventeen-year-old girl, who was Mr. She took the bucket from Maggie's hand. \"Thank you.\""
+  },
+  "117": {
+   "sim": 0.65,
+   "chrf": 53.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Where are you going, my lovely maid?\" asked Maggie, pointing to the bucket."
+  },
+  "118": {
+   "sim": 0.913,
+   "chrf": 49.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I'll see you for lunch, sir,\" replied Miss Norton, and the seventeen-door was closed."
+  },
+  "119": {
+   "sim": 0.627,
+   "chrf": 43.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mr. Maggie returned to the seventh and stirred the fire carefully. The complexity of the events that transpired seemed to overwhelm him."
+  },
+  "120": {
+   "sim": 0.647,
+   "chrf": 40.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The mayor of Rutan has the fifth key, he thought. \"What cruelty is this? It's too much even for me. \"He leaned back in his chair. \"But I still have his eyes. \"I don't want to be fooled by his hair. Anyway, I am on his side."
+  }
+ }
+}

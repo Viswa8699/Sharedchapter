@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **மைக்கேல் ஸ்ட்ரோகாஃப்** (michael-strogoff) published: 2436 paragraphs, 34 still suspect
+- ✅ **பால்ட்பேட்டின் ஏழு சாவிகள்** (seven-keys-to-baldpate) published: 1911 paragraphs, 46 still suspect
+- ✅ **இரும்பு மனவுறுதி** (an-iron-will) published: 232 paragraphs, 3 still suspect
+
+## 2026-12-26
 - ✅ **பூமியிலிருந்து நிலவுக்கு** (from-the-earth-to-the-moon) published: 2221 paragraphs, 0 still suspect
 
 ## 2026-12-26

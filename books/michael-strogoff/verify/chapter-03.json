@@ -1,0 +1,616 @@
+{
+ "chapter": 3,
+ "paras": 85,
+ "suspect_before": 5,
+ "fixed": 0,
+ "suspect_after": 5,
+ "median_ratio": 1.15,
+ "mean_sim": 0.775,
+ "paras_detail": {
+  "1": {
+   "sim": 0.862,
+   "chrf": 64.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The door of the Emperor's cabinet was reopened, and General Kisshoff was announced."
+  },
+  "2": {
+   "sim": 0.715,
+   "chrf": 35.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Is that the courier?\" asked the sir curiously."
+  },
+  "3": {
+   "sim": 0.767,
+   "chrf": 66.7,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"He is here, Lord,\" replied General Kisshoff."
+  },
+  "4": {
+   "sim": 0.421,
+   "chrf": 41.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "Have you found someone who is right for you?"
+  },
+  "5": {
+   "sim": 0.402,
+   "chrf": 21.3,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "I answer you on his behalf."
+  },
+  "6": {
+   "sim": 0.954,
+   "chrf": 61.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Was he in the service of the palace?\""
+  },
+  "7": {
+   "sim": 0.676,
+   "chrf": 55.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, sir."
+  },
+  "8": {
+   "sim": 0.662,
+   "chrf": 70.6,
+   "ratio": 1.93,
+   "why": [],
+   "back": "Do you know him?"
+  },
+  "9": {
+   "sim": 0.572,
+   "chrf": 49.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Personally, he has successfully accomplished difficult tasks on various occasions."
+  },
+  "10": {
+   "sim": 0.605,
+   "chrf": 5.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Foreigner?\" \"\""
+  },
+  "11": {
+   "sim": 0.923,
+   "chrf": 45.7,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"In Siberia.\""
+  },
+  "12": {
+   "sim": 0.497,
+   "chrf": 36.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Where is he from?"
+  },
+  "13": {
+   "sim": 0.99,
+   "chrf": 91.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"From Omsk. He is a Siberian. \""
+  },
+  "14": {
+   "sim": 0.743,
+   "chrf": 75.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "Does he have coolness, intelligence, and courage?"
+  },
+  "15": {
+   "sim": 0.891,
+   "chrf": 53.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes, Lord; he has all the qualifications needed to succeed even where others may fail.\""
+  },
+  "16": {
+   "sim": 0.748,
+   "chrf": 86.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "What is his age?"
+  },
+  "17": {
+   "sim": 0.977,
+   "chrf": 66.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Thirty.\""
+  },
+  "18": {
+   "sim": 0.672,
+   "chrf": 52.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Is he strong and active?"
+  },
+  "19": {
+   "sim": 0.883,
+   "chrf": 43.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Sir, he will endure cold, hunger, thirst, and fatigue to the end.\""
+  },
+  "20": {
+   "sim": 0.677,
+   "chrf": 49.8,
+   "ratio": 1.61,
+   "why": [],
+   "back": "He must have a body like iron."
+  },
+  "21": {
+   "sim": 0.544,
+   "chrf": 21.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Sir, he is there.\""
+  },
+  "22": {
+   "sim": 0.82,
+   "chrf": 25.8,
+   "ratio": 0.57,
+   "why": [],
+   "back": "\"Heart?\""
+  },
+  "23": {
+   "sim": 0.835,
+   "chrf": 27.0,
+   "ratio": 0.72,
+   "why": [],
+   "back": "\"Golden heart.\""
+  },
+  "24": {
+   "sim": 0.881,
+   "chrf": 51.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"What's his name?"
+  },
+  "25": {
+   "sim": 0.987,
+   "chrf": 86.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Michael Strogoff.\""
+  },
+  "26": {
+   "sim": 0.534,
+   "chrf": 51.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Is he ready to leave?"
+  },
+  "27": {
+   "sim": 0.817,
+   "chrf": 48.5,
+   "ratio": 1.71,
+   "why": [],
+   "back": "He is in the guard room waiting for your Majesty's order."
+  },
+  "28": {
+   "sim": 0.638,
+   "chrf": 42.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Tell him to come in,\" said the sir."
+  },
+  "29": {
+   "sim": 0.887,
+   "chrf": 60.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Shortly after, the courier, Michael Strogoff, entered the Emperor's library. He was tall, strong, broad-shouldered, and deep-chested. His strong head had the best features of the Caucasian race. His well-built physique seemed tailor-made for feats. It would have been a difficult task to move such a man against his will, for once his feet were on the ground, it was as if they had taken root. As he took off his Moscow hat, strands of thick curly hair fell onto his broad, large forehead. If his normal pale face ever turned red, it was only because of the rapid action of the heart. His deep blue eyes saw with clear, expressive, and determined vision. The lightly contorted eyebrows indicate high valour - \"the sober courage of the warrior,\" says the definition of the physiognomist. He had a fine nose with large nasal cavities and a well-formed mouth with lightly protruding lips, which represented a generous and noble heart."
+  },
+  "30": {
+   "sim": 0.894,
+   "chrf": 59.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Michael Strogoff had the temperament of a hero. He will not bite his nails or scratch his head in doubt or indecision. He was always immovable before his superior, not only in words but in bodily movements, like a warrior; but as he moved, the firmness of his step and freedom of movement demonstrated the conviction and vigour of his mind."
+  },
+  "31": {
+   "sim": 0.951,
+   "chrf": 58.1,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Michael Strogoff was wearing a beautiful military uniform. It resembled the uniform of a light cavalry officer in the field - shoes, horseshoes, semi-tight trousers, brown pelisse, decorated with fur and yellow braid. A cross and several medals flashed across his chest."
+  },
+  "32": {
+   "sim": 0.87,
+   "chrf": 50.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Michael Strogoff belonged to the special unit of the Tsar's envoys. He was considered an officer among the selected soldiers. From his manner, countenance, and overall human appearance, the Tsar recognized him at a glance. His unique characteristic is that he is the \"executor of the commandments.\" Therefore, he had one of the most effective qualities in Russia. As the famous novelist Tourjeneff says, \"It would lead to the highest positions in the Moscow Empire.\""
+  },
+  "33": {
+   "sim": 0.809,
+   "chrf": 54.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "In short, if anyone can make this journey from Moscow to Irkutsk, through a rebellious country, overcoming obstacles and facing all kinds of dangers, that person is Mikhail Strokhoff."
+  },
+  "34": {
+   "sim": 0.842,
+   "chrf": 41.6,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The situation was very favourable for the success of his project, as he was well-versed in the various dialects of the country he was to visit, and had not only travelled there before, but was also a native of Siberia."
+  },
+  "35": {
+   "sim": 0.904,
+   "chrf": 58.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "His father - the elderly Peter Strokhoff, who had died ten years earlier - lived in the town of Omsk, which was located in the eponymous borough; his mother, Marfa Strokhoff, still lived there. Amid the wild steppes of Omsk and Tobolsk provinces, the famous hunter brought up his son Michael to suffer hardships. Peter Strogoff is a hunter. Summer and winter - in scorching heat and sometimes as cold as fifty degrees below zero - he scoured frozen plains, birch and larch bushes, pine forests, and laid traps; he hunted small animals with a gun, and large animals with a spear or knife. The large animals are no different than Siberian bears, which are equally large and fearsome animals that live in frozen seas. Peter Strogoff had killed more than thirty-nine bears - that is, forty bears had fallen prey to his attack; and, according to Russian legend, most hunters who had been lucky until the thirty-ninth bear fell to the fortieth bear."
+  },
+  "36": {
+   "sim": 0.968,
+   "chrf": 60.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "However, Peter Strogoff passed the dangerous figure without any injuries. From that time on, his son Michael, aged eleven, did not miss coming out to hunt with a ragatina or a spear to help his father, who was armed only with a knife. Michael Strogoff killed his first bear alone when he was fourteen - it was nothing; but after peeling it off, he dragged the skin of the gigantic animal to his father's house, several verts away, and it showed remarkable strength for a boy of that young age."
+  },
+  "37": {
+   "sim": 0.853,
+   "chrf": 60.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "This lifestyle was very beneficial to him, and when he reached adolescence, he could withstand any amount of cold, heat, hunger, thirst, or fatigue. Like the yakut of the northern countries, he was made of iron. He could go four hours without eating, ten nights without sleeping, and make a shelter for himself in the open grass where others might freeze to death. The wonderfully sharp intellect, according to the instinct of the Delaware of North America, finds its way into the White Plains, when every object is hidden in the fog, or even in the high latitudes where the polar night lasts for days, when others do not know where to turn. He knows all his father's secrets. The shapes of the icebergs, the appearance of small branches of trees, the mist rising in the distance on the horizon, the vague sounds in the air, the distant reports, the flight of birds in foggy conditions, and the thousands of situations for those who can understand them, will be many words. Moreover, in Syrian waters, ice-covered like a Damascus knife, he had, as General Kisshoff put it, an iron frame and, not less factually, a heart of gold."
+  },
+  "38": {
+   "sim": 0.711,
+   "chrf": 50.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The only romantic feeling Michael Strokhoff felt was for the elderly Marka, who he could not persuade to leave the Strokhoff family home in Omsk. The house was on the banks of the Irtysh River. It was there that the old hunter and she lived together for a long time. When her son left her, he went with a full heart, but promised to come to see her anyway; a promise he always kept."
+  },
+  "39": {
+   "sim": 0.89,
+   "chrf": 71.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "When Michael was twenty years old, it was decided that he would join the Tsar's council of ambassadors, in the personal service of the Russian emperor. The tough, intelligent, curious, and disciplined young Siberian distinguished himself especially in a journey to the Caucasus, in the midst of a difficult country, ravaged by some restless successors of Shamil; and later, on an important mission to Petropolevsky at Kamtschatka, the extreme frontier of Asiatic Russia. During these long journeys, he displayed a wonderful coolness, prudence, and courage that earned him the recognition and protection of his chiefs, who quickly promoted him in his profession."
+  },
+  "40": {
+   "sim": 0.799,
+   "chrf": 49.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "After visiting distant lands, he did not fail to reserve the days of leave he was entitled to for his aged mother. He had not seen the aged Marfa for three years - three ages! - because there was too much work in the south of the empire. - He had spent so much time seeing her for the first time in his life. Now, in a few days he would be discharged and accordingly he had made arrangements to leave for Omsk, which is when the incidents happened. Michael Strogoff debuted in the Tsar's presence, not knowing what the Emperor expected of him."
+  },
+  "41": {
+   "sim": 0.862,
+   "chrf": 40.2,
+   "ratio": 0.96,
+   "why": [],
+   "back": "The Tsar looked at him without saying a word, while Michael stood still."
+  },
+  "42": {
+   "sim": 0.848,
+   "chrf": 52.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Satisfied with his study, the Tsar gestured to the chief of police to make him sit down and asked him to write a letter in a low voice, no longer than a few lines."
+  },
+  "43": {
+   "sim": 0.882,
+   "chrf": 54.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "When the letter was finished, the Tsar carefully re-read it, then signed it, writing the words \"Byt po zemau\" before his name, which means \"so be it,\" forming the decisive formula of the Russian emperors."
+  },
+  "44": {
+   "sim": 0.685,
+   "chrf": 74.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The letter was then placed in an envelope, which was stamped with the emblem of the royal family."
+  },
+  "45": {
+   "sim": 0.781,
+   "chrf": 44.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The Tsar got up and asked Michael Strogoff to come closer."
+  },
+  "46": {
+   "sim": 0.952,
+   "chrf": 60.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Michael took a few steps forward, then stood motionless and prepared to answer."
+  },
+  "47": {
+   "sim": 0.853,
+   "chrf": 36.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The Tsar looked at his face again, their eyes meeting. Then he suddenly asked, \"What is your name?\""
+  },
+  "48": {
+   "sim": 0.669,
+   "chrf": 63.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Michael Strokhoff, sir.\""
+  },
+  "49": {
+   "sim": 0.235,
+   "chrf": 9.7,
+   "ratio": 1.45,
+   "why": [
+    "meaning"
+   ],
+   "back": "What is your assignment?"
+  },
+  "50": {
+   "sim": 0.726,
+   "chrf": 25.3,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Captain of the Tsar's delegation."
+  },
+  "51": {
+   "sim": 0.889,
+   "chrf": 53.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Do you know Siberia?\""
+  },
+  "52": {
+   "sim": 0.992,
+   "chrf": 83.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I am a Siberian.\""
+  },
+  "53": {
+   "sim": 0.292,
+   "chrf": 6.8,
+   "ratio": 0.86,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Home town?\" \"\""
+  },
+  "54": {
+   "sim": 0.84,
+   "chrf": 59.1,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Omsk, sir.\""
+  },
+  "55": {
+   "sim": 0.218,
+   "chrf": 39.0,
+   "ratio": 1.46,
+   "why": [
+    "meaning"
+   ],
+   "back": "Do you have relatives there?"
+  },
+  "56": {
+   "sim": 0.693,
+   "chrf": 47.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Yes sir."
+  },
+  "57": {
+   "sim": 0.607,
+   "chrf": 54.8,
+   "ratio": 0.71,
+   "why": [],
+   "back": "What is the relationship?"
+  },
+  "58": {
+   "sim": 0.975,
+   "chrf": 82.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"My old mother.\""
+  },
+  "59": {
+   "sim": 0.768,
+   "chrf": 69.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Sir paused his questions for a while. Then, pointing to the letter he held in his hand, he said, \"Here is a letter, which I command you to deliver into the hands of Michael Strogoff, the Grand Duke, and to no one but himself.\""
+  },
+  "60": {
+   "sim": 0.642,
+   "chrf": 22.3,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I will hand it over, my lord.\""
+  },
+  "61": {
+   "sim": 0.869,
+   "chrf": 72.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "The Grand Duke is in Irkutsk."
+  },
+  "62": {
+   "sim": 0.996,
+   "chrf": 87.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I will go to Irkutsk.\""
+  },
+  "63": {
+   "sim": 0.842,
+   "chrf": 56.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "You must pass through a rebellious country invaded by the Tartars, whose purpose is to intercept this letter."
+  },
+  "64": {
+   "sim": 0.756,
+   "chrf": 23.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I will get through it.\""
+  },
+  "65": {
+   "sim": 0.8,
+   "chrf": 56.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Above all, beware of the traitorous Ivan Okeref, who may meet you on the way.\""
+  },
+  "66": {
+   "sim": 0.625,
+   "chrf": 41.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "I will be careful with him."
+  },
+  "67": {
+   "sim": 0.672,
+   "chrf": 48.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Will you go through Omsk?"
+  },
+  "68": {
+   "sim": 0.686,
+   "chrf": 41.6,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Sir, that is my way.\""
+  },
+  "69": {
+   "sim": 0.831,
+   "chrf": 49.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"If you see your mother, you risk being recognized. You must not see her!"
+  },
+  "70": {
+   "sim": 0.993,
+   "chrf": 89.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Michael Strogoff hesitated for a moment."
+  },
+  "71": {
+   "sim": 0.935,
+   "chrf": 39.4,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"I won't see her,\" he said."
+  },
+  "72": {
+   "sim": 0.458,
+   "chrf": 34.4,
+   "ratio": 1.03,
+   "why": [
+    "meaning"
+   ],
+   "back": "Swear to me that you cannot admit anything about who you are and where you are going."
+  },
+  "73": {
+   "sim": 0.915,
+   "chrf": 42.1,
+   "ratio": 2.15,
+   "why": [],
+   "back": "\"I swear.\""
+  },
+  "74": {
+   "sim": 0.965,
+   "chrf": 79.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Michael Strogoff,\" continued the Tsar, handing the letter to the young courier, \"take this letter; it is on it that the safety of all Siberia rests, and perhaps the life of my brother the Grand Duke.\""
+  },
+  "75": {
+   "sim": 0.836,
+   "chrf": 48.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "This letter should be handed over to His Majesty the Grand Duke."
+  },
+  "76": {
+   "sim": 0.746,
+   "chrf": 50.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"So whatever happens, will you pass?\""
+  },
+  "77": {
+   "sim": 0.888,
+   "chrf": 60.5,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"I will pass, or they will kill me.\""
+  },
+  "78": {
+   "sim": 0.83,
+   "chrf": 43.8,
+   "ratio": 2.05,
+   "why": [],
+   "back": "\"I want you to live.\""
+  },
+  "79": {
+   "sim": 0.864,
+   "chrf": 59.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I shall live, I shall die,\" replied Michael Strogoff."
+  },
+  "80": {
+   "sim": 0.868,
+   "chrf": 59.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The Tsar seemed to be satisfied with Strogoff's calm and simple response."
+  },
+  "81": {
+   "sim": 0.887,
+   "chrf": 64.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Then, Michael Strokhoff, go, go for God, for Russia, for my brother, for me!\" he said."
+  },
+  "82": {
+   "sim": 0.786,
+   "chrf": 44.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The ambassador, after saluting his majesty, immediately left the royal cabinet and within minutes left the new palace."
+  },
+  "83": {
+   "sim": 0.782,
+   "chrf": 79.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"You made a good choice there, General,\" said the Sir."
+  },
+  "84": {
+   "sim": 0.9,
+   "chrf": 69.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"I think so, Lord,\" replied General Kisshoff; \"your Majesty may be sure that Michael Strogoff will do everything a man can do.\""
+  },
+  "85": {
+   "sim": 0.692,
+   "chrf": 36.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"He is a man,\" said the sir."
+  }
+ }
+}
