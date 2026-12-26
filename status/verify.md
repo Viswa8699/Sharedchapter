@@ -223,6 +223,7 @@
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
+| [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 59 | 0.79 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
@@ -309,4 +310,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 444227 | 12252 | 5928 | 5398 | |
+| **மொத்தம்** | 443949 | 12288 | 5936 | 5432 | |

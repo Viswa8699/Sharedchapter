@@ -1,7 +1,7 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
-- ✅ **வடகாற்றின் பின்னே** (at-the-back-of-the-north-wind) published: 2401 paragraphs, 25 still suspect
+- ✅ **கடைசி மொஹிகன்** (the-last-of-the-mohicans) published: 2123 paragraphs, 59 still suspect
 
 ## 2026-12-25
 - ✅ **பவளத் தீவு** (the-coral-island) published: 1342 paragraphs, 2 still suspect
