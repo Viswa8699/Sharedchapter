@@ -2,12 +2,12 @@
 book: "varnaasramam"
 chapter: 2
 title_en: ""
-title_ta: "அத்தியாயம்-1"
+title_ta: "அத்தியாயம் 1"
 source_page: "வர்ணாஸ்ரமம்/அத்தியாயம்-1"
 part: ""
 ---
 
-# அத்தியாயம்-1
+# அத்தியாயம் 1
 
 வர்ணாஸ்ரமம்
 

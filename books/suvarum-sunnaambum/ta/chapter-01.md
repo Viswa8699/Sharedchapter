@@ -2,12 +2,12 @@
 book: "suvarum-sunnaambum"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "பகுதி 1"
 source_page: "சுவரும் சுண்ணாம்பும்/001"
 part: ""
 ---
 
-# 001 →
+# பகுதி 1
 
 அன்றுதான்
 எனக்கு

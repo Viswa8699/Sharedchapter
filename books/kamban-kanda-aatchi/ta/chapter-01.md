@@ -2,12 +2,12 @@
 book: "kamban-kanda-aatchi"
 chapter: 1
 title_en: ""
-title_ta: "001-005"
+title_ta: "அரசியல்"
 source_page: "கம்பன் கண்ட ஆட்சியில் அரசியல் சமூகம்/001-005"
 part: ""
 ---
 
-# 001-005
+# அரசியல்
 
 ﻿ 1. அரசியல்
 

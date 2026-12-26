@@ -2,12 +2,12 @@
 book: "mangaiyarkkarasi"
 chapter: 1
 title_en: ""
-title_ta: "மங்கையர்க்கரசி"
+title_ta: "காட்சி—1"
 source_page: "மங்கையர்க்கரசி/001"
 part: ""
 ---
 
-# மங்கையர்க்கரசி
+# காட்சி—1
 
 காட்சி—1
 

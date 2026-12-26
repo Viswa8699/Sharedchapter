@@ -2,12 +2,12 @@
 book: "arappor"
 chapter: 1
 title_en: ""
-title_ta: "\"அறப்போர்\""
+title_ta: "அறப்போர்"
 source_page: "அறப்போர்/\"அறப்போர்\""
 part: ""
 ---
 
-# "அறப்போர்"
+# அறப்போர்
 
 அறப்போர்
 

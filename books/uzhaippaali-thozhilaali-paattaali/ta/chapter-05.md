@@ -2,12 +2,12 @@
 book: "uzhaippaali-thozhilaali-paattaali"
 chapter: 5
 title_en: ""
-title_ta: "2. மே தினம் பூத்தது"
+title_ta: "மே தினம் பூத்தது"
 source_page: "உழைப்பாளி தொழிலாளி பாட்டாளி/2. மே தினம் பூத்தது"
 part: ""
 ---
 
-# 2. மே தினம் பூத்தது
+# மே தினம் பூத்தது
 
 2. மே தினம் பூத்தது !
 
