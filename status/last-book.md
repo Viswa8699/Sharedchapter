@@ -1,16 +1,44 @@
-# Add book: hardings-luck
+# Add book: annes-house-of-dreams
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 185 paragraphs, complete=True
-done chapter 2: 183 paragraphs, complete=True
-done chapter 3: 166 paragraphs, complete=True
-done chapter 4: 180 paragraphs, complete=True
-done chapter 5: 224 paragraphs, complete=True
-done chapter 6: 187 paragraphs, complete=True
-done chapter 7: 159 paragraphs, complete=True
-done chapter 8: 118 paragraphs, complete=True
-done chapter 9: 120 paragraphs, complete=True
-done chapter 10: 162 paragraphs, complete=True
-done chapter 11: 125 paragraphs, complete=True
-done chapter 12: 46 paragraphs, complete=True
-meta: {'title_ta': 'ஹார்டிங்ஸ் லக்', 'author_ta': 'ஈ. நெஸ்பிட்', 'about': '1909-ல் வெளியிடப்பட்ட ஹார்டிங்ஸ் லக், ஈ. நெஸ்பிட் எழுதிய தி ஹவுஸ் ஆஃப் ஆர்டன் என்ற புத்தகத்தின் தொடர்ச்சியாகும். முந்தைய புத்தகத்தை விட இது சற்று இருண்டதாகவும், தீவிரமான தொனியுடனும் உள்ளது. இங்கிலாந்தின் எட்வர்டியன் சகாப்தத்தில், அரசாங்க ஆதரவு பெற்ற நலத்திட்டங்கள் இல்லாதபோதும், ஏழைகள் சில நேரங்களில் பட்டினியால் இறக்கும்போதும் நடக்கும் கதையாக இது அமைந்துள்ளது. ஏழை, ஊனமுற்ற அனாதை சிறுவனான டிக்கி ஹார்டிங், திரு. பீல் என்ற ஒழுக்கக்கேடான நாடோடியுடன் ஓடிப் போக தூண்டப்படுகிறான். திரு. பீல் அவனை கொள்ளையடிப்பதற்கு பயன்படுத்த திட்டமிடுகிறார் (இது ஆலிவர் ட்விஸ்ட்டின் சதித்திட்டத்தைப் போன்றது). இருப்பினும், பீல் டிக்கிக்கு ஒரு மாற்று தந்தை போன்றவனாகி, இருவருக்கும் இடையே ஒரு வலுவான பாசம் ஏற்படுகிறது. பின்னர், டிக்கியை காலத்தால் பின்னோக்கி அழைத்துச் செல்லும் ஒரு மாய சாதனம் கதையில் அறிமுகப்படுத்தப்படுகிறது. இதன் மூலம் டிக்கி, முதலாம் ஜேம்ஸ் மன்னரின் ஆரம்ப ஆட்சியில் ஒரு கோட்டையின் பிரபுவின் மகனின் உடலில் குடியேறுகிறான். பணக்காரர், மரியாதைக்குரிய குடும்பத்தில் உறுப்பினராகவும், ஊனமில்லாதவனாகவும் இருக்கும் இந்த புதிய, வசதியான வாழ்க்கையில், பீலுக்கு அளித்த வாக்குறுதி மற்றும் பீல் ஒரு நேர்மையான வாழ்க்கையை வாழ உதவ வேண்டும் என்ற விருப்பத்தின் காரணமாக டிக்கி தன்னையே தன்னலமின்றி நிகழ்காலத்திற்குத் திரும்பும்படி கட்டாயப்படுத்துகிறான். நெஸ்பிட் சமூகத்தில் முற்போக்கான ஃபேபியன் சொசைட்டியின் உறுப்பினராகவும், எச். ஜி. வெல்ஸின் நண்பராகவும் இருந்தார், அது அவரது கதைகளில் தெரிகிறது. ஹார்டிங்ஸ் லக் முதன்மையாக குழந்தைகளுக்கான நாவலாக இருந்தாலும், இது பல ஆழமான கருப்பொருள்களைத் தொடுகிறது, மேலும் ஆசிரியரின் காலத்தின் சமூக நிலைமைகளைப் பற்றி தீவிரமாக கருத்து தெரிவிக்கிறது.'}
+done chapter 1: 32 paragraphs, complete=True
+done chapter 2: 31 paragraphs, complete=True
+done chapter 3: 69 paragraphs, complete=True
+done chapter 4: 18 paragraphs, complete=True
+done chapter 5: 20 paragraphs, complete=True
+done chapter 6: 43 paragraphs, complete=True
+done chapter 7: 66 paragraphs, complete=True
+done chapter 8: 82 paragraphs, complete=True
+done chapter 9: 62 paragraphs, complete=True
+done chapter 10: 66 paragraphs, complete=True
+done chapter 11: 44 paragraphs, complete=True
+done chapter 12: 23 paragraphs, complete=True
+done chapter 13: 20 paragraphs, complete=True
+done chapter 14: 19 paragraphs, complete=True
+done chapter 15: 56 paragraphs, complete=True
+done chapter 16: 23 paragraphs, complete=True
+done chapter 17: 30 paragraphs, complete=True
+done chapter 18: 59 paragraphs, complete=True
+done chapter 19: 43 paragraphs, complete=True
+done chapter 20: 20 paragraphs, complete=True
+done chapter 21: 50 paragraphs, complete=True
+done chapter 22: 34 paragraphs, complete=True
+done chapter 23: 35 paragraphs, complete=True
+done chapter 24: 42 paragraphs, complete=True
+done chapter 25: 21 paragraphs, complete=True
+done chapter 26: 27 paragraphs, complete=True
+done chapter 27: 45 paragraphs, complete=True
+done chapter 28: 37 paragraphs, complete=True
+done chapter 29: 62 paragraphs, complete=True
+done chapter 30: 49 paragraphs, complete=True
+done chapter 31: 29 paragraphs, complete=True
+done chapter 32: 24 paragraphs, complete=True
+done chapter 33: 18 paragraphs, complete=True
+done chapter 34: 34 paragraphs, complete=True
+done chapter 35: 44 paragraphs, complete=True
+done chapter 36: 51 paragraphs, complete=True
+done chapter 37: 40 paragraphs, complete=True
+done chapter 38: 42 paragraphs, complete=True
+done chapter 39: 30 paragraphs, complete=True
+done chapter 40: 66 paragraphs, complete=True
+meta: {'title_ta': 'ஆனின் கனவு இல்லம்', 'author_ta': 'எல். எம். (லூசி மாட்) மாண்ட்கோமெரி', 'about': 'அனாதைகள் -- புனைவு'}
 wrong-script paragraphs left: 0
