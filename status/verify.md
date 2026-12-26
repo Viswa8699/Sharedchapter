@@ -81,6 +81,7 @@
 | [கல்லிவரின் பயணங்கள்](verify/gullivers-travels.md) | 632 | 8 | 5 | 3 | 0.83 |
 | [ஹாஜி முராத்](verify/hadji-murad.md) | 1109 | 30 | 11 | 21 | 0.84 |
 | [கடின காலங்கள்](verify/hard-times.md) | 2215 | 90 | 47 | 50 | 0.78 |
+| [ஹார்டிங்கின் அதிர்ஷ்டம்](verify/hardings-luck.md) | 1855 | 95 | 65 | 37 | 0.80 |
 | [இருளின் இதயம்](verify/heart-of-darkness.md) | 198 | 2 | 2 | 0 | 0.83 |
 | [ஹெய்டி](verify/heidi.md) | 1251 | 7 | 3 | 4 | 0.86 |
 | [பெண்கள் நாடு](verify/herland.md) | 1384 | 22 | 15 | 7 | 0.83 |
@@ -108,6 +109,7 @@
 | [கிம்](verify/kim.md) | 2566 | 66 | 32 | 36 | 0.80 |
 | [சாலமன் மன்னனின் சுரங்கங்கள்](verify/king-solomons-mines.md) | 1525 | 15 | 4 | 11 | 0.81 |
 | [குவைடன்: ஜப்பானியப் பேய்க் கதைகள்](verify/kwaidan.md) | 464 | 9 | 6 | 0 | 0.84 |
+| [சாண்டா கிளாஸின் வாழ்க்கை](verify/life-of-santa-claus.md) | 738 | 21 | 12 | 10 | 0.77 |
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
 | [பின்னோக்கிய பார்வை](verify/looking-backward.md) | 868 | 13 | 10 | 4 | 0.83 |
@@ -136,6 +138,7 @@
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
 | [சுதந்திரம் பற்றி](verify/on-liberty.md) | 123 | 2 | 0 | 2 | 0.82 |
+| [காலத்தின் பாதாளத்திலிருந்து](verify/out-of-times-abyss.md) | 559 | 4 | 3 | 1 | 0.82 |
 | [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 14 | 0.82 |
 | [பெலூசிடார்](verify/pellucidar.md) | 1188 | 37 | 25 | 13 | 0.78 |
 | [இணக்கம்](verify/persuasion.md) | 1009 | 8 | 5 | 6 | 0.85 |
@@ -193,6 +196,7 @@
 | [பவளத் தீவு](verify/the-coral-island.md) | 1342 | 7 | 5 | 2 | 0.83 |
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
 | [பிறை நிலா](verify/the-crescent-moon.md) | 434 | 15 | 8 | 8 | 0.82 |
+| [அடுப்பங்கரைச் சிள்வண்டு](verify/the-cricket-on-the-hearth.md) | 709 | 9 | 4 | 5 | 0.81 |
 | [சிவப்பு வட்டம்](verify/the-crimson-circle.md) | 2311 | 63 | 26 | 39 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [இருவர் சண்டை](verify/the-duel.md) | 979 | 17 | 9 | 8 | 0.83 |
@@ -258,7 +262,7 @@
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
-| [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 44 | 0.70 |
+| [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 0 | 0.70 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [இளவரசியும் கர்டியும்](verify/the-princess-and-curdie.md) | 917 | 26 | 11 | 15 | 0.79 |
@@ -320,4 +324,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 457680 | 12666 | 6123 | 5596 | |
+| **மொத்தம்** | 461541 | 12795 | 6207 | 5605 | |

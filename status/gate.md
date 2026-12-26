@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **ஹார்டிங்கின் அதிர்ஷ்டம்** (hardings-luck) published: 1855 paragraphs, 37 still suspect
+- ✅ **சாண்டா கிளாஸின் வாழ்க்கை** (life-of-santa-claus) published: 738 paragraphs, 10 still suspect
+- ✅ **காலத்தின் பாதாளத்திலிருந்து** (out-of-times-abyss) published: 559 paragraphs, 1 still suspect
+- ✅ **அடுப்பங்கரைச் சிள்வண்டு** (the-cricket-on-the-hearth) published: 709 paragraphs, 5 still suspect
+
+## 2026-12-26
 - ✅ **தபால் நிலையம்** (the-post-office) published: 403 paragraphs, 0 still suspect
 
 ## 2026-12-26

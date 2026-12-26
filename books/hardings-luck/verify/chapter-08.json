@@ -1,0 +1,915 @@
+{
+ "chapter": 8,
+ "paras": 118,
+ "suspect_before": 14,
+ "fixed": 11,
+ "suspect_after": 6,
+ "median_ratio": 1.22,
+ "mean_sim": 0.765,
+ "paras_detail": {
+  "1": {
+   "sim": 0.947,
+   "chrf": 58.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Seven months at Deptford were almost up; Dickie had worked a lot, learned a lot, and earned a lot. Mr. Beale, a figure of disciplined manners and increasing firmness, looked like a plant growing rapidly towards the sun of honor, or like a lighthouse rising brightly and prominently from a swirling sea - a sea of dogs."
+  },
+  "2": {
+   "sim": 0.882,
+   "chrf": 46.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The dog trade was very prosperous. Mr. Beale was well aware of the fine breed of dogs and the prize bench. He learned all about distemper and canine epilepsy. He also knew when to give the sick dog sal-volat and when to eat less. Money in the bank grew to the point of breaking the bank account book. So, it had to be swept away into a huge sea called Consols."
+  },
+  "3": {
+   "sim": 0.732,
+   "chrf": 40.9,
+   "ratio": 0.84,
+   "why": [],
+   "back": "The dogs multiplied in number and size, and Mr. The neighbors, who had been patient, began to \"talk softly,\" as Beal put it."
+  },
+  "4": {
+   "sim": 0.712,
+   "chrf": 47.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It's not so much that he's teasing little kids,\" Mr. Beale said, he took his cigarette out of his mouth, and stretched his legs out in the backyard, \"in my opinion, he's causing even more annoyance.\" That upsets Cocker Spaniel and the Great Danes.",
+   "old_ta": "\"சின்ன பசங்க அவங்கள கிண்டல் பண்றதுல ஒன்னும் பெரிய விஷயம் இல்ல,\"னு திரு. பீல் சொன்னாரு. அவர் தன்னோட சிகரெட்டை வாயில இருந்து எடுத்துட்டு, பின்னாடி இருந்த கொல்லைலயில கால் நீட்டிட்டு நின்னாரு. \"ஆனா எனக்கு என்னமோ, அந்த பெரிய நாய்களும், காக்கர் ஸ்பானல் நாய்களும்தான் அவங்கள ரொம்ப தொந்தரவு பண்றாங்க.",
+   "old_sim": 0.471,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.773,
+   "chrf": 61.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Cocker Spaniel has a stubborn barking,\" Dickie said, looking at the horse crawling on the window sills. No flower grew in the garden, as it was trampled by the rubber feet of many dogs; but Dickie did his best with the window boxes, and every window was underlined by a bright colour - the crawling horse, Brampton stocks, stonecrop, and late tulips, all bought from the shops in the High Street, made a daring spectacle."
+  },
+  "6": {
+   "sim": 0.537,
+   "chrf": 39.8,
+   "ratio": 1.14,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I do not say they are rude in speech, as long as they do not do more than speak,\" Peale said with calculated fairness and moderation. \"What I mean is, I want them to have more opportunities.\" How about exercising every day, as the books say, with a pair of hands, let alone feet, because you're in a different profession and you can't make time?",
+   "old_ta": "\"அவர்கள் குழந்தையைப் பற்றிப் பேசும்போது அத்துமீறிப் பேசுகிறார்கள் என்று நான் சொல்லவில்லை, அவர்கள் பேசுவதை மட்டும் நிறுத்தினால் போதும்,\" என்று பீல் திட்டமிட்ட நியாயத்துடனும், நிதானத்துடனும் கூறினார். \"நான் என்ன சொல்கிறேன் என்றால், அவர்களுக்கு அதிக இடம் இருக்க வேண்டும் என்று நான் விரும்புகிறேன். மேலும், புத்தகங்கள் சொல்வது போல், தினமும் அவர்களைப் பயிற்சி செய்வது எப்படி, ஒரு ஜோடி கைகளுக்கு அது எப்படிச் சாத்தியம், கால்களைப் பற்றி சொல்லவே வேண்டாம், நீங்கள் வேறு தொழிலில் இருப்பதால் அவர்களுக்கு நேரம் ஒதுக்க முடியவில்லையே?\"",
+   "old_sim": 0.41,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.886,
+   "chrf": 43.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I wish we had a bigger place,\" said Dickie; \"we can afford it now. But it is sad to leave the old place. We've had some good times here, haven't we? \"he said, sighing as an old man shook off his memories of his youth."
+  },
+  "8": {
+   "sim": 0.744,
+   "chrf": 27.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What do you think of this?\" he asked. Beale asked, \"But this garden dog can't exercise, let alone be exercised.\" Is it now?"
+  },
+  "9": {
+   "sim": 0.772,
+   "chrf": 41.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well, then,\" said Dickie, \"we'll hurry up.\""
+  },
+  "10": {
+   "sim": 0.633,
+   "chrf": 40.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Oh,\" said Mr. \"It's just that I understand,\" said Beale, holding his tobacco bag in his lap. Come quickly. I thought that was what you were going to say. That night, Mr. Fuller asked me for rent - about the veins in my legs? I said,'Why not travel a little bit from time to time? ' You said,'See you in the summer. ' Here comes the summer. What if we traveled a little, my friend - where we could stretch our legs without kicking a dog or breaking utensils? Upstairs, the old baby carriage is as active as ever - just a little paint is all it takes. Here I am, here you are, here is one of the best dogs. Think about it, my friend - the bed with green curtains, the nice basket of herring fish you bake and the light of the fire you make, the little stars that come out and wink at you, how quiet everything is, you smoke your tobacco until it falls out of your mouth in the sleepy mess and there is no danger of fire. What do you say, my friend?",
+   "old_ta": "\"ஆ,\" என்று திரு. பீல் தன் புகையிலைப் பையை தன் மடியில் வைத்துக்கொண்டே கூறினார், \"இப்போதுதான் விஷயம் புரிகிறது. சீக்கிரம் வாருங்கள். நீங்கள் இப்படித்தான் சொல்லுவீர்கள் என்று நினைத்தேன். குளிர்காலத்தில் அந்த இரவு திரு. ஃபுல்லர் வாடகைக்கு கொஞ்சம் பணம் தேடிக்கொண்டிருந்தார் - என் கால்களில் உள்ள நரம்புகளைப் பற்றி நான் பேசிக்கொண்டிருந்தேன். நான், 'ஏன் அவ்வப்போது கொஞ்சம் பயணம் செய்யக்கூடாது?' என்று கேட்டேன். அதற்கு நீங்கள், 'கோடை காலத்தில் பார்க்கலாம்' என்று சொன்னீர்கள். இதோ கோடை வந்துவிட்டது. நாம் பயணம் செய்தால் என்ன, நண்பரே - நாய் மீது எட்டி உதைக்காமலோ அல்லது பாத்திரங்களை கீழே போடாமலோ கால்களை நீட்ட இடமிருக்கும். மாடி மாடியில் பழைய குழந்தை வண்டி எப்போதும் போல உற்சாகமாக இருக்கிறது - அதற்கு ஒரு பூச்சு மட்டும் தேவை, அவ்வளவுதான். இதோ நான், இதோ நீங்கள், இதோ நாய்களில் சிறந்த ஒன்று. யோசித்துப் பாருங்கள் நண்பரே - பச்சை நிற திரைச்சீலைகளுடன் கூடிய படுக்கை, நீங்கள் வெட்டி எடுக்கும் ஹெர்ரிங் மீனின் நல்ல வாடை, நீங்கள் உருவாக்கும் நெருப்பின் வெளிச்சம், வெளியே வரும் சிறிய நட்சத்திரங்கள் உங்களை பார்த்து கண் சிமிட்டுவது, எல்லாம் எவ்வளவு அமைதியாக இருக்கிறது, தூக்க கலக்கத்தில் உங்கள் வாயிலிருந்து வெளியே விழும் வரை உங்கள் புகையிலையை புகைக்கிறீர்கள், மேலும் தீப்பிடிக்கும் அபாயம் இல்லை. என்ன சொல்கிறீர்கள் நண்பரே?\"",
+   "old_sim": 0.522,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.895,
+   "chrf": 46.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Dickie looked at the elegant back of the little house - its white curtains, the fine curtain scenes, its flowers; then he had another view - the last light fading beyond the great shoulders of the mountains and the \"little stars\" shining bright and fresh through the intertwined coniferous trees above."
+  },
+  "12": {
+   "sim": 0.896,
+   "chrf": 32.8,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"What are you saying, my friend?\" said Mr. Beale asked again; to which Dickie replied -"
+  },
+  "13": {
+   "sim": 0.761,
+   "chrf": 31.7,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"If you like what I say, do it soon. What I'm saying is, do it as soon as you can."
+  },
+  "14": {
+   "sim": 0.964,
+   "chrf": 54.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "When he decided to leave, Mr. Beale immediately found a dozen reasons why he couldn't leave the house, all four-legged, and wagging loving tails. In fact, he was worried about the dogs. Can he really trust Amelia?"
+  },
+  "15": {
+   "sim": 0.757,
+   "chrf": 30.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"You can't be trusted then,\" Amelia said, nodding her head. \"If you look at them, they think dogs are babies.\""
+  },
+  "16": {
+   "sim": 0.737,
+   "chrf": 40.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"They are precious to me anyway. Look, you can come and live here,'Melia'- did you see? We'll give you five bucks a week. The little girl will write down in lead pencil on paper what they are going to eat, their medicine, and who is going to eat what."
+  },
+  "17": {
+   "sim": 0.921,
+   "chrf": 57.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "It took a while to get it right and it needed a little more time to write. Then, when the paint job on the pavement was almost done, and all their shirts and socks had been washed and fixed, and they were ready to pack up at the edge of the kitchen window, Mr. What did Beale do except go out one morning and come back with a totally strange dachshund?"
+  },
+  "18": {
+   "sim": 0.727,
+   "chrf": 27.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Now I don't know where the little animal is. That is why I cannot leave, \"said Mr Beale. \"I have put it somewhere. It is not known whether the dogs took it home or somewhere else. Can I go now?"
+  },
+  "19": {
+   "sim": 0.714,
+   "chrf": 56.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The new dog was very long, brown, friendly, and charming. After dinner, it wagged its tail, looked at Tiki with a clear and gentle gaze, and stood upside down without any forewarning."
+  },
+  "20": {
+   "sim": 0.814,
+   "chrf": 42.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Okay,\" said Mr. Beale said, \"If the beast had no money! It's a tricky dog. It's worth it no matter how much I give. If it knows more tricks than that, I'll be bound."
+  },
+  "21": {
+   "sim": 0.932,
+   "chrf": 51.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "He did it. He is a uniquely well-educated dog. The next morning, Mr. When Beale came downstairs, he knocked on the door just in time to prevent Amelia from climbing the stairs and coming in with the bucket, the new dog's flight. The door to one of the dog rooms was open, and a crowd of curious dogs decorated the passage."
+  },
+  "22": {
+   "sim": 0.763,
+   "chrf": 51.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Why did you open that door?\" asked Mr. Peel asked Amelia."
+  },
+  "23": {
+   "sim": 0.758,
+   "chrf": 39.9,
+   "ratio": 1.87,
+   "why": [],
+   "back": "\"I didn't,\" he said, and he kept to that."
+  },
+  "24": {
+   "sim": 0.745,
+   "chrf": 48.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "That afternoon, while Peel was in the garden, smoking, he got up to look at the dogs through the window as usual. After a moment, he looked up and saw something. Suddenly, a dog leapt towards the back door. The door was closed. Amelia was mopping the kitchen floor. She saw her spirit flying bucket or her bent down and locked the door to avoid being opened."
+  },
+  "25": {
+   "sim": 0.864,
+   "chrf": 48.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "But Mr. Beale entered through the back, exited through the front in time, and watched the docile dog disappear at full speed at the end of the street, \"like a brown toffee stick.\" They have not seen the dog since."
+  },
+  "26": {
+   "sim": 0.734,
+   "chrf": 41.4,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"He was trained for it,\" said Mr. Whenever Beale told the story, he would say with regret, \"It was trained while still a puppy, and you could have given your life. I see it just as I see you. It listens, it sees, it listens to no one, it sees nothing. It climbs to its feet, spins the door with its small, curved front paws, and moves as fast as a plow on a leash, as smart as a monkey. You see, the one who was trained for it. I think it was his master who trained him, and it has sold him over and over again, and makes a good image every time, because it is the best dog I have ever seen. I trained the dog to open the door and come in. Have you seen? Smart, I'll call it that."
+  },
+  "27": {
+   "sim": 0.67,
+   "chrf": 33.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "When Peel told Dickie that the dog was missing, he said, \"It's a bad trick,\" and \"That's what I'll say. I'm sorry the dog is missing. \""
+  },
+  "28": {
+   "sim": 0.655,
+   "chrf": 42.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"I'm not so happy,\" said Peale, \"but there's no use crying over broken glass. I think I'll think very smart, \"he complimented. \"Now I would not have thought of such a thing - even if I had lived to be a hundred years old, I would not have done so. You could have, he said, flattering Dickie, but I wouldn't."
+  },
+  "29": {
+   "sim": 0.901,
+   "chrf": 32.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"We don't need that,\" Dickie said hastily. \"We live on the money. You have to earn and live, not cheat. \""
+  },
+  "30": {
+   "sim": 0.79,
+   "chrf": 47.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, no, dear boy,\" Mr. Beale said more hastily; \"Of course not.\" That's what I've been saying, isn't it? We should never have thought about it. As you say, it is not necessary. The beauty of it!",
+   "old_ta": "\"இல்லை, இல்லை, அன்பான சிறுவனே,\" என்று திரு. பீல் இன்னும் அவசரமாகக் கூறினார்; \"நிச்சயமாக இல்லை. நான் அதைத்தான் சொல்ல வருகிறேன், இல்லையா? நாம் அதைப்பற்றி யோசித்திருக்கவே கூடாது. நீங்கள் சொல்வது போல் தேவையில்லை. எவ்வளவு புத்திசாலித்தனம்!\"",
+   "old_sim": 0.482,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "31": {
+   "sim": 0.786,
+   "chrf": 36.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "As he admired the wit with which he had deceived him, Dickie began to think. He said slowly and quietly after a pause -"
+  },
+  "32": {
+   "sim": 0.567,
+   "chrf": 23.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"This is our footpath. We pay for ourselves. Is there no fee?"
+  },
+  "33": {
+   "sim": 0.593,
+   "chrf": 39.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I believe I know myself better than you,\" said Peale, gallantly; \"I have not had a word since I joined the rally and started on the tack line.\""
+  },
+  "34": {
+   "sim": 0.703,
+   "chrf": 46.5,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I have never had any dealings with that red-haired man, and I have never seen him.\"",
+   "old_ta": "\"அந்த சிவப்பு முடி கொண்ட மனிதருடன் நான் இதுவரை எந்த தொடர்பும் வைத்ததில்லை.\"",
+   "old_sim": 0.423,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "35": {
+   "sim": 0.788,
+   "chrf": 46.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Now, is that possible?\" asked Beale, reproachfully. \"He should believe that we are superior to a lowly man.\" The pram is dry-boned and shiny, and we start it first thing in the morning.",
+   "old_ta": "\"இப்ப இத சாத்தியமா?\" என்று பீல் கண்டிப்புடன் கேட்டான். \"நாங்கள் ஒரு சாதாரண மனிதனை விட உயர்ந்தவர்களாக இருக்க வேண்டும் என்று நம்புகிறேன். வண்டி எலும்பு போல் காய்ந்து, தலைமுடி போல் பளபளப்பாக இருக்கிறது, நாங்கள் காலையில் முதல் வேலையைத் தொடங்குவோம்.\"",
+   "old_sim": 0.394,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.895,
+   "chrf": 54.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "They left early in the morning, fresh and sweet even at Deptford, after saying goodbye to Amelia and the dogs."
+  },
+  "37": {
+   "sim": 0.901,
+   "chrf": 44.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Amelia saw them on the street and waved goodbye as they turned the corner. \"It's a little lonely,\" she said. \"One thing is for sure, I have a lot of dogs at home so I don't have to steal.\""
+  },
+  "38": {
+   "sim": 0.953,
+   "chrf": 54.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "When she went in and closed the door, the dogs'voices were as if assuring her that she would not be too lonely."
+  },
+  "39": {
+   "sim": 0.959,
+   "chrf": 62.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Now they were really on the road. They went to Arden - the seaside place where Dickie's uncle, in another life, had a castle, where Dickie was to meet his relatives after waiting for seven months."
+  },
+  "40": {
+   "sim": 0.855,
+   "chrf": 59.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "You might think that in this work-filled, present-day world, Dickie would be so excited at the thought that he was going to meet children who had wonderful adventures in the other world, the dream world. Perhaps he is too excited to really be interested in the day-to-day events of \"the road.\" But that isn't so. The present is the highest reality. Dreams can wait. The knowledge that they were waiting there made all the ordinary things more beautiful and interesting. The feeling of soft dust underfoot, the bright, snow-covered grass and the clover on the margins, the houses shrinking and the field and pasture widening, all made Tikki happy. Mr. He fully realized the joy that Peale felt in \"experiencing it.\" As the sun set, as they approached a crooked, slow-moving figure, Dickie, in true happiness, recognized the woman who had given him the blue ribbon for Drew."
+  },
+  "41": {
+   "sim": 0.545,
+   "chrf": 55.1,
+   "ratio": 1.43,
+   "why": [
+    "meaning"
+   ],
+   "back": "The real Drew, now larger and with thicker fur, seemed to recognize a friend, circled around her dreadlocks, and sniffed her withered hand."
+  },
+  "42": {
+   "sim": 0.738,
+   "chrf": 44.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Will you help her with her basket?\" said Mr. Dickie whispered to Beale and walked out of the hallway. I can handle doing this last job."
+  },
+  "43": {
+   "sim": 0.83,
+   "chrf": 44.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "So the three of them went together peacefully in friendship. As they approached Orpington, the woman said, \"Here our paths diverge; thank you. A favor is not in vain, they will say. \""
+  },
+  "44": {
+   "sim": 0.808,
+   "chrf": 34.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"It's nothing,\" said Beale; \"and there's blue tape.\""
+  },
+  "45": {
+   "sim": 0.544,
+   "chrf": 25.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Isn't that so?\" she asked."
+  },
+  "46": {
+   "sim": 0.737,
+   "chrf": 36.6,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Same old dog,\" said Beale proudly."
+  },
+  "47": {
+   "sim": 0.632,
+   "chrf": 24.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Beautiful animal,\" she said. \"Well, that's it."
+  },
+  "48": {
+   "sim": 0.836,
+   "chrf": 54.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "When she took her basket and turned to the right, she smiled and nodded at them, and Dickie suddenly stiffened all over his body, like a pointer pointing at a wild turtle."
+  },
+  "49": {
+   "sim": 0.823,
+   "chrf": 33.7,
+   "ratio": 1.79,
+   "why": [],
+   "back": "\"I mean,\" he growled, \"you're the nurse -\""
+  },
+  "50": {
+   "sim": 0.508,
+   "chrf": 31.5,
+   "ratio": 1.55,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I have suckled many people in my time,\" he replied."
+  },
+  "51": {
+   "sim": 0.965,
+   "chrf": 39.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"But in a dream... You know. \""
+  },
+  "52": {
+   "sim": 0.696,
+   "chrf": 34.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Dreams are strange things,\" the woman said. And he said, \"The less said, the sooner will be corrected.\""
+  },
+  "53": {
+   "sim": 0.967,
+   "chrf": 56.4,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"But...\" said Dickie."
+  },
+  "54": {
+   "sim": 0.803,
+   "chrf": 52.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "She said, \"A good goal is to keep your eyes open and your mouth shut,\" and she nodded again and went back firmly."
+  },
+  "55": {
+   "sim": 0.323,
+   "chrf": 18.7,
+   "ratio": 1.3,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I think it's not fashionable,\" said Peel, \"strictly speaking...\" \"\"",
+   "old_ta": "\"இது நாகரீகமாக இல்லை என்று நினைக்கிறேன்,\" என்று பீல் கூறினார், \"கவனித்துப் பார்த்தால்—\"",
+   "old_sim": 0.235,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "56": {
+   "sim": 0.625,
+   "chrf": 44.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh, she's all right,\" said Dickie, very surprised, and very anxious that Peel should not be surprised. \"May I go to the bar, Farver? I think my foot is a little blistered. We haven't been around that much lately, have we?"
+  },
+  "57": {
+   "sim": 0.601,
+   "chrf": 40.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Aren't you tired?\" said Mr. Biel asked. \"Because there is a place called Severing Park, which is very beautiful to see. I thought we could stay there. I am a little far away, but if you can come, I can come. \""
+  },
+  "58": {
+   "sim": 0.678,
+   "chrf": 56.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Dixie could; as they set up their evening camp in a deep valley softened by beech leaves, he looked up at the ridge - careful of the guards - and the path of the great slope, greenish-grey at dusk, where the rabbits played pranks. He was glad that he had not succumbed to exhaustion and had stayed the night without resting anywhere else. Severing Park is a very beautiful place, and I want you to know that. And lucky are the travelers. The dogs were well-rested and no guard disturbed them or their masters. Dixie slept with Drew in her arms, and on a quiet, cool night, once again, lying down and looking at the stars through the trees was like drinking a soft magical elixir."
+  },
+  "59": {
+   "sim": 0.847,
+   "chrf": 34.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I don't understand why they found houses,\" he said and went to sleep."
+  },
+  "60": {
+   "sim": 0.895,
+   "chrf": 56.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "They walked slowly and leisurely through the Kent estate, enjoying every step of each day's journey, in small steps. Dickie loved every minute, every leaf on the fence, and every grass on the roadside. Above all, he loved the quiet nights sleeping under the stars, with Drew in his arms."
+  },
+  "61": {
+   "sim": 0.766,
+   "chrf": 47.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Everything was fine, everything was... It was worth the wait and work for seven months, when Peel arrived at a ridge of the Great South Downs and suddenly said, \"There's the sea,\" to the ecstasy of Dickie, who was a dozen yards further on, \"There's Fort Arden.\""
+  },
+  "62": {
+   "sim": 0.909,
+   "chrf": 56.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "There it was, grey and green, with its old stones and flags - the same fort that stood amidst the fir trees while Dickie Talbot waited to rob the fort. One side of the fort had red roofs, where a house was built amidst ruins. As they approached and looked at Arden Castle, Dickie saw two small figures in its green courtyard, wondering if they could be Edred and Elfrida, little cousins he had met during the reign of King James I, and as the nurse said, they were actually from the reign of King Edward VII, or now, he was just like himself. It seemed impossible to be true; but if it were true, how wonderful! What games he and they might have! And what was the vast playground in front of him - with the sea on one side and the hills on the other, with the ruins of Fort Arden in the middle, green and majestic."
+  },
+  "63": {
+   "sim": 0.828,
+   "chrf": 53.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "But as they passed through the Firs Bushes, Dickie realized that Mr. Beale was becoming more and more quiet and restless."
+  },
+  "64": {
+   "sim": 0.734,
+   "chrf": 21.9,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What's the matter?\" asked Dicky finally. \"Tell me, Farvar.\""
+  },
+  "65": {
+   "sim": 0.577,
+   "chrf": 54.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"It's nothing,\" said Mr. Beal."
+  },
+  "66": {
+   "sim": 0.919,
+   "chrf": 59.8,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"Aren't you afraid that those Talbots will recognize you again?\""
+  },
+  "67": {
+   "sim": 0.889,
+   "chrf": 37.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I am not much. They never saw my face; then I had no beard like I have now."
+  },
+  "68": {
+   "sim": 0.943,
+   "chrf": 63.3,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Well, then?\" asked Dickie."
+  },
+  "69": {
+   "sim": 0.577,
+   "chrf": 27.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Well, if you want it,\" said Peale, \"we've come so close to my old dad's place that I can't avoid it.\""
+  },
+  "70": {
+   "sim": 0.67,
+   "chrf": 37.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I thought we decided we were going to go see him.\""
+  },
+  "71": {
+   "sim": 0.632,
+   "chrf": 44.8,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"I don't know. I wouldn't like it if the'e'was under the flowers - I'll tell you straight, I wouldn't like it. But we are a long-lived stock - and maybe that's okay. I don't know.",
+   "old_ta": "\"எனக்குத் தெரியாது. அவர் இறந்துவிட்டால் எனக்குப் பிடிக்காது - நான் உங்களுக்குச் சொல்கிறேன், எனக்குப் பிடிக்காது. ஆனால் நாங்கள் நீண்ட காலம் வாழக்கூடியவர்கள் - ஒருவேளை அவர் நலமாக இருக்கலாம். எனக்குத் தெரியாது.\"",
+   "old_sim": 0.422,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "72": {
+   "sim": 0.672,
+   "chrf": 24.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"May I go to his place alone and see if he is well?\""
+  },
+  "73": {
+   "sim": 0.642,
+   "chrf": 24.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Not much,\" said Mr. Peel; \"if I must go, I will go; if I must not go, I will stay.\" The reason is that I could not decide."
+  },
+  "74": {
+   "sim": 0.877,
+   "chrf": 35.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"If he's there,\" Dickey said, \"don't you think you should go in case he might be there and like you?\""
+  },
+  "75": {
+   "sim": 0.662,
+   "chrf": 38.2,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"You can come anytime,\" said Beale, \"and I can go home anytime in these twenty years.\" I'm not the only one. Have you seen?",
+   "old_ta": "\"நீ என்னிடம் வந்திருந்தால், இந்த இருபது வருடங்களில் எப்போதாவது நான் வந்திருக்க வேண்டும். ஆனால் நான் வரவில்லை. பார்த்தாயா?\" என்று பீல் கூறினார்.",
+   "old_sim": 0.466,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "76": {
+   "sim": 0.686,
+   "chrf": 41.4,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Well,\" said Dickie, \"that's your responsibility. I know what I would have done if I had been there."
+  },
+  "77": {
+   "sim": 0.855,
+   "chrf": 52.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Walking down the winding lanes of the beautiful estate at Old Deptford, he remembered his father on his shoulder - the father who had given him a horse, and who had insisted that he spend his twenty gold coins as he pleased."
+  },
+  "78": {
+   "sim": 0.474,
+   "chrf": 38.1,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"I don't know,\" said Beal. \"What do you think?",
+   "old_ta": "\"எனக்குத் தெரியாது,\" என்று பீல் கூறினார். \"நீங்கள் என்ன நினைக்கிறீர்கள்? என்ன நண்பரே?\"",
+   "old_sim": 0.409,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "79": {
+   "sim": 0.848,
+   "chrf": 45.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I think so,\" said Dickie. \"If he were alive, seeing you would be like three Sundays a week for him. You were his little boy once, weren't you? '"
+  },
+  "80": {
+   "sim": 0.59,
+   "chrf": 30.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Peel replied, \"Yes, he was the carriage puller for one of Lord Arden's men. He would take me in big carriages. He's very talented, \"he said."
+  },
+  "81": {
+   "sim": 0.669,
+   "chrf": 46.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Dickie felt a strange, half-happy, half-frightened sensation when he heard Orton's name on Peel's lips. It seemed to bring some things very close."
+  },
+  "82": {
+   "sim": 0.899,
+   "chrf": 59.3,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"Let's go,\" he said again."
+  },
+  "83": {
+   "sim": 0.697,
+   "chrf": 45.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well,\" said Peel, \"it's not my fault if everything goes wrong - there was a footpath a little further on.\" If you cut through the bush, cross an eleven-acre field, and go along the fence on the left, it will take you to Arden Knoll, where my grandfather's place is."
+  },
+  "84": {
+   "sim": 0.899,
+   "chrf": 56.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "So they cut, prepared food and carried it away. They came out at the site of Arden Knoll. There was a hut. It had a beautiful garden with beautiful flowers. There was a brick path from the wooden entrance to the front door. An old man was sitting in a Windsor chair by the front door. At his feet was a brown spaniel and above his head was a bird in a cane cage. Since it was a hot day, he was nodding. He was an old man, so tired."
+  },
+  "85": {
+   "sim": 0.857,
+   "chrf": 35.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Save me, I can't!\" whispered Beale. \"I'm walking a little bit. You walk a little distance and see what the land looks like. You might be embarrassed if I suddenly came. Good father!"
+  },
+  "86": {
+   "sim": 0.912,
+   "chrf": 51.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He walked briskly, and Dickie was standing at the door. The brown spaniel then sensed Drew and barked, while the old man woke up from his sleep saying \"Down, Trusty!\""
+  },
+  "87": {
+   "sim": 0.686,
+   "chrf": 49.6,
+   "ratio": 1.54,
+   "why": [],
+   "back": "His clear old eyes were looking at Tikki, who was standing near the gate, with many wrinkles."
+  },
+  "88": {
+   "sim": 0.914,
+   "chrf": 67.5,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Can I have a drink of water?\" asked Dickie."
+  },
+  "89": {
+   "sim": 0.995,
+   "chrf": 77.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Come in,\" said the old man."
+  },
+  "90": {
+   "sim": 0.785,
+   "chrf": 58.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Tikki lifted the matted, brown, sun-warmed iron latch, the old man slowly sat back in the chair, and Tikki also went up the brick path."
+  },
+  "91": {
+   "sim": 0.665,
+   "chrf": 26.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"There is a well,\" he said; \"and if your foot will cooperate, take a bucket, sin!\""
+  },
+  "92": {
+   "sim": 0.873,
+   "chrf": 61.9,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I draw water with my hands, not using my feet,\" said Dickie cheerfully."
+  },
+  "93": {
+   "sim": 0.865,
+   "chrf": 44.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"There's a blue mug on the window ledge of the laundry room,\" said the old man. \"When you're done drinking, get me a drop, my son.\""
+  },
+  "94": {
+   "sim": 0.913,
+   "chrf": 65.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Of course, Dickie's habits were far better than he had originally drank. He took a bucket of oak dripping from the cool darkness of the well, took the mug, and gave the old man plenty. Then he drank, and looked out at the flower-filled garden - pink roses and damask roses, sweet-williams and candytuft, white lilies and yellow lilies, pannasies, larkspur, poppies, bergamot and sage."
+  },
+  "95": {
+   "sim": 0.867,
+   "chrf": 60.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Dickie thought it was like a play at the Greenwich Theatre. He had seen a similar scene when the old man was sitting in the sun and the impatient son was returning."
+  },
+  "96": {
+   "sim": 0.903,
+   "chrf": 51.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Beale ran down the brick path, fell to his knees, and said, \"Dad, I am your erring, but contrite son! Can you forgive me? If you forgive me for a lifetime of wrong... \"Dickie would not have been surprised."
+  },
+  "97": {
+   "sim": 0.465,
+   "chrf": 47.8,
+   "ratio": 1.17,
+   "why": [
+    "meaning"
+   ],
+   "back": "If Dixie had been Peel, she would have certainly started the speech by saying, \"Dad, I am.\" But since he was only Dixie, he said -"
+  },
+  "98": {
+   "sim": 0.495,
+   "chrf": 30.2,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Your name is Bill, right?\""
+  },
+  "99": {
+   "sim": 0.519,
+   "chrf": 32.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Maybe,\" the old man allowed.",
+   "old_ta": "\"இருக்கலாம்,\" என்று வயதான பீல் கூறினார்.",
+   "old_sim": 0.366,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "100": {
+   "sim": 0.941,
+   "chrf": 66.9,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I saw your son in London. He told me about your garden."
+  },
+  "101": {
+   "sim": 0.845,
+   "chrf": 49.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I thought he would forget the garden just as he had forgotten me,\" said the old man."
+  },
+  "102": {
+   "sim": 0.743,
+   "chrf": 54.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"He hasn't forgotten you, no,\" said Dickie; \"he's come to see you, and he's waiting outside now to see if you want to see him.\""
+  },
+  "103": {
+   "sim": 0.871,
+   "chrf": 53.2,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Then'he must know better,'said the old man, and in a low, high-pitched voice shouted,\" Jim, Jim, come at this moment! \""
+  },
+  "104": {
+   "sim": 0.831,
+   "chrf": 59.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Even then, Beale did not act like the rude character he appears in the play. He opened the door without looking at it - his hand had not forgotten the way, for how long had it been since he had passed that gate. He walked slowly and heavily down the path and said, \"Hello, Dad! \"How are you?\" he asked."
+  },
+  "105": {
+   "sim": 0.937,
+   "chrf": 52.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The old man looked at him with half-closed eyes and said, \"Why, this is James - this is it,\" as if he expected him to be someone else entirely."
+  },
+  "106": {
+   "sim": 0.679,
+   "chrf": 54.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Then they shook hands, and Peale said, \"The garden is fine.\""
+  },
+  "107": {
+   "sim": 0.823,
+   "chrf": 37.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The old man said that if there was no snail, the garden could be well maintained."
+  },
+  "108": {
+   "sim": 0.782,
+   "chrf": 60.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "That was all that was asked of Dixie, because he thought it was fashionable to leave. Of course, they cannot be truly affectionate when a stranger is present. So he shouted from the gate, \"Come back now!\" and went on his way to Fort Arden, looking very closely at it. That was the most beautiful and interesting thing he had ever seen. But he didn't see the children."
+  },
+  "109": {
+   "sim": 0.673,
+   "chrf": 60.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "When he returned, the old man was cooking meat over the kitchen fire, and Peale was in the sink, draining the colander, as if he had never lived there before, as if he had lived there all his life. He was in a shirt, his coat and hat hanging behind the back door."
+  },
+  "110": {
+   "sim": 0.882,
+   "chrf": 52.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "After they had dinner, the old man picked up the brothel and asked, \"Is this the boy you said you were?\" Yes, yes, \"he said, shaking hands with Dickie. Dinner was very good with gooseberry pastry, steak and vegetables. The kitchen was pleasant and comfortable, but a bit dark due to the white rose that grew around the window. After dinner the men sat in the sun and smoked, while Dickie was busy teaching the spaniel and Drew that they were not dogs worth roasting. As Dickie laughed at Drew's angry face and stiff paws, he realized that the old man's withered, wrinkled hand was under his jaw."
+  },
+  "111": {
+   "sim": 0.742,
+   "chrf": 31.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Let me see you for a moment,\" said the boy, and looked at him. \"Where did this face come from? What did your name say?"
+  },
+  "112": {
+   "sim": 0.65,
+   "chrf": 50.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Harding is his name,\" Peel said. \"Dixie Harding.\""
+  },
+  "113": {
+   "sim": 0.649,
+   "chrf": 44.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Dixie Orton, if you had asked me, you would have told me,\" said the old man. \"To me it looks like a typical Orton face. But my eyes weren't as good as they used to be. What will you say if you stand still for a moment, my son? There is room for all five of us in the cottage. My son James says you have been a good son to him."
+  },
+  "114": {
+   "sim": 0.758,
+   "chrf": 55.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I like it,\" said Dickie. So it was over. Peel and his father had two bedrooms, and Dickie slept in a narrow, white-walled room that had once been a grocery store. The brown spaniel and Drew slept on a rug in the kitchen. All was very comfortable."
+  },
+  "115": {
+   "sim": 0.676,
+   "chrf": 44.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Smoking his tobacco pipe in the front garden, Beale said, \"We can call any dog at any time if we think we can't cope without them.\""
+  },
+  "116": {
+   "sim": 0.849,
+   "chrf": 35.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Then you want to stay longer,\" said Dickey."
+  },
+  "117": {
+   "sim": 0.646,
+   "chrf": 37.2,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"I don't know. Look, I was born here. The weather is nice here, isn't it? The water is good too. Have you noticed that tea is better than anywhere else? It is soft water, that is the reason. A few other things... Yes... I think I might as well stop here. \""
+  },
+  "118": {
+   "sim": 0.659,
+   "chrf": 51.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Dixie was very happy. Now he was near Fort Arden, and whenever he wished, he could see the fort by walking two hundred yards down. Soon he sees Etred and Elfrida. Do they know him? That's the question. Will they remember that he and they were relatives and friends when James was king?"
+  }
+ }
+}
