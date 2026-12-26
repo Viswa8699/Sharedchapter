@@ -1,12 +1,11 @@
-# Add book: max-carrados
+# Add book: martin-hewitt-investigator
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 178 paragraphs, complete=True
-done chapter 2: 324 paragraphs, complete=True
-done chapter 3: 242 paragraphs, complete=True
-done chapter 4: 268 paragraphs, complete=True
-done chapter 5: 324 paragraphs, complete=True
-done chapter 6: 288 paragraphs, complete=True
-done chapter 7: 303 paragraphs, complete=True
-done chapter 8: 201 paragraphs, complete=True
-meta: {'title_ta': 'மேக்ஸ் காரடாஸ்', 'author_ta': 'எர்னஸ்ட் பிரம்மா', 'about': 'காவல் மற்றும் மர்மக் கதைகள், ஆங்கிலம்'}
-wrong-script paragraphs left: 2
+done chapter 1: 180 paragraphs, complete=True
+done chapter 2: 166 paragraphs, complete=True
+done chapter 3: 118 paragraphs, complete=True
+done chapter 4: 136 paragraphs, complete=True
+done chapter 5: 205 paragraphs, complete=True
+done chapter 6: 141 paragraphs, complete=True
+done chapter 7: 125 paragraphs, complete=True
+meta: {'title_ta': 'மார்ட்டின் ஹெவிட், ஆய்வாளர்', 'author_ta': 'ஆர்தர் மோரிசன்', 'about': 'தனியார் புலனாய்வாளர்கள் -- இங்கிலாந்து -- புனைவு'}
+wrong-script paragraphs left: 1
