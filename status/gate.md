@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **ஓஸின் டிக்-டாக்** (tik-tok-of-oz) published: 1479 paragraphs, 20 still suspect
+- ⏸️ **துப்பறியும் டாம் சாயர்** (tom-sawyer-detective) held back: 23 of 508 paragraphs still suspect (4.5%)
+- ✅ **ஸ்காட்லாந்து யார்டின் லேடி மோலி** (lady-molly-of-scotland-yard) published: 1869 paragraphs, 12 still suspect
+- ✅ **தக்காணத்துப் பாட்டி கதைகள்** (deccan-nursery-tales) published: 94 paragraphs, 1 still suspect
+
+## 2026-12-26
 - ✅ **பாடும் எலும்பு** (the-singing-bone) published: 1555 paragraphs, 12 still suspect
 - ✅ **விழித்தெழுந்த உறங்குபவன்** (the-sleeper-awakes) published: 1595 paragraphs, 16 still suspect
 - ✅ **வில்லோ மரங்கள்** (the-willows) published: 326 paragraphs, 1 still suspect
