@@ -348,4 +348,3 @@ part: ""
 
 420 உலகியல் எடுத்துக் காட்டு.
 
-(Upload an image to replace this placeholder.)

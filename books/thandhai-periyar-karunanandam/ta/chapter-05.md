@@ -2,12 +2,12 @@
 book: "thandhai-periyar-karunanandam"
 chapter: 5
 title_en: ""
-title_ta: "5. எழுந்தார்"
+title_ta: "எழுந்தார்"
 source_page: "தந்தை பெரியார், கருணானந்தம்/007-021"
 part: ""
 ---
 
-# 5. எழுந்தார்
+# எழுந்தார்
 
 தந்தை மகனை முந்தி அமர்த்துதல் - நாயக்கர் பெருமகன்
 

@@ -126,10 +126,6 @@ part: ""
 
 வளர்க தமிழ் !
 
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
-
 M. P. S. C. Subordinate Services (B. A. Standard)
 
 M. P. S. C. State Services [B. A. (Hons). Standard

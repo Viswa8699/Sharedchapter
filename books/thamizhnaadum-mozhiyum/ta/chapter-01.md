@@ -2,16 +2,12 @@
 book: "thamizhnaadum-mozhiyum"
 chapter: 1
 title_en: ""
-title_ta: "தமிழ்நாட்டு"
+title_ta: "தமிழகத்தின் சிறப்பு"
 source_page: "தமிழ்நாடும் மொழியும்/தமிழ்நாட்டு"
 part: ""
 ---
 
-# தமிழ்நாட்டு
-
-(Upload an image to replace this placeholder.)
-
-(Upload an image to replace this placeholder.)
+# தமிழகத்தின் சிறப்பு
 
 தமிழகத்தின் சிறப்பு
 

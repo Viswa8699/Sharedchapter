@@ -19,8 +19,6 @@ part: ""
 
 - ஹோம்ஸ்
 
-(Upload an image to replace this placeholder.)
-
 -ரஸ்கின்
 
 நற்சுவை கற்பிப்பதே நல்லொழுக்கம் அமையச் செய்வதாகும்.
