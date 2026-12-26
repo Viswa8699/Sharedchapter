@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **சன்னிபுரூக் பண்ணையின் ரெபெக்கா** (rebecca-of-sunnybrook-farm) published: 1239 paragraphs, 4 still suspect
+- ✅ **மஞ்சள் அறையின் மர்மம்** (the-mystery-of-the-yellow-room) published: 1721 paragraphs, 25 still suspect
+
+## 2026-12-26
 - ✅ **ஹென்ட்ஸாவின் ரூபர்ட்** (rupert-of-hentzau) published: 2121 paragraphs, 46 still suspect
 - ✅ **கருப்பு துலிப்** (the-black-tulip) published: 2786 paragraphs, 67 still suspect
 

@@ -1,0 +1,828 @@
+{
+ "chapter": 3,
+ "paras": 113,
+ "suspect_before": 6,
+ "fixed": 3,
+ "suspect_after": 4,
+ "median_ratio": 1.14,
+ "mean_sim": 0.791,
+ "paras_detail": {
+  "1": {
+   "sim": 0.955,
+   "chrf": 66.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Half an hour later Rouletabille and I were on the platform of the Orléans railway station waiting for the train to Épinay-sur-Orge."
+  },
+  "2": {
+   "sim": 0.802,
+   "chrf": 55.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "On the stage, we saw Monsieur de Marquet and his registrar, who represented the Courbelle judicial court. Monsieur de Marquet stayed in Paris for a night and assisted in the final rehearsal of a small play at the Scala. He was not the author of the play, he only signed it \"Castigat Redendo.\""
+  },
+  "3": {
+   "sim": 0.477,
+   "chrf": 46.7,
+   "ratio": 1.01,
+   "why": [
+    "meaning"
+   ],
+   "back": "Mr. Marquette began as a \"high-quality old man.\" He is generally very respectful and full of lively humour. His life was only interested in theatre. In his official career, he was only interested in cases that had the potential to make a drama. He may have aspired to the highest judicial positions, but he never really worked for anything other than success in romantic Port-Saint-Martin or tragic Odéon.",
+   "old_ta": "மார்க்வெட் ஒரு \"உயர் குடிப்பிறந்த முதியவர்\" ஆகத் தொடங்கினார். பொதுவாக அவர் மிகவும் மரியாதையானவர் மற்றும் கலகலப்பான நகைச்சுவை நிறைந்தவர். அவருடைய வாழ்க்கையில் நாடகக் கலையின் மீது மட்டுமே ஆர்வம் இருந்தது. அவருடைய நீதித்துறை வாழ்க்கையில், ஒரு நாடகத்தை உருவாக்கும் வழக்குகளில் மட்டுமே அவர் ஆர்வம் காட்டினார். அவர் மிக உயர்ந்த நீதித்துறை பதவிகளை அடைய விரும்பியிருக்கலாம், ஆனால் அவர் ரொமான்டிக் போர்ட்-செயின்ட்-மார்ட்டின் அல்லது சோகமான ஓடியோனில் வெற்றி பெறுவதைத் தவிர வேறு எதற்காகவும் உண்மையில் வேலை செய்யவில்லை.",
+   "old_sim": 0.393,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "4": {
+   "sim": 0.907,
+   "chrf": 45.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "With the mystery surrounding, the \"Yellow Room\" case was sure to be a theatrical sensation. It appealed to him, and he devoted himself to it, as a lover of dramatic stories, with an emphasis on mystery and intrigue throughout, and fearing nothing more than an explanatory finale, than he was eager to know the truth as a judge."
+  },
+  "5": {
+   "sim": 0.975,
+   "chrf": 72.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "So, the moment I met him, I heard Monsieur de Marquet say to the registrar with a sigh:"
+  },
+  "6": {
+   "sim": 0.6,
+   "chrf": 44.6,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"My dear Maline, I hope this construction worker will not destroy such a beautiful mystery with his shovel.\""
+  },
+  "7": {
+   "sim": 0.525,
+   "chrf": 42.7,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"Don't be afraid,\" replied Malaine, \"his shovel may knock down the tent, but it will leave our box intact. I have made noise on the walls, and have explored the ceiling and the floor, and I know everything. I cannot be fooled. \""
+  },
+  "8": {
+   "sim": 0.755,
+   "chrf": 47.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Having thus satisfied his master, Malaine, shaking his head lightly, turned the marquee's attention to us. The gentleman's face was dry. When he saw Rouletabille arrive with his hat in hand, he hopped into one of the empty carts and said softly to the registrar, \"After all, no journalists!\""
+  },
+  "9": {
+   "sim": 0.72,
+   "chrf": 58.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Messier Méline responded in the same tone, \"I understand!\" Rouletabille then tried to prevent him from entering the same box with the investigating judge."
+  },
+  "10": {
+   "sim": 0.494,
+   "chrf": 11.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Sorry, adults, this box is booked.\""
+  },
+  "11": {
+   "sim": 0.919,
+   "chrf": 62.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "I am a journalist, Monsieur, working for the'Époque ', said my young friend with a great gesture and respect, \"I must say a word or two to Monsieur de Marquet.\""
+  },
+  "12": {
+   "sim": 0.697,
+   "chrf": 24.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Mr. He is very involved in the investigation at hand. '"
+  },
+  "13": {
+   "sim": 0.772,
+   "chrf": 45.1,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Aha! His investigation, please believe me, is completely irrelevant to me. I have not wandered about looking for anything, \"he continued, with innumerable insults on his lower lip,\" I am a theatre reporter; I must tell you a little about the play at the Scala this evening. \""
+  },
+  "14": {
+   "sim": 0.93,
+   "chrf": 35.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "The registrar said, \"Come in, sir.\""
+  },
+  "15": {
+   "sim": 0.7,
+   "chrf": 44.3,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The roulette wheel was already in the box. I followed him and sat down next to him. The registrar followed him and closed the door of the box."
+  },
+  "16": {
+   "sim": 0.924,
+   "chrf": 63.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Monsieur de Marquet saw him."
+  },
+  "17": {
+   "sim": 0.714,
+   "chrf": 51.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Ah, sir,\" Rouletabille began, \"you must not be angry with Monsieur de Maline. I do not wish to speak on Monsieur de Marque, but on Monsieur'Castigate Redendo '. Congratulations to you - personally, to the author of Epoch. \"Roulettebelle, after introducing me first, introduced herself."
+  },
+  "18": {
+   "sim": 0.591,
+   "chrf": 59.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Mr. Markett, with a nervous gesture, scrunched his beard into a point, and explained to Rouletabille in a few words that he was too modest a writer to want to raise the screen of his pseudonym in public, and hoped that the journalist's passion for the playwright's work would not lead him to tell the public that both Markett \"Castigate Redendo\" and Courbelle's trial judge were the same person."
+  },
+  "19": {
+   "sim": 0.762,
+   "chrf": 59.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"The work of the dramatist, especially in a province where one's labour is routine, may interfere with that of the judge,\" he said after some hesitation."
+  },
+  "20": {
+   "sim": 0.739,
+   "chrf": 47.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Oh, you can trust my sanity!\" cried Rouletabille."
+  },
+  "21": {
+   "sim": 0.951,
+   "chrf": 55.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "The train was moving."
+  },
+  "22": {
+   "sim": 0.681,
+   "chrf": 43.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"We're off!\" exclaimed the judge, surprised to see us still in the carriage."
+  },
+  "23": {
+   "sim": 0.946,
+   "chrf": 66.5,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, Monsieur, the truth has begun,\" said Rouletabille, smiling kindly, \"it is on the way to the Château du Glandier. A great case, Monsieur de Marquet, a great case! \""
+  },
+  "24": {
+   "sim": 0.777,
+   "chrf": 49.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "A vague - unbelievable, deeply incomprehensible, inexplicable affair - the only thing I fear is that, in Monsieur Rouletab, the press will try to explain it."
+  },
+  "25": {
+   "sim": 0.276,
+   "chrf": 47.1,
+   "ratio": 1.55,
+   "why": [
+    "meaning"
+   ],
+   "back": "My friend felt that this was a dereliction of his duty."
+  },
+  "26": {
+   "sim": 0.851,
+   "chrf": 49.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes,\" he said simply, \"it is to be feared. They interfere in everything. To my surprise, Mensur, I mentioned it by chance, just by chance, that I was on the same train, the same coach, the same carriage with you."
+  },
+  "27": {
+   "sim": 0.998,
+   "chrf": 89.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Where are you going, then?\" asked Monsieur de Marquet."
+  },
+  "28": {
+   "sim": 0.993,
+   "chrf": 92.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"To the Château du Glandier,\" replied Rouletabille, without turning."
+  },
+  "29": {
+   "sim": 0.837,
+   "chrf": 42.8,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"You are not allowed to enter, Messier Rouletabille!\""
+  },
+  "30": {
+   "sim": 0.853,
+   "chrf": 39.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Will you stop me?\" my friend was ready to fight."
+  },
+  "31": {
+   "sim": 0.933,
+   "chrf": 59.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I'm not! I am very fond of journalists and of the press, so that I am by no means unattractive to them; but Monsieur Stangerson has ordered his door to be shut against all, and it is well guarded. No journalist could pass through the gates of Glandier yesterday."
+  },
+  "32": {
+   "sim": 0.849,
+   "chrf": 56.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Messier de Marquet seemed ready to sink into obstinate silence, his lips tight. He only relaxed a little when Rouletabille did not leave him unaware of the fact that we were going to Glandier to shake hands with Messier Robert Tarzac, \"an old and close friend\" - a Rouletabille probably saw once in his life."
+  },
+  "33": {
+   "sim": 0.927,
+   "chrf": 68.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Sorry Robert!\" continued the young reporter, \"the terrible affair may be the death of the man who was so deeply in love with Mademoiselle Stangerson.\""
+  },
+  "34": {
+   "sim": 0.751,
+   "chrf": 46.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"It is very painful to see his sufferings firsthand,\" said a sad expression from Monsieur de Marquette's lips."
+  },
+  "35": {
+   "sim": 0.829,
+   "chrf": 53.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "But let's hope that Mademoiselle Stangerson's life is spared. '"
+  },
+  "36": {
+   "sim": 0.85,
+   "chrf": 51.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Let that happen. His father told me yesterday that if he did not recover, he would not have long to rest in the grave with him. His death will be an irreparable loss to science!"
+  },
+  "37": {
+   "sim": 0.706,
+   "chrf": 37.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The injury to her forehead is serious, isn't it?\""
+  },
+  "38": {
+   "sim": 0.714,
+   "chrf": 43.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Clearly; but, by a wonderful chance, it did not cause death. The attack was very strong."
+  },
+  "39": {
+   "sim": 0.86,
+   "chrf": 39.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"She wasn't wounded by the revolver then,\" he said, looking at me as a winner in the roulette."
+  },
+  "40": {
+   "sim": 0.84,
+   "chrf": 41.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Monsieur de Marquet looked very uncomfortable."
+  },
+  "41": {
+   "sim": 0.961,
+   "chrf": 61.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I didn't say anything - I don't want to say anything - I won't say anything,\" he said. And he turned to his registrar as if he didn't know us anymore."
+  },
+  "42": {
+   "sim": 0.575,
+   "chrf": 44.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "But the roulette wheel did not budge so easily. He went to the judge who was hearing the case, took a copy of the \"cow's\" bond from his pocket, showed it to him and said: -"
+  },
+  "43": {
+   "sim": 0.767,
+   "chrf": 34.3,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Sir, I can ask you one thing, which will not be wrong. Surely, you have seen the account given in'Matin '? This is ridiculous, isn't it?",
+   "old_ta": "\"ஐயா, நான் உங்களிடம் ஒரு விஷயத்தைக் கேட்கலாம், அது தவறாக இருக்காது. நீங்கள் 'மாடின்' இதழில் கொடுக்கப்பட்ட விவரங்களைப் பார்த்திருப்பீர்கள் அல்லவா? அது அபத்தமானது, இல்லையா?\"",
+   "old_sim": 0.448,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "44": {
+   "sim": 0.658,
+   "chrf": 9.7,
+   "ratio": 0.7,
+   "why": [],
+   "back": "\"Not at all, sir.\""
+  },
+  "45": {
+   "sim": 0.833,
+   "chrf": 54.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What! The yellow room has only one barbed-wire window - its bars have not been removed - and only one door, which had to be broken down - the killer has not been found!"
+  },
+  "46": {
+   "sim": 0.55,
+   "chrf": 19.1,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"That's right, Mencier, that's right. This is the situation. \""
+  },
+  "47": {
+   "sim": 0.831,
+   "chrf": 37.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Rouletabille was deep in thought, saying nothing. Four hours have passed."
+  },
+  "48": {
+   "sim": 0.636,
+   "chrf": 16.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Returning to his normal position, he told the judge:"
+  },
+  "49": {
+   "sim": 0.839,
+   "chrf": 76.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "How did Mademoiselle Stangerson decorate her hair that evening?"
+  },
+  "50": {
+   "sim": 0.996,
+   "chrf": 77.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I don't know,\" replied Monsieur de Marquet."
+  },
+  "51": {
+   "sim": 0.782,
+   "chrf": 43.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"That's the most important thing,\" Rouletabille said. \"She had her hair tied up like a bandage, didn't she? I am sure she had her hair tied up like a bandage on the evening of the crime."
+  },
+  "52": {
+   "sim": 0.897,
+   "chrf": 56.6,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"You are mistaken, then, in the mansion roulette,\" replied the judge; \"that evening Mademoiselle Stangerson had her hair tied up as usual in a knot, and her forehead was completely open. I assure you, because we have carefully examined the wound. There was no blood on the hair, and its texture had not changed since the crime."
+  },
+  "53": {
+   "sim": 0.838,
+   "chrf": 43.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Are you sure? Are you sure she didn't tie her hair up on the night of the crime? '"
+  },
+  "54": {
+   "sim": 0.775,
+   "chrf": 57.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Of course,\" continued the judge, smiling, \"because, in examining the wound,'Madamoiselle Sel Stangerson was in the habit of pulling her hair back from her forehead, and it was very sad. I remember the doctor telling me,'If she had worn the bandage, her forehead injury would have been weak. ' I find it strange that you attach so much importance to this matter."
+  },
+  "55": {
+   "sim": 0.783,
+   "chrf": 30.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"If she doesn't tie her hair, I'll let it go,\" Rouletabille said in frustration."
+  },
+  "56": {
+   "sim": 0.659,
+   "chrf": 24.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Is the injury on her forehead serious?\" he asked."
+  },
+  "57": {
+   "sim": 0.964,
+   "chrf": 75.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Terrible.\""
+  },
+  "58": {
+   "sim": 0.897,
+   "chrf": 46.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"What weapon was this?\""
+  },
+  "59": {
+   "sim": 0.845,
+   "chrf": 82.2,
+   "ratio": 0.75,
+   "why": [],
+   "back": "That is the secret of the investigation."
+  },
+  "60": {
+   "sim": 0.948,
+   "chrf": 61.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Did you find the weapon - whatever it was?\""
+  },
+  "61": {
+   "sim": 0.763,
+   "chrf": 28.1,
+   "ratio": 0.9,
+   "why": [],
+   "back": "The judge did not respond."
+  },
+  "62": {
+   "sim": 0.691,
+   "chrf": 78.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "About the wound in the throat?"
+  },
+  "63": {
+   "sim": 0.887,
+   "chrf": 56.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The judge hearing here immediately confirmed the doctor's conclusion that Mademoiselle Stangerson would have been strangled to death if the killer had pressed her throat for a few seconds."
+  },
+  "64": {
+   "sim": 0.811,
+   "chrf": 60.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The news in the magazine of the Mad, seems to me more and more incomprehensible, said Rouletabille, curious,'can you tell me how many openings there are in the pavilion, say doors and windows. '"
+  },
+  "65": {
+   "sim": 0.736,
+   "chrf": 54.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"There are five,\" replied Monsieur de Marquette, after a pause or two. But he could not resist the urge to talk about the strange mystery he was investigating. \"There are five, of which the door of the hall is the only entrance into the hall. It is always a door that closes on its own. It cannot be opened from the outside or from the inside. It cannot be opened without the two special keys that Jax's dad and Monsieur Stangerson have. The Madomys Cell Stangerson does not require a key. Because Jax's dad was also staying in the hall. Also, he would not leave his father during the day. When the four of them entered the yellow room after breaking the door of the laboratory, the door of the hall was closed as usual. Of the two keys that could open it, Jax's dad had one in his pocket and Monsieur Stangerson had the other. As for the windows of the hall, there are four; one window of the yellow room and the windows of the laboratory facing the country; the window in the hall facing the park. \""
+  },
+  "66": {
+   "sim": 0.888,
+   "chrf": 43.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That window is where he ran out of the hall!\" cried Rouletabille."
+  },
+  "67": {
+   "sim": 0.714,
+   "chrf": 54.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"How do you know?\" said Monsieur de Marquette, looking at my young friend with a curious look."
+  },
+  "68": {
+   "sim": 0.928,
+   "chrf": 62.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"We shall see later how he escaped from the Yellow Room,\" replied Rouletabille, \"but it must have been through the vestibule window that he left the hall.\""
+  },
+  "69": {
+   "sim": 0.696,
+   "chrf": 51.9,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Again,\" \"How do you know that?\" \"\""
+  },
+  "70": {
+   "sim": 0.815,
+   "chrf": 56.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"How? Ah, but it is so easy! Knowing that he could not escape through the porch door, the only way he could escape was through a window in the hallway, unless he could pass through a hinged window. The window of the yellow chamber is protected by iron bars because it faces the open space; the two windows of the laboratory must be protected in the same manner for the same reason. When the murderer escaped, I think he would have found a window that was not wired - that is the window of the verandah, it opens to the park - that is, to the interior of the garden. There is nothing extraordinary about it. \""
+  },
+  "71": {
+   "sim": 0.778,
+   "chrf": 53.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes,\" said Monsieur de Marquette, \"but what you do not guess is that this only aisle in the porch has fixed iron windows, though there are no iron bars. Now these iron windows are built with their iron lattice; however we have proof that the murderer escaped from the porch through that window! There are bloodstains on the interior wall, on the windows and on the floor, and the footprints from which I took the measurements confirm that the killer escaped that way. But how did he do it when the windows were built indoors? He passed through them like a shadow. But what is more disturbing is that no idea can be formed as to how the killer left the yellow room, or how he crossed the laboratory and reached the hall! Wow, yes, Monsieur Rouletabille, you are absolutely right, this is a great case, and I hope the key will not be found for a long time."
+  },
+  "72": {
+   "sim": 0.697,
+   "chrf": 45.5,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Do you believe it, Monsieur?\""
+  },
+  "73": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Monsieur de Marquet corrected himself."
+  },
+  "74": {
+   "sim": 0.823,
+   "chrf": 42.0,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"I don't believe so, - I think so.\""
+  },
+  "75": {
+   "sim": 0.9,
+   "chrf": 57.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Could the window have been closed and locked again after the killer had flown away?\" asked Rouletabille."
+  },
+  "76": {
+   "sim": 0.544,
+   "chrf": 33.2,
+   "ratio": 1.13,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It seemed so to me for a moment; but it was not to me - it was to be a reference to an associate or associates.\""
+  },
+  "77": {
+   "sim": 0.869,
+   "chrf": 54.4,
+   "ratio": 1.78,
+   "why": [],
+   "back": "After a moment's silence, he added:"
+  },
+  "78": {
+   "sim": 0.852,
+   "chrf": 55.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Wow - how much better today if Mademoiselle Stangerson had been healthy enough to allow herself to be questioned!\""
+  },
+  "79": {
+   "sim": 0.671,
+   "chrf": 49.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Following his thought on the roulette, he asked: -"
+  },
+  "80": {
+   "sim": 0.639,
+   "chrf": 23.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"More? Shouldn't there be an opening? '"
+  },
+  "81": {
+   "sim": 0.817,
+   "chrf": 43.2,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"Yes; it has a window or a window in the attic. When it appeared to be on the country side, Monsieur Stangerson blocked it, as did the other windows. Like other windows, these bars remain intact. The curtains that open inwards have not been removed. We have found no evidence to suspect that the killer may have gone upstairs."
+  },
+  "82": {
+   "sim": 0.802,
+   "chrf": 57.1,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"It is clear to you, Monsieur, that the murderer has escaped, is it not?\" No one knows how he escaped, he would have escaped through the window in the saloon, right?"
+  },
+  "83": {
+   "sim": 0.657,
+   "chrf": 65.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Everything is going to prove it."
+  },
+  "84": {
+   "sim": 0.888,
+   "chrf": 45.7,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"I think so too,\" Rouletabille said sadly."
+  },
+  "85": {
+   "sim": 0.904,
+   "chrf": 70.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "After a moment's silence, he continued:"
+  },
+  "86": {
+   "sim": 0.752,
+   "chrf": 48.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "\"If you can't find any trace of the killer in Atrick, such as dirty footprints on the floor of the Yellow Room, you should conclude that he wasn't the one who stole Daddy Jack's revolver.\""
+  },
+  "87": {
+   "sim": 0.783,
+   "chrf": 46.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"There was no sign of Daddy Jax in the attic except his footprints,\" the judge said, turning his head. Then, coming to a conclusion, he added, \"Dad was with Monsieur Stangerson in Jacques'laboratory - he was lucky to have him there.\""
+  },
+  "88": {
+   "sim": 0.903,
+   "chrf": 49.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"So what was the role of his revolver in this tragic incident? The knife apparently did less harm to Mademoiselle Stangerson than to the killer."
+  },
+  "89": {
+   "sim": 0.879,
+   "chrf": 50.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The judge did not respond to this question, which embarrassed him. \"Mr. Stangerson, he said, \"says two bullets were found in the Yellow Room, one red-handed - the big hand of a man - embedded in the wall, the other on the ceiling.\""
+  },
+  "90": {
+   "sim": 0.667,
+   "chrf": 18.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Oh! Oh! On the roof! \"murmured the roulette-bottle. \"On the roof! And it's so weird! - On the roof!"
+  },
+  "91": {
+   "sim": 0.896,
+   "chrf": 60.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "He smoked his tobacco in silence for a while and went down in the smoke. When we went to Savigny-sur-Orge, I had to tap him on the shoulder to wake him up from his dream and make him come to the stage of the station."
+  },
+  "92": {
+   "sim": 0.869,
+   "chrf": 50.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "There, the judge and his registrar bowed to us and quickly got into a taxi waiting for them, making us feel that they had seen enough of us."
+  },
+  "93": {
+   "sim": 0.887,
+   "chrf": 58.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"How long does it take to walk to the Château du Glandier?\" asked a man working on the train in Rouletab."
+  },
+  "94": {
+   "sim": 0.925,
+   "chrf": 70.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "An hour and a half or three quarters of an hour - easy walking, replied the man."
+  },
+  "95": {
+   "sim": 0.912,
+   "chrf": 75.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Rouletabille looked up at the sky, and, finding its appearance satisfactory, he took hold of my hand and said: -"
+  },
+  "96": {
+   "sim": 0.712,
+   "chrf": 31.7,
+   "ratio": 2.0,
+   "why": [],
+   "back": "\"Buy it! I need to go for a walk. \"",
+   "old_ta": "\"வாங்க! எனக்கு ஒரு நடை தேவை.\"",
+   "old_sim": 0.382,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "97": {
+   "sim": 0.538,
+   "chrf": 41.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Are things going to get better?\" I asked."
+  },
+  "98": {
+   "sim": 0.742,
+   "chrf": 45.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Not even a little!\" he said, \"It's more complicated now than ever! True, I have an idea - \""
+  },
+  "99": {
+   "sim": 0.942,
+   "chrf": 53.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"What is that?\" I asked."
+  },
+  "100": {
+   "sim": 0.903,
+   "chrf": 54.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I can't say what it is now - it's an idea involving the life or death of at least two people.\""
+  },
+  "101": {
+   "sim": 0.543,
+   "chrf": 13.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"You seem to have had children involved?\""
+  },
+  "102": {
+   "sim": 0.577,
+   "chrf": 35.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I don't think so..."
+  },
+  "103": {
+   "sim": 0.695,
+   "chrf": 16.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "We were quiet. And then he continued:"
+  },
+  "104": {
+   "sim": 0.925,
+   "chrf": 47.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"It was just luck in a way, that the magistrate and his registrar were in our favour, right? What did I say about the revolver?"
+  },
+  "105": {
+   "sim": 0.857,
+   "chrf": 62.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He whistled, his hands in his pockets, his head bowed. After a while I heard him murmur:"
+  },
+  "106": {
+   "sim": 0.471,
+   "chrf": 6.2,
+   "ratio": 0.62,
+   "why": [],
+   "back": "\"Sorry!"
+  },
+  "107": {
+   "sim": 0.703,
+   "chrf": 31.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Is Stangerson the woman you're upset with?\""
+  },
+  "108": {
+   "sim": 0.789,
+   "chrf": 40.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Yes; she is a noble lady, worthy of mercy! I imagine - I imagine - a great, great woman."
+  },
+  "109": {
+   "sim": 0.869,
+   "chrf": 46.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Do you know her?\""
+  },
+  "110": {
+   "sim": 0.852,
+   "chrf": 35.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No. I have only seen her once."
+  },
+  "111": {
+   "sim": 0.953,
+   "chrf": 53.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Then why do you say she is a woman of excellent character?\""
+  },
+  "112": {
+   "sim": 0.83,
+   "chrf": 63.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Because he faced the murderer with courage; because he defended himself with courage - and, above all, because of the bullet in the roof.\""
+  },
+  "113": {
+   "sim": 0.828,
+   "chrf": 51.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "I saw the roulette. I wondered if he was mocking me, or if he had suddenly lost his sense of self. But I saw that he was never short of laughs, and the sparkle of his sharp intelligent eyes assured me that he was keeping up with all his reason. Later, I got used to his broken manner of speech, which confused me about his meaning, and with some clear, fast-pronounced words, he made clear to me the direction of his remarks, and what he had said before, which seemed to me meaningless, I saw that it was so perfectly logical that I could not understand how I had not understood him earlier."
+  }
+ }
+}

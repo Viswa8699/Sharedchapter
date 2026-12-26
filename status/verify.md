@@ -159,6 +159,7 @@
 | [ஒருமுகத்தன்மையின் சக்தி](verify/power-of-concentration.md) | 552 | 10 | 7 | 0 | 0.82 |
 | [பெருமையும் தப்பெண்ணமும்](verify/pride-and-prejudice.md) | 2043 | 19 | 4 | 16 | 0.84 |
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
+| [சன்னிபுரூக் பண்ணையின் ரெபெக்கா](verify/rebecca-of-sunnybrook-farm.md) | 1239 | 13 | 9 | 4 | 0.84 |
 | [ஊதாப் புல்வெளியின் குதிரை வீரர்கள்](verify/riders-of-the-purple-sage.md) | 2276 | 43 | 19 | 28 | 0.81 |
 | [ராபின் ஹூட்](verify/robin-hood.md) | 1583 | 31 | 13 | 0 | 0.80 |
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
@@ -274,6 +275,7 @@
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
 | [குதிரை வண்டி மர்மம்](verify/the-mystery-of-a-hansom-cab.md) | 2396 | 90 | 39 | 56 | 0.78 |
+| [மஞ்சள் அறையின் மர்மம்](verify/the-mystery-of-the-yellow-room.md) | 1721 | 39 | 17 | 25 | 0.81 |
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
@@ -351,4 +353,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 495077 | 13575 | 6582 | 5982 | |
+| **மொத்தம்** | 498037 | 13627 | 6608 | 6011 | |
