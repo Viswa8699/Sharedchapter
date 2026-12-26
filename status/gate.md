@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **துப்பறியும் டாம் சாயர்** (tom-sawyer-detective) published: 508 paragraphs, 0 still suspect
+
+## 2026-12-26
 - ✅ **ஓஸின் டிக்-டாக்** (tik-tok-of-oz) published: 1479 paragraphs, 20 still suspect
 - ⏸️ **துப்பறியும் டாம் சாயர்** (tom-sawyer-detective) held back: 23 of 508 paragraphs still suspect (4.5%)
 - ✅ **ஸ்காட்லாந்து யார்டின் லேடி மோலி** (lady-molly-of-scotland-yard) published: 1869 paragraphs, 12 still suspect

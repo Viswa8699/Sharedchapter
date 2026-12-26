@@ -3,7 +3,7 @@
  "paras": 35,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.764,
  "paras_detail": {
@@ -102,10 +102,9 @@
    "sim": 0.367,
    "chrf": 4.5,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Of course.\""
+   "why": [],
+   "back": "\"Of course.\"",
+   "reviewed": true
   },
   "15": {
    "sim": 0.885,
@@ -139,10 +138,9 @@
    "sim": 0.37,
    "chrf": 9.3,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
-   "back": "Glass?"
+   "why": [],
+   "back": "Glass?",
+   "reviewed": true
   },
   "20": {
    "sim": 0.962,

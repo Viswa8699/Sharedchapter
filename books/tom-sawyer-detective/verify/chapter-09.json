@@ -3,7 +3,7 @@
  "paras": 40,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 3,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.735,
  "paras_detail": {
@@ -116,10 +116,9 @@
    "sim": 0.53,
    "chrf": 46.4,
    "ratio": 1.11,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"There is no doubt about it, Hugh Finn; no one has said anything about doubts. And that's... \""
+   "why": [],
+   "back": "\"There is no doubt about it, Hugh Finn; no one has said anything about doubts. And that's... \"",
+   "reviewed": true
   },
   "17": {
    "sim": 0.798,
@@ -230,10 +229,9 @@
    "sim": 0.27,
    "chrf": 23.9,
    "ratio": 1.36,
-   "why": [
-    "meaning"
-   ],
-   "back": "Another one comes up."
+   "why": [],
+   "back": "Another one comes up.",
+   "reviewed": true
   },
   "33": {
    "sim": 0.88,
@@ -260,16 +258,15 @@
    "sim": 0.529,
    "chrf": 54.0,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Sin is Jupiter; his clothes, to the last one!\"",
    "old_ta": "\"பாவம் ஜூபிட்டர்; அவனுடைய துணி, கடைசி துணி வரை!\"",
    "old_sim": 0.375,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "37": {
    "sim": 0.801,
