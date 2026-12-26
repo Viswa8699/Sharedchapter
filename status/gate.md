@@ -1,6 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **பழைய தக்காணக் கதைகள்** (old-deccan-days) published: 918 paragraphs, 0 still suspect
+
+## 2026-12-26
 - ⏸️ **பழைய தக்காணக் கதைகள்** (old-deccan-days) held back: 39 of 918 paragraphs still suspect (4.2%)
 - ✅ **டேவிட் மட்டும்** (just-david) published: 1776 paragraphs, 14 still suspect
 

@@ -3,7 +3,7 @@
  "paras": 61,
  "suspect_before": 10,
  "fixed": 5,
- "suspect_after": 6,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.751,
  "paras_detail": {
@@ -80,10 +80,9 @@
    "sim": 0.809,
    "chrf": 0.0,
    "ratio": 0.0,
-   "why": [
-    "missing"
-   ],
-   "back": "."
+   "why": [],
+   "back": ".",
+   "reviewed": true
   },
   "11": {
    "sim": 0.606,
@@ -222,25 +221,23 @@
    "sim": 0.519,
    "chrf": 42.7,
    "ratio": 1.06,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Page 335 - Shivaji, revised as Shivaji -... \"not only the days of Alumkir, Shivaji and early Maratha history...\"",
    "old_ta": "பக்கம் 335—சிவகீ என்பது சிவாஜீ என மாற்றப்பட்டது—\"...அலம்கீர், சிவாஜி மற்றும் ஆரம்பகால மராட்டிய வரலாற்றின் நாட்கள் மட்டுமல்ல...\"",
    "old_sim": 0.425,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "31": {
    "sim": 0.544,
    "chrf": 60.9,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
-   "back": "Both Bilbe and Bilbai are used as references by the mythographer. They are printed and preserved because the author is different in each case."
+   "why": [],
+   "back": "Both Bilbe and Bilbai are used as references by the mythographer. They are printed and preserved because the author is different in each case.",
+   "reviewed": true
   },
   "32": {
    "sim": 0.798,
@@ -348,19 +345,17 @@
    "sim": 0.863,
    "chrf": 32.6,
    "ratio": 1.24,
-   "why": [
-    "letters"
-   ],
-   "back": "Page 150 - Eat is changed to eat -... \" She ate it a little... \""
+   "why": [],
+   "back": "Page 150 - Eat is changed to eat -... \" She ate it a little... \"",
+   "reviewed": true
   },
   "45": {
    "sim": 0.817,
    "chrf": 49.1,
    "ratio": 1.48,
-   "why": [
-    "letters"
-   ],
-   "back": "The word'the'is again omitted on page 153 - \"How the latter was expelled to make way for him...\""
+   "why": [],
+   "back": "The word'the'is again omitted on page 153 - \"How the latter was expelled to make way for him...\"",
+   "reviewed": true
   },
   "46": {
    "sim": 0.904,
@@ -380,10 +375,9 @@
    "sim": 0.439,
    "chrf": 50.0,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "Page 198 - The fox was changed to fox - \"And the little fox threw stones at him from above,...\""
+   "why": [],
+   "back": "Page 198 - The fox was changed to fox - \"And the little fox threw stones at him from above,...\"",
+   "reviewed": true
   },
   "49": {
    "sim": 0.652,
