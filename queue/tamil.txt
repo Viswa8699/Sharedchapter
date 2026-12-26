@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-வேண்டும் விடுதலை | slug=vaendum-viduthalai | title=வேண்டும் விடுதலை | author=பெருஞ்சித்திரனார் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 பாச்சோறு, குழந்தைப்பாடல்கள் | slug=paachoru | title=பாச்சோறு | author=பெருஞ்சித்திரனார் | genre=சிறுவர் கதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அத்தை மகள் | slug=athai-magal | title=அத்தை மகள் | author=வல்லிக்கண்ணன் | genre=புதினம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அமர வேதனை | slug=amara-vaedhanai | title=அமர வேதனை | author=வல்லிக்கண்ணன் | genre=கவிதை | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
