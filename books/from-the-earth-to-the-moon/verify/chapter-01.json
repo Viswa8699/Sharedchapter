@@ -3,7 +3,7 @@
  "paras": 40,
  "suspect_before": 4,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.78,
  "paras_detail": {
@@ -267,10 +267,9 @@
    "sim": 0.514,
    "chrf": 31.3,
    "ratio": 1.35,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"None of ours,\" replied the belligerent barbers in unison."
+   "why": [],
+   "back": "\"None of ours,\" replied the belligerent barbers in unison.",
+   "reviewed": true
   },
   "36": {
    "sim": 0.618,

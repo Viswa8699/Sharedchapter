@@ -3,7 +3,7 @@
  "paras": 59,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.791,
  "paras_detail": {
@@ -186,10 +186,9 @@
    "sim": 0.398,
    "chrf": 33.5,
    "ratio": 1.49,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"What do you mean?\" asked Michael Orton."
+   "why": [],
+   "back": "\"What do you mean?\" asked Michael Orton.",
+   "reviewed": true
   },
   "27": {
    "sim": 0.557,

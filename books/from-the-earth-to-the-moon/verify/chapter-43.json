@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 3,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.14,
  "mean_sim": 0.779,
  "paras_detail": {
@@ -199,10 +199,9 @@
    "sim": 0.532,
    "chrf": 38.8,
    "ratio": 1.37,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Just a minute,\" Michael interrupted his serious companion."
+   "why": [],
+   "back": "\"Just a minute,\" Michael interrupted his serious companion.",
+   "reviewed": true
   },
   "28": {
    "sim": 0.608,
@@ -418,10 +417,9 @@
    "sim": 0.413,
    "chrf": 26.5,
    "ratio": 1.44,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"How are we going to do this?\" asked Nicole."
+   "why": [],
+   "back": "\"How are we going to do this?\" asked Nicole.",
+   "reviewed": true
   },
   "59": {
    "sim": 0.783,

@@ -3,7 +3,7 @@
  "paras": 39,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.13,
  "mean_sim": 0.787,
  "paras_detail": {
@@ -186,10 +186,9 @@
    "sim": 0.354,
    "chrf": 23.4,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Okay! How are you Barbie? are You OK? That's right. \""
+   "why": [],
+   "back": "\"Okay! How are you Barbie? are You OK? That's right. \"",
+   "reviewed": true
   },
   "27": {
    "sim": 0.914,

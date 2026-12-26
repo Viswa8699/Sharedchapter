@@ -3,7 +3,7 @@
  "paras": 28,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.08,
  "mean_sim": 0.821,
  "paras_detail": {
@@ -102,10 +102,9 @@
    "sim": 0.465,
    "chrf": 28.0,
    "ratio": 0.74,
-   "why": [
-    "meaning"
-   ],
-   "back": "There was a ruckus at the meeting."
+   "why": [],
+   "back": "There was a ruckus at the meeting.",
+   "reviewed": true
   },
   "15": {
    "sim": 0.835,

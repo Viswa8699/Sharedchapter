@@ -3,7 +3,7 @@
  "paras": 18,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.77,
  "paras_detail": {
@@ -88,16 +88,15 @@
    "sim": 0.441,
    "chrf": 32.9,
    "ratio": 1.67,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"For me, I feel pretty sure of that,\" said Michael Orton.",
    "old_ta": "மைக்கேல் ஆர்டன், \"என்னைப் பொறுத்தவரை, நான் அதை உறுதியாக நம்புகிறேன்\" என்று கூறினார்.",
    "old_sim": 0.361,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "13": {
    "sim": 0.83,

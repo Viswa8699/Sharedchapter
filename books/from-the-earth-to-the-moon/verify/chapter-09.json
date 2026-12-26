@@ -3,7 +3,7 @@
  "paras": 46,
  "suspect_before": 2,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.817,
  "paras_detail": {
@@ -332,16 +332,15 @@
    "sim": 0.473,
    "chrf": 15.5,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"It's a small thing, trivial.\" ஜே.டி said Mastan.",
    "old_ta": "\"இது ஒரு சிறிய விஷயம், ஒரு அற்பமான விஷயம்\" என்று ஜே.டி.மாஸ்டன் கூறினார்.",
    "old_sim": 0.365,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   }
  }
 }

@@ -3,7 +3,7 @@
  "paras": 102,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.782,
  "paras_detail": {
@@ -522,10 +522,9 @@
    "sim": 0.211,
    "chrf": 11.1,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
-   "back": "Please do not be formal!"
+   "why": [],
+   "back": "Please do not be formal!",
+   "reviewed": true
   },
   "75": {
    "sim": 0.904,

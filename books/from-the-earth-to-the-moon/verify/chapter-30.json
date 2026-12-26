@@ -3,7 +3,7 @@
  "paras": 61,
  "suspect_before": 5,
  "fixed": 2,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.733,
  "paras_detail": {
@@ -158,16 +158,15 @@
    "sim": 0.541,
    "chrf": 54.0,
    "ratio": 1.26,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"Ah, clown!\" exclaimed Michael Orton. \"He believes! He's not sure! - He waits for the moment when we close to make this despicable confession! I beg to be allowed to leave!",
    "old_ta": "\"ஆஹா, கோமாளி!\" என்று மைக்கேல் ஆர்டன் கூறினார். \"அவன் நம்புகிறான்! - அவன் உறுதியாக இல்லை! - இந்த மோசமான ஒப்புதலைச் செய்ய நாம் மூடப்படும் தருணத்திற்காக அவன் காத்திருக்கிறான்! நான் வெளியேற அனுமதிக்கப்பட வேண்டும் என்று கெஞ்சுகிறேன்!\"",
    "old_sim": 0.487,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "23": {
    "sim": 0.964,
@@ -208,10 +207,9 @@
    "sim": 0.398,
    "chrf": 29.9,
    "ratio": 1.42,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"Right,\" said Nicole."
+   "why": [],
+   "back": "\"Right,\" said Nicole.",
+   "reviewed": true
   },
   "29": {
    "sim": 0.728,
@@ -231,10 +229,9 @@
    "sim": 0.496,
    "chrf": 38.8,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"If it's mostly the same thing, I might be happy,\" said Michael Orton."
+   "why": [],
+   "back": "\"If it's mostly the same thing, I might be happy,\" said Michael Orton.",
+   "reviewed": true
   },
   "32": {
    "sim": 0.728,
@@ -288,10 +285,9 @@
    "sim": 0.541,
    "chrf": 54.1,
    "ratio": 1.14,
-   "why": [
-    "meaning"
-   ],
-   "back": "During this time, Arden, unable to keep quiet, walked like a caged wild animal in his short confinement, chatting with his friends and talking to dogs named Diana and Satellite, to whom he had given notable names."
+   "why": [],
+   "back": "During this time, Arden, unable to keep quiet, walked like a caged wild animal in his short confinement, chatting with his friends and talking to dogs named Diana and Satellite, to whom he had given notable names.",
+   "reviewed": true
   },
   "39": {
    "sim": 0.764,
