@@ -134,6 +134,7 @@
 | [மேலும் ஜாதகக் கதைகள்](verify/more-jataka-tales.md) | 390 | 2 | 1 | 0 | 0.89 |
 | [மிஸ்டர் ஸ்டாண்ட்ஃபாஸ்ட்](verify/mr-standfast.md) | 1940 | 57 | 35 | 27 | 0.80 |
 | [என் நினைவுகள்](verify/my-reminiscences-tagore.md) | 670 | 5 | 4 | 3 | 0.84 |
+| [அல்லி மலர் நாடா](verify/nada-the-lily.md) | 1816 | 26 | 15 | 12 | 0.80 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 0 | 0.86 |
 | [தேசியவாதம்](verify/nationalism.md) | 184 | 1 | 1 | 0 | 0.88 |
 | [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
@@ -222,6 +223,7 @@
 | [தி கிரேட் கேட்ஸ்பி](verify/the-great-gatsby.md) | 1609 | 29 | 11 | 19 | 0.83 |
 | [பெரும் ஆள்மாறாட்டம்](verify/the-great-impersonation.md) | 2380 | 72 | 34 | 41 | 0.80 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
+| [பேய் விடுதி](verify/the-haunted-hotel.md) | 1118 | 15 | 4 | 12 | 0.85 |
 | [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 0 | 0.74 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
@@ -330,4 +332,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 469148 | 12984 | 6297 | 5650 | |
+| **மொத்தம்** | 472082 | 13025 | 6316 | 5674 | |

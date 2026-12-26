@@ -1,0 +1,516 @@
+{
+ "chapter": 29,
+ "paras": 71,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.18,
+ "mean_sim": 0.791,
+ "paras_detail": {
+  "1": {
+   "sim": 0.728,
+   "chrf": 31.3,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"How did you get your name?\" asked Dingane."
+  },
+  "2": {
+   "sim": 0.725,
+   "chrf": 36.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"We are called the Slayer of Palalyo, and the Wolf of Galaz, O king,\" replied Umslopokas."
+  },
+  "3": {
+   "sim": 0.869,
+   "chrf": 34.2,
+   "ratio": 0.89,
+   "why": [],
+   "back": "\"Did you send a message to the dead black man, Bulali?\""
+  },
+  "4": {
+   "sim": 0.967,
+   "chrf": 72.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Yes, O king, I sent a message, but from all that I heard, my messenger Masilo gave more than the message, because he stabbed the black one with a knife. Masilo had an evil heart."
+  },
+  "5": {
+   "sim": 0.627,
+   "chrf": 51.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Now Dingane frowned because he knew very well that he and a mobo had punched the black man, but he thought that this foreign leader had not heard the story, so he did not say anything more about the message."
+  },
+  "6": {
+   "sim": 0.802,
+   "chrf": 32.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"How dare you come to me with weapons? Don't you know that the one who comes before the king with weapons will die? '"
+  },
+  "7": {
+   "sim": 0.926,
+   "chrf": 50.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"We have not heard that law, O king,\" said Umslopokas. \"And, it is to be said, I alone rule by the strength of the axe I carry. If I am found without the axe, anyone can take my place, for the axe is the chief of the people, and its holder is its servant."
+  },
+  "8": {
+   "sim": 0.531,
+   "chrf": 32.7,
+   "ratio": 1.2,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"A strange habit,\" said Dingane, \"but leave it. What are you going to say about that big stick of yours, Wolf?"
+  },
+  "9": {
+   "sim": 0.776,
+   "chrf": 41.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Oh king, there is something to be said about this club,\" replied the khalasi: \"It is through this club that I keep my life.\" If I am found without a club, let someone take my life if I can, for the club is my watchman and I am not the club's watchman.",
+   "old_ta": "\"ஓ மன்னரே, இந்த சங்கம் பற்றி சொல்ல வேண்டியது ஒன்று உள்ளது,\" என்று கலசி பதிலளித்தார்: \"சங்கத்தின் மூலமாகவே நான் என் உயிரைக் காத்து வருகிறேன். நான் சங்கமின்றி காணப்பட்டால், யாராவது என்னைக் காட்டிக் கொடுத்தால், அவர்கள் என் உயிரைப் பறிக்கட்டும், ஏனெனில் சங்கம் தான் என் காவலாளி, நான் சங்கத்தைக் காவல்படைக்கவில்லை.\"",
+   "old_sim": 0.432,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "10": {
+   "sim": 0.749,
+   "chrf": 37.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You've never been close to losing the club and your life,\" Dingane said angrily."
+  },
+  "11": {
+   "sim": 0.803,
+   "chrf": 29.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Perhaps so, my lord,\" replied the wolf. When that time comes, no doubt, the watchman will stop his watch."
+  },
+  "12": {
+   "sim": 0.76,
+   "chrf": 37.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"You're the odd couple out,\" said Dingane. \"Where have you been all this time, and what are you doing in the elephant enclosure?\""
+  },
+  "13": {
+   "sim": 0.899,
+   "chrf": 58.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"We were in a distant country, O king!\" replied Umslopokas. \"We have wandered far and wide in search of a flower as a gift for a king, and in our search we have trampled down a Swazi garden, and there are some of those who have cared for it,\" he pointed out to the prisoners. And the cattle that were ploughing it are outside."
+  },
+  "14": {
+   "sim": 0.902,
+   "chrf": 46.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Well, well! I see the gardeners, I hear the cattle, but what happened to the flower? Why did you go so far to dig in the Swazi soil? Will it be a lily?"
+  },
+  "15": {
+   "sim": 0.859,
+   "chrf": 40.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Oh king! It was a lily, but, alas! The lily has withered. There is nothing but a white stalk, as white as human bones. \""
+  },
+  "16": {
+   "sim": 0.577,
+   "chrf": 26.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"What do you think?\" asked Dingan, standing up."
+  },
+  "17": {
+   "sim": 0.829,
+   "chrf": 50.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Umslopokas replied, \"The king must learn\"; he turned to the leaders behind and said a word. Immediately the lines opened, and four men ran forward from the rear of the groups. They had a stretcher on their shoulders, the stretcher was wrapped in raw cowhides and was tied with rimbies. The men bowed and laid their burdens before the king."
+  },
+  "18": {
+   "sim": 0.837,
+   "chrf": 44.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Open!\" said the butcher; and when they opened, the body of a woman, tall and beautiful as she once was, was inside the skins, which were sealed in salt."
+  },
+  "19": {
+   "sim": 0.817,
+   "chrf": 44.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Here is the trunk of the lily, O king!\" said Umslopokas, pointing to the axe, \"but its flower, whatever the wind may blow, is not here.\""
+  },
+  "20": {
+   "sim": 0.807,
+   "chrf": 42.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Now Dingane was staring at death, and as he wanted above all to win Lily's beauty for himself, bitterness crept into his mind."
+  },
+  "21": {
+   "sim": 0.731,
+   "chrf": 37.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Take this corpse and put it to the dogs!\" he shouted. Because if he had intended to marry a woman, this is how he could talk about her, once he thought she was dead. \"Take this, murderer, and tell me how the woman was killed.\" You better have a good answer, because you know your life is in those words."
+  },
+  "22": {
+   "sim": 0.689,
+   "chrf": 45.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Then Umslopokas told the king the story of his readiness to face Dhingan's wrath. When he was finished, Kalasi told his story. That is, he saw a warrior and told him that he had killed a maid and that he had killed the warrior in a fit of rage. Later, some chiefs came forward and spoke about the warrior and the maid who had been found dead together."
+  },
+  "23": {
+   "sim": 0.863,
+   "chrf": 39.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Now Dinghan was very angry, but he could not do anything. Lily is dead, no one else is responsible for this, except the one who died, and Dingaan is unable to search for her because she is dead."
+  },
+  "24": {
+   "sim": 0.866,
+   "chrf": 49.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I am telling you and your people to get out of here,\" he said to the wolf pack. \"I take the cattle and the captives. Be thankful that I didn't take your life too. First, you dared to fight without my word. Secondly, after the war, how did you do it, when you brought her body that I sought, but you did not bring life?"
+  },
+  "25": {
+   "sim": 0.867,
+   "chrf": 50.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Now when the king was talking about the axe taking the lives of all the people, Umslopokas smiled bitterly and looked at his crowds. Then he returned to the king. But when he returned, a man from the line stepped forward and said to Dingan,"
+  },
+  "26": {
+   "sim": 0.962,
+   "chrf": 52.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Am I permitted to speak the truth before the king and then sleep in the king's shadow?\""
+  },
+  "27": {
+   "sim": 0.783,
+   "chrf": 52.0,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Now this was the man who was the head of the guard, and that night three men went out through the ramp and two came back, the same man whom Umslopokas had disgraced from his position."
+  },
+  "28": {
+   "sim": 0.701,
+   "chrf": 34.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Speak up, you are safe,\" replied Dingane."
+  },
+  "29": {
+   "sim": 0.786,
+   "chrf": 59.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Your ears, O king,\" said the soldier, \"are full of lies.\" \"Listen, my lord! I was the head of the guards at the gate that night when I killed Halakhazi. Three people came to the hill gate - they were Pulalio, Wolf Galassi and another. The other was tall and lean, and carrying a tall shield - like that. As the third man walked past the gate, the kerosene he was wearing flew over me. Underneath the kharos was not a man's chest, O king, but a woman's figure, almost white, and very beautiful. This third man moved the shield while pulling Garros. Behind the shield was not the face of any man, O king, but that of a woman, fairer than the moon, and with eyes brighter than the stars. Three men went out at the mountain gate, and only two came back, my lord, and when I looked at them, I saw the third man running rapidly across the plain, as a young woman runs, my lord. This too, the elephant, when I asked the third person who had passed the gate when I was the chief of the guards, at Pulaleo Door, he denied that only two had passed. Furthermore, none of the prisoners were called to swear an oath on the woman's body, and now it was too late, the man lying next to her had not been killed by the khalasi in the cave. He was killed outside the cave by Halachic Kerry. I saw him fall with my own eyes, and I killed the man who killed him. One more thing, O king of the world, the best prisoners and cattle are not here as a gift to you - they are in the kraal of Bulalio, the chief of the people of Kodari. I have spoken, O king, yes, for my heart loves not lies. I have spoken the truth, now save me from these wolf brothers, O king, for they are very cruel."
+  },
+  "30": {
+   "sim": 0.825,
+   "chrf": 46.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Now for so long the traitor told his story as Umslopokas, inch by inch he drew nearer and nearer, and at last he might have touched him with a stretched spear. I, Mobo, was the only one who noticed him, and maybe even Kalashi, because everyone was looking at Dingaan's face as if the storm was about to blow over."
+  },
+  "31": {
+   "sim": 0.738,
+   "chrf": 38.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"The lion's hand will protect you, my servant, do not be afraid of the wolf brothers,\" said Dinghan, rolling his red eyes and sighing."
+  },
+  "32": {
+   "sim": 0.786,
+   "chrf": 51.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Before the words could come out of the king's mouth, the assassin ran away. He leaped all over the traitor, and without saying a word, his eyes were terrified. He leaped upon him, and without taking any weapon, he seized him by his own hands. He broke him with terrific force, like a child breaking a stick - I don't know how he broke it, it was too fast to see. He broke him, threw him high, and killed him at Dingane's feet, crying out in a loud voice:"
+  },
+  "33": {
+   "sim": 0.941,
+   "chrf": 37.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Take your servant, O king! He is surely'sleeping in your shadow '!"
+  },
+  "34": {
+   "sim": 0.829,
+   "chrf": 65.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Then there was silence, and only through that silence was fear and wonder expressed, for no such act had been performed in the presence of the king - no, no such act had occurred since the day of Senzangakona the Rude."
+  },
+  "35": {
+   "sim": 0.871,
+   "chrf": 68.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Now Dinghan spoke, his voice thick with anger, and his limbs trembled."
+  },
+  "36": {
+   "sim": 0.722,
+   "chrf": 39.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Kill him!\" he shouted. Kill the dog and everyone with him!"
+  },
+  "37": {
+   "sim": 0.77,
+   "chrf": 41.0,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Now we come to a game that we can play,\" replied Umslopokas. \"Oh, you cowards! Are you ready to be cut down by these rats? \"he said, pointing to the warriors who escaped unharmed by the fire, their faces blackened by the fire, and pointing with a cron-maker."
+  },
+  "38": {
+   "sim": 0.659,
+   "chrf": 30.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Instead, there was a loud roar, a clatter of laughter. This is the sound:"
+  },
+  "39": {
+   "sim": 0.747,
+   "chrf": 37.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, butcher, we don't think so!\" they said, turning right and left to face the enemy, while the sound of shaken shields was heard from all directions."
+  },
+  "40": {
+   "sim": 0.763,
+   "chrf": 37.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Umslopokas stepped back to lead his men; the king's soldiers jumped forward to carry out the king's order. The wolf-call also leaped forward towards Dhingan, and when he leapt, he lifted the guard and shouted in a loud voice:"
+  },
+  "41": {
+   "sim": 0.609,
+   "chrf": 4.9,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Stop!"
+  },
+  "42": {
+   "sim": 0.73,
+   "chrf": 48.3,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Once again, there was silence, as the people saw the shadow of the guard on Dingane's head darken."
+  },
+  "43": {
+   "sim": 0.857,
+   "chrf": 37.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The wolf cried out again, \"It is sad that one person is enough, but many people die.\" \"If a foot falls, the watchman will be where his shadow is, and behold! The world will lose a king. One word, my lord!"
+  },
+  "44": {
+   "sim": 0.744,
+   "chrf": 50.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Now Dinghan saw the great man standing above him, and felt the shadow of the bright rod on his forehead, and again he trembled - this time he trembled in fear."
+  },
+  "45": {
+   "sim": 0.479,
+   "chrf": 25.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Go quietly!\" he said."
+  },
+  "46": {
+   "sim": 0.902,
+   "chrf": 45.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"A good word to you, king,\" said the wolf, smiling, and slowly pulling himself back, \"Hail king! The king tells his children to go in peace. \""
+  },
+  "47": {
+   "sim": 0.783,
+   "chrf": 48.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "But when Dinghan realized that his forehead was not cooling due to the shadow of death, his anger rose again within him, he would have called the soldiers to attack the people with axes, but I stopped him and said,"
+  },
+  "48": {
+   "sim": 0.684,
+   "chrf": 27.2,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"Your death, O king, is in it; the slayer will crush the men under your feet, and then your keeper will see you.\""
+  },
+  "49": {
+   "sim": 0.801,
+   "chrf": 47.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Now Dingane realized this was true and did not issue any orders, as he only had those with him who had left the fire. The others had all gone to Natal to massacre the Boers. However, he wanted blood, so he turned on me."
+  },
+  "50": {
+   "sim": 0.726,
+   "chrf": 50.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"You traitor, Mobo, I have known for a long time, and I will serve you as the dog served his unfaithful servant!\" he said, putting his hand on the assezai and stabbing me."
+  },
+  "51": {
+   "sim": 0.861,
+   "chrf": 49.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "But I saw the wound. It rose high into the air and I avoided it. Then I turned around and ran very fast. A few soldiers came up behind me. Not far away is the last group of axe bearers. It also saw me coming and ran to meet me, led by Umslopokas, who was behind them all. The soldiers who followed me to kill me retreated without being caught by the axe."
+  },
+  "52": {
+   "sim": 0.818,
+   "chrf": 49.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I said to Umslopokas, \"I have no more room with the king here, my son.\""
+  },
+  "53": {
+   "sim": 0.845,
+   "chrf": 39.4,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Daddy, don't be afraid, I'll find you a place,\" he replied."
+  },
+  "54": {
+   "sim": 0.911,
+   "chrf": 58.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Then I sent a message to the soldiers who were following me:"
+  },
+  "55": {
+   "sim": 0.752,
+   "chrf": 45.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Tell the king this: He was wrong for driving me away from him, because I, Mobo, had placed him on the throne, and I alone could have kept him there. Tell him that he will do worse by seeking my presence, for the day we meet again will be the day of his death. This is how Mobo the Inyanga, Mobo the Doctor says, never foresaw what he was not supposed to do."
+  },
+  "56": {
+   "sim": 0.899,
+   "chrf": 45.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Then we marched from Kral Umkhungtulo, and the next time I saw the kral, I wanted to burn everything that the Dingaan had left without burning, and the next time I saw the Dingaan - ah! That must be said of my father."
+  },
+  "57": {
+   "sim": 0.721,
+   "chrf": 43.8,
+   "ratio": 1.36,
+   "why": [],
+   "back": "We marched from Karal, and no one stopped us, because there was no one to stop us, and after we had gone some distance Umzlopokas stopped and said:"
+  },
+  "58": {
+   "sim": 0.67,
+   "chrf": 25.9,
+   "ratio": 1.8,
+   "why": [],
+   "back": "\"Now I feel like going back to where we came from and killing this dinghan before he kills me.\""
+  },
+  "59": {
+   "sim": 0.864,
+   "chrf": 45.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But it is better to leave the frightened lion in its den, my son, because it is difficult to subdue the frightened lion. No doubt every young man and old man in Umkhungthlo is now standing with arms around the gates, and perhaps you should not think so, my son; now even if he were afraid, Dinghan would take his life. You may have killed, but you did not kill; now the time has passed."
+  },
+  "60": {
+   "sim": 0.781,
+   "chrf": 54.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Wonderful words!\" said Galassi. \"I wish the guard had fallen where his shadow fell.\""
+  },
+  "61": {
+   "sim": 0.719,
+   "chrf": 46.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What is your advice now, Dad?\" asked Umslopokas."
+  },
+  "62": {
+   "sim": 0.879,
+   "chrf": 48.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then, both of you, no longer under the shadow of the ghost mountain, but gather your people and your livestock and go northward along the path of Mosilikesh, the lion who has separated from Saka. There you can rule alone or together, and not dream of Dingan. \""
+  },
+  "63": {
+   "sim": 0.864,
+   "chrf": 36.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I won't do that, Dad,\" he replied. \"I will live in the shadow of the ghost mountain as long as I can.\""
+  },
+  "64": {
+   "sim": 0.84,
+   "chrf": 55.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I will do the same,\" said Galasi, \"or between its rocks. What the! Will my wolves be without a leader when they go hunting? Will Graysnout and Blackfang, Blood and Deathgrip and their team in black and grey scream in vain for me?"
+  },
+  "65": {
+   "sim": 0.817,
+   "chrf": 41.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Children, let it be so. You will not listen to the advice of young people or the elderly. Let it happen the way it is meant to happen. \""
+  },
+  "66": {
+   "sim": 0.806,
+   "chrf": 52.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I spoke out because I did not know at the time why Umslobokas had not left his kraals. This was because he had invited Nada to meet him there."
+  },
+  "67": {
+   "sim": 0.936,
+   "chrf": 70.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Later, when he found her, he would have gone, but then the sky was clear and the clouds of danger had dissolved for a while."
+  },
+  "68": {
+   "sim": 0.798,
+   "chrf": 57.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Oh! If only my step-child had listened to me! Now he would have reigned as a king, and not wandered as a recluse in foreign lands that I did not know; and Nada would have lived without dying, and the people of the axe would not have ceased to be a race."
+  },
+  "69": {
+   "sim": 0.724,
+   "chrf": 51.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "This is the news from Dingane. When he heard my message he was afraid again, for he knew that I was not lying."
+  },
+  "70": {
+   "sim": 0.826,
+   "chrf": 46.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "So he held his hand for a while, doing no harm to Umslobokas, so that he might not bring him death, as I had promised. Before the fear could be allayed, Dingane's hands were full with the battle against Amapuna. Because he had killed white people. He has no soldiers left to avenge a small chief living far away."
+  },
+  "71": {
+   "sim": 0.846,
+   "chrf": 48.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "However, his anger was great at the incident, and, as was his custom, he killed many innocent people to settle it."
+  }
+ }
+}

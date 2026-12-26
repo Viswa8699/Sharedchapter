@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **அல்லி மலர் நாடா** (nada-the-lily) published: 1816 paragraphs, 12 still suspect
+- ✅ **பேய் விடுதி** (the-haunted-hotel) published: 1118 paragraphs, 12 still suspect
+
+## 2026-12-26
 - ✅ **சேரிங் கிராஸ் மர்மம்** (the-charing-cross-mystery) published: 1732 paragraphs, 24 still suspect
 - ✅ **ஏழு நட்சத்திர ரத்தினம்** (the-jewel-of-seven-stars) published: 1193 paragraphs, 6 still suspect
 - ✅ **சாக்ரடீஸின் தற்காப்பு உரை** (apology-of-socrates) published: 103 paragraphs, 1 still suspect
