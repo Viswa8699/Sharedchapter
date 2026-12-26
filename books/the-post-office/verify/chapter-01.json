@@ -3,7 +3,7 @@
  "paras": 251,
  "suspect_before": 56,
  "fixed": 30,
- "suspect_after": 39,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.678,
  "paras_detail": {
@@ -59,10 +59,9 @@
    "sim": 0.482,
    "chrf": 26.2,
    "ratio": 1.29,
-   "why": [
-    "meaning"
-   ],
-   "back": "The doctor [puts powder in the nose] requires very careful care of the patient."
+   "why": [],
+   "back": "The doctor [puts powder in the nose] requires very careful care of the patient.",
+   "reviewed": true
   },
   "8": {
    "sim": 0.917,
@@ -257,10 +256,9 @@
    "sim": 0.243,
    "chrf": 12.0,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Mama, I tell you!"
+   "why": [],
+   "back": "The implementation Mama, I tell you!",
+   "reviewed": true
   },
   "36": {
    "sim": 0.842,
@@ -307,10 +305,9 @@
    "sim": 0.296,
    "chrf": 29.0,
    "ratio": 1.34,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation I could have been a team! - How good. Mom, why don't you let me go?"
+   "why": [],
+   "back": "The implementation I could have been a team! - How good. Mom, why don't you let me go?",
+   "reviewed": true
   },
   "42": {
    "sim": 0.647,
@@ -365,16 +362,15 @@
    "sim": 0.332,
    "chrf": 42.9,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation Are they really not?",
    "old_ta": "அமல். அப்படியா?",
    "old_sim": 0.112,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "50": {
    "sim": 0.646,
@@ -401,10 +397,9 @@
    "sim": 0.428,
    "chrf": 39.0,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation No, I want to look around and see everything."
+   "why": [],
+   "back": "The implementation No, I want to look around and see everything.",
+   "reviewed": true
   },
   "54": {
    "sim": 0.857,
@@ -473,16 +468,15 @@
    "sim": 0.427,
    "chrf": 25.6,
    "ratio": 1.07,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation How wonderful! I'm going to do something similar for them.",
    "old_ta": "அமல். எவ்வளவு அருமை! நானும் அவர்களப் போல ஏதாவது செய்யத் தேடிப் போகிறேன்.",
    "old_sim": 0.368,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "64": {
    "sim": 0.733,
@@ -523,10 +517,9 @@
    "sim": 0.382,
    "chrf": 21.2,
    "ratio": 0.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Well, I'll be right back when I'm better."
+   "why": [],
+   "back": "The implementation Well, I'll be right back when I'm better.",
+   "reviewed": true
   },
   "70": {
    "sim": 0.921,
@@ -567,10 +560,9 @@
    "sim": 0.323,
    "chrf": 42.9,
    "ratio": 0.84,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Nothing as of now, but I'll tell you later."
+   "why": [],
+   "back": "The implementation Nothing as of now, but I'll tell you later.",
+   "reviewed": true
   },
   "76": {
    "sim": 0.799,
@@ -678,10 +670,9 @@
    "sim": 0.279,
    "chrf": 35.0,
    "ratio": 1.3,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation I'll come with you if I can."
+   "why": [],
+   "back": "The implementation I'll come with you if I can.",
+   "reviewed": true
   },
   "89": {
    "sim": 0.68,
@@ -728,16 +719,15 @@
    "sim": 0.352,
    "chrf": 34.0,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation Can't say. I am illiterate, so I don't know what the problem is. Tell me, milkman. where r u from?",
    "old_ta": "அமல். சொல்ல முடியாது. நான் படிக்காதவன், அதனால் எனக்கு என்ன பிரச்னை என்று தெரியவில்லை. சொல்லுங்க, டேய்மேன், நீங்க எங்கிருந்து வர்றீங்க?",
    "old_sim": 0.133,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "95": {
    "sim": 0.792,
@@ -896,16 +886,15 @@
    "sim": 0.423,
    "chrf": 25.9,
    "ratio": 1.81,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation Am I asking you to stay long?",
    "old_ta": "அமல். நான் உங்களை ரொம்ப நேரம் காத்துக்கிட்டே இருந்தேனா?",
    "old_sim": 0.328,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "117": {
    "sim": 0.751,
@@ -925,16 +914,15 @@
    "sim": 0.481,
    "chrf": 41.4,
    "ratio": 0.96,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The guard. What are you fighting for? Aren't you afraid of people like me?",
    "old_ta": "காவலாளி. என்ன இவ்வளவு சண்டை? என்ன மாதிரி ஆளுங்களுக்கெல்லாம் பயம் இல்லையா உனக்கு?",
    "old_sim": 0.38,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "120": {
    "sim": 0.455,
@@ -1003,25 +991,23 @@
    "sim": 0.496,
    "chrf": 43.0,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard That is not possible; I will ring the bell only when the time comes."
+   "why": [],
+   "back": "The guard That is not possible; I will ring the bell only when the time comes.",
+   "reviewed": true
   },
   "130": {
    "sim": 0.586,
    "chrf": 17.1,
    "ratio": 0.34,
-   "why": [
-    "too-short"
-   ],
+   "why": [],
    "back": "The implementation Yes, I love to hear your bell ring. Friends, friends! Tell me why your gong is ringing.",
    "old_ta": "அமல். ஆமாம், உங்களுடைய மணிச்சத்தம் எனக்கு மிகவும் பிடிக்கும். நண்பகல் நேரம், சாப்பாடு முடிந்து மாமா வேலைக்குச் செல்கிறார், அத்தை ராமாயணம் படித்துக்கொண்டே தூங்கிவிடுகிறார், முற்றத்தில் சுவரின் நிழலில் எங்கள் நாய் குட்டி தனது வாலை சுருட்டி மூக்கை உள்ளே வைத்து தூங்குகிறது; அப்போது உங்கள் மணிச்சத்தம் \"டாங், டாங், டாங்!\" என்று ஒலிக்கிறது. உங்கள் மணிச்சத்தம் ஏன் ஒலிக்கிறது என்று சொல்லுங்கள்.",
    "old_sim": 0.5,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "131": {
    "sim": 0.562,
@@ -1061,19 +1047,17 @@
    "sim": 0.505,
    "chrf": 56.3,
    "ratio": 1.23,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard We all have to go there one day, my child."
+   "why": [],
+   "back": "The guard We all have to go there one day, my child.",
+   "reviewed": true
   },
   "136": {
    "sim": 0.207,
    "chrf": 15.5,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Me too?"
+   "why": [],
+   "back": "The implementation Me too?",
+   "reviewed": true
   },
   "137": {
    "sim": 0.562,
@@ -1155,10 +1139,9 @@
    "sim": 0.461,
    "chrf": 45.1,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard Oh, there? This is our new office."
+   "why": [],
+   "back": "The guard Oh, there? This is our new office.",
+   "reviewed": true
   },
   "148": {
    "sim": 0.694,
@@ -1185,10 +1168,9 @@
    "sim": 0.514,
    "chrf": 40.8,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard Of course. One day you might get a letter there."
+   "why": [],
+   "back": "The guard Of course. One day you might get a letter there.",
+   "reviewed": true
   },
   "152": {
    "sim": 0.627,
@@ -1236,25 +1218,23 @@
    "sim": 0.264,
    "chrf": 28.8,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation And where are they going?",
    "old_ta": "அமல். சரி, அவங்க எங்க போறாங்க?",
    "old_sim": 0.15,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "159": {
    "sim": 0.541,
    "chrf": 24.5,
    "ratio": 0.6,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard. Oh, house to house, country to country."
+   "why": [],
+   "back": "The guard. Oh, house to house, country to country.",
+   "reviewed": true
   },
   "160": {
    "sim": 0.779,
@@ -1327,10 +1307,9 @@
    "sim": 0.536,
    "chrf": 42.2,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
-   "back": "The guard Did he do it? Oh ho! A stubborn, meddling other people! He knows many ways to make himself unpleasant. So everyone is scared of him. It's just a game for people like him. Annoying to everyone. I'll be leaving now! Don't save the job, you know! I'll be back tomorrow morning to tell you all about it. [EXITS]"
+   "why": [],
+   "back": "The guard Did he do it? Oh ho! A stubborn, meddling other people! He knows many ways to make himself unpleasant. So everyone is scared of him. It's just a game for people like him. Annoying to everyone. I'll be leaving now! Don't save the job, you know! I'll be back tomorrow morning to tell you all about it. [EXITS]",
+   "reviewed": true
   },
   "168": {
    "sim": 0.772,
@@ -1350,31 +1329,29 @@
    "sim": 0.371,
    "chrf": 28.2,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation You are the leader. Everyone is watching you.",
    "old_ta": "அமல். நீங்க தான் தலைவன். எல்லாரும் உங்களையே மதிக்கிறாங்க.",
    "old_sim": 0.296,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "171": {
    "sim": 0.549,
    "chrf": 37.4,
    "ratio": 1.52,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The leader [happily] said yes, yes, they do! They should have done it!",
    "old_ta": "தலைவர் [மகிழ்ச்சியுடன்] ஆமாம், ஆமாம், அவர்கள் செய்வார்கள்! அவர்கள் செய்தே தீர வேண்டும்!",
    "old_sim": 0.462,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "172": {
    "sim": 0.802,
@@ -1387,10 +1364,9 @@
    "sim": 0.338,
    "chrf": 23.5,
    "ratio": 1.98,
-   "why": [
-    "meaning"
-   ],
-   "back": "The president. They should have done it. By God, I want to see it -"
+   "why": [],
+   "back": "The president. They should have done it. By God, I want to see it -",
+   "reviewed": true
   },
   "174": {
    "sim": 0.775,
@@ -1416,10 +1392,9 @@
    "sim": 0.478,
    "chrf": 32.8,
    "ratio": 0.92,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation If I had a letter for you."
+   "why": [],
+   "back": "The implementation If I had a letter for you.",
+   "reviewed": true
   },
   "177": {
    "sim": 0.682,
@@ -1446,10 +1421,9 @@
    "sim": 0.368,
    "chrf": 30.8,
    "ratio": 0.78,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Tell me, sir, why do you talk to me like this? Are you angry?"
+   "why": [],
+   "back": "The implementation Tell me, sir, why do you talk to me like this? Are you angry?",
+   "reviewed": true
   },
   "181": {
    "sim": 0.634,
@@ -1462,10 +1436,9 @@
    "sim": 0.372,
    "chrf": 57.9,
    "ratio": 1.28,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation No, no, please don't worry about it yourself."
+   "why": [],
+   "back": "The implementation No, no, please don't worry about it yourself.",
+   "reviewed": true
   },
   "183": {
    "sim": 0.687,
@@ -1478,10 +1451,9 @@
    "sim": 0.38,
    "chrf": 36.6,
    "ratio": 1.09,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Who are you going to walk there with? How does your kolusu sound! Wait a minute, sweetie, won't you?"
+   "why": [],
+   "back": "The implementation Who are you going to walk there with? How does your kolusu sound! Wait a minute, sweetie, won't you?",
+   "reviewed": true
   },
   "185": {
    "sim": 0.855,
@@ -1508,10 +1480,9 @@
    "sim": 0.508,
    "chrf": 32.9,
    "ratio": 0.8,
-   "why": [
-    "meaning"
-   ],
-   "back": "Woman! It's like waking up in the morning! What's wrong with you?"
+   "why": [],
+   "back": "Woman! It's like waking up in the morning! What's wrong with you?",
+   "reviewed": true
   },
   "189": {
    "sim": 0.6,
@@ -1551,10 +1522,9 @@
    "sim": 0.197,
    "chrf": 14.2,
    "ratio": 0.94,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation What is the"
+   "why": [],
+   "back": "The implementation What is the",
+   "reviewed": true
   },
   "194": {
    "sim": 0.868,
@@ -1567,16 +1537,15 @@
    "sim": 0.358,
    "chrf": 58.4,
    "ratio": 1.05,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation What do you do?",
    "old_ta": "அமல். நீங்க என்ன பண்ணுவீங்க?",
    "old_sim": 0.239,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "196": {
    "sim": 0.95,
@@ -1623,16 +1592,15 @@
    "sim": 0.488,
    "chrf": 27.1,
    "ratio": 1.15,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation What will you do all day?",
    "old_ta": "அமல். அப்போ நீங்க நாள் முழுக்க என்ன பண்ணுவீங்க?",
    "old_sim": 0.377,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "202": {
    "sim": 0.812,
@@ -1645,10 +1613,9 @@
    "sim": 0.41,
    "chrf": 27.7,
    "ratio": 1.38,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Oh, wait a bit more; I love it!"
+   "why": [],
+   "back": "The implementation Oh, wait a bit more; I love it!",
+   "reviewed": true
   },
   "204": {
    "sim": 0.929,
@@ -1703,10 +1670,9 @@
    "sim": 0.253,
    "chrf": 22.3,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Do you really do that?"
+   "why": [],
+   "back": "The implementation Do you really do that?",
+   "reviewed": true
   },
   "212": {
    "sim": 1.0,
@@ -1719,10 +1685,9 @@
    "sim": 0.532,
    "chrf": 55.9,
    "ratio": 1.25,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Won't you forget me? I am Kamal, remember this."
+   "why": [],
+   "back": "The implementation Won't you forget me? I am Kamal, remember this.",
+   "reviewed": true
   },
   "214": {
    "sim": 0.963,
@@ -1742,16 +1707,15 @@
    "sim": 0.519,
    "chrf": 49.2,
    "ratio": 1.18,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The implementation Brothers, where are you going? Stop here a moment.",
    "old_ta": "அமல். சொல்லுங்க அண்ணங்க, எங்க போறீங்க? கொஞ்ச நேரம் இங்க நில்லுங்க.",
    "old_sim": 0.279,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "217": {
    "sim": 0.888,
@@ -1876,10 +1840,9 @@
    "sim": 0.359,
    "chrf": 37.0,
    "ratio": 1.61,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation No, not a bit; get them anyway."
+   "why": [],
+   "back": "The implementation No, not a bit; get them anyway.",
+   "reviewed": true
   },
   "235": {
    "sim": 0.88,
@@ -1974,25 +1937,23 @@
    "sim": 0.475,
    "chrf": 56.3,
    "ratio": 1.1,
-   "why": [
-    "meaning"
-   ],
-   "back": "The implementation Who're they? Tell them their names."
+   "why": [],
+   "back": "The implementation Who're they? Tell them their names.",
+   "reviewed": true
   },
   "247": {
    "sim": 0.512,
    "chrf": 29.0,
    "ratio": 1.41,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "One is a Badal and the other is a Sharath. A lot of them are.",
    "old_ta": "ஒருவனுக்கு பாட்ல, இன்னொருவனுக்கு சரத். எத்தனையோ பேர் இருக்காங்க.",
    "old_sim": 0.342,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "248": {
    "sim": 0.758,
