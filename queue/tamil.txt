@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-அறிவியல் வினா விடை-இயற்பியல் | slug=vinaa-vidai-iyarpiyal | title=அறிவியல் வினா விடை: இயற்பியல் | author=அ. கி. மூர்த்தி | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அறிவியல் வினா விடை-வேதியியல் | slug=vinaa-vidai-vaedhiyiyal | title=அறிவியல் வினா விடை: வேதியியல் | author=அ. கி. மூர்த்தி | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அறிவியல் வினா விடை - விலங்கியல் | slug=vinaa-vidai-vilangiyal | title=அறிவியல் வினா விடை: விலங்கியல் | author=அ. கி. மூர்த்தி | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 இராக்கெட்டுகள் | slug=rockettugal | title=இராக்கெட்டுகள் | author=ந. சுப்புரெட்டியார் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
