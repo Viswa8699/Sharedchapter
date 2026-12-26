@@ -1,0 +1,135 @@
+{
+ "chapter": 28,
+ "paras": 16,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.16,
+ "mean_sim": 0.857,
+ "paras_detail": {
+  "1": {
+   "sim": 0.955,
+   "chrf": 81.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "You say that my father writes a lot of books, but I don't understand what he writes."
+  },
+  "2": {
+   "sim": 0.901,
+   "chrf": 64.5,
+   "ratio": 1.65,
+   "why": [],
+   "back": "He was reading to you all evening, but could you understand what he was really saying?"
+  },
+  "3": {
+   "sim": 0.751,
+   "chrf": 35.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Mom, what a wonderful story! I wonder why I can't write like that!"
+  },
+  "4": {
+   "sim": 0.947,
+   "chrf": 54.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Didn't he hear stories about giants, fairies, and princesses from his mother?"
+  },
+  "5": {
+   "sim": 0.907,
+   "chrf": 69.4,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Has he forgotten all?"
+  },
+  "6": {
+   "sim": 0.832,
+   "chrf": 57.3,
+   "ratio": 0.94,
+   "why": [],
+   "back": "If he is late for a shower, you may have to go and call him a hundred times."
+  },
+  "7": {
+   "sim": 0.99,
+   "chrf": 86.7,
+   "ratio": 1.62,
+   "why": [],
+   "back": "You wait and keep his dishes warm for him, but he keeps writing and forgets."
+  },
+  "8": {
+   "sim": 0.948,
+   "chrf": 56.3,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Dad always plays with the making of books."
+  },
+  "9": {
+   "sim": 0.93,
+   "chrf": 44.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "If I ever go to my dad's room to play, you call me \"what a naughty kid.\""
+  },
+  "10": {
+   "sim": 0.769,
+   "chrf": 38.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Even if I make a small noise, you will ask, \"Don't you know that Daddy has gone to work?\""
+  },
+  "11": {
+   "sim": 0.759,
+   "chrf": 17.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "What fun would it be to write?"
+  },
+  "12": {
+   "sim": 0.688,
+   "chrf": 31.3,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Why are you angry, Mom, when I take out a pen or pencil and write the same way as Dad did in the book he wrote?"
+  },
+  "13": {
+   "sim": 0.863,
+   "chrf": 41.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "You don't say a word when Dad is writing."
+  },
+  "14": {
+   "sim": 0.824,
+   "chrf": 31.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "When Dad wastes his pile of paper, Mom won't bother to write down what you think.",
+   "old_ta": "அப்பா நிறைய பேப்பர் வீணா பண்ணுனாலும் அம்மா அத கண்டுக்கவே மாட்டேங்கிறீங்க.",
+   "old_sim": 0.52,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "15": {
+   "sim": 0.957,
+   "chrf": 69.9,
+   "ratio": 1.42,
+   "why": [],
+   "back": "But if I take only one sheet to make the boat, you will say, \"Child, how much trouble you are causing!\""
+  },
+  "16": {
+   "sim": 0.698,
+   "chrf": 36.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The bench sheet and paper sheet that Dad had put up had black marks on both sides, and it was disgusting to see.",
+   "old_ta": "அப்பா கழட்டி போட்டிருந்த பழைய பென்சில் ஷீட்டுகளையும், காகிதத்தையும் பார்த்தா, அதுல எவ்ளோ கறை படிச்சிருக்குன்னு பாரு!",
+   "old_sim": 0.507,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  }
+ }
+}

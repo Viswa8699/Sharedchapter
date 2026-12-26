@@ -23,6 +23,7 @@
 | [அவான்லியாவின் அன்னே](verify/anne-of-avonlea.md) | 1727 | 36 | 20 | 17 | 0.81 |
 | [கிரீன் கேபிள்ஸின் அன்னே](verify/anne-of-green-gables.md) | 1802 | 19 | 13 | 6 | 0.83 |
 | [தீவின் அன்னே](verify/anne-of-the-island.md) | 1769 | 37 | 18 | 21 | 0.81 |
+| [ஆனின் கனவு இல்லம்](verify/annes-house-of-dreams.md) | 1606 | 17 | 9 | 9 | 0.84 |
 | [அரேபிய இரவுகள்](verify/arabian-nights.md) | 1820 | 13 | 9 | 4 | 0.84 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
@@ -36,6 +37,7 @@
 | [வில்லா ரோஸில்](verify/at-the-villa-rose.md) | 1838 | 71 | 48 | 25 | 0.78 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
 | [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
+| [மாண்புமிகு பார்டெலிஸ்](verify/bardelys-the-magnificent.md) | 1756 | 60 | 33 | 32 | 0.78 |
 | [பீட்டர் முயலும் நண்பர்களும்](verify/beatrix-potter-tales.md) | 1324 | 24 | 9 | 17 | 0.81 |
 | [ஆதாமுக்கு முன்](verify/before-adam.md) | 423 | 4 | 4 | 0 | 0.84 |
 | [நன்மை தீமைக்கு அப்பால்](verify/beyond-good-and-evil.md) | 331 | 12 | 6 | 0 | 0.81 |
@@ -187,6 +189,7 @@
 | [தத்துவத்தின் ஆறுதல்](verify/the-consolation-of-philosophy.md) | 528 | 28 | 13 | 0 | 0.75 |
 | [பவளத் தீவு](verify/the-coral-island.md) | 1342 | 7 | 5 | 2 | 0.83 |
 | [நீதியின் சபை](verify/the-council-of-justice.md) | 1718 | 40 | 20 | 21 | 0.81 |
+| [பிறை நிலா](verify/the-crescent-moon.md) | 434 | 15 | 8 | 8 | 0.82 |
 | [சிவப்பு வட்டம்](verify/the-crimson-circle.md) | 2311 | 63 | 26 | 39 | 0.81 |
 | [பளிங்கு மூடி](verify/the-crystal-stopper.md) | 2878 | 88 | 50 | 43 | 0.79 |
 | [இருவர் சண்டை](verify/the-duel.md) | 979 | 17 | 9 | 8 | 0.83 |
@@ -252,6 +255,7 @@
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
+| [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 44 | 0.70 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [இளவரசியும் கர்டியும்](verify/the-princess-and-curdie.md) | 917 | 26 | 11 | 15 | 0.79 |
@@ -313,4 +317,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 449866 | 12388 | 5986 | 5430 | |
+| **மொத்தம்** | 454065 | 12547 | 6073 | 5523 | |

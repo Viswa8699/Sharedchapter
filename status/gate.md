@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **ஆனின் கனவு இல்லம்** (annes-house-of-dreams) published: 1606 paragraphs, 9 still suspect
+- ✅ **மாண்புமிகு பார்டெலிஸ்** (bardelys-the-magnificent) published: 1756 paragraphs, 32 still suspect
+- ✅ **பிறை நிலா** (the-crescent-moon) published: 434 paragraphs, 8 still suspect
+- ⏸️ **தபால் நிலையம்** (the-post-office) held back: 44 of 403 paragraphs still suspect (10.9%)
+
+## 2026-12-26
 - ✅ **பிரிகேடியர் ஜெரார்டின் சாகசங்கள்** (brigadier-gerard) published: 1281 paragraphs, 17 still suspect
 - ✅ **பேய்களைத் தேடும் கார்னாக்கி** (carnacki-the-ghost-finder) published: 733 paragraphs, 5 still suspect
 - ✅ **மனித குமாரன் இயேசு** (jesus-the-son-of-man) published: 1502 paragraphs, 10 still suspect
