@@ -31,6 +31,7 @@
 | [பொதுப் பேச்சுக்கலை](verify/art-of-public-speaking.md) | 2362 | 70 | 29 | 45 | 0.82 |
 | [போர் கலை](verify/art-of-war.md) | 495 | 37 | 13 | 0 | 0.76 |
 | [ஒரு மனிதன் நினைப்பது போல](verify/as-a-man-thinketh.md) | 103 | 0 | 0 | 0 | 0.86 |
+| [வடகாற்றின் பின்னே](verify/at-the-back-of-the-north-wind.md) | 2401 | 46 | 24 | 25 | 0.84 |
 | [பூமியின் ஆழத்தில்](verify/at-the-earths-core.md) | 783 | 19 | 15 | 8 | 0.80 |
 | [வில்லா ரோஸில்](verify/at-the-villa-rose.md) | 1838 | 71 | 48 | 25 | 0.78 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
@@ -43,7 +44,7 @@
 | [கேப்டன் பிளட்](verify/captain-blood.md) | 2652 | 93 | 48 | 51 | 0.80 |
 | [துணிச்சலான கேப்டன்கள்](verify/captains-courageous.md) | 1309 | 14 | 3 | 11 | 0.75 |
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
-| [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 78 | 0.78 |
+| [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 0 | 0.78 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
 | [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
@@ -308,4 +309,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 441826 | 12206 | 5904 | 5451 | |
+| **மொத்தம்** | 444227 | 12252 | 5928 | 5398 | |
