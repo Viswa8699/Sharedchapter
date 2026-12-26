@@ -2,13 +2,13 @@
 book: "the-post-office"
 chapter: 2
 title_en: "ACT II"
-title_ta: "இரண்டாம் அங்கமே"
+title_ta: "இரண்டாம் அங்கம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இரண்டாம் அங்கமே
+# இரண்டாம் அங்கம்
 
 [அமல் படுக்கையில்]
 

@@ -2,13 +2,13 @@
 book: "the-post-office"
 chapter: 1
 title_en: "ACT I"
-title_ta: "காட்சி 1"
+title_ta: "முதல் அங்கம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காட்சி 1
+# முதல் அங்கம்
 
 [ மாதவனுடைய வீடு ]
 
