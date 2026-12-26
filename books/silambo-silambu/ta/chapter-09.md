@@ -2,12 +2,12 @@
 book: "silambo-silambu"
 chapter: 9
 title_en: ""
-title_ta: "8. நிமித்தம்"
+title_ta: "நிமித்தம்"
 source_page: "சிலம்போ சிலம்பு/நிமித்தம்"
 part: ""
 ---
 
-# 8. நிமித்தம்
+# நிமித்தம்
 
 ﻿8. நிமித்தம்
 

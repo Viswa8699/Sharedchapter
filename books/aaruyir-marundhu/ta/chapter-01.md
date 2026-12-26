@@ -2,14 +2,12 @@
 book: "aaruyir-marundhu"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "ஆருயிர் மருந்து"
 source_page: "ஆருயிர் மருந்து/001"
 part: ""
 ---
 
-# 001 →
-
-ஆருயிர் மருந்து
+# ஆருயிர் மருந்து
 
 கானல் வரிக்குப் பின்
 

@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 4
 title_en: ""
-title_ta: "III. சிலநூலும் வரலாறும்"
+title_ta: "நிலநூலும் வரலாறும்"
 source_page: "தமிழக வரலாறு/III. சிலநூலும் வரலாறும்"
 part: ""
 ---
 
-# III. சிலநூலும் வரலாறும்
+# நிலநூலும் வரலாறும்
 
 III. நிலநூலும் வரலாறும்
 

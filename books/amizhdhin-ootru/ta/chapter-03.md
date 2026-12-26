@@ -2,12 +2,12 @@
 book: "amizhdhin-ootru"
 chapter: 3
 title_en: ""
-title_ta: "﻿தவழ்தல்"
+title_ta: "தவழ்தல்"
 source_page: "அமிழ்தின் ஊற்று/தவழ்தல்"
 part: ""
 ---
 
-# ﻿தவழ்தல்
+# தவழ்தல்
 
 இருமனக் கனவில் வந்து
 தவழ்கனை: எண்ணப் பாலை

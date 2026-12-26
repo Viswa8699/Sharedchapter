@@ -2,12 +2,12 @@
 book: "islamum-samaya-nallinakkamum"
 chapter: 4
 title_en: ""
-title_ta: "பக்கம் 35-45"
+title_ta: "பகுதி 4"
 source_page: "இஸ்லாமும் சமய நல்லிணக்கமும்/2"
 part: ""
 ---
 
-# பக்கம் 35-45
+# பகுதி 4
 
 அவரவர் தாய் மொழியில் இறைவேதம்
 

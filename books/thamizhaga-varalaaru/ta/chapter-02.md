@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 2
 title_en: ""
-title_ta: "I. எது வரலாறு?"
+title_ta: "எது வரலாறு?"
 source_page: "தமிழக வரலாறு/I. எது வரலாறு?"
 part: ""
 ---
 
-# I. எது வரலாறு?
+# எது வரலாறு?
 
 1. எது வரலாறு
 

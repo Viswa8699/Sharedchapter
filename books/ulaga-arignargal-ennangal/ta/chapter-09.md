@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 9
 title_en: ""
-title_ta: "9. மதம்"
+title_ta: "மதம்"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/மதம்"
 part: ""
 ---
 
-# 9. மதம்
+# மதம்
 
 நூறு விதமாய்க் கூறினாலும் மதம் ஒன்று தான் உண்டு.
 

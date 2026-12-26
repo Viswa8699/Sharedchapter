@@ -2,12 +2,12 @@
 book: "thirukkural-pudhaiporul-1"
 chapter: 1
 title_en: ""
-title_ta: "1. உயிரினும் ...  →"
+title_ta: "உயிரினும்...!"
 source_page: "திருக்குறள் புதைபொருள் 1/001-013"
 part: ""
 ---
 
-# 1. உயிரினும் ...  →
+# உயிரினும்...!
 
 1. உயிரினும்...!
 

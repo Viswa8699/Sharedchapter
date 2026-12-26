@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 37
 title_en: ""
-title_ta: "37. சிரிப்பு"
+title_ta: "சிரிப்பு"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/சிரிப்பு"
 part: ""
 ---
 
-# 37. சிரிப்பு
+# சிரிப்பு
 
 37.சிரிப்பு
 

@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 8
 title_en: ""
-title_ta: "VII. சங்க காலத் தமிழகம்"
+title_ta: "சங்க காலத் தமிழகம்"
 source_page: "தமிழக வரலாறு/VII. சங்க காலத் தமிழகம்"
 part: ""
 ---
 
-# VII. சங்க காலத் தமிழகம்
+# சங்க காலத் தமிழகம்
 
 ﻿VII. சங்க காலத் தமிழகம்
 

@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 40
 title_en: ""
-title_ta: "40. வறுமை"
+title_ta: "வறுமை"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/வறுமை"
 part: ""
 ---
 
-# 40. வறுமை
+# வறுமை
 
 தான் செல்வன் என்று அறியாதவனே வறிஞன்.
 

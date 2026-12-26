@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 12
 title_en: ""
-title_ta: "XI. காஞ்சிகில் பல்லவர்"
+title_ta: "காஞ்சியில் பல்லவர்"
 source_page: "தமிழக வரலாறு/XI. காஞ்சிகில் பல்லவர்"
 part: ""
 ---
 
-# XI. காஞ்சிகில் பல்லவர்
+# காஞ்சியில் பல்லவர்
 
 ﻿XI. காஞ்சியில் பல்லவர்
 

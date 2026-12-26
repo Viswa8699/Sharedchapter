@@ -2,12 +2,12 @@
 book: "saathan-kathaigal"
 chapter: 4
 title_en: ""
-title_ta: "4. காயசண்டிகை"
+title_ta: "காயசண்டிகை"
 source_page: "சாத்தன் கதைகள்/4. காயசண்டிகை"
 part: ""
 ---
 
-# 4. காயசண்டிகை
+# காயசண்டிகை
 
 4. காய சண்டிகை
 

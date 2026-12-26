@@ -2,12 +2,12 @@
 book: "saathan-kathaigal"
 chapter: 5
 title_en: ""
-title_ta: "5. சுதமதி"
+title_ta: "சுதமதி"
 source_page: "சாத்தன் கதைகள்/5. சுதமதி"
 part: ""
 ---
 
-# 5. சுதமதி
+# சுதமதி
 
 ﻿5. சுதமதி
 

@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 5
 title_en: ""
-title_ta: "IV. தமிழ்நாட்டு வரலாறு"
+title_ta: "தமிழ்நாட்டு வரலாறு"
 source_page: "தமிழக வரலாறு/IV. தமிழ்நாட்டு வரலாறு"
 part: ""
 ---
 
-# IV. தமிழ்நாட்டு வரலாறு
+# தமிழ்நாட்டு வரலாறு
 
 ﻿IV. தமிழ்நாட்டு வரலாறு
 

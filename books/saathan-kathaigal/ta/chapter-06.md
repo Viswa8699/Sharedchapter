@@ -2,12 +2,12 @@
 book: "saathan-kathaigal"
 chapter: 6
 title_en: ""
-title_ta: "6. விசாகை"
+title_ta: "விசாகை"
 source_page: "சாத்தன் கதைகள்/6. விசாகை"
 part: ""
 ---
 
-# 6. விசாகை
+# விசாகை
 
 ﻿6. விசாகை
 

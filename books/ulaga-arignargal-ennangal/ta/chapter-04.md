@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 4
 title_en: ""
-title_ta: "4. வாய்மை"
+title_ta: "வாய்மை"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/வாய்மை"
 part: ""
 ---
 
-# 4. வாய்மை
+# வாய்மை
 
 உண்மையே ஞானத்தின் உறைவிடம்.
 

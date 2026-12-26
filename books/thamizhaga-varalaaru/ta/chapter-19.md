@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 19
 title_en: ""
-title_ta: "XVIII.  ஆங்கிலேயர் ஆட்சி"
+title_ta: "ஆங்கிலேயர் ஆட்சி"
 source_page: "தமிழக வரலாறு/XVIII. ஆங்கிலேயர் ஆட்சி"
 part: ""
 ---
 
-# XVIII.  ஆங்கிலேயர் ஆட்சி
+# ஆங்கிலேயர் ஆட்சி
 
 ﻿XVIII. ஆங்கிலேயர் ஆட்சி
 

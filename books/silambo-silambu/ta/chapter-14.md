@@ -2,12 +2,12 @@
 book: "silambo-silambu"
 chapter: 14
 title_en: ""
-title_ta: "13. வாணிகம்"
+title_ta: "வாணிகம்"
 source_page: "சிலம்போ சிலம்பு/வாணிகம்"
 part: ""
 ---
 
-# 13. வாணிகம்
+# வாணிகம்
 
 ﻿13. வாணிகம்
 

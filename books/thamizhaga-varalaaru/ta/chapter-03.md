@@ -2,12 +2,12 @@
 book: "thamizhaga-varalaaru"
 chapter: 3
 title_en: ""
-title_ta: "II. வரலாற்று மூலங்கள்"
+title_ta: "வரலாற்று மூலங்கள்"
 source_page: "தமிழக வரலாறு/II. வரலாற்று மூலங்கள்"
 part: ""
 ---
 
-# II. வரலாற்று மூலங்கள்
+# வரலாற்று மூலங்கள்
 
 ﻿II. வரலாற்று மூலங்கள்
 

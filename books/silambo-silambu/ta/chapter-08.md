@@ -2,12 +2,12 @@
 book: "silambo-silambu"
 chapter: 8
 title_en: ""
-title_ta: "7. கனா"
+title_ta: "கனா"
 source_page: "சிலம்போ சிலம்பு/கனா"
 part: ""
 ---
 
-# 7. கனா
+# கனா
 
 ﻿7. கனா
 

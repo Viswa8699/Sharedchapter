@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 38
 title_en: ""
-title_ta: "38. நாகரீகம்"
+title_ta: "நாகரீகம்"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/நாகரீகம்"
 part: ""
 ---
 
-# 38. நாகரீகம்
+# நாகரீகம்
 
 38. நாகரிகம்
 

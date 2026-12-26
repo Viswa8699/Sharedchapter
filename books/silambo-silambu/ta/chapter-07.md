@@ -2,12 +2,12 @@
 book: "silambo-silambu"
 chapter: 7
 title_en: ""
-title_ta: "6. ஊழ் வினை"
+title_ta: "ஊழ் வினை"
 source_page: "சிலம்போ சிலம்பு/ஊழ் வினை"
 part: ""
 ---
 
-# 6. ஊழ் வினை
+# ஊழ் வினை
 
 ﻿6. ஊழ் வினை
 

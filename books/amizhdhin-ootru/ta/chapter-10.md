@@ -2,12 +2,12 @@
 book: "amizhdhin-ootru"
 chapter: 10
 title_en: ""
-title_ta: "வருகை !"
+title_ta: "வருகை!"
 source_page: "அமிழ்தின் ஊற்று/﻿﻿﻿வருகை !"
 part: ""
 ---
 
-# வருகை !
+# வருகை!
 
 ﻿வருகை !
 

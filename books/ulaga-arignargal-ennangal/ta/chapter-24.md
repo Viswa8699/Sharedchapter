@@ -2,12 +2,12 @@
 book: "ulaga-arignargal-ennangal"
 chapter: 24
 title_en: ""
-title_ta: "24. வஞ்சகம்"
+title_ta: "வஞ்சகம்"
 source_page: "உலக அறிஞர்களின் நம்மை மேம்படுத்தும் எண்ணங்கள்/வஞ்சகம்"
 part: ""
 ---
 
-# 24. வஞ்சகம்
+# வஞ்சகம்
 
 24.வஞ்சகம்
 
