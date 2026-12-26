@@ -5,7 +5,7 @@ import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extras import SW
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
-ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
+ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js", "t.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
@@ -88,6 +88,12 @@ def cover_svg(b, k=0):
 
 def page(title, desc, path, body, extra_head="", body_class=""):
     canon = SITE_URL + path
+    if body_class.startswith("reader"):   # chapter pages: a short head (assets/t.js adds dark mode, fonts and icons), as there are 17,000 of them
+        return f"""<!doctype html><html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{e(title)}</title>
+<meta name="description" content="{e(desc)}"><link rel="canonical" href="{canon}"><meta name="theme-color" content="#ffffff">{extra_head}
+<script src="{BASE}/assets/t.js?v={ASSET_V}"></script><link rel="stylesheet" href="{BASE}/assets/style.css?v={ASSET_V}"></head><body class="{body_class}" data-base="{BASE}" data-api="{API}">
+{body}
+<script src="{BASE}/assets/app.js?v={ASSET_V}" defer></script></body></html>"""
     return f"""<!doctype html>
 <html lang="ta"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -138,6 +144,10 @@ def shell(main, active="home"):
 </div></header>
 <main class="main">{main}</main>
 <footer class="foot"><nav><a href="{BASE}/books/">எல்லா நூல்களும்</a><a href="https://www.youtube.com/@sharedchapter" rel="noopener">YouTube</a><a href="{REPO}">GitHub</a><a href="{BASE}/privacy/">தனியுரிமை</a><a href="{BASE}/terms/">விதிமுறைகள்</a></nav><p>© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை / நாட்டுடைமை</p></footer>"""
+
+def et(s):
+    """Text between tags: quotes need no escape."""
+    return html.escape(s or "", quote=False)
 
 def share(url, text):
     """WhatsApp share (opens the app on phones); the script swaps in the phone's own share sheet when it has one."""
@@ -308,22 +318,14 @@ def build():
             nxt = b["chapters"][j+1] if j + 1 < len(b["chapters"]) else None
             nav = (f'<a class="pn" href="{BASE}{bpath}{prev["n"]}/">‹ {e(prev["title"])}</a>' if prev else f'<a class="pn" href="{BASE}{bpath}">‹ நூல் பக்கம்</a>') + \
                   (f'<a class="pn nx" href="{BASE}{bpath}{nxt["n"]}/">{e(nxt["title"])} ›</a>' if nxt else f'<a class="pn nx" href="{BASE}{bpath}">நூல் முடிந்தது ✓</a>')
-            report = f'{REPO}/issues/new?title=' + html.escape(f"பிழை: {b['slug']} அத். {c['n']}") + '&body=' + html.escape("எந்த வரி / என்ன தவறு / சரியான சொல்:\n\n")
             yr = f" ({b['year']})" if b.get('year') else ""
-            chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note">AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a href="{report}" rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
-            text = "".join(f"<p>{e(p)}</p>" if "\n" not in p else f'<p class="verse">{e(p).replace(chr(10), "<br>")}</p>' for p in c["paras"])
-            body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a>
-<div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>
-{f'<a class="ytb" href="{e(b["youtube"])}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if b.get("youtube") else ""}<button class="rbtn" id="tts" aria-label="வாசித்துக் காட்டு" title="வாசித்துக் காட்டு">🔊</button><button class="rbtn" id="aa" aria-label="வாசிப்பு அமைப்புகள்" aria-expanded="false">Aa</button>
-</header>
-<div class="prog"><i id="pbar"></i></div>
-<article class="text" id="text" data-key="{b['slug']}/{c['n']}" data-book="{b['slug']}" data-title="{e(c['title'])}">
-<p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
-<div class="endbox">{f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if b.get("youtube") else ""}{share(SITE_URL + cpath, c['title'] + ' – ' + b['title_ta'] + ' (தமிழில்):')}</div>
-<nav class="pager">{nav}</nav>
-{chnote}
-</article>
-{'' if not API else f'''<section class="cm" id="comments" data-slug="{b['slug']}" data-ch="{c['n']}"><h2>வாசகர் கருத்துகள்</h2><div class="cmform"></div><div class="cmlist"></div></section>'''}"""
+            chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note" data-ai>மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
+            text = "".join(f"<p>{et(p)}" if "\n" not in p else f'<p class="verse">{et(p).replace(chr(10), "<br>")}' for p in c["paras"])   # </p> may be left out in HTML
+            yt = b.get("youtube")
+            # assets/app.js adds the buttons, the share link, the AI note and the comments box
+            body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a><div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>{f'<a class="ytb" href="{e(yt)}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if yt else ""}</header><div class="prog"><i id="pbar"></i></div>
+<article class="text" id="text" data-key="{b['slug']}/{c['n']}"><p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
+<div class="endbox">{f'<a class="btn ghost" href="{e(yt)}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if yt else ""}</div><nav class="pager">{nav}</nav>{chnote}</article>"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
                 f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
                 f"{b['title_ta']} ({b['title_en']}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),

@@ -1,4 +1,18 @@
 (function(){
+// Chapter pages store only the text: buttons, share link, AI note and comments box are added here (old saved pages already have them)
+(function(){var d=document,t=d.getElementById('text'),r=d.querySelector('header.rbar');if(!t||!t.dataset.key)return;
+  var k=t.dataset.key.split('/'),h1=t.querySelector('h1'),api=d.body.dataset.api,B=d.body.dataset.base||'';
+  if(!t.dataset.book)t.dataset.book=k[0];if(!t.dataset.title&&h1)t.dataset.title=h1.textContent;
+  if(r&&!d.getElementById('aa'))r.insertAdjacentHTML('beforeend','<button class="rbtn" id="tts" aria-label="வாசித்துக் காட்டு" title="வாசித்துக் காட்டு">🔊</button><button class="rbtn" id="aa" aria-label="வாசிப்பு அமைப்புகள்" aria-expanded="false">Aa</button>');
+  var en=t.querySelector('.endbox'),bt=r&&r.querySelector('.rt b');
+  if(en&&!en.querySelector('.wa')){var u=(d.querySelector('link[rel=canonical]')||location).href,x=t.dataset.title+' – '+(bt?bt.textContent:'')+' (தமிழில்):',a=d.createElement('a');
+    a.className='btn ghost wa';a.rel='noopener';a.dataset.share=u;a.dataset.text=x;a.href='https://wa.me/?text='+encodeURIComponent(x+' '+u);a.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg> பகிருங்கள்';en.appendChild(a)}
+  var n=t.querySelector('.note[data-ai]');
+  if(n){n.insertAdjacentHTML('afterbegin','AI உதவியுடன் மொழிபெயர்க்கப்பட்டது. பிழை கண்டால் <a rel="noopener">இங்கே சொல்லுங்கள்</a> — திருத்துகிறோம். ');
+    n.querySelector('a').href='https://github.com/Viswa8699/Sharedchapter/issues/new?title='+encodeURIComponent('பிழை: '+k[0]+' அத். '+k[1])+'&body='+encodeURIComponent('எந்த வரி / என்ன தவறு / சரியான சொல்:\n\n')}
+  if(api&&!d.getElementById('comments')){var c=d.createElement('section');c.className='cm';c.id='comments';c.dataset.slug=k[0];c.dataset.ch=k[1];
+    c.innerHTML='<h2>வாசகர் கருத்துகள்</h2><div class="cmform"></div><div class="cmlist"></div>';t.after(c)}
+})();
 // Aa settings panel: the same on every chapter page, so it is added here and not stored 13,000 times
 var rb=document.querySelector('header.rbar');
 if(rb&&!document.getElementById('panel'))rb.insertAdjacentHTML('beforeend','<div class="panel" id="panel" hidden><p>பின்னணி</p><div class="seg" id="mode"><button data-m="paper">காகிதம்</button><button data-m="sepia">செபியா</button><button data-m="night">இரவு</button></div><p>எழுத்து அளவு</p><div class="seg"><button data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="fsv"></span><button data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div><p>வரி இடைவெளி</p><div class="seg" id="lh"><button data-l="1.5">நெருக்கம்</button><button data-l="1.75">இயல்பு</button><button data-l="2.1">விசாலம்</button></div><p>படிக்கும் முறை</p><div class="seg" id="flow"><button data-w="page">பக்கம் பக்கமாக</button><button data-w="scroll">கீழே உருட்டு</button></div><p>எழுத்து வகை</p><div class="seg" id="ff"><button data-f="serif">அச்சு</button><button data-f="sans">எளிய</button></div></div>');
