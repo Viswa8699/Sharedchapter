@@ -150,7 +150,9 @@ def gutenberg_parts():
     # Books put their chapter headings at different levels (h1 in some, h3 in others), and front matter
     # often uses the other levels. Use the level that yields the most real chapters (>= 300 words each).
     best, best_score = [], 0
-    for lvl in ("1", "2", "3", "4"):
+    # --chapter-re h2 forces a level (stories in h2 whose numbered parts are in h3).
+    forced = re.fullmatch(r"h([1-4])", a.chapter_re or "")
+    for lvl in ((forced[1],) if forced else ("1", "2", "3", "4")):
         parts = parts_at(lvl)
         score = sum(words(h) >= 300 for _, h in parts)
         if score > best_score:
