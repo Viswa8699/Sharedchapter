@@ -1,0 +1,649 @@
+{
+ "chapter": 4,
+ "paras": 90,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.24,
+ "mean_sim": 0.86,
+ "paras_detail": {
+  "1": {
+   "sim": 0.918,
+   "chrf": 68.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "May Nuttall expressed her confusion in a letter:"
+  },
+  "2": {
+   "sim": 0.874,
+   "chrf": 61.8,
+   "ratio": 2.82,
+   "why": [],
+   "back": "To you, dear Frank,"
+  },
+  "3": {
+   "sim": 0.836,
+   "chrf": 59.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Something remarkable happened last night. I was at Silvers's rental house at eleven o'clock at night, having just finished seeing my last patients. Then a man passed me and entered a house - that, I thought, was the last house or the house before the last house on the left. I now know that it was the house before the last house. It was Mr. I had no doubt that it was Cole, because not only did I see his face, but he had the snake-stick that he always had."
+  },
+  "4": {
+   "sim": 0.876,
+   "chrf": 44.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I must admit that it was my curiosity that prompted me to investigate. I knew he was a frequent visitor, but no one knew exactly why he was coming. The last house is inhabited by two families who are not interesting. In the last house, Mr. All the rooms are empty except the one used by the goal. Mr. He didn't know Cole, and he hadn't seen him. The ground floor of the vacant house was locked and a lady who lived opposite me told Thompson, the man you remember accompanying me when I went to the slum, that the gentleman would come sometime, use this room and always clean it for himself. It is not well decorated and it seems that he does not stay there at night."
+  },
+  "5": {
+   "sim": 0.506,
+   "chrf": 39.2,
+   "ratio": 1.62,
+   "why": [
+    "meaning"
+   ],
+   "back": "And isn't that the most amazing thing? Please tell me what you think about this.",
+   "old_ta": "இது மிகவும் அசாதாரணமானது அல்லவா? தயவுசெய்து நீங்கள் இதைப் பற்றி என்ன நினைக்கிறீர்கள் என்று சொல்லுங்கள்.",
+   "old_sim": 0.442,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "6": {
+   "sim": 0.858,
+   "chrf": 65.0,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Frank Merrill put the letter down and slowly filled his tobacco. He was confused and could not find any solution then or on his way to the office."
+  },
+  "7": {
+   "sim": 0.758,
+   "chrf": 57.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "He was an accountant with the Piccadilly branch of the London and Western Counties Bank and had little time to devote to outside issues. But the idea of him appearing strangely in mysterious circumstances in a coal and London slum, more than once, interfered with his work."
+  },
+  "8": {
+   "sim": 0.861,
+   "chrf": 50.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "While he was doing some transactions, the manager called him. Although Frank Merrill had no major position in the bank, he held an unusual one. In addition to preparing himself to deal with the large estates that John Minuit would one day leave to his heir, he had the respect that an average officer would receive from his superiors. His uncle had a financial interest in the bank. It was generally believed that Frank was sent to look after his cousin's interests, in addition to preparing himself to deal with the large estate that John Minuit would one day leave to his heir."
+  },
+  "9": {
+   "sim": 0.947,
+   "chrf": 66.3,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Frank came in and closed the door, and the manager nodded happily."
+  },
+  "10": {
+   "sim": 0.949,
+   "chrf": 66.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Good morning, Mr. Merrill,\" said the chief. \"I want to talk to you about Holland's account. You told me he came yesterday."
+  },
+  "11": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "Frank nodded."
+  },
+  "12": {
+   "sim": 0.752,
+   "chrf": 20.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He arrived at lunchtime."
+  },
+  "13": {
+   "sim": 0.825,
+   "chrf": 62.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I should have stayed here,\" said the manager thoughtfully. \"I want to see this gentleman.\""
+  },
+  "14": {
+   "sim": 0.736,
+   "chrf": 95.3,
+   "ratio": 0.86,
+   "why": [],
+   "back": "Is there anything wrong with his account?"
+  },
+  "15": {
+   "sim": 0.795,
+   "chrf": 47.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Oh, no,\" said the manager, smiling; \"he has a good presence. In fact, this is an excess balance for a current account. I want you to look at him and persuade him to deposit some of this money. The head office does not like large current holdings. Because you can take it any time. Also, I'll have more money here than I want to have. \""
+  },
+  "16": {
+   "sim": 0.848,
+   "chrf": 53.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Personally,\" he continued, \"I don't like our business model. Since our head office is in Plymouth, and according to the peculiar rules of the bank, the dues are to be so closed, I admit that your uncle is as great a sinner as any. Do you see this?"
+  },
+  "17": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "He pushed a check across the table."
+  },
+  "18": {
+   "sim": 0.869,
+   "chrf": 52.3,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Here is a paycheck for sixty thousand pounds. This is the remaining purchase price payable to Consolidated Mines. God knows why they don't accept the normal cross check!"
+  },
+  "19": {
+   "sim": 0.82,
+   "chrf": 33.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Frank smiled at the large handwriting."
+  },
+  "20": {
+   "sim": 0.767,
+   "chrf": 26.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Look, uncle has a reputation,\" he said, jokingly; \"it's not just'instant money '.\""
+  },
+  "21": {
+   "sim": 0.75,
+   "chrf": 57.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The manager made a small face."
+  },
+  "22": {
+   "sim": 0.878,
+   "chrf": 49.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Things like this may be needed in South Africa,\" he said, \"but cash transactions are a crazy activity in the heart of the money world. Don't repeat this to your relatives. '"
+  },
+  "23": {
+   "sim": 0.945,
+   "chrf": 64.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I'm not likely to do that,\" said Frank, \"but I think you have to allow something for Uncle's unique experiences in the early days of his career.\""
+  },
+  "24": {
+   "sim": 0.759,
+   "chrf": 54.9,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh, I observe every thing,\" said the other; \"though it is very inconvenient, I have not brought you here to discuss your uncle's grievances.\""
+  },
+  "25": {
+   "sim": 0.812,
+   "chrf": 59.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "He picked up a passbook from the pile in front of him."
+  },
+  "26": {
+   "sim": 0.92,
+   "chrf": 60.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "'Mr Rex Holland,'he read. \"He started his account while I was on vacation, you remember.\""
+  },
+  "27": {
+   "sim": 0.846,
+   "chrf": 52.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"I remember it well,\" said Frank, \"and he blew it right through me.\""
+  },
+  "28": {
+   "sim": 0.96,
+   "chrf": 56.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"What kind of man is he?\" the manager asked."
+  },
+  "29": {
+   "sim": 0.88,
+   "chrf": 53.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I think I am not good at explanations,\" replied Frank, \"but I must describe him as a normal young man in town, not so smart, with very few ideas outside his own world - it begins at Hyde Park Corner -\""
+  },
+  "30": {
+   "sim": 0.977,
+   "chrf": 82.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"And ends at the Hippodrome,\" the manager interrupted."
+  },
+  "31": {
+   "sim": 0.897,
+   "chrf": 43.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Maybe,\" Frank said. \"Despite some sort of lazy impression of being ignorant about financial matters, he seemed a very nice, competent man and was very recommended. What do you want me to do?"
+  },
+  "32": {
+   "sim": 0.889,
+   "chrf": 63.8,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The manager leaned back in the chair, hands in his trouser pocket, and looked up at the ceiling for inspiration."
+  },
+  "33": {
+   "sim": 0.915,
+   "chrf": 58.5,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Suppose you meet him this afternoon and ask him to please deposit some of the money. We will pay regular interest and so on. You can explain that he can give thirty days'notice at any time and get the money back. Will you do this for me?"
+  },
+  "34": {
+   "sim": 0.928,
+   "chrf": 64.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Of course,\" said Frank, heartily. \"I will meet him this afternoon. What is his address? I forgot. \""
+  },
+  "35": {
+   "sim": 0.968,
+   "chrf": 79.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Albemarle Chambers, Knightsbridge,\" replied the manager. \"He might be in town.\""
+  },
+  "36": {
+   "sim": 0.745,
+   "chrf": 36.7,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"How much is he?\" asked Frank."
+  },
+  "37": {
+   "sim": 0.947,
+   "chrf": 68.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Thirty-seven thousand pounds,\" said the other, \"and since he has not bought the combined mines, I do not know what he needs the money for, for we can always give him an overdraft on the security of his deposit. Tell him to leave us thirty thousand pounds and leave seven thousand pounds as it is. Also, your uncle is sending his secretary here this afternoon to investigate the questions of his own account. \""
+  },
+  "38": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.0,
+   "why": [],
+   "back": "Frank looked up."
+  },
+  "39": {
+   "sim": 0.834,
+   "chrf": 62.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Cole,\" he said quickly, \"is he coming here? Oh, my God!"
+  },
+  "40": {
+   "sim": 0.885,
+   "chrf": 45.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "He stood near the manager's desk, a mischievous look in his eyes."
+  },
+  "41": {
+   "sim": 0.904,
+   "chrf": 72.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"I want to ask Cole something,\" he said slowly. When do you expect him to arrive?"
+  },
+  "42": {
+   "sim": 0.622,
+   "chrf": 55.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "It will be about four o'clock."
+  },
+  "43": {
+   "sim": 0.809,
+   "chrf": 91.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "After the bank closes?"
+  },
+  "44": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The manager nodded."
+  },
+  "45": {
+   "sim": 0.839,
+   "chrf": 29.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Uncle has the strangest ways in business,\" Frank said a little later. \"I think I should stay here.\""
+  },
+  "46": {
+   "sim": 0.961,
+   "chrf": 73.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It's not necessary,\" Mr. Brandon said. \"You see Mr. Cole is one of our directors.\""
+  },
+  "47": {
+   "sim": 0.753,
+   "chrf": 35.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Frank looked at him with a surprised expression."
+  },
+  "48": {
+   "sim": 0.942,
+   "chrf": 75.9,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"How long has this been going on?\" he asked."
+  },
+  "49": {
+   "sim": 0.943,
+   "chrf": 65.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Since last Monday. I thought I told you. Anyway, if your uncle won't tell you, you'd better pretend you don't know anything about it, \"said Brandon hastily."
+  },
+  "50": {
+   "sim": 0.759,
+   "chrf": 51.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"I will be sure to voice my opinion,\" said Frank, somewhat amused at the other's concern. \"You were very good to me, Mr. Brandon, I appreciate your kindness."
+  },
+  "51": {
+   "sim": 0.89,
+   "chrf": 49.1,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Of course, Mr. Cole is your uncle's representative, \"Brandon continued with a small nod as the other man thanked him. \"Your uncle avoids sitting on the board of management as much as possible and has been represented by no one but his lawyer since he got a larger share in the bank. In other words, Mr. I think Cole is here to look after the affairs of the branch, rather than to look after your uncle's account. Cole is a very good businessman, isn't he?"
+  },
+  "52": {
+   "sim": 0.777,
+   "chrf": 34.9,
+   "ratio": 1.56,
+   "why": [],
+   "back": "Frank's response was a worried smile."
+  },
+  "53": {
+   "sim": 0.77,
+   "chrf": 36.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Wonderful!\" he said in a dry voice. He has a scientific mind and a unique business acumen."
+  },
+  "54": {
+   "sim": 0.712,
+   "chrf": 65.3,
+   "ratio": 1.71,
+   "why": [],
+   "back": "You dont like him?"
+  },
+  "55": {
+   "sim": 0.871,
+   "chrf": 53.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I have no particular reason not to like him,\" said the other. \"Perhaps I am being unkind contrary to the Constitution. He is not a man I like very much. As Uncle said, he has all the good qualities and works day and night almost slavishly for his boss. Oh, yes, I know what you mean; that's a very fine quality for a young man, and honestly I agree with you, but it doesn't seem natural. I don't think there is anyone who works as hard or shows as much interest in his work as I do, but I have no qualms about continuing after work hours."
+  },
+  "56": {
+   "sim": 0.683,
+   "chrf": 59.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The manager stood up."
+  },
+  "57": {
+   "sim": 0.79,
+   "chrf": 36.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You're not even an unemployed intern,\" he joked. \"You are Mr. Will you replace me with Rex Holland?"
+  },
+  "58": {
+   "sim": 0.918,
+   "chrf": 48.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Of course,\" said Frank, and returned to his desk in deep thought."
+  },
+  "59": {
+   "sim": 0.895,
+   "chrf": 57.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "It was four o'clock when Jasper Cole entered the bank, having jumped over the open door. The porter was standing ready to close the door. He was well-dressed, but neatly dressed. Also, a thin snake was tied to his wrist with a wooden stick attached to a curved handle."
+  },
+  "60": {
+   "sim": 0.932,
+   "chrf": 70.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "He looked at Frank across the counter and smiled, showing two rows of uniform, white teeth."
+  },
+  "61": {
+   "sim": 0.899,
+   "chrf": 51.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Frank extended his hand, saying simply, \"Hello, Jasper!\" How is Uncle?"
+  },
+  "62": {
+   "sim": 0.917,
+   "chrf": 64.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He's very good,\" the other replied. \"Of course he's very worried about things, but I think he's always worried about something.\""
+  },
+  "63": {
+   "sim": 0.861,
+   "chrf": 58.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Do you want anything in particular?\" asked Frank, curious."
+  },
+  "64": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Jasper shrugged his shoulders."
+  },
+  "65": {
+   "sim": 0.884,
+   "chrf": 61.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You know him better than I do; you have been with him a long time. He is very suspicious of humans and sees a spy or an enemy in every unfamiliar face. That's usually a bad sign, but I think he's been getting a little too emotional lately."
+  },
+  "66": {
+   "sim": 0.904,
+   "chrf": 48.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "He spoke easily; his voice was slow and with a tone of fluctuation. This annoyed Frank, who secretly hated the Oxford product. However, he was a very balanced and generally good-humoured young man and admitted that his hatred was unjustified."
+  },
+  "67": {
+   "sim": 0.887,
+   "chrf": 51.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I heard you came to audit the accounts,\" said Frank, as he leaned over the stage and opened his box of golden cigarettes."
+  },
+  "68": {
+   "sim": 0.638,
+   "chrf": 24.9,
+   "ratio": 1.6,
+   "why": [],
+   "back": "\"Not at all,\" Jasper pulled away."
+  },
+  "69": {
+   "sim": 0.874,
+   "chrf": 51.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He reached out and took out a cigarette."
+  },
+  "70": {
+   "sim": 0.818,
+   "chrf": 51.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I want to fix a few things. Your uncle had received a letter from one of your friends."
+  },
+  "71": {
+   "sim": 0.962,
+   "chrf": 46.9,
+   "ratio": 1.86,
+   "why": [],
+   "back": "\"Mine?\""
+  },
+  "72": {
+   "sim": 0.959,
+   "chrf": 75.7,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"One Rex Holland,\" said the other."
+  },
+  "73": {
+   "sim": 0.897,
+   "chrf": 55.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"He is not a friend of mine; in fact, he is a hell of a pain,\" said Frank. \"I went to see him today in Knightsbridge and he was out. Mr. What would Holland say?"
+  },
+  "74": {
+   "sim": 0.878,
+   "chrf": 63.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh, he is interested in some kind of charity, and he starts collecting guinea pigs. I had forgotten what charity was."
+  },
+  "75": {
+   "sim": 0.911,
+   "chrf": 44.0,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Why do you call him my friend?\" asked Frank."
+  },
+  "76": {
+   "sim": 0.793,
+   "chrf": 60.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "Jasper was halfway to the goal manager's office when he turned around."
+  },
+  "77": {
+   "sim": 0.934,
+   "chrf": 60.7,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"A little joke,\" he said. \"I heard you mention that gentleman. I have no other reason to think that he could have been your friend."
+  },
+  "78": {
+   "sim": 0.974,
+   "chrf": 68.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh, that's right, Cole,\" said Frank suddenly, \"were you in town last night?\""
+  },
+  "79": {
+   "sim": 0.782,
+   "chrf": 39.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Jasper Cole was quick to spot him."
+  },
+  "80": {
+   "sim": 0.87,
+   "chrf": 44.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "81": {
+   "sim": 0.693,
+   "chrf": 86.3,
+   "ratio": 1.84,
+   "why": [],
+   "back": "Were you near Victoria Dock?"
+  },
+  "82": {
+   "sim": 0.894,
+   "chrf": 48.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What a question!\" said the other, with his enigmatic smile, and suddenly turned, and saw Mr. He walked over to Brandon."
+  },
+  "83": {
+   "sim": 0.896,
+   "chrf": 59.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Frank finished work at 5: 30 p.m. that night, leaving Jasper Cole and a junior clerk to do the juggling act of checking the bills. At nine o'clock the clerk went home, leaving Jasper alone in the bank. The manager, Mr. Brandon was an unmarried man who lived in an apartment above the bank compound. From time to time he would come in, his large chimney at the corner of his mouth. Jasper Cole was the last Mr. This happened when Minuit's personal security changed the last account book in the vault."
+  },
+  "84": {
+   "sim": 0.831,
+   "chrf": 43.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"It's past ten,\" said the manager, displeased, \"and you haven't had dinner yet.\""
+  },
+  "85": {
+   "sim": 0.84,
+   "chrf": 43.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I could miss a dinner,\" the other smiled."
+  },
+  "86": {
+   "sim": 0.949,
+   "chrf": 65.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Lucky,\" said the manager."
+  },
+  "87": {
+   "sim": 0.775,
+   "chrf": 47.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "Jasper collapsed in Cole Street, and summoned a passing taxi to the roadside."
+  },
+  "88": {
+   "sim": 0.989,
+   "chrf": 82.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Charing Cross Station,\" he said."
+  },
+  "89": {
+   "sim": 0.61,
+   "chrf": 67.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "He stopped the hire car in the station yard and after a while walked back to the Strand and called another car."
+  },
+  "90": {
+   "sim": 0.989,
+   "chrf": 86.7,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Victoria Dock Road,\" he said in a low voice."
+  }
+ }
+}

@@ -1,8 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
-- ✅ **வெள்ளை இரவுகள்** (white-nights) published: 1165 paragraphs, 12 still suspect
-- ✅ **ஜப்பானியத் தேவதைக் கதைகள்** (japanese-fairy-tales) published: 1401 paragraphs, 3 still suspect
+- ✅ **மேக்ஸ் கராடோஸ்** (max-carrados) published: 2128 paragraphs, 63 still suspect
+- ✅ **துப்பறிவாளர் மார்ட்டின் ஹியூவிட்** (martin-hewitt-investigator) published: 1071 paragraphs, 12 still suspect
+- ✅ **எல்லாம் அறிந்த மனிதன்** (the-man-who-knew) published: 1916 paragraphs, 26 still suspect
 
 ## 2026-12-26
 - ✅ **சன்னிபுரூக் பண்ணையின் ரெபெக்கா** (rebecca-of-sunnybrook-farm) published: 1239 paragraphs, 4 still suspect

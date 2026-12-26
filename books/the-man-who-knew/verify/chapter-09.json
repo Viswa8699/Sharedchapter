@@ -1,0 +1,980 @@
+{
+ "chapter": 9,
+ "paras": 137,
+ "suspect_before": 3,
+ "fixed": 1,
+ "suspect_after": 2,
+ "median_ratio": 1.26,
+ "mean_sim": 0.837,
+ "paras_detail": {
+  "1": {
+   "sim": 0.929,
+   "chrf": 76.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Frank Merrill walked in through the swinging doors of the Bank of London and Western Districts with a light heart and a smile in his eyes, and went straight to his boss's office."
+  },
+  "2": {
+   "sim": 0.86,
+   "chrf": 50.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I should be allowed to go out for an hour this afternoon,\" he said."
+  },
+  "3": {
+   "sim": 0.906,
+   "chrf": 45.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Brandon looked up, exhausted. He had no sleepless nights and the stress of the scam and the subsequent audit took a heavy toll on him. He nodded and agreed to a quiet compromise, and Frank returned to his desk, singing a melody."
+  },
+  "4": {
+   "sim": 0.951,
+   "chrf": 57.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He had every reason to be happy, for he had a special license in his pocket, which was issued to him for a sum of money, and empowered him to marry the lady from whom the wonderful telegram came while he was having breakfast. It had only four words:"
+  },
+  "5": {
+   "sim": 0.879,
+   "chrf": 35.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Get married today. The May."
+  },
+  "6": {
+   "sim": 0.84,
+   "chrf": 46.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He couldn't guess why she had come to such a firm conclusion, but he was a very content and happy young man."
+  },
+  "7": {
+   "sim": 0.905,
+   "chrf": 72.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "She was due in London after twelve o'clock and he had arranged to meet her at the railway station and take her to lunch. Perhaps then she could explain the reason for her action. He counted the prefect of the suburban church among his friends, who agreed to conduct the ceremony and provide the necessary witnesses."
+  },
+  "8": {
+   "sim": 0.624,
+   "chrf": 45.1,
+   "ratio": 1.47,
+   "why": [],
+   "back": "The young man was very happy when he met the woman, but the smile on his face disappeared when he saw that she was very tired."
+  },
+  "9": {
+   "sim": 0.996,
+   "chrf": 84.9,
+   "ratio": 1.84,
+   "why": [],
+   "back": "\"Take me somewhere,\" she said quickly."
+  },
+  "10": {
+   "sim": 0.802,
+   "chrf": 36.8,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"Are you sick?\" he asked worriedly."
+  },
+  "11": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "She shook her head."
+  },
+  "12": {
+   "sim": 0.664,
+   "chrf": 31.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Since the usual lunchtime had not yet arrived, they went to the only restaurant in the mall."
+  },
+  "13": {
+   "sim": 0.936,
+   "chrf": 70.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Now tell me, dear,\" he said, holding her hands on the table, \"to whom do I owe this wonderful decision?\""
+  },
+  "14": {
+   "sim": 0.847,
+   "chrf": 52.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You can't tell, Frank,\" she said, holding her breath. \"And I don't want to think about it. All I knew was that people were being cruel to you. I'm going to do everything I can to make up for it. \""
+  },
+  "15": {
+   "sim": 0.781,
+   "chrf": 52.3,
+   "ratio": 1.57,
+   "why": [],
+   "back": "She was a bit upset and very emotional, and he decided not to continue asking the question, although her words confused him."
+  },
+  "16": {
+   "sim": 0.995,
+   "chrf": 84.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Where are you going to stay?\" he asked."
+  },
+  "17": {
+   "sim": 0.96,
+   "chrf": 65.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I am staying at the Savoy,\" she replied. What should I do?"
+  },
+  "18": {
+   "sim": 0.919,
+   "chrf": 44.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "He told her in very few words where the ceremony should take place and when she should leave the hotel."
+  },
+  "19": {
+   "sim": 0.959,
+   "chrf": 63.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"We'll take the night train to go to the continent,\" he said."
+  },
+  "20": {
+   "sim": 0.924,
+   "chrf": 51.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"But your job, Frank?\""
+  },
+  "21": {
+   "sim": 0.722,
+   "chrf": 18.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "He smiled."
+  },
+  "22": {
+   "sim": 0.765,
+   "chrf": 24.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Oh, I can't work!\" he said, laughing. I dont feel like working today!"
+  },
+  "23": {
+   "sim": 0.861,
+   "chrf": 62.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "At two o'clock fifteen, he was in the back room of the church waiting for the woman to arrive, talking to his friend the priest. He had arranged for the ceremony to take place at two o'clock and thirty; witnesses, a sad forest guard and a woman cleaning the church, were sitting in the seats of the empty building, waiting to earn the guinea that had been promised to them."
+  },
+  "24": {
+   "sim": 0.773,
+   "chrf": 50.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The conversation was not about anything in particular - it was an exchange of meaningless, useless, superficial thoughts and talk that usually occurs on one occasion."
+  },
+  "25": {
+   "sim": 0.881,
+   "chrf": 49.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "At two and a half Frank looked at his watch and walked from the church to the end of the road. The woman was not found. At two and a half, he went to a tobacco shop and made a phone call to Savoy. The woman was reported to have left half an hour ago."
+  },
+  "26": {
+   "sim": 0.943,
+   "chrf": 66.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"She will be here soon,\" he told the priest. He was a little impatient, a little nervous, and very anxious."
+  },
+  "27": {
+   "sim": 0.884,
+   "chrf": 78.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "When the church clock struck three, the priest turned to him."
+  },
+  "28": {
+   "sim": 0.945,
+   "chrf": 61.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You cannot marry today, Mr. Merrill, \"he said."
+  },
+  "29": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.0,
+   "why": [],
+   "back": "Frank was very pale."
+  },
+  "30": {
+   "sim": 0.892,
+   "chrf": 51.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Why not?\" he asked quickly. \"Mrs Nuttall was probably delayed by traffic or a tyre burst. He will be here soon. \""
+  },
+  "31": {
+   "sim": 0.83,
+   "chrf": 62.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The minister shook his head and hung his white robe on the shelf."
+  },
+  "32": {
+   "sim": 0.95,
+   "chrf": 80.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The law of the land, my dear Mr. Merrill, \"he said,\" does not allow weddings to be held after three o'clock in the afternoon. You can come anytime after eight o'clock tomorrow morning. \""
+  },
+  "33": {
+   "sim": 0.879,
+   "chrf": 48.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "There was a knock on the door, and Frank turned around. It wasn't a girl, it was a guy. He took the thin envelope from the boy's hand and opened it. It simply read:"
+  },
+  "34": {
+   "sim": 0.546,
+   "chrf": 13.4,
+   "ratio": 0.6,
+   "why": [],
+   "back": "Marriage will not happen."
+  },
+  "35": {
+   "sim": 0.651,
+   "chrf": 57.9,
+   "ratio": 1.62,
+   "why": [],
+   "back": "It was not signed."
+  },
+  "36": {
+   "sim": 0.819,
+   "chrf": 51.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "At two o'clock and fifteen minutes that afternoon, May walked past the entrance hall of the hotel, her foot on the taxiway stair, when a hand touched her hand, and she turned away, afraid to meet Jasper Cole's searching eyes."
+  },
+  "37": {
+   "sim": 0.879,
+   "chrf": 40.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "\"Where are you going so fast, May?\""
+  },
+  "38": {
+   "sim": 0.699,
+   "chrf": 60.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She blushed and held out her hand with a decisive gesture."
+  },
+  "39": {
+   "sim": 0.945,
+   "chrf": 61.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I have nothing to say to you, Jasper,\" she said sternly. \"After the terrible accusation you made against Frank, I don't want to talk to you again.\""
+  },
+  "40": {
+   "sim": 0.741,
+   "chrf": 77.9,
+   "ratio": 1.59,
+   "why": [],
+   "back": "He frowned a little, then smiled."
+  },
+  "41": {
+   "sim": 0.868,
+   "chrf": 58.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"At least you can talk to an old friend civilly,\" he said, joking, \"and tell me where you're going in such a hurry.\""
+  },
+  "42": {
+   "sim": 0.812,
+   "chrf": 53.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Could she tell him? After a moment's hesitation, she spoke."
+  },
+  "43": {
+   "sim": 0.992,
+   "chrf": 81.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"I'm going to marry Frank Merrill,\" she said."
+  },
+  "44": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.8,
+   "why": [],
+   "back": "He nodded."
+  },
+  "45": {
+   "sim": 0.711,
+   "chrf": 30.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"That's what I thought. If so, I'm going to come to church and make a problem."
+  },
+  "46": {
+   "sim": 0.66,
+   "chrf": 45.8,
+   "ratio": 0.89,
+   "why": [],
+   "back": "He said this with a smile; but the resolution of his obstinacy shows the strength of his obstinacy."
+  },
+  "47": {
+   "sim": 0.913,
+   "chrf": 47.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"What are you saying?\" she asked. \"Don't be silly, Jasper. My mind is made up. '"
+  },
+  "48": {
+   "sim": 0.846,
+   "chrf": 59.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "He said quietly, \"What I am about to say is, Mr. I have the authority to act on behalf of Mint, and Mr. Minute is your legal guardian. In fact, my dear May, you are almost a watchman, and you cannot marry before you are twenty-one without the consent of your guardian. \""
+  },
+  "49": {
+   "sim": 0.563,
+   "chrf": 55.9,
+   "ratio": 1.44,
+   "why": [],
+   "back": "I will be twenty-one next week, she challenged."
+  },
+  "50": {
+   "sim": 0.915,
+   "chrf": 52.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Well then,\" said the other, smiling, \"wait until next week before you get married.\" There is no need to hurry."
+  },
+  "51": {
+   "sim": 0.859,
+   "chrf": 62.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You have caused this situation to me,\" said the woman, angrily, \"and I think it is very bad for you. I am going to marry Frank today."
+  },
+  "52": {
+   "sim": 0.564,
+   "chrf": 41.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"In that situation, I have to come down and stop the marriage; and if our priest asks if there is any valid reason, I will come forward and openly use the power of conviction, and even the toughest priest cannot face that legal document. It is a command, a warning, and all kinds of terrible things."
+  },
+  "53": {
+   "sim": 0.996,
+   "chrf": 83.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Why are you doing this?\" she asked."
+  },
+  "54": {
+   "sim": 0.779,
+   "chrf": 33.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I don't want you to marry someone who could possibly be a murderer,\" Jasper Cole said quietly."
+  },
+  "55": {
+   "sim": 0.863,
+   "chrf": 52.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I won't listen to you!\" she shouted, and entered the waiting taxi."
+  },
+  "56": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.58,
+   "why": [],
+   "back": "Without a word, Jasper followed her."
+  },
+  "57": {
+   "sim": 0.898,
+   "chrf": 51.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I cannot be driven out,\" he said, \"you guided the driver when I stood behind you, so I know where you are going. Let me go with you. I love the suburbs."
+  },
+  "58": {
+   "sim": 0.897,
+   "chrf": 51.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She turned back and quickly faced him."
+  },
+  "59": {
+   "sim": 0.888,
+   "chrf": 48.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Are the Silvers rented?\" she asked."
+  },
+  "60": {
+   "sim": 0.297,
+   "chrf": 19.0,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "He was a little flustered."
+  },
+  "61": {
+   "sim": 0.849,
+   "chrf": 51.7,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"What do you know about Silver's Rents?\" he asked, controlling himself, \"I don't know anything.\""
+  },
+  "62": {
+   "sim": 0.843,
+   "chrf": 38.6,
+   "ratio": 1.28,
+   "why": [],
+   "back": "She didn't answer."
+  },
+  "63": {
+   "sim": 0.787,
+   "chrf": 34.9,
+   "ratio": 0.9,
+   "why": [],
+   "back": "Halfway through the taxi, the woman spoke again:"
+  },
+  "64": {
+   "sim": 0.834,
+   "chrf": 38.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Do you really think so when you say that I will ban this marriage?\""
+  },
+  "65": {
+   "sim": 0.722,
+   "chrf": 35.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Very seriously,\" he replied; \"I will call a guard and witness my action.\""
+  },
+  "66": {
+   "sim": 0.757,
+   "chrf": 35.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The woman was almost in tears."
+  },
+  "67": {
+   "sim": 0.62,
+   "chrf": 19.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "\"This is your worst deed! Uncle..."
+  },
+  "68": {
+   "sim": 0.89,
+   "chrf": 50.8,
+   "ratio": 1.65,
+   "why": [],
+   "back": "\"Don't you want to see your uncle?\" he asked."
+  },
+  "69": {
+   "sim": 0.919,
+   "chrf": 59.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Something inside her said that he would keep his word. She was terrified at the thought of those scenes, especially if it meant what would happen if the two men met in that situation. Suddenly she leaned forward and knocked on the window, and the taxi slowed down."
+  },
+  "70": {
+   "sim": 0.863,
+   "chrf": 83.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Tell him to go back and call the nearest telegraph office. I want to send a telegram. \""
+  },
+  "71": {
+   "sim": 0.861,
+   "chrf": 38.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"This is Mr. If Frank needs to be sent to Merrill, you can avoid the hassle. I'm already wired, \"Jasper said softly."
+  },
+  "72": {
+   "sim": 0.914,
+   "chrf": 53.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Frank returned to London with an unforgiving frown. He went straight to the hotel, but found out that the girl had gone back with her uncle. He looked at his watch. He had a little more work in the bank, although he wasn't that interested in the job."
+  },
+  "73": {
+   "sim": 0.756,
+   "chrf": 43.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He went to the bank. He looked at the table and chair once on the stage, the chair he had sat on for so long and could never sit on again, as he walked backstage Mr. Brandon met with him."
+  },
+  "74": {
+   "sim": 0.928,
+   "chrf": 62.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Your uncle wants to see you, Mr. Merrill, \"he said with concern."
+  },
+  "75": {
+   "sim": 0.963,
+   "chrf": 53.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Frank hesitated, then entered the office and closed the door, whereupon Mr. He noticed that Brandon wasn't trying to follow him."
+  },
+  "76": {
+   "sim": 0.85,
+   "chrf": 42.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "John Minuit was sitting in an easy chair when Frank walked in and he looked up."
+  },
+  "77": {
+   "sim": 0.976,
+   "chrf": 59.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Sit down, Frank,\" he said. \"I have many things to ask of you.\""
+  },
+  "78": {
+   "sim": 0.899,
+   "chrf": 42.7,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"Uncle, I need to ask you a thing or two,\" said Frank quietly."
+  },
+  "79": {
+   "sim": 0.874,
+   "chrf": 58.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If you talk about May, you can avoid getting into trouble,\" said the other. \"You are Mr. If you talk about Rex Holland, I can give you some information."
+  },
+  "80": {
+   "sim": 0.902,
+   "chrf": 65.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Frank looked at him."
+  },
+  "81": {
+   "sim": 0.737,
+   "chrf": 39.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I do not understand your comment, sir,\" he said, \"and I feel that there is some ill-conceived idea behind what you said.\""
+  },
+  "82": {
+   "sim": 0.845,
+   "chrf": 58.2,
+   "ratio": 0.99,
+   "why": [],
+   "back": "John Minuit spun in the chair and threw a leg over its cushioned arm."
+  },
+  "83": {
+   "sim": 0.726,
+   "chrf": 44.2,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Frank,\" he said, \"I want you to be completely honest with me, and I'll be completely honest with you, too.\""
+  },
+  "84": {
+   "sim": 0.835,
+   "chrf": 46.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "The young man did not answer."
+  },
+  "85": {
+   "sim": 0.893,
+   "chrf": 59.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Mr. Some facts have come to my attention, without any doubt in my mind, as to who the supposed Rex Holland is, \"John Minuit said slowly. \"I don't mind saying this, because I liked you, Frank, although I have been a hindrance to you at times, and we have not been on the same page. Now, I want you to come to Eastbourne tomorrow and have a heart-to-heart with me."
+  },
+  "86": {
+   "sim": 0.932,
+   "chrf": 66.0,
+   "ratio": 1.74,
+   "why": [],
+   "back": "\"What do you expect me to say?\" asked Frank quietly."
+  },
+  "87": {
+   "sim": 0.846,
+   "chrf": 50.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Tell me the truth. I hope you won't, \"said John Minuit."
+  },
+  "88": {
+   "sim": 0.934,
+   "chrf": 51.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "A half-smile appeared on Frank's lips for a second."
+  },
+  "89": {
+   "sim": 0.795,
+   "chrf": 50.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"In any case,\" he said, \"you speak to me truthfully. I don't know what you mean, uncle, but I think there is something unpleasant and somewhere in the background there is an accusation against me. You are Mr. I think you mean I'm an associate of that gentleman, since I mentioned Rex Holland or the gang that went by that name."
+  },
+  "90": {
+   "sim": 0.821,
+   "chrf": 50.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I mean more than that,\" the other man said quickly. \"I say you're Rex Holland.\""
+  },
+  "91": {
+   "sim": 0.955,
+   "chrf": 74.0,
+   "ratio": 1.45,
+   "why": [],
+   "back": "Frank laughed out loud."
+  },
+  "92": {
+   "sim": 0.911,
+   "chrf": 73.3,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It's no laughing matter,\" said John Minuit sternly."
+  },
+  "93": {
+   "sim": 0.837,
+   "chrf": 62.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"It's not, if you look at it from your point of view,\" Frank said, \"but from my point of view it has some humorous aspects to it, and unfortunately I'm cursed with a sense of humor. I don't know how I'll go about this, \"he said, looking around -\" because although it's time, it's definitely not the place, and I think I'll accept your invitation and come to Weld Lodge tomorrow night. I think you don't want to travel with a big criminal who could take your watch and chain at any time. \""
+  },
+  "94": {
+   "sim": 0.827,
+   "chrf": 56.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I want you to take this matter more seriously, Frank,\" said John Minuit, with interest. \"I want to know the truth, and any truth that will set you free will be most welcome to me.\""
+  },
+  "95": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.77,
+   "why": [],
+   "back": "Frank nodded."
+  },
+  "96": {
+   "sim": 0.908,
+   "chrf": 66.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I commend you for that,\" he said. \"You can expect me tomorrow. May I ask you, as a personal favor, that you will not discuss this matter with me in the presence of your wonderful secretary? I have a feeling that he is the man behind this. Remember that he probably knew as much about Rex Holland as I did."
+  },
+  "97": {
+   "sim": 0.89,
+   "chrf": 46.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"I had an audit at the bank,\" Frank continued, \"and I'm not so stupid as to not understand what it means. There was also a certain coolness to Brandon's approach, and I noticed suspicious and mean glances from the scribes. So I wouldn't be surprised if you said my accounts aren't in order. But I'll tell you, Jasper has the option of going to the bank all day and all night, so he might as well have changed accounts for me."
+  },
+  "98": {
+   "sim": 0.868,
+   "chrf": 53.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I want to hurry up and say something,\" he said with a smile, \"I'm not blaming Jasper. He was like a machine, and I could not imagine that he would take so much initiative as to scheme and rig cheques and falsify accounts. I want to emphasize the rationale that Jasper should be placed under suspicion only if you have strong and convincing evidence to prove his guilt. In my view, it is unnecessary to declare my innocence, and perhaps even in your view it is unnecessary; but I tell you, Uncle John, that I know nothing more about the matter than you do. \""
+  },
+  "99": {
+   "sim": 0.785,
+   "chrf": 44.8,
+   "ratio": 1.26,
+   "why": [],
+   "back": "He was leaning over the table and looking at his uncle; John Minuit, with all his experience and doubts about men, felt only a slight sense of guilt. However, it didn't last long."
+  },
+  "100": {
+   "sim": 0.907,
+   "chrf": 57.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"I'll be expecting you tomorrow,\" he said."
+  },
+  "101": {
+   "sim": 0.969,
+   "chrf": 78.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Frank nodded, walked out of the room, and left the bank, followed by twenty-four pairs of speculative eyes."
+  },
+  "102": {
+   "sim": 0.888,
+   "chrf": 54.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "A few hours later, another bizarre scene took place. This time near the town of East Grinstead. For some reason there was a lonely road across a meadow called Ashdown Forest. A car was parked in a lawn beside the lawn. Its owner was sitting in a small outdoor area away from the view of the road, sipping tea prepared by his driver. He finished it and saw his servant picking up the basket."
+  },
+  "103": {
+   "sim": 0.924,
+   "chrf": 58.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Come back to me when you're done,\" he said."
+  },
+  "104": {
+   "sim": 0.994,
+   "chrf": 90.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "The man touched his hat and disappeared with the package, but returned within a few minutes."
+  },
+  "105": {
+   "sim": 0.945,
+   "chrf": 59.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Sit down, Feltham,\" said Mr. Rex Holland. \"I think you think it was a little different that I gave you that little commission,\" said Mr. Holland leaned against a tree with his legs crossed."
+  },
+  "106": {
+   "sim": 0.602,
+   "chrf": 22.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The driver smiled."
+  },
+  "107": {
+   "sim": 0.956,
+   "chrf": 45.0,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"Yes sir, I did,\" he said briefly."
+  },
+  "108": {
+   "sim": 0.962,
+   "chrf": 77.9,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Are you satisfied with what I gave you?\" the man asked."
+  },
+  "109": {
+   "sim": 0.459,
+   "chrf": 19.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The driver moved his legs uncomfortably."
+  },
+  "110": {
+   "sim": 0.967,
+   "chrf": 61.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Very much satisfied, sir,\" he said."
+  },
+  "111": {
+   "sim": 0.856,
+   "chrf": 79.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You seem a little distressed, Feltham; that is, a little upset about something. What is it?"
+  },
+  "112": {
+   "sim": 0.583,
+   "chrf": 23.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The man was in an uncomfortable stupor."
+  },
+  "113": {
+   "sim": 0.904,
+   "chrf": 49.1,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Well, sir,\" he began, \"to tell the truth, I don't like it.\""
+  },
+  "114": {
+   "sim": 0.872,
+   "chrf": 53.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"What do you like? Five hundred pounds that I gave you?"
+  },
+  "115": {
+   "sim": 0.875,
+   "chrf": 62.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"No, sir. Not that, but they asked me a strange thing - pretend to be you, send a commissioner to the bank for your money, and then tell me to go from London to a quiet little place like Bilstead."
+  },
+  "116": {
+   "sim": 0.684,
+   "chrf": 45.8,
+   "ratio": 2.25,
+   "why": [],
+   "back": "\"So you think that was weird?\""
+  },
+  "117": {
+   "sim": 0.665,
+   "chrf": 40.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The driver nodded."
+  },
+  "118": {
+   "sim": 0.848,
+   "chrf": 43.8,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"The truth is, sir, I have seen the papers,\" he said abruptly."
+  },
+  "119": {
+   "sim": 0.882,
+   "chrf": 63.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Another thoughtfully nodded."
+  },
+  "120": {
+   "sim": 0.815,
+   "chrf": 35.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I think you are talking about newspapers. What interest do you have in that?"
+  },
+  "121": {
+   "sim": 0.842,
+   "chrf": 52.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Holland took a gold envelope from his pocket, opened it slowly, and took out a cigarette. While covering it, he threw a cigarette at the driver as he caught his eye."
+  },
+  "122": {
+   "sim": 0.995,
+   "chrf": 80.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Thank you, sir,\" said the man."
+  },
+  "123": {
+   "sim": 0.769,
+   "chrf": 49.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"What do you not like?\" said Mr. Holland asked again, picking up a matchstick."
+  },
+  "124": {
+   "sim": 0.743,
+   "chrf": 45.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Well, sir, I've been in many strange places,\" said Feltham, firmly, as he pulled out his cigarette, \"but I've always stayed away from anything - it's fun. Do you understand what I'm saying?"
+  },
+  "125": {
+   "sim": 0.853,
+   "chrf": 39.8,
+   "ratio": 1.69,
+   "why": [],
+   "back": "\"I guess you don't mean the joke as fun,\" Mr. Rex Holland said with delight. \"I think you mean dishonest?\""
+  },
+  "126": {
+   "sim": 0.726,
+   "chrf": 48.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"You are right, sir, there is no doubt that I have been involved in a fraud, and that worries me - that bank fraud case. Why, I read about the fraud in the newspapers!"
+  },
+  "127": {
+   "sim": 0.525,
+   "chrf": 28.1,
+   "ratio": 1.01,
+   "why": [
+    "meaning"
+   ],
+   "back": "The boy had drops of sweat on his forehead and a pitiful lump in his mouth."
+  },
+  "128": {
+   "sim": 0.634,
+   "chrf": 39.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"It's a privilege that few of us have,\" his boss said softly. \"You should be very proud. What are you going to do about it, Feltham?"
+  },
+  "129": {
+   "sim": 0.872,
+   "chrf": 43.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The man looked to the left and right, thinking that he would offer to offer advice immediately, in case he needed a friend."
+  },
+  "130": {
+   "sim": 0.809,
+   "chrf": 34.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"All I can do,\" he said, \"is to surrender myself, sir.\""
+  },
+  "131": {
+   "sim": 0.744,
+   "chrf": 49.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Let me go,\" said the other, smiling. \"Oh, no, my dear Feltham. Ask, and I will tell you something. A few weeks ago I had a faithful servant like you. He is a wonderful human being and he is an outsider. I believe he is a Swede. He came to me in the same situation you came in and received the same instructions you received, but unfortunately he did not carry it out in the same way. I found out that he had stolen from me some jewels of no great value, and instead of the fool being upset, he had made a point of not letting me know something that I did not want anyone in the world to know."
+  },
+  "132": {
+   "sim": 0.886,
+   "chrf": 52.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"He knows who I am. He had seen me in the West End and had found my identity. He even asked about someone who was difficult to characterize. I promised to find him another job, but he had already decided to switch and cut the ad from a newspaper. I had to be friendly with him, wish him well, go to check on someone he could work with, and he smoked a cigarette just as you do - and I have no doubt that when it started to get a little bit bitter, he threw it away just as you did."
+  },
+  "133": {
+   "sim": 0.695,
+   "chrf": 39.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Look here!\" said the driver, and he got up in a hurry. \"If you try to have some monkey adventures with me -\"",
+   "old_ta": "\"இங்கே பாருங்கள்!\" என்று கார் ஓட்டுநர் கூறினார், மேலும் அவசரமாக எழுந்தார். \"நீங்கள் என்னுடன் ஏதாவது சேட்டை செய்ய நினைத்தால்—\"",
+   "old_sim": 0.477,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "134": {
+   "sim": 0.839,
+   "chrf": 36.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Mr. Holland looked at him curiously."
+  },
+  "135": {
+   "sim": 0.733,
+   "chrf": 32.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"If you try to do some monkey tricks on me,\" the driver said, grinning, \"I-\""
+  },
+  "136": {
+   "sim": 0.676,
+   "chrf": 28.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "He lay down on the floor with his face down."
+  },
+  "137": {
+   "sim": 0.802,
+   "chrf": 48.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Mr. Holland waited long enough to search his pockets, then, carefully down the road, put on his driver's hat and glasses and drove his car south at speed."
+  }
+ }
+}

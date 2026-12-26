@@ -128,8 +128,10 @@
 | [உயிருள்ள மனிதன்](verify/manalive.md) | 916 | 15 | 9 | 8 | 0.83 |
 | [மான்ஸ்ஃபீல்டு பார்க்](verify/mansfield-park.md) | 1792 | 18 | 11 | 8 | 0.86 |
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
+| [துப்பறிவாளர் மார்ட்டின் ஹியூவிட்](verify/martin-hewitt-investigator.md) | 1071 | 25 | 15 | 12 | 0.81 |
 | [மாஷி, பிற கதைகள்](verify/mashi-and-other-stories.md) | 784 | 8 | 5 | 3 | 0.82 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
+| [மேக்ஸ் கராடோஸ்](verify/max-carrados.md) | 2128 | 96 | 36 | 63 | 0.77 |
 | [தியானங்கள்](verify/meditations.md) | 525 | 51 | 28 | 0 | 0.74 |
 | [மனத்திறன்](verify/mental-efficiency.md) | 95 | 1 | 1 | 0 | 0.84 |
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
@@ -261,6 +263,7 @@
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
+| [எல்லாம் அறிந்த மனிதன்](verify/the-man-who-knew.md) | 1916 | 40 | 15 | 26 | 0.84 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [அரசனாக விரும்பிய மனிதன்](verify/the-man-who-would-be-king.md) | 203 | 4 | 4 | 0 | 0.83 |
 | [மராகோட் ஆழம்](verify/the-maracot-deep.md) | 494 | 9 | 6 | 4 | 0.82 |
@@ -355,4 +358,4 @@
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 500603 | 13667 | 6634 | 6026 | |
+| **மொத்தம்** | 503152 | 13788 | 6674 | 6112 | |
