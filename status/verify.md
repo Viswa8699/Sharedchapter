@@ -25,6 +25,7 @@
 | [கிரீன் கேபிள்ஸின் அன்னே](verify/anne-of-green-gables.md) | 1802 | 19 | 13 | 6 | 0.83 |
 | [தீவின் அன்னே](verify/anne-of-the-island.md) | 1769 | 37 | 18 | 21 | 0.81 |
 | [ஆனின் கனவு இல்லம்](verify/annes-house-of-dreams.md) | 1606 | 17 | 9 | 9 | 0.84 |
+| [சாக்ரடீஸின் தற்காப்பு உரை](verify/apology-of-socrates.md) | 103 | 2 | 1 | 1 | 0.85 |
 | [அரேபிய இரவுகள்](verify/arabian-nights.md) | 1820 | 13 | 9 | 4 | 0.84 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
@@ -191,6 +192,7 @@
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
+| [சேரிங் கிராஸ் மர்மம்](verify/the-charing-cross-mystery.md) | 1732 | 47 | 29 | 24 | 0.78 |
 | [செவ்வாயின் சதுரங்க வீரர்கள்](verify/the-chessmen-of-mars.md) | 1404 | 42 | 26 | 0 | 0.77 |
 | [விசித்திரத் தொழில்களின் சங்கம்](verify/the-club-of-queer-trades.md) | 1049 | 25 | 11 | 16 | 0.81 |
 | [வளைந்த மெழுகுவர்த்தியின் துப்பு](verify/the-clue-of-the-twisted-candle.md) | 2048 | 116 | 99 | 20 | 0.82 |
@@ -235,6 +237,7 @@
 | [கண்ணுக்குத் தெரியாத மனிதன்](verify/the-invisible-man.md) | 1109 | 37 | 9 | 31 | 0.80 |
 | [இரும்புக் குதிகால்](verify/the-iron-heel.md) | 1265 | 23 | 18 | 0 | 0.84 |
 | [மருத்துவர் மோரோவின் தீவு](verify/the-island-of-doctor-moreau.md) | 724 | 17 | 8 | 10 | 0.80 |
+| [ஏழு நட்சத்திர ரத்தினம்](verify/the-jewel-of-seven-stars.md) | 1193 | 11 | 5 | 6 | 0.84 |
 | [கார்டோபாவின் நீதிமான்கள்](verify/the-just-men-of-cordova.md) | 2106 | 28 | 12 | 17 | 0.82 |
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
@@ -327,4 +330,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 466120 | 12924 | 6262 | 5619 | |
+| **மொத்தம்** | 469148 | 12984 | 6297 | 5650 | |

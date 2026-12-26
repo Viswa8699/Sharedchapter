@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **சேரிங் கிராஸ் மர்மம்** (the-charing-cross-mystery) published: 1732 paragraphs, 24 still suspect
+- ✅ **ஏழு நட்சத்திர ரத்தினம்** (the-jewel-of-seven-stars) published: 1193 paragraphs, 6 still suspect
+- ✅ **சாக்ரடீஸின் தற்காப்பு உரை** (apology-of-socrates) published: 103 paragraphs, 1 still suspect
+
+## 2026-12-26
 - ✅ **மைக்கேல் ஸ்ட்ரோகாஃப்** (michael-strogoff) published: 2436 paragraphs, 34 still suspect
 - ✅ **பால்ட்பேட்டின் ஏழு சாவிகள்** (seven-keys-to-baldpate) published: 1911 paragraphs, 46 still suspect
 - ✅ **இரும்பு மனவுறுதி** (an-iron-will) published: 232 paragraphs, 3 still suspect
