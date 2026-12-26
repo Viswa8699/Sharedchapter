@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **இறந்தவர்களின் பணம்** (dead-mens-money) published: 1343 paragraphs, 4 still suspect
+- ⏸️ **பூமியிலிருந்து நிலவுக்கு** (from-the-earth-to-the-moon) held back: 69 of 2221 paragraphs still suspect (3.1%)
+- ✅ **சட்ட மறுப்பு** (civil-disobedience) published: 51 paragraphs, 0 still suspect
+
+## 2026-12-26
 - ✅ **ஆனின் கனவு இல்லம்** (annes-house-of-dreams) published: 1606 paragraphs, 9 still suspect
 - ✅ **மாண்புமிகு பார்டெலிஸ்** (bardelys-the-magnificent) published: 1756 paragraphs, 32 still suspect
 - ✅ **பிறை நிலா** (the-crescent-moon) published: 434 paragraphs, 8 still suspect
