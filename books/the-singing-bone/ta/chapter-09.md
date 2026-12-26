@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 9
 title_en: "PART I"
-title_ta: "பகுதி 1"
+title_ta: "பழைய கைதி – மாறாதது மாறியது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 1
+# பழைய கைதி – மாறாதது மாறியது
 
 மாறிய மாறா
 

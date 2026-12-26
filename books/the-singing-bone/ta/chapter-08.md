@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 8
 title_en: "PART II"
-title_ta: "பகுதி 2"
+title_ta: "ஊதாரியின் காதல் கதை – பகுதி 2"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 2
+# ஊதாரியின் காதல் கதை – பகுதி 2
 
 முனேரா புல்வெரிஸ்
 

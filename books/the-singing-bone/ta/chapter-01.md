@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 1
 title_en: "PART I"
-title_ta: "பகுதி 1"
+title_ta: "ஆஸ்கார் பிராட்ஸ்கி வழக்கு – குற்றம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 1
+# ஆஸ்கார் பிராட்ஸ்கி வழக்கு – குற்றம்
 
 குற்றச் செயல்முறை
 

@@ -2,13 +2,13 @@
 book: "annes-house-of-dreams"
 chapter: 36
 title_en: "BEAUTY FOR ASHES"
-title_ta: "சாம்பலுக்கான அழகு"
+title_ta: "சாம்பலுக்குப் பதில் அழகு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சாம்பலுக்கான அழகு
+# சாம்பலுக்குப் பதில் அழகு
 
 "கிரீன் கேபிள்ஸிலிருந்து ஏதாவது செய்தி வந்ததா, ஆன்?"
 

@@ -2,13 +2,13 @@
 book: "bardelys-the-magnificent"
 chapter: 19
 title_en: "THE FLINT AND THE STEEL"
-title_ta: "கல்லும் எஃகும்"
+title_ta: "சிக்கிமுக்கிக் கல்லும் எஃகும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கல்லும் எஃகும்
+# சிக்கிமுக்கிக் கல்லும் எஃகும்
 
 "மடோமாய்செல் உங்களைச் சந்திப்பார், மென்சியே," என்று அனடோல் இறுதியாகக் கூறினார்.
 

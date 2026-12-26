@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 10
 title_en: "PART II"
-title_ta: "பகுதி 2"
+title_ta: "பழைய கைதி – பாலைவனக் கப்பல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 2
+# பழைய கைதி – பாலைவனக் கப்பல்
 
 பாலைவனக் கப்பல்
 

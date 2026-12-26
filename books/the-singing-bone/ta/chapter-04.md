@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 4
 title_en: "PART II"
-title_ta: "பகுதி 2"
+title_ta: "முன்கூட்டியே திட்டமிட்ட கொலை – மோப்ப நாய்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 2
+# முன்கூட்டியே திட்டமிட்ட கொலை – மோப்ப நாய்கள்
 
 ரிவால் ஸ்லீத்-ஹவுண்ட்ஸ்
 

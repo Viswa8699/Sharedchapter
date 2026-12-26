@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 3
 title_en: "PART I"
-title_ta: "பகுதி 1"
+title_ta: "முன்கூட்டியே திட்டமிட்ட கொலை – திரு. பிராட்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 1
+# முன்கூட்டியே திட்டமிட்ட கொலை – திரு. பிராட்
 
 திரு. பிராட்டை நீக்குதல்
 

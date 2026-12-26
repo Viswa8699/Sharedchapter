@@ -2,13 +2,13 @@
 book: "nada-the-lily"
 chapter: 27
 title_en: "THE FINDING OF NADA"
-title_ta: "நாடாவின் கண்டுபிடிப்பு"
+title_ta: "நாடாவைக் கண்டறிதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# நாடாவின் கண்டுபிடிப்பு
+# நாடாவைக் கண்டறிதல்
 
 உம்ஸ்லோபோகாஸ் தனது நிறுவனங்களை அணிவகுத்துச் சென்றார்.
 

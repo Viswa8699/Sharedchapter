@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 6
 title_en: "PART II"
-title_ta: "பகுதி 2"
+title_ta: "கலகத்தின் எதிரொலி – பாடும் எலும்பு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 2
+# கலகத்தின் எதிரொலி – பாடும் எலும்பு
 
 "பாடும் எலும்பு"
 

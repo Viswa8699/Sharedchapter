@@ -2,13 +2,13 @@
 book: "the-master-of-the-world"
 chapter: 9
 title_en: "IX. THE SECOND LETTER"
-title_ta: "IX. இரண்டாவது கடிதம்"
+title_ta: "இரண்டாவது கடிதம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# IX. இரண்டாவது கடிதம்
+# இரண்டாவது கடிதம்
 
 ஜூலை 15 அன்று பயங்கரவாதத்தின் மீது.
 

@@ -2,13 +2,13 @@
 book: "the-sleeper-awakes"
 chapter: 12
 title_en: "— THE OLD MAN WHO KNEW EVERYTHING"
-title_ta: "— எல்லாம் தெரிந்த கிழவர்"
+title_ta: "எல்லாம் தெரிந்த கிழவர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# — எல்லாம் தெரிந்த கிழவர்
+# எல்லாம் தெரிந்த கிழவர்
 
 அருகில் இருந்த ஒருவரின் இருமலைக் கண்டு அவர் திடுக்கிட்டார்.
 

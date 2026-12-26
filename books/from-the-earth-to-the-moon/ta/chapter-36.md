@@ -2,13 +2,13 @@
 book: "from-the-earth-to-the-moon"
 chapter: 36
 title_en: "A MOMENT OF INTOXICATION"
-title_ta: "போதையின் ஒரு தருணம்"
+title_ta: "போதையில் ஒரு கணம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# போதையின் ஒரு தருணம்
+# போதையில் ஒரு கணம்
 
 எனவே, விசித்திரமான ஆனால் விளக்கக்கூடிய ஒரு நிகழ்வு இந்த விசித்திரமான சூழ்நிலையில் நடந்து கொண்டிருந்தது.
 

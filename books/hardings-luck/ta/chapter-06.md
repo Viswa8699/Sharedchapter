@@ -2,13 +2,13 @@
 book: "hardings-luck"
 chapter: 6
 title_en: "Buried Treasure"
-title_ta: "புதைந்த பொக்கிஷம்"
+title_ta: "புதைந்த புதையல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# புதைந்த பொக்கிஷம்
+# புதைந்த புதையல்
 
 பின்னர், அவர் சூரிய ஒளியில் நின்றபோது, திடீரென அவருக்குப் புரிந்தது.
 

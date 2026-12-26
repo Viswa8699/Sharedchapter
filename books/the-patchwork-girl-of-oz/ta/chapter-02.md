@@ -2,13 +2,13 @@
 book: "the-patchwork-girl-of-oz"
 chapter: 2
 title_en: "Ojo and Unc Nunkie"
-title_ta: "ஓஜோவும் அன்க் நூங்கீயும்"
+title_ta: "ஓஜோவும் அன்க் நங்கியும்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஓஜோவும் அன்க் நூங்கீயும்
+# ஓஜோவும் அன்க் நங்கியும்
 
 "வெண்ணெய் எங்கே, அங்கி நெங்கி?" என்று ஓஜோ கேட்டார்.
 

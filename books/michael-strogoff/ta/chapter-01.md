@@ -2,13 +2,13 @@
 book: "michael-strogoff"
 chapter: 1
 title_en: "A FÊTE AT THE NEW PALACE"
-title_ta: "புதிய அரண்மனையில் ஒரு திருவிழா"
+title_ta: "புதிய அரண்மனையில் ஒரு விருந்து"
 model: ""
 test: false
 fixed: 0
 ---
 
-# புதிய அரண்மனையில் ஒரு திருவிழா
+# புதிய அரண்மனையில் ஒரு விருந்து
 
 "ஐயா, ஒரு புதிய செய்தி."
 

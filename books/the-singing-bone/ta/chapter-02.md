@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 2
 title_en: "PART II"
-title_ta: "பகுதி 2"
+title_ta: "ஆஸ்கார் பிராட்ஸ்கி வழக்கு – துப்பறிதல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 2
+# ஆஸ்கார் பிராட்ஸ்கி வழக்கு – துப்பறிதல்
 
 கண்டறியும் முறை
 

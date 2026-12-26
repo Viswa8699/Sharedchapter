@@ -2,13 +2,13 @@
 book: "the-singing-bone"
 chapter: 7
 title_en: "PART I"
-title_ta: "பகுதி 1"
+title_ta: "ஊதாரியின் காதல் கதை – பகுதி 1"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பகுதி 1
+# ஊதாரியின் காதல் கதை – பகுதி 1
 
 சுழல்காரர்களின் விருந்தினர்
 
