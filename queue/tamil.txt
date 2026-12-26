@@ -1,6 +1,5 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
-திருக்குறள் புதைபொருள் 2 | slug=thirukkural-pudhaiporul-2 | title=திருக்குறள் புதைபொருள் (பாகம் 2) | author=கி. ஆ. பெ. விசுவநாதம் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 மணமக்களுக்கு | slug=manamakkalukku | title=மணமக்களுக்கு | author=கி. ஆ. பெ. விசுவநாதம் | genre=சுய முன்னேற்றம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 என் தமிழ்ப்பணி | slug=en-thamizhppani | title=என் தமிழ்ப்பணி | author=கா. கோவிந்தன் | genre=தன் வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 கழுமலப்போர் | slug=kazhumala-por | title=கழுமலப்போர் | author=கா. கோவிந்தன் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
