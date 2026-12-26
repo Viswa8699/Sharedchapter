@@ -1,0 +1,1329 @@
+{
+ "chapter": 16,
+ "paras": 184,
+ "suspect_before": 6,
+ "fixed": 4,
+ "suspect_after": 3,
+ "median_ratio": 1.1,
+ "mean_sim": 0.822,
+ "paras_detail": {
+  "1": {
+   "sim": 0.719,
+   "chrf": 60.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When Thartandike took his place inside the box, I looked at him with an unfair surprise. I felt that I had never before fully realized what kind of man my friend was in terms of outward appearance. I have often observed the silent strength of his face, its infinite intelligence, its charm and magnetic field; but I never before appreciated what now fascinated me most: that Thartandike was indeed the most beautiful of men I had ever seen. She was simply dressed, her appearance not supported by a flowing gown or stunning wig, yet her presence occupied the court. Even the judge, despite his red robe and office decorations, looked ordinary in comparison, while the jury, who turned to look at him, looked like creatures of inferiority. It was not only the tall figure, the upright and dignified appearance, the power and massive serenity of his face, but the true symmetry and beauty of the face that now attracted my attention; it was like some classic mask of Pentelicus made of ivory-coloured marble, and not like the curious faces that move at the same time in the rush of the hurried and frivolous life that surrounds us."
+  },
+  "2": {
+   "sim": 0.933,
+   "chrf": 64.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I think you work at the medical school of St. Margaret's Hospital, Dr. Thorndike? \"said Anstey."
+  },
+  "3": {
+   "sim": 0.953,
+   "chrf": 65.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Yes. I am a lecturer in medical jurisprudence and toxicology."
+  },
+  "4": {
+   "sim": 0.565,
+   "chrf": 50.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Do you have much experience in medical-legal investigations?"
+  },
+  "5": {
+   "sim": 0.824,
+   "chrf": 64.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Too much. I am exclusively engaged in medico-legal work."
+  },
+  "6": {
+   "sim": 0.883,
+   "chrf": 54.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Did you hear the evidence of the two drops of blood in the box?\""
+  },
+  "7": {
+   "sim": 0.863,
+   "chrf": 50.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I did it.\""
+  },
+  "8": {
+   "sim": 0.806,
+   "chrf": 72.4,
+   "ratio": 0.91,
+   "why": [],
+   "back": "What is your opinion of the condition of the blood?"
+  },
+  "9": {
+   "sim": 0.513,
+   "chrf": 53.0,
+   "ratio": 1.24,
+   "why": [
+    "meaning"
+   ],
+   "back": "I must say that there is no doubt that it was artificially treated - perhaps by cardiac induction."
+  },
+  "10": {
+   "sim": 0.955,
+   "chrf": 74.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Can you give me any explanation of the condition of the blood?\""
+  },
+  "11": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.38,
+   "why": [],
+   "back": "\"I can.\""
+  },
+  "12": {
+   "sim": 0.81,
+   "chrf": 39.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Was there any strange thing about the thumb impression on the paper in the safe?\" Is that related to your description?"
+  },
+  "13": {
+   "sim": 0.639,
+   "chrf": 19.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes.\""
+  },
+  "14": {
+   "sim": 0.661,
+   "chrf": 45.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Have you ever paid attention to fingerprints?"
+  },
+  "15": {
+   "sim": 0.827,
+   "chrf": 51.2,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"Yes. It requires a lot of attention."
+  },
+  "16": {
+   "sim": 0.803,
+   "chrf": 66.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Be good enough to examine the paper\" (here the clerk of the porch handed Thorndike the memo). Have you seen it before?"
+  },
+  "17": {
+   "sim": 0.947,
+   "chrf": 77.6,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Yes. I saw it in Scotland Yard."
+  },
+  "18": {
+   "sim": 0.454,
+   "chrf": 38.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Have you thoroughly investigated it?",
+   "old_ta": "\"நீ அதை முழுமையாகப் பார்த்தாயா?\"",
+   "old_sim": 0.315,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "19": {
+   "sim": 0.857,
+   "chrf": 67.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Very thorough. The police officials provided me with all the facilities and with their permission, I took many photographs of it."
+  },
+  "20": {
+   "sim": 0.936,
+   "chrf": 47.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Is there a mark on the paper that looks like a human thumbprint?\""
+  },
+  "21": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There is.\""
+  },
+  "22": {
+   "sim": 0.955,
+   "chrf": 75.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Haven't you heard two expert witnesses swear that the mark was made by the left thumb of inmate Reuben Hornby?\""
+  },
+  "23": {
+   "sim": 0.533,
+   "chrf": 12.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"There is.\""
+  },
+  "24": {
+   "sim": 0.635,
+   "chrf": 74.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "Do you agree with that statement?"
+  },
+  "25": {
+   "sim": 0.707,
+   "chrf": 37.2,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I don't want to.\""
+  },
+  "26": {
+   "sim": 0.873,
+   "chrf": 38.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Do you think the sign was made with the prisoner's thumb on the paper?\""
+  },
+  "27": {
+   "sim": 0.931,
+   "chrf": 43.4,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"No. I hope it wasn't made by Reuben Hornby's thumb. '"
+  },
+  "28": {
+   "sim": 0.904,
+   "chrf": 38.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Do you think it was done by someone else's thumb?\""
+  },
+  "29": {
+   "sim": 0.939,
+   "chrf": 56.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"No. I think it was not made by a human thumb."
+  },
+  "30": {
+   "sim": 0.963,
+   "chrf": 74.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Upon hearing this statement, the judge paused for a moment with a pen in his hand, opened his mouth slightly and looked at Thorndike, while the two experts looked at each other with raised eyebrows."
+  },
+  "31": {
+   "sim": 0.643,
+   "chrf": 24.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"In what way do you think that sign was created?\""
+  },
+  "32": {
+   "sim": 0.612,
+   "chrf": 28.1,
+   "ratio": 0.76,
+   "why": [],
+   "back": "\"Using Indian rubber or chromic gelatin seal.\""
+  },
+  "33": {
+   "sim": 0.666,
+   "chrf": 35.4,
+   "ratio": 0.83,
+   "why": [],
+   "back": "Here, Bolton, who had gradually become erect, smiled loudly as he struck his thigh, an act that turned everyone's eyes on him, including the judge."
+  },
+  "34": {
+   "sim": 0.822,
+   "chrf": 47.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"If the noise repeats itself,\" said the judge, looking at the frightened criminal with a stony face - who had shrunk into the very small space I occupied as a man - \"I will have the maker of that noise thrown out of the court.\""
+  },
+  "35": {
+   "sim": 0.82,
+   "chrf": 55.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I understand, then, that you consider the prisoner's sworn thumbprint to be a fake,\" Anstey continued."
+  },
+  "36": {
+   "sim": 0.765,
+   "chrf": 27.1,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Yes. This is a fraud. \""
+  },
+  "37": {
+   "sim": 0.842,
+   "chrf": 37.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"But can you fake a thumb or a finger print?\""
+  },
+  "38": {
+   "sim": 0.464,
+   "chrf": 56.3,
+   "ratio": 1.21,
+   "why": [
+    "meaning"
+   ],
+   "back": "Not only is this possible, but it is very easy to do.",
+   "old_ta": "\"இது சாத்தியமானது மட்டுமல்ல, செய்வது மிகவும் எளிது.\"",
+   "old_sim": 0.344,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "39": {
+   "sim": 0.613,
+   "chrf": 28.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "For example, how easy is it to forge a handwriting?",
+   "old_ta": "\"உதாரணமாக, ஒரு கையெழுத்தை போல எளிதாகவா?\"",
+   "old_sim": 0.464,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "40": {
+   "sim": 0.665,
+   "chrf": 43.2,
+   "ratio": 0.91,
+   "why": [],
+   "back": "Extremely safe, infinitely safe. When a signature is written with a pen, the forged signature must also be written with a pen. This requires a great deal of skill. After all, it may not be a complete copy. But the fingerprint is a stamped version. The seal is the tip of the finger print. It is enough to get a similar seal with the tip of the finger. That is, it is possible to create a record that is identical to the original. And it is indistinguishable from the original."
+  },
+  "41": {
+   "sim": 0.781,
+   "chrf": 40.1,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"Is there any way to tell the difference between a fake fingerprint and a real one?\""
+  },
+  "42": {
+   "sim": 0.893,
+   "chrf": 47.0,
+   "ratio": 0.79,
+   "why": [],
+   "back": "\"Nothing, because there will be no difference to detect.\""
+  },
+  "43": {
+   "sim": 0.829,
+   "chrf": 65.6,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"But you have said with certainty that the thumbprint on this paper is a fake one. Now, if the counterfeit print is indistinguishable from the original, how can you be sure that this particular print is counterfeit?"
+  },
+  "44": {
+   "sim": 0.817,
+   "chrf": 57.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"I was talking about what is possible with proper care, but, obviously, a fraudster, out of care, may fail to make a complete copy, and then detection is possible. And that's what happened in the present case. The counterfeit print is not a complete copy of the original print. There is a slight discrepancy. But, apart from this, there is anecdotal evidence that the thumbprint on the paper is a forgery. \""
+  },
+  "45": {
+   "sim": 0.743,
+   "chrf": 58.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Let us consider that evidence now, Doctor. Thorndike. Again talking about the possibility of counterfeiting a fingerprint, can you explain to us, without being too technical, what methods are possible to create a fingerprint like the one you mentioned?"
+  },
+  "46": {
+   "sim": 0.748,
+   "chrf": 48.2,
+   "ratio": 0.86,
+   "why": [],
+   "back": "As far as I know, there are two main methods. The first is easy, but a little more difficult. Taking a cast with the tip of the finger. A cast is created by pressing the finger into a plastic material such as thin clay or hot wax. Then, pour the gelatin solution into the castor and wait for it to cool and tighten. This way, you will get the most accurate fingerprints. However, this method is not useful for the fraudster. Because it cannot be done without the knowledge of the victim. In the case of dead bodies, sleeping or unconscious persons, this method can be used successfully. It does not require technical skills, knowledge, or special equipment. The second method is more efficient. I have no doubt that this would have been used in the present case. But, the second method requires more knowledge and skill."
+  },
+  "47": {
+   "sim": 0.851,
+   "chrf": 56.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "First, it is necessary to obtain or access the actual fingerprint. This fingerprint is photographed, or a photo negative is taken. For this purpose, a reverse plate should be taken. The negative is placed in a special printing frame. The frame is topped with a plate of gelatin processed with potassium pichromate, and the frame is illuminated."
+  },
+  "48": {
+   "sim": 0.905,
+   "chrf": 63.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Now gelatin is processed in this way - called chromized gelatin - which has a peculiar property. Ordinary gelatin, as is well known, is easily soluble in hot water, and chromized gelatin is soluble in hot water unless exposed to light; but when exposed to light, it undergoes a transformation and is not soluble in hot water. Now the chromized gelatin plate beneath the negative is shielded from light by the opaque parts of the negative, while light passes freely through the transparent parts; but the transparent parts of the negative correspond to the black marks on the finger, and these correspond to the dots on the finger. So the gelatin plate is affected by light only in areas corresponding to the dunes; and in these areas the gelatin is made insoluble, while all the rest of the gelatin is soluble. The gelatin plate, which had been glued to a thin metal plate for support, is now carefully washed with hot water, whereby the soluble portion of the gelatin dissolves and the insoluble portion (similar to the mounds) rises from the surface. Thus the silhouette of the fingerboard has the same characteristics as the actual dunes and grooves, with the dunes and grooves at the fingertips. If an ink-stained cylinder is applied to this silhouette, or if the silhouette is lightly pressed against an ink-stained board and then pressed against the paper, a fingerprint is created that is completely identical to the original fingerprint, even the small white dots marking the holes in the sweat glands remain intact. You can't make any distinction between a real fingerprint and a fake one, because there really isn't any difference."
+  },
+  "49": {
+   "sim": 0.889,
+   "chrf": 55.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"But isn't the process you described going to be very difficult and complicated?\"",
+   "old_ta": "\"ஆனால் நீங்கள் விவரித்த செயல்முறை மிகவும் கடினமானதும் சிக்கலானதும் தானே?\"",
+   "old_sim": 0.526,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "50": {
+   "sim": 0.938,
+   "chrf": 62.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Of course not; it is much less difficult than ordinary carbon printing, which is used successfully by many amateurs. Also, a relief I have described - which is practically nothing more than a normal process block - can be made by any photo-engraver. The process I have described is, in all important respects, used in the reproduction of pen and ink drawings, and the hundreds of workers engaged in the industry can produce a relief package of fingerprints, making for an undetectable forgery."
+  },
+  "51": {
+   "sim": 0.857,
+   "chrf": 45.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"You have insisted that a fake fingerprint cannot be distinguished from a genuine one. Are you ready to prove that this is true? '"
+  },
+  "52": {
+   "sim": 0.919,
+   "chrf": 65.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Yes. I am willing to execute the forfeit of the prisoner's thumb impression in the presence of the court. \""
+  },
+  "53": {
+   "sim": 0.717,
+   "chrf": 33.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You mean to say that even experts can't distinguish something so fake from something so real?\""
+  },
+  "54": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 2.57,
+   "why": [],
+   "back": "\"I do.\""
+  },
+  "55": {
+   "sim": 0.828,
+   "chrf": 48.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Anstey turned to the judge. \"Would your highness allow such a process as the presentation of the witness?\""
+  },
+  "56": {
+   "sim": 0.867,
+   "chrf": 46.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Of course,\" the judge replied. \"The sources are very important. How do you propose the comparison to be made? \"he said, pointing to Thorndike."
+  },
+  "57": {
+   "sim": 0.862,
+   "chrf": 64.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I have brought some sheets of paper for that, sir,\" replied Thorndike. Each sheet has twenty numbered squares. I propose to make duplicates of the prisoner's thumb impression on ten of those squares and to fill in the remaining ten squares with the actual thumb impressions. I propose that the experts examine the paper and tell the court which are the true thumb impressions and which are the false thumb impressions."
+  },
+  "58": {
+   "sim": 0.744,
+   "chrf": 47.1,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"It looks like a fair and efficient trial,\" Prabhu said. \"Sir Hector, do you wish to make any objection?\""
+  },
+  "59": {
+   "sim": 0.955,
+   "chrf": 62.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Sir Hector Trumpler hastily consulted two experts in the lawyer's seat, and then without much enthusiasm replied -"
+  },
+  "60": {
+   "sim": 0.815,
+   "chrf": 30.8,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"We are not hesitating to offer anything, Lord.\""
+  },
+  "61": {
+   "sim": 0.696,
+   "chrf": 52.9,
+   "ratio": 1.27,
+   "why": [],
+   "back": "If so, in that case, I would advise the expert witnesses to leave the courtroom when the prints are taken."
+  },
+  "62": {
+   "sim": 0.81,
+   "chrf": 55.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "In compliance with the order of the judge, Shri. Singleton and his colleague reluctantly left the court, while Thorndike took three sheets from a small cup and gave them to the judge."
+  },
+  "63": {
+   "sim": 0.896,
+   "chrf": 54.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"If your lord makes marks on ten squares on two of these sheets, you can give one to the jury and have your lord check the other when he prints it on the third sheet,\" he said."
+  },
+  "64": {
+   "sim": 0.7,
+   "chrf": 63.6,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"This is a better plan,\" said the judge; \"and since the information is for me and the jury, it would be better if you came and put the actual seal on my desk in the presence of the jury president and the prosecution and defense attorneys.\""
+  },
+  "65": {
+   "sim": 0.768,
+   "chrf": 35.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "As ordered by the judge, Thorndike came on stage, followed by Anstey, who leaned towards me as he came on stage."
+  },
+  "66": {
+   "sim": 0.746,
+   "chrf": 53.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"You and Bolton better go up,\" he said, adding: \"Thorndike will want your help, you should have fun. I will explain to his lord."
+  },
+  "67": {
+   "sim": 0.654,
+   "chrf": 45.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He climbed the stairs leading to the stage and spoke a few words to the judge. The judge looked at us and nodded. Immediately, both of us gladly followed our advice. Bolton picked up the box and went away happily."
+  },
+  "68": {
+   "sim": 0.816,
+   "chrf": 43.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The judge's desk had a shallow cupboard. The box went in comfortably when it was pulled to the side. This left little room on the desk for papers. When the lid of the box was lifted, a copper ink board, a small cylinder, and twenty-four \"pawns\" that had confused Boulton were on display. Bolton looked at them now with a mischievous grin and a winning satisfaction."
+  },
+  "69": {
+   "sim": 0.957,
+   "chrf": 52.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Are they all stamps?\" the judge asked, looking curiously at the wooden handles."
+  },
+  "70": {
+   "sim": 0.773,
+   "chrf": 64.8,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"They are all seals, Lord,\" replied Thorndike, \"each taken from a different record taken from the prisoner's thumb.\""
+  },
+  "71": {
+   "sim": 0.991,
+   "chrf": 77.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"But why so many?\" the judge asked."
+  },
+  "72": {
+   "sim": 0.925,
+   "chrf": 58.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"I have multiplied them,\" replied Thorndike, who left a drop of finger ink on the board and rolled it into a thin film, \"to avoid the stereotypical identification of the same stamp.\" And I can say, \"he added,\" that it is very important not to inform the experts that more than one stamp has been used. \""
+  },
+  "73": {
+   "sim": 0.89,
+   "chrf": 51.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, I see it,\" the judge said. \"You understand that, Sir Hector,\" he said to the lawyer, who bowed and bowed, watching the whole proceeding with intense disgust."
+  },
+  "74": {
+   "sim": 0.891,
+   "chrf": 58.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Thorndike now inked a seal and gave it to the judge, who examined it with curiosity and then pasted it on a waste paper, on which immediately appeared the unmistakable appearance of a human thumb."
+  },
+  "75": {
+   "sim": 0.908,
+   "chrf": 53.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Wonderful!\" he exclaimed. \"Very clever! Superb! \"he said, smiling softly, and handed the seal and the paper to the chairman of the jury:\" Dr. Thorndyke, you better be on the side of the law, because if you were on the other side, I'm afraid you'd be more for the police. Now, if you are ready, we can continue. Will you please put a stamp on square number three?"
+  },
+  "76": {
+   "sim": 0.772,
+   "chrf": 51.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Thorndike took a seal from his box, inked it on the board, pressed it neatly on the marked square, and left a sharp, clear thumbprint there."
+  },
+  "77": {
+   "sim": 0.946,
+   "chrf": 61.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "That process was repeated on the other nine squares, with a different seal used for each record. The judge then noted the corresponding ten squares of the other two sheets, checked them, and ordered the supervisor to show the jury the sheet with the wrong fingerprints, along with the marked sheet they were supposed to be holding, to verify the statements of the expert witnesses. When this was done, the prisoner was brought from the convict's cage and stood near the table. The judge looked at the man with interest and unkind concern, full of beauty and personality. He had been accused of a deadly crime that was completely disproportionate to his appearance. When I observed that view, I felt that Reuben would at least be fairly tried on the evidence, without prejudice or even with some preference in his favor."
+  },
+  "78": {
+   "sim": 0.897,
+   "chrf": 59.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "With the remainder of the operation, Thorndike acted carefully and systematically. The ink barrier was freshly rolled for each record, and after each record, the thumb was cleaned with petrol and thoroughly dried; when the process was completed and the prisoner was taken back to the courtroom, the twenty squares of paper had twenty thumbprints, identical to my own."
+  },
+  "79": {
+   "sim": 0.637,
+   "chrf": 43.6,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The judge stared at the document for a minute, his face a smile and a grin. When we all returned to our respective places, he ordered the assistant to bring the witnesses."
+  },
+  "80": {
+   "sim": 0.789,
+   "chrf": 49.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "I found it amusing to observe the change in specialists in a short period of time. The confident smile, the winning look that put down an important card, was gone, and the two men's faces were worried and it was a mess. Mr. As Singleton reluctantly advanced towards the table, I was reminded of his words in his room at Scotland Yard; it was clear that his plan for the game, which could easily have been checkmated, did not include the move that had just been made."
+  },
+  "81": {
+   "sim": 0.91,
+   "chrf": 55.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Mr. Singleton, \"the judge said,\" here is a piece of paper with twenty thumb impressions on it. Ten of them were genuine marks of the prisoner's left thumb, and ten were fake. Please check them and note in writing what the real identities are and what the fake ones are. When you take notes, the paper will be Mr. be handed over to Nash. '"
+  },
+  "82": {
+   "sim": 0.857,
+   "chrf": 41.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Do you mind my using the picture I have of myself to compare, my lord?\" said Mr. Singleton asked."
+  },
+  "83": {
+   "sim": 0.895,
+   "chrf": 46.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I don't think so,\" the judge replied. \"What are you saying, sir? Anste?"
+  },
+  "84": {
+   "sim": 0.857,
+   "chrf": 45.1,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No objection, sir,\" replied Anstey."
+  },
+  "85": {
+   "sim": 0.863,
+   "chrf": 53.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Mr. Singleton accordingly took an enlarged photo of the thumbprint from his pocket, as well as a magnifying glass. With their help he examined the confused marks on the paper before him. I noted with satisfaction that as he explored, his facial expression became more and more suspicious and worried. Occasionally, he wrote something on a note-card next to him. As the notes piled up, his forehead became deeper and his face became confused and sad."
+  },
+  "86": {
+   "sim": 0.91,
+   "chrf": 61.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "He finally sat up, took the memorandum in his hand, and addressed the judge."
+  },
+  "87": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I have finished my examination, my lord.\""
+  },
+  "88": {
+   "sim": 0.852,
+   "chrf": 75.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Very well. Mr. Please, Nash, will you examine the paper and write down the results of your experiment?"
+  },
+  "89": {
+   "sim": 0.806,
+   "chrf": 46.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh! They should have done it sooner, \"whispered Juliet. \"Do you think they can distinguish between true and false fingerprints?\""
+  },
+  "90": {
+   "sim": 0.911,
+   "chrf": 74.7,
+   "ratio": 1.77,
+   "why": [],
+   "back": "\"I cannot say,\" I replied; \"but we shall soon know. They all looked the same to me."
+  },
+  "91": {
+   "sim": 0.796,
+   "chrf": 47.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Mr. Nash made his choice with annoying care, and preserved an atmosphere of dull attention; but at last he too finished his notes, and gave the paper back to the assistant."
+  },
+  "92": {
+   "sim": 0.87,
+   "chrf": 56.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Now, Mr. Singleton, \"the judge said,\" may hear your decisions. You have made a promise. \""
+  },
+  "93": {
+   "sim": 0.969,
+   "chrf": 64.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Mr. Singleton entered the witness box, placed his notes on the ledge, and faced the judge."
+  },
+  "94": {
+   "sim": 0.883,
+   "chrf": 77.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Have you examined the document that was presented to you?\" asked Sir Hector Trumpler."
+  },
+  "95": {
+   "sim": 0.533,
+   "chrf": 12.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"There is.\""
+  },
+  "96": {
+   "sim": 0.759,
+   "chrf": 93.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "What did you see on the paper?"
+  },
+  "97": {
+   "sim": 0.621,
+   "chrf": 31.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I saw twenty thumb impressions, some of them obviously fake, some obviously real, and some suspicious."
+  },
+  "98": {
+   "sim": 0.729,
+   "chrf": 38.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What did you mention about thumbprints, taking them in order?\""
+  },
+  "99": {
+   "sim": 0.809,
+   "chrf": 56.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Mr. Singleton considered his notes and replied - \"It is evident that the thumb impression on the first square is spurious, as is the second number, though it is an acceptable replica. Three and four are real; five is an obvious fake sign. Six is a true thumbprint; seven is a spurious one, but a good one; eight is a true one; nine, I think, is a spurious one, though it is a remarkably good replica. Ten and eleven are true thumbprints; twelve and thirteen are spurious; but I am very suspicious of fourteen, though I prefer to regard it as a spurious mark. I think fifteen is true, and sixteen is true; but I cannot say for certain. Seventeen is certainly real. I have doubts about eighteen and nineteen, but I am willing to consider them both spurious. Twenty is definitely a true thumbs-up sign."
+  },
+  "100": {
+   "sim": 0.942,
+   "chrf": 56.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Mr. As Singleton's testimony continued, surprise began to appear on the judge's face, while the jury looked at the notes before them from the witness and at each other from their notes, with obvious surprise."
+  },
+  "101": {
+   "sim": 0.814,
+   "chrf": 49.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "As for Sir Hector Trumpler, the beacon of British law, he showed himself to be in utter confusion; for, following his successive statements, he piled up his lips, his broad, red face being obscured by a look of utter bewilderment."
+  },
+  "102": {
+   "sim": 0.866,
+   "chrf": 59.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He stared at his witness for a few seconds, then sat down in his seat with a voice that shook the court."
+  },
+  "103": {
+   "sim": 0.899,
+   "chrf": 59.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"You have no doubt that your conclusions are correct, do you?\" said Anstey. \"For example, are you sure that the prints one and two are fake?\""
+  },
+  "104": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I have no doubt.\""
+  },
+  "105": {
+   "sim": 0.752,
+   "chrf": 42.7,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Are you sure those two fingerprints are fake?\""
+  },
+  "106": {
+   "sim": 0.939,
+   "chrf": 56.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Mr. Singleton hesitated for a moment. He was watching the judge and jury, and he mistook their surprise, thinking it was due to his own superior discriminating abilities; his confidence rose accordingly."
+  },
+  "107": {
+   "sim": 0.681,
+   "chrf": 37.2,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Yes,\" he replied; \"I am sure they are spurious.\""
+  },
+  "108": {
+   "sim": 0.897,
+   "chrf": 54.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Anstey sat down, Mr. Singleton gave his notes to the judge, exited the box, and gave his colleague space."
+  },
+  "109": {
+   "sim": 0.863,
+   "chrf": 53.1,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Mr. Nash, after hearing the evidence with apparent satisfaction, entered the box with his original conviction. His choice of true and false fingerprints, Mr. It was similar to Singleton's choice of fingerprints. His knowledge of this fact led him to state his conclusions authoritatively and dogmatically."
+  },
+  "110": {
+   "sim": 0.749,
+   "chrf": 49.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I am very satisfied as to the correctness of my assertions,\" he replied to Anstey's question, \"and I swear that the thumb impressions I have stated are spurious, that they are spurious, and that the discovery of them will not cause any difficulty to an observer familiar with fingerprints.\""
+  },
+  "111": {
+   "sim": 0.92,
+   "chrf": 61.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"There's a question I want to ask,\" the judge said, as the expert left the box and Thorndike re-entered to continue his testimony. \"The conclusions of the expert witnesses - apparently honest conclusions, arrived at through personal judgement, without collusion or comparison of results - are practically the same. They are almost entirely in agreement. Now, the strange thing is: their conclusions are wrong on every occasion \"(here I almost laughed out loud, for, when I saw the two experts, the satisfied feeling on their faces turned to a torment of horror at the speed of lightning);\" sometimes wrong and sometimes not right, if they had just made guesses, but wrong every time. \" When they are too sure, they are very mistaken; when they are suspicious, they jump to the wrong conclusion. It is a very strange coincidence, Dr. Thorndike. Can you explain this?"
+  },
+  "112": {
+   "sim": 0.854,
+   "chrf": 49.1,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Thorndike's face, which had a wooden figurehead-like expression during the interrogation, now loosened with a dry smile."
+  },
+  "113": {
+   "sim": 0.566,
+   "chrf": 25.5,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"I can, sir,\" he replied. The purpose of a scammer is to frustrate those investigating the scam."
+  },
+  "114": {
+   "sim": 0.917,
+   "chrf": 48.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Aha!\" said the judge; his face was at ease with a dry smile, while the jury laughed openly."
+  },
+  "115": {
+   "sim": 0.813,
+   "chrf": 54.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "It was clear to me that experts could not distinguish between genuine and counterfeit fingerprints, Thorndike continued. \"When that is the case, they will need some resources to guide them. So, I provided that evidence myself. Now, if ten fingerprints are taken from a finger, without any precaution, it is unlikely that two of them will be the same; because the finger is a round object, only a small part of it touches the paper. So, there will be slight variations depending on the part of the finger from which the fingerprint is taken. But an object like the seal that I used has a flat surface like the printmaker's print, and like the print, it always gives the same appearance. It does not reflect the fingertip, but gives a certain impression of the finger. So, if ten fingerprints are taken using one stamp, each finger print will be a mechanical iteration of the other nine finger prints. Thus, on a sheet of paper with twenty fingerprints, if ten of them were forged using a seal, the ten counterfeit fingerprints can be easily identified. Because they will all be mechanical iterations of each other. At the same time, the actual fingerprints can be distinguished by showing slight variations in the position of the finger."
+  },
+  "116": {
+   "sim": 0.782,
+   "chrf": 49.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Anticipating this argument, I used a different seal for each print. Each seal was created from a different finger mark. Also, when creating the stamps, I chose fingerprints that varied as widely as possible. In addition, when making actual fingerprints, I was careful to keep the finger in the same place every time I could. Thus, in the paper submitted to the experts, the actual fingerprints were more or less the same. At the same time the fakes showed considerable differences. The cases where the witnesses were most certain were those in which I had succeeded in reproducing the true identities. Doubtful instances, where I have failed somewhat."
+  },
+  "117": {
+   "sim": 0.809,
+   "chrf": 46.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Thank you, that's very clear,\" the judge said, with a deeply satisfied smile appearing on the judge's face as an expert witness was pushed from his pedestal. \"Now we can continue, Mr. Anshu. \""
+  },
+  "118": {
+   "sim": 0.814,
+   "chrf": 47.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"You have told us that you can fake the thumb impression in a way that cannot be traced and have submitted evidence for the same. Mr. You have also claimed that the thumbprint on the paper found in Hornby's safe is fake. Are you saying it could be fake or is it really fake? \"Anstey repeated."
+  },
+  "119": {
+   "sim": 0.276,
+   "chrf": 20.1,
+   "ratio": 1.36,
+   "why": [
+    "meaning"
+   ],
+   "back": "I mean, it's really a scam."
+  },
+  "120": {
+   "sim": 0.646,
+   "chrf": 39.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"When did you first decide it was a scam?\""
+  },
+  "121": {
+   "sim": 0.831,
+   "chrf": 48.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"When I saw it in Scotland Yard, there were three facts that led to this conclusion. First, the print was made of clear blood, yet it was beautiful and clear. But without the use of a board and cylinder, and even with great care, liquid blood could not have made such a print, and it could not have been made by an accidental stain. \""
+  },
+  "122": {
+   "sim": 0.88,
+   "chrf": 55.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Second, when I measured the print with a micrometer, I found that it did not match the dimensions of Reuben Hornby's actual thumbprint. It was quite big. I took a photo of the print with a micrometer. When I compared it to a real thumbprint, I took the photo with the same micrometer. Then, in the print, I found that the one-point to another given in the form of a crest was one inch higher by forty. I have here magnifications of the two photographs where the difference in size is clearly shown by the lines of the micrometer. If the court wants to check the photographs, I also have a micrometer. I also have a portable microscope."
+  },
+  "123": {
+   "sim": 0.927,
+   "chrf": 55.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Thank you,\" said the judge with a thin smile; \"if the prosecution does not request to be verified, we will accept your sworn statement.\""
+  },
+  "124": {
+   "sim": 0.921,
+   "chrf": 49.1,
+   "ratio": 0.86,
+   "why": [],
+   "back": "He obtained the photographs given to him by Thorndike, examined them closely, and handed them over to the jury."
+  },
+  "125": {
+   "sim": 0.804,
+   "chrf": 59.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"The third fact,\" continued Thorndike, \"is the most important, for it not only proves that the print is a fake, but also gives a clear clue to the origin of the fake and the identity of the maker of the fake.\" (Here the court was silent, and the silence was so profound that even the sound of the clock seemed a nuisance.) I looked at Walter, who was sitting motionless at the end of the bench, and felt a terrible paleness spread over his face, and his forehead covered with sweaty pearls.) \"Looking closely at the print, I noticed a small white mark or gap in one of the areas. It was in the shape of a large S, and appears to have been created by a defect in the paper - a loose fibre sticking out of the thumb and separating it from the paper, leaving an empty space where it had been. But, when I examined the paper under the low power of the microscope, I found that the surface was perfect and intact. No loose strand is separated from it, and if so separated, the broken tip or at least the groove in which it was located is visible. The paper that was preserved did not have that loose fiber, but it appeared that the original thumbprint was on the paper. Now, as far as I know, there was only one indisputable thumb impression of Reuben Hornby - it was on the'thumbograph '. At my request, Mrs. Hornby brought the'thumbograph'to my room, and when I examined the print of Reuben Hornby's left thumb, I noticed that it had a small, S-shaped white space, like that on a red thumbprint; and when I looked at it through a powerful lens, I could clearly see the little groove that the paper had, and that it had been picked out by the inked thumb. Then I compared the marks on the two thumbprints systematically; I found that the dimensions were proportionately the same on each mark - that is, the mark on the'thumbprint'was 26/1000 inches long and 14.5/1000 inches wide, while the mark on the red thumbprint was forty-one quarters of a dimension larger, 26.65/1000 inches long and 14.86/1000 inches wide; the pattern was the same when the traces of enlarged photographs of each mark were matched to identical magnifications of the other; and the mark cut the ridges of the thumbprint on both prints in the same and the same areas."
+  },
+  "126": {
+   "sim": 0.755,
+   "chrf": 39.9,
+   "ratio": 0.83,
+   "why": [],
+   "back": "\"Based on the facts you stated, is it certain that the red thumbprint is a fake?\""
+  },
+  "127": {
+   "sim": 0.738,
+   "chrf": 50.9,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I do; and I say that it is certain that the fraud was committed by'thumb-graph '.\""
+  },
+  "128": {
+   "sim": 0.616,
+   "chrf": 34.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Shouldn't the similarities be just coincidence?"
+  },
+  "129": {
+   "sim": 0.874,
+   "chrf": 56.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "No. Mr. According to the law of probability, which Singleton explained so eloquently in his testimony, adverse chances are in the millions that cannot be told. Here are two fingerprints taken at different times in different places - with a gap of several weeks between them. Each has an accidental mark, caused not by the uniqueness of the thumb, but by the uniqueness of the paper. According to the theory of chance, each piece of paper had a loose fiber of similar shape and size, and this fiber accidentally came into contact with the thumb at the same location. But such a hypothesis is more contrary to probabilities than the idea that two identical fingerprints must have been taken by different people. Furthermore, it is an additional fact that the paper found in the safe did not contain the loose fiber for the mark."
+  },
+  "130": {
+   "sim": 0.818,
+   "chrf": 83.6,
+   "ratio": 1.04,
+   "why": [],
+   "back": "What is your explanation for the presence of defibrated blood in the safe?"
+  },
+  "131": {
+   "sim": 0.788,
+   "chrf": 54.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"The counterfeiter may have used this while making the thumb impression. Because, fresh blood is not as suitable as frozen. Mr. He would keep a small amount of blood in a bottle with a pocket slab and roller invented by Colton. With this, he can pour a drop of blood on the slab, roll it into a thin film, and use his seal to take a clean mark. It must be remembered that these precautions were very necessary, as he had to make a recognizable mark on the first attempt. One failure and a second attempt may have destroyed the serendipitous impression and caused suspicion."
+  },
+  "132": {
+   "sim": 0.839,
+   "chrf": 32.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You took some oversized photos of thumbprints, didn't you?\""
+  },
+  "133": {
+   "sim": 0.849,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes. I have two oversized photos, one with a'thumbnail'print and the other with a red thumbprint. They both show the white mark very clearly and can help you compare original photos where the mark is clearly visible through the lens."
+  },
+  "134": {
+   "sim": 0.922,
+   "chrf": 57.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He handed the two photographs to the judge, along with a notation slip called a'thumbograph'and a powerful double lens that would help him examine them."
+  },
+  "135": {
+   "sim": 0.892,
+   "chrf": 55.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The judge examined the two original documents with the help of lenses, compared them with photographs, and identified and approved the main features of the treaty. He then gave them to the jury and wrote a note in his notes."
+  },
+  "136": {
+   "sim": 0.869,
+   "chrf": 51.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "While this was going on, Walter Hornby caught my attention. A look of horror and despair came over his face. His face was pale and full of sweat. He stealthily looked at Thorndike. Seeing the murderous hatred in his eyes, I remembered the adventure and mysterious curls we had done at midnight on John Street."
+  },
+  "137": {
+   "sim": 0.933,
+   "chrf": 60.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Suddenly he stood up, wiped his forehead, and with a trembling hand, leaned against the bench and steadied himself; then he went quietly to the door and went out. It was clear that I was not the only one in the audience who took an interest in his actions, for when the door opened behind him, Superintendent Miller rose from his seat and went out through another door."
+  },
+  "138": {
+   "sim": 0.979,
+   "chrf": 81.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Are you cross-examining this witness?\" the judge asked, looking at Sir Hector Trumpler."
+  },
+  "139": {
+   "sim": 0.852,
+   "chrf": 62.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"No, sir,\" was the reply."
+  },
+  "140": {
+   "sim": 0.893,
+   "chrf": 63.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Are you still calling witnesses, Mr. Anste?"
+  },
+  "141": {
+   "sim": 0.955,
+   "chrf": 58.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Only one, Lord,\" replied Anstey - \"the prisoner, whom I will put in the witness box, for a procedure, that he may give a sworn statement.\""
+  },
+  "142": {
+   "sim": 0.902,
+   "chrf": 44.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Reuben was accordingly escorted from the courtroom to the witness box. There he swore an oath and declared himself innocent. A follow-up investigation was conducted. It only revealed that Reuben was at his club that evening and had gone to his room at about 11: 30 and reached the door with a latch. Sir Hector finally sat in court; the prisoner was brought back to the courtroom, and the court prepared to hear the lawyers'arguments."
+  },
+  "143": {
+   "sim": 0.935,
+   "chrf": 51.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"My Lords and members of the jury,\" Anstey began in his clear, gentle voice, \"I do not wish to spend your time in a long speech. The evidence placed before you is so easily understandable, clear, and convincing that you will no doubt receive your verdict without any rhetorical display on my part or on the part of the prosecution. '"
+  },
+  "144": {
+   "sim": 0.852,
+   "chrf": 68.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Nevertheless, it is desirable to extract from the mass of evidence facts which are really important and important.\""
+  },
+  "145": {
+   "sim": 0.876,
+   "chrf": 56.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "What now stands out as the crux of the case is this: the inmate's involvement is at the core of the police's theory of the authenticity of the fingerprints. There was never any suspicion of him, except as to the source of the thumbprint. You have heard that he is of unsullied virtue, and of an impeccable character, and is fully trusted by those who associate with him. This quality was not given by an ordinary stranger, but by someone who had known him since childhood. He is a constant record of honourable conduct; he was a clean-living, honest gentleman. Now he is set before you for a pathetic, petty theft; accused of robbing his father, the guardian of his childhood, and a generous friend who had systematically striven for his well-being; and, in short, gentlemen, charged with a crime for which every circumstance and every aspect of his known character is utterly unimaginable. Now on what grounds has this gentleman of impeccable character been charged with this ignoble and petty crime? These are the grounds of the charge: a learned and distinguished scientist has made a statement which the police have simply not accepted and have in practice expanded beyond its original meaning. The statement is as follows :'Complete or almost complete agreement between the two lines of a finger... They provide evidence that the individuals from which they were made are identical, without any need for confirmation. '"
+  },
+  "146": {
+   "sim": 0.882,
+   "chrf": 53.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Sir, the statement is completely false and should not have been made without due caution and qualification. In practice, this is not true. Proof of a fingerprints is, without corroboration, completely useless. Of all the forms of fraud, fingerprinting fraud is the easiest and safest, which you saw in court today. Think of the skill, intelligence, and resourcefulness of a high-class scammer. Think of counterfeit banknotes, not just the engraving, design and signature, but even the paper with its individual watermarks, reflected with a fullness that brings together both admiration and dismay of those who have to distinguish the genuine from the counterfeit; think of the counterfeit cheque, with the genuine holes filled in it, parts cut out and replaced with indistinguishable patches; think of these, then think of a finger print, which any photo engraver's apprentice can turn into a hoax, which even the greatest of professionals cannot distinguish from the genuine, which any competent amateur can replicate beyond a month's training; and ask yourself, without any support or confirmation, whether you should drag a respectable and well-placed person before a criminal court and charge him with committing a vile and highly unclean crime. \""
+  },
+  "147": {
+   "sim": 0.923,
+   "chrf": 64.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"But I must not hold you back by unnecessary appeals. Let me briefly remind you of the main facts. The prosecution is based on the claim that the thumb impression found in the safe was made by the prisoner's thumb. If the thumb impression was not made by the prisoner, there is no suspicion, not only is there no case against him."
+  },
+  "148": {
+   "sim": 0.845,
+   "chrf": 56.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Now, was that finger-print put by the prisoner's thumb? You have conclusive proof that it is not a fingerprint. The fingerprint was different in size or proportion from the prisoner's actual fingerprint. The difference was small, but it was fatal to police theory; no two fingerprints were the same."
+  },
+  "149": {
+   "sim": 0.821,
+   "chrf": 58.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"But if the prisoner does not have a thumbprint, what will it be? The line's texture was so precise that it was not another person's thumbprint. For it reflected not only the texture of the lines on the prisoner's thumb, but also the texture of the old wound. The answer I propose to this question is that the inmate's thumbprint was deliberately mirrored, with the intention of casting suspicion on the inmate and ensuring the safety of the actual offender. Are there any facts to support this idea? Yes, there are many facts that strongly support it."
+  },
+  "150": {
+   "sim": 0.907,
+   "chrf": 63.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"First of all there are facts which I have just mentioned. The red thumb print does not correspond to the real print in its size or dimensions. It is not the thumb print of the prisoner; but it is not the thumb print of any other person. The only alternative is that it is a scam. \""
+  },
+  "151": {
+   "sim": 0.706,
+   "chrf": 66.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Secondly, the mold was clearly made with the help of some equipment and materials, and one of those materials, namely defibrinated blood, was found in the safe."
+  },
+  "152": {
+   "sim": 0.89,
+   "chrf": 48.5,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Third, it was a coincidence that the fingerprint was a fake. The prisoner has ten fingers - eight toes and two thumbs. But there were actual fingerprints of two thumbs, while there were no fingerprints of fingers; hence no fingerprints could be forged. The red thumb therefore resembles one of the two fingerprints that can be forged."
+  },
+  "153": {
+   "sim": 0.951,
+   "chrf": 58.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Fourth, the red thumb print reproduces the accidental uniqueness of a'thumbograph'print. Now, if the red thumb print is fake, it must have been done by the thumbprint itself, as there can be no other print to make it. It is therefore a significant fact that the red thumb print is an exact replica - including accidental uniqueities - of the only print that can be forged. The accidental S-shaped mark on one of the'thumbograph'prints is caused by the condition of the paper; the red thumbprint has no reason for the mark to be unique to the paper, and can only be explained by assuming one is a copy of the other. Thus, the inevitable conclusion is that the red thumb print is a photo-mechanical reproduction of a'thumbograph'print."
+  },
+  "154": {
+   "sim": 0.905,
+   "chrf": 60.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"But it's still something that needs to be addressed. If the red thumbprint is a forgery copied from the thumbprint, the fraudster must have had access to the thumbprint at some point. By now, you've heard of the story of Mrs. Hornby's'thumbograph'that mysteriously disappeared and then resurfaced in an even more mysterious way. There can be no doubt in your mind that someone may have secretly removed the'thumbograph'and, after an unknown interval, secretly replaced it. Thus the theory of fraud is confirmed at every point and agrees with every known fact; while the theory of the red thumb print being the true thumb print is based on an uncaused assumption and not a single fact is put forward in its support. \""
+  },
+  "155": {
+   "sim": 0.817,
+   "chrf": 55.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Accordingly, gentlemen, I assert that the innocence of the prisoner has been fully and conclusively proved, and I ask of you a verdict according to that evidence."
+  },
+  "156": {
+   "sim": 0.852,
+   "chrf": 46.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "When Anstey sat down again in his seat, he heard a soft clap from the audience. It was immediately subsumed by the judge's displeased gesture, and there was a silence in the court, in which the clock, with its mock indifference, was recording the number of seconds that were passing with its brief sound."
+  },
+  "157": {
+   "sim": 0.965,
+   "chrf": 50.8,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"He was saved, Dr. Jervis! Oh! Surely he was saved! \"said Juliet in a boisterous whisper. They should have seen that he was now innocent."
+  },
+  "158": {
+   "sim": 0.855,
+   "chrf": 37.8,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Be a little more patient,\" I replied. Now it will be over soon."
+  },
+  "159": {
+   "sim": 0.834,
+   "chrf": 48.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Sir Hector Trumpler had already stood up, looked at the jury with a stern hypnotic look, and plunged into his answer with a truly admirable firmness and honesty."
+  },
+  "160": {
+   "sim": 0.679,
+   "chrf": 58.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"My Lords and Members of the Arbitration Committee: The present case before this Court is, as I have already noted, a case in which human nature is shown in a very adverse light. But I need not emphasize this aspect of the case, which will no doubt have already sufficiently impressed you. All I need is to extract the true facts of the case from the web of legal nuances woven around them, as my learned friend aptly expressed."
+  },
+  "161": {
+   "sim": 0.906,
+   "chrf": 64.3,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The facts are very simple. A safe has been opened and a high-value asset has been taken from it. It is opened with the wrong keys. Now there are two people who had the actual keys from time to time so that they had the opportunity to take copies of them. When the safe is opened by its owner, the property is gone, and a thumbprint of one of these two men is found. The thumbprint was not there when the safe was closed. The person who discovered the thumb print was left-handed; the print was of the left thumb. The conclusion seems so obvious that not a single intelligent person can resist it; and the only conclusion any intelligent person can reach - and that is the only possible conclusion - is that the person whose thumbprint was found in the safe was the one who stole the property from the safe. But the thumb impression, admittedly, is that of the prisoner in the court, and so the prisoner in the court was the one who stole the diamonds from the safe."
+  },
+  "162": {
+   "sim": 0.797,
+   "chrf": 50.5,
+   "ratio": 0.97,
+   "why": [],
+   "back": "It is true that some over-zealous attempts were made to hide the true facts. Some far-fetched scientific theories were put forward and a tantalising exhibition was put up. I think it would have been better suited to a place of public entertainment than a court. The exhibition will no doubt have given you a lot of fun. It provided a pleasant respite from the hectic work of the court. It has also suggested that it shows the extent to which simple facts can be modified by misguided intelligence. If you are not willing to treat the crime as an elaborate fraud - a practical joke perpetrated by a witty criminal with extraordinary knowledge, skill, and general accomplishments - you must come to a conclusion: namely, that the prisoner opened the safe and took the property. Therefore, in view of your important position as custodians of the well-being and safety of your fellow citizens, I urge you to render your judgment according to the evidence. I submit that the judgment was nothing but a conviction of the offence charged to the prisoner, as you have sworn."
+  },
+  "163": {
+   "sim": 0.961,
+   "chrf": 68.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Sir Hector sat down, and the jury, who had listened to his speech with all their attention, looked at the judge expectantly, as if to say, \"Now, which of the two shall we believe?\""
+  },
+  "164": {
+   "sim": 0.913,
+   "chrf": 48.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The judge gave his notes with a calm disposition, writing one word from time to time comparing the various items in the testimony. Then, in a manner that was at once credible and confidential, he turned to the jury -"
+  },
+  "165": {
+   "sim": 0.63,
+   "chrf": 36.6,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"You don't need to go through the evidence and waste time,\" he began. \"You have heard the testimonies yourself, and they are given with very clear explanations. Furthermore, the defendant's attorneys have compared and compiled that evidence very clearly and impartially. I don't need to repeat it. So, I will limit myself to a few comments that will help you consider your decision."
+  },
+  "166": {
+   "sim": 0.906,
+   "chrf": 56.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"I need not point out to you that the learned counsel for the prosecutor's reference to far-sighted scientific theories is a bit misleading. The only evidence that is theoretical is that of finger print experts. The evidence of Dr. Rowe and Dr. Thorndike was entirely factual. The conclusions they drew were combined with statements of fact that produced those conclusions."
+  },
+  "167": {
+   "sim": 0.89,
+   "chrf": 54.9,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Now, if you examine the evidence asked for, as the learned counsel for the defendant justly observed, the whole case ends up being a question of :'Mr. Was the thumbprint found in Hornby's safe put in by the inmate's thumb or not?'If the thumbprint was put in by the inmate's thumb, the inmate must have at least been present when the safe was illegally opened. If the thumb impression was not made by the inmate's thumb, there is no evidence to link him to the crime. The question is about a fact, which you must decide; and I must remind you that you are the sole judges of the facts of the case, and will treat any opinions of mine as mere suggestions which, in your judgment, you will have to accept or ignore."
+  },
+  "168": {
+   "sim": 0.746,
+   "chrf": 56.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "Now let's look at this question in the light of the evidence. The question is whether or not this fingerprint was put by the prisoner. What evidence has been brought forward to show that it was cast by the prisoner? Well, there is evidence for the fingerprints'composition. The system corresponds exactly to the configuration of the inmate's fingerprint, and the inmate's fingerprint also has a scar marking that crosses the system in a specific manner. There is no need to go into detailed calculations about the chances of agreeing; the practical fact is that if this red fingerprint was the real fingerprint, it was put by the prisoner's thumb. But it is argued that it is not a real fingerprint, and that it is a mechanical reflection - in fact a forgery."
+  },
+  "169": {
+   "sim": 0.678,
+   "chrf": 53.8,
+   "ratio": 0.89,
+   "why": [],
+   "back": "The general question thus narrows down to the specific question,'Is this a genuine fingerprint or a fake one? ' Let's look at the evidence. First, what evidence is there that this is a genuine fingerprint? There's nothing. In this case there is no evidence of fingerprint identification, as a fake fingerprint will also reveal the identity. The authenticity of the fingerprint was assumed by the state party and no proof was provided."
+  },
+  "170": {
+   "sim": 0.779,
+   "chrf": 75.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "But now what evidence is there that the red thumb-sign is a fake?"
+  },
+  "171": {
+   "sim": 0.831,
+   "chrf": 53.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "First, there is the question of scale. You cannot make two different fingerprints with the same thumb. Then, there is evidence of the use of tools. Thieves typically do not provide ink plates and rollers to make clear markings of their fingers. Then, there is the accidental mark on the only authentic fingerprint that was used fraudulently. This is easily explainable through the theory of counterfeiting, but is otherwise completely incomprehensible. Finally, there is the'Thumbograph'that disappears strangely and appears strange again. These are all significant and important pieces of evidence. Dr. Add to this the evidence that Thorndike claimed to show how accurately a fingerprint could be imitated."
+  },
+  "172": {
+   "sim": 0.705,
+   "chrf": 50.3,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"These are the key facts of the case. You should take these into consideration. If, after careful consideration, you conclude that the red finger was the inmate's thumb, it is your duty to declare the inmate guilty. But if, after weighing the evidence, you conclude that the fingerprint is a fake, it is your duty to declare the prisoner innocent. The usual lunch hour has passed. If you wish, you may rest until the court adjourns to consider your decision."
+  },
+  "173": {
+   "sim": 0.699,
+   "chrf": 55.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The judges were whispering together for a few minutes, then the chairman stood up."
+  },
+  "174": {
+   "sim": 0.737,
+   "chrf": 53.3,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"We have accepted our verdict Prabhu,\" he said."
+  },
+  "175": {
+   "sim": 0.878,
+   "chrf": 65.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "The prisoner, who had been taken to the back of the assembly, was now brought back to the courtroom. The grey-haired clerk of the court rose to address the jury."
+  },
+  "176": {
+   "sim": 0.828,
+   "chrf": 52.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Do you all agree with your decision, gentlemen?\""
+  },
+  "177": {
+   "sim": 0.73,
+   "chrf": 67.3,
+   "ratio": 1.93,
+   "why": [],
+   "back": "\"We are,\" replied the supervisor."
+  },
+  "178": {
+   "sim": 0.886,
+   "chrf": 52.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"What are you saying, sir? Is the prisoner guilty or innocent?"
+  },
+  "179": {
+   "sim": 0.884,
+   "chrf": 57.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Innocent,\" Foreman replied, raising his voice and looking at Reuben."
+  },
+  "180": {
+   "sim": 0.901,
+   "chrf": 50.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "The crowd erupted in applause, but the judge temporarily ignored it. Mrs. Hornby laughed loudly - it was a strange, unnatural laugh - then put her handkerchief to her mouth and sat down, looking at Reuben without letting her tears run down, while Juliet lay on the table with her head down and wept silently."
+  },
+  "181": {
+   "sim": 0.762,
+   "chrf": 39.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "After a moment, the judge raised his hand in a warning manner. As the commotion became more and more chaotic, he looked at the prisoner on the bar for punishment and spoke calmly and confidently. But his face was a pale red."
+  },
+  "182": {
+   "sim": 0.952,
+   "chrf": 63.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Reuben Hornby, after a proper examination of the evidence in this case, the jury has found you not guilty of the crime charged. And I wholeheartedly agree with that conclusion. On the evidence adduced, I hold that no other verdict is possible and I venture to say that you leave this court with your innocence fully established and without any blemish on your character. You have the sympathy of the court, the sympathy of everyone present, for the distress you have recently suffered and for your delight at the jury's decision, and that sympathy is not diminished by the idea that the result could have been very different with less skill and safety."
+  },
+  "183": {
+   "sim": 0.83,
+   "chrf": 45.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"I appreciate the way in which that argument was conducted, and I would like to note that not only you in particular, but the public at large, owe a great deal to Dr. Thorndike, who, with his insight, knowledge, and intellect, may have prevented a most grievous injustice. The court will now adjourn till 2: 30 pm."
+  },
+  "184": {
+   "sim": 0.8,
+   "chrf": 50.9,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The judge rose from his seat, and all those present stood up; and, amidst the noise of many footsteps, a smiling police officer opened the court door and Ruben stepped inside the court."
+  }
+ }
+}

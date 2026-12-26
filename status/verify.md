@@ -269,8 +269,11 @@
 | [மூலையில் அமர்ந்த முதியவர்](verify/the-old-man-in-the-corner.md) | 1317 | 26 | 11 | 16 | 0.83 |
 | [டோர்னின் கொள்ளையன்](verify/the-outlaw-of-torn.md) | 1502 | 27 | 12 | 15 | 0.80 |
 | [பாரடைஸ் மர்மம்](verify/the-paradise-mystery.md) | 1697 | 105 | 49 | 0 | 0.76 |
+| [காலம் மறந்த மனிதர்கள்](verify/the-people-that-time-forgot.md) | 369 | 5 | 4 | 2 | 0.80 |
 | [பீனிக்ஸும் கம்பளமும்](verify/the-phoenix-and-the-carpet.md) | 1946 | 38 | 17 | 23 | 0.83 |
+| [விஷ மண்டலம்](verify/the-poison-belt.md) | 561 | 10 | 8 | 3 | 0.82 |
 | [தபால் நிலையம்](verify/the-post-office.md) | 403 | 67 | 37 | 0 | 0.70 |
+| [மறைந்திருக்கும் சக்தி](verify/the-power-house.md) | 551 | 11 | 6 | 6 | 0.83 |
 | [இளவரசனும் ஏழையும்](verify/the-prince-and-the-pauper.md) | 1344 | 66 | 32 | 40 | 0.78 |
 | [இளவரசன்](verify/the-prince-w-k-marriott.md) | 205 | 1 | 0 | 1 | 0.86 |
 | [இளவரசியும் கர்டியும்](verify/the-princess-and-curdie.md) | 917 | 26 | 11 | 15 | 0.79 |
@@ -280,6 +283,7 @@
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 0 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
+| [சிவப்புக் கட்டைவிரல் ரேகை](verify/the-red-thumb-mark.md) | 1748 | 48 | 26 | 28 | 0.82 |
 | [குடியரசு](verify/the-republic.md) | 4308 | 318 | 97 | 0 | 0.78 |
 | [ஷெர்லாக் ஹோம்ஸின் மறுவருகை](verify/the-return-of-sherlock-holmes.md) | 2553 | 81 | 31 | 53 | 0.81 |
 | [டார்சன் திரும்புகிறான்](verify/the-return-of-tarzan.md) | 1720 | 19 | 7 | 13 | 0.84 |
@@ -332,4 +336,4 @@
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 472082 | 13025 | 6316 | 5674 | |
+| **மொத்தம்** | 475311 | 13099 | 6360 | 5713 | |

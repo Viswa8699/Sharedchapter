@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-26
+- ✅ **காலம் மறந்த மனிதர்கள்** (the-people-that-time-forgot) published: 369 paragraphs, 2 still suspect
+- ✅ **விஷ மண்டலம்** (the-poison-belt) published: 561 paragraphs, 3 still suspect
+- ✅ **மறைந்திருக்கும் சக்தி** (the-power-house) published: 551 paragraphs, 6 still suspect
+- ✅ **சிவப்புக் கட்டைவிரல் ரேகை** (the-red-thumb-mark) published: 1748 paragraphs, 28 still suspect
+
+## 2026-12-26
 - ✅ **அல்லி மலர் நாடா** (nada-the-lily) published: 1816 paragraphs, 12 still suspect
 - ✅ **பேய் விடுதி** (the-haunted-hotel) published: 1118 paragraphs, 12 still suspect
 

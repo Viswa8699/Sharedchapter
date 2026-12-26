@@ -1,0 +1,516 @@
+{
+ "chapter": 10,
+ "paras": 69,
+ "suspect_before": 5,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.19,
+ "mean_sim": 0.797,
+ "paras_detail": {
+  "1": {
+   "sim": 0.615,
+   "chrf": 48.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "A few days were enough to prove that Thartandike's accident would not have any permanent ill effects; his injuries progressed favourably and he was able to continue his normal activities."
+  },
+  "2": {
+   "sim": 0.8,
+   "chrf": 45.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Gibson's visit - but why should I speak of them in such formal terms? For me, when I think of them often, they were like Juliet, perhaps with a prefix added; Juliet is what I will talk about (but without the prefix). Nothing is hidden from the readers in this story - Juliet's visit was a great success, because my colleague was very pleased with their attention and showed a calm kind attitude that made our guest happy."
+  },
+  "3": {
+   "sim": 0.892,
+   "chrf": 51.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He talked a lot about Reuben, and I watched him try to settle the perplexing question in his mind of her relations and feelings towards our unfortunate client; but I could not make out what conclusions he had come to, for he had not communicated any information after she had left. And the visit did not happen again - it was very sad for me - because, as I said, in a day or two, he was able to continue his normal life."
+  },
+  "4": {
+   "sim": 0.622,
+   "chrf": 58.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The first evidence of his renewed activity appeared when I returned to the rooms at about eleven o'clock in the morning, and found Bolton wandering about in a sullen stupor in the sitting-room, acting almost as close to the \"spring cleaning\" permitted in the place of an unmarried man."
+  },
+  "5": {
+   "sim": 0.566,
+   "chrf": 47.3,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Hello, Bolton!\" I asked in surprise, \"Can't you come to the laboratory for an hour or two?\""
+  },
+  "6": {
+   "sim": 0.811,
+   "chrf": 48.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"No, sir,\" he replied sadly. This laboratory has separated itself from me."
+  },
+  "7": {
+   "sim": 0.768,
+   "chrf": 36.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"What are you saying?\" he asked."
+  },
+  "8": {
+   "sim": 0.942,
+   "chrf": 42.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"The doctor locks the door on himself and says I should not disturb him. Lunch will be cold today."
+  },
+  "9": {
+   "sim": 0.889,
+   "chrf": 54.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"What is he doing inside?\" I asked."
+  },
+  "10": {
+   "sim": 0.598,
+   "chrf": 52.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Ah!\" said Bolton, \"that is what I want to know. I am very sensitive to curiosity. He is doing some tests on some of his cases and when the doctor locks himself in to do the tests, something interesting usually happens. I want to know what happens this time."
+  },
+  "11": {
+   "sim": 0.879,
+   "chrf": 55.5,
+   "ratio": 0.85,
+   "why": [],
+   "back": "\"Is there a keyhole in the laboratory door?\" I asked, laughing."
+  },
+  "12": {
+   "sim": 0.908,
+   "chrf": 50.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Sir!\" he said angrily. \"I'm surprised at you, Dr. Jervis.\" Then, realizing my humorous intent, he also smiled and added: \"But there's a keyhole if you want to try, though I bet you'll see more than him.\""
+  },
+  "13": {
+   "sim": 0.867,
+   "chrf": 51.1,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"You and the doctor are very secretive about your actions,\" I said."
+  },
+  "14": {
+   "sim": 0.777,
+   "chrf": 40.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes,\" he replied. \"You know, it's the doctor's bizarre profession, it has some bizarre secrets. Now, for example, what do you think about this?"
+  },
+  "15": {
+   "sim": 0.892,
+   "chrf": 54.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "He took a leather envelope from his pocket, took a piece of paper from it and gave it to me. It had an elegant drawing of what looked like a set of chess pieces, with their sizes written on the margins."
+  },
+  "16": {
+   "sim": 0.499,
+   "chrf": 31.3,
+   "ratio": 1.29,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"It's like a soldier - something Stanton-style,\" I said."
+  },
+  "17": {
+   "sim": 0.862,
+   "chrf": 58.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I thought it was right, but it wasn't. I have to do twenty-four of them, and I don't understand what the doctor is going to do with them. '"
+  },
+  "18": {
+   "sim": 0.836,
+   "chrf": 45.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Maybe he's invented some new game,\" I joked."
+  },
+  "19": {
+   "sim": 0.823,
+   "chrf": 50.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"He is always inventing new games and often playing on the courts, and then the other players usually lose. But it's a puzzle, and there's nothing wrong with that. The best wooden box has twenty-four games! Why can they be? I think it may be related to the experiments he is doing now in the attic. \"He shook his head, carefully put the map back in his pocketbook, and said in a serious tone -\" Sir, sometimes the doctor teases me. This is one of them. \""
+  },
+  "20": {
+   "sim": 0.685,
+   "chrf": 55.9,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Although I had not so intense an interest as Bolton's, I had from time to time speculated about the nature of my colleague's experiments and the purpose of the peculiar little things he had ordered to be done; but I knew of no case in which he had been involved, except that of Reuben Hornby, and I could not connect twenty-four boxwood chess players with the latter. Also, on this day, I was to accompany Juliet Holloway on her second visit, and the situation gave me a different mental work."
+  },
+  "21": {
+   "sim": 0.824,
+   "chrf": 50.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "At lunchtime, Thorndike was excited, in a mood to talk, and without any contact. \"He has some work to do in the laboratory,\" he said, but gave no indication of its nature; after our meal was over, he returned to his chores, leaving me to walk back and forth on the pavement, listening with absurd curiosity to the sound of the horse-drawn carriage taking me to the Wounded Earth, and - by chance - to Holloway Prison."
+  },
+  "22": {
+   "sim": 0.699,
+   "chrf": 51.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "When I returned to the temple, the salon was empty and ugly, the result of Bolton's spring cleaning efforts. It was clear that my colleague was still working in the lab. Tea items were kept on the table and a kettle of water was kept ready in the gas oven near the fireplace. From this, I understood that Bolton was also busy at work and wanted to be undisturbed."
+  },
+  "23": {
+   "sim": 0.868,
+   "chrf": 59.1,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Accordingly, I ignited the gas and made tea, flipping through my mind the events of the afternoon and cheering my loneliness."
+  },
+  "24": {
+   "sim": 0.897,
+   "chrf": 55.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Juliet was charming as ever - frank, friendly, and happy to have my company. It was clear that she liked me, and she did not hide it - why hide? - but treated me as an independent, almost affectionate, like I was a favorite brother. It was very happy and could have been more if I had accepted the relationship. As to her feelings for me, I had no doubt, and so my conscience was pure; for Juliet was innocent as a child, not subject to evil, and of a straightforward, honest nature, not seeking the evil intentions of others. For me, I have given up praying. The matter is over, and I must pay the price now, and be content to think that I have done no harm to anyone but myself. It was a sad thing, and it promised me many heartaches in the lonely days when I should have said \"goodbye\" to the temple and returned to my old nomadic life; yet I would not have changed it if I could; I would not have transferred the bitter sweet memories to a dull oblivion."
+  },
+  "25": {
+   "sim": 0.838,
+   "chrf": 38.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "But, during our journey, apart from the things that seemed so big to me in my ego of love, some other things happened. We are Mr. We talked about Hornby and his affairs, and from our conversation some important facts emerged from the investigation I was involved in."
+  },
+  "26": {
+   "sim": 0.875,
+   "chrf": 55.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Misfortunes are proverbially social,\" said Juliet, referring to her adoptive uncle. \"There are concerns in the city that this nuisance about Reuben is not enough. You've probably heard of them."
+  },
+  "27": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.21,
+   "why": [],
+   "back": "I replied that Walter had mentioned the matter to me."
+  },
+  "28": {
+   "sim": 0.916,
+   "chrf": 52.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes,\" said Juliet, a little sternly; \"it is not clear to me what part the good man played in the matter. Incidentally, it is revealed that he had a large investment in mines, but he has'cut the losses ', as the phrase goes, and come out of it; but we do not understand how he paid such huge differences. We think he must have raised the money somehow and done it."
+  },
+  "29": {
+   "sim": 0.889,
+   "chrf": 66.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Do you know when the value of the mines began to decline?\"",
+   "old_ta": "\"மைன்ஸோட மதிப்பு எப்போ குறைய ஆரம்பிச்சதுன்னு உனக்கு தெரியுமா?\" என்று நான் கேட்டேன்.",
+   "old_sim": 0.535,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.923,
+   "chrf": 59.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Yes, it was a very sudden affair - what Walter calls'a collapse'- that took place only a few days before the robbery. Mr. Hornby told me about it just yesterday, and he reminded me of it with a funny accident that day."
+  },
+  "31": {
+   "sim": 0.893,
+   "chrf": 44.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What is that?\" I asked."
+  },
+  "32": {
+   "sim": 0.944,
+   "chrf": 51.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Why, I cut my finger, I'm fainting,\" she said, laughing shyly. \"It was a big cut, you know, but I didn't notice until I saw the blood on my arm. Then I suddenly fainted and had to lie down on the fireplace - it was Mr. It was in Hornby's room, and I was cleaning it at the time. Here Reuben found me, and at first he was terribly afraid; then he tore his handkerchief to bind the wounded finger, and you could not see such a hideous mass in his hands. He could have been arrested as a murderer, sin, from the position he was in. You will be surprised to know that he had the temporary bandage bandaged with red tape, which he had scoured the sacred documents on the writing desk so ruthlessly."
+  },
+  "33": {
+   "sim": 0.868,
+   "chrf": 55.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"After he left, I tried to set the items straight on the table, and you might have thought that something really terrible had happened; the envelopes and papers were all stained with blood and marked with bloody fingerprints. When Reuben's thumb was identified, it came to my mind later, and I thought that perhaps some paper had accidentally entered the safe; but it was not possible, Mr. Hornby told me he tore up his notebook when he picked up the diamonds."
+  },
+  "34": {
+   "sim": 0.8,
+   "chrf": 53.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "When the taxi went berserk through the streets on the way to the jail, this was the gist of our conversation; of course it had enough important matter to divert my thoughts from other matters, and it was very amicable, but not so relevant to the case. Suddenly, reminded of my duty, Thorndike entered the room while I was taking out my notebook and writing reports."
+  },
+  "35": {
+   "sim": 0.915,
+   "chrf": 54.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Jervis, I don't want to interrupt you,\" he said. \"I'll make you a cup of tea until you finish your writing, then you can display the day's catch and dry your nets.\""
+  },
+  "36": {
+   "sim": 0.786,
+   "chrf": 43.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "It didn't take long to finish my notes, as I was very eager to hear Tarantike's comments on the information I had newly added to our repository of information. When the tea started to boil, my impressions were finished, and I immediately sold the portions I had taken during the conversation with Juliet to my colleague."
+  },
+  "37": {
+   "sim": 0.974,
+   "chrf": 82.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "As usual, he listened with deep and critical attention."
+  },
+  "38": {
+   "sim": 0.8,
+   "chrf": 58.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It is very interesting and important,\" he said when I had finished; \"indeed, Jervis, you are a very precious companion. The information, which is strictly hidden from the forbidden Jorkins, seems to leak freely and inaudibly into the ear of the kind Spanlow. Now, I assume you think your hypothesis has received the most convincing confirmation?"
+  },
+  "39": {
+   "sim": 0.895,
+   "chrf": 28.2,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Of course, I do.\""
+  },
+  "40": {
+   "sim": 0.827,
+   "chrf": 54.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "It is certainly fair. Now you see how completely right you were when you accepted this theory of guilt, despite the impossibility of guilt. In light of these new facts, this has become the most likely explanation for the whole affair. Mr. If Hornby's memorandum could be shown to be one of the documents on the desk, it would be more likely. The obvious morality is to never ignore the impossible. It was strange that Reuben failed to recall the event when I questioned him. Of course, the bloodstained fingerprints were found only after he left, but one would have expected him to recall the situation when I asked him specifically that he had never left any bloodstained fingerprints on any documents."
+  },
+  "41": {
+   "sim": 0.869,
+   "chrf": 59.0,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Mr. I need to find out if Hornby's memorandum was on the desk or among the marked documents, \"I said."
+  },
+  "42": {
+   "sim": 0.542,
+   "chrf": 49.3,
+   "ratio": 1.23,
+   "why": [
+    "meaning"
+   ],
+   "back": "Yes, that would be wise, he replied, although I dont think that information would be available."
+  },
+  "43": {
+   "sim": 0.851,
+   "chrf": 48.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "My colleague's attitude disappointed me. He listened to my report with rapt attention, discussed it with enthusiasm, but he showed an academic, not a practical, interest in new and - as it seemed to me - very important facts. Of course, one could have guessed his silence; but it is unlikely, because John Thorndike is a very honest and decent person, who does not develop the actor's tricks in personal life. To strangers, he usually exuded a calm and dispassionate exterior; but this was natural to him, and an outward sign of his equal and just disposition."
+  },
+  "44": {
+   "sim": 0.579,
+   "chrf": 56.3,
+   "ratio": 1.23,
+   "why": [],
+   "back": "No; no doubt the shocking news I told him did not shake him, and there are two reasons for this: either he already knew everything I said (that is entirely possible), or he had a better way of explaining the crime. I was looking into these two possibilities and my observant colleague noticed it. Bolton entered the room; he had a big smile on his face, and there were twenty-four neatly turned pieces of wood on a drawing board that he carried like a tray."
+  },
+  "45": {
+   "sim": 0.656,
+   "chrf": 49.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Thorndike immediately entered into a frank joke that emanated from the face of his subordinate."
+  },
+  "46": {
+   "sim": 0.662,
+   "chrf": 59.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Bolton is here with a problem for you, Jervis,\" he said. \"He thinks I've invented a new parlour game and is trying to figure out moves. Have you won yet, Bolton?"
+  },
+  "47": {
+   "sim": 0.723,
+   "chrf": 56.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"No, sir, I do not see; but I suspect that one of the soldiers is wearing a wig and a gown.\""
+  },
+  "48": {
+   "sim": 0.833,
+   "chrf": 63.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Perhaps you are right,\" said Thorndike; \"but it will not do you much good. We can hear what Dr. Jervis has to say."
+  },
+  "49": {
+   "sim": 0.579,
+   "chrf": 53.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I can't say anything about them,\" I replied. Bolton showed me the painting this morning, and then he was afraid that he might have committed a breach of trust, and I have been trying without success to guess what they might be from it.",
+   "old_ta": "\"அவற்றைப் பற்றி என்னால் எதுவும் சொல்ல முடியாது,\" என்று நான் பதிலளித்தேன். \"போல்டன் இன்று காலை வரைபடத்தைக் காட்டினார், பின்னர் அவர் நம்பிக்கைத் துரோகம் செய்திருக்கக் கூடாதோ என்று பயந்துவிட்டார், அதிலிருந்து அவை எதற்காக இருக்கலாம் என்று யூகிக்க நான் எந்த வெற்றியும் இல்லாமல் முயற்சி செய்து வருகிறேன்.\"",
+   "old_sim": 0.464,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "50": {
+   "sim": 0.88,
+   "chrf": 40.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Hmm,\" said Thorndike, stretching out his hand and walking around the room with a cup of tea in his hand, and he said, \"Guess what?\" I don't want the word'guessing'to come into a scientist's mouth. What do you mean by guessing?",
+   "old_ta": "\"ஹ்ம்,\" என்று தோர்ன்டிகே முணுமுணுத்தார், அவர் தேநீர் கோப்பையை கையில் வைத்துக்கொண்டு அறையைச் சுற்றி நடந்து கொண்டிருந்தார், \"யூகிப்பதா? விஞ்ஞானியின் வாயில் 'யூகி' என்ற வார்த்தை வருவதை நான் விரும்பவில்லை. 'யூகி' என்றால் என்ன அர்த்தம்?\"",
+   "old_sim": 0.51,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "51": {
+   "sim": 0.763,
+   "chrf": 37.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "His attitude was completely comical, but I responded by saying that I took his question seriously -"
+  },
+  "52": {
+   "sim": 0.633,
+   "chrf": 53.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "By a guess, I mean a result that came up without data."
+  },
+  "53": {
+   "sim": 0.713,
+   "chrf": 32.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"It can't be!\" he said, scoffing. \"It is the fool who comes to a conclusion without any proof.\""
+  },
+  "54": {
+   "sim": 0.849,
+   "chrf": 61.7,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Then I must revise my definition at once,\" I replied again. Suppose a guess is a conclusion drawn from sufficient information."
+  },
+  "55": {
+   "sim": 0.925,
+   "chrf": 68.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"That would be still better,\" he said; \"but it would be still better to say that a guess is a definite and definite conclusion drawn from facts, and that it yields only a general and undefined result in the proper way. Let's take an example, \"he continued. \"Looking out of the window, I see a man walking around the Paper Buildings. Now if I say, in the style of the detective in romances,'The man is a station manager or an inspector,'that is a guess. The observed facts do not provide the conclusion, although they do warrant a less definite and general conclusion. \""
+  },
+  "56": {
+   "sim": 0.748,
+   "chrf": 51.8,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"You're right, sir!\" said Bolton, who had accompanied me to the examination of the unconscious man. \"The big man was the station master at Camberwell. I remember him well."
+  },
+  "57": {
+   "sim": 0.928,
+   "chrf": 55.2,
+   "ratio": 1.51,
+   "why": [],
+   "back": "It was clear that the little man was very impressed."
+  },
+  "58": {
+   "sim": 0.883,
+   "chrf": 27.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"I may be right, but I'm also likely wrong,\" Thorndike said."
+  },
+  "59": {
+   "sim": 0.653,
+   "chrf": 56.3,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You are not, sir,\" said Bolton. \"You saw him at a glance.\""
+  },
+  "60": {
+   "sim": 0.62,
+   "chrf": 45.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "He praised the result and was not concerned at all with the correctness of the way it had been achieved."
+  },
+  "61": {
+   "sim": 0.887,
+   "chrf": 63.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Why would I suggest that he is a station manager now?\" asked Thorndike, ignoring his assistant's comment."
+  },
+  "62": {
+   "sim": 0.837,
+   "chrf": 47.1,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I think you have seen his feet,\" I replied. \"It was only after you mentioned it that I seem to have noticed the strange, protruding legs of the stationmasters.\""
+  },
+  "63": {
+   "sim": 0.812,
+   "chrf": 53.1,
+   "ratio": 1.03,
+   "why": [],
+   "back": "You said right. The arch of the foot has collapsed; the muscular cords of the heel have lengthened and the muscles of the forearm have weakened. The discomfort from bending the weak arch is due to the fact that the feet have turned outward, so that the arch of the foot is very low; the left foot is flat, and has turned outward more than the right foot. Then, as the toes turn outward, the feet extend downward from the knee - a more obvious position for a tall man like this man - and you notice that the left foot extends farther than the other."
+  },
+  "64": {
+   "sim": 0.906,
+   "chrf": 69.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"But we know that the curvature of the foot is caused by standing for a long time. Continuous pressure on a living organism weakens it, while constant pressure on the left strengthens it; so a person who stands on their feet continuously develops flat soles and a weak glute, while a professional dancer or runner gains high soles and a strong glute. There are now many occupations that involve prolonged standing and therefore induce flat footedness: examples include waiters, hall-boarders, street vendors, guards, shopkeepers, salesmen, and station officers. But the style of the waiter is characteristic - a quick, jerky gait that helps carry liquids without spilling. This man walks with a long, swinging stoop; he is not explicitly a barterer. His dress and appearance generally exclude the impression of being a street vendor or a hall-porter; he is of poor physique and therefore cannot be a guard. The shopkeeper or salesman is accustomed to going in relatively short places, so gets a short, fast stride, and his dress tends towards a more vibrant flair; the station officer patrols long platforms, often at a faster pace, and so tends to take longer stride, while his dress is dignified and elegant rather than extravagant. The last mentioned characteristics, you see, appear in the subject of our analysis; he agrees with the general description of a station manager. But if we conclude that he is a station manager, we fall into the time-honored fallacy of the undistributed middle term - the fallacy of chasing all the smartest guessers, including detectives, not only in love but also in real life more often than not. What the observed facts justify us in assuming is that this man has been engaged in a lifestyle that makes it necessary to stand for a long time; the rest is mere conjecture. \""
+  },
+  "65": {
+   "sim": 0.677,
+   "chrf": 44.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's very nice,\" said Bolton, looking at the figure; \"it's very nice. I should not have known he was a station manager. \"Having said this, he left, looking at his boss with deep admiration."
+  },
+  "66": {
+   "sim": 0.749,
+   "chrf": 31.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"You'll notice that a lucky guess will be worth more than a perfect reason that doesn't have as much impact,\" Thorndike said with a smile."
+  },
+  "67": {
+   "sim": 0.564,
+   "chrf": 55.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Yes, it is unfortunately so, and it is certainly true in the present context. For Bolton, your reputation is now firmly established, if not before. You are a magician in his eyes and there is nothing hidden from him. But let's get back to these little pieces, I have to call them, because there's no better name. I could not form any opinion about their use. It seems that I have no'departure'to begin an investigation, as the maritime phrase goes. I don't even have the raw material for guesswork. Can I have a say in the matter?"
+  },
+  "68": {
+   "sim": 0.843,
+   "chrf": 55.0,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Thorndike took one of the pieces, touched it gently, looked critically at the flat base on which it stood, and pondered for a few moments."
+  },
+  "69": {
+   "sim": 0.844,
+   "chrf": 64.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"It's easy to find a connection if you know all the facts,\" he said at length, \"but it seems to me that you have the necessary materials to make an assumption. Maybe I'm wrong, but I think you can solve a problem of this kind when you get more experience. All it requires is creative imagination and rigorous precision in reasoning. Now, you are a good reasoner, and you recently showed me that you have the necessary imagination; you have no experience in the use of your faculties. You'll soon know what the purpose of having these things done is - and you'll be surprised that you don't find their use. Now let's go out and take a brisk walk to refresh ourselves (or maybe I should tell myself) after the day's hard work."
+  }
+ }
+}
