@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 2
+chapter: 102
 title_en: ""
 title_ta: "நாண் உடைமை"
 source_page: "திருக்குறள், மூலம்/நாண் உடைமை"

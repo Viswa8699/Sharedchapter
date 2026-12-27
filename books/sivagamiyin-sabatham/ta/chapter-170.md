@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 70
+chapter: 170
 title_en: ""
 title_ta: "10 - மங்கையர்க்கரசி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/மங்கையர்க்கரசி"

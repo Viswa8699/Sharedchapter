@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 15
+chapter: 115
 title_en: ""
 title_ta: "12 - மூன்று உள்ளங்கள்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/மூன்று உள்ளங்கள்"

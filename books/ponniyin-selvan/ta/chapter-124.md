@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 24
+chapter: 124
 title_en: ""
 title_ta: "விஷ பாணம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/விஷ பாணம்"

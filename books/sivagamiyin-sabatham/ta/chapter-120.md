@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 20
+chapter: 120
 title_en: ""
 title_ta: "17 - சின்னக் கண்ணன்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சின்னக் கண்ணன்"

@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 21
+chapter: 121
 title_en: ""
 title_ta: "பானிபத் முகாம்"
 source_page: "அலை ஓசை/பிரளயம்/பானிபத் முகாம்"

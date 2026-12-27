@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 8
+chapter: 208
 title_en: ""
 title_ta: "தாயைப் பிரிந்த கன்று"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/தாயைப் பிரிந்த கன்று"

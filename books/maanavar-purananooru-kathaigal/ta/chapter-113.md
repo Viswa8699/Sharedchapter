@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 13
+chapter: 113
 title_en: ""
 title_ta: "வீரத்தாய் கூறினாள்"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/வீரத்தாய் கூறினாள்"

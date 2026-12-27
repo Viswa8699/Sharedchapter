@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 6
+chapter: 206
 title_en: ""
 title_ta: "46 - பௌர்ணமி சந்திரன்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பௌர்ணமி சந்திரன்"

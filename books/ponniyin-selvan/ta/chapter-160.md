@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 60
+chapter: 160
 title_en: ""
 title_ta: "பருந்தும், புறவழி ம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/பருந்தும், புறாவும்"

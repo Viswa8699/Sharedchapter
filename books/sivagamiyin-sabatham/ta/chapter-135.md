@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 35
+chapter: 135
 title_en: ""
 title_ta: "32 - இரத்தம் கசிந்தது"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/இரத்தம் கசிந்தது"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 15
+chapter: 115
 title_en: ""
 title_ta: "தாழைப் புதர்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/தாழைப் புதர்"

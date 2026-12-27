@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 45
+chapter: 145
 title_en: ""
 title_ta: "42 - பிக்ஷுவின் காதல்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/பிக்ஷுவின் காதல்"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 73
+chapter: 173
 title_en: ""
 title_ta: "\"மலையமானின் கவலை\""
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/மலையமானின் கவலை"

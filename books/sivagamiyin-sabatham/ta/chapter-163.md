@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 63
+chapter: 163
 title_en: ""
 title_ta: "03 - ருத்ராச்சாரியார்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/ருத்ராச்சாரியார்"

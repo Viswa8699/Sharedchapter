@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 90
+chapter: 290
 title_en: ""
 title_ta: "புலவரின் திகைப்பு"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/புலவரின் திகைப்பு"

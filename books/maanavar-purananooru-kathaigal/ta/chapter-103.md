@@ -1,6 +1,6 @@
 ---
 book: "maanavar-purananooru-kathaigal"
-chapter: 3
+chapter: 103
 title_en: ""
 title_ta: "கணவன் ஊர்ந்த குதிரை"
 source_page: "மாணவர்களுக்கு புறநானூற்றுச் சிறுகதைகள்/கணவன் ஊர்ந்த குதிரை"

@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 24
+chapter: 124
 title_en: ""
 title_ta: "21 - கோபாக்னி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/கோபாக்னி"

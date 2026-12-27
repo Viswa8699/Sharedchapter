@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 14
+chapter: 114
 title_en: ""
 title_ta: "வேல் ஏற்ற படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/வேல் ஏற்ற படலம்"

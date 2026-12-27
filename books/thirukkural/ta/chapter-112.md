@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 12
+chapter: 112
 title_en: ""
 title_ta: "நலம் புனைந்து உரைத்தல்"
 source_page: "திருக்குறள், மூலம்/நலம் புனைந்து உரைத்தல்"

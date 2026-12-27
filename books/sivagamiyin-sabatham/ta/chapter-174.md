@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 74
+chapter: 174
 title_en: ""
 title_ta: "14 - படை கிளம்பல்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/படை கிளம்பல்"

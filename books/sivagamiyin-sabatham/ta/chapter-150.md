@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 50
+chapter: 150
 title_en: ""
 title_ta: "47 - வீதி வலம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வீதி வலம்"

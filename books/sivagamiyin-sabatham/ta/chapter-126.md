@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 26
+chapter: 126
 title_en: ""
 title_ta: "23 - அபயப் பிரதானம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/அபயப் பிரதானம்"

@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 15
+chapter: 115
 title_en: ""
 title_ta: "சிலப்பதிகாரப் பதிப்பு"
 source_page: "என் சரித்திரம்/114 சிலப்பதிகாரப் பதிப்பு"

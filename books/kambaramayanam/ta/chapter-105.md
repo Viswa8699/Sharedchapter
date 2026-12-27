@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 5
+chapter: 105
 title_en: ""
 title_ta: "சீதை களம் காண் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/சீதை களம் காண் படலம்"

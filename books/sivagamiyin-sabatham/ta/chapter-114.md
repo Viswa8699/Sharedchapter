@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 14
+chapter: 114
 title_en: ""
 title_ta: "11 - வரவேற்பு"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வரவேற்பு"

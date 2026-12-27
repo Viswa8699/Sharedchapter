@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 95
+chapter: 195
 title_en: ""
 title_ta: "நந்தினி மறுத்தாள்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/நந்தினி மறுத்தாள்"

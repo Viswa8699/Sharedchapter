@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 29
+chapter: 129
 title_en: ""
 title_ta: "பாமா விஜயம்"
 source_page: "அலை ஓசை/பிரளயம்/பாமா விஜயம்"

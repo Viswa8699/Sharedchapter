@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 56
+chapter: 156
 title_en: ""
 title_ta: "53 - சந்தேகம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/சந்தேகம்"

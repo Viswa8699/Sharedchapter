@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 65
+chapter: 265
 title_en: ""
 title_ta: "ஈட்டி பாய்ந்தது!"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/ஈட்டி பாய்ந்தது!"

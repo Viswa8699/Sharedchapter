@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 82
+chapter: 182
 title_en: ""
 title_ta: "அநிருத்தரின் குற்றம்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/அநிருத்தரின் குற்றம்"

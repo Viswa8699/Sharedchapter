@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 61
+chapter: 161
 title_en: ""
 title_ta: "ஐயனார் கோவில்"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/ஐயனார் கோவில்"

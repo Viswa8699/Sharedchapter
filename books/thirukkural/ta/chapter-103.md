@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 3
+chapter: 103
 title_en: ""
 title_ta: "குடி செயல் வகை"
 source_page: "திருக்குறள், மூலம்/குடி செயல் வகை"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 13
+chapter: 113
 title_en: ""
 title_ta: "மோக வலை"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/மோக வலை"

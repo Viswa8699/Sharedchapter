@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 28
+chapter: 128
 title_en: ""
 title_ta: "திருநாரையூர் நம்பி"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/திருநாரையூர் நம்பி"

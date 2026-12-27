@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 9
+chapter: 109
 title_en: ""
 title_ta: "தகையணங்கு உறுத்தல்"
 source_page: "திருக்குறள், மூலம்/தகையணங்கு உறுத்தல்"

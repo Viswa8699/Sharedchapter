@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 26
+chapter: 126
 title_en: ""
 title_ta: "நிறை அழிதல்"
 source_page: "திருக்குறள், மூலம்/நிறை அழிதல்"

@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 24
+chapter: 124
 title_en: ""
 title_ta: "உறுப்பு நலன் அழிதல்"
 source_page: "திருக்குறள், மூலம்/உறுப்பு நலன் அழிதல்"

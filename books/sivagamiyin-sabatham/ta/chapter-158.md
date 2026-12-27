@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 58
+chapter: 158
 title_en: ""
 title_ta: "55 - கத்தி பாய்ந்தது!"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/கத்தி பாய்ந்தது!"

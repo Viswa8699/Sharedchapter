@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 98
+chapter: 198
 title_en: ""
 title_ta: "கரிகாலன் கொலை வெறி"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/கரிகாலன் கொலை வெறி"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 96
+chapter: 196
 title_en: ""
 title_ta: "\"விபத்து வருகிறது!\""
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/விபத்து வருகிறது!"

@@ -41,6 +41,8 @@ def load_books():
             meta, paras = read_chapter(p)
             if meta.get("test"):
                 continue
+            if f"chapter-{int(meta.get('chapter', 0)):02d}.md" != os.path.basename(p):
+                raise SystemExit(f"chapter number inside {p} does not match its file name")   # wrong numbers would overwrite other chapters
             chs.append({"n": int(meta.get("chapter", 0)), "title": titles.get(str(meta.get("chapter", 0))) or meta.get("title_ta", ""), "title_en": meta.get("title_en", "") or meta.get("part", ""),
                         "paras": paras, "words": sum(len(x.split()) for x in paras)})
         b["chapters"] = sorted(chs, key=lambda c: c["n"])
@@ -428,7 +430,7 @@ def build():
 <div class="endbox">{f'<a class="btn ghost" href="{e(yt)}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if yt else ""}</div><nav class="pager">{nav}</nav>{chnote}</article>"""
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
                 f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
-                f"{b['title_ta']} ({b['title_en']}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
+                f"{b['title_ta']} ({b['title_en'] or rom(b)[0]}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
                 cpath, body, og, body_class="reader paper"))
             urls.append(cpath)
 

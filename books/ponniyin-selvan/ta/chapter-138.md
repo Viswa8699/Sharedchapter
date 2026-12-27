@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 38
+chapter: 138
 title_en: ""
 title_ta: "குந்தவையின் திகைப்பு"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/குந்தவையின் திகைப்பு"

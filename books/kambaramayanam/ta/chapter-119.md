@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 19
+chapter: 119
 title_en: ""
 title_ta: "இராவணன் வதைப் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/இராவணன் வதைப் படலம்"

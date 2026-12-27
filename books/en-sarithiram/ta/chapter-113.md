@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 13
+chapter: 113
 title_en: ""
 title_ta: "தமிழ்க் கோயில்"
 source_page: "என் சரித்திரம்/112 தமிழ்க் கோயில்"

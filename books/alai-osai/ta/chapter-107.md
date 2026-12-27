@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 7
+chapter: 107
 title_en: ""
 title_ta: "கண்கண்ட தெய்வம்"
 source_page: "அலை ஓசை/பிரளயம்/கண்கண்ட தெய்வம்"

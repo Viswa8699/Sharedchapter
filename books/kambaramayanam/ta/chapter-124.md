@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 24
+chapter: 124
 title_en: ""
 title_ta: "திருமுடி சூட்டு படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/திருமுடி சூட்டு படலம்"

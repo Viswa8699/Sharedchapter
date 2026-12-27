@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 84
+chapter: 184
 title_en: ""
 title_ta: "24 - பவள வியாபாரி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/பவள வியாபாரி"

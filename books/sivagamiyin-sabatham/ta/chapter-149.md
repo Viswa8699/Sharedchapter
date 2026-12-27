@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 49
+chapter: 149
 title_en: ""
 title_ta: "46 - வாதாபி"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/வாதாபி"

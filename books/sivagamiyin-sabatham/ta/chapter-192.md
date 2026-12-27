@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 92
+chapter: 192
 title_en: ""
 title_ta: "32 - காபாலிகையின் காதல்"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/காபாலிகையின் காதல்"

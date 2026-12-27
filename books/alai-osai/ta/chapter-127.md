@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 27
+chapter: 127
 title_en: ""
 title_ta: "சூரியாவின் இதயம்"
 source_page: "அலை ஓசை/பிரளயம்/சூரியாவின் இதயம்"

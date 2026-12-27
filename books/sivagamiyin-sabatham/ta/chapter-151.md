@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 51
+chapter: 151
 title_en: ""
 title_ta: "48 - நாற்சந்தி நடனம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/நாற்சந்தி நடனம்"

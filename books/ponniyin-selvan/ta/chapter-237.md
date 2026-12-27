@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 37
+chapter: 237
 title_en: ""
 title_ta: "\"போய் விடுங்கள்!\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/போய் விடுங்கள்!"

@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 21
+chapter: 121
 title_en: ""
 title_ta: "சூடாமணி விஹாரம்"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/சூடாமணி விஹாரம்"

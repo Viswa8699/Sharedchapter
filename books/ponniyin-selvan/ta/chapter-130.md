@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 30
+chapter: 130
 title_en: ""
 title_ta: "சமயசஞ்சீவி"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/சமயசஞ்சீவி"

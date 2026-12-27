@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 53
+chapter: 153
 title_en: ""
 title_ta: "சுரம் தெளிந்தது"
 source_page: "பொன்னியின் செல்வன்/கொலை வாள்/சுரம் தெளிந்தது"

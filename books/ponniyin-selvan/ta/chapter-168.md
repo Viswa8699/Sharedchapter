@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 68
+chapter: 168
 title_en: ""
 title_ta: "தோழனா? துரோகியா?"
 source_page: "பொன்னியின் செல்வன்/மணிமகுடம்/தோழனா? துரோகியா?"

@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 23
+chapter: 123
 title_en: ""
 title_ta: "நான் பெற்ற பட்டம்"
 source_page: "என் சரித்திரம்/122 நான் பெற்ற பட்டம்"

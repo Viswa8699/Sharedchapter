@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 8
+chapter: 208
 title_en: ""
 title_ta: "48 - குளக்கரைப் பேச்சு"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/குளக்கரைப் பேச்சு"

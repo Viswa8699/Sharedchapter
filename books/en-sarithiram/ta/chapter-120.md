@@ -1,6 +1,6 @@
 ---
 book: "en-sarithiram"
-chapter: 20
+chapter: 120
 title_en: ""
 title_ta: "புறநானூற்றுப் பதிப்பு"
 source_page: "என் சரித்திரம்/119 புறநானூற்றுப் பதிப்பு"

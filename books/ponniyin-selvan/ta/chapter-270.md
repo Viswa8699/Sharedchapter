@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 70
+chapter: 270
 title_en: ""
 title_ta: "\"மண்ணரசு நான் வேண்டேன்\""
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/மண்ணரசு நான் வேண்டேன்"

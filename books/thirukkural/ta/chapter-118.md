@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 18
+chapter: 118
 title_en: ""
 title_ta: "கண் விதுப்பு அழிதல்"
 source_page: "திருக்குறள், மூலம்/கண் விதுப்பு அழிதல்"

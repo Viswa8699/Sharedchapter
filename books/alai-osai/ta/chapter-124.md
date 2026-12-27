@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 24
+chapter: 124
 title_en: ""
 title_ta: "மணி அடித்தது!"
 source_page: "அலை ஓசை/பிரளயம்/மணி அடித்தது!"

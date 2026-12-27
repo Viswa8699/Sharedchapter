@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 95
+chapter: 195
 title_en: ""
 title_ta: "35 - வாதாபி கணபதி"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/வாதாபி கணபதி"

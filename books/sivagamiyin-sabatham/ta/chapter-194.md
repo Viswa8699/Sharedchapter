@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 94
+chapter: 194
 title_en: ""
 title_ta: "34 - சிவகாமியின் ஓலை"
 source_page: "சிவகாமியின் சபதம்/சிதைந்த கனவு/சிவகாமியின் ஓலை"

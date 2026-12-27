@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 29
+chapter: 129
 title_en: ""
 title_ta: "புணர்ச்சி விதும்பல்"
 source_page: "திருக்குறள், மூலம்/புணர்ச்சி விதும்பல்"

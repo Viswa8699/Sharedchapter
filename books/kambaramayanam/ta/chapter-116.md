@@ -1,6 +1,6 @@
 ---
 book: "kambaramayanam"
-chapter: 16
+chapter: 116
 title_en: ""
 title_ta: "இராவணன் களம் காண் படலம்"
 source_page: "கம்பராமாயணம்/யுத்த காண்டம்/இராவணன் களம் காண் படலம்"

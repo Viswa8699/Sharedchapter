@@ -1,6 +1,6 @@
 ---
 book: "alai-osai"
-chapter: 22
+chapter: 122
 title_en: ""
 title_ta: "ஜனவரி 31ம் தேதி"
 source_page: "அலை ஓசை/பிரளயம்/ஜனவரி 31ம் தேதி"

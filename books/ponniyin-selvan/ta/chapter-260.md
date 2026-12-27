@@ -1,6 +1,6 @@
 ---
 book: "ponniyin-selvan"
-chapter: 60
+chapter: 260
 title_en: ""
 title_ta: "விடுதலை"
 source_page: "பொன்னியின் செல்வன்/தியாக சிகரம்/விடுதலை"

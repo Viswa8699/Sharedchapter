@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 16
+chapter: 116
 title_en: ""
 title_ta: "13 - இராஜோபசாரம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/இராஜோபசாரம்"

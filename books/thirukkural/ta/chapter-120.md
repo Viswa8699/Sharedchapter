@@ -1,6 +1,6 @@
 ---
 book: "thirukkural"
-chapter: 20
+chapter: 120
 title_en: ""
 title_ta: "தனிப்படர் மிகுதி"
 source_page: "திருக்குறள், மூலம்/தனிப்படர் மிகுதி"

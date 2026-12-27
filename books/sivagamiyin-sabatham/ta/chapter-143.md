@@ -1,6 +1,6 @@
 ---
 book: "sivagamiyin-sabatham"
-chapter: 43
+chapter: 143
 title_en: ""
 title_ta: "40 - அஜந்தா அடிவாரம்"
 source_page: "சிவகாமியின் சபதம்/பிக்ஷுவின் காதல்/அஜந்தா அடிவாரம்"
