@@ -302,6 +302,7 @@ def build():
         rtime = f"{mins} நிமி." if mins < 60 else f"{round(mins/60)} மணி நேரம்"
         chips = "".join(f"<span>{e(x)}</span>" for x in (b.get("genre", ""), str(b.get("year") or ""), "தமிழ் மூல நூல்" if b.get("original_ta") else "தமிழில் மொழிபெயர்ப்பு") if x)
         cvf = cover_file(b); nby = by_author[b["author_ta"]]
+        talk = '' if not API else f"""<a class='bkau bkcm' href='{BASE}/community/?slug={b['slug']}'>{ICONS['comm']}<span><b>இந்த நூல் பற்றிப் பேசுங்கள்</b><small>பிடித்த வரி, கருத்து, கேள்வி</small></span><em>சமூகம் ›</em></a>"""
         body = f"""<section class="bk"><div class="bkbg"{f' style="--cv:url({BASE}{bpath}{cvf})"' if cvf else ""}></div>
 <div class="bkcard"><div class="bktop"><span class="cv">{cover_svg(b,i)}</span><div><h1>{e(b['title_ta'])}</h1>{f"<p class='bken'>{e(b['title_en'])}</p>" if b['title_en'] else ""}<div class="chips">{chips}</div></div></div>
 <p class="about">{e(b.get('about',''))}</p>
@@ -310,7 +311,7 @@ def build():
 <div class="bkgo" data-go="{b['slug']}">{first}</div></div>
 <a class="bkau" href="{BASE}/search/?q={quote(b['author_ta'])}"><i>{e(b['author_ta'][:1])}</i><span><b>{e(b['author_ta'])}</b><small>{f"இந்தத் தளத்தில் {nby} நூல்கள்" if nby > 1 else "ஆசிரியர்"}</small></span>{'<em>மற்ற நூல்கள் ›</em>' if nby > 1 else ""}</a>
 {f'<div class="btns bkyt">{yt}</div>' if yt else ""}</section>
-{'' if not API else f"""<a class='bkau bkcm' href='{BASE}/community/?slug={b['slug']}'>{ICONS['comm']}<span><b>இந்த நூல் பற்றிப் பேசுங்கள்</b><small>பிடித்த வரி, கருத்து, கேள்வி</small></span><em>சமூகம் ›</em></a>"""}
+{talk}
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{(" – இலவசப் பகிர்வு அனுமதியுடன், நன்றி" if "Madurai" in source_name(b) else " (CC BY-SA)") if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
