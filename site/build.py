@@ -66,7 +66,7 @@ def put_cover(src, dst):
         Image = None
     if Image and src.endswith(".jpg"):
         im = Image.open(src).convert("RGB"); im.thumbnail((600, 600), Image.LANCZOS)
-        im.save(dst, "JPEG", quality=82, optimize=True, progressive=True)
+        im.save(dst, "JPEG", quality=72, optimize=True, progressive=True)
         if os.path.getsize(dst) < os.path.getsize(src): return
     shutil.copy(src, dst)
 
@@ -407,6 +407,7 @@ def build():
             bdesc = f"{r[0]} by {r[1]} – read the full {r[2]} free online. {b['title_ta']} – {b['author_ta']}, முழுவதும் இலவசமாகப் படியுங்கள், EPUB பதிவிறக்கம். " + b.get("about", "")[:80]
         else:
             en = b["title_en"] or b["title_ta"]   # people search "metamorphosis in tamil", so the English name leads
+            if len(en) > 45: en = re.split(r"[;:,]", en)[0]
             btitle = f"{en} in Tamil – {b['title_ta']} ({b['author_ta']}) | Read free online"
             bdesc = f"{en} by {b['author_en']} in Tamil – read the full book free online, no sign-up, free EPUB download. {b['title_ta']} – {b['author_ta']}, தமிழில் முழுவதும் இலவசமாக. " + b.get("about", "")[:80]
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
@@ -422,7 +423,7 @@ def build():
             nav = (f'<a class="pn" href="{BASE}{bpath}{prev["n"]}/">‹ {e(prev["title"])}</a>' if prev else f'<a class="pn" href="{BASE}{bpath}">‹ நூல் பக்கம்</a>') + \
                   (f'<a class="pn nx" href="{BASE}{bpath}{nxt["n"]}/">{e(nxt["title"])} ›</a>' if nxt else f'<a class="pn nx" href="{BASE}{bpath}">நூல் முடிந்தது ✓</a>')
             yr = f" ({b['year']})" if b.get('year') else ""
-            chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="{e(b.get('source',''))}">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note" data-ai>மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
+            chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="../">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note" data-ai>மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
             text = "".join(f"<p>{et(p)}" if "\n" not in p else f'<p class="verse">{et(p).replace(chr(10), "<br>")}' for p in c["paras"])   # </p> may be left out in HTML
             yt = b.get("youtube")
             # assets/app.js adds the buttons, the share link, the AI note and the comments box
