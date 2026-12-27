@@ -164,7 +164,7 @@ def shell(main, active="home"):
 <nav class="tabs" aria-label="பட்டி">
 {tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("comm", BASE + "/community/", "comm", "சமூகம்")}{tab("search", BASE + "/search/", "search", "தேடல்", " data-srch")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
 </nav>
-<a class="ib hsrch" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
+<details class="lang"><summary class="ib" aria-label="தமிழ் நூல்கள், ஆங்கில நூல்கள்" title="தமிழ் / ஆங்கில நூல்கள்"><span>அ<i>A</i></span></summary><nav><a href="{BASE}/tamil/"{' class="on"' if active == "ta" else ""}><i>அ</i><span><b>தமிழ் நூல்கள்</b><small>தமிழிலேயே எழுதப்பட்டவை</small></span></a><a href="{BASE}/english/"{' class="on"' if active == "en" else ""}><i>A</i><span><b>ஆங்கில நூல்கள்</b><small>தமிழில் மொழிபெயர்த்தவை</small></span></a></nav></details>
 <button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
 </div></header>
 <main class="main">{main}</main>
@@ -252,20 +252,23 @@ def build():
     # home
     ogb = next((b for b in books if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.jpg"))), None)
     home_og = f'<meta property="og:image" content="{SITE_URL}/books/{ogb["slug"]}/cover.jpg">' if ogb else ""
-    PREF = ["ponniyin-selvan", "sivagamiyin-sabatham", "thirukkural", "pudhumaipithan-kathaigal", "parthiban-kanavu", "study-in-scarlet", "art-of-war", "as-a-man-thinketh", "dracula", "en-sarithiram", "jekyll-and-hyde", "kalvanin-kadhali"]
+    PREF = ["ponniyin-selvan", "sivagamiyin-sabatham", "thirukkural", "pudhumaipithan-kathaigal", "parthiban-kanavu", "study-in-scarlet", "art-of-war", "as-a-man-thinketh", "dracula", "en-sarithiram", "jekyll-and-hyde", "kalvanin-kadhali",
+            "alai-osai", "thiyaga-bhoomi", "meditations", "adventures-of-sherlock-holmes", "treasure-island", "frankenstein", "pride-and-prejudice", "time-machine", "alices-adventures-in-wonderland", "jungle-book"]
     cats = {c[0]: [] for c in CATS}
     for i, b in enumerate(books):
         g = b.get("genre", "")
         if g not in CAT_OF: print(f"NOTE: {b['slug']}: genre {g!r} has no category in CATS, shown under essays")
         cats[CAT_OF.get(g, CATS[14])[0]].append((i, b))
     for v in cats.values(): v.sort(key=lambda x: PREF.index(x[1]["slug"]) if x[1]["slug"] in PREF else len(PREF))   # stable: well-known books first
-    strip = '<nav class="cats" aria-label="வகைகள்">' + "".join(
-        f'<a class="cat" href="{BASE}/category/{s}/"><span class="cs" style="background:{col}">' + "".join(f'<span class="cv">{cover_svg(b, i)}</span>' for i, b in cats[s][:3])
+    def cat_strip(cats, base): return '<nav class="cats" aria-label="வகைகள்">' + "".join(
+        f'<a class="cat" href="{BASE}/{base}/{s}/"><span class="cs" style="background:{col}">' + "".join(f'<span class="cv">{cover_svg(b, i)}</span>' for i, b in cats[s][:3])
         + f'</span><b>{e(n)}</b></a>' for s, n, col, _ in CATS if cats[s]) + "</nav>"
     def row(title, cards, rid="", more=""):
         return (f'<section class="row sec"{f" id={chr(34)}{rid}{chr(34)}" if rid else ""}><div class="shh"><h2>{e(title)}</h2>'
                 + f'</div><div class="shelf">{cards}</div>' + (f'<a class="seeall" href="{more}" aria-label="{e(title)}: எல்லாம்"><span>எல்லாம் பார்க்க</span><i>›</i></a>' if more else "") + '</section>')
-    shelves = "".join(row(n, "".join(book_card(b, i) for i, b in cats[s][:12]), more=f"{BASE}/category/{s}/") for s, n, _, _ in CATS if cats[s])
+    def cat_rows(cats, base): return "".join(row(n, "".join(book_card(b, i) for i, b in cats[s][:12]), more=f"{BASE}/{base}/{s}/") for s, n, _, _ in CATS if cats[s])
+    strip, shelves = cat_strip(cats, "category"), cat_rows(cats, "category")
+    sbox = f'<a class="sbox slink" href="{BASE}/search/">{ICONS["search"]}<span>நூல் அல்லது ஆசிரியர்</span></a>'
     feat = next((b for b in books if b.get("featured")), books[0] if books else None)
     fi = books.index(feat) if feat else 0
     kcard = ""
@@ -284,7 +287,7 @@ def build():
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + '</div><a class="seeall" href="https://www.youtube.com/@sharedchapter" rel="noopener"><span>சேனலைப் பார்க்க</span><i>›</i></a></section>'
     nch = sum(len(b["chapters"]) for b in books)
     main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
-<a class="sbox slink" href="{BASE}/search/">{ICONS["search"]}<span>நூல், ஆசிரியர் பெயரைத் தேடுங்கள்</span></a>
+{sbox}
 <div id="cont"></div>{kcard}
 {strip}
 {popular}{shelves}{listen}
@@ -298,7 +301,7 @@ def build():
     urls.append("/")
 
     # all books
-    allb = '<h1>எல்லா நூல்களும்</h1>' + strip + '<div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
+    allb = '<h1>எல்லா நூல்களும்</h1>' + sbox + strip + '<div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
     os.makedirs(os.path.join(OUT, "books"), exist_ok=True)
     open(os.path.join(OUT, "books", "index.html"), "w", encoding="utf-8").write(page("All Free Tamil Books – எல்லா தமிழ் நூல்களும் | Shared Chapter", "All free Tamil books on Shared Chapter: Kalki novels, Thirukkural, Silappathikaram, Kambaramayanam, Bharathiyar and world classics in Tamil. தமிழில் படிக்கக் கிடைக்கும் அனைத்து நூல்களும்.", "/books/", shell(allb, "books")))
     urls.append("/books/")
@@ -309,6 +312,22 @@ def build():
         gbody = f'<h1>{e(n)}</h1><p class="lead">{len(cats[s])} நூல்கள்</p><div class="grid">' + "".join(book_card(b, i) for i, b in cats[s]) + "</div>"
         open(os.path.join(OUT, "category", s, "index.html"), "w", encoding="utf-8").write(page(f"{n} – இலவச தமிழ் நூல்கள் (Free Tamil {s.replace('-', ' ')}) | Shared Chapter", f"{n}: {len(cats[s])} தமிழ் நூல்கள் இலவசமாகப் படிக்க. " + ", ".join(b["title_ta"] for _, b in cats[s][:6]) + ".", f"/category/{s}/", shell(gbody, "books")))
         urls.append(f"/category/{s}/")
+
+    # books written in Tamil, and English books in translation: each laid out like the home page, topic by topic
+    for lg, h, sub, ttl, own in (("tamil", "தமிழ் நூல்கள்", "தமிழிலேயே எழுதப்பட்ட நூல்கள்", "Original Tamil Books – தமிழ் நூல்கள்", True), ("english", "ஆங்கில நூல்கள்", "தமிழில் மொழிபெயர்த்த ஆங்கில நூல்கள்", "English Classics in Tamil – ஆங்கில நூல்கள் தமிழில்", False)):
+        lc = {s: [x for x in v if bool(x[1].get("original_ta")) == own] for s, v in cats.items()}
+        lb = [(i, b) for i, b in enumerate(books) if bool(b.get("original_ta")) == own]
+        lp = sorted(lb, key=lambda x: PREF.index(x[1]["slug"]) if x[1]["slug"] in PREF else len(PREF))[:12]
+        act = "ta" if own else "en"
+        os.makedirs(os.path.join(OUT, lg, "all"), exist_ok=True)
+        open(os.path.join(OUT, lg, "index.html"), "w", encoding="utf-8").write(page(f"{ttl} | Shared Chapter", f"{sub}: {len(lb)} நூல்கள், முழுவதும் இலவசம். " + ", ".join(b["title_ta"] for _, b in lp[:6]) + ".", f"/{lg}/",
+            shell(f'<h1 class="ph">{h}</h1><p class="lead">{sub} · {len(lb)}</p>{sbox}{cat_strip(lc, lg)}' + row("பிரபலமான நூல்கள்", "".join(book_card(b, i) for i, b in lp), more=f"{BASE}/{lg}/all/") + cat_rows(lc, lg), act)))
+        urls.append(f"/{lg}/")
+        for s, n, lst in [("all", "எல்லாம்", lb)] + [(s, n, lc[s]) for s, n, _, _ in CATS if lc[s]]:
+            os.makedirs(os.path.join(OUT, lg, s), exist_ok=True)
+            open(os.path.join(OUT, lg, s, "index.html"), "w", encoding="utf-8").write(page(f"{n} – {h} | Shared Chapter", f"{sub}, {n}: {len(lst)} நூல்கள்.", f"/{lg}/{s}/",
+                shell(f'<h1>{h if s == "all" else e(n)}</h1><p class="lead">{"" if s == "all" else h + " · "}{len(lst)}</p><div class="grid">' + "".join(book_card(b, i) for i, b in lst) + "</div>", act)))
+            urls.append(f"/{lg}/{s}/")
 
     for i, b in enumerate(books):
         bdir = os.path.join(OUT, "books", b["slug"]); os.makedirs(bdir, exist_ok=True)

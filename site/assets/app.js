@@ -34,9 +34,9 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   recent.forEach(function(r){var s=r.k.split('/')[0];if(!seen[s]&&B[s]){seen[s]=1;rows.push(r)}});
   if(lib)lib.innerHTML=rows.map(function(r){var s=r.k.split('/')[0];return '<a href="'+BASE+'/books/'+r.k+'/" title="'+B[s].t.replace(/"/g,'')+'"><span class="cv" style="width:100%;height:100%">'+B[s].c+'</span></a>'}).join('');
   if(cont&&rows.length){var f=document.getElementById('feat');if(f)f.hidden=true;
-    var rs=document.createElement('section');rs.className='row krec';
-      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2><a class="more" href="'+BASE+'/library/">என் நூலகம் ›</a></div><div class="shelf">'+rows.slice(0,12).map(function(x){var t=x.k.split('/')[0];
-        return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div>';
+    var rs=document.createElement('section');rs.className='row sec krec';
+      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2></div><div class="shelf">'+rows.slice(0,12).map(function(x){var t=x.k.split('/')[0];
+        return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div><a class="seeall" href="'+BASE+'/library/"><span>என் நூலகம்</span><i>›</i></a>';
       cont.appendChild(rs)}
 });
 // the book read last: a small cover in the bottom bar, where the search button is for new readers
@@ -513,3 +513,5 @@ if(text){
 (function(){var a=document.querySelector('.bkcard .about');if(!a)return;a.classList.add('fold');
   if(a.scrollHeight<a.clientHeight+30){a.classList.remove('fold');return}
   var b=document.createElement('button');b.className='mr';b.textContent='மேலும் ⌄';b.onclick=function(){b.textContent=a.classList.toggle('fold')?'மேலும் ⌄':'சுருக்கு ⌃'};a.after(b)})();
+// the அ A menu closes on a tap outside it
+document.addEventListener('click',function(ev){var d=document.querySelector('.lang[open]');if(d&&!d.contains(ev.target))d.open=false});
