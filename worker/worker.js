@@ -1,5 +1,6 @@
 // Shared Chapter API: Google login, reading sync across devices, ratings/reviews, chapter comments, community posts.
 // Runs on Cloudflare Workers (free plan) with a D1 database bound as DB.
+// Phone notifications use Web Push; VAPID_JWK (a P-256 private key as JSON) is a Worker secret, never in this file.
 // Settings (Worker variables): GOOGLE_CLIENT_ID, ORIGINS (comma list), ADMINS (comma list of Google account ids).
 
 const json = (data, status = 200, h = {}) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...h } });
@@ -62,6 +63,42 @@ const clean = (s, n) => String(s || '').replace(/[\u0000-\u0008\u000b\u000c\u000
 const okSlug = s => /^[a-z0-9-]{1,80}$/.test(s || '');
 const okCh = s => /^[0-9]{1,4}$/.test(String(s || ''));
 
+// ---- Web Push (RFC 8291 encryption, RFC 8292 VAPID) ----
+const b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const cat = (...a) => { const o = new Uint8Array(a.reduce((n, x) => n + x.length, 0)); let i = 0; for (const x of a) { o.set(x, i); i += x.length; } return o; };
+const EC = { name: 'ECDH', namedCurve: 'P-256' }, enc = s => new TextEncoder().encode(s);
+const hkdf = async (salt, ikm, info, n) => new Uint8Array(await crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt, info }, await crypto.subtle.importKey('raw', ikm, 'HKDF', false, ['deriveBits']), n * 8));
+const vapidPub = env => { if (!env.VAPID_JWK) return ''; const k = JSON.parse(env.VAPID_JWK); return b64(cat(new Uint8Array([4]), b64u(k.x), b64u(k.y))); };
+export async function encryptPush(text, p256dh, auth, pair, salt) {   // pair and salt are passed in only by the test
+  const ua = b64u(p256dh);
+  pair = pair || await crypto.subtle.generateKey(EC, true, ['deriveBits']); salt = salt || crypto.getRandomValues(new Uint8Array(16));
+  const as = new Uint8Array(await crypto.subtle.exportKey('raw', pair.publicKey));
+  const secret = new Uint8Array(await crypto.subtle.deriveBits({ name: 'ECDH', public: await crypto.subtle.importKey('raw', ua, EC, false, []) }, pair.privateKey, 256));
+  const ikm = await hkdf(b64u(auth), secret, cat(enc('WebPush: info\0'), ua, as), 32);
+  const key = await crypto.subtle.importKey('raw', await hkdf(salt, ikm, enc('Content-Encoding: aes128gcm\0'), 16), 'AES-GCM', false, ['encrypt']);
+  const iv = await hkdf(salt, ikm, enc('Content-Encoding: nonce\0'), 12);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, cat(enc(text), new Uint8Array([2]))));
+  return cat(salt, new Uint8Array([0, 0, 16, 0, 65]), as, ct);
+}
+const PUSH_HOST = /^https:\/\/(fcm\.googleapis\.com|[a-z0-9.-]+\.push\.services\.mozilla\.com|[a-z0-9.-]+\.push\.apple\.com|[a-z0-9.-]+\.notify\.windows\.com)\//;
+async function push(env, subs, msg) {
+  if (!env.VAPID_JWK || !subs.length) return 0;
+  const jwk = JSON.parse(env.VAPID_JWK), pub = vapidPub(env), jwts = {};
+  const sk = await crypto.subtle.importKey('jwk', { kty: 'EC', crv: 'P-256', x: jwk.x, y: jwk.y, d: jwk.d }, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const text = JSON.stringify(msg), gone = [];
+  const jwt = async aud => { const h = b64(enc('{"typ":"JWT","alg":"ES256"}')) + '.' + b64(enc(JSON.stringify({ aud, exp: Math.floor(now() / 1000) + 43200, sub: 'https://sharedchapter.org' }))); return h + '.' + b64(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, sk, enc(h))); };
+  let ok = 0;
+  for (const s of subs) {
+    try {
+      const aud = new URL(s.endpoint).origin; jwts[aud] = jwts[aud] || await jwt(aud);
+      const r = await fetch(s.endpoint, { method: 'POST', headers: { ttl: '172800', 'content-encoding': 'aes128gcm', 'content-type': 'application/octet-stream', authorization: `vapid t=${jwts[aud]}, k=${pub}` }, body: await encryptPush(text, s.p256dh, s.auth) });
+      if (r.status === 404 || r.status === 410) gone.push(s.endpoint); else if (r.ok) ok++;
+    } catch (e) { /* one bad address must not stop the rest */ }
+  }
+  if (gone.length) await env.DB.batch(gone.map(x => env.DB.prepare('DELETE FROM subs WHERE endpoint = ?').bind(x)));
+  return ok;
+}
+
 async function state(env, uid) {
   const pr = await env.DB.prepare('SELECT k, p, t FROM progress WHERE uid = ?').bind(uid).all();
   const pf = await env.DB.prepare('SELECT data, t FROM prefs WHERE uid = ?').bind(uid).first();
@@ -70,12 +107,12 @@ async function state(env, uid) {
   return { progress, prefs: pf ? JSON.parse(pf.data) : {}, prefsT: pf ? pf.t : 0 };
 }
 
-async function route(req, env, url) {
+async function route(req, env, url, ctx) {
   const m = req.method, path = url.pathname;
   const body = m === 'POST' ? await req.json().catch(() => ({})) : {};
 
   if (path === '/' ) return json({ ok: true, service: 'Shared Chapter API' });
-  if (path === '/config') return json({ googleClientId: env.GOOGLE_CLIENT_ID || '' });
+  if (path === '/config') return json({ googleClientId: env.GOOGLE_CLIENT_ID || '', pushKey: vapidPub(env) });
 
   if (path === '/auth/google' && m === 'POST') {
     let g;
@@ -142,12 +179,36 @@ async function route(req, env, url) {
     return json({ list: r.results });
   }
 
+  // ---- notifications: what this phone wants to hear about (works without signing in; replies need an account) ----
+  if (path === '/push/sub' && m === 'POST') {
+    const s = body.sub || {}, k = s.keys || {}, ep = String(s.endpoint || '');
+    let good = ep.length < 1000 && PUSH_HOST.test(ep);
+    try { good = good && b64u(k.p256dh).length === 65 && b64u(k.auth).length === 16; } catch (e) { good = false; }
+    if (!good) return json({ error: 'bad subscription' }, 400);
+    const v = await who(req, env);
+    if ((await env.DB.prepare('SELECT COUNT(*) AS n FROM subs').first()).n > 50000) return json({ error: 'full' }, 503);
+    await env.DB.prepare('INSERT INTO subs (endpoint, p256dh, auth, uid, books, replies, t) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7) ON CONFLICT(endpoint) DO UPDATE SET p256dh = ?2, auth = ?3, uid = ?4, books = ?5, replies = ?6, t = ?7')
+      .bind(ep, k.p256dh, k.auth, v ? v.id : null, body.books ? 1 : 0, v && body.replies ? 1 : 0, now()).run();
+    return json({ ok: true });
+  }
+  if (path === '/push/unsub' && m === 'POST') { await env.DB.prepare('DELETE FROM subs WHERE endpoint = ?').bind(String(body.endpoint || '')).run(); return json({ ok: true }); }
+
   // ---- signed-in ----
   const u = await who(req, env);
   if (!u) return json({ error: 'login needed' }, 401);
 
   if (path === '/me' && m === 'GET') return json({ user: { id: u.id, name: u.name, pic: u.pic, admin: u.admin }, ...(await state(env, u.id)) });
   if (path === '/logout' && m === 'POST') { await env.DB.prepare('DELETE FROM sessions WHERE token = ?').bind(u.token).run(); return json({ ok: true }); }
+
+  if (path === '/progress' && m === 'DELETE') { await env.DB.prepare('DELETE FROM progress WHERE uid = ?').bind(u.id).run(); return json({ ok: true }); }
+  if (path === '/push/count' && m === 'GET' && u.admin) return json(await env.DB.prepare('SELECT COUNT(*) AS n FROM subs WHERE books = 1').first());
+  if (path === '/push/send' && m === 'POST' && u.admin) {   // sent in small steps, as one run on the free plan may only do so much; the page asks again until next is 0
+    const title = clean(body.title, 80), text = clean(body.body, 200), link = /^\/[a-z0-9\/?=&-]*$/.test(body.url || '') && !String(body.url).startsWith('//') ? body.url : '/';
+    if (!title) return json({ error: 'தலைப்பை எழுதுங்கள்.' }, 400);
+    const r = await env.DB.prepare('SELECT rowid AS id, endpoint, p256dh, auth FROM subs WHERE books = 1 AND rowid > ? ORDER BY rowid LIMIT 12').bind(+body.after || 0).all();
+    const sent = await push(env, r.results, { title, body: text, url: link, tag: 'books' });
+    return json({ sent, next: r.results.length === 12 ? r.results[11].id : 0 });
+  }
 
   if (path === '/sync' && m === 'POST') {
     // progress: newer time wins per chapter. prefs: newer copy wins, saved books are merged.
@@ -229,6 +290,10 @@ async function route(req, env, url) {
       const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM replies WHERE uid = ? AND t > ?').bind(u.id, now() - DAY).first();
       if (c.n >= 50 && !u.admin) return json({ error: 'இன்றைக்குக் கருத்து வரம்பு முடிந்தது. நாளை மீண்டும் எழுதுங்கள்.' }, 429);
       await env.DB.prepare('INSERT INTO replies (pid, uid, body, t) VALUES (?, ?, ?, ?)').bind(id, u.id, text, now()).run();
+      if (p.uid !== u.id && ctx) ctx.waitUntil((async () => {
+        const r = await env.DB.prepare('SELECT endpoint, p256dh, auth FROM subs WHERE uid = ? AND replies = 1 LIMIT 5').bind(p.uid).all();
+        await push(env, r.results, { title: u.name, body: text.slice(0, 140), url: '/community/?p=' + id, tag: 'reply-' + id, kind: 'reply' });
+      })().catch(() => {}));
       return json({ ok: true });
     }
     if (act === 'report' && m === 'POST') {   // three different readers' reports hold a post back until the admin looks at it
@@ -260,11 +325,11 @@ async function route(req, env, url) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const h = cors(req, env);
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: h });
     let res;
-    try { res = await route(req, env, new URL(req.url)); } catch (e) { res = json({ error: 'server error' }, 500); }
+    try { res = await route(req, env, new URL(req.url), ctx); } catch (e) { res = json({ error: 'server error' }, 500); }
     for (const [k, v] of Object.entries(h)) res.headers.set(k, v);
     return res;
   }

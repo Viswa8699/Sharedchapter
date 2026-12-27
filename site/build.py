@@ -5,7 +5,7 @@ import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extras import SW
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
-ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js", "t.js"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
+ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js", "t.js", "me.js", "en.js", "en.json"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "_site")
@@ -102,7 +102,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 <link rel="canonical" href="{canon}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="book"><meta property="og:url" content="{canon}"><meta property="og:locale" content="ta_IN">
-<meta name="theme-color" content="#ffffff"><script>try{{if(JSON.parse(localStorage.getItem('sc-theme'))==='dark'){{document.documentElement.classList.add('dark');document.querySelector('meta[name=theme-color]').content='#0f0f0f'}}}}catch(e){{}}</script>
+<meta name="theme-color" content="#ffffff"><script>try{{if(JSON.parse(localStorage.getItem('sc-theme'))==='dark'){{document.documentElement.classList.add('dark');document.querySelector('meta[name=theme-color]').content='#0f0f0f'}}}}catch(e){{}}try{{if(JSON.parse(localStorage.getItem('sc-lang'))==='en'){{var r=document.documentElement;r.classList.add('en');r.lang='en'}}}}catch(e){{}}</script>
 <link rel="icon" href="{BASE}/assets/icon.svg" type="image/svg+xml"><link rel="manifest" href="{BASE}/manifest.json"><link rel="apple-touch-icon" href="{BASE}/assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+Tamil:wght@400;500;700;800&family=Noto+Serif+Tamil:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
@@ -114,6 +114,7 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 </body></html>"""
 
 ICONS = {
+ "who": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.7" r="3.2"/><path d="M5.8 19.400c1.200-2.900 3.500-4.300 6.200-4.300s5 1.400 6.200 4.300"/></svg>',
  "comm": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 4h13v9H9l-4 3.5V13H3z"/><path d="M19 9h2v8h-2v3l-4-3h-4"/></svg>',
  "down": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M4 20h16"/></svg>',
  "epub": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2.6-1.8-5.6-2.3-9-2v14c3.4-.3 6.400.2 9 2 2.600-1.800 5.600-2.300 9-2V4c-3.4-.3-6.400.2-9 2zM12 6v14"/></svg>',
@@ -164,8 +165,8 @@ def shell(main, active="home"):
 <nav class="tabs" aria-label="பட்டி">
 {tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("comm", BASE + "/community/", "comm", "சமூகம்")}{tab("search", BASE + "/search/", "search", "தேடல்", " data-srch")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
 </nav>
-<details class="lang"><summary class="ib" aria-label="தமிழ் நூல்கள், ஆங்கில நூல்கள்" title="தமிழ் / ஆங்கில நூல்கள்"><span>அ<i>A</i></span></summary><nav><a href="{BASE}/tamil/"{' class="on"' if active == "ta" else ""}><i>அ</i><span><b>தமிழ் நூல்கள்</b><small>தமிழிலேயே எழுதப்பட்டவை</small></span></a><a href="{BASE}/english/"{' class="on"' if active == "en" else ""}><i>A</i><span><b>ஆங்கில நூல்கள்</b><small>தமிழில் மொழிபெயர்த்தவை</small></span></a></nav></details>
-<button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+<button class="ib lang" id="lang" aria-label="தளத்தின் மொழி: தமிழ் / English" title="தமிழ் / English"><span>அ<i>A</i></span></button>
+<a class="ib who{' on' if active in ("me", "ta", "en") else ''}" id="who" href="{BASE}/me/" aria-label="என் கணக்கும் அமைப்புகளும்">{ICONS['who']}</a>
 </div></header>
 <main class="main">{main}</main>
 <footer class="foot"><nav><a href="{BASE}/books/">எல்லா நூல்களும்</a><a href="https://www.youtube.com/@sharedchapter" rel="noopener">YouTube</a><a href="{REPO}">GitHub</a><a href="{BASE}/privacy/">தனியுரிமை</a><a href="{BASE}/terms/">விதிமுறைகள்</a></nav><p>© Shared Chapter · மூல நூல்கள் அனைத்தும் பொது உரிமை / நாட்டுடைமை</p></footer>"""
@@ -195,7 +196,37 @@ def skel(t):
 
 AUTH_ROM = {"கல்கி": "Kalki", "பாரதிதாசன்": "Bharathidasan", "சுப்பிரமணிய பாரதியார்": "Bharathiyar",
             "கம்பர்": "Kambar", "இளங்கோவடிகள்": "Ilango Adigal", "திருவள்ளுவர்": "Thiruvalluvar",
-            "மாயூரம் வேதநாயகம் பிள்ளை": "Vedanayagam Pillai"}
+            "மாயூரம் வேதநாயகம் பிள்ளை": "Vedanayagam Pillai",
+            "அ. க. நவநீதகிருட்டிணன்": "A. K. Navaneethakrishnan", "அ. கி. மூர்த்தி": "A. K. Moorthy", "அ. ச. ஞானசம்பந்தன்": "A. S. Gnanasambandan",
+            "அ. திருமலைமுத்துசாமி": "A. Thirumalaimuthusamy", "அ. மு. பரமசிவானந்தம்": "A. M. Paramasivanandam", "அபிராமி பட்டர்": "Abirami Pattar",
+            "அழ. வள்ளியப்பா": "Azha. Valliappa", "அவ்வை தி. க. சண்முகம்": "Avvai T. K. Shanmugam", "இரா. நெடுஞ்செழியன்": "R. Nedunchezhiyan",
+            "உ. வே. சாமிநாதையர்": "U. V. Swaminatha Iyer", "என். வி. கலைமணி": "N. V. Kalaimani", "எஸ். எம். கமால்": "S. M. Kamal",
+            "எஸ். எஸ். தென்னரசு": "S. S. Thennarasu", "எஸ். நவராஜ் செல்லையா": "S. Navaraj Chelliah", "ஏ. கே. வேலன்": "A. K. Velan",
+            "ஔவை சு. துரைசாமிப் பிள்ளை": "Avvai S. Duraisamy Pillai", "ஔவை. சு. துரைசாமிப் பிள்ளை": "Avvai S. Duraisamy Pillai", "க. நா. சுப்ரமண்யம்": "Ka. Naa. Subramanyam",
+            "கருணானந்தம்": "Karunanandam", "கவிமணி தேசிக விநாயகம் பிள்ளை": "Kavimani Desigavinayagam Pillai", "கா. அப்பாத்துரை": "K. Appadurai",
+            "கா. கோவிந்தன்": "K. Govindan", "கா. ந. அண்ணாதுரை": "C. N. Annadurai", "கா. ம. வேங்கடராமையா": "K. M. Venkataramaiah",
+            "கி. ஆ. பெ. விசுவநாதம்": "K. A. P. Viswanatham", "கி. வா. ஜகந்நாதன்": "Ki. Va. Jagannathan", "கு. சா. கிருஷ்ணமூர்த்தி": "K. S. Krishnamurthy",
+            "குன்றக்குடி அடிகளார்": "Kundrakudi Adigalar", "கே. பி. நீலமணி": "K. P. Neelamani", "சக்திதாசன் சுப்பிரமணியன்": "Sakthidasan Subramanian",
+            "சரோஜா ராமமூர்த்தி": "Saroja Ramamurthy", "சாமி. சிதம்பரனார்": "Sami. Chidambaranar", "சாவி": "Saavi",
+            "சி. பாலசுப்பிரமணியன்": "C. Balasubramanian", "சி. பி. சிற்றரசு": "C. P. Chitrarasu", "சின்ன அண்ணாமலை": "Chinna Annamalai",
+            "சு. சமுத்திரம்": "Su. Samuthiram", "சுந்தர சண்முகனார்": "Sundara Shanmuganar", "சுரதா": "Suratha",
+            "செ. இராசு": "S. Rasu", "த. கோவேந்தன்": "T. Kovendhan", "தி. வை. சதாசிவ பண்டாரத்தார்": "T. V. Sadasiva Pandarathar",
+            "திரு. வி. கலியாணசுந்தரனார்": "Thiru. V. Kalyanasundaram", "தெ. பொ. மீனாட்சிசுந்தரனார்": "T. P. Meenakshisundaram", "தொ. பரமசிவன்": "Tho. Paramasivan",
+            "தொ. மு. சி. ரகுநாதன்": "T. M. C. Raghunathan", "தொ. மு. பாஸ்கரத் தொண்டைமான்": "T. M. Bhaskara Thondaiman", "ந. சுப்புரெட்டியார்": "N. Subbu Reddiar",
+            "நா. பார்த்தசாரதி": "Na. Parthasarathy", "நா. வானமாமலை": "N. Vanamamalai", "நாமக்கல் கவிஞர் வெ. இராமலிங்கம் பிள்ளை": "Namakkal Kavignar V. Ramalingam Pillai",
+            "நாரா. நாச்சியப்பன்": "Nara. Nachiappan", "நெ. து. சுந்தரவடிவேலு": "N. D. Sundaravadivelu", "ப. ஜீவானந்தம்": "P. Jeevanandham",
+            "ப. ராமசாமி": "P. Ramasamy", "பம்மல் சம்பந்த முதலியார்": "Pammal Sambandha Mudaliar", "பாரதியார்": "Bharathiyar",
+            "பாலூர் கண்ணப்ப முதலியார்": "Balur Kannappa Mudaliar", "புகழேந்திப் புலவர்": "Pugazhendhi Pulavar", "புதுமைப்பித்தன்": "Pudhumaipithan",
+            "பூவை எஸ். ஆறுமுகம்": "Poovai S. Arumugam", "பூவை. எஸ். ஆறுமுகம்": "Poovai S. Arumugam", "பெ. தூரன்": "P. Thooran",
+            "பெரியசாமித் தூரன்": "Periyasamy Thooran", "பெருஞ்சித்திரனார்": "Perunchithiranar", "பொ. திருகூடசுந்தரம்": "P. Thirukooda Sundaram",
+            "மணவை முஸ்தபா": "Manavai Mustafa", "மயிலை சீனி. வேங்கடசாமி": "Mayilai Seeni. Venkatasamy", "மா. இராசமாணிக்கனார்": "M. Rajamanickam",
+            "மாக்சிம் கார்க்கி (தமிழில்: தொ. மு. சி. ரகுநாதன்)": "Maxim Gorky (Tamil: T. M. C. Raghunathan)", "மீரா": "Meera", "மு. கருணாநிதி": "M. Karunanidhi",
+            "மு. வரதராசனார்": "M. Varadarajan", "முடியரசன்": "Mudiyarasan", "முருகு சுந்தரம்": "Murugu Sundaram",
+            "முல்லை முத்தையா": "Mullai Muthiah", "மேலாண்மை பொன்னுச்சாமி": "Melanmai Ponnusamy", "ரா. சீனிவாசன்": "R. Srinivasan",
+            "ரா. பி. சேதுப்பிள்ளை": "R. P. Sethu Pillai", "ராஜம் கிருஷ்ணன்": "Rajam Krishnan", "லா. ச. ராமாமிர்தம்": "La. Sa. Ramamirtham",
+            "வ. உ. சிதம்பரம் பிள்ளை": "V. O. Chidambaram Pillai", "வடுவூர் கே. துரைசாமி ஐயங்கார்": "Vaduvur K. Duraisamy Iyengar", "வல்லிக்கண்ணன்": "Vallikannan",
+            "விந்தன்": "Vindhan", "வீராசாமி செட்டியார்": "Veerasamy Chettiar", "வெ. சாமிநாத சர்மா": "V. Swaminatha Sarma",
+            "வெள்ளியங்காட்டான்": "Velliyangattan", "வை. மு. கோதைநாயகி அம்மாள்": "Vai. Mu. Kothainayaki Ammal"}
 KIND_ROM = {"புதினம்": "Tamil novel", "வரலாற்றுப் புதினம்": "Tamil historical novel", "கவிதை": "Tamil poems",
             "காப்பியம்": "Tamil epic", "அற நூல்": "Tamil classic"}
 
@@ -286,7 +317,7 @@ def build():
         listen = '<section class="row sec"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2><a class="more" href="https://www.youtube.com/@sharedchapter" rel="noopener">சேனல் ›</a></div><div class="shelf vids">' + "".join(
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + '</div></section>'
     nch = sum(len(b["chapters"]) for b in books)
-    main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
+    main = f"""<h1 class="vh">இலவச தமிழ் புத்தகங்கள்</h1>
 {sbox}
 <div id="cont"></div>{kcard}
 {strip}
@@ -413,10 +444,43 @@ def build():
               open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
     open(os.path.join(OUT, "sw.js"), "w").write(SW.replace("__V__", ASSET_V))
 
+    # account and settings
+    os.makedirs(os.path.join(OUT, "me"), exist_ok=True)
+    def link(href, mark, b, small="", ext=False): return f'<a class="mrow" href="{href}"{" rel=noopener" if ext else ""}>{mark}<span><b>{b}</b>{f"<small>{small}</small>" if small else ""}</span><em>›</em></a>'
+    def sw(i, b, small): return f'<button class="mrow" id="{i}" type="button" role="switch" aria-checked="false"><span><b>{b}</b><small>{small}</small></span><u></u></button>'
+    def seg(k, b, opts): return f'<div class="mset"><b>{b}</b><div class="seg" data-k="{k}">' + "".join(f'<button type="button" data-v="{v}">{n}</button>' for v, n in opts) + "</div></div>"
+    nta = sum(bool(b.get("original_ta")) for b in books)
+    mbody = ('<div class="me"><h1 class="vh">என் கணக்கு</h1><div id="meac" class="mbox"></div>'
+        '<section class="mbox"><h2>நூல்கள்</h2>' + link(BASE + "/tamil/", '<i class="mi ta">அ</i>', "தமிழ் நூல்கள்", f"{nta} நூல்கள்") + link(BASE + "/english/", '<i class="mi en">A</i>', "ஆங்கில நூல்கள்", f"தமிழில் மொழிபெயர்த்தவை · {len(books) - nta} நூல்கள்") + '</section>'
+        '<section class="mbox"><h2>தோற்றம்</h2>' + sw("theme", "இரவு நிறம்", "இருட்டில் கண்ணுக்கு இதமான கருப்புப் பின்னணி") + seg("sc-lang", "தளத்தின் மொழி", (("ta", "தமிழ்"), ("en", "English"))) + '</section>'
+        '<section class="mbox"><h2>அறிவிப்புகள்</h2>' + sw("nbooks", "புதிய நூல்கள்", "புதிய நூல்கள் வந்ததும் போனில் தெரிவி") + sw("nreplies", "என் பதிவுக்குக் கருத்து", "சமூகத்தில் யாராவது கருத்து எழுதினால் தெரிவி") + '<p class="mnote" id="nnote" role="status" hidden></p></section>'
+        '<section class="mbox"><h2>வாசிப்பு</h2><p class="msample" id="msample">அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு.</p>'
+        '<div class="mset"><b>எழுத்து அளவு</b><div class="seg"><button type="button" data-z="-1" aria-label="எழுத்து சிறியது">அ−</button><span id="mfs"></span><button type="button" data-z="1" aria-label="எழுத்து பெரியது">அ+</button></div></div>'
+        + seg("sc-mode", "பின்னணி", (("paper", "காகிதம்"), ("sepia", "செபியா"), ("night", "இரவு"))) + seg("sc-ff", "எழுத்து வகை", (("serif", "அச்சு"), ("sans", "எளிய"))) + seg("sc-lh", "வரி இடைவெளி", (("1.5", "நெருக்கம்"), ("1.75", "இயல்பு"), ("2.1", "விசாலம்"))) + seg("sc-flow", "படிக்கும் முறை", (("page", "பக்கம் பக்கமாக"), ("scroll", "கீழே உருட்டு"))) + '</section>'
+        '<section class="mbox"><h2>ஆப்பும் பதிவிறக்கமும்</h2><button class="mrow" id="minst" type="button"><span><b>ஆப் போல நிறுவு</b><small>முகப்புத் திரையில் Shared Chapter ஐகான் வரும்</small></span><em>›</em></button>'
+        '<button class="mrow" id="moff" type="button" hidden><span><b>பதிவிறக்கிய நூல்களை நீக்கு</b><small></small></span><em>›</em></button>'
+        '<button class="mrow" id="mhist" type="button"><span><b>படித்த வரலாற்றை அழி</b><small>படித்த இடங்கள் எல்லாம் நீங்கும். நூலகத்தில் சேர்த்த நூல்கள் இருக்கும்.</small></span><em>›</em></button></section>'
+        '<section class="mbox"><h2>உதவி</h2>' + link(REPO + "/issues/new", "", "பிழை அல்லது கருத்தைச் சொல்லுங்கள்", "", True) + link("https://www.youtube.com/@sharedchapter", "", "YouTube சேனல்", "", True) + link(BASE + "/privacy/", "", "தனியுரிமைக் கொள்கை") + link(BASE + "/terms/", "", "பயன்பாட்டு விதிமுறைகள்") + '</section>'
+        '<section class="mbox" id="madm" hidden></section><button class="btn ghost" id="mout" type="button" hidden>வெளியேறு</button></div>'
+        f'<script src="{BASE}/assets/me.js?v={ASSET_V}" defer></script>')
+    open(os.path.join(OUT, "me", "index.html"), "w", encoding="utf-8").write(page("என் கணக்கு – Shared Chapter", "கணக்கு, தமிழ் மற்றும் ஆங்கில நூல்கள், வாசிப்பு அமைப்புகள், அறிவிப்புகள்.", "/me/", shell(mbody, "me")))
+    # the site in English: assets/en.js holds the words; it is loaded only by readers who choose English
+    ad = os.path.join(ROOT, "site", "assets")
+    D = json.load(open(os.path.join(ad, "en.json"), encoding="utf-8"))
+    D["s"].update({n: D["cats"][s] for s, n, _, _ in CATS}); del D["cats"]
+    D["t"] = {}
+    for b in books:   # Tamil books get their names in English letters
+        r = rom(b)
+        if r: D["t"].update({b["title_ta"]: r[0], b["author_ta"]: r[1]})
+        else: D["t"].update({b["title_ta"]: b["title_en"], b["author_ta"]: b["author_en"]})
+    D["t"] = {k: v for k, v in D["t"].items() if v}
+    open(os.path.join(OUT, "assets", "en.js"), "w", encoding="utf-8").write(open(os.path.join(ad, "en.js"), encoding="utf-8").read().replace("__DATA__", json.dumps(D, ensure_ascii=False, separators=(",", ":"))))
+    if os.path.exists(os.path.join(OUT, "assets", "en.json")): os.remove(os.path.join(OUT, "assets", "en.json"))
+
     # privacy policy (needed for Google sign-in)
     os.makedirs(os.path.join(OUT, "privacy"), exist_ok=True)
     pbody = """<h1>தனியுரிமைக் கொள்கை</h1>
-<div class="prose">
+<div class="prose l-ta">
 <p>Shared Chapter (sharedchapter.org) என்பது பொது உரிமை (Public Domain) நூல்களின் தமிழ் மொழிபெயர்ப்புகளை இலவசமாக வழங்கும் வலைத்தளம். விளம்பரங்கள் இல்லை; உங்கள் தகவலை யாருக்கும் விற்பதில்லை.</p>
 <h2>பதிவு இல்லாமல் படிக்கும்போது</h2>
 <p>நீங்கள் படித்த இடம், நூலகம், எழுத்து அளவு போன்ற அமைப்புகள் உங்கள் சாதனத்தின் உலாவியில் (localStorage) மட்டுமே சேமிக்கப்படும். அவை எங்களுக்கு அனுப்பப்படுவதில்லை.</p>
@@ -425,11 +489,29 @@ def build():
 <h2>Google மூலம் உள்நுழையும்போது</h2>
 <p>Google எங்களுக்கு உங்கள் பெயர், சுயவிவரப் படம், ஒரு கணக்கு அடையாள எண் ஆகியவற்றை மட்டும் தருகிறது. உங்கள் மின்னஞ்சல் முகவரியை நாங்கள் சேமிப்பதில்லை. நாங்கள் சேமிப்பவை: உங்கள் பெயர் மற்றும் படம் (மதிப்புரை, கருத்துகளுக்கு அருகில் காட்ட), நீங்கள் படித்த இடம், நூலகம், வாசிப்பு அமைப்புகள் (எந்தச் சாதனத்திலும் தொடர), நீங்கள் எழுதும் மதிப்புரைகள், கருத்துகள்.</p>
 <p>இவை Cloudflare சேவையகத்தில் சேமிக்கப்படுகின்றன. மதிப்புரைகளும் கருத்துகளும் சமூகப் பதிவுகளும் விருப்பங்களும் எங்களிடம் சேமிக்கப்படுகின்றன; மதிப்புரை, கருத்து, சமூகப் பதிவு ஆகியவை உங்கள் பெயர், படத்துடன் அனைவருக்கும் தெரியும்.</p>
+<h2>அறிவிப்புகள்</h2>
+<p>அமைப்புகளில் நீங்களே இயக்கினால் மட்டுமே அறிவிப்புகள் வரும். அதற்காக உங்கள் உலாவி தரும் ஓர் அறிவிப்பு முகவரியைச் சேமிக்கிறோம். நீங்கள் அணைத்ததும் அது நீக்கப்படும்.</p>
 <h2>நீக்குதல்</h2>
 <p>உங்கள் மதிப்புரை அல்லது கருத்தை அதன் கீழுள்ள "நீக்கு" மூலம் எப்போது வேண்டுமானாலும் நீக்கலாம். உங்கள் கணக்கையும் எல்லாத் தகவல்களையும் முழுமையாக நீக்க, <a href="https://github.com/Viswa8699/Sharedchapter/issues">GitHub</a> வழியாக அல்லது எங்கள் YouTube சேனல் மூலம் கேளுங்கள்.</p>
 <h2>குக்கீகள், கண்காணிப்பு</h2>
 <p>விளம்பர அல்லது கண்காணிப்பு குக்கீகள் இல்லை. Google உள்நுழைவு பொத்தான் Google-இன் சொந்தக் கொள்கையின்படி இயங்குகிறது.</p>
 <p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
+</div>
+<div class="prose l-en">
+<p>Shared Chapter (sharedchapter.org) offers free Tamil books: Tamil originals and Tamil translations of public domain books. There are no ads, and we never sell your information.</p>
+<h2>Reading without an account</h2>
+<p>Your reading position, library and settings are kept only in this browser (localStorage). They are not sent to us.</p>
+<h2>The "most read" count</h2>
+<p>When you open a book, we add one to that book's count for the day (only the book and the date). We do not store who read it or any IP address.</p>
+<h2>When you sign in with Google</h2>
+<p>Google gives us only your name, profile picture and an account number. We do not store your email address. We store your name and picture (shown beside what you post), your reading position, library and reading settings (so that you can continue on any device), and the reviews, comments, community posts and likes you add. Reviews, comments and community posts are visible to everyone with your name and picture. All of this is kept on Cloudflare.</p>
+<h2>Notifications</h2>
+<p>You get notifications only if you turn them on in the settings. For that we store a notification address that your browser gives us. It is removed when you turn them off.</p>
+<h2>Deleting</h2>
+<p>You can delete your own reviews, comments and posts at any time. To delete your account and everything in it, ask us through <a href="https://github.com/Viswa8699/Sharedchapter/issues">GitHub</a> or our YouTube channel.</p>
+<h2>Cookies and tracking</h2>
+<p>There are no advertising or tracking cookies. The Google sign-in button works under Google's own policy.</p>
+<p><small>Last updated: December 2026</small></p>
 </div>"""
     open(os.path.join(OUT, "privacy", "index.html"), "w", encoding="utf-8").write(page("தனியுரிமைக் கொள்கை – Shared Chapter", "Shared Chapter தனியுரிமைக் கொள்கை.", "/privacy/", shell(pbody, "lib")))
 
@@ -440,7 +522,7 @@ def build():
 
     os.makedirs(os.path.join(OUT, "terms"), exist_ok=True)
     tbody = """<h1>பயன்பாட்டு விதிமுறைகள்</h1>
-<div class="prose">
+<div class="prose l-ta">
 <p>Shared Chapter (sharedchapter.org) இலவச வாசிப்புத் தளம். இதைப் பயன்படுத்துவதன் மூலம் கீழ்க்கண்டவற்றை ஏற்கிறீர்கள்.</p>
 <h2>நூல்கள்</h2>
 <p>இங்குள்ள மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain). தமிழ் மொழிபெயர்ப்புகள் AI உதவியுடன் செய்யப்பட்டு படிப்படியாகத் திருத்தப்படுகின்றன; பிழைகள் இருக்கலாம். தனிப்பட்ட வாசிப்புக்கும் பகிர்வுக்கும் இலவசமாகப் பயன்படுத்தலாம்.</p>
@@ -451,6 +533,18 @@ def build():
 <h2>உத்தரவாதம் இல்லை</h2>
 <p>இந்தச் சேவை "உள்ளபடியே" இலவசமாக வழங்கப்படுகிறது. எப்போதும் இயங்கும் என்றோ பிழையற்றது என்றோ உத்தரவாதம் இல்லை. இந்த விதிமுறைகளை அவ்வப்போது புதுப்பிக்கலாம்.</p>
 <p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
+</div>
+<div class="prose l-en">
+<p>Shared Chapter (sharedchapter.org) is a free reading site. By using it, you accept the following.</p>
+<h2>Books</h2>
+<p>The original works here are in the public domain or nationalised. The Tamil translations of English books are made with the help of AI and corrected step by step, so there may be mistakes. They are free for personal reading and sharing.</p>
+<h2>Account</h2>
+<p>Signing in with Google is optional. Please keep your own account safe. How we handle information is explained in the <a href="/privacy/">privacy policy</a>.</p>
+<h2>Reviews, comments and community posts</h2>
+<p>Please be respectful. Abuse, hate speech, advertising, spam, other people's private information and illegal content are not allowed. We may remove such posts without notice and block accounts that keep breaking the rules. You are responsible for what you write.</p>
+<h2>No guarantee</h2>
+<p>This service is offered free of charge, as it is. We cannot guarantee that it will always work or be free of errors. These terms may be updated from time to time.</p>
+<p><small>Last updated: December 2026</small></p>
 </div>"""
     open(os.path.join(OUT, "terms", "index.html"), "w", encoding="utf-8").write(page("பயன்பாட்டு விதிமுறைகள் – Shared Chapter", "Shared Chapter பயன்பாட்டு விதிமுறைகள்.", "/terms/", shell(tbody, "lib")))
 

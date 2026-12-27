@@ -319,10 +319,8 @@ if(text){
       document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sync(false,true).catch(function(){})})}}
 
   // ---- sign-in chip on every page's top bar + Google one-tap on the home page ----
-  var topb=document.querySelector('.top');
-  if(topb&&(token||!document.getElementById('mylib'))){var chip=document.createElement('a');chip.href=BASE+'/library/';chip.className='chip';
-    if(token&&me){chip.innerHTML=av(me,'av sm');chip.setAttribute('aria-label','என் கணக்கு')}else chip.textContent='உள்நுழை';
-    topb.appendChild(chip)}
+  var whoA=document.getElementById('who');if(whoA&&token&&me)whoA.innerHTML=av(me,'av sm');
+  window.scA={api:api,av:av,esc:esc,loginBtn:loginBtn,token:token,me:me,out:logoutLocal};
   if(!token&&location.pathname.replace(BASE,'').replace(/index\.html$/,'')==='/'&&Date.now()-get('sc-onetap',0)>3*86400000){
     setTimeout(function(){gis(function(){set('sc-onetap',Date.now());try{google.accounts.id.prompt()}catch(e){}})},2500)}
 
@@ -513,5 +511,8 @@ if(text){
 (function(){var a=document.querySelector('.bkcard .about');if(!a)return;a.classList.add('fold');
   if(a.scrollHeight<a.clientHeight+30){a.classList.remove('fold');return}
   var b=document.createElement('button');b.className='mr';b.textContent='மேலும் ⌄';b.onclick=function(){b.textContent=a.classList.toggle('fold')?'மேலும் ⌄':'சுருக்கு ⌃'};a.after(b)})();
-// the அ A menu closes on a tap outside it
-document.addEventListener('click',function(ev){var d=document.querySelector('.lang[open]');if(d&&!d.contains(ev.target))d.open=false});
+// the site in Tamil or English: the அ A button switches; assets/en.js puts the English words in place
+(function(){var en=false;try{en=JSON.parse(localStorage.getItem('sc-lang'))==='en'}catch(e){}
+  var b=document.getElementById('lang');if(b)b.onclick=function(){try{localStorage.setItem('sc-lang',JSON.stringify(en?'ta':'en'))}catch(e){}location.reload()};
+  if(!en)return;var me=document.querySelector('script[src*="/assets/app.js"]'),s=document.createElement('script');
+  s.src=me.src.replace('app.js','en.js');s.onerror=function(){document.documentElement.classList.add('ok')};document.head.appendChild(s)})();

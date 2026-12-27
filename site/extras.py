@@ -15,6 +15,17 @@ self.addEventListener('fetch', e => {
       return res;
     }).catch(() => caches.match(r, { ignoreSearch: true }).then(m => m || caches.open('sc-books').then(c => c.match(r, { ignoreSearch: true })))));
 });
+// notifications (only for readers who turned them on in the settings)
+self.addEventListener('push', e => {
+  let d = {}; try { d = e.data.json(); } catch (x) {}
+  e.waitUntil(self.registration.showNotification(d.title || 'Shared Chapter', { body: d.body || '', icon: 'assets/icon-192.png', tag: d.tag || 'sc', data: d.url || '/' }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const to = new URL(e.notification.data || '/', self.registration.scope).href;
+  if (!to.startsWith(self.registration.scope)) return;
+  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(l => l.length && l[0].navigate ? l[0].focus().then(w => w.navigate(to)).catch(() => self.clients.openWindow(to)) : self.clients.openWindow(to)));
+});
 """
 
 
