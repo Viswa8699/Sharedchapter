@@ -35,8 +35,8 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   if(lib)lib.innerHTML=rows.map(function(r){var s=r.k.split('/')[0];return '<a href="'+BASE+'/books/'+r.k+'/" title="'+B[s].t.replace(/"/g,'')+'"><span class="cv" style="width:100%;height:100%">'+B[s].c+'</span></a>'}).join('');
   if(cont&&rows.length){var f=document.getElementById('feat');if(f)f.hidden=true;
     var rs=document.createElement('section');rs.className='row sec krec';
-      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2></div><div class="shelf">'+rows.slice(0,12).map(function(x){var t=x.k.split('/')[0];
-        return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div><a class="seeall" href="'+BASE+'/library/"><span>என் நூலகம்</span><i>›</i></a>';
+      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2><a class="more" href="'+BASE+'/library/">எல்லாம் ›</a></div><div class="shelf">'+rows.slice(0,12).map(function(x){var t=x.k.split('/')[0];
+        return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div>';
       cont.appendChild(rs)}
 });
 // the book read last: a small cover in the bottom bar, where the search button is for new readers

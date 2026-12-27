@@ -265,7 +265,7 @@ def build():
         + f'</span><b>{e(n)}</b></a>' for s, n, col, _ in CATS if cats[s]) + "</nav>"
     def row(title, cards, rid="", more=""):
         return (f'<section class="row sec"{f" id={chr(34)}{rid}{chr(34)}" if rid else ""}><div class="shh"><h2>{e(title)}</h2>'
-                + f'</div><div class="shelf">{cards}</div>' + (f'<a class="seeall" href="{more}" aria-label="{e(title)}: எல்லாம்"><span>எல்லாம் பார்க்க</span><i>›</i></a>' if more else "") + '</section>')
+                + (f'<a class="more" href="{more}" aria-label="{e(title)}: எல்லாம்">எல்லாம் ›</a>' if more else "") + f'</div><div class="shelf">{cards}</div></section>')
     def cat_rows(cats, base): return "".join(row(n, "".join(book_card(b, i) for i, b in cats[s][:12]), more=f"{BASE}/{base}/{s}/") for s, n, _, _ in CATS if cats[s])
     strip, shelves = cat_strip(cats, "category"), cat_rows(cats, "category")
     sbox = f'<a class="sbox slink" href="{BASE}/search/">{ICONS["search"]}<span>நூல் அல்லது ஆசிரியர்</span></a>'
@@ -283,8 +283,8 @@ def build():
     yts = [b for b in books if yt_id(b)]
     listen = ""
     if yts:
-        listen = '<section class="row sec"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2></div><div class="shelf vids">' + "".join(
-            f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + '</div><a class="seeall" href="https://www.youtube.com/@sharedchapter" rel="noopener"><span>சேனலைப் பார்க்க</span><i>›</i></a></section>'
+        listen = '<section class="row sec"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2><a class="more" href="https://www.youtube.com/@sharedchapter" rel="noopener">சேனல் ›</a></div><div class="shelf vids">' + "".join(
+            f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + '</div></section>'
     nch = sum(len(b["chapters"]) for b in books)
     main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
 {sbox}
