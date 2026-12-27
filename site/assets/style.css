@@ -375,16 +375,19 @@ html.dark .av.ph{color:#111}
 .slink{margin:0 0 6px;padding:14px 16px;border-radius:999px;color:var(--soft);font-size:16px}
 #cont .krec{margin-top:20px}#feat{margin-top:18px}
 .cats{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:26px calc(50% - 50vw) 0;padding:18px max(16px,calc(50vw - 50%));background:var(--chip)}.cats::-webkit-scrollbar{display:none}
-.cat{display:flex;flex:none;width:184px;height:84px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.cat b{flex:1;align-self:center;padding:0 9px;overflow-wrap:anywhere;font:600 14px/1.35 'Noto Sans Tamil',sans-serif}
+.cat{display:flex;flex:none;min-width:184px;height:84px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cat b{flex:1;max-width:158px;align-self:center;padding:0 12px 0 10px;font:600 14px/1.35 'Noto Sans Tamil',sans-serif}
 .cs{position:relative;width:78px;flex:none;overflow:hidden}
 .cs .cv{position:absolute;width:38px;height:48px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.45)}
 .cs .cv:nth-child(1){left:5px;top:26px}.cs .cv:nth-child(2){left:17px;top:20px}.cs .cv:nth-child(3){left:30px;top:13px;width:43px;height:58px}
 .chips a{border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:13px;color:var(--blue)}
 .last .cv{width:26px;height:26px;border-radius:4px}.last .cv i{position:absolute;left:0;bottom:0;height:3px;background:#2f8cff}
+.haslast [data-srch]{display:none}.haslast~.hsrch{display:grid}
+@media(min-width:701px){.tab,.logo b{white-space:nowrap}.tabs{align-items:center}.tab.last{padding:4px 8px;border-radius:12px}.last .cv{width:56px;height:56px;border-radius:7px;box-shadow:0 1px 5px rgba(0,0,0,.35)}}
 @media(max-width:1100px){.last .ll{display:none}}
+@media(min-width:701px) and (max-width:1000px){.tab{padding:8px 9px}.tab.last{padding:4px 8px}}
+@media(min-width:701px) and (max-width:860px){.tab svg{display:none}.tab{padding:8px 7px;font-size:14px}.last .cv svg{display:block}}
 @media(max-width:700px){
- .haslast [data-srch]{display:none}
  .tab.last{padding:2px 6px;justify-content:center}.last .cv{width:50px;height:50px;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.4)}
  .cats{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
 }
