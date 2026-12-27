@@ -393,3 +393,13 @@ html.dark .av.ph{color:#111}
  .cats{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
 }
 .bkcard .about.fold{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}.bkcard .mr{color:var(--blue);font:600 14px 'Noto Sans Tamil',sans-serif;padding:8px 0 0}
+/* home sections: a grey band between topics, a thin line above and below the covers, a full-width "see all" line */
+.sec{--g:max(18px,calc(50vw - 582px));margin:0 calc(50% - 50vw);padding:18px var(--g) 0;border-top:12px solid var(--chip)}
+.cats+.sec{border-top:0}
+.sec .shh{margin:0;padding-bottom:14px}.sec h2{font-size:21px}
+.sec .shelf{grid-auto-columns:176px;gap:18px;margin:0;padding:18px 2px 16px;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.sec .shelf.vids{grid-auto-columns:290px}
+.sec .sq b{font-size:15px}
+.seeall{display:flex;align-items:center;justify-content:space-between;min-height:58px;color:var(--blue);font:600 16px 'Noto Sans Tamil',sans-serif}.seeall i{font:400 30px/1 'Inter',sans-serif;padding:0 4px 4px}.seeall:hover span{text-decoration:underline}
+.sec~.allb{margin-top:0}.sec+.allb{margin:0 calc(50% - 50vw);padding:18px max(18px,calc(50vw - 582px));border:0;border-top:12px solid var(--chip);border-radius:0}
+@media(max-width:700px){.sec{--g:16px}.sec h2{font-size:19px}.sec .shelf{grid-auto-columns:clamp(132px,39vw,170px);gap:14px;scroll-padding-left:0}.sec .shelf.vids{grid-auto-columns:78vw}.sec .sq b{font-size:14px}.sec+.allb{padding-left:16px;padding-right:16px}}
