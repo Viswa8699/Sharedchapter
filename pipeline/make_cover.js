@@ -44,13 +44,12 @@ async function art(slug, book) {
 *{margin:0;box-sizing:border-box}body{width:800px;height:800px;overflow:hidden;background:${bg};font-family:T}
 .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${book.cover_pos || '50% 30%'}}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 42%,rgba(0,0,0,.78) 70%,rgba(0,0,0,.92) 100%)}
-.frame{position:absolute;inset:22px;border:2px solid ${accent};opacity:.75;border-radius:6px}
 .brand{position:absolute;top:44px;left:0;right:0;text-align:center;color:#fff;font-size:22px;letter-spacing:6px;opacity:.9;font-weight:400}
 .txt{position:absolute;left:60px;right:60px;bottom:70px;text-align:center;color:#fff}
 h1{font-weight:800;line-height:1.15;text-shadow:0 3px 18px rgba(0,0,0,.8)}
 .rule{width:90px;height:3px;background:${accent};margin:22px auto 18px}
 p{font-size:34px;color:${accent};font-weight:400;text-shadow:0 2px 10px rgba(0,0,0,.8)}
-</style><body>${img ? `<img class="art" src="${img}">` : ''}<div class="shade"></div><div class="frame"></div>
+</style><body>${img ? `<img class="art" src="${img}">` : ''}<div class="shade"></div>
 <div class="brand">SHARED CHAPTER</div><div class="txt"><h1 id="h">${title}</h1><div class="rule"></div><p>${esc(book.author_ta)}</p></div></body>`;
     await page.setContent(html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);

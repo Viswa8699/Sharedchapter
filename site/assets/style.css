@@ -34,6 +34,7 @@ h2.sub{font-size:clamp(18px,1.8vw,21px);color:var(--soft)}
 .eyebrow{margin:0 0 8px;font-size:13px;font-weight:600;color:var(--soft)}
 .cv{position:relative;display:block;overflow:hidden;background:var(--chip)}
 .cv svg,.cv img{object-fit:cover;position:absolute;inset:0;width:100%;height:100%}
+.cv img{transform:scale(1.095)}   /* the cover pictures have a thin line frame drawn 3% from the edge; this keeps it out of sight */
 .cv em{position:absolute;left:9%;right:9%;bottom:9%;font:700 clamp(13px,1.2vw,16px)/1.25 'Noto Sans Tamil',sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6);overflow-wrap:break-word}
 .box{margin-top:26px}
 .shh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
