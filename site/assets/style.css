@@ -425,7 +425,6 @@ html.en .bken{display:none}.l-en{display:none}html.en .l-en{display:block}html.e
 .mset .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .msample{margin:4px 0;padding:16px;border-radius:12px;border:1px solid var(--line)}
 .mnote{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:var(--chip);font-size:14px;line-height:1.6}
-.mac{display:flex;align-items:center;gap:14px;padding:10px 0}.mac .av{width:58px;height:58px;font-size:24px}.mac b{display:block;font-size:19px;line-height:1.35}.mac small{color:var(--soft);line-height:1.5;display:block}
+.mac{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:10px 0;width:100%;text-align:left;color:inherit}.mac>span:not(.av){flex:1;min-width:0;overflow-wrap:anywhere}.mac>i{flex:0 0 100%;text-align:center;font:700 16px/1.4 'Noto Sans Tamil',sans-serif;color:#c5221f;border-top:1px solid var(--line);padding:14px 0 4px}html.dark .mac>i{color:#ff8a80}.mac .av{width:58px;height:58px;font-size:24px}.mac b{display:block;font-size:19px;line-height:1.35}.mac small{color:var(--soft);line-height:1.5;display:block}
 #meac .lgn{padding:14px 0;text-align:center}#madm input,#madm textarea{display:block;width:100%;margin:8px 0;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit}#madm .btn{margin:4px 0 12px}
 [hidden].mrow,.mnote[hidden],.mbox[hidden]{display:none}
-#mout{display:block;margin:4px auto 24px}#mout[hidden]{display:none}

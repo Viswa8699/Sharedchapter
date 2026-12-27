@@ -8,8 +8,9 @@ addEventListener('DOMContentLoaded',function(){
 
   // who is signed in
   var ac=$('meac');
-  if(A.token&&A.me){ac.innerHTML='<div class="mac">'+A.av(A.me)+'<div><b>'+A.esc(A.me.name)+'</b><small>Google கணக்குடன் உள்நுழைந்துள்ளீர்கள்</small></div></div>';
-    var o=$('mout');o.hidden=false;o.onclick=function(){if(!confirm('வெளியேறவா?'))return;o.disabled=true;
+  if(A.token&&A.me){ac.innerHTML='<button type="button" class="mac" id="mout">'+A.av(A.me)+'<span><b>'+A.esc(A.me.name)+'</b><small>Google கணக்குடன் உள்நுழைந்துள்ளீர்கள்</small></span><i>வெளியேறு</i></button>';
+    var o=$('mout');$('who').onclick=function(e){e.preventDefault();o.click()};   // on this page the photo in the header does the same
+    o.onclick=function(){if(!confirm('வெளியேறவா?'))return;o.disabled=true;
       subNow().then(function(s){return s&&A.api('/push/unsub',{method:'POST',body:{endpoint:s.endpoint}}).then(function(){return s.unsubscribe()}).then(function(){set('sc-push',{})})}).catch(function(){})
         .then(function(){return A.api('/logout',{method:'POST',body:{}})}).catch(function(){}).then(function(){A.out();location.reload()})}}
   else if(A.loginBtn)A.loginBtn(ac,'<b>போன் மாறினாலும் படித்த இடத்திலிருந்தே தொடர</b> உள்நுழையுங்கள்.');else ac.hidden=true;

@@ -461,7 +461,7 @@ def build():
         '<button class="mrow" id="moff" type="button" hidden><span><b>பதிவிறக்கிய நூல்களை நீக்கு</b><small></small></span><em>›</em></button>'
         '<button class="mrow" id="mhist" type="button"><span><b>படித்த வரலாற்றை அழி</b><small>படித்த இடங்கள் எல்லாம் நீங்கும். நூலகத்தில் சேர்த்த நூல்கள் இருக்கும்.</small></span><em>›</em></button></section>'
         '<section class="mbox"><h2>உதவி</h2>' + link(REPO + "/issues/new", "", "பிழை அல்லது கருத்தைச் சொல்லுங்கள்", "", True) + link("https://www.youtube.com/@sharedchapter", "", "YouTube சேனல்", "", True) + link(BASE + "/privacy/", "", "தனியுரிமைக் கொள்கை") + link(BASE + "/terms/", "", "பயன்பாட்டு விதிமுறைகள்") + '</section>'
-        '<section class="mbox" id="madm" hidden></section><button class="btn ghost" id="mout" type="button" hidden>வெளியேறு</button></div>'
+        '<section class="mbox" id="madm" hidden></section></div>'
         f'<script src="{BASE}/assets/me.js?v={ASSET_V}" defer></script>')
     open(os.path.join(OUT, "me", "index.html"), "w", encoding="utf-8").write(page("என் கணக்கு – Shared Chapter", "கணக்கு, தமிழ் மற்றும் ஆங்கில நூல்கள், வாசிப்பு அமைப்புகள், அறிவிப்புகள்.", "/me/", shell(mbody, "me")))
     # the site in English: assets/en.js holds the words; it is loaded only by readers who choose English
