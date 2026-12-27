@@ -33,17 +33,20 @@ if(recent.length&&(lib||cont))withBooks(function(B){
   var seen={},rows=[];
   recent.forEach(function(r){var s=r.k.split('/')[0];if(!seen[s]&&B[s]){seen[s]=1;rows.push(r)}});
   if(lib)lib.innerHTML=rows.map(function(r){var s=r.k.split('/')[0];return '<a href="'+BASE+'/books/'+r.k+'/" title="'+B[s].t.replace(/"/g,'')+'"><span class="cv" style="width:100%;height:100%">'+B[s].c+'</span></a>'}).join('');
-  if(cont&&rows.length){var r=rows[0],s=r.k.split('/')[0],cn=+r.k.split('/')[1],b0=B[s],ci=Math.max(1,cn-(b0.f||1)+1),
-      pc=Math.max(1,Math.min(100,Math.round((ci-1+(r.p||0))/b0.n*100))),u=BASE+'/books/'+r.k+'/';
-    var a=document.createElement('section');a.className='kcard kcont';
-    a.innerHTML='<a class="cv kcv" href="'+u+'">'+b0.c+'</a><div class="ktx"><p class="kick">தொடர்ந்து படியுங்கள்</p><b class="ft"><a href="'+u+'"></a></b><span class="fa"></span><span class="kbar"><i style="width:'+pc+'%"></i></span><span class="kch">அத்தியாயம் '+ci+' / '+b0.n+' · '+pc+'%</span><a class="btn" href="'+u+'">தொடர்ந்து படி</a></div>';
-    a.querySelector('.ft a').textContent=b0.t;a.querySelector('.fa').textContent=b0.a||'';cont.appendChild(a);
-    var f=document.getElementById('feat');if(f)f.hidden=true;
-    if(rows.length>1){var rs=document.createElement('section');rs.className='row krec';
-      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2><a class="more" href="'+BASE+'/library/">என் நூலகம் ›</a></div><div class="shelf">'+rows.slice(1,13).map(function(x){var t=x.k.split('/')[0];
+  if(cont&&rows.length){var f=document.getElementById('feat');if(f)f.hidden=true;
+    var rs=document.createElement('section');rs.className='row krec';
+      rs.innerHTML='<div class="shh"><h2>சமீபத்தில் படித்தவை</h2><a class="more" href="'+BASE+'/library/">என் நூலகம் ›</a></div><div class="shelf">'+rows.slice(0,12).map(function(x){var t=x.k.split('/')[0];
         return '<a class="sq" href="'+BASE+'/books/'+x.k+'/"><span class="cv">'+B[t].c+'</span><b>'+B[t].t.replace(/</g,'&lt;')+'</b><span>'+(B[t].a||'').replace(/</g,'&lt;')+'</span></a>'}).join('')+'</div>';
-      cont.appendChild(rs)}}
+      cont.appendChild(rs)}
 });
+// the book read last: a small cover in the bottom bar, where the search button is for new readers
+(function(){var n=document.querySelector('.tabs'),s=n&&n.querySelector('[data-srch]');if(!s||!recent.length)return;
+  function put(r,b){var a=document.createElement('a'),pc=Math.max(3,Math.min(100,Math.round((Math.max(0,+r.k.split('/')[1]-(b.f||1))+(r.p||0))/b.n*100)));
+    a.className='tab last';a.href=BASE+'/books/'+r.k+'/';a.setAttribute('aria-label','தொடர்ந்து படிக்க: '+b.t);a.title=b.t;
+    a.innerHTML='<span class="cv">'+b.c.replace(' loading="lazy"','')+'<i style="width:'+pc+'%"></i></span><span class="ll">தொடர்ந்து படிக்க</span>';n.classList.add('haslast');s.after(a)}
+  var r=recent[0],sl=r.k.split('/')[0],L=get('sc-last',null);
+  if(L&&L.s===sl&&L.b&&L.v===1)return put(r,L.b);
+  withBooks(function(B){var i=0;while(i<recent.length&&!B[recent[i].k.split('/')[0]])i++;if(i===recent.length)return;var x=recent[i],k=x.k.split('/')[0];set('sc-last',{v:1,s:k,b:B[k]});put(x,B[k])})})();
 // most read: count one read per book per day on this phone; the home page shows the book read most in the last 14 days
 (function(){var API=document.body.dataset.api;if(!API)return;
   var t=document.getElementById('text'),day=new Date().toISOString().slice(0,10);
@@ -506,3 +509,7 @@ if(text){
   b.addEventListener('click',function(){var on=document.documentElement.classList.toggle('dark');
     try{localStorage.setItem('sc-theme',JSON.stringify(on?'dark':'light'))}catch(e){}
     var m=document.querySelector('meta[name=theme-color]');if(m)m.content=on?'#0f0f0f':'#ffffff'})})();
+// book page: a long introduction is folded to a few lines
+(function(){var a=document.querySelector('.bkcard .about');if(!a)return;a.classList.add('fold');
+  if(a.scrollHeight<a.clientHeight+30){a.classList.remove('fold');return}
+  var b=document.createElement('button');b.className='mr';b.textContent='மேலும் ⌄';b.onclick=function(){b.textContent=a.classList.toggle('fold')?'மேலும் ⌄':'சுருக்கு ⌃'};a.after(b)})();

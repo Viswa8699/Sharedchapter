@@ -134,13 +134,35 @@ ICONS = {
  "yt": '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3z"/></svg>',
 }
 
+# reading categories: address, name, tile colour, and the book genres that belong to it
+CATS = [
+    ("novels", "புதினங்கள்", "#7a2e3a", ("புதினம்", "புனைவு", "காதல்")),
+    ("short-stories", "சிறுகதைகள்", "#1f5c57", ("சிறுகதைகள்", "கதைகள்")),
+    ("children", "சிறுவர் கதைகள்", "#d98324", ("சிறுவர் கதைகள்",)),
+    ("mystery", "மர்மம்", "#23304d", ("மர்மம்",)),
+    ("adventure", "சாகசம்", "#8a5a1c", ("சாகசம்",)),
+    ("historical-novels", "வரலாற்றுப் புதினங்கள்", "#6b3f1d", ("வரலாற்றுப் புதினம்",)),
+    ("self-help", "சுய முன்னேற்றம்", "#2f6b3a", ("சுய முன்னேற்றம்",)),
+    ("horror", "திகில்", "#3b1f4a", ("திகில்",)),
+    ("science-fiction", "அறிவியல் புனைவு", "#1d5673", ("அறிவியல் புனைவு", "கற்பனை")),
+    ("biography", "வாழ்க்கை வரலாறு", "#5a5346", ("வாழ்க்கை வரலாறு", "தன் வரலாறு", "நினைவுக் குறிப்புகள்")),
+    ("history", "வரலாறு", "#8c3b22", ("வரலாறு",)),
+    ("philosophy", "தத்துவமும் ஆன்மிகமும்", "#4a4a7d", ("தத்துவம்", "ஆன்மிகம்", "பக்தி")),
+    ("poetry", "கவிதை", "#97406b", ("கவிதை",)),
+    ("literature", "இலக்கியம்", "#3d5a2a", ("இலக்கியம்", "காப்பியம்", "அற நூல்")),
+    ("essays", "கட்டுரைகள்", "#50606e", ("கட்டுரைகள்",)),
+    ("drama-humour", "நாடகமும் நகைச்சுவையும்", "#a34a4a", ("நாடகம்", "நகைச்சுவை", "நையாண்டி")),
+    ("travel-science", "பயணமும் அறிவியலும்", "#27706b", ("பயணம்", "அறிவியல்")),
+]
+CAT_OF = {g: c for c in CATS for g in c[3]}
+
 def shell(main, active="home"):
     def tab(key, href, icon, label, extra=""):
         return f'<a class="tab{" on" if active == key else ""}" href="{href}"{extra}>{ICONS[icon]}<span>{label}</span></a>'
     return f"""<header class="hd"><div class="hdin top">
 <a class="logo" href="{BASE}/" aria-label="Shared Chapter முகப்பு"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 10.5c-2.4-1.7-5.4-2.3-8.5-2v14c3.1-.3 6.1.3 8.5 2 2.4-1.7 5.4-2.3 8.5-2v-14c-3.1-.3-6.1.3-8.5 2zM16 10.5v14" fill="none" stroke="var(--bg)" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>Shared Chapter</b><small>இலவச தமிழ் புத்தகங்கள்</small></span></a>
 <nav class="tabs" aria-label="பட்டி">
-{tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("comm", BASE + "/community/", "comm", "சமூகம்")}{tab("search", BASE + "/search/", "search", "தேடல்")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
+{tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("comm", BASE + "/community/", "comm", "சமூகம்")}{tab("search", BASE + "/search/", "search", "தேடல்", " data-srch")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
 </nav>
 <a class="ib hsrch" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
 <button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
@@ -230,18 +252,20 @@ def build():
     # home
     ogb = next((b for b in books if os.path.exists(os.path.join(ROOT, "books", b["slug"], "cover.jpg"))), None)
     home_og = f'<meta property="og:image" content="{SITE_URL}/books/{ogb["slug"]}/cover.jpg">' if ogb else ""
-    genres = {}
-    FICTION = {"மர்மம்", "சாகசம்", "திகில்", "அறிவியல் புனைவு", "புனைவு", "காதல்", "கற்பனை", "மர்மமும் சாகசமும்"}
+    PREF = ["ponniyin-selvan", "sivagamiyin-sabatham", "thirukkural", "pudhumaipithan-kathaigal", "parthiban-kanavu", "study-in-scarlet", "art-of-war", "as-a-man-thinketh", "dracula", "en-sarithiram", "jekyll-and-hyde", "kalvanin-kadhali"]
+    cats = {c[0]: [] for c in CATS}
     for i, b in enumerate(books):
-        g = "தமிழ் மூல நூல்கள்" if b.get("original_ta") else (b.get("genre") or "நூல்கள்")
-        genres.setdefault("கதைகள்" if g in FICTION else g, []).append((i, b))
-    order = ["தமிழ் மூல நூல்கள்", "சுய முன்னேற்றம்", "தத்துவம்", "கதைகள்"]
-    genres = dict(sorted(genres.items(), key=lambda kv: order.index(kv[0]) if kv[0] in order else len(order)))
-    glist = list(genres.items())
+        g = b.get("genre", "")
+        if g not in CAT_OF: print(f"NOTE: {b['slug']}: genre {g!r} has no category in CATS, shown under essays")
+        cats[CAT_OF.get(g, CATS[14])[0]].append((i, b))
+    for v in cats.values(): v.sort(key=lambda x: PREF.index(x[1]["slug"]) if x[1]["slug"] in PREF else len(PREF))   # stable: well-known books first
+    strip = '<nav class="cats" aria-label="வகைகள்">' + "".join(
+        f'<a class="cat" href="{BASE}/category/{s}/"><span class="cs" style="background:{col}">' + "".join(f'<span class="cv">{cover_svg(b, i)}</span>' for i, b in cats[s][:3])
+        + f'</span><b>{e(n)}</b></a>' for s, n, col, _ in CATS if cats[s]) + "</nav>"
     def row(title, cards, rid="", more=""):
         return (f'<section class="row"{f" id={chr(34)}{rid}{chr(34)}" if rid else ""}><div class="shh"><h2>{e(title)}</h2>'
                 + (f'<a class="more" href="{more}">எல்லாம் ›</a>' if more else "") + f'</div><div class="shelf">{cards}</div></section>')
-    shelves = "".join(row(g, "".join(book_card(b, i) for i, b in lst), f"g-{gi}") for gi, (g, lst) in enumerate(glist))
+    shelves = "".join(row(n, "".join(book_card(b, i) for i, b in cats[s][:12]), more=f"{BASE}/category/{s}/") for s, n, _, _ in CATS if cats[s])
     feat = next((b for b in books if b.get("featured")), books[0] if books else None)
     fi = books.index(feat) if feat else 0
     kcard = ""
@@ -250,7 +274,6 @@ def build():
                  f'<div class="ktx"><p class="kick">அதிகம் படிக்கப்படுவது</p><b class="ft"><a href="{BASE}/books/{feat["slug"]}/">{e(feat["title_ta"])}</a></b>'
                  f'<span class="fa">{e(feat["author_ta"])}</span><span class="fn">{len(feat["chapters"])} அத்தியாயங்கள்</span>'
                  f'<a class="btn" href="{BASE}/books/{feat["slug"]}/{feat["chapters"][0]["n"]}/">படிக்கத் தொடங்கு</a></div></section>')
-    PREF = ["ponniyin-selvan", "sivagamiyin-sabatham", "thirukkural", "pudhumaipithan-kathaigal", "parthiban-kanavu", "study-in-scarlet", "art-of-war", "as-a-man-thinketh", "dracula", "en-sarithiram", "jekyll-and-hyde", "kalvanin-kadhali"]
     pop = [b for s_ in PREF for b in books if b["slug"] == s_]
     pop += [b for b in books if b not in pop][:max(0, 12 - len(pop))]
     popular = row("பிரபலமான நூல்கள்", "".join(book_card(b, books.index(b)) for b in pop[:12]), more=BASE + "/books/")
@@ -261,9 +284,11 @@ def build():
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + "</div></section>"
     nch = sum(len(b["chapters"]) for b in books)
     main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
+<a class="sbox slink" href="{BASE}/search/">{ICONS["search"]}<span>நூல், ஆசிரியர் பெயரைத் தேடுங்கள்</span></a>
 <div id="cont"></div>{kcard}
-<a class="allb" href="{BASE}/books/">{ICONS["books"]}<span><b>எல்லா நூல்களும்</b><small>{len(books)} நூல்கள்</small></span><i>›</i></a>
+{strip}
 {popular}{shelves}{listen}
+<a class="allb" href="{BASE}/books/">{ICONS["books"]}<span><b>எல்லா நூல்களும்</b><small>{len(books)} நூல்கள்</small></span><i>›</i></a>
 <p class="tagline">{len(books)} நூல்கள் · {nch} அத்தியாயங்கள் · முழுவதும் இலவசம் · விளம்பரம் இல்லை</p>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
         "Free Tamil Books Online – இலவச தமிழ் புத்தகங்கள் படிக்க | Shared Chapter",
@@ -273,10 +298,17 @@ def build():
     urls.append("/")
 
     # all books
-    allb = '<h1>எல்லா நூல்களும்</h1><div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
+    allb = '<h1>எல்லா நூல்களும்</h1>' + strip + '<div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
     os.makedirs(os.path.join(OUT, "books"), exist_ok=True)
     open(os.path.join(OUT, "books", "index.html"), "w", encoding="utf-8").write(page("All Free Tamil Books – எல்லா தமிழ் நூல்களும் | Shared Chapter", "All free Tamil books on Shared Chapter: Kalki novels, Thirukkural, Silappathikaram, Kambaramayanam, Bharathiyar and world classics in Tamil. தமிழில் படிக்கக் கிடைக்கும் அனைத்து நூல்களும்.", "/books/", shell(allb, "books")))
     urls.append("/books/")
+
+    for s, n, _, _ in CATS:
+        if not cats[s]: continue
+        os.makedirs(os.path.join(OUT, "category", s), exist_ok=True)
+        gbody = f'<h1>{e(n)}</h1><p class="lead">{len(cats[s])} நூல்கள்</p><div class="grid">' + "".join(book_card(b, i) for i, b in cats[s]) + "</div>"
+        open(os.path.join(OUT, "category", s, "index.html"), "w", encoding="utf-8").write(page(f"{n} – இலவச தமிழ் நூல்கள் (Free Tamil {s.replace('-', ' ')}) | Shared Chapter", f"{n}: {len(cats[s])} தமிழ் நூல்கள் இலவசமாகப் படிக்க. " + ", ".join(b["title_ta"] for _, b in cats[s][:6]) + ".", f"/category/{s}/", shell(gbody, "books")))
+        urls.append(f"/category/{s}/")
 
     for i, b in enumerate(books):
         bdir = os.path.join(OUT, "books", b["slug"]); os.makedirs(bdir, exist_ok=True)
@@ -300,7 +332,8 @@ def build():
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
         mins = sum(max(1, round(c["words"]/120)) for c in b["chapters"])
         rtime = f"{mins} நிமி." if mins < 60 else f"{round(mins/60)} மணி நேரம்"
-        chips = "".join(f"<span>{e(x)}</span>" for x in (b.get("genre", ""), str(b.get("year") or ""), "தமிழ் மூல நூல்" if b.get("original_ta") else "தமிழில் மொழிபெயர்ப்பு") if x)
+        gc = CAT_OF.get(b.get("genre", ""))
+        chips = (f"<a href='{BASE}/category/{gc[0]}/'>{e(b['genre'])}</a>" if gc else "") + "".join(f"<span>{e(x)}</span>" for x in (str(b.get("year") or ""), "தமிழ் மூல நூல்" if b.get("original_ta") else "தமிழில் மொழிபெயர்ப்பு") if x)
         cvf = cover_file(b); nby = by_author[b["author_ta"]]
         talk = '' if not API else f"""<a class='bkau bkcm' href='{BASE}/community/?slug={b['slug']}'>{ICONS['comm']}<span><b>இந்த நூல் பற்றிப் பேசுங்கள்</b><small>பிடித்த வரி, கருத்து, கேள்வி</small></span><em>சமூகம் ›</em></a>"""
         body = f"""<section class="bk"><div class="bkbg"{f' style="--cv:url({BASE}{bpath}{cvf})"' if cvf else ""}></div>
