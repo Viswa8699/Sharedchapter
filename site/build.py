@@ -317,12 +317,13 @@ def build():
         listen = '<section class="row sec"><div class="shh"><h2>YouTube-ல் கேளுங்கள்</h2><a class="more" href="https://www.youtube.com/@sharedchapter" rel="noopener">சேனல் ›</a></div><div class="shelf vids">' + "".join(
             f'<a class="vid" href="{e(b["youtube"])}" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/{yt_id(b)}/mqdefault.jpg" alt="" loading="lazy"><i>{ICONS["yt"]}</i></span><b>{e(b["title_ta"])}</b><span>தமிழ் ஒலிப்புத்தகம்</span></a>' for b in yts) + '</div></section>'
     nch = sum(len(b["chapters"]) for b in books)
+    nta = sum(bool(b.get("original_ta")) for b in books)
     main = f"""<h1 class="vh">இலவச தமிழ் புத்தகங்கள்</h1>
 {sbox}
 <div id="cont"></div>{kcard}
 {strip}
 {popular}{shelves}{listen}
-<a class="allb" href="{BASE}/books/">{ICONS["books"]}<span><b>எல்லா நூல்களும்</b><small>{len(books)} நூல்கள்</small></span><i>›</i></a>
+<div class="langs"><a class="mrow" href="{BASE}/tamil/"><i class="mi ta">அ</i><span><b>தமிழ் நூல்கள்</b><small>{nta} நூல்கள்</small></span><em>›</em></a><a class="mrow" href="{BASE}/english/"><i class="mi en">A</i><span><b>ஆங்கில நூல்கள்</b><small>தமிழில் மொழிபெயர்த்தவை · {len(books) - nta} நூல்கள்</small></span><em>›</em></a></div>
 <p class="tagline">{len(books)} நூல்கள் · {nch} அத்தியாயங்கள் · முழுவதும் இலவசம் · விளம்பரம் இல்லை</p>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
         "Free Tamil Books Online – இலவச தமிழ் புத்தகங்கள் படிக்க | Shared Chapter",
@@ -449,9 +450,7 @@ def build():
     def link(href, mark, b, small="", ext=False): return f'<a class="mrow" href="{href}"{" rel=noopener" if ext else ""}>{mark}<span><b>{b}</b>{f"<small>{small}</small>" if small else ""}</span><em>›</em></a>'
     def sw(i, b, small): return f'<button class="mrow" id="{i}" type="button" role="switch" aria-checked="false"><span><b>{b}</b><small>{small}</small></span><u></u></button>'
     def seg(k, b, opts): return f'<div class="mset"><b>{b}</b><div class="seg" data-k="{k}">' + "".join(f'<button type="button" data-v="{v}">{n}</button>' for v, n in opts) + "</div></div>"
-    nta = sum(bool(b.get("original_ta")) for b in books)
     mbody = ('<div class="me"><h1 class="vh">என் கணக்கு</h1><div id="meac" class="mbox"></div>'
-        '<section class="mbox"><h2>நூல்கள்</h2>' + link(BASE + "/tamil/", '<i class="mi ta">அ</i>', "தமிழ் நூல்கள்", f"{nta} நூல்கள்") + link(BASE + "/english/", '<i class="mi en">A</i>', "ஆங்கில நூல்கள்", f"தமிழில் மொழிபெயர்த்தவை · {len(books) - nta} நூல்கள்") + '</section>'
         '<section class="mbox"><h2>தோற்றம்</h2>' + sw("theme", "இரவு நிறம்", "இருட்டில் கண்ணுக்கு இதமான கருப்புப் பின்னணி") + seg("sc-lang", "தளத்தின் மொழி", (("ta", "தமிழ்"), ("en", "English"))) + '</section>'
         '<section class="mbox"><h2>அறிவிப்புகள்</h2>' + sw("nbooks", "புதிய நூல்கள்", "புதிய நூல்கள் வந்ததும் போனில் தெரிவி") + sw("nreplies", "என் பதிவுக்குக் கருத்து", "சமூகத்தில் யாராவது கருத்து எழுதினால் தெரிவி") + '<p class="mnote" id="nnote" role="status" hidden></p></section>'
         '<section class="mbox"><h2>வாசிப்பு</h2><p class="msample" id="msample">அகர முதல எழுத்தெல்லாம் ஆதி பகவன் முதற்றே உலகு.</p>'
@@ -463,7 +462,7 @@ def build():
         '<section class="mbox"><h2>உதவி</h2>' + link(REPO + "/issues/new", "", "பிழை அல்லது கருத்தைச் சொல்லுங்கள்", "", True) + link("https://www.youtube.com/@sharedchapter", "", "YouTube சேனல்", "", True) + link(BASE + "/privacy/", "", "தனியுரிமைக் கொள்கை") + link(BASE + "/terms/", "", "பயன்பாட்டு விதிமுறைகள்") + '</section>'
         '<section class="mbox" id="madm" hidden></section></div>'
         f'<script src="{BASE}/assets/me.js?v={ASSET_V}" defer></script>')
-    open(os.path.join(OUT, "me", "index.html"), "w", encoding="utf-8").write(page("என் கணக்கு – Shared Chapter", "கணக்கு, தமிழ் மற்றும் ஆங்கில நூல்கள், வாசிப்பு அமைப்புகள், அறிவிப்புகள்.", "/me/", shell(mbody, "me")))
+    open(os.path.join(OUT, "me", "index.html"), "w", encoding="utf-8").write(page("என் கணக்கு – Shared Chapter", "கணக்கு, வாசிப்பு அமைப்புகள், அறிவிப்புகள்.", "/me/", shell(mbody, "me")))
     # the site in English: assets/en.js holds the words; it is loaded only by readers who choose English
     ad = os.path.join(ROOT, "site", "assets")
     D = json.load(open(os.path.join(ad, "en.json"), encoding="utf-8"))
