@@ -8,11 +8,20 @@ on:
       html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
       wsearch: { description: "Tamil Wikisource: words to search, separated by | (prints matching page titles)", required: false, default: "" }
       page: { description: "Project Madurai page paths (| list, e.g. pmworks.html): print its text and links", required: false, default: "" }
+      wsdump: { description: "Tamil Wikisource scan books, separated by | (prints their pages as base64)", required: false, default: "" }
+      wsfind: { description: "with wsdump: searches, separated by |", required: false, default: "" }
 permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - if: inputs.wsdump != ''
+        uses: actions/checkout@v4
+      - if: inputs.wsdump != ''
+        env: { D: "${{ inputs.wsdump }}", F: "${{ inputs.wsfind }}" }
+        run: |
+          python3 pipeline/ws_dump.py "$D" "$F"
+          echo "B64BEGIN"; tar cJ ws | base64 -w 4000; echo "B64END"
       - if: inputs.page != ''
         env: { P: "${{ inputs.page }}" }
         run: |

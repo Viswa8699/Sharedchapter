@@ -406,8 +406,9 @@ def build():
             btitle = f"{b['title_ta']} ({r[0]}) – {b['author_ta']} | Free {r[2]} online | Shared Chapter"
             bdesc = f"{r[0]} by {r[1]} – read the full {r[2]} free online. {b['title_ta']} – {b['author_ta']}, முழுவதும் இலவசமாகப் படியுங்கள், EPUB பதிவிறக்கம். " + b.get("about", "")[:80]
         else:
-            btitle = f"{b['title_ta']}{ten} தமிழில் – {b['author_ta']} | Shared Chapter"
-            bdesc = f"{b['title_ta']} – {b['author_ta']}. தமிழில் இலவசமாக, அத்தியாயம் அத்தியாயமாகப் படியுங்கள். " + b.get("about", "")[:110]
+            en = b["title_en"] or b["title_ta"]   # people search "metamorphosis in tamil", so the English name leads
+            btitle = f"{en} in Tamil – {b['title_ta']} ({b['author_ta']}) | Read free online"
+            bdesc = f"{en} by {b['author_en']} in Tamil – read the full book free online, no sign-up, free EPUB download. {b['title_ta']} – {b['author_ta']}, தமிழில் முழுவதும் இலவசமாக. " + b.get("about", "")[:80]
         open(os.path.join(bdir, "index.html"), "w", encoding="utf-8").write(page(
             btitle, bdesc,
             bpath, shell(body, "books"), f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' + og))
