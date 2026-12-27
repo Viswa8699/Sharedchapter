@@ -1,4 +1,4 @@
-// Shared Chapter API: Google login, reading sync across devices, ratings/reviews, chapter comments.
+// Shared Chapter API: Google login, reading sync across devices, ratings/reviews, chapter comments, community posts.
 // Runs on Cloudflare Workers (free plan) with a D1 database bound as DB.
 // Settings (Worker variables): GOOGLE_CLIENT_ID, ORIGINS (comma list), ADMINS (comma list of Google account ids).
 
@@ -121,6 +121,27 @@ async function route(req, env, url) {
     return json(r.results, 200, { 'cache-control': 'public, max-age=300' });
   }
 
+  // ---- community: text posts about books (hidden: 0 shown, 1 removed by the admin, 2 held after reports) ----
+  if (path === '/feed' && m === 'GET') {
+    const v = await who(req, env), g = k => url.searchParams.get(k), uid = v ? v.id : '';
+    const w = [], a = [uid];
+    if (g('held')) { if (!v || !v.admin) return json({ error: 'not found' }, 404); w.push('(p.hidden = 2 OR (p.hidden = 0 AND EXISTS (SELECT 1 FROM reports x WHERE x.pid = p.id)))'); }
+    else w.push('p.hidden = 0');
+    if (g('id')) { w.push('p.id = ?'); a.push(+g('id') || 0); }
+    if (g('slug')) { if (!okSlug(g('slug'))) return json({ error: 'slug' }, 400); w.push('p.slug = ?'); a.push(g('slug')); }
+    if (g('before')) { w.push('p.id < ?'); a.push(+g('before') || 0); }
+    const r = await env.DB.prepare(`SELECT p.id, p.uid, u.name, u.pic, p.slug, p.ch, p.quote, p.body, p.t, p.hidden,
+      (SELECT COUNT(*) FROM likes l WHERE l.pid = p.id) AS likes, EXISTS (SELECT 1 FROM likes l WHERE l.pid = p.id AND l.uid = ?) AS mine,
+      (SELECT COUNT(*) FROM replies c WHERE c.pid = p.id AND c.hidden = 0) AS replies
+      FROM posts p JOIN users u ON u.id = p.uid WHERE ${w.join(' AND ')} ORDER BY p.id DESC LIMIT 20`).bind(...a).all();
+    return json({ list: r.results });
+  }
+  const rl = path.match(/^\/posts\/(\d{1,12})\/replies$/);
+  if (rl && m === 'GET') {
+    const r = await env.DB.prepare('SELECT c.id, c.uid, u.name, u.pic, c.body, c.t FROM replies c JOIN posts p ON p.id = c.pid JOIN users u ON u.id = c.uid WHERE c.pid = ? AND c.hidden = 0 AND p.hidden = 0 ORDER BY c.id LIMIT 200').bind(+rl[1]).all();
+    return json({ list: r.results });
+  }
+
   // ---- signed-in ----
   const u = await who(req, env);
   if (!u) return json({ error: 'login needed' }, 401);
@@ -178,7 +199,58 @@ async function route(req, env, url) {
     await q.run();
     return json({ ok: true });
   }
+  if (path === '/posts' && m === 'POST') {
+    const quote = clean(body.quote, 600), text = clean(body.body, 1000), ch = okCh(body.ch) ? String(body.ch) : null;
+    if (!okSlug(body.slug)) return json({ error: 'எந்த நூல் என்று தேர்ந்தெடுங்கள்.' }, 400);
+    if (!quote && !text) return json({ error: 'ஏதாவது எழுதுங்கள்.' }, 400);
+    const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM posts WHERE uid = ? AND t > ?').bind(u.id, now() - DAY).first();
+    if (c.n >= 10 && !u.admin) return json({ error: 'இன்றைக்குப் பதிவு வரம்பு முடிந்தது. நாளை மீண்டும் எழுதுங்கள்.' }, 429);
+    const r = await env.DB.prepare('INSERT INTO posts (uid, slug, ch, quote, body, t) VALUES (?, ?, ?, ?, ?, ?) RETURNING id').bind(u.id, body.slug, ch, quote, text, now()).first();
+    return json({ ok: true, id: r.id });
+  }
+  const pm = path.match(/^\/posts\/(\d{1,12})(?:\/(like|replies|report|restore))?$/);
+  if (pm) {
+    const id = +pm[1], act = pm[2];
+    const p = await env.DB.prepare('SELECT uid, hidden FROM posts WHERE id = ?').bind(id).first();
+    if (!p || (p.hidden && !u.admin)) return json({ error: 'இந்தப் பதிவு இப்போது இல்லை.' }, 404);
+    if (!act && m === 'DELETE') {
+      if (p.uid === u.id) await env.DB.batch(['posts WHERE id', 'likes WHERE pid', 'replies WHERE pid', 'reports WHERE pid'].map(x => env.DB.prepare(`DELETE FROM ${x} = ?`).bind(id)));
+      else if (u.admin) await env.DB.prepare('UPDATE posts SET hidden = 1 WHERE id = ?').bind(id).run();
+      else return json({ error: 'not yours' }, 403);
+      return json({ ok: true });
+    }
+    if (act === 'like' && m === 'POST') {
+      await env.DB.prepare(body.on ? 'INSERT OR IGNORE INTO likes (pid, uid) VALUES (?, ?)' : 'DELETE FROM likes WHERE pid = ? AND uid = ?').bind(id, u.id).run();
+      return json({ ok: true });
+    }
+    if (act === 'replies' && m === 'POST') {
+      const text = clean(body.body, 600);
+      if (!text) return json({ error: 'ஏதாவது எழுதுங்கள்.' }, 400);
+      const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM replies WHERE uid = ? AND t > ?').bind(u.id, now() - DAY).first();
+      if (c.n >= 50 && !u.admin) return json({ error: 'இன்றைக்குக் கருத்து வரம்பு முடிந்தது. நாளை மீண்டும் எழுதுங்கள்.' }, 429);
+      await env.DB.prepare('INSERT INTO replies (pid, uid, body, t) VALUES (?, ?, ?, ?)').bind(id, u.id, text, now()).run();
+      return json({ ok: true });
+    }
+    if (act === 'report' && m === 'POST') {   // three different readers' reports hold a post back until the admin looks at it
+      await env.DB.prepare('INSERT OR IGNORE INTO reports (pid, uid, t) VALUES (?, ?, ?)').bind(id, u.id, now()).run();
+      await env.DB.prepare('UPDATE posts SET hidden = 2 WHERE id = ?1 AND hidden = 0 AND (SELECT COUNT(*) FROM reports WHERE pid = ?1) >= 3').bind(id).run();
+      return json({ ok: true });
+    }
+    if (act === 'restore' && m === 'POST' && u.admin) {
+      await env.DB.batch([env.DB.prepare('UPDATE posts SET hidden = 0 WHERE id = ?').bind(id), env.DB.prepare('DELETE FROM reports WHERE pid = ?').bind(id)]);
+      return json({ ok: true });
+    }
+  }
+  const rm = path.match(/^\/replies\/(\d{1,12})$/);
+  if (rm && m === 'DELETE') {
+    const q = u.admin ? env.DB.prepare('UPDATE replies SET hidden = 1 WHERE id = ?').bind(+rm[1]) : env.DB.prepare('DELETE FROM replies WHERE id = ? AND uid = ?').bind(+rm[1], u.id);
+    await q.run();
+    return json({ ok: true });
+  }
   if (path === '/ban' && m === 'POST' && u.admin) {
+    if (String(body.uid) === u.id) return json({ error: 'உங்களை நீங்களே தடுக்க முடியாது.' }, 400);
+    await env.DB.prepare('UPDATE posts SET hidden = 1 WHERE uid = ?').bind(String(body.uid)).run();
+    await env.DB.prepare('UPDATE replies SET hidden = 1 WHERE uid = ?').bind(String(body.uid)).run();
     await env.DB.prepare('UPDATE users SET banned = 1 WHERE id = ?').bind(String(body.uid)).run();
     await env.DB.prepare('UPDATE comments SET hidden = 1 WHERE uid = ?').bind(String(body.uid)).run();
     await env.DB.prepare('UPDATE reviews SET hidden = 1 WHERE uid = ?').bind(String(body.uid)).run();

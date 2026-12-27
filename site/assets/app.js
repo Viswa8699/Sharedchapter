@@ -376,6 +376,74 @@ if(text){
       f.querySelector('#cmgo').onclick=function(){var ta=f.querySelector('textarea'),g=this;if(!ta.value.trim())return;g.disabled=true;
         api('/comments',{method:'POST',body:{slug:cs,ch:cc,body:ta.value}}).then(function(){ta.value='';loadC()}).catch(function(e){alert(e&&e.error||'பதிவிட முடியவில்லை')}).then(function(){g.disabled=false})}}
     var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting){io2.disconnect();loadC()}},{rootMargin:'800px'});io2.observe(cm)}
+
+  // ---- reader: a selected line can be shared in the community ----
+  var tx=document.getElementById('text');
+  if(tx){var qb=document.createElement('button'),qt='',qh=null;qb.className='qshare';qb.hidden=true;qb.textContent='✎ சமூகத்தில் பகிர்';document.body.appendChild(qb);
+    document.addEventListener('selectionchange',function(){clearTimeout(qh);qh=setTimeout(function(){var s=getSelection(),v=s&&!s.isCollapsed?String(s).trim():'',n=v&&s.anchorNode;
+      if(n&&n.nodeType!==1)n=n.parentNode;var ok=v.length>3&&n&&tx.contains(n)&&!n.closest('.cm');if(ok)qt=v.slice(0,600);qb.hidden=!ok},250)});
+    qb.addEventListener('click',function(e){e.stopPropagation();var k=tx.dataset.key.split('/');try{sessionStorage.setItem('sc-quote',JSON.stringify({slug:k[0],ch:k[1],q:qt}))}catch(x){}location.href=BASE+'/community/?new=1'})}
+
+  // ---- community feed ----
+  var fd=document.getElementById('feed');
+  if(fd){var qs=new URLSearchParams(location.search),fs=qs.get('slug'),fp=qs.get('p'),held=qs.get('held'),bk={},L=document.getElementById('fdl'),posts={};
+    var HE='<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.3 3.5 9.3A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.4c0 6-8.5 11.2-8.5 11.2z"/></svg>',CO='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4.5 4V16H4z"/></svg>',SH='<svg viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v7h14v-7"/></svg>';
+    function need(){var f=document.getElementById('fdnew');f.scrollIntoView({behavior:'smooth',block:'center'});var g=f.querySelector('.gbtn');if(g)g.focus({preventScroll:true})}
+    function err(e){alert(e&&e.error||'இணைப்பில் சிக்கல். மீண்டும் முயலுங்கள்.')}
+    function card(p){var b=bk[p.slug]||{t:p.slug,a:'',c:''},own=me&&p.uid===me.id,adm=me&&me.admin,u=BASE+'/books/'+esc(p.slug)+'/';posts[p.id]=p;
+      return '<article class="po" data-id="'+p.id+'"><header>'+av(p)+'<div><b>'+esc(p.name)+'</b><small>'+ago(p.t)+'</small></div><details class="pm"><summary aria-label="மேலும்">⋯</summary><div>'+
+        (own||adm?'<button data-x="del">நீக்கு</button>':'')+(!own?'<button data-x="rep">புகார் செய்</button>':'')+(adm&&!own?'<button data-x="ban">இவரைத் தடு</button>':'')+(adm&&held?'<button data-x="res">சரியானது, வைத்திரு</button>':'')+'</div></details></header>'+
+        (p.quote?'<blockquote>'+esc(p.quote)+'</blockquote>':'')+(p.body?'<p class="pb">'+esc(p.body)+'</p>':'')+
+        '<a class="pbk" href="'+u+(p.ch?esc(p.ch)+'/':'')+'"><span class="cv">'+b.c+'</span><span><b>'+esc(b.t)+'</b><small>'+esc(b.a)+(p.ch?' · அத்தியாயம் '+esc(p.ch):'')+'</small></span><i>படிக்க ›</i></a>'+
+        '<footer><button data-x="like" class="'+(p.mine?'on':'')+'" aria-label="விருப்பம்">'+HE+'<span>'+(p.likes||'')+'</span></button><button data-x="com" aria-label="கருத்துகள்">'+CO+'<span>'+(p.replies||'')+'</span></button><button data-x="sh" aria-label="பகிர்">'+SH+'</button></footer><div class="prs" hidden></div></article>'}
+    var more=null;
+    function load(before){var q=[];if(fs)q.push('slug='+encodeURIComponent(fs));if(fp)q.push('id='+encodeURIComponent(fp));if(held)q.push('held=1');if(before)q.push('before='+before);
+      return api('/feed?'+q.join('&')).then(function(j){if(more)more.remove();if(!before)L.innerHTML='';
+        L.insertAdjacentHTML('beforeend',j.list.map(card).join(''));
+        if(!before&&!j.list.length)L.innerHTML='<p class="empty">'+(held?'பார்க்க வேண்டிய புகார் எதுவும் இல்லை.':fp?'இந்தப் பதிவு இப்போது இல்லை.':fs?'இந்த நூல் பற்றி இன்னும் பதிவு இல்லை. முதல் பதிவை நீங்கள் எழுதுங்கள்.':'இன்னும் பதிவு இல்லை. முதல் பதிவை நீங்கள் எழுதுங்கள்.')+'</p>';
+        if(j.list.length===20){more=document.createElement('button');more.className='btn ghost fdm';more.textContent='மேலும் காட்டு';more.onclick=function(){more.disabled=true;load(j.list[19].id).catch(function(e){more.disabled=false;err(e)})};L.after(more)}
+        if(fp&&j.list.length===1)replies(L.querySelector('.po'),true)})}
+    function first(){load().catch(function(){L.innerHTML='<p class="empty">பதிவுகளை ஏற்ற முடியவில்லை. இணைய இணைப்பைப் பாருங்கள்.</p>'})}
+    function replies(el,open){var d=el.querySelector('.prs'),id=el.dataset.id;if(!open&&!d.hidden){d.hidden=true;return}d.hidden=false;
+      return api('/posts/'+id+'/replies').then(function(j){el.querySelector('[data-x=com] span').textContent=j.list.length||'';
+        d.innerHTML=j.list.map(function(c){return '<div class="cmt">'+av(c)+'<div><b>'+esc(c.name)+'</b> <small>'+ago(c.t)+'</small><p>'+esc(c.body)+'</p>'+((me&&(c.uid===me.id||me.admin))?'<button class="lnk" data-dr="'+c.id+'">நீக்கு</button>':'')+'</div></div>'}).join('')+
+          (token?'<form class="prf"><input maxlength="600" placeholder="கருத்து எழுதுங்கள்…" aria-label="கருத்து"><button class="btn">அனுப்பு</button></form>':'<p class="empty">கருத்து எழுத உள்நுழையுங்கள்.</p>');
+        var f=d.querySelector('form');if(f)f.onsubmit=function(e){e.preventDefault();var i=f.querySelector('input'),b=f.querySelector('button');if(!i.value.trim())return;b.disabled=true;
+          api('/posts/'+id+'/replies',{method:'POST',body:{body:i.value}}).then(function(){return replies(el,true)}).catch(function(x){b.disabled=false;err(x)})};
+        d.querySelectorAll('[data-dr]').forEach(function(b){b.onclick=function(){if(confirm('இந்தக் கருத்தை நீக்கவா?'))api('/replies/'+b.dataset.dr,{method:'DELETE'}).then(function(){replies(el,true)}).catch(err)}})}).catch(err)}
+    L.addEventListener('click',function(e){var b=e.target.closest('[data-x]');if(!b)return;var el=b.closest('.po'),p=posts[el.dataset.id],x=b.dataset.x,m=b.closest('details');if(m)m.open=false;
+      if(x==='com'){replies(el);return}
+      if(x==='sh'){var u=location.origin+BASE+'/community/?p='+p.id,s=(p.quote?'“'+p.quote.slice(0,160)+'” – ':'')+((bk[p.slug]||{}).t||'');
+        if(navigator.share)navigator.share({text:s,url:u}).catch(function(){});else window.open('https://wa.me/?text='+encodeURIComponent(s+' '+u),'_blank','noopener');return}
+      if(!token){need();return}
+      if(x==='like'){var on=!p.mine;p.mine=on;p.likes+=on?1:-1;function pt(){b.classList.toggle('on',!!p.mine);b.querySelector('span').textContent=p.likes||''}pt();
+        api('/posts/'+p.id+'/like',{method:'POST',body:{on:on}}).catch(function(z){p.mine=!on;p.likes+=on?-1:1;pt();err(z)})}
+      if(x==='del'&&confirm('இந்தப் பதிவை நீக்கவா?'))api('/posts/'+p.id,{method:'DELETE'}).then(function(){el.remove()}).catch(err);
+      if(x==='rep'&&confirm('இந்தப் பதிவு தவறானது என்று புகார் செய்யவா?'))api('/posts/'+p.id+'/report',{method:'POST',body:{}}).then(function(){alert('நன்றி. நாங்கள் பார்க்கிறோம்.')}).catch(err);
+      if(x==='ban'&&confirm(p.name+' எழுதிய எல்லாவற்றையும் மறைத்து, இனி எழுதவிடாமல் தடுக்கவா?'))api('/ban',{method:'POST',body:{uid:p.uid}}).then(first).catch(err);
+      if(x==='res')api('/posts/'+p.id+'/restore',{method:'POST',body:{}}).then(function(){el.remove()}).catch(err)});
+    document.addEventListener('click',function(e){L.querySelectorAll('details[open]').forEach(function(d){if(!d.contains(e.target))d.open=false})});
+    function compose(){var N=document.getElementById('fdnew'),dq=null,sel=null;try{dq=JSON.parse(sessionStorage.getItem('sc-quote'))}catch(x){}
+      if(!token){loginBtn(N,dq&&qs.get('new')?'நீங்கள் தேர்ந்தெடுத்த வரியைப் பகிர உள்நுழையுங்கள்':'பதிவு எழுத உள்நுழையுங்கள்');N.className='fdc';return}
+      N.className='fdc';N.innerHTML='<button type="button" class="fdo">'+av(me)+'<span>நீங்கள் படித்ததில் பிடித்தது என்ன?</span></button><form hidden><div class="fbk"><input type="search" placeholder="எந்த நூல்? பெயரை எழுதுங்கள்…" autocomplete="off" aria-label="நூல்"><div class="fbl"></div><div class="fbs" hidden></div></div>'+
+        '<textarea class="fq" rows="3" maxlength="600" placeholder="நூலில் பிடித்த வரி (விருப்பம்)"></textarea><textarea class="ft2" rows="3" maxlength="1000" placeholder="உங்கள் கருத்து… இந்த நூலின் சிறப்பு என்ன?"></textarea><div class="fbt"><button type="button" class="btn ghost">வேண்டாம்</button><button class="btn">பதிவிடு</button></div></form>';
+      var o=N.querySelector('.fdo'),f=N.querySelector('form'),i=f.querySelector('input'),l=f.querySelector('.fbl'),s=f.querySelector('.fbs'),q=f.querySelector('.fq'),t=f.querySelector('.ft2'),ch=null;
+      function pick(k,c){sel=k;ch=c||null;var b=bk[k];i.hidden=!!b;l.innerHTML='';s.hidden=!b;if(b){s.innerHTML='<span class="cv">'+b.c+'</span><b>'+esc(b.t)+(ch?' · அத். '+esc(ch):'')+'</b><button type="button" class="lnk">மாற்று</button>';s.querySelector('button').onclick=function(){pick(null);i.value='';i.focus()}}}
+      function open(){o.hidden=true;f.hidden=false}
+      function shut(){o.hidden=false;f.hidden=true;q.value=t.value='';pick(fs&&bk[fs]?fs:null);try{sessionStorage.removeItem('sc-quote')}catch(x){}}
+      o.onclick=function(){open();(sel?t:i).focus()};f.querySelector('.fbt .ghost').onclick=shut;
+      i.oninput=function(){var v=i.value.trim().toLowerCase();if(!v){l.innerHTML='';return}
+        l.innerHTML=Object.keys(bk).filter(function(k){return bk[k].t.toLowerCase().indexOf(v)>=0||k.replace(/-/g,' ').indexOf(v)>=0}).slice(0,6).map(function(k){return '<button type="button" data-k="'+esc(k)+'"><span class="cv">'+bk[k].c+'</span><span><b>'+esc(bk[k].t)+'</b><small>'+esc(bk[k].a)+'</small></span></button>'}).join('')||'<p class="empty">இந்தப் பெயரில் நூல் இல்லை.</p>'};
+      l.onclick=function(e){var b=e.target.closest('[data-k]');if(b){pick(b.dataset.k);t.focus()}};
+      pick(fs&&bk[fs]?fs:null);
+      if(dq&&qs.get('new')){pick(dq.slug,dq.ch);q.value=dq.q||'';open()}
+      f.onsubmit=function(e){e.preventDefault();if(!sel){alert('எந்த நூல் என்று தேர்ந்தெடுங்கள்.');i.focus();return}if(!q.value.trim()&&!t.value.trim()){t.focus();return}
+        var g=f.querySelector('.fbt .btn:not(.ghost)');g.disabled=true;
+        api('/posts',{method:'POST',body:{slug:sel,ch:ch,quote:q.value,body:t.value}}).then(function(){shut();if(qs.get('new'))history.replaceState(null,'',location.pathname);return load()}).catch(err).then(function(){g.disabled=false})}}
+    fetch(BASE+'/assets/books.json').then(function(r){return r.json()}).catch(function(){return {}}).then(function(j){bk=j;
+      var F=document.getElementById('fdf');if(fs||fp||held)F.innerHTML='<p class="fdh"><b>'+(held?'புகார் வந்த பதிவுகள்':fs?esc((bk[fs]||{}).t||fs):'ஒரு பதிவு')+'</b><a href="'+BASE+'/community/">எல்லாப் பதிவுகளும் ›</a></p>';
+      if(token&&!held)api('/me').then(function(r){me=r.user;set('sc-user',me);if(me.admin&&!fs&&!fp)F.innerHTML='<p class="fdh"><a href="'+BASE+'/community/?held=1">புகார் வந்த பதிவுகள் ›</a></p>';first()}).catch(first);else first();
+      compose()})}
 })();
 
 // Kindle-style pages: the chapter is laid out in screen-sized pages that turn sideways

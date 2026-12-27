@@ -6,7 +6,7 @@ workers_dev = true
 [vars]
 ORIGINS = "https://sharedchapter.org,https://www.sharedchapter.org"
 GOOGLE_CLIENT_ID = "417007200868-p0perqieej4pt103pebjf9c8pp80ofi9.apps.googleusercontent.com"
-ADMINS = ""
+ADMINS = ""   # the live value is set in Cloudflare, not in this public file
 
 [[d1_databases]]
 binding = "DB"

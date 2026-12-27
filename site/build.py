@@ -114,8 +114,9 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 </body></html>"""
 
 ICONS = {
+ "comm": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 4h13v9H9l-4 3.5V13H3z"/><path d="M19 9h2v8h-2v3l-4-3h-4"/></svg>',
  "down": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M4 20h16"/></svg>',
- "epub": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2.6-1.8-5.6-2.3-9-2v14c3.400-.3 6.400.2 9 2 2.600-1.800 5.600-2.300 9-2V4c-3.400-.3-6.400.2-9 2zM12 6v14"/></svg>',
+ "epub": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2.6-1.8-5.6-2.3-9-2v14c3.4-.3 6.400.2 9 2 2.600-1.800 5.600-2.300 9-2V4c-3.4-.3-6.400.2-9 2zM12 6v14"/></svg>',
  "arrow": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
  "free": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zm0 0h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>',
  "noad": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>',
@@ -139,7 +140,7 @@ def shell(main, active="home"):
     return f"""<header class="hd"><div class="hdin top">
 <a class="logo" href="{BASE}/" aria-label="Shared Chapter முகப்பு"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M16 10.5c-2.4-1.7-5.4-2.3-8.5-2v14c3.1-.3 6.1.3 8.5 2 2.4-1.7 5.4-2.3 8.5-2v-14c-3.1-.3-6.1.3-8.5 2zM16 10.5v14" fill="none" stroke="var(--bg)" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>Shared Chapter</b><small>இலவச தமிழ் புத்தகங்கள்</small></span></a>
 <nav class="tabs" aria-label="பட்டி">
-{tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("books", BASE + "/books/", "books", "நூல்கள்")}{tab("search", BASE + "/search/", "search", "தேடல்")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
+{tab("home", BASE + "/", "home", "முகப்பு")}{tab("lib", BASE + "/library/", "lib", "என் நூலகம்")}{tab("comm", BASE + "/community/", "comm", "சமூகம்")}{tab("search", BASE + "/search/", "search", "தேடல்")}{tab("yt", "https://www.youtube.com/@sharedchapter", "yt", "YouTube", ' rel="noopener" data-yt')}
 </nav>
 <a class="ib hsrch" href="{BASE}/search/" aria-label="தேடல்">{ICONS['search']}</a>
 <button class="ib theme" id="theme" aria-label="வெள்ளை / கருப்பு நிறம் மாற்று" title="வெள்ளை / கருப்பு"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
@@ -223,7 +224,7 @@ def build():
     os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
     sbody = """<h1>தேடல்</h1>
 <div class="sbox">""" + ICONS["search"] + """<input id="q" type="search" placeholder="நூல், ஆசிரியர், அத்தியாயம்… (தமிழ் / English)" autocomplete="off" aria-label="தேடல்"></div>
-<div id="res" class="res"></div><noscript><p class="lead">தேட JavaScript தேவை.</p></noscript>"""
+<div id="res" class="res"></div><a class="allb" id="allb" href="""+chr(34)+BASE+"/books/"+chr(34)+""">"""+ICONS["books"]+"""<span><b>எல்லா நூல்களும்</b><small>முழுப் பட்டியல்</small></span><i>›</i></a><noscript><p class="lead">தேட JavaScript தேவை.</p></noscript>"""
     open(os.path.join(OUT, "search", "index.html"), "w", encoding="utf-8").write(page("தேடல் – Shared Chapter", "Shared Chapter நூல்களையும் அத்தியாயங்களையும் தேடுங்கள்.", "/search/", shell(sbody, "search")))
 
     # home
@@ -261,6 +262,7 @@ def build():
     nch = sum(len(b["chapters"]) for b in books)
     main = f"""<h1 class="ph">இலவச தமிழ் புத்தகங்கள்</h1>
 <div id="cont"></div>{kcard}
+<a class="allb" href="{BASE}/books/">{ICONS["books"]}<span><b>எல்லா நூல்களும்</b><small>{len(books)} நூல்கள்</small></span><i>›</i></a>
 {popular}{shelves}{listen}
 <p class="tagline">{len(books)} நூல்கள் · {nch} அத்தியாயங்கள் · முழுவதும் இலவசம் · விளம்பரம் இல்லை</p>"""
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page(
@@ -308,6 +310,7 @@ def build():
 <div class="bkgo" data-go="{b['slug']}">{first}</div></div>
 <a class="bkau" href="{BASE}/search/?q={quote(b['author_ta'])}"><i>{e(b['author_ta'][:1])}</i><span><b>{e(b['author_ta'])}</b><small>{f"இந்தத் தளத்தில் {nby} நூல்கள்" if nby > 1 else "ஆசிரியர்"}</small></span>{'<em>மற்ற நூல்கள் ›</em>' if nby > 1 else ""}</a>
 {f'<div class="btns bkyt">{yt}</div>' if yt else ""}</section>
+{'' if not API else f"""<a class='bkau bkcm' href='{BASE}/community/?slug={b['slug']}'>{ICONS['comm']}<span><b>இந்த நூல் பற்றிப் பேசுங்கள்</b><small>பிடித்த வரி, கருத்து, கேள்வி</small></span><em>சமூகம் ›</em></a>"""}
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{(" – இலவசப் பகிர்வு அனுமதியுடன், நன்றி" if "Madurai" in source_name(b) else " (CC BY-SA)") if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
@@ -368,7 +371,7 @@ def build():
 <p>ஒரு நூலின் அத்தியாயத்தைத் திறக்கும்போது, அந்த நூலுக்கு நாளுக்கு ஒரு எண்ணிக்கை மட்டும் சேர்க்கிறோம் (நூலின் பெயரும் தேதியும் மட்டும்). யார் படித்தார் என்பதோ, IP முகவரியோ சேமிக்கப்படுவதில்லை.</p>
 <h2>Google மூலம் உள்நுழையும்போது</h2>
 <p>Google எங்களுக்கு உங்கள் பெயர், சுயவிவரப் படம், ஒரு கணக்கு அடையாள எண் ஆகியவற்றை மட்டும் தருகிறது. உங்கள் மின்னஞ்சல் முகவரியை நாங்கள் சேமிப்பதில்லை. நாங்கள் சேமிப்பவை: உங்கள் பெயர் மற்றும் படம் (மதிப்புரை, கருத்துகளுக்கு அருகில் காட்ட), நீங்கள் படித்த இடம், நூலகம், வாசிப்பு அமைப்புகள் (எந்தச் சாதனத்திலும் தொடர), நீங்கள் எழுதும் மதிப்புரைகள், கருத்துகள்.</p>
-<p>இவை Cloudflare சேவையகத்தில் சேமிக்கப்படுகின்றன. மதிப்புரைகளும் கருத்துகளும் உங்கள் பெயருடன் அனைவருக்கும் தெரியும்.</p>
+<p>இவை Cloudflare சேவையகத்தில் சேமிக்கப்படுகின்றன. மதிப்புரைகளும் கருத்துகளும் சமூகப் பதிவுகளும் விருப்பங்களும் எங்களிடம் சேமிக்கப்படுகின்றன; மதிப்புரை, கருத்து, சமூகப் பதிவு ஆகியவை உங்கள் பெயர், படத்துடன் அனைவருக்கும் தெரியும்.</p>
 <h2>நீக்குதல்</h2>
 <p>உங்கள் மதிப்புரை அல்லது கருத்தை அதன் கீழுள்ள "நீக்கு" மூலம் எப்போது வேண்டுமானாலும் நீக்கலாம். உங்கள் கணக்கையும் எல்லாத் தகவல்களையும் முழுமையாக நீக்க, <a href="https://github.com/Viswa8699/Sharedchapter/issues">GitHub</a> வழியாக அல்லது எங்கள் YouTube சேனல் மூலம் கேளுங்கள்.</p>
 <h2>குக்கீகள், கண்காணிப்பு</h2>
@@ -376,6 +379,11 @@ def build():
 <p><small>கடைசியாகப் புதுப்பிக்கப்பட்டது: டிசம்பர் 2026</small></p>
 </div>"""
     open(os.path.join(OUT, "privacy", "index.html"), "w", encoding="utf-8").write(page("தனியுரிமைக் கொள்கை – Shared Chapter", "Shared Chapter தனியுரிமைக் கொள்கை.", "/privacy/", shell(pbody, "lib")))
+
+    os.makedirs(os.path.join(OUT, "community"), exist_ok=True)
+    cbody = """<div class="fd" id="feed"><h1>சமூகம்</h1><p class="lead">படித்த நூல்களில் பிடித்த வரிகளையும் கருத்துகளையும் பகிருங்கள்.</p><div id="fdnew"></div><div id="fdf"></div><div id="fdl"></div><noscript><p class="lead">இந்தப் பக்கத்துக்கு JavaScript தேவை.</p></noscript></div>"""
+    open(os.path.join(OUT, "community", "index.html"), "w", encoding="utf-8").write(page("வாசகர் சமூகம் – தமிழ் நூல்கள் பற்றிய கருத்துகள் | Shared Chapter", "தமிழ் வாசகர்கள் படித்த நூல்களில் பிடித்த வரிகளையும் கருத்துகளையும் பகிரும் இடம்.", "/community/", shell(cbody, "comm")))
+    urls.append("/community/")
 
     os.makedirs(os.path.join(OUT, "terms"), exist_ok=True)
     tbody = """<h1>பயன்பாட்டு விதிமுறைகள்</h1>
@@ -385,7 +393,7 @@ def build():
 <p>இங்குள்ள மூல நூல்கள் அனைத்தும் பொது உரிமை (Public Domain). தமிழ் மொழிபெயர்ப்புகள் AI உதவியுடன் செய்யப்பட்டு படிப்படியாகத் திருத்தப்படுகின்றன; பிழைகள் இருக்கலாம். தனிப்பட்ட வாசிப்புக்கும் பகிர்வுக்கும் இலவசமாகப் பயன்படுத்தலாம்.</p>
 <h2>கணக்கு</h2>
 <p>Google மூலம் உள்நுழைவது விருப்பம் மட்டுமே. உங்கள் கணக்கை நீங்களே பாதுகாக்க வேண்டும். தகவல்களை எப்படிக் கையாள்கிறோம் என்பது <a href="/privacy/">தனியுரிமைக் கொள்கையில்</a> உள்ளது.</p>
-<h2>மதிப்புரைகள், கருத்துகள்</h2>
+<h2>மதிப்புரைகள், கருத்துகள், சமூகப் பதிவுகள்</h2>
 <p>மரியாதையாக எழுதுங்கள். திட்டுதல், வெறுப்புப் பேச்சு, விளம்பரம், ஸ்பேம், பிறர் தனிப்பட்ட தகவல், சட்டவிரோத உள்ளடக்கம் கூடாது. இவற்றை முன்னறிவிப்பின்றி நீக்கவும், மீண்டும் மீறும் கணக்குகளைத் தடுக்கவும் எங்களுக்கு உரிமை உண்டு. நீங்கள் எழுதுவதற்கு நீங்களே பொறுப்பு.</p>
 <h2>உத்தரவாதம் இல்லை</h2>
 <p>இந்தச் சேவை "உள்ளபடியே" இலவசமாக வழங்கப்படுகிறது. எப்போதும் இயங்கும் என்றோ பிழையற்றது என்றோ உத்தரவாதம் இல்லை. இந்த விதிமுறைகளை அவ்வப்போது புதுப்பிக்கலாம்.</p>
