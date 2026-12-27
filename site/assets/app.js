@@ -60,6 +60,11 @@ if(recent.length&&(lib||cont))withBooks(function(B){
     f.querySelector('.btn').href=u+(B[s].f||1)+'/';
   })}).catch(function(){});
 })();
+// book page: the read button goes back to where the reader stopped
+var go=document.querySelector('[data-go]');
+if(go){var ga=go.querySelector('a'),gk=recent.filter(function(r){return r.k.indexOf(go.dataset.go+'/')===0})[0];
+  if(ga&&gk){var gl=[].slice.call(document.querySelectorAll('.chs [data-ch]')),gi=gl.findIndex(function(a){return a.dataset.ch===gk.k});
+    if(gi>=0){if(gk.p>0.97&&gl[gi+1])gi++;ga.href=gl[gi].href;ga.textContent='தொடர்ந்து படிக்க · அத்தியாயம் '+gl[gi].querySelector('.no').textContent}}}
 // share: phone share sheet when there is one, else the WhatsApp link
 document.querySelectorAll('[data-share]').forEach(function(a){a.addEventListener('click',function(ev){
   if(navigator.share){ev.preventDefault();navigator.share({title:document.title,text:a.dataset.text,url:a.dataset.share}).catch(function(){})}})});
@@ -167,18 +172,18 @@ if(text){
   // save to my library
   var saved=get('sc-saved',[]);
   document.querySelectorAll('[data-save]').forEach(function(b){var s=b.dataset.save,l=b.querySelector('span');
-    function paint(){var on=saved.indexOf(s)>=0;b.classList.toggle('on',on);if(l)l.textContent=on?'நூலகத்தில் உள்ளது ✓':'நூலகத்தில் சேர்'}
+    function paint(){var on=saved.indexOf(s)>=0;b.classList.toggle('on',on);if(l)l.textContent=on?'நூலகத்தில் ✓':'நூலகம்'}
     paint();b.onclick=function(){saved=get('sc-saved',[]);var i=saved.indexOf(s);if(i>=0)saved.splice(i,1);else saved.unshift(s);set('sc-saved',saved);paint()}});
 
   // save every chapter for reading without internet
   document.querySelectorAll('[data-offline]').forEach(function(b){var l=b.querySelector('span');
     if(!('caches' in window)){b.hidden=true;return}
     var urls=JSON.parse(b.dataset.offline),k='sc-off-'+urls[0];
-    if(get(k,0))l.textContent='இணையம் இல்லாமலும் படிக்கலாம் ✓';
+    if(get(k,0))l.textContent='சேமித்தது ✓';
     b.onclick=function(){var done=0;b.disabled=true;
-      caches.open('sc-books').then(function(c){return Promise.all(urls.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return c.put(u,r)}).then(function(){done++;l.textContent='சேமிக்கிறது… '+done+'/'+urls.length})}))})
-      .then(function(){set(k,1);l.textContent='இணையம் இல்லாமலும் படிக்கலாம் ✓'})
-      .catch(function(){l.textContent='சேமிக்க முடியவில்லை — மீண்டும் முயலுங்கள்'})
+      caches.open('sc-books').then(function(c){return Promise.all(urls.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return c.put(u,r)}).then(function(){done++;l.textContent=done+'/'+urls.length})}))})
+      .then(function(){set(k,1);l.textContent='சேமித்தது ✓'})
+      .catch(function(){l.textContent='மீண்டும் முயலுங்கள்'})
       .then(function(){b.disabled=false})}});
 
   // library page
@@ -328,8 +333,9 @@ if(text){
   function starsHtml(n){var s='';for(var i=1;i<=5;i++)s+=i<=Math.round(n)?'★':'☆';return s}
   var rv=document.getElementById('reviews');
   if(rv){var slug=rv.dataset.slug,top=document.getElementById('rating');
+    function showTop(j){if(top)top.innerHTML=j.n?'<b class="has">★ '+j.avg+'</b><small>'+j.n+' மதிப்பீடுகள்</small>':'<b>☆</b><small>மதிப்பிடுங்கள்</small>'}
     function load(){api('/reviews?slug='+slug).then(function(j){
-      if(top){if(j.n){top.hidden=false;top.innerHTML='<span>'+starsHtml(j.avg)+'</span> '+j.avg+' · '+j.n+' மதிப்பீடுகள்'}else top.hidden=true}
+      showTop(j);
       rv.querySelector('.rvsum').innerHTML=j.n?'<b class="big">'+j.avg+'</b><span class="st">'+starsHtml(j.avg)+'</span><small>'+j.n+' வாசகர்கள் மதிப்பிட்டுள்ளனர்</small>':'<small>இன்னும் மதிப்புரை இல்லை. முதல் மதிப்புரையை நீங்கள் எழுதுங்கள்!</small>';
       var mine=null;
       rv.querySelector('.rvlist').innerHTML=j.list.map(function(r){if(me&&r.uid===me.id)mine=r;
@@ -349,7 +355,7 @@ if(text){
       f.querySelector('#rvgo').onclick=function(){if(!st){alert('நட்சத்திரங்களைத் தேர்ந்தெடுங்கள்');return}var g=this;g.disabled=true;
         api('/reviews',{method:'POST',body:{slug:slug,stars:st,body:ta.value}}).then(load).catch(function(e){alert(e&&e.error||'சேமிக்க முடியவில்லை')}).then(function(){g.disabled=false})}}
     var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();load()}},{rootMargin:'600px'});io.observe(rv);
-    if(top)api('/reviews?slug='+slug).then(function(j){if(j.n){top.hidden=false;top.innerHTML='<span>'+starsHtml(j.avg)+'</span> '+j.avg+' · '+j.n+' மதிப்பீடுகள்'}}).catch(function(){})}
+    if(top)api('/reviews?slug='+slug).then(function(j){showTop(j)}).catch(function(){})}
 
   // ---- star badges on book cards ----
   var cards=document.querySelectorAll('[data-pv]');

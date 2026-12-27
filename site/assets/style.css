@@ -84,8 +84,6 @@ h2.feat a{color:inherit}
 .tile small{position:absolute;right:12px;top:8px;font-size:12px;color:var(--soft)}
 .tile i{position:absolute;left:84px;right:0;bottom:0;height:3px;background:var(--accent)}
 /* book page */
-.bookhead{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start;margin-top:6px}
-.bookhead>.cv.big{box-shadow:var(--shadow)}
 .cv.big{aspect-ratio:1;border-radius:8px}
 .kicker{color:var(--soft);font-size:13px;font-weight:600;margin:0}
 .by{color:var(--soft);margin:0 0 12px}
@@ -184,8 +182,6 @@ body.reader .btn.ghost{color:var(--pink);border-color:var(--pline)}
  .sq b{font-size:13px}
  .tiles{grid-template-columns:1fr}
  .tile{height:70px}.tile .cv{width:70px;height:70px}
- .bookhead{grid-template-columns:1fr;justify-items:start}.bookhead>.cv,.bookhead>:first-child{width:min(210px,58vw)}.bookhead h1{font-size:clamp(26px,7.5vw,36px);overflow-wrap:break-word}
- .bookhead .about,.bookhead .btns{grid-column:1/-1}
  .rbar{flex-wrap:nowrap;gap:6px}.rt{min-width:0}.rbar .ib.sm{width:40px;height:40px}
  .prog{top:auto}
 }
@@ -261,8 +257,7 @@ a.sq[data-pv],a.sq[data-pv] *{-webkit-touch-callout:none;-webkit-user-select:non
 .text p.verse{padding-left:1em;border-left:2px solid rgba(127,127,127,.25)}
 
 /* long Tamil words: stay inside cards and the book page */
-.sq,.bookhead>*{min-width:0}.sq b,.sq small,.sq span,h1,.by{overflow-wrap:anywhere}
-.bookhead h1{font-size:clamp(26px,7vw,48px)}
+.sq b,.sq small,.sq span,h1,.by{overflow-wrap:anywhere}
 /* reader: set like a printed book page */
 .text{line-height:var(--lh,1.75)}
 .text p{margin:0;text-indent:1.6em;text-align:justify;text-justify:inter-word;hyphens:none}
@@ -311,3 +306,39 @@ body.reader .text{touch-action:pan-x pan-y}
 .zoomtip{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:60;background:rgba(0,0,0,.78);color:#fff;font:600 16px 'Noto Sans Tamil',sans-serif;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s}
 .zoomtip.on{opacity:1}
 @media(max-width:430px){.top{gap:4px}.top .logo{gap:7px;min-width:0;flex:0 1 auto}.logo b{font-size:16px}}
+/* book page: cover colours behind, one card with cover, facts and actions, author, and a read button that stays in reach */
+.bk{position:relative;max-width:760px;margin:0 auto;padding-top:14px}
+.bkbg{position:absolute;z-index:-1;top:calc(-1*clamp(14px,2.4vw,28px));left:50%;width:100vw;height:360px;margin-left:-50vw;overflow:hidden;background:var(--chip);-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent)}
+.bkbg::before{content:"";position:absolute;inset:-60px;background:var(--cv) center/cover;filter:blur(38px) saturate(1.5);opacity:.85}
+html.dark .bkbg::before{opacity:.5}
+.bkcard,.bkau{background:var(--card);border-radius:22px;box-shadow:var(--shadow)}
+.bkcard{padding:20px}
+.bktop{display:grid;grid-template-columns:clamp(112px,32vw,190px) minmax(0,1fr);gap:18px;align-items:start}
+.bktop .cv{aspect-ratio:1;border-radius:12px;box-shadow:var(--shadow)}
+.bktop h1{font-size:clamp(21px,5.6vw,32px);line-height:1.3;margin:0}
+.bken{color:var(--soft);font-size:14px;margin:2px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:2px 11px;font-size:13px;color:var(--soft)}
+.bkcard .about{margin:16px 0 0;max-width:none;opacity:1}
+.bkst{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);text-align:center;margin-top:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.bkst b{display:block;white-space:nowrap;font-size:clamp(15px,4.2vw,17px);line-height:1.4}.bkst b.has{color:#2f7d1c}html.dark .bkst b.has{color:#7fcf6a}
+.bkst small{color:var(--soft);font-size:13px}
+.bkact{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding-top:14px}
+.bkact>*{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:52px;font-size:13px;color:var(--soft);text-align:center}
+.bkact>*+*{border-left:1px solid var(--line)}
+.bkact>*:hover,.bkact .on{color:var(--ink)}
+.bkact svg{width:24px;height:24px}
+.bkact .on svg path{fill:currentColor}
+.bkgo{margin-top:16px}
+.bkgo .btn{width:100%;border-radius:14px;min-height:52px;font-size:17px}
+.bkau{display:flex;align-items:center;gap:14px;padding:14px 20px;margin-top:16px}
+.bkau i{display:grid;place-items:center;width:48px;height:48px;flex:none;border-radius:50%;background:var(--chip);font:700 20px 'Noto Sans Tamil',sans-serif}
+.bkau span{flex:1}.bkau b{display:block;line-height:1.35}.bkau small{color:var(--soft);font-size:13px}
+.bkau em{font:600 14px 'Noto Sans Tamil',sans-serif;color:var(--blue);white-space:nowrap}
+.bkyt{margin-top:14px}.bkyt .btn{flex:1;background:var(--card)}
+.bk~*{max-width:760px;margin-left:auto;margin-right:auto}
+@media(max-width:700px){
+ .bkcard{padding:16px}.bktop{gap:14px}
+ .bkgo{position:fixed;z-index:35;left:0;right:0;bottom:calc(61px + env(safe-area-inset-bottom));margin:0;padding:10px 16px;background:var(--bg);border-top:1px solid var(--line)}
+ body:has(.bkgo){padding-bottom:calc(140px + env(safe-area-inset-bottom))}
+}

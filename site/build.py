@@ -114,6 +114,8 @@ def page(title, desc, path, body, extra_head="", body_class=""):
 </body></html>"""
 
 ICONS = {
+ "down": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m-5-5 5 5 5-5M4 20h16"/></svg>',
+ "epub": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 6c-2.6-1.8-5.6-2.3-9-2v14c3.400-.3 6.400.2 9 2 2.600-1.800 5.600-2.300 9-2V4c-3.400-.3-6.400.2-9 2zM12 6v14"/></svg>',
  "arrow": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
  "free": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zm0 0h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>',
  "noad": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg>',
@@ -197,7 +199,10 @@ def book_card(b, k):
 <b>{e(b['title_ta'])}</b><span>{e(b['author_ta'])}</span><small class="nch">{len(b['chapters'])} அத்தியாயங்கள்</small></a>"""
 
 def build():
+    from collections import Counter
+    from urllib.parse import quote
     books = load_books()
+    by_author = Counter(b["author_ta"] for b in books)
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "site", "assets"), os.path.join(OUT, "assets"))
@@ -283,7 +288,7 @@ def build():
         bpath = f"/books/{b['slug']}/"
         chl = "".join(f'<li><a href="{BASE}{bpath}{c["n"]}/" data-ch="{b["slug"]}/{c["n"]}"><span class="no">{c["n"]}</span><span class="ct">{e(c["title"])}<small>{e(c["title_en"])}</small></span><span class="mins">{max(1, round(c["words"]/120))} நிமி.</span></a></li>' for c in b["chapters"])
         yt = f'<a class="btn ghost" href="{e(b["youtube"])}" rel="noopener">{ICONS["yt"]} ஒலிப்புத்தகமாகக் கேளுங்கள்</a>' if b.get("youtube") else ""
-        first = f'<a class="btn" href="{BASE}{bpath}{b["chapters"][0]["n"]}/">படிக்கத் தொடங்கு</a>' if b["chapters"] else '<span class="btn off">விரைவில்</span>'
+        first = f'<a class="btn" href="{BASE}{bpath}{b["chapters"][0]["n"]}/">படிக்க</a>' if b["chapters"] else '<span class="btn off">விரைவில்</span>'
         ld = {"@context": "https://schema.org", "@type": "Book", "name": b["title_ta"], "alternateName": b["title_en"], "inLanguage": "ta",
               "author": {"@type": "Person", "name": b["author_en"]}, "translationOfWork": {"@type": "Book", "name": b["title_en"], "inLanguage": "en"},
               "isAccessibleForFree": True, "url": SITE_URL + bpath, "numberOfPages": len(b["chapters"])}
@@ -291,11 +296,18 @@ def build():
         if r:
             ld.pop("translationOfWork"); ld["alternateName"] = r[0]; ld["author"] = {"@type": "Person", "name": b["author_ta"], "alternateName": r[1]}; ld["genre"] = r[2]
         if og: ld["image"] = f'{SITE_URL}/books/{b["slug"]}/{ogf}'
-        body = f"""<div class="bookhead"><span class="cv big">{cover_svg(b,i)}</span><div>
-<p class="kicker">{e(b.get('genre',''))}{f" · {b['year']}" if b.get('year') else ""}</p>
-<h1>{e(b['title_ta'])}</h1><a class="stars" id="rating" href="#reviews" hidden></a><p class="by">{e(b['author_ta'])}{f" · <i>{e(b['title_en'])}</i>" if b['title_en'] else " · தமிழ் மூல நூல்"}</p>
-<p class="about">{e(b.get('about',''))}</p><div class="btns">{first}{yt}{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:')}</div>
-<div class="btns sm"><button class="btn ghost" data-save="{b['slug']}">{ICONS['lib']} <span>நூலகத்தில் சேர்</span></button><button class="btn ghost" data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}">⬇ <span>இணையம் இல்லாமல் படிக்கச் சேமி</span></button><a class="btn ghost" href="{REPO}/releases/download/epubs/{b['slug']}.epub" rel="nofollow">📘 EPUB (Kindle / Play Books)</a></div></div></div>
+        mins = sum(max(1, round(c["words"]/120)) for c in b["chapters"])
+        rtime = f"{mins} நிமி." if mins < 60 else f"{round(mins/60)} மணி நேரம்"
+        chips = "".join(f"<span>{e(x)}</span>" for x in (b.get("genre", ""), str(b.get("year") or ""), "தமிழ் மூல நூல்" if b.get("original_ta") else "தமிழில் மொழிபெயர்ப்பு") if x)
+        cvf = cover_file(b); nby = by_author[b["author_ta"]]
+        body = f"""<section class="bk"><div class="bkbg"{f' style="--cv:url({BASE}{bpath}{cvf})"' if cvf else ""}></div>
+<div class="bkcard"><div class="bktop"><span class="cv">{cover_svg(b,i)}</span><div><h1>{e(b['title_ta'])}</h1>{f"<p class='bken'>{e(b['title_en'])}</p>" if b['title_en'] else ""}<div class="chips">{chips}</div></div></div>
+<p class="about">{e(b.get('about',''))}</p>
+<div class="bkst"><a href="#reviews" id="rating"><b>☆</b><small>மதிப்பிடுங்கள்</small></a><div><b>{rtime}</b><small>வாசிக்கும் நேரம்</small></div><div><b>{len(b['chapters'])}</b><small>அத்தியாயங்கள்</small></div></div>
+<div class="bkact"><button data-save="{b['slug']}">{ICONS['lib']}<span>நூலகம்</span></button><button data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}" title="இணையம் இல்லாமல் படிக்கச் சேமி">{ICONS['down']}<span>பதிவிறக்கு</span></button><a href="{REPO}/releases/download/epubs/{b['slug']}.epub" rel="nofollow" title="Kindle / Play Books-க்கான EPUB">{ICONS['epub']}<span>EPUB</span></a>{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:').replace('class="btn ghost wa"', '').replace(' பகிருங்கள்', '<span>பகிர்</span>')}</div>
+<div class="bkgo" data-go="{b['slug']}">{first}</div></div>
+<a class="bkau" href="{BASE}/search/?q={quote(b['author_ta'])}"><i>{e(b['author_ta'][:1])}</i><span><b>{e(b['author_ta'])}</b><small>{f"இந்தத் தளத்தில் {nby} நூல்கள்" if nby > 1 else "ஆசிரியர்"}</small></span>{'<em>மற்ற நூல்கள் ›</em>' if nby > 1 else ""}</a>
+{f'<div class="btns bkyt">{yt}</div>' if yt else ""}</section>
 <h2>அத்தியாயங்கள்</h2><ol class="chs">{chl}</ol>
 {'' if not API else f'''<section class="rv" id="reviews" data-slug="{b['slug']}"><h2>வாசகர் மதிப்புரைகள்</h2><div class="rvsum"></div><div class="rvform"></div><div class="rvlist"></div></section>'''}
 <p class="note">{"தமிழ் மூல நூல், பொது உரிமை / நாட்டுடைமை. எழுத்துரு மூலம்" if b.get('original_ta') else "இந்த மொழிபெயர்ப்பு AI உதவியுடன் செய்யப்பட்டு, படிப்படியாகத் திருத்தப்படுகிறது. மூலம்"}: <a href="{e(b.get('source',''))}">{source_name(b)}</a>{(" – இலவசப் பகிர்வு அனுமதியுடன், நன்றி" if "Madurai" in source_name(b) else " (CC BY-SA)") if b.get('original_ta') else " (பொது உரிமை)"}.</p>"""
