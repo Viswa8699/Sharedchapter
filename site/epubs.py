@@ -42,6 +42,10 @@ def main(dry):
         have.update({a["name"]: a for a in got})
         if len(got) < 100: break
     change = [n for n, (p, label) in want.items() if n not in have or have[n]["label"] != label or have[n]["state"] != "uploaded"]
+    # New books first, then those whose size changed most; at most 100 a run (GitHub allows 1000 API calls an hour), the rest go with the next deploys
+    change.sort(key=lambda n: (n in have, -abs(have[n]["size"] - os.path.getsize(want[n][0])) if n in have else 0))
+    waiting, change = change[100:], change[:100]
+    if waiting: print(f"{len(waiting)} more changed files wait for the next run", flush=True)
     gone = [n for n in have if n not in want]
     print(f"{len(want)} books, {len(have)} files in the release, {len(change)} to upload, {len(gone)} to remove", flush=True)
     if dry: return

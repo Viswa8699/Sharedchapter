@@ -238,6 +238,8 @@ def rom(b):
     name = " ".join(w.capitalize() for w in b["slug"].split("-"))
     return name, AUTH_ROM.get(b.get("author_ta", ""), ""), KIND_ROM.get(b.get("genre", ""), "Tamil book")
 
+KURAL_ROM = json.load(open(os.path.join(ROOT, "books", "thirukkural", "rom.json"), encoding="utf-8"))   # chapter names in English letters, for search
+
 def source_name(b):
     s = b.get("source", "")
     if b.get("source_name"): return b["source_name"]
@@ -405,6 +407,9 @@ def build():
         if r:
             btitle = f"{b['title_ta']} ({r[0]}) – {b['author_ta']} | Free {r[2]} online | Shared Chapter"
             bdesc = f"{r[0]} by {r[1]} – read the full {r[2]} free online. {b['title_ta']} – {b['author_ta']}, முழுவதும் இலவசமாகப் படியுங்கள், EPUB பதிவிறக்கம். " + b.get("about", "")[:80]
+            if b["slug"] == "thirukkural":
+                btitle = "திருக்குறள் பொருளுடன் – Thirukkural with meaning in Tamil | 1330 குறள்கள்"
+                bdesc = "Thirukkural with meaning in Tamil – all 1330 kurals in 133 adhikarams, free to read online. திருக்குறள் – திருவள்ளுவர், 1330 குறள்களும் எளிய தமிழில் பொருளுடன், இலவசமாக. EPUB பதிவிறக்கம்."
         else:
             en = b["title_en"] or b["title_ta"]   # people search "metamorphosis in tamil", so the English name leads
             if len(en) > 45: en = re.split(r"[;:,]", en)[0]
@@ -424,15 +429,19 @@ def build():
                   (f'<a class="pn nx" href="{BASE}{bpath}{nxt["n"]}/">{e(nxt["title"])} ›</a>' if nxt else f'<a class="pn nx" href="{BASE}{bpath}">நூல் முடிந்தது ✓</a>')
             yr = f" ({b['year']})" if b.get('year') else ""
             chnote = f"""<p class="note">{e(b['author_ta'])}, <i>{e(b['title_ta'])}</i>{yr} · தமிழ் மூல நூல், பொது உரிமை. எழுத்துரு: <a href="../">{source_name(b)}</a> (CC BY-SA).</p>""" if b.get('original_ta') else f"""<p class="note" data-ai>மூலம்: {e(b['author_en'])}, <i>{e(b['title_en'])}</i>{yr}, பொது உரிமை.</p>"""
-            text = "".join(f"<p>{et(p)}" if "\n" not in p else f'<p class="verse">{et(p).replace(chr(10), "<br>")}' for p in c["paras"])   # </p> may be left out in HTML
+            text = "".join(f'<p class="verse kr"><small>{et(p.split(chr(10))[0])}</small>{"<br>".join(et(x) for x in p.split(chr(10))[1:])}' if re.match(r"குறள் \d+\n", p) else f'<p class="por{"" if p.startswith("பொருள்") else " sm"}"><b>{et(p.split(": ", 1)[0])}:</b> {et(p.split(": ", 1)[1])}' if re.match("(பொருள்|சொற்பொருள்|குறிப்பு|உரை): ", p) and b["slug"] == "thirukkural" else f"<p>{et(p)}" if "\n" not in p else f'<p class="verse">{et(p).replace(chr(10), "<br>")}' for p in c["paras"])   # </p> may be left out in HTML
             yt = b.get("youtube")
             # assets/app.js adds the buttons, the share link, the AI note and the comments box
             body = f"""<header class="rbar"><a class="back" href="{BASE}{bpath}" aria-label="நூல் பக்கம்">‹</a><div class="rt"><b>{e(b['title_ta'])}</b><span>அத்தியாயம் {c['n']}<em id="left"></em></span></div>{f'<a class="ytb" href="{e(yt)}" rel="noopener" aria-label="YouTube-ல் கேளுங்கள்">{ICONS["yt"]}</a>' if yt else ""}</header><div class="prog"><i id="pbar"></i></div>
 <article class="text" id="text" data-key="{b['slug']}/{c['n']}"><p class="ch">{e(b['title_ta'])} · அத்தியாயம் {c['n']}</p><h1>{e(c['title'])}</h1>{text}
 <div class="endbox">{f'<a class="btn ghost" href="{e(yt)}" rel="noopener">{ICONS["yt"]} இந்த நூலை YouTube-ல் கேளுங்கள்</a>' if yt else ""}</div><nav class="pager">{nav}</nav>{chnote}</article>"""
+            ctitle = f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter"
+            cdesc = f"{b['title_ta']} ({b['title_en'] or rom(b)[0]}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else "")
+            if b["slug"] == "thirukkural":   # people search "vaan sirappu thirukkural with meaning"
+                ctitle = f"{c['title']} ({KURAL_ROM[str(c['n'])]}) – திருக்குறள் அதிகாரம் {c['n']} பொருளுடன் | Thirukkural with meaning"
+                cdesc = f"{KURAL_ROM[str(c['n'])]} – Thirukkural adhikaram {c['n']}, all 10 kurals with meaning in Tamil. {c['title']}: குறள் {c['n'] * 10 - 9}–{c['n'] * 10}, எளிய தமிழில் பொருளுடன். " + c["paras"][0].split(chr(10), 1)[-1].replace(chr(10), " ")
             open(os.path.join(cdir, "index.html"), "w", encoding="utf-8").write(page(
-                f"{c['title']} – {b['title_ta']} அத்தியாயம் {c['n']} | Shared Chapter",
-                f"{b['title_ta']} ({b['title_en'] or rom(b)[0]}) அத்தியாயம் {c['n']}: {c['title']}. " + (c["paras"][0][:120] if c["paras"] else ""),
+                ctitle, cdesc,
                 cpath, body, og, body_class="reader paper"))
             urls.append(cpath)
 
