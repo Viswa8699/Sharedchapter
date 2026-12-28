@@ -2,12 +2,12 @@
 book: "kongunaadum-samanamum"
 chapter: 10
 title_en: ""
-title_ta: "2. சமணம் செழித்தல்"
+title_ta: "சமணம் செழித்தல்"
 source_page: "கொங்குநாடும் சமணமும்/013"
 part: ""
 ---
 
-# 2. சமணம் செழித்தல்
+# சமணம் செழித்தல்
 
 தவப்பள்ளிகள்
 

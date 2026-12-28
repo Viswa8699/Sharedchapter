@@ -2,12 +2,12 @@
 book: "kongunaadum-samanamum"
 chapter: 16
 title_en: ""
-title_ta: "2. பெருங்கதை"
+title_ta: "பெருங்கதை"
 source_page: "கொங்குநாடும் சமணமும்/020"
 part: ""
 ---
 
-# 2. பெருங்கதை
+# பெருங்கதை
 
 பெயர்
 

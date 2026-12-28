@@ -2,12 +2,12 @@
 book: "kongunaadum-samanamum"
 chapter: 8
 title_en: ""
-title_ta: "4. இயக்கி, இயக்கர்"
+title_ta: "இயக்கி, இயக்கர்"
 source_page: "கொங்குநாடும் சமணமும்/010"
 part: ""
 ---
 
-# 4. இயக்கி, இயக்கர்
+# இயக்கி, இயக்கர்
 
 இயக்கி, இயக்கர் வழிபாடு
 

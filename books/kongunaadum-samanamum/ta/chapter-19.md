@@ -2,12 +2,12 @@
 book: "kongunaadum-samanamum"
 chapter: 19
 title_en: ""
-title_ta: "5. வச்சணந்திமாலை"
+title_ta: "வச்சணந்திமாலை"
 source_page: "கொங்குநாடும் சமணமும்/023"
 part: ""
 ---
 
-# 5. வச்சணந்திமாலை
+# வச்சணந்திமாலை
 
 பிரபந்தங்கள் தோற்றம்
 
