@@ -1,15 +1,16 @@
-# Add book: the-mysterious-stranger
+# Add book: tales-of-terror-and-mystery
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 9 paragraphs, complete=True
-done chapter 2: 40 paragraphs, complete=True
-done chapter 3: 71 paragraphs, complete=True
-done chapter 4: 12 paragraphs, complete=True
-done chapter 5: 68 paragraphs, complete=True
-done chapter 6: 43 paragraphs, complete=True
-done chapter 7: 99 paragraphs, complete=True
-done chapter 8: 113 paragraphs, complete=True
-done chapter 9: 33 paragraphs, complete=True
-done chapter 10: 101 paragraphs, complete=True
-done chapter 11: 30 paragraphs, complete=True
-meta: {'title_ta': 'மர்மமான அந்நியன்: ஓர் காதல்', 'author_ta': 'மார்க் ட்வைன்', 'about': 'இடைக்காலம் -- புனைவு'}
-wrong-script paragraphs left: 0
+done chapter 1: 37 paragraphs, complete=True
+done chapter 2: 97 paragraphs, complete=True
+done chapter 3: 124 paragraphs, complete=True
+done chapter 4: 106 paragraphs, complete=True
+done chapter 5: 50 paragraphs, complete=True
+done chapter 6: 120 paragraphs, complete=True
+done chapter 7: 68 paragraphs, complete=True
+done chapter 8: 147 paragraphs, complete=True
+done chapter 9: 61 paragraphs, complete=True
+done chapter 10: 79 paragraphs, complete=True
+done chapter 11: 88 paragraphs, complete=True
+done chapter 12: 171 paragraphs, complete=True
+meta: {'title_ta': 'திகில் மர்மக் கதைகள்', 'author_ta': 'ஆர்தர் கோனன் டாயில்', 'about': 'திகில் கதைகள், ஆங்கிலம்'}
+wrong-script paragraphs left: 1
