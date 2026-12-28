@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ✅ **வீரர்கள்: கிரேக்கக் கதைகள்** (the-heroes) published: 812 paragraphs, 5 still suspect
+- ✅ **டாங்கிள்வுட் கதைகள்** (tanglewood-tales) published: 795 paragraphs, 2 still suspect
+- ✅ **வானை வென்ற ரோபர்** (robur-the-conqueror) published: 1236 paragraphs, 18 still suspect
+
+## 2026-12-28
 - ✅ **சமஸ்கிருத இந்துக் கதைகள்** (hindu-tales-from-the-sanskrit) published: 578 paragraphs, 1 still suspect
 - ✅ **ஆங்கிலத் தேவதைக் கதைகள்** (english-fairy-tales) published: 990 paragraphs, 18 still suspect
 - ✅ **செல்டிக் தேவதைக் கதைகள்** (celtic-fairy-tales) published: 1414 paragraphs, 29 still suspect

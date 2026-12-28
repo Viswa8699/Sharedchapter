@@ -179,6 +179,7 @@
 | [ஊதாப் புல்வெளியின் குதிரை வீரர்கள்](verify/riders-of-the-purple-sage.md) | 2276 | 43 | 19 | 28 | 0.81 |
 | [ராபின் ஹூட்](verify/robin-hood.md) | 1583 | 31 | 13 | 0 | 0.80 |
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
+| [வானை வென்ற ரோபர்](verify/robur-the-conqueror.md) | 1236 | 33 | 18 | 18 | 0.80 |
 | [ஹென்ட்ஸாவின் ரூபர்ட்](verify/rupert-of-hentzau.md) | 2121 | 70 | 33 | 46 | 0.79 |
 | [சாதனை: வாழ்வின் உணர்தல்](verify/sadhana.md) | 308 | 3 | 3 | 0 | 0.87 |
 | [தனியாக உலகைச் சுற்றிய கடல் பயணம்](verify/sailing-alone-around-the-world.md) | 534 | 9 | 1 | 0 | 0.85 |
@@ -198,6 +199,7 @@
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
 | [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 0 | 0.83 |
+| [டாங்கிள்வுட் கதைகள்](verify/tanglewood-tales.md) | 795 | 6 | 4 | 2 | 0.85 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
@@ -254,6 +256,7 @@
 | [பெரும் ஆள்மாறாட்டம்](verify/the-great-impersonation.md) | 2380 | 72 | 34 | 41 | 0.80 |
 | [மகிழ்ச்சியான இளவரசன், பிற கதைகள்](verify/the-happy-prince.md) | 398 | 7 | 3 | 4 | 0.85 |
 | [பேய் விடுதி](verify/the-haunted-hotel.md) | 1118 | 15 | 4 | 12 | 0.85 |
+| [வீரர்கள்: கிரேக்கக் கதைகள்](verify/the-heroes.md) | 812 | 10 | 7 | 5 | 0.84 |
 | [திரு. பாலியின் கதை](verify/the-history-of-mr-polly.md) | 1918 | 224 | 96 | 0 | 0.74 |
 | [வெற்று ஊசி](verify/the-hollow-needle.md) | 2253 | 96 | 35 | 66 | 0.78 |
 | [வீடும் உலகமும்](verify/the-home-and-the-world.md) | 1452 | 19 | 5 | 15 | 0.81 |
@@ -385,4 +388,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 520989 | 14228 | 6896 | 6209 | |
+| **மொத்தம்** | 523832 | 14277 | 6925 | 6234 | |
