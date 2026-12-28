@@ -1,6 +1,15 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ⏸️ **வெற்றி மனப்பான்மை** (the-victorious-attitude) held back: chapter 1: words repeated: பைத்தியம், பைத்தியம், வினோதம் என்று நாம்…
+- ✅ **விதியும் வார்த்தையும்** (the-law-and-the-word) published: 282 paragraphs, 4 still suspect
+- ✅ **மன உறுதியால் சாதிக்கலாம்** (what-you-can-do-with-your-will-power) published: 77 paragraphs, 0 still suspect
+- ✅ **ஞான யோகம்: இரண்டாம் பாகம்** (jnana-yoga-2) published: 78 paragraphs, 0 still suspect
+- ✅ **இருட்டறையின் அரசன்** (the-king-of-the-dark-chamber) published: 765 paragraphs, 8 still suspect
+- ✅ **வழி தவறிய பறவைகள்** (stray-birds) published: 392 paragraphs, 3 still suspect
+- ✅ **சித்ரா** (chitra) published: 135 paragraphs, 1 still suspect
+
+## 2026-12-28
 - ✅ **விதியின் சிற்பிகள்** (architects-of-fate) published: 1322 paragraphs, 23 still suspect
 - ✅ **வாழ்க்கைக் கதைகள்** (stories-from-life) published: 735 paragraphs, 3 still suspect
 - ✅ **எடின்பரோ மனவியல் சொற்பொழிவுகள்** (edinburgh-lectures-on-mental-science) published: 99 paragraphs, 2 still suspect

@@ -49,30 +49,6 @@
 | chapter 41 | TRAINING FOR GREATNESS | உயர்வுக்கான பயிற்சி | Training for the higher | 0.70 |
 | chapter 42 | THE MARBLE WAITETH | பளிங்குக் கல் காத்திருக்கிறது | The marble is waiting | 0.83 |
 
-## சந்தேகமான பத்திகள்: 3
+## சந்தேகமான பத்திகள்: 0
 
-சோதித்த பத்திகள் 735, சந்தேகம் 8, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 3.
-
-### அத்தியாயம் 19, பத்தி 10 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.55)
-
-**English:** "My protege! My protege! Whom do you mean?"
-
-**தமிழ்:** "என் சீடனே! என் சீடர்! யாரை பற்றிக் குறிப்பிடுகிறீர்கள்?
-
-**தமிழ் சொல்வது (back-translation):** "My dear fellow! My disciple! Who are you referring to?
-
-### அத்தியாயம் 21, பத்தி 1 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.50)
-
-**English:** "No great deed is done By falterers who ask for certainty."
-
-**தமிழ்:** "உறுதி வேண்டும் என்று கேட்கும் தவறுபவர்களால் எந்த மகத்தான செயலும் செய்யப்படுவதில்லை."
-
-**தமிழ் சொல்வது (back-translation):** No great work is done by fallible people who ask for certainty.
-
-### அத்தியாயம் 31, பத்தி 3 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.32)
-
-**English:** Those who would attain
-
-**தமிழ்:** பெறப்போகிறவர்கள்
-
-**தமிழ் சொல்வது (back-translation):** The recipients
+சோதித்த பத்திகள் 735, சந்தேகம் 8, bot தானே சரிசெய்தது 6, இன்னும் சந்தேகம் 0.

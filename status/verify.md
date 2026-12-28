@@ -27,7 +27,7 @@
 | [ஆனின் கனவு இல்லம்](verify/annes-house-of-dreams.md) | 1606 | 17 | 9 | 9 | 0.84 |
 | [சாக்ரடீஸின் தற்காப்பு உரை](verify/apology-of-socrates.md) | 103 | 2 | 1 | 1 | 0.85 |
 | [அரேபிய இரவுகள்](verify/arabian-nights.md) | 1820 | 13 | 9 | 4 | 0.84 |
-| [விதியின் சிற்பிகள்](verify/architects-of-fate.md) | 1322 | 44 | 23 | 23 | 0.84 |
+| [விதியின் சிற்பிகள்](verify/architects-of-fate.md) | 1322 | 44 | 23 | 0 | 0.84 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
 | [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 42 | 0.79 |
@@ -54,6 +54,7 @@
 | [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 0 | 0.78 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
+| [சித்ரா](verify/chitra.md) | 135 | 1 | 0 | 1 | 0.87 |
 | [சட்ட மறுப்பு](verify/civil-disobedience.md) | 51 | 2 | 2 | 0 | 0.85 |
 | [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
@@ -108,6 +109,7 @@
 | [ஜாதகக் கதைகள்](verify/jataka-tales.md) | 373 | 2 | 2 | 0 | 0.87 |
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
 | [மனித குமாரன் இயேசு](verify/jesus-the-son-of-man.md) | 1502 | 12 | 4 | 10 | 0.85 |
+| [ஞான யோகம்: இரண்டாம் பாகம்](verify/jnana-yoga-2.md) | 78 | 1 | 1 | 0 | 0.87 |
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
 | [டார்சனின் காட்டுக் கதைகள்](verify/jungle-tales-of-tarzan.md) | 1030 | 15 | 9 | 7 | 0.82 |
@@ -185,7 +187,8 @@
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சைலஸ் மார்னர்](verify/silas-marner.md) | 813 | 22 | 16 | 12 | 0.81 |
 | [சர் நைஜல்](verify/sir-nigel.md) | 2261 | 60 | 30 | 31 | 0.80 |
-| [வாழ்க்கைக் கதைகள்](verify/stories-from-life.md) | 735 | 8 | 6 | 3 | 0.86 |
+| [வாழ்க்கைக் கதைகள்](verify/stories-from-life.md) | 735 | 8 | 6 | 0 | 0.86 |
+| [வழி தவறிய பறவைகள்](verify/stray-birds.md) | 392 | 5 | 2 | 3 | 0.83 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
@@ -198,7 +201,7 @@
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
-| [தர்க்கச் சிந்தனைக் கலை](verify/the-art-of-logical-thinking.md) | 325 | 26 | 17 | 12 | 0.79 |
+| [தர்க்கச் சிந்தனைக் கலை](verify/the-art-of-logical-thinking.md) | 325 | 26 | 17 | 0 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
@@ -260,9 +263,11 @@
 | [ஏழு நட்சத்திர ரத்தினம்](verify/the-jewel-of-seven-stars.md) | 1193 | 11 | 5 | 6 | 0.84 |
 | [கார்டோபாவின் நீதிமான்கள்](verify/the-just-men-of-cordova.md) | 2106 | 28 | 12 | 17 | 0.82 |
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
+| [இருட்டறையின் அரசன்](verify/the-king-of-the-dark-chamber.md) | 765 | 17 | 10 | 8 | 0.84 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 0 | 0.79 |
+| [விதியும் வார்த்தையும்](verify/the-law-and-the-word.md) | 282 | 5 | 2 | 4 | 0.85 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
@@ -304,7 +309,7 @@
 | [இளவரசியும் பூதங்களும்](verify/the-princess-and-the-goblin.md) | 1209 | 33 | 16 | 19 | 0.82 |
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
-| [விற்பனைத் திறனின் உளவியல்](verify/the-psychology-of-salesmanship.md) | 268 | 5 | 4 | 2 | 0.82 |
+| [விற்பனைத் திறனின் உளவியல்](verify/the-psychology-of-salesmanship.md) | 268 | 5 | 4 | 0 | 0.82 |
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 0 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
@@ -337,6 +342,7 @@
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [வெல்வெட் முயல்](verify/the-velveteen-rabbit.md) | 88 | 1 | 0 | 1 | 0.87 |
 | [வேக்ஃபீல்டின் பாதிரியார்](verify/the-vicar-of-wakefield.md) | 405 | 11 | 5 | 6 | 0.80 |
+| [வெற்றி மனப்பான்மை](verify/the-victorious-attitude.md) | 807 | 3 | 2 | 2 | 0.85 |
 | [டாக்டர் டூலிட்டிலின் பயணங்கள்](verify/the-voyages-of-doctor-dolittle.md) | 1654 | 19 | 8 | 14 | 0.84 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
@@ -365,7 +371,9 @@
 | [செல்வத்திற்கான வழி](verify/way-to-wealth.md) | 18 | 0 | 0 | 0 | 0.80 |
 | [நீர் மந்திரம்](verify/wet-magic.md) | 1483 | 24 | 14 | 13 | 0.82 |
 | [மனிதர்கள் எதனால் வாழ்கிறார்கள்?](verify/what-men-live-by.md) | 410 | 5 | 2 | 3 | 0.83 |
+| [மன உறுதியால் சாதிக்கலாம்](verify/what-you-can-do-with-your-will-power.md) | 77 | 0 | 0 | 0 | 0.86 |
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 510568 | 13960 | 6757 | 6169 | |
+| [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
+| **மொத்தம்** | 514630 | 14047 | 6810 | 6171 | |

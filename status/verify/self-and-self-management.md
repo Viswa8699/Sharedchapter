@@ -45,7 +45,7 @@
 
 **English:** Apparently the sole use of the complete fusser is to serve as a terrible warning to those who are on the way to becoming complete fussers themselves—a terrible warning to pull up.
 
-**தமிழ்:** முழு ஃபஸ்ஸரின் ஒரே பயன்பாடு, முழு ஃபஸ்ஸர்களாக மாறிக் கொண்டிருக்கும் நபர்களுக்கு ஒரு பயங்கரமான எச்சரிக்கையாக இருப்பதுதான்-அதாவது, பின்வாங்குவதற்கான ஒரு பயங்கரமான எச்சரிக்கை.
+**தமிழ்:** முழு பதற்றக்காரரின் ஒரே பயன்பாடு, முழுப் பதற்றக்காரர்களாக மாறிக் கொண்டிருக்கும் நபர்களுக்கு ஒரு பயங்கரமான எச்சரிக்கையாக இருப்பதுதான்-அதாவது, பின்வாங்குவதற்கான ஒரு பயங்கரமான எச்சரிக்கை.
 
 **தமிழ் சொல்வது (back-translation):** The only use of the full fuzzer is as a dire warning to people who are becoming full fuzzers - that is, a dire warning to back off.
 
@@ -53,6 +53,6 @@
 
 **English:** And similarly for all other varieties of fussiness.
 
-**தமிழ்:** இதேபோல் மற்ற அனைத்து வகையான உணவுகளுக்கும் பொருந்தும்.
+**தமிழ்:** இது மற்ற எல்லா வகைப் பதற்றங்களுக்கும் பொருந்தும்.
 
 **தமிழ் சொல்வது (back-translation):** The same goes for all other types of food.
