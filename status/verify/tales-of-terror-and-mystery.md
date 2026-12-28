@@ -35,7 +35,7 @@
 
 **English:** "I dare say it was."
 
-**தமிழ்:** "அதுதான் என்று நான் உறுதியாகச் சொல்கிறேன்."
+**தமிழ்:** "இருக்கலாம்."
 
 **தமிழ் சொல்வது (back-translation):** I am sure that is what it is.
 
@@ -83,7 +83,7 @@
 
 **English:** "He has always been in a critical condition ever since my childhood."
 
-**தமிழ்:** "நான் சிறுவயதில் இருந்தே அவர் எப்போதும் ஆபத்தான நிலையில் இருக்கிறார்."
+**தமிழ்:** "நான் சிறுவனாக இருந்த காலம் முதலே அவர் எப்போதும் ஆபத்தான நிலையில்தான் இருக்கிறார்."
 
 **தமிழ் சொல்வது (back-translation):** He has always been dangerous since I was a child.
 
@@ -91,7 +91,7 @@
 
 **English:** "Exactly—a creaking hinge, if ever there was one. Your inheritance may be a long way off. Dear me, how awkwardly situated you are!"
 
-**தமிழ்:** "சரியாகச் சொன்னால்- ஒரு கீச்சொலியும், அதுவும் ஒரு கீச்சொலிதான்." உங்கள் சொத்துரிமை என்பது வெகு தொலைவில் இருக்கலாம். அடடா, நீங்க எவ்வளவு சங்கடமான சூழ்நிலையில் இருக்கீங்க!
+**தமிழ்:** "அதேதான். கிறீச்சிடும் கதவுதான் நீண்ட நாள் உழைக்கும்! உங்களுக்குச் சொத்து கைக்கு வர இன்னும் வெகு காலம் ஆகலாம். அடடா, எவ்வளவு சங்கடமான நிலையில் இருக்கிறீர்கள்!"
 
 **தமிழ் சொல்வது (back-translation):** "Well, it's a keyword, too." Your property rights may be far away. Oh, what an embarrassing situation you are in!
 
@@ -99,7 +99,7 @@
 
 **English:** "No sign of special as advised by you."
 
-**தமிழ்:** "நீங்கள் அறிவுறுத்தியபடி எந்தவிதமான சிறப்பு அடையாளமும் இல்லை."
+**தமிழ்:** "நீங்கள் தெரிவித்த சிறப்பு ரயிலைக் காணவில்லை."
 
 **தமிழ் சொல்வது (back-translation):** There is no special marking as you suggested.
 
@@ -115,7 +115,7 @@
 
 **English:** "I am to remain on watch, then?" said I, ruefully.
 
-**தமிழ்:** "அப்படியானால் நான் விழித்திருக்க வேண்டுமா?" என்று நான் வருத்தத்துடன் கேட்டேன்.
+**தமிழ்:** "அப்படியானால் நான் காவலுக்கு இருக்க வேண்டுமா?" என்று வருத்தத்தோடு கேட்டேன்.
 
 **தமிழ் சொல்வது (back-translation):** "Should I be awake then?" I asked sadly.
 
@@ -123,7 +123,7 @@
 
 **English:** "You can rely upon it." I tried to look as solemn as he did.
 
-**தமிழ்:** "நீ அதை நம்பலாம்." நான் அவனது மனநிலையைப் போலவே தீவிரமாக இருக்க முயற்சி செய்தேன்.
+**தமிழ்:** "நீங்கள் என்னை நம்பலாம்" என்றேன். அவரைப் போலவே நானும் முகத்தைக் கம்பீரமாக வைத்துக்கொள்ள முயன்றேன்.
 
 **தமிழ் சொல்வது (back-translation):** "You can believe it." I tried to be as serious as his mood.
 
@@ -155,7 +155,7 @@
 
 **English:** "You are very welcome to it for what it is worth."
 
-**தமிழ்:** "அதன் மதிப்புக்கு ஏற்ப நீங்கள் அதை வரவேற்கலாம்."
+**தமிழ்:** "அது எவ்வளவு பயன்படுமோ தெரியாது, தாராளமாக எடுத்துக்கொள்ளுங்கள்."
 
 **தமிழ் சொல்வது (back-translation):** You can welcome it according to its value.
 
@@ -163,7 +163,7 @@
 
 **English:** "They are undoubtedly from the same hand—with some attempt at disguise in the case of this first one."
 
-**தமிழ்:** "அவை சந்தேகத்திற்கு இடமின்றி ஒரே கையால் செய்யப்பட்டவை-இந்த முதல் ஒன்றில் சில மாறுவேட முயற்சிகள் உள்ளன."
+**தமிழ்:** "இவை சந்தேகமில்லாமல் ஒரே கை எழுதியவை. முதல் கடிதத்தில் மட்டும் கையெழுத்தை மாற்ற முயன்றிருக்கிறார்கள்."
 
 **தமிழ் சொல்வது (back-translation):** They are undoubtedly handmade - there are some disguises in this first one.
 
@@ -171,7 +171,7 @@
 
 **English:** "It is difficult to suggest anything more—short of keeping your day watches all night."
 
-**தமிழ்:** "உங்கள் பகல் கடிகாரங்களை இரவு முழுவதும் வைத்திருப்பதைத் தவிர வேறு எதையும் பரிந்துரைப்பது கடினம்."
+**தமிழ்:** "பகல் காவலாளிகளை இரவு முழுவதும் வைத்திருப்பதைத் தவிர வேறு எதுவும் சொல்லத் தோன்றவில்லை."
 
 **தமிழ் சொல்வது (back-translation):** It's hard to recommend anything other than keeping your daytime watches on all night.
 

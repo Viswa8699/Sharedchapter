@@ -30,7 +30,7 @@
 
 **English:** Baloo and Bagheera stood still as stone, growling in their throats, their neck-hair bristling, and Mowgli watched and wondered.
 
-**தமிழ்:** பாலூவும் பக்ீராவும் கல்லைப் போல அசையாமல் நின்றுகொண்டு, தங்கள் தொண்டையில் உறுமியபடி, தங்கள் கழுத்து முடியை கோர்த்துக்கொண்டு நின்றபோது, மோக்லி பார்த்து ஆச்சரியப்பட்டார்.
+**தமிழ்:** பாலூவும் பகீராவும் கல்லைப் போல அசையாமல் நின்றுகொண்டு, தங்கள் தொண்டையில் உறுமியபடி, தங்கள் கழுத்து முடியை கோர்த்துக்கொண்டு நின்றபோது, மோக்லி பார்த்து ஆச்சரியப்பட்டார்.
 
 **தமிழ் சொல்வது (back-translation):** Mowgli was surprised to see Baloo and Bagheera standing motionless like a stone, their necks furrowed, and their necks furrowed.
 

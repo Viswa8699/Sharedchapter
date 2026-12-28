@@ -59,7 +59,7 @@
 
 **English:** Whence came it that the billows raged and rose to a height hitherto unregistered in the records of science?
 
-**தமிழ்:** அலைகள் எங்கு இருந்து வந்தன, அவை இதுவரை அறிவியல் பதிவுகளில் பதிவு செய்யப்படாத உயரத்திற்கு எழும்பின?
+**தமிழ்:** அலைகள் இவ்வளவு சீற்றத்தோடு, அறிவியல் ஏடுகளில் இதுவரை பதிவாகாத உயரத்துக்கு எழுந்தது எதனால்?
 
 **தமிழ் சொல்வது (back-translation):** Where did the waves come from, and did they rise to heights not yet recorded in the scientific record?
 
@@ -67,7 +67,7 @@
 
 **English:** “They will think that they ought to be groomed,” said the orderly.
 
-**தமிழ்:** "அவர்கள் தங்களை தயார்படுத்திக் கொள்ள வேண்டும் என்று நினைப்பார்கள்," என்று காவலர் கூறினார்.
+**தமிழ்:** "தங்களுக்குத் தேய்த்துவிட வேண்டும் என்று நினைக்கும்" என்றான் சிப்பாய்.
 
 **தமிழ் சொல்வது (back-translation):** "They will think they have to prepare themselves," the guard said.
 
@@ -83,7 +83,7 @@
 
 **English:** “Gallia??? Ab sole, au 15 fev. 59,000,000 l.! Chemin parcouru de janv. a fev. 82,000,000 l.!! Va bene! All right!! Parfait!!!” There was a general sigh of disappointment. They turned the paper over and over, and handed it from one to another. “What does it all mean?” exclaimed the count.
 
-**தமிழ்:** "கல்லியா??? இப்போது, ஏப்ரல் 15 அன்று, 59,000,000 லிட்டர்! ஜனவரி மாதம் 82,000,000 லிட்டர் வரை பயணம் செய்தது!! நல்லா இருக்கு! பரவாயில்லையே!! பார்பிட்!!!" ஏமாற்றத்தின் பொதுவான பெருமூச்சு எழுந்தது. அவர்கள் காகிதத்தை திரும்பத் திரும்ப புரட்டி, ஒருவரிடமிருந்து இன்னொருவருக்கு கொடுத்தார்கள். "இதெல்லாம் எதைக் குறிக்கிறது?" என்று கவுண்ட் ஆச்சரியத்துடன் கேட்டார்.
+**தமிழ்:** "கல்லியா??? சூரியனிலிருந்து, பிப்ரவரி 15 அன்று, 5,90,00,000 லீக்! ஜனவரி முதல் பிப்ரவரி வரை கடந்த தூரம் 8,20,00,000 லீக்!! நன்றாகப் போகிறது! எல்லாம் சரி!! அற்புதம்!!!" எல்லோரிடமிருந்தும் ஏமாற்றப் பெருமூச்சு எழுந்தது. அவர்கள் காகிதத்தைத் திரும்பத் திரும்பப் புரட்டி, ஒருவர் மாற்றி ஒருவர் வாங்கிப் பார்த்தார்கள். "இதற்கெல்லாம் என்ன பொருள்?" என்று வியந்தார் கவுண்ட்.
 
 **தமிழ் சொல்வது (back-translation):** "Kya hoga? Now, on April 15, the 59,000,000 litter! January traveled up to 82,000,000 liters!! Be good! It's okay! Barbid!!! "came the general sigh of disappointment. They flipped the paper over and over, passing it from one person to another. "What does all this mean?" asked the Count, surprised.
 
@@ -107,7 +107,7 @@
 
 **English:** Chemin parcouru du 1er Mars au 1er Avril: 39,000,000 l.!
 
-**தமிழ்:** மார்ச் 1 முதல் ஏப்ரல் 1 வரை பயணம் செய்த ரசாயனம்: 39,000,000 லிட்டர்.
+**தமிழ்:** மார்ச் 1 முதல் ஏப்ரல் 1 வரை கடந்த தூரம்: 3,90,00,000 லீக்!
 
 **தமிழ் சொல்வது (back-translation):** Chemical that traveled between March 1 and April 1: 39,000,000 liters.
 
@@ -155,7 +155,7 @@
 
 **English:** “I shouldn’t like to give credit,” he repeated.
 
-**தமிழ்:** "நான் பெருமை பாராட்ட விரும்பவில்லை," என்று அவர் மீண்டும் கூறினார்.
+**தமிழ்:** "எனக்குக் கடன் கொடுக்க விருப்பமில்லை" என்று மறுபடியும் சொன்னான் அவன்.
 
 **தமிழ் சொல்வது (back-translation):** "I don't want to boast," he repeated.
 
@@ -163,7 +163,7 @@
 
 **English:** “But—but, your Excellency—” stammered out the bewildered man.
 
-**தமிழ்:** "ஆனால்-ஆனால், மேன்மைமிகு," என்று அந்த ஆச்சரியப்பட்ட மனிதர் தடுமாறினார்.
+**தமிழ்:** "ஆனால்... ஆனால், மேன்மை தங்கியவரே..." என்று திகைத்துப்போய்த் தடுமாறினான் அவன்.
 
 **தமிழ் சொல்வது (back-translation):** "But - but, Your Majesty," the surprised man stammered.
 
@@ -171,7 +171,7 @@
 
 **English:** “Come, come, old Caiaphas, do you hear? You are to make up the deficiency,” exclaimed Ben Zoof.
 
-**தமிழ்:** "வா, வா, வயதான கயாபாஸ், உங்களுக்குக் கேட்கிறதா? நீங்கள் தான் குறைபாட்டை ஈடுசெய்ய வேண்டும்," என்று பென் சூஃப் கூறினார்.
+**தமிழ்:** "கேட்கிறதா, கிழட்டுக் கயபாவே? குறைகிற தொகையை நீதான் ஈடுகட்ட வேண்டும்!" என்று கத்தினான் பென் ஜூஃப்.
 
 **தமிழ் சொல்வது (back-translation):** "Come, come, old Kayabas, do you hear me? You are the one who has to make up for the shortcoming, "Ben Souef said.
 

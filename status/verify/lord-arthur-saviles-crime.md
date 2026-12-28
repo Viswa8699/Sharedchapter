@@ -26,7 +26,7 @@
 
 **English:** PS.—Do tell me about the bows. Jennings insists they are the fashion.
 
-**தமிழ்:** பிஎஸ்.—வில்லுகளைப் பற்றி எனக்குச் சொல்லுங்கள். அவைதான் ஃபேஷன் என்று ஜென்னிங்ஸ் வலியுறுத்துகிறார்.
+**தமிழ்:** பி.கு.: அந்த ரிப்பன் முடிச்சுகளைப் பற்றிச் சொல்லுங்கள். இப்போது அதுதான் நாகரிகம் என்று ஜென்னிங்ஸ் அடித்துச் சொல்கிறாள்.
 
 **தமிழ் சொல்வது (back-translation):** Tell me about பிஎஸ்.-வில்லுகளைப். Jennings insists that they are the fashion.
 
@@ -34,7 +34,7 @@
 
 **English:** ‘You don’t mean to say that you believe in cheiromancy?’
 
-**தமிழ்:** ‘ஜாதகம் சொல்வதில் உங்களுக்கு நம்பிக்கை இருக்குன்னு சொல்ல வரலையே?’
+**தமிழ்:** 'கைரேகை சாஸ்திரத்தை நீங்கள் நம்புகிறீர்கள் என்றா சொல்கிறீர்கள்?'
 
 **தமிழ் சொல்வது (back-translation):** 'Don't you say you believe in horoscopes? '
 
@@ -42,7 +42,7 @@
 
 **English:** A man in hew, all Hews in his controwling.
 
-**தமிழ்:** ஒரு மனிதன் அவனது கட்டுப்பாட்டில் அனைத்து அவைகளையும் வைத்திருப்பான்.
+**தமிழ்:** உருவத்தால் ஓர் ஆண்; எல்லா உருவங்களும் ('Hews') அவன் வசம்.
 
 **தமிழ் சொல்வது (back-translation):** A man will have all of them under his control.
 
@@ -50,7 +50,7 @@
 
 **English:** But when your countenance fill’d up his line, Then lack’d I matter; that enfeebled mine—
 
-**தமிழ்:** ஆனால் உங்கள் முகம் அவரது கோட்டை நிரப்பியபோது, நான் ஒரு பொருளாக இல்லை; அது என் பலவீனத்தை குறைத்தது.
+**தமிழ்:** உன் முகம் அவன் வரிகளை நிரப்பியபோது, எனக்குப் பாடுபொருள் இல்லாமல் போனது; அதுவே என் கவிதையைப் பலவீனமாக்கியது.
 
 **தமிழ் சொல்வது (back-translation):** But when your face filled his coat, I was no longer an object; it reduced my fragility.
 
@@ -58,7 +58,7 @@
 
 **English:** Every alien pen has got my use And under thee their poesy disperse,
 
-**தமிழ்:** ஒவ்வொரு வேற்று கிரக எழுத்தாளரும் என் பயன்பாட்டிற்கு வந்துள்ளனர், மேலும் அவர்களின் கவிதைகள் உன்னால் பரவுகின்றன.
+**தமிழ்:** ஒவ்வொரு அயல் எழுதுகோலும் என் வழக்கத்தைக் கைக்கொண்டு, உன் நிழலில் தன் கவிதைகளைப் பரப்புகிறது.
 
 **தமிழ் சொல்வது (back-translation):** Every other writer has come into my use, and their poems are transmitted by you.
 
@@ -74,6 +74,6 @@
 
 **English:** ‘I see that you don’t understand the theory,’ he replied.
 
-**தமிழ்:** 'உங்களுக்கு தியரி புரியவில்லை என்பதை நான் பார்க்கிறேன்' என்று அவர் பதிலளித்தார்.
+**தமிழ்:** 'உங்களுக்கு அந்தக் கோட்பாடு புரியவில்லை என்று தெரிகிறது' என்றார் அவர்.
 
 **தமிழ் சொல்வது (back-translation):** 'I see you don't understand Thierry,'he replied.

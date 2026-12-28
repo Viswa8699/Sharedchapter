@@ -26,7 +26,7 @@
 
 **English:** “What ones?”
 
-**தமிழ்:** "எந்த ஒன்று?"
+**தமிழ்:** "எவற்றை?"
 
 **தமிழ் சொல்வது (back-translation):** Which one?
 
@@ -42,7 +42,7 @@
 
 **English:** “What makes you think so?”
 
-**தமிழ்:** "உனக்கு அப்படி என்ன தோணுது?"
+**தமிழ்:** "ஏன் அப்படி நினைக்கிறாய்?"
 
 **தமிழ் சொல்வது (back-translation):** What do you feel like?
 
@@ -50,7 +50,7 @@
 
 **English:** “No intellect?”
 
-**தமிழ்:** "அறிவா இல்லையா?"
+**தமிழ்:** "அறிவே இல்லையா?"
 
 **தமிழ் சொல்வது (back-translation):** "Don't you know?" ""
 
@@ -58,7 +58,7 @@
 
 **English:** It made me feel creepy; it was uncanny.
 
-**தமிழ்:** அது எனக்கு பயங்கரமா இருந்தது; அது விசித்திரமா இருந்தது.
+**தமிழ்:** அது எனக்கு உடல் சிலிர்க்க வைத்தது; ஏதோ அமானுஷ்யமாக இருந்தது.
 
 **தமிழ் சொல்வது (back-translation):** It was terrible for me; it was strange.
 
@@ -66,7 +66,7 @@
 
 **English:** “How is that?”
 
-**தமிழ்:** "அது எப்படி இருக்கு?"
+**தமிழ்:** "அது எப்படி?"
 
 **தமிழ் சொல்வது (back-translation):** How is it?
 
@@ -74,6 +74,6 @@
 
 **English:** A. I made diligent inquiry during several months, but nothing came of it.
 
-**தமிழ்:** அ. பல மாதங்களாக நான் விடாமுயற்சியுடன் விசாரித்தேன், ஆனால் எந்த பலனும் கிடைக்கவில்லை.
+**தமிழ்:** பதில்: பல மாதங்கள் விடாமல் விசாரித்தேன், ஆனால் ஒரு பலனும் கிடைக்கவில்லை.
 
 **தமிழ் சொல்வது (back-translation):** A. I have been searching for months, but to no avail.

@@ -157,6 +157,7 @@
 | [அல்லி மலர் நாடா](verify/nada-the-lily.md) | 1816 | 26 | 15 | 12 | 0.80 |
 | [ஃபிரடெரிக் டக்ளஸ் வாழ்க்கை வரலாறு](verify/narrative-of-the-life-of-frederick-douglass.md) | 205 | 3 | 2 | 0 | 0.86 |
 | [தேசியவாதம்](verify/nationalism.md) | 184 | 1 | 1 | 0 | 0.88 |
+| [புதிய அரேபிய இரவுகள்](verify/new-arabian-nights.md) | 1981 | 45 | 23 | 23 | 0.81 |
 | [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
@@ -215,6 +216,7 @@
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
+| [பயங்கர தேவதை](verify/the-angel-of-terror.md) | 2389 | 44 | 15 | 32 | 0.83 |
 | [தர்க்கச் சிந்தனைக் கலை](verify/the-art-of-logical-thinking.md) | 325 | 26 | 17 | 0 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
@@ -394,4 +396,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 526412 | 14347 | 6956 | 6277 | |
+| **மொத்தம்** | 534023 | 14498 | 7026 | 6364 | |

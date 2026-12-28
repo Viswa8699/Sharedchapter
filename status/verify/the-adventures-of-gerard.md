@@ -31,7 +31,7 @@
 
 **English:** “There is one matter, your Excellency,” said another.
 
-**தமிழ்:** "உங்களுக்கு ஒரு விஷயம் இருக்கிறது, மேன்மைமிகு அவர்களே," என்று மற்றொருவர் கூறினார்.
+**தமிழ்:** "இன்னொரு விஷயம் இருக்கிறது, மேன்மை தங்கியவரே" என்றான் மற்றொருவன்.
 
 **தமிழ் சொல்வது (back-translation):** "You have a point, Your Majesty," said another.
 
@@ -39,7 +39,7 @@
 
 **English:** “It will be nothing, Etienne. Only a pang for an instant and then all over. They mean it as a badge of infamy, dear, but I will carry it like a crown of honour since it was through you that I gained it.”
 
-**தமிழ்:** "அது ஒன்றுமில்லை, எட்டியென். ஒரு நொடி வலி, பிறகு எல்லாம் முடிந்துவிடும். அவர்கள் அதை ஒரு அவமானமாக நினைக்கிறார்கள், ஆனால் நான் அதை ஒரு கௌரவமான கிரீடமாக எடுத்துக்கொள்வேன், ஏனென்றால் அது உன்னால் தான் எனக்கு கிடைத்தது."
+**தமிழ்:** "அது ஒன்றுமில்லை, எட்டியென். ஒரு நொடி வலி, அவ்வளவுதான். அதை அவர்கள் அவமானச் சின்னமாக நினைக்கிறார்கள், அன்பே. ஆனால் உங்களுக்காகக் கிடைத்தது என்பதால், நான் அதை ஒரு மரியாதைக் கிரீடமாகச் சுமப்பேன்."
 
 **தமிழ் சொல்வது (back-translation):** "It's nothing, it's nothing. A moment of pain, and then it's all over. They think it a disgrace, but I will take it as a crown of honor, because it was given to me by you.
 
@@ -71,7 +71,7 @@
 
 **English:** It was not for me to confirm such a report, and yet it would be folly to deny it, so I clinked my spurs together and saluted.
 
-**தமிழ்:** இத்தகைய அறிக்கையை உறுதிப்படுத்துவது என் பொறுப்பல்ல, ஆனால் அதை மறுப்பது முட்டாள்தனமாக இருக்கும் என்பதால், நான் எனது குதிரைக்கலப்பைக் குலுக்கி வணக்கம் செலுத்தினேன்.
+**தமிழ்:** அந்தச் செய்தியை நான் உறுதிப்படுத்துவது சரியல்ல, மறுப்பதும் முட்டாள்தனம். எனவே குதிமுள்களை ஒன்றோடொன்று தட்டி வணக்கம் வைத்தேன்.
 
 **தமிழ் சொல்வது (back-translation):** It was not my responsibility to confirm such a statement, but since it would be foolish to deny it, I shook my horse's tail and saluted.
 
@@ -87,7 +87,7 @@
 
 **English:** “I hold you to your word. Now drive with me to High Combe, and I will explain as we go.”
 
-**தமிழ்:** "நான் உங்களை உங்கள் வாக்குறுதியில் உறுதியாக இருக்கச் சொல்கிறேன். இப்போது என்னுடன் ஹை கோம்பேவுக்கு வாருங்கள், போகும் வழியில் நான் உங்களுக்கு விளக்கமாகச் சொல்கிறேன்."
+**தமிழ்:** "நீங்கள் கொடுத்த வாக்கை நான் மறக்க மாட்டேன். இப்போது என்னுடன் வண்டியில் ஹை கோம்பேவுக்கு வாருங்கள், போகும் வழியில் எல்லாவற்றையும் விளக்குகிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** "I am telling you to stick to your promise. Now come with me to Hai Gombe, and I will explain to you on the way.
 
@@ -103,7 +103,7 @@
 
 **English:** But the Dragoon was still in the sulks.
 
-**தமிழ்:** ஆனால் டிராகூன் இன்னும் கோபத்தில் இருந்தது.
+**தமிழ்:** ஆனால் அந்த டிராகூன் வீரர் இன்னும் முகத்தைத் தூக்கி வைத்துக்கொண்டிருந்தார்.
 
 **தமிழ் சொல்வது (back-translation):** But the dragon was still angry.
 
@@ -143,7 +143,7 @@
 
 **English:** “How do you make that out?”
 
-**தமிழ்:** "அதை எப்படி கண்டுபிடிப்பீர்கள்?"
+**தமிழ்:** "எப்படிச் சொல்கிறீர்கள்?"
 
 **தமிழ் சொல்வது (back-translation):** How do you find it?
 
@@ -167,6 +167,6 @@
 
 **English:** All those thousands of leagues of water had not sufficed to keep Gerard from the master whom he loved.
 
-**தமிழ்:** ஆயிரக்கணக்கான லீக் நீரோட்டங்கள் இருந்தும் கூட ஜெரார்ட் தான் நேசித்த தலைவரிடமிருந்து விலகவில்லை.
+**தமிழ்:** ஆயிரக்கணக்கான லீக் தூரக் கடல்நீரும், தான் நேசித்த தலைவரிடமிருந்து ஜெரார்டைப் பிரித்து வைக்கப் போதவில்லை.
 
 **தமிழ் சொல்வது (back-translation):** Despite thousands of league streams, Gerrard has not departed from the leader he loved.

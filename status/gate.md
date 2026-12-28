@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ✅ **புதிய அரேபிய இரவுகள்** (new-arabian-nights) published: 1981 paragraphs, 23 still suspect
+- ✅ **பயங்கர தேவதை** (the-angel-of-terror) published: 2389 paragraphs, 32 still suspect
+
+## 2026-12-28
 - ✅ **வால்நட்சத்திரத்தில் ஒரு பயணம்** (off-on-a-comet) published: 2166 paragraphs, 18 still suspect
 - ✅ **லார்ட் ஆர்தர் சாவிலின் குற்றமும் பிற கதைகளும்** (lord-arthur-saviles-crime) published: 464 paragraphs, 7 still suspect
 - ✅ **மர்மமான அந்நியன்** (the-mysterious-stranger) published: 611 paragraphs, 7 still suspect

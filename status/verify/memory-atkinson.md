@@ -43,7 +43,7 @@
 
 **English:** POINT III. Sense impressions may be strengthened by exercising the particular faculty through which the weak impressions are received.
 
-**தமிழ்:** புள்ளி III. பலவீனமான உணர்வுகள் பெறப்படும் குறிப்பிட்ட புலனைப் பயன்படுத்துவதன் மூலம் உணர்வுத் தாக்கங்கள் வலுப்பெறலாம்.
+**தமிழ்:** குறிப்பு III. எந்தப் புலன் வழியாகப் பதிவுகள் பலவீனமாகக் கிடைக்கின்றனவோ, அந்தப் புலனைப் பயிற்றுவிப்பதன் மூலம் அந்தப் பதிவுகளை வலுப்படுத்தலாம்.
 
 **தமிழ் சொல்வது (back-translation):** Point III. Emotional influences can be strengthened by using the specific sense from which weak feelings are derived.
 

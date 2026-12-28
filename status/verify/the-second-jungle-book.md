@@ -39,7 +39,7 @@
 
 **English:** Bagheera’s back began to curve like a bamboo in a high wind, but Hathi lifted up his trunk and spoke quietly.
 
-**தமிழ்:** பலத்த காற்று வீசும்போது மூங்கில் வளைவது போல் பக்ீராவின் முதுகு வளைந்தது, ஆனால் யானை தனது தும்பிக்கையை உயர்த்தி அமைதியாகப் பேசினது.
+**தமிழ்:** பலத்த காற்று வீசும்போது மூங்கில் வளைவது போல் பகீராவின் முதுகு வளைந்தது, ஆனால் யானை தனது தும்பிக்கையை உயர்த்தி அமைதியாகப் பேசினது.
 
 **தமிழ் சொல்வது (back-translation):** Bagheera's back was bent like a bamboo when the wind was blowing hard, but the elephant raised its trunk and spoke quietly.
 
