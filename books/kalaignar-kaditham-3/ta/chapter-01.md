@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-3"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "அண்ணன் எழுதிய மடல்"
 source_page: "கலைஞர் கடிதம் 3/001"
 part: ""
 ---
 
-# 001 →
-
-“அண்ணன் எழுதிய மடல்”
+# அண்ணன் எழுதிய மடல்
 
 உடன் பிறப்பே,
 

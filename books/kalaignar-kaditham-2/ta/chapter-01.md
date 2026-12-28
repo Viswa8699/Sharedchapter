@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-2"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "தெளிந்திடும் நீரோடை!"
 source_page: "கலைஞர் கடிதம் 2/001"
 part: ""
 ---
 
-# 001 →
-
-தெளிந்திடும் நீரோடை!
+# தெளிந்திடும் நீரோடை!
 
 அண்ணா,
 

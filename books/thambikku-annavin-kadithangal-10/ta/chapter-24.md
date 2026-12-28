@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-10"
 chapter: 24
 title_en: ""
-title_ta: "284. உள்ளுணர்வு"
+title_ta: "உள்ளுணர்வு"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 10, தமிழ் அரசிப் பதிப்பகம்/024"
 part: ""
 ---
 
-# 284. உள்ளுணர்வு
+# உள்ளுணர்வு
 
 உள்ளுணர்வு
 

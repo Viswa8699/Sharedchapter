@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-20"
 chapter: 2
 title_en: ""
-title_ta: "78. மலர் மணம் 11.9.66"
+title_ta: "மலர் மணம் 11.9.66"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 20/002"
 part: ""
 ---
 
-# 78. மலர் மணம் 11.9.66
+# மலர் மணம் 11.9.66
 
 காஞ்சிக் கடிதம் : 78
 

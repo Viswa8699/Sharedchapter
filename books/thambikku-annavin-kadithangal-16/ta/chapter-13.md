@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-16"
 chapter: 13
 title_en: ""
-title_ta: "34. பற்று-1 3.10.65"
+title_ta: "பற்று-1 3.10.65"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 16/013"
 part: ""
 ---
 
-# 34. பற்று-1 3.10.65
+# பற்று-1 3.10.65
 
 காஞ்சிக் கடிதம்: 34
 

@@ -2,14 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-20"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "பதிப்பு"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 20/001"
 part: ""
 ---
 
-# 001 →
-
-﻿ பதிப்பு
+# பதிப்பு
 
 ﻿ மனோன்மணியம் - நாடகம்
 

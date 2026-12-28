@@ -2,14 +2,12 @@
 book: "thambikku-annavin-kadithangal-14"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "காஞ்சி கடிதம் : 1"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 14/001"
 part: ""
 ---
 
-# 001 →
-
-காஞ்சி கடிதம் : 1
+# காஞ்சி கடிதம் : 1
 
 இடைவெளிக்குப் பிறகு...!
 

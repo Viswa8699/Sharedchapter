@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-7"
 chapter: 7
 title_en: ""
-title_ta: "81. வீட்டு விளக்கு"
+title_ta: "வீட்டு விளக்கு"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 07, தமிழ்நாடு அரசு/007"
 part: ""
 ---
 
-# 81. வீட்டு விளக்கு
+# வீட்டு விளக்கு
 
 கடிதம் : 81
 

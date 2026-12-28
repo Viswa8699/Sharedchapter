@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-7"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "காற்று விடு தூது!"
 source_page: "கலைஞர் கடிதம் 7/001"
 part: ""
 ---
 
-# 001 →
-
-காற்று விடு தூது!
+# காற்று விடு தூது!
 
 உடன்பிறப்பே,
 

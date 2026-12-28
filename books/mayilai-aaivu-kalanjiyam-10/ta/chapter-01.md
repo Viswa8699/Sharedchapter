@@ -2,14 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-10"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "தமிழில் சமயம்"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 10/001"
 part: ""
 ---
 
-# 001 →
-
-﻿ தமிழில் சமயம்
+# தமிழில் சமயம்
 
 பௌத்தக் கதைகள்
 

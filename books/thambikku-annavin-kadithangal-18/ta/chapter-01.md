@@ -2,14 +2,12 @@
 book: "thambikku-annavin-kadithangal-18"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "காஞ்சிக் கடிதம்: 51"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 18/001"
 part: ""
 ---
 
-# 001 →
-
-காஞ்சிக் கடிதம்: 51
+# காஞ்சிக் கடிதம்: 51
 
 வெள்ளை மாளிகையில்... (4)
 

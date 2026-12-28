@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-19"
 chapter: 5
 title_en: ""
-title_ta: "68. கண்ணீர்! 26.6.66"
+title_ta: "கண்ணீர்! 26.6.66"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 19/005"
 part: ""
 ---
 
-# 68. கண்ணீர்! 26.6.66
+# கண்ணீர்! 26.6.66
 
 காஞ்சிக் கடிதம்: 68
 

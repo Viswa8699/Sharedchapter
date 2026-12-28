@@ -2,12 +2,12 @@
 book: "kalaignar-kaditham-2"
 chapter: 29
 title_en: ""
-title_ta: "“கிலுகிலுப்பை”"
+title_ta: "கிலுகிலுப்பை"
 source_page: "கலைஞர் கடிதம் 2/029"
 part: ""
 ---
 
-# “கிலுகிலுப்பை”
+# கிலுகிலுப்பை
 
 உடன்பிறப்பே,
 

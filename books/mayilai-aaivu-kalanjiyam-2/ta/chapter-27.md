@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-2"
 chapter: 27
 title_en: ""
-title_ta: "3. சமயம்"
+title_ta: "சமயம்"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 2/027-052"
 part: ""
 ---
 
-# 3. சமயம்
+# சமயம்
 
 1. சமண சாக்கிய மதங்கள்
 

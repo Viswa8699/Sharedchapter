@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-10"
 chapter: 8
 title_en: ""
-title_ta: "268. அனுபவி ராஜா!"
+title_ta: "அனுபவி ராஜா!"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 10, தமிழ் அரசிப் பதிப்பகம்/008"
 part: ""
 ---
 
-# 268. அனுபவி ராஜா!
+# அனுபவி ராஜா!
 
 அனுபவி ராஜா!
 

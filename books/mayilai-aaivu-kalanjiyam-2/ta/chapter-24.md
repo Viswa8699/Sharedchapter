@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-2"
 chapter: 24
 title_en: ""
-title_ta: "3. சமயநிலை"
+title_ta: "சமயநிலை"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 2/024-052"
 part: ""
 ---
 
-# 3. சமயநிலை
+# சமயநிலை
 
 1. சமண சாக்கிய மதங்கள்
 

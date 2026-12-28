@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-4"
 chapter: 1
 title_en: ""
-title_ta: "“மிருக ஆட்சி...”"
+title_ta: "மிருக ஆட்சி..."
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 4/“மிருக ஆட்சி...”"
 part: ""
 ---
 
-# “மிருக ஆட்சி...”
+# மிருக ஆட்சி...
 
 கடிதம்: 63
 

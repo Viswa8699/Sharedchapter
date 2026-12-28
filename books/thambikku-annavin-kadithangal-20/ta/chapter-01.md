@@ -2,14 +2,12 @@
 book: "thambikku-annavin-kadithangal-20"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "காஞ்சிக் கடிதம் : 77"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 20/001"
 part: ""
 ---
 
-# 001 →
-
-காஞ்சிக் கடிதம் : 77
+# காஞ்சிக் கடிதம் : 77
 
 ஆழமான குழியாம்!
 

@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-10"
 chapter: 18
 title_en: ""
-title_ta: "﻿ முகவுரை"
+title_ta: "முகவுரை"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 10/018"
 part: ""
 ---
 
-# ﻿ முகவுரை
+# முகவுரை
 
 முகவுரை
 

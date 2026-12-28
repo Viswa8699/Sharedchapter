@@ -2,14 +2,12 @@
 book: "thambikku-annavin-kadithangal-17"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "கடிதம்: 36"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 17/001"
 part: ""
 ---
 
-# 001 →
-
-கடிதம்: 36
+# கடிதம்: 36
 
 பொருத்தம்-1
 

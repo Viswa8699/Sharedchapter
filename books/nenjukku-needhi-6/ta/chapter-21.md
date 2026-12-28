@@ -2,12 +2,12 @@
 book: "nenjukku-needhi-6"
 chapter: 21
 title_en: ""
-title_ta: "21. ﻿ அய்யோத் – தீ!"
+title_ta: "அய்யோத் – தீ!"
 source_page: "நெஞ்சுக்கு நீதி 6/021"
 part: ""
 ---
 
-# 21. ﻿ அய்யோத் – தீ!
+# அய்யோத் – தீ!
 
 21. அய்யோத் – தீ!
 

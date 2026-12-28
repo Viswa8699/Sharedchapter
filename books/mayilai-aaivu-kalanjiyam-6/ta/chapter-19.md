@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-6"
 chapter: 19
 title_en: ""
-title_ta: "18. தேவந்தி"
+title_ta: "தேவந்தி"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 6/019"
 part: ""
 ---
 
-# 18. தேவந்தி
+# தேவந்தி
 
 கண்ணகியின் தோழி
 

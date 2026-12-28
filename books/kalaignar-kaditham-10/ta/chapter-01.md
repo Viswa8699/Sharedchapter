@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-10"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "டெல்லிப் பயணம்!"
 source_page: "கலைஞர் கடிதம் 10/001"
 part: ""
 ---
 
-# 001 →
-
-டெல்லிப் பயணம்!
+# டெல்லிப் பயணம்!
 
 உடன்பிறப்பே,
 

@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-1"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "ஜாக்குலின்கள்"
 source_page: "கலைஞர் கடிதம் 1/001"
 part: ""
 ---
 
-# 001 →
-
-“ஜாக்குலின்கள்”
+# ஜாக்குலின்கள்
 
 அன்பு நண்பா !
 

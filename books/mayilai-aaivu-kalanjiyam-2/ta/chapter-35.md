@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-2"
 chapter: 35
 title_en: ""
-title_ta: "1. பாண்டியர்"
+title_ta: "பாண்டியர்"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 2/035-052"
 part: ""
 ---
 
-# 1. பாண்டியர்
+# பாண்டியர்
 
 பாண்டியர்
 
