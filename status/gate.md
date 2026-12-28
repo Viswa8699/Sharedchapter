@@ -1,12 +1,9 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
-- ✅ **உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்** (your-mind-and-how-to-use-it) published: 384 paragraphs, 1 still suspect
-- ✅ **சிந்தனைப் பயிற்சி** (thought-culture) published: 293 paragraphs, 3 still suspect
-- ✅ **விற்பனைத் திறனின் உளவியல்** (the-psychology-of-salesmanship) published: 268 paragraphs, 2 still suspect
-- ⏸️ **தர்க்கச் சிந்தனைக் கலை** (the-art-of-logical-thinking) held back: 12 of 325 paragraphs still suspect (3.7%); chapter 15: words repeated: (1) (2) (1) (2) (1) (2) (1) (2) (1) (2) …
-- ✅ **இதயத்திலிருந்து** (out-from-the-heart) published: 75 paragraphs, 1 still suspect
-- ✅ **தன்னை நிர்வகிக்கும் கலை** (self-and-self-management) published: 181 paragraphs, 5 still suspect
+- ✅ **விதியின் சிற்பிகள்** (architects-of-fate) published: 1322 paragraphs, 23 still suspect
+- ✅ **வாழ்க்கைக் கதைகள்** (stories-from-life) published: 735 paragraphs, 3 still suspect
+- ✅ **எடின்பரோ மனவியல் சொற்பொழிவுகள்** (edinburgh-lectures-on-mental-science) published: 99 paragraphs, 2 still suspect
 
 ## 2026-12-26
 - ✅ **பழைய தக்காணக் கதைகள்** (old-deccan-days) published: 918 paragraphs, 0 still suspect

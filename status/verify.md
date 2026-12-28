@@ -27,6 +27,7 @@
 | [ஆனின் கனவு இல்லம்](verify/annes-house-of-dreams.md) | 1606 | 17 | 9 | 9 | 0.84 |
 | [சாக்ரடீஸின் தற்காப்பு உரை](verify/apology-of-socrates.md) | 103 | 2 | 1 | 1 | 0.85 |
 | [அரேபிய இரவுகள்](verify/arabian-nights.md) | 1820 | 13 | 9 | 4 | 0.84 |
+| [விதியின் சிற்பிகள்](verify/architects-of-fate.md) | 1322 | 44 | 23 | 23 | 0.84 |
 | [எண்பது நாட்களில் உலகைச் சுற்றி](verify/around-the-world-in-eighty-days-george-makepeace-towle.md) | 1650 | 64 | 31 | 37 | 0.81 |
 | [ஆர்சென் லுபின் எதிர் ஹெர்லாக் ஷோல்ம்ஸ்](verify/arsene-lupin-versus-herlock-sholmes.md) | 2660 | 102 | 49 | 57 | 0.80 |
 | [கனவான் கொள்ளையன் ஆர்சென் லுபினின் சாகசங்கள்](verify/arsene-lupin.md) | 1965 | 71 | 30 | 42 | 0.79 |
@@ -64,6 +65,7 @@
 | [டோரியன் கிரேவின் சித்திரம்](verify/dorian-gray.md) | 1499 | 23 | 6 | 18 | 0.85 |
 | [டோரதியும் ஓஸின் மந்திரவாதியும்](verify/dorothy-and-the-wizard-in-oz.md) | 1291 | 13 | 8 | 7 | 0.83 |
 | [டிராகுலா](verify/dracula.md) | 1968 | 35 | 19 | 0 | 0.83 |
+| [எடின்பரோ மனவியல் சொற்பொழிவுகள்](verify/edinburgh-lectures-on-mental-science.md) | 99 | 2 | 0 | 2 | 0.84 |
 | [எல் டொராடோ](verify/el-dorado.md) | 2859 | 55 | 27 | 29 | 0.82 |
 | [எம்மா](verify/emma.md) | 2318 | 55 | 34 | 24 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
@@ -183,6 +185,7 @@
 | [நால்வரின் அடையாளம்](verify/sign-of-four.md) | 773 | 20 | 15 | 5 | 0.82 |
 | [சைலஸ் மார்னர்](verify/silas-marner.md) | 813 | 22 | 16 | 12 | 0.81 |
 | [சர் நைஜல்](verify/sir-nigel.md) | 2261 | 60 | 30 | 31 | 0.80 |
+| [வாழ்க்கைக் கதைகள்](verify/stories-from-life.md) | 735 | 8 | 6 | 3 | 0.86 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
@@ -365,5 +368,4 @@
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 509938 | 13961 | 6764 | 6165 | |
+| **மொத்தம்** | 510568 | 13960 | 6757 | 6169 | |

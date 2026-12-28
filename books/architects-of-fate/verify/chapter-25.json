@@ -1,0 +1,535 @@
+{
+ "chapter": 25,
+ "paras": 74,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.2,
+ "mean_sim": 0.869,
+ "paras_detail": {
+  "1": {
+   "sim": 0.531,
+   "chrf": 11.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"A wise man of similar opinions.\"",
+   "old_ta": "\"ஒத்த கருத்த ஞானி.\"",
+   "old_sim": 0.375,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 0.641,
+   "chrf": 42.3,
+   "ratio": 1.47,
+   "why": [],
+   "back": "I have great respect for the rich man; I cannot therefore regard him as private, poor, exiled, or unhappy."
+  },
+  "3": {
+   "sim": 0.885,
+   "chrf": 55.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "A man born with a good physique, a good stomach, a good heart, and good organs, and a beautiful turban, is rich."
+  },
+  "4": {
+   "sim": 0.985,
+   "chrf": 81.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Good bones are better than gold, strong muscles than silver, and nerves that carry energy for every function than houses and land."
+  },
+  "5": {
+   "sim": 0.973,
+   "chrf": 67.4,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"The life of the heart, the life of the soul, hope, joy, and love are the true riches,\" said Beecher."
+  },
+  "6": {
+   "sim": 0.887,
+   "chrf": 66.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Why should I fight for a piece of this earth? This is my world now; why should I be jealous of others'legal right to it? It belongs to the one who can see it and experience it. I need not envy the so-called owners of estates in Boston and New York. They simply look at my property and keep it in the best condition for me. If I spend a few pennies on train fare whenever I want, I can get the best of everything. It requires no effort on my part, and it gives me no anxiety; yet the green grass, the shrubs, and the statues in the lawns, the fine sculptures and paintings, are always ready for me whenever I wish to see them. I don't want to take them home because I can't afford even half the care they get now; moreover, it will consume too much of my valuable time and I have to constantly worry that they are spoiled or stolen. Now I have a lot of the world's wealth. It is ready for me without any pain on my part. Everyone around me works hard to get things that make me happy and compete for who can give the cheapest. The little I pay for the use of libraries, railway lines, art galleries, parks, is less than the cost of maintaining the least of all I use. Life and landscape are mine, stars and flowers, sea and air, birds and trees. What else do I need? All ages have been working for me; all mankind are my servants. All I need to do is feed and clothe myself, an easy task in this land of opportunities."
+  },
+  "7": {
+   "sim": 0.954,
+   "chrf": 70.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "A millionaire pays thousands of pounds for a painting shop, and some poor boy or girl comes with an open mind and a poetic spirit, carrying away a treasure of beauty the owner has never seen. A collector bought a Shakespeare manuscript for one hundred and fifty-seven guineas at a public auction in London; but a schoolboy could read and absorb the wealth of \"Hamlet\" for free."
+  },
+  "8": {
+   "sim": 0.751,
+   "chrf": 48.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Why waste my talents chasing this illusion of \"enough \"? This is a little more than one can handle. And, none of the many millions who have so far been in this mad chase have achieved this. Is there anything in this world more desirable than gold, luxury, and convenience?"
+  },
+  "9": {
+   "sim": 0.834,
+   "chrf": 54.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Desire is a growing giant whose clothes have never been good enough for him.\" \"A man can fill his chest with beauty or a vessel with goodness,\" \"says Phillips Brooks,\" \"and a heart can be filled with wealth.\" \"\""
+  },
+  "10": {
+   "sim": 0.775,
+   "chrf": 50.2,
+   "ratio": 1.18,
+   "why": [],
+   "back": "Can we seek pleasure through the sense of taste or touch? Can we make idols for our stomach and our backs? Don't we have higher goals, higher goals? \"Shall we disgrace the beautiful day by giving a cowardly preference to our bread over our freedom?\""
+  },
+  "11": {
+   "sim": 0.924,
+   "chrf": 71.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Food is not mentioned in the three great \"feasts\" of Plato, Xenophon, and Plutarch."
+  },
+  "12": {
+   "sim": 0.954,
+   "chrf": 75.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "What does your money tell you: What message does it bring you? Does it tell you, \"Eat, drink, and be merry, for tomorrow we die \"? Does it bring a message of comfort, education, culture, travel, books, a chance to help your fellow man, or does it bring a message of \"more land, more thousands and millions \"? What message does it bring you? Clothes for the naked, food for the starving, schools for the ignorant, hospitals for the sick, orphanages, or much for yourself, and nothing for others? Is it a message of generosity or a message of pettiness, a message of breadth or a message of narrow-mindedness? Does it speak to you of character? Does it mean a wider masculinity, a bigger goal, a nobler ambition, or does it scream \"more, more, more \"?"
+  },
+  "13": {
+   "sim": 0.715,
+   "chrf": 53.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "An animal with iron bars inside? Or a man with a purpose? The mind is rich, and the thought is rich in the knowledge of the world. It is a sad sight to see a soul that does not thirst for truth, beauty, and goodness."
+  },
+  "14": {
+   "sim": 0.762,
+   "chrf": 46.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "A Malumi on a sinking ship in the Caribbean Sea was eagerly packing Spanish dollars from the barrel on board. At the same time, the other sailors were about to escape in a single boat and begged him to come to their rescue. But he could not leave the bright metal he loved so much and thought of as a god, and the money was the reason the ship sank and he could not go ashore."
+  },
+  "15": {
+   "sim": 0.955,
+   "chrf": 60.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Socrates asked, \"Who is the richest man among men?\" He who is content with little, because contentment is the wealth of nature."
+  },
+  "16": {
+   "sim": 0.931,
+   "chrf": 57.4,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Gold was despised in More's \"Utopia.\" Criminals were forced to wear heavy gold chains and gold rings around their ears; gold was put to very poor uses to perpetuate the dishonor. The bad guys were forced to wear gold headbands. Diamonds and pearls were used to decorate children, so that young people would throw them away and hate them."
+  },
+  "17": {
+   "sim": 0.907,
+   "chrf": 57.2,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"Oh, how nice it would be if the rich were as rich as the poor thought they were!\" says Emerson."
+  },
+  "18": {
+   "sim": 0.834,
+   "chrf": 43.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Many rich people have died in the home for the poor."
+  },
+  "19": {
+   "sim": 0.874,
+   "chrf": 46.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "During the excavation of Pompeii, a skeleton was discovered. It consisted of a man's fingers tightly clasping a gold nugget around him. A man in Hull, England, pulled out his wallet from under his pillow as he was about to die. He held the purse tightly between his fingers, with a grip that did not relent even in the agony of death."
+  },
+  "20": {
+   "sim": 0.812,
+   "chrf": 31.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Oh! Blind, wise, who wants to choose, who has wealth that you cannot use, and who loses the wealth that everyone else can gain? William Watson."
+  },
+  "21": {
+   "sim": 0.768,
+   "chrf": 47.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Poverty is the absence of excess, greed is the absence of everything."
+  },
+  "22": {
+   "sim": 0.827,
+   "chrf": 49.6,
+   "ratio": 1.4,
+   "why": [],
+   "back": "A poor man was making fun of rich people for not being happy when he met a stranger. The stranger gave him a purse. He always had to spend every penny of it. No matter how quickly one penny was taken, another kept coming in. But he should not start spending his wealth until he has thrown away his wallet. He deducts one penny after another, but continues to procrastinate. And he puts off the time he enjoys until he gets \"a little more.\" He eventually dies counting millions."
+  },
+  "23": {
+   "sim": 0.899,
+   "chrf": 57.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "A beggar met with luck. He could take as much money as he wanted, but he promised to fill his wallet with whatever was lying on the floor, with the condition that it would immediately turn to dust. The beggar opens his purse and asks for more and more money. The bag eventually explodes. The gold falls to the ground, and everything is lost."
+  },
+  "24": {
+   "sim": 0.868,
+   "chrf": 52.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "As the steamer Central America was about to sink, the air hostess gathered as much gold as she could, wrapped it in her mantle, and jumped out of the steamer onto the last ferry out. He missed the mark and fell into the water, and the gold knocked him upside down."
+  },
+  "25": {
+   "sim": 0.636,
+   "chrf": 48.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "In 1843, a wealthy Khanjan was living in Padua. He was very stingy and cynical and would not give a penny to any person or thing. He was so afraid of banks that he would not put money in banks. But at night, he stays awake to protect his treasure with a sword and a pistol. When he became ill from anxiety and surveillance, he built an underground treasure chamber. If a thief enters, and he sets foot on a spring, he will be thrown into an underground river. There he cannot escape or be heard. One night, Kanchan went to her box to see if everything was okay. Then his foot touched the spring of water that was in the trap. He was thrown into a deep, hidden stream."
+  },
+  "26": {
+   "sim": 0.936,
+   "chrf": 67.9,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"One would think,\" \"said Boswell,\" \"that the owner of all these (Lord Scarsfield's seat at Kedlestone) should be happy.\" \"\" \"No, sir,\" \"said Johnson,\" \"all this excludes all but one evil, which is poverty.\" \"\""
+  },
+  "27": {
+   "sim": 0.98,
+   "chrf": 70.8,
+   "ratio": 1.17,
+   "why": [],
+   "back": "John Duncan, the illegitimate child of a Scottish weaver, is ignorant, short-sighted, and, with a pathetic apology for being human, a poor man after all. He would sometimes be stoned by other boys if he went out into the street. The farmer, who was tending to his cattle, treated him cruelly and would send him to sleep on a miserable bed in a dark shed, cold and wet after the rains. Here he would drain the water from his shoes, strip off his wet clothes, and sleep as long as he could. But the boy had a desire to study, and after a while, when he was made to weave, he convinced a twelve-year-old schoolgirl to teach him. He was sixteen when he learned the alphabet, and his progress was rapid thereafter. He was very fond of plants and worked overtime for several months to earn five shillings to buy a book on botany. He became a good botanist, and because of his curiosity walked twelve miles to obtain a new specimen at the age of eighty. One man he met was interested in finding a well-preserved mind in such poor health, in such poor clothes, and published a biography of him. Many readers sent him money, but he saved it and left it in his will to establish eight scholarships and give prizes to encourage the study of natural sciences by the poor. His small but valuable library was left for similar use."
+  },
+  "28": {
+   "sim": 0.971,
+   "chrf": 67.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Franklin said that money never made a man happy; it has no character to make him happy. The more a man has, the more he wants. It creates a void, instead of filling it. A large bank account can never make a man rich. It is the mind that makes the body rich. No matter how much money or land one has, a poor-minded man is not rich. If he is poor, he will remain poor, even if he owns and rules kingdoms. Whether he is rich or poor according to what he is, is not according to what he has."
+  },
+  "29": {
+   "sim": 0.869,
+   "chrf": 58.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Who wouldn't want to be a millionaire by acts like Lincoln, Grant, Florence Nightingale, Childs, a millionaire by thoughts with Emerson, Lowell, Shakespeare, Wordsworth, and a millionaire by political acumen with Gladstone, Bright, Sumner, Washington, and so on?"
+  },
+  "30": {
+   "sim": 0.739,
+   "chrf": 47.5,
+   "ratio": 1.39,
+   "why": [],
+   "back": "Some men are full of health, always bustling, and in a whirlwind mood. That mindset makes them float over adversities and trials to the extent of drowning many ordinary human beings. Others are full of attitude, family, and friends. Some people are so loving that everyone loves them; some people are so jovial that they create a happy atmosphere around them. Some are full of honesty and character."
+  },
+  "31": {
+   "sim": 0.874,
+   "chrf": 57.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "One of the first great lessons of life is to know the true value of values. When the young man begins his career, a variety of goods will be thrust upon him, and all sorts of temptations will be employed to induce him to buy. His success will depend largely on his ability to judge correctly, not by appearance, but by the true value of all that he is given. The worldly wealth will raise its flag before his eyes and claim to be higher than everything else. Thousands of different schemes will be thrust in his face with the rights of superiority. Every profession substitutes its charms and provides its stimuli. The young man who wants to succeed should not be deceived by appearances, but should put the importance of life in its proper place."
+  },
+  "32": {
+   "sim": 0.918,
+   "chrf": 60.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It is said that no man who reads the works of John Ruskin can be unaware that the sources of his happiness are infinite. There is not a flower, cloud, tree, mountain, or star; there is not a bird that screams the wind, or a creature that walks on the earth; there is not a speck of the sea or the sky or the green of the meadow; there is not a worthy work of art in the domains of painting, sculpture, poetry, and architecture; there is not a single thought that God as a great Spirit oversees and declares everything, and it is not a source of pleasant joy to Him. The whole world of matter and spirit, and the long record of human art, are open to him as inexhaustible springs of his joy. He seeks his daily bread in these purest domains and lives his daily life."
+  },
+  "33": {
+   "sim": 0.848,
+   "chrf": 46.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "From time to time, there will be a man who sees beauty and true wealth everywhere and \"worships the brightness of God that is revealed in every crack and crevice.\""
+  },
+  "34": {
+   "sim": 0.942,
+   "chrf": 68.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Phillips Brooks, Thoreau, Garrison, Emerson, Beecher, and Agassiz were wealthy without money. They saw the brightness in the flower, the glory in the grass, the books in the streams of water, the teachings in the stones, and the good in everything. They knew that the owner of the land would not be the tax payer on it. They derived power and wealth directly from meadows, fields, flowers, birds, streams, mountains, and forests, just as bees suck honey from flowers. Every natural object seemed to bring a special message from the great teacher of the beautiful. To these rare souls, every natural thing was touched by power and beauty; and their thirsty souls drank of it as if they were drinking the water of an oasis sent by a traveling god in the desert. It seemed to be their task to extract power and true wealth from men and things, and to pour it back on thirsty mankind as a refreshing shower. They believed that the most important food for man does not enter through the mouth. They knew that man could not live on estates, dollars, and bread alone, and that if he could live on that, he would be an animal. They believed that the higher life demanded a higher diet. They believed in the unlimited expansionist power of man and that this development demanded a more organized food supply than simply sustaining animal life. They found a better nutrient in the terrain, in the grasslands, which could not be ground into flour and would escape into bread. They felt a feeling in the natural objects, which points upwards, always towards the Teacher above, and which could feed and extend to the higher life until it grew into a better sympathy and companionship with the Teacher of Beautiful Things. They believed that creation thundered the Ten Commandments, and that all nature pulls to justify the terms of each covenant. They could feel this great feeling, this soul-lifting feeling, this human-inspiring feeling in the growing grain, the waving corn, the golden harvests. They saw it reflected in every stream, every star, every flower, and every drop of ice. They believed that man's best schoolmasters were nature and human nature, which, if used properly, would make his rough life beautiful and touch his rude behavior with kindness."
+  },
+  "35": {
+   "sim": 0.795,
+   "chrf": 48.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"There are more servants waiting around him than a man can observe.\" But if he wants to enjoy nature, he must approach it from a higher level than the courtyard. He must bring a feeling like that, the feeling that the thing is in."
+  },
+  "36": {
+   "sim": 0.916,
+   "chrf": 60.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "We all live far less than we should. We climb the sunlit hills and stop at the misty, crumbling valleys. God hands us the Book of Life, each page bright with open secrets that we leave unread. Emerson says, \"We have come to a world where poetry is a living thing. Everything is as I am. \"Nature offers us a perpetual festival; she is bright to the bright, comforting to those who accept comfort. We cannot imagine how a universe could be created that would produce more efficient methods or happiness, joy, and true wealth for human beings than the world in which we live."
+  },
+  "37": {
+   "sim": 0.939,
+   "chrf": 70.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The human body is full of wonderful tools, wonderful tricks, and infinite possibilities for the happiness and wealth of the individual. No physiologist or scientist has yet been able to point out a single improvement, even in the smallest detail, in the structure of the human body. No inventor has so far been able to suggest an improvement in this human mechanism. No chemist has been able to suggest a better combination of any of the elements that make up the human structure. One of the first things to do in life is to learn the natural riches that surround us, rather than regretting ourselves, because wherever we are, there are still things about ourselves that we cannot understand and we cannot fully use meaning."
+  },
+  "38": {
+   "sim": 0.907,
+   "chrf": 61.2,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Thank God there are still some Matthew Arnolds who prefer the divine sweetness of light to the oasis of wealth. Arnold left with only a few thousand dollars, but isn't he one of the richest? The world wants young people who can accumulate golden thoughts, golden wisdom, golden deeds, not just golden dollars; young people who have more thinking capital, good capital, than money. The one who overestimates his money, underestimates himself. I respect someone who has wealth, says Emerson, and I cannot think of him as alone, poor, exiled, or unhappy."
+  },
+  "39": {
+   "sim": 0.606,
+   "chrf": 72.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Rafael was a rich man with no money. All doors opened to him, and he was welcomed everywhere. His sweet spirit shone like the sunshine wherever he went."
+  },
+  "40": {
+   "sim": 0.826,
+   "chrf": 53.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Henry Wilson was a wealthy man with no money. He was honest enough not to turn his high office into a means of worldly gain. This tongue-in-cheek caller, a friend of the oppressed, only asked, \"Is this right; is this good?\" and questioned about measurements or actions. When he was sworn in as the nation's vice president, he had to borrow one hundred dollars from fellow senator Charles Sumner to cover the necessary expenses of the occasion."
+  },
+  "41": {
+   "sim": 0.945,
+   "chrf": 63.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Mozart, the great composer of the Requiem, left enough money for his burial, but he has enriched the world."
+  },
+  "42": {
+   "sim": 0.835,
+   "chrf": 48.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "A rich mind and a noble soul can cast a light of beauty on a simple house, and the decorator and beautifier cannot come close. Who wouldn't want to be a millionaire, a trifle, a contented person, rather than just having a bunch of crass coins? The one who raises civilization, even if he dies poor, is rich, and future generations will establish his monument."
+  },
+  "43": {
+   "sim": 0.916,
+   "chrf": 53.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Are we gentle, loving, self-denying, and honest, seeking to shape our fragile lives like the model man of Nazareth? If so, even if our pockets are mostly empty, we have an inheritance that is very precious and immortal."
+  },
+  "44": {
+   "sim": 0.921,
+   "chrf": 55.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "An Asian traveller says that one day he found the bodies of two men near a camel's carcass in the desert sand. They may have died of thirst, but they had a large hoard of different kinds of jewellery around each waist, and they must have crossed the desert to sell in Persian markets."
+  },
+  "45": {
+   "sim": 0.901,
+   "chrf": 58.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The one who has no money is poor, but the one who has only money is poorer than him. The rich man is he who enjoys having nothing of his own; the angry man is the poor man who has millions of money. There are intellectual riches and no man of intellect can be said to be poor. He who knows little of human nature, seeks happiness by changing his own disposition, will waste his life in futile pursuits, and will increase the miseries he intends to remove. The rich and the brave is the one who can face poverty and misfortune with joy and courage."
+  },
+  "46": {
+   "sim": 0.859,
+   "chrf": 62.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "We can train the will so much that it will focus the thoughts on the bright side of things and on the things that lift the soul, thus creating a habit of happiness and goodness that will enrich us. A habit of making everything better and always looking on the bright side of everything is a lucky charm."
+  },
+  "47": {
+   "sim": 0.753,
+   "chrf": 49.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "A rich man is one who values a good name more than gold. Honor was considered greater than wealth among the ancient Greeks and Romans. When the Roman Empire became a thing, it ceased to be an empire."
+  },
+  "48": {
+   "sim": 0.764,
+   "chrf": 57.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "This is the evil of business, as well as in pro-party politics. As Emerson notes, it will put everything on the market, including talent, beauty, goodness, and man."
+  },
+  "49": {
+   "sim": 0.976,
+   "chrf": 63.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Diogenes was captured by pirates and sold into slavery. The buyer released him and entrusted him with the responsibility of looking after his family and children's education. He hated wealth and luxury and lived in a manger. \"Do you want anything?\" asked Alexander the Great, who was impressed by the philosopher's abundant joy in such a situation. \"Yes,\" replied Diogenes, \"I wish I could stay out of my sunshine, and not take from me what I cannot give.\" \"If I were not Alexander,\" \"said the great conqueror,\" I would be Diogenes. \"\" \""
+  },
+  "50": {
+   "sim": 0.829,
+   "chrf": 58.9,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Courageous and honest people don't work for themselves. They work for love, honor, and virtue. When Socrates met death rather than abandon his ideas of right morals, and Las Casas tried to reduce the torture of poor Indians, they did not think about money or the country. They worked for the upliftment of that thought and for the relief of those suffering."
+  },
+  "51": {
+   "sim": 0.841,
+   "chrf": 62.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I don't want such things,\" Epictetus said to the rich Roman orator, who looked down on his dislike of money; \"and, after all, you are poorer than I am. You have silverware, but pottery is about causes, principles, and hunger. My mind is a kingdom for me, and it provides me with abundant and happy work in place of your restless laziness. All your possessions may seem small to you, but mine seem great to me. Your desire is insatiable, and mine is satisfied."
+  },
+  "52": {
+   "sim": 0.967,
+   "chrf": 75.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Do you know, sir,\" said one of Mammon's devotees to John Bright, \"that I am worth a million sterling?\" \"Yes,\" \"said the irritated but calm-minded respondent,\" I know; I know that is your value also. \""
+  },
+  "53": {
+   "sim": 0.937,
+   "chrf": 74.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "One night, a bankrupt merchant returned home and said to his noble wife, \"My dear, I am ruined; everything we have is in the hands of the sheriff.\" After a moment of silence, the wife looked at him and asked, \"Will the sheriff sell you?\" \"Oh, no.\" \"Will the sheriff sell me?\" \"Oh, no.\" \"Then don't say we lost everything.\" We have everything that is most precious - manhood, womanhood, childhood. We have only lost the fruits of our talent and labour. If we have our heart and hands, we can make another fortune."
+  },
+  "54": {
+   "sim": 0.918,
+   "chrf": 45.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "What power can poverty have in a house where the wealth of the head and the heart are so rich and the heart is so full of love?"
+  },
+  "55": {
+   "sim": 0.909,
+   "chrf": 63.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Never was Paul so great as when he was in a prison; and Jesus Christ reached the height of his success, when he was beaten, spit on, persecuted, crucified, he cried out in agony, yet with triumphant satisfaction, saying, \"It is done.\""
+  },
+  "56": {
+   "sim": 0.956,
+   "chrf": 63.9,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Virtue before wealth\" was the motto of Amos Lawrence, who wrote in his pocket-book, \"What profit is it if a man gains the whole world, and loses his own soul?\""
+  },
+  "57": {
+   "sim": 0.744,
+   "chrf": 47.9,
+   "ratio": 1.53,
+   "why": [],
+   "back": "If you want to be a super-rich person, let every dollar of your money be pure. You don't want to see drunken revelers, orphans crying, and widows wailing. Your wealth should not make others poor and miserable."
+  },
+  "58": {
+   "sim": 0.956,
+   "chrf": 72.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Alexander the Great went to the gate of heaven and knocked on the door. \"Who is knocking?\" asked the guardian angel. \"Alexander.\" \"Who is Alexander?\" \"Alexander, - Alexander, - Alexander the Great, - the conqueror of the world.\" \"We do not know him,\" \"replied the angel;\" \"this is the gate of the Lord; only the righteous can enter here.\" \"\""
+  },
+  "59": {
+   "sim": 0.786,
+   "chrf": 51.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Don't start life with a false ideal; a truly great man makes officialdom, money, houses, and estates look so bad, so low, and so poor that we feel as if we are blindly drowning in our cheap fame and gold. Millions appear to be near-negligible."
+  },
+  "60": {
+   "sim": 0.934,
+   "chrf": 50.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Once a friend of Professor Agassiz, a great pragmatist, expressed surprise that such a talented person could be content with the modest income he was getting. \"I have had enough,\" replied Agassiz. \"I don't have time to waste on money. Life is not long enough for a man to become rich and at the same time do his duty to his fellow men."
+  },
+  "61": {
+   "sim": 0.851,
+   "chrf": 58.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "How did thousands of merchants who lost every dollar they had in their hands in the Chicago fire manage to do business immediately without money? Their achievement is their bank account. The business agents said they were honest, that they always paid one hundred cents on a dollar, that they paid on time, that they were hard workers, and that they were honest with everyone. This achievement is equivalent to a bank account. They did business on the strength of their reputation. Their reputation is that they have a currency that has helped even those without money to buy thousands of dollars worth of goods. Their integrity did not burn out with their stores. Their best part was not being caught in the fire."
+  },
+  "62": {
+   "sim": 0.89,
+   "chrf": 62.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "What are the laboured products of wealth, so massively accumulated around a Girard or a Rothschild, compared with the treasures of wisdom, the treasures of knowledge, the strength, the beauty, and the glory which, during the march of a hundred generations, the triumphant goodness has enriched and adorned the minds of the multitude?"
+  },
+  "63": {
+   "sim": 0.744,
+   "chrf": 48.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Oh my God, there are so many things in the world that Diogenes has no need of!\" said the determined man, as he wandered among the many things in a country market."
+  },
+  "64": {
+   "sim": 0.887,
+   "chrf": 62.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Treasures are kept in the heart - treasures of virtue, piety, discipline, and temperance. These treasures a man carries beyond death when he leaves this world. \"(Buddhist Vedas.)"
+  },
+  "65": {
+   "sim": 0.954,
+   "chrf": 63.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Is it any wonder that our children start out with the wrong ideals of life, the wrong ideas of what success requires? The child is motivated to \"climb,\" \"rise in the world,\" \"earn money.\" It is constantly said that there is nothing like success for a young man. Wrong standards are set for him everywhere, and then the guy is blamed if he fails."
+  },
+  "66": {
+   "sim": 0.927,
+   "chrf": 59.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "It is all very well to insist that the young succeed, but the vast majority of humanity cannot achieve or come close to the goal to which they are constantly being taught, and we cannot all be rich. One of the best lessons to be taught in this century of fierce competition and survival of the fittest is to learn, by popular standards, how to be rich without money, and how to be successful without success."
+  },
+  "67": {
+   "sim": 0.935,
+   "chrf": 55.0,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Gold cannot make a rich man rich, nor can its absence make a beggar poor."
+  },
+  "68": {
+   "sim": 0.953,
+   "chrf": 61.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "In the poem \"The Cross That Was Transformed,\" a tired woman dreams that she has been taken to a place where many crosses lie. The crosses were of various shapes and sizes. The most beautiful of them was the cross studded with gold ornaments. It was so small and elegant that she swapped her ordinary cross for it. She thought she was lucky to have found something so light and beautiful. But soon her back began to ache under the weight of the glitter, so she turned it into another cross, very beautiful and intertwined with flowers. But she soon found that there were sharp thorns underneath the flowers, which tore her flesh. She finally reached a simple cross without jewelry, without any workmanship, and inscribed with only the word \"Love.\" She took it, and it was the easiest and best of all. However, she was surprised to find that it was an old cross that she had thrown away. It is easy to see jewels and flowers on other people's crosses, but only those with thorns and those carrying heavy loads will know. How easy it seems to be the burdens of others compared to our own. We don't value the secret burdens that crush the heart, the weary years that await a belated victory - the aching hearts that yearn for mercy, the hidden poverty, the emotions that are suppressed in other lives."
+  },
+  "69": {
+   "sim": 0.903,
+   "chrf": 54.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "William Pitt, the great public leader, considered money to be the filth that lay at his feet, considering the welfare and value of the people. His hands were clean."
+  },
+  "70": {
+   "sim": 0.905,
+   "chrf": 65.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The thing we strive for tells the story of our lives. Men and women should be judged by the happiness they create for those around them. Noble deeds always enrich, but only millions of money can impoverish. Virtue is permanent wealth, and a millionaire who does not have it on the side of the one who possesses it does not appear to be a poor person. Compared to that, what are houses and lands, shares and bonds? \"It is better for great souls to live in small apartments than for great slaves to live in large houses dug up.\" Simple living, rich thinking, and great effort are the real riches."
+  },
+  "71": {
+   "sim": 0.992,
+   "chrf": 74.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Invest in yourself and you'll never be poor. Floods cannot take away your wealth, fire cannot burn it, rust cannot swallow it."
+  },
+  "72": {
+   "sim": 0.944,
+   "chrf": 72.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Franklin says, \"If a man pours out his purse on his head, no one can take it from him.\" An investment in knowledge always pays the best interest."
+  },
+  "73": {
+   "sim": 0.935,
+   "chrf": 73.6,
+   "ratio": 1.59,
+   "why": [],
+   "back": "\"There is a cunning adventure in wealth. I notice, \"says Emerson,\" that they take a little for everything they give. I look bigger, but I look less, I have more clothes, but I'm not as hot; more armor, but less courage; more books, but less intelligence."
+  },
+  "74": {
+   "sim": 0.865,
+   "chrf": 56.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Anyway, it seems to me,'The only thing noble is to be good. ' Kind hearts are more than crowns, and common faith is more than Norman blood. - Dennis."
+  }
+ }
+}
