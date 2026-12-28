@@ -3,7 +3,7 @@
  "paras": 12,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.1,
  "mean_sim": 0.722,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.389,
    "chrf": 22.6,
    "ratio": 0.84,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Nattiyam - pin-whip, etc.",
    "old_ta": "நாட்டியம்-முள் வாட, முதலியன.",
    "old_sim": 0.314,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.993,

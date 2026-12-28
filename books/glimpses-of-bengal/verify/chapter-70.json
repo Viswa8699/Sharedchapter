@@ -3,7 +3,7 @@
  "paras": 5,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 0.95,
  "mean_sim": 0.713,
  "paras_detail": {
@@ -32,16 +32,15 @@
    "sim": 0.286,
    "chrf": 23.1,
    "ratio": 0.85,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "I'll be leaving soon, and then I'll be too nervous to be outside, or if Paul agrees, I'll be too irritated to ask if I've finished looking at the year's accounts.",
    "old_ta": "நான் சீக்கிரமா கிளம்பணும், இல்லன்னா பால் எனக்கு ஒத்துப்போகுதா, வருஷத்துக்கான கணக்கு பத்தின விவரங்கள நான் முடிச்சுட்டேனான்னு கேள்வி கேட்டுட்டு S—— வந்துடுவாரு.",
    "old_sim": 0.178,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "5": {
    "sim": 0.859,

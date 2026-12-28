@@ -3,7 +3,7 @@
  "paras": 17,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.815,
  "paras_detail": {
@@ -102,16 +102,15 @@
    "sim": 0.391,
    "chrf": 17.8,
    "ratio": 1.0,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Natyam - Spinning, etc.",
    "old_ta": "நாட்டியம்-முள் வாட, முதலியன.",
    "old_sim": 0.314,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "15": {
    "sim": 0.925,

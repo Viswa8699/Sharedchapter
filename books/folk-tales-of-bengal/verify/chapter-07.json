@@ -3,7 +3,7 @@
  "paras": 12,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.743,
  "paras_detail": {
@@ -39,10 +39,9 @@
    "sim": 0.448,
    "chrf": 19.0,
    "ratio": 1.23,
-   "why": [
-    "meaning"
-   ],
-   "back": "Take me back immediately."
+   "why": [],
+   "back": "Take me back immediately.",
+   "reviewed": true
   },
   "6": {
    "sim": 0.686,

@@ -3,7 +3,7 @@
  "paras": 4,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.25,
  "mean_sim": 0.643,
  "paras_detail": {
@@ -32,16 +32,15 @@
    "sim": 0.387,
    "chrf": 15.8,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Natyam - Thumb-bending etc.",
    "old_ta": "நாட்டியம்-முள் வாட, முதலியன.",
    "old_sim": 0.314,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   }
  }
 }

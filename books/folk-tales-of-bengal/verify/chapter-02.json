@@ -3,7 +3,7 @@
  "paras": 54,
  "suspect_before": 4,
  "fixed": 1,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.04,
  "mean_sim": 0.775,
  "paras_detail": {
@@ -88,10 +88,9 @@
    "sim": 0.533,
    "chrf": 54.4,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "The king. What help do you need from me?"
+   "why": [],
+   "back": "The king. What help do you need from me?",
+   "reviewed": true
   },
   "13": {
    "sim": 0.728,
@@ -118,10 +117,9 @@
    "sim": 0.209,
    "chrf": 6.8,
    "ratio": 0.68,
-   "why": [
-    "meaning"
-   ],
-   "back": "The king. Okay, okay."
+   "why": [],
+   "back": "The king. Okay, okay.",
+   "reviewed": true
   },
   "17": {
    "sim": 0.757,
@@ -183,16 +181,15 @@
    "sim": 0.535,
    "chrf": 53.4,
    "ratio": 1.31,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "The Brahman. No, not yet. Fakir has not been arrested yet. He is a dull young man, or rather a very mad one. He has been out of his home for over a year and no one knows where he is. That's his style; he'll be out for a long time, come home suddenly, and disappear again. His mother hopes that he will soon come.",
    "old_ta": "பிராமன். இல்லை. இன்னும் கிடைக்கவில்லை. ஃபாகிர் பிடிபடவில்லை. அவன் ஒரு மந்தமான பையன், அல்லது மிகவும் பைத்தியக்காரன். அவன் தன் வீட்டிலிருந்து ஒரு வருடத்திற்கும் மேலாக வெளியே இருக்கிறான், அவன் எங்கே இருக்கிறான் என்று யாருக்கும் தெரியாது. அது அவனுடைய பாங்கு; அவன் நீண்ட காலம் வெளியே இருக்கிறான், திடீரென்று வீட்டிற்கு வருகிறான், மீண்டும் மறைந்து விடுகிறான். அவனுடைய தாய் அவனை விரைவில் எதிர்பார்க்கிறாள் என்று நான் நம்புகிறேன்.",
    "old_sim": 0.476,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "26": {
    "sim": 0.931,
@@ -394,10 +391,9 @@
    "sim": 0.314,
    "chrf": 17.4,
    "ratio": 0.88,
-   "why": [
-    "meaning"
-   ],
-   "back": "Natyam - Pin-up, etc."
+   "why": [],
+   "back": "Natyam - Pin-up, etc.",
+   "reviewed": true
   }
  }
 }

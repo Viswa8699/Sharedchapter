@@ -3,7 +3,7 @@
  "paras": 23,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.11,
  "mean_sim": 0.761,
  "paras_detail": {
@@ -137,16 +137,15 @@
    "sim": 0.377,
    "chrf": 14.6,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Natyam - drumming etc.",
    "old_ta": "நாட்டியம்-முள் வாட, முதலியன.",
    "old_sim": 0.314,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "20": {
    "sim": 0.467,
