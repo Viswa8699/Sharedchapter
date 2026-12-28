@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 16
 title_en: ""
-title_ta: "﻿ ௪. சடுகுடு"
+title_ta: "சடுகுடு"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/016"
 part: ""
 ---
 
-# ﻿ ௪. சடுகுடு
+# சடுகுடு
 
 ௪. சடு குடு
 

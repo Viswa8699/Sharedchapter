@@ -2,14 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "முன்னுரை"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/001"
 part: ""
 ---
 
-# 001 →
-
-முன்னுரை
+# முன்னுரை
 
 எல்லா விளையாட்டிற்கும் பொதுவாகச் சில கூறுகள் உள, அவையாவன :
 

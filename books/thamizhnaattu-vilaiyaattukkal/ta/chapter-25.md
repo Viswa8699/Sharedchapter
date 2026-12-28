@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 25
 title_en: ""
-title_ta: "﻿ ௨. நிலாக் குப்பல்"
+title_ta: "நிலாக் குப்பல்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/025"
 part: ""
 ---
 
-# ﻿ ௨. நிலாக் குப்பல்
+# நிலாக் குப்பல்
 
 ௨. நிலாக்குப்பல்
 

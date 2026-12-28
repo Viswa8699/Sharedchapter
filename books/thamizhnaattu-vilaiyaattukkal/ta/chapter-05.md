@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 5
 title_en: ""
-title_ta: "௫. மரக்குரங்கு"
+title_ta: "மரக்குரங்கு"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/005"
 part: ""
 ---
 
-# ௫. மரக்குரங்கு
+# மரக்குரங்கு
 
 (‘கொம்பரசன் குழையரசன்’)
 

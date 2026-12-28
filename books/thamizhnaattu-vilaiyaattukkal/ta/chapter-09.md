@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 9
 title_en: ""
-title_ta: "௯. பம்பரம்"
+title_ta: "பம்பரம்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/009"
 part: ""
 ---
 
-# ௯. பம்பரம்
+# பம்பரம்
 
 ௯. பம்பரம் I. ஓயாக்கட்டை
 

@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 14
 title_en: ""
-title_ta: "﻿ ௨. பாரிக்கோடு"
+title_ta: "பாரிக்கோடு"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/014"
 part: ""
 ---
 
-# ﻿ ௨. பாரிக்கோடு
+# பாரிக்கோடு
 
 ௨. பாரிக் கோடு I. நாலாளம் பாரி
 

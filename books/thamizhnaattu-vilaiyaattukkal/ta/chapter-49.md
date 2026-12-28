@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 49
 title_en: ""
-title_ta: "﻿ ௭. கும்மி"
+title_ta: "கும்மி"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/049"
 part: ""
 ---
 
-# ﻿ ௭. கும்மி
+# கும்மி
 
 ௭. கும்மி
 

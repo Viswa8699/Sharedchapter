@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 23
 title_en: ""
-title_ta: "﻿ ௩. குறிஞ்சி (குஞ்சி)"
+title_ta: "குறிஞ்சி (குஞ்சி)"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/023"
 part: ""
 ---
 
-# ﻿ ௩. குறிஞ்சி (குஞ்சி)
+# குறிஞ்சி (குஞ்சி)
 
 ௩. குறிஞ்சி (குஞ்சி)
 

@@ -2,12 +2,12 @@
 book: "oppiyan-mozhinool"
 chapter: 18
 title_en: ""
-title_ta: "பின்னிணைப்பு—II"
+title_ta: "பின்னிணைப்பு 2"
 source_page: "ஒப்பியன் மொழிநூல்/பின்னிணைப்பு II"
 part: ""
 ---
 
-# பின்னிணைப்பு—II
+# பின்னிணைப்பு 2
 
 அர் என்னும் வேர்ச்சொல்
 

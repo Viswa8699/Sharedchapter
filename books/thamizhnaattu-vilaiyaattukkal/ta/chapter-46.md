@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 46
 title_en: ""
-title_ta: "﻿ ௪. மோதிரம் வைத்தல்"
+title_ta: "மோதிரம் வைத்தல்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/046"
 part: ""
 ---
 
-# ﻿ ௪. மோதிரம் வைத்தல்
+# மோதிரம் வைத்தல்
 
 ௪. மோதிரம் வைத்தல்
 

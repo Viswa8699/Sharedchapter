@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 21
 title_en: ""
-title_ta: "(1) பகலாட்டு"
+title_ta: "தட்டாங்கல்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/021"
 part: ""
 ---
 
-# (1) பகலாட்டு
+# தட்டாங்கல்
 
 2. பெண்பாற் பகுதி
 

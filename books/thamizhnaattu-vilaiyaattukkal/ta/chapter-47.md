@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 47
 title_en: ""
-title_ta: "﻿ ௫. புலியும் ஆடும்"
+title_ta: "புலியும் ஆடும்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/047"
 part: ""
 ---
 
-# ﻿ ௫. புலியும் ஆடும்
+# புலியும் ஆடும்
 
 ௫. புலியும் ஆடும்
 

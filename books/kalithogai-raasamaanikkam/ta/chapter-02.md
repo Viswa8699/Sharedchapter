@@ -2,12 +2,12 @@
 book: "kalithogai-raasamaanikkam"
 chapter: 2
 title_en: ""
-title_ta: "கலித்தொகை - கடவுள் வாழ்த்து"
+title_ta: "கடவுள் வாழ்த்து"
 source_page: "கலித்தொகை, இராசமாணிக்கம்/002"
 part: ""
 ---
 
-# கலித்தொகை - கடவுள் வாழ்த்து
+# கடவுள் வாழ்த்து
 
 கலித்தொகை
 

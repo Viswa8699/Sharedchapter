@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 45
 title_en: ""
-title_ta: "﻿ ௩. பருப்புச்சட்டி"
+title_ta: "பருப்புச்சட்டி"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/045"
 part: ""
 ---
 
-# ﻿ ௩. பருப்புச்சட்டி
+# பருப்புச்சட்டி
 
 ௩. பருப்புச் சட்டி
 

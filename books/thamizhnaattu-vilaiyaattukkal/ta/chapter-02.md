@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 2
 title_en: ""
-title_ta: "(1) பகலாட்டு"
+title_ta: "சிறுவர் ஆடும் பகல் விளையாட்டுகள்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/002"
 part: ""
 ---
 
-# (1) பகலாட்டு
+# சிறுவர் ஆடும் பகல் விளையாட்டுகள்
 
 தமிழ்நாட்டு
 

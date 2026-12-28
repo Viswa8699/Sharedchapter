@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 6
 title_en: ""
-title_ta: "௬. “காயா பழமா”"
+title_ta: "காயா பழமா"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/006"
 part: ""
 ---
 
-# ௬. “காயா பழமா”
+# காயா பழமா
 
 ௬. “காயா பழமா?”
 

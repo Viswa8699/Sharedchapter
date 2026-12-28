@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 37
 title_en: ""
-title_ta: "﻿ ௫. குஞ்சு"
+title_ta: "குஞ்சு"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/037"
 part: ""
 ---
 
-# ﻿ ௫. குஞ்சு
+# குஞ்சு
 
 ௫. குஞ்சு
 

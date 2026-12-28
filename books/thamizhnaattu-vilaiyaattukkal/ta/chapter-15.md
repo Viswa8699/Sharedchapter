@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 15
 title_en: ""
-title_ta: "﻿ ௩. அணிற்பிள்ளை"
+title_ta: "அணிற்பிள்ளை"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/015"
 part: ""
 ---
 
-# ﻿ ௩. அணிற்பிள்ளை
+# அணிற்பிள்ளை
 
 ௩. அணிற் பிள்ளை
 

@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 19
 title_en: ""
-title_ta: "﻿ ௭. பச்சைக்குதிரை"
+title_ta: "பச்சைக்குதிரை"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/019"
 part: ""
 ---
 
-# ﻿ ௭. பச்சைக்குதிரை
+# பச்சைக்குதிரை
 
 ௭. பச்சைக் குதிரை
 

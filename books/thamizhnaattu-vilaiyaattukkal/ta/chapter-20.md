@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 20
 title_en: ""
-title_ta: "﻿ ௮. குதிரைச் சில்லி"
+title_ta: "குதிரைச் சில்லி"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/020"
 part: ""
 ---
 
-# ﻿ ௮. குதிரைச் சில்லி
+# குதிரைச் சில்லி
 
 ௮. குதிரைச் சில்லி
 

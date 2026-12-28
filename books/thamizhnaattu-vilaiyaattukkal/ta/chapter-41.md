@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 41
 title_en: ""
-title_ta: "﻿ ௪. பூச்சி"
+title_ta: "பூச்சி"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/041"
 part: ""
 ---
 
-# ﻿ ௪. பூச்சி
+# பூச்சி
 
 ௪. பூச்சி
 

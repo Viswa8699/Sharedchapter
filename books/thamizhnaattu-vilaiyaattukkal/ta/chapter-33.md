@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 33
 title_en: ""
-title_ta: "௨. பாண்டி"
+title_ta: "பாண்டி"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/033"
 part: ""
 ---
 
-# ௨. பாண்டி
+# பாண்டி
 
 ௨. பாண்டி (க) பாண்டிநாட்டு முறை
 

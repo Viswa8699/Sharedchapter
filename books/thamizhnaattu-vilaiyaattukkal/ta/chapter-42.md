@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 42
 title_en: ""
-title_ta: "﻿ ௫. அரசனுந் தோட்டமும்"
+title_ta: "அரசனுந் தோட்டமும்"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/042"
 part: ""
 ---
 
-# ﻿ ௫. அரசனுந் தோட்டமும்
+# அரசனுந் தோட்டமும்
 
 ௫. அரசனுந் தோட்டமும்
 

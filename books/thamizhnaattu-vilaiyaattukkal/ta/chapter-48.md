@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 48
 title_en: ""
-title_ta: "﻿ ௬. ‘இதென்ன மூட்டை?’"
+title_ta: "‘இதென்ன மூட்டை?’"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/048"
 part: ""
 ---
 
-# ﻿ ௬. ‘இதென்ன மூட்டை?’
+# ‘இதென்ன மூட்டை?’
 
 ௬. ‘இதென்ன முட்டை ?’
 

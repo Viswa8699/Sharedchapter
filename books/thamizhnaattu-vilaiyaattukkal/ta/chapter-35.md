@@ -2,12 +2,12 @@
 book: "thamizhnaattu-vilaiyaattukkal"
 chapter: 35
 title_en: ""
-title_ta: "﻿ ௩. கம்ப விளையாட்டு"
+title_ta: "கம்ப விளையாட்டு"
 source_page: "தமிழ்நாட்டு விளையாட்டுக்கள்/035"
 part: ""
 ---
 
-# ﻿ ௩. கம்ப விளையாட்டு
+# கம்ப விளையாட்டு
 
 ௩. கம்ப விளையாட்டு
 
