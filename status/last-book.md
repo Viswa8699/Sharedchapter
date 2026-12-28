@@ -1,38 +1,32 @@
-# Add book: fruit-gathering
+# Add book: tales-of-the-sun
 engine: modal, modal: success, translate: skipped, meta: skipped
 done chapter 1: 7 paragraphs, complete=True
-done chapter 2: 10 paragraphs, complete=True
-done chapter 3: 11 paragraphs, complete=True
-done chapter 4: 10 paragraphs, complete=True
-done chapter 5: 11 paragraphs, complete=True
-done chapter 6: 7 paragraphs, complete=True
-done chapter 7: 5 paragraphs, complete=True
-done chapter 8: 6 paragraphs, complete=True
-done chapter 9: 6 paragraphs, complete=True
-done chapter 10: 8 paragraphs, complete=True
-done chapter 11: 5 paragraphs, complete=True
-done chapter 12: 8 paragraphs, complete=True
-done chapter 13: 13 paragraphs, complete=True
-done chapter 14: 23 paragraphs, complete=True
-done chapter 15: 15 paragraphs, complete=True
-done chapter 16: 21 paragraphs, complete=True
-done chapter 17: 17 paragraphs, complete=True
-done chapter 18: 11 paragraphs, complete=True
-done chapter 19: 25 paragraphs, complete=True
-done chapter 20: 5 paragraphs, complete=True
-done chapter 21: 3 paragraphs, complete=True
-done chapter 22: 11 paragraphs, complete=True
-done chapter 23: 14 paragraphs, complete=True
-done chapter 24: 6 paragraphs, complete=True
-done chapter 25: 9 paragraphs, complete=True
-done chapter 26: 21 paragraphs, complete=True
-done chapter 27: 8 paragraphs, complete=True
-done chapter 28: 3 paragraphs, complete=True
-done chapter 29: 7 paragraphs, complete=True
-done chapter 30: 7 paragraphs, complete=True
-done chapter 31: 15 paragraphs, complete=True
-done chapter 32: 6 paragraphs, complete=True
-done chapter 33: 6 paragraphs, complete=True
-done chapter 34: 5 paragraphs, complete=True
-meta: {'title_ta': 'பழம் பறித்தல்', 'author_ta': 'ரவீந்திரநாத் தாகூர்', 'about': 'இந்தியக் கவிதை -- ஆங்கிலத்தில் மொழிபெயர்த்தது'}
-wrong-script paragraphs left: 0
+done chapter 2: 8 paragraphs, complete=True
+done chapter 3: 46 paragraphs, complete=True
+done chapter 4: 54 paragraphs, complete=True
+done chapter 5: 64 paragraphs, complete=True
+done chapter 6: 25 paragraphs, complete=True
+done chapter 7: 32 paragraphs, complete=True
+done chapter 8: 15 paragraphs, complete=True
+done chapter 9: 28 paragraphs, complete=True
+done chapter 10: 52 paragraphs, complete=True
+done chapter 11: 15 paragraphs, complete=True
+done chapter 12: 22 paragraphs, complete=True
+done chapter 13: 127 paragraphs, complete=True
+done chapter 14: 27 paragraphs, complete=True
+done chapter 15: 25 paragraphs, complete=True
+done chapter 16: 48 paragraphs, complete=True
+done chapter 17: 30 paragraphs, complete=True
+done chapter 18: 53 paragraphs, complete=True
+done chapter 19: 70 paragraphs, complete=True
+done chapter 20: 33 paragraphs, complete=True
+done chapter 21: 14 paragraphs, complete=True
+done chapter 22: 23 paragraphs, complete=True
+done chapter 23: 18 paragraphs, complete=True
+done chapter 24: 17 paragraphs, complete=True
+done chapter 25: 20 paragraphs, complete=True
+done chapter 26: 24 paragraphs, complete=True
+done chapter 27: 48 paragraphs, complete=True
+done chapter 28: 5 paragraphs, complete=True
+meta: {'title_ta': 'சூரியக் கதைகள்; அல்லது, தென்னிந்திய நாட்டுப்புறவியல்', 'author_ta': 'லூகாஸ் கிளிவ்', 'about': 'கதைகள் -- இந்தியா'}
+wrong-script paragraphs left: 8
