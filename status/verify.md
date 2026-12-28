@@ -131,6 +131,7 @@
 | [குட்டிப் பிரபு ஃபாண்ட்லராய்](verify/little-lord-fauntleroy.md) | 1233 | 28 | 18 | 11 | 0.83 |
 | [லிட்டில் விமன்](verify/little-women.md) | 3947 | 137 | 74 | 66 | 0.81 |
 | [பின்னோக்கிய பார்வை](verify/looking-backward.md) | 868 | 13 | 10 | 4 | 0.83 |
+| [லார்ட் ஆர்தர் சாவிலின் குற்றமும் பிற கதைகளும்](verify/lord-arthur-saviles-crime.md) | 464 | 9 | 3 | 7 | 0.85 |
 | [லார்ட் ஜிம்](verify/lord-jim.md) | 648 | 8 | 4 | 3 | 0.81 |
 | [லார்ட் டோனியின் மனைவி](verify/lord-tonys-wife.md) | 1825 | 45 | 17 | 32 | 0.81 |
 | [மேடம் பொவாரி](verify/madame-bovary.md) | 2747 | 56 | 34 | 26 | 0.82 |
@@ -158,6 +159,7 @@
 | [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
+| [வால்நட்சத்திரத்தில் ஒரு பயணம்](verify/off-on-a-comet.md) | 2166 | 38 | 20 | 18 | 0.82 |
 | [பழைய தக்காணக் கதைகள்](verify/old-deccan-days.md) | 918 | 46 | 8 | 0 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
 | [சுதந்திரம் பற்றி](verify/on-liberty.md) | 123 | 2 | 0 | 2 | 0.82 |
@@ -302,6 +304,7 @@
 | [நிலாக் குளம்](verify/the-moon-pool.md) | 2410 | 48 | 31 | 24 | 0.80 |
 | [நிலவுக்கல்](verify/the-moonstone.md) | 3597 | 81 | 37 | 51 | 0.82 |
 | [மர்மத் தீவு](verify/the-mysterious-island.md) | 4335 | 121 | 47 | 83 | 0.81 |
+| [மர்மமான அந்நியன்](verify/the-mysterious-stranger.md) | 611 | 15 | 9 | 7 | 0.82 |
 | [31 நியூ இன் மர்மம்](verify/the-mystery-of-31-new-inn.md) | 1666 | 32 | 19 | 16 | 0.82 |
 | [குதிரை வண்டி மர்மம்](verify/the-mystery-of-a-hansom-cab.md) | 2396 | 90 | 39 | 56 | 0.78 |
 | [மஞ்சள் அறையின் மர்மம்](verify/the-mystery-of-the-yellow-room.md) | 1721 | 39 | 17 | 25 | 0.81 |
@@ -388,4 +391,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 523832 | 14277 | 6925 | 6234 | |
+| **மொத்தம்** | 527073 | 14339 | 6957 | 6266 | |

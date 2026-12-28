@@ -38,7 +38,7 @@
 
 **English:** ‘Who are you, and what want you here, that you come to the shore of Cutaia? Do you take no account of my rule, nor of my people the Colchians who serve me, who never tired yet in the battle, and know well how to face an invader?’
 
-**தமிழ்:** 'நீ யார், என்ன வேண்டும் என்பதற்காகவே குட்டாயா கடற்கரைக்கு வந்திருக்கிறாயா? எனது ஆட்சி குறித்தோ அல்லது எனக்கு சேவை செய்யும் கோல்கியன் மக்கள் குறித்தோ உனக்கு எந்த மதிப்பும் இல்லையா? அவர்கள் போரில் சோர்வடையாதவர்கள், படையெடுப்பாளரை எப்படி எதிர்கொள்வது என்பதை நன்கு அறிந்தவர்கள்?'
+**தமிழ்:** 'நீங்கள் யார்? குட்டாயா கரைக்கு எதற்காக வந்தீர்கள்? என் ஆட்சியையும், எனக்குப் பணிபுரியும் கோல்கிய மக்களையும் நீங்கள் மதிக்கவில்லையா? அவர்கள் போரில் ஒருபோதும் சோர்ந்ததில்லை; படையெடுத்து வருபவனை எப்படி எதிர்கொள்வது என்று நன்கு அறிந்தவர்கள்.'
 
 **தமிழ் சொல்வது (back-translation):** "Who are you and what do you want to do when you come to Kuttaya Beach?" Have you no regard for my rule or the Golgion people who serve me? Are they not tired of war and know how to deal with an invader? '
 
@@ -46,7 +46,7 @@
 
 **English:** The herald went out, and fetched the harper, and led him in by the hand; and Alcinous cut him a piece of meat, from the fattest of the haunch, and sent it to him, and said, ‘Sing to us, noble harper, and rejoice the heroes’ hearts.’
 
-**தமிழ்:** தூதுவன் வெளியே சென்று, யாழ் இசைப்பவனை அழைத்து, கையைப் பிடித்து உள்ளே அழைத்துச் சென்றான்; அல்கினோஸ் அவனுக்கு ஒரு துண்டு இறைச்சியை, குட்டையின் கொழுப்பிலிருந்து வெட்டி, அவனிடம் அனுப்பி, 'எங்களுக்குப் பாடு, மேன்மைமிகு யாழ் இசைப்பவனே, வீரர்களின் இதயங்களை மகிழ்விப்பாயாக' என்று கூறினான்.
+**தமிழ்:** தூதுவன் வெளியே போய், யாழிசைப்பவரைக் கையைப் பிடித்து உள்ளே அழைத்து வந்தான். அல்கினோஸ் கொழுத்த தொடை இறைச்சியில் ஒரு துண்டை வெட்டி அவருக்கு அனுப்பி, 'மேன்மைமிகு யாழிசைப்பவரே, எங்களுக்காகப் பாடுங்கள், இந்த வீரர்களின் இதயங்களை மகிழ்வியுங்கள்' என்றான்.
 
 **தமிழ் சொல்வது (back-translation):** The messenger went out, called the Jaffa player, took him by the hand, and led him in; Alkinoz gave him a piece of meat, cut from the fat of the pit, and sent him,'Sing to us, O great Jaffa player, make the hearts of the players glad. '
 
@@ -54,7 +54,7 @@
 
 **English:** And the herald answered proudly, for he was a grave and ancient man—
 
-**தமிழ்:** மேலும், அந்த அறிவிப்பாளர் பெருமையுடன் பதிலளித்தார், ஏனெனில் அவர் ஒரு முக்கியமான மற்றும் பழமையான மனிதர்.
+**தமிழ்:** அந்தத் தூதுவர் பெருமிதத்தோடு பதில் சொன்னார்; அவர் கம்பீரமான முதியவர்.
 
 **தமிழ் சொல்வது (back-translation):** And, the announcer responded with pride, for he was an important and ancient man.
 

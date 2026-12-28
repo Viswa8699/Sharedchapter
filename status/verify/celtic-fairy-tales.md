@@ -43,7 +43,7 @@
 
 **English:** The good people called out together when they heard what Guleesh said:
 
-**தமிழ்:** குலீஷ் சொன்னதை கேட்ட நல்ல மனிதர்கள் அனைவரும் ஒன்று சேர்ந்து கூச்சலிட்டனர்:
+**தமிழ்:** குலீஷ் சொன்னதைக் கேட்டதும் அந்தத் தேவதைக் கூட்டம் ஒரே குரலில் கத்தியது:
 
 **தமிழ் சொல்வது (back-translation):** All the good men, hearing what Kulish said, shouted together:
 
@@ -51,7 +51,7 @@
 
 **English:** When he said that he stretched out his two hands, and before Guleesh was able to give an answer, he and the rest of them were gone into the rath out of his sight, and he saw them no more.
 
-**தமிழ்:** அவர் தனது இரண்டு கைகளையும் நீட்டியதாகக் கூறியதும், குலீஷ் பதிலளிப்பதற்கு முன்பே, அவரும் மற்றவர்களும் அவரது பார்வையிலிருந்து ரதத்திற்குள் சென்றுவிட்டனர், அதன் பிறகு அவர்களை அவர் பார்க்கவில்லை.
+**தமிழ்:** சொல்லிக்கொண்டே அவர் இரண்டு கைகளையும் நீட்டினார். குலீஷ் பதில் சொல்வதற்குள் அவரும் மற்றவர்களும் தேவதை மேட்டுக்குள் போய் மறைந்துவிட்டார்கள். அதன் பிறகு அவன் அவர்களைப் பார்க்கவே இல்லை.
 
 **தமிழ் சொல்வது (back-translation):** When he said he had both his hands outstretched, before Kulish could reply, he and the others had gone out of his sight into the chariot, and he had not seen them since.
 
@@ -59,7 +59,7 @@
 
 **English:** "We'll leave the bodach as he is."
 
-**தமிழ்:** "நாங்கள் அந்த போடாக்கை அப்படியே விட்டுவிடுவோம்."
+**தமிழ்:** "அந்தக் குடியானவனை அப்படியே விட்டுவிடுவோம்."
 
 **தமிழ் சொல்வது (back-translation):** We'll leave the pot alone.
 
@@ -75,7 +75,7 @@
 
 **English:** "What'll you take for that hide?"
 
-**தமிழ்:** "அந்தத் தோலுக்காக நீங்கள் என்ன எடுப்பீர்கள்?"
+**தமிழ்:** "அந்தத் தோலை என்ன விலைக்குக் கொடுப்பாய்?"
 
 **தமிழ் சொல்வது (back-translation):** What will you take for the skin?
 
@@ -83,7 +83,7 @@
 
 **English:** Hudden stared and Hudden scratched his head, but he lent the scales.
 
-**தமிழ்:** ஹட்டன் முறைத்துப் பார்த்தார், ஹட்டன் தலையை சொறிந்துக் கொண்டார், ஆனால் அவர் எடையை காட்டினார்.
+**தமிழ்:** ஹட்டன் வியப்போடு பார்த்தான், தலையைச் சொறிந்தான், ஆனாலும் தராசைக் கொடுத்தான்.
 
 **தமிழ் சொல்வது (back-translation):** Hutton stared, and Hutton scratched his head, but he showed weight.
 
@@ -99,7 +99,7 @@
 
 **English:** In they walked without an "If you please" or "By your leave."
 
-**தமிழ்:** அவர்கள் "நீங்கள் விரும்பினால்" அல்லது "உங்கள் அனுமதியுடன்" என்று சொல்லாமல் உள்ளே நுழைந்தனர்.
+**தமிழ்:** "வரலாமா?" என்றுகூடக் கேட்காமல் அவர்கள் உள்ளே நுழைந்தார்கள்.
 
 **தமிழ் சொல்வது (back-translation):** They entered without saying "if you wish" or "with your permission."
 
@@ -107,7 +107,7 @@
 
 **English:** Hudden nudged Dudden, and Dudden winked at Hudden.
 
-**தமிழ்:** ஹட்டன், டட்டனைத் தள்ளினார், டட்டன் ஹட்டனைப் பார்த்து கண் சிமிட்டினார்.
+**தமிழ்:** ஹட்டன் டட்டனை முழங்கையால் இடித்தான், டட்டன் ஹட்டனைப் பார்த்துக் கண் சிமிட்டினான்.
 
 **தமிழ் சொல்வது (back-translation):** Hutton pushed Dutton away, and Dutton winked at Hutton.
 
@@ -115,7 +115,7 @@
 
 **English:** "It's early in the day to come out of the tavern."
 
-**தமிழ்:** "மதுக்கடையிலிருந்து வெளியே வருவதற்கு இது ஒரு நல்ல நாள்."
+**தமிழ்:** "இவ்வளவு காலையிலேயே சாராயக்கடையிலிருந்து வருகிறீர்களே!"
 
 **தமிழ் சொல்வது (back-translation):** It's a good day to get out of the bar.
 
@@ -123,7 +123,7 @@
 
 **English:** "Is it making game of me you are! Take that for your pains," and the cobbler dealt Hudden a blow that made him stagger.
 
-**தமிழ்:** "என்ன விளையாடுகிறாய்! உன் வலியை நீயே அனுபவி," என்று கூறி, அந்த செருப்புத் தைப்பவர் ஹட்டனை அடித்துவிட்டார், அதனால் அவர் தடுமாறினார்.
+**தமிழ்:** "என்னையா கேலி செய்கிறாய்! இந்தா வாங்கிக்கொள்" என்று சொல்லி, செருப்புத் தைப்பவன் ஹட்டனுக்கு ஒரு அறை விட்டான். ஹட்டன் தடுமாறிப்போனான்.
 
 **தமிழ் சொல்வது (back-translation):** "What are you playing? You feel your own pain, "the shoemaker said, and struck Hutton, causing him to stumble.
 
@@ -139,7 +139,7 @@
 
 **English:** And to this day is the furrow seen which the plough left as it was dragged across the mountains to the tarn.
 
-**தமிழ்:** இன்றுவரை, மலைகளில் ஏறிச் சென்று ஏரியை அடைந்தபோது உழவு இயந்திரம் விட்டுச் சென்ற சுருள் காணப்படுகிறது.
+**தமிழ்:** கலப்பையை மலைகளின் வழியாக ஏரிவரை இழுத்துச் சென்றபோது விழுந்த உழவுச் சால் இன்றும் அங்கே தெரிகிறது.
 
 **தமிழ் சொல்வது (back-translation):** To this day, the scroll left by the tiller can be seen as he climbs the hills and reaches the lake.
 
@@ -147,7 +147,7 @@
 
 **English:** "Well, I do not mind taking soothsaying from you, if you had soothsaying for me, and you would be willing to do it."
 
-**தமிழ்:** "சரி, நீங்கள் எனக்கு ஒரு குறி சொல்ல விரும்பினால், அதைச் செய்ய நீங்கள் தயாராக இருந்தால், உங்களிடமிருந்து குறி கேட்பதில் எனக்கு எந்த ஆட்சேபனையும் இல்லை."
+**தமிழ்:** "சரி, நீ எனக்குக் குறி சொல்லத் தயாராக இருந்தால், உன்னிடம் குறி கேட்பதில் எனக்குத் தடை இல்லை."
 
 **தமிழ் சொல்வது (back-translation):** "Well, if you want to give me a hint, and you're willing to do that, I have no objection to asking you for a hint."
 
@@ -187,7 +187,7 @@
 
 **English:** "Art thou shaved, man?" said Kilhuch.
 
-**தமிழ்:** "நீ சவரம் செய்திருக்கிறாயா?" என்று கில்ஹூச் கேட்டார்.
+**தமிழ்:** "உனக்குச் சவரம் செய்து முடிந்ததா, மனிதனே?" என்று கேட்டான் கில்ஹூச்.
 
 **தமிழ் சொல்வது (back-translation):** "Have you been fucking?" asked Gilhooch.
 
@@ -195,7 +195,7 @@
 
 **English:** "It's daybreak that's the matter: don't you see light yonder?"
 
-**தமிழ்:** "அது விடியற்காலைதான்: தூரத்தில் வெளிச்சம் தென்படவில்லையா?"
+**தமிழ்:** "விடிந்துவிட்டது, அதுதான் விஷயம். அங்கே வெளிச்சம் தெரியவில்லையா?"
 
 **தமிழ் சொல்வது (back-translation):** It is early morning: is there no light in the distance?
 
@@ -203,7 +203,7 @@
 
 **English:** Now, this was more of Fin's philosophy; for the real state of the case was, that he pitched upon the top of Knockmany in order that he might be able to see Cucullin coming towards the house. All we have to say is, that if he wanted a spot from which to keep a sharp look-out—and, between ourselves, he did want it grievously—barring Slieve Croob, or Slieve Donard, or its own cousin, Cullamore, he could not find a neater or more convenient situation for it in the sweet and sagacious province of Ulster.
 
-**தமிழ்:** இப்போது, இது ஃபின்னின் தத்துவமாக இருந்தது; ஏனென்றால், குகுலின் வீட்டை நோக்கி வருவதை பார்க்கும் பொருட்டு அவர் நாக்மேனியின் உச்சியில் குதித்தார் என்பதே உண்மை நிலை. நாம் சொல்ல வேண்டியது என்னவென்றால், அவர் ஒரு கூர்மையான கண்காணிப்புக்கு ஒரு இடத்தை விரும்பினால் - மேலும், நமக்குள், அவர் அதை மிகவும் விரும்பினார் - ஸ்லீவ் க்ரூப், அல்லது ஸ்லீவ் டொனார்ட், அல்லது அதன் சொந்த உறவினரான குல்லாமோர் தவிர, அல்ஸ்டரின் இனிமையான மற்றும் விவேகமான மாகாணத்தில் அதை விட நேர்த்தியான அல்லது வசதியான சூழ்நிலையை அவரால் கண்டுபிடிக்க முடியாது.
+**தமிழ்:** இதுவும் ஃபின்னின் தந்திரம்தான். உண்மை என்னவென்றால், குகுலின் வீட்டை நோக்கி வருவதைப் பார்க்க வேண்டும் என்பதற்காகவே அவன் நாக்மேனி மலையுச்சியில் வீடு கட்டினான். கூர்ந்து கண்காணிக்க அவனுக்கு ஓர் இடம் தேவைப்பட்டது; நமக்குள் சொல்வதென்றால், மிக அவசரமாகவே தேவைப்பட்டது. ஸ்லீவ் க்ரூப், ஸ்லீவ் டொனார்ட், கல்லமோர் மலைகளை விட்டால், அல்ஸ்டர் மாகாணம் முழுவதிலும் அதற்கு இதைவிட வசதியான இடம் கிடைத்திருக்காது.
 
 **தமிழ் சொல்வது (back-translation):** Now, this was Finn's philosophy; the fact that he jumped over the top of the Knockmaney to see Kuggelein coming towards the house. All we have to say is that if he wanted a place for a sharp observation - and, in us, he liked it very much - he could not have found a more elegant or comfortable atmosphere than that in the pleasant and discreet province of Ulster, except for Sleeve Groupe, or Sleeve Donard, or its own cousin, Gullamore.
 
@@ -211,7 +211,7 @@
 
 **English:** "It's this Cucullin," said he, "that's troubling me. When the fellow gets angry, and begins to stamp, he'll shake you a whole townland; and it's well known that he can stop a thunderbolt, for he always carries one about him in the shape of a pancake, to show to any one that might misdoubt it."
 
-**தமிழ்:** "இந்த குக்குலின் தான் என்னை கவலைப்பட வைக்கிறது," என்று அவர் கூறினார். "அவன் கோபமாகி, எட்டி எட்டி குத்த ஆரம்பித்தால், ஒரு ஊர் முழுவதையும் உலுக்குவான்; மேலும் அவன் மின்னலைத் தடுக்க முடியும் என்பது எல்லோருக்கும் தெரியும், ஏனெனில் அதை சந்தேகிப்பவர்களுக்குக் காட்டுவதற்காக அவன் எப்போதும் ஒரு அப்ப வடிவில் மின்னலை எடுத்துச் செல்வான்."
+**தமிழ்:** "இந்தக் குகுலின்தான் என் கவலை" என்றான் அவன். "அவனுக்குக் கோபம் வந்து காலை உதைக்கத் தொடங்கினால், ஒரு ஊரையே குலுக்கிவிடுவான். இடியைக்கூடத் தடுத்து நிறுத்தக்கூடியவன் என்பது எல்லோருக்கும் தெரியும். நம்பாதவர்களுக்குக் காட்டுவதற்காக, அடை போலத் தட்டையாக்கிய ஓர் இடியை எப்போதும் தன்னிடம் வைத்திருக்கிறான்."
 
 **தமிழ் சொல்வது (back-translation):** "It's this cuckoo that worries me," he said. "If he gets angry and starts hitting, he will hit a whole town; and everyone knows that he can stop lightning, because he always carries lightning in the form of a cake to show it to his doubters."
 
@@ -219,7 +219,7 @@
 
 **English:** In the meantime, Fin was very melancholy, and did not know what to do, or how to act at all. Cucullin was an ugly customer to meet with; and, the idea of the "cake" aforesaid flattened the very heart within him. What chance could he have, strong and brave though he was, with a man who could, when put in a passion, walk the country into earthquakes and knock thunderbolts into pancakes? Fin knew not on what hand to turn him. Right or left—backward or forward—where to go he could form no guess whatsoever.
 
-**தமிழ்:** இதற்கிடையில், ஃபின் மிகவும் மன வருத்தத்தில் இருந்தான், என்ன செய்வதென்று அல்லது எப்படி நடந்துகொள்வது என்று அவனுக்குத் தெரியவில்லை. குகுலின் ஒரு மோசமான வாடிக்கையாளர்; மேலும், மேலே குறிப்பிட்ட "கேக்" பற்றிய எண்ணம் அவனது இதயத்தையே தட்டிப் போட்டது. அவன் எவ்வளவு வலிமையானவனாகவும் தைரியசாலியாகவும் இருந்தாலும், ஒரு மனிதன் உணர்ச்சிவசப்படும்போது, நிலநடுக்கங்களுக்குள் நாட்டை அழைத்துச் சென்று இடி மின்னல்களைக் கூட அப்பமாக மாற்ற முடியுமா? ஃபின் அவனை எந்தப் பக்கம் திருப்ப வேண்டும் என்று தெரியாமல் திகைத்தான். வலப்புறமா, இடப்புறமா - பின்னோக்கியா, முன்னோக்கியா - எங்கே செல்வது என்று அவனால் யூகிக்க முடியவில்லை.
+**தமிழ்:** இதற்கிடையில் ஃபின் மிகவும் சோர்ந்திருந்தான். என்ன செய்வது, எப்படி நடந்துகொள்வது என்று அவனுக்குப் புரியவில்லை. குகுலின் மோதுவதற்கு மிகவும் ஆபத்தானவன்; அந்த "அடை"யை நினைத்தாலே ஃபின்னின் நெஞ்சு தட்டையாகிவிடும் போலிருந்தது. கோபம் வந்தால் நாட்டையே நிலநடுக்கம் போலக் குலுக்கி, இடிகளை அடைகளாகத் தட்டக்கூடிய ஒருவனிடம், எவ்வளவு பலமும் வீரமும் இருந்தாலும் அவனால் என்ன செய்ய முடியும்? வலதா இடதா, முன்னாலா பின்னாலா, எங்கே போவது என்று அவனுக்குத் தெரியவே இல்லை.
 
 **தமிழ் சொல்வது (back-translation):** Meanwhile, Finn was so distraught that he didn't know what to do or how to react. Kuggeleijn was a bad customer; moreover, the thought of the aforementioned "cake" struck him. No matter how strong and brave he is, when a man is emotional, can he take the country into quakes and turn even thunderbolts into bread? Finn was stunned, not knowing which side to turn him to. He could not guess where to go - to the right or to the left - backward or forward.
 
@@ -235,7 +235,7 @@
 
 **English:** "To be sure, you lazy sluggard, I do?"
 
-**தமிழ்:** "நிச்சயமாக, நீ ஒரு சோம்பேறி, அப்படியா?"
+**தமிழ்:** "தெரியும்தான், சோம்பேறி!"
 
 **தமிழ் சொல்வது (back-translation):** "Of course, you're a slacker, aren't you?"
 
@@ -243,7 +243,7 @@
 
 **English:** "And to be sure it isn't pleasing to me, you aggravating goose-cap!"
 
-**தமிழ்:** "இது எனக்குப் பிடிக்கவில்லை என்பதை உறுதிப்படுத்த, நீ ஒரு முட்டாள்!"
+**தமிழ்:** "எனக்கும் இது பிடிக்கவில்லைதான், எரிச்சலூட்டும் முட்டாளே!"
 
 **தமிழ் சொல்வது (back-translation):** "To make sure I don't like this, you're an idiot!"
 
@@ -251,7 +251,7 @@
 
 **English:** "I'll trouble you not to do that again," said the wren.
 
-**தமிழ்:** "இனிமேல் அப்படி செய்யாதே, உன்னை நான் தொந்தரவு செய்ய மாட்டேன்" என்றது அந்தச் சிட்டுக்குருவி.
+**தமிழ்:** "இன்னொரு முறை அப்படிச் செய்யாதே, சொல்லிவிட்டேன்" என்றது அந்தச் சிட்டுக்குருவி.
 
 **தமிழ் சொல்வது (back-translation):** "Don't do that again, I won't bother you," said the sparrow.
 
@@ -259,6 +259,6 @@
 
 **English:** "There fell but these two blackbirds, and both of one colour."
 
-**தமிழ்:** "இந்த இரண்டு கருங்கொத்திகளும் கீழே விழுந்தன, அவை இரண்டும் ஒரே நிறத்தில் இருந்தன."
+**தமிழ்:** "இந்த இரண்டு கரும்பறவைகள்தான் விழுந்தன, இரண்டும் ஒரே நிறம்."
 
 **தமிழ் சொல்வது (back-translation):** These two blackbucks fell down, they were both the same color.

@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ✅ **வால்நட்சத்திரத்தில் ஒரு பயணம்** (off-on-a-comet) published: 2166 paragraphs, 18 still suspect
+- ✅ **லார்ட் ஆர்தர் சாவிலின் குற்றமும் பிற கதைகளும்** (lord-arthur-saviles-crime) published: 464 paragraphs, 7 still suspect
+- ✅ **மர்மமான அந்நியன்** (the-mysterious-stranger) published: 611 paragraphs, 7 still suspect
+
+## 2026-12-28
 - ✅ **வீரர்கள்: கிரேக்கக் கதைகள்** (the-heroes) published: 812 paragraphs, 5 still suspect
 - ✅ **டாங்கிள்வுட் கதைகள்** (tanglewood-tales) published: 795 paragraphs, 2 still suspect
 - ✅ **வானை வென்ற ரோபர்** (robur-the-conqueror) published: 1236 paragraphs, 18 still suspect

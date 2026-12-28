@@ -30,7 +30,7 @@
 
 **English:** Be ready to launch forth, my heart! and let those linger who must.
 
-**தமிழ்:** என் இதயமே, முன்னேறிச் செல்லத் தயாராக இரு! அவ்வாறு செய்ய வேண்டியவர்கள் அவ்வாறே செய்யட்டும்.
+**தமிழ்:** என் இதயமே, புறப்படத் தயாராக இரு! தங்க வேண்டியவர்கள் தங்கட்டும்.
 
 **தமிழ் சொல்வது (back-translation):** My heart, be ready to move on! Let those who are to do so do so.
 
@@ -46,7 +46,7 @@
 
 **English:** I shall play the game of my undoing.
 
-**தமிழ்:** நான் என் அழிவின் விளையாட்டை விளையாடுவேன்.
+**தமிழ்:** என்னை நானே அழித்துக்கொள்ளும் விளையாட்டை ஆடுவேன்.
 
 **தமிழ் சொல்வது (back-translation):** I will play my game of destruction.
 
@@ -54,7 +54,7 @@
 
 **English:** Let hard blows of trouble strike fire into my life.
 
-**தமிழ்:** கடுமையான துன்பங்கள் என் வாழ்க்கையில் நெருப்பை ஏற்படுத்தட்டும்.
+**தமிழ்:** துன்பத்தின் கடுமையான அடிகள் என் வாழ்வில் நெருப்பை மூட்டட்டும்.
 
 **தமிழ் சொல்வது (back-translation):** May the severe sufferings set fire to my life.
 
@@ -62,7 +62,7 @@
 
 **English:** Come, Implacable!
 
-**தமிழ்:** வா, பொறுமையே!
+**தமிழ்:** வா, இரக்கமற்றவனே!
 
 **தமிழ் சொல்வது (back-translation):** Come on, be patient!
 
@@ -70,7 +70,7 @@
 
 **English:** The drums will not be beaten and none will know.
 
-**தமிழ்:** கொல்லப்படும்போது யாருக்கும் தெரியாது.
+**தமிழ்:** முரசு ஒலிக்காது, யாருக்கும் தெரியாது.
 
 **தமிழ் சொல்வது (back-translation):** No one knows when they are killed.
 
@@ -78,6 +78,6 @@
 
 **English:** Let me not sink and disappear in the depth of languor.
 
-**தமிழ்:** நான் சோம்பலின் ஆழத்தில் மூழ்கி மறைந்து போகாதபடி பார்த்துக்கொள்ளுங்கள்.
+**தமிழ்:** சோர்வின் ஆழத்தில் நான் மூழ்கி மறைந்துபோகாதிருக்கட்டும்.
 
 **தமிழ் சொல்வது (back-translation):** Make sure I don't sink into the depths of laziness and disappear.

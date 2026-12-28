@@ -22,7 +22,7 @@
 
 **English:** "On what errand?" thundered the Man of Brass.
 
-**தமிழ்:** "என்ன வேலை?" என்று இரும்பு மனிதன் கர்ஜித்தான்.
+**தமிழ்:** "எந்தக் காரியமாக?" என்று இடி போல முழங்கினான் வெண்கல மனிதன்.
 
 **தமிழ் சொல்வது (back-translation):** "What is the work?" roared the Iron Man.
 
@@ -30,6 +30,6 @@
 
 **English:** "O brindled cow," cried he, in a tone of despair, "do you never mean to stop?"
 
-**தமிழ்:** "ஓ கோமாளிப் பசுவே," என்று அவர் விரக்தியுடன், "நீ ஒருபோதும் நிறுத்தப் போவதில்லையா?" என்று கேட்டார்.
+**தமிழ்:** "ஓ வரிப் பசுவே, நீ நிற்கவே மாட்டாயா?" என்று அவன் விரக்தியோடு கத்தினான்.
 
 **தமிழ் சொல்வது (back-translation):** "Oh, you clown," he said in frustration, "you're never going to stop, are you?"

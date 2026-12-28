@@ -46,7 +46,7 @@
 
 **English:** “No, milliards!”
 
-**தமிழ்:** "இல்லை, மில்லியன்கள்!"
+**தமிழ்:** "இல்லை, நூறு கோடிகள்!"
 
 **தமிழ் சொல்வது (back-translation):** No, millions!
 
@@ -54,7 +54,7 @@
 
 **English:** This was a counter-thrust with a vengeance.
 
-**தமிழ்:** இது ஒரு பதிலடி தாக்குதலாக இருந்தது.
+**தமிழ்:** இது சுடச்சுடக் கொடுத்த பதிலடி.
 
 **தமிழ் சொல்வது (back-translation):** It was a retaliatory attack.
 
@@ -70,7 +70,7 @@
 
 **English:** “What is the matter with you?” asked Uncle Prudent.
 
-**தமிழ்:** "உனக்கு என்ன பிரச்னை?" என்று கேட்டார் பிரூடன்ட் மாமா.
+**தமிழ்:** "உனக்கு என்ன ஆயிற்று?" என்று கேட்டார் பிரூடன்ட் மாமா.
 
 **தமிழ் சொல்வது (back-translation):** "What's wrong with you?" asked Brutant.
 
@@ -78,7 +78,7 @@
 
 **English:** And as Frycollin saw he might be used to prolong two existences more precious than his own, he contented himself thenceforth with groaning in quiet.
 
-**தமிழ்:** தனது சொந்த வாழ்க்கையை விட இரண்டு வாழ்க்கைகளை நீட்டிக்கப் பயன்படுத்தப்படலாம் என்று ஃபிரைகோலின் கண்டதால், அவர் அமைதியாக முனகுவதிலேயே திருப்தி அடைந்தார்.
+**தமிழ்:** தன் உயிரை விட விலைமதிப்புள்ள இரண்டு உயிர்களை நீட்டிக்கத் தன்னைப் பயன்படுத்தக்கூடும் என்று புரிந்ததும், ஃபிரைகோலின் அதன் பிறகு சத்தமில்லாமல் முனகுவதோடு நிறுத்திக்கொண்டான்.
 
 **தமிழ் சொல்வது (back-translation):** Frigolin saw that it could be used to extend two lives rather than his own, and he was content to go quietly.
 
@@ -86,7 +86,7 @@
 
 **English:** Here Frycollin gave vent to a long groan, which might have been taken for his last had he not followed it up with several more.
 
-**தமிழ்:** இங்கே ஃபிரைகோலின் ஒரு நீண்ட முனகலை வெளிப்படுத்தினார், அவர் அதைத் தொடர்ந்து இன்னும் பல முனகல்களை வெளிப்படுத்தியிருக்காவிட்டால் அது அவரது கடைசி முனகலாகக் கருதப்பட்டிருக்கலாம்.
+**தமிழ்:** இங்கே ஃபிரைகோலின் ஒரு நீண்ட முனகலை வெளியிட்டான். அதைத் தொடர்ந்து இன்னும் பல முனகல்கள் வராவிட்டால், அதுவே அவனுடைய கடைசி முனகல் என்று நினைத்திருக்கலாம்.
 
 **தமிழ் சொல்வது (back-translation):** Here Frigolin exhibited a long forearm, which may have been considered his last unless he had exhibited several more following it.
 
@@ -94,7 +94,7 @@
 
 **English:** “Neither in the clearing nor in the park.”
 
-**தமிழ்:** "வெளியிடத்திலோ பூங்காவிலோ இல்லை."
+**தமிழ்:** "வெட்டவெளியிலும் இல்லை, பூங்காவிலும் இல்லை."
 
 **தமிழ் சொல்வது (back-translation):** Not in the open or in the park.
 
@@ -110,7 +110,7 @@
 
 **English:** “Robur had better take care! I am not the man to stand that sort of thing.”
 
-**தமிழ்:** "ரோபர் கவனமாக இருக்க வேண்டும்!" "அந்த மாதிரியான விஷயங்களை நான் சகித்துக் கொள்ள மாட்டேன்".
+**தமிழ்:** "ரோபர் எச்சரிக்கையாக இருப்பது நல்லது! இதையெல்லாம் பொறுத்துக்கொள்ளும் ஆள் நான் இல்லை."
 
 **தமிழ் சொல்வது (back-translation):** "Robber beware!" "I won't tolerate that kind of thing."
 
@@ -118,7 +118,7 @@
 
 **English:** “That is what I think, and very shortly you shall have an opportunity of judging.”
 
-**தமிழ்:** "நான் இப்படித்தான் நினைக்கிறேன், மிக விரைவில் உங்களுக்கு ஒரு தீர்ப்பு வழங்கும் வாய்ப்பு கிடைக்கும்."
+**தமிழ்:** "நான் அப்படித்தான் நினைக்கிறேன். அது சரியா என்று தீர்மானிக்க உங்களுக்கே விரைவில் வாய்ப்புக் கிடைக்கும்."
 
 **தமிழ் சொல்வது (back-translation):** I think this way, you will have a chance to make a judgment very soon.
 
@@ -134,7 +134,7 @@
 
 **English:** “Anyhow, I defy him to go through them.”
 
-**தமிழ்:** "எப்படியிருந்தாலும், அவற்றைக் கடந்து செல்ல நான் அவரை எதிர்க்கிறேன்."
+**தமிழ்:** "எப்படியிருந்தாலும், அவற்றின் ஊடே போக முடியுமா என்று பார்க்கட்டும்."
 
 **தமிழ் சொல்வது (back-translation):** In any case, I oppose him going through with them.
 
@@ -142,7 +142,7 @@
 
 **English:** “Protest away!”
 
-**தமிழ்:** "போராட்டம் போங்க!"
+**தமிழ்:** "தாராளமாக எதிர்ப்புத் தெரிவியுங்கள்!"
 
 **தமிழ் சொல்வது (back-translation):** Go fight!
 
@@ -158,7 +158,7 @@
 
 **English:** “We belong to the barque “Jeannette.” and I am the mate. We left her a fortnight ago as she was sinking. We have no water and no food.”
 
-**தமிழ்:** "நாங்கள் "ஜெனட்" என்ற கப்பலைச் சேர்ந்தவர்கள், நான் தான் மாலுமி. அவள் மூழ்கிக் கொண்டிருப்பதால், நாங்கள் அவளைப் பதினைந்து நாட்களுக்கு முன்பு விட்டுச் சென்றோம். எங்களிடம் தண்ணீரும் இல்லை, உணவும் இல்லை.
+**தமிழ்:** "நாங்கள் 'ஜெனட்' என்ற கப்பலைச் சேர்ந்தவர்கள், நான் துணைத் தலைவன். கப்பல் மூழ்கிக்கொண்டிருந்ததால் பதினைந்து நாட்களுக்கு முன் அதை விட்டு வெளியேறினோம். எங்களிடம் தண்ணீரும் இல்லை, உணவும் இல்லை."
 
 **தமிழ் சொல்வது (back-translation):** "We are from the ship" Genet, "and I am Malumi. We left her a fortnight ago, as she was drowning. We have no water, no food.
 
@@ -166,7 +166,7 @@
 
 **English:** They then went out, and were astonished not to find the steersman at his post.
 
-**தமிழ்:** பின்னர் அவர்கள் வெளியே சென்றனர், ஆனால் திசைகாட்டி தனது இடத்தில் இல்லாததால் ஆச்சரியமடைந்தனர்.
+**தமிழ்:** பிறகு அவர்கள் வெளியே போனார்கள். சுக்கான் பிடிப்பவன் தன் இடத்தில் இல்லாததைக் கண்டு வியந்தார்கள்.
 
 **தமிழ் சொல்வது (back-translation):** They then went out, but were surprised that the compass was not in its place.
 

@@ -58,7 +58,7 @@
 
 **English:** “What's my name?” that says, as that gave her the skeins.
 
-**தமிழ்:** "என்னுடைய பெயர் என்ன?" என்று கேட்டதால், அது அவளுக்கு ஸ்கீன்களைக் கொடுத்தது.
+**தமிழ்:** "என் பெயர் என்ன?" என்று கேட்டுக்கொண்டே அது அவளிடம் நூல் சுருள்களைக் கொடுத்தது.
 
 **தமிழ் சொல்வது (back-translation):** It gave her skins, asking, "What's my name?"
 
@@ -66,7 +66,7 @@
 
 **English:** They went a little further and they met a rooster.
 
-**தமிழ்:** அவர்கள் இன்னும் சிறிது தூரம் சென்றனர், அப்போது ஒரு சேவையைப் பார்த்தனர்.
+**தமிழ்:** இன்னும் கொஞ்ச தூரம் போனதும் அவர்கள் ஒரு சேவலைச் சந்தித்தார்கள்.
 
 **தமிழ் சொல்வது (back-translation):** They went a little further, and saw a service.
 
@@ -90,7 +90,7 @@
 
 **English:** CAT. The further you went, good body, good body The further you went, good body.
 
-**தமிழ்:** கேட். நீங்கள் எவ்வளவு தூரம் சென்றீர்களோ, நல்ல உடல், நல்ல உடல் நீங்கள் எவ்வளவு தூரம் சென்றீர்களோ, நல்ல உடல்.
+**தமிழ்:** பூனை: அப்படியானால் வெகுதூரம் நடந்திருப்பாய், அன்பே, அன்பே. அப்படியானால் வெகுதூரம் நடந்திருப்பாய், அன்பே.
 
 **தமிழ் சொல்வது (back-translation):** Kate. The farther you have gone, the better body, the better body you have gone, the better body.
 
@@ -98,7 +98,7 @@
 
 **English:** “Let me make it,” says Cap o' Rushes.
 
-**தமிழ்:** "நான் அதைச் செய்கிறேன்," என்று கேப் ஓ'ரஷஸ் கூறுகிறார்.
+**தமிழ்:** "நான் காய்ச்சுகிறேன்" என்றாள் கேப் ஓ ரஷஸ்.
 
 **தமிழ் சொல்வது (back-translation):** "I do that," says Gabe O'Russ.
 
@@ -114,7 +114,7 @@
 
 **English:** Well, he huffed, and he puffed, and he huffed and he puffed, and he puffed and huffed; but he could not get the house down. When he found that he could not, with all his huffing and puffing, blow the house down, he said:
 
-**தமிழ்:** சரி, அவன் மூச்சு விட, அவன் மூச்சு விட, அவன் மூச்சு விட, அவன் மூச்சு விட, அவன் மூச்சு விட; ஆனால் அவனால் வீட்டை இடிக்க முடியாமல் போனது. தன்னால் வீட்டை இடிக்க முடியாது என்று அவன் உணர்ந்தபோது, அவன் சொன்னான்:
+**தமிழ்:** அது உஸ் உஸ் என்று ஊதியது, புஸ் புஸ் என்று ஊதியது, மூச்சு முட்ட ஊதியது; ஆனால் வீடு அசையவே இல்லை. எவ்வளவு ஊதினாலும் வீட்டைத் தள்ள முடியாது என்று தெரிந்ததும் ஓநாய் சொன்னது:
 
 **தமிழ் சொல்வது (back-translation):** Well, he breathed, he breathed, he breathed, he breathed, he breathed; but he could not demolish the house. When he realized that he could not demolish the house, he said:
 
@@ -122,7 +122,7 @@
 
 **English:** “Somebody has been at my porridge!”
 
-**தமிழ்:** "யாரோ என் கஞ்சியைத் திருடிவிட்டார்கள்!"
+**தமிழ்:** "யாரோ என் கஞ்சியைத் தொட்டிருக்கிறார்கள்!"
 
 **தமிழ் சொல்வது (back-translation):** Someone stole my ganji!
 
@@ -130,7 +130,7 @@
 
 **English:** “Somebody has been at my porridge!”
 
-**தமிழ்:** "யாரோ என் கஞ்சியைத் திருடிவிட்டார்கள்!"
+**தமிழ்:** "யாரோ என் கஞ்சியைத் தொட்டிருக்கிறார்கள்!"
 
 **தமிழ் சொல்வது (back-translation):** Someone stole my ganji!
 
@@ -138,7 +138,7 @@
 
 **English:** “Somebody has been at my porridge, and has eaten it all up!”
 
-**தமிழ்:** "யாரோ என் கஞ்சியைத் திருடி, முழுவதையும் சாப்பிட்டுவிட்டார்கள்!"
+**தமிழ்:** "யாரோ என் கஞ்சியைத் தொட்டிருக்கிறார்கள், முழுவதையும் குடித்துவிட்டார்கள்!"
 
 **தமிழ் சொல்வது (back-translation):** "Someone stole my ganji and ate it all!"
 
@@ -146,7 +146,7 @@
 
 **English:** “What hast thou done with thy Golden Arm?”
 
-**தமிழ்:** "உன் தங்கக் கரத்தை வைத்து நீ என்ன செய்தாய்?"
+**தமிழ்:** "உன் தங்கக் கையை என்ன செய்தாய்?"
 
 **தமிழ் சொல்வது (back-translation):** What did you do with your golden hand?
 
@@ -154,7 +154,7 @@
 
 **English:** “Threshing with an iron flail, threshing with an iron flail” (gruffly).
 
-**தமிழ்:** "இரும்புச் சல்லா கொண்டு கதிரடிக்கும், இரும்புச் சல்லா கொண்டு கதிரடிக்கும்" (குறுஃப்லி).
+**தமிழ்:** "இரும்புத் தடியால் கதிர் அடித்து, இரும்புத் தடியால் கதிர் அடித்து" (கரகரப்பாக).
 
 **தமிழ் சொல்வது (back-translation):** "Crushing with iron rod, crushing with iron rod" (Kurufli).
 
@@ -178,7 +178,7 @@
 
 **English:** After this the magpie took some twigs and twined them round the outside.
 
-**தமிழ்:** இதற்குப் பிறகு அந்த காக்கை சில குச்சிகளை எடுத்து அவற்றை வெளிப்புறத்தில் சுற்றிக் கட்டியது.
+**தமிழ்:** அதன் பிறகு மேக்பை சில சுள்ளிகளை எடுத்து வெளிப்பக்கம் சுற்றிப் பின்னினாள்.
 
 **தமிழ் சொல்வது (back-translation):** After this, the crow took some sticks and wrapped them around the outside.
 
@@ -186,7 +186,7 @@
 
 **English:** Then the magpie got angry and said: “One's enough I tell you.”
 
-**தமிழ்:** அப்போது அந்தப் பருந்து கோபமடைந்து, "ஒன்று போதும்" என்றது.
+**தமிழ்:** மேக்பைக்குக் கோபம் வந்தது. "ஒன்று போதும் என்கிறேனே!" என்றாள்.
 
 **தமிழ் சொல்வது (back-translation):** Then the hawk became angry and said, "One is enough."
 
@@ -194,6 +194,6 @@
 
 **English:** Then said the heads one to another: “What shall we weird for this damsel who has used us so kindly?”
 
-**தமிழ்:** பின்னர் தலைவர்கள் ஒருவருக்கொருவர், "எங்களை இவ்வளவு அன்புடன் பயன்படுத்திய இந்த பெண்ணுக்கு நாம் என்ன செய்ய வேண்டும்?" என்று கேட்டனர்.
+**தமிழ்:** பிறகு அந்தத் தலைகள் ஒன்றையொன்று பார்த்து, "நம்மிடம் இவ்வளவு அன்பாக நடந்துகொண்ட இந்தப் பெண்ணுக்கு என்ன வரம் கொடுக்கலாம்?" என்று கேட்டுக்கொண்டன.
 
 **தமிழ் சொல்வது (back-translation):** Then the leaders asked each other, "What should we do with this woman who has used us so lovingly?"
