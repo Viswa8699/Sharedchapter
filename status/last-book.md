@@ -1,14 +1,19 @@
-# Add book: chitra
+# Add book: fruit-gathering
 engine: modal, modal: success, translate: skipped, meta: skipped
-done chapter 1: 14 paragraphs, complete=True
-done chapter 2: 19 paragraphs, complete=True
-done chapter 3: 26 paragraphs, complete=True
-done chapter 4: 15 paragraphs, complete=True
-done chapter 5: 10 paragraphs, complete=True
-done chapter 6: 2 paragraphs, complete=True
-done chapter 7: 12 paragraphs, complete=True
-done chapter 8: 4 paragraphs, complete=True
-done chapter 9: 27 paragraphs, complete=True
-done chapter 10: 6 paragraphs, complete=True
-meta: {'title_ta': 'சித்ரா', 'author_ta': 'ரவீந்திரநாத் தாகூர்'}
+done chapter 1: 33 paragraphs, complete=True
+done chapter 2: 44 paragraphs, complete=True
+done chapter 3: 38 paragraphs, complete=True
+done chapter 4: 38 paragraphs, complete=True
+done chapter 5: 39 paragraphs, complete=True
+done chapter 6: 72 paragraphs, complete=True
+done chapter 7: 71 paragraphs, complete=True
+done chapter 8: 46 paragraphs, complete=True
+done chapter 9: 32 paragraphs, complete=True
+done chapter 10: 46 paragraphs, complete=True
+done chapter 11: 47 paragraphs, complete=True
+done chapter 12: 28 paragraphs, complete=True
+done chapter 13: 36 paragraphs, complete=True
+done chapter 14: 46 paragraphs, complete=True
+done chapter 15: 15 paragraphs, complete=True
+meta: {'title_ta': 'பழம் பறித்தல்', 'author_ta': 'ரவீந்திரநாத் தாகூர்'}
 wrong-script paragraphs left: 0
