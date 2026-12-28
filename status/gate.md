@@ -1,6 +1,12 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ⏸️ **வங்காள நாட்டுப்புறக் கதைகள்** (folk-tales-of-bengal) held back: 33 of 432 paragraphs still suspect (7.6%)
+- ✅ **பஞ்சாப் கதைகள்** (tales-of-the-punjab) published: 1517 paragraphs, 15 still suspect
+- ⏸️ **வங்காளத்தின் காட்சிகள்: தாகூரின் கடிதங்கள்** (glimpses-of-bengal) held back: chapter 9: words repeated: உயரமான கரைகளில் குடிசை கூரைகளும் மூங்கில…
+- ✅ **கான்டர்வில் பேய்** (the-canterville-ghost) published: 105 paragraphs, 0 still suspect
+
+## 2026-12-28
 - ✅ **வெற்றி மனப்பான்மை** (the-victorious-attitude) published: 807 paragraphs, 0 still suspect
 
 ## 2026-12-28

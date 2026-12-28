@@ -15,33 +15,9 @@
 | chapter 7 | DEATH AND IMMORTALITY | மரணமும் அழியாமையும் | Death and immortality | 1.00 |
 | chapter 8 | TRANSFERRING THE BURDEN | சுமையை இறக்கி வைத்தல் | unloading the load | 0.40 ⚠️ |
 
-## சந்தேகமான பத்திகள்: 4
+## சந்தேகமான பத்திகள்: 1
 
-சோதித்த பத்திகள் 282, சந்தேகம் 5, bot தானே சரிசெய்தது 2, இன்னும் சந்தேகம் 4.
-
-### அத்தியாயம் 4, பத்தி 9 — பொருள் மாறியிருக்கலாம் (ஒற்றுமை 0.54)
-
-**English:** "So careful of the type she seems, So careless of the single life."
-
-**தமிழ்:** "அவள் எந்த மாதிரியானவள் என்று மிகவும் கவனமாக இருக்கிறாள், ஆனால் தனி வாழ்க்கையில் மிகவும் அலட்சியமாக இருக்கிறாள்."
-
-**தமிழ் சொல்வது (back-translation):** She is very careful about what she looks like, but is very indifferent to single life.
-
-### அத்தியாயம் 6, பத்தி 14 — தவறான எழுத்துகள் (ஒற்றுமை 0.96)
-
-**English:** Read, for instance, Job xxii, 21, etc. This is a most remarkable passage containing among other things the promise of earthly wealth; or again Job v, 19, etc., where we find promises of protection in time of danger, power over material nature, and prolonged life. While in Job xxxiii, 23, etc., there is promise of return to youth, a promise which is repeated in Psalm ciii, 5. Again in Isaiah lxi, 20, etc., there is the promise of immensely extended physical life, death at the age of one hundred being counted so premature as to resemble that of an infant, and the normal standard of age being compared to a tree which lives for centuries; and the same passage also promises immediate answer to prayers. The Psalms are full of such promises, and they are scattered throughout the Bible.
-
-**தமிழ்:** உதாரணமாக, யோபு xxii, 21, முதலியவற்றைப் படியுங்கள். இது மிகவும் குறிப்பிடத்தக்க பத்தியாகும், இதில் மற்றவற்றுடன் பூமிக்குரிய செல்வத்திற்கான வாக்குறுதியும் அடங்கும்; அல்லது மீண்டும் யோபு v, 19, முதலியவை, அங்கு ஆபத்து நேரத்தில் பாதுகாப்பு, பொருள்சார் இயற்கையின் மீது அதிகாரம் மற்றும் நீண்ட ஆயுள் பற்றிய வாக்குறுதிகளைக் காண்கிறோம். யோபு xxxiii, 23 போன்றவற்றில், இளமைக்குத் திரும்புவதற்கான வாக்குறுதி உள்ளது, இந்த வாக்குறுதி சங்கீதம் ciii, 5இல் மீண்டும் கூறப்பட்டுள்ளது. மீண்டும் ஏசாயா 11:20-ல், நூறு வயதில் மரணம் என்பது ஒரு குழந்தையைப் போல முன்கூட்டியே மரணம் அடைவது போன்றது என்றும், வயதின் இயல்பான அளவு பல நூற்றாண்டுகள் வாழும் ஒரு மரத்துடன் ஒப்பிடப்படுகிறது என்றும், அதே வசனம் ஜெபங்களுக்கு உடனடி பதிலளிக்கும் என்றும் வாக்குறுதி அளிக்கிறது. இத்தகைய வாக்குறுதிகள் நிறைந்த சங்கீதங்கள் பைபிள் முழுவதும் பரவி உள்ளன.
-
-**தமிழ் சொல்வது (back-translation):** For example, read Job xxii, 21, etc. This is a very significant passage, which includes, among other things, the promise of earthly wealth; or again Job v, 19, etc., where we find promises of safety in time of danger, power over material nature, and long life. In Job xxxiii, 23, etc., there is a promise of a return to youth, a promise repeated in Psalm ciii, 5. Again in Isaiah 11:20, the same verse promises that death at the age of one hundred is like a premature death like that of a child, and that the natural measure of age is likened to a tree that lives for centuries, and that prayers are answered instantly. Such promise-filled psalms are found throughout the Bible.
-
-### அத்தியாயம் 6, பத்தி 31 — தவறான எழுத்துகள் (ஒற்றுமை 0.89)
-
-**English:** From such considerations as this the deep thinkers of old times posited the generating of a world-system by the interaction of what they named Animus Dei, the Active principle, and Anima Mundi, or Soul of the Universe, the Passive principle—the one Personal, and the other Impersonal; and by the hypothesis of the case the only mode of activity possible to Anima Mundi is response to Animus Dei. But the same impersonal passivity must also make Anima Mundi receptive likewise to lesser and more individualized modes of Personality, and it becomes, so to say, fecundated by the ideas thus impressed upon it. In every case "the word is the seed." We may picture this planting of an idea or "word" in the Cosmic soul as acting very much like the initial impulse that starts a train of waves in ether, and these thought-waves are reproduced in corresponding forms; or, to recur to the simile of seed, the cosmic soul acts like the soil and gives it nourishment. Looking at it in this way the old exponents of these things regarded the Active principle as Masculine, and the Passive as Feminine, the one generating and the other nutritive, corresponding to the words rouah and hoshech, the expansion and compression principles in the Hebrew text of the opening verses of Genesis.
-
-**தமிழ்:** இத்தகைய சிந்தனைகளிலிருந்து, பண்டைய காலத்தின் ஆழ்ந்த சிந்தனையாளர்கள், அனிமுஸ் தேய் (Animus Dei) எனப்படும் செயல் ஊக்கம் மற்றும் அனிமா முண்டி (Anima Mundi) எனப்படும் பிரபஞ்சத்தின் ஆன்மா ஆகிய இரண்டு தனிப்பட்ட மற்றும் தனிப்பட்டதல்லாத கூறுகளின் இடைவினையால் ஒரு உலக அமைப்பை உருவாக்க முடியும் என்று முன்வைத்தனர். மேலும், இந்த கருதுகோளின்படி, அனிமா முண்டிக்கு அனிமுஸ் தேய்க்கு பதிலளிப்பது மட்டுமே சாத்தியமான செயல்பாட்டு முறையாகும். ஆனால் அதே ஆத்மமற்ற செயலற்ற தன்மை அனிமா முண்டியை ஆளுமையின் குறைந்த மற்றும் தனிப்பட்ட முறைகளுக்கு ஏற்புடையதாக மாற்ற வேண்டும், மேலும் அது இவ்வாறு அதன் மீது பதியப்பட்ட கருத்துக்களால் வளப்படுத்தப்படுகிறது. எந்தவொரு சந்தர்ப்பத்திலும் "வார்த்தையே விதை". நாம் இந்த அண்ட ஆத்மாவில் ஒரு யோசனை அல்லது "சொல்" நடவு செய்வது ஈதரில் அலைகளின் தொடரைத் தொடங்கும் ஆரம்ப தூண்டுதல் போல செயல்படுவதாகக் காணலாம், மேலும் இந்த சிந்தனை அலைகள் தொடர்புடைய வடிவங்களில் மீண்டும் உருவாக்கப்படுகின்றன; அல்லது, விதை உருவகத்திற்குத் திரும்புவது, அண்ட ஆத்மா மண்ணைப் போல செயல்பட்டு அதற்கு ஊட்டமளிக்கிறது. இந்த வழியில் பார்த்தால், இந்த விஷயங்களின் பழைய விளக்கங்கள் செயலில் உள்ள கொள்கையை ஆண்பாலாகவும், செயலற்றதை பெண்பாலாகவும் கருதினர், ஒன்று உருவாக்குவதாகவும் மற்றொன்று ஊட்டமளிப்பதாகவும், ஆதியாகமத்தின் தொடக்க வசனங்களின் எபிரேய உரையில் உள்ள ரூவா மற்றும் ஹோஷேக் என்ற விரிவாக்கம் மற்றும் சுருக்கக் கொள்கைகளுக்கு ஒத்ததாக இருந்தது.
-
-**தமிழ் சொல்வது (back-translation):** From such thoughts, the esoteric thinkers of ancient times postulated that a world system could be created by the interaction of two individual and non-individual elements, the animus dei, the act of inspiration, and the anima mundi, the soul of the universe. Also, according to this hypothesis, the only possible mode of action is for the anima mundi to respond to the animus tei. But the same soulless passivity must make the anima mundi amenable to the low and personal modes of personality, and it is thus enriched by the ideas imputed to it. In any case, the word is the seed. We can see that the planting of an idea or "word" in this cosmic soul acts like the initial stimulus that starts the series of waves in the ether, and these thought waves are reproduced in corresponding forms; or, returning to the seed metaphor, the cosmic soul acts like soil and feeds it. Viewed in this way, the old interpretations of these things regarded the active principle as masculine and the passive as feminine, one creating and the other nourishing, analogous to the expansion and contraction principles of the Hebrew text of the opening verses of Genesis, the Ruah and Hosea.
+சோதித்த பத்திகள் 282, சந்தேகம் 5, bot தானே சரிசெய்தது 2, இன்னும் சந்தேகம் 1.
 
 ### அத்தியாயம் 8, பத்தி 9 — தவறான எழுத்துகள் (ஒற்றுமை 0.89)
 

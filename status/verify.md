@@ -54,7 +54,7 @@
 | [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 0 | 0.78 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
-| [சித்ரா](verify/chitra.md) | 135 | 1 | 0 | 1 | 0.87 |
+| [சித்ரா](verify/chitra.md) | 135 | 1 | 0 | 0 | 0.87 |
 | [சட்ட மறுப்பு](verify/civil-disobedience.md) | 51 | 2 | 2 | 0 | 0.85 |
 | [அறிவுரைகளும் பொன்மொழிகளும்](verify/counsels-and-maxims.md) | 361 | 25 | 6 | 0 | 0.81 |
 | [குற்றமும் தண்டனையும்](verify/crime-and-punishment.md) | 3907 | 91 | 40 | 54 | 0.81 |
@@ -77,11 +77,13 @@
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
 | [தட்டையுலகம்](verify/flatland.md) | 412 | 15 | 12 | 3 | 0.83 |
+| [வங்காள நாட்டுப்புறக் கதைகள்](verify/folk-tales-of-bengal.md) | 432 | 41 | 14 | 33 | 0.76 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [நட்பும் முதுமையும்](verify/friendship-and-old-age.md) | 144 | 6 | 3 | 4 | 0.83 |
 | [பூமியிலிருந்து நிலவுக்கு](verify/from-the-earth-to-the-moon.md) | 2221 | 100 | 35 | 0 | 0.78 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
+| [வங்காளத்தின் காட்சிகள்: தாகூரின் கடிதங்கள்](verify/glimpses-of-bengal.md) | 378 | 11 | 8 | 5 | 0.82 |
 | [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 60 | 0.80 |
 | [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 11 | 0.82 |
 | [கிரிம் சகோதரர்களின் தேவதைக் கதைகள்](verify/grimms-fairy-tales.md) | 810 | 4 | 3 | 1 | 0.87 |
@@ -188,9 +190,10 @@
 | [சைலஸ் மார்னர்](verify/silas-marner.md) | 813 | 22 | 16 | 12 | 0.81 |
 | [சர் நைஜல்](verify/sir-nigel.md) | 2261 | 60 | 30 | 31 | 0.80 |
 | [வாழ்க்கைக் கதைகள்](verify/stories-from-life.md) | 735 | 8 | 6 | 0 | 0.86 |
-| [வழி தவறிய பறவைகள்](verify/stray-birds.md) | 392 | 5 | 2 | 3 | 0.83 |
+| [வழி தவறிய பறவைகள்](verify/stray-birds.md) | 392 | 5 | 2 | 0 | 0.83 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
+| [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 15 | 0.83 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
@@ -212,6 +215,7 @@
 | [நீலக் கோட்டை](verify/the-blue-castle.md) | 1521 | 31 | 19 | 14 | 0.81 |
 | [தேநீர்ப் புத்தகம்](verify/the-book-of-tea.md) | 117 | 0 | 0 | 0 | 0.87 |
 | [காட்டின் அழைப்பு](verify/the-call-of-the-wild.md) | 331 | 13 | 10 | 5 | 0.80 |
+| [கான்டர்வில் பேய்](verify/the-canterville-ghost.md) | 105 | 0 | 0 | 0 | 0.86 |
 | [ஷெர்லாக் ஹோம்ஸின் வழக்கேடு](verify/the-casebook-of-sherlock-holmes.md) | 2260 | 71 | 34 | 38 | 0.81 |
 | [ஒட்ரான்டோ கோட்டை](verify/the-castle-of-otranto.md) | 737 | 18 | 4 | 14 | 0.82 |
 | [சேரிங் கிராஸ் மர்மம்](verify/the-charing-cross-mystery.md) | 1732 | 47 | 29 | 24 | 0.78 |
@@ -263,11 +267,11 @@
 | [ஏழு நட்சத்திர ரத்தினம்](verify/the-jewel-of-seven-stars.md) | 1193 | 11 | 5 | 6 | 0.84 |
 | [கார்டோபாவின் நீதிமான்கள்](verify/the-just-men-of-cordova.md) | 2106 | 28 | 12 | 17 | 0.82 |
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
-| [இருட்டறையின் அரசன்](verify/the-king-of-the-dark-chamber.md) | 765 | 17 | 10 | 8 | 0.84 |
+| [இருட்டறையின் அரசன்](verify/the-king-of-the-dark-chamber.md) | 765 | 17 | 10 | 0 | 0.84 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 0 | 0.79 |
-| [விதியும் வார்த்தையும்](verify/the-law-and-the-word.md) | 282 | 5 | 2 | 4 | 0.85 |
+| [விதியும் வார்த்தையும்](verify/the-law-and-the-word.md) | 282 | 5 | 2 | 1 | 0.85 |
 | [நால்வரின் சட்டம்](verify/the-law-of-the-four-just-men.md) | 1904 | 45 | 19 | 27 | 0.82 |
 | [பிம்பர்னல் அணி](verify/the-league-of-the-scarlet-pimpernel.md) | 1680 | 61 | 30 | 37 | 0.80 |
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
@@ -342,7 +346,7 @@
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [வெல்வெட் முயல்](verify/the-velveteen-rabbit.md) | 88 | 1 | 0 | 1 | 0.87 |
 | [வேக்ஃபீல்டின் பாதிரியார்](verify/the-vicar-of-wakefield.md) | 405 | 11 | 5 | 6 | 0.80 |
-| [வெற்றி மனப்பான்மை](verify/the-victorious-attitude.md) | 807 | 3 | 2 | 2 | 0.85 |
+| [வெற்றி மனப்பான்மை](verify/the-victorious-attitude.md) | 807 | 3 | 2 | 0 | 0.85 |
 | [டாக்டர் டூலிட்டிலின் பயணங்கள்](verify/the-voyages-of-doctor-dolittle.md) | 1654 | 19 | 8 | 14 | 0.84 |
 | [உலகப் போர்](verify/the-war-of-the-worlds.md) | 884 | 11 | 8 | 4 | 0.83 |
 | [செவ்வாய் கிரகத்தின் போர்த்தலைவன்](verify/the-warlord-of-mars.md) | 1318 | 40 | 20 | 21 | 0.78 |
@@ -376,4 +380,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 514630 | 14047 | 6810 | 6171 | |
+| **மொத்தம்** | 517062 | 14126 | 6846 | 6207 | |

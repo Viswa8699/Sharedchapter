@@ -1,0 +1,54 @@
+{
+ "chapter": 70,
+ "paras": 5,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 0.95,
+ "mean_sim": 0.713,
+ "paras_detail": {
+  "1": {
+   "sim": 0.706,
+   "chrf": 60.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "While walking in the moonlight, S usually comes for a business talk."
+  },
+  "2": {
+   "sim": 0.876,
+   "chrf": 52.5,
+   "ratio": 0.92,
+   "why": [],
+   "back": "Last evening he came; and when I was silent after the talk, I felt the eternal universe standing before me in that evening light. One's small talk was enough to obscure the existence of its ubiquitous universe."
+  },
+  "3": {
+   "sim": 0.838,
+   "chrf": 55.0,
+   "ratio": 0.99,
+   "why": [],
+   "back": "As the sound of the words ended, the silence of the stars descended, filling my heart. I found my seat in a corner, these assembled millions of bright spheres, in the great mysterious crowd of existence."
+  },
+  "4": {
+   "sim": 0.286,
+   "chrf": 23.1,
+   "ratio": 0.85,
+   "why": [
+    "meaning"
+   ],
+   "back": "I'll be leaving soon, and then I'll be too nervous to be outside, or if Paul agrees, I'll be too irritated to ask if I've finished looking at the year's accounts.",
+   "old_ta": "நான் சீக்கிரமா கிளம்பணும், இல்லன்னா பால் எனக்கு ஒத்துப்போகுதா, வருஷத்துக்கான கணக்கு பத்தின விவரங்கள நான் முடிச்சுட்டேனான்னு கேள்வி கேட்டுட்டு S—— வந்துடுவாரு.",
+   "old_sim": 0.178,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.859,
+   "chrf": 56.5,
+   "ratio": 0.95,
+   "why": [],
+   "back": "How strangely we are between eternity and impermanence! It seems a very hopeless contradiction to say anything about matters of the stomach when the mind is occupied with matters of the soul. But the soul and the stomach have been living together for a long time. My own property is where the moonlight falls, but the moonlight says that my zamindari is an illusion, and my zamindari says that all this moonlight is emptiness. Poor me, I'm torn between the two."
+  }
+ }
+}
