@@ -1,0 +1,311 @@
+{
+ "chapter": 12,
+ "paras": 42,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.08,
+ "mean_sim": 0.811,
+ "paras_detail": {
+  "1": {
+   "sim": 0.897,
+   "chrf": 70.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "As we have seen, a judgment is obtained by comparing two objects of thought according to their agreement or difference. The next higher step, that is, logical reasoning, involves comparing two concepts with a third. This kind of reasoning is called mediation because it is implemented through the medium of the third concept. However, there is a certain process of understanding between this mediated reasoning, which is on the one hand, and the formation of a clear judgment, on the other. Some experts regard it as a form of reasoning, calling it instantaneous reasoning or instantaneous appraisal, while others regard it as a form of higher judgment, calling it received judgment. We will follow the latter classification, as best suits the specific purposes of this book."
+  },
+  "2": {
+   "sim": 0.676,
+   "chrf": 60.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The basic principle of emergent judgment is that one judgment can be derived directly and immediately from another, as ordinary judgments are often correlated with each other. Two specific forms of the general pattern of judgment that arose are called (1) opposition; and (2) change, respectively."
+  },
+  "3": {
+   "sim": 0.865,
+   "chrf": 62.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "To understand more clearly the logical processes involved in given judgments, we need to know the general interactions of judgments and the symbolic characters used by logicians as a tool to facilitate thought processes. Logicians denote each of the four categories of judgments or assertions by a specific letter, and the first four vowels - A, E, I, and O - are used for this purpose. The use of these symbols to denote various forms of assertions and judgments was seen as more convenient. For this purpose, the following table should be memorized:"
+  },
+  "4": {
+   "sim": 0.699,
+   "chrf": 44.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "The global determination is denoted by the symbol \"A.\" The universal negative, denoted by the symbol \"E.\" Particularly assertiveness is symbolized by the \"I.\" The negative in particular will be marked with an \"O.\"",
+   "old_ta": "\"A\" என்ற எழுத்தால் குறிக்கப்படும் பொதுமைப் புணர்ச்சியுடைமை. \"E\" என்ற எழுத்தால் குறிக்கப்படும் பொதுமைப் புணர்ச்சியற்றமை. \"I\" என்ற எழுத்தால் குறிக்கப்படும் தனிப்புணர்ச்சியுடைமை. \"O\" என்ற எழுத்தால் குறிக்கப்படும் தனிப்புணர்ச்சியற்றமை.",
+   "old_sim": 0.427,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.914,
+   "chrf": 62.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "These four types of judgments can be seen to have some relation to each other, from which arises the so-called opposition. This can be better understood by looking at the following table, called the square of the resistance:"
+  },
+  "6": {
+   "sim": 0.717,
+   "chrf": 50.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "So, A and E are inverse; I and O are sub-inverse; A and I, and E and O are subjunctive; A and O, and E and I are contrastive."
+  },
+  "7": {
+   "sim": 0.922,
+   "chrf": 51.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The following is a symbolic table of four judgments or propositions combined with logical codes:"
+  },
+  "8": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "(A) \"All A is B.\""
+  },
+  "9": {
+   "sim": 0.731,
+   "chrf": 19.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "(d) \"A is not P.\""
+  },
+  "10": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "(I) \"Some A is B.\""
+  },
+  "11": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "(O) \"Some A is not B.\""
+  },
+  "12": {
+   "sim": 0.825,
+   "chrf": 64.6,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The following rules exist for governing and expressing the above-mentioned relations:"
+  },
+  "13": {
+   "sim": 0.893,
+   "chrf": 80.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I. Contradictions: One must be true and the other must be false. For example, (A) \"All A is B;\" and (O) \"Some A is not B;\" cannot both be true at the same time. (E) \"No A is B;\" and (I) \"Some A is B;\" cannot both be true at the same time. They are inherently contradictory; if one is true, the other must be false; if one is false, the other must be true."
+  },
+  "14": {
+   "sim": 0.905,
+   "chrf": 64.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "II. Contradictions: If one is true, the other must be false; however, both can be false. For example, the two statements (A) \"All A is B;\" and (E) \"No A is B;\" cannot be true at the same time. If one is true, the other must be false. But, both can be wrong, as can be seen when we say that (I) \"some A's are B's.\" So these two claims, while contradictory, are not necessarily contradictory. While one of them is true and the other must be false, it does not mean that one is false and the other must be true, since both may be false and the truth may be found in the third statement."
+  },
+  "15": {
+   "sim": 0.783,
+   "chrf": 68.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "III. Subjunctive paradoxes: If one is false the other must be true; but both can be true. For example, (i) \"Some A is B;\" and (o) \"Some A is not B;\" both of these can be true, since they do not contradict each other. But one or the other must be true - neither can be false."
+  },
+  "16": {
+   "sim": 0.648,
+   "chrf": 54.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "IV. Regarding slaves: If common (A or E) is true, then singularity (I or O) must be true. For example, if (A) \"all A's are B's,\" then (I) \"some A's are B's\" must also be true; and if (E) \"no A's are B's,\" then \"some A's are not B's\" must also be true. The common carries the unique within its truth and meaning. But; if the common is false, then the singularity can be true or false. For example, (A) \"all A's are B's\" may be false, but (I) \"some A's are B's\" may be true or false, undecided by the statement (A). Similarly, (E) \"No A is B\" may be false without determining the truth or falsity of (O) \"Some A is not B.\""
+  },
+  "17": {
+   "sim": 0.788,
+   "chrf": 56.7,
+   "ratio": 1.4,
+   "why": [],
+   "back": "But if the particular is false, the general must be false. For example, if (I) \"some A's are B's\" is false, then (A) \"all A's are B's\" must also be false; or (O) \"some A's are not B's\" is false, then (E) \"no A's are B's\" must also be false. But: the particular may be true without making the general true. For example: (I) \"Some A's are B's\" may be true, without making (A) \"All A's are B's\" true; or (O) \"Some A's are not B's\" may be true, without making (E) \"No A's are B's\" true."
+  },
+  "18": {
+   "sim": 0.871,
+   "chrf": 61.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The above rules can be used not only with symbols such as \"All A's are B's,\" but also with any judgments or assertions such as \"All horses are animals;\" \"All men are mortals;\" \"Some men are artists;\" etc. The principle is the same in every case. The notation \"all A's are B's\" is adopted simply for simplicity and to give the appearance of a logical process of mathematics. Numbers or figures of numbers play the same role in arithmetic; a, b, c; x, y, z in algebra. Thinking in symbols leads to clarity of thought and reasoning."
+  },
+  "19": {
+   "sim": 0.667,
+   "chrf": 66.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Practice: Using any of the above judgments mentioned in the previous paragraph, let students apply the principles of counterpoint philosophy in the direction of raising the counterpoint square, after appending the symbolic letters A, E, I, and O to the appropriate forms of the propositions."
+  },
+  "20": {
+   "sim": 0.797,
+   "chrf": 58.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "If so, let him solve the following accounts from the tables and squares given in this chapter."
+  },
+  "21": {
+   "sim": 0.914,
+   "chrf": 46.7,
+   "ratio": 1.97,
+   "why": [],
+   "back": "1. If \"A\" is true; show what comes after E, I, and O. And if \"A\" is wrong, show what comes next."
+  },
+  "22": {
+   "sim": 0.925,
+   "chrf": 44.8,
+   "ratio": 1.97,
+   "why": [],
+   "back": "2. If \"E\" is true; show what comes after A, I, and O. And if the \"E\" is wrong, show what comes next."
+  },
+  "23": {
+   "sim": 0.922,
+   "chrf": 46.4,
+   "ratio": 1.97,
+   "why": [],
+   "back": "3. If \"I\" is true; show what comes after A, E, and O. And if \"I\" is wrong, show me what comes next."
+  },
+  "24": {
+   "sim": 0.951,
+   "chrf": 56.5,
+   "ratio": 1.86,
+   "why": [],
+   "back": "4. If \"O\" is true; show what happens next to A, E, and I. And also show what happens if the \"O\" is wrong."
+  },
+  "25": {
+   "sim": 0.902,
+   "chrf": 58.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Judgments are capable of a process of transformation or a transference of meaning and usefulness. Hyslop says: \"Transformation is the process of the transposition, or immediate inference, of meaning and utility so that we can infer from a given preposition that the subject is the first in the preposition and the subject is the first in the preposition.\" The process of changing a proposition may seem simple at first, but with a little attention, it turns out that there are many difficulties along the way. For example, while \"all horses are animals\" is a true judgment, \"all animals are horses\" is not a valid derived judgment or inference. It is possible to replace the judgment \"all biscuits are bread\" with \"all bread is biscuits.\" There are certain rules in transformation, which we will see shortly."
+  },
+  "26": {
+   "sim": 0.859,
+   "chrf": 65.9,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The meaning of a judgment is, of course, the word about which it is affirmed; and the sense is the word expressing that which is affirmed over the thing. The preposition is actually the expression of a property of the subject. So, when we say \"all horses are animals,\" we express the idea that all horses have the characteristic \"animalism\"; or when we say \"some men are artists,\" we express the idea that some men have the characteristics or qualities that are in the concept of \"artist.\" In conversion, the original judgment is called altered; and the new form of judgment resulting from the conversion is called altered. Remember these words."
+  },
+  "27": {
+   "sim": 0.722,
+   "chrf": 51.6,
+   "ratio": 0.88,
+   "why": [],
+   "back": "The two transformation rules stated in the simplest form are as follows:"
+  },
+  "28": {
+   "sim": 0.762,
+   "chrf": 68.4,
+   "ratio": 0.92,
+   "why": [],
+   "back": "I. Do not change the quality of a judgment. The quality of the changed must be the same as the quality of the changed."
+  },
+  "29": {
+   "sim": 0.55,
+   "chrf": 60.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "II. Do not distribute an element that is not distributed. An element that is not distributed in the modified must not be distributed in the modified."
+  },
+  "30": {
+   "sim": 0.905,
+   "chrf": 60.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The reason for these rules is that it is contrary to fact and logic to give the altered judgment a quality and quantity above that found in the original judgment. Doing so is trying to make \"two 2\" greater than \"2 plus 2.\""
+  },
+  "31": {
+   "sim": 0.787,
+   "chrf": 47.9,
+   "ratio": 0.99,
+   "why": [],
+   "back": "There are three methods or types of conversion. They are: (1) simple transformation; (2) finite transformation; and (3) transformation by inversion."
+  },
+  "32": {
+   "sim": 0.877,
+   "chrf": 54.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "In simple conversion, there is no change in quality or quantity. For example, you can change the position of a statement by changing its rise and precedence by simple substitution. But as Jevons says: \"If the old statement is true, it does not mean that the new statement is always true. Sometimes this is true, sometimes it is not. If I say'some churches are wooden buildings ', I can change it to'some wooden buildings are churches'; the meaning will be the same as before. This kind of change is called simple change because nothing needs to be done except to change the quotient and prepositions to get a new statement. We see that a particular affirmative statement can be simply replaced. The same applies to the universal negative statement. 'Nothing big is green'can be simply changed to'Nothing green is nothing big. '"
+  },
+  "33": {
+   "sim": 0.804,
+   "chrf": 56.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "In finite change, the quantity is changed from universal to specific. Jeavons adds: \"But the transformation of a universal affirmative statement is a very complex thing. The statement'all jellyfish are animals'is true; but if we change it to'all animals are jellyfish ', the result is absurd. Because the utility of a universal statement is actually specific. We do not mean that jellyfish are'all'animals, but only'some'animals. The statement should actually be'all jellyfish are some animals ', if we simplify this, we get'some animals are all jellyfish '. But when we use small adjectives like'some'and'all'in the preposition, we always leave out, so that when the statement is changed, it becomes'some animals are jellyfish '. This kind of change is called a finite change, and we see that when the universal affirmative statement is changed, a particular affirmative statement is made."
+  },
+  "34": {
+   "sim": 0.645,
+   "chrf": 49.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "In the alternation state transition, the position of the negative conjugate term changes, changing the expression of the property. For example, in the negative statement \"some animals are not horses,\" it is not possible to say \"some horses are not animals.\" Because the rule \"No word may be distributed in a change, in a non-change.\" As we saw in the previous chapter: \"The quotient is not distributed in particular sayings.\" Also, in the original statement or modification, \"animals\" is the quotient of a particular sayings. To avoid this, we continue by alternating position change, changing the change (O) to a specific affirmation (I): \"Some animals are not horses\"; or \"Some animals are not horses\"; then continuing by simple change, \"Some things are animals that are not horses\"; or \"Some animals that are not horses.\""
+  },
+  "35": {
+   "sim": 0.837,
+   "chrf": 66.0,
+   "ratio": 0.9,
+   "why": [],
+   "back": "The following provides the application of the appropriate transformation to each of the four types of judgments or propositions:"
+  },
+  "36": {
+   "sim": 0.644,
+   "chrf": 46.4,
+   "ratio": 1.02,
+   "why": [],
+   "back": "(A) General Reflection: This kind of statement is replaced by a finite change. Since the rule is not distributed in the modified, it cannot be distributed in the other direction, saying \"all.\" (\"The rule is not distributed among the pledges.\") Thus with this change, we change \"all horses are animals\" to \"some animals are horses.\" The general reflection (A) is converted by definition into a specific reflection (I)."
+  },
+  "37": {
+   "sim": 0.87,
+   "chrf": 63.6,
+   "ratio": 1.05,
+   "why": [],
+   "back": "(E) General Negation: This propositional form is replaced by the simple substitution. In a general negative both terms are distributed. (In \"general propositions, the subject is distributed;\" in \"negative propositions, the verb is distributed.\") So we can say \"cows are not horses,\" and then change the proposition to \"horses are not cows.\" We simply convert one general negative (E) to another general negative (E)."
+  },
+  "38": {
+   "sim": 0.581,
+   "chrf": 45.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "(I) Special Application: This type of sentence is replaced by a simple change. Because no word is distributed in a particular application. (\"In special sentences, the ājjāvai is not distributed. In applied sentences, the preposition is not distributed. \") Since no sentence is distributed in the object being changed, it should not be distributed in the object being changed. So a simple conversion from \"some horses are male horses\" to \"some male horses are horses\" can be obtained. We convert one special application (I) into another special application (I)."
+  },
+  "39": {
+   "sim": 0.77,
+   "chrf": 54.9,
+   "ratio": 0.98,
+   "why": [],
+   "back": "(O) Special Negation: This kind of statement is replaced by a negation or negation. We have given examples and explanations in the paragraph describing substitution by substitution. The special negative (I) is converted by the inverse into a special positive (I), which is then simply converted into another special positive (I)."
+  },
+  "40": {
+   "sim": 0.877,
+   "chrf": 69.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "There are many small processes or methods for drawing judgments or making immediate inferences from each process, but the above will give the student a fair idea of the small or complete methods."
+  },
+  "41": {
+   "sim": 0.591,
+   "chrf": 58.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Training: The following will provide the student with good practice and exercise in the transfer methods. It provides a valuable mental training and helps develop logical skills, especially judgment. According to the rules and examples given in this chapter, the student must substitute the following statements:"
+  },
+  "42": {
+   "sim": 0.775,
+   "chrf": 61.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "1. All humans are rational beings. 2. Some people are killed. 3. No human being has four legs. 4. Some birds are sparrows. 5. Some horses are deadly. 6. No animal is rational. 7. Some people are mentally ill. 8. All the biscuits are bread. 9. Some bread biscuits. 10. Not all bread is biscuit."
+  }
+ }
+}

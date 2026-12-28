@@ -1,0 +1,138 @@
+{
+ "chapter": 17,
+ "paras": 17,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.08,
+ "mean_sim": 0.687,
+ "paras_detail": {
+  "1": {
+   "sim": 0.757,
+   "chrf": 44.2,
+   "ratio": 0.94,
+   "why": [],
+   "back": "Logicians hold that by grouping the four types of arguments into all possible orders, nineteen types of valid arguments can be constructed. These are called the nineteen levels of logic. These are divided into four forms. Each form can be known by the position of the intermediate element in the assumptions. Logicians have developed detailed and interesting tables to show what kinds of statements, when added to a particular sequence, will produce valid and valid logics. Since these tables are very technical, we will not present them here. Moreover, the student who has thoroughly studied and understood the above-mentioned laws of logic does not need them. So, he can decide whether any given argument is right logic or wrong logic."
+  },
+  "2": {
+   "sim": 0.819,
+   "chrf": 67.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "In many cases of ordinary thought and expression, the absolute logical form is omitted or not represented at all in the full length. It is common usage to omit a prior assumption of a logic, in ordinary expression, the omitted prior assumption is inferred by the speaker and listener. A logic with a prior assumption that is not expressed is sometimes called an antimen, a term meaning \"in mind.\" For example, the following: \"We are a free people, therefore we are happy,\" the main preconception \"All free people are happy\" is omitted or not expressed. Also in \"Poets are capable of imagination, and therefore Byron was capable of imagination,\" the minor pre-supposition \"Byron was a poet\" is omitted or not expressed. Jevons says of the stage of the matter: \"Thus in the Sermon on the Mount, the verses called the Blisses each contain a pre-supposition and a conclusion, and the conclusion is placed first. 'The merciful are blessed: for they shall obtain mercy.'The meaning and the implication of the conclusion are reversed here, so that the statement is actually'the merciful are blessed '. It is clearly understood that all those who receive mercy are blessed, so when the logic says at full length, it becomes :'All those who receive mercy are blessed; all those who are merciful will receive mercy; therefore, all those who are merciful are blessed.'This is a perfect logic."
+  },
+  "3": {
+   "sim": 0.799,
+   "chrf": 50.8,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Whenever we get words like \"because, because, therefore, because\" or the like, we know that there is an argument and that is usually a logical one."
+  },
+  "4": {
+   "sim": 0.682,
+   "chrf": 51.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "We have seen that there are three types of special claims. These are: (1) category assertions, that is, assertions that are affirmed or denied without any condition or qualification; (2) hypothesis assertions, that is, assertions that are affirmed or denied depending on certain conditions, circumstances, or assumptions; and (3) association assertions, that is, assertions that implicitly or assert an alternative opinion."
+  },
+  "5": {
+   "sim": 0.672,
+   "chrf": 50.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The forms of reasoning based on these three kinds of assertions bear the names of the latter. Accordingly, the respective inferential arguments expressing these forms of reasoning also have the category name or term. Thus, a category of inference argument consists of only category assertions; a hypothesis inference argument consists of one or more hypothesis assertions; and a link inference argument consists of a link assertion in the main assumption."
+  },
+  "6": {
+   "sim": 0.636,
+   "chrf": 61.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The classification mechanisms, more general than the other two types, are considered in the previous chapter, and the examples of mechanisms given in this book are mostly of this type. In a classification mechanism, the claim or denial is made positively and without any qualms or qualms, and the reason for it acquires the same positive character. In these types of assertions or mechanisms, the proposition is asserted or assumed to be true and correct, and if the reason is logically correct, it must follow that the conclusion is correct, and the new assertion that follows from it must also be categorical in its nature."
+  },
+  "7": {
+   "sim": 0.701,
+   "chrf": 66.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Hypothesis logics, by contrast, consist of a hypothesized proposition on one or more assumptions, which either affirms or asserts something that is given, or \"otherwise,\" that something else is true. Regarding this, Hyslop says: \"Often we want to express the truth of the fact on which a proposition rests, only on the condition that we thereby see whether the connection between this conclusion and the main assumption is accepted. The whole question depends on how to handle the slightest assumption. This has the advantage of accepting the main assumption without the formal procedure of proof, and the minor assumption is usually more easily proved than the major assumption. As a result, one is made to see clearly the force of the argument or reasoning by removing the question of the material truth of the main assumption and focusing on the relationship between the conclusion and its conditions, so that we know clearly what we want to deny first, if we do not want to accept it."
+  },
+  "8": {
+   "sim": 0.69,
+   "chrf": 47.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "We form a hypothesis proposition by combining a hypothesis proposition with a normal proposition. For example: \"If York has a church, it is a city; York has a church; therefore, York is a city.\" Or: \"If dogs have four legs, they have four legs; dogs have four legs; therefore dogs have four legs.\" Hypothesis logic can be affirmative or negative; that is, its hypothesis proposition can be affirmative or negative. A hypothesis is called a premise if it raises a condition or question (and usually has the short word \"if\") that is part of the proposition of the logic. The main assumption is usually conditioned as follows. Another part of the conditional proposition is that what happens or is true under conditional circumstances is called the outcome. So, in one of the examples above: \"If dogs have four legs\" is the premise; and the rest of the proposition: \"They have four legs\" is the corollary. The existence of certain conditional words is exemplified: such words as \"if,\" \"suppose,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"if,\" \"\" if, \"\" \"if,\" \"\" if, \"\" \"\" if \", \"\" \"if \",\" \"\" if \"\",\" \"\" if \"\" \"\" if \", \"\" \"if\" \"\" \"if \",\" \"\" if \"\" \"\" if \"\" \"\" \"\" \"if\" \"\" \"\" \"\" \"\" \"\" \"\" \"\" The result is not without any special mention."
+  },
+  "9": {
+   "sim": 0.431,
+   "chrf": 53.3,
+   "ratio": 1.02,
+   "why": [
+    "meaning"
+   ],
+   "back": "Jevons provides the following clear and simple rules about hypothesis logic:"
+  },
+  "10": {
+   "sim": 0.569,
+   "chrf": 51.7,
+   "ratio": 0.9,
+   "why": [],
+   "back": "I. \"The posterior can be confirmed if the anterior is confirmed. If the antecedent is denied, the antecedent may be denied."
+  },
+  "11": {
+   "sim": 0.803,
+   "chrf": 62.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "II. \"The error of affirming the consequent or denying the antecedent must be avoided. This is an error because the conditional law stated in the above law does not determine the outcome. \"The following is an example of\" confirmation of the outcome \":\" If it rains, the sky is cloudy; the sky is cloudy; therefore, it rains. \"In fact, the sky may be cloudy, but it may not rain. The error is even more apparent when the following codes state: \"A is B if C is D; C is D; therefore A is B.\" The error of negating the preposition is shown in the following example: \"Radium is useful if it is cheap; Radium is not cheap; therefore Radium is not useful.\" Or when the codes state: \"A is B if C is D; A is not B; therefore C is not D.\" In fact, Radium may be useful even if it is not cheap. Jevons gives the following examples of these errors: \"If a man is a good teacher, he understands his subject well; but John Jones understands his subject well; therefore he is a good teacher.\" Also, \"The ice melts when it is mixed with salt; the ice on the ground does not mix with salt; therefore it does not melt.\""
+  },
+  "12": {
+   "sim": 0.71,
+   "chrf": 56.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Jevons says: \"To affirm the continuous and then to suppose that the antecedent can be affirmed is like breaking the third law of logic, and allowing a mid-range term that is not distributive.... To deny the former is in fact to break the fourth law of logic, and to take a term as distributed at the end, it is not so in the Prepositions. \""
+  },
+  "13": {
+   "sim": 0.728,
+   "chrf": 62.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Hypothetical logics can be easily reduced or converted into generalized logics. As Jevons says: \"In reality, hypothesis claims and logics are not that different from what we have fully considered. Convenience is the key to making claims. \"For example, instead of saying,\" If radium is cheap, it is useful, \"you might say,\" Cheaper radium is useful \"; or instead of saying,\" If glass is thin, it breaks easily, \"you might say,\" Thin glass breaks easily. \" Hyslop gives the following rule for conversion in such cases: \"Consider the antecedent of the hypothesized statement as the object of the categorical statement and the consequent of the hypothesized statement as the effect of the categorical statement.\" In some cases this transformation is very simple; in others it can be done only by means of a circuit."
+  },
+  "14": {
+   "sim": 0.649,
+   "chrf": 52.5,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Third-order logics, that is, combinatorial logics, are the exception to the rule that they must be subject to the logic rules stated in the previous chapter. It not only refuses to obey these rules, but in many ways is not like ordinary logic. As Jevons says: \"It is a great mistake to suppose that all good logic must obey the laws of logic which we have considered. Only arguments that connect two words by an intermediate element must obey these rules, which are logics. Most of the arguments we use daily belong to this category; but there are many other types of arguments, some of which were not understood by logicians until recent years. One important argument is called link logic, although it does not obey the rules of logic, nor is it in any way like logics."
+  },
+  "15": {
+   "sim": 0.564,
+   "chrf": 48.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "If a separable statement is in its main assumption, it is called separable logic. The separable statement also appears at the end, which occurs when there are more than two terms in the separable statement in the main assumption. A separable statement is one that has a suffix substituting for the object that appears in the conjunction \"or\" (with the word \"or\" sometimes also \"anything\"). For example: \"Lightning is either sheet or branches;\" or, \"The arcs are round or sharp;\" or, \"The angles are blunt, right or sharp.\" Or \"The different things connected by means are called alternates, a word that indicates that we can choose between things and that we can take the other if one does not answer our purpose, or take one of the others if there are more than one.\""
+  },
+  "16": {
+   "sim": 0.685,
+   "chrf": 58.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The rule regarding the use of coupling mechanisms is: \"Even if one or more alternatives are denied, the rest can still be confirmed.\" So, if we say \"A is B or C,\" or \"A is B or C,\" we can deny B, but we can still affirm C. Some authority experts hold that \"if we affirm an alternative, we must deny the rest,\" but this view is strongly contested by other authority experts. This seems to be a valid rule in cases where the word \"one\" appears as \"A is B or C,\" as there seems to be a hint that only one can be true. But in cases like \"A is B or C,\" it is possible that both are true. Jevons takes this latter view, exemplifying the statement \"A is a judge, a mayor, or a paymaster,\" but this does not follow from the fact that a judge cannot be a mayor at the same time. He says: \"After confirming one alternative, we can only deny the others if there is a difference between the two, which cannot be true at the same time.\" Jevons gives an example illustrating his argument, and the statement \"the prisoner is guilty or innocent\" illustrates the arguments of the other side, both arguments seeming to be true at the same time."
+  },
+  "17": {
+   "sim": 0.792,
+   "chrf": 51.9,
+   "ratio": 1.36,
+   "why": [],
+   "back": "A dilemma is a conditional set sentence whose main proposition presupposes some sort of alternative. Wadley defines it as: \"a conditional set sentence in which the main proposition consists of two or more pre-suppositions and a separable minor proposition.\" Since the main proposition consists of two propositions exclusive of each other, the causalist is forced to agree on one or the other, and then is caught between \"two horns of dilemma.\"",
+   "old_ta": "சந்தேகம் என்பது ஒரு நிபந்தனை தர்க்கவியல் ஆகும், இதன் முக்கிய முன்மொழிவு ஏதேனும் ஒரு மாற்றீட்டை வழங்குகிறது. வாட்லி இதை இவ்வாறு வரையறுக்கிறார்: \"முக்கியமானதில் இரண்டு அல்லது அதற்கு மேற்பட்ட முன்முனைப்புகள் மற்றும் ஒரு பிரிக்கப்பட்ட சிறியது கொண்ட ஒரு நிபந்தனை தர்க்கவியல்.\" முக்கிய முன்மொழிவில் ஒன்றுக்கொன்று பிரத்தியேகமான இரண்டு கூற்றுகள் இருப்பதால், காரணவாதி ஒன்று அல்லது மற்றொன்றை ஒப்புக்கொள்ள வேண்டிய கட்டாயத்தில் இருக்கிறார், பின்னர் \"சந்தேகத்தின் இரண்டு கொம்புகளுக்கு\" இடையில் சிக்கிக் கொள்கிறார்.",
+   "old_sim": 0.476,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  }
+ }
+}

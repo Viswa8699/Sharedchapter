@@ -148,9 +148,10 @@
 | [நிகோமாக்கிய அறவியல்](verify/nicomachean-ethics.md) | 1488 | 84 | 40 | 0 | 0.79 |
 | [நார்தாங்கர் அபே](verify/northanger-abbey.md) | 1025 | 24 | 7 | 19 | 0.83 |
 | [நிலத்தடிக்குக் கீழே](verify/notes-from-underground-constance-garnett.md) | 486 | 16 | 8 | 10 | 0.80 |
-| [பழைய தக்காணக் கதைகள்](verify/old-deccan-days.md) | 918 | 46 | 8 | 39 | 0.80 |
+| [பழைய தக்காணக் கதைகள்](verify/old-deccan-days.md) | 918 | 46 | 8 | 0 | 0.80 |
 | [ஆலிவர் ட்விஸ்ட்](verify/oliver-twist.md) | 3830 | 107 | 58 | 56 | 0.80 |
 | [சுதந்திரம் பற்றி](verify/on-liberty.md) | 123 | 2 | 0 | 2 | 0.82 |
+| [இதயத்திலிருந்து](verify/out-from-the-heart.md) | 75 | 2 | 2 | 1 | 0.83 |
 | [காலத்தின் பாதாளத்திலிருந்து](verify/out-of-times-abyss.md) | 559 | 4 | 3 | 1 | 0.82 |
 | [ஓஸ் தேசத்து ஓஸ்மா](verify/ozma-of-oz.md) | 1231 | 30 | 16 | 14 | 0.82 |
 | [பெலூசிடார்](verify/pellucidar.md) | 1188 | 37 | 25 | 13 | 0.78 |
@@ -173,6 +174,7 @@
 | [தனியாக உலகைச் சுற்றிய கடல் பயணம்](verify/sailing-alone-around-the-world.md) | 534 | 9 | 1 | 0 | 0.85 |
 | [ஸ்காரமூஷ்](verify/scaramouche.md) | 3217 | 121 | 66 | 61 | 0.78 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
+| [தன்னை நிர்வகிக்கும் கலை](verify/self-and-self-management.md) | 181 | 8 | 3 | 5 | 0.81 |
 | [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
 | [அறிவும் உணர்ச்சியும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
 | [பால்ட்பேட்டின் ஏழு சாவிகள்](verify/seven-keys-to-baldpate.md) | 1911 | 77 | 35 | 46 | 0.77 |
@@ -193,6 +195,7 @@
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
 | [கனவான் திருடன் ராஃபிள்ஸ்](verify/the-amateur-cracksman.md) | 1358 | 65 | 39 | 31 | 0.79 |
+| [தர்க்கச் சிந்தனைக் கலை](verify/the-art-of-logical-thinking.md) | 325 | 26 | 17 | 12 | 0.79 |
 | [பெஞ்சமின் ஃபிராங்க்ளின் சுயசரிதை](verify/the-autobiography-of-benjamin-franklin.md) | 453 | 14 | 6 | 9 | 0.82 |
 | [விழிப்பு](verify/the-awakening.md) | 1066 | 19 | 10 | 0 | 0.84 |
 | [டார்சனின் விலங்குகள்](verify/the-beasts-of-tarzan.md) | 1456 | 18 | 11 | 9 | 0.80 |
@@ -298,6 +301,7 @@
 | [இளவரசியும் பூதங்களும்](verify/the-princess-and-the-goblin.md) | 1209 | 33 | 16 | 19 | 0.82 |
 | [செண்டாவின் சிறைவாசி](verify/the-prisoner-of-zenda.md) | 1694 | 47 | 21 | 29 | 0.80 |
 | [தீர்க்கதரிசி](verify/the-prophet.md) | 807 | 28 | 6 | 23 | 0.79 |
+| [விற்பனைத் திறனின் உளவியல்](verify/the-psychology-of-salesmanship.md) | 268 | 5 | 4 | 2 | 0.82 |
 | [ரயில்வே குழந்தைகள்](verify/the-railway-children.md) | 2145 | 28 | 13 | 18 | 0.82 |
 | [வீரத்தின் சிவப்புச் சின்னம்](verify/the-red-badge-of-courage.md) | 969 | 30 | 23 | 0 | 0.78 |
 | [சிவப்பு மாளிகை மர்மம்](verify/the-red-house-mystery.md) | 2293 | 79 | 33 | 50 | 0.79 |
@@ -341,6 +345,7 @@
 | [வாழ்க்கையின் ஞானம்](verify/the-wisdom-of-life.md) | 256 | 25 | 4 | 0 | 0.83 |
 | [நில்ஸின் அற்புதப் பயணம்](verify/the-wonderful-adventures-of-nils.md) | 3171 | 61 | 41 | 23 | 0.82 |
 | [அதிசய ஓஸ் மந்திரவாதி](verify/the-wonderful-wizard-of-oz.md) | 1104 | 17 | 9 | 7 | 0.86 |
+| [சிந்தனைப் பயிற்சி](verify/thought-culture.md) | 293 | 9 | 6 | 3 | 0.84 |
 | [ஒரு படகில் மூன்று பேர்](verify/three-men-in-a-boat.md) | 1405 | 10 | 1 | 9 | 0.83 |
 | [சிக்கனம்](verify/thrift.md) | 1140 | 26 | 11 | 17 | 0.84 |
 | [கண்ணாடி வழியே](verify/through-the-looking-glass.md) | 951 | 17 | 7 | 11 | 0.84 |
@@ -360,4 +365,5 @@
 | [வெள்ளைப் பல்](verify/white-fang.md) | 1061 | 7 | 5 | 3 | 0.81 |
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
-| **மொத்தம்** | 508412 | 13906 | 6728 | 6180 | |
+| [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
+| **மொத்தம்** | 509938 | 13961 | 6764 | 6165 | |

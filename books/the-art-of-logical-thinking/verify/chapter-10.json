@@ -1,0 +1,234 @@
+{
+ "chapter": 10,
+ "paras": 31,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.04,
+ "mean_sim": 0.78,
+ "paras_detail": {
+  "1": {
+   "sim": 0.907,
+   "chrf": 63.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "In the act of judging we must compare two opinions and determine their agreement or contradiction. In the process of reasoning we follow a similar pattern and compare two judgments and as a result of such comparison a third judgment is obtained."
+  },
+  "2": {
+   "sim": 0.559,
+   "chrf": 41.0,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Instantaneous reasoning is a very simple method of reasoning. It means to distinguish one statement from another that represents its content. Some have defined it as \"rationality without neutrality.\" In this type of reasoning, one statement can be preceded by another statement, thereby making the statement directly and without comparison to any other statement."
+  },
+  "3": {
+   "sim": 0.844,
+   "chrf": 51.0,
+   "ratio": 0.97,
+   "why": [],
+   "back": "The two main methods used in this kind of reasoning are; (1) opposition; and (2) transformation."
+  },
+  "4": {
+   "sim": 0.786,
+   "chrf": 60.8,
+   "ratio": 0.99,
+   "why": [],
+   "back": "There is a contradiction between propositions that have the same meaning and utility but differ in quality or quantity or both. The rules of opposition are as follows:",
+   "old_ta": "ஒரே பொருளும், ஒரே விசேஷணமும் உடையதற்கிடையே, தன்மையிலோ, அளவிலோ, இரண்டிலுமோ வேறுபாடு இருந்தால், அந்த வேறுபாட்டிற்கு விரோதமாய் இருத்தல் உண்டு. விரோத விதிகளாவது:",
+   "old_sim": 0.351,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.59,
+   "chrf": 41.6,
+   "ratio": 0.93,
+   "why": [],
+   "back": "I. (1) Uniqueness is real if the common is true. (2) The common is false if the singular is false. (3) If the common is false, nothing continues. (4) Nothing continues if the singularity is true."
+  },
+  "6": {
+   "sim": 0.799,
+   "chrf": 68.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "II. (1) If one of the two contradictions is true, the other is false. (2) If either of the two contradictions is false, nothing can be inferred. (3) The contradictions cannot both be true, but both can be false."
+  },
+  "7": {
+   "sim": 0.786,
+   "chrf": 59.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "III. (1) If one of the two negatives is false, the other is true. (2) If either of the two negatives is true, nothing can be inferred about the other. (3) Both negatives can never be false. But both can be true."
+  },
+  "8": {
+   "sim": 0.828,
+   "chrf": 71.7,
+   "ratio": 1.29,
+   "why": [],
+   "back": "IV. (1) If one of the two contradictions is true, the other is false. (2) If one of the two contradictions is false, the other is true. (3) Neither of the contradictions can be true nor both false. One is always true and the other is always false."
+  },
+  "9": {
+   "sim": 0.954,
+   "chrf": 70.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "To understand the above laws, students should familiarize themselves with the following arrangement, adopted for convenience by logicians:"
+  },
+  "10": {
+   "sim": 0.84,
+   "chrf": 60.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Examples of the above are: general negation (A): \"All men are mortal;\" general negation (E): \"No man is mortal;\" individual negation (I): \"Some men are mortal;\" individual negation (O): \"Some men are not mortal.\""
+  },
+  "11": {
+   "sim": 0.927,
+   "chrf": 67.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Examples of abstract propositions that are often used by logicians oriented towards a clearer concept than the examples given above include:"
+  },
+  "12": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.59,
+   "why": [],
+   "back": "(A) \"All A is B.\""
+  },
+  "13": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "(I) \"Some A is B.\""
+  },
+  "14": {
+   "sim": 0.731,
+   "chrf": 19.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "(d) \"A is not P.\""
+  },
+  "15": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "(O) \"Some A is not B.\""
+  },
+  "16": {
+   "sim": 0.916,
+   "chrf": 66.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "These four types of propositions have some logical connections to each other, as follows:"
+  },
+  "17": {
+   "sim": 0.85,
+   "chrf": 56.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "A and E are opposite styles. I and O are subjunctive counter styles; A and I and E and O are called subjunctive; A and O and I and E are called contrastive styles."
+  },
+  "18": {
+   "sim": 0.647,
+   "chrf": 50.8,
+   "ratio": 0.93,
+   "why": [],
+   "back": "To understand clearly the counter-arguments stated a little later and the alternative theories we will mention a little later, it is necessary to look closely at these relations and the notations that express them. The following chart, called the counterexample square, is used by logicians to illustrate the relationships between the four types of statements:"
+  },
+  "19": {
+   "sim": 0.671,
+   "chrf": 50.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Substitution is the process of immediately discerning a statement from another, assuming the utility of the first statement as its object, and the meaning of the first statement as its utility; or in a few words: substitution is the transfer of the meaning and utility of a statement. As Brooks puts it: \"When claims or judgments are changed, the subject and object are transferred, and the resulting judgment is the inference from the given judgment.\" The new assertion resulting from the conversion operation is called the transformation; the first assertion is called the object being transferred."
+  },
+  "20": {
+   "sim": 0.562,
+   "chrf": 65.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The change rule is: \"No statement that is not distributed in the change should be distributed in the change.\" This arises from the obvious fact that nothing in the received proposition should be more certain than what is in the original proposition."
+  },
+  "21": {
+   "sim": 0.553,
+   "chrf": 38.4,
+   "ratio": 0.86,
+   "why": [],
+   "back": "There are three types of transformation; they are: (1) simple transformation; (2) limit transformation; and (3) transformation by inversion."
+  },
+  "22": {
+   "sim": 0.71,
+   "chrf": 52.8,
+   "ratio": 0.97,
+   "why": [],
+   "back": "There is no change in quality or quantity in a simple change. Quality changes from universal to specific in a change by definition. In the negative mean change the quality changes, but the quantity does not. With the classification tables and notations given in the earlier pages of this chapter, we can now see how to apply the application of these transformation methods to all four types of assertions; they are as follows:"
+  },
+  "23": {
+   "sim": 0.708,
+   "chrf": 38.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The declension rule (symbol A) is changed by definition or by a property change from the declension to the singular. Since the substitution has \"unshared\" meaning, we should not share the substitution by saying \"all.\" So in this case the axiom \"all men are mortal\" (A) should be replaced by \"some mortals are human\" (I)."
+  },
+  "24": {
+   "sim": 0.791,
+   "chrf": 48.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "All negatives (symbol E) are replaced by simple change, with no change in quality or quantity. Because the two terms of \"E\" are distributed, they can be distributed both ways without violating the law of transformation. So \"no human being is dead\" is changed to \"no non-humans are dead.\" The \"E\" is converted to \"E.\""
+  },
+  "25": {
+   "sim": 0.698,
+   "chrf": 43.4,
+   "ratio": 1.01,
+   "why": [],
+   "back": "The specific determination (symbol I) is replaced by simple change, with no change in quality or quantity. Because no word is distributed in \"I,\" no word should be distributed in negation, and the latter should be \"I.\" For example; the statement \"some men die\" is converted to the statement \"some men die.\""
+  },
+  "26": {
+   "sim": 0.676,
+   "chrf": 53.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The specific negative (symbol O) is replaced by a negative shift, in which the quality changes but the quantity does not. So, when we substitute the statement \"some humans are immortal,\" we should not say \"some immortals are not human,\" because if we do, we will be distributing humans in utility, where it is not distributed in transformation. To avoid this, we change the negative particle from the affix word to the preposition, so that the preposition becomes \"I,\" which is replaced by the simple substitution. Thus we change \"some men are immortal\" to \"some men are not immortal,\" from which we easily (by simple conversion) substitute the statement \"some immortals are human.\""
+  },
+  "27": {
+   "sim": 0.84,
+   "chrf": 59.6,
+   "ratio": 0.9,
+   "why": [],
+   "back": "At this stage, students would do well to consider the following three basic rules of thinking laid down by the authorities, which are as follows:"
+  },
+  "28": {
+   "sim": 0.875,
+   "chrf": 53.6,
+   "ratio": 0.84,
+   "why": [],
+   "back": "The identity rule states that \"the same quality or thing will always be the same quality or thing, no matter what the circumstances.\""
+  },
+  "29": {
+   "sim": 0.627,
+   "chrf": 35.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The paradoxical rule states that \"no object can be or be in the same place at the same time.\""
+  },
+  "30": {
+   "sim": 0.608,
+   "chrf": 46.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The doctrine of excluded neutrality states that \"everything must or must not exist; there is no alternative or neutral way.\""
+  },
+  "31": {
+   "sim": 0.908,
+   "chrf": 57.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Of these rules, Professor Jevons, as a distinguished authority, says: \"It is rare that students see their full meaning and significance for the first time. All arguments can be explained if these self-evident laws are given; it is no exaggeration to say that the totality of logic will be clear to those who continue to apply these laws prominently. \""
+  }
+ }
+}

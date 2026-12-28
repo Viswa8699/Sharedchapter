@@ -1,0 +1,126 @@
+{
+ "chapter": 15,
+ "paras": 15,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.12,
+ "mean_sim": 0.79,
+ "paras_detail": {
+  "1": {
+   "sim": 0.114,
+   "chrf": 0.9,
+   "ratio": 2.87,
+   "why": [
+    "meaning",
+    "too-long",
+    "loop"
+   ],
+   "back": "(1) (2) (1) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2) (2)"
+  },
+  "2": {
+   "sim": 0.941,
+   "chrf": 65.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "As we have said before, deductive reasoning is the process of finding particular facts from a general truth. For example, from the general fact embodied in the statement \"all horses are animals,\" it is possible to deduce the specific fact that \"Dobbin is an animal\" when related to the secondary statement \"Dobbin is a horse.\" Or, in the following example, we deduce a particular fact from a general fact: \"All mushrooms are good to eat; this fungus is a mushroom; therefore, this fungus is good to eat.\" The argument is expressed in a logical argument."
+  },
+  "3": {
+   "sim": 0.809,
+   "chrf": 63.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Regarding the last example, Jevons says: \"Here three sentences state three different truths; but if we know the first two truths, we learn or accumulate the third truth from the other two truths. Thus when we learn a fact from other facts, we infer or reason, and this we do in the mind. This way of attribution helps to confirm the character of an item without actual testing. If we always have to taste an item before we know whether or not it is good to eat, poisoning incidents are shockingly frequent. But the appearance and characteristics of a mushroom can be safely learned by eye or nose, and based on the information that it is already a well-known fact that mushrooms are good to eat, we come to the conclusion without any risk or difficulty that the particular fungus before us is good to eat. So, to reason is to gain some knowledge from other knowledge. \""
+  },
+  "4": {
+   "sim": 0.821,
+   "chrf": 57.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "A student will realize that deductive reasoning is essentially an analytical process. For it examines the particulars of a general or general fact - that is, the particular parts of it that are contained - and asserts that \"if the general is true, then the particular is true.\" For example, we see that from the general fact that \"all men will die,\" there is the specific fact that \"John Smith will die\" - since John Smith was discovered to be a man. We find the specific fact about John Smith from the general fact that \"all men.\" We analyze \"All Men\" and see that John Smith is one of its specific parts. Thus, \"cognition is an assumption that goes from the whole to its parts; that is, it is an analytic process.\""
+  },
+  "5": {
+   "sim": 0.931,
+   "chrf": 63.9,
+   "ratio": 1.23,
+   "why": [],
+   "back": "A student will realize that the process of deductive reasoning is essentially a descending process, as it works like descending from the universal to the particular; from the higher to the lower; from the wider to the narrower. As Brooks says: \"The higher realizations descend from higher realities to lower realities, from rules to facts, from causes to events. Given a rule, we can descend by intuition into the facts that are subject to that rule, even if we have not seen those facts before; and from reason we can descend even into observed and unknown phenomena."
+  },
+  "6": {
+   "sim": 0.769,
+   "chrf": 66.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Common facts used as the basis of logical reasoning are discovered in many ways. Most arise from intuitive reasoning based on experience, observation, and experimentation. For example, in the examples given above, we cannot truly say \"all horses are animals\" unless we have previously studied both the horse and animals in general. Without this study it is impossible to say \"Dobbin is a horse.\" Without previous study, experience, and experimentation, it is not possible to truthfully state that \"all mushrooms are good to eat;\" or \"this fungus is a mushroom;\" and \"therefore, this fungus is good to eat.\" Be that as it may, we must make sure that the fungus is indeed a mushroom, otherwise we risk getting poisoned. These types of common truths are by no means intuitive, but are based on our own experience or the experience of others."
+  },
+  "7": {
+   "sim": 0.912,
+   "chrf": 74.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "There is a category of general facts called intuitions by some experts. Halleck says of this: \"Some psychologists say that we have acquired knowledge that we do not acquire through any kind of subtraction or deduction; that we recognize certain facts when we perceive certain objects, without any kind of process of inference. Under the heading of intuitive knowledge the following phenomena are characterized: we perceive an object and immediately know that it is a time relation, it is now and then. We are said to have an intuitive perception of time. When we are told that the whole is greater than the part; when we are told that things equal to the same thing are equal to each other; when we are told that a linear space cannot be enclosed, we immediately or intuitively identify the truth of these statements. Trying to prove does not make us feel sure of their truth.... We say it is self-evident, or we know that fact intuitively. The basic facts of mathematics and logic are said to be intuitions."
+  },
+  "8": {
+   "sim": 0.923,
+   "chrf": 69.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Another category of authorities, however, deny the intuitive knowledge of truth or the nature of intuitive facts. They say that all our ideas arise from feeling and thinking, and that what we call \"intuition\" is simply the effect of feeling and thinking reproduced by memory or inheritance. They hold that the instincts of animals and humans arise simply from the representation of the experiences of the species or from the records stored in the subconscious of the individual. Halleck says of this: \"This school equates intuition with instinct. This provides that the young duck instinctively knows the water, dives into it, and swims without learning. These psychologists believe that there was a time when this was not the case with duck pioneers. They had to acquire this knowledge slowly through experience. Those who learned the correct aquatic lesson survived and passed this knowledge on to their offspring through a modified system. Those who failed in the lesson died in the struggle for survival.... This school states that the intuition of cause and effect evolved in the same way. Generations of humans have seen causality as linked to effect; hence, their necessary order recognition came about through inseparable association. The tendency to regard all events in these relations as passed on by the laws of inheritance to the offspring with ever-increasing force, until recognition of the relation became an instinct. \""
+  },
+  "9": {
+   "sim": 0.617,
+   "chrf": 59.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "Another category of general facts is based on mere inference. Inference-based means \"founded on or involving a hypothesis or assumption; one that is assumed or accepted, even if not proven to support evidence for the subject in question.\" The hypotheses and theories of the physical sciences are used as common facts for deductive reasoning. The general facts on which the inference is based are in the nature of inferences made to continue the process of deductive reasoning, and without them such reasoning would be impossible. However, they are not, as a rule, mere assumptions, but are in the nature of assumptions made plausible by experience, experiment, and empirical reasoning. The law of attraction can be thought of as being based on inference, but it is also the result of rational reasoning based on a multitude of facts and events."
+  },
+  "10": {
+   "sim": 0.854,
+   "chrf": 57.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The primary basis of logical reasoning can be said to be based on the logical premise that has come down to us from ancient times. It is stated: \"What is true of the whole, is true of its parts.\" Or, as later authorities put it: \"What is common is true, and what is unique is true.\" It is on this fundamental premise that we build our logical reasoning. This gives us the validity of the logical assumption or argument. If we are challenged to prove the claim that \"this fungus is good to eat,\" we can answer that we are justified in making that claim by the self-evident proposition or underlying claim that \"what is common is true, and what is unique is true.\" If the common \"mushroom\" is good to eat, then the unique \"this fungus\" is also good to eat, since it is a mushroom. Since all horses are (common) animals, according to the basic claim, the topin (particular horse) must be an animal."
+  },
+  "11": {
+   "sim": 0.802,
+   "chrf": 54.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "This basic principle is stated in many other terms besides the ones stated above. For example: \"Whatever may be affirmed or denied about the whole, may also be affirmed or affirmed in its parts;\" this form is derived from Hamilton's use. He said: \"What belongs or does not belong to the inclusive whole, belongs or does not belong to every part of the inclusive.\" Aristotle developed his famous maxim as follows: \"Whatever can be said in affirmative or negative terms about any category or term, it can be said in the same way about all the and distinct categories or individuals below it.\""
+  },
+  "12": {
+   "sim": 0.848,
+   "chrf": 58.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "There is another form of logical reasoning. It is based on a conception other than that \"what is true in the whole is true in the parts.\" This kind of reasoning is sometimes called mathematical reasoning because it is the method of reasoning used in mathematics. The basic statement is: \"Things that are equal to the same thing are equal to each other.\" Let's see if this is a principle used in mathematics. That is: \"x is equal to y; and y is equal to 5; therefore, x is equal to 5.\" Or in logical terms: \"A is equal to B; B is equal to C; therefore, A is equal to C.\" Thus, this kind of reasoning, and the ordinary logical form of reasoning, is done strictly through a third thing, namely, \"two things are compared by their relation to a third thing.\""
+  },
+  "13": {
+   "sim": 0.892,
+   "chrf": 68.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Brooks says: \"The real reason for the element of mathematical reasoning may be stated as follows: First, its ideas are definite, necessary, and precise notions of quantity. Secondly, the interpretation of these concepts is necessary, accurate and irrefutable facts. Third, the assumptions from which we draw conclusions by comparison are all self-evident and necessary facts. When these precise concepts are compared by the necessary laws of inference, the conclusion must be absolutely true. Or, in other words, if these definitions and assumptions are used as assumptions of a logic, the result follows inevitably. There is no room or opportunity for error to intrude and corrupt or spoil our received facts."
+  },
+  "14": {
+   "sim": 0.881,
+   "chrf": 65.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "In conclusion, we would like to bring to your attention a passage from Jevons that is worthy of thought and remembrance. Jevons says: \"There is a simple rule that can help you test the truth of many arguments, even those that do not fall under the rules commonly given in books on logic. That rule is that whatever is true of a word is true of any word that is said to have the same meaning as that word. In other words, if we know they mean the same thing, we can always substitute one word for another. There is no doubt that the horse is an animal, so the head of the horse is the head of an animal. This argument cannot be brought under the laws of logic, since it consists of four distinct logical terms in two statements; namely, horse, an animal; and horse's head, an animal's head. But under the rule I gave it comes easily, because we have to put'an animal'instead of'a horse '. This way many arguments can be explained. Gold is a metal; so a piece of gold is a piece of a metal. A negro is a fellow creature; therefore, he who beats a negro is a fellow creature. \""
+  },
+  "15": {
+   "sim": 0.735,
+   "chrf": 62.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The same eminent authority says: \"When we examine the line of reasoning sufficiently carefully, we find that it consists, in every case, in substituting one object or term for another, which we know to have a perfect similarity in some respects. We use analogy as a bridge which leads us from knowledge of one thing to knowledge of another; hence the true principle of reasoning may be called the substitution of analogies or the passing from analogies to analogies. We infer the property of a thing from the property of something that acts as an intermediary or third-order. When we are certain that there is a perfect unity, our assumption is certain; when we believe that there can be a unity or we speculate that there can be one, our assumptions are only probable, not certain.",
+   "old_ta": "அதே புகழ்பெற்ற நிபுணர் கூறுகிறார்: \"நாம் எந்த வழியில் காரண காரியங்களை ஆராய்கிறோமோ, அதை போதுமான அளவு கவனமாக ஆராய்ந்தால், ஒவ்வொரு சந்தர்ப்பத்திலும் ஒரு விஷயத்தை அல்லது சொல்லை மற்றொரு விஷயத்திற்கு பதிலாக வைப்பதில் அது இருக்கும். அந்த விஷயத்திற்கும், மற்ற விஷயத்திற்கும் ஏதோ ஒரு வகையில் சரியான ஒற்றுமை இருப்பதாக நாம் அறிந்திருக்கிறோம். அந்த ஒற்றுமையை ஒரு பாலமாகப் பயன்படுத்துகிறோம். அது ஒரு விஷயத்தைப் பற்றிய அறிவிலிருந்து மற்றொரு விஷயத்தைப் பற்றிய அறிவு வரை நம்மை அழைத்துச் செல்கிறது. இவ்வாறு, காரண காரியத்தின் உண்மையான கொள்கையை ஒத்தவைகளை மாற்றுதல் அல்லது ஒத்ததிலிருந்து ஒத்ததிற்கு மாறுதல் என்று அழைக்கலாம். ஒரு விஷயத்தின் தன்மையை, ஒரு இடைத்தரகராகவோ அல்லது மூன்றாவது சொல்லாகவோ செயல்படும் ஒன்றின் தன்மையிலிருந்து நாம் ஊகிக்கிறோம். ஒரு சரியான ஒற்றுமை இருப்பதாக நாம் உறுதியாக நம்பும்போது, ​​நம்முடைய ஊகம் உறுதியானது; ஒருவேளை இருக்கலாம் என்று நாம் நம்பும்போது அல்லது இருக்கலாம் என்று யூகிக்கும்போது, ​​நம்முடைய ஊகங்கள் சாத்தியமானவை மட்டுமே, உறுதியானவை அல்ல.\"",
+   "old_sim": 0.542,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  }
+ }
+}

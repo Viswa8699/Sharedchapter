@@ -1,0 +1,201 @@
+{
+ "chapter": 9,
+ "paras": 24,
+ "suspect_before": 5,
+ "fixed": 3,
+ "suspect_after": 2,
+ "median_ratio": 1.09,
+ "mean_sim": 0.713,
+ "paras_detail": {
+  "1": {
+   "sim": 0.856,
+   "chrf": 56.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "We have seen that the first step in logical reasoning is called concepts, and the second step is called propositions."
+  },
+  "2": {
+   "sim": 0.805,
+   "chrf": 74.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "In logic, a statement is: \"A sentence, or part of a sentence, that affirms or denies a connection between words; limited to expressing assertions rather than extending to questions and commands.\" Hyslop defines a statement as: \"any affirmation or negation of an agreement between two concepts.\""
+  },
+  "3": {
+   "sim": 0.85,
+   "chrf": 76.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Examples of assertions are found in the following sentences: \"A rose is a flower;\" \"A horse is an animal;\" \"Chicago is a city;\" all of which are affirmations of agreement between the two words involved; and in sentences such as: \"A horse is not a zebra;\" \"Pink roses are not roses;\" \"Whale is not a fish;\" refuting agreement between the words."
+  },
+  "4": {
+   "sim": 0.793,
+   "chrf": 46.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The parts of a statement are: (1) the subject, that is, what is affirmed or negated; (2) the subject, that is, what is affirmed or negated with respect to the subject; and (3) the conjunction, that is, the verb, that acts as a link between the subject and the object."
+  },
+  "5": {
+   "sim": 0.769,
+   "chrf": 53.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "In the statement \"man is an animal,\" the word man is the subject; the word animal is the object; and the word \"is\" is the adjunct. The affix word is always some form of the present verb in a sentence; and in a negative sentence, the negative particle is affixed. The affix is not always expressed directly by words such as \"is\" or \"is not,\" but in certain phrases that convey them. For example, we say \"he is running,\" which implies \"he is running.\" Likewise, sometimes the prefix can seem to be omitted, for example: \"God exists,\" which means \"God exists.\" In some cases, the statement is reversed, the preposition appears first in the line, and the verb is last, for example: \"Blessed are the peacemakers;\" or \"The truth is stronger.\" In such cases, judgment must be used to decide the matter, according to the nature and meaning of the words."
+  },
+  "6": {
+   "sim": 0.734,
+   "chrf": 52.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "A pledge is a statement in which the condition is affirmed to be consistent with the object. A negative proposition is a proposition whose agreement with the proposition and object is negated. Examples of both types will be given in this chapter.",
+   "old_ta": "உறுதிமொழிப் பிரயோகம் என்பது, பயனிலையானது பயனோடு உடன்படுவதாக உறுதிப்படுத்தப்படும் ஒரு பிரயோகம் ஆகும். எதிர்மறைப் பிரயோகம் என்பது பயனிலையும் பயனோடு உடன்படுவதாக உறுதிப்படுத்தப்படாமல் மறுக்கப்படும் ஒரு பிரயோகம் ஆகும். இவ்விரண்டு வகைகளுக்கும் எடுத்துக்காட்டுகள் இந்த அத்தியாயத்தில் கொடுக்கப்பட்டுள்ளன.",
+   "old_sim": 0.471,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "7": {
+   "sim": 0.559,
+   "chrf": 52.3,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Another classification of assertions divides them into three categories, which are (1) taxonomy; (2) hypothesis; and (3) combinatorics."
+  },
+  "8": {
+   "sim": 0.636,
+   "chrf": 48.8,
+   "ratio": 0.98,
+   "why": [],
+   "back": "A classification is a claim that is affirmed or denied without any defense or qualification. For example: \"Man is an animal\"; \"Rose is a flower\" etc. The fact being asserted may or may not be true. But the statement is certainly true."
+  },
+  "9": {
+   "sim": 0.689,
+   "chrf": 61.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "A hypothesis is a statement that a confirmation or denial is dependent on certain conditions, circumstances, or assumptions. For example: \"If the water is boiling hot, it will cause a burn;\" or \"If the powder is moist, it will not explode,\" etc. Jevons says: \"Hypothesis statements can usually be identified by having a small word'if'; but it is doubtful whether they really differ much from ordinary statements.... We can easily say'boiling water will cause burns'and'wet gunpowder will not explode ', thus avoiding the use of the word'if '."
+  },
+  "10": {
+   "sim": 0.486,
+   "chrf": 47.9,
+   "ratio": 1.27,
+   "why": [
+    "meaning"
+   ],
+   "back": "A singular preposition is one that \"implies or asserts an alternative,\" and is usually accompanied by the conjunction \"or,\" sometimes accompanied by \"or,\" for example: \"lightning is either sheet or ends;\" \"curves are round or sharp;\" \"angles are blunt, right or sharp.\""
+  },
+  "11": {
+   "sim": 0.585,
+   "chrf": 52.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Another classification of claims divides them into the following two categories: (1) general; (2) individual."
+  },
+  "12": {
+   "sim": 0.828,
+   "chrf": 46.5,
+   "ratio": 1.16,
+   "why": [],
+   "back": "A universal claim is a claim that involves the full extent of the object in the denial or confirmation of a claim. For example: \"All men are liars,\" which affirms that all members of the human race are in the category of liars, not some human beings, but all existing human beings. Likewise, the statement \"no human being is immortal\" is universal because it is a universal negation."
+  },
+  "13": {
+   "sim": 0.949,
+   "chrf": 66.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "A particular proposition is a claim or denial, associated only with a part or a part of an object, for example: \"Some men are atheists,\" or \"Some women are not vain,\" in which cases the affirmation or denial does not cover the whole object or the whole thing. Other examples are: \"a few men,\" etc.; \"many people,\" etc.; \"some books,\" etc.; \"most people,\" etc."
+  },
+  "14": {
+   "sim": 0.714,
+   "chrf": 65.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Hislop states: \"The signs of a universal preposition, when properly expressed, are all, each, every, any, and words with full or equal import.\" The signs of specific prepositions are also certain adjectives of the same degree as certain other words, such as some, some, a few, many, most, or at least part of a class."
+  },
+  "15": {
+   "sim": 0.841,
+   "chrf": 71.5,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The meaning of the distribution of terms in the assertions is considered by logicians to be very important, and as Hyslop says: \"There is great importance in determining the reasonableness or at least the intelligibility of our reasoning and the certainty that it will be accepted by others.\" Some authorities support the term \"qualification of the conditions of the elements,\" but established usage favors the term \"distribution.\"",
+   "old_ta": "கூற்றுக்களில் உறுப்புகளின் பங்கீடு என்ற தலைப்பு தர்க்கவாதிகளால் மிகவும் முக்கியமானதாகக் கருதப்படுகிறது, மேலும் ஹைஸ்லோப் கூறுவது போல்: \"நமது பகுத்தறிவின் நியாயத்தன்மை அல்லது குறைந்தபட்சம் புரிந்துகொள்ளக்கூடிய தன்மை மற்றும் அது மற்றவர்களால் ஏற்றுக்கொள்ளப்படும் என்ற உறுதியைத் தீர்மானிப்பதில் அதிக முக்கியத்துவம் உள்ளது.\" சில அதிகாரிகள் \"கூற்றுக்களின் உறுப்புகளின் தகுதி\" என்ற சொல்லை ஆதரிக்கிறார்கள், ஆனால் நிறுவப்பட்ட பயன்பாடு \"பங்கீடு\" என்ற சொல்லை ஆதரிக்கிறது.",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "16": {
+   "sim": 0.909,
+   "chrf": 62.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The definition of the logical term \"distribution\" is: \"the differentiation of a general whole into its many varieties; the application of a term to its absolute extent; the application of a term to its absolute extent, so that all meanings or uses are included.\" The term of a statement is distributed when it is used in its full sense; that is, when it is applied so that it applies to every object, person, or thing under it. Thus, in the statement \"all horses are animals,\" the word horses is distributed; and in the statement \"some horses are pure,\" the word horses is not distributed. These two examples relate to the distribution of the object of the statement. But the utility of a statement may or may not be distributed. For example, in the statement \"all horses are animals,\" the term animal is not distributed, that is, not used in its full sense, because not all animals are horses - there are some animals that are not horses, and therefore, the term animal is said to be \"not distributed\" because it is not used in its full sense. The saying literally means \"all horses are some animal.\""
+  },
+  "17": {
+   "sim": 0.792,
+   "chrf": 65.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "There is another point to remember when distributing terms of representations, which Brooks expresses as follows: \"Generally the distribution expresses itself in the form of expression, but sometimes it may be determined by thought. So if we say'humans die ', we mean all humans, and the word humans is distributed. But if we say'books are necessary for a library ', we mean'some books ', not'all books '. The test of distribution is whether the term applies to'everyone '. So when we say'men die,'it is true that every man dies."
+  },
+  "18": {
+   "sim": 0.705,
+   "chrf": 43.4,
+   "ratio": 0.72,
+   "why": [],
+   "back": "The rules for distributing the terms are as follows:",
+   "old_ta": "கூற்றுச் சொற்களின் பகிர்வு விதிகள் பின்வருமாறு:",
+   "old_sim": 0.475,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "19": {
+   "sim": 0.459,
+   "chrf": 19.4,
+   "ratio": 1.44,
+   "why": [],
+   "back": "1. All common things share substance."
+  },
+  "20": {
+   "sim": 0.551,
+   "chrf": 13.8,
+   "ratio": 0.84,
+   "why": [],
+   "back": "2. Not all details will spread the word."
+  },
+  "21": {
+   "sim": 0.727,
+   "chrf": 74.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "3. All negatives distribute the rule."
+  },
+  "22": {
+   "sim": 0.36,
+   "chrf": 35.8,
+   "ratio": 0.98,
+   "why": [
+    "meaning"
+   ],
+   "back": "4. Not all pledges distribute the destiny."
+  },
+  "23": {
+   "sim": 0.913,
+   "chrf": 66.5,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The above rules are based on logical reasoning. The reason for the first two rules is quite obvious. Because, when an object is universal, that whole object is included in it; when an object is specific, only a part of that object is included in it. In the case of the third rule, it can be seen that in every negative statement, the object must be negated for the completeness of the implication. For example, when we say \"some animals are not horses,\" the whole class of horses is cut off from the material, and thus distributed. In the case of the fourth rule, we can easily see that in a substantive statement, the object is not denied for the entirety of the predicate. For example, when we say \"horses are animals,\" we do not mean that horses are the only animals, but that they are only part or a component of the animal class - hence, the preposition, animals, is not distributed."
+  },
+  "24": {
+   "sim": 0.612,
+   "chrf": 63.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "In addition to the forms of assertions given, there is another category of assertions called finite or subjunctive assertions, in which the subject and object are the same in quantity and quality. For example, in the statement \"a triangle is a polygon with three sides,\" the two terms may be used interchangeably; that is, they may be substituted for each other. Hence the term \"substitution.\" The term \"finite\" arises from the fact that the corresponding terms of this kind of statement define each other. All logical definitions are expressed in this last-mentioned statement form, since in such cases the arising and the non-arising are exactly equivalent to each other."
+  }
+ }
+}

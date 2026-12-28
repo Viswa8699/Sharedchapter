@@ -1,0 +1,163 @@
+{
+ "chapter": 28,
+ "paras": 20,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.06,
+ "mean_sim": 0.821,
+ "paras_detail": {
+  "1": {
+   "sim": 0.806,
+   "chrf": 58.3,
+   "ratio": 1.05,
+   "why": [],
+   "back": "A fallacious argument is \"a false argument or method of arguing that appears to address a question, but is not in fact so; or a false statement or proposition, the error in which is not immediately apparent.\" When a false argument is used to deceive others, it is called'false logic.'\" It is important that a student understand the nature of the false argument and its general patterns. As Jevons says: \"When learning how to do right, it is always desirable to be aware of the ways in which we might go wrong. When we describe the path a man should follow, we should tell him not only the turns he should take, but also the turns he should avoid. Likewise, it is a useful part of logic to teach ways and turns that people commonly go wrong with."
+  },
+  "2": {
+   "sim": 0.897,
+   "chrf": 61.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "In presenting the following brief statement about common fallacies, we omit as much as possible the technical details contained in logic-related textbooks."
+  },
+  "3": {
+   "sim": 0.761,
+   "chrf": 55.3,
+   "ratio": 1.09,
+   "why": [],
+   "back": "An example of a right-combination but wrong தனித்துவம்.-இந்த fallacy is that a particular Frenchman must be emotional because Frenchmen are collectively emotional. Or that a particular Jew must be a good merchant, since the Jews are collectively good merchants. This is as wrong as arguing that a man should avoid a bathtub, basin, or bowl of water because he could drown himself in the ocean. There is a big difference between a whole thing and its individual parts. Nitric acid and glycerin do not detonate separately, but together form nitro-glycerine, a very dangerous and powerful explosive. We're changing this description and reminding you of the old saying: \"Salt is a good thing; but no one likes to be pickled.\""
+  },
+  "4": {
+   "sim": 0.749,
+   "chrf": 69.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "II. Unrelated conclusion: This incorrect conclusion involves introducing matter that is not in the prior assumptions or confusing the issue. For example: (1) all men are sinners; (2) John Smith was a man; and so (3) John Smith was a horse thief. This may sound ridiculous, but many arguments are just as wrong as this one, and for the same reason. Or another and more subtle form: (1) all thieves are liars; (2) John Smith is a liar; and so (3) John Smith is a thief. The first example arises from the introduction of the new object, and the last from the confusion of the problem.",
+   "old_ta": "II. பொருத்தமற்ற முடிவு.—இந்தத் தர்க்கப்பிழை, அனுமானங்களில் இல்லாத விஷயத்தை முடிவில் அறிமுகப்படுத்துவது அல்லது பிரச்சினையை குழப்புவது ஆகும். உதாரணமாக: (1) எல்லா மனிதர்களும் பாவம் செய்பவர்கள்; (2) ஜான் ஸ்மித் ஒரு மனிதர்; எனவே (3) ஜான் ஸ்மித் ஒரு குதிரை திருடன். இது அபத்தமாகத் தோன்றலாம், ஆனால் பல வாதங்கள் இதைப் போலவே தவறானவை, அதே காரணத்திற்காக. அல்லது மற்றொரு மற்றும் மிகவும் நுட்பமான வடிவம்: (1) எல்லா திருடர்களும் பொய்யர்கள்; (2) ஜான் ஸ்மித் ஒரு பொய்யர்; எனவே (3) ஜான் ஸ்மித் ஒரு திருடன். முதல் உதாரணம் புதிய விஷயத்தை அறிமுகப்படுத்துவதால் ஏற்படுகிறது, மற்றும் கடைசி உதாரணம் பிரச்சினையை குழப்புவதால் ஏற்படுகிறது.",
+   "old_sim": 0.492,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "5": {
+   "sim": 0.863,
+   "chrf": 56.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "III. False Cause: False cause is attributing cause to something that precedes or accompanies the effect. For example: (1) The rooster crows just before or at sunrise; hence (2) the rooster crows at sunrise. Or, again: (1) The poor yield was caused following the election of a leader of a party of the Vih; and so (2) the poor yield was caused by the party of the Vih. Or, again: (1) Where civilization has advanced, there have been a great number of high hats; and therefore (2) high hats are the cause of civilization."
+  },
+  "6": {
+   "sim": 0.745,
+   "chrf": 58.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "IV. In the circular நியாயம்.-இந்த type of reasoning, the judge or the argumentative tries to explain or prove a point in its own words. For example: (1) The wing party is honest because it supports honest policies; (2) Wing policies are honest because they are supported by an honest party. A common form of this fallacy, namely sophistry, is when synonyms are used that appear to express more than the original idea, but are actually other words for the same thing. A historical example of circular justification is as follows: (1) the Church of England is the true church because it was founded by God; (2) it must have been founded by God because it is the true church. This form of sophistry is most useful when used in long arguments, as it is difficult to find."
+  },
+  "7": {
+   "sim": 0.714,
+   "chrf": 51.3,
+   "ratio": 1.19,
+   "why": [],
+   "back": "V. Questioning. - This misconception arises when the wrong prior assumption is used or at least when the prior assumption is used which is not acknowledged as true by the opponent. This can be stated simply as \"an unnecessary assumption of a conjecture that is usually the main assumption.\" Many people in public life argue this way. They bravely put forward an illogical point and argue logically from it. The effect is potentially confusing for the average person, since the steps in the argument are logical, so the argument appears to be correct, but the reality of the unjustified assumption is overlooked. The person who uses this kind of logic follows Aaron Burr's theory of truth as \"bravely asserted and reliably maintained.\"",
+   "old_ta": "V. கேள்வி கேட்பது.—இந்தத் தர்க்கப்பிழை, தவறான அனுமானத்தைப் பயன்படுத்துவதால் ஏற்படுகிறது, அல்லது குறைந்தபட்சம் எதிர்ப்பாளர் ஏற்றுக்கொள்ளாத உண்மையின் அனுமானத்தினால் ஏற்படுகிறது. இதை எளிமையாக, \"ஒரு அனுமானத்தின் நியாயமற்ற அனுமானம், பொதுவாக முக்கிய அனுமானம்\" என்று கூறலாம். பொது வாழ்க்கையில் பலர் இந்த வழியில் வாதிடுகின்றனர். அவர்கள் தைரியமாக ஒரு நியாயமற்ற அனுமானத்தை வலியுறுத்துகிறார்கள், பின்னர் அதிலிருந்து தர்க்கரீதியாக வாதிடத் தொடங்குகிறார்கள். இதன் விளைவாக, சராசரி மனிதருக்கு குழப்பம் ஏற்படுகிறது, ஏனெனில் காரணத்தின் படிகள் தர்க்கரீதியாக இருப்பதால், நியாயமான வாதம் போலத் தோன்றுகிறது, நியாயமற்ற அனுமானத்தின் உண்மை கவனிக்கப்படாமல் போகிறது. இந்த வகையான தந்திரத்தை பயன்படுத்துபவர் ஆரோன் பர்ரின் உண்மை பற்றிய கோட்பாட்டின் அடிப்படையில், \"தைரியமாக வலியுறுத்தப்பட்டு நம்பத்தகுந்த முறையில் பராமரிக்கப்படுவது\" என்று வாதிடுகிறார்.",
+   "old_sim": 0.525,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.879,
+   "chrf": 50.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Bulwer refers to one of his characters as a cruel form of this misperception (albeit funny) in the following words: \"Whenever you're going to say something that's surprisingly untrue, always start with'It's an accepted fact.'\" Sir Robert Filmer was a master of this writing system. With what a serious face the great man tried to deceive. He would say :'It is an indisputable fact that there cannot be any assembly of men, great or small, but there will be one man in that assembly who will naturally be entitled to the kingship of all others - the next heir of Adam! '"
+  },
+  "9": {
+   "sim": 0.672,
+   "chrf": 47.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Look carefully at the main assumption of the proposals made in argument, speech, or writing. Make sure the proposer is not \"questioning\" by making an unnecessary assumption of the assumption."
+  },
+  "10": {
+   "sim": 0.867,
+   "chrf": 54.4,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Regarding right and wrong assumptions, Hyslop says: \"We cannot infer anything we want from any assumption we like. We have to comply with certain rules or principles. It would be wrong to violate them. There are two simple rules that cannot be violated: (1) the material at the end must be of the same general type as in the inferences; (2) the facts forming the inferences must be accepted and not fictitious. \"By closely following these rules the main forms of fallacious reasoning and fallacy can be detected and avoided."
+  },
+  "11": {
+   "sim": 0.713,
+   "chrf": 45.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "People who engage in arguments use many cunning ways. They are wrong in intent and effect. They are not considered in detail here, as they do not belong to the specific subject of this book. However, a brief note may be allowed for general information. Here are the main of them:"
+  },
+  "12": {
+   "sim": 0.846,
+   "chrf": 48.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "(1) To argue that a claim is true because the defendant is unable to prove the denial. The mistake is found when it is realized that the claim \"the moon is green cheese\" is not proven by the inability to prove the negation. The inability to prove a denial of a claim does not actually prove it; the inability to prove a claim does not actually prove a denial of it. As a general rule, the burden of proof is on the claimant, and his opponent is not called upon to prove the denial or is not considered to have proven it. The old cry \"you can't prove it's not so\" is based on a misconception."
+  },
+  "13": {
+   "sim": 0.93,
+   "chrf": 61.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "(2) Abusing the opponent, his party, and his cause. This is not a true argument or rationale. It's like hitting the opponent's head and proving a point."
+  },
+  "14": {
+   "sim": 0.874,
+   "chrf": 66.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "(3) To argue that an opponent is not living up to his principles is not to argue against the principles he is advocating. A man may drink too much, arguing the principle of moderation. This proves that he preaches better than he practices; but the truth of the principle of modesty is in no way affected. The proof is that he may change his practices; and it cannot be assumed that a change in his personal habits improves or alters the character of the policy."
+  },
+  "15": {
+   "sim": 0.839,
+   "chrf": 57.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "(4) The argument from authority is not based on logic. Power becomes valuable only when it is actually deserved, and is merely a confirmation or addition to weight; but that is not a logical argument. Only the reasons of authority constitute a true argument. The misuse of this argument is shown in Bulwer's quote \"begs the question.\""
+  },
+  "16": {
+   "sim": 0.936,
+   "chrf": 65.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "(5) Appealing to prejudice or public opinion is not a valid argument, since public opinion is often wrong and prejudice is often unnecessary. And, at best, they are logically \"nothing to do with the case.\" The abuse of evidence and the alleged evidence is also worth examining, but we cannot go into the matter here."
+  },
+  "17": {
+   "sim": 0.821,
+   "chrf": 53.3,
+   "ratio": 0.81,
+   "why": [],
+   "back": "But, when most of us are searching for the truth, the most dangerous are the misconceptions that arise from the following."
+  },
+  "18": {
+   "sim": 0.906,
+   "chrf": 62.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "(1) The tendency to think rationally from what we feel and want to be true, not from the actual facts of the case, which unconsciously leads us to the mindset that \"if the facts coincide with our desires and pet theories, everything is fine; if they do not coincide, much worse for the facts.\""
+  },
+  "19": {
+   "sim": 0.81,
+   "chrf": 47.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "(2) We all have a tendency to recognize only those truths that are consistent with our own theories and ignore others. We only find what we are looking for, and we ignore what we are not interested in. Our inventions follow our passion, our passion follows our desires and beliefs."
+  },
+  "20": {
+   "sim": 0.789,
+   "chrf": 57.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The man or woman of knowledge, realizing these biases of human nature, seeks to avoid them in his or her own reasons, but feels sharply about them in the arguments and reasons of others. Noticing these biases and failing to guard against them leads to bigotry, intolerance, narrow-mindedness, and intellectual derangement."
+  }
+ }
+}

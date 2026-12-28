@@ -1,0 +1,110 @@
+{
+ "chapter": 2,
+ "paras": 13,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.06,
+ "mean_sim": 0.774,
+ "paras_detail": {
+  "1": {
+   "sim": 0.717,
+   "chrf": 60.6,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Causal processes can be said to have four general stages or steps, which are as follows:"
+  },
+  "2": {
+   "sim": 0.871,
+   "chrf": 63.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "I. Abstraction refers to taking a trait or characteristic from an object, person, or thing and assigning it separately, making it a distinct object of thought. For example, if I perceive the quality of strength in a lion and can think of that quality as abstract, independent of the animal - if the word strength has a real mental meaning for me, independent of the lion - then I have shrunk that quality; thinking about it is an act of abstraction; and that thought-concept is an abstract concept. Some writers consider these abstract ideas to be facts and \"not mere fictions.\" As Brooks puts it: \"The rose will die, but my idea of its color and fragrance will endure.\" Other experts regard abstraction as an act of focusing on a particular trait, rather than other traits, and the abstract concept has no existence apart from the general concept of the object it contains. Sir William Hamilton says: \"We may fix our attention on some particular mode of a thing, such as its smell, colour, shape, size, and so on, and abstract it from the rest. This can be called a model summary. The compression that we are now considering is done on individual items, so it is unique. There is nothing necessarily connected with generalization in the abstract; generalization is actually based on the abstract, which assumes it; but there is no generalization in the abstract. \""
+  },
+  "3": {
+   "sim": 0.925,
+   "chrf": 68.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "II. Generalization refers to the process of forming ideas or general thoughts. It works in the direction of grasping the common qualities of objects, persons, and things, and combining and uniting them into a single thought or concept, which will encompass them all. A general idea or concept differs from a specific idea in that it possesses the qualities of a particular and other particulars, and can accordingly be applied to any of these particulars and to the general class. For example, there may be a particular idea about a particular horse that applies only to that particular horse. He may also have a general idea of the horse, in the general or class sense, where the idea applies not only to the general class of horses, but to every horse in that class. A generalization or expression of an idea is called an opinion."
+  },
+  "4": {
+   "sim": 0.968,
+   "chrf": 67.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "III. Judgment refers to the process of comparing two objects, persons, or things to one another and perceiving their agreement or contradiction. Thus, by comparing the two concepts, horse and animal, and perceiving a certain agreement between them, one can draw the conclusion that \"the horse is an animal\"; or by perceiving the contradiction between the horse and the cow, one can draw the conclusion that \"the horse is not a cow.\" The expression of a judgment is called a proposition."
+  },
+  "5": {
+   "sim": 0.731,
+   "chrf": 68.1,
+   "ratio": 0.94,
+   "why": [],
+   "back": "IV. Rationality refers to the process of comparing two objects, persons, or things, by their relationship to a third object, person, or thing. By this we can (a) deduce that all mammals are animals; (b) that the horse is a mammal; (c) therefore, the horse is an animal; the result of the deduction is the statement \"the horse is an animal.\" Thus, the most fundamental principle of reasoning is the comparison of two objects of thought by their relation. The natural expression of this process of reasoning is called modularity."
+  },
+  "6": {
+   "sim": 0.948,
+   "chrf": 59.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "It turns out that these four reasoning processes require analytical and synthesis processes, respectively. Analysis is the division of a thought object into its components, properties, or relations. Synthesis is the combining of the properties, elements, or relations of a thought object into a complete composition. These two processes are found in all processes of reasoning. Abstraction is mainly analytical; generalization or conceptualization is mainly synthesis; judgment is analytical or synthesis; reasoning is the synthesis of detail in reasoning or the evolution of detail from common in perception."
+  },
+  "7": {
+   "sim": 0.51,
+   "chrf": 28.7,
+   "ratio": 1.01,
+   "why": [
+    "meaning"
+   ],
+   "back": "Causal science has two major divisions; (1) axiomatic causality, that is, inferring general facts from individual facts; and (2) deductive causality, that is, inferring individual facts from general facts.",
+   "old_ta": "காரணவியல் இரண்டு பெரும் பிரிவுகளாகும்; அவை, (1) உய்த்தறியல் காரணவியல், அல்லது தனித்தனி உண்மைகளிலிருந்து பொதுவான உண்மைகளை உய்த்தறிதல்; (2) உய்த்தறிதல் காரணவியல், அல்லது பொதுவான உண்மைகளிலிருந்து தனித்தனி உண்மைகளை உய்த்தறிதல்.",
+   "old_sim": 0.308,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.705,
+   "chrf": 54.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Conceptual reasoning proceeds by deducing a general fact from specific facts. For example, from the specific facts that individual humans die, we deduce the general fact that \"all humans must die\"; or by observing that ice melts in all cases at a given temperature, we can infer that \"all ice melts at a given temperature.\" Inferential reasoning goes from the known to the unknown. It is essentially an artificial process. It seeks to deduce general rules from specific facts."
+  },
+  "9": {
+   "sim": 0.788,
+   "chrf": 61.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Subtle reasoning works by deducing specific facts from general facts. So, we reason that because all men die, John Smith must die because he is a man; or, since all ice melts at a given temperature, it follows that the particular ice being considered will melt at that particular temperature. Thus, inductive reasoning is essentially considered to be an analytical process."
+  },
+  "10": {
+   "sim": 0.599,
+   "chrf": 52.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Mills, in his work on deductive reasoning, says: \"In ancient times, deductive reasoning was the method of giving the nature of general facts to all assertions that are true in all phenomena that we know of. Pagan demonstrated the weakness of this method, and the study of physics has now greatly outgrown Pagan's concept. So, attribution is the act of inferring what we know to be true in a particular event or events, in some assignable aspect, is true in all events like the previous one. In other words, elicitation is the process by which we decide that what is true for some individuals of a class is true for the whole class, or sometimes that what is true is true in similar situations at all times."
+  },
+  "11": {
+   "sim": 0.813,
+   "chrf": 63.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "One writer says of logic: \"Logic is a rational process that proceeds from assumptions we have agreed upon or established and reaches the necessary conclusions.\" Brooks says: \"Common facts, from which we attribute details, are derived from many different sources. Some are intuitive, such as basic assertions in mathematics or logic. Some are obtained by induction.... Some are just hypotheses, as in the investigation of physical science. Many hypotheses and theories of physical science are used as general truth for logical reasoning; such as the theory of gravitation, the theory of light, etc. Reasoning from the theory of universal gravitation, Leverrier discovered the position of a new planet in the sky before it could be detected by human eyes."
+  },
+  "12": {
+   "sim": 0.637,
+   "chrf": 58.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Halleck points out the interdependence of reason and intuition in the following words: \"A man must discover, either by his own experience or that of others, the main assumptions on which he argues or draws conclusions. By extrapolation, we examine a sufficient number of individual cases. Then, we conclude that other phenomena, which we have not examined, will also obey the same general rules.... The assumption that'all cows sway'was made after a certain number of cows were examined. If we see a cow after twenty years, we can expect it to move.... After characterizing some of the cases of hypotheticality and giving us a key assumption, we apply the hypothetical to any new model that can be shown to belong to that class."
+  },
+  "13": {
+   "sim": 0.848,
+   "chrf": 48.6,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The various steps of deductive reasoning will be considered one by one as we progress."
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "chapter": 13,
+ "paras": 39,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.1,
+ "mean_sim": 0.82,
+ "paras_detail": {
+  "1": {
+   "sim": 0.86,
+   "chrf": 74.1,
+   "ratio": 0.97,
+   "why": [],
+   "back": "In the previous chapters we have seen that there are several stages or steps in the group of mental processes involved in the process of general understanding, of which we have considered three steps one by one, which are: (1) Abstraction; (2) Generalization or conceptualization; and (3) Judgment. The fourth step or stage, which we are now to consider, is called rationalization."
+  },
+  "2": {
+   "sim": 0.85,
+   "chrf": 68.8,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Causality is a skill of the mind by which we compare two judgments, compare one with the other, and by this comparison we are able to form a third judgment. It is a form of indirect or intervallic comparison, whereas ordinary judgment is a form of immediate or direct comparison. When we form a judgment, we compare two opinions and determine their agreement or difference; so in causality we compare two judgments and form a new judgment by comparison. Thus, we can factor out that the particular dog named \"Carlo\" is an animal by the following process:"
+  },
+  "3": {
+   "sim": 0.979,
+   "chrf": 71.9,
+   "ratio": 1.01,
+   "why": [],
+   "back": "(1) All dogs are animals; (2) Carlo is a dog; therefore (3) Carlo is an animal. Or we can assume that the whale is not a fish as follows."
+  },
+  "4": {
+   "sim": 0.993,
+   "chrf": 91.7,
+   "ratio": 1.03,
+   "why": [],
+   "back": "(1) All fish are cold-blooded animals; (2) the whale is not a cold-blooded animal; therefore, (3) the whale is not a fish."
+  },
+  "5": {
+   "sim": 0.913,
+   "chrf": 71.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "In the above process, it can be seen that the third and final judgment is obtained by comparison of the first two judgments. Brooks describes the process as follows: \"A closer look at the process will show that inference in reasoning involves the comparison of relations. We infer the relationship of two objects by comparing them to a third object. So, we have to understand two relations in mind and we infer a third relation by comparison of these two relations. From which two relations we infer a third relation, which are judgments; therefore, reasoning can also be defined as the process of drawing a judgment from two other judgments. We compare the two given judgments and obtain the third judgment by this comparison. It is a hierarchy in reasoning, and an argument thus expressed is called a logician."
+  },
+  "6": {
+   "sim": 0.711,
+   "chrf": 71.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Logic has three claims. The first two assertions express the basis or proof of the argument, called the assumptions; the third assertion expresses the assumption derived from a comparison of the other two assertions, called the conclusion. We shall not enter into a technical consideration of logic in this book, as this topic is considered in detail in the volume of this series devoted to the topic \"Logic.\" Our concern here is to point out the natural process and course of reasoning, not to consider the technical aspects of the process."
+  },
+  "7": {
+   "sim": 0.663,
+   "chrf": 66.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Causality can be divided into two general categories, known respectively as (1) deductive reasoning; and (2) deductive reasoning.",
+   "old_ta": "காரணவியல் இரண்டு பொதுவான வகைகளாகப் பிரிக்கப்பட்டுள்ளது, அவை முறையே (1) உய்த்தறிதல்; (2) உய்த்தகவல்.",
+   "old_sim": 0.437,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "8": {
+   "sim": 0.572,
+   "chrf": 64.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Inferentialism is the process of deriving a general fact, rule, or principle from the consideration of many specific facts and facts. So, if we find that a particular thing is true for many particular objects, we can infer that the same thing is true for all objects of this particular kind. In one of the examples given above, \"all fish are cold-blooded animals\" was a judgment, a general fact derived by means of conjecture based on the examination of a large number of fish, and it was thence deduced that all fish are true to these general rules of fact."
+  },
+  "9": {
+   "sim": 0.845,
+   "chrf": 77.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Rational reasoning is the opposite of intuitive reasoning, and is the process of finding a particular truth from the assumption of a general truth. Thus, from the assumption that \"all fish are cold-blooded animals,\" we conclude, by deductive reasoning, that the particular fish before us must be cold-blooded."
+  },
+  "10": {
+   "sim": 0.77,
+   "chrf": 54.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Inferential reasoning works on the basic principle that \"what is true in many is true in all,\" while deductive reasoning works on the basic principle that \"what is true in all is true in parts.\""
+  },
+  "11": {
+   "sim": 0.918,
+   "chrf": 65.7,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Regarding the principle of induction logic, Halleck states: \"One must find the assumptions that are important for one to argue or draw conclusions from, either through one's own experience or through the experience of others. By induction, we examine a sufficient number of individual cases. We conclude that other phenomena, which we have not investigated, follow the same general rule. The verdict that'all men shall die'was obtained by induction. It was observed that all past human generations had died out, and this guaranteed the conclusion that all living humans would die out. We make that claim boldly, as if we had seen them all dead. The assumption that'all cows shake'was made after a certain number of cows were examined. If we see a cow after twenty years, we can expect it to move. After a certain number of days, the Earth returned to the same place in its orbit, the Sun rose at the same place, and it was observed by astronomers that the day was the same length. So, the length of the year and the length of each subsequent day was determined, and the almanac maker now speculates that this will be true for future years as well. He says that the sun will rise at a certain time on the first of December next, though he cannot throw himself into the future to verify the result."
+  },
+  "12": {
+   "sim": 0.934,
+   "chrf": 57.2,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Brooks says of this principle: \"The proposition is based on our belief in the integrity of nature; if this belief is removed, all justification by induction will fail. The basis of induction is often said to be man's belief in the oneness of nature. Induction is likened to a ladder upon which we climb from facts to laws. This ladder cannot stand without what it must stand on; that ladder cannot stand without anything; that ladder has nothing is our conviction of the immutability of the laws of nature."
+  },
+  "13": {
+   "sim": 0.877,
+   "chrf": 64.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "There are two general ways to get our basics for the process of inferential reasoning. One of these is called a right induction and the other is called a defective induction. Correct induction is possible only when we have the opportunity to examine each particular object or thing for which a general opinion is expressed. For example, if we examine every fish in the universe, we will find the basis for the correct induction to emphasize the general fact that \"all fish are cold-blooded.\" But in most cases this is practically impossible, so we have to use less or less imperfect induction. We consider the general law from its being seen to exist in many particular cases, on the principle that \"truth in many is truth in all.\" Halleck says of this: \"Whenever we make a statement like'all men will die'without examining each individual case or, in other words, without seeing each man die, we are reasoning from an incomplete induction. Every time a man buys a piece of beef, a bushel of potatoes, or a loaf of bread, he bases his action on an assumption derived from incomplete induction. He believes beef, potatoes, and bread can be nutritious food, although he doesn't really test those specialty foods before buying. So far they have been found to be nutritionally rich in experimental mode, and the same applies to special cases, he argues. One argues from past instances that when one acquires a new national bank, factory, or bridge, this special investment can be profitable. We naturally believe in the uniformity of nature, and if we don't, we shouldn't be looking at the almanacs. We conclude that if enough heat causes phosphorus to burn today, the same effect will occur if the same conditions continue tomorrow."
+  },
+  "14": {
+   "sim": 0.881,
+   "chrf": 60.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But it turns out that more attention should be paid to making observations, experiments, comparisons, and generalizations. The following general principles will provide the authorities with their views on this."
+  },
+  "15": {
+   "sim": 0.979,
+   "chrf": 66.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Atwater provides two general rules:"
+  },
+  "16": {
+   "sim": 0.736,
+   "chrf": 53.6,
+   "ratio": 0.95,
+   "why": [],
+   "back": "The rule of inference: \"If an effect occurs when an object or agent is present, without reactions, there is strong evidence that the object or agent is responsible for that effect.\""
+  },
+  "17": {
+   "sim": 0.686,
+   "chrf": 47.6,
+   "ratio": 0.76,
+   "why": [],
+   "back": "The rule of inference: \"When the effect is present when the cause is assumed to be present, when the effect is absent when the cause is absent, and when there are no other factors that cause the effect, then the cause can reasonably be inferred to be real.\""
+  },
+  "18": {
+   "sim": 0.691,
+   "chrf": 44.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "According to the residual rule: \"In any event, if we find that a result remains after the effects of all known factors have been assessed, it is likely that it is the residual factor that has not yet been taken into account.\""
+  },
+  "19": {
+   "sim": 0.553,
+   "chrf": 66.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The law of adjoint variances: \"When the variance in a given antecedent is accompanied by the variance in a given consequent, they are in some way related as cause and effect.\""
+  },
+  "20": {
+   "sim": 0.81,
+   "chrf": 59.1,
+   "ratio": 1.1,
+   "why": [],
+   "back": "In the above rules, Atwater states that \"the fact that any of these criteria are found, without contradictory evidence, especially if several of them converge, clearly shows that the observed cases are reasonably representative of the whole class and would warrant a valid universal induction decision.\""
+  },
+  "21": {
+   "sim": 0.921,
+   "chrf": 61.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Now let us look at what is called hypothesis or theory. It is an assumed general principle - that is, a conjecture or assumption founded on observed and tested facts. Some experts use the word \"theory\" in the sense of \"verified hypothesis,\" but the two terms are used loosely and the usage varies with each expert. The \"probability of a hypothesis\" is the proportion of facts that it can explain. The more facts it can explain, the more \"likely\" it is. A hypothesis is said to be \"verified\" when it explains all the facts that should be properly stated with it. Some critical experts consider that validation should depend on the fact that there are no other possible hypotheses that could explain the facts, but this is generally considered a serious condition."
+  },
+  "22": {
+   "sim": 0.951,
+   "chrf": 55.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "A hypothesis is the result of a peculiar mental process. It appears to be working in a sudden forward direction towards a theory. This happens after the mind is saturated with a large set of specific facts. Some people say this process is almost instinctive. In fact, the testimony of many natural law inventors would lead us to believe that it is the subconscious part of the mind that is most active in creating the principle that La Blaise called \"the great guess of invention.\" As Brooks puts it: \"It takes a stimulating mind, a stirring imagination, a theoretical imagination, to formulate hypotheses. It captures a glimpse of an idea through form or a destiny that lags behind reality."
+  },
+  "23": {
+   "sim": 0.776,
+   "chrf": 58.7,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Thompson says: \"The anatomical system that made Ogan's name immortal was the result of a momentary anticipation that arose in his mind when he accidentally came across a deer skull while walking. The skull had turned white and had been shattered by the weather. Once he saw it, he said,'It's part of the spine. ' When Newton saw the apple fall, the expectant question'Why don't celestial objects fall like this apple?'flashed through his mind. In both cases the accident had no important part; Newton and Ogan were prepared by a very deep previous study to grasp the insignificant fact presented to them and to show how important it would become; if the apple and the deer's skull had not been run over, some other falling object or some other skull would have touched the tape, which was ready to vibrate. But in each case there was a great expectation; Ogan thought he saw a model of the whole skeleton in a spine, while Newton immediately assumed that the whole universe was full of falling bodies. \""
+  },
+  "24": {
+   "sim": 0.752,
+   "chrf": 59.9,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Moving from the concept of inferential reasoning to the concept of deductive reasoning, we find a completely different position. As Brooks puts it: \"The two systems of reasoning are diametrically opposed. One goes from details to general; the other goes from general to details. One is the analytical process; the other is the synthesis process. One rises from facts to rules; the other descends from rules to facts. Each is independent of the other; and each is the proper and indispensable mode of inference. \""
+  },
+  "25": {
+   "sim": 0.617,
+   "chrf": 58.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "Rational reasoning, as we have seen, is based on the basic assumption that a general rule, principle, or process of deriving a particular truth from reality, i.e.: \"What is true in its entirety is true in its parts.\" It is an analytical process, as well as a synthesis of deductive reasoning. It is a descending process, as well as a climbing method of levitating reasoning."
+  },
+  "26": {
+   "sim": 0.867,
+   "chrf": 65.6,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Halleck said of inductive reasoning: \"After motivation has characterized some phenomena and given us a key assumption, we proceed to apply inductive reasoning to any new model that can be shown to belong to that class. Motivation gives the learner a ready-made key assumption, such as'all scorpions are dangerous.'The learner takes this as a fact and does not investigate its reality. When a new object is presented, say a scorpion is likely to be present, the only troublesome step is to determine if the object is actually a scorpion. This can be a tough task. The average inhabitant of the temperate zone would not want to risk a hundred dollars for the ability to distinguish a scorpion from an insect or from twenty or thirty other species of scorpion-like creatures. There must be precisely formed concepts here, and correct judgment must be used when comparing them. Once we determine that the object is indeed a scorpion, we conclude the analysis in this way: -'All scorpions are dangerous; this creature is a scorpion; this creature is dangerous.'The rationale for early life must be motivation. The mind examines individual events and produces general conclusions. The analysis can be applied only after general laws have been formulated, objects have been classified, and key assumptions have been made."
+  },
+  "27": {
+   "sim": 0.779,
+   "chrf": 58.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "What is called comparative reasoning is actually a higher level of generalization. This is based on the idea that if two or more things are similar to each other in many details, they are likely to be similar to each other in other details as well. Some have expressed this principle as follows: \"Things that have some common thing have other common things.\" Or as Jevons puts it: \"The law of comparative reasoning is that if two or more things are similar in many respects, they can be similar in many more.\""
+  },
+  "28": {
+   "sim": 0.941,
+   "chrf": 67.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "This kind of reasoning is very common and convenient, but also very dangerous. This gives you many opportunities to make the wrong decisions. As Jevons says: \"Analogical reasoning is an uncertain guide in many cases. In some cases, unfortunate mistakes are made. Children are sometimes killed by mistakenly thinking that they can collect and eat poisonous berries, as other berries, being somewhat similar in appearance, are mistaken for good and harmless. Poisonous mushrooms are sometimes mistaken for mushrooms, especially by those who are not accustomed to collecting them.... There is no way to be sure that we are arguing safely through analogy. The only rule that can be given is that the more things resemble one another, the more likely they are to be the same in other respects, especially in those things which are closely connected with what is observed. \""
+  },
+  "29": {
+   "sim": 0.931,
+   "chrf": 60.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "Halleck says: The habit of looking for hidden similarities in an argument or in reasoning is very helpful. Here we can use the term analogy in the narrow sense of similarity of proportions. The autumn frost has an analogous relationship to vegetation on the one hand, and death and human life on the other. The relationship between frost and vegetation is the same as that between death and life. Finding such a relationship develops the thought. If we are to succeed in an argument, we must develop what is called by some a sixth sense to detect such relationships.... Many false analogies are made, and it is a fine exercise of thought to express them. Most people think very little of it, and swallow up false analogies, like the way a newly hatched robin swallows small stones dropped into its open mouth.... Poetry study can be made more useful for finding analogies and developing the power of reasoning. When the poet clearly brings to mind the transformation due to death, and shows the example of a caterpillar transforming a body into a butterfly spirit, moving with wings on softly flowing lawns, he develops our understanding of relationships, which are beautiful and yet valuable."
+  },
+  "30": {
+   "sim": 0.823,
+   "chrf": 58.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Some studies tend to develop the power or ability of superlative reasoning. Any study that leads to the consideration of classification and general theories, rules, or truth in the mind will develop the potential of hyperlocality. Physics, chemistry, astronomy, biology, and natural history are particularly suited to developing the mind in this particular direction. Further, the mind must be led to investigate the causes of things. Facts and events must be observed, and an effort must be made not only to classify them, but also to discover the general theories that move them. Temporary or permanent hypotheses must be made, and then the facts must be considered again to see if they support the hypotheses or theory. The study of the processes by which great scientific theories are formed and the evidence supporting them will accustom the mind to think in the way of logical reasoning. In axiomatic reasoning, the question that comes to mind is \"why?\" The dominant concept in axiomatic reasoning is to look for reasons."
+  },
+  "31": {
+   "sim": 0.863,
+   "chrf": 61.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Regarding the drawbacks of inductive reasoning - that is, the so-called fallacious arguments, Hyslop says: \"In the formal operation of the method of induction, it is not easy to point out inductive fallacious arguments, even if it were possible.... However, it is certain that there are certain limitations on the right to override assumptions with respect to the meaning of the conclusion in inductive reasoning. We cannot infer anything we want from any assumption we want. We have to comply with certain rules or principles. Any violation of them will be a false argument. These rules are the same rules as for material fallacious arguments in inference, so that fallacious arguments of induction, whether or not they are ever formal, are at least material; that is, they always occur when ambiguities and assumptions are made. So, there are two simple rules that should not be violated. (1) The subject at the end must be of the same general type as in the assumptions. (2) Facts that make assumptions should be accepted and not fictionalized."
+  },
+  "32": {
+   "sim": 0.918,
+   "chrf": 56.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "One can develop his or her cognitive reasoning skills by studying certain subjects. Studying mathematics, especially in the arithmetic section, is very valuable in this direction. Algebra and geometry have an effect on the mind, giving it a logical tendency and design. Processes in geometry are like those used in logical reasoning, and it must train the mind in this special direction. As Brooks puts it: \"Geometry as a discipline is so highly valued that many lawyers and others study their geometry every year to instill in their minds logical thinking habits.\" The study of grammar, rhetoric, and languages is also valuable for developing and improving cognitive reasoning. The study of psychology and philosophy is also of value in this connection. Studying law is highly valuable in developing insightful logical thinking habits."
+  },
+  "33": {
+   "sim": 0.872,
+   "chrf": 49.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But in the study of logic, there is excellent practice in developing and improving this particular skill. As Brooks puts it: \"Studying logic can help you develop reasoning skills. The first shows how we think. Knowing how we think, seeing the rules that govern the thought process, analyzing logic and seeing that it complies with the thought rules, is not only a training for thinking, but a stimulus and guide for thinking. One cannot discover the principles and processes of thought, and if one finds it, one gets an impulse to think. Secondly, the study of logic is even more valuable because it trains thinking. Perhaps this is the main value, because the mind thinks instinctively, not knowing how it thinks. A language can be used properly without knowledge of grammar; thought can think without knowledge of science; and just as reading grammar improves speech, so reading logic improves thought."
+  },
+  "34": {
+   "sim": 0.72,
+   "chrf": 58.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "It is also very important for the student to study common misconceptions such as \"questioning,\" \"rounding off,\" etc., because when one realizes that such misconceptions exist, and identifies them, he will avoid using them in framing his own arguments, and will be able to articulate them when they appear in others'arguments."
+  },
+  "35": {
+   "sim": 0.758,
+   "chrf": 65.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The fallacy of \"questioning\" is to assume that something that is not proven is a proven fact, or is not accepted as proven by the other side of the argument. This is a common tactic in debate. There may be a fact that is considered the specific point to be proved or a premise necessary to prove it. Hyslop has given the following explanation for this misconception: \"Good institutions must be united; the Church and the State are good institutions; therefore, the Church and the State must be united.\" The above logic seems reasonable at first, but analysis shows that the key premise that \"good institutions must be united\" is an assumption without proof. If this preamble is destroyed, the whole justification fails."
+  },
+  "36": {
+   "sim": 0.879,
+   "chrf": 53.9,
+   "ratio": 0.97,
+   "why": [],
+   "back": "Another form of common fallacy is called \"circular reasoning.\" That is, to treat a statement as proof. For example, \"This man is a rascal because he is a fraudster; he is a scammer because he is a rascal.\" \"We see because the mirror is clear.\" \"The child is mute because he has no speech.\" \"He is untruthful because he is a liar.\" \"It is summer because the weather is hot; it is summer because the weather is hot.\""
+  },
+  "37": {
+   "sim": 0.646,
+   "chrf": 47.4,
+   "ratio": 0.97,
+   "why": [],
+   "back": "These and other fallacious arguments can be detected by knowledge of logic. Understanding and understanding them strengthens one's ability to make inferential judgments. An analysis of the rules of induction in logic will give you a familiar feeling of stating the terms of one's argument in terms of these rules. If knowledge of these rules is acquired, it will be a long step towards developing the ability to think logically and make inferential reasoning."
+  },
+  "38": {
+   "sim": 0.825,
+   "chrf": 64.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "As we close this chapter, we want to bring to your attention something that most people overlook. Halleck expresses it well as follows: \"Faith is a state of mind. It can be classified under emotion just as it is classified under thought, because it combines the two elements. Belief is a partial assumption from the known to the unknown, and a partial feeling and emotion. \"Others have gone so far as to say that most people use their knowledge only to prove to themselves and others what they feel is true, or to determine what they think is true or want to be true, rather than to determine what is actually true by logical methods. Others have said, \"Human beings do not need arguments to convince them; they only need excuses to justify themselves in their feelings, desires, or actions.\" While this may seem like a travesty, there is enough truth in it to warn someone off the course."
+  },
+  "39": {
+   "sim": 0.92,
+   "chrf": 66.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "To the question of the culture of logical processes of thought, Jevons says: \"Monsieur Jourdain, who was a humorous figure in one of Molière's plays, was very surprised to learn that he had been speaking prose for more than forty years without knowing it. Ninety-nine out of a hundred people might be equally surprised to hear that they have long changed propositions, thought logically, fallen into false arguments, made hypotheses, and classified with genera and species. If asked if they are logical, they will often answer no. They will be right to some extent; because I believe that even educated people do not have a clear idea of what logic is. In a way, however, everyone must have been logical from the moment they started talking. If we cannot be logicians, why do we need logic books? The answer is that there are logicians, and there are logicians. All men are logicians in some way or degree; but unfortunately many are bad and suffer harm as a result. And the same is true for other things. We are all athletes in some way or another, even if we don't know the meaning of the name. No one can climb a tree or cross a gate without being a sportsperson in some way. Nevertheless, the one who wants to perform these activities well must learn athletic exercises, as far as possible, in order to have a strong muscular body and thereby good health and personal safety."
+  }
+ }
+}
