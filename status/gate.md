@@ -4,6 +4,9 @@
 - ✅ **வால்நட்சத்திரத்தில் ஒரு பயணம்** (off-on-a-comet) published: 2166 paragraphs, 18 still suspect
 - ✅ **லார்ட் ஆர்தர் சாவிலின் குற்றமும் பிற கதைகளும்** (lord-arthur-saviles-crime) published: 464 paragraphs, 7 still suspect
 - ✅ **மர்மமான அந்நியன்** (the-mysterious-stranger) published: 611 paragraphs, 7 still suspect
+- ✅ **திகில் மர்மக் கதைகள்** (tales-of-terror-and-mystery) published: 1148 paragraphs, 21 still suspect
+- ✅ **ஜெரார்டின் சாகசங்கள்** (the-adventures-of-gerard) published: 1243 paragraphs, 19 still suspect
+- ✅ **நினைவாற்றல்: வளர்க்கும் முறை, பயிற்சி, பயன்பாடு** (memory-atkinson) published: 189 paragraphs, 3 still suspect
 
 ## 2026-12-28
 - ✅ **வீரர்கள்: கிரேக்கக் கதைகள்** (the-heroes) published: 812 paragraphs, 5 still suspect

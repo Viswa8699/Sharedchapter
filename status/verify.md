@@ -145,6 +145,7 @@
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
 | [மேக்ஸ் கராடோஸ்](verify/max-carrados.md) | 2128 | 96 | 36 | 63 | 0.77 |
 | [தியானங்கள்](verify/meditations.md) | 525 | 51 | 28 | 0 | 0.74 |
+| [நினைவாற்றல்: வளர்க்கும் முறை, பயிற்சி, பயன்பாடு](verify/memory-atkinson.md) | 189 | 4 | 1 | 3 | 0.86 |
 | [மனத்திறன்](verify/mental-efficiency.md) | 95 | 1 | 1 | 0 | 0.84 |
 | [கார்சியாவுக்கு ஒரு செய்தி](verify/message-to-garcia.md) | 61 | 0 | 0 | 0 | 0.85 |
 | [உருமாற்றம்](verify/metamorphosis.md) | 97 | 1 | 1 | 0 | 0.90 |
@@ -200,6 +201,7 @@
 | [வழி தவறிய பறவைகள்](verify/stray-birds.md) | 392 | 5 | 2 | 0 | 0.83 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
+| [திகில் மர்மக் கதைகள்](verify/tales-of-terror-and-mystery.md) | 1148 | 30 | 11 | 21 | 0.83 |
 | [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 0 | 0.83 |
 | [டாங்கிள்வுட் கதைகள்](verify/tanglewood-tales.md) | 795 | 6 | 4 | 2 | 0.85 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
@@ -208,6 +210,7 @@
 | [பயங்கர டார்சான்](verify/tarzan-the-terrible.md) | 1429 | 6 | 4 | 3 | 0.84 |
 | [அடங்காத டார்சன்](verify/tarzan-the-untamed.md) | 1588 | 11 | 8 | 4 | 0.86 |
 | [டர்பர்வில் குடும்பத்து டெஸ்](verify/tess-of-the-durbervilles.md) | 3223 | 68 | 32 | 40 | 0.80 |
+| [ஜெரார்டின் சாகசங்கள்](verify/the-adventures-of-gerard.md) | 1243 | 36 | 19 | 19 | 0.82 |
 | [ஹக்கிள்பெரி ஃபின்னின் சாகசங்கள்](verify/the-adventures-of-huckleberry-finn.md) | 2176 | 149 | 71 | 0 | 0.77 |
 | [டாம் சாயரின் சாகசங்கள்](verify/the-adventures-of-tom-sawyer.md) | 1858 | 86 | 42 | 48 | 0.79 |
 | [அப்பாவித்தனத்தின் காலம்](verify/the-age-of-innocence.md) | 2071 | 18 | 6 | 13 | 0.84 |
@@ -391,4 +394,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 527073 | 14339 | 6957 | 6266 | |
+| **மொத்தம்** | 526412 | 14347 | 6956 | 6277 | |
