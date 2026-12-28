@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 35
 title_en: ""
-title_ta: "35. மணநாள்!"
+title_ta: "மணநாள்!"
 source_page: "கனிச்சாறு 6/038"
 part: ""
 ---
 
-# 35. மணநாள்!
+# மணநாள்!
 
 மணநாள்
 

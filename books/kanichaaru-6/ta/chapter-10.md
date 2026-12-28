@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 10
 title_en: ""
-title_ta: "9. ஒப்புமோ?"
+title_ta: "ஒப்புமோ?"
 source_page: "கனிச்சாறு 6/012"
 part: ""
 ---
 
-# 9. ஒப்புமோ?
+# ஒப்புமோ?
 
 ஒப்புமோ?
 

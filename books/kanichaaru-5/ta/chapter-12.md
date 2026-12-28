@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 12
 title_en: ""
-title_ta: "11. சேவல்!"
+title_ta: "சேவல்!"
 source_page: "கனிச்சாறு 5/014"
 part: ""
 ---
 
-# 11. சேவல்!
+# சேவல்!
 
 11 ﻿ சேவல்!
 

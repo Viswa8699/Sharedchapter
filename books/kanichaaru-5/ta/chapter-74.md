@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 74
 title_en: ""
-title_ta: "75. காரணம்!"
+title_ta: "காரணம்!"
 source_page: "கனிச்சாறு 5/078"
 part: ""
 ---
 
-# 75. காரணம்!
+# காரணம்!
 
 75 ﻿ காரணம்!
 

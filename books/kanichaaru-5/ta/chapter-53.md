@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 53
 title_en: ""
-title_ta: "53. பந்தாடு!"
+title_ta: "பந்தாடு!"
 source_page: "கனிச்சாறு 5/056"
 part: ""
 ---
 
-# 53. பந்தாடு!
+# பந்தாடு!
 
 53 ﻿ பந்தாடு!
 

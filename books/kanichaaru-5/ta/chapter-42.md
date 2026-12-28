@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 42
 title_en: ""
-title_ta: "41. பட்டினம்!"
+title_ta: "பட்டினம்!"
 source_page: "கனிச்சாறு 5/044"
 part: ""
 ---
 
-# 41. பட்டினம்!
+# பட்டினம்!
 
 41 ﻿ பட்டினம்!
 

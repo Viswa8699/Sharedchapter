@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 25
 title_en: ""
-title_ta: "25. காதல் மறத்தி"
+title_ta: "காதல் மறத்தி"
 source_page: "கனிச்சாறு 6/028"
 part: ""
 ---
 
-# 25. காதல் மறத்தி
+# காதல் மறத்தி
 
 காதல் மறத்தி!
 

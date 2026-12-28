@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 27
 title_en: ""
-title_ta: "26. பூனை!"
+title_ta: "பூனை!"
 source_page: "கனிச்சாறு 5/029"
 part: ""
 ---
 
-# 26. பூனை!
+# பூனை!
 
 26 ﻿ பூனை!
 

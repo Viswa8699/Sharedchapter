@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 33
 title_en: ""
-title_ta: "32. விளையாட்டு!"
+title_ta: "விளையாட்டு!"
 source_page: "கனிச்சாறு 5/035"
 part: ""
 ---
 
-# 32. விளையாட்டு!
+# விளையாட்டு!
 
 32 ﻿ விளையாட்டு!
 

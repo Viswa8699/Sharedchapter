@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 28
 title_en: ""
-title_ta: "27. மின்சாரம்!"
+title_ta: "மின்சாரம்!"
 source_page: "கனிச்சாறு 5/030"
 part: ""
 ---
 
-# 27. மின்சாரம்!
+# மின்சாரம்!
 
 27 ﻿ மின்சாரம்!
 

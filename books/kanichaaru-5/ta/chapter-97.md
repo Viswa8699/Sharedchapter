@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 97
 title_en: ""
-title_ta: "98. முன்னேறு!"
+title_ta: "முன்னேறு!"
 source_page: "கனிச்சாறு 5/101"
 part: ""
 ---
 
-# 98. முன்னேறு!
+# முன்னேறு!
 
 98 ﻿ முன்னேறு!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 86
 title_en: ""
-title_ta: "87. சிட்டு!"
+title_ta: "சிட்டு!"
 source_page: "கனிச்சாறு 5/090"
 part: ""
 ---
 
-# 87. சிட்டு!
+# சிட்டு!
 
 87 ﻿ சிட்டு!
 

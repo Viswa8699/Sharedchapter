@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 81
 title_en: ""
-title_ta: "85. வங்க வாகை!"
+title_ta: "வங்க வாகை!"
 source_page: "கனிச்சாறு 7/089"
 part: ""
 ---
 
-# 85. வங்க வாகை!
+# வங்க வாகை!
 
 வங்க வாகை!
 

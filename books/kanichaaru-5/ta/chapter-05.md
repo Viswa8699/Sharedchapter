@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 5
 title_en: ""
-title_ta: "4. கதிரவன்!"
+title_ta: "கதிரவன்!"
 source_page: "கனிச்சாறு 5/007"
 part: ""
 ---
 
-# 4. கதிரவன்!
+# கதிரவன்!
 
 4 ﻿ கதிரவன்!
 

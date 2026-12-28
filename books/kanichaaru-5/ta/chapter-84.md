@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 84
 title_en: ""
-title_ta: "85. பழகிக்கொள்!"
+title_ta: "பழகிக்கொள்!"
 source_page: "கனிச்சாறு 5/088"
 part: ""
 ---
 
-# 85. பழகிக்கொள்!
+# பழகிக்கொள்!
 
 85 ﻿ பழகிக்கொள்!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 52
 title_en: ""
-title_ta: "52. ஒரு காதல் கதை"
+title_ta: "ஒரு காதல் கதை"
 source_page: "கனிச்சாறு 6/055"
 part: ""
 ---
 
-# 52. ஒரு காதல் கதை
+# ஒரு காதல் கதை
 
 ஒரு காதல் கதை!
 

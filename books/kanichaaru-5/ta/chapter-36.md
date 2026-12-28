@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 36
 title_en: ""
-title_ta: "35. அப்பா!"
+title_ta: "அப்பா!"
 source_page: "கனிச்சாறு 5/038"
 part: ""
 ---
 
-# 35. அப்பா!
+# அப்பா!
 
 35 ﻿ அப்பா!
 

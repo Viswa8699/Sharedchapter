@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 75
 title_en: ""
-title_ta: "76. இரக்கம்!"
+title_ta: "இரக்கம்!"
 source_page: "கனிச்சாறு 5/079"
 part: ""
 ---
 
-# 76. இரக்கம்!
+# இரக்கம்!
 
 இரக்கம்!
 

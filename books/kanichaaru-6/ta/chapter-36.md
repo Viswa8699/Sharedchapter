@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 36
 title_en: ""
-title_ta: "36. காதலிக்கு!"
+title_ta: "காதலிக்கு!"
 source_page: "கனிச்சாறு 6/039"
 part: ""
 ---
 
-# 36. காதலிக்கு!
+# காதலிக்கு!
 
 காதலிக்கு!
 

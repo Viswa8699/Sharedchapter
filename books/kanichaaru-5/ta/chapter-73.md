@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 73
 title_en: ""
-title_ta: "74. அழிவு!"
+title_ta: "அழிவு!"
 source_page: "கனிச்சாறு 5/077"
 part: ""
 ---
 
-# 74. அழிவு!
+# அழிவு!
 
 74 ﻿ அழிவு!
 

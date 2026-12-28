@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 16
 title_en: ""
-title_ta: "15. ஈக்காதல்!"
+title_ta: "ஈக்காதல்!"
 source_page: "கனிச்சாறு 6/018"
 part: ""
 ---
 
-# 15. ஈக்காதல்!
+# ஈக்காதல்!
 
 ‘ஈ’க் காதல்!
 

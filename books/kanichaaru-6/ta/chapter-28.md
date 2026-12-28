@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 28
 title_en: ""
-title_ta: "28. அழற்காதல்"
+title_ta: "அழற்காதல்"
 source_page: "கனிச்சாறு 6/031"
 part: ""
 ---
 
-# 28. அழற்காதல்
+# அழற்காதல்
 
 அழற் காதல்!
 

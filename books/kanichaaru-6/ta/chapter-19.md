@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 19
 title_en: ""
-title_ta: "19. பாவலன் காதலி"
+title_ta: "பாவலன் காதலி"
 source_page: "கனிச்சாறு 6/022"
 part: ""
 ---
 
-# 19. பாவலன் காதலி
+# பாவலன் காதலி
 
 பாவலன் காதலி!
 

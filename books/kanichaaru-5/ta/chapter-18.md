@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 18
 title_en: ""
-title_ta: "17. மயில்!"
+title_ta: "மயில்!"
 source_page: "கனிச்சாறு 5/020"
 part: ""
 ---
 
-# 17. மயில்!
+# மயில்!
 
 17 ﻿ மயில்!
 

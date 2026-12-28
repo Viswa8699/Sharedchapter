@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 48
 title_en: ""
-title_ta: "48. எலிகள்!"
+title_ta: "எலிகள்!"
 source_page: "கனிச்சாறு 5/051"
 part: ""
 ---
 
-# 48. எலிகள்!
+# எலிகள்!
 
 48 ﻿ எலிகள்!
 

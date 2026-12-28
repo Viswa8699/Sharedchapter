@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 99
 title_en: ""
-title_ta: "100. மழை!"
+title_ta: "மழை!"
 source_page: "கனிச்சாறு 5/103"
 part: ""
 ---
 
-# 100. மழை!
+# மழை!
 
 100 ﻿ மழை!
 

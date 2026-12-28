@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 67
 title_en: ""
-title_ta: "67. நீ துகள்!"
+title_ta: "நீ துகள்!"
 source_page: "கனிச்சாறு 6/071"
 part: ""
 ---
 
-# 67. நீ துகள்!
+# நீ துகள்!
 
 நீ, துகள்!
 

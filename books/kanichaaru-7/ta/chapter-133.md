@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 133
 title_en: ""
-title_ta: "139. மரத் தமிழன்!"
+title_ta: "மரத் தமிழன்!"
 source_page: "கனிச்சாறு 7/144"
 part: ""
 ---
 
-# 139. மரத் தமிழன்!
+# மரத் தமிழன்!
 
 மரத் தமிழன்!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 81
 title_en: ""
-title_ta: "82. எழுதம்பி!"
+title_ta: "எழுதம்பி!"
 source_page: "கனிச்சாறு 5/085"
 part: ""
 ---
 
-# 82. எழுதம்பி!
+# எழுதம்பி!
 
 82 ﻿ எழு தம்பி!
 

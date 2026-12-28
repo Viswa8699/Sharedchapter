@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 20
 title_en: ""
-title_ta: "19. கடிகாரம்!"
+title_ta: "கடிகாரம்!"
 source_page: "கனிச்சாறு 5/022"
 part: ""
 ---
 
-# 19. கடிகாரம்!
+# கடிகாரம்!
 
 19 ﻿ கடிகாரம்!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 49
 title_en: ""
-title_ta: "49. மறப்பரோ?"
+title_ta: "மறப்பரோ?"
 source_page: "கனிச்சாறு 6/052"
 part: ""
 ---
 
-# 49. மறப்பரோ?
+# மறப்பரோ?
 
 மறப்பரோ?
 

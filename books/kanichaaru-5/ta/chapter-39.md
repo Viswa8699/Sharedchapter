@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 39
 title_en: ""
-title_ta: "38. பாப்பா, படி"
+title_ta: "பாப்பா, படி"
 source_page: "கனிச்சாறு 5/041"
 part: ""
 ---
 
-# 38. பாப்பா, படி
+# பாப்பா, படி
 
 38 ﻿ பாப்பா படி!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 68
 title_en: ""
-title_ta: "69. உடல் தூய்மை!"
+title_ta: "உடல் தூய்மை!"
 source_page: "கனிச்சாறு 5/072"
 part: ""
 ---
 
-# 69. உடல் தூய்மை!
+# உடல் தூய்மை!
 
 69 ﻿ உடல் தூய்மை!
 

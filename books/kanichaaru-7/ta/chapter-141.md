@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 141
 title_en: ""
-title_ta: "148. இராசு - செயா"
+title_ta: "இராசு - செயா"
 source_page: "கனிச்சாறு 7/154"
 part: ""
 ---
 
-# 148. இராசு - செயா
+# இராசு - செயா
 
 இராசு - செயா.
 

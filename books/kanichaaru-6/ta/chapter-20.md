@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 20
 title_en: ""
-title_ta: "20. அழகு எது?"
+title_ta: "அழகு எது?"
 source_page: "கனிச்சாறு 6/023"
 part: ""
 ---
 
-# 20. அழகு எது?
+# அழகு எது?
 
 அழகு எது?
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-8"
 chapter: 10
 title_en: ""
-title_ta: "10. மது ஒழிப்பு !"
+title_ta: "மது ஒழிப்பு!"
 source_page: "கனிச்சாறு 8/011"
 part: ""
 ---
 
-# 10. மது ஒழிப்பு !
+# மது ஒழிப்பு!
 
 10. மது ஒழிப்பு
 

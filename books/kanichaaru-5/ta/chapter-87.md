@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 87
 title_en: ""
-title_ta: "88. புகைவண்டி!"
+title_ta: "புகைவண்டி!"
 source_page: "கனிச்சாறு 5/091"
 part: ""
 ---
 
-# 88. புகைவண்டி!
+# புகைவண்டி!
 
 88 ﻿ புகை வண்டி!
 

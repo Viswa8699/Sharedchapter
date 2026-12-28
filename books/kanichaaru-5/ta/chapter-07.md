@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 7
 title_en: ""
-title_ta: "6. பாட்டி!"
+title_ta: "பாட்டி!"
 source_page: "கனிச்சாறு 5/009"
 part: ""
 ---
 
-# 6. பாட்டி!
+# பாட்டி!
 
 6 ﻿ பாட்டி!
 

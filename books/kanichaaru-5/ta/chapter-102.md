@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 102
 title_en: ""
-title_ta: "103. மூட ஆமை!"
+title_ta: "மூட ஆமை!"
 source_page: "கனிச்சாறு 5/106"
 part: ""
 ---
 
-# 103. மூட ஆமை!
+# மூட ஆமை!
 
 103 ﻿ மூட ஆமை!
 

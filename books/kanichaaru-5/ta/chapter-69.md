@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 69
 title_en: ""
-title_ta: "70. ஆலமரம்!"
+title_ta: "ஆலமரம்!"
 source_page: "கனிச்சாறு 5/073"
 part: ""
 ---
 
-# 70. ஆலமரம்!
+# ஆலமரம்!
 
 70 ﻿ ஆலமரம்!
 

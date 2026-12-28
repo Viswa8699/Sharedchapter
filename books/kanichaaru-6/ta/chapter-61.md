@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 61
 title_en: ""
-title_ta: "61. கடலே!"
+title_ta: "கடலே!"
 source_page: "கனிச்சாறு 6/065"
 part: ""
 ---
 
-# 61. கடலே!
+# கடலே!
 
 கடலே!
 

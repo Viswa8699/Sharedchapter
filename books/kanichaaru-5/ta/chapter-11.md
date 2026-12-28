@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 11
 title_en: ""
-title_ta: "10. காற்று!"
+title_ta: "காற்று!"
 source_page: "கனிச்சாறு 5/013"
 part: ""
 ---
 
-# 10. காற்று!
+# காற்று!
 
 10 ﻿ காற்று!
 

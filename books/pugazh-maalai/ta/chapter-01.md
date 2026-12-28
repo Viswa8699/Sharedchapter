@@ -2,14 +2,12 @@
 book: "pugazh-maalai"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "சீதக்காதி"
 source_page: "புகழ்மாலை/001"
 part: ""
 ---
 
-# 001 →
-
-சீதக்காதி
+# சீதக்காதி
 
 (17 ஆம் நூற்றாண்டு)
 

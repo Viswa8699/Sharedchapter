@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 43
 title_en: ""
-title_ta: "43. வருவாளோ?"
+title_ta: "வருவாளோ?"
 source_page: "கனிச்சாறு 6/046"
 part: ""
 ---
 
-# 43. வருவாளோ?
+# வருவாளோ?
 
 வருவாளோ?
 

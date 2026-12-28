@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 49
 title_en: ""
-title_ta: "49. நிலா!"
+title_ta: "நிலா!"
 source_page: "கனிச்சாறு 5/052"
 part: ""
 ---
 
-# 49. நிலா!
+# நிலா!
 
 49 ﻿ நிலா!
 

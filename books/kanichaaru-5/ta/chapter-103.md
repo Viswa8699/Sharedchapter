@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 103
 title_en: ""
-title_ta: "104. கலைஞர்கள்!"
+title_ta: "கலைஞர்கள்!"
 source_page: "கனிச்சாறு 5/107"
 part: ""
 ---
 
-# 104. கலைஞர்கள்!
+# கலைஞர்கள்!
 
 104 ﻿ கலைஞர்கள்!
 

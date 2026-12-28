@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 27
 title_en: ""
-title_ta: "27. நாணமென்ன?"
+title_ta: "நாணமென்ன?"
 source_page: "கனிச்சாறு 6/030"
 part: ""
 ---
 
-# 27. நாணமென்ன?
+# நாணமென்ன?
 
 நாணமென்ன?
 

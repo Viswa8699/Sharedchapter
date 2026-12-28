@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 3
 title_en: ""
-title_ta: "2. எப்படி?"
+title_ta: "எப்படி?"
 source_page: "கனிச்சாறு 5/005"
 part: ""
 ---
 
-# 2. எப்படி?
+# எப்படி?
 
 2 ﻿ எப்படி?
 

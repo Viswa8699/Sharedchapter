@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 22
 title_en: ""
-title_ta: "சுரதா கவிதைகள்/042"
+title_ta: "பகுதி 22"
 source_page: "சுரதா கவிதைகள்/042"
 part: ""
 ---
 
-# சுரதா கவிதைகள்/042
+# பகுதி 22
 
 ஊனாகி அந்த ஊனில்
 உயிரேறி வடிவம் பெற்று

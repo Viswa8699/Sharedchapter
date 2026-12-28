@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 2
 title_en: ""
-title_ta: "1. வழிந்த தேன்!"
+title_ta: "வழிந்த தேன்!"
 source_page: "கனிச்சாறு 6/004"
 part: ""
 ---
 
-# 1. வழிந்த தேன்!
+# வழிந்த தேன்!
 
 வழிந்த தேன்!
 

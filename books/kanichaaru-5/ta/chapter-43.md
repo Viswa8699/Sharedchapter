@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 43
 title_en: ""
-title_ta: "42. குருவி!"
+title_ta: "குருவி!"
 source_page: "கனிச்சாறு 5/045"
 part: ""
 ---
 
-# 42. குருவி!
+# குருவி!
 
 42 ﻿ குருவி!
 

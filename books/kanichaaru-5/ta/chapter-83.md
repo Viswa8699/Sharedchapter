@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 83
 title_en: ""
-title_ta: "84. தொழில்!"
+title_ta: "தொழில்!"
 source_page: "கனிச்சாறு 5/087"
 part: ""
 ---
 
-# 84. தொழில்!
+# தொழில்!
 
 84 ﻿ தொழில்!
 

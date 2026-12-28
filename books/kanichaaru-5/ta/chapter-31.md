@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 31
 title_en: ""
-title_ta: "30. முயற்சி"
+title_ta: "முயற்சி"
 source_page: "கனிச்சாறு 5/033"
 part: ""
 ---
 
-# 30. முயற்சி
+# முயற்சி
 
 முயற்சி!
 

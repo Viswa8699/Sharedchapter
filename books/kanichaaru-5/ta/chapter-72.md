@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 72
 title_en: ""
-title_ta: "73. உண்டு!"
+title_ta: "உண்டு!"
 source_page: "கனிச்சாறு 5/076"
 part: ""
 ---
 
-# 73. உண்டு!
+# உண்டு!
 
 உண்டு!
 

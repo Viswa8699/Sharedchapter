@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 14
 title_en: ""
-title_ta: "15. பாச்சுடர்!"
+title_ta: "பாச்சுடர்!"
 source_page: "கனிச்சாறு 7/018"
 part: ""
 ---
 
-# 15. பாச்சுடர்!
+# பாச்சுடர்!
 
 பாச்சுடர்!
 

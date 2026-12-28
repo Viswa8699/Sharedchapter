@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 106
 title_en: ""
-title_ta: "107. பொன்னன் கதை!"
+title_ta: "பொன்னன் கதை!"
 source_page: "கனிச்சாறு 5/110"
 part: ""
 ---
 
-# 107. பொன்னன் கதை!
+# பொன்னன் கதை!
 
 பொன்னன் கதை!
 

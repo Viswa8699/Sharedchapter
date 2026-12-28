@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 13
 title_en: ""
-title_ta: "12. உள்ள அழகு!"
+title_ta: "உள்ள அழகு!"
 source_page: "கனிச்சாறு 6/015"
 part: ""
 ---
 
-# 12. உள்ள அழகு!
+# உள்ள அழகு!
 
 உள்ள அழகு!
 

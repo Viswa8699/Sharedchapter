@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 28
 title_en: ""
-title_ta: "சுரதா கவிதைகள்/058"
+title_ta: "பகுதி 28"
 source_page: "சுரதா கவிதைகள்/058"
 part: ""
 ---
 
-# சுரதா கவிதைகள்/058
+# பகுதி 28
 
 உண்மையும் அன்பும்
 ஒற்றுமை யானால்

@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 74
 title_en: ""
-title_ta: "74. இறைப் பத்து!"
+title_ta: "இறைப் பத்து!"
 source_page: "கனிச்சாறு 6/079"
 part: ""
 ---
 
-# 74. இறைப் பத்து!
+# இறைப் பத்து!
 
 இறைப்பத்து!
 

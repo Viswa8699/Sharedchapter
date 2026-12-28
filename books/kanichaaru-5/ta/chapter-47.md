@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 47
 title_en: ""
-title_ta: "47. அணிபொருள்!"
+title_ta: "அணிபொருள்!"
 source_page: "கனிச்சாறு 5/050"
 part: ""
 ---
 
-# 47. அணிபொருள்!
+# அணிபொருள்!
 
 47 ﻿ அணிபொருள்!
 

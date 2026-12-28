@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 9
 title_en: ""
-title_ta: "8. முத்த வித்து"
+title_ta: "முத்த வித்து"
 source_page: "கனிச்சாறு 6/011"
 part: ""
 ---
 
-# 8. முத்த வித்து
+# முத்த வித்து
 
 முத்த வித்து!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 71
 title_en: ""
-title_ta: "72. இல்லை!"
+title_ta: "இல்லை!"
 source_page: "கனிச்சாறு 5/075"
 part: ""
 ---
 
-# 72. இல்லை!
+# இல்லை!
 
 இல்லை!
 

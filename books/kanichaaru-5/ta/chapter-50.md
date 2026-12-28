@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 50
 title_en: ""
-title_ta: "50. ஆவே! ஆவே!"
+title_ta: "ஆவே! ஆவே!"
 source_page: "கனிச்சாறு 5/053"
 part: ""
 ---
 
-# 50. ஆவே! ஆவே!
+# ஆவே! ஆவே!
 
 50 ﻿ ஆவே! ஆவே!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 23
 title_en: ""
-title_ta: "22. வேண்டும்!"
+title_ta: "வேண்டும்!"
 source_page: "கனிச்சாறு 5/025"
 part: ""
 ---
 
-# 22. வேண்டும்!
+# வேண்டும்!
 
 22 ﻿ வேண்டும்!
 

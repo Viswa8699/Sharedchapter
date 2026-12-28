@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 37
 title_en: ""
-title_ta: "36. ஆசை!"
+title_ta: "ஆசை!"
 source_page: "கனிச்சாறு 5/039"
 part: ""
 ---
 
-# 36. ஆசை!
+# ஆசை!
 
 36 ﻿ ஆசை!
 

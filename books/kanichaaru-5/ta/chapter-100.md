@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 100
 title_en: ""
-title_ta: "101. நூலகம்!"
+title_ta: "நூலகம்!"
 source_page: "கனிச்சாறு 5/104"
 part: ""
 ---
 
-# 101. நூலகம்!
+# நூலகம்!
 
 101 ﻿ நூலகம்!
 

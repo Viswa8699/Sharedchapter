@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 4
 title_en: ""
-title_ta: "3. வீடு!"
+title_ta: "வீடு!"
 source_page: "கனிச்சாறு 5/006"
 part: ""
 ---
 
-# 3. வீடு!
+# வீடு!
 
 3 ﻿ வீடு!
 

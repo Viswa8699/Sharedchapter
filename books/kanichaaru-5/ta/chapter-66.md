@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 66
 title_en: ""
-title_ta: "67. காக்கும்!"
+title_ta: "காக்கும்!"
 source_page: "கனிச்சாறு 5/070"
 part: ""
 ---
 
-# 67. காக்கும்!
+# காக்கும்!
 
 67 ﻿ காக்கும்!
 

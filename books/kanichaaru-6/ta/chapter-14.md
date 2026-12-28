@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 14
 title_en: ""
-title_ta: "13. இறுதி நாள்!"
+title_ta: "இறுதி நாள்!"
 source_page: "கனிச்சாறு 6/016"
 part: ""
 ---
 
-# 13. இறுதி நாள்!
+# இறுதி நாள்!
 
 இறுதி நாள்!
 

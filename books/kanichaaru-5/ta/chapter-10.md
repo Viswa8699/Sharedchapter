@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 10
 title_en: ""
-title_ta: "9. மலை!"
+title_ta: "மலை!"
 source_page: "கனிச்சாறு 5/012"
 part: ""
 ---
 
-# 9. மலை!
+# மலை!
 
 9 ﻿ மலை !
 

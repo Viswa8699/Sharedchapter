@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 29
 title_en: ""
-title_ta: "32. ஒரு மனம்!"
+title_ta: "ஒரு மனம்!"
 source_page: "கனிச்சாறு 7/035"
 part: ""
 ---
 
-# 32. ஒரு மனம்!
+# ஒரு மனம்!
 
 ஒரு மனம்!
 

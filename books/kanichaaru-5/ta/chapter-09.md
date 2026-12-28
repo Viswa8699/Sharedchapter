@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 9
 title_en: ""
-title_ta: "8. அம்மா!"
+title_ta: "அம்மா!"
 source_page: "கனிச்சாறு 5/011"
 part: ""
 ---
 
-# 8. அம்மா!
+# அம்மா!
 
 8 ﻿ அம்மா!
 

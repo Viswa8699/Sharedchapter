@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 40
 title_en: ""
-title_ta: "39. யானை!"
+title_ta: "யானை!"
 source_page: "கனிச்சாறு 5/042"
 part: ""
 ---
 
-# 39. யானை!
+# யானை!
 
 39 ﻿ யானை!
 

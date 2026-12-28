@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 85
 title_en: ""
-title_ta: "86. மலர்!"
+title_ta: "மலர்!"
 source_page: "கனிச்சாறு 5/089"
 part: ""
 ---
 
-# 86. மலர்!
+# மலர்!
 
 86 ﻿ மலர்
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 24
 title_en: ""
-title_ta: "23. அன்னை!"
+title_ta: "அன்னை!"
 source_page: "கனிச்சாறு 5/026"
 part: ""
 ---
 
-# 23. அன்னை!
+# அன்னை!
 
 23 ﻿ அன்னை!
 

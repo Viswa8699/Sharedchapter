@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 17
 title_en: ""
-title_ta: "16. காணேன் தோழி!"
+title_ta: "காணேன் தோழி!"
 source_page: "கனிச்சாறு 6/019"
 part: ""
 ---
 
-# 16. காணேன் தோழி!
+# காணேன் தோழி!
 
 காணேன் தோழி!
 

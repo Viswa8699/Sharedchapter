@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 46
 title_en: ""
-title_ta: "45. இழுவை வண்டி!"
+title_ta: "இழுவை வண்டி!"
 source_page: "கனிச்சாறு 5/048"
 part: ""
 ---
 
-# 45. இழுவை வண்டி!
+# இழுவை வண்டி!
 
 45 ﻿ இழுவை வண்டி!
 

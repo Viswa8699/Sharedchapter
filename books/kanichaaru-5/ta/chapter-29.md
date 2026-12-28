@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 29
 title_en: ""
-title_ta: "28. மழையே ஓடிவா!"
+title_ta: "மழையே ஓடிவா!"
 source_page: "கனிச்சாறு 5/031"
 part: ""
 ---
 
-# 28. மழையே ஓடிவா!
+# மழையே ஓடிவா!
 
 28 ﻿ மழையே ஓடி வா!
 

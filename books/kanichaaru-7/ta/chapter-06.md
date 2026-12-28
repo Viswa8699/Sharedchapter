@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 6
 title_en: ""
-title_ta: "5. நெஞ்சே!"
+title_ta: "நெஞ்சே!"
 source_page: "கனிச்சாறு 7/008"
 part: ""
 ---
 
-# 5. நெஞ்சே!
+# நெஞ்சே!
 
 5 ﻿ நெஞ்சே!
 

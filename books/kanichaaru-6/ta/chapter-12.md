@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 12
 title_en: ""
-title_ta: "11. ஊடலுவகை"
+title_ta: "ஊடலுவகை"
 source_page: "கனிச்சாறு 6/014"
 part: ""
 ---
 
-# 11. ஊடலுவகை
+# ஊடலுவகை
 
 ஊடலுவகை!
 

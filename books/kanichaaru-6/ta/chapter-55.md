@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 55
 title_en: ""
-title_ta: "55. அருவி!"
+title_ta: "அருவி!"
 source_page: "கனிச்சாறு 6/059"
 part: ""
 ---
 
-# 55. அருவி!
+# அருவி!
 
 அருவி!
 

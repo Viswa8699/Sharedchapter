@@ -2,12 +2,12 @@
 book: "kanichaaru-7"
 chapter: 90
 title_en: ""
-title_ta: "95. அவனே இவன்!"
+title_ta: "அவனே இவன்!"
 source_page: "கனிச்சாறு 7/099"
 part: ""
 ---
 
-# 95. அவனே இவன்!
+# அவனே இவன்!
 
 அவனே இவன்!
 

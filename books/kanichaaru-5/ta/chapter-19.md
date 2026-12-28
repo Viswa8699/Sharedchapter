@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 19
 title_en: ""
-title_ta: "18. உதவாதவை!"
+title_ta: "உதவாதவை!"
 source_page: "கனிச்சாறு 5/021"
 part: ""
 ---
 
-# 18. உதவாதவை!
+# உதவாதவை!
 
 18 ﻿ உதவாதவை!
 

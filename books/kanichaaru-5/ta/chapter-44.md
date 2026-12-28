@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 44
 title_en: ""
-title_ta: "43. கடல்!"
+title_ta: "கடல்!"
 source_page: "கனிச்சாறு 5/046"
 part: ""
 ---
 
-# 43. கடல்!
+# கடல்!
 
 43 ﻿ கடல்!
 

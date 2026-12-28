@@ -2,12 +2,12 @@
 book: "kanichaaru-5"
 chapter: 82
 title_en: ""
-title_ta: "83. சினம்!"
+title_ta: "சினம்!"
 source_page: "கனிச்சாறு 5/086"
 part: ""
 ---
 
-# 83. சினம்!
+# சினம்!
 
 83 ﻿ சினம்!
 

@@ -2,12 +2,12 @@
 book: "kanichaaru-6"
 chapter: 56
 title_en: ""
-title_ta: "56. கடல்!"
+title_ta: "கடல்!"
 source_page: "கனிச்சாறு 6/060"
 part: ""
 ---
 
-# 56. கடல்!
+# கடல்!
 
 கடல்!
 
