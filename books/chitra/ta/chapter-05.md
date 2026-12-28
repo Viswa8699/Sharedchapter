@@ -2,13 +2,13 @@
 book: "chitra"
 chapter: 5
 title_en: "Scene IV"
-title_ta: "காட்சி IV"
+title_ta: "காட்சி 4"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காட்சி IV
+# காட்சி 4
 
 சித்ரா: ஏன் என்னை இப்படிப் பார்க்கிறாய், என் வீரனே?
 

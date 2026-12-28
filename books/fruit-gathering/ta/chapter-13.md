@@ -2,13 +2,13 @@
 book: "fruit-gathering"
 chapter: 13
 title_en: "Poems 73–78"
-title_ta: "கவிதைகள் 73-78"
+title_ta: "கவிதைகள் 73–78"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கவிதைகள் 73-78
+# கவிதைகள் 73–78
 
 பாடல் 73.
 

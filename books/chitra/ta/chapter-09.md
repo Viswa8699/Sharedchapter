@@ -2,13 +2,13 @@
 book: "chitra"
 chapter: 9
 title_en: "Scene VIII"
-title_ta: "காட்சி VIII"
+title_ta: "காட்சி 8"
 model: ""
 test: false
 fixed: 0
 ---
 
-# காட்சி VIII
+# காட்சி 8
 
 கிராமவாசிகள்: இப்போது யார் நம்மைக் காப்பாற்றுவது?
 

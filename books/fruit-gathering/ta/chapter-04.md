@@ -2,13 +2,13 @@
 book: "fruit-gathering"
 chapter: 4
 title_en: "Poems 19–24"
-title_ta: "கவிதைகள் 19-24"
+title_ta: "கவிதைகள் 19–24"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கவிதைகள் 19-24
+# கவிதைகள் 19–24
 
 பாடல் 19.
 
