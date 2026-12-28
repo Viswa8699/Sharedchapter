@@ -2,13 +2,13 @@
 book: "glimpses-of-bengal"
 chapter: 9
 title_en: "ON THE WAY"
-title_ta: "வழியில்"
+title_ta: "பயணத்தில்: சிறிய ஆற்றின் கரைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# வழியில்
+# பயணத்தில்: சிறிய ஆற்றின் கரைகள்
 
 நாங்கள் பெரிய ஆறுகளைக் கடந்து ஒரு சிறிய ஆறாக மாறிவிட்டோம்.
 

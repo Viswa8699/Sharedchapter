@@ -2,13 +2,13 @@
 book: "glimpses-of-bengal"
 chapter: 71
 title_en: "SHELIDAH,"
-title_ta: "ஷெலிடா,"
+title_ta: "ஷிலைதா: அலையும் கவனம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஷெலிடா,
+# ஷிலைதா: அலையும் கவனம்
 
 ‘சாதனா’ இதழுக்கு எழுத உட்கார்ந்தால் என் கவனம் எங்கெங்கோ போய்விடுகிறது.
 

@@ -2,13 +2,13 @@
 book: "glimpses-of-bengal"
 chapter: 73
 title_en: "SHELIDAH,"
-title_ta: "ஷெலிடா,"
+title_ta: "ஷிலைதா: பெயரில்லாக் கடிதம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஷெலிடா,
+# ஷிலைதா: பெயரில்லாக் கடிதம்
 
 எனக்கு இன்று ஒரு அநாமதேய கடிதம் வந்தது, அது பின்வருமாறு தொடங்குகிறது:
 
