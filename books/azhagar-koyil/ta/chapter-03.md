@@ -118,10 +118,6 @@ part: ""
 8. A. Sreedhara Menon, Cultural Heritage of Kerala, pp. 11-12 .
 9. Suresh B. Pillai, op. cit., Part I, p. 1 .
 
-8. A. Sreedhara Menon, Cultural Heritage of Kerala, pp. 11-12 .
-
-9. Suresh B. Pillai, op. cit., Part I, p. 1 .
-
 10. ஆய்வாளர்-சீனி. வே. உரையாடல், நாள்: 5. 8. 1977 .
 
 11. பார்த்தசாரதி ஐயங்கார், நாலாயிரத்திவ்விய பிரபந்த அகராதி ப. 139 . ஆராமம் என்ற சொல் தமிழிலக்கியத்தில் முதன் முதலாக மணிமேகலையில் காணப்படுகிறது. மணிமேகலை 3 : 32 .
@@ -149,10 +145,6 @@ part: ""
 22. K.N. Radhakrishna, op. cit., Part III, ஸ்ரீ விருஷபாத்ரி மஹாத்மியம், ப. 12 .
 
 23. C. Krishnamurthy, Thiruvorriyur Temple (unpublished); p. 88 .
-24. K.V. Soundararajan, Art of South India-Tamil Nadu and Kerala, p. 103 .
-
-23. C. Krishnamurthy, Thiruvorriyur Temple (unpublished); p. 88 .
-
 24. K.V. Soundararajan, Art of South India-Tamil Nadu and Kerala, p. 103 .
 
 25. மயிலை. சீனி.வேங்கடசாமி, தமிழர் வளர்த்த அழகுக் கலைகள், பக். 17-19 .

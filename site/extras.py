@@ -48,7 +48,7 @@ def make_epub(b, out, root, site_url):
     items, spine = [], []
     for c in chs:
         fn = f"ch{c['n']}.xhtml"
-        z.writestr("OEBPS/" + fn, head(c["title"]) + f"<h1>{x(c['title'])}</h1>" + "".join("<p>" + x(p).replace("\n", "<br/>") + "</p>" for p in c["paras"]) + "</body></html>")
+        z.writestr("OEBPS/" + fn, head(c["title"]) + f"<h1>{x(c['title'])}</h1>" + "".join(("<p><b>" + x(p[2:]) + "</b></p>") if p.startswith("§§") else "<p>" + x(p).replace("\n", "<br/>") + "</p>" for p in c["paras"]) + "</body></html>")
         items.append(f'<item id="c{c["n"]}" href="{fn}" media-type="application/xhtml+xml"/>')
         spine.append(f'<itemref idref="c{c["n"]}"/>')
     note = (f"மின்னூல்: Shared Chapter – {site_url}. மூலம்: {x(b.get('source_name', ''))}." if b.get("original_ta") else

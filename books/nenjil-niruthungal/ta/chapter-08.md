@@ -30,19 +30,9 @@ part: ""
 (Sd) APPADORAI MUDALIAR,
 ATTORNEY For S. Somasundara Naigar.
 
-(Sd) APPADORAI MUDALIAR,
-ATTORNEY For S. Somasundara Naigar.
-
-ATTORNEY For S. Somasundara Naigar.
-
 ATTORNEY For S. Somasundara Naigar.
 
 (Sd.) P. TIRUVENGADASWAMI PILLAI,
-ATTORNEY For A. V. Ramanuja Navalar, Complainant
-
-(Sd.) P. TIRUVENGADASWAMI PILLAI,
-ATTORNEY For A. V. Ramanuja Navalar, Complainant
-
 ATTORNEY For A. V. Ramanuja Navalar, Complainant
 
 ATTORNEY For A. V. Ramanuja Navalar, Complainant

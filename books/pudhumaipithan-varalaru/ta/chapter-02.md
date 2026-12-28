@@ -54,8 +54,4 @@ part: ""
 Mussolini is the dictator of Italy;
 Our V. P. is the dictator of Notes!
 
-Mussolini is the dictator of Italy;
-
-Our V. P. is the dictator of Notes!
-
 ௸ ஆசிரியர்டம் சரித்திர மாணவர்களாகப் பாடம் பயின்ற மாணவர்களுக்கே இந்த ஹாஸ்யத்தின் உண்மையான சுவை மிகமிக ரசிக்கத்தக்கதாயிருக்கும்!

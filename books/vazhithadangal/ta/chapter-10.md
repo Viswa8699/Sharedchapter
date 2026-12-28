@@ -57,9 +57,3 @@ part: ""
 1. கருவை. பழனிச்சாமி, கா.சு. பிள்ளையின் ஆராய்ச்சித்திறன், மதுரை, 1981.
 2. செந்தமிழ்ச்செல்வி. சிலம்பு 1 - பரல் 12, (1923- டிசம்பர் - 1924 - சனவரி)
 3. R. Suntharalingam, Politics and Social Awakening in South India 1852-1891. The University of Arizona Press, 1974.
-
-1. கருவை. பழனிச்சாமி, கா.சு. பிள்ளையின் ஆராய்ச்சித்திறன், மதுரை, 1981.
-
-2. செந்தமிழ்ச்செல்வி. சிலம்பு 1 - பரல் 12, (1923- டிசம்பர் - 1924 - சனவரி)
-
-3. R. Suntharalingam, Politics and Social Awakening in South India 1852-1891. The University of Arizona Press, 1974.

@@ -67,19 +67,23 @@ def keep_heads(soup):
 def paragraphs(soup):
     for el in soup.select(",".join("." + c for c in DROP) + ",table,style,script,sup.reference,.mw-empty-elt"):
         el.decompose()
-    paras = []
+    els = []
     for el in soup.find_all(["p", "div", "dd", "li"]):
         if el.name == "div" and "poem" not in (el.get("class") or []):
             continue
         if el.find_parent(["p"]) or (el.name != "div" and el.find_parent(class_="poem")):
             continue
+        els.append(el)
+    paras = []
+    for el in reversed(els):   # innermost first, and taken out, so nested lines are not read twice
         t = el.get_text("\n" if el.name == "div" else " ", strip=False)
+        el.extract()
         t = re.sub(r"[ \t\u00a0]+", " ", t)
         t = "\n".join(x.strip() for x in t.split("\n") if x.strip())
         t = re.sub(r"\[\d+\]", "", t).strip()
         if len(t) > 1 and not re.fullmatch(r"[\W\d_]+", t):
             paras.append(t)
-    return paras
+    return paras[::-1]
 
 
 def outline(title, depth=0, seen=None):

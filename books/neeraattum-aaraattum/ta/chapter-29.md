@@ -57,24 +57,12 @@ Abbe.J.A. Dubois தொடங்கி ராபர்ட்சன், இப்
 
 1. Moffatt Michael, An Untouchable Community in South India. Princeton University press, 1979.
 
-1. Moffatt Michael, An Untouchable Community in South India. Princeton University press, 1979.
-
 2. David Ceidge - The Parayar of Valhira Manickam
-
-2. David Ceidge - The Parayar of Valhira Manickam
-
-3. Rober Hardgrave's study, The Nadars Of Tamilnadu: The Political culture of a community in change, 1969
 
 3. Rober Hardgrave's study, The Nadars Of Tamilnadu: The Political culture of a community in change, 1969
 
 4. Dumont Louis, Homo Hierarchicus: The Caste System and Its Implocations, 1970.
 
-4. Dumont Louis, Homo Hierarchicus: The Caste System and Its Implocations, 1970.
-
 5. Dumont Louis, South Indian Sub-caste: Social Organization and Religion of the Pramalai Kallar, Translated by Michael Morton, Lewis Morton and Alice Morton, Revised by the author and A. Stern, Oxford University Press. 1986
-
-5. Dumont Louis, South Indian Sub-caste: Social Organization and Religion of the Pramalai Kallar, Translated by Michael Morton, Lewis Morton and Alice Morton, Revised by the author and A. Stern, Oxford University Press. 1986
-
-6. Brenda E.F. Beck, Peasant Society in Konku: Study of Right and left Sub Castes in South India, 1972.
 
 6. Brenda E.F. Beck, Peasant Society in Konku: Study of Right and left Sub Castes in South India, 1972.
