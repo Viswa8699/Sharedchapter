@@ -2,12 +2,12 @@
 book: "mudiyarasan-thamizh-vazhipaadu"
 chapter: 1
 title_en: ""
-title_ta: "1. தாயே உயிரே"
+title_ta: "தாயே உயிரே"
 source_page: "முடியரசன் தமிழ் வழிபாடு/001-049"
 part: ""
 ---
 
-# 1. தாயே உயிரே
+# தாயே உயிரே
 
 தாயே உயிரே தமிழே நினைவணங்கும்
 சேயேன் பெறற்கரிய செல்வமே - நீயே
