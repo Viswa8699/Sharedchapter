@@ -2,13 +2,13 @@
 book: "the-lost-princess-of-oz"
 chapter: 9
 title_en: "THE HIGH COCO-LORUM OF THI"
-title_ta: "தி ஹை கோகோ-லொரம் ஆஃப் தி"
+title_ta: "தியின் உயர் கோகோ-லோரம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி ஹை கோகோ-லொரம் ஆஃப் தி
+# தியின் உயர் கோகோ-லோரம்
 
 இப்போது அந்த பேட்ச்வொர்க் பெண் மீண்டும் சுவரிலிருந்து நடனமாடிக் கொண்டு வெளியே வந்தாள்.
 

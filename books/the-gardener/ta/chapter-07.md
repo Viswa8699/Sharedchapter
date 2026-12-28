@@ -2,13 +2,13 @@
 book: "the-gardener"
 chapter: 7
 title_en: "Poems 26–30"
-title_ta: "கவிதைகள் 26-30"
+title_ta: "கவிதைகள் 26–30"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கவிதைகள் 26-30
+# கவிதைகள் 26–30
 
 பாடல் 26.
 

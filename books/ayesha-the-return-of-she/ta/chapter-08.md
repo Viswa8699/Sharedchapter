@@ -2,13 +2,13 @@
 book: "ayesha-the-return-of-she"
 chapter: 8
 title_en: "THE FIRST ORDEAL"
-title_ta: "முதல் சோதனைக் கணம்"
+title_ta: "முதல் சோதனை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# முதல் சோதனைக் கணம்
+# முதல் சோதனை
 
 அந்த ஷாமன் என் பக்கத்துல வந்து நான் எப்படி இருக்கேன்னு மரியாதையா கேட்டாரு.
 

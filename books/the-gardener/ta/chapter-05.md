@@ -2,13 +2,13 @@
 book: "the-gardener"
 chapter: 5
 title_en: "Poems 16–20"
-title_ta: "கவிதைகள் 16-20"
+title_ta: "கவிதைகள் 16–20"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கவிதைகள் 16-20
+# கவிதைகள் 16–20
 
 பாடல் 16.
 

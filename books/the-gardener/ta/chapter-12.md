@@ -2,13 +2,13 @@
 book: "the-gardener"
 chapter: 12
 title_en: "Poems 51–55"
-title_ta: "கவிதைகள் 51-55"
+title_ta: "கவிதைகள் 51–55"
 model: ""
 test: false
 fixed: 0
 ---
 
-# கவிதைகள் 51-55
+# கவிதைகள் 51–55
 
 பாடல் 51.
 
