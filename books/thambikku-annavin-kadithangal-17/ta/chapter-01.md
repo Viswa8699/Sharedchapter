@@ -2,14 +2,12 @@
 book: "thambikku-annavin-kadithangal-17"
 chapter: 1
 title_en: ""
-title_ta: "கடிதம்: 36"
+title_ta: "பொருத்தம் - 1"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 17/001"
 part: ""
 ---
 
-# கடிதம்: 36
-
-பொருத்தம்-1
+# பொருத்தம் - 1
 
 பொருத்தம் என்றால் என்ன?
 

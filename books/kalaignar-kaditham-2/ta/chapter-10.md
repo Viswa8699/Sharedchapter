@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-2"
 chapter: 10
 title_en: ""
-title_ta: "ஜூலை 15! (10–7–72)"
+title_ta: "ஜூலை 15!"
 source_page: "கலைஞர் கடிதம் 2/010"
 part: ""
 ---
 
-# ஜூலை 15! (10–7–72)
-
-ஜூலை 15!
+# ஜூலை 15!
 
 உடன் பிறப்பே,
 

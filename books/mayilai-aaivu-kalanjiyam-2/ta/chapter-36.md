@@ -119,13 +119,13 @@ part: ""
 
 4. "Inhabitants of the Country around Ravana's Lanka in Amarakantak:" by M.V.
 
-﻿ Kibe. A Volume of Eastern and Indian Studies, presented to Professor F.W.
+ Kibe. A Volume of Eastern and Indian Studies, presented to Professor F.W.
 
-﻿ Thomas. Edited by S.M. Katre and P.K. Gode.
+ Thomas. Edited by S.M. Katre and P.K. Gode.
 
-﻿ "Ravana:'s Lanka located in Central India" by Sardar M. V. Kibe. Indian Historical Quarterly. Vol. IV.
+ "Ravana:'s Lanka located in Central India" by Sardar M. V. Kibe. Indian Historical Quarterly. Vol. IV.
 
-﻿ "Cultural Descendants of Ravana" by M. V. Kibe, pages 264-266. A Volume of Studies in Indology.
+ "Cultural Descendants of Ravana" by M. V. Kibe, pages 264-266. A Volume of Studies in Indology.
 
 5. "Ravana's Lanka" by G. Ramadas. The Indian Historical Quarterly, Vol. IV, Pages. 281; Vol. Vï pages. 284, 555.
 

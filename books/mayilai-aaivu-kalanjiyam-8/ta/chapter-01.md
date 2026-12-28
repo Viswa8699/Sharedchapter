@@ -2,12 +2,12 @@
 book: "mayilai-aaivu-kalanjiyam-8"
 chapter: 1
 title_en: ""
-title_ta: "பதிப்புமுன்விவரம்"
+title_ta: "முன்னுரை"
 source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 8/001"
 part: ""
 ---
 
-# பதிப்புமுன்விவரம்
+# முன்னுரை
 
 தமிழகச் சமயங்கள்
 
