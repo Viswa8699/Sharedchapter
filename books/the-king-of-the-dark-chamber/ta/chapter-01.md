@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 1
 title_en: "I"
-title_ta: "அத்தியாயம் 1"
+title_ta: "காட்சி 1"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 1
+# காட்சி 1
 
 [ஒரு தெரு. சில வழிப்போக்கர்கள் மற்றும் ஒரு நகரக் காவலர்]
 

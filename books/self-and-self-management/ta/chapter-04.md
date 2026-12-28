@@ -2,13 +2,13 @@
 book: "self-and-self-management"
 chapter: 4
 title_en: "A DANGEROUS LECTURE TO A YOUNG WOMAN"
-title_ta: "இளம் பெண்ணுக்கு ஆபத்தான உரை"
+title_ta: "ஓர் இளம்பெண்ணுக்கு ஆபத்தான சொற்பொழிவு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# இளம் பெண்ணுக்கு ஆபத்தான உரை
+# ஓர் இளம்பெண்ணுக்கு ஆபத்தான சொற்பொழிவு
 
 நான்
 

@@ -2,13 +2,13 @@
 book: "stories-from-life"
 chapter: 42
 title_en: "THE MARBLE WAITETH"
-title_ta: "சலவைக்கல் காத்திருக்கிறது"
+title_ta: "பளிங்குக் கல் காத்திருக்கிறது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சலவைக்கல் காத்திருக்கிறது
+# பளிங்குக் கல் காத்திருக்கிறது
 
 சிலை
 

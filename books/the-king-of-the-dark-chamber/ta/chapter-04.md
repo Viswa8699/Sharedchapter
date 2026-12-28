@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 4
 title_en: "IV"
-title_ta: "அத்தியாயம் 4"
+title_ta: "காட்சி 4"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 4
+# காட்சி 4
 
 [அரண்மனை கோபுரம். சுதர்ஷனாவும் அவளுடைய தோழி ரோகிணியும்]
 

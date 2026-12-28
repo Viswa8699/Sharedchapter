@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 14
 title_en: "XIV"
-title_ta: "அத்தியாயம் 14"
+title_ta: "காட்சி 14"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 14
+# காட்சி 14
 
 [சூர்யனும் சுரங்கமும் ஜன்னல் அருகே]
 

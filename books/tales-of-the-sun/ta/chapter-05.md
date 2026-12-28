@@ -2,13 +2,13 @@
 book: "tales-of-the-sun"
 chapter: 5
 title_en: "“Charity Alone Conquers.”"
-title_ta: "\"தருமம் ஒன்றே வெல்லும்\""
+title_ta: "“தர்மமே வெல்லும்”"
 model: ""
 test: false
 fixed: 0
 ---
 
-# "தருமம் ஒன்றே வெல்லும்"
+# “தர்மமே வெல்லும்”
 
 தர்மமே ஜெயம்.
 

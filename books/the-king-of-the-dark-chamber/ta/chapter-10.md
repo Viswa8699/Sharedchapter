@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 10
 title_en: "X"
-title_ta: "அத்தியாயம் 10"
+title_ta: "காட்சி 10"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 10
+# காட்சி 10
 
 [அரண்மனையின் உள் அறைகள். சுதர்ஷனனும் சுரங்கமாவும்]
 

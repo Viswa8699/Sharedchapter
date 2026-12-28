@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 19
 title_en: "XIX"
-title_ta: "அத்தியாயம் 19"
+title_ta: "காட்சி 19"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 19
+# காட்சி 19
 
 [ஒரு சாலை. சுதர்சனனும் சுரங்கமாவும்]
 

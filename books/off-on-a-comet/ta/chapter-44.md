@@ -2,13 +2,13 @@
 book: "off-on-a-comet"
 chapter: 44
 title_en: "BACK AGAIN"
-title_ta: "திரும்பவும்"
+title_ta: "மீண்டும் பூமியில்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# திரும்பவும்
+# மீண்டும் பூமியில்
 
 "அல்ஜீரியாவில், கேப்டன்?"
 

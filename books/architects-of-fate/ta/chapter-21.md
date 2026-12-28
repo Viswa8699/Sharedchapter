@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 21
 title_en: "[Illustration: John Greenleaf Whittier (missing from book)]"
-title_ta: "[உருவாக்கம்: ஜான் கிரீன்லீஃப் விட்டியர் (புத்தகத்தில் இல்லை)]"
+title_ta: "ஜான் கிரீன்லீஃப் விட்டியர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# [உருவாக்கம்: ஜான் கிரீன்லீஃப் விட்டியர் (புத்தகத்தில் இல்லை)]
+# ஜான் கிரீன்லீஃப் விட்டியர்
 
 ஒழுக்கம் ஒருபோதும் இறப்பதில்லை. லாங்ஃபெல்லோ கூறுவது போல:—
 

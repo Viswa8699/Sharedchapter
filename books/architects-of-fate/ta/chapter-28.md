@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 28
 title_en: "THE MIGHT OF LITTLE THINGS"
-title_ta: "சின்ன விஷயங்களின் சக்தி"
+title_ta: "சிறியவற்றின் பெரிய சக்தி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சின்ன விஷயங்களின் சக்தி
+# சிறியவற்றின் பெரிய சக்தி
 
 சிறிய பக்கவாதங்கள் பெரிய ஓக் மரங்களை வீழ்த்தின. - ஃபிராங்க்ளின்.
 

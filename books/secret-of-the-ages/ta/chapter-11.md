@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 11
 title_en: "“This Freedom”"
-title_ta: "\"இந்த சுதந்திரம்\""
+title_ta: "“இந்தச் சுதந்திரம்”"
 model: ""
 test: false
 fixed: 0
 ---
 
-# "இந்த சுதந்திரம்"
+# “இந்தச் சுதந்திரம்”
 
 "நீங்கள் உண்மையை அறிவீர்கள், உண்மை உங்களை விடுதலையாக்கும்."
 

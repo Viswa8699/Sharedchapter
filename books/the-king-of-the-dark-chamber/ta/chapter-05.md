@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 5
 title_en: "V"
-title_ta: "அத்தியாயம் 5"
+title_ta: "காட்சி 5"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 5
+# காட்சி 5
 
 [கள்ளுக்கடை வாசலில் தாத்தா. ஒரு குழு ஆண்கள்]
 

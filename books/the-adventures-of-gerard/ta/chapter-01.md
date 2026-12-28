@@ -2,13 +2,13 @@
 book: "the-adventures-of-gerard"
 chapter: 1
 title_en: "I. How Brigadier Gerard Lost His Ear"
-title_ta: "I. பிரிகேடியர் ஜெரார்ட் எப்படி தன் காதை இழந்தார்"
+title_ta: "பிரிகேடியர் ஜெரார்ட் காதை இழந்த கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# I. பிரிகேடியர் ஜெரார்ட் எப்படி தன் காதை இழந்தார்
+# பிரிகேடியர் ஜெரார்ட் காதை இழந்த கதை
 
 அந்த கஃபேவில் பேசியது அந்த பழைய பிரிகேடியர் தான்.
 

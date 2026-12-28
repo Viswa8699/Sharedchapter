@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 15
 title_en: "XV"
-title_ta: "அத்தியாயம் 15"
+title_ta: "காட்சி 15"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 15
+# காட்சி 15
 
 [இளவரசர்கள் கூடுகை]
 

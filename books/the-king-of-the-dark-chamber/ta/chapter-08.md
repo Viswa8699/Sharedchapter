@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 8
 title_en: "VIII"
-title_ta: "அத்தியாயம் 8"
+title_ta: "காட்சி 8"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 8
+# காட்சி 8
 
 [இருட்டறை. மன்னரும் சுதர்சனரும்]
 

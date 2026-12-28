@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 9
 title_en: "IX"
-title_ta: "அத்தியாயம் 9"
+title_ta: "காட்சி 9"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 9
+# காட்சி 9
 
 [கண்ய குப்ஜாவின் அரசன், சுதர்ஷணனின் தந்தை, அவனது அமைச்சர்]
 

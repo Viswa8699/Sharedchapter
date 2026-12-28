@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 17
 title_en: "XVII"
-title_ta: "அத்தியாயம் 17"
+title_ta: "காட்சி 17"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 17
+# காட்சி 17
 
 [ஒரு பட்டாளம் குடிமக்கள்]
 

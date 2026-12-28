@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 13
 title_en: "The Three Requisites"
-title_ta: "மூன்று தேவைகள்"
+title_ta: "மூன்று அவசியங்கள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# மூன்று தேவைகள்
+# மூன்று அவசியங்கள்
 
 "கண்ணீர் சிந்தாதே"
 

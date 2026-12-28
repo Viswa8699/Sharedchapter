@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 12
 title_en: "The Law of Attraction"
-title_ta: "ஈர்ப்பு விசை"
+title_ta: "ஈர்ப்பு விதி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஈர்ப்பு விசை
+# ஈர்ப்பு விதி
 
 ஏனெனில் வாழ்க்கை என்பது அரசன் மற்றும் அடிமையின் கண்ணாடி.
 

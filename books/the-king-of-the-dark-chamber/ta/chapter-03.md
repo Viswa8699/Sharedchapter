@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 3
 title_en: "III"
-title_ta: "அத்தியாயம் 3"
+title_ta: "காட்சி 3"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 3
+# காட்சி 3
 
 [மகிழ்ச்சித் தோட்டங்களுக்கு முன். அவந்தி, கோசலை, காஞ்சி மற்றும் பிற மன்னர்கள் நுழைகிறார்கள்]
 

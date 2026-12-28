@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 18
 title_en: "XVIII"
-title_ta: "அத்தியாயம் 18"
+title_ta: "காட்சி 18"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 18
+# காட்சி 18
 
 [தெரு. தாத்தாவும் காஞ்சியும்]
 

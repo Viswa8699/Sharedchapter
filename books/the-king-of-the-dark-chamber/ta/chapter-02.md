@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 2
 title_en: "II"
-title_ta: "அத்தியாயம் 2"
+title_ta: "காட்சி 2"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 2
+# காட்சி 2
 
 [இருள் அறை. சுதர்ஷனா அரசி. அவளுடைய மாண்புமிகு பணிப்பெண், சுரங்கமா]
 

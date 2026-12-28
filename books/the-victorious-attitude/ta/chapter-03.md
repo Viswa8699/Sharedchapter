@@ -2,13 +2,13 @@
 book: "the-victorious-attitude"
 chapter: 3
 title_en: "DOUBT THE TRAITOR"
-title_ta: "துரோகியைச் சந்தேகிக்க"
+title_ta: "சந்தேகம் என்ற துரோகி"
 model: ""
 test: false
 fixed: 0
 ---
 
-# துரோகியைச் சந்தேகிக்க
+# சந்தேகம் என்ற துரோகி
 
 மற்ற புலன்களால் பார்க்க முடியாதபோது நம்பிக்கையே வழிகாட்டும் தீபமாக இருக்கிறது.
 

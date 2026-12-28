@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 7
 title_en: "VII"
-title_ta: "அத்தியாயம் 7"
+title_ta: "காட்சி 7"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 7
+# காட்சி 7
 
 [ராணி அரண்மனை வாசலில்]
 

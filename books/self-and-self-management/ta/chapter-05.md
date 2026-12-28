@@ -2,13 +2,13 @@
 book: "self-and-self-management"
 chapter: 5
 title_en: "THE COMPLETE FUSSER"
-title_ta: "தி கம்ப்ளீட் ஃபஸர்"
+title_ta: "எதற்கும் பதறுபவர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி கம்ப்ளீட் ஃபஸர்
+# எதற்கும் பதறுபவர்
 
 நான்
 

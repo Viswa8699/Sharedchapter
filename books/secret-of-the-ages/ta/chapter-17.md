@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 17
 title_en: "Unappropriated Millions"
-title_ta: "பயன்படுத்தப்படாத லட்சங்கள்"
+title_ta: "உரிமை கோரப்படாத கோடிகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பயன்படுத்தப்படாத லட்சங்கள்
+# உரிமை கோரப்படாத கோடிகள்
 
 "யாரோ ஒருவர் இது நடக்காது என்று சொன்னார்கள்.
 

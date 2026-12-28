@@ -2,13 +2,13 @@
 book: "self-and-self-management"
 chapter: 3
 title_en: "THE DIARY HABIT"
-title_ta: "குறிப்பேடுப் பழக்கம்"
+title_ta: "நாட்குறிப்புப் பழக்கம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# குறிப்பேடுப் பழக்கம்
+# நாட்குறிப்புப் பழக்கம்
 
 நான்
 

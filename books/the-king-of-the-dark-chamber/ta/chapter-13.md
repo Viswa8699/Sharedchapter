@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 13
 title_en: "XIII"
-title_ta: "அத்தியாயம் 13"
+title_ta: "காட்சி 13"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 13
+# காட்சி 13
 
 [காஞ்சி மன்னரும் சூர்ணரும்]
 

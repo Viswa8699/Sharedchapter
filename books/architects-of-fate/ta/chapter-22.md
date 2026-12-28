@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 22
 title_en: "WEALTH IN ECONOMY"
-title_ta: "பொருளாதாரத்தில் செல்வம்"
+title_ta: "சிக்கனத்தில் செல்வம்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# பொருளாதாரத்தில் செல்வம்
+# சிக்கனத்தில் செல்வம்
 
 பொருளாதாரமே வாழ்க்கைப் போரில் பாதிப் பங்கு. -ஸ்பர்ஜியன்.
 

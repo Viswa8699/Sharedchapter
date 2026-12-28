@@ -2,13 +2,13 @@
 book: "self-and-self-management"
 chapter: 2
 title_en: "SOME AXIOMS ABOUT WAR-WORK"
-title_ta: "போர் வேலை பற்றிய சில அனுமானங்கள்"
+title_ta: "போர்க்காலப் பணி: சில உண்மைகள்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# போர் வேலை பற்றிய சில அனுமானங்கள்
+# போர்க்காலப் பணி: சில உண்மைகள்
 
 நான்
 

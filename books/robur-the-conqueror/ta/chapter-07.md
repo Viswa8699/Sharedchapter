@@ -2,13 +2,13 @@
 book: "robur-the-conqueror"
 chapter: 7
 title_en: "ON BOARD THE ALBATROSS"
-title_ta: "அல்பட்ராஸ் கப்பலில்"
+title_ta: "அல்பட்ராஸ் மீது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அல்பட்ராஸ் கப்பலில்
+# அல்பட்ராஸ் மீது
 
 "வானத்தின் நீல நிறத்திலும் அமைதியிலும் வாழ மனிதன் எப்போது நிலத்தில் ஊர்ந்து செல்வதை நிறுத்துவான்?"
 

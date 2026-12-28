@@ -2,13 +2,13 @@
 book: "from-poverty-to-power"
 chapter: 12
 title_en: "The Realization of Selfless Love"
-title_ta: "தன்னலமற்ற அன்பின் உணர்தல்"
+title_ta: "தன்னலமற்ற அன்பை உணர்தல்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தன்னலமற்ற அன்பின் உணர்தல்
+# தன்னலமற்ற அன்பை உணர்தல்
 
 அன்பு
 

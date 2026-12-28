@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 13
 title_en: "VICTOR HUGO"
-title_ta: "விக்டர் ஹ்யூகோ"
+title_ta: "விக்டர் ஹியூகோ"
 model: ""
 test: false
 fixed: 0
 ---
 
-# விக்டர் ஹ்யூகோ
+# விக்டர் ஹியூகோ
 
 "ஒவ்வொருவரும் அவரவர் செயல்களின் மகனே"
 

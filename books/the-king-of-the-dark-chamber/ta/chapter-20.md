@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 20
 title_en: "XX"
-title_ta: "அத்தியாயம் 20"
+title_ta: "காட்சி 20"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 20
+# காட்சி 20
 
 [இருண்ட அறை]
 

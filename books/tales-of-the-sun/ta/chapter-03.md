@@ -2,13 +2,13 @@
 book: "tales-of-the-sun"
 chapter: 3
 title_en: "The Soothsayer’s Son"
-title_ta: "சோத்சேயரின் மகன்"
+title_ta: "ஜோதிடரின் மகன்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# சோத்சேயரின் மகன்
+# ஜோதிடரின் மகன்
 
 From birth, poverty and a ten-year prison sentence.
 

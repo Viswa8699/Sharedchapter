@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 4
 title_en: "THE WILL AND THE WAY"
-title_ta: "விருப்பமும் வழியும்"
+title_ta: "மனமிருந்தால் மார்க்கமுண்டு"
 model: ""
 test: false
 fixed: 0
 ---
 
-# விருப்பமும் வழியும்
+# மனமிருந்தால் மார்க்கமுண்டு
 
 "வழியைக் கண்டறிவது உறுதியான மன உறுதி"
 

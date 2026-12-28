@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 20
 title_en: "THE GRANDEST THING IN THE WORLD"
-title_ta: "உலகில் மிகச் சிறந்த விஷயம்"
+title_ta: "உலகிலேயே மிக உயர்ந்தது"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உலகில் மிகச் சிறந்த விஷயம்
+# உலகிலேயே மிக உயர்ந்தது
 
 "ஆண்மையின் ஒரு சிவந்த துளி இரத்தம் பெருக்கெடுத்து ஓடும் கடலை விட அதிகமானது."
 

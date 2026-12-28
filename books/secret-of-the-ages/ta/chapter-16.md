@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 16
 title_en: "The Master of Your Fate"
-title_ta: "உங்கள் தலைவிதியின் தலைவன்"
+title_ta: "உங்கள் விதியின் எஜமானர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# உங்கள் தலைவிதியின் தலைவன்
+# உங்கள் விதியின் எஜமானர்
 
 "ஒரு கோழை போரின் விளிம்பில் தொங்கிக் கொண்டிருந்தான்,
 

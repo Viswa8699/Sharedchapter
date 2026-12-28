@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 16
 title_en: "XVI"
-title_ta: "அத்தியாயம் 16"
+title_ta: "காட்சி 16"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 16
+# காட்சி 16
 
 [சுதர்ஷனனும் சுரங்கமனும்]
 

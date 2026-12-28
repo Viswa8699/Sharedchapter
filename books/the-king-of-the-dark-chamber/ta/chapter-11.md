@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 11
 title_en: "XI"
-title_ta: "அத்தியாயம் 11"
+title_ta: "காட்சி 11"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 11
+# காட்சி 11
 
 [முகாம்]
 

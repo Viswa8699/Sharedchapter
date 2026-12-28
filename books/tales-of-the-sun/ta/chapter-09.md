@@ -2,13 +2,13 @@
 book: "tales-of-the-sun"
 chapter: 9
 title_en: "The Story of Appayya.1"
-title_ta: "அப்பையன் கதை.1"
+title_ta: "அப்பய்யாவின் கதை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அப்பையன் கதை.1
+# அப்பய்யாவின் கதை
 
 Anoopen Hataa: The Thoraa's
 

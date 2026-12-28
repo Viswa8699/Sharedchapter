@@ -2,13 +2,13 @@
 book: "secret-of-the-ages"
 chapter: 8
 title_en: "“As A Man Thinketh”"
-title_ta: "“ஒருவன் நினைப்பது போல”"
+title_ta: "“மனிதன் எப்படி எண்ணுகிறானோ”"
 model: ""
 test: false
 fixed: 0
 ---
 
-# “ஒருவன் நினைப்பது போல”
+# “மனிதன் எப்படி எண்ணுகிறானோ”
 
 “ஒருவன் நினைப்பது போல”
 

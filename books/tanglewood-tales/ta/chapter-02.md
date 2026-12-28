@@ -2,13 +2,13 @@
 book: "tanglewood-tales"
 chapter: 2
 title_en: "THE MINOTAUR"
-title_ta: "தி மினோடர்"
+title_ta: "மினோட்டார்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# தி மினோடர்
+# மினோட்டார்
 
 தொழில்நுட்ப மொழிபெயர்ப்பு:
 

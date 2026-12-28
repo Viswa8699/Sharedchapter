@@ -2,13 +2,13 @@
 book: "the-king-of-the-dark-chamber"
 chapter: 12
 title_en: "XII"
-title_ta: "அத்தியாயம் 12"
+title_ta: "காட்சி 12"
 model: ""
 test: false
 fixed: 0
 ---
 
-# அத்தியாயம் 12
+# காட்சி 12
 
 [ அரண்மனையின் உட்புறம் ]
 

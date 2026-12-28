@@ -2,13 +2,13 @@
 book: "the-adventures-of-gerard"
 chapter: 7
 title_en: "VII. How the Brigadier Bore Himself at Waterloo"
-title_ta: "ஏழாம். பிரிகேடியர் வாட்டர்லூவில் தன்னைக் காட்டிக்கொள்ளும் விதம்"
+title_ta: "வாட்டர்லூவில் பிரிகேடியர்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஏழாம். பிரிகேடியர் வாட்டர்லூவில் தன்னைக் காட்டிக்கொள்ளும் விதம்
+# வாட்டர்லூவில் பிரிகேடியர்
 
 I. காட்டுப் பையனின் கதை
 

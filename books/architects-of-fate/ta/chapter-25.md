@@ -2,13 +2,13 @@
 book: "architects-of-fate"
 chapter: 25
 title_en: "RALPH WALDO EMERSON"
-title_ta: "ரால்ப் வால்டோ எமர்சன்"
+title_ta: "ரால்ஃப் வால்டோ எமர்சன்"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ரால்ப் வால்டோ எமர்சன்
+# ரால்ஃப் வால்டோ எமர்சன்
 
 "ஒத்த கருத்த ஞானி."
 

@@ -2,13 +2,13 @@
 book: "robur-the-conqueror"
 chapter: 2
 title_en: "AGREEMENT IMPOSSIBLE"
-title_ta: "ஒப்பந்தம் சாத்தியமற்றது"
+title_ta: "உடன்பாடு சாத்தியமில்லை"
 model: ""
 test: false
 fixed: 0
 ---
 
-# ஒப்பந்தம் சாத்தியமற்றது
+# உடன்பாடு சாத்தியமில்லை
 
 "இதற்கு மாறாக முதலில் கூறுபவர்—"
 
