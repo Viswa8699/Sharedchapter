@@ -3,7 +3,7 @@
  "paras": 33,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.84,
  "paras_detail": {
@@ -235,10 +235,9 @@
    "sim": 0.351,
    "chrf": 9.8,
    "ratio": 1.19,
-   "why": [
-    "meaning"
-   ],
-   "back": "\"If the twins follow, head to the middle.\""
+   "why": [],
+   "back": "\"If the twins follow, head to the middle.\"",
+   "reviewed": true
   }
  }
 }

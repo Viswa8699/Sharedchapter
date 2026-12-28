@@ -3,7 +3,7 @@
  "paras": 112,
  "suspect_before": 3,
  "fixed": 3,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.18,
  "mean_sim": 0.849,
  "paras_detail": {
@@ -361,16 +361,15 @@
    "sim": 0.475,
    "chrf": 25.6,
    "ratio": 1.9,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "We live in fear that everyone who listens to us is going to make fun of us.",
    "old_ta": "எங்களோட பேச்சைக் கேக்கறவங்க நம்மள கேலி பண்ணுவாங்களோன்னு பயந்து பயந்து நாங்க வாழ்ந்துட்டு இருக்கோம்.",
    "old_sim": 0.425,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "51": {
    "sim": 0.735,

@@ -3,7 +3,7 @@
  "paras": 13,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 2,
+ "suspect_after": 0,
  "median_ratio": 1.28,
  "mean_sim": 0.757,
  "paras_detail": {
@@ -32,10 +32,9 @@
    "sim": 0.51,
    "chrf": 26.3,
    "ratio": 1.47,
-   "why": [
-    "meaning"
-   ],
-   "back": "He removed the barrier and brought the man out."
+   "why": [],
+   "back": "He removed the barrier and brought the man out.",
+   "reviewed": true
   },
   "5": {
    "sim": 0.939,
@@ -48,16 +47,15 @@
    "sim": 0.491,
    "chrf": 20.9,
    "ratio": 1.22,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "It is better to have none than to have no nobility. The Dennis.",
    "old_ta": "உன்னதப் பண்பு இல்லாததை விட, எந்தப் பண்பும் இல்லாமல் இருப்பதே மேல். - டென்னிசன்.",
    "old_sim": 0.254,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "7": {
    "sim": 0.816,

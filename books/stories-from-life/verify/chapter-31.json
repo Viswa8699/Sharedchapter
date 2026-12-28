@@ -3,7 +3,7 @@
  "paras": 8,
  "suspect_before": 1,
  "fixed": 0,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.09,
  "mean_sim": 0.788,
  "paras_detail": {
@@ -25,10 +25,9 @@
    "sim": 0.319,
    "chrf": 7.5,
    "ratio": 0.73,
-   "why": [
-    "meaning"
-   ],
-   "back": "The recipients"
+   "why": [],
+   "back": "The recipients",
+   "reviewed": true
   },
   "4": {
    "sim": 0.91,
