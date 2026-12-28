@@ -3,7 +3,7 @@
  "paras": 34,
  "suspect_before": 3,
  "fixed": 2,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.07,
  "mean_sim": 0.784,
  "paras_detail": {
@@ -150,10 +150,9 @@
    "sim": 0.518,
    "chrf": 39.9,
    "ratio": 1.13,
-   "why": [
-    "meaning"
-   ],
-   "back": "Other misconceptions that are similar in some aspects to those mentioned above include:"
+   "why": [],
+   "back": "Other misconceptions that are similar in some aspects to those mentioned above include:",
+   "reviewed": true
   },
   "21": {
    "sim": 0.779,

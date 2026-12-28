@@ -3,7 +3,7 @@
  "paras": 17,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.08,
  "mean_sim": 0.687,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.431,
    "chrf": 53.3,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "Jevons provides the following clear and simple rules about hypothesis logic:"
+   "why": [],
+   "back": "Jevons provides the following clear and simple rules about hypothesis logic:",
+   "reviewed": true
   },
   "10": {
    "sim": 0.569,

@@ -3,7 +3,7 @@
  "paras": 13,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.06,
  "mean_sim": 0.774,
  "paras_detail": {
@@ -53,16 +53,15 @@
    "sim": 0.51,
    "chrf": 28.7,
    "ratio": 1.01,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "Causal science has two major divisions; (1) axiomatic causality, that is, inferring general facts from individual facts; and (2) deductive causality, that is, inferring individual facts from general facts.",
    "old_ta": "காரணவியல் இரண்டு பெரும் பிரிவுகளாகும்; அவை, (1) உய்த்தறியல் காரணவியல், அல்லது தனித்தனி உண்மைகளிலிருந்து பொதுவான உண்மைகளை உய்த்தறிதல்; (2) உய்த்தறிதல் காரணவியல், அல்லது பொதுவான உண்மைகளிலிருந்து தனித்தனி உண்மைகளை உய்த்தறிதல்.",
    "old_sim": 0.308,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "8": {
    "sim": 0.705,
