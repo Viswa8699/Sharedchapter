@@ -5,6 +5,7 @@ on:
     inputs:
       queries: { description: "Titles separated by |", required: false, default: "" }
       dns: { description: "Domain: print its DNS records and HTTPS status", required: false, default: "" }
+      paths: { description: "with dns: more paths to fetch, separated by spaces", required: false, default: "" }
       html: { description: "Gutenberg ids (comma list): print their heading-like lines", required: false, default: "" }
       wsearch: { description: "Tamil Wikisource: words to search, separated by | (prints matching page titles)", required: false, default: "" }
       page: { description: "Project Madurai page paths (| list, e.g. pmworks.html): print its text and links", required: false, default: "" }
@@ -45,12 +46,19 @@ jobs:
                   if line: print(line[:300])
           PY
       - if: inputs.dns != ''
-        env: { D: "${{ inputs.dns }}" }
+        env: { D: "${{ inputs.dns }}", X: "${{ inputs.paths }}", CF: "${{ secrets.CLOUDFLARE_API_TOKEN != '' }}" }
         run: |
           for t in A AAAA CNAME CAA NS TXT; do echo "== $t $D"; dig +short $t "$D"; done
           echo "== www"; dig +short CNAME "www.$D"; dig +short A "www.$D"
           echo "== http"; curl -sI -m 20 "http://$D" | head -5
           echo "== https"; curl -sIv -m 20 "https://$D" 2>&1 | grep -iE "subject:|issuer:|expire|HTTP/|SSL|error" | head -10
+          echo "== pages"
+          for u in / /books/ /books/thirukkural/ /books/thirukkural/2/ /books/thirukkural/cover.jpg /assets/style.css /sw.js /robots.txt /sitemap.xml /me/ /no-such-page/ $X; do
+            curl -s -m 30 -D h -o b -w "%{http_code} %{size_download}B %{time_total}s $u" "https://$D$u"; echo " | $(grep -iE '^(server|cf-cache-status|cache-control|location|cf-mitigated|x-github-request-id):' h | cut -c1-60 | tr -d '\r' | tr '\n' ' ')"
+          done
+          echo "== robots"; curl -s "https://$D/robots.txt" | head -20
+          echo "== redirects"; for u in "http://$D/books/" "https://www.$D/"; do curl -s -o /dev/null -m 20 -w "$u %{http_code} %{redirect_url}\n" "$u"; done
+          echo "== secret CLOUDFLARE_API_TOKEN saved: $CF"
           echo "== certs"; curl -s -m 30 "https://crt.sh/?q=$D&output=json" | python3 -c "import json,sys;[print(c['not_before'],c['issuer_name'][:60],c['name_value']) for c in json.load(sys.stdin)[:10]]" || true
       - if: inputs.html != ''
         env: { H: "${{ inputs.html }}" }
