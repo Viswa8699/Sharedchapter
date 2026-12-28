@@ -19,6 +19,7 @@ def epub_tag(slug): return EPUB_TAGS[0] if slug in FIRST else EPUB_TAGS[1]
 
 def split(site=os.path.join(ROOT, "_site"), cf=os.path.join(ROOT, "_cf")):
     shutil.rmtree(cf, ignore_errors=True); os.makedirs(os.path.join(cf, "books"))
+    open(os.path.join(cf, "_headers"), "w").write("/books/*/cover.jpg\n  Cache-Control: public, max-age=86400\n")
     moved = 0
     if ON:
         for s in sorted(os.listdir(os.path.join(site, "books"))):

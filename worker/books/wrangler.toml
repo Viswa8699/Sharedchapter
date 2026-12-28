@@ -1,7 +1,8 @@
 name = "sharedchapter-books"
 main = "index.js"
 compatibility_date = "2025-06-01"
-workers_dev = true
+workers_dev = false   # only sharedchapter.org, so that Google does not find every book twice
+preview_urls = false
 routes = [{ pattern = "sharedchapter.org/books/*", zone_name = "sharedchapter.org" }]
 
 [assets]
