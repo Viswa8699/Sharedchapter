@@ -3,7 +3,7 @@
  "paras": 12,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.12,
  "mean_sim": 0.837,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.535,
    "chrf": 33.5,
    "ratio": 1.69,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "She is very careful about what she looks like, but is very indifferent to single life.",
    "old_ta": "\"அவள் எந்த மாதிரியானவள் என்று மிகவும் கவனமாக இருக்கிறாள், ஆனால் தனி வாழ்க்கையைப் பற்றி மிகவும் அலட்சியமாக இருக்கிறாள்.\"",
    "old_sim": 0.459,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.899,

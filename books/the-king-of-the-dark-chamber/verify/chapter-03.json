@@ -3,7 +3,7 @@
  "paras": 72,
  "suspect_before": 6,
  "fixed": 3,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.771,
  "paras_detail": {
@@ -67,10 +67,9 @@
    "sim": 0.549,
    "chrf": 27.3,
    "ratio": 1.16,
-   "why": [
-    "meaning"
-   ],
-   "back": "Kanji. If so, we'll make some plans."
+   "why": [],
+   "back": "Kanji. If so, we'll make some plans.",
+   "reviewed": true
   },
   "10": {
    "sim": 0.932,
@@ -264,10 +263,9 @@
    "sim": 0.506,
    "chrf": 33.1,
    "ratio": 1.01,
-   "why": [
-    "meaning"
-   ],
-   "back": "Kanji. I already thought: you don't see it right."
+   "why": [],
+   "back": "Kanji. I already thought: you don't see it right.",
+   "reviewed": true
   },
   "37": {
    "sim": 0.776,
@@ -301,16 +299,15 @@
    "sim": 0.54,
    "chrf": 17.0,
    "ratio": 1.2,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "\"King.\" If so, you don't need to worry about it.",
    "old_ta": "\"கிங்\". ஓ, இல்லை, அந்த விஷயத்தில் நீங்கள் எந்தவிதமான தயக்கமும் கொள்ளத் தேவையில்லை.",
    "old_sim": 0.392,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "42": {
    "sim": 0.572,
@@ -344,10 +341,9 @@
    "sim": 0.547,
    "chrf": 40.1,
    "ratio": 0.97,
-   "why": [
-    "meaning"
-   ],
-   "back": "Kanji. There are people nearby who will joke right with you. The General!"
+   "why": [],
+   "back": "Kanji. There are people nearby who will joke right with you. The General!",
+   "reviewed": true
   },
   "47": {
    "sim": 0.838,
