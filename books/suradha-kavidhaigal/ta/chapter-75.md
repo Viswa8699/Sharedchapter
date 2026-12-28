@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 75
 title_en: ""
-title_ta: "பகுதி 75"
+title_ta: "கவிதை 74"
 source_page: "சுரதா கவிதைகள்/143"
 part: ""
 ---
 
-# பகுதி 75
+# கவிதை 74
 
 திறமை முதலில் பிறந்தால்தான் புகழ்
 பிறகு பிறக்கும்.

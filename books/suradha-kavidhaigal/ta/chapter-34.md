@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 34
 title_en: ""
-title_ta: "பகுதி 34"
+title_ta: "கவிதை 33"
 source_page: "சுரதா கவிதைகள்/075"
 part: ""
 ---
 
-# பகுதி 34
+# கவிதை 33
 
 கவிதையில் கருத்து வேண்டும்.
 கட்டாயம் உவமை வேண்டும்.

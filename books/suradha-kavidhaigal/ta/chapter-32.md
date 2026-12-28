@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 32
 title_en: ""
-title_ta: "பகுதி 32"
+title_ta: "கவிதை 31"
 source_page: "சுரதா கவிதைகள்/072"
 part: ""
 ---
 
-# பகுதி 32
+# கவிதை 31
 
 இலையார்வம் ஆடு கட்கும்
 எழுத்தார்வம் கவிஞர் கட்கும்

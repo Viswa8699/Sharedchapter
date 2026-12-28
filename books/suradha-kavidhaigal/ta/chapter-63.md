@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 63
 title_en: ""
-title_ta: "பகுதி 63"
+title_ta: "கவிதை 62"
 source_page: "சுரதா கவிதைகள்/129"
 part: ""
 ---
 
-# பகுதி 63
+# கவிதை 62
 
 நிதியில்லை எனக்கோர் காணி
 நிலமில்லை வீடு வாசல்

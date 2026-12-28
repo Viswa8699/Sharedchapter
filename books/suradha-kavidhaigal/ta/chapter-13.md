@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 13
 title_en: ""
-title_ta: "பகுதி 13"
+title_ta: "கவிதை 12"
 source_page: "சுரதா கவிதைகள்/026"
 part: ""
 ---
 
-# பகுதி 13
+# கவிதை 12
 
 நிறைந்தநாள் நிலவே! கேளாய்
 நின்அங்கம் கட்டித் தங்கம்

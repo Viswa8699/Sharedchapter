@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 69
 title_en: ""
-title_ta: "பகுதி 69"
+title_ta: "கவிதை 68"
 source_page: "சுரதா கவிதைகள்/136"
 part: ""
 ---
 
-# பகுதி 69
+# கவிதை 68
 
 காற்றின் முதுமை புயலாகும்
 காயின் முதுமை கனியாகும்

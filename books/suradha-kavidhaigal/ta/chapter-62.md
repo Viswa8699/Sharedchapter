@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 62
 title_en: ""
-title_ta: "பகுதி 62"
+title_ta: "கவிதை 61"
 source_page: "சுரதா கவிதைகள்/127"
 part: ""
 ---
 
-# பகுதி 62
+# கவிதை 61
 
 வாசல் முதல்சமை யலின்அறை வரை
 மக்களுக்கு வேண்டும் சிக்கனம் – நம்

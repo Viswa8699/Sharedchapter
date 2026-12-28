@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 18
 title_en: ""
-title_ta: "பகுதி 18"
+title_ta: "கவிதை 17"
 source_page: "சுரதா கவிதைகள்/033"
 part: ""
 ---
 
-# பகுதி 18
+# கவிதை 17
 
 விண்ணுக்கு மேலாடை மேகம்; வீர
 வேலுக்கு மேலாடை பகைவர் ரத்தம்;

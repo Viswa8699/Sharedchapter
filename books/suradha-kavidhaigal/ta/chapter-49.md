@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 49
 title_en: ""
-title_ta: "பகுதி 49"
+title_ta: "கவிதை 48"
 source_page: "சுரதா கவிதைகள்/100"
 part: ""
 ---
 
-# பகுதி 49
+# கவிதை 48
 
 இருட்பார்வை நமக்குண்டு–நமக்கு
 எதிலும் ஆசையுண்டு.

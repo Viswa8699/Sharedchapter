@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 60
 title_en: ""
-title_ta: "பகுதி 60"
+title_ta: "கவிதை 59"
 source_page: "சுரதா கவிதைகள்/123"
 part: ""
 ---
 
-# பகுதி 60
+# கவிதை 59
 
 போர்வாழ்க்கை என்ப தெல்லாம்
 புறப்பொருள் வாழ்க்கை யாகும்.

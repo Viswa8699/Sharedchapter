@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 7
 title_en: ""
-title_ta: "பகுதி 7"
+title_ta: "கவிதை 6"
 source_page: "சுரதா கவிதைகள்/013"
 part: ""
 ---
 
-# பகுதி 7
+# கவிதை 6
 
 எண்ணெயில் குளித்த கூந்தல்
 இழையென நீண்டு பெய்யும்

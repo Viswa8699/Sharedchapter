@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 5
 title_en: ""
-title_ta: "பகுதி 5"
+title_ta: "கவிதை 4"
 source_page: "சுரதா கவிதைகள்/008"
 part: ""
 ---
 
-# பகுதி 5
+# கவிதை 4
 
 அகிலம் யாவும் அழகின்வேலை – நீல
 ஆகாயம் செங்கதிர் செல்லும் சாலை.

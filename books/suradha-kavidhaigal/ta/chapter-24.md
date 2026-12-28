@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 24
 title_en: ""
-title_ta: "பகுதி 24"
+title_ta: "கவிதை 23"
 source_page: "சுரதா கவிதைகள்/049"
 part: ""
 ---
 
-# பகுதி 24
+# கவிதை 23
 
 தமிழர் உடலின் நிறமோ மாநிறம்
 மாநிறம் என்பது கறுப்பின் இளமை

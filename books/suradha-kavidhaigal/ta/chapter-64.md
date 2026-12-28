@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 64
 title_en: ""
-title_ta: "பகுதி 64"
+title_ta: "கவிதை 63"
 source_page: "சுரதா கவிதைகள்/130"
 part: ""
 ---
 
-# பகுதி 64
+# கவிதை 63
 
 உறக்கம் வந்தால் மனம் ஓயும்.
 உணவு கிடைத்தால் பசிஓயும்.

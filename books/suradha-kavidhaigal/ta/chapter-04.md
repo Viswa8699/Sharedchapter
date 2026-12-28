@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 4
 title_en: ""
-title_ta: "பகுதி 4"
+title_ta: "கவிதை 3"
 source_page: "சுரதா கவிதைகள்/007"
 part: ""
 ---
 
-# பகுதி 4
+# கவிதை 3
 
 கூதிர் எனுஞ்சொல் கருவைக் குறிக்கும்
 உலகில் வாழும் உயிரின மெல்லாம்

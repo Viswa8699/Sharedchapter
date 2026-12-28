@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 29
 title_en: ""
-title_ta: "பகுதி 29"
+title_ta: "கவிதை 28"
 source_page: "சுரதா கவிதைகள்/061"
 part: ""
 ---
 
-# பகுதி 29
+# கவிதை 28
 
 நெல்தரும் வயலில் சென்று
 நெடுநேரம் உழைக்கும் நாமோ,

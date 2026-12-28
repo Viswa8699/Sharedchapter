@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 37
 title_en: ""
-title_ta: "பகுதி 37"
+title_ta: "கவிதை 36"
 source_page: "சுரதா கவிதைகள்/081"
 part: ""
 ---
 
-# பகுதி 37
+# கவிதை 36
 
 தகுதி மிக்கோர் தருகின்ற பட்டம்
 பகுதி போன்று நிலைத்து நிற்கும்

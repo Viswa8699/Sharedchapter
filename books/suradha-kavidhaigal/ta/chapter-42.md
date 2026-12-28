@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 42
 title_en: ""
-title_ta: "பகுதி 42"
+title_ta: "கவிதை 41"
 source_page: "சுரதா கவிதைகள்/092"
 part: ""
 ---
 
-# பகுதி 42
+# கவிதை 41
 
 மறைவுக்குப் பின்னர் தோன்றும்
 மரியாதை பெருமை யெல்லாம்

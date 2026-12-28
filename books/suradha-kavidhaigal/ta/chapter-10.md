@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 10
 title_en: ""
-title_ta: "பகுதி 10"
+title_ta: "கவிதை 9"
 source_page: "சுரதா கவிதைகள்/018"
 part: ""
 ---
 
-# பகுதி 10
+# கவிதை 9
 
 விண்வெளி இவ்வை யத்தின்
 விரிகுடை; புவியில் வாழும்

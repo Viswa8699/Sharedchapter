@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 74
 title_en: ""
-title_ta: "பகுதி 74"
+title_ta: "கவிதை 73"
 source_page: "சுரதா கவிதைகள்/142"
 part: ""
 ---
 
-# பகுதி 74
+# கவிதை 73
 
 பணப்பெருமை மீன்கிழிக்கும்
 நீர்க்கோடென் றறிந்தேன்

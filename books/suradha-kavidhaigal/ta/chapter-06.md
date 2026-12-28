@@ -2,12 +2,12 @@
 book: "suradha-kavidhaigal"
 chapter: 6
 title_en: ""
-title_ta: "பகுதி 6"
+title_ta: "கவிதை 5"
 source_page: "சுரதா கவிதைகள்/010"
 part: ""
 ---
 
-# பகுதி 6
+# கவிதை 5
 
 நல்லவர்தம் நட்பெனவே வளரும் – சில
 நாளிலதன் ஈரவுடல் தளரும் – இன்பச்
