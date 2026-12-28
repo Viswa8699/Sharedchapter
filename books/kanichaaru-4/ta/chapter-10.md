@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 10
 title_en: ""
-title_ta: "9. தமிழர் படை !"
+title_ta: "தமிழர் படை!"
 source_page: "கனிச்சாறு 4/012"
 part: ""
 ---
 
-# 9. தமிழர் படை !
+# தமிழர் படை!
 
 9 ﻿ தமிழர் படை !
 

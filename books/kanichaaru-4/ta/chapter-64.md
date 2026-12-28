@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 64
 title_en: ""
-title_ta: "63. இந்த உலகம்!"
+title_ta: "இந்த உலகம்!"
 source_page: "கனிச்சாறு 4/066"
 part: ""
 ---
 
-# 63. இந்த உலகம்!
+# இந்த உலகம்!
 
 இந்த உலகம் !
 

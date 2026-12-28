@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 47
 title_en: ""
-title_ta: "46. மதப்பற்று!"
+title_ta: "மதப்பற்று!"
 source_page: "கனிச்சாறு 4/049"
 part: ""
 ---
 
-# 46. மதப்பற்று!
+# மதப்பற்று!
 
 மதப்பற்று!
 

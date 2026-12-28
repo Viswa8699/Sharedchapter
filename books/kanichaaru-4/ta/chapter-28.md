@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 28
 title_en: ""
-title_ta: "27. பாட்டெழுது!"
+title_ta: "பாட்டெழுது!"
 source_page: "கனிச்சாறு 4/030"
 part: ""
 ---
 
-# 27. பாட்டெழுது!
+# பாட்டெழுது!
 
 பாட்டெழுது!
 

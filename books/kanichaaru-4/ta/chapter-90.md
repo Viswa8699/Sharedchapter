@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 90
 title_en: ""
-title_ta: "89. நெறி காணீரே1"
+title_ta: "நெறி காணீரே1"
 source_page: "கனிச்சாறு 4/093"
 part: ""
 ---
 
-# 89. நெறி காணீரே1
+# நெறி காணீரே1
 
 நெறி காணீரே !
 

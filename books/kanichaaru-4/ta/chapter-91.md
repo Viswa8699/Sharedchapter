@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 91
 title_en: ""
-title_ta: "90. இருள் உலகம் !"
+title_ta: "இருள் உலகம்!"
 source_page: "கனிச்சாறு 4/094"
 part: ""
 ---
 
-# 90. இருள் உலகம் !
+# இருள் உலகம்!
 
 இருள் உலகம் !
 

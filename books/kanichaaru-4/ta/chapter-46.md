@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 46
 title_en: ""
-title_ta: "45. நம்பிக்கை!"
+title_ta: "நம்பிக்கை!"
 source_page: "கனிச்சாறு 4/048"
 part: ""
 ---
 
-# 45. நம்பிக்கை!
+# நம்பிக்கை!
 
 நம்பிக்கை
 

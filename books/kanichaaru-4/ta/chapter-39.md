@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 39
 title_en: ""
-title_ta: "38. குழந்தை..."
+title_ta: "குழந்தை..."
 source_page: "கனிச்சாறு 4/041"
 part: ""
 ---
 
-# 38. குழந்தை...
+# குழந்தை...
 
 குழந்தை...!
 

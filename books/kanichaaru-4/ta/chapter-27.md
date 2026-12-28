@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 27
 title_en: ""
-title_ta: "26. தொண்டன் நீ!"
+title_ta: "தொண்டன் நீ!"
 source_page: "கனிச்சாறு 4/029"
 part: ""
 ---
 
-# 26. தொண்டன் நீ!
+# தொண்டன் நீ!
 
 தொண்டன், நீ!
 

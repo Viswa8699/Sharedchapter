@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 25
 title_en: ""
-title_ta: "24. சிற்றூர்!"
+title_ta: "சிற்றூர்!"
 source_page: "கனிச்சாறு 4/027"
 part: ""
 ---
 
-# 24. சிற்றூர்!
+# சிற்றூர்!
 
 சிற்றூர் !
 

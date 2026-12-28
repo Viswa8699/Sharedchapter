@@ -2,12 +2,12 @@
 book: "kanichaaru-4"
 chapter: 75
 title_en: ""
-title_ta: "74. மாணவர் எவர்?"
+title_ta: "மாணவர் எவர்?"
 source_page: "கனிச்சாறு 4/077"
 part: ""
 ---
 
-# 74. மாணவர் எவர்?
+# மாணவர் எவர்?
 
 மாணவர் எவர் ?
 
