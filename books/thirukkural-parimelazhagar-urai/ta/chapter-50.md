@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 50
 title_en: ""
-title_ta: "49.காலமறிதல்"
+title_ta: "காலமறிதல்"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/49.காலமறிதல்"
 part: "பொருட்பால்"
 ---
 
-# 49.காலமறிதல்
+# காலமறிதல்
 
 அதிகார முன்னுரை:
 

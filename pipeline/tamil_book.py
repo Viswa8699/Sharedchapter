@@ -53,6 +53,17 @@ def sublinks(title, soup):
     return out
 
 
+def keep_heads(soup):
+    """Turn section headings into short paragraphs marked §§ (poem numbers, poets, situations)."""
+    for el in soup.select(".toc,#toc,.mw-editsection"):
+        el.decompose()
+    for h in soup.find_all(["h2", "h3", "h4", "h5"]):
+        t = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
+        box = h.find_parent(class_="mw-heading") or h
+        q = soup.new_tag("p"); q.string = "§§" + t
+        box.replace_with(q)
+
+
 def paragraphs(soup):
     for el in soup.select(",".join("." + c for c in DROP) + ",table,style,script,sup.reference,.mw-empty-elt"):
         el.decompose()
@@ -136,8 +147,11 @@ def main():
         raise SystemExit("no chapters found")
     bdir = os.path.join(ROOT, "books", a.slug); os.makedirs(os.path.join(bdir, "ta"), exist_ok=True)
     titles, n = {}, 0
+    hf = os.path.join(ROOT, "queue", "heads.txt")   # books whose section headings matter (old poems)
+    heads = set(open(hf, encoding="utf-8").read().split()) if os.path.exists(hf) else set()
     for page, label, part in chs:
         _, soup = parse(page)
+        if a.slug in heads: keep_heads(soup)
         paras = paragraphs(soup)
         if sum(len(p) for p in paras) < 200:
             print("skip (too short):", page); continue

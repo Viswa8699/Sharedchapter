@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 60
 title_en: ""
-title_ta: "59.ஒற்றாடல்"
+title_ta: "ஒற்றாடல்"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/59.ஒற்றாடல்"
 part: "பொருட்பால்"
 ---
 
-# 59.ஒற்றாடல்
+# ஒற்றாடல்
 
 அதிகார முன்னுரை:
 

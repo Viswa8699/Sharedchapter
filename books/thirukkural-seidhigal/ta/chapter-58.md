@@ -2,12 +2,12 @@
 book: "thirukkural-seidhigal"
 chapter: 58
 title_en: ""
-title_ta: "55"
+title_ta: "அத்தியாயம் 55"
 source_page: "திருக்குறள் செய்திகள்/55"
 part: ""
 ---
 
-# 55
+# அத்தியாயம் 55
 
 அரசனது நீதித்துறைபற்றிப் பேசுவது செங்கோன்மை யாகும்.
 

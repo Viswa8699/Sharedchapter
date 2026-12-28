@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 62
 title_en: ""
-title_ta: "61.மடியின்மை"
+title_ta: "மடியின்மை"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/61.மடியின்மை"
 part: "பொருட்பால்"
 ---
 
-# 61.மடியின்மை
+# மடியின்மை
 
 அதிகார முன்னுரை:
 

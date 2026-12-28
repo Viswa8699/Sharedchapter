@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 9
 title_en: ""
-title_ta: "8.அன்புடைமை"
+title_ta: "அன்புடைமை"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/அறத்துப்பால்/8.அன்புடைமை"
 part: "அறத்துப்பால்"
 ---
 
-# 8.அன்புடைமை
+# அன்புடைமை
 
 அன்புடைமை:
 

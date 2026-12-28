@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 56
 title_en: ""
-title_ta: "55.செங்கோன்மை"
+title_ta: "செங்கோன்மை"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/55.செங்கோன்மை"
 part: "பொருட்பால்"
 ---
 
-# 55.செங்கோன்மை
+# செங்கோன்மை
 
 அதிகார முன்னுரை:
 

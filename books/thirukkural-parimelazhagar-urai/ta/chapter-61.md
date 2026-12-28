@@ -2,12 +2,12 @@
 book: "thirukkural-parimelazhagar-urai"
 chapter: 61
 title_en: ""
-title_ta: "60.ஊக்கமுடைமை"
+title_ta: "ஊக்கமுடைமை"
 source_page: "திருக்குறள் பரிமேலழகர் உரை/பொருட்பால்/60.ஊக்கமுடைமை"
 part: "பொருட்பால்"
 ---
 
-# 60.ஊக்கமுடைமை
+# ஊக்கமுடைமை
 
 அதிகார முன்னுரை:
 
