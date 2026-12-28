@@ -1,0 +1,53 @@
+{
+ "chapter": 34,
+ "paras": 6,
+ "suspect_before": 0,
+ "fixed": 0,
+ "suspect_after": 0,
+ "median_ratio": 1.32,
+ "mean_sim": 0.905,
+ "paras_detail": {
+  "1": {
+   "sim": 0.901,
+   "chrf": 61.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The cat and the mouse were playing in the malt-house: the cat had bitten the mouse's tail. \"Please, kitten, give me my tail.\" \"No,\" \"says the cat,\" I won't give you your tail until you go to the cow and get me some milk. \""
+  },
+  "2": {
+   "sim": 0.948,
+   "chrf": 51.4,
+   "ratio": 1.23,
+   "why": [],
+   "back": "First she jumped, then ran, until she came to the cow, starting: \"Cow, please give me milk, I will give the cat milk, the cat will give me back my tail.\" \"No,\" said the cow, \"I will not give you milk until you go to the farmer and buy me some hay.\""
+  },
+  "3": {
+   "sim": 0.947,
+   "chrf": 49.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "First she jumped, then ran, until she came to the farmer, who began: \"Farmer, please give me hay, I'll give the cow hay, let the cow give me milk, I'll give the cat milk, and the cat will give me back my tail.\" \"No,\" says the farmer, \"I won't give you hay, until you go to the meat shop and buy me meat.\""
+  },
+  "4": {
+   "sim": 0.872,
+   "chrf": 49.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "First she jumped, then she ran, and finally she came to the meat shopkeeper, and that's when it started: \"Please meat shopkeeper, give me meat, I give the farmer meat, the farmer give me hay, I give the cow hay, the cow give me milk, I give the cat milk, and the cat give me back my tail.\" \"No,\" says the meat shopkeeper, \"I will not give you meat until you go to the bread shopkeeper and buy me bread.\""
+  },
+  "5": {
+   "sim": 0.929,
+   "chrf": 45.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "First she jumped, then ran, until she came to the baker's shop, which began: \"Please, baker, give me bread, I can give the butcher bread, the butcher meat, I can give the farmer meat, the farmer straw, I can give the cow straw, the cow milk, I can give the cat milk, the cat can give me back my tail.\""
+  },
+  "6": {
+   "sim": 0.831,
+   "chrf": 50.9,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Yes,\" says the baker, \"I will give you some bread, but if you eat my food, I will cut off your head.\" Then the baker gave the rat bread, the rat gave the meat to the butcher, the butcher gave the rat meat, the rat gave the farmer meat, the farmer gave the rat hay, the rat gave the cow hay, the cow gave the rat milk, the rat gave the cat milk, and the cat gave the rat's tail back!"
+  }
+ }
+}

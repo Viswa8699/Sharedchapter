@@ -52,6 +52,7 @@
 | [கார்மிலா](verify/carmilla.md) | 651 | 19 | 8 | 12 | 0.81 |
 | [பேய்களைத் தேடும் கார்னாக்கி](verify/carnacki-the-ghost-finder.md) | 733 | 13 | 9 | 5 | 0.81 |
 | [கேட்ரியோனா](verify/catriona.md) | 1884 | 116 | 54 | 0 | 0.78 |
+| [செல்டிக் தேவதைக் கதைகள்](verify/celtic-fairy-tales.md) | 1414 | 44 | 17 | 29 | 0.80 |
 | [குணம்](verify/character.md) | 1110 | 21 | 2 | 19 | 0.86 |
 | [மகிழ்ச்சி தரும் வாழ்க்கை சக்தி](verify/cheerfulness-as-a-life-power.md) | 341 | 6 | 1 | 5 | 0.83 |
 | [சித்ரா](verify/chitra.md) | 135 | 1 | 0 | 0 | 0.87 |
@@ -70,6 +71,7 @@
 | [எல் டொராடோ](verify/el-dorado.md) | 2859 | 55 | 27 | 29 | 0.82 |
 | [எம்மா](verify/emma.md) | 2318 | 55 | 34 | 24 | 0.83 |
 | [எபிக்டெட்டஸ் கையேடு](verify/enchiridion.md) | 259 | 16 | 7 | 0 | 0.80 |
+| [ஆங்கிலத் தேவதைக் கதைகள்](verify/english-fairy-tales.md) | 990 | 28 | 11 | 18 | 0.82 |
 | [ஈதன் ஃப்ரோம்](verify/ethan-frome.md) | 733 | 13 | 8 | 6 | 0.81 |
 | [ஆரவாரத்திலிருந்து வெகுதூரம்](verify/far-from-the-madding-crowd.md) | 3404 | 165 | 79 | 93 | 0.78 |
 | [தந்தை கோரியோ](verify/father-goriot.md) | 1834 | 57 | 42 | 0 | 0.82 |
@@ -77,13 +79,14 @@
 | [ஐந்து குழந்தைகளும் அதுவும்](verify/five-children-and-it.md) | 1437 | 49 | 26 | 26 | 0.81 |
 | [பலூனில் ஐந்து வாரங்கள்](verify/five-weeks-in-a-balloon.md) | 2691 | 55 | 22 | 35 | 0.83 |
 | [தட்டையுலகம்](verify/flatland.md) | 412 | 15 | 12 | 3 | 0.83 |
-| [வங்காள நாட்டுப்புறக் கதைகள்](verify/folk-tales-of-bengal.md) | 432 | 41 | 14 | 33 | 0.76 |
+| [வங்காள நாட்டுப்புறக் கதைகள்](verify/folk-tales-of-bengal.md) | 432 | 41 | 14 | 0 | 0.76 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [நட்பும் முதுமையும்](verify/friendship-and-old-age.md) | 144 | 6 | 3 | 4 | 0.83 |
 | [பூமியிலிருந்து நிலவுக்கு](verify/from-the-earth-to-the-moon.md) | 2221 | 100 | 35 | 0 | 0.78 |
+| [கனி கொய்தல்](verify/fruit-gathering.md) | 631 | 16 | 9 | 7 | 0.79 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
 | [கீதாஞ்சலி](verify/gitanjali.md) | 410 | 15 | 10 | 9 | 0.79 |
-| [வங்காளத்தின் காட்சிகள்: தாகூரின் கடிதங்கள்](verify/glimpses-of-bengal.md) | 378 | 11 | 8 | 5 | 0.82 |
+| [வங்காளத்தின் காட்சிகள்: தாகூரின் கடிதங்கள்](verify/glimpses-of-bengal.md) | 378 | 11 | 8 | 0 | 0.82 |
 | [பெரிய எதிர்பார்ப்புகள்](verify/great-expectations.md) | 3834 | 125 | 75 | 60 | 0.80 |
 | [கிரீன்மேண்டில்](verify/greenmantle.md) | 1701 | 12 | 0 | 11 | 0.82 |
 | [கிரிம் சகோதரர்களின் தேவதைக் கதைகள்](verify/grimms-fairy-tales.md) | 810 | 4 | 3 | 1 | 0.87 |
@@ -96,6 +99,7 @@
 | [பெண்கள் நாடு](verify/herland.md) | 1384 | 22 | 15 | 7 | 0.83 |
 | [மறைந்திருக்கும் சக்தியும் மனவியற் குறித்த பிற கட்டுரைகளும்](verify/hidden-power.md) | 436 | 4 | 2 | 2 | 0.86 |
 | [இந்திய சுயராஜ்யம்](verify/hind-swaraj.md) | 361 | 11 | 3 | 8 | 0.84 |
+| [சமஸ்கிருத இந்துக் கதைகள்](verify/hindu-tales-from-the-sanskrit.md) | 578 | 6 | 5 | 1 | 0.86 |
 | [அவரது கடைசி வணக்கம்](verify/his-last-bow.md) | 1430 | 50 | 21 | 31 | 0.81 |
 | [பாஸ்கர்வில்லெஸின் வேட்டை நாய்](verify/hound-of-baskervilles.md) | 1474 | 45 | 8 | 39 | 0.81 |
 | [24 மணி நேரமும் வாழ்வது எப்படி](verify/how-to-live-on-24-hours-a-day.md) | 154 | 8 | 7 | 1 | 0.80 |
@@ -193,7 +197,7 @@
 | [வழி தவறிய பறவைகள்](verify/stray-birds.md) | 392 | 5 | 2 | 0 | 0.83 |
 | [சிவப்பில் ஓர் ஆய்வு](verify/study-in-scarlet.md) | 790 | 19 | 11 | 10 | 0.82 |
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
-| [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 15 | 0.83 |
+| [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 0 | 0.83 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
 | [டார்சன்: வானரங்களின் மைந்தன்](verify/tarzan-of-the-apes.md) | 2662 | 30 | 20 | 12 | 0.84 |
@@ -242,6 +246,7 @@
 | [நான்கு இறகுகள்](verify/the-four-feathers.md) | 2082 | 38 | 17 | 24 | 0.83 |
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
+| [தோட்டக்காரன்](verify/the-gardener.md) | 314 | 8 | 8 | 0 | 0.78 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
 | [தங்க முக்கோணம்](verify/the-golden-triangle.md) | 3000 | 93 | 42 | 57 | 0.81 |
 | [புத்தரின் நற்செய்தி](verify/the-gospel-of-buddha.md) | 1593 | 49 | 28 | 0 | 0.81 |
@@ -380,4 +385,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 517062 | 14126 | 6846 | 6207 | |
+| **மொத்தம்** | 520989 | 14228 | 6896 | 6209 | |

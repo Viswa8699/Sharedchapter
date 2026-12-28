@@ -1,0 +1,291 @@
+{
+ "chapter": 5,
+ "paras": 38,
+ "suspect_before": 3,
+ "fixed": 2,
+ "suspect_after": 1,
+ "median_ratio": 1.11,
+ "mean_sim": 0.792,
+ "paras_detail": {
+  "1": {
+   "sim": 0.968,
+   "chrf": 84.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Once upon a time there was a boy named Jack, and one morning he started to go in search of his fortune."
+  },
+  "2": {
+   "sim": 0.761,
+   "chrf": 26.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "He didn't go far, and then he saw a cat."
+  },
+  "3": {
+   "sim": 0.966,
+   "chrf": 77.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Where are you going, Jack?\" asked the cat."
+  },
+  "4": {
+   "sim": 0.984,
+   "chrf": 83.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going to seek my fortune.\""
+  },
+  "5": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"May I come with you?\""
+  },
+  "6": {
+   "sim": 0.682,
+   "chrf": 35.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes,\" said Jack, \"it is a pleasure to have more.\""
+  },
+  "7": {
+   "sim": 0.402,
+   "chrf": 13.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "So they were shaken and shaken and shaken."
+  },
+  "8": {
+   "sim": 0.858,
+   "chrf": 31.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "They walked a short distance and met a dog."
+  },
+  "9": {
+   "sim": 0.958,
+   "chrf": 77.1,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Where are you going, Jack?\" asked the dog."
+  },
+  "10": {
+   "sim": 0.984,
+   "chrf": 83.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going to seek my fortune.\""
+  },
+  "11": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"May I come with you?\""
+  },
+  "12": {
+   "sim": 0.682,
+   "chrf": 35.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes,\" said Jack, \"it is a pleasure to have more.\""
+  },
+  "13": {
+   "sim": 0.641,
+   "chrf": 47.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "So they were shaken and shaken and shaken. They went a little further and met a goat.",
+   "old_ta": "அவர்கள் குலுங்கி குலுங்கிச் சென்றார்கள். இன்னும் சிறிது தூரம் சென்றபோது ஒரு ஆட்டைச் சந்தித்தார்கள்.",
+   "old_sim": 0.537,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "14": {
+   "sim": 0.832,
+   "chrf": 63.5,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"Where are you going, Jack?\" asked the sheep."
+  },
+  "15": {
+   "sim": 0.984,
+   "chrf": 83.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going to seek my fortune.\""
+  },
+  "16": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"May I come with you?\""
+  },
+  "17": {
+   "sim": 0.682,
+   "chrf": 35.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes,\" said Jack, \"it is a pleasure to have more.\""
+  },
+  "18": {
+   "sim": 0.402,
+   "chrf": 13.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "So they were shaken and shaken and shaken."
+  },
+  "19": {
+   "sim": 0.823,
+   "chrf": 32.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "They were walking a short distance when they came across a bull."
+  },
+  "20": {
+   "sim": 0.868,
+   "chrf": 68.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Where are you going, Jack?\" the bull calf's voice asked."
+  },
+  "21": {
+   "sim": 0.984,
+   "chrf": 83.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going to seek my fortune.\""
+  },
+  "22": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"May I come with you?\""
+  },
+  "23": {
+   "sim": 0.682,
+   "chrf": 35.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes,\" said Jack, \"it is a pleasure to have more.\""
+  },
+  "24": {
+   "sim": 0.402,
+   "chrf": 13.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "So they were shaken and shaken and shaken."
+  },
+  "25": {
+   "sim": 0.451,
+   "chrf": 56.8,
+   "ratio": 1.42,
+   "why": [
+    "meaning"
+   ],
+   "back": "They went a little further, and saw a service."
+  },
+  "26": {
+   "sim": 0.968,
+   "chrf": 79.6,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"Where are you going, Jack?\" asked the rooster."
+  },
+  "27": {
+   "sim": 0.984,
+   "chrf": 83.5,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I'm going to seek my fortune.\""
+  },
+  "28": {
+   "sim": 0.866,
+   "chrf": 50.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"May I come with you?\""
+  },
+  "29": {
+   "sim": 0.682,
+   "chrf": 35.6,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"Yes,\" said Jack, \"it is a pleasure to have more.\""
+  },
+  "30": {
+   "sim": 0.402,
+   "chrf": 13.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "So they were shaken and shaken and shaken."
+  },
+  "31": {
+   "sim": 0.935,
+   "chrf": 50.1,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Well, they went until dark and started thinking about a place where they could stay for the night. At that moment they saw a house and Jack told them to be quiet as they went in through the window. There were some robbers counting money. Jack then came back and told him to wait until he said it, then make as much noise as he could. When they were ready, Jack shouted, the cat screamed, the dog barked, the goat screamed, the bull roared, the rooster crowed, and they all made a terrible noise, and the robbers ran away in fear."
+  },
+  "32": {
+   "sim": 0.975,
+   "chrf": 65.1,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Then they went in and took control of the house. Jack was afraid that the robbers would return at night. So when it was time to go to bed, he put the cat on the swing chair, put the dog under the table, took the goat upstairs, put the bull on the floor, the rooster flew up on the roof, and Jack went to bed."
+  },
+  "33": {
+   "sim": 0.883,
+   "chrf": 39.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The robbers saw that it was starting to get a little dark. They sent someone home to take care of their money. After a while he got scared and came back and told what had happened."
+  },
+  "34": {
+   "sim": 0.83,
+   "chrf": 46.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"I went back home, went inside and tried to sit on the swing chair, and there was an old lady kneeling, who poked her needle thorns on me.\" That's the cat, you know."
+  },
+  "35": {
+   "sim": 0.922,
+   "chrf": 65.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"I went to the table to get the money, and there was a shoemaker under the table who nailed me.\" It was the dog, you know."
+  },
+  "36": {
+   "sim": 0.796,
+   "chrf": 66.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I started upstairs, and there was a man working on the threshing floor, who knocked me down with his stick.\" That's the goat, you know.",
+   "old_ta": "நான் மாடிக்கு போக ஆரம்பித்தேன், அங்கே ஒருத்தர் கதிரடிக்கும் வேலையில இருந்தாரு, அவர் தன்னோட தடியால என்னைத் தள்ளிட்டாரு. அதுதான் அந்த ஆடு, உங்களுக்குத் தெரியும்ல.",
+   "old_sim": 0.522,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "37": {
+   "sim": 0.795,
+   "chrf": 52.4,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I started to go to the dungeon, and there was a man cutting wood, and he cut me with an ax.\" That's the bull, you know."
+  },
+  "38": {
+   "sim": 0.591,
+   "chrf": 33.2,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"But the little boy said from above the house,'Bring him up to me! If he hadn't been screaming'Come on, come on!'I wouldn't have cared. \"That was a stupid thing to do."
+  }
+ }
+}

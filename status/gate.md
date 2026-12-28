@@ -1,6 +1,13 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-28
+- ✅ **சமஸ்கிருத இந்துக் கதைகள்** (hindu-tales-from-the-sanskrit) published: 578 paragraphs, 1 still suspect
+- ✅ **ஆங்கிலத் தேவதைக் கதைகள்** (english-fairy-tales) published: 990 paragraphs, 18 still suspect
+- ✅ **செல்டிக் தேவதைக் கதைகள்** (celtic-fairy-tales) published: 1414 paragraphs, 29 still suspect
+- ✅ **தோட்டக்காரன்** (the-gardener) published: 314 paragraphs, 0 still suspect
+- ✅ **கனி கொய்தல்** (fruit-gathering) published: 631 paragraphs, 7 still suspect
+
+## 2026-12-28
 - ✅ **வங்காளத்தின் காட்சிகள்: தாகூரின் கடிதங்கள்** (glimpses-of-bengal) published: 378 paragraphs, 0 still suspect
 
 ## 2026-12-28

@@ -1,0 +1,38 @@
+{
+ "chapter": 1,
+ "paras": 2,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.994,
+ "paras_detail": {
+  "1": {
+   "sim": 0.988,
+   "chrf": 67.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Most of the lyrics of Love and Life, the translations of which have been published in this book from Bengali, were written much earlier than the serial religious poems in the book Gitanjali. Translations are not always straightforward - sources are sometimes brief and sometimes divergent.",
+   "old_ta": "டபிள்யூ பி யேட்ஸ்: கவிதையின் பதிப்பாசிரியருக்கு நன்றி, இந்தத் தொகுப்பில் எட்டு கவிதைகளை மறுபதிப்பு செய்ய அனுமதி அளித்தமைக்கு, ஒரு கவிதை இதழ்.",
+   "old_sim": 0.29,
+   "old_why": [
+    "meaning",
+    "too-short"
+   ],
+   "fixed": true
+  },
+  "2": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Rabindranath Tagore.",
+   "old_ta": "இந்த நூலில் வெளியிடப்பட்டுள்ள காதல் மற்றும் வாழ்க்கையின் பாடல்கள், பெங்காலி மொழியிலிருந்து மொழிபெயர்க்கப்பட்டவை, கீதாஞ்சலி என்ற புத்தகத்தில் உள்ள தொடர் மத கவிதைகளை விட மிக முன்னதாக எழுதப்பட்டவை. மொழிபெயர்ப்புகள் எப்போதும் நேரடியானவை அல்ல - அசல் சில நேரங்களில் சுருக்கமாகவும் சில நேரங்களில் வேறுபட்டதாகவும் இருக்கும்.",
+   "old_sim": 0.254,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  }
+ }
+}

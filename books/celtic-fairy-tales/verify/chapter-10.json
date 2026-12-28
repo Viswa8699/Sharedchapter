@@ -1,0 +1,947 @@
+{
+ "chapter": 10,
+ "paras": 132,
+ "suspect_before": 2,
+ "fixed": 2,
+ "suspect_after": 0,
+ "median_ratio": 1.25,
+ "mean_sim": 0.815,
+ "paras_detail": {
+  "1": {
+   "sim": 0.879,
+   "chrf": 53.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "During the time that Tuatha Dún Tannán held the sovereignty of Ireland, there was a king ruling in Leinster. He was very fond of listening to stories. Like other princes and chiefs of the island, he had a favourite narrator. He had received a large estate from the king. Before the king went to sleep, he was given the opportunity to tell a story, with the condition that a new story be told every night. He knows a lot of stories. He has aged well, without missing a night. The skill he displayed was such that even if the state or other troubles consumed the king's mind, his narrator was sure to put him to sleep."
+  },
+  "2": {
+   "sim": 0.872,
+   "chrf": 57.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "One morning the narrator got up early and went to his garden, as usual, flipping through the events that would make up a story for the king at night. But this morning he had made a great mistake; after looking around his whole garden, he returned to his house, unable to think of anything new or strange. He had no difficulty in saying, \"Once upon a time there was a king who had three sons\" or \"One day he will be king of Ireland,\" but he could not say anything more. He finally went in to have breakfast and found his wife too confused by his delay."
+  },
+  "3": {
+   "sim": 0.942,
+   "chrf": 77.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Why didn't you come to breakfast, my dear?\" she asked."
+  },
+  "4": {
+   "sim": 0.899,
+   "chrf": 61.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"I have no mind to eat anything,\" replied the narrator; \"until my time in the service of the King of Leinster, when I did not sit down to breakfast without a new story for the evening, but this morning my mind is completely closed, and I do not know what to do. I could die. I shall be forever humiliated when the king calls his narrator this evening."
+  },
+  "5": {
+   "sim": 0.878,
+   "chrf": 68.2,
+   "ratio": 1.13,
+   "why": [],
+   "back": "At this moment, the woman looked out of the window."
+  },
+  "6": {
+   "sim": 0.948,
+   "chrf": 74.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Do you see that black at the end of the field?\" she asked."
+  },
+  "7": {
+   "sim": 0.874,
+   "chrf": 59.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Yes,\" her husband replied."
+  },
+  "8": {
+   "sim": 0.685,
+   "chrf": 60.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "As they approached, they saw a miserly-looking old man lying on the ground with a wooden plank placed next to him."
+  },
+  "9": {
+   "sim": 0.869,
+   "chrf": 45.9,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Good man, who are you?\" asked the narrator."
+  },
+  "10": {
+   "sim": 0.937,
+   "chrf": 71.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, then, it is a small matter who I am. I am a poor, old, lame, deformed, miserable creature, sitting here to rest a while."
+  },
+  "11": {
+   "sim": 0.926,
+   "chrf": 75.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"What are you doing with that box and the dice in your hand?\""
+  },
+  "12": {
+   "sim": 0.909,
+   "chrf": 73.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I am waiting here to see if anyone will come play with me,\" the beggar replied."
+  },
+  "13": {
+   "sim": 0.926,
+   "chrf": 62.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Play with me! What is there to play for a poor old man like you?"
+  },
+  "14": {
+   "sim": 0.926,
+   "chrf": 53.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"There are a hundred gold coins in this leather purse,\" the old man replied."
+  },
+  "15": {
+   "sim": 0.895,
+   "chrf": 69.0,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"You play with him too,\" said the narrator's wife; \"perhaps you will have something to tell the king in the evening.\""
+  },
+  "16": {
+   "sim": 0.815,
+   "chrf": 50.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "A soft stone was placed between them, which they threw at it."
+  },
+  "17": {
+   "sim": 0.686,
+   "chrf": 27.1,
+   "ratio": 0.88,
+   "why": [],
+   "back": "Shortly afterwards the narrator lost all his money."
+  },
+  "18": {
+   "sim": 0.628,
+   "chrf": 36.3,
+   "ratio": 1.53,
+   "why": [],
+   "back": "\"Friend, this will be very useful to you,\" he said. \"What better thing could I hope for, I'm an idiot!\""
+  },
+  "19": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Will you play again?\" asked the old man."
+  },
+  "20": {
+   "sim": 0.805,
+   "chrf": 42.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Don't talk, my friend: all my money belongs to you.\""
+  },
+  "21": {
+   "sim": 0.866,
+   "chrf": 38.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Don't you have chariots and hunting dogs?\""
+  },
+  "22": {
+   "sim": 0.877,
+   "chrf": 67.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Well, what about them!\""
+  },
+  "23": {
+   "sim": 0.64,
+   "chrf": 61.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"I will bet all the money I have against you.\""
+  },
+  "24": {
+   "sim": 0.778,
+   "chrf": 37.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What, what, what! Do you think I'll be able to see my wife walk home with all the money in Ireland? '"
+  },
+  "25": {
+   "sim": 0.547,
+   "chrf": 47.1,
+   "ratio": 1.94,
+   "why": [],
+   "back": "\"Maybe you can win,\" the coughing voice said."
+  },
+  "26": {
+   "sim": 0.733,
+   "chrf": 37.6,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Perhaps I won't,\" said the narrator."
+  },
+  "27": {
+   "sim": 0.956,
+   "chrf": 70.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Husband, play with him,\" said his wife. \"I don't mind walking if you want to, dear.\""
+  },
+  "28": {
+   "sim": 0.749,
+   "chrf": 51.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"I have never denied you before,\" said the narrator, \"and I will not deny you now.\""
+  },
+  "29": {
+   "sim": 0.876,
+   "chrf": 46.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "He sat down again and lost the houses, dogs, and chariot in one fell swoop."
+  },
+  "30": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Will you play again?\" asked the beggar."
+  },
+  "31": {
+   "sim": 0.61,
+   "chrf": 25.7,
+   "ratio": 0.88,
+   "why": [],
+   "back": "\"What are you playing? What else do I have?"
+  },
+  "32": {
+   "sim": 0.902,
+   "chrf": 83.7,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I will bet all my winnings against your wife,\" said the old man."
+  },
+  "33": {
+   "sim": 0.798,
+   "chrf": 46.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The narrator went back quietly, but his wife stopped him."
+  },
+  "34": {
+   "sim": 0.922,
+   "chrf": 63.7,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Accept his offer,\" she said. \"This is the third time, who knows what luck awaits you? Now you will surely succeed."
+  },
+  "35": {
+   "sim": 0.914,
+   "chrf": 55.3,
+   "ratio": 0.93,
+   "why": [],
+   "back": "They played again, and the narrator lost. As soon as he lost, his wife went and sat down next to the ugly old beggar."
+  },
+  "36": {
+   "sim": 0.734,
+   "chrf": 21.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Are you going to leave me like this?\" the narrator asked."
+  },
+  "37": {
+   "sim": 0.844,
+   "chrf": 55.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Of course I succeeded,\" she said. \"You wouldn't cheat a poor man, would you?\""
+  },
+  "38": {
+   "sim": 0.669,
+   "chrf": 52.8,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Do you have anything else to give?\" asked the old man."
+  },
+  "39": {
+   "sim": 0.803,
+   "chrf": 61.1,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"You know very well that I did not,\" replied the narrator."
+  },
+  "40": {
+   "sim": 0.779,
+   "chrf": 41.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I will now commit everything against you, including my wife,\" said the old man."
+  },
+  "41": {
+   "sim": 0.84,
+   "chrf": 70.9,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Again they played, and again the narrator lost."
+  },
+  "42": {
+   "sim": 0.871,
+   "chrf": 30.9,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Okay! Here I am, what do I want?"
+  },
+  "43": {
+   "sim": 0.92,
+   "chrf": 59.3,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"I'll let you know soon,\" said the old man, as he pulled a long rope and a magic wand from his pocket."
+  },
+  "44": {
+   "sim": 0.884,
+   "chrf": 36.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Now,\" he said to the narrator, \"do you want to be a deer, a fox, or a hare?\" Now you have the option, but then you might not get it."
+  },
+  "45": {
+   "sim": 0.727,
+   "chrf": 34.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "To summarize, the narrator chose a rabbit; the old man threw the rope around it and struck it with a magic wand, and lo! A bunny with long ears leaped across the lush green grass."
+  },
+  "46": {
+   "sim": 0.84,
+   "chrf": 54.5,
+   "ratio": 1.29,
+   "why": [],
+   "back": "But it did not last long; who else but his wife called the hunting dogs and set them upon him. The rabbit ran away, and the dogs followed. There was a high wall around the field so that he could not get out no matter how much he ran, and the beggar and the lord watched him beat and double."
+  },
+  "47": {
+   "sim": 0.837,
+   "chrf": 39.4,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He sought refuge in vain with his wife, who again chased him to the dogs, and at last the beggar stopped the dogs and again set the gasping narrator before them with his magic wand."
+  },
+  "48": {
+   "sim": 0.723,
+   "chrf": 33.5,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"How was this game for you?\" asked the beggar."
+  },
+  "49": {
+   "sim": 0.749,
+   "chrf": 44.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"It may be play for others,\" replied the narrator, looking at his wife, \"and for me, I will bear it well to lose it.\""
+  },
+  "50": {
+   "sim": 0.809,
+   "chrf": 55.4,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Would it be out of your will to know who you are, where you come from, and why you are so fond of harassing a poor old man like me?\" he asked the beggar."
+  },
+  "51": {
+   "sim": 0.938,
+   "chrf": 64.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Oh!\" replied the stranger, \"I am a strange good man, poor one day, rich another, but if you want to know more about me or my habits, come with me, and perhaps I may show you more than you can know if you go alone.\""
+  },
+  "52": {
+   "sim": 0.775,
+   "chrf": 33.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I am not the master of myself,\" sighed the narrator, \"whether I go or stay.\""
+  },
+  "53": {
+   "sim": 0.903,
+   "chrf": 56.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "The stranger put a hand in his wallet and looked at a good-looking middle-aged man, who spoke as follows:"
+  },
+  "54": {
+   "sim": 0.922,
+   "chrf": 58.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"Through all that you have heard and seen since I put you in my purse, take charge of this woman and the carriage and the horses and keep them ready whenever I want.\""
+  },
+  "55": {
+   "sim": 0.872,
+   "chrf": 49.0,
+   "ratio": 1.35,
+   "why": [],
+   "back": "As soon as he had finished saying these words, he left them all. The narrator, Red Hugh O'Donnell found himself at Foxes Fort, which was near the fort. He could see everyone, but he could not see anyone."
+  },
+  "56": {
+   "sim": 0.656,
+   "chrf": 36.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "O'Donnell was in his hallway, feeling heavy and exhausted."
+  },
+  "57": {
+   "sim": 0.889,
+   "chrf": 50.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Go out and see who or what is coming,\" he told his doorman."
+  },
+  "58": {
+   "sim": 0.701,
+   "chrf": 51.9,
+   "ratio": 1.45,
+   "why": [],
+   "back": "The guard went inside. He saw a thin, grey beggar. Half of his sword was visible behind him, his two shoes were floating around him in the cold, distant water, the tips of his two ears were visible through his old hat, his two shoulders were visible through his ragged coat, and he had a green Holi wand in his hand."
+  },
+  "59": {
+   "sim": 0.869,
+   "chrf": 71.5,
+   "ratio": 1.81,
+   "why": [],
+   "back": "\"I'll save you, O'Donnell,\" said the pale grey beggar."
+  },
+  "60": {
+   "sim": 0.786,
+   "chrf": 52.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You are, too,\" said O'Donnell. \"Where are you from, and what is your occupation?\""
+  },
+  "61": {
+   "sim": 0.916,
+   "chrf": 61.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"I come from the outermost stream of the earth, from the valleys where the white swans glide, one night in the aisle, one night in the deer, one night in the cold mountainside.\""
+  },
+  "62": {
+   "sim": 0.943,
+   "chrf": 63.0,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"You are a great traveler,\" said O'Donnell."
+  },
+  "63": {
+   "sim": 0.474,
+   "chrf": 46.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Maybe you learned something along the way."
+  },
+  "64": {
+   "sim": 0.659,
+   "chrf": 49.0,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I'm a luggage man,\" said the skinny gray beggar, \"and I'll show you my one piece of luggage for five pieces of silver.\""
+  },
+  "65": {
+   "sim": 0.905,
+   "chrf": 78.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"You will have them,\" said O'Donnell; and the lean grey beggar took out three small straw beams and placed them in his hand."
+  },
+  "66": {
+   "sim": 0.736,
+   "chrf": 42.1,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I will strike the one in the middle,\" he said, \"and leave the other two alone.\""
+  },
+  "67": {
+   "sim": 0.736,
+   "chrf": 26.1,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"You can't do this,\" they all said."
+  },
+  "68": {
+   "sim": 0.821,
+   "chrf": 47.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "But the skinny grey beggar put a finger on the outer straw, rolled up his nose, and blew what was in the middle."
+  },
+  "69": {
+   "sim": 0.963,
+   "chrf": 77.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It is a good trick,\" said O'Donnell; and he gave him five pieces of silver."
+  },
+  "70": {
+   "sim": 0.924,
+   "chrf": 82.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"For half the money,\" said one of the chief's young men, \"I will do the same trick.\""
+  },
+  "71": {
+   "sim": 0.828,
+   "chrf": 41.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Just believe what he says, O'Donnell.\""
+  },
+  "72": {
+   "sim": 0.853,
+   "chrf": 49.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "The young man put three straw sheets in his hand, and blew with one finger at the outer straw sheets; but what happened was that his fist was struck by the straw sheets."
+  },
+  "73": {
+   "sim": 0.69,
+   "chrf": 37.9,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"You are very hurt, and you will be even more hurt,\" O'Donnell said."
+  },
+  "74": {
+   "sim": 0.898,
+   "chrf": 67.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Six pieces, O'Donnell, I'll do another trick for you,\" said the lean grey beggar."
+  },
+  "75": {
+   "sim": 0.565,
+   "chrf": 13.0,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"You'll get six.\""
+  },
+  "76": {
+   "sim": 0.861,
+   "chrf": 48.8,
+   "ratio": 1.73,
+   "why": [],
+   "back": "\"You see my two ears! I will move one, but not the other."
+  },
+  "77": {
+   "sim": 0.907,
+   "chrf": 56.3,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"They're easy to see, they're big enough, but you can't just move one ear, you have to move both ears together.\""
+  },
+  "78": {
+   "sim": 0.847,
+   "chrf": 53.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The skinny grey beggar put his hand to his ear and pulled it."
+  },
+  "79": {
+   "sim": 0.946,
+   "chrf": 70.1,
+   "ratio": 1.33,
+   "why": [],
+   "back": "O'Donnell laughed and gave him six pieces."
+  },
+  "80": {
+   "sim": 0.857,
+   "chrf": 49.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Call it a trick,\" said the armless boy, \"anyone can do it,\" and he raised his hand, and pulled his ear, so he pulled his ear and his head."
+  },
+  "81": {
+   "sim": 0.624,
+   "chrf": 29.2,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"You have pain; there will be more pain,\" O'Donnell said."
+  },
+  "82": {
+   "sim": 0.883,
+   "chrf": 63.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Well, O'Donnell,\" said the lean grey beggar, \"the tricks I have shown you are strange, but I will show you one more strange trick for the same money.\""
+  },
+  "83": {
+   "sim": 0.75,
+   "chrf": 30.2,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I'm telling the truth,\" O'Donnell said."
+  },
+  "84": {
+   "sim": 0.75,
+   "chrf": 40.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The grey donkey also took a bag from his armpit. A ball of silk came out of the bag. He unbolted the ball and threw it slanting into the blue sky. It became a ladder. Then he took a rabbit and put it on the book. It ran. Again he pulled out a red-eared dog. It followed the rabbit and ran fast."
+  },
+  "85": {
+   "sim": 0.811,
+   "chrf": 53.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Now,\" said the pale grey beggar; \"does anyone want to run after the dog?\""
+  },
+  "86": {
+   "sim": 0.938,
+   "chrf": 63.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"I will,\" said the young man of O'Donnell."
+  },
+  "87": {
+   "sim": 0.661,
+   "chrf": 57.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Then, come up,\" said the barber; \"if you kill my rabbit, I warn you that I will cut off your head when you come down.\""
+  },
+  "88": {
+   "sim": 0.784,
+   "chrf": 55.5,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The boy ran towards the thread, and the three soon disappeared. After a long look, the lean grey beggar said: \"The hunting dog has eaten the rabbit, and I think our friend has fallen asleep.\""
+  },
+  "89": {
+   "sim": 0.767,
+   "chrf": 48.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Saying this, he began to spin the thread, and the boy fell into a deep sleep; at the same time, the red-eared dog descended, with the last piece of the rabbit in its mouth."
+  },
+  "90": {
+   "sim": 0.743,
+   "chrf": 44.1,
+   "ratio": 1.24,
+   "why": [],
+   "back": "He cut the young man with the edge of his sword, and he was beheaded. As for the dog, he didn't use it well, unless he used it badly."
+  },
+  "91": {
+   "sim": 0.787,
+   "chrf": 27.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"It gives me joy and fury to have a hunting dog and a young boy killed in my court,\" O'Donnell said."
+  },
+  "92": {
+   "sim": 0.736,
+   "chrf": 51.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Each will be given two pieces of silver,\" said the priest, \"and their heads will be the same as before.\""
+  },
+  "93": {
+   "sim": 0.789,
+   "chrf": 54.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"You'll get it,\" said O'Donnell."
+  },
+  "94": {
+   "sim": 0.809,
+   "chrf": 55.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Five pieces, five more were given to him, and lo! The young man got the head, as did the dog. Although they lived for the rest of their lives, the dog would never touch a rabbit again, and the young man took good care to keep his eyes open."
+  },
+  "95": {
+   "sim": 0.798,
+   "chrf": 54.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "When the dwarf grey beggar disappeared from their sight, no one present could tell whether he had flown away into the air or whether the earth had swallowed him."
+  },
+  "96": {
+   "sim": 0.77,
+   "chrf": 31.7,
+   "ratio": 1.17,
+   "why": [],
+   "back": "He moved like a wave on a wave, like a hurricane after a hurricane, like a severe winter storm, fast, vibrant, happy, and proud. He did not stop until he arrived at the court of the King of Leinster. Leinster leapt to a joyous light over the King's Palace and the city's tower."
+  },
+  "97": {
+   "sim": 0.76,
+   "chrf": 33.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "The King of Leinster was fat and mentally exhausted. It was his time to listen to the story, but he sent right and left and received no news of the narrator."
+  },
+  "98": {
+   "sim": 0.914,
+   "chrf": 52.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Go to the door and see if there is any soul in sight who can tell the doorkeeper anything about my narrator,\" he said."
+  },
+  "99": {
+   "sim": 0.744,
+   "chrf": 46.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "The guard went inside. He saw a thin grey beggar. Half of his sword was visible outside his back. His two old shoes were soaking in the cold road-side water that the tips of his two ears were visible through his old hat. Both of his shoulders were visible through his ragged coat. In his hand was a three-pronged staff."
+  },
+  "100": {
+   "sim": 0.691,
+   "chrf": 44.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"What can you do?\" the doorman asked."
+  },
+  "101": {
+   "sim": 0.845,
+   "chrf": 70.5,
+   "ratio": 1.91,
+   "why": [],
+   "back": "\"I can play,\" said the thin grey beggar."
+  },
+  "102": {
+   "sim": 0.746,
+   "chrf": 21.5,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Don't be afraid,\" he told the narrator, \"you will see everything, but no one will see you.\""
+  },
+  "103": {
+   "sim": 0.561,
+   "chrf": 52.5,
+   "ratio": 1.49,
+   "why": [],
+   "back": "When the king heard that there was an instrumentalist outside, he asked him to come in.",
+   "old_ta": "வெளியே ஒரு யாழுக் கலைஞர் இருப்பதை மன்னர் கேள்விப்பட்டபோது, அவரை உள்ளே வரச் சொன்னார்.",
+   "old_sim": 0.486,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "104": {
+   "sim": 0.922,
+   "chrf": 66.0,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"I have the best harpers in the five-fifths of Ireland,\" he said, and contracted to play them. They did the same, and if they played, the lean grey beggar heard it."
+  },
+  "105": {
+   "sim": 0.696,
+   "chrf": 42.9,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Have you ever heard of anything like this?\" asked the king."
+  },
+  "106": {
+   "sim": 0.851,
+   "chrf": 37.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Oh king, have you ever heard a cat barking at a bowl of stew, or a beetle howling at dusk, or an old woman scolding you?\""
+  },
+  "107": {
+   "sim": 0.907,
+   "chrf": 70.7,
+   "ratio": 1.83,
+   "why": [],
+   "back": "\"I have done so often,\" said the king."
+  },
+  "108": {
+   "sim": 0.649,
+   "chrf": 38.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"These awful sounds are sweeter to me than the sweet sound of your yawning,\" said the pale grey beggar.",
+   "old_ta": "\"உன்னுடைய யாழின் இனிமையான ஒலியை விட இந்த மோசமான ஒலிகளே எனக்கு இனிமையானவை\" என்று அந்த குண்டான சாதுவானவர் கூறினார்.",
+   "old_sim": 0.509,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "109": {
+   "sim": 0.702,
+   "chrf": 54.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "Upon hearing this, the musicians drew their swords and charged towards him, but instead of attacking him, their attacks struck each other, and soon one of the men, not a man, but his neighbour, broke his skull in response."
+  },
+  "110": {
+   "sim": 0.669,
+   "chrf": 36.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Seeing this, the king thought that the musicians should kill each other, not being satisfied with killing their music."
+  },
+  "111": {
+   "sim": 0.914,
+   "chrf": 38.4,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Hang the man who started it all,\" he said; \"if I don't get a story, make me get peace.\""
+  },
+  "112": {
+   "sim": 0.793,
+   "chrf": 47.5,
+   "ratio": 1.33,
+   "why": [],
+   "back": "The guards arrived, seized the lean grey beggar, carried him to the gallows and lifted him high. They went back into the hall, where they saw the lean grey beggar sitting on a bench, holding a mug of wine in his mouth."
+  },
+  "113": {
+   "sim": 0.819,
+   "chrf": 55.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"You are not welcome,\" cried the captain of the guard, \"have you not been executed just now, and what brought you here?\""
+  },
+  "114": {
+   "sim": 0.613,
+   "chrf": 17.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Am I the one, you say?\""
+  },
+  "115": {
+   "sim": 0.949,
+   "chrf": 75.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Who else?\" asked the captain."
+  },
+  "116": {
+   "sim": 0.949,
+   "chrf": 60.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Let your hand become a pig's paw when you think of tying a rope; why should you talk of hanging me?\""
+  },
+  "117": {
+   "sim": 0.833,
+   "chrf": 60.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "They rushed back to the gallows, where the king's favourite brother was executed."
+  },
+  "118": {
+   "sim": 0.826,
+   "chrf": 40.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "They hurried and went in search of the king, who was in a deep sleep."
+  },
+  "119": {
+   "sim": 0.683,
+   "chrf": 36.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"If the king wishes,\" said the captain, \"we have executed the wanderer, but he has come back the same way.\""
+  },
+  "120": {
+   "sim": 0.94,
+   "chrf": 44.3,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The king went back to sleep, saying, \"Hang him again.\""
+  },
+  "121": {
+   "sim": 0.916,
+   "chrf": 61.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "They did as they were told, but what they found was that the King's Chief Harper was hanging where the grey beggar was supposed to be."
+  },
+  "122": {
+   "sim": 0.689,
+   "chrf": 44.8,
+   "ratio": 1.05,
+   "why": [],
+   "back": "The captain of the police force was very confused."
+  },
+  "123": {
+   "sim": 0.841,
+   "chrf": 42.7,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"You want to hang me for the third time?\" asked the grey-haired beggar."
+  },
+  "124": {
+   "sim": 0.93,
+   "chrf": 54.8,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Go where you please,\" said the captain, \"if you go far enough, you may go at your desired pace.\" What you have already given us is enough trouble. \""
+  },
+  "125": {
+   "sim": 0.809,
+   "chrf": 57.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Now you are fair,\" said the beggar; \"if you go back to the gallows, having given up trying to hang a stranger who finds fault with your music, I will not say that your friends will sit badly on the lawn because of what has happened.\""
+  },
+  "126": {
+   "sim": 0.905,
+   "chrf": 62.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He disappeared after saying these words; the narrator found himself where they first met, and where his wife was still with the carriage and horses."
+  },
+  "127": {
+   "sim": 0.767,
+   "chrf": 43.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I won't hurt you anymore,\" said the pale grey beggar. Do whatever you want with your car, your horses, your money, and your wife."
+  },
+  "128": {
+   "sim": 0.816,
+   "chrf": 48.6,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I thank you for all my cart, my houses, and my dogs, but you can keep my wife and my money,\" said the narrator."
+  },
+  "129": {
+   "sim": 0.884,
+   "chrf": 62.4,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No,\" said the other. \"I don't want both, about your wife, don't mistake her for what she did, she couldn't avoid it.\""
+  },
+  "130": {
+   "sim": 0.772,
+   "chrf": 24.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I'm not going to help you! I won't kick my own dogs in the mouth! I will not be thrown out for a poor old man. \""
+  },
+  "131": {
+   "sim": 0.859,
+   "chrf": 60.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I am not so poor as you think, nor so old. I am Angus of the tribe of the Proofs; and there are many good favours which you have done me with the king of Leinster. This morning my mantra told me what you were in trouble with, and I decided to get you out of it. For your wife, the power that changed your body changed her mind. Forget being a husband and wife and forgive, now you have a story when the King of Leinster calls; \"he said and passed away."
+  },
+  "132": {
+   "sim": 0.909,
+   "chrf": 51.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "It is true that he now had a story worthy of a king. He told him everything that had happened to him from the first to the last; the king was laughing so loudly for so long that he could not sleep. He told the narrator not to worry about new stories, but every night for the rest of his life he listened to it again and laughed again at the story of the fat grey beggar."
+  }
+ }
+}
