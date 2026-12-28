@@ -3,7 +3,7 @@
  "paras": 35,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.788,
  "paras_detail": {
@@ -74,16 +74,15 @@
    "sim": 0.475,
    "chrf": 32.0,
    "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "'Oh dear! If you had a little brain, you would have come up with a plan to get out of this mess! '",
    "old_ta": "'அடேங்கப்பா! உனக்கு கொஞ்சம் கூட அறிவே இல்லையா? இந்த சிக்கலில் இருந்து தப்பிக்க ஏதாவது வழி யோசிச்சுப் பாரு!' என்று மனைவி புலம்பினாள்.",
    "old_sim": 0.372,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "11": {
    "sim": 0.804,

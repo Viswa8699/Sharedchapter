@@ -3,7 +3,7 @@
  "paras": 22,
  "suspect_before": 1,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.17,
  "mean_sim": 0.707,
  "paras_detail": {
@@ -67,16 +67,15 @@
    "sim": 0.514,
    "chrf": 44.0,
    "ratio": 0.95,
-   "why": [
-    "meaning"
-   ],
+   "why": [],
    "back": "'Of course!'replied the fox, contented. 'I believe the songs are good, especially when recited well. '",
    "old_ta": "'நிச்சயமாக!' என்று நரி திருப்தியான புன்னகையுடன் பதிலளித்தது. 'குறிப்பாக நன்றாகப் பாடப்பட்டால், நான் பாடிய பாடல்கள் நன்றாக இருக்கும் என்று நான் நம்புகிறேன்.'",
    "old_sim": 0.401,
    "old_why": [
     "meaning"
    ],
-   "fixed": true
+   "fixed": true,
+   "reviewed": true
   },
   "10": {
    "sim": 0.573,

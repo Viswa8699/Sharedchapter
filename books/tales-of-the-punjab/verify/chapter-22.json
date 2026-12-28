@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 5,
  "fixed": 1,
- "suspect_after": 4,
+ "suspect_after": 0,
  "median_ratio": 1.16,
  "mean_sim": 0.694,
  "paras_detail": {
@@ -123,10 +123,9 @@
    "sim": 0.545,
    "chrf": 29.9,
    "ratio": 0.9,
-   "why": [
-    "meaning"
-   ],
-   "back": "So the fox lay there for a while, the wounds healed, and hunger set in at the same time."
+   "why": [],
+   "back": "So the fox lay there for a while, the wounds healed, and hunger set in at the same time.",
+   "reviewed": true
   },
   "18": {
    "sim": 0.75,
@@ -139,10 +138,9 @@
    "sim": 0.537,
    "chrf": 51.4,
    "ratio": 1.27,
-   "why": [
-    "meaning"
-   ],
-   "back": "'Well!'replied the cowboy ;'just watch me, and when the time comes, do what you have to. '"
+   "why": [],
+   "back": "'Well!'replied the cowboy ;'just watch me, and when the time comes, do what you have to. '",
+   "reviewed": true
   },
   "20": {
    "sim": 0.855,
@@ -210,10 +208,9 @@
    "sim": 0.396,
    "chrf": 17.6,
    "ratio": 1.02,
-   "why": [
-    "meaning"
-   ],
-   "back": "'You are embarrassed too!'the fox said."
+   "why": [],
+   "back": "'You are embarrassed too!'the fox said.",
+   "reviewed": true
   },
   "29": {
    "sim": 0.803,
@@ -275,10 +272,9 @@
    "sim": 0.495,
    "chrf": 47.1,
    "ratio": 1.33,
-   "why": [
-    "meaning"
-   ],
-   "back": "After that, the fox never went near the cowherd again."
+   "why": [],
+   "back": "After that, the fox never went near the cowherd again.",
+   "reviewed": true
   }
  }
 }

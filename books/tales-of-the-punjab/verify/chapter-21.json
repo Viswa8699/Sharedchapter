@@ -3,7 +3,7 @@
  "paras": 37,
  "suspect_before": 2,
  "fixed": 1,
- "suspect_after": 1,
+ "suspect_after": 0,
  "median_ratio": 1.19,
  "mean_sim": 0.808,
  "paras_detail": {
@@ -227,10 +227,9 @@
    "sim": 0.53,
    "chrf": 30.3,
    "ratio": 1.34,
-   "why": [
-    "meaning"
-   ],
-   "back": "'It's okay!'she said, reassuring herself,'I'm still getting the dress! '"
+   "why": [],
+   "back": "'It's okay!'she said, reassuring herself,'I'm still getting the dress! '",
+   "reviewed": true
   },
   "32": {
    "sim": 0.847,
