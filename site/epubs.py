@@ -1,11 +1,12 @@
-"""Builds the EPUB of every published book and keeps them as files of one GitHub release (tag "epubs"),
+"""Builds the EPUB of every published book and keeps them as files of GitHub releases (tags: site/shelf.py),
 so they take no room on GitHub Pages (1 GB limit). Only new or changed books are uploaded.
 Run by deploy.yml. `python site/epubs.py --dry` only builds and prints what would change. (GitHub allows 1000 files a release.)"""
 import hashlib, json, os, re, subprocess, sys, time, zipfile
 from build import ROOT, SITE_URL, load_books
 from extras import make_epub
+from shelf import EPUB_TAGS, epub_tag
 
-REPO, TAG = os.environ.get("GITHUB_REPOSITORY", "Viswa8699/Sharedchapter"), "epubs"
+REPO = os.environ.get("GITHUB_REPOSITORY", "Viswa8699/Sharedchapter")
 OUT = os.path.join(ROOT, "_epub")
 
 
@@ -28,13 +29,20 @@ def fingerprint(path):
 
 def main(dry):
     os.makedirs(OUT, exist_ok=True)
-    want = {}
+    want = {t: {} for t in EPUB_TAGS}
     for b in load_books():
         p = os.path.join(OUT, b["slug"] + ".epub"); make_epub(b, p, ROOT, SITE_URL)
-        want[b["slug"] + ".epub"] = (p, f"{b['slug']} {fingerprint(p)}")
-    rel = gh(f"repos/{REPO}/releases/tags/{TAG}", ok404=True)
-    if not rel and not dry:
-        rel = gh(f"repos/{REPO}/releases", "-f", f"tag_name={TAG}", "-f", "name=Shared Chapter EPUB",
+        want[epub_tag(b["slug"])][b["slug"] + ".epub"] = (p, f"{b['slug']} {fingerprint(p)}")
+    left = 100   # at most 100 files a run: GitHub allows 1000 API calls an hour. The rest go with the next deploys
+    for tag in reversed(EPUB_TAGS):   # the new books' release first
+        left -= one_release(tag, want[tag], left, dry)
+
+
+def one_release(tag, want, left, dry):
+    if len(want) > 990: print(f"::warning::release {tag} is nearly full ({len(want)} of 1000 files): add a new one in site/shelf.py")
+    rel = gh(f"repos/{REPO}/releases/tags/{tag}", ok404=True)
+    if not rel and want and not dry:
+        rel = gh(f"repos/{REPO}/releases", "-f", f"tag_name={tag}", "-f", "name=Shared Chapter EPUB" + tag[5:].replace("-", " "),
                  "-f", "body=sharedchapter.org தளத்தில் உள்ள நூல்களின் EPUB கோப்புகள் (Kindle, Play Books, Apple Books).")
     have, page = {}, 1
     while rel:
@@ -42,13 +50,13 @@ def main(dry):
         have.update({a["name"]: a for a in got})
         if len(got) < 100: break
     change = [n for n, (p, label) in want.items() if n not in have or have[n]["label"] != label or have[n]["state"] != "uploaded"]
-    # New books first, then those whose size changed most; at most 100 a run (GitHub allows 1000 API calls an hour), the rest go with the next deploys
+    # New books first (all of them, or their download link would not work), then those whose size changed most
     change.sort(key=lambda n: (n in have, -abs(have[n]["size"] - os.path.getsize(want[n][0])) if n in have else 0))
-    waiting, change = change[100:], change[:100]
-    if waiting: print(f"{len(waiting)} more changed files wait for the next run", flush=True)
+    room = max(left, sum(n not in have for n in change))
+    waiting, change = change[room:], change[:room]
     gone = [n for n in have if n not in want]
-    print(f"{len(want)} books, {len(have)} files in the release, {len(change)} to upload, {len(gone)} to remove", flush=True)
-    if dry: return
+    print(f"{tag}: {len(want)} books, {len(have)} files in the release, {len(change)} to upload, {len(waiting)} wait for the next run, {len(gone)} to remove", flush=True)
+    if dry: return len(change)
     for n in gone: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}")
     for n in change:
         p, label = want[n]
@@ -58,7 +66,8 @@ def main(dry):
         if n in have: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}")
         gh("-X", "PATCH", f"repos/{REPO}/releases/assets/{new['id']}", "-f", f"name={n}", "-f", f"label={label}")
         time.sleep(1)
-    print("done")
+    print(tag, "done")
+    return len(change)
 
 
 if __name__ == "__main__":

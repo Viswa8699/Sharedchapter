@@ -4,6 +4,7 @@ import hashlib as _hl
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extras import SW
+from shelf import epub_tag
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js", "t.js", "me.js", "en.js", "en.json"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
@@ -395,7 +396,7 @@ def build():
 <div class="bkcard"><div class="bktop"><span class="cv">{cover_svg(b,i)}</span><div><h1>{e(b['title_ta'])}</h1>{f"<p class='bken'>{e(b['title_en'])}</p>" if b['title_en'] else ""}<div class="chips">{chips}</div></div></div>
 <p class="about">{e(b.get('about',''))}</p>
 <div class="bkst"><a href="#reviews" id="rating"><b>☆</b><small>மதிப்பிடுங்கள்</small></a><div><b>{rtime}</b><small>வாசிக்கும் நேரம்</small></div><div><b>{len(b['chapters'])}</b><small>அத்தியாயங்கள்</small></div></div>
-<div class="bkact"><button data-save="{b['slug']}">{ICONS['lib']}<span>நூலகம்</span></button><button data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}" title="இணையம் இல்லாமல் படிக்கச் சேமி">{ICONS['down']}<span>பதிவிறக்கு</span></button><a href="{REPO}/releases/download/epubs/{b['slug']}.epub" rel="nofollow" title="Kindle / Play Books-க்கான EPUB">{ICONS['epub']}<span>EPUB</span></a>{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:').replace('class="btn ghost wa"', '').replace(' பகிருங்கள்', '<span>பகிர்</span>')}</div>
+<div class="bkact"><button data-save="{b['slug']}">{ICONS['lib']}<span>நூலகம்</span></button><button data-offline="{e(json.dumps([BASE + bpath] + [BASE + bpath + str(c['n']) + '/' for c in b['chapters']]))}" title="இணையம் இல்லாமல் படிக்கச் சேமி">{ICONS['down']}<span>பதிவிறக்கு</span></button><a href="{REPO}/releases/download/{epub_tag(b['slug'])}/{b['slug']}.epub" rel="nofollow" title="Kindle / Play Books-க்கான EPUB">{ICONS['epub']}<span>EPUB</span></a>{share(SITE_URL + bpath, b['title_ta'] + ' – தமிழில் இலவசமாகப் படியுங்கள்:').replace('class="btn ghost wa"', '').replace(' பகிருங்கள்', '<span>பகிர்</span>')}</div>
 <div class="bkgo" data-go="{b['slug']}">{first}</div></div>
 <a class="bkau" href="{BASE}/search/?q={quote(b['author_ta'])}"><i>{e(b['author_ta'][:1])}</i><span><b>{e(b['author_ta'])}</b><small>{f"இந்தத் தளத்தில் {nby} நூல்கள்" if nby > 1 else "ஆசிரியர்"}</small></span>{'<em>மற்ற நூல்கள் ›</em>' if nby > 1 else ""}</a>
 {f'<div class="btns bkyt">{yt}</div>' if yt else ""}</section>

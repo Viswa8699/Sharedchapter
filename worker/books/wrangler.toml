@@ -1,0 +1,8 @@
+name = "sharedchapter-books"
+main = "index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+routes = [{ pattern = "sharedchapter.org/books/*", zone_name = "sharedchapter.org" }]
+
+[assets]
+directory = "../../_cf"

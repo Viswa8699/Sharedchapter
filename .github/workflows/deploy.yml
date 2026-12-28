@@ -13,12 +13,19 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs: {cf: "${{ steps.shelf.outputs.cf }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install -q pillow || true   # smaller web copies of the covers
       - run: python site/build.py
+      - run: python site/shelf.py split
+      - id: shelf
+        run: echo "cf=$(python site/shelf.py on)" >> "$GITHUB_OUTPUT"
+      - if: steps.shelf.outputs.cf == 'true'
+        uses: actions/upload-artifact@v4
+        with: {name: cf, path: _cf, retention-days: 1}
       - uses: actions/upload-pages-artifact@v3
         with: {path: _site}
   epubs:   # EPUB files live in the "epubs" release, not on Pages; a failure here does not stop the site
@@ -32,9 +39,20 @@ jobs:
       - run: python site/epubs.py
         env:
           GH_TOKEN: ${{ github.token }}
-  deploy:
-    needs: [build, epubs]
-    if: ${{ !cancelled() && needs.build.result == 'success' }}
+  cloudflare:   # books of the second shelf (site/shelf.py); needs the secret CLOUDFLARE_API_TOKEN
+    needs: build
+    if: needs.build.outputs.cf == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: cf, path: _cf}
+      - run: npx --yes wrangler@4 deploy --config worker/books/wrangler.toml
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  deploy:   # waits for Cloudflare: otherwise links to its books would lead nowhere
+    needs: [build, epubs, cloudflare]
+    if: ${{ !cancelled() && needs.build.result == 'success' && (needs.cloudflare.result == 'success' || needs.cloudflare.result == 'skipped') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
