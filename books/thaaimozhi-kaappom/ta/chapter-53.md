@@ -27,4 +27,3 @@ part: ""
 (பாடிக்)
 (இக்கவிதையைப் படிக்கக் கேட்டவாறே கவியரசரின் உயிர் பிரிந்தது.)
 
-(Upload an image to replace this placeholder.)
