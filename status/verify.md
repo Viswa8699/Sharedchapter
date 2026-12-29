@@ -82,6 +82,7 @@
 | [வங்காள நாட்டுப்புறக் கதைகள்](verify/folk-tales-of-bengal.md) | 432 | 41 | 14 | 0 | 0.76 |
 | [ஃபிராங்கண்ஸ்டைன்](verify/frankenstein.md) | 768 | 5 | 1 | 4 | 0.84 |
 | [நட்பும் முதுமையும்](verify/friendship-and-old-age.md) | 144 | 6 | 3 | 4 | 0.83 |
+| [வறுமையிலிருந்து வலிமைக்கு](verify/from-poverty-to-power.md) | 520 | 19 | 6 | 15 | 0.81 |
 | [பூமியிலிருந்து நிலவுக்கு](verify/from-the-earth-to-the-moon.md) | 2221 | 100 | 35 | 0 | 0.78 |
 | [கனி கொய்தல்](verify/fruit-gathering.md) | 631 | 16 | 9 | 7 | 0.79 |
 | [வாழ்க்கை விளையாட்டு மற்றும் அதை விளையாடும் முறை](verify/game-of-life.md) | 631 | 15 | 8 | 8 | 0.83 |
@@ -116,6 +117,7 @@
 | [டாக்டர் ஜெகில், மிஸ்டர் ஹைடு](verify/jekyll-and-hyde.md) | 340 | 5 | 2 | 3 | 0.83 |
 | [மனித குமாரன் இயேசு](verify/jesus-the-son-of-man.md) | 1502 | 12 | 4 | 10 | 0.85 |
 | [ஞான யோகம்: இரண்டாம் பாகம்](verify/jnana-yoga-2.md) | 78 | 1 | 1 | 0 | 0.87 |
+| [ஜான் தோர்ன்டைக்கின் வழக்குகள்](verify/john-thorndykes-cases.md) | 1866 | 31 | 15 | 16 | 0.83 |
 | [பூமியின் மையத்தை நோக்கிப் பயணம்](verify/journey-to-the-center-of-the-earth.md) | 2161 | 64 | 32 | 33 | 0.80 |
 | [தி ஜங்கிள் புக்](verify/jungle-book.md) | 968 | 30 | 18 | 12 | 0.80 |
 | [டார்சனின் காட்டுக் கதைகள்](verify/jungle-tales-of-tarzan.md) | 1030 | 15 | 9 | 7 | 0.82 |
@@ -204,6 +206,7 @@
 | [ஷேக்ஸ்பியர் கதைகள்](verify/tales-from-shakespeare.md) | 1460 | 12 | 5 | 7 | 0.86 |
 | [திகில் மர்மக் கதைகள்](verify/tales-of-terror-and-mystery.md) | 1148 | 30 | 11 | 21 | 0.83 |
 | [பஞ்சாப் கதைகள்](verify/tales-of-the-punjab.md) | 1517 | 27 | 14 | 0 | 0.83 |
+| [சூரியனின் கதைகள்: தென்னிந்திய நாட்டுப்புறக் கதைகள்](verify/tales-of-the-sun.md) | 897 | 34 | 13 | 23 | 0.82 |
 | [டாங்கிள்வுட் கதைகள்](verify/tanglewood-tales.md) | 795 | 6 | 4 | 2 | 0.85 |
 | [தாவோ தே சிங்](verify/tao-te-ching.md) | 342 | 15 | 7 | 7 | 0.81 |
 | [டார்சனும் ஓபாரின் ரத்தினங்களும்](verify/tarzan-and-the-jewels-of-opar.md) | 1123 | 14 | 8 | 6 | 0.82 |
@@ -399,4 +402,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 537986 | 14687 | 7178 | 6405 | |
+| **மொத்தம்** | 541269 | 14771 | 7212 | 6459 | |

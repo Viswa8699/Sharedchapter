@@ -39,7 +39,7 @@
 
 **English:** “I heard ye,” came the oral substitutes for kitchenware. “Ye can apollygise to riff-raff of the streets for settin’ yer unhandy feet on the tails of their frocks, but ye’d walk on the neck of yer wife the length of a clothes-line without so much as a ‘Kiss me fut,’ and I’m sure it’s that long from rubberin’ out the windy for ye and the victuals cold such as there’s money to buy after drinkin’ up yer wages at Gallegher’s every Saturday evenin’, and the gas man here twice to-day for his.”
 
-**தமிழ்:** சமையலறைப் பாத்திரங்களுக்குப் பதிலாக வாய்வழி பதில்கள் வந்தன. "தெருக்களில் இருக்கும் பொறுப்பற்றவர்கள் உங்கள் கால்களை அவர்களின் பாவாடையின் பின்புறத்தில் வைத்து கால் தவறு செய்தால் மன்னிப்பு கேட்கலாம், ஆனால் உங்கள் மனைவியின் கழுத்தில் துணி உலர்த்தும் கயிற்றின் நீளம் வரை நடப்பீர்கள், ஆனால் 'கிஸ் மீ ஃபட்' என்று கூட சொல்ல மாட்டீர்கள், காலிஹெர்ஸில் ஒவ்வொரு சனிக்கிழமை மாலையும் உங்கள் ஊதியத்தை குடித்துவிட்டு பணம் வாங்கினால், இவ்வளவு தூரம் ரப்பர் போல விறைப்பாக இருப்பீர்கள் என்று நான் உறுதியாக நம்புகிறேன், மேலும் இன்று இங்குள்ள எரிவாயு ஊழியர் இரண்டு முறை எரிவாயு நிரப்ப வந்திருக்கிறார்."
+**தமிழ்:** பாத்திரங்களுக்குப் பதிலாக வார்த்தைகள் பறந்து வந்தன. "கேட்டேன், கேட்டேன். தெருவில் போகிற கண்ட பெண்களின் பாவாடை நுனியை மிதித்துவிட்டால் மன்னிப்புக் கேட்பாய். ஆனால் உன் மனைவியின் கழுத்திலேயே நீள நெடுக நடந்தாலும் ஒரு வார்த்தை சொல்ல மாட்டாய். உனக்காக ஜன்னலில் கழுத்தை நீட்டிப் பார்த்துக் கழுத்தே நீண்டுவிட்டது. ஒவ்வொரு சனிக்கிழமையும் கேலகரின் கடையில் நீ சம்பளத்தைக் குடித்துத் தீர்த்த பிறகு மிஞ்சும் காசில் வாங்கிய சாப்பாடும் ஆறிப்போய்விட்டது. எரிவாயுக்காரன் வேறு இன்று இரண்டு முறை பணம் கேட்டு வந்துவிட்டான்!"
 
 **தமிழ் சொல்வது (back-translation):** Oral responses replaced kitchen utensils. The irresponsible people on the streets can put your feet behind their skirts and apologize if you make a foot wrong, but you walk the length of the clothes dryer around your wife's neck and don't even say'Kiss me fat ', and if you drink your paycheck every Saturday evening in Caliher and take the money, I'm sure you'll be as stiff as rubber all this way, and today the gas worker here has come to fill gas twice.
 
@@ -47,7 +47,7 @@
 
 **English:** “Sold that watercolour of the obelisk to a man from Peoria,” he announced overwhelmingly.
 
-**தமிழ்:** "பீரியாவிலிருந்து வந்த ஒரு நபருக்கு அந்த தூபக் கம்பத்தின் வாட்டர்கலரை விற்றேன்," என்று அவர் பெருமளவில் அறிவித்தார்.
+**தமிழ்:** "பியோரியாவிலிருந்து வந்த ஒருவருக்கு அந்த ஸ்தூபி நீர்வண்ணப் படத்தை விற்றுவிட்டேன்" என்று பெருமை பொங்க அறிவித்தான் அவன்.
 
 **தமிழ் சொல்வது (back-translation):** "I sold the watercolour of the incense pole to a person from Berea," he declared wildly.
 
@@ -55,7 +55,7 @@
 
 **English:** Soapy’s mind became cognisant of the fact that the time had come for him to resolve himself into a singular Committee of Ways and Means to provide against the coming rigour. And therefore he moved uneasily on his bench.
 
-**தமிழ்:** வரவிருக்கும் கடுமையான நடவடிக்கைகளுக்கு எதிராக செயல்பட ஒரு தனித்துவமான வழிமுறைக் குழுவை உருவாக்க வேண்டிய நேரம் வந்துவிட்டது என்பதை சோபியின் மனம் உணர்ந்தது. எனவே அவர் தனது பெஞ்சில் அசௌகரியமாக நகர்ந்தார்.
+**தமிழ்:** வரப்போகும் குளிரைச் சமாளிக்க வழி தேடும் குழுவாக, அதுவும் ஒற்றை ஆள் குழுவாக, தான் மாற வேண்டிய நேரம் வந்துவிட்டது என்பது சோபியின் மனதுக்கு எட்டியது. அதனால்தான் பெஞ்சில் நிலைகொள்ளாமல் நெளிந்தான்.
 
 **தமிழ் சொல்வது (back-translation):** Sophie's mind realized that the time had come to form a unique team of modus operandi to act against the impending harsh measures. So he moved uncomfortably on his bench.
 
@@ -63,7 +63,7 @@
 
 **English:** The hibernatorial ambitions of Soapy were not of the highest. In them there were no considerations of Mediterranean cruises, of soporific Southern skies drifting in the Vesuvian Bay. Three months on the Island was what his soul craved. Three months of assured board and bed and congenial company, safe from Boreas and bluecoats, seemed to Soapy the essence of things desirable.
 
-**தமிழ்:** சோபியின் குளிர்கால விடுமுறைக்கான ஆசைகள் பெரியதாக இல்லை. மத்திய தரைக்கடல் பயணங்கள் பற்றியோ, வெசுவியன் விரிகுடாவில் தெற்கு வானம் தூங்கும் மயக்கத்தைப் பற்றியோ அவனுக்கு எந்த எண்ணமும் இல்லை. மூன்று மாதங்கள் அந்தத் தீவில் இருப்பதுதான் அவனுடைய ஆன்மா விரும்பியது. போரியாஸ் மற்றும் நீல கோட் காற்றுகளிலிருந்து பாதுகாப்பாக, உறுதியான தங்குமிடம், படுக்கை மற்றும் இணக்கமான சகவாசம் ஆகியவை சோபிக்கு விரும்பத்தக்க விஷயங்களின் சாரமாகத் தோன்றியது.
+**தமிழ்:** குளிர்காலத்தைப் பற்றி சோபிக்கு இருந்த ஆசை பெரிதல்ல. மத்தியதரைக் கடலில் கப்பல் பயணம், தூங்க வைக்கும் தென்திசை வானம், வெசுவியஸ் விரிகுடாவில் மிதப்பது என்றெல்லாம் எதுவும் அதில் இல்லை. தீவுச் சிறையில் மூன்று மாதம்; அதுதான் அவன் உள்ளம் ஏங்கியது. மூன்று மாதம் நிச்சயமான சாப்பாடு, படுக்கை, ஒத்த மனிதர்களின் துணை; வாடைக் காற்றுக்கும் போலீஸுக்கும் பயமில்லாத வாழ்க்கை. இதைவிட விரும்பத்தக்கது வேறெதுவும் சோபிக்குத் தெரியவில்லை.
 
 **தமிழ் சொல்வது (back-translation):** Sophie's winter holiday desires are not great. He had no idea of the voyages of the Mediterranean or the dreariness of sleeping in the southern sky in the Vesuvian Bay. His soul longed to be on the island for three months. Safe from the winds of Boreas and the blue coat, firm shelter, bedding, and harmonious cohabitation seemed to Sophie the essence of desirable things.
 
@@ -71,7 +71,7 @@
 
 **English:** Five blocks Soapy travelled before his courage permitted him to woo capture again. This time the opportunity presented what he fatuously termed to himself a “cinch.” A young woman of a modest and pleasing guise was standing before a show window gazing with sprightly interest at its display of shaving mugs and inkstands, and two yards from the window a large policeman of severe demeanour leaned against a water plug.
 
-**தமிழ்:** சோபி தனது தைரியம் மீண்டும் ஒருவரை வசீகரித்து சிறைபிடிக்க அனுமதிக்கும் முன் ஐந்து தெருக்களைக் கடந்து சென்றான். இந்த முறை அவன் தனக்குத்தானே "சின்ன வெற்றி" என்று பெருமையாகக் கூறிக்கொண்ட ஒரு வாய்ப்பு கிடைத்தது. அடக்கமான மற்றும் அழகான தோற்றமுடைய ஒரு இளம் பெண், ஷேவிங் குவளைகள் மற்றும் மைக்கூசுகளின் காட்சிக்கு ஆர்வத்துடன் பார்த்துக் கொண்டிருந்தாள். ஜன்னலுக்கு இரண்டு கெஜம் தூரத்தில், கடுமையான நடத்தை கொண்ட ஒரு பெரிய காவலர் தண்ணீர் குழாயில் சாய்ந்திருந்தார்.
+**தமிழ்:** மறுபடியும் கைதாக முயலும் தைரியம் வருவதற்குள் சோபி ஐந்து தெருக்களைக் கடந்துவிட்டான். இந்த முறை கிடைத்த வாய்ப்பை "இது நிச்சயம்" என்று அசட்டு நம்பிக்கையோடு சொல்லிக்கொண்டான். அடக்கமும் அழகும் கொண்ட ஓர் இளம்பெண் ஒரு கடையின் கண்ணாடி ஜன்னல் முன் நின்று, அங்கே வைத்திருந்த சவரக் குவளைகளையும் மைக்கூடுகளையும் ஆர்வத்தோடு பார்த்துக்கொண்டிருந்தாள். அங்கிருந்து இரண்டு கஜ தூரத்தில், கடுமையான முகம் கொண்ட பெரிய போலீஸ்காரர் ஒருவர் தண்ணீர்க் குழாய்மேல் சாய்ந்து நின்றிருந்தார்.
 
 **தமிழ் சொல்வது (back-translation):** Sobhi walked through five streets before his courage allowed him to charm and capture one again. This time he got an opportunity that he himself boasted of as a "small victory." A young woman, modest and beautiful-looking, was looking intently at the display of shaving mugs and microwaves. Two yards away from the window, a large guard with a stern demeanor was leaning on a water pipe.
 
@@ -79,7 +79,7 @@
 
 **English:** The policeman twirled his club, turned his back to Soapy and remarked to a citizen.
 
-**தமிழ்:** காவல்துறையினர் தனது தடியை சுழற்றி, சோபியைப் புறக்கணித்து ஒரு குடிமகனிடம் இவ்வாறு கூறினார்.
+**தமிழ்:** போலீஸ்காரர் தடியைச் சுழற்றியபடி, சோபிக்கு முதுகைக் காட்டித் திரும்பி, அங்கே நின்ற ஒருவரிடம் சொன்னார்:
 
 **தமிழ் சொல்வது (back-translation):** The policeman swung his baton, ignored Sophie and said this to a citizen.
 
@@ -87,7 +87,7 @@
 
 **English:** Disconsolate, Soapy ceased his unavailing racket. Would never a policeman lay hands on him? In his fancy the Island seemed an unattainable Arcadia. He buttoned his thin coat against the chilling wind.
 
-**தமிழ்:** சோகத்தில், சோபி தனது பயனற்ற கூச்சலை நிறுத்தினார். ஒரு காவல்துறை அதிகாரி கூட அவரைத் தொட மாட்டாரா? அவரது கற்பனையில் அந்த தீவு அடைய முடியாத ஒரு சோகமான இடமாகத் தோன்றியது. அவர் தனது மெல்லிய கோட்டை குளிர்காற்றிலிருந்து பாதுகாக்கிக் கொண்டார்.
+**தமிழ்:** மனம் நொந்த சோபி தன் வீண் கூச்சலை நிறுத்தினான். ஒரு போலீஸ்காரர்கூட அவனைப் பிடிக்க மாட்டாரா? அந்தத் தீவு எட்ட முடியாத சொர்க்கமாக அவனுக்குத் தோன்றியது. குளிர்ந்த காற்றுக்கு எதிராகத் தன் மெல்லிய மேற்சட்டையைப் பொத்தானிட்டுக்கொண்டான்.
 
 **தமிழ் சொல்வது (back-translation):** In grief, Sobhi stopped her useless shouting. Wouldn't a police officer even touch him? In his imagination the island seemed a sad place out of reach. He protected his thin coat from the cold wind.
 
@@ -95,7 +95,7 @@
 
 **English:** At length Soapy reached one of the avenues to the east where the glitter and turmoil was but faint. He set his face down this toward Madison Square, for the homing instinct survives even when the home is a park bench.
 
-**தமிழ்:** ஒரு வழியாக சோபி கிழக்கே இருந்த ஒரு பாதையை அடைந்தான். அங்கு வெளிச்சமும், பரபரப்பும் மங்கலாகவே இருந்தது. அவன் தன் முகத்தை மாடிசன் சதுக்கத்தை நோக்கித் திருப்பினான். ஏனெனில், வீடு என்பது ஒரு பூங்கா இருக்கையாக இருந்தாலும், சொந்த ஊருக்குத் திரும்பும் உள்ளுணர்வு எப்போதும் நிலைத்திருக்கும்.
+**தமிழ்:** கடைசியில், பளபளப்பும் பரபரப்பும் மங்கலாகவே தெரியும் கிழக்குப் பக்கத்து அவென்யூ ஒன்றை அடைந்தான். அங்கிருந்து மாடிசன் சதுக்கத்தை நோக்கி நடந்தான். வீடு என்பது பூங்கா பெஞ்சாகவே இருந்தாலும், வீடு திரும்பும் உள்ளுணர்வு சாவதில்லை.
 
 **தமிழ் சொல்வது (back-translation):** On one way, Sobhi reached a path that was to the east. There was no light and no fuss. He turned his face to Madison Square Garden. Because, even if home is a park seat, the instinct to return to hometown will always remain.
 
@@ -111,7 +111,7 @@
 
 **English:** With Rosy held in the clutches of Morpheus for a many-hours deep slumber, and the bloodthirsty parent waiting, armed and forewarned, Ikey felt that his rival was close, indeed, upon discomfiture.
 
-**தமிழ்:** ரோஸி பல மணிநேரங்கள் ஆழ்ந்த தூக்கத்தில் மோர்பியஸின் பிடியில் சிக்கியிருந்ததால், இரத்தம் குடிக்கும் பெற்றோர் ஆயுதங்களுடன் காத்திருந்ததால், இகீ தனது எதிரி நெருங்கிவிட்டதாகவும், உண்மையில், அசௌகரியத்தை ஏற்படுத்தப்போவதாகவும் உணர்ந்தார்.
+**தமிழ்:** ரோஸி பல மணி நேரம் ஆழ்ந்த உறக்கத்தில் கிடப்பாள்; கொலைவெறி கொண்ட தந்தையோ முன்கூட்டியே தெரிந்துகொண்டு ஆயுதத்தோடு காத்திருப்பார். தன் போட்டியாளன் அவமானப்படப் போகும் நேரம் நெருங்கிவிட்டது என்று ஐக்கி நினைத்தான்.
 
 **தமிழ் சொல்வது (back-translation):** With Rosie trapped in Morbius'clutches for hours in a deep sleep, and the blood-sucking parents waiting with weapons, Iggy felt that his enemy was close and, in fact, about to cause him discomfort.
 
@@ -127,7 +127,7 @@
 
 **English:** “Like shtop at the Cas-sino, lady? Gezzer r’freshm’s, ’n lish’n the music. Ev’body shtops.”
 
-**தமிழ்:** "காசினோவில் நிற்பது போலவா அம்மா? கெஸ்ஸர் ஃப்ரெஷ்ம்ஸ், இசையையும் ரசிக்கலாம். எல்லோரும் நிற்பார்கள்."
+**தமிழ்:** "கேசினோவில் நிறுத்தட்டுமா, அம்மா? ஏதாவது குடிக்கலாம், பாட்டுக் கேட்கலாம். எல்லோரும் அங்கே நிறுத்துவார்கள்" என்றார் அவர், நாக்குக் குழற.
 
 **தமிழ் சொல்வது (back-translation):** "Is it like standing in a casino, mom? You can also enjoy music by Gescher Freshms. Everyone will stand. "
 
@@ -135,7 +135,7 @@
 
 **English:** By such epithet was Piggy known to unfortunate ones who had to take him seriously.
 
-**தமிழ்:** இத்தகைய அடைமொழியின் மூலம் தான் பிக்கி துரதிர்ஷ்டவசமானவர்களுக்குத் தெரிந்திருந்தது, அவர்கள் அவரை தீவிரமாக எடுத்துக் கொள்ள வேண்டியிருந்தது.
+**தமிழ்:** பிக்கியை உண்மையாகவே பொறுத்துக்கொள்ள வேண்டிய பாவப்பட்டவர்களிடையே அவனுக்கு அந்தப் பட்டப்பெயர்தான் வழங்கியது.
 
 **தமிழ் சொல்வது (back-translation):** It was through such a proverb that Bhikki became known to the unfortunate, who had to take him seriously.
 
@@ -143,7 +143,7 @@
 
 **English:** “What’s eatin’ you?” demanded the megaphonist, abandoning his professional discourse for pure English.
 
-**தமிழ்:** "என்ன உன்னை அரிக்குது?" என்று உரக்கப் பேசும் ஒலிபெருக்கி நிபுணர், தனது தொழில்முறை பேச்சைக் கைவிட்டு, தூய ஆங்கிலத்தில் கேட்டார்.
+**தமிழ்:** "உனக்கு என்னதான் பிரச்சினை?" என்று தன் தொழில்முறைப் பேச்சை விட்டுவிட்டுச் சாதாரணமாகக் கேட்டான் ஒலிபெருக்கிக்காரன்.
 
 **தமிழ் சொல்வது (back-translation):** "What's bothering you?" asked the loudspeaker expert, in chaste English, giving up his professional talk.
 
@@ -159,6 +159,6 @@
 
 **English:** With this handsome plea Mr. Seeders backed away, and departed, feeling that reparation had been made.
 
-**தமிழ்:** இந்த அழகான வேண்டுகோளுடன் திரு. சீடர்ஸ் பின்வாங்கி, இழப்பீடு வழங்கப்பட்டதாக உணர்ந்து அங்கிருந்து புறப்பட்டார்.
+**தமிழ்:** இந்த அழகான விளக்கத்தோடு, செய்த தவறைச் சரிசெய்துவிட்டோம் என்ற திருப்தியில் திரு. சீடர்ஸ் பின்வாங்கிப் புறப்பட்டுப் போனார்.
 
 **தமிழ் சொல்வது (back-translation):** With this beautiful request, Shri. The disciples retreated, realized that the compensation had been paid, and left.

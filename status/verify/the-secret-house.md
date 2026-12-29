@@ -36,7 +36,7 @@
 
 **English:** "Yours very truly,
 
-**தமிழ்:** உங்களுடைய உண்மையுள்ள,
+**தமிழ்:** தங்கள் உண்மையுள்ள,
 
 **தமிழ் சொல்வது (back-translation):** Your faithful,
 
@@ -44,7 +44,7 @@
 
 **English:** The Pole spread out his hands in a gesture of self-depreciation.
 
-**தமிழ்:** அந்த போலந்து நாட்டவர் தனது கைகளை விரித்து தன்னைப் பற்றித் தானே குறை கூறிக்கொண்டார்.
+**தமிழ்:** அந்தப் போலந்துக்காரர் தன்னடக்கத்தோடு கைகளை விரித்தார்.
 
 **தமிழ் சொல்வது (back-translation):** The Polish man spread out his hands and complained about himself.
 
@@ -60,7 +60,7 @@
 
 **English:** "Mor: Cot.God sav the Keng."
 
-**தமிழ்:** "மோர்: கோட்.கடவுள் கெங்கை காப்பாற்றினார்."
+**தமிழ்:** "மோர்: காட்.காட் சேவ் தி கெங்."
 
 **தமிழ் சொல்வது (back-translation):** More: கோட்.கடவுள் saved the gang.
 
@@ -76,7 +76,7 @@
 
 **English:** "I am desolated!"
 
-**தமிழ்:** "நான் தனிமையாக இருக்கிறேன்!"
+**தமிழ்:** "எனக்கு மிகவும் வருத்தமாக இருக்கிறது!"
 
 **தமிழ் சொல்வது (back-translation):** I am alone!
 
@@ -84,7 +84,7 @@
 
 **English:** But the Count could only spread deprecating hands.
 
-**தமிழ்:** ஆனால் கவுண்டால் வெறுப்பை மட்டுமே வெளிப்படுத்த முடிந்தது.
+**தமிழ்:** ஆனால் கவுண்டால் மன்னிப்புக் கேட்பது போலக் கைகளை விரிக்கத்தான் முடிந்தது.
 
 **தமிழ் சொல்வது (back-translation):** But the Count could only express disgust.
 
@@ -92,7 +92,7 @@
 
 **English:** Poltavo frowned.
 
-**தமிழ்:** போல்தாவோ முகம் சுளித்தார்.
+**தமிழ்:** போல்டாவோ முகம் சுளித்தார்.
 
 **தமிழ் சொல்வது (back-translation):** Boltao frowned.
 
@@ -116,7 +116,7 @@
 
 **English:** As T. B. had said, Poltavo had returned from his brief sojourn in Great Bradley, and emerged into society a new and more radiant being than ever he had been before.
 
-**தமிழ்:** டி.பி கூறியது போல, பொல்டாவோ கிரேட் பிராட்லியில் தனது குறுகிய பயணத்திலிருந்து திரும்பி வந்து, முன்பு இருந்ததை விட புதிய மற்றும் பிரகாசமான ஒருவராக சமூகத்தில் வெளிப்பட்டார்.
+**தமிழ்:** டி.பி கூறியது போல, போல்டாவோ கிரேட் பிராட்லியில் தனது குறுகிய பயணத்திலிருந்து திரும்பி வந்து, முன்பு இருந்ததை விட புதிய மற்றும் பிரகாசமான ஒருவராக சமூகத்தில் வெளிப்பட்டார்.
 
 **தமிழ் சொல்வது (back-translation):** As டி.பி said, Boltao came back from his short trip in Great Bradley and emerged into society as someone new and brighter than before.
 
@@ -132,7 +132,7 @@
 
 **English:** "Mor: Cot.God sav the Keng."
 
-**தமிழ்:** "மோர்: கோட்.கடவுள் கெங்கை காப்பாற்றினார்."
+**தமிழ்:** "மோர்: காட்.காட் சேவ் தி கெங்."
 
 **தமிழ் சொல்வது (back-translation):** More: கோட்.கடவுள் saved the gang.
 
@@ -148,7 +148,7 @@
 
 **English:** Poltavo handed over a sealed packet, receiving in exchange the messenger's.
 
-**தமிழ்:** போல்தாவோ ஒரு சீல் வைக்கப்பட்ட பாக்கெட்டை வழங்கினார், அதற்கு பதிலாக தூதரின் பாக்கெட்டைப் பெற்றார்.
+**தமிழ்:** போல்டாவோ ஒரு சீல் வைக்கப்பட்ட பாக்கெட்டை வழங்கினார், அதற்கு பதிலாக தூதரின் பாக்கெட்டைப் பெற்றார்.
 
 **தமிழ் சொல்வது (back-translation):** Boltao delivered a sealed packet and received the ambassador's packet instead.
 
@@ -156,6 +156,6 @@
 
 **English:** "This is an historic meeting," Poltavo went on gaily. His heart was light and his spirits as buoyant as ever they had been in his life. All the prospects which this envelope, now bulging in his pocket, promised, rose vividly before his eyes.
 
-**தமிழ்:** "இது ஒரு வரலாற்றுச் சிறப்புமிக்க சந்திப்பு," என்று பொல்டாவோ மகிழ்ச்சியுடன் கூறினார். அவரது இதயம் இலகுவாகவும், அவரது மனநிலை அவரது வாழ்க்கையில் எப்போதும் இல்லாத அளவுக்கு உற்சாகமாகவும் இருந்தது. அவரது பாக்கெட்டில் இப்போது புடைத்துக்கொண்டிருக்கும் இந்த உறை, அவருக்கு அளித்த வாக்குறுதிகள் அனைத்தும் அவரது கண்முன்னே தெளிவாகத் தோன்றின.
+**தமிழ்:** "இது ஒரு வரலாற்றுச் சிறப்புமிக்க சந்திப்பு," என்று போல்டாவோ மகிழ்ச்சியுடன் கூறினார். அவரது இதயம் இலகுவாகவும், அவரது மனநிலை அவரது வாழ்க்கையில் எப்போதும் இல்லாத அளவுக்கு உற்சாகமாகவும் இருந்தது. அவரது பாக்கெட்டில் இப்போது புடைத்துக்கொண்டிருக்கும் இந்த உறை, அவருக்கு அளித்த வாக்குறுதிகள் அனைத்தும் அவரது கண்முன்னே தெளிவாகத் தோன்றின.
 
 **தமிழ் சொல்வது (back-translation):** "It was a historic meeting," Boltao said cheerfully. His heart was light and his mood was as lively as ever in his life. This envelope, now tucked in his pocket, and all the promises made to him were clearly visible in front of his eyes.

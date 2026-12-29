@@ -72,7 +72,7 @@
 
 **English:** "Now Miss Beale, I don't know whether I ought to explain or whether my learned and distinguished friend prefers to save me the trouble."
 
-**தமிழ்:** "இப்போது மிஸ் பீல், நான் விளக்க வேண்டுமா அல்லது எனது கற்றறிந்த மற்றும் புகழ்பெற்ற நண்பர் எனக்கு சிரமத்தை தவிர்க்க விரும்புகிறாரா என்று எனக்குத் தெரியவில்லை."
+**தமிழ்:** "இப்போது, மிஸ் பீல், இதை நான் விளக்க வேண்டுமா, அல்லது என் கற்றறிந்த நண்பரே அந்தச் சிரமத்தை ஏற்றுக்கொள்வாரா என்று தெரியவில்லை."
 
 **தமிழ் சொல்வது (back-translation):** Now Miss Peel, I do not know whether I should explain or whether my learned and distinguished friend would like to avoid inconvenience to me.
 
@@ -80,7 +80,7 @@
 
 **English:** The girl had listened in some bewilderment to this recital.
 
-**தமிழ்:** அந்தப் பெண் குழப்பத்துடன் இந்த பாடலை கேட்டாள்.
+**தமிழ்:** அவர் சொன்னதை எல்லாம் அந்தப் பெண் குழப்பத்தோடு கேட்டுக்கொண்டிருந்தாள்.
 
 **தமிழ் சொல்வது (back-translation):** The woman listened to this song with confusion.
 
@@ -96,7 +96,7 @@
 
 **English:** "Wounded vanity? Do you mean pique?"
 
-**தமிழ்:** "காயமடைந்த கர்வம்? நீங்கள் கோபத்தை குறிக்கிறீர்களா?"
+**தமிழ்:** "தற்பெருமை புண்பட்டதா? கோபம் என்று சொல்ல வருகிறீர்களா?"
 
 **தமிழ் சொல்வது (back-translation):** "Injured pride? Do you mean anger?
 
@@ -120,7 +120,7 @@
 
 **English:** "Beg pardon, miss," he said raucously, "name of Jaggs! And I have reported for dooty!"
 
-**தமிழ்:** "மன்னிக்கவும், அம்மா," என்று அவர் உரத்த குரலில் கூறினார், "ஜாக்ஸ் என்று பெயர்! நான் டூட்டிக்கு அறிக்கை செய்திருக்கிறேன்!"
+**தமிழ்:** "மன்னிக்க வேண்டும் அம்மா" என்று கரகரத்த குரலில் சொன்னார் அவர். "என் பெயர் ஜாக்ஸ்! வேலைக்கு வந்திருக்கிறேன்!"
 
 **தமிழ் சொல்வது (back-translation):** "Sorry, Mom," he said in a loud voice, "the name's Jacks! I have reported to duty!
 
@@ -128,7 +128,7 @@
 
 **English:** "That's all right, miss," he said, in his hoarse voice. "Dooty is dooty!"
 
-**தமிழ்:** "பரவாயில்லை, அம்மா," என்று அவர் கரகரப்பான குரலில் கூறினார். "டூட்டி என்பது டூட்டி!"
+**தமிழ்:** "பரவாயில்லை அம்மா" என்றார் அவர் கரகரப்பான குரலில். "கடமை கடமைதான்!"
 
 **தமிழ் சொல்வது (back-translation):** "It's okay, Mom," he said in a hoarse voice. "Dutee is Dutee!"
 
@@ -144,7 +144,7 @@
 
 **English:** "It is nothing to snigger about," growled Briggerland savagely.
 
-**தமிழ்:** "இதில் சிரிப்பதற்கு ஒன்றுமில்லை," என்று பிரிகர்லேண்ட் ஆக்ரோஷமாக கத்தினார்.
+**தமிழ்:** "இதில் சிரிக்க ஒன்றுமில்லை" என்று மூர்க்கமாக உறுமினார் பிரிகர்லேண்ட்.
 
 **தமிழ் சொல்வது (back-translation):** "There's nothing to laugh about," Brickerland shouted aggressively.
 
@@ -160,7 +160,7 @@
 
 **English:** "A pretty place by all accounts," volunteered Mr. Jaggs.
 
-**தமிழ்:** "எல்லா கணக்குகளின்படி இது ஒரு அழகான இடம்" என்று திரு. ஜாக்ஸ் கூறினார்.
+**தமிழ்:** "எல்லோரும் சொல்வதைப் பார்த்தால் அது அழகான இடம்தான்" என்றார் திரு. ஜாக்ஸ்.
 
 **தமிழ் சொல்வது (back-translation):** "By all accounts it is a beautiful place," said Mr. Jacks said.
 
@@ -168,7 +168,7 @@
 
 **English:** "I'd rather have a briar, miss," said old Jaggs mistakenly.
 
-**தமிழ்:** "எனக்கு முட்செடி வேண்டும், அம்மா," என்று வயதான ஜாக்ஸ் தவறுதலாகக் கூறினார்.
+**தமிழ்:** "எனக்கு மரக்குழாய்தான் பிடிக்கும், அம்மா" என்று தவறாகப் புரிந்துகொண்டு சொன்னார் கிழவர் ஜாக்ஸ்.
 
 **தமிழ் சொல்வது (back-translation):** "I want a mustache, Mom," the old man said, mistaking Jacques for a mole.
 
@@ -176,7 +176,7 @@
 
 **English:** "Not since I was a baby—and then I believe the operation was not a success."
 
-**தமிழ்:** "நான் குழந்தையாக இருந்ததிலிருந்து இல்லை-பின்னர் அந்த அறுவை சிகிச்சை வெற்றி பெறவில்லை என்று நான் நம்புகிறேன்."
+**தமிழ்:** "குழந்தையாக இருந்தபோது போட்டதுதான். அப்போதும் அது சரியாகப் பலிக்கவில்லை என்று நினைக்கிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** I haven't since I was a kid - and then I'm sure that surgery wasn't successful.
 
@@ -184,7 +184,7 @@
 
 **English:** "Have your nerves gone wrong?"
 
-**தமிழ்:** "உங்களுக்கு என்ன பைத்தியம் பிடிச்சிருக்கு?"
+**தமிழ்:** "உனக்கு நரம்பு தளர்ந்துவிட்டதா?"
 
 **தமிழ் சொல்வது (back-translation):** What are you crazy about?
 
@@ -192,7 +192,7 @@
 
 **English:** Mr. Stepney had been unusually glum and silent, for he was piqued by the tactless appearance of the Briggerlands.
 
-**தமிழ்:** திரு. ஸ்டெப்னி வழக்கத்திற்கு மாறாக சோகமாகவும் அமைதியாகவும் இருந்தார், ஏனெனில் பிரிகர்லாண்ட்ஸின் தந்திரமற்ற தோற்றத்தால் அவர் கோபமடைந்தார்.
+**தமிழ்:** திரு. ஸ்டெப்னி வழக்கத்துக்கு மாறாக முகவாட்டத்தோடும் மௌனமாகவும் இருந்தார்; பிரிகர்லேண்ட் குடும்பத்தினர் நேரம் காலம் தெரியாமல் வந்து சேர்ந்தது அவருக்கு எரிச்சலூட்டியது.
 
 **தமிழ் சொல்வது (back-translation):** Mr. Stephanie was unusually sad and silent, as she was annoyed by the Brickerlands'tactless appearance.
 
@@ -216,7 +216,7 @@
 
 **English:** "All right, miss," he said in a hoarse whisper, "it's only old Jaggs."
 
-**தமிழ்:** "சரி, அம்மா," என்று கரகரப்பான குரலில் அவர் கூறினார், "இது வெறும் வயதான ஜாக்ஸ் தான்."
+**தமிழ்:** "பயப்படாதீர்கள் அம்மா" என்று கரகரப்பாக முணுமுணுத்தார் அவர். "கிழவன் ஜாக்ஸ்தான்."
 
 **தமிழ் சொல்வது (back-translation):** "Well, Mom," he said in a hoarse voice, "it's just old Jacks."
 
@@ -224,7 +224,7 @@
 
 **English:** "You take a rebuff very easily," said the girl, but he shook his head.
 
-**தமிழ்:** "நீங்கள் மிக எளிதாக மறுப்பை ஏற்றுக்கொள்கிறீர்கள்," என்று அந்தப் பெண் கூறினாள், ஆனால் அவர் தலையை ஆட்டினார்.
+**தமிழ்:** "மறுத்துப் பேசினால் மிக எளிதாக ஏற்றுக்கொள்கிறீர்களே" என்றாள் அந்தப் பெண். ஆனால் அவர் இல்லை என்று தலையாட்டினார்.
 
 **தமிழ் சொல்வது (back-translation):** "You accept the refusal very easily," the woman said, but he nodded.
 
@@ -264,7 +264,7 @@
 
 **English:** Mr. Briggerland was going to say something, but thought better of it.
 
-**தமிழ்:** திரு. பிரிஜ்ஜர்லேண்ட் ஏதோ சொல்லவிருந்தார், ஆனால் அதைச் செய்ய வேண்டாம் என்று முடிவு செய்தார்.
+**தமிழ்:** திரு. பிரிகர்லேண்ட் ஏதோ சொல்லவிருந்தார், ஆனால் அதைச் செய்ய வேண்டாம் என்று முடிவு செய்தார்.
 
 **தமிழ் சொல்வது (back-translation):** Mr. Bridgerland was about to say something, but decided not to do it.
 
@@ -288,7 +288,7 @@
 
 **English:** "M'sieur, it was I who was hasty," said Mordon huskily, "it was unpardonable...."
 
-**தமிழ்:** "மியா, அவசரப்பட்டேன் நான் தான்," என்று மார்டன் கரகரப்பாகச் சொன்னார், "அது மன்னிக்க முடியாதது...."
+**தமிழ்:** "ஐயா, அவசரப்பட்டது நான்தான்" என்றான் மோர்டன் கரகரப்பாக. "அது மன்னிக்க முடியாதது..."
 
 **தமிழ் சொல்வது (back-translation):** "Mia, I'm in a hurry," Marton said, and added, "That's unforgivable."
 
@@ -296,7 +296,7 @@
 
 **English:** "I haven't the slightest notion," said Mr. Briggerland in surprise. "I had no idea it was lost—I'd lost sight of it for some weeks. Can it be that Mordon—but no, I must not think so evilly of him."
 
-**தமிழ்:** "எனக்கு எந்தவிதமான எண்ணமும் இல்லை," என்று திரு. பிரிகர்லேண்ட் ஆச்சரியத்துடன் கூறினார். "அது தொலைந்துவிட்டது என்று எனக்குத் தெரியாது-சில வாரங்களாக நான் அதைக் காணவில்லை. அது மார்டன் என்பதாக இருக்க முடியுமா-ஆனால் இல்லை, நான் அவரைப் பற்றி மோசமாக நினைக்கக் கூடாது."
+**தமிழ்:** "எனக்கு எதுவுமே தெரியாது" என்று வியந்தார் திரு. பிரிகர்லேண்ட். "அது தொலைந்ததே எனக்குத் தெரியாது; சில வாரங்களாகவே அது என் கண்ணில் படவில்லை. ஒருவேளை மோர்டனாக இருக்குமோ... இல்லை, அவனைப் பற்றி அவ்வளவு மோசமாக நினைக்கக் கூடாது."
 
 **தமிழ் சொல்வது (back-translation):** "I have no idea," Mr. Brickerland said in surprise. "I didn't know it was lost - I hadn't seen it for a few weeks. Could it be Marton - but no, I shouldn't feel bad for him.
 

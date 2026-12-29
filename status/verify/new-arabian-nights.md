@@ -47,7 +47,7 @@
 
 **English:** His Highness could not help reflecting, as the young man departed, that he would have sold his opportunity for a much more moderate sum.
 
-**தமிழ்:** இளைஞர் புறப்பட்டதும், அவர் தனது வாய்ப்பை மிகக் குறைந்த தொகைக்கு விற்றிருப்பார் என்று உயர் மன்னா நினைத்தார்.
+**தமிழ்:** அந்த இளைஞன் போனதும், இதைவிட மிகக் குறைந்த தொகைக்கே அவன் தன் வாய்ப்பை விற்றிருப்பான் என்று இளவரசரால் நினைக்காமல் இருக்க முடியவில்லை.
 
 **தமிழ் சொல்வது (back-translation):** The high manna thought that once the youth left, he would have sold his offer for a very small amount.
 
@@ -55,7 +55,7 @@
 
 **English:** “Will your Highness pardon my zeal?” said a well known voice.
 
-**தமிழ்:** "உயர் மன்னா, என் ஆர்வத்தை மன்னிக்க முடியுமா?" என்று ஒரு பிரபலமான குரல் கேட்டது.
+**தமிழ்:** "என் ஆர்வத்தை மேன்மை தங்கிய தாங்கள் மன்னிப்பீர்களா?" என்றது நன்கு பழகிய ஒரு குரல்.
 
 **தமிழ் சொல்வது (back-translation):** "High Manna, can you pardon my curiosity?" asked a famous voice.
 
@@ -95,7 +95,7 @@
 
 **English:** A deplorable explosion of oaths was the Dictator’s first reply.
 
-**தமிழ்:** அரசியல் தலைவரின் முதல் பதில், "எவ்வளவு மோசமான வாக்குறுதிகள்!" என்பதாக இருந்தது.
+**தமிழ்:** சர்வாதிகாரியின் முதல் பதிலாகக் கேட்கச் சகிக்காத வசைமாரி வெடித்தது.
 
 **தமிழ் சொல்வது (back-translation):** The first response of the political leader was, "What a bunch of bad promises!"
 
@@ -111,7 +111,7 @@
 
 **English:** “Peril?” I repeated. “Peril from whom? From Northmour?”
 
-**தமிழ்:** "ஆபத்தா?" நான் மீண்டும் கேட்டேன். "யாருடைய ஆபத்தா? நார்த்மோர் என்பவரிடமிருந்து?"
+**தமிழ்:** "ஆபத்தா?" என்று திருப்பிக் கேட்டேன். "யாரிடமிருந்து ஆபத்து? நார்த்மோரிடமிருந்தா?"
 
 **தமிழ் சொல்வது (back-translation):** "Danger?" I asked again. "Who is at risk? From Northmore?
 
@@ -127,7 +127,7 @@
 
 **English:** I, for my part, leaped at this opportunity for a little further light.
 
-**தமிழ்:** எனக்குக் கிடைத்த இந்த வாய்ப்பை பயன்படுத்திக் கொண்டு, நான் சிறிது நேரம் வெளிச்சத்தைப் பாய்ச்சினேன்.
+**தமிழ்:** இன்னும் கொஞ்சம் விவரம் தெரிந்துகொள்ளக் கிடைத்த இந்த வாய்ப்பை நான் உடனே பற்றிக்கொண்டேன்.
 
 **தமிழ் சொல்வது (back-translation):** Taking advantage of this opportunity, I shed light for a while.
 
@@ -135,7 +135,7 @@
 
 **English:** “As you please,” said he. “You’ve been a prig in life; a prig you’ll die.”
 
-**தமிழ்:** "உங்கள் விருப்பப்படி," என்று அவர் கூறினார். "வாழ்க்கையில் நீங்கள் ஒரு பிடிவாதக்காரராகவே இருந்தீர்கள்; பிடிவாதமாகவே இறந்துவிடுவீர்கள்."
+**தமிழ்:** "உங்கள் விருப்பம்" என்றான் அவன். "வாழ்நாள் முழுவதும் தற்பெருமைக்காரனாக இருந்தீர்கள்; சாகும்போதும் அப்படியே சாவீர்கள்."
 
 **தமிழ் சொல்வது (back-translation):** "As you wish," he said. "In life you have been a stubborn man; you will die a stubborn man."
 
@@ -159,7 +159,7 @@
 
 **English:** “Well, something of that sort,” Villon admitted with a quaver.
 
-**தமிழ்:** "சரி, அதுபோன்ற ஏதோ ஒன்று," என்று வில்லன் ஒரு நடுக்கத்துடன் ஒப்புக்கொண்டார்.
+**தமிழ்:** "சரி, அதுபோன்ற ஏதோ ஒன்று," என்று வில்லோன் ஒரு நடுக்கத்துடன் ஒப்புக்கொண்டார்.
 
 **தமிழ் சொல்வது (back-translation):** "Well, something like that," the villain admitted with a shudder.
 
@@ -167,7 +167,7 @@
 
 **English:** “One rogue the fewer, I dare say,” observed the master of the house.
 
-**தமிழ்:** "குற்றவாளி குறைந்து கொண்டே போகிறது, நான் உறுதியாகச் சொல்ல முடியும்," என்று அந்த வீட்டின் எஜமானர் கூறினார்.
+**தமிழ்:** "ஒரு போக்கிரி குறைந்தான் என்று சொல்லலாம்" என்றார் அந்த வீட்டின் தலைவர்.
 
 **தமிழ் சொல்வது (back-translation):** "The criminal is on the wane, I can say that for sure," said the master of the house.
 

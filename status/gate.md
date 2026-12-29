@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-29
+- ✅ **ஜான் தோர்ன்டைக்கின் வழக்குகள்** (john-thorndykes-cases) published: 1866 paragraphs, 16 still suspect
+- ✅ **சூரியனின் கதைகள்: தென்னிந்திய நாட்டுப்புறக் கதைகள்** (tales-of-the-sun) published: 897 paragraphs, 23 still suspect
+- ✅ **வறுமையிலிருந்து வலிமைக்கு** (from-poverty-to-power) published: 520 paragraphs, 15 still suspect
+
+## 2026-12-29
 - ✅ **ரகசிய மாளிகை** (the-secret-house) published: 1880 paragraphs, 16 still suspect
 - ✅ **அதிகம் தெரிந்த மனிதர்** (the-man-who-knew-too-much) published: 1002 paragraphs, 9 still suspect
 - ✅ **நாற்பது லட்சம் பேர்: சிறுகதைகள்** (the-four-million) published: 1081 paragraphs, 16 still suspect

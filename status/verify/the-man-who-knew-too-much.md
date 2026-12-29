@@ -23,7 +23,7 @@
 
 **English:** “It will never be cleared up,” said the pale Symon. “If anybody could clear it up, you could. But nobody could.”
 
-**தமிழ்:** "இது ஒருபோதும் தீர்க்கப்படாது," என்று வெளிறிய சைமன் கூறினார். "யாராவது இதைத் தீர்க்க முடிந்தால், உங்களால் முடியும். ஆனால் யாராலும் முடியவில்லை."
+**தமிழ்:** "இது ஒருபோதும் தெளிவாகப் போவதில்லை" என்றார் முகம் வெளிறிய சைமன். "யாராலாவது முடியும் என்றால் உங்களால்தான் முடியும். ஆனால் யாராலும் முடியாது."
 
 **தமிழ் சொல்வது (back-translation):** "It'll never be solved," said a pale Simon. "If anyone can solve this, you can. But no one could.
 
@@ -47,7 +47,7 @@
 
 **English:** The duke suddenly clenched his hands and said, thickly, “Well, I had a motive.”
 
-**தமிழ்:** திடீரென கைகளை இறுகப் பிடித்துக்கொண்டு, "சரி, எனக்கு ஒரு நோக்கம் இருந்தது" என்று டக் கூறினார்.
+**தமிழ்:** பிரபு திடீரென்று கைகளை இறுக மூடிக்கொண்டு, கரகரத்த குரலில், "ஆமாம், எனக்கு ஒரு நோக்கம் இருந்தது" என்றார்.
 
 **தமிழ் சொல்வது (back-translation):** Suddenly, Doug said, holding his hands tight, "Well, I had a purpose."
 
@@ -63,7 +63,7 @@
 
 **English:** “Well, take Verner,” continued Horne Fisher. “If we want to attack Verner, why not attack him? Why compliment him on being a romantic reactionary aristocrat? Who is Verner? Where does he come from? His name sounds old, but I never heard of it before, as the man said of the Crucifixion. Why talk about his blue blood? His blood may be gamboge yellow with green spots, for all anybody knows. All we know is that the old squire, Hawker, somehow ran through his money (and his second wife’s, I suppose, for she was rich enough), and sold the estate to a man named Verner. What did he make his money in? Oil? Army contracts?”
 
-**தமிழ்:** "சரி, வெர்னரையே எடுத்துக்கொள்வோம்," என்று ஹார்ன் ஃபிஷர் தொடர்ந்தார். "நாம் வெர்னரைத் தாக்க விரும்பினால், ஏன் அவரைத் தாக்கக்கூடாது? அவர் ஒரு காதல் பிறழ்வுவாத பிரபு என்று பாராட்டுவது ஏன்? வெர்னர் யார்? அவர் எங்கிருந்து வருகிறார்? அவருடைய பெயர் பழமையானதாகத் தோன்றுகிறது, ஆனால் சிலுவையில் அறையப்பட்டதைப் பற்றி அந்த மனிதர் சொன்னது போல், நான் இதற்கு முன்பு கேள்விப்பட்டதில்லை. அவருடைய நீல இரத்தம் பற்றி ஏன் பேச வேண்டும்? அவருடைய இரத்தம் பச்சை புள்ளிகளுடன் கூடிய காம்போஜ் மஞ்சள் நிறமாக இருக்கலாம், யாருக்குத் தெரியும். பழைய ஸ்குயர், ஹாக்கர், எப்படியோ அவருடைய பணத்தை (மற்றும் அவருடைய இரண்டாவது மனைவியின் பணத்தையும், அவர் போதுமான பணக்காரர் என்பதால்) செலவழித்து, வெர்னர் என்ற ஒருவருக்கு அந்த எஸ்டேட்டை விற்றுவிட்டார் என்பது மட்டுமே எங்களுக்குத் தெரியும். அவர் எதில் பணம் சம்பாதித்தார்? எண்ணெய்யா? இராணுவ ஒப்பந்தங்களா?"
+**தமிழ்:** "சரி, வெர்னரையே எடுத்துக்கொள்வோம்" என்று தொடர்ந்தார் ஹார்ன் ஃபிஷர். "வெர்னரைத் தாக்க வேண்டும் என்றால், நேராக அவரையே தாக்கினால் என்ன? பழமையை விரும்பும் கற்பனாவாதப் பிரபு என்று ஏன் அவரைப் பாராட்ட வேண்டும்? யார் இந்த வெர்னர்? எங்கிருந்து வந்தார்? பெயர் பழமையாகத்தான் இருக்கிறது; ஆனால் நான் இதுவரை கேள்விப்பட்டதே இல்லை. அவருடைய பரம்பரை நீல இரத்தத்தைப் பற்றி ஏன் பேச வேண்டும்? அது பச்சைப் புள்ளிகளோடு மஞ்சளாகக்கூட இருக்கலாம், யாருக்குத் தெரியும்? நமக்குத் தெரிந்தது எல்லாம், பழைய பண்ணையார் ஹாக்கர் எப்படியோ தன் பணத்தை எல்லாம் தீர்த்துவிட்டார் (பணக்காரியான இரண்டாவது மனைவியின் பணத்தையும் சேர்த்துத்தான் இருக்கும்), பிறகு பண்ணையை வெர்னர் என்ற ஒருவருக்கு விற்றுவிட்டார் என்பதுதான். இந்த வெர்னர் எதில் பணம் சம்பாதித்தார்? எண்ணெயிலா? இராணுவ ஒப்பந்தங்களிலா?"
 
 **தமிழ் சொல்வது (back-translation):** "Well, let's take Werner," Hornfischer continued. "If we want to attack Werner, why not him? Why is he being hailed as a romantic lord? Who is Werner? Where is he from? His name seems ancient, but as the man said about the crucifixion, I had never heard of it before. Why talk about his blue blood? His blood may be a kampoj yellow with green spots, who knows. We only know that the old squire, Hawker, somehow spent his money (and that of his second wife, since he was rich enough) and sold the estate to a man named Werner. What did he earn money on? Is it oil? Military contracts?
 
@@ -71,7 +71,7 @@
 
 **English:** The poacher had recovered a grim composure as he replied. “There will be no partridge to rush in between.”
 
-**தமிழ்:** வேட்டைக்காரர் பதிலளிக்கும்போது ஒருவித நிதானம் பெற்றார். "இனி எந்தப் புறாவுக்கும் இடையில் ஓட வேண்டிய அவசியமில்லை" என்றார்.
+**தமிழ்:** பதில் சொல்லும்போது வேட்டைத் திருடன் ஓர் இறுக்கமான நிதானத்தைத் திரும்பப் பெற்றிருந்தான். "இந்த முறை நடுவில் பாய்ந்து வர எந்தக் கௌதாரியும் இருக்காது" என்றான்.
 
 **தமிழ் சொல்வது (back-translation):** The hunter got some kind of composure when he answered. "There is no need to run between any pigeons anymore," he said.
 
@@ -79,7 +79,7 @@
 
 **English:** “Yes, sir,” said the man, gravely. “Usher is my name. What can I do for you?”
 
-**தமிழ்:** "ஆம் ஐயா," என்று அந்த மனிதர் கவலையுடன் கூறினார். "உஷர் என்பது என் பெயர். நான் உங்களுக்கு என்ன செய்ய முடியும்?"
+**தமிழ்:** "ஆம், ஐயா" என்று அமைதியாகச் சொன்னார் அந்த மனிதர். "என் பெயர் அஷர்தான். உங்களுக்கு என்ன உதவி வேண்டும்?"
 
 **தமிழ் சொல்வது (back-translation):** "Yes, sir," said the man, worried. "My name is Usha. What can I do for you?
 
