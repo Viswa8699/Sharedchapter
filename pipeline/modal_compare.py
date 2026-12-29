@@ -13,7 +13,7 @@ MODELS = {"g31": "RedHatAI/gemma-4-31B-it-FP8-block", "g26": "RedHatAI/gemma-4-2
 GPU = os.environ.get("SC_GPU", "L40S")
 app = modal.App("sharedchapter-compare")
 image = modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.36.0").env(
-    {"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"})
+    {"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"}).run_commands("vllm download-kernels || true")
 cache = modal.Volume.from_name("sharedchapter-hf-cache", create_if_missing=True)
 secrets = [modal.Secret.from_dict({"HF_TOKEN": os.environ.get("HF_TOKEN", "")})]
 
@@ -43,13 +43,13 @@ def run(repo: str, prompts: list, rules: str) -> dict:
     t0 = time.time()
     from vllm import LLM, SamplingParams
     kw = {"limit_mm_per_prompt": {"image": 0}} if "gemma" in repo else {}
-    llm = LLM(model=repo, max_model_len=16384, gpu_memory_utilization=0.92, enforce_eager=True, trust_remote_code=True, **kw)
+    llm = LLM(model=repo, max_model_len=8192, gpu_memory_utilization=0.92, enforce_eager=True, trust_remote_code=True, **kw)
     ready = time.time() - t0; print(f"model ready in {ready:.0f}s", flush=True)
 
     def ask(users, temp):
         t = time.time()
         outs = llm.chat([[{"role": "system", "content": rules}, {"role": "user", "content": u}] for u in users],
-                        SamplingParams(temperature=temp, top_p=0.95, max_tokens=7000), use_tqdm=False,
+                        SamplingParams(temperature=temp, top_p=0.95, max_tokens=3800), use_tqdm=False,
                         chat_template_kwargs={"enable_thinking": False})
         n = sum(len(o.outputs[0].token_ids) for o in outs)
         print(f"{len(users)} passages, {n} tokens, {time.time() - t:.0f}s, {n / (time.time() - t):.0f} tok/s", flush=True)
