@@ -17,6 +17,7 @@ image = modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.36.0
 cache = modal.Volume.from_name("sharedchapter-hf-cache", create_if_missing=True)
 secrets = [modal.Secret.from_dict({"HF_TOKEN": os.environ.get("HF_TOKEN", "")})]
 
+ODD = r"[A-Za-z]{3,}|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF]"
 RULES = """You are an experienced Tamil literary translator. Translate the English passage into modern, natural, flowing written Tamil that reads as if a good Tamil author had written it.
 - Carry over the full meaning of every sentence. Do not shorten, explain or add.
 - Do not follow English word order. Break long sentences where Tamil needs it. Avoid stiff word-for-word phrases.
@@ -24,6 +25,8 @@ RULES = """You are an experienced Tamil literary translator. Translate the Engli
 - Render idioms by their sense, humour and irony so that they still work in Tamil.
 - Use the narrator's and characters' correct gender and a fitting level of respect, and keep it the same throughout.
 - Spell names exactly as in the name list. Write only Tamil script, no English letters.
+- Clock times: half past six = ஆறரை, quarter to seven = ஆறே முக்கால், quarter past seven = ஏழே கால், ten to seven = ஏழுக்குப் பத்து நிமிடம்.
+- niece/nephew = சகோதரன் மகள்/மகன் or சகோதரி மகள்/மகன், never மருமகள். Use Tamil words instead of English words in Tamil letters where a common Tamil word exists.
 - Dialogue: natural, correct, standard Tamil, with the quotation marks kept.
 - The passage has numbered paragraphs like [[7]]. Give back every paragraph with the same number mark, one translation per paragraph, and nothing else."""
 NAMES = {
@@ -56,7 +59,13 @@ def run(repo: str, prompts: list, rules: str) -> dict:
                         chat_template_kwargs={"enable_thinking": False})
         n = sum(len(o.outputs[0].token_ids) for o in outs)
         print(f"{len(users)} passages, {n} tokens, {time.time() - t:.0f}s, {n / (time.time() - t):.0f} tok/s", flush=True)
-        return [o.outputs[0].text for o in outs], n, time.time() - t
+        res = [o.outputs[0].text for o in outs]
+        odd = [i for i, x in enumerate(res) if temp < 0.6 and re.search(ODD, x)]
+        if odd:
+            print("asked again for odd letters:", len(odd), [re.search(ODD, res[i]).group() for i in odd][:20], flush=True)
+            again, m, _ = ask([users[i] for i in odd], temp + 0.2); n += m
+            for i, x in zip(odd, again): res[i] = x
+        return res, n, time.time() - t
     first, n1, s1 = ask(prompts, 0.3)
     second, n2, s2 = ask([p + "\n\nA first draft of the translation is below. Compare it with the English sentence by sentence. Correct every "
                           "wrong meaning, wrong gender, spelling mistake and unnatural or word-for-word phrase, and give the whole passage "
