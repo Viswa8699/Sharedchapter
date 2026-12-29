@@ -66,7 +66,7 @@ def problem(en, ta):
         k = HOURS.index(h.lower()) + 1
         if word.lower() == "quarter to": k = (k - 2) % 12 + 1; tail = r"\S*\s*முக்கால"
         else: tail = r"(\S*\s*அரை|\S*ரை)"
-        if k > 2 and not re.search(f"({STEM[k]}){tail}", ta): return f"clock {word} {h}"
+        if k > 2 and not re.search(f"({STEM[k]}){tail}", ta): return f"clock {word} {h}: must be {STEM[k].split('|')[0]}… {'முக்கால்' if tail.endswith('முக்கால') else 'அரை'}"
     return ""
 
 
@@ -81,12 +81,14 @@ def names(slug, chapters):
     text = " ".join(p for ps in chapters.values() for p in ps)
     c = collections.Counter(re.findall(r"(?<=[a-z,;] )(?:(?:Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|St)\.? )?[A-Z][a-z]+(?: [A-Z][a-z]+)?", text))
     top = [w for w, n in c.most_common(70) if n > 2]
+    d = collections.Counter(re.findall(r"\b(?:the|The|his|her) ([a-z]+ [a-z]+)\b", text))
+    roles = [w for w, n in d.most_common(60) if n > 5 and not re.search(r"\b(of|and|in|was|to|had|is|that|with|on|for|at|from|as|own|other|same|first|last|very|were|which|who|he|she)\b", w)][:25]
     book = json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
-    got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top)
+    got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top) + "\n\nCommon phrases of the book:\n" + "\n".join(roles)
               + "\n\nFor every one that names a person, animal or place, write one line: English = Tamil spelling (for a person add அவன், அவள் or அவர்: the pronoun "
-              "a Tamil author would use for this character through the whole book). Use the usual Tamil spelling. Leave out all other words. Only the lines.",
+              "a Tamil author would use for this character through the whole book). Use the usual Tamil spelling. From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் அவர்). Leave out all other words. Only the lines.",
               "You know English classics and how Tamil publishers write their names.", 0.1, 3000)
-    L = [l.strip() for l in got.splitlines() if re.fullmatch(r"\s*[A-Z][^=]{0,50} = [^A-Za-z=]{2,60}", l)]
+    L = [l.strip() for l in got.splitlines() if re.fullmatch(r"\s*[A-Za-z][^=]{0,50} = [^A-Za-z=]{2,60}", l)]
     os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(slug, "names:", "; ".join(L)[:1500], flush=True)
     return L
@@ -99,7 +101,9 @@ def passage(slug, n, ids, ps, L, store):
     ctx = f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else ""
     best, todo = {}, list(ids)
     for turn in range(4):
-        got = split(ask(head + ctx + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.15 * turn))
+        hint = "\n".join(f"[[{i}]] had this mistake: {problem(ps[i - 1], best.get(i, ''))}" for i in todo) if turn else ""
+        got = split(ask(head + ctx + (f"An earlier translation was refused. Do not repeat its mistakes:\n{hint}\n\n" if hint else "")
+                        + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.15 * turn))
         for i in todo:
             t = got.get(i, "")
             if t and (i not in best or not problem(ps[i - 1], t)): best[i] = t
