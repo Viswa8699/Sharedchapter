@@ -3,7 +3,7 @@ book: "purananooru-sirukathaigal"
 chapter: 40
 title_en: ""
 title_ta: "கால் கட்டு"
-source_page: "புறநானூற்றுச் சிறுகதைகள்/﻿40. கால் கட்டு"
+source_page: "புறநானூற்றுச் சிறுகதைகள்/40. கால் கட்டு"
 part: ""
 ---
 

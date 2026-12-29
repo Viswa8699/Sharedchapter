@@ -3,7 +3,7 @@ book: "karai-manalum-kaagidha-odamum"
 chapter: 18
 title_en: ""
 title_ta: "சுரங்க வழி"
-source_page: "கரை மணலும் காகித ஓடமும்/﻿சுரங்க வழி"
+source_page: "கரை மணலும் காகித ஓடமும்/சுரங்க வழி"
 part: ""
 ---
 

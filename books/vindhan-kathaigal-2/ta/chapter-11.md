@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 11
 title_en: ""
 title_ta: "அன்பும் அருளும்"
-source_page: "விந்தன் கதைகள் 2/﻿அன்பும் அருளும்"
+source_page: "விந்தன் கதைகள் 2/அன்பும் அருளும்"
 part: ""
 ---
 

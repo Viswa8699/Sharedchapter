@@ -3,7 +3,7 @@ book: "thamizhil-siru-pathirikaigal"
 chapter: 53
 title_en: ""
 title_ta: "பாரதி சோலை"
-source_page: "தமிழில் சிறு பத்திரிகைகள்/பாரதி சோலை⁠"
+source_page: "தமிழில் சிறு பத்திரிகைகள்/பாரதி சோலை"
 part: ""
 ---
 

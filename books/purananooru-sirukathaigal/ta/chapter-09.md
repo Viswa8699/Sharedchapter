@@ -3,7 +3,7 @@ book: "purananooru-sirukathaigal"
 chapter: 9
 title_en: ""
 title_ta: "அவனுக்குத்தான் வெற்றி!"
-source_page: "புறநானூற்றுச் சிறுகதைகள்/﻿9. அவனுக்குத்தான் வெற்றி!"
+source_page: "புறநானூற்றுச் சிறுகதைகள்/9. அவனுக்குத்தான் வெற்றி!"
 part: ""
 ---
 

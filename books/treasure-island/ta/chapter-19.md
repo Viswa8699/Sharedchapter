@@ -1,7 +1,7 @@
 ---
 book: "treasure-island"
 chapter: 19
-title_en: "Narrative Resumed by Jim Hawkins⁠—The Garrison in the Stockade"
+title_en: "Narrative Resumed by Jim Hawkins—The Garrison in the Stockade"
 title_ta: "கதை மீண்டும் தொடர்கிறது ஜிம் ஹாக்கின்ஸ்—கோட்டையில் காவற்கூடம்"
 model: ""
 test: false

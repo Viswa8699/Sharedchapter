@@ -1,7 +1,7 @@
 ---
 book: "the-crimson-circle"
 chapter: 38
-title_en: "“I Will See You⁠—If You Are Alive”"
+title_en: "“I Will See You—If You Are Alive”"
 title_ta: "\"உயிரோடு இருந்தால் சந்திக்கிறேன்\""
 model: ""
 test: false

@@ -1,7 +1,7 @@
 ---
 book: "the-beetle"
 chapter: 17
-title_en: "Magic?⁠—Or Miracle?"
+title_en: "Magic?—Or Miracle?"
 title_ta: "மாயமா? அல்லது அற்புதமா?"
 model: ""
 test: false

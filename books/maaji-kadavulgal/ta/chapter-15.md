@@ -3,7 +3,7 @@ book: "maaji-kadavulgal"
 chapter: 15
 title_en: ""
 title_ta: "மச்சாவதாரம்"
-source_page: "மாஜி கடவுள்கள்/மச்சாவதாரம்﻿"
+source_page: "மாஜி கடவுள்கள்/மச்சாவதாரம்"
 part: ""
 ---
 

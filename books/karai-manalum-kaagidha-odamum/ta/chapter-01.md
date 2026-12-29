@@ -3,7 +3,7 @@ book: "karai-manalum-kaagidha-odamum"
 chapter: 1
 title_en: ""
 title_ta: "பாசத்தின் கதைகள் இரண்டு!"
-source_page: "கரை மணலும் காகித ஓடமும்/﻿பாசத்தின்﻿ கதைகள்﻿ இரண்டு !"
+source_page: "கரை மணலும் காகித ஓடமும்/பாசத்தின் கதைகள் இரண்டு !"
 part: ""
 ---
 

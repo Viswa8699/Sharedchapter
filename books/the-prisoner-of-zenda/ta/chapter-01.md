@@ -1,7 +1,7 @@
 ---
 book: "the-prisoner-of-zenda"
 chapter: 1
-title_en: "The Rassendylls⁠—with a Word on the Elphbergs"
+title_en: "The Rassendylls—with a Word on the Elphbergs"
 title_ta: "ராசெண்டில்ஸ்—எல்ஃப்பெர்க்ஸ் பற்றிய ஒரு வார்த்தையுடன்"
 model: ""
 test: false

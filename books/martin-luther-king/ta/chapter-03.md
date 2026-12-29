@@ -3,7 +3,7 @@ book: "martin-luther-king"
 chapter: 3
 title_en: ""
 title_ta: "மார்டின் லூதர்"
-source_page: "மார்ட்டின் லூதர் கிங்/﻿மார்டின் லூதர்"
+source_page: "மார்ட்டின் லூதர் கிங்/மார்டின் லூதர்"
 part: ""
 ---
 

@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 15
 title_en: ""
 title_ta: "சிறைப் பறவை"
-source_page: "விந்தன் கதைகள் 2/﻿சிறைப் பறவை"
+source_page: "விந்தன் கதைகள் 2/சிறைப் பறவை"
 part: ""
 ---
 

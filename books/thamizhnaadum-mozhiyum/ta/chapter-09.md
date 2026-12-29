@@ -3,7 +3,7 @@ book: "thamizhnaadum-mozhiyum"
 chapter: 9
 title_en: ""
 title_ta: "மக்களாட்சிக் காலம்"
-source_page: "தமிழ்நாடும் மொழியும்/﻿மக்களாட்சிக் காலம்"
+source_page: "தமிழ்நாடும் மொழியும்/மக்களாட்சிக் காலம்"
 part: ""
 ---
 

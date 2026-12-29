@@ -3,7 +3,7 @@ book: "thamizhil-siru-pathirikaigal"
 chapter: 52
 title_en: ""
 title_ta: "கணையாழி"
-source_page: "தமிழில் சிறு பத்திரிகைகள்/கணையாழி⁠"
+source_page: "தமிழில் சிறு பத்திரிகைகள்/கணையாழி"
 part: ""
 ---
 

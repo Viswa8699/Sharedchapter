@@ -3,7 +3,7 @@ book: "purananooru-sirukathaigal"
 chapter: 1
 title_en: ""
 title_ta: "ஒரு சொல்"
-source_page: "புறநானூற்றுச் சிறுகதைகள்/﻿1. ஒரு சொல்"
+source_page: "புறநானூற்றுச் சிறுகதைகள்/1. ஒரு சொல்"
 part: ""
 ---
 

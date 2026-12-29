@@ -3,7 +3,7 @@ book: "thamizhnaadum-mozhiyum"
 chapter: 5
 title_en: ""
 title_ta: "பல்லவப் பேரரசு"
-source_page: "தமிழ்நாடும் மொழியும்/﻿பல்லவப் பேரரசு"
+source_page: "தமிழ்நாடும் மொழியும்/பல்லவப் பேரரசு"
 part: ""
 ---
 

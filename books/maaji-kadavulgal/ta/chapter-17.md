@@ -3,7 +3,7 @@ book: "maaji-kadavulgal"
 chapter: 17
 title_en: ""
 title_ta: "தவளைமுகத் தேவி"
-source_page: "மாஜி கடவுள்கள்/﻿தவளைமுகத் தேவி"
+source_page: "மாஜி கடவுள்கள்/தவளைமுகத் தேவி"
 part: ""
 ---
 

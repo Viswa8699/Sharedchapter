@@ -3,7 +3,7 @@ book: "purananooru-sirukathaigal"
 chapter: 16
 title_en: ""
 title_ta: "மழலை இன்பம்"
-source_page: "புறநானூற்றுச் சிறுகதைகள்/﻿16. மழலை இன்பம்"
+source_page: "புறநானூற்றுச் சிறுகதைகள்/16. மழலை இன்பம்"
 part: ""
 ---
 

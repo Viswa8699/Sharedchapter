@@ -3,7 +3,7 @@ book: "maaji-kadavulgal"
 chapter: 18
 title_en: ""
 title_ta: "கரமிழந்த கடவுள்"
-source_page: "மாஜி கடவுள்கள்/கரமிழந்த கடவுள்﻿"
+source_page: "மாஜி கடவுள்கள்/கரமிழந்த கடவுள்"
 part: ""
 ---
 

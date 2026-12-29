@@ -3,7 +3,7 @@ book: "maaji-kadavulgal"
 chapter: 14
 title_en: ""
 title_ta: "மெரோடாக்"
-source_page: "மாஜி கடவுள்கள்/﻿மெரோடாக்"
+source_page: "மாஜி கடவுள்கள்/மெரோடாக்"
 part: ""
 ---
 

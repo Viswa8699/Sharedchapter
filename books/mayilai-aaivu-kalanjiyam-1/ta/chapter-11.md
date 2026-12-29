@@ -3,7 +3,7 @@ book: "mayilai-aaivu-kalanjiyam-1"
 chapter: 11
 title_en: ""
 title_ta: "சோழர் (3)"
-source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 1/சோழர்﻿"
+source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 1/சோழர்"
 part: ""
 ---
 

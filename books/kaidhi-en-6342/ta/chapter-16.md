@@ -3,7 +3,7 @@ book: "kaidhi-en-6342"
 chapter: 16
 title_en: ""
 title_ta: "சிறை நிர்வாகமே தனி!"
-source_page: "கைதி எண் 6342/﻿சிறை நிர்வாகமே தனி!"
+source_page: "கைதி எண் 6342/சிறை நிர்வாகமே தனி!"
 part: ""
 ---
 

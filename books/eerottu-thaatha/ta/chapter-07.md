@@ -53,7 +53,7 @@ part: ""
 
 EROTU THAATHA
 
-ЕХАМPLE ОF FINE SIMPLICITҮ
+EXAMPLE OF FINE SIMPLICITY
 
 The whole book is written in traditional Poetry of different kinds like Kali Venba, Virutham, Agaval, Venba all confirming to the requirements of prosody unlike Modern Verse libre to which most budding poets and poetasters fall a prey. The Style is simple, racy, requiring or dictionary or pandit for help.
 

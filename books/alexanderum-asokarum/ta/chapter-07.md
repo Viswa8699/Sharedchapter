@@ -3,7 +3,7 @@ book: "alexanderum-asokarum"
 chapter: 7
 title_en: ""
 title_ta: "அசோகரின் அருங்குணங்கள்"
-source_page: "அலெக்சாந்தரும் அசோகரும்/﻿அசோகரின் அருங்குணங்கள்"
+source_page: "அலெக்சாந்தரும் அசோகரும்/அசோகரின் அருங்குணங்கள்"
 part: ""
 ---
 

@@ -3,7 +3,7 @@ book: "thamizhil-siru-pathirikaigal"
 chapter: 54
 title_en: ""
 title_ta: "தீபம்"
-source_page: "தமிழில் சிறு பத்திரிகைகள்/தீபம்⁠"
+source_page: "தமிழில் சிறு பத்திரிகைகள்/தீபம்"
 part: ""
 ---
 

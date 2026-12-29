@@ -3,7 +3,7 @@ book: "bharathidasan-kathai-paadalgal"
 chapter: 11
 title_en: ""
 title_ta: "அறிவு மணம்"
-source_page: "பாரதிதாசன் கதைப் பாடல்கள்/﻿அறிவு மணம்"
+source_page: "பாரதிதாசன் கதைப் பாடல்கள்/அறிவு மணம்"
 part: ""
 ---
 

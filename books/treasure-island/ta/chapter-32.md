@@ -1,7 +1,7 @@
 ---
 book: "treasure-island"
 chapter: 32
-title_en: "The Treasure-Hunt⁠—The Voice Among the Trees"
+title_en: "The Treasure-Hunt—The Voice Among the Trees"
 title_ta: "புதையல் வேட்டை—மரங்களுக்கிடையே குரல்"
 model: ""
 test: false

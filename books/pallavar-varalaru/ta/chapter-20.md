@@ -96,9 +96,9 @@ part: ""
 
 முன்னுரை
 
-⁠ 446. The spirit of the then was not unfavourable to the religious presecution of its portrayal on the walls temple of the “Victorious creed”.
+ 446. The spirit of the then was not unfavourable to the religious presecution of its portrayal on the walls temple of the “Victorious creed”.
 
-⁠ 447. “The action was in close accordance with the spirit of the age’ - Thomas Foulkes
+ 447. “The action was in close accordance with the spirit of the age’ - Thomas Foulkes
 
 ‘பைரவ மூர்த்தி, பிரம்ம சிரச்சேத மூர்த்தி ஆகியதேவரைக் குறிப்பனவும் உள. காஞ்சியிலும் மாமல்லபுரத்திலும் துர்க்கை, காளி (மகிடாசுரமர்த்தினி) வடிவங்களைக் காணலாம். இவ்வடிவங்களைக் கண்ட டாக்டர் ஒகேல் என்பவர், “ஒவ்வொரு சிற்பமும் காளிக்குத் தலையை அறுத்துக் காணிக்கையாகத் தருதலையே குறிக்கின்றது. இச் செயல் பத்தர்தம் மனவுறுதியை நன்கு காட்டுகிறது” எனக் குறித்துள்ளார். தலையை அறுக்கத் துணிந்த பத்தனுக்கு எதிர்புறத்தே வேறொரு பத்தன்தன் உள்ளத்து உணர்ச்சியால் உயர்ந்த பத்தி நிலையிலிருந்து வழிபாடு செய்தலையும் அச் சிற்பங்கள் உணர்த்துகின்றன.
 

@@ -1,7 +1,7 @@
 ---
 book: "the-forerunner"
 chapter: 17
-title_en: "“Said a Sheet of Snow-White Paper⁠ ⁠…”"
+title_en: "“Said a Sheet of Snow-White Paper …”"
 title_ta: "“பனி போல் வெண்மையான தாள் சொன்னது…”"
 model: ""
 test: false

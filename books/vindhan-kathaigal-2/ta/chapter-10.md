@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 10
 title_en: ""
 title_ta: "நேற்று வந்தவள்"
-source_page: "விந்தன் கதைகள் 2/﻿நேற்று வந்தவள்"
+source_page: "விந்தன் கதைகள் 2/நேற்று வந்தவள்"
 part: ""
 ---
 

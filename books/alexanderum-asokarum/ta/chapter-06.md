@@ -3,7 +3,7 @@ book: "alexanderum-asokarum"
 chapter: 6
 title_en: ""
 title_ta: "ஆட்சி முறையும் சமுதாயமும்"
-source_page: "அலெக்சாந்தரும் அசோகரும்/﻿ஆட்சி முறையும்"
+source_page: "அலெக்சாந்தரும் அசோகரும்/ஆட்சி முறையும்"
 part: ""
 ---
 

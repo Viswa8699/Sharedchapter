@@ -3,7 +3,7 @@ book: "alexanderum-asokarum"
 chapter: 8
 title_en: ""
 title_ta: "கட்டுரைப் பயிற்சி"
-source_page: "அலெக்சாந்தரும் அசோகரும்/﻿கட்டுரைப் பயிற்சி"
+source_page: "அலெக்சாந்தரும் அசோகரும்/கட்டுரைப் பயிற்சி"
 part: ""
 ---
 

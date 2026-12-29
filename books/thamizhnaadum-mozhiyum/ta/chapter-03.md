@@ -3,7 +3,7 @@ book: "thamizhnaadum-mozhiyum"
 chapter: 3
 title_en: ""
 title_ta: "வரலாற்றிற்கு முற்பட்ட காலம்"
-source_page: "தமிழ்நாடும் மொழியும்/﻿வரலாற்றிற்கு"
+source_page: "தமிழ்நாடும் மொழியும்/வரலாற்றிற்கு"
 part: ""
 ---
 

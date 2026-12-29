@@ -16,7 +16,7 @@ part: ""
 3. கித்தேரியம்மாள் அம்மானை.
 4. அன்னையழுங்கல் அந்தாதி.
 5. அடைக்கல மாலை.
-6. செந்தமிழ் இலக்கணம். ⁠ [லத்தீன் பாஷையில்]
+6. செந்தமிழ் இலக்கணம்.  [லத்தீன் பாஷையில்]
 7. கொடுந்தமிழ் இலக்கணம்.
 8. தொன்னூல் விளக்கம்.
 9. சதுரகராதி.
@@ -33,8 +33,8 @@ for Schools.
 4. Grammar of the Tulu Language. 15. Tamil - English.and English - Tamil Lexicon
 
 6. Tirukkural — English Translation.
-7. Naladiyar — ⁠ " ⁠
-8. Tiruvasagam — ⁠ " ⁠
+7. Naladiyar —  " 
+8. Tiruvasagam —  " 
 9. Select Stanzas from Purananuru,
 Purapporul Venba Malai etc.translated into English. (Contributed to the journal of the Royal Asiatic Society and the Siddantha Deepika.)
 

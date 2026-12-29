@@ -3,7 +3,7 @@ book: "kannagi-devi"
 chapter: 12
 title_en: ""
 title_ta: "செய்யுட்களின் குறிப்புரை"
-source_page: "கண்ணகி தேவி/﻿செய்யுட்களின் குறிப்புரை"
+source_page: "கண்ணகி தேவி/செய்யுட்களின் குறிப்புரை"
 part: ""
 ---
 

@@ -3,7 +3,7 @@ book: "thamizhil-siru-pathirikaigal"
 chapter: 51
 title_en: ""
 title_ta: "இன்னும் சில பத்திரிகைகள்"
-source_page: "தமிழில் சிறு பத்திரிகைகள்/இன்னும் சில பத்திரிகைகள்⁠"
+source_page: "தமிழில் சிறு பத்திரிகைகள்/இன்னும் சில பத்திரிகைகள்"
 part: ""
 ---
 

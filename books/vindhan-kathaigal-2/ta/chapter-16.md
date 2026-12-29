@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 16
 title_en: ""
 title_ta: "திருப்தி"
-source_page: "விந்தன் கதைகள் 2/﻿திருப்தி"
+source_page: "விந்தன் கதைகள் 2/திருப்தி"
 part: ""
 ---
 

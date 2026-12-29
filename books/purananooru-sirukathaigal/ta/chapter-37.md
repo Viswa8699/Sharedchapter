@@ -3,7 +3,7 @@ book: "purananooru-sirukathaigal"
 chapter: 37
 title_en: ""
 title_ta: "வன்மையும் மென்மையும்"
-source_page: "புறநானூற்றுச் சிறுகதைகள்/﻿37. வன்மையும் மென்மையும்"
+source_page: "புறநானூற்றுச் சிறுகதைகள்/37. வன்மையும் மென்மையும்"
 part: ""
 ---
 

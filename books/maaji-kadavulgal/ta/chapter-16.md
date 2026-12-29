@@ -3,7 +3,7 @@ book: "maaji-kadavulgal"
 chapter: 16
 title_en: ""
 title_ta: "துகிலுரிந்த துச்சாதனி"
-source_page: "மாஜி கடவுள்கள்/துகிலுரிந்த துச்சாதனி﻿"
+source_page: "மாஜி கடவுள்கள்/துகிலுரிந்த துச்சாதனி"
 part: ""
 ---
 

@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 18
 title_en: ""
 title_ta: "கவிஞர் ஒன்பாற் சுவையார்"
-source_page: "விந்தன் கதைகள் 2/﻿கவிஞர் ஒன்பாற் சுவையார்"
+source_page: "விந்தன் கதைகள் 2/கவிஞர் ஒன்பாற் சுவையார்"
 part: ""
 ---
 

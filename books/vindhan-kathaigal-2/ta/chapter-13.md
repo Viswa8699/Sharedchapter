@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 13
 title_en: ""
 title_ta: "இரக்கம்"
-source_page: "விந்தன் கதைகள் 2/﻿இரக்கம்"
+source_page: "விந்தன் கதைகள் 2/இரக்கம்"
 part: ""
 ---
 

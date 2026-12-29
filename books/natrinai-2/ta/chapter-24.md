@@ -3,7 +3,7 @@ book: "natrinai-2"
 chapter: 24
 title_en: ""
 title_ta: "இணைப்பு—1"
-source_page: "நற்றிணை 2/﻿இணைப்பு—1"
+source_page: "நற்றிணை 2/இணைப்பு—1"
 part: ""
 ---
 

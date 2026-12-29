@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 17
 title_en: ""
 title_ta: "பதவி"
-source_page: "விந்தன் கதைகள் 2/﻿பதவி"
+source_page: "விந்தன் கதைகள் 2/பதவி"
 part: ""
 ---
 

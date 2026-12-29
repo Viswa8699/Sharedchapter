@@ -3,7 +3,7 @@ book: "thamizhnaadum-mozhiyum"
 chapter: 4
 title_en: ""
 title_ta: "சங்க காலம்"
-source_page: "தமிழ்நாடும் மொழியும்/﻿சங்க காலம்"
+source_page: "தமிழ்நாடும் மொழியும்/சங்க காலம்"
 part: ""
 ---
 

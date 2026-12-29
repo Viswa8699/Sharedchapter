@@ -3,7 +3,7 @@ book: "bharathidasan-kathai-paadalgal"
 chapter: 12
 title_en: ""
 title_ta: "மூட நம்பிக்கை"
-source_page: "பாரதிதாசன் கதைப் பாடல்கள்/﻿மூட நம்பிக்கை"
+source_page: "பாரதிதாசன் கதைப் பாடல்கள்/மூட நம்பிக்கை"
 part: ""
 ---
 

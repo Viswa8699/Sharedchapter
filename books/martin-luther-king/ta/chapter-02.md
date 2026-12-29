@@ -3,7 +3,7 @@ book: "martin-luther-king"
 chapter: 2
 title_en: ""
 title_ta: "அறிமுகம்"
-source_page: "மார்ட்டின் லூதர் கிங்/﻿அறிமுகம்"
+source_page: "மார்ட்டின் லூதர் கிங்/அறிமுகம்"
 part: ""
 ---
 

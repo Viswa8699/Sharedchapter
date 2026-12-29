@@ -3,7 +3,7 @@ book: "natrinai-2"
 chapter: 27
 title_en: ""
 title_ta: "பாடப்பெற்ற தலைவர்கள்"
-source_page: "நற்றிணை 2/பாடப்பெற்ற தலைவர்கள்﻿"
+source_page: "நற்றிணை 2/பாடப்பெற்ற தலைவர்கள்"
 part: ""
 ---
 

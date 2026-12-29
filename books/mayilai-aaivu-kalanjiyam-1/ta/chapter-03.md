@@ -3,7 +3,7 @@ book: "mayilai-aaivu-kalanjiyam-1"
 chapter: 3
 title_en: ""
 title_ta: "சேரர் (3)"
-source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 1/சேரர்﻿"
+source_page: "மயிலை சீனி. வேங்கடசாமி ஆய்வுக் களஞ்சியம் 1/சேரர்"
 part: ""
 ---
 

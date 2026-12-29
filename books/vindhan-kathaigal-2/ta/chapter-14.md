@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 14
 title_en: ""
 title_ta: "தலையெழுத்து"
-source_page: "விந்தன் கதைகள் 2/﻿தலையெழுத்து"
+source_page: "விந்தன் கதைகள் 2/தலையெழுத்து"
 part: ""
 ---
 

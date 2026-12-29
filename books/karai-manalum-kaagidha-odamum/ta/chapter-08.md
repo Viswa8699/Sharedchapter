@@ -3,7 +3,7 @@ book: "karai-manalum-kaagidha-odamum"
 chapter: 8
 title_en: ""
 title_ta: "வரம் கேட்டாள்"
-source_page: "கரை மணலும் காகித ஓடமும்/﻿வரம் கேட்டாள்"
+source_page: "கரை மணலும் காகித ஓடமும்/வரம் கேட்டாள்"
 part: ""
 ---
 

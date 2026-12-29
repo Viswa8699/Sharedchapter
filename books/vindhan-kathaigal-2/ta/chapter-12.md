@@ -3,7 +3,7 @@ book: "vindhan-kathaigal-2"
 chapter: 12
 title_en: ""
 title_ta: "மாடும் மனிதனும்"
-source_page: "விந்தன் கதைகள் 2/﻿மாடும் மனிதனும்"
+source_page: "விந்தன் கதைகள் 2/மாடும் மனிதனும்"
 part: ""
 ---
 

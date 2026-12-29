@@ -1,7 +1,7 @@
 ---
 book: "treasure-island"
 chapter: 18
-title_en: "Narrative Continued by the Doctor⁠—End of the First Day’s Fighting"
+title_en: "Narrative Continued by the Doctor—End of the First Day’s Fighting"
 title_ta: "மருத்துவர் தொடர்ந்த கதை—முதல் நாள் சண்டையின் முடிவு"
 model: ""
 test: false
