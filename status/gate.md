@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-29
+- ✅ **ஆயிஷா: அவள் திரும்பி வந்தாள்** (ayesha-the-return-of-she) published: 2038 paragraphs, 9 still suspect
+- ✅ **எஜமானும் வேலைக்காரனும்** (master-and-man) published: 416 paragraphs, 2 still suspect
+- ✅ **ஓஸ் நாட்டின் தொலைந்த இளவரசி** (the-lost-princess-of-oz) published: 1135 paragraphs, 6 still suspect
+
+## 2026-12-29
 - ✅ **ஜான் தோர்ன்டைக்கின் வழக்குகள்** (john-thorndykes-cases) published: 1866 paragraphs, 16 still suspect
 - ✅ **சூரியனின் கதைகள்: தென்னிந்திய நாட்டுப்புறக் கதைகள்** (tales-of-the-sun) published: 897 paragraphs, 23 still suspect
 - ✅ **வறுமையிலிருந்து வலிமைக்கு** (from-poverty-to-power) published: 520 paragraphs, 15 still suspect

@@ -1,0 +1,759 @@
+{
+ "chapter": 8,
+ "paras": 106,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.23,
+ "mean_sim": 0.79,
+ "paras_detail": {
+  "1": {
+   "sim": 0.875,
+   "chrf": 33.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "The shaman came up to me and respectfully asked how I was doing."
+  },
+  "2": {
+   "sim": 0.69,
+   "chrf": 28.2,
+   "ratio": 1.49,
+   "why": [],
+   "back": "I replied, \"Very good. Very good, oh, my hostess - but what is your name?"
+  },
+  "3": {
+   "sim": 0.563,
+   "chrf": 35.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "\"Chimbri,\" he replied, \"as I told you on the waterfront, my title is traditional gatekeeper. I am the state doctor of this country. \""
+  },
+  "4": {
+   "sim": 0.945,
+   "chrf": 49.9,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Did you say physician or magician?\" I asked, not paying attention, as if I hadn't noticed the word. He looked at me with a strange look."
+  },
+  "5": {
+   "sim": 0.829,
+   "chrf": 39.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I said I am doctor, it is good for you that I have mastered my medical skill. Otherwise, I think you would not be alive today, my guest - but what is your name?"
+  },
+  "6": {
+   "sim": 0.588,
+   "chrf": 36.1,
+   "ratio": 1.75,
+   "why": [],
+   "back": "\"Hello,\" I said."
+  },
+  "7": {
+   "sim": 0.961,
+   "chrf": 77.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh, my guest, Holly.\""
+  },
+  "8": {
+   "sim": 0.666,
+   "chrf": 58.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Without the vision that brought you and the woman named Ghania to the edge of that dark river, we certainly would not have survived, Chimbri. The vision seems to me to have a taste of something magical in such a lonely place. I thought that was why you might have described yourself as a witch, although it is true that you might have fished in those waters."
+  },
+  "9": {
+   "sim": 0.952,
+   "chrf": 51.0,
+   "ratio": 1.56,
+   "why": [],
+   "back": "\"Of course I was fishing, for the stranger holly-men, I caught two.\""
+  },
+  "10": {
+   "sim": 0.655,
+   "chrf": 30.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Accidentally fishing, Chimbri?\""
+  },
+  "11": {
+   "sim": 0.633,
+   "chrf": 37.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"No, you're coming as planned, guest Hallie. My profession as a doctor also involves keeping abreast of future events. Because I am the head of the samans of this country. I was informed earlier that you will be here recently. That is why I waited for you."
+  },
+  "12": {
+   "sim": 0.895,
+   "chrf": 40.8,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Of course, it's strange, but at the same time very respectful. So here the doctor and the magician both mean the same thing."
+  },
+  "13": {
+   "sim": 0.784,
+   "chrf": 34.7,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Tell me yourself,\" he replied with a deep salutation; \"but if you wish, tell me how you came to the land where no visitors wander.\""
+  },
+  "14": {
+   "sim": 0.858,
+   "chrf": 38.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh!\" I replied, \"maybe we are travelers, or maybe we have studied medicine too.\""
+  },
+  "15": {
+   "sim": 0.825,
+   "chrf": 55.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I think you must have read deeply about it, otherwise you could not have lived to pass those mountains - now, what were you looking for? Your companion, I think, spoke of a queen far away, by the river."
+  },
+  "16": {
+   "sim": 0.777,
+   "chrf": 57.9,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Did he do that? Did he do that? Well, it's strange, because he seems to have found someone, certainly that royal woman named Ghania, who jumped into the stream and saved us, who must be a queen. \""
+  },
+  "17": {
+   "sim": 0.677,
+   "chrf": 54.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"She is a queen, a great queen, because in our country Ghaniya means queen, but how, friend Hallie, a man who was unconscious could have learned this, I do not know. I don't even know how you speak our language. '"
+  },
+  "18": {
+   "sim": 0.821,
+   "chrf": 70.5,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"That is simple because the language you speak is very ancient and it is my good fortune in my own country that I had the opportunity to study and teach it. It is Greek, but although it is still spoken in the world, I cannot say how it reached these mountains."
+  },
+  "19": {
+   "sim": 0.913,
+   "chrf": 60.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I'll tell you,\" he replied. \"Generations ago, a great conqueror, born in a land that spoke this language, fought and advanced into the land to the south of us. He was driven away, but his commander, who was of another race, advanced and crossed the mountains, and conquered the people of this land, bringing with him the language of his master and his own cult. Here he established his dynasty, which is still here today, because surrounded by deserts and inaccessible mountain snow, we have no contact with the outside world."
+  },
+  "20": {
+   "sim": 0.881,
+   "chrf": 54.6,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"Yes, I know a little of that story; the victor was called Alexander, wasn't he?\" I asked."
+  },
+  "21": {
+   "sim": 0.756,
+   "chrf": 63.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"He was called so, and the name of the commander was Rasen, who came from a country called Egypt, or so our records say. His descendants remain on the throne to this day, and Ghaniya is born in his blood. '"
+  },
+  "22": {
+   "sim": 0.862,
+   "chrf": 48.1,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"Is the name of the god he worshipped Isis?\""
+  },
+  "23": {
+   "sim": 0.6,
+   "chrf": 41.5,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"No,\" he replied, \"she was called Haze.\""
+  },
+  "24": {
+   "sim": 0.757,
+   "chrf": 50.0,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"This,\" I interrupted, \"is another name for the god Isis. Tell me, do you worship her here too? I ask because she died in Egypt, which is her place."
+  },
+  "25": {
+   "sim": 0.902,
+   "chrf": 65.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"There is a temple on that hill in the distance,\" he replied indifferently, \"and inside are priests and priestesses who perform some ancient rites. But the true God of these people now, from before the day of their conqueror, Rasen, is the fire that dwells in this mountain, and it breaks out from time to time and kills them. \""
+  },
+  "26": {
+   "sim": 0.648,
+   "chrf": 37.3,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"And,\" I asked, \"is there an angel living in the fire?\""
+  },
+  "27": {
+   "sim": 0.749,
+   "chrf": 58.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Again he looked at my face with his cold eyes and then replied - \"Stranger Holi, I don't know of any deity. The mountain is sacred, and to learn its secrets is death. Why are you asking such questions?"
+  },
+  "28": {
+   "sim": 0.8,
+   "chrf": 38.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"I came here to study your religion, as I was curious about the old religions and saw the sign of life on the top of that mountain, about which there is still a tradition among scholars.\""
+  },
+  "29": {
+   "sim": 0.846,
+   "chrf": 54.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Then leave the study, my friend Hallie, for the road leads through the paws of the hunting dogs of death and the spears of the savages. There really is nothing to learn."
+  },
+  "30": {
+   "sim": 0.846,
+   "chrf": 25.9,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"And what are dogs of death, doctor?\""
+  },
+  "31": {
+   "sim": 0.907,
+   "chrf": 62.4,
+   "ratio": 1.17,
+   "why": [],
+   "back": "According to our ancient custom, there are some dogs that are torn to pieces and thrown at all those who have committed a crime against the law or the will of the Khan."
+  },
+  "32": {
+   "sim": 0.758,
+   "chrf": 28.8,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"Khan's wish! Does your Ghania have a husband?"
+  },
+  "33": {
+   "sim": 0.934,
+   "chrf": 60.9,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Yes,\" he replied, \"her cousin, he was the ruler of half that land. Now they and the land have become one. But you have spoken enough; I have come here to tell you that your food is ready, \"he said and left the room."
+  },
+  "34": {
+   "sim": 0.76,
+   "chrf": 52.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"One more question, Simbri friend. How did I get into this room, and where is my friend?"
+  },
+  "35": {
+   "sim": 0.869,
+   "chrf": 52.2,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"You were born here in sleep, and behold, the change has improved you. You don't remember anything? '"
+  },
+  "36": {
+   "sim": 0.852,
+   "chrf": 45.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Nothing, nothing,\" I replied. But what about my friend?"
+  },
+  "37": {
+   "sim": 0.573,
+   "chrf": 15.6,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"He's good. Kaniya immediately takes care of him."
+  },
+  "38": {
+   "sim": 0.753,
+   "chrf": 70.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Are you?\" I asked. \"That is an old Egyptian name. It means the disk of the sun. A woman who bore it thousands of years ago was renowned for her beauty."
+  },
+  "39": {
+   "sim": 0.819,
+   "chrf": 37.5,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"Well, isn't my sister, Atin, beautiful?\""
+  },
+  "40": {
+   "sim": 0.698,
+   "chrf": 34.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Kaniya's uncle, how can I say I have seen her?\" I replied wearily."
+  },
+  "41": {
+   "sim": 0.794,
+   "chrf": 38.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "Then he left and soon the staff, his yellow face serene, brought me food."
+  },
+  "42": {
+   "sim": 0.793,
+   "chrf": 52.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Then the door opened again in the morning, and through it came Kaniya Atene, who closed the door and knocked. This act did not give me confidence, but I still got up on the bed and saluted him as much as I could, although there was fear in my mind. It was as if he had read my doubts and he said - \"Lie down, do not be afraid. Now you will not have any harm from me. Now, tell me, what happened to you, that man called Leo? Your son? No, it cannot, because - forgive me - light does not come from darkness."
+  },
+  "43": {
+   "sim": 0.777,
+   "chrf": 59.1,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"I always thought that this is how he would have been born, Kaniya. But you are right; he is my adopted son, a man I love. \""
+  },
+  "44": {
+   "sim": 0.668,
+   "chrf": 38.7,
+   "ratio": 2.08,
+   "why": [],
+   "back": "\"Tell me, why have you come here?\" she asked."
+  },
+  "45": {
+   "sim": 0.737,
+   "chrf": 34.4,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"We are looking for what destiny brings us, Ghaniya, on that mountain, decorated with flames.\""
+  },
+  "46": {
+   "sim": 0.676,
+   "chrf": 59.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Her face became pale when she heard the words, but she replied in a firm voice - \"If then you do not find it before you reach its slopes guarded by savages, there will be nothing but destruction. In the distance is Hess College, and to violate its sanctity is death to any man, death by burning fire."
+  },
+  "47": {
+   "sim": 0.701,
+   "chrf": 41.8,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Kaniya, who is ruling this college - a priest?\""
+  },
+  "48": {
+   "sim": 0.83,
+   "chrf": 59.2,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Yes, a priest, whose face I have not yet seen, for he is very old and hides himself from curious eyes.\""
+  },
+  "49": {
+   "sim": 0.715,
+   "chrf": 37.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Ah! Does she hide herself? \"I replied, blood streaming down my veins, remembering another who had hidden himself from curious eyes. \"Well, whether in hiding or in revealing ways, we'll meet her and hope we'll be welcomed.\""
+  },
+  "50": {
+   "sim": 0.929,
+   "chrf": 49.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You must not do that,\" she said, \"because it is unlawful, and your blood must not be on my hands.\""
+  },
+  "51": {
+   "sim": 0.786,
+   "chrf": 41.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Who is stronger, you, Ganiya, or this mountain priest?\" I asked her."
+  },
+  "52": {
+   "sim": 0.91,
+   "chrf": 49.4,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Holly, I'm the strongest, because you're named like that, aren't you? I can call sixty thousand men to battle for my need, but she has only her priests and a terrible, untrained tribe."
+  },
+  "53": {
+   "sim": 0.799,
+   "chrf": 59.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"The sword is not the only power in the world,\" I replied. \"Tell me, does this priest ever come to the land of Kalun?\""
+  },
+  "54": {
+   "sim": 0.66,
+   "chrf": 58.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Never, never, because according to the ancient treaty made centuries ago after the last great struggle between the College and the people of the plains, if she set foot across the river, it was decreed and confirmed as a war between us to the end, and the victor over the two should rule. Likewise, they may not climb any of the hills or canyons of Galoon when they are burying their dead in an unsafe condition or for such a high purpose."
+  },
+  "55": {
+   "sim": 0.689,
+   "chrf": 53.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"Then who is the real leader - the Khan of Kowloon or the head of Hess College?\" I asked again."
+  },
+  "56": {
+   "sim": 0.754,
+   "chrf": 48.0,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"In spiritual matters, Hes is the priest of the church, he is our diviner and the voice of the heavens. In worldly matters, there is the Khan of Qalun."
+  },
+  "57": {
+   "sim": 0.923,
+   "chrf": 45.6,
+   "ratio": 0.8,
+   "why": [],
+   "back": "\"Khan. Aaah! You are married, aren't you?"
+  },
+  "58": {
+   "sim": 0.858,
+   "chrf": 57.2,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Yes,\" she replied, her face red. \"If you have not yet learned, I will tell you what you must soon learn, that I am the wife of a madman, and he is detestable to me.\""
+  },
+  "59": {
+   "sim": 0.743,
+   "chrf": 61.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Ghania, I have already learned the last one.\""
+  },
+  "60": {
+   "sim": 0.812,
+   "chrf": 68.0,
+   "ratio": 1.07,
+   "why": [],
+   "back": "She looked at me with her sharp eyes."
+  },
+  "61": {
+   "sim": 0.903,
+   "chrf": 50.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"What! Did my uncle, the shaman, the so-called guardian, tell you? No, you saw, as I saw, it was better to kill you, oh! What will you think of me?"
+  },
+  "62": {
+   "sim": 0.56,
+   "chrf": 41.8,
+   "ratio": 1.42,
+   "why": [],
+   "back": "I made no reply, for I really did not know what to think, and I was afraid that further and more hasty approvals would lead to swift reprisals.",
+   "old_ta": "நான் எந்த பதிலும் அளிக்கவில்லை, ஏனெனில் உண்மையில் நான் என்ன நினைப்பது என்று எனக்குத் தெரியவில்லை, மேலும் மேலும் அவசரமான ஒப்புதல்கள் விரைவான பழிவாங்கலைத் தொடரக்கூடும் என்று நான் பயந்தேன்.",
+   "old_sim": 0.546,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "63": {
+   "sim": 0.77,
+   "chrf": 56.4,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"You must believe,\" she continued, \"that I, who have always hated men, am - I swear - a Ghanaian of Calaun with lips purer than mountain snow, and what they call heart-ice, I am a shameless thing.\" And, covering her face with her hand, she gave in to the bitterness of her distress."
+  },
+  "64": {
+   "sim": 0.835,
+   "chrf": 61.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"No,\" I said, \"there may be reasons, explanations, if they please you.\""
+  },
+  "65": {
+   "sim": 0.783,
+   "chrf": 42.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There are reasons for such things, O wanderer; and because you know so much, you will know them too. Like my husband, I've gone crazy. When I first saw your friend's face, when I pulled him from the river, I was mad, I-I-"
+  },
+  "66": {
+   "sim": 0.803,
+   "chrf": 54.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"I loved him,\" I said. \"Well, things like this have happened before to people who aren't crazy.\""
+  },
+  "67": {
+   "sim": 0.916,
+   "chrf": 60.7,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"Oh!\" she continued, \"it was more than love; I was possessed, and I don't know what I did that night. A force moved me; a fate forced me, and in the end I was his, and his alone. Yes, I swear I am his, and he will be mine; \"she turned and fled the room, with a wild declaration, dangerous enough in the circumstances."
+  },
+  "68": {
+   "sim": 0.753,
+   "chrf": 51.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "She was gone, and after the struggle, because it was like that, I got tired and withdrew. How did this sudden interest win her over? I wondered again who and what this Ghania was, and - this is very important, and who would Leo trust her with? How nice it would be if I could have been with him before he said words or did unremembered actions."
+  },
+  "69": {
+   "sim": 0.79,
+   "chrf": 46.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Three days passed. I didn't see anything about Kenya at the time. The shaman Simbiri told me, \"She is returning to her city and preparing to receive us, our guests.\" I asked him for permission to rejoin Leo. But he replied politely and at the same time firmly, \"My stepson is better off without me.\" I suspected something was wrong with Leo. But I don't know how to find the truth. In my anxiety, I tried to write a note to him on the purse leaf that I had found through the water. But the yellow-faced servant refused to touch it. Simbri said bluntly, \"I want nothing to do with the script I cannot read.\" One way or another, on the third night, I decided that whatever the risk, without permission from my parents, I was going to try to find him."
+  },
+  "70": {
+   "sim": 0.902,
+   "chrf": 52.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "I was able to walk better this time around and was actually almost back to strength. So at midnight, when the moon was up and I had no other light, I got up slowly from bed, put on my clothes, and took the only weapon I had, the knife, and opened the door of my room and went out."
+  },
+  "71": {
+   "sim": 0.821,
+   "chrf": 48.4,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Now that I had been taken from the rock cage where Leo and I were together, I noticed the route. The first, when I counted from where I was lying, was a thirty-foot-long path, as I counted the footprints of my bearers. Then a turn to the left, another ten steps, and at the end where some stairs lead, another sharp turn to the right led to our old room."
+  },
+  "72": {
+   "sim": 0.72,
+   "chrf": 40.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "I walked slowly along the long path. Despite the darkness, I found my way back to the left and followed it to the second right turn of the hallway, where the stairs lead up. I walked slowly around it, but while the door was being locked outside Leo's room, Ghania herself was standing at the door. It was visible in the light she held in her hand."
+  },
+  "73": {
+   "sim": 0.844,
+   "chrf": 48.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "I had originally thought of going back to my room, but I left it as I was determined to be seen. So, I decided to face the matter head-on, to make sure that if she found me, I was trying to find Leo and how he was doing. So I clung to the wall and waited with a beating heart. I heard her walking briskly down the corridor and, yes, starting to climb the stairs."
+  },
+  "74": {
+   "sim": 0.916,
+   "chrf": 51.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Now what I have to do? Trying to reach Leo was futile, as she locked the door with the key she had. Going back to bed? No, I will follow her and make the same excuse if we meet. This way I can get some news, or maybe - a stab."
+  },
+  "75": {
+   "sim": 0.913,
+   "chrf": 56.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "So, I walked around that corner, up the stairs, without sounding like a snake. They were many and as crooked as the steps of a church tower, but at length, at their top, was a small landing, from which a door opened. It was a very old door; light penetrated through the cracks in which its boards had rotted, and from the room beyond it were heard voices, the voices of the shaman Simbiri and of the Khania."
+  },
+  "76": {
+   "sim": 0.746,
+   "chrf": 50.9,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I heard him say, \"My sister, have you learned anything?\" I heard her reply, \"A little.\" Very little. \""
+  },
+  "77": {
+   "sim": 0.825,
+   "chrf": 51.7,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Then, in my thirst for knowledge, I ventured to the door and peered through one of its wooden shutters. In front of me, in the full glare of the hanging lamp, stood Kaniya, her hand on the table where Simbri was sitting. She was dressed in royal purple, and had a small crown of gold on her forehead, under which her curly hair flowed down her beautiful neck and chest. Upon seeing her, I immediately surmised that she had adorned herself in this way for some secret purpose, and every art and beauty known to woman enhanced her beauty. Simbri was looking at her with interest, and even his cold, numb face had fear and suspicion written all over it."
+  },
+  "78": {
+   "sim": 0.745,
+   "chrf": 41.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"So, what happened between you?\" he asked her."
+  },
+  "79": {
+   "sim": 0.735,
+   "chrf": 46.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I asked him closely the reason why he had come to this country, to which he said that he had come in search of a beautiful woman - he would not say anything more. I asked if he was prettier than me, to which he replied respectfully, \"I don't think there is anything else - it's hard to say, but he was different.\" Although I should not speak of such a thing, I said that no man had ever had a more beautiful woman than I in the galleon; and, I was its ruler, and it was I who had saved him from the water, and no one else. Yes, my heart says I am the girl he was looking for, \"I added."
+  },
+  "80": {
+   "sim": 0.896,
+   "chrf": 49.7,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"I have done it, my sister,\" said Simbri, impatiently, \"I do not want to hear about the arts you used - it might have been enough. What then?"
+  },
+  "81": {
+   "sim": 0.819,
+   "chrf": 44.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Then he said,\" \"Perhaps this woman was born again, for she inquired of me for a while, saying,'Have you passed through the fire?'\"\" \" I said to him, \"All the fires I have passed through are fires of the Spirit, and I now dwell in them.\" He said,'Show me your hair ', and I took a hairpin and put it in his hand. He immediately dropped it, and took another hair from the bag he had tied around his neck - oh! Chimbri, my uncle, had the most beautiful hair my eyes had ever seen, and it was soft as silk, hanging from my crown on the floor. And the luscious hair did not shine like the feathers of a crow in the sun."
+  },
+  "82": {
+   "sim": 0.929,
+   "chrf": 67.5,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yours is beautiful, but they are not the same,\" he said."
+  },
+  "83": {
+   "sim": 0.575,
+   "chrf": 31.9,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"It is not possible,\" I replied, \"since no woman practices such tricks.\""
+  },
+  "84": {
+   "sim": 0.816,
+   "chrf": 39.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"You're right,\" he replied, \"the woman I'm looking for is superior to a woman.\""
+  },
+  "85": {
+   "sim": 0.885,
+   "chrf": 48.8,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Then I tried him in many ways, but he did not say anything. I left him, fearing that I might say words I should not, to vent my hatred against this unknown man who was rising up in my mind. Now I ask you, search the books that are open to your wisdom and tell me who that woman is that he is looking for and where she lives. Oh! Find her and - if you can - find me urgently to kill her."
+  },
+  "86": {
+   "sim": 0.852,
+   "chrf": 54.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes, if you can, if she is alive, you can kill her. But, tell me, where do we begin our search? Now, the letter that the high priest Oros sent from the mountains to your court some time ago? \"asked the shaman. And he picked a leather roll from a pile lying on the table and looked at her."
+  },
+  "87": {
+   "sim": 0.852,
+   "chrf": 52.2,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Read,\" he said, \"and I will hear it again.\""
+  },
+  "88": {
+   "sim": 0.768,
+   "chrf": 62.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "So he read: \"From Hesia of the House of Fire, to Atene of Canaan of Galoon."
+  },
+  "89": {
+   "sim": 0.734,
+   "chrf": 57.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "Sister, two strangers of Western ethnicity have come to your land. I have been warned that they want to know my wisdom and they are about to ask a question. On the first day of the next moon, I order that you and the Simbiri with you, your great-uncle, the wise shaman, and the guardian of the gate, should be watching the river at the bay at the foot of the ancient road. Because that is the steep path that strangers travel. Help them with everything and take them to the mountain safely. Know that I will hold you and him to account in this matter. I will not meet them. Because to do so would be to violate the covenant between our powers. That is, the Hesia of the Holy Land does not come to the territory of Galoon on any occasion other than in war. And their visit is planned differently."
+  },
+  "90": {
+   "sim": 0.664,
+   "chrf": 36.2,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"It seems that these people are not just roaming around, as Hess is waiting for them,\" Simbri said, putting down the roll."
+  },
+  "91": {
+   "sim": 0.705,
+   "chrf": 45.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Yes, they are not wanderers, for my heart was waiting for one of them. But for reasons best known to you, the woman is not Isaiah."
+  },
+  "92": {
+   "sim": 0.924,
+   "chrf": 51.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"There are many women on the mountain,\" said the shaman, dryly, \"if indeed there is any woman involved in the matter.\""
+  },
+  "93": {
+   "sim": 0.667,
+   "chrf": 33.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"I should at least do that, and he shouldn't go up the hill.\""
+  },
+  "94": {
+   "sim": 0.761,
+   "chrf": 50.5,
+   "ratio": 1.36,
+   "why": [],
+   "back": "My sister is strong and there is a terrible threat beneath her gentle words. I say that she is powerful from ancient times, and that there are servants on earth and in the heavens who warned her of the coming of these men and what was to come to them. Those who hate her know this, and your royal family, the Rasen, have known this for generations. So don't stop her, or we will all suffer because she is a spirit and terrible. She says they have been assigned to go."
+  },
+  "95": {
+   "sim": 0.79,
+   "chrf": 45.7,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I say it is decided that he should not go. If he wants, let the other one go."
+  },
+  "96": {
+   "sim": 0.906,
+   "chrf": 50.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Tell me, then, what makes you think that man called Leo should be your lover?\" asked the shaman."
+  },
+  "97": {
+   "sim": 0.864,
+   "chrf": 46.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "She looked him straight in the eye and boldly replied - \"No, I want him to be my husband.\""
+  },
+  "98": {
+   "sim": 0.68,
+   "chrf": 52.2,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"First, whoever seems to be disinterested in that way should like it. And how can a woman have two husbands?"
+  },
+  "99": {
+   "sim": 0.903,
+   "chrf": 59.4,
+   "ratio": 1.24,
+   "why": [],
+   "back": "She put her hand on his shoulder and said, \"I have no husband. Simbri, you know it well. I swear by the close blood-relation between us, prepare me another drink. \""
+  },
+  "100": {
+   "sim": 0.859,
+   "chrf": 49.6,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"We can be tied even closer to the chain of murder! No, that's it, I won't; already your sin is heavy on my head. You are very handsome; take the man in your net if you can, or leave him alone, and that is best. \""
+  },
+  "101": {
+   "sim": 0.892,
+   "chrf": 67.2,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"I cannot leave him. How much better if I could. He must love whom he loves as I hate him, but some power hardens his heart against me. Oh! Great Shaman, you who stares and grunts, you who can read the future and the past, tell me what you have learned from your stars and sayings."
+  },
+  "102": {
+   "sim": 0.729,
+   "chrf": 52.7,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"I have already searched through many secret, difficult times, and I know this from them, Adonai,\" he replied. \"You are right, the fate of the man is intertwined with yours, but between you and him a great wall has risen, which neither my gaze can penetrate nor my friends can climb. Yet, I have been taught that in death, you and he - yes, even I - will be very close."
+  },
+  "103": {
+   "sim": 0.743,
+   "chrf": 32.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Then come death,\" she said proudly, \"and there I shall cut off my desire.\""
+  },
+  "104": {
+   "sim": 0.714,
+   "chrf": 45.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Don't be so sure,\" he replied, \"because I think the Force is following us into this dark valley of death too. And I feel that Hess's sleepy eyes are watching over our secret souls."
+  },
+  "105": {
+   "sim": 0.772,
+   "chrf": 53.8,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Blind them as much as you can with the dust of delusion. Tomorrow, without saying anything about their sex, send a messenger up the hill and tell Isaiah that two old strangers have come - you see, old men - but they are very sick, their bodies are broken in the river, and when they are well again, I am going to send them to her place of marking - that is, in three months. Maybe she's content to trust you and wait; or if she's not, at least not to say any more. I need to sleep, otherwise my brain will explode. Give me that dreamless medicine of rest, for I, with eyes that look down on me, have never liked it more, \"she said, looking at the door."
+  },
+  "106": {
+   "sim": 0.741,
+   "chrf": 43.9,
+   "ratio": 1.37,
+   "why": [],
+   "back": "Then I hurried out of there, and as I slowed down on the dark track, I heard it opening up behind me."
+  }
+ }
+}

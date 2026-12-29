@@ -1,0 +1,801 @@
+{
+ "chapter": 15,
+ "paras": 112,
+ "suspect_before": 1,
+ "fixed": 1,
+ "suspect_after": 0,
+ "median_ratio": 1.22,
+ "mean_sim": 0.798,
+ "paras_detail": {
+  "1": {
+   "sim": 0.809,
+   "chrf": 63.2,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Now the curtains have been opened. Before us appeared a chamber recessed in the thickness of the altar, in the center of which was a throne, and on the throne a figure dressed in white, waving from above its head to its marble steps and flowing down to the arms of the throne. In the relative darkness of the place, below the folds of the curtains, we could see nothing but the prophet holding a ring-shaped, jewelled sceptre in his hand."
+  },
+  "2": {
+   "sim": 0.887,
+   "chrf": 44.4,
+   "ratio": 1.13,
+   "why": [],
+   "back": "By some provocation, we bowed our knees as Oros did, and remained so. After a while, I heard the sound of small bells. Looking up, the scepter was extended towards us through the outstretched hand. Then a soft, clear voice sounded. I felt it was a bit of a stretch. It spoke Greek, but in a much purer Greek than the Greek used by all these people."
+  },
+  "3": {
+   "sim": 0.763,
+   "chrf": 36.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I welcome you to this very ancient temple. Even if you belong to a different religion, you will not be ashamed to pay homage to this unworthy one, who is the Prophet of this temple and the custodian of its mysteries. Now get up and don't be afraid of me. For did I not send my messengers and my officers to bring you into this house?"
+  },
+  "4": {
+   "sim": 0.874,
+   "chrf": 70.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "Slowly we got up and stood in silence, not knowing what to say."
+  },
+  "5": {
+   "sim": 0.75,
+   "chrf": 32.0,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"I welcome you, you who wander,\" the voice said again. \"Tell me,\" said the scepter, pointing to Leo - \"what is your name?\""
+  },
+  "6": {
+   "sim": 0.648,
+   "chrf": 28.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"I am Leo Vinci,\" he replied."
+  },
+  "7": {
+   "sim": 0.841,
+   "chrf": 28.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Leo Vince! I like this name very much, it will suit a good man very well. Are you Leo's friend? '"
+  },
+  "8": {
+   "sim": 0.615,
+   "chrf": 56.1,
+   "ratio": 1.65,
+   "why": [],
+   "back": "I am called Horace Holley."
+  },
+  "9": {
+   "sim": 0.757,
+   "chrf": 44.4,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"Okay. So Leo Vinci and Horace Holley, tell me what you've come so far for."
+  },
+  "10": {
+   "sim": 0.796,
+   "chrf": 57.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "We looked at each other and I said - \"The story is long and strange. Oh, but what title should we call you?"
+  },
+  "11": {
+   "sim": 0.683,
+   "chrf": 56.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"By the name I bear here, Haze.\""
+  },
+  "12": {
+   "sim": 0.686,
+   "chrf": 54.0,
+   "ratio": 1.55,
+   "why": [],
+   "back": "\"Oh haze,\" I said, wondering where else she had her name."
+  },
+  "13": {
+   "sim": 0.845,
+   "chrf": 46.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"But I want to hear that story,\" she continued, her voice making me curious. \"No, not all night tonight, because I know you are both tired; just a little. Indeed, strangers, there is a unity in this house of thoughts, and if there is such a thing, it is impossible for any heart to feed only on the past. So I welcome a new history from outside. Tell me that, Leo, and be as brief as you can, and you must tell the truth, for nothing more is to be said in my presence as a minister."
+  },
+  "14": {
+   "sim": 0.882,
+   "chrf": 54.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Priest,\" he said in his brief style, \"I obey. When I was a young man many years ago, my friend, foster father, and I, guided by past records, went to a wild land where we found a divine woman who had conquered time."
+  },
+  "15": {
+   "sim": 0.866,
+   "chrf": 43.2,
+   "ratio": 1.49,
+   "why": [],
+   "back": "\"The woman must have been old and ugly.\""
+  },
+  "16": {
+   "sim": 0.853,
+   "chrf": 45.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"I said, priest, she has conquered time and not enjoyed it, because she had immortal youth. And she was not unattractive; she was beautiful."
+  },
+  "17": {
+   "sim": 0.923,
+   "chrf": 53.4,
+   "ratio": 0.9,
+   "why": [],
+   "back": "\"So you, stranger, worshiped her for her beauty, as a man does.\""
+  },
+  "18": {
+   "sim": 0.968,
+   "chrf": 69.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I did not worship her; I loved her, that is another matter. The priest here, Oros, worships you and he calls you mother. I loved that immortal woman."
+  },
+  "19": {
+   "sim": 0.709,
+   "chrf": 29.9,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Then you must love her even more. However, do not be, for love is too perishable."
+  },
+  "20": {
+   "sim": 0.915,
+   "chrf": 42.4,
+   "ratio": 1.51,
+   "why": [],
+   "back": "\"I still love her, even though she is dead,\" he replied."
+  },
+  "21": {
+   "sim": 0.899,
+   "chrf": 74.7,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"Why, how is that? You said she was immortal."
+  },
+  "22": {
+   "sim": 0.814,
+   "chrf": 48.4,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Perhaps she seemed dead; perhaps she had changed. At least I lost her, and I am searching for what I lost, and have been searching for years."
+  },
+  "23": {
+   "sim": 0.788,
+   "chrf": 32.0,
+   "ratio": 0.94,
+   "why": [],
+   "back": "\"Leo Vinci, why are you looking for her on my mountain?\""
+  },
+  "24": {
+   "sim": 0.828,
+   "chrf": 47.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Because a vision led me to ask its oracle for advice. I have come here to hear news of a lost love, for only here can they be found."
+  },
+  "25": {
+   "sim": 0.851,
+   "chrf": 40.6,
+   "ratio": 0.73,
+   "why": [],
+   "back": "\"You, Holly, too, loved an immortal woman who had to submit to death?\""
+  },
+  "26": {
+   "sim": 0.817,
+   "chrf": 49.7,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Priest,\" I replied, \"I have sworn to this quest, wherever my foster son goes, I will follow him. He follows the dead beauty...... \""
+  },
+  "27": {
+   "sim": 0.766,
+   "chrf": 31.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"You follow him. So you two are blind and crazy and pursuing beauty, just like humans always do."
+  },
+  "28": {
+   "sim": 0.866,
+   "chrf": 45.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No,\" I replied, \"beauty is nothing to those who cannot see, if they are blind, if they are mad, they do not know it. Knowledge and sight belong to the wise, O hash."
+  },
+  "29": {
+   "sim": 0.604,
+   "chrf": 44.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"How are you, Holly, intelligent and tongue-in-cheek?\" she corrected herself, then suddenly asked, \"Tell me, my servant, the Ghanaian of Kowloon, who hosted you both in his city and hastened your journey, as I commanded him.\"",
+   "old_ta": "\"நீ புத்திசாலியாகவும், நாவால் பேசக்கூடியவளாகவும் இருக்கிறாய், ஹோலி, ஏனென்றால்...\" என்று கூறிவிட்டு அவள் தன்னைத் திருத்திக்கொண்டாள், பிறகு திடீரென்று, \"சொல்லுங்கள், கலூனின் கானியாவாகிய என் வேலைக்காரர் உங்கள் இருவரையும் தன் நகரத்தில் விருந்தினராக உபசரித்து, நான் கட்டளையிட்டபடி உங்களை விரைவாக இங்கு அழைத்து வந்தாரா?\" என்று கேட்டாள்.",
+   "old_sim": 0.534,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "30": {
+   "sim": 0.849,
+   "chrf": 40.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"We don't know that she is your servant,\" I replied. \"We were hospitable, but we were rushed from her court by the death-hunters of Khan. Tell us what you know about our journey, Mr. Bishop."
+  },
+  "31": {
+   "sim": 0.801,
+   "chrf": 48.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"A little,\" she replied indifferently. \"Three months ago my spies saw you in the distant mountains, crawled up to you at night, and heard you talking about the purpose of your journey, and then returned quickly from there, and informed me. After that, I ordered Kaniya Aten and her great-uncle, the old wizard, the guardian of the gate, to go to the ancient gates of Kaloon to welcome you and bring you here quickly. You men, who were eager to know the answer to a riddle, are late in coming."
+  },
+  "32": {
+   "sim": 0.839,
+   "chrf": 42.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"We came as fast as we could, oh,\" said Leo; \"if your spies had gone up those hills and found a way down that terrible steep slope where there was no one, they would have been able to tell you the reason for our delay.\" So please don't ask us that. \""
+  },
+  "33": {
+   "sim": 0.652,
+   "chrf": 49.4,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"No, I will ask it of Athena, and she will surely answer me, for she is standing outside,\" answered Isaiah in a cold voice. \"Oros, take Ghania here and be quick.\""
+  },
+  "34": {
+   "sim": 0.91,
+   "chrf": 45.6,
+   "ratio": 1.0,
+   "why": [],
+   "back": "The priest disappeared as we walked briskly towards the wooden doors that we had entered the temple."
+  },
+  "35": {
+   "sim": 0.961,
+   "chrf": 60.0,
+   "ratio": 1.34,
+   "why": [],
+   "back": "\"Now,\" said Leo in English, with a nervous calm that followed me, \"now I wish we had been somewhere else, for I think there will be some trouble.\""
+  },
+  "36": {
+   "sim": 0.839,
+   "chrf": 56.5,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I do not think, I am sure,\" I replied; \"but the more the better, for from suffering can come truth, and we need it most.\" Then I stopped, and the strange woman in front of us said that she had heard us when we were talking in the mountains, where we spoke nothing but English."
+  },
+  "37": {
+   "sim": 0.709,
+   "chrf": 38.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Proving that I was sane, Hesia quietly followed me - \"Holly, you have experience, because truth comes out of suffering, just as truth comes out of wine.\""
+  },
+  "38": {
+   "sim": 0.848,
+   "chrf": 78.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Then he was silent, and needless to say, I did not continue the conversation."
+  },
+  "39": {
+   "sim": 0.889,
+   "chrf": 57.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "The doors opened and through them came a procession dressed in black. The shaman Simbiri then walked in front of a coffin. The coffin contained Khan's body, which was carried by eight priests. Behind it was Atenay, wearing a black veil from head to foot, with another group of priests marching behind him. The coffin was placed in front of the altar, the priests withdrew, and only Atenay and his uncle stood alone in front of the corpse."
+  },
+  "40": {
+   "sim": 0.665,
+   "chrf": 40.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"What am I looking for, the slave of the Ghanaian of Kahloon?\" asked Hesia in a cold voice."
+  },
+  "41": {
+   "sim": 0.638,
+   "chrf": 40.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Now Atien stepped forward and bent his knee, but there was little mercy in it."
+  },
+  "42": {
+   "sim": 0.841,
+   "chrf": 53.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Old mother, old mother, I pay homage to your holy office, as my ancestors have done for many generations,\" she bowed again. \"Mother, this dead man asks you for the right of burial in the fire of the holy mountain, which has been granted to the deceased of the royal family since the beginning, and he went before him.\""
+  },
+  "43": {
+   "sim": 0.694,
+   "chrf": 36.0,
+   "ratio": 1.04,
+   "why": [],
+   "back": "Hesia replied, \"As you say, it has been granted to me by the priests who were in my place before, and it will not be denied to your dead chief or to you when your time comes for Atin.\""
+  },
+  "44": {
+   "sim": 0.638,
+   "chrf": 41.7,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh Jesus, I thank You, I pray that this decree may be written, for the ice of age has accumulated in Your place of worship, and soon You will have to leave us for a while. So order your scribes to write it down, to be completed in accordance with the time of Asia, who will reign after you."
+  },
+  "45": {
+   "sim": 0.583,
+   "chrf": 36.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Stop,\" said Hesia, \"stop pouring out your bitterness in having to command your devotion, oh! Foolish child, do not know that tomorrow the fire will take away the fragile youth and beauty of your pride. I'm telling you to stop, tell me how Death found your boss?"
+  },
+  "46": {
+   "sim": 0.807,
+   "chrf": 53.5,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Ask the wanderer, his guests, that his blood is on their heads, and they are crying out for revenge at your hands.\""
+  },
+  "47": {
+   "sim": 0.9,
+   "chrf": 40.5,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"I killed him,\" Leo said, \"to save my life. He came looking for us with his dogs, their marks are here, \"he said, pointing to my hand. Pastor Oros knows, because he is the one who put the medicine to the wounds."
+  },
+  "48": {
+   "sim": 0.687,
+   "chrf": 44.5,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"How did this happen?\" asked Hesia of Aten."
+  },
+  "49": {
+   "sim": 0.902,
+   "chrf": 47.5,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"My lord was mad,\" she replied boldly, \"and his cruel game was like this.\""
+  },
+  "50": {
+   "sim": 0.718,
+   "chrf": 45.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Okay. Was your boss jealous too? No, I see the lie that rises to your lips. Leo Vinci, answer me. However, I will not ask you to reveal the secrets of a woman who gave you love. You, Holly, speak up, and let it be true."
+  },
+  "51": {
+   "sim": 0.802,
+   "chrf": 49.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"This is it, oh haze,\" I replied. \"The woman, her uncle and the shaman Simbiri saved us from death by the waters of the river beyond the steep slopes of Kaloon. We fell sick after that, and they treated us kindly, but Khania fell in love with my stepson."
+  },
+  "52": {
+   "sim": 0.672,
+   "chrf": 43.1,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Here the figure of the priest was swaying beneath its thin clothes, and the voice was heard - \"Did your foster son fall in love with Kaniya, as a man he might have done, for undoubtedly she is beautiful?\""
+  },
+  "53": {
+   "sim": 0.902,
+   "chrf": 54.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes, he can answer that question himself. All I know is that he fought to escape from her. Eventually, he gave her a day between death and marrying her. Her lord must have died by then. So, with Khan's help, her husband, jealous of him, ran towards this hill we wanted to reach. Then Khan launched his hunting dogs on us because he was mad and had a false mind. We killed him. We came, despite this woman, her wife, and her uncle who wanted to stop us. A certain veiled guide met us at the site of the bones. He took us to the mountain and saved us from death twice. That's the story. \""
+  },
+  "54": {
+   "sim": 0.682,
+   "chrf": 30.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"What do you mean, lady?\" asked Hezekiah in a threatening voice."
+  },
+  "55": {
+   "sim": 0.759,
+   "chrf": 53.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"But a little,\" answered Atien, without hesitation. \"For years I was bound to a madman and a beast, and if my thought wandered towards this man, if his thought wandered towards me - well, nature spoke to us, that's all. Then he seems to be afraid of Rasan's revenge, or this Holi, I wish the hunting dogs had torn the bone from the bone and were afraid. So they tried to escape from the land, perhaps wandering to your mountain. But I am tired of this talk and I ask your permission to rest before tomorrow's ceremony. \""
+  },
+  "56": {
+   "sim": 0.635,
+   "chrf": 42.0,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"You speak, O Hesia,\" said Hesia, \"you say that nature has spoken to this man and to you, and that his heart is yours; but he has fled from you, fearing the vengeance of your master, and he seems to be a non-coward. So, is the fucking thing he's hiding in the bag on his chest a sign of your love for him?"
+  },
+  "57": {
+   "sim": 0.749,
+   "chrf": 25.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I have no idea what he is hiding in that bag,\" Khania replied sadly."
+  },
+  "58": {
+   "sim": 0.787,
+   "chrf": 37.9,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"And yet, when he was very ill at the gatehouse, he locked your door - wow, remember now?\""
+  },
+  "59": {
+   "sim": 0.886,
+   "chrf": 42.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "She looked at Leo with contempt, saying, \"Well then, oh Haze, he has already told you all the secrets that most men hide in their chests.\""
+  },
+  "60": {
+   "sim": 0.828,
+   "chrf": 48.2,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Kaniya, I didn't tell her anything about this,\" Leo said in an angry voice."
+  },
+  "61": {
+   "sim": 0.769,
+   "chrf": 44.9,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"No, you have not told me anything, O wanderer; my discerning wisdom has told me. You thought you could hide the truth from Isaiah of the mountains, didn't you? If you think so, hold your breath, for I know everything, and I have known it from day one. I have borne your disobedience; I have not regarded your false news. For my own purposes, time is nothing to me, and though you have me as a guest and a prisoner, you have struggled using threats and force to achieve love."
+  },
+  "62": {
+   "sim": 0.887,
+   "chrf": 50.5,
+   "ratio": 1.37,
+   "why": [],
+   "back": "She paused for a moment, then continued sternly: \"Woman, I tell you, you have dared to lie to me right here, in my sanctuary, to make your sin complete.\""
+  },
+  "63": {
+   "sim": 0.671,
+   "chrf": 37.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"So what?\" was the brave response. \"Do you love this man? No, it is a terrible act. Nature itself cries out in such a shame. Oh! Don't get angry. Hey, I know your evil spirits, but I also know that I am your guest and that you may not shed any blood in this holy place, under the sign of eternal love. And I, I, I, I, I, I cannot do anything for you. \""
+  },
+  "64": {
+   "sim": 0.68,
+   "chrf": 46.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"That's it,\" replied the sober voice, \"I wish I could destroy you right where you are. But you are right, I will do you no harm, faithless servant. Did not my order tell you, through your uncle, who was looking for the stars, to meet my guests and bring them straight to my temple? Tell me, because I want to know how you disobeyed me."
+  },
+  "65": {
+   "sim": 0.76,
+   "chrf": 57.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"May your wish come true,\" replied Athene, without bitterness and falsehood, in a new and serious voice. \"The reason I disobeyed was that the man was not yours, not mine, not any other woman's; for I loved him and have loved him for a long time. Yes, since our souls first came to life, I have loved him as he loved me. My own heart tells me so; the magic of my uncle here tells me so, but I do not know how, where, or when these things happened. Therefore, Mother of mysteries, Guardian of the secrets of the past, I come to you to know the truth. At least you can't lie on your own altar, and I command you, by the terrible name of that power, that you also must submit your account, and you must answer here now. \""
+  },
+  "66": {
+   "sim": 0.659,
+   "chrf": 38.7,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Who is this man I am longing for? What did he do to me? What is your relationship with him? Tell me, Lord, and make that secret clear. Say, I command, even if you kill me later - if you can."
+  },
+  "67": {
+   "sim": 0.855,
+   "chrf": 38.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Yes, yes! Speak up! \"said Leo,\" because you know I'm very nervous. I am haunted by memories, haunted by hopes and fears."
+  },
+  "68": {
+   "sim": 0.721,
+   "chrf": 22.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "I also shouted, \"Speak up!\""
+  },
+  "69": {
+   "sim": 0.663,
+   "chrf": 31.2,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Leo Vinci, \"asked Hesia, after thinking for a moment,\" Who do you believe I am? \""
+  },
+  "70": {
+   "sim": 0.751,
+   "chrf": 40.9,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I believe you are Aisha, who died in my old age in the caves of Gor in Africa,\" he replied in a deep voice. I believe you are Aisha, whom I saw and loved in the same Gor caves twenty years ago, and saw woefully destroyed, swearing that you would return."
+  },
+  "71": {
+   "sim": 0.754,
+   "chrf": 64.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Now look how madness can lead a man astray,\" said Atien triumphantly. Not twenty years ago, he said, while I know well that more than eighty summers have passed since my grandfather saw this same priest in his youth seated on his mother's throne."
+  },
+  "72": {
+   "sim": 0.723,
+   "chrf": 31.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Who do you hope to be, Holly?\" asked the priest, who did not seem to mind Ghania's words."
+  },
+  "73": {
+   "sim": 0.879,
+   "chrf": 48.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"He believes I believe,\" I replied. \"The dead sometimes come back to life. But you alone know the truth, and only you can make it known."
+  },
+  "74": {
+   "sim": 0.844,
+   "chrf": 51.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Yes,\" she said, as if to think, \"the dead sometimes come back to life - in strange figures, perhaps, I know the truth. Tomorrow when the body is taken to the burial ground, we will talk about it again. Until then, rest easy, and prepare to face the awful thing - the truth."
+  },
+  "75": {
+   "sim": 0.795,
+   "chrf": 50.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "While Hesia was speaking, the silver curtains mysteriously returned to their place just as they had opened. Then, at some signal, the priests in black robes advanced. They surrounded Atin and led her out of the sanctum sanctorum. Her uncle, the shaman, was also present. He could not stand on his feet, due to exhaustion or fear, and opened his dim eyes as if the light had dazzled him. When these had gone, the priests and priestesses, who had been standing so long around the walls, and who were at a distance from us, gathered themselves together in groups, and, still murmuring, left Oros and Khan's corpse. Khan's body was at the spot where it was kept."
+  },
+  "76": {
+   "sim": 0.827,
+   "chrf": 51.6,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The high priest, Oros, invited us to follow him, and we went too. I did not regret leaving the place, because its death-like solitude - it was strangely increased, because of the flood of light that filled it; that solitude was manifested by the accumulation of the terrible image stretched over a corpse, which broke our nerves, pressed us with all that we had suffered, and conquered. I was grateful enough when we crossed the paths that we had traversed, went down the length of the broad hall, and came to the iron gates, the rock passage, and the outer gates, which opened as before, and at that moment we entered the sweet, cool breeze of the pre-dawn night."
+  },
+  "77": {
+   "sim": 0.881,
+   "chrf": 47.1,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Oros took us to a well-built and decorated house. According to his saying, we drank the wine he gave us, as humans do in dreams. I think there was something intoxicating in the wine. After swallowing it, I didn't remember anything until I woke up. When I woke up, I was lying on a bed, surprisingly strong and healthy. This was strange to me, as the light in the room showed me that it was still dark, so I could only rest for a short time."
+  },
+  "78": {
+   "sim": 0.877,
+   "chrf": 51.0,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I tried to fall back asleep, but I couldn't, so I started thinking until I got tired. For here thoughts could not help me; nothing could help but the truth, \"said the veiled priestess,\" that terrible thing. \""
+  },
+  "79": {
+   "sim": 0.704,
+   "chrf": 48.7,
+   "ratio": 1.15,
+   "why": [],
+   "back": "Oh! What if she proves to be something of a \"terrible thing,\" not the Aisha we wanted? What is the meaning of Kaniya's notes, and what is her bravery, which must surely have been inspired by the strength of hidden knowledge? What if I wake up and decorate my hand? Or what if Leo wakes up and decorates it - something to occupy my mind until the appointed time, and only then do we learn - for better or for worse."
+  },
+  "80": {
+   "sim": 0.928,
+   "chrf": 66.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "I lay on the bed. I saw a figure coming towards me. It was Oros, who had a lamp in his hand."
+  },
+  "81": {
+   "sim": 0.775,
+   "chrf": 42.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"You've been asleep a long time, friend Hallie,\" he said, \"and now it's time to get up and act.\""
+  },
+  "82": {
+   "sim": 0.813,
+   "chrf": 42.4,
+   "ratio": 1.52,
+   "why": [],
+   "back": "\"Long time?\" I replied irritably. How is that possible when it is still dark?"
+  },
+  "83": {
+   "sim": 0.897,
+   "chrf": 47.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Because friend, darkness is the darkness of a new night. It has been several hours since you have been lying in this bed. Well, you thought you should rest, who knows when you'll fall asleep! Come, I'll give your hand a bath."
+  },
+  "84": {
+   "sim": 0.876,
+   "chrf": 47.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Tell me,\" I interrupted - \"No, my friend,\" he interrupted firmly, \"I will not tell you anything, you will have to attend the funeral after Khan dies, and perhaps you will know the answer to your questions.\""
+  },
+  "85": {
+   "sim": 0.782,
+   "chrf": 52.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "Ten minutes later he led me to the dining room. There Leo was already dressed. Because before he could come to me and tell me to prepare himself, Oros woke him up. Oros said here that since we had much to enjoy that day, Isaiah did not allow us to be disturbed until night came again. So, we left immediately."
+  },
+  "86": {
+   "sim": 0.83,
+   "chrf": 49.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "Once again we were led through a hall lit by lamps and reached the arch shaped apse. The place was now empty, and even Khan's corpse was not there, and no clothed oracle sat in the pedestal, as its silver curtains were closed, and it was unoccupied."
+  },
+  "87": {
+   "sim": 0.639,
+   "chrf": 37.6,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Oros told us that \"according to the old custom, Amma had gone to pay her respects to the dead.\""
+  },
+  "88": {
+   "sim": 0.824,
+   "chrf": 54.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "Then we passed the altar. Behind the statue, on the rock wall of the apse, was a door. Beyond the door was a passage. It was like a house. The other doors leading to the rooms were open from it. Our guide told us that these were the residences of Isaiah and his maids. He added that they went up the side of the hill and had windows that opened to the gardens, which allowed light and air in. There were six priests waiting in this hall. They each had a burning lamp in their hand, with a fireball under their arm."
+  },
+  "89": {
+   "sim": 0.914,
+   "chrf": 48.7,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Our road is surrounded by darkness, said Oros, \"and we can climb the outer snowfields during the day, but it is dangerous at night.\""
+  },
+  "90": {
+   "sim": 0.68,
+   "chrf": 41.8,
+   "ratio": 1.31,
+   "why": [],
+   "back": "Then he took the fireballs, lit them in a lampstand, and gave them to each one."
+  },
+  "91": {
+   "sim": 0.888,
+   "chrf": 69.6,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Now our trek has begun. We passed through endless sloping tents, carved with incalculable labour by ancient fire-worshippers who came from the living rock of the mountains. It seemed to me that they stretched for miles, and indeed it did, for though the slope was always gentle, it took us more than an hour to climb them. After a long time we came to the foot of a big staircase."
+  },
+  "92": {
+   "sim": 0.873,
+   "chrf": 43.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"Rest here a while, my lord,\" said Oros, with the same reverence with which he had first worshipped Leo. \"Because this staircase is very steep and long. Now we are standing on the top of the hill and we are going to climb the high spiral pillar. \""
+  },
+  "93": {
+   "sim": 0.884,
+   "chrf": 56.2,
+   "ratio": 1.21,
+   "why": [],
+   "back": "So, we sat in a dungeon-like space and let the strong winds blowing from those paths surround us as we warmed up by travelling in those close-knit tents. As we sat like this, I heard a roar and asked Oros what it was. He replied that we were very near the crater of the volcano and that what we heard through the thickness of the rock was the booming sound of its immortal fires. Then the climb began."
+  },
+  "94": {
+   "sim": 0.878,
+   "chrf": 51.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "It was very tiring but not dangerous, as it had about six hundred steps. The ascent of the paths reminded me of the ascent of the hall of the great pyramid, which was drawn for a full furlong; the ascent of the pillar was like the ascent of the tower of a church, or like several towers piled up one upon another."
+  },
+  "95": {
+   "sim": 0.771,
+   "chrf": 39.5,
+   "ratio": 1.04,
+   "why": [],
+   "back": "We climbed the steep steps one by one, resting in between. Each step was about a foot high. When the pillar was climbed, only one ring was left. We also went up, guided by Oros. I was happy because the stairs were still inside the rock. Because I could feel the needle's powerful eye pulsating at the speed of the wind blowing around."
+  },
+  "96": {
+   "sim": 0.931,
+   "chrf": 55.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "At last the light appeared before us, and he appeared on a platform, taking twenty steps. Leo, who was walking ahead of me, was walking down the stairs when Oros and another priest held his hands and called out to him to ask what they were doing."
+  },
+  "97": {
+   "sim": 0.903,
+   "chrf": 41.0,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Nothing,\" he replied, \"they were afraid that I might fall, for this place is a place of dizziness.\" Notice how you come, Horace, \"he said, extending his hand to me."
+  },
+  "98": {
+   "sim": 0.799,
+   "chrf": 42.9,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Now that I was out of the tunnel, I hoped I would have sunk to the rocky ground if it weren't for that hand alone, as the scene in front of me was like my brain had been paralyzed. This is not surprising, as I doubt if anything like this could be shown in the world."
+  },
+  "99": {
+   "sim": 0.738,
+   "chrf": 55.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "We stood at the top of that ring. It is a flat rock area about eighty yards long and thirty yards wide. Above was a starry sky. To the south, at a depth of twenty thousand feet or more, the dim Caloon Plain extended. The snow-capped peak had shoulders on the east and west, and broad brown slopes below. There was another view to the north, which was even more stunning. There, it seemed, was below us, the pillar bent inward, a vast crater of volcano, in the centre of which a vast lake of fire burst into bubbles and sudden flowers of flames or burst forth like an angry sea, corroding and twisting."
+  },
+  "100": {
+   "sim": 0.849,
+   "chrf": 49.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Smoke and gases rose from the surface of this lake, which caught fire as it floated above, overlapping and forming a large sheet of living light. The sheet burned right in front of us, and its flame passed through the needle-eye of the pillar below us, and shone as a bright ray throughout the Cauloon Country, as far as the mountains, and eventually it disappeared over the horizon."
+  },
+  "101": {
+   "sim": 0.856,
+   "chrf": 52.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "Winds from south to north pulled the volcano towards its hot crater. Its fierce breath, seeping through the pillar's eye and onto its rugged surface, bent the long crest of flames like a tidal wave. And, like the discarded sails of a burning ship, fragments of flames were separated from it and swept away by the wind."
+  },
+  "102": {
+   "sim": 0.876,
+   "chrf": 63.5,
+   "ratio": 1.01,
+   "why": [],
+   "back": "Without this strong and steady wind, no creature could live on the pillar, for the spirit would have poisoned him; but its incessant winds drove all this away to the north. For the same reason, the heat in the thin air of that icy place is not too much to bear."
+  },
+  "103": {
+   "sim": 0.808,
+   "chrf": 42.8,
+   "ratio": 1.12,
+   "why": [],
+   "back": "I was shocked to see that horrible scene. It seemed more suited to the horrors of the abyss than to our earth. Fearing that the storm would throw me down like a dried leaf into the glistening valley below, I fell to my right hand and knee, and shouted to Leo to do the same. I looked around me. Then I noticed the rows of priests in large cloaks, kneeling on the rock and praying. But I could not see Hess, the mother, or Atienne, or the corpse of the deceased Khan."
+  },
+  "104": {
+   "sim": 0.84,
+   "chrf": 47.3,
+   "ratio": 1.1,
+   "why": [],
+   "back": "As I wondered where they might be, Oros, whose appalling appearance seemed to affect no one, and some of our assistants, the clergy, surrounded us and led us dangerously close to the rounded edge of the rock. A few steps down, we were under a shelter as the storm roared towards us. We walked another twenty feet, and came to a man-made gap that was a lava roof stretching over half its width."
+  },
+  "105": {
+   "sim": 0.782,
+   "chrf": 45.4,
+   "ratio": 1.25,
+   "why": [],
+   "back": "We got into this gap or rock chamber, which was large enough to accommodate a large number of people, safely. But we knew that it was already occupied. Haseeah was sitting on a chair carved out of rock. She had a purple work top over a thin cloth covering her head to toe. There, standing next to him were Kaniya Aten and his uncle, the old shaman. Both of them looked unwell. Finally, on his funeral bed, the glow of the fire was still lingering on his bare body and face. The deceased Khan, Rasen lay there."
+  },
+  "106": {
+   "sim": 0.804,
+   "chrf": 41.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "We advanced to the throne and saluted the one seated on it. Hesia raised the head that hung above her head to the priest Oros, as if she were overwhelmed by advice or concern. Because there was silence in the safety of those great walls, people could be heard talking to each other."
+  },
+  "107": {
+   "sim": 0.762,
+   "chrf": 53.2,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"So you have brought them safely, my servant,\" she said, \"and I am glad, for the road is terrible for those who do not know it. My guests, what do you say about the Essen children's cemetery? '"
+  },
+  "108": {
+   "sim": 0.732,
+   "chrf": 57.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Our faith tells of a hell, Mother,\" replied Leo, \"and I think that gourd looks like its mouth.\""
+  },
+  "109": {
+   "sim": 0.835,
+   "chrf": 48.1,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No,\" she replied, \"not hell, but hell, which we design for ourselves in every life, within the circle of this little star. Leo Vinci, I tell you, hell is here, yes, it is here, \"she said, placing her hand on her chest, while her head once more bowed, as if under the weight of some secret misfortune."
+  },
+  "110": {
+   "sim": 0.914,
+   "chrf": 56.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "She stayed a moment, then lifted it and spoke again, \"It is past midnight, and before dawn there is much to do and suffer. Yes, darkness must become light, or perhaps light can become eternal darkness."
+  },
+  "111": {
+   "sim": 0.824,
+   "chrf": 44.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Queen,\" she continued, referring to Athene, \"you have brought your dead Lord to be buried in this holy place. This is his right. The ashes of all those who died before him have become fuel for the sacred fires. Oros, my master, call the accuser and the one who defends himself. May the books be opened for me to judge the dead, to call his soul back to life or to pray for it to cease to breathe."
+  },
+  "112": {
+   "sim": 0.842,
+   "chrf": 52.7,
+   "ratio": 1.67,
+   "why": [],
+   "back": "\"Master, I say that the court of death is open.\""
+  }
+ }
+}

@@ -40,6 +40,7 @@
 | [வில்லா ரோஸில்](verify/at-the-villa-rose.md) | 1838 | 71 | 48 | 25 | 0.78 |
 | [ஒரு யோகியின் சுயசரிதை](verify/autobiography-of-a-yogi.md) | 3551 | 54 | 33 | 25 | 0.85 |
 | [ஆண்ட்ரூ கார்னகியின் சுயசரிதை](verify/autobiography-of-andrew-carnegie.md) | 1341 | 24 | 15 | 15 | 0.86 |
+| [ஆயிஷா: அவள் திரும்பி வந்தாள்](verify/ayesha-the-return-of-she.md) | 2038 | 22 | 13 | 9 | 0.82 |
 | [மாண்புமிகு பார்டெலிஸ்](verify/bardelys-the-magnificent.md) | 1756 | 60 | 33 | 32 | 0.78 |
 | [பீட்டர் முயலும் நண்பர்களும்](verify/beatrix-potter-tales.md) | 1324 | 24 | 9 | 17 | 0.81 |
 | [ஆதாமுக்கு முன்](verify/before-adam.md) | 423 | 4 | 4 | 0 | 0.84 |
@@ -144,6 +145,7 @@
 | [மார்ட்டின் ஈடன்](verify/martin-eden.md) | 2226 | 37 | 19 | 23 | 0.83 |
 | [துப்பறிவாளர் மார்ட்டின் ஹியூவிட்](verify/martin-hewitt-investigator.md) | 1071 | 25 | 15 | 12 | 0.81 |
 | [மாஷி, பிற கதைகள்](verify/mashi-and-other-stories.md) | 784 | 8 | 5 | 3 | 0.82 |
+| [எஜமானும் வேலைக்காரனும்](verify/master-and-man.md) | 416 | 4 | 2 | 2 | 0.84 |
 | [மாஸ்டர் கீ சிஸ்டம்](verify/master-key-system.md) | 1509 | 35 | 23 | 0 | 0.84 |
 | [மேக்ஸ் கராடோஸ்](verify/max-carrados.md) | 2128 | 96 | 36 | 63 | 0.77 |
 | [தியானங்கள்](verify/meditations.md) | 525 | 51 | 28 | 0 | 0.74 |
@@ -296,6 +298,7 @@
 | [லெவன்வொர்த் வழக்கு](verify/the-leavenworth-case.md) | 3058 | 123 | 46 | 89 | 0.80 |
 | [தூங்கும் பள்ளத்தாக்கின் கதை](verify/the-legend-of-sleepy-hollow.md) | 81 | 2 | 1 | 1 | 0.80 |
 | [வாடகைக்கு வந்தவர்](verify/the-lodger.md) | 2068 | 43 | 16 | 29 | 0.83 |
+| [ஓஸ் நாட்டின் தொலைந்த இளவரசி](verify/the-lost-princess-of-oz.md) | 1135 | 12 | 7 | 6 | 0.82 |
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
@@ -402,4 +405,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 541269 | 14771 | 7212 | 6459 | |
+| **மொத்தம்** | 544858 | 14809 | 7234 | 6476 | |
