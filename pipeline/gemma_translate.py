@@ -70,6 +70,9 @@ def problem(en, ta):
     r = len(ta) / max(len(en), 1)
     if len(en) > 60 and not 0.6 <= r <= 2.6: return f"length {r:.1f}"
     if re.search(r"(\S{2,})(\s+\1){3,}", ta): return "loop"
+    num = lambda s: collections.Counter(x for x in re.findall(r"\d+", re.sub(r"(?<=\d)[, ](?=\d{3}\b|\d\d,\d{3}\b)", "", s)) if len(x) > 1 or "(" + x + ")" in s)
+    lost = num(en) - num(ta)
+    if lost and num(ta) - num(en): return "numbers differ: " + " ".join(lost)
     for word, h in re.findall(r"\b(quarter to|half[- ]past)\s+(" + "|".join(HOURS) + r")\b", en, re.I):
         k = HOURS.index(h.lower()) + 1
         if word.lower() == "quarter to": k = (k - 2) % 12 + 1; tail = r"\S*\s*முக்கால"
@@ -80,7 +83,7 @@ def problem(en, ta):
 
 def split(t):
     p = re.split(r"\[\[(\d+)\]\]", t)
-    gloss = lambda s: re.sub(r"\s*\((?:[A-Za-z][A-Za-z .,'’-]*|[\u4E00-\u9FFF]+)\)", "", s)   # English or Chinese word added in brackets
+    gloss = lambda s: re.sub(r"\s*\((?:[A-Za-z][^()\u0B80-\u0BFF]*|[\u4E00-\u9FFF]+)\)", "", s)   # English or Chinese word added in brackets
     return {int(p[i]): gloss(p[i + 1]).strip() for i in range(1, len(p) - 1, 2)}
 
 
