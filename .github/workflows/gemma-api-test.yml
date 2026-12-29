@@ -9,4 +9,9 @@ jobs:
     env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 3
+        with:   # only the few files the test needs, not the whole library
+          sparse-checkout: |
+            pipeline
+            books/pride-and-prejudice/work
       - run: python3 pipeline/gemma_api_test.py
