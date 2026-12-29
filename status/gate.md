@@ -1,6 +1,11 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-29
+- ✅ **யுகங்களின் ரகசியம்** (secret-of-the-ages) published: 1465 paragraphs, 23 still suspect
+- ✅ **நாய்க்குட்டியுடன் வந்த பெண்மணி: சிறுகதைகள்** (the-lady-with-the-dog) published: 1444 paragraphs, 14 still suspect
+- ⏸️ **உங்களை நீங்களே ஆளுங்கள்: சுய அறிவுறுத்தல்** (self-mastery-coue) held back: 23 of 571 paragraphs still suspect (4.0%)
+
+## 2026-12-29
 - ✅ **ஓஸ் நாட்டில் ரிங்கிடிங்க்** (rinkitink-in-oz) published: 1078 paragraphs, 11 still suspect
 - ✅ **ஓஸ் நாட்டின் டின் வுட்மேன்** (the-tin-woodman-of-oz) published: 1147 paragraphs, 16 still suspect
 

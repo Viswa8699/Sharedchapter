@@ -194,8 +194,10 @@
 | [தனியாக உலகைச் சுற்றிய கடல் பயணம்](verify/sailing-alone-around-the-world.md) | 534 | 9 | 1 | 0 | 0.85 |
 | [ஸ்காரமூஷ்](verify/scaramouche.md) | 3217 | 121 | 66 | 61 | 0.78 |
 | [பணக்காரர் ஆவதற்கான விஞ்ஞானம்](verify/science-of-getting-rich.md) | 550 | 10 | 6 | 4 | 0.84 |
+| [யுகங்களின் ரகசியம்](verify/secret-of-the-ages.md) | 1465 | 30 | 8 | 23 | 0.83 |
 | [தன்னை நிர்வகிக்கும் கலை](verify/self-and-self-management.md) | 181 | 8 | 3 | 5 | 0.81 |
 | [சுய உதவி](verify/self-help.md) | 657 | 14 | 5 | 10 | 0.86 |
+| [உங்களை நீங்களே ஆளுங்கள்: சுய அறிவுறுத்தல்](verify/self-mastery-coue.md) | 571 | 51 | 36 | 23 | 0.79 |
 | [அறிவும் உணர்ச்சியும்](verify/sense-and-sensibility.md) | 1811 | 58 | 22 | 42 | 0.81 |
 | [பால்ட்பேட்டின் ஏழு சாவிகள்](verify/seven-keys-to-baldpate.md) | 1911 | 77 | 35 | 46 | 0.77 |
 | [அவள்](verify/she.md) | 1251 | 45 | 22 | 19 | 0.80 |
@@ -291,6 +293,7 @@
 | [மஞ்சள் அரசன்](verify/the-king-in-yellow.md) | 1901 | 52 | 24 | 34 | 0.82 |
 | [இருட்டறையின் அரசன்](verify/the-king-of-the-dark-chamber.md) | 765 | 17 | 10 | 0 | 0.84 |
 | [படகுப் பெண்மணி](verify/the-lady-of-the-barge.md) | 1610 | 40 | 21 | 22 | 0.80 |
+| [நாய்க்குட்டியுடன் வந்த பெண்மணி: சிறுகதைகள்](verify/the-lady-with-the-dog.md) | 1444 | 31 | 19 | 14 | 0.83 |
 | [காலம் மறந்த நிலம்](verify/the-land-that-time-forgot.md) | 1359 | 15 | 10 | 5 | 0.82 |
 | [கடைசி மொஹிகன்](verify/the-last-of-the-mohicans.md) | 2123 | 82 | 32 | 0 | 0.79 |
 | [விதியும் வார்த்தையும்](verify/the-law-and-the-word.md) | 282 | 5 | 2 | 1 | 0.85 |
@@ -407,4 +410,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 547083 | 14865 | 7268 | 6503 | |
+| **மொத்தம்** | 550563 | 14977 | 7331 | 6563 | |

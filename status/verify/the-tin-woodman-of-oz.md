@@ -40,7 +40,7 @@
 
 **English:** "How happened your Majesty to be made of tin, and still be alive?"
 
-**தமிழ்:** "மன்னரே, நீங்கள் எப்படி தகரத்தால் ஆனாலும் உயிருடன் இருக்க முடியும்?"
+**தமிழ்:** "மாட்சிமை பொருந்திய தாங்கள் தகரத்தால் ஆனவராகி, இன்னும் உயிரோடு இருப்பது எப்படி?"
 
 **தமிழ் சொல்வது (back-translation):** "How can you, O king, be alive if you are dead?"
 
@@ -48,7 +48,7 @@
 
 **English:** "We have discovered something queer, and therefore we must counsel together what to do about it."
 
-**தமிழ்:** "நாங்கள் ஏதோ விசித்திரமான ஒன்றைக் கண்டுபிடித்துள்ளோம், எனவே அதைப்பற்றி என்ன செய்வது என்று நாம் ஒன்றாக ஆலோசனை செய்ய வேண்டும்."
+**தமிழ்:** "நாங்கள் ஒரு விசித்திரமான விஷயத்தைக் கண்டுபிடித்திருக்கிறோம்; அதற்கு என்ன செய்வது என்று நாம் கூடி ஆலோசிக்க வேண்டும்."
 
 **தமிழ் சொல்வது (back-translation):** We have discovered something strange, so we must consult together on what to do about it.
 
@@ -56,7 +56,7 @@
 
 **English:** "Get to work, Til," commanded King Bal. "Panta has just exploded."
 
-**தமிழ்:** "வேலைக்கு போ தில்," என்று மன்னர் பால் கட்டளையிட்டார். "பண்டா வெடித்துவிட்டது."
+**தமிழ்:** "வேலையைத் தொடங்கு, டில்," என்று மன்னர் பால் கட்டளையிட்டார். "பந்தா இப்போதுதான் வெடித்துவிட்டான்."
 
 **தமிழ் சொல்வது (back-translation):** "Go to work," King Paul ordered. "The banda has exploded."
 
@@ -64,7 +64,7 @@
 
 **English:** "Pump me up—pump me up!" wailed Panta "If you don't you'll break my heart."
 
-**தமிழ்:** "என்னை உற்சாகப்படுத்துங்கள்-என்னை உற்சாகப்படுத்துங்கள்!" என்று பாண்டா கதறினார், "நீங்கள் அவ்வாறு செய்யாவிட்டால், நீங்கள் என் இதயத்தை உடைத்துவிடுவீர்கள்."
+**தமிழ்:** "எனக்குக் காற்று அடியுங்கள்—காற்று அடியுங்கள்!" என்று பந்தா கதறினான். "அடிக்காவிட்டால் என் இதயமே உடைந்துவிடும்."
 
 **தமிழ் சொல்வது (back-translation):** "Cheer me up - cheer me up!" cried Panda, "If you don't, you'll break my heart."
 
@@ -88,7 +88,7 @@
 
 **English:** "Neither beast nor bird shall you have," said Polychrome in a positive voice.
 
-**தமிழ்:** "உங்களுக்கு மிருகமோ பறவையோ கிடைக்காது," என்று பாலிக்குரோம் ஒரு நேர்மறையான குரலில் கூறினார்.
+**தமிழ்:** "மிருகமோ பறவையோ எதுவும் உனக்குக் கிடைக்காது," என்று பாலிக்குரோம் உறுதியான குரலில் கூறினாள்.
 
 **தமிழ் சொல்வது (back-translation):** "You won't find an animal or a bird," said Palikurom in a positive voice.
 
@@ -104,7 +104,7 @@
 
 **English:** Woot seized the oil-can and did this, but all the others helped wiggle the soldier's joints as soon as they were oiled, until they moved freely.
 
-**தமிழ்:** வூட் எண்ணெய்க் கேனைப் பிடித்துக் கொண்டு இதைச் செய்தார், ஆனால் மற்றவர்கள் அனைவரும் எண்ணெயைத் தடவியவுடன் அந்த வீரரின் மூட்டுகளை அசைக்க உதவினர், அவை சுதந்திரமாக நகரும் வரை.
+**தமிழ்:** வூட் எண்ணெய்க் குப்பியை எடுத்து அப்படியே செய்தான்; எண்ணெய் விட்டவுடன் மற்ற எல்லோரும் சேர்ந்து, அந்தச் சிப்பாயின் மூட்டுகள் தடையின்றி அசையும் வரை அவற்றை ஆட்டிவிட்டார்கள்.
 
 **தமிழ் சொல்வது (back-translation):** Wood did this by holding the can of oil, but all others helped the player to move their joints once they had applied the oil, until they were free to move.
 
@@ -112,7 +112,7 @@
 
 **English:** "Why not go to Ku-Klip and ask him what has become of the girl?" proposed Polychrome.
 
-**தமிழ்:** "ஏன் கு-கிளிப்பிடம் சென்று அந்தப் பெண்ணுக்கு என்ன ஆனது என்று கேட்கக்கூடாது?" என்று பாலிக்குரோம் கேட்டார்.
+**தமிழ்:** "கு-கிளிப்பிடம் போய், அந்தப் பெண்ணுக்கு என்ன ஆனது என்று கேட்டால் என்ன?" என்று பாலிக்குரோம் யோசனை சொன்னாள்.
 
 **தமிழ் சொல்வது (back-translation):** "Why don't you go to Ku-Clip and ask what happened to the girl?" asked Palikurom.
 
@@ -128,7 +128,7 @@
 
 **English:** "I think this magic affects only a small part of the plain," replied Polychrome; "perhaps there is only a streak of the country where an enchantment makes people become invisible. So, if we get together and hold hands, we can travel toward Mount Munch until the enchanted streak is passed."
 
-**தமிழ்:** "இந்த மாயாஜாலம் சமவெளியின் ஒரு சிறிய பகுதியை மட்டுமே பாதிக்கும் என்று நான் நினைக்கிறேன்," என்று பாலிக்குரோம் பதிலளித்தார்; "ஒருவேளை ஒரு மயக்கத்தால் மக்கள் கண்ணுக்குத் தெரியாதவர்களாக மாறும் நாட்டின் ஒரு சிறிய பகுதி மட்டுமே இருக்கலாம். எனவே, நாம் ஒன்றாகக் கூடி கைகோர்த்தால், மயக்கமடைந்த அந்தப் பகுதி கடந்து செல்லும் வரை மன்ச் மலையை நோக்கிப் பயணிக்கலாம்."
+**தமிழ்:** "இந்த மாயம் சமவெளியின் ஒரு சிறிய பகுதியை மட்டுமே பாதிக்கிறது என்று நினைக்கிறேன்," என்று பாலிக்குரோம் பதிலளித்தாள். "மந்திரத்தால் மனிதர்கள் கண்ணுக்குத் தெரியாமல் போகும் நிலப்பகுதி ஒரு குறுகிய பட்டை மட்டுமாக இருக்கலாம். ஆகவே நாம் ஒன்றுகூடிக் கைகோத்துக்கொண்டால், மாயம் சூழ்ந்த அந்தப் பட்டையைக் கடக்கும் வரை மன்ச் மலையை நோக்கிப் பயணிக்கலாம்."
 
 **தமிழ் சொல்வது (back-translation):** "I think this magic will affect only a small part of the plain," replied Polychrome; "perhaps only a small part of the country where people will become invisible by a spell. So, if we gather together and join hands, we can travel towards the Mancha hill until we pass that unconscious area.
 
@@ -136,7 +136,7 @@
 
 **English:** It was almost a quarrel, so Polychrome said soothingly:
 
-**தமிழ்:** அது ஒரு சண்டையாக இருந்ததால், பாலி குரோம் அமைதியாக கூறினார்:
+**தமிழ்:** பேச்சு ஏறக்குறைய சண்டையாகவே மாறிவிட்டதால், பாலிக்குரோம் அமைதிப்படுத்தும் குரலில் சொன்னாள்:
 
 **தமிழ் சொல்வது (back-translation):** Since it was a fight, Polygrom calmly said:
 
@@ -144,7 +144,7 @@
 
 **English:** "Dear me!" exclaimed the Scarecrow, "this must be the Hip-po-gy-raf."
 
-**தமிழ்:** "அடடா!" என்று கத்தியது கோழை பொம்மை, "இது ஹிப்-போ-கிராஃப் ஆகத்தான் இருக்க வேண்டும்."
+**தமிழ்:** "அடடா!" என்று ஸ்கேர்கிரோ கத்தியது, "இது ஹிப்-போ-ஜி-ராஃபாகத்தான் இருக்க வேண்டும்."
 
 **தமிழ் சொல்வது (back-translation):** "Damn!" cried the cowardly doll, "it must be hip-boo-graf."
 
@@ -152,7 +152,7 @@
 
 **English:** "I'm not sure it was a person," said Polychrome, looking more grave than usual. "It seems to me that I merely ran into some hard substance which barred my way. In order to make sure of this, let me try another place."
 
-**தமிழ்:** "அது ஒரு ஆளான்னு எனக்குத் தெரியல," என்று பாலி குரோம் வழக்கத்தை விட தீவிரமாகத் தோன்றினார். "நான் ஏதோ கடினமான பொருள் என் வழியில் குறுக்கிட்டது போல் தெரிகிறது. இதை உறுதிப்படுத்த, நான் வேறு இடத்தில் முயற்சி செய்து பார்க்கிறேன்."
+**தமிழ்:** "அது ஒரு ஆள்தானா என்று எனக்குச் சந்தேகமாக இருக்கிறது," என்று பாலிக்குரோம் வழக்கத்தைவிடத் தீவிரமான முகத்துடன் சொன்னாள். "என் வழியை மறித்த ஏதோ கடினமான பொருளின்மேல் மோதியதாகவே தோன்றுகிறது. இதை உறுதிசெய்துகொள்ள, வேறு இடத்தில் முயன்று பார்க்கிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** "I don't know if it's a man," said Polygrom, looking more serious than usual. "It seems as if I have been interrupted in my way by some hard object. To make sure, I'm trying somewhere else.
 
@@ -160,6 +160,6 @@
 
 **English:** Polychrome laughed merrily.
 
-**தமிழ்:** பல்லிறைச்சி மகிழ்ச்சியுடன் சிரித்தது.
+**தமிழ்:** பாலிக்குரோம் மகிழ்ச்சியுடன் சிரித்தாள்.
 
 **தமிழ் சொல்வது (back-translation):** The girl laughed happily.

@@ -55,7 +55,7 @@
 
 **English:** "What old man?"
 
-**தமிழ்:** "என்ன பெரியவரா?"
+**தமிழ்:** "எந்தக் கிழவர்?"
 
 **தமிழ் சொல்வது (back-translation):** What is the greatest?
 
@@ -63,7 +63,7 @@
 
 **English:** "Is this a true story, Bilbil?"
 
-**தமிழ்:** "இது உண்மையா, பில்பில்?"
+**தமிழ்:** "இது உண்மைக் கதையா, பில்பில்?"
 
 **தமிழ் சொல்வது (back-translation):** "Is that true, Phil?" ""
 
@@ -71,7 +71,7 @@
 
 **English:** "Nevertheless," said Bilbil with conviction, "Rinkitink's head is certainly empty of brains."
 
-**தமிழ்:** "இருந்தாலும்," பில்பில் உறுதியாகக் கூறினார், "ரிங்கிடின்க்கில் மூளையே இல்லை என்பது நிச்சயம்."
+**தமிழ்:** "இருந்தாலும், ரிங்கிடிங்கின் தலையில் மூளையே இல்லை என்பது நிச்சயம்," என்று பில்பில் உறுதியாகக் கூறியது.
 
 **தமிழ் சொல்வது (back-translation):** "Still," said Philpill, "Ringingdink is certainly not brain dead."
 
@@ -79,7 +79,7 @@
 
 **English:** "Fasten a rope to them, and pull," said Bilbil. "Don't pay any more attention to Rinkitink, for he is no wiser than the man who wrote that brainless scroll. Just get the rope, and we'll fasten Rinkitink to one end of it for a weight and I'll help you pull."
 
-**தமிழ்:** "அவர்களுக்கு ஒரு கயிற்றைக் கட்டி இழுத்துவிடு," என்று பில்பில் சொன்னார். "இனிமேல் ரிங்கிடிங்கைப் பற்றி கவலைப்பட வேண்டாம், ஏனெனில் அந்த மூளையற்ற சுருளை எழுதியவரை விட அவர் ஒன்றும் அறிவில் சிறந்தவர் அல்ல. கயிற்றை எடுத்து வாருங்கள், அதன் ஒரு முனையில் ரிங்கிடிங்கை கட்டி வைத்துவிட்டு, அதை ஒரு எடையாகப் பயன்படுத்தலாம், அதை இழுக்க நான் உங்களுக்கு உதவி செய்கிறேன்."
+**தமிழ்:** "அவற்றில் ஒரு கயிற்றைக் கட்டி இழு," என்றது பில்பில். "ரிங்கிடிங்க் சொல்வதை இனிமேல் பொருட்படுத்தாதே; அந்த மூளையற்ற சுருளை எழுதியவனைவிட அவர் ஒன்றும் அறிவாளி இல்லை. கயிற்றை எடுத்து வா; அதன் ஒரு முனையில் எடைக்காக ரிங்கிடிங்கைக் கட்டுவோம், நீ இழுக்க நானும் உதவுகிறேன்."
 
 **தமிழ் சொல்வது (back-translation):** "Tie them a rope and pull them," said Philpill. "Don't worry about ringing anymore, because he's no better at it than the man who wrote that brainless scroll. Come get the rope, tie the ringing on one end of it, and use it as a weight, and I'll help you pull it.
 
@@ -87,7 +87,7 @@
 
 **English:** Clearly the small voice of the pearl made answer:
 
-**தமிழ்:** முத்துவின் சிறு குரல் தெளிவாக பதிலளித்தது:
+**தமிழ்:** முத்தின் சின்னக் குரல் தெளிவாகப் பதில் சொன்னது:
 
 **தமிழ் சொல்வது (back-translation):** Muthu's small voice answered clearly:
 
@@ -95,7 +95,7 @@
 
 **English:** "Don't, Rinkitink; please don't! It makes me seasick," growled Bilbil.
 
-**தமிழ்:** "வேண்டாம் ரிங்கிடின்க், தயவுசெய்து வேண்டாம்! அதனால் எனக்குக் கடல் நோய் வந்துவிடும்," என்று பில்பில் உறுமியது.
+**தமிழ்:** "வேண்டாம், ரிங்கிடிங்க்; தயவுசெய்து வேண்டாம்! எனக்குக் குமட்டிக்கொண்டு வருகிறது," என்று பில்பில் உறுமியது.
 
 **தமிழ் சொல்வது (back-translation):** "No, please! So I will get seasick, "said the feline.
 
@@ -103,7 +103,7 @@
 
 **English:** "Perhaps Bilbil can batter down the gates, suggested Rinkitink.
 
-**தமிழ்:** "ஒருவேளை பில்பில் கேட்-களைத் தகர்க்கலாம்" என்று ரிங்கிடின்க் கூறினார்.
+**தமிழ்:** "ஒருவேளை பில்பில் வாயிற்கதவுகளைத் தகர்க்கலாம்" என்று ரிங்கிடிங்க் கூறினார்.
 
 **தமிழ் சொல்வது (back-translation):** "Maybe we can knock down the Philpil Gates," said Ringtink.
 
@@ -111,7 +111,7 @@
 
 **English:** So Klik was sent to fetch Bilbil and presently returned with the goat, which was very cross this morning because it had not slept well in the underground caverns.
 
-**தமிழ்:** எனவே பில்பிலை அழைத்து வர கிளிக் அனுப்பப்பட்டார், தற்போது ஆட்டுடன் திரும்பி வந்துள்ளார், அது நிலத்தடி குகைகளில் சரியாக தூங்காததால் இன்று காலை மிகவும் கோபமாக இருந்தது.
+**தமிழ்:** ஆகவே பில்பிலை அழைத்து வரக் கிளிக் அனுப்பப்பட்டான்; சற்று நேரத்தில் ஆட்டுடன் திரும்பி வந்தான். நிலத்தடிக் குகைகளில் சரியாகத் தூங்காததால் ஆடு இன்று காலை மிகவும் சிடுசிடுப்பாக இருந்தது.
 
 **தமிழ் சொல்வது (back-translation):** So Glick was sent to bring Philpil, now back with the goat, which was very angry this morning because it was not sleeping properly in the underground caves.
 
@@ -119,6 +119,6 @@
 
 **English:** "Dear me, Bilbil," said Rinkitink, "why have you never told me this?"
 
-**தமிழ்:** "அடேங்கப்பா, பில்பில்," என்று ரிங்கிடிங்க் சொன்னான், "ஏன் இதைப்பற்றி நீ எனக்கு சொல்லவே இல்லை?"
+**தமிழ்:** "அடடா, பில்பில், இதை ஏன் நீ என்னிடம் சொல்லவே இல்லை?" என்று ரிங்கிடிங்க் கேட்டார்.
 
 **தமிழ் சொல்வது (back-translation):** "Oh, my goodness, Phil," said Ringding, "why didn't you tell me about this?"
