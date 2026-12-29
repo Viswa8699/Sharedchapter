@@ -1,12 +1,12 @@
 name: Retranslate books (free Gemma API)
-# Started by hand. Writes to retranslate/ only; the books on the website are not changed.
+# Started by hand; when time runs out and there is more to do, it starts the next run itself. Writes to retranslate/ only; the books on the website are not changed.
 on:
   workflow_dispatch:
     inputs:
-      books: { description: "Book slugs, comma list" }
-      minutes: { description: "How long to work", default: "30" }
-      workers: { description: "Requests at the same time", default: "6" }
-permissions: { contents: write }
+      books: { description: "Book slugs, comma list, or all (retranslate/queue.txt)", default: "all" }
+      minutes: { description: "How long to work", default: "315" }
+      workers: { description: "Requests at the same time", default: "12" }
+permissions: { contents: write, actions: write }
 concurrency: { group: gemma, cancel-in-progress: false }
 jobs:
   go:
@@ -17,16 +17,21 @@ jobs:
       - uses: actions/checkout@v4
         timeout-minutes: 6
         with:
+          ref: main   # the newest progress, not the commit this run was asked for on
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /pipeline/
             /retranslate/
             /books/*/work/
             /books/*/book.json
-      - run: python3 pipeline/gemma_translate.py --books "$B" --minutes "$M" --workers "$N"
+      - id: t
+        run: python3 pipeline/gemma_translate.py --books "$B" --minutes "$M" --workers "$N"
       - if: always()
         run: |
           [ -d retranslate ] || exit 0
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add --sparse retranslate; git commit -qm "Retranslation progress [skip ci]" || exit 0
-          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep $((i*10)); done
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1
+      - if: success() && steps.t.outputs.more == '1' && inputs.books == 'all'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes="$M" -f workers="$N"

@@ -121,7 +121,9 @@ def passage(slug, n, ids, ps, L, store):
         for i, t in best.items(): store["paras"][str(i)] = t
         for i in ids:
             why = problem(ps[i - 1], best.get(i, ""))
-            if why: store["flags"][str(i)] = why
+            if why:
+                store["flags"][str(i)] = why
+                tr = store.setdefault("tries", {}); tr[str(i)] = tr.get(str(i), 0) + 1
             else: store["flags"].pop(str(i), None)
         json.dump(store, open(f"retranslate/{slug}/chapter-{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -134,14 +136,21 @@ def main():
     t0 = time.time(); END = t0 + a.minutes * 60; chars = 0
     try:
         with cf.ThreadPoolExecutor(a.workers) as ex:
-            for slug in a.books.split(","):
+            for slug in (open("retranslate/queue.txt").read().split() if a.books == "all" else a.books.split(",")):
                 fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
                 ch = {int(f[8:-5]): [clean(" ".join(s["en"] for s in p)) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
+                def full(n, ps):
+                    f = f"retranslate/{slug}/chapter-{n:02d}.json"
+                    d = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"paras": {}, "flags": {}}
+                    return all(not p or str(i) in d["paras"] and (str(i) not in d["flags"] or d.get("tries", {}).get(str(i), 0) >= 3)
+                               for i, p in enumerate(ps, 1))
+                if all(full(n, ps) for n, ps in ch.items()): continue   # this book is finished
                 L, jobs = names(slug, ch), []
                 for n, ps in ch.items():
                     f = f"retranslate/{slug}/chapter-{n:02d}.json"
                     st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": MODEL, "total": len(ps), "paras": {}, "flags": {}}
-                    left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and str(i) not in st["paras"]], [], 0
+                    left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and (str(i) not in st["paras"]
+                            or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 3)], [], 0
                     for i in left + [None]:
                         if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 3500):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
@@ -156,6 +165,8 @@ def main():
                 if stop: break
     except Stop: pass
     m = (time.time() - t0) / 60
+    if os.environ.get("GITHUB_OUTPUT"):   # go on with a new run only when this one worked well and time ran out
+        print(f"more={int(time.time() > END - 300 and stat['ok'] > 20)}", file=open(os.environ["GITHUB_OUTPUT"], "a"))
     print(f"{m:.1f} min, {chars} English characters asked, {stat['out'] / m:.0f} tokens/min", dict(stat), flush=True)
 
 
