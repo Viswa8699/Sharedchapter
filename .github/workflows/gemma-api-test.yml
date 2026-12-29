@@ -1,0 +1,12 @@
+name: Test the free Gemma API
+# One small passage through Google's free Gemma API, to see that the key works and which limits apply. Nothing is saved.
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipeline/gemma_api_test.py
