@@ -57,7 +57,7 @@ All the Chanks, shells, beds off the mainland of the Zamindari together with tho
 
 குத்தகைத் தொகை ரூ.50,000/-
 
-FISHERIES DEPARTMENT (MADRAS STATE) }}
+FISHERIES DEPARTMENT (MADRAS STATE) 
 
 Licence to fish with fixed engines consisting to trees, branches of trees or bushes in Palk Bay and strait adjacent to the Indian coast. (Issued under Section 6 of the Indian Fisheries act of 1897)
 
