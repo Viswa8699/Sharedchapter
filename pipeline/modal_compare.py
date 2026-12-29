@@ -13,7 +13,7 @@ MODELS = {"g31": "RedHatAI/gemma-4-31B-it-FP8-block", "g26": "RedHatAI/gemma-4-2
 GPU = os.environ.get("SC_GPU", "L40S")
 app = modal.App("sharedchapter-compare")
 image = modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.36.0").env(
-    {"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"}).run_commands("vllm download-kernels || true")
+    {"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"})
 cache = modal.Volume.from_name("sharedchapter-hf-cache", create_if_missing=True)
 secrets = [modal.Secret.from_dict({"HF_TOKEN": os.environ.get("HF_TOKEN", "")})]
 
@@ -41,6 +41,9 @@ def fetch(repo: str):
 @app.function(image=image, gpu=GPU, volumes={"/cache": cache}, secrets=secrets, timeout=1200)
 def run(repo: str, prompts: list, rules: str) -> dict:
     t0 = time.time()
+    if "sarvam" in repo:   # needs ready-made attention kernels; the command only works where a GPU is present
+        import subprocess
+        k = subprocess.run(["vllm", "download-kernels"], capture_output=True, text=True); print("kernels:", (k.stdout + k.stderr)[-600:], flush=True)
     from vllm import LLM, SamplingParams
     kw = {"limit_mm_per_prompt": {"image": 0}} if "gemma" in repo else {}
     llm = LLM(model=repo, max_model_len=8192, gpu_memory_utilization=0.92, enforce_eager=True, trust_remote_code=True, **kw)
