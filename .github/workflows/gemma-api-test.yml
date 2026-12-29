@@ -13,5 +13,6 @@ jobs:
         with:   # only the few files the test needs, not the whole library
           sparse-checkout: |
             pipeline
-            books/pride-and-prejudice/work
+            books/metamorphosis/work
+            books/alices-adventures-in-wonderland/work
       - run: python3 pipeline/gemma_api_test.py

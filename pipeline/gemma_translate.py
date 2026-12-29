@@ -8,6 +8,7 @@ import argparse, collections, concurrent.futures as cf, json, os, random, re, th
 
 KEY = re.sub(r"\s", "", os.environ.get("GEMINI_API_KEY", ""))
 MODEL = "gemma-4-31b-it"
+LEVEL = os.environ.get("LEVEL") or "minimal"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1)
 ODD = re.compile(r"[A-Za-z]{2,}|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
@@ -26,7 +27,7 @@ def clean(t):
     return re.sub(r"(?<=[A-Za-zÀ-ÿ\u0B80-\u0BFF]{3}[.,;:!?][”’\"'])\d{1,3}(?=\s|$)", "", t).strip()
 
 
-def ask(user, system=RULES, temp=0.3, out=8000):
+def ask(user, system=RULES, temp=0.3, out=8000, level=None):
     """One request. Waits and tries again when Google is busy (503) or a limit is reached (429)."""
     global pause
     n = 0
@@ -35,7 +36,7 @@ def ask(user, system=RULES, temp=0.3, out=8000):
         if time.time() + max(wait, 0) > END: raise Stop
         if wait > 0: time.sleep(wait)
         body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
-                "generationConfig": {"temperature": temp, "maxOutputTokens": out, "thinkingConfig": {"thinkingLevel": "minimal"}}}
+                "generationConfig": {"temperature": temp, "maxOutputTokens": out, "topP": 0.85, "thinkingConfig": {"thinkingLevel": level or LEVEL}}}
         q = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={"x-goog-api-key": KEY, "content-type": "application/json"})
         t = time.time()
         try:
@@ -79,7 +80,8 @@ def problem(en, ta):
 
 def split(t):
     p = re.split(r"\[\[(\d+)\]\]", t)
-    return {int(p[i]): p[i + 1].strip() for i in range(1, len(p) - 1, 2)}
+    gloss = lambda s: re.sub(r"\s*\((?:[A-Za-z][A-Za-z .,'’-]*|[\u4E00-\u9FFF]+)\)", "", s)   # English or Chinese word added in brackets
+    return {int(p[i]): gloss(p[i + 1]).strip() for i in range(1, len(p) - 1, 2)}
 
 
 def names(slug, chapters):
@@ -92,8 +94,9 @@ def names(slug, chapters):
     roles = [w for w, n in d.most_common(60) if n > 5 and not re.search(r"\b(of|and|in|was|to|had|is|that|with|on|for|at|from|as|own|other|same|first|last|very|were|which|who|he|she)\b", w)][:25]
     book = json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
     got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top) + "\n\nCommon phrases of the book:\n" + "\n".join(roles)
-              + "\n\nFor every one that names a person, animal or place, write one line: English = Tamil spelling (for a person add அவன், அவள் or அவர்: the pronoun "
-              "a Tamil author would use for this character through the whole book). Use the usual Tamil spelling. From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் அவர்). Leave out all other words. Only the lines.",
+              + "\n\nFor every one that names a character or place, write one line: English = Tamil (அவன்), with the pronoun a Tamil author would use for this character "
+              "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
+              "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
               "You know English classics and how Tamil publishers write their names.", 0.1, 3000)
     L = [l.strip() for l in got.splitlines() if re.fullmatch(r"\s*[A-Za-z][^=]{0,50} = [^A-Za-z=]{2,60}", l)]
     os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -103,7 +106,7 @@ def names(slug, chapters):
 
 def passage(slug, n, ids, ps, L, store):
     near = [l for l in L if any(w in " ".join(ps[i - 1] for i in ids) for w in l.split(" = ")[0].replace(".", "").split() if len(w) > 2)]
-    head = ("NAMES: " + "; ".join(near) + "\n\n") if near else ""
+    head = ("NAMES (the word in brackets only tells which pronoun and verb ending to use; never write it after the name): " + "; ".join(near) + "\n\n") if near else ""
     before = " ".join(ps[max(0, ids[0] - 5):ids[0] - 1])[-1000:]
     ctx = f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else ""
     best, todo = {}, list(ids)
