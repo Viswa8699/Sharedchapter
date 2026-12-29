@@ -1,0 +1,936 @@
+{
+ "chapter": 6,
+ "paras": 131,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.18,
+ "mean_sim": 0.84,
+ "paras_detail": {
+  "1": {
+   "sim": 0.775,
+   "chrf": 62.3,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Two men, one an architect and the other an archaeologist, met on the steps of the great house in Briars Park; their host, Lord Palmer, in his bustling style, thought it natural to introduce them. Admittedly, he was not only jovial but also reticent, and there is no clear connection in his mind, except for the feeling that an architect and an archaeologist begin with the same letter initial. On the same principles, the world must be in a respectful doubt whether he would have given a messenger to a drunkard or a rationalist to a rat-catcher. He is large, handsome, rude young man, full of outward gestures, and capable of striking his gloves and throwing his stick without realizing it."
+  },
+  "2": {
+   "sim": 0.938,
+   "chrf": 52.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"There are many things you two should talk about,\" he said cheerfully. \"Old buildings and things like that; it's an old building, even if I think I shouldn't say it. Excuse me for a minute; I'll go look at the Christmas cards my sister has arranged for me. Of course, we would love to see you all there. Juliet wants it to be a lavishly dressed event - with trustees and crusaders and all that. My ancestors, after all, I suppose."
+  },
+  "3": {
+   "sim": 0.875,
+   "chrf": 54.8,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I hope the abbot will not be an ancestor,\" the archaeologist said with a smile."
+  },
+  "4": {
+   "sim": 0.742,
+   "chrf": 52.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"I think it was a great uncle,\" replied the other, smiling; then his confused gaze rolled around the landscape that lined the front of the house; an artificial expanse of water, adorned with an ancient fairy at the centre, surrounded by a thick park of tall trees, now frozen in grey and black, as it lay in the depths of the harsh winter."
+  },
+  "5": {
+   "sim": 0.772,
+   "chrf": 34.2,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"It's getting cold,\" Prabhu continued. My sister wants us to dance and go skating."
+  },
+  "6": {
+   "sim": 0.979,
+   "chrf": 81.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"If the Crusaders come in full armour, you must be careful not to drown your ancestors,\" said the other."
+  },
+  "7": {
+   "sim": 0.914,
+   "chrf": 68.3,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"There is nothing to be afraid of,\" replied Bulmer; \"this precious lake of ours is not two feet deep anywhere.\" And, with one of his flourishing gestures, he stabbed his stick into the water to demonstrate its shallowness. They found the short end of the stick bent in the water, so that it appeared as if he had shifted his great weight on the breaking rod for a second."
+  },
+  "8": {
+   "sim": 0.711,
+   "chrf": 40.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"The worst thing you can expect is to see a monk suddenly sitting down,\" he said and turned around. \"Well, come on, I'll tell you later.\""
+  },
+  "9": {
+   "sim": 0.903,
+   "chrf": 67.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The archaeologist and the architect were laughing at each other on the great stone steps; but whatever interests they had in common, they showed a marked difference individually, and the imaginative might even have found some contradiction if they had considered each one individually. The former architect, Mr. James Haddow came from a dingy cave in the Inns of Court, which was full of leather and parchment, because law was his profession, history alone his hobby; he was in fact, among other things, the solicitor and agent of the Pryor's Park estate. But he was not dull, and seemed very awake, with sharp and sharp blue eyes, and red hair neatly combed, like his fine suit. The latter, called Leonard Crane, came straight from a shabby and almost cocktail office of builders and housing agents in a nearby suburb, at the end of a new row of jerry-built houses, sunny with plans in very bright colours and announcements in capital letters. But a keen observer might, at a second glance, have seen something in that bright sleep called the glint in his eyes; and his yellow hair, though not very long, was unaffectedly unkempt. The obvious sad fact is that the architect is an artist. But the artistic mood did not explain him; there was something else about him that could not be defined, but which some even felt was dangerous. Despite his dream world, he would sometimes surprise his friends with arts and sports that went beyond his normal life, like memories of a previous life. However, on this occasion, he hastened to deny any authority over the other's entertainment."
+  },
+  "10": {
+   "sim": 0.773,
+   "chrf": 40.7,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I shouldn't be wearing a false mask,\" he said with a smile. \"I don't know what an archaeologist is, but a rusty Greek monument says he is a reader of old things.\""
+  },
+  "11": {
+   "sim": 0.841,
+   "chrf": 52.1,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"Yes,\" replied Hadow, worried. The archaeologist is the one who studies antiquities and finds them new."
+  },
+  "12": {
+   "sim": 0.958,
+   "chrf": 57.0,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Crane stared at him for a moment and smiled again."
+  },
+  "13": {
+   "sim": 0.683,
+   "chrf": 43.5,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"Can anyone say that some of the things we are talking about are old, though they may seem old, but are not really old?\" he asked."
+  },
+  "14": {
+   "sim": 0.914,
+   "chrf": 56.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "His companion was also silent for a while, the smile on his rugged face fading, and replied slowly:"
+  },
+  "15": {
+   "sim": 0.797,
+   "chrf": 59.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "The wall surrounding the park is very old. The only entrance in it is in Gothic style and I could not find any sign of destruction or reconstruction. But the house and the estate in general - the romantic thoughts on these matters are often like recent love stories, almost like fashionable novels. For example, the very name of this place, Briar's Park, makes one think that it is a moonlit monastic monastery; I dare say that at this time the Spiritualists must have found a saint's spirit there. But, according to the only official study of the matter that I could find, the place was called Briars, just as Podgers, a rural place, was called. It is a Mr. The Pryor family home, a farmhouse, was probably once here and was a local landmark. Oh, and there are plenty of examples of the same thing here and everywhere. This suburb of ours was a village, and as some people stumbled over the name and pronounced it Holywell, many little poets fantasized about a holy well with spells and fairies and all, filling the suburban saloons with Celtic twilight. Anyone who knows the facts will know that'Hollinwall'means'the hole in the wall'and refers to a minor accident. That is what I mean when I say that we invent more new things than old things."
+  },
+  "16": {
+   "sim": 0.923,
+   "chrf": 56.2,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Crane seemed to have grown a little careless in his little discourse on antiquities and novelties, and the cause of his unrest soon became apparent and was indeed drawing to a close. Lord Bulmer's sister, Juliet Bray, was walking slowly down the lawn with a gentleman, and two others were following her. The young architect was in a three-to-one mood."
+  },
+  "17": {
+   "sim": 0.888,
+   "chrf": 58.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The man who walked with the girl was none other than the famous Prince Borodino. He was reputed to be a great diplomat. He was concerned with what was called secret diplomacy. He visited many English country houses. What he was doing for the regency at Briar's Park was as secret as any regent could wish for. The obvious thing is that if he wasn't completely bald, he would have been very handsome. But, in fact, being bald can be a great way to say it too. As wonderful as it may be, it is only fitting to say that people would be surprised to see him with a head full of hair; just as they would be surprised to see a Roman emperor with a chest full of hair. Her tall figure was tied in a tight waistline that made her body even more voluminous. And he wore a red flower in his buttonhole. One of the two men who walked behind was bald, but still a partial and precocious man, for his hanging moustache was still yellow, and if his eyes were a little heavy, it was with fatigue, not with age. He was Horne Fisher, and he talked about everything as simply and as simply as he always did. His friend is very attractive and even more sinister in appearance, and it is of added importance that he is Lord Bulmer's eldest and closest friend. He is usually Mr. Brain was known with a fierce simplicity; but it was understood that he was a judge and police officer in India and that he had enemies who almost made his actions against crime appear to be criminal. He is a brown skeleton man with dark, deep, sunken eyes and a black moustache that conceals the meaning of his mouth. Although he looked like he was suffering from some tropical disease, his movements were more alert than his lazy companion."
+  },
+  "18": {
+   "sim": 0.716,
+   "chrf": 37.5,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"It's all over,\" the mother announced excitedly, as they came closer and closer to calling from a distance. \"You all get disguised, even skates, and the prince says he won't agree to it; but we don't care. It's cold now, and it's not often that you get an opportunity like this in England. '"
+  },
+  "19": {
+   "sim": 0.785,
+   "chrf": 44.0,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Even in India, we don't skate properly all year round,\" says Mr. Breen noted."
+  },
+  "20": {
+   "sim": 0.97,
+   "chrf": 63.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Italy is also not mainly associated with ice,\" said the Italian."
+  },
+  "21": {
+   "sim": 0.915,
+   "chrf": 54.9,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Italy is mainly associated with ice creams,\" Mr. Horne Fisher said. \"I am talking about ice cream sellers. Most people in this country think that all of Italy is made up of ice cream vendors and meat grinders. There are certainly many; perhaps they are a disguised army."
+  },
+  "22": {
+   "sim": 0.797,
+   "chrf": 48.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"How do you know they are not secret ambassadors of our diplomacy?\" the prince smiled, somewhat contemptuously. \"If an army carries machines, they can get notes, and their monkeys can carry all kinds of things.\""
+  },
+  "23": {
+   "sim": 0.841,
+   "chrf": 44.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The organs are in fact organised,\" said Mr. Fisher. \"I have experienced extreme cold before, even in Italy and on the Himalayan slopes in India. Even the ice in our small circular pool is relatively comfortable."
+  },
+  "24": {
+   "sim": 0.823,
+   "chrf": 54.8,
+   "ratio": 1.03,
+   "why": [],
+   "back": "Juliette Bray was a glamorous woman with dark hair, eyebrows, and dancing eyes. There was a kindness and generosity in his strict ways. He could rule over his brother in most matters, although the lord, like others of unsound mind, was not without some rudeness when necessary. He could rule over his guests, even the most respectable and reluctant ones to the point of dressing them up in medieval disguise. Like a witch, it was as if she could rule over nature. The weather steadily hardened and sharpened; that night the ice of the lake, glistening in the moonlight, was like marble floor, and before dark they began to dance and slide on it."
+  },
+  "25": {
+   "sim": 0.644,
+   "chrf": 62.6,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Briars Park, or more properly the surrounding district of Hollinwall, was once a rural seat of a suburb; once with only a dependent village on its doorstep, it now saw signs of London's expansion in all its gates. Mr. Haddo, in turn, received little help. He had already realised from documents that Briars Park was originally something like Briars Farm, named after a local figure, but all the new social conditions resisted the search for story by its traditions. If any of the actual villagers remain, Mr. He would have found any lingering legend about Pryor, no matter how far away he was. But the new nomadic population of clerks and artisans, who are constantly shifting their homes from one suburb to another, or moving their children from one school to another, cannot have any institutional continuity. They had all the baggage of history that goes everywhere with the expansion of education."
+  },
+  "26": {
+   "sim": 0.874,
+   "chrf": 69.0,
+   "ratio": 1.15,
+   "why": [],
+   "back": "However, when he came out of the library the next morning and saw the winter trees standing like a black forest around the frozen pond, he felt that he was far away in the depths of the country. The old wall that surrounded the park still kept the enclosure completely rural and romantic, and one can easily imagine the depths of that dark forest disappearing indefinitely into the remote valleys and hills. The frozen pool was already lined with colorful carnival groups, against which the gray, black, and silver colors of the winter trees were still harsh or sad. Because the house party had already impatiently dressed themselves in luxury, and the lawyer, with his elegant black suit and red hair, was the only modern figure among them."
+  },
+  "27": {
+   "sim": 0.9,
+   "chrf": 44.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Why don't you dress up?\" asked Juliet, angrily. She showed him a blue turban, with horns and tall, fourteenth-century, which was beautiful to look at. \"Everyone here looks like they are in the Middle Ages. Mr. Brian also wears a brown robe and says he is a monk; Mr. Fisher had taken old potato sacks from the kitchen and sewed them; he was also to be a monk. As for the prince, he looks very majestic as a cardinal, in a large red robe. He is capable of poisoning anyone. You must be something great."
+  },
+  "28": {
+   "sim": 0.812,
+   "chrf": 52.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I will be something in the course of time,\" he replied. \"I am only an antique collector and a lawyer at the moment. I need to see your brother immediately, talk about some legal matters and some local inquiries he asked me to do. I should look a little like a janitor when I give an account of my administration."
+  },
+  "29": {
+   "sim": 0.788,
+   "chrf": 29.6,
+   "ratio": 1.37,
+   "why": [],
+   "back": "\"Oh, but my brother is dressed very nicely!\" the woman shouted. \"It's very good. In other words, he is now completely surrounded by you."
+  },
+  "30": {
+   "sim": 0.881,
+   "chrf": 48.3,
+   "ratio": 0.99,
+   "why": [],
+   "back": "The lord marched towards them in a purple and gold dress of the sixteenth century, with a sword and feather hat with gold thorns, and with a corresponding turban. In fact, there was something more than the usual physical movement in his appearance at the time. In fact, it was as if the feathers on his hat had climbed on his head. He wove his large, gold-plated cloak like the wings of a demon king; he drew his sword with a noise and waved it like he was waving his hand-clasp. In light of the events that transpired, there seemed to be something terrible and sinister in the fanfare, a spirit called Fey. Some thought he might have been drinking at the time."
+  },
+  "31": {
+   "sim": 0.875,
+   "chrf": 50.2,
+   "ratio": 1.09,
+   "why": [],
+   "back": "As he walked towards his sister, the first figure he passed was Leonard Crane. She was wearing a green dress. Robin was wearing a hooded horn, patrick, and sword; for he stood very near the woman, and indeed, he may have been there for a considerable time at that time. He had demonstrated one of his buried talents in ice skating and now wanted to extend the relationship after the skiers were done. The demonstrative Bulmer playfully directed an attack at him with his drawn sword, advancing in perfect swordsmanship and uttering a very familiar Shakespearean quote about a rat and the Venetian coin."
+  },
+  "32": {
+   "sim": 0.701,
+   "chrf": 52.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Perhaps there was a sense of excitement in Crane then, too; in any case, he took up his own sword and countered; then suddenly, to everyone's surprise, Palmer's weapon leapt out of his hand into the air and rolled into the sounding ice."
+  },
+  "33": {
+   "sim": 0.893,
+   "chrf": 46.5,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"Well, I never did!\" said the woman, with a fair frown. \"You never told me you could build a fence!\""
+  },
+  "34": {
+   "sim": 0.936,
+   "chrf": 48.8,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Bulmer threw his sword into the air in a confused rather than irritated manner, which added to the impression of recklessness in his mood at the time; he then abruptly turned to his lawyer and said:"
+  },
+  "35": {
+   "sim": 0.884,
+   "chrf": 52.6,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"We can talk about the estate after dinner and decide; I've already missed a lot of skating and doubt the ice will be there until tomorrow night. I think I might as well get up early and go for a walk alone."
+  },
+  "36": {
+   "sim": 0.888,
+   "chrf": 47.6,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"You will have no trouble with my company,\" said Horne Fisher wearily. \"If I have to start the day with American-style ice, I prefer it on a smaller scale. But I don't want early hours in December. He who gets up early catches a cold."
+  },
+  "37": {
+   "sim": 0.928,
+   "chrf": 34.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Oh, I won't catch a cold and die,\" Bulmer replied, laughing."
+  },
+  "38": {
+   "sim": 0.863,
+   "chrf": 61.2,
+   "ratio": 1.06,
+   "why": [],
+   "back": "The skating party consisted of a substantial group of guests staying at home, while others split into groups of two or three before most of the guests began to rest for the night. On such occasions the neighbours, who were always invited to the Prior's park, returned to their houses by motorcade or on foot; the Gentleman of Law and Antiquities, to receive a journal in which he was invited to confer with his client, returned by delayed train to the Inns of Court; and many other guests stayed at various places on their way to bed. Horne Fisher went to his room first, without any excuse for refusing to get up early in the morning; but he could not sleep despite the sleep disturbance. He took from a table the book of paleogeography in which Hadov had found his first hints of the origin of the local name, and being a man of quiet and curious ability, interested in anything, he began to study it, occasionally noting down details from which his previous reading had cast a doubt on his present conclusions. His room was very close to the lake in the heart of the forest, so it was very quiet, and none of the last echoes of the evening's celebration reached him. Mr. He carefully followed the argument establishing that the name came from the friar's farm and the hole in the wall, and rejected any civilised notion of monks and magic wells, when he began to notice a sound audible in the freezing silence of the night. It was not particularly loud, but it seemed to consist of a series of knocks or a loud thud, like the sound of someone knocking on a wooden door. They were followed by something like a thin scratch or a bang, as if the barrier had been opened or deflected. He opened his bedroom door and asked, but hearing the chatter and giggles downstairs, he had no reason to fear that the call would be ignored or the house left unguarded. He went to his open window, looked at the frozen pond and the moonlight statue in the middle of the circle of dark forests, and asked again. But silence returned to the quiet place, and after a considerable time of sharpening the ears, nothing was heard but the lonely scream of a train going away. He shook his shoulders and went to bed exhausted, reminding himself of how many nameless noises could be heard by those awake on a very ordinary night."
+  },
+  "39": {
+   "sim": 0.932,
+   "chrf": 66.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Suddenly his eyes were awake and he sat on the bed, his ears filled with the pulsating echoes of a crackling scream, like a thunderbolt. He was stiff for a moment, then jumped out of bed and put on the loose sackcloth he had been wearing all day. He first went to the window, which was open but covered with a thick curtain, so that his room was still completely dark; but when he pushed the curtain aside and stretched his head out, he saw that the grey and silver dawn had already appeared behind the black forest that surrounded the little lake, and that was all he saw. Although the sound was definitely from this direction through the open window, the whole scene was silent and desolate under the moonlight in the morning light. Then the long, slightly sluggish hand he had held on to the edge of the window, as if to suppress a tremor, clasped it tightly, and his sharp blue eyes became blank with fear. Considering that his nervousness about the noise the night before was overcome by the effort of common sense, his emotion may seem exaggerated and unnecessary. But it was a very different kind of noise. It could have been made of half a hundred things, from cutting wood to breaking bottles. There was only one thing in nature from which the sound of the dawn could be heard echoing through the dark house. It was the awful clear voice of man; it was worse, for he knew who the man was."
+  },
+  "40": {
+   "sim": 0.829,
+   "chrf": 41.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "He also knows it is a cry for help. He seemed to hear the word; but the word, though small, was as if swallowed, as if the man had been choked or abducted while he spoke. The only things he remembered were its mocking echoes, but he had no doubt who the voice was. Francis Braye, Baron Palmer's last recorded hearing between dark and dawn, was no doubt the sound of a giant bull."
+  },
+  "41": {
+   "sim": 0.914,
+   "chrf": 49.4,
+   "ratio": 1.04,
+   "why": [],
+   "back": "He didn't know how long he had been standing there, but he was startled and awoken when he saw the first creature that had moved across the frozen landscape. On the path by the lake and under his window, a figure walked slowly, softly, but with great composure - a majestic figure in a rich red robe; it was the Italian prince, still dressed as a cardinal. Most had been living in the clothes for the past day or two, and Fisher was wearing her sack robe as a comfy top; yet, there was something extraordinarily elegant and formal about that wonderful red cockatoo. It was like waking up in the morning."
+  },
+  "42": {
+   "sim": 0.927,
+   "chrf": 60.4,
+   "ratio": 1.06,
+   "why": [],
+   "back": "\"What's the matter?\" he asked sharply, leaning out of the window, the Italian raising his large yellow face like a brass mask."
+  },
+  "43": {
+   "sim": 0.86,
+   "chrf": 45.0,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"It is best that we go down and discuss this,\" Prince Borodino said."
+  },
+  "44": {
+   "sim": 0.918,
+   "chrf": 55.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Fisher ran downstairs, then entered through the door and saw a figure in a large, red robe who had blocked the entrance with his large figure."
+  },
+  "45": {
+   "sim": 0.931,
+   "chrf": 69.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Did you hear that cry?\" asked Fisher."
+  },
+  "46": {
+   "sim": 0.803,
+   "chrf": 51.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I heard a noise, so I came out,\" replied the messenger, whose face was so dark in the shade that his expression could not be read."
+  },
+  "47": {
+   "sim": 0.962,
+   "chrf": 64.1,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"It was Bulmer's voice,\" Fisher insisted. I swear it was Bulmer's voice."
+  },
+  "48": {
+   "sim": 0.965,
+   "chrf": 74.0,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"You know him well?\" asked the other."
+  },
+  "49": {
+   "sim": 0.698,
+   "chrf": 78.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "The question, though seemingly irrelevant, was not illogical, and Fisher could only answer in a random way that he knew Lord Palmer only slightly."
+  },
+  "50": {
+   "sim": 0.727,
+   "chrf": 50.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"As if no one knew him that well,\" continued the Italian in a steady voice. \"Nobody knows except that man, Brian. Brienne is older than Bulmer, but I think they share a lot of secrets. \""
+  },
+  "51": {
+   "sim": 0.899,
+   "chrf": 51.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Fisher suddenly moved as if awakened from a moment's daze, and in a new and strong voice said, \"But look here, we must go out and see if anything has happened.\""
+  },
+  "52": {
+   "sim": 0.848,
+   "chrf": 66.7,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"The ice seems to be melting,\" said the other, almost indifferently."
+  },
+  "53": {
+   "sim": 0.897,
+   "chrf": 58.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "When they came out of the house, the stained spots and stars in the grey field of snow actually signaled the breaking of the frost, as their host had foretold the day before, and yesterday's memories brought back the mystery of today."
+  },
+  "54": {
+   "sim": 0.776,
+   "chrf": 39.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"He knows the snow will melt,\" said the prince. \"He deliberately went to play early in the morning by sliding on the ice. Do you think he called because he fell into the water?"
+  },
+  "55": {
+   "sim": 0.832,
+   "chrf": 55.5,
+   "ratio": 1.22,
+   "why": [],
+   "back": "The fisherman looked puzzled. \"Bulmer was the last one to scream, because his shoes were soaked. That was all he could do here; the water would not have reached the waist of a man of his size. You can see the flat weeds on the lake floor as if you were looking through a thin glass. No, if Bulmer had broken the ice, he wouldn't have said much at the time, but perhaps a lot after. We must have seen him on this road, knocking and cursing here and there, and looking for clean shoes."
+  },
+  "56": {
+   "sim": 0.853,
+   "chrf": 41.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Let's hope we have him working happily,\" the diplomat said. \"If so, the voice must have come from the tree.\""
+  },
+  "57": {
+   "sim": 0.768,
+   "chrf": 46.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"I'm pretty sure it didn't come out of the house,\" Fisher said; both men hid in the twilight of the winter trees."
+  },
+  "58": {
+   "sim": 0.848,
+   "chrf": 59.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "The garden stood dark against the fiery colours of the sunrise. The black border, which appears rougher when the trees are bare, was the opposite. The search that began at sunrise did not end until several hours later, when the same thick, but smooth fringe darkened against the green hues of the sunset. In the subsequent stages, as the guests were slowly gathered together, it became apparent that a very unusual gap had appeared in the party; the guests saw no sign of their host anywhere. The servants reported that no one slept on the bed where he was lying, and that his skates and fancy dress were missing. This was probably because he had to get up early in the morning, as he said. But from the top to the bottom of the house, from the walls surrounding the park to the pond in the centre, there is no indication of whether Prabhu Bulmer is dead or alive. Horne Fisher realized that a terrible premonition had already prevented him from seeing the man alive. But his forehead was cramped with a completely new and unnatural problem that the man could not be traced."
+  },
+  "59": {
+   "sim": 0.872,
+   "chrf": 54.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "He thought Bulmer might have left on his own for some reason; but after a thorough investigation, he rejected it. It was in contrast to the clear voice heard at dawn and many other practical obstacles. The old and high wall surrounding the small park had only one entrance; the innkeeper kept it locked until dawn, and the watchman never saw anyone pass by. Fisher was convinced that a mathematical problem lay ahead of him in a closed space. His instincts were attuned to the tragedy from the start, so finding the body would have been almost a relief to him. He would have been upset but not horrified if the lord's body was hanging like a noose from one of his own trees or floating like a weed in his own pond. What shocked him was that nothing was found."
+  },
+  "60": {
+   "sim": 0.904,
+   "chrf": 53.2,
+   "ratio": 1.01,
+   "why": [],
+   "back": "He soon realised that he was not alone, even in his personal and isolated trials. In quiet and almost secret places in the garden or in the outer corners of the old wall, he often found a figure following him like his shadow. The mouth was mute with a dark moustache, but deep eyes moved here and there incessantly. The Indian police's brainchild was evidently hand-picked like an old hunter chasing a tiger. Seeing that he was the missing man's only personal friend, Fisher decided to speak to him openly."
+  },
+  "61": {
+   "sim": 0.791,
+   "chrf": 45.9,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"This peace is a social crisis,\" he said. \"Can I talk about the weather? It has already broken that silence. I know that in this case it may be a sad metaphor to break that silence."
+  },
+  "62": {
+   "sim": 0.856,
+   "chrf": 49.4,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"I don't think so,\" the brain replied succinctly. \"I don't think the ice has much to do with it. I don't know how that could be. \""
+  },
+  "63": {
+   "sim": 0.969,
+   "chrf": 54.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"What do you propose to do?\" asked Fisher."
+  },
+  "64": {
+   "sim": 0.827,
+   "chrf": 49.4,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Well, we have summoned the officers, but I hope we can find something before they arrive,\" replied the Anglo-Indian. \"I can say that I don't have much faith in the police system in this country. There's too much red tape, habeas corpus, and things like that. We want no one to run away; the best way to get close is to gather and count the company. No one had gone recently, except for the lawyer, who was looking for antiques."
+  },
+  "65": {
+   "sim": 0.905,
+   "chrf": 55.3,
+   "ratio": 1.39,
+   "why": [],
+   "back": "\"Oh, he's not in his senses; he went out last night,\" the other replied. Eight hours after Bulmer's driver had sent his lawyer off the train, I heard Bulmer's own voice as clear as yours now."
+  },
+  "66": {
+   "sim": 0.92,
+   "chrf": 53.0,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"I suppose you don't believe in spirits?\" said the man from India. After a pause he added: \"Before I go looking for someone who is not a witness in the inner temple, there is someone else I want to find. What became of the man in green - the architect dressed as a forest guard? I don't think I saw him. \""
+  },
+  "67": {
+   "sim": 0.709,
+   "chrf": 50.3,
+   "ratio": 0.96,
+   "why": [],
+   "back": "Mr. Brane gathered all the distracted employees before the police arrived. But when he began to comment again on the young architect's late arrival, he found a little mystery in the unexpected and a development that was completely unexpected psychologically."
+  },
+  "68": {
+   "sim": 0.894,
+   "chrf": 54.7,
+   "ratio": 0.95,
+   "why": [],
+   "back": "Juliet Bray faced the disaster of her brother's disappearance with a tragic determination that was perhaps more paralyzing than it was painful; but she was shaken and angry when another question came to the surface."
+  },
+  "69": {
+   "sim": 0.932,
+   "chrf": 56.7,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"We don't want to jump to conclusions about anyone,\" Brain said in his stuttering style. \"But Mr. We would love to know a little more about the crane. No one knows much about him or where he comes from. It seems a coincidence that he was involved in a sword fight with poor Bulmer yesterday and could have cut him as he proved to be the better swordsman. Of course, it could be an accident and it cannot be called a case against anybody; but we have no way of making a genuine case against anybody. We were just amateur detectives until the police arrived."
+  },
+  "70": {
+   "sim": 0.898,
+   "chrf": 53.5,
+   "ratio": 1.38,
+   "why": [],
+   "back": "Juliet said, \"I think you're a bit of a coward. Mr. Crane was a genius who had progressed alone. So you try to say he is a murderer without daring to say it. He was wearing a toy sword, and you want to make him believe that he used it like a blood-drinking maniac for no reason, just because he knew how to use it. He could have hit my brother, but since he didn't, you're guessing he hit. That's the way you argue. If you want to talk about his disappearance, you're wrong about this as much as you're wrong about everything else, because he's coming here. \""
+  },
+  "71": {
+   "sim": 0.938,
+   "chrf": 68.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "In fact, the green figure of the fictional Robin Hood slowly moved away from the grey background of the trees and came towards them as she spoke."
+  },
+  "72": {
+   "sim": 0.948,
+   "chrf": 70.5,
+   "ratio": 1.14,
+   "why": [],
+   "back": "He approached the group slowly but calmly; but he was clearly pale, and the eyes of Brain and Fisher saw one detail of the figure already dressed in green more clearly than all the others. The horn still swung from his patric, but the sword was gone."
+  },
+  "73": {
+   "sim": 0.701,
+   "chrf": 63.6,
+   "ratio": 1.17,
+   "why": [],
+   "back": "To the surprise of the company, Breen did not pursue the question so suggested; but, while retaining an appearance of leading the investigation, also appeared to have changed the topic."
+  },
+  "74": {
+   "sim": 0.666,
+   "chrf": 56.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Now we are all gathered,\" he said quietly, \"and there is one question I want to ask first. Did anyone here actually see Lord Palmer this morning?"
+  },
+  "75": {
+   "sim": 0.932,
+   "chrf": 56.0,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Leonard Crane looked around until his pale face came to Juliet's side; then he held his lips a little tighter and said:"
+  },
+  "76": {
+   "sim": 0.993,
+   "chrf": 82.2,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"Yes, I saw him.\""
+  },
+  "77": {
+   "sim": 0.941,
+   "chrf": 60.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Is he alive?\" asked the brain, quickly. How was he dressed?"
+  },
+  "78": {
+   "sim": 0.923,
+   "chrf": 59.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"He looked very good,\" Crane replied with a curious tone. \"He was wearing that purple robe, copied from a portrait of his ancestor in the sixteenth century, just like yesterday. He had his skates in his hands."
+  },
+  "79": {
+   "sim": 0.95,
+   "chrf": 56.6,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"I think he'll have his sword on his side, too,\" the questioner said. \"Mr. Where is your own sword, Crane?"
+  },
+  "80": {
+   "sim": 0.987,
+   "chrf": 83.7,
+   "ratio": 1.89,
+   "why": [],
+   "back": "\"I threw it away.\""
+  },
+  "81": {
+   "sim": 0.853,
+   "chrf": 36.0,
+   "ratio": 0.8,
+   "why": [],
+   "back": "In the unique silence that followed, thoughts automatically turned into colour images in many people's minds as well."
+  },
+  "82": {
+   "sim": 0.859,
+   "chrf": 58.4,
+   "ratio": 1.1,
+   "why": [],
+   "back": "They were accustomed to their bizarre costumes looking very gaudy and beautiful against the dark grey and striped silver of the forest. So the moving figures shone like stained glass saints walking. The effect was so fitting that many of them were amusingly dressed in papal or monastic garb. But the most important thing that remained in their memories was not simply the monastic dress, but the moment when the bright green image and another image in dark purple became for a moment the silver cross of their cross swords. It was a play, though a comedy; and it was a strange and sinister idea that at the grey dawn the same figures might have repeated the same posture as a tragedy."
+  },
+  "83": {
+   "sim": 0.6,
+   "chrf": 43.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Did you fight him?\" asked Brienne suddenly."
+  },
+  "84": {
+   "sim": 0.753,
+   "chrf": 32.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Yes,\" the green man replied. Or he fought with me."
+  },
+  "85": {
+   "sim": 0.937,
+   "chrf": 69.2,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Why did he fight you?\" asked the investigator; Leonard Crane made no reply."
+  },
+  "86": {
+   "sim": 0.958,
+   "chrf": 60.7,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Horne Fisher, surprisingly, paid only half as much attention to this crucial cross-examination. With his heavy eyes he looked slowly at the figure of Prince Borodino, who at this point walked towards the edge of the tree; after a while, as if in meditation, he disappeared into the darkness of the trees."
+  },
+  "87": {
+   "sim": 0.678,
+   "chrf": 33.4,
+   "ratio": 1.07,
+   "why": [],
+   "back": "Juliette Bray's voice restored her from her irrelevance, and it sounded with a completely new resolution:"
+  },
+  "88": {
+   "sim": 0.816,
+   "chrf": 52.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"If that is the difficulty, it is better to solve it. I have Mr. There's an engagement with Crane, which my brother didn't approve of when we told him; that's it. \"",
+   "old_ta": "\"அதுதான் சிரமமாக இருந்தால், அதைத் தீர்த்துவிடுவது நல்லது. எனக்கு திரு.கிரேனுடன் நிச்சயதார்த்தம் நடந்துள்ளது, அதை நாங்கள் என் சகோதரரிடம் சொன்னபோது அவர் அதை அங்கீகரிக்கவில்லை; அவ்வளவுதான்.\"",
+   "old_sim": 0.514,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "89": {
+   "sim": 0.627,
+   "chrf": 59.1,
+   "ratio": 1.43,
+   "why": [],
+   "back": "Neither Breen nor Fisher expressed any surprise, but Breen quietly added:"
+  },
+  "90": {
+   "sim": 0.876,
+   "chrf": 52.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I think he and your brother went into the woods to discuss it, where Mr. I think Crane missed his sword and missed his friend."
+  },
+  "91": {
+   "sim": 0.891,
+   "chrf": 52.6,
+   "ratio": 0.98,
+   "why": [],
+   "back": "\"May I ask what I did to them?\" asked Crane. A frown appeared on his pale face. \"Let us accept the happy opinion that I am a murderer; it has not yet been proved that I am a magician. If I made your unfortunate friend run through the body, what did I do with the body? Did I make it carry seven flying dragons, or was it a small matter that it was turned into a milky-white deer?"
+  },
+  "92": {
+   "sim": 0.675,
+   "chrf": 45.5,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"This is not the time to be rude,\" said the Anglo-Indian judge, suddenly with authority. \"You don't know any better than to look at this and scream about the loss.\""
+  },
+  "93": {
+   "sim": 0.738,
+   "chrf": 50.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "The fisherman's dreamy eyes, sad as they were, were fixed on the edge of the forest behind. He felt the light streaming through the grey network of thin trees, the multitude of rays, which were as dark red as a stormy twilight cloud. The prince, dressed in a cardinal's robe, was back on the track. Brian had an idea that the prince might have gone in search of the lost sword. But when he reappeared, he had no sword in his hand, but an axe."
+  },
+  "94": {
+   "sim": 0.856,
+   "chrf": 64.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "The incongruity between the masked and the disguised and the mystery had created a strange psychological atmosphere. They were all very embarrassed at first for being stuck in silly disguises of a festival. The event had the character of a funeral. Many of them would have already gone back and dressed themselves in clothes appropriate for the funeral or at least formal. But somehow at that time it seemed a second disguise, more artificial and sinister than the first. As they convinced themselves of their absurd costumes, a sense of quirk crept into some, especially for such sensitive people as Crane, Fisher, and Juliet, but the practical corrective, Mr. Everyone except Breen had some degree of it. It was as if they were the spirits of their own ancestors stirring up the dark forest and the sad lake, and enacting an old drama that they only half-heartedly remembered. The movements of those colourful figures seemed to mean something that had been decided long ago, like a silent heraldry. Actions, attitudes, and external objects were accepted as a metaphor, without the key; when a crisis came, they felt it even when they did not know what it was. Somehow, when they saw the prince standing in the gap of the lean trees, in a furious red robe, with a bronze face, holding a new form of death in his hand, they knew deep down that the whole story had taken a new and terrible turn. They could not give a reason, but it seemed as if the two swords had become toy swords, and their whole story had been broken and thrown away like a toy. Borodino looked like a chieftain of the old world, dressed in a terrible red, and carrying an axe to execute the criminal. The culprit is not Crane."
+  },
+  "95": {
+   "sim": 0.623,
+   "chrf": 39.3,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Mr. of Indian Police. Brene stared at the new material, and it took her a minute or two to speak, when she spoke harshly and harshly."
+  },
+  "96": {
+   "sim": 0.681,
+   "chrf": 49.1,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"What are you doing with that?\" he asked. It looks like a tree-cutting ax."
+  },
+  "97": {
+   "sim": 0.687,
+   "chrf": 42.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"The interaction of natural ideas,\" Horne Fisher noted. \"If you meet a wild cat in a forest, you'd think it's a wild cat, but it could have walked from the saloon sofa. In fact, I know it wasn't a woodcutting saw. It was a kitchen saw or a meat ax or something like that, and someone threw it in the forest. I saw it myself in the kitchen while picking up the potato bundles I used to recreate a medieval saint."
+  },
+  "98": {
+   "sim": 0.647,
+   "chrf": 40.9,
+   "ratio": 0.91,
+   "why": [],
+   "back": "\"However, this is not out of curiosity,\" the prince commented to Pfizer, who took it and examined it carefully. This is the knife that worked for a butcher."
+  },
+  "99": {
+   "sim": 0.769,
+   "chrf": 33.8,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"It's definitely a tool for crime,\" Fisher admitted in a low voice."
+  },
+  "100": {
+   "sim": 0.776,
+   "chrf": 42.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Brain was staring intently into the axe's dull blue light with sharp and surprised eyes. \"You don't understand,\" he said. \"There is no sign of it.\""
+  },
+  "101": {
+   "sim": 0.923,
+   "chrf": 38.5,
+   "ratio": 0.96,
+   "why": [],
+   "back": "It shed no blood, Fisher replied, but it is very near the crime of the criminal for which it was committed."
+  },
+  "102": {
+   "sim": 0.161,
+   "chrf": 21.6,
+   "ratio": 0.95,
+   "why": [
+    "meaning"
+   ],
+   "back": "What are you saying?"
+  },
+  "103": {
+   "sim": 0.901,
+   "chrf": 56.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"He wasn't there when he did it,\" Fisher explained. He is a notorious killer who cannot kill people when he is not there."
+  },
+  "104": {
+   "sim": 0.602,
+   "chrf": 31.0,
+   "ratio": 1.03,
+   "why": [],
+   "back": "\"You're just saying something that you don't understand,\" Bren said. If you have any practical suggestions, make them clear to yourself."
+  },
+  "105": {
+   "sim": 0.68,
+   "chrf": 64.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"The only practical advice I can suggest,\" Fisher said thoughtfully, \"is to do a little research about the local topography and nomenclature. In this neighborhood, Mr. They say there was a man called Prior. Late Shri. I think some of the details of Pryor's family life will shed light on this sordid business. \""
+  },
+  "106": {
+   "sim": 0.666,
+   "chrf": 38.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"I have nothing but your territory,\" said the brain with a sneer, \"and it will not help that I shall have revenge for my friend.\""
+  },
+  "107": {
+   "sim": 0.982,
+   "chrf": 63.6,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"Well,\" said Fisher, \"I have to find out the truth about the hole in the wall.\""
+  },
+  "108": {
+   "sim": 0.95,
+   "chrf": 65.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "* * * That night, at the stormy twilight, with the strong west wind that had blown after the frost had departed, Leonard Crane was walking here and there in a sort of frenzy around the high, continuous wall that surrounded the little forest. He was driven by the obsessive thought of solving the riddle himself, which had tarnished his reputation and already threatened his very freedom. The police officers now overseeing the investigation did not arrest him, but he knew full well that if he tried to go too far, he would be arrested immediately. Horne Fisher's fragmentary notes, though he refused to elaborate on them further, provoked a kind of frenzied analysis of the architect's artistic mood, and he was determined to read the hieroglyph all the way through until it was upside down and meaningful. If it involved a hole in the wall, he would find the hole in the wall; but, in fact, he could not find even the smallest crack in the wall. His professional knowledge told him that the construction was all of the same craftsmanship and the same date, and apart from the usual entrance, it shed no light on the mystery, nor could he find a hiding place or a way to escape. Walking a narrow path between a wall of curving and a forest of ash and feather-like trees curving eastward, he watched the contrasting flashes of a lost sunset that almost glowed like lightning as the storm clouds moved rapidly across the sky, mixing with the first faint blue light of the slowly strengthening moon. He began to feel his head spin as his heels circled the blindingly persistent obstacle. He had thoughts on the border of thoughts; fantasies of the fourth dimension, which is a hole to hide anything, and seeing everything from a new angle, from a new window in the senses; or some mystical light and transparency, like new rays of chemistry, in which he could see Bulmer's body, terrible and shrill, floating in a terrifying halo above the woods and the wall. Mr. A note that seemed to have something to do with all this with Prior also chased him. He was always respectful to Mr. There seemed to be something sinister in the fact that the Prior was mentioned and it was in the family life of the deceased farmer that he was called to seek the seed of these sinister things. In fact, he found out that no local investigation had revealed anything about the Pryor family."
+  },
+  "109": {
+   "sim": 0.927,
+   "chrf": 66.8,
+   "ratio": 1.09,
+   "why": [],
+   "back": "The moonlight was broad and bright, the wind was driving the clouds away, and it was quiet again when he reached the artificial lake in front of the house. For some reason it seemed a very artificial lake; in fact, the whole scene was like a traditional landscape with a touch of Watteau; the Palladian façade of the house had faded into the moon, and the same silver color touched the pagan and naked marble goddess in the middle of the pool. Surprisingly, he found another figure sitting near the statue almost as motionless; the same silver pencil horn painted Fisher's wrinkled forehead and patient face, as if he were still dressed as a monk, practicing something of the solitude of a monk. However, he smiled at Leonard Crane, almost as he had expected."
+  },
+  "110": {
+   "sim": 0.936,
+   "chrf": 75.4,
+   "ratio": 1.48,
+   "why": [],
+   "back": "\"Look here,\" said Crane, positioning himself in front of him, \"can you tell me something about this business?\""
+  },
+  "111": {
+   "sim": 0.75,
+   "chrf": 62.7,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I must tell everyone soon,\" replied Fisher, \"but I don't mind telling you something first. But first, can you tell me something? What really happened when you met Palmer this morning? You threw away your sword, but you did not kill him."
+  },
+  "112": {
+   "sim": 0.957,
+   "chrf": 67.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"I didn't kill him because I threw away my sword,\" said the other. I did it on purpose - or I dont know what would have happened."
+  },
+  "113": {
+   "sim": 0.842,
+   "chrf": 55.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "After a pause, he continued quietly: \"The late Prabhu Bulmer was a very lively man, very lively. He was very kind to his subordinates and would have his lawyer and architect stay at his house for everything from holidays and recreation. But he had another side to him, and they only knew it when they tried to think of him as an equal. When I told him that his sister and I were going to get married, something happened that I could not explain. It seemed to me a terrible madness stirring. But I think the reality is much simpler. There is something called the rudeness of a gentleman. It is the most horrible thing in mankind."
+  },
+  "114": {
+   "sim": 0.884,
+   "chrf": 52.9,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I know,\" said Fisher. Such were the Renaissance aristocrats of the Tudor period."
+  },
+  "115": {
+   "sim": 0.941,
+   "chrf": 48.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"It's strange that you say that,\" Crane continued. \"As we talked, a strange feeling came over me that we were repeating something from the past. I felt that I was really a lawless outlaw discovered in the woods, like Robin Hood, who had completely taken his feathers and purple out of the frame of his native portrait. Anyway, he was the one who was at the place, who did not fear God and did not respect man. I went against him, of course. If I hadn't, I might have actually killed him. '"
+  },
+  "116": {
+   "sim": 0.778,
+   "chrf": 41.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Yes,\" nodded Fisher, \"his ancestor had it, and he had it too, and that is the end of the story.\" Everything fits perfectly. \""
+  },
+  "117": {
+   "sim": 0.739,
+   "chrf": 50.3,
+   "ratio": 1.15,
+   "why": [],
+   "back": "\"Which one?\" his friend suddenly shouted impatiently. \"I don't understand anything. You say, look for the secret in the hole in the wall, but I can't find any holes in the wall."
+  },
+  "118": {
+   "sim": 0.919,
+   "chrf": 64.1,
+   "ratio": 1.08,
+   "why": [],
+   "back": "\"Nothing,\" said Fisher. \"That is the secret.\" After thinking for a while, he added: \"If you don't call it a hole in the wall of the world. Look here; I'll tell you if you want, but I'm afraid it will require an introduction. You have to understand one of the tricks of the modern mind, a tendency that most people overlook and obey. There is an inn in the village or on the outskirts with the sign of St. George and the Dragon. Now if I were to tell everyone that this is a distortion of King George and the Dragon, a lot of people would believe it without any investigation, just out of a vague sense that it is possible because it is normal. It turns something romantic and mythical into something recent and ordinary. That somehow makes it rational, though it is not supported by reason. Sure some people remember seeing St. George in old Italian films and French romances, but not many people think of it. They would swallow it because they were suspicious of it. Modern knowledge does not accept anything on the basis of power. But it will accept anything without authority. That's what happened here."
+  },
+  "119": {
+   "sim": 0.654,
+   "chrf": 52.0,
+   "ratio": 1.09,
+   "why": [],
+   "back": "\"When someone told a critic that Briar Park was not a church and was named after a modern man called Briar, no one tested that notion. Repeating the story, Mr. It did not appear to anyone that there was any Briar, that anyone had seen him or heard of him. In fact, it was a church, and like most churches, that is, Lord Tudor with the feather stole it by force and made it his own house; he did worse things, you might hear that. But here's the thing, this is how this trick works, and this trick works the same way in the rest of the story. The name of the district is printed as Hollinwall on the best maps produced by scholars; and they note with a smile that the most ignorant and oldest of the poor pronounced it Holywell. But it is misspelled and spelled correctly."
+  },
+  "120": {
+   "sim": 0.925,
+   "chrf": 36.9,
+   "ratio": 0.77,
+   "why": [],
+   "back": "\"Was there really a well?\" asked Crane."
+  },
+  "121": {
+   "sim": 0.971,
+   "chrf": 78.2,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"There is a well,\" Fisher said, \"and the truth lies at the bottom of it.\""
+  },
+  "122": {
+   "sim": 0.888,
+   "chrf": 62.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "As he spoke, he extended his hand and pointed to the expanse of water in front of him."
+  },
+  "123": {
+   "sim": 0.932,
+   "chrf": 62.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"The well is somewhere under that water,\" he said, \"and this is not the first tragedy associated with it. The founder of this house did something that his fellow rowdies rarely did; something that was to be covered up even in the anarchy in which the monasteries were plundered. The well is associated with some saintly miracles, and the last saint who guarded it was like a saint; indeed, he was like a martyr. He defied the new owner and dared to pollute the place, so the lord stabbed him in anger and threw his body into the well, where four hundred years later, the heir of a bandit who roams the world with the same pride in the same purple dress has arrived."
+  },
+  "124": {
+   "sim": 0.951,
+   "chrf": 66.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"But how did it happen,\" asked Crane, \"how did Bulmer fall into that particular spot for the first time?\""
+  },
+  "125": {
+   "sim": 0.865,
+   "chrf": 58.1,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Horne Fisher replied, \"It was only at that particular spot that the ice was loosened, by a single man who knew it.\" \"It was deliberately broken with a kitchen knife in that particular place; I heard the thunder but I did not understand. The place was covered by an artificial lake, because the whole truth had to be covered by an artificial mythological story. But don't you see that those pagan nobles would have defiled it with some sort of pagan deity, just as the Roman emperor built a temple to the god Venus in the Holy Sepulchre? But if any scholars try to find out the truth, they can find it. This man was determined to find it."
+  },
+  "126": {
+   "sim": 0.941,
+   "chrf": 57.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"What man?\" asked another, the answer a shadow in his mind."
+  },
+  "127": {
+   "sim": 0.904,
+   "chrf": 61.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"The man with only one piece of evidence,\" Fisher replied. James Haddow, the old-fashioned lawyer, had gone out the night before the death, but he left the Black Star of Death on the ice. He left abruptly and had previously proposed to stay; perhaps, I think, an unpleasant scene took place during their legal interview with Bulmer. You know, Bulmer would make a man feel very cruel, and I think the lawyer had anomalies that he had to admit to himself and was in danger of being exposed by his client. But what I have read about human nature is that a man can cheat in his profession, but not in his hobby. Hadou may have been an unscrupulous lawyer, but he could not have been without being an honest paleontologist. When he discovered the truth about the holy well, he had to pursue it; Mr. He was not to be deceived by newspaper stories about the friar and a hole in the wall; he found everything, including the exact location of the well, and if being a successful assassin was considered a reward, he was rewarded."
+  },
+  "128": {
+   "sim": 0.951,
+   "chrf": 64.2,
+   "ratio": 1.28,
+   "why": [],
+   "back": "\"How did you find this hidden track of history?\" asked the young architect."
+  },
+  "129": {
+   "sim": 0.847,
+   "chrf": 63.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "A cloud hovered over Hornfisher's forehead. \"I already know too much about it,\" he said, \"and it is a shame that I speak lightly of poor Bulmer, who has served his sentence; but the others have not. I can boldly say that every cigar I smoke, every alcoholic drink I drink, comes directly or indirectly from the persecution of the holy places and the persecution of the poor. After all, it doesn't take much research into the past to find that loophole, that big chasm, in the preservation of English history. It is beneath the surface of a thin fabrication and instruction, as well as the black and blood-stained well beneath that floor of shallow water and flat weeds. Oh, the ice is thin, but it endures; it is strong enough to support us, when we dress up as monks and dance to it while making fun of the dear, quaint old Middle Ages. They told me that I should wear fancy dress; so I wore fancy dress according to my own taste and preference. I wore the only dress I thought fit for a man who had inherited the rank of a gentleman, but had not yet completely lost one's senses. \""
+  },
+  "130": {
+   "sim": 0.902,
+   "chrf": 72.7,
+   "ratio": 1.34,
+   "why": [],
+   "back": "In response to a look of inquiry, he rose with a broad and downward gesture."
+  },
+  "131": {
+   "sim": 0.711,
+   "chrf": 29.1,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Sock cloth,\" he said; \"if there is ash on my brow I will wear it too.\""
+  }
+ }
+}

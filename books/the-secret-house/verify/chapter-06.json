@@ -1,0 +1,822 @@
+{
+ "chapter": 6,
+ "paras": 111,
+ "suspect_before": 7,
+ "fixed": 5,
+ "suspect_after": 2,
+ "median_ratio": 1.25,
+ "mean_sim": 0.808,
+ "paras_detail": {
+  "1": {
+   "sim": 0.789,
+   "chrf": 47.0,
+   "ratio": 0.75,
+   "why": [],
+   "back": "At exactly ten o'clock, when the premiere of the play The Strand Girl was screened, Lady Dinsmore extended her hand to greet the first person who entered the box."
+  },
+  "2": {
+   "sim": 0.954,
+   "chrf": 60.8,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"My dear Count,\" she exclaimed, \"I am disappointed in you! I was very appreciative of you for these young people. I assume you're in Gregory's'business '?"
+  },
+  "3": {
+   "sim": 0.285,
+   "chrf": 13.7,
+   "ratio": 1.65,
+   "why": [
+    "meaning"
+   ],
+   "back": "I am alone!"
+  },
+  "4": {
+   "sim": 0.752,
+   "chrf": 48.7,
+   "ratio": 0.99,
+   "why": [],
+   "back": "Count Poltao is capable of looking at someone with deep attention. He will penetrate the words of the speaker and look at them with a kind of keen attention, as if looking into his own soul. In fact, he was a wonderful listener. This quality, coupled with a certain upbeat mood, may have contributed to his popularity in the community he was able to penetrate."
+  },
+  "5": {
+   "sim": 0.879,
+   "chrf": 64.2,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Before I ask you the name of the culprit, Lady Dinsmore,\" he said, \"allow me to offer my humble apology for my late arrival.\""
+  },
+  "6": {
+   "sim": 0.822,
+   "chrf": 54.6,
+   "ratio": 1.16,
+   "why": [],
+   "back": "Lady Dinsmore turned her head to look at him and looked at Farrington, but the visibly shaken man was pulling a chair to the edge of the box and looking down at the great stadium in dismay."
+  },
+  "7": {
+   "sim": 0.753,
+   "chrf": 53.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"You are a bad person!\" she said, \"but sit down and give reasons according to your time. You know my sister's daughter, you're Mr. I think you've met Doughton. He is one of our future thought leaders!"
+  },
+  "8": {
+   "sim": 0.847,
+   "chrf": 47.1,
+   "ratio": 1.41,
+   "why": [],
+   "back": "The Count bowed and sat down on the chair next to his host."
+  },
+  "9": {
+   "sim": 0.965,
+   "chrf": 78.8,
+   "ratio": 1.11,
+   "why": [],
+   "back": "Frank, after much respectful acknowledgement, continued his conversation with Doris, and Lady Dinsmore turned to her companion."
+  },
+  "10": {
+   "sim": 0.635,
+   "chrf": 50.9,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Now for the explanation,\" she said quickly. \"I will not leave you!\" \"Punishment is to admit that punctuality is a crime and the reason for it.\"",
+   "old_ta": "\"இப்போது விளக்கமாகச் சொல்,\" என்று அவள் வேகமாகச் சொன்னாள். \"நான் உன்னை விட்டுவிட மாட்டேன்! சரியான நேரத்திற்கு வராதது ஒரு குற்றம், அதற்கான காரணத்தை நீ ஒப்புக்கொள்ள வேண்டும்.\"",
+   "old_sim": 0.536,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "11": {
+   "sim": 0.926,
+   "chrf": 74.5,
+   "ratio": 1.34,
+   "why": [],
+   "back": "Count Poltavo leaned over to her with bright, smiling eyes."
+  },
+  "12": {
+   "sim": 0.844,
+   "chrf": 53.1,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"A very foolish and unwise business deal,\" he replied, \"which is not to be compared with my personal visit and, unfortunately, with Mr. It also demanded Farrington's return."
+  },
+  "13": {
+   "sim": 0.886,
+   "chrf": 51.4,
+   "ratio": 1.59,
+   "why": [],
+   "back": "Lady Dinsmore raised her hand in protest."
+  },
+  "14": {
+   "sim": 0.92,
+   "chrf": 58.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"There is no charm to soothe my cruel mind in business! Mr. Farrington, \"she said, lowering her voice in confidence,\" can't talk about anything else. While he stayed with us, he continued to telegram, or decipher messages, to the United States. There is no peace in the house during the day and night. At last I came to a conclusion. 'Gregory,'I said,'do not turn my house into a public stock exchange by misleading my servants with your disgusting sharp wit. Take your bulls and bears to Savoy, play there, and leave Doris to me.'He did!'she concluded triumphantly."
+  },
+  "15": {
+   "sim": 0.839,
+   "chrf": 49.2,
+   "ratio": 0.98,
+   "why": [],
+   "back": "Count Poltavo looked around as if he were observing Farrington's attention for the first time. \"Is he okay?\" he asked."
+  },
+  "16": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.05,
+   "why": [],
+   "back": "Lady Dinsmore shrugged her shoulders."
+  },
+  "17": {
+   "sim": 0.801,
+   "chrf": 50.7,
+   "ratio": 1.36,
+   "why": [],
+   "back": "To be honest, I think he had a little bad temper, which he exaggerated for the sake of small talk. He doesn't like music. Doris has been very depressed ever since. The child loves her uncle very much - you know, she is his sister's daughter - my sister's daughter. Gregory is her dad's brother - we are almost cousins."
+  },
+  "18": {
+   "sim": 0.785,
+   "chrf": 46.2,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Her friend once saw the person they were talking to. The woman sat lean and fine in the front of the box, her hands loosely clasped in her lap. She was watching the wonderful scene with a kind of nonchalant attitude, as if thinking about something else. Her usual light and flirtatious talk now left her with a soft deep longing that was strangely attractive."
+  },
+  "19": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.08,
+   "why": [],
+   "back": "The Count looked at her."
+  },
+  "20": {
+   "sim": 0.835,
+   "chrf": 61.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"She's very beautiful,\" he murmured to himself."
+  },
+  "21": {
+   "sim": 0.919,
+   "chrf": 70.2,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Something in her voice caught Lady Dinsmore's attention. He watched her closely."
+  },
+  "22": {
+   "sim": 0.764,
+   "chrf": 35.7,
+   "ratio": 1.68,
+   "why": [],
+   "back": "The Count confronted her glance openly."
+  },
+  "23": {
+   "sim": 0.832,
+   "chrf": 58.6,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Is she engaged to be married to her young companion?\" he asked quietly. \"Believe me, this is not an indecent passion. I - I - am interested. \"His voice was as calm as ever."
+  },
+  "24": {
+   "sim": 0.901,
+   "chrf": 64.0,
+   "ratio": 1.13,
+   "why": [],
+   "back": "Lady Dinsmore turned her gaze in a hurry and thought with lightning speed."
+  },
+  "25": {
+   "sim": 0.902,
+   "chrf": 55.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"She has no confidence in me,\" she replied at length in a low voice; \"she is a clever young woman, who has her own ideas.\" She seemed reluctant. \"She doesn't like you,\" she said. \"I'm sorry to hurt you, but this is no secret.\""
+  },
+  "26": {
+   "sim": 0.96,
+   "chrf": 71.5,
+   "ratio": 1.52,
+   "why": [],
+   "back": "Count Poltavo nodded. \"I know,\" he said simply. \"You're a good friend of mine, can you tell me why?\""
+  },
+  "27": {
+   "sim": 0.704,
+   "chrf": 66.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Lady Dinsmore smiled. \"I'll do better than that,\" he said condescendingly. \"I'll be your best friend, and I'll give you a chance to ask her why. Frank, \"he said, leaning forward, tapping the young man on the shoulder with his fan,\" can you come over here and tell me what your teacher is saying? \""
+  },
+  "28": {
+   "sim": 0.862,
+   "chrf": 57.4,
+   "ratio": 1.38,
+   "why": [],
+   "back": "The Count respectfully resigned his seat and sat down in the vacant seat beside the lady. There was a silence between them, which the man broke in a moment."
+  },
+  "29": {
+   "sim": 0.926,
+   "chrf": 63.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Miss Grey,\" he began, seriously, \"your aunt has given me the opportunity to ask a question. Do you have permission?"
+  },
+  "30": {
+   "sim": 0.721,
+   "chrf": 53.2,
+   "ratio": 1.03,
+   "why": [],
+   "back": "The woman raised her eyebrows. Her lips were slightly chapped."
+  },
+  "31": {
+   "sim": 0.867,
+   "chrf": 51.9,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"You and my Aunt Patricia, a question that has never been answered between you!\" It has to be very subtle! How can I be sure that I will succeed?"
+  },
+  "32": {
+   "sim": 0.635,
+   "chrf": 32.5,
+   "ratio": 1.44,
+   "why": [],
+   "back": "He didn't see the sarcasm she was saying. Because it's about you.",
+   "old_ta": "அவள் கிண்டலை அவன் கண்டுகொள்ளவே இல்லை. \"ஏன்னா அது உன்னோட விஷயம்.\"",
+   "old_sim": 0.501,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "33": {
+   "sim": 0.861,
+   "chrf": 45.9,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Ah!\" she exalted herself, and looked at him with twinkling eyes. A small foot began to tap sluggishly on the ground. Then she let out a small laugh."
+  },
+  "34": {
+   "sim": 0.55,
+   "chrf": 54.2,
+   "ratio": 1.58,
+   "why": [],
+   "back": "\"I don't care about you, Count. And I admit that quite frankly. I should have learned by now that you don't say what you mean or mean what you say."
+  },
+  "35": {
+   "sim": 0.61,
+   "chrf": 34.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Excuse me, Grey Mum, if I say I have completely misunderstood you. I always say what I mean - especially to you. But what I mean is that to express in speech what one believes or dreams or dares to say is to put oneself out there like a bag, that is, to act without knowledge. \""
+  },
+  "36": {
+   "sim": 0.682,
+   "chrf": 45.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"But to be quite frank, I have made you regret it, Grey Miss. Something I did or didn't do or my unfortunate personality didn't pique your interest. Isn't that true?"
+  },
+  "37": {
+   "sim": 0.744,
+   "chrf": 46.4,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Now no one can mistake his sincerity."
+  },
+  "38": {
+   "sim": 0.843,
+   "chrf": 50.5,
+   "ratio": 1.31,
+   "why": [],
+   "back": "But the woman was still aloof, her blue eyes calm and watchful. Now, her face, with its youthful hardness, resembled that of her uncle."
+  },
+  "39": {
+   "sim": 0.9,
+   "chrf": 75.5,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Is that your question?\" she asked."
+  },
+  "40": {
+   "sim": 0.932,
+   "chrf": 63.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "The Count bowed quietly."
+  },
+  "41": {
+   "sim": 0.722,
+   "chrf": 43.3,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Then I will tell you!\" she said in a low voice. \"I will give you the freedom to tell the truth and put an end to all these lies.\""
+  },
+  "42": {
+   "sim": 0.756,
+   "chrf": 52.2,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"That is,\" he murmured, \"what I like best.\""
+  },
+  "43": {
+   "sim": 0.868,
+   "chrf": 58.0,
+   "ratio": 1.22,
+   "why": [],
+   "back": "Doris continued regardless of the interruption. \"It's true that I don't like you. I am glad I can say that openly. But, perhaps, I should use a different word. I don't want your secret - something dark and hidden inside you - I'm afraid of your influence on my uncle. You haven't known me for over two weeks. Farrington, less than a week has passed - but you have made plans so bold that you will marry me. Today you were with my uncle for three hours. I can guess what your intentions are."
+  },
+  "44": {
+   "sim": 0.648,
+   "chrf": 36.9,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"You'd be wrong,\" he said quietly."
+  },
+  "45": {
+   "sim": 0.871,
+   "chrf": 69.1,
+   "ratio": 1.35,
+   "why": [],
+   "back": "Farrington, at the other end of the box, fired a fast, dubious glance across. Poltavo turned back to the woman."
+  },
+  "46": {
+   "sim": 0.94,
+   "chrf": 55.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I want to be your friend only on the day you need me,\" he said in a low voice; \"trust me, that day is not far away.\""
+  },
+  "47": {
+   "sim": 0.811,
+   "chrf": 34.1,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"Is that true?\" he said, leaning back toward him with a slight frown."
+  },
+  "48": {
+   "sim": 0.672,
+   "chrf": 54.4,
+   "ratio": 1.46,
+   "why": [],
+   "back": "He nodded his head in agreement."
+  },
+  "49": {
+   "sim": 0.897,
+   "chrf": 60.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"If you can believe it,\" she stammered. \"I need a friend! Oh, if you could only know how I am torn by doubts and fears and oppressions... \"Her voice trembled. \"Something is wrong - I can't tell you everything - if you help me - be patient. May I test you with a question?"
+  },
+  "50": {
+   "sim": 0.875,
+   "chrf": 40.7,
+   "ratio": 0.96,
+   "why": [],
+   "back": "\"If you want a thousand.\""
+  },
+  "51": {
+   "sim": 0.733,
+   "chrf": 22.5,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Will you answer honestly?\" she asked curiously."
+  },
+  "52": {
+   "sim": 0.757,
+   "chrf": 38.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "He smiled. If I answer, it must be true."
+  },
+  "53": {
+   "sim": 0.713,
+   "chrf": 53.3,
+   "ratio": 1.2,
+   "why": [],
+   "back": "Tell me if Dr. Fall is your friend."
+  },
+  "54": {
+   "sim": 0.767,
+   "chrf": 41.2,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"He is my favorite enemy,\" he replied immediately."
+  },
+  "55": {
+   "sim": 0.766,
+   "chrf": 47.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He knew very little about Dr. Fall's identity, but it seemed a lie was needed - Poltao could lie very easily."
+  },
+  "56": {
+   "sim": 0.734,
+   "chrf": 73.6,
+   "ratio": 1.47,
+   "why": [],
+   "back": "\"Or Mr. Khorth? \"she asked, to which he shook his head."
+  },
+  "57": {
+   "sim": 0.862,
+   "chrf": 34.8,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She sighed in relief. \"My uncle?\" was the question. She waited for his response."
+  },
+  "58": {
+   "sim": 0.84,
+   "chrf": 51.0,
+   "ratio": 1.19,
+   "why": [],
+   "back": "The Count hesitated. \"I don't know,\" he finally admitted. \"If Dr. Fall doesn't get him, I'm sure he'll be my friend.\" That's one arc in an adventure. He followed the curve of her incline."
+  },
+  "59": {
+   "sim": 0.912,
+   "chrf": 70.4,
+   "ratio": 0.89,
+   "why": [],
+   "back": "Doris looked at him curiously for the first time that evening.",
+   "old_ta": "அன்று மாலை டோர்ஸ் முதன்முறையாக அவரை ஆர்வத்துடன் பார்த்தார்.",
+   "old_sim": 0.531,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "60": {
+   "sim": 0.907,
+   "chrf": 63.4,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"May I ask how your uncle knew Gort?\""
+  },
+  "61": {
+   "sim": 0.644,
+   "chrf": 38.2,
+   "ratio": 1.25,
+   "why": [],
+   "back": "When he asked the question, he knew nothing but this thing, with the certainty that he knew everything."
+  },
+  "62": {
+   "sim": 0.787,
+   "chrf": 13.3,
+   "ratio": 1.38,
+   "why": [],
+   "back": "She paused for a moment."
+  },
+  "63": {
+   "sim": 0.867,
+   "chrf": 59.0,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"I don't know. We've always known the doctor. He lives in the village and we only see him occasionally. He...... \"She hesitated, then continued briskly:\" I think he has a very terrible job. He is in charge of a psychopath."
+  },
+  "64": {
+   "sim": 0.576,
+   "chrf": 43.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "Poltao was intrigued."
+  },
+  "65": {
+   "sim": 0.835,
+   "chrf": 70.7,
+   "ratio": 1.88,
+   "why": [],
+   "back": "\"Please go ahead,\" he said."
+  },
+  "66": {
+   "sim": 0.812,
+   "chrf": 58.8,
+   "ratio": 1.28,
+   "why": [],
+   "back": "The woman laughed. \"I'm afraid you're a bad talker,\" she said firmly, but then became serious. \"I don't like him that much, but uncle says it's my prejudice. He is one of those quiet, determined men who will talk less and make one feel stupid. Don't you know that feeling? It would be like dancing a tango in front of a sphinx statue."
+  },
+  "67": {
+   "sim": 0.769,
+   "chrf": 55.1,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Poltao smiled, showing off his white teeth."
+  },
+  "68": {
+   "sim": 0.918,
+   "chrf": 65.8,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"I haven't had that experience yet,\" he said."
+  },
+  "69": {
+   "sim": 0.617,
+   "chrf": 17.1,
+   "ratio": 1.64,
+   "why": [],
+   "back": "She shook her head."
+  },
+  "70": {
+   "sim": 0.847,
+   "chrf": 81.8,
+   "ratio": 1.39,
+   "why": [],
+   "back": "One day you will meet Dr. Fall, and you will know how helpless one can feel in his presence."
+  },
+  "71": {
+   "sim": 0.751,
+   "chrf": 51.4,
+   "ratio": 1.28,
+   "why": [],
+   "back": "Poltao recalled a remarkable prophecy, at which point he was in no position to profit by warning."
+  },
+  "72": {
+   "sim": 0.793,
+   "chrf": 55.0,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Mr. Gord?"
+  },
+  "73": {
+   "sim": 0.903,
+   "chrf": 61.1,
+   "ratio": 0.87,
+   "why": [],
+   "back": "Again, she shrugged her shoulders."
+  },
+  "74": {
+   "sim": 0.925,
+   "chrf": 58.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Well,\" she said plainly, \"he is a simple man. He almost looks like a criminal to me. But he has been a faithful servant to Uncle for many years."
+  },
+  "75": {
+   "sim": 0.825,
+   "chrf": 62.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Tell me,\" said Poltao, \"on what basis does Dr. Fall deal with your uncle?\" On the basis of equality?"
+  },
+  "76": {
+   "sim": 0.617,
+   "chrf": 17.1,
+   "ratio": 1.64,
+   "why": [],
+   "back": "She shook her head."
+  },
+  "77": {
+   "sim": 0.767,
+   "chrf": 39.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"By nature,\" he said, in surprise, \"he is a good man, and I am sure he is well-off.\""
+  },
+  "78": {
+   "sim": 0.794,
+   "chrf": 57.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Gord?\" asked Poltav."
+  },
+  "79": {
+   "sim": 0.86,
+   "chrf": 48.8,
+   "ratio": 1.15,
+   "why": [],
+   "back": "He was interested for several reasons, as he had to come to the place to replace the silent figure in the misty house."
+  },
+  "80": {
+   "sim": 0.886,
+   "chrf": 51.0,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I don't know how to describe the relationship between uncle and Gort,\" she replied, a little confused. \"They were once on equal terms, but sometimes Uncle would get very angry with him. He is actually a bad man. You know a magazine called Gossip Corner? \"she asked abruptly."
+  },
+  "81": {
+   "sim": 0.779,
+   "chrf": 58.7,
+   "ratio": 1.14,
+   "why": [],
+   "back": "Poltao heard about the journal and found a certain evil pleasure in reading its scandalous passages."
+  },
+  "82": {
+   "sim": 0.872,
+   "chrf": 64.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Well,\" she said, instead of him nodding, \"that's Mr. Gorth's idea of literature. Uncle would never have the magazine at his house, but you would always have Mr. Look at Kurt - he's always waiting for his uncle in the kitchen - and you'll see him laughing at some of the horrible things the magazine published. Uncle will be more angry about this than anything else, Mr. Goerth was pleased with all the unpleasant things this ruined little magazine printed. I have heard that he had something to do with its publication; but when I spoke to uncle about it, he was angry with me for thinking so."
+  },
+  "83": {
+   "sim": 0.749,
+   "chrf": 34.5,
+   "ratio": 1.06,
+   "why": [],
+   "back": "Poltao felt Farrington's eyes glance up at his face, and he noticed an apparent dissatisfaction in the corner of his eye. He looked back."
+  },
+  "84": {
+   "sim": 0.815,
+   "chrf": 51.7,
+   "ratio": 1.32,
+   "why": [],
+   "back": "The scene at a London theatre meeting is admirable."
+  },
+  "85": {
+   "sim": 0.782,
+   "chrf": 65.6,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Very much so,\" said the millionaire in a dry voice."
+  },
+  "86": {
+   "sim": 0.754,
+   "chrf": 65.3,
+   "ratio": 1.28,
+   "why": [],
+   "back": "There are celebrities on every page - Montague Fallock, for example, is here."
+  },
+  "87": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "Farrington nodded."
+  },
+  "88": {
+   "sim": 0.878,
+   "chrf": 53.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"That smart young man in the last seat of the fourth row - he's in the shade, but you can see him.\""
+  },
+  "89": {
+   "sim": 0.948,
+   "chrf": 55.6,
+   "ratio": 1.57,
+   "why": [],
+   "back": "\"D. B. Smith said, \"Farrington said in a moment. \"I have seen him - I have seen everyone but......\""
+  },
+  "90": {
+   "sim": 0.677,
+   "chrf": 25.7,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"But....?"
+  },
+  "91": {
+   "sim": 0.783,
+   "chrf": 58.9,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"The king is in his seat. He is always in the shadows. I guess he's not a detective? \"he asked sarcastically. He looked around. Frank Toughton, his niece, and Lady Dinsmore were involved in the conversation."
+  },
+  "92": {
+   "sim": 0.861,
+   "chrf": 70.8,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Poltao,\" he said, lowering his voice, \"I want to know who the woman in the box opposite is - I have a reason.\""
+  },
+  "93": {
+   "sim": 0.686,
+   "chrf": 48.7,
+   "ratio": 1.02,
+   "why": [],
+   "back": "The band was playing a soft medieval song, and suddenly the lights went out in the house, and the screen went silent as the second act began."
+  },
+  "94": {
+   "sim": 0.821,
+   "chrf": 48.8,
+   "ratio": 1.08,
+   "why": [],
+   "back": "Chairs were moved to share the scene, and there was a tense silence as the chorus came down the rock split, then - a white pencil flame shot out of the royal box, and gunfire was heard."
+  },
+  "95": {
+   "sim": 0.871,
+   "chrf": 56.2,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"Oh my God!\" he said. Farrington staggered and stood back."
+  },
+  "96": {
+   "sim": 0.891,
+   "chrf": 48.2,
+   "ratio": 1.1,
+   "why": [],
+   "back": "There were many voices loudly shouting, a majestic voice from behind the stalls, \"House lights - hurry!\" Suddenly, the curtain fell when the house was cooled by the light of the lamps."
+  },
+  "97": {
+   "sim": 0.77,
+   "chrf": 49.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "D. B. He looked at the light and turned to the side path: after taking two steps, he came to the doorway leading to the royal box. It was empty. He hurried past the restroom - it was empty too, but the private entrance to the street was open, and large coils of mist floated in the air.",
+   "old_ta": "டி.பி. அந்த ஒளிக்கீற்றைப் பார்த்து, பக்கவாட்டுப் பாதையை நோக்கித் தாவினார்: இரண்டு அடிகள் எடுத்து வைத்ததும், அவர் அரச பெட்டிக்குச் செல்லும் கதவருகே வந்துவிட்டார். அது காலியாக இருந்தது. அவர் ஓய்வு அறையைக் கடந்து விரைவாகச் சென்றார் - அதுவும் காலியாகவே இருந்தது, ஆனால் தெருவுக்குச் செல்லும் தனி நுழைவாயில் திறந்திருந்தது, மூடுபனி பெரிய சுருள்களாக உள்ளே நுழைந்து கொண்டிருந்தது.",
+   "old_sim": 0.488,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "98": {
+   "sim": 0.888,
+   "chrf": 53.5,
+   "ratio": 1.27,
+   "why": [],
+   "back": "He entered the street and blew a sharp whistle. Immediately out of the darkness came a plainclothes policeman - no, he didn't see anyone pass by. D. B went back to the theatre and rushed towards the box in front of him and found it in a confused state.",
+   "old_ta": "அவர் தெருவுக்குள் இறங்கி ஒரு கூர்மையான விசில் ஊதினார். உடனடியாக இருளிலிருந்து ஒரு சாதாரண உடை அணிந்த காவலர் வந்தார்-இல்லை, அவர் யாரையும் கடந்து செல்வதைப் பார்க்கவில்லை. டி.பி. மீண்டும் திரையரங்கிற்குச் சென்று, எதிரே இருந்த பெட்டிக்கு விரைந்து சென்று அது குழப்பத்தில் இருப்பதை கண்டார்.",
+   "old_sim": 0.52,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "99": {
+   "sim": 0.998,
+   "chrf": 90.7,
+   "ratio": 1.22,
+   "why": [],
+   "back": "\"Where is Mr. Farrington?\" he asked quickly."
+  },
+  "100": {
+   "sim": 0.813,
+   "chrf": 48.8,
+   "ratio": 1.29,
+   "why": [],
+   "back": "He expressed his opinion to Poltavov."
+  },
+  "101": {
+   "sim": 0.897,
+   "chrf": 43.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"He's gone,\" the other shrugged."
+  },
+  "102": {
+   "sim": 0.866,
+   "chrf": 53.7,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"He was here when the gun was fired - this box, my friend, the gunshot witness will tell you.\" He pointed to the sign on the glossy board behind him. He was gone when the lights came on - that was all."
+  },
+  "103": {
+   "sim": 0.565,
+   "chrf": 50.3,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"He couldn't have gone out,\" DP summed up. \"The stadium is cordoned off. I have a warrant for his arrest."
+  },
+  "104": {
+   "sim": 0.874,
+   "chrf": 62.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "The woman's cry stopped him. She was white and shivering."
+  },
+  "105": {
+   "sim": 0.887,
+   "chrf": 48.8,
+   "ratio": 1.72,
+   "why": [],
+   "back": "\"Arrest!\" she said, gasping, \"For what crime?\""
+  },
+  "106": {
+   "sim": 0.572,
+   "chrf": 37.8,
+   "ratio": 1.49,
+   "why": [],
+   "back": "He was charged with \"one count of complicity in theft in the shipping industry and one count of attempted murder.\""
+  },
+  "107": {
+   "sim": 0.876,
+   "chrf": 49.7,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Gorth!\" cried the woman, in a frantic cry. \"Whichever man is guilty, it is Gord - the wicked man!\""
+  },
+  "108": {
+   "sim": 0.714,
+   "chrf": 56.7,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Speak softly of the dead,\" டி.பி. He said softly. \"Mr. Goerth, I have every reason to believe, died of his wounds. Maybe you can explain it to me, Poltavo?"
+  },
+  "109": {
+   "sim": 0.522,
+   "chrf": 50.6,
+   "ratio": 1.12,
+   "why": [
+    "meaning"
+   ],
+   "back": "But the Count could only express disgust."
+  },
+  "110": {
+   "sim": 0.881,
+   "chrf": 62.2,
+   "ratio": 1.15,
+   "why": [],
+   "back": "D. B. He went out into the hallway. The street had an emergency exit, but the door was closed. There was a glove on the floor and a sign on the door that said a bloody hand."
+  },
+  "111": {
+   "sim": 0.924,
+   "chrf": 83.8,
+   "ratio": 1.47,
+   "why": [],
+   "back": "But there is no sign of Farrington."
+  }
+ }
+}

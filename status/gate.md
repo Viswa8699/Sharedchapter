@@ -1,5 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
+## 2026-12-29
+- ✅ **ரகசிய மாளிகை** (the-secret-house) published: 1880 paragraphs, 16 still suspect
+- ✅ **அதிகம் தெரிந்த மனிதர்** (the-man-who-knew-too-much) published: 1002 paragraphs, 9 still suspect
+- ✅ **நாற்பது லட்சம் பேர்: சிறுகதைகள்** (the-four-million) published: 1081 paragraphs, 16 still suspect
+
 ## 2026-12-28
 - ✅ **புதிய அரேபிய இரவுகள்** (new-arabian-nights) published: 1981 paragraphs, 23 still suspect
 - ✅ **பயங்கர தேவதை** (the-angel-of-terror) published: 2389 paragraphs, 32 still suspect

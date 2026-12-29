@@ -254,6 +254,7 @@
 | [முன்னோடி](verify/the-forerunner.md) | 216 | 3 | 2 | 1 | 0.84 |
 | [நான்கு இறகுகள்](verify/the-four-feathers.md) | 2082 | 38 | 17 | 24 | 0.83 |
 | [நீதியின் நான்கு மனிதர்கள்](verify/the-four-just-men.md) | 1383 | 41 | 14 | 32 | 0.81 |
+| [நாற்பது லட்சம் பேர்: சிறுகதைகள்](verify/the-four-million.md) | 1081 | 29 | 15 | 16 | 0.81 |
 | [சூதாடி](verify/the-gambler.md) | 1029 | 42 | 18 | 27 | 0.79 |
 | [தோட்டக்காரன்](verify/the-gardener.md) | 314 | 8 | 8 | 0 | 0.78 |
 | [செவ்வாய் கிரகத்தின் கடவுள்கள்](verify/the-gods-of-mars.md) | 1797 | 51 | 24 | 29 | 0.78 |
@@ -295,6 +296,7 @@
 | [தொலைந்த உலகம்](verify/the-lost-world.md) | 1195 | 32 | 20 | 14 | 0.81 |
 | [பைத்தியக்காரன்](verify/the-madman.md) | 245 | 2 | 1 | 1 | 0.83 |
 | [மந்திர நகரம்](verify/the-magic-city.md) | 1794 | 30 | 23 | 9 | 0.85 |
+| [அதிகம் தெரிந்த மனிதர்](verify/the-man-who-knew-too-much.md) | 1002 | 21 | 13 | 9 | 0.84 |
 | [எல்லாம் அறிந்த மனிதன்](verify/the-man-who-knew.md) | 1916 | 40 | 15 | 26 | 0.84 |
 | [வியாழக்கிழமை மனிதன்](verify/the-man-who-was-thursday.md) | 1252 | 31 | 13 | 20 | 0.81 |
 | [அரசனாக விரும்பிய மனிதன்](verify/the-man-who-would-be-king.md) | 203 | 4 | 4 | 0 | 0.83 |
@@ -346,6 +348,7 @@
 | [இரண்டாவது காட்டுப் புத்தகம்](verify/the-second-jungle-book.md) | 1044 | 50 | 27 | 27 | 0.79 |
 | [ரகசிய உளவாளி](verify/the-secret-agent.md) | 1627 | 48 | 33 | 20 | 0.79 |
 | [ரகசியத் தோட்டம்](verify/the-secret-garden.md) | 2133 | 12 | 1 | 11 | 0.83 |
+| [ரகசிய மாளிகை](verify/the-secret-house.md) | 1880 | 139 | 124 | 16 | 0.81 |
 | [ஃபாதர் பிரவுனின் ரகசியம்](verify/the-secret-of-father-brown.md) | 1209 | 19 | 8 | 12 | 0.83 |
 | [சாரெக்கின் ரகசியம்](verify/the-secret-of-sarek.md) | 3114 | 75 | 22 | 54 | 0.82 |
 | [நிழல் கோடு](verify/the-shadow-line.md) | 895 | 33 | 17 | 17 | 0.79 |
@@ -396,4 +399,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 534023 | 14498 | 7026 | 6364 | |
+| **மொத்தம்** | 537986 | 14687 | 7178 | 6405 | |
