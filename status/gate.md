@@ -1,6 +1,10 @@
 # புது புத்தகங்கள்: சோதனை முடிவு
 
 ## 2026-12-29
+- ✅ **ஓஸ் நாட்டில் ரிங்கிடிங்க்** (rinkitink-in-oz) published: 1078 paragraphs, 11 still suspect
+- ✅ **ஓஸ் நாட்டின் டின் வுட்மேன்** (the-tin-woodman-of-oz) published: 1147 paragraphs, 16 still suspect
+
+## 2026-12-29
 - ✅ **ஆயிஷா: அவள் திரும்பி வந்தாள்** (ayesha-the-return-of-she) published: 2038 paragraphs, 9 still suspect
 - ✅ **எஜமானும் வேலைக்காரனும்** (master-and-man) published: 416 paragraphs, 2 still suspect
 - ✅ **ஓஸ் நாட்டின் தொலைந்த இளவரசி** (the-lost-princess-of-oz) published: 1135 paragraphs, 6 still suspect

@@ -64,7 +64,7 @@
 
 **English:** “‘Onward, never weary, clad with splendour for a robe! Till accomplished be our fate, and the night is rushing down.’
 
-**தமிழ்:** "முன்னேறுங்கள், ஒருபோதும் சோர்வடையாதீர்கள், ஆடைகளுக்காகப் பிரகாசமான ஆடைகளை அணிந்து கொள்ளுங்கள்! நமது விதி நிறைவேறும் வரை, இரவு விரைந்து வருகிறது."
+**தமிழ்:** "'பேரொளியை ஆடையாக அணிந்து, களைப்பே இல்லாமல் முன்னே செல்வோம்! நம் விதி நிறைவேறும் வரை; இரவு விரைந்து இறங்குகிறது.'
 
 **தமிழ் சொல்வது (back-translation):** "Go ahead, never get tired, and wear bright clothes for clothes! The night is fast approaching, until our destiny is fulfilled.
 
@@ -72,7 +72,7 @@
 
 **English:** Nor would she suffer me to reason with her.
 
-**தமிழ்:** அவள் என்னிடம் நியாயமாகப் பேசவும் அனுமதிக்கவில்லை.
+**தமிழ்:** நான் அவளுக்கு எடுத்துச் சொல்லவும் அவள் இடம் கொடுக்கவில்லை.
 
 **தமிழ் சொல்வது (back-translation):** She didn't even let me speak fairly.
 
@@ -80,7 +80,7 @@
 
 **English:** “Hes, thou didst command me.”
 
-**தமிழ்:** "ஹே, நீதான் எனக்கு கட்டளையிட்டாய்."
+**தமிழ்:** "ஹெஸ், நீங்கள்தான் எனக்குக் கட்டளையிட்டீர்கள்."
 
 **தமிழ் சொல்வது (back-translation):** "Hey, you ordered me."
 
@@ -88,7 +88,7 @@
 
 **English:** “Atene,
 
-**தமிழ்:** “அத்தேனே,
+**தமிழ்:** “அட்டீன்,
 
 **தமிழ் சொல்வது (back-translation):** "That's it.
 

@@ -65,7 +65,7 @@
 
 **English:** 1 Kodâmundan.
 
-**தமிழ்:** 1 கொடமுண்டன்.
+**தமிழ்:** 1 கொடாமுண்டன்.
 
 **தமிழ் சொல்வது (back-translation):** 1 crore.
 
@@ -105,7 +105,7 @@
 
 **English:** “Oh Brâhmiṇ! Oh Brâhmiṇ! Stop please, and take the pestle.”
 
-**தமிழ்:** "ஓ பிராமணா! ஓ பிராமணா! தயவுசெய்து நிறுத்துங்கள், உரலை எடுத்துக் கொள்ளுங்கள்."
+**தமிழ்:** "ஓ பிராமணரே! ஓ பிராமணரே! நில்லுங்கள், தயவுசெய்து இந்த உலக்கையை எடுத்துக்கொண்டு போங்கள்."
 
 **தமிழ் சொல்வது (back-translation):** "Oh, Baba! Oh dude! Please stop and take the text.
 
@@ -121,7 +121,7 @@
 
 **English:** Nâmânum puli per,
 
-**தமிழ்:** நானும் புலிப் பெர்,
+**தமிழ்:** நாமனும் புலிப் பேர்,
 
 **தமிழ் சொல்வது (back-translation):** I am also a tiger.
 
@@ -129,7 +129,7 @@
 
 **English:** Tâlanum tiru pêr:
 
-**தமிழ்:** தாலனம் திருப்:
+**தமிழ்:** தாளனும் திருப் பேர்;
 
 **தமிழ் சொல்வது (back-translation):** Thalanam Thiruppu:
 
@@ -137,7 +137,7 @@
 
 **English:** Tiruvaṇan śuttinân,
 
-**தமிழ்:** திருவாணன் சுட்டினான்
+**தமிழ்:** திருவணன் சுற்றினான்,
 
 **தமிழ் சொல்வது (back-translation):** Thiruvanan pointed out
 
@@ -145,7 +145,7 @@
 
 **English:** Surrounds tiru men.
 
-**தமிழ்:** திருவைச் சுற்றி வளைக்கின்றனர்.
+**தமிழ்:** திருப் பேர் சுற்றிக்கொண்டால்,
 
 **தமிழ் சொல்வது (back-translation):** They surround the turn.
 
@@ -153,7 +153,7 @@
 
 **English:** Nanmai vidaittâl, nanmai vil̤aiyum:
 
-**தமிழ்:** நன்மை விடத்தாள், நன்மை விளிச்சாயம்:
+**தமிழ்:** "நன்மை விதைத்தால் நன்மை விளையும்;
 
 **தமிழ் சொல்வது (back-translation):** Good, good, good.
 
@@ -161,7 +161,7 @@
 
 **English:** Nanmaiyum tîmaiyum pinvara kâṇalâm.
 
-**தமிழ்:** அன்பும் அன்பும் பிறர் காணோம்.
+**தமிழ்:** நன்மையும் தீமையும் பின்வரக் காணலாம்."
 
 **தமிழ் சொல்வது (back-translation):** Love and affection for others.
 
@@ -169,7 +169,7 @@
 
 **English:** Kâlai sôttai taḷḷâde,
 
-**தமிழ்:** கலைச் சொட்டையில் தள்ளாடும்,
+**தமிழ்:** "காலைச் சோற்றைத் தள்ளாதே,
 
 **தமிழ் சொல்வது (back-translation):** Stumbling into the art of dripping,
 
@@ -177,7 +177,7 @@
 
 **English:** Kaṇṇil Kaṇḍadai śollâde,
 
-**தமிழ்:** கண்ணில் கண்டதை சொல்லாதே
+**தமிழ்:** கண்ணில் கண்டதைச் சொல்லாதே,
 
 **தமிழ் சொல்வது (back-translation):** Don't tell me what you saw
 
@@ -185,7 +185,7 @@
 
 **English:** Râjanukku payandu naḍa.”
 
-**தமிழ்:** "ராஜனுக்குப் பயந்து நாடாதே."
+**தமிழ்:** ராஜனுக்குப் பயந்து நட."
 
 **தமிழ் சொல்வது (back-translation):** "Do not be afraid of the king."
 
@@ -193,7 +193,7 @@
 
 **English:** Nor say thou what thine eyes discern,
 
-**தமிழ்:** உன் கண்கள் உணர்வதை நீ சொல்லாதே.
+**தமிழ்:** உன் கண் பார்த்ததை வெளியே சொல்லாதே;
 
 **தமிழ் சொல்வது (back-translation):** Don't tell me what your eyes feel.
 
@@ -201,7 +201,7 @@
 
 **English:** 8 Lit. a “chombu-full;” the chombu is a small vessel.
 
-**தமிழ்:** 8 லிட்டர் ஒரு “சோம்பு-நிறை;” சோம்பு என்பது ஒரு சிறிய பாத்திரம்.
+**தமிழ்:** 8 நேர்ப்பொருள்: ஒரு "சொம்பு நிறைய"; சொம்பு என்பது ஒரு சிறிய பாத்திரம்.
 
 **தமிழ் சொல்வது (back-translation):** 8 litres is an "anise-bass;" anise is a small vessel.
 
@@ -209,7 +209,7 @@
 
 **English:** (3). ellâr juṭṭu kayyalii irabêku.
 
-**தமிழ்:** (3). எல்லாருடைய கூட்டமும் கையில் இருக்கும்.
+**தமிழ்:** (3). எல்லார ஜுட்டு கையல்லி இரபேகு.
 
 **தமிழ் சொல்வது (back-translation):** (3). The meeting of all will be at hand.
 

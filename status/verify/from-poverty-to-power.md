@@ -30,7 +30,7 @@
 
 **English:** Then right thyself.
 
-**தமிழ்:** அப்போது நீங்களே அதைச் சரிசெய்துவிடுங்கள்.
+**தமிழ்:** முதலில் உன்னைச் சரிசெய்துகொள்.
 
 **தமிழ் சொல்வது (back-translation):** Then fix it yourself.
 
@@ -38,7 +38,7 @@
 
 **English:** Turn thou thyself.
 
-**தமிழ்:** உன்னைத் திருப்பு.
+**தமிழ்:** முதலில் உன்னைத் திருப்பிக்கொள்.
 
 **தமிழ் சொல்வது (back-translation):** return to you.
 
@@ -46,7 +46,7 @@
 
 **English:** That shall make the ideal real,
 
-**தமிழ்:** அதுவே இலட்சியத்தை நிஜமாக்கும்.
+**தமிழ்:** அந்த எண்ணமே இலட்சியத்தை நிஜமாக்கும்;
 
 **தமிழ் சொல்வது (back-translation):** That will make the goal a reality.
 
@@ -54,7 +54,7 @@
 
 **English:** Dwell in thought upon the Grandest, And the Grandest you shall see;
 
-**தமிழ்:** மிகப்பெரியதைப் பற்றி சிந்தியுங்கள், மிகப்பெரியதைப் பற்றி நீங்கள் காண்பீர்கள்.
+**தமிழ்:** மிக மேலானதையே எண்ணத்தில் வைத்திரு; மிக மேலானதையே காண்பாய்.
 
 **தமிழ் சொல்வது (back-translation):** Think of the biggest and you will see the biggest.
 
@@ -62,7 +62,7 @@
 
 **English:** With stainlessness; and never step aside
 
-**தமிழ்:** அடங்கலுடன்; ஒருபோதும் விலகிச் செல்லாதே
+**தமிழ்:** களங்கமின்மையோடு வாழ்ந்து, ஒருபோதும் விலகாமல்
 
 **தமிழ் சொல்வது (back-translation):** with a hug; never walk away.
 
@@ -70,7 +70,7 @@
 
 **English:** By the near way of practice I will find
 
-**தமிழ்:** பயிற்சியின் மூலம் நான் கண்டுபிடிப்பேன்
+**தமிழ்:** பயிற்சி என்ற அருகிலிருக்கும் வழியில் நான் கண்டுபிடிப்பேன்,
 
 **தமிழ் சொல்வது (back-translation):** I'll find out through training.
 
@@ -78,7 +78,7 @@
 
 **English:** Shining Herald of the coming
 
-**தமிழ்:** வரவிருக்கும் சுடர்ச் செய்தி
+**தமிழ்:** நீதிமான்களின் ராஜ்யம்
 
 **தமிழ் சொல்வது (back-translation):** upcoming flame news
 
@@ -86,7 +86,7 @@
 
 **English:** Spent with watching for thy shining;
 
-**தமிழ்:** உன் ஒளிவீச்சைக் கண்டு கழித்தேன்.
+**தமிழ்:** உன் ஒளிக்காகக் காத்திருந்து ஓய்ந்துபோனவர்கள்.
 
 **தமிழ் சொல்வது (back-translation):** I saw your light.
 
@@ -94,7 +94,7 @@
 
 **English:** And when he comes to call thee, arise and follow fast;
 
-**தமிழ்:** அவர் உன்னை அழைக்க வரும்போது, எழுந்து விரைவாகப் பின்பற்றுங்கள்.
+**தமிழ்:** அவன் உன்னை அழைக்க வரும்போது, எழுந்து விரைந்து பின்தொடர்;
 
 **தமிழ் சொல்வது (back-translation):** When he comes to call you, get up and follow quickly.
 
@@ -102,7 +102,7 @@
 
 **English:** Nor shalt thou discover His magical fountains In pathways of sand that encircle despair.
 
-**தமிழ்:** அவருடைய மாய நீரூற்றுகளை, விரக்தி சூழ்ந்த மணல் பாதைகளில் நீங்கள் கண்டறிய மாட்டீர்கள்.
+**தமிழ்:** மனச்சோர்வைச் சூழ்ந்திருக்கும் மணல் பாதைகளில் அவருடைய அற்புத ஊற்றுகளை நீ கண்டுபிடிக்கவும் முடியாது.
 
 **தமிழ் சொல்வது (back-translation):** You won't find his magic springs in the desolate sandy lanes.
 
@@ -110,7 +110,7 @@
 
 **English:** Flee the vanishing places; renounce all thou hast;
 
-**தமிழ்:** மறைந்து போகும் இடங்களிலிருந்து தப்பி ஓடுங்கள்; உங்களிடம் உள்ள அனைத்தையும் துறந்துவிடுங்கள்.
+**தமிழ்:** மறைந்துபோகும் இடங்களை விட்டு ஓடு; உன்னிடம் இருப்பதை எல்லாம் துறந்துவிடு;
 
 **தமிழ் சொல்வது (back-translation):** Flee from hiding places; give up everything you have.
 
@@ -118,7 +118,7 @@
 
 **English:** The Highest, the Holiest, the Changeless is there.
 
-**தமிழ்:** உயர்ந்த, புனிதமான, மாறாத ஒன்று அங்கு உள்ளது.
+**தமிழ்:** மிக உயர்ந்தவர், மிகப் புனிதமானவர், மாறாதவர் அங்கே இருக்கிறார்.
 
 **தமிழ் சொல்வது (back-translation):** There is something higher, something sacred, something immutable.
 
@@ -126,7 +126,7 @@
 
 **English:** Yet heeds he not, for him they cannot slay
 
-**தமிழ்:** ஆயினும் அவர் செவிசாய்க்கவில்லை, ஏனெனில் அவரால் அவர்களைக் கொல்ல முடியாது.
+**தமிழ்:** ஆனாலும் அவன் பொருட்படுத்துவதில்லை; அவனை அவற்றால் கொல்ல முடியாது;
 
 **தமிழ் சொல்வது (back-translation):** Yet he would not listen, for he could not kill them.
 
@@ -134,7 +134,7 @@
 
 **English:** That all resistance should be spent and past,
 
-**தமிழ்:** எல்லா எதிர்ப்புகளும் செலவிடப்பட்டு கடந்து செல்ல வேண்டும்.
+**தமிழ்:** எல்லா எதிர்ப்பும் ஓய்ந்து முடிந்துபோகும்;
 
 **தமிழ் சொல்வது (back-translation):** All opposition must be spent and passed.
 
@@ -142,6 +142,6 @@
 
 **English:** And fortunes evil...
 
-**தமிழ்:** மேலும் துரதிர்ஷ்டங்கள்...
+**தமிழ்:** கெட்ட காலத்திலும் எப்போதும் சாந்தமான இதயம்...
 
 **தமிழ் சொல்வது (back-translation):** More misfortunes...

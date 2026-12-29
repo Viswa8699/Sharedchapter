@@ -25,7 +25,7 @@
 
 **English:** ‘That’s it! That’s it!’ cried Nikita. ‘Don’t be afraid—you won’t sink!’
 
-**தமிழ்:** 'அவ்வளவுதான்! அவ்வளவுதான்!' என்று நிகிதா கத்தினாள். 'பயப்படாதே-நீ மூழ்க மாட்டாய்!'
+**தமிழ்:** 'அப்படித்தான்! அப்படித்தான்!' என்று கத்தினான் நிகிதா. 'பயப்படாதே, மூழ்கிவிட மாட்டாய்!'
 
 **தமிழ் சொல்வது (back-translation):** 'That's it! That's all! "she said. 'Don't be afraid - you won't drown! '
 
@@ -33,6 +33,6 @@
 
 **English:** The kerchief immediately began to flutter wildly, now clinging round the shaft, now suddenly streaming out, stretching and flapping.
 
-**தமிழ்:** அந்த கைக்குட்டை உடனடியாகக் கட்டுக்கடங்காமல் பறக்கத் தொடங்கியது, இப்போது தண்டின் மீது ஒட்டிக்கொண்டது, இப்போது திடீரென வெளியே நீண்டு, நீண்டு, படபடத்தது.
+**தமிழ்:** உடனே அந்தக் கைக்குட்டை ஆவேசமாகப் படபடக்கத் தொடங்கியது; ஒரு சமயம் கம்பைச் சுற்றி ஒட்டிக்கொண்டது, மறு சமயம் திடீரென்று விரிந்து நீண்டு படபடத்தது.
 
 **தமிழ் சொல்வது (back-translation):** The handkerchief immediately began to fly uncontrollably, now clinging to the trunk, now suddenly protruding out, protruding, and flapping.

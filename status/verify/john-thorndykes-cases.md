@@ -24,7 +24,7 @@
 
 **English:** "No, your Worship," was the reply, "excepting" (here he took from Polton the last pair of moulds and passed them up to the magistrate) "that you will probably find these moulds of importance presently."
 
-**தமிழ்:** "இல்லை, உங்கள் வணக்கத்திற்கு," என்பது பதிலாக இருந்தது, "தவிர" (இங்கே அவர் போல்டனிடமிருந்து கடைசி ஜோடி அச்சுகளை எடுத்து, அவற்றை நீதிபதியிடம் ஒப்படைத்தார்) "இந்த அச்சுகள் தற்போது உங்களுக்கு முக்கியத்துவம் வாய்ந்ததாக இருக்கும்."
+**தமிழ்:** "இல்லை, கனம் நீதிபதி அவர்களே," என்பது பதிலாக இருந்தது, "தவிர" (இங்கே அவர் போல்டனிடமிருந்து கடைசி ஜோடி அச்சுகளை எடுத்து, அவற்றை நீதிபதியிடம் ஒப்படைத்தார்) "இந்த அச்சுகள் தற்போது உங்களுக்கு முக்கியத்துவம் வாய்ந்ததாக இருக்கும்."
 
 **தமிழ் சொல்வது (back-translation):** "No, your Highness," was the reply, "except" (here he took the last pair of prints from Bolton, and handed them to the judge) "these prints will be of importance to you at present."
 
@@ -32,7 +32,7 @@
 
 **English:** "And did Mr. Jezzard come up on deck again directly?"
 
-**தமிழ்:** "மேலும் திரு. ஜெஸ்ஸார்ட் மீண்டும் நேரடியாக மேல்தளத்திற்கு வந்தாரா?"
+**தமிழ்:** "திரு. ஜெஸ்ஸார்ட் உடனே மறுபடியும் மேல்தளத்துக்கு வந்துவிட்டாரா?"
 
 **தமிழ் சொல்வது (back-translation):** "And Mr. Has Gessard returned directly to the top?
 
@@ -40,7 +40,7 @@
 
 **English:** "And the caretaker had no chance of using his truncheon?" said Thorndyke.
 
-**தமிழ்:** "மேலும், காவலாளி தனது தடி போன்ற ஆயுதத்தைப் பயன்படுத்த வாய்ப்பில்லை" என்று தோர்ன்டிகே கூறினார்.
+**தமிழ்:** "மேலும், காவலாளி தனது தடி போன்ற ஆயுதத்தைப் பயன்படுத்த வாய்ப்பில்லை" என்று தோர்ன்டைக் கூறினார்.
 
 **தமிழ் சொல்வது (back-translation):** "Also, the guard is unlikely to use his baton-like weapon," Thorndike said.
 
@@ -48,7 +48,7 @@
 
 **English:** "Now you'd better mizzle," observed the man at the window.
 
-**தமிழ்:** "இப்போது நீங்கள் கலக்க வேண்டும்," என்று ஜன்னலுக்கு அருகில் இருந்த நபர் கூறினார்.
+**தமிழ்:** "நீ இப்போது கிளம்புவதுதான் நல்லது" என்றான் ஜன்னலருகே நின்றவன்.
 
 **தமிழ் சொல்வது (back-translation):** "Now you have to mix," said the man near the window.
 
@@ -64,7 +64,7 @@
 
 **English:** "Ox-gall!" I exclaimed, endeavouring vainly to connect this substance with the technique of the pathologist. "What were you going to do with—"
 
-**தமிழ்:** "காளை-கால்!" என்று நான் வியந்தேன், இந்த பொருளை நோயியல் நிபுணரின் நுட்பத்துடன் இணைக்க முயன்று, "நீ என்ன செய்யப் போகிறாய்—"
+**தமிழ்:** "மாட்டுப் பித்தநீரா!" என்று வியந்தேன் நான்; நோய்க்குறி ஆய்வுக்கும் இந்தப் பொருளுக்கும் என்ன தொடர்பு என்று புரியவில்லை. "அதை வைத்து என்ன செய்யப் போகிறீர்கள்..."
 
 **தமிழ் சொல்வது (back-translation):** "Bull-foot!" exclaimed I, trying to connect this object with the pathologist's technique, "what are you going to do -"
 
@@ -72,7 +72,7 @@
 
 **English:** "No, sir," was the reply; "only I feel queer—sinking—just here."
 
-**தமிழ்:** "இல்லை, ஐயா," என்பது பதிலாக வந்தது; "எனக்கு மட்டும் தான் விசித்திரமாக இருக்கிறது- மூழ்கிப் போவது போல்- இங்கேயே இருக்கிறது."
+**தமிழ்:** "இல்லை, ஐயா" என்று பதில் வந்தது. "ஆனால் எனக்கு என்னவோ போல இருக்கிறது... உள்ளே அடங்கிப் போவது போல... இதோ, இங்கே."
 
 **தமிழ் சொல்வது (back-translation):** "No, sir," was the reply; "it is only strange to me - as if drowning - that it is here."
 
@@ -88,7 +88,7 @@
 
 **English:** "THE PICKERDILLEY STUF IS UP THE CHIMBLY 416 WARDOUR ST 2ND FLOUR BACK IT WAS HID BECOS OF OLD MOAKEYS JOOD MOAKEY IS A BLITER."
 
-**தமிழ்:** "தி பிக்கர்டில்லி ஸ்டஃப் இஸ் அப் தி சிம்பிலி 416 வார்டோர் ஸ்ட் 2ண்ட் ஃப்ளோர் பேக் இட் வாஸ் ஹிட் பீகோஸ் ஆஃப் ஓல்ட் மோக்கிஸ் ஜூட் மோக்கிஸ் இஸ் எ பிளிட்டர்."
+**தமிழ்:** "பிக்கர்டில்லிப் பொருள் வார்டோர் தெரு 416, இரண்டாம் மாடி பின்பக்கப் புகைபோக்கிக்குள் இருக்கிறது. கிழவன் மோக்கியின் மனைவி ஜூடுக்குப் பயந்துதான் அதை மறைத்து வைத்தோம். மோக்கி ஒரு அயோக்கியன்."
 
 **தமிழ் சொல்வது (back-translation):** The Piccadilly Stuff is up the Simply 416 Wardour St 2nd Floor Back It Was Hit by the Pecos of Old Mocky's Jude Mocky's is a Blitter.
 
@@ -96,7 +96,7 @@
 
 **English:** "THE PICKERDILLEY STUF IS UP THE CHIMBLY 416 WARDOUR ST 2ND FLOUR BACK IT WAS HID BECOS OF OLD MOAKEYS JOOD MOAKEY IS A BLITER."
 
-**தமிழ்:** "தி பிக்கர்டில்லி ஸ்டஃப் இஸ் அப் தி சிம்பிலி 416 வார்டோர் தெரு 2வது மாடி பின்புறம், அது பழைய மோக்கீஸின் காரணமாக மறைந்திருந்தது. ஜூட் மோக்கீஸ் ஒரு பிளிட்டர்."
+**தமிழ்:** "பிக்கர்டில்லிப் பொருள் வார்டோர் தெரு 416, இரண்டாம் மாடி பின்பக்கப் புகைபோக்கிக்குள் இருக்கிறது. கிழவன் மோக்கியின் மனைவி ஜூடுக்குப் பயந்துதான் அதை மறைத்து வைத்தோம். மோக்கி ஒரு அயோக்கியன்."
 
 **தமிழ் சொல்வது (back-translation):** "The Piccadilly stuff is up the 2nd floor back of the simple 416 Wardour Street, it was hidden because of the old Mockies. Jude Mockes is a flitter. "
 
@@ -112,7 +112,7 @@
 
 **English:** He pointed, as he spoke, to the metal guard of the dagger, on which was engraved, in clumsy lettering, the single word, "TRADITORE."
 
-**தமிழ்:** அவர் பேசும்போது, கத்தியின் உலோகக் காவல்துறை மீது கை காட்டி, அதில் "TRADITORE" என்ற ஒற்றை வார்த்தை, மோசமான எழுத்துக்களில் பொறிக்கப்பட்டிருந்தது.
+**தமிழ்:** பேசிக்கொண்டே, குத்துவாளின் உலோகக் கைக்காப்பைச் சுட்டிக்காட்டினார் அவர். அதில் "TRADITORE" என்ற ஒரே வார்த்தை அலங்கோலமான எழுத்துகளில் பொறிக்கப்பட்டிருந்தது. இத்தாலிய மொழியில் அதற்குத் "துரோகி" என்று பொருள்.
 
 **தமிழ் சொல்வது (back-translation):** As he spoke, he pointed at the metal police of the knife, which had the single word "TRADITORE" inscribed in bad letters.
 
@@ -136,7 +136,7 @@
 
 **English:** With this and a curt "good-afternoon" he departed.
 
-**தமிழ்:** இதைச் சொல்லி, "குட்-ஆஃப்டர்-நூன்" என்று சுருக்கமாக கூறிவிட்டு அவர் அங்கிருந்து புறப்பட்டார்.
+**தமிழ்:** இதைச் சொல்லிவிட்டு, சுருக்கமாக ஒரு வணக்கத்தோடு அவர் கிளம்பிப் போனார்.
 
 **தமிழ் சொல்வது (back-translation):** Saying this, he said briefly, "Good-after-none," and left.
 
@@ -144,6 +144,6 @@
 
 **English:** "Did anybody examine it?"
 
-**தமிழ்:** "யாராவது அதை பரிசோதித்தார்களா?"
+**தமிழ்:** "யாராவது அதைப் பரிசோதித்தார்களா?"
 
 **தமிழ் சொல்வது (back-translation):** Has anyone checked it out?

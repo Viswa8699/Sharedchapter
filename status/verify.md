@@ -185,6 +185,7 @@
 | [முன்னே தள்ளுதல்](verify/pushing-to-the-front.md) | 3689 | 37 | 13 | 28 | 0.84 |
 | [சன்னிபுரூக் பண்ணையின் ரெபெக்கா](verify/rebecca-of-sunnybrook-farm.md) | 1239 | 13 | 9 | 4 | 0.84 |
 | [ஊதாப் புல்வெளியின் குதிரை வீரர்கள்](verify/riders-of-the-purple-sage.md) | 2276 | 43 | 19 | 28 | 0.81 |
+| [ஓஸ் நாட்டில் ரிங்கிடிங்க்](verify/rinkitink-in-oz.md) | 1078 | 24 | 16 | 11 | 0.81 |
 | [ராபின் ஹூட்](verify/robin-hood.md) | 1583 | 31 | 13 | 0 | 0.80 |
 | [ராபின்சன் க்ரூசோவின் வாழ்க்கையும் சாகசங்களும்](verify/robinson-crusoe.md) | 727 | 13 | 8 | 5 | 0.83 |
 | [வானை வென்ற ரோபர்](verify/robur-the-conqueror.md) | 1236 | 33 | 18 | 18 | 0.80 |
@@ -367,6 +368,7 @@
 | [புலியின் பற்கள்](verify/the-teeth-of-the-tiger.md) | 4430 | 121 | 57 | 70 | 0.80 |
 | [மூன்று ஏமாற்றுக்காரர்கள்](verify/the-three-impostors.md) | 619 | 19 | 8 | 14 | 0.82 |
 | [மூன்று போர்வீரர்கள்](verify/the-three-musketeers.md) | 8124 | 224 | 103 | 130 | 0.80 |
+| [ஓஸ் நாட்டின் டின் வுட்மேன்](verify/the-tin-woodman-of-oz.md) | 1147 | 32 | 18 | 16 | 0.82 |
 | [திருகின் திருப்பம்](verify/the-turn-of-the-screw.md) | 787 | 42 | 27 | 18 | 0.77 |
 | [பயத்தின் பள்ளத்தாக்கு](verify/the-valley-of-fear.md) | 1517 | 35 | 7 | 31 | 0.81 |
 | [வெல்வெட் முயல்](verify/the-velveteen-rabbit.md) | 88 | 1 | 0 | 1 | 0.87 |
@@ -405,4 +407,4 @@
 | [வெள்ளை இரவுகள்](verify/white-nights.md) | 1165 | 31 | 20 | 12 | 0.82 |
 | [வூதரிங் ஹைட்ஸ்](verify/wuthering-heights.md) | 1904 | 70 | 39 | 36 | 0.80 |
 | [உங்கள் மனமும் அதைப் பயன்படுத்தும் முறையும்](verify/your-mind-and-how-to-use-it.md) | 384 | 5 | 4 | 1 | 0.84 |
-| **மொத்தம்** | 544858 | 14809 | 7234 | 6476 | |
+| **மொத்தம்** | 547083 | 14865 | 7268 | 6503 | |

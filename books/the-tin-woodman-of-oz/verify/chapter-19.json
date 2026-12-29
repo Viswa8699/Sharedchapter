@@ -1,0 +1,614 @@
+{
+ "chapter": 19,
+ "paras": 85,
+ "suspect_before": 2,
+ "fixed": 1,
+ "suspect_after": 1,
+ "median_ratio": 1.2,
+ "mean_sim": 0.81,
+ "paras_detail": {
+  "1": {
+   "sim": 0.84,
+   "chrf": 57.7,
+   "ratio": 1.2,
+   "why": [],
+   "back": "The jute woodworker had just noticed the shelves and was curious to know what they held, so he approached one of them and opened the door. There were shelves inside, and the emperor found a head in a shelf that was almost equal to his silvery jaw - it was like the head of a doll, but it was bigger, and he soon saw that it was the head of a person. It was towards the silvery woodworker, and as the cupboard door turned back, the head's eyes slowly opened and looked at him. The silvery woodworker is not surprised, because in the land of Oz one encounters magic at every turn."
+  },
+  "2": {
+   "sim": 0.68,
+   "chrf": 52.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Oh!\" said the ironworker, looking up. \"It seems that I have met you somewhere before. Good morning, sir!"
+  },
+  "3": {
+   "sim": 0.588,
+   "chrf": 41.6,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"I have no doubt about you,\" replied the chief. \"I have never seen you in my life.\""
+  },
+  "4": {
+   "sim": 0.78,
+   "chrf": 56.0,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"Still, your face is very familiar,\" continued the tinwood man. \"Excuse me, but may I ask if you've ever been physically active?\""
+  },
+  "5": {
+   "sim": 0.699,
+   "chrf": 49.2,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"Yes, once upon a time,\" replied the chief, \"but that was a very long time ago, and I do not remember it. Did you think I was born the way I am now? Did you think that a leader would be created without a body?"
+  },
+  "6": {
+   "sim": 0.937,
+   "chrf": 75.0,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"No, of course not,\" said the other. But how did you lose your body?"
+  },
+  "7": {
+   "sim": 0.876,
+   "chrf": 56.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"Well, I don't remember the details; you'll have to ask Ku-Klip about it,\" the leader replied. \"Because, although it seems curious to you, my memory has not been good since I separated from the rest. I still have my brain and my knowledge, but my memories of some of the events I experienced before are very hazy."
+  },
+  "8": {
+   "sim": 0.808,
+   "chrf": 73.5,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"How long have you been in this wardrobe?\" asked the emperor."
+  },
+  "9": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.33,
+   "why": [],
+   "back": "\"I don't know.\""
+  },
+  "10": {
+   "sim": 0.477,
+   "chrf": 38.6,
+   "ratio": 1.29,
+   "why": [],
+   "back": "Dont you have a name?"
+  },
+  "11": {
+   "sim": 0.879,
+   "chrf": 43.4,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Oh, yes,\" said the chief; \"while I was cutting a tree, I was called Nick Chopper.\""
+  },
+  "12": {
+   "sim": 0.874,
+   "chrf": 34.3,
+   "ratio": 1.04,
+   "why": [],
+   "back": "\"Oh!\" exclaimed the tin-woodman. \"If you're Nick Chopper's head, you're me - or I'm you - or - what's our relationship?\""
+  },
+  "13": {
+   "sim": 0.76,
+   "chrf": 59.1,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Don't ask me,\" the chairman replied. \"For me, I don't want to be associated with any normal, manufactured thing like you. You may be right in your class, but your class is not my class. You are a tin. \""
+  },
+  "14": {
+   "sim": 0.865,
+   "chrf": 32.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The poor emperor was very confused and for a while he was quietly looking at his old chief. He then said:"
+  },
+  "15": {
+   "sim": 0.883,
+   "chrf": 43.7,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I have to admit that I'm not pretty before I turn into tin. You are almost beautiful - in flesh. If you had your hair combed, you would be very attractive."
+  },
+  "16": {
+   "sim": 0.861,
+   "chrf": 48.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"How do you expect me to comb my head without help?\" the chief asked angrily. When I had hands, I always kept my hair neat and smooth, but after I was separated from my body, my hair has become disheveled, and even the old Gu-Klip does not comb my head."
+  },
+  "17": {
+   "sim": 0.856,
+   "chrf": 49.5,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I'm talking to him about it,\" said Tin Woodman. \"Remember when you loved Nimmi, the beautiful Manskin girl?\""
+  },
+  "18": {
+   "sim": 0.84,
+   "chrf": 56.3,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"No,\" the president replied. \"That's a stupid question. The heart in my body - when I had the body - may have loved someone, as far as I know, but a head is not made for loving; it is made for thinking."
+  },
+  "19": {
+   "sim": 0.798,
+   "chrf": 43.9,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"Oh, so you think?"
+  },
+  "20": {
+   "sim": 0.764,
+   "chrf": 26.4,
+   "ratio": 1.78,
+   "why": [],
+   "back": "\"I was thinking.\""
+  },
+  "21": {
+   "sim": 0.583,
+   "chrf": 50.8,
+   "ratio": 0.87,
+   "why": [],
+   "back": "\"You must have been stuck in this closet for years. What have you been thinking all this time?"
+  },
+  "22": {
+   "sim": 0.866,
+   "chrf": 63.7,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"Nothing. That's another stupid question. With a little thought, you'll believe that I wasn't thinking about anything but the boards on the inside of the closet door, and it didn't take me long to think of all the things I could think about those boards. Then, of course, I stopped thinking."
+  },
+  "23": {
+   "sim": 0.621,
+   "chrf": 63.4,
+   "ratio": 1.3,
+   "why": [],
+   "back": "Are you happy?"
+  },
+  "24": {
+   "sim": 0.863,
+   "chrf": 43.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Are you happy? What is it?"
+  },
+  "25": {
+   "sim": 0.978,
+   "chrf": 71.3,
+   "ratio": 1.41,
+   "why": [],
+   "back": "\"Don't you know what happiness is?\" asked the tin woodman."
+  },
+  "26": {
+   "sim": 0.821,
+   "chrf": 38.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Whether it is round, square, black, white, or whatever it is, I do not know. If you have to excuse me that I'm not interested in that, I'll say I'm not worried about that."
+  },
+  "27": {
+   "sim": 0.915,
+   "chrf": 63.5,
+   "ratio": 1.07,
+   "why": [],
+   "back": "These answers greatly puzzled the tinwoodman. His travelling companions were huddled at his back, and they cast their eyes upon the head and listened to the conversation with rapt attention, but so far they had not interrupted, for they thought that Tin Woodman had a better right to speak to his own head and renew his acquaintance with him."
+  },
+  "28": {
+   "sim": 0.966,
+   "chrf": 44.1,
+   "ratio": 1.55,
+   "why": [],
+   "back": "But now the tin soldier said:"
+  },
+  "29": {
+   "sim": 0.936,
+   "chrf": 55.5,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"I wondered if any of these shelves had my old head,\" he said, and opened all the shelves. But no other head was found in any of the cupboards."
+  },
+  "30": {
+   "sim": 0.781,
+   "chrf": 44.2,
+   "ratio": 1.43,
+   "why": [],
+   "back": "\"Well; it's all right,\" said Wood the wanderer; \"I can't imagine who could want any dropped head.\""
+  },
+  "31": {
+   "sim": 0.72,
+   "chrf": 40.4,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"I can understand the soldier's curiosity,\" said Balikurum, dancing near the dirty workshop. A man may want to see his old head again for emotional reasons, just as one might want to see his old home again."
+  },
+  "32": {
+   "sim": 0.566,
+   "chrf": 24.1,
+   "ratio": 1.38,
+   "why": [],
+   "back": "\"Then, kiss it and get a farewell,\" said the hooter."
+  },
+  "33": {
+   "sim": 0.915,
+   "chrf": 62.7,
+   "ratio": 1.23,
+   "why": [],
+   "back": "\"I hope that tin won't try to kiss me goodbye!\" said the former head of Tin Woodman. I do not understand what right you have to disturb my peace and comfort."
+  },
+  "34": {
+   "sim": 0.987,
+   "chrf": 67.3,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"You belong to me,\" declared the tin woodman."
+  },
+  "35": {
+   "sim": 0.653,
+   "chrf": 32.2,
+   "ratio": 1.64,
+   "why": [],
+   "back": "\"I don't want to!\" he said."
+  },
+  "36": {
+   "sim": 0.975,
+   "chrf": 93.9,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"You and I are one."
+  },
+  "37": {
+   "sim": 0.875,
+   "chrf": 73.1,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"We are separated,\" the leader said. \"It is unnatural for me to have any interest in a man made of tin. Please close the door and leave me alone."
+  },
+  "38": {
+   "sim": 0.9,
+   "chrf": 48.2,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"I don't think my old head would be so rude,\" said the emperor. \"I - I am so ashamed of myself; I mean, of you.\""
+  },
+  "39": {
+   "sim": 0.771,
+   "chrf": 49.0,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"You should be glad that I am intelligent enough to know what rights I have,\" replied the chairman. \"I have lived a simple life, quiet and dignified, in this closet, and if I am disturbed by a mob that I am not interested in, they are the ones who are unpleasant; not me.\""
+  },
+  "40": {
+   "sim": 0.907,
+   "chrf": 57.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "With a sigh, the tinwoodman closed the cupboard door and went back."
+  },
+  "41": {
+   "sim": 0.879,
+   "chrf": 65.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Well,\" said the tin soldier, \"if my old head has treated me in such an unfriendly way, as your old head has treated you, I am glad I could not find it, my friend Sapper.\""
+  },
+  "42": {
+   "sim": 0.965,
+   "chrf": 68.1,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Yes; I am surprised at my own head,\" replied Tin Woodman thoughtfully. \"I thought I had a very pleasant disposition when I was meat.\""
+  },
+  "43": {
+   "sim": 0.834,
+   "chrf": 54.7,
+   "ratio": 1.24,
+   "why": [],
+   "back": "But then the old Tin Woodman Ku-Clip came along. He seemed surprised to see so many visitors. Ku-Klip is a plump man, short in stature. His hands curled above his elbows, revealing muscular arms. He also wore a leather armband that completely covered his front. Wood was surprised that he did not stumble upon it by trampling it as he walked. Gu-Klip had a grey beard almost the length of his armor. The top of his head was bald, and his ears were peeling off his head like two fans. Above the bright and twinkling eyes, he wore large glasses. It was easy to see that Tin Woodman was a kind man, and at the same time cheerful and congenial. \"Oh-ho!\" he cried in a cheerful, deep voice; \"here are my two tin-woodmen, and I welcome them and their friends. I am so proud of you both, you are so perfect, and you are proof that I am a good worker. Sit down. Sit down, and if you have something to sit on - tell me why you're here."
+  },
+  "44": {
+   "sim": 0.873,
+   "chrf": 76.1,
+   "ratio": 1.22,
+   "why": [],
+   "back": "So they found seats and told him all the adventures they thought he wanted to know. Ku-Klip was happy to learn that Nick Sapper, the Tin Woodman, was now the Emperor of the Wingies and a friend of Osma's, and that Tinsmith was also interested in Scarecrow and Polychrome."
+  },
+  "45": {
+   "sim": 0.936,
+   "chrf": 74.7,
+   "ratio": 1.08,
+   "why": [],
+   "back": "He turned the straw man around, examined him curiously, patted him on the back, and then said:"
+  },
+  "46": {
+   "sim": 0.846,
+   "chrf": 64.6,
+   "ratio": 1.42,
+   "why": [],
+   "back": "\"You are certainly wonderful, but I think you would be firmer and more stable on your feet if you were made of tin. Can I do something for you?"
+  },
+  "47": {
+   "sim": 0.718,
+   "chrf": 39.2,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"No, really!\" the terrible coward hastily interrupted; \"I like it that way.\""
+  },
+  "48": {
+   "sim": 0.755,
+   "chrf": 40.2,
+   "ratio": 1.39,
+   "why": [],
+   "back": "But the carpenter said to the polychrome:"
+  },
+  "49": {
+   "sim": 0.812,
+   "chrf": 55.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"My dear, no one can improve you, for you are the most beautiful of women I have ever seen. It is a joy to see you."
+  },
+  "50": {
+   "sim": 0.85,
+   "chrf": 40.8,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"This is a compliment from a worker so talented,\" said the rainbow's daughter, smiling and dancing her way into the room."
+  },
+  "51": {
+   "sim": 0.749,
+   "chrf": 46.4,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"So this is the boy you want to help me with,\" Koo-Klip said, looking at Wood."
+  },
+  "52": {
+   "sim": 0.699,
+   "chrf": 51.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"No,\" said Wood, \"we are not here to get your talent, but to get information.\""
+  },
+  "53": {
+   "sim": 0.845,
+   "chrf": 54.1,
+   "ratio": 1.09,
+   "why": [],
+   "back": "Later, inside them, they described Nimmi's search for Ami, who Tin Woodman explained was determined to marry, but she promised to become Tin Soldier's bride before she unfortunately rustled up. When the story was told, they asked Ku-Klip what happened to Nimmi Ami."
+  },
+  "54": {
+   "sim": 0.952,
+   "chrf": 61.6,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Not exactly,\" the old man replied, \"but I know that she cried when the tin soldier did not come to marry her, and he did not come as he promised. The old witch was so angry at the sight of the woman's tears that she hit Nimmi aami with her angled stick, then walked lame to collect some magical herbs, with which she wanted to turn the woman into an old witch so that no one would ever love or marry her again. While she was away on this errand, Dorothy's house fell on the wicked witch, and she flew away in a puff of dust. When I heard this good news, I sent Nimmi Amy to find the silver shoes the witch was wearing, but Dorothy took them with her to the Emerald City."
+  },
+  "55": {
+   "sim": 0.992,
+   "chrf": 76.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Yes, we know all about those silver shoes,\" said Scarecrow."
+  },
+  "56": {
+   "sim": 0.727,
+   "chrf": 56.3,
+   "ratio": 1.07,
+   "why": [],
+   "back": "\"Well,\" continued Gu-Clip, \"after that, Nimmi decided to leave the Ami forest and live with some acquaintances who had a house at Mount Manch. I never saw the woman again."
+  },
+  "57": {
+   "sim": 0.875,
+   "chrf": 69.3,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Do you know the name of the Mount Munch people she went to live with?\" asked Din Woodman."
+  },
+  "58": {
+   "sim": 0.874,
+   "chrf": 50.3,
+   "ratio": 1.17,
+   "why": [],
+   "back": "\"No, Nimmi did not tell Ami the name of her friend, nor did I ask her. She carried as much of the items in the witch's house as she could sleep with, and said I could take the rest. But when I got there, I couldn't find anything worth carrying except for some magic powder I didn't know about and a bottle of magic glue. \""
+  },
+  "59": {
+   "sim": 0.884,
+   "chrf": 64.1,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"What is the magic glue?\" asked Wood."
+  },
+  "60": {
+   "sim": 0.883,
+   "chrf": 52.6,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"It's a magical combination. When people cut themselves, you can fix them with it. Once, a long time ago, I accidentally cut one of my fingers. I took it to the witch. He took his vial and pasted it back to me. Look! \"he said, pointing his finger,\" It's as good as it was before. No one else I've heard of knows about this magical ointment. Of course, when Nick Chopper cut himself with his magic axe and Captain Fighter cut himself with his magic sword, the witch did not fix them, or allow them to stick together, because she had magic done to the axe and sword with evil intent. I had to make them into new parts. But, as you can see, tin responded very well to that purpose, and I believe their tin bodies are a big improvement over their meat bodies."
+  },
+  "61": {
+   "sim": 1.0,
+   "chrf": 76.7,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Very true,\" said the tin soldier."
+  },
+  "62": {
+   "sim": 0.916,
+   "chrf": 44.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"I agree with you very much,\" said Tin Woodman. \"I had my old head in your closet a while back, and it's not a good head like the one I'm wearing now.\""
+  },
+  "63": {
+   "sim": 0.956,
+   "chrf": 63.8,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"By chance,\" said the tin soldier, \"what has become of my old head, Ku-Klip?\""
+  },
+  "64": {
+   "sim": 0.757,
+   "chrf": 71.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"About the different parts of our bodies?\" asked Din Woodman."
+  },
+  "65": {
+   "sim": 0.827,
+   "chrf": 51.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"Think about it,\" Ku-Klip replied. \"I remember, if you remember, when your two brothers cut your parts a lot, you would have brought it to me, and I would have stored it in the barrel in the corner. Like you didn't bring me all the parts, because when I did the soapfight, I struggled to get enough parts to complete the job. I finally finished him with one hand."
+  },
+  "66": {
+   "sim": 0.432,
+   "chrf": 29.6,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"Who is the soapfighter?\" asked Wood."
+  },
+  "67": {
+   "sim": 0.588,
+   "chrf": 46.4,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Oh, didn't I tell you about the soapfight?\" exclaimed Ku-Klip. \"Definitely not! And he is a strange man. You'll be interested to know about Soapfight. Here's how he got here:"
+  },
+  "68": {
+   "sim": 0.807,
+   "chrf": 59.1,
+   "ratio": 1.12,
+   "why": [],
+   "back": "One day, after the witch was destroyed and Nimmi Amy had moved to Mount Munch with her friends, I was looking for something in the store. Then I caught sight of the bottle of magic glue I had brought from the old witch's house. It occurred to me to join you two and see if I could make a man out of them, as good as they always are. If I was successful, I would have an assistant to help me with my work, and I thought it would be a smart idea to use the bodies of Nick Sapper and Captain Fighter in some useful way. I had a couple of good heads in my closet and a lot of legs and torso in the barrel, so I started working to see what I could do."
+  },
+  "69": {
+   "sim": 0.743,
+   "chrf": 58.1,
+   "ratio": 1.07,
+   "why": [],
+   "back": "First, I added a body and glued it with the witch's magic glue, which worked perfectly. However, that was the hardest part of my job, because the bodies didn't fit properly and some parts were missing. But using a captain fighter here, and a nick chopper there, I finally built a good body with a heart and all the finery."
+  },
+  "70": {
+   "sim": 0.958,
+   "chrf": 63.4,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"Whose heart did you use to create the body?\" asked the tin woodman nervously."
+  },
+  "71": {
+   "sim": 0.885,
+   "chrf": 60.8,
+   "ratio": 1.2,
+   "why": [],
+   "back": "\"I couldn't tell because there was no ID on the parts and one heart was just like the other. When the body was finished, I stuck two beautiful legs and feet into it. One leg was Nick Chopper's, the other was Captain Fighter's, and since one leg was longer than the other, I cut it off to fit them properly. I was very disappointed to find out that I only had one hand. There was an extra foot in the barrel, but I could only find one hand. After this was attached to the body, I was ready to make the head, and I had some difficulty deciding which head to use. Finally, I closed my eyes and extended my hand toward the wardrobe shelf, sticking the first head I touched into my new man."
+  },
+  "72": {
+   "sim": 0.787,
+   "chrf": 30.3,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"This is mine!\" the tin soldier announced sadly."
+  },
+  "73": {
+   "sim": 0.787,
+   "chrf": 60.4,
+   "ratio": 1.27,
+   "why": [],
+   "back": "\"No, it's mine,\" said Ku-Klip firmly, \"because I gave you something else instead - the beautiful tin head you're wearing now. When the glue dried, my man was very interesting. I named him Soapfit, using part of Nick Chopper's name and part of Captain Fighter's name, because he was a mix of both of your waste products. As I said, Soapfit was interesting, but he didn't prove to be a very amiable friend. He complained bitterly because I had only given him one hand - how could it be my fault! - and grumbled because the blue munchkin clothes I had bought for him from a neighbor did not fit."
+  },
+  "74": {
+   "sim": 0.859,
+   "chrf": 55.3,
+   "ratio": 1.5,
+   "why": [],
+   "back": "\"Ah, that was because he was wearing my old hair,\" said the tin soldier. I remember that hair was very strict with its clothes when it was worn."
+  },
+  "75": {
+   "sim": 0.61,
+   "chrf": 63.3,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"As an assistant,\" the old carpenter continued, \"Soapfit did not succeed. He was uncomfortable with the equipment and was always hungry. He asked for something to eat six or eight times a day, so I wondered if I fit inside him properly. In fact, Zopfitt ate so much that I had little food left; so, when he proposed, one day, to go out into the world and seek adventures, I was glad to set him free. I even made him a tin hand for the missing spot, which made him very happy, so we parted as good friends."
+  },
+  "76": {
+   "sim": 0.697,
+   "chrf": 43.7,
+   "ratio": 1.05,
+   "why": [],
+   "back": "\"What happened to the soapfight after that?\" asked Scarecrow."
+  },
+  "77": {
+   "sim": 0.7,
+   "chrf": 39.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"And I've never heard of it. He went eastward toward the plains of the land of Manskin, whom I have not seen since."
+  },
+  "78": {
+   "sim": 0.553,
+   "chrf": 38.9,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"I think,\" said the woodworker thoughtfully, \"you were wrong to make a man out of our waste. It is clear that Sofit can reasonably claim a relationship with both. \"",
+   "old_ta": "\"எங்கள் கழிவுப் பொருட்களிலிருந்து ஒரு மனிதனை உருவாக்கியதில் நீங்கள் தவறு செய்தீர்கள் என்று எனக்குத் தோன்றுகிறது,\" என்று டின் வுட்மேன் சிந்தனையுடன் கூறினார். \"சோப்ஃபிட் இருவருடனும் நியாயமான முறையில் உறவைக் கோர முடியும் என்பது தெளிவாகிறது.\"",
+   "old_sim": 0.523,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "79": {
+   "sim": 0.812,
+   "chrf": 52.1,
+   "ratio": 1.21,
+   "why": [],
+   "back": "\"Don't worry about it,\" Ku-Klip advised cheerfully; \"you're unlikely to meet the person. Even if you meet him, he doesn't know who he is because I didn't tell him the secret of how he was created. In fact, only you know about it, and you can keep the secret to yourself if you want to."
+  },
+  "80": {
+   "sim": 0.802,
+   "chrf": 55.6,
+   "ratio": 1.25,
+   "why": [],
+   "back": "\"Don't worry about it, Sopfyte,\" said Scarecrow. \"Our job now is to find poor Nimmi Ami and let her choose her tin husband. According to the information given to us by Ku-Klip, we have to go to Mount Munch to do it."
+  },
+  "81": {
+   "sim": 0.527,
+   "chrf": 32.8,
+   "ratio": 1.16,
+   "why": [
+    "meaning"
+   ],
+   "back": "\"If that's the plan, we'll start right away,\" Wood said."
+  },
+  "82": {
+   "sim": 0.786,
+   "chrf": 60.2,
+   "ratio": 1.24,
+   "why": [],
+   "back": "So they all went out, where they found Balikurum dancing among the trees, talking to the birds, and laughing with joy that she had not lost her rainbow and was not thus separated from her angel sisters."
+  },
+  "83": {
+   "sim": 0.987,
+   "chrf": 87.1,
+   "ratio": 1.31,
+   "why": [],
+   "back": "They told her they were going to Mount Munch, to which she replied:"
+  },
+  "84": {
+   "sim": 0.88,
+   "chrf": 44.9,
+   "ratio": 0.93,
+   "why": [],
+   "back": "\"Well; I can see my rainbow here as well as in other places. It all depends on the weather. Does it look like it's going to rain? '"
+  },
+  "85": {
+   "sim": 0.61,
+   "chrf": 48.3,
+   "ratio": 1.21,
+   "why": [],
+   "back": "They nodded, and when they resumed their journey, Balikuram smiled again and continued dancing with them."
+  }
+ }
+}
