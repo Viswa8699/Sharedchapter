@@ -10,7 +10,8 @@ KEY = re.sub(r"\s", "", os.environ.get("GEMINI_API_KEY", ""))
 MODEL = "gemma-4-31b-it"
 LEVEL = os.environ.get("LEVEL") or "minimal"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1)
+RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1) + """
+- A child speaking to parents says அப்பா, அம்மா. When a pronoun could mean two people, write whose sister, father or mother it is."""
 ODD = re.compile(r"[A-Za-z]{2,}|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
 HOURS = "one two three four five six seven eight nine ten eleven twelve".split()
 STEM = ["ஒன்ற", "ஒன்றே|ஒன்னே", "இரண்ட", "மூன்ற", "நான்க", "ஐந்த", "ஆற", "ஏழ", "எட்ட", "ஒன்பத", "பத்த", "பதினொன்ற|பதினொர", "பன்னிரண்ட"]
@@ -116,7 +117,7 @@ def passage(slug, n, ids, ps, L, store):
     for turn in range(4):
         hint = "\n".join(f"[[{i}]] had this mistake: {problem(ps[i - 1], best.get(i, ''))}" for i in todo) if turn else ""
         got = split(ask(head + ctx + (f"An earlier translation was refused. Do not repeat its mistakes:\n{hint}\n\n" if hint else "")
-                        + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.15 * turn))
+                        + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.08 * turn))
         for i in todo:
             t = got.get(i, "")
             if t and (i not in best or not problem(ps[i - 1], t)): best[i] = t
@@ -158,7 +159,7 @@ def main():
                     left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and (str(i) not in st["paras"]
                             or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 3)], [], 0
                     for i in left + [None]:
-                        if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 3500):
+                        if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 2400):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
                         if i: run.append(i); size += len(ps[i - 1]); chars += len(ps[i - 1])
                 stop = 0
