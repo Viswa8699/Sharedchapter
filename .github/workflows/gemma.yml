@@ -1,0 +1,32 @@
+name: Retranslate books (free Gemma API)
+# Started by hand. Writes to retranslate/ only; the books on the website are not changed.
+on:
+  workflow_dispatch:
+    inputs:
+      books: { description: "Book slugs, comma list" }
+      minutes: { description: "How long to work", default: "30" }
+      workers: { description: "Requests at the same time", default: "6" }
+permissions: { contents: write }
+concurrency: { group: gemma, cancel-in-progress: false }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", B: "${{ inputs.books }}", M: "${{ inputs.minutes }}", N: "${{ inputs.workers }}" }
+    steps:
+      - uses: actions/checkout@v4
+        timeout-minutes: 6
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipeline/
+            /retranslate/
+            /books/*/work/
+            /books/*/book.json
+      - run: python3 pipeline/gemma_translate.py --books "$B" --minutes "$M" --workers "$N"
+      - if: always()
+        run: |
+          [ -d retranslate ] || exit 0
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse retranslate; git commit -qm "Retranslation progress [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep $((i*10)); done

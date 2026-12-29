@@ -1,0 +1,151 @@
+"""English -> Tamil with Gemma 4 31B through Google's free API: whole passages, one name list per book, checks, retries.
+
+Reads books/<slug>/work/chapter-NN.json, writes retranslate/<slug>/chapter-NN.json (+ names.json). The live books are not
+touched. Finished paragraphs are kept, so a run that stops continues where it was.
+  GEMINI_API_KEY=... python pipeline/gemma_translate.py --books metamorphosis,silas-marner --minutes 30 --workers 6
+"""
+import argparse, collections, concurrent.futures as cf, json, os, random, re, threading, time, urllib.error, urllib.request
+
+KEY = re.sub(r"\s", "", os.environ.get("GEMINI_API_KEY", ""))
+MODEL = "gemma-4-31b-it"
+URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1)
+ODD = re.compile(r"[A-Za-z]{2,}|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
+HOURS = "one two three four five six seven eight nine ten eleven twelve".split()
+STEM = ["ஒன்ற", "ஒன்றே|ஒன்னே", "இரண்ட", "மூன்ற", "நான்க", "ஐந்த", "ஆற", "ஏழ", "எட்ட", "ஒன்பத", "பத்த", "பதினொன்ற|பதினொர", "பன்னிரண்ட"]
+stat = collections.Counter(); lock = threading.Lock(); END = 0.0; pause = 0.0
+
+
+class Stop(Exception): pass
+
+
+def ask(user, system=RULES, temp=0.3, out=8000):
+    """One request. Waits and tries again when Google is busy (503) or a limit is reached (429)."""
+    global pause
+    n = 0
+    while True:
+        wait = pause - time.time()
+        if time.time() + max(wait, 0) > END: raise Stop
+        if wait > 0: time.sleep(wait)
+        body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
+                "generationConfig": {"temperature": temp, "maxOutputTokens": out, "thinkingConfig": {"thinkingLevel": "minimal"}}}
+        q = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={"x-goog-api-key": KEY, "content-type": "application/json"})
+        t = time.time()
+        try:
+            r = json.load(urllib.request.urlopen(q, timeout=240))
+            u = r.get("usageMetadata", {})
+            with lock:
+                stat["ok"] += 1; stat["in"] += u.get("promptTokenCount", 0); stat["out"] += u.get("candidatesTokenCount", 0)
+                stat["think"] += u.get("thoughtsTokenCount", 0); stat["secs"] += time.time() - t
+            parts = (r.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+            return "".join(p.get("text", "") for p in parts if not p.get("thought"))
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")
+            with lock:
+                stat[f"http{e.code}"] += 1
+                if stat[f"http{e.code}"] <= 2: print("HTTP", e.code, msg[:900], flush=True)
+            if e.code in (400, 401, 403, 404): raise SystemExit(f"stopped: HTTP {e.code}")
+            if e.code == 429:
+                m = re.search(r'"retryDelay": "(\d+)', msg)
+                if "PerDay" in msg: print("daily limit reached", flush=True); raise Stop
+                pause = max(pause, time.time() + (int(m.group(1)) if m else 30) + 1)
+        except Exception as e:   # time-out, dropped connection
+            with lock: stat[type(e).__name__] += 1
+        n += 1; time.sleep(min(60, 3 * 1.6 ** min(n, 7)) * random.uniform(0.6, 1.2))
+
+
+def problem(en, ta):
+    """Why a Tamil paragraph cannot be right, or '' when nothing is seen."""
+    if not ta: return "empty"
+    m = ODD.search(ta)
+    if m: return "odd letters " + m.group()
+    r = len(ta) / max(len(en), 1)
+    if len(en) > 60 and not 0.6 <= r <= 2.6: return f"length {r:.1f}"
+    if re.search(r"(\S{2,})(\s+\1){3,}", ta): return "loop"
+    for word, h in re.findall(r"\b(quarter to|half[- ]past)\s+(" + "|".join(HOURS) + r")\b", en, re.I):
+        k = HOURS.index(h.lower()) + 1
+        if word.lower() == "quarter to": k = (k - 2) % 12 + 1; tail = r"\S*\s*முக்கால"
+        else: tail = r"(\S*\s*அரை|\S*ரை)"
+        if k > 2 and not re.search(f"({STEM[k]}){tail}", ta): return f"clock {word} {h}"
+    return ""
+
+
+def split(t):
+    p = re.split(r"\[\[(\d+)\]\]", t)
+    return {int(p[i]): p[i + 1].strip() for i in range(1, len(p) - 1, 2)}
+
+
+def names(slug, chapters):
+    f = f"retranslate/{slug}/names.json"
+    if os.path.exists(f): return json.load(open(f, encoding="utf-8"))
+    text = " ".join(p for ps in chapters.values() for p in ps)
+    c = collections.Counter(re.findall(r"(?<=[a-z,;] )(?:(?:Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|St)\.? )?[A-Z][a-z]+(?: [A-Z][a-z]+)?", text))
+    top = [w for w, n in c.most_common(70) if n > 2]
+    book = json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
+    got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top)
+              + "\n\nFor every one that names a person, animal or place, write one line: English = Tamil spelling (for a person add அவன், அவள் or அவர்: the pronoun "
+              "a Tamil author would use for this character through the whole book). Use the usual Tamil spelling. Leave out all other words. Only the lines.",
+              "You know English classics and how Tamil publishers write their names.", 0.1, 3000)
+    L = [l.strip() for l in got.splitlines() if re.fullmatch(r"\s*[A-Z][^=]{0,50} = [^A-Za-z=]{2,60}", l)]
+    os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(slug, "names:", "; ".join(L)[:1500], flush=True)
+    return L
+
+
+def passage(slug, n, ids, ps, L, store):
+    near = [l for l in L if any(w in " ".join(ps[i - 1] for i in ids) for w in l.split(" = ")[0].replace(".", "").split() if len(w) > 2)]
+    head = ("NAMES: " + "; ".join(near) + "\n\n") if near else ""
+    before = " ".join(ps[max(0, ids[0] - 5):ids[0] - 1])[-1000:]
+    ctx = f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else ""
+    best, todo = {}, list(ids)
+    for turn in range(4):
+        got = split(ask(head + ctx + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.15 * turn))
+        for i in todo:
+            t = got.get(i, "")
+            if t and (i not in best or not problem(ps[i - 1], t)): best[i] = t
+        todo = [i for i in todo if problem(ps[i - 1], best.get(i, ""))]
+        if not todo: break
+        with lock: stat["again"] += len(todo)
+    with lock:
+        for i, t in best.items(): store["paras"][str(i)] = t
+        for i in ids:
+            why = problem(ps[i - 1], best.get(i, ""))
+            if why: store["flags"][str(i)] = why
+            else: store["flags"].pop(str(i), None)
+        json.dump(store, open(f"retranslate/{slug}/chapter-{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def main():
+    global END
+    a = argparse.ArgumentParser(); a.add_argument("--books", required=True); a.add_argument("--minutes", type=float, default=30)
+    a.add_argument("--workers", type=int, default=6); a = a.parse_args()
+    assert KEY, "GEMINI_API_KEY secret is missing or empty"
+    t0 = time.time(); END = t0 + a.minutes * 60; chars = 0
+    try:
+        with cf.ThreadPoolExecutor(a.workers) as ex:
+            for slug in a.books.split(","):
+                fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
+                ch = {int(f[8:-5]): [" ".join(s["en"] for s in p) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
+                L, jobs = names(slug, ch), []
+                for n, ps in ch.items():
+                    f = f"retranslate/{slug}/chapter-{n:02d}.json"
+                    st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": MODEL, "total": len(ps), "paras": {}, "flags": {}}
+                    left, run, size = [i for i in range(1, len(ps) + 1) if str(i) not in st["paras"]], [], 0
+                    for i in left + [None]:
+                        if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 3500):
+                            jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
+                        if i: run.append(i); size += len(ps[i - 1]); chars += len(ps[i - 1])
+                stop = 0
+                for j in jobs:
+                    try: j.result()
+                    except Stop: stop = 1
+                done = [json.load(open(f"retranslate/{slug}/{f}", encoding="utf-8")) for f in os.listdir(f"retranslate/{slug}") if f.startswith("chapter")]
+                print(f"{slug}: {sum(len(d['paras']) for d in done)}/{sum(map(len, ch.values()))} paragraphs, flagged",
+                      [(k, v) for d in done for k, v in d["flags"].items()][:30], f"{(time.time() - t0) / 60:.1f} min", flush=True)
+                if stop: break
+    except Stop: pass
+    m = (time.time() - t0) / 60
+    print(f"{m:.1f} min, {chars} English characters asked, {stat['out'] / m:.0f} tokens/min", dict(stat), flush=True)
+
+
+if __name__ == "__main__": main()
