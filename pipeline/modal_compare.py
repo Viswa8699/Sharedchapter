@@ -42,14 +42,16 @@ def fetch(repo: str):
 
 
 @app.function(image=image, gpu=GPU, volumes={"/cache": cache}, secrets=secrets, timeout=1200)
-def run(repo: str, prompts: list, rules: str) -> dict:
+def run(repo: str, prompts: list, rules: str, fast: bool = False) -> dict:
     t0 = time.time()
     if "sarvam" in repo:   # needs ready-made attention kernels; the command only works where a GPU is present
         import subprocess
         k = subprocess.run(["vllm", "download-kernels"], capture_output=True, text=True); print("kernels:", (k.stdout + k.stderr)[-600:], flush=True)
     from vllm import LLM, SamplingParams
     kw = {"limit_mm_per_prompt": {"image": 0}} if "gemma" in repo else {}
-    llm = LLM(model=repo, max_model_len=8192, gpu_memory_utilization=0.92, enforce_eager=True, trust_remote_code=True, **kw)
+    if fast:   # Google's small helper model guesses several tokens ahead; the big model checks them (same text, less time)
+        kw["speculative_config"] = {"model": "google/gemma-4-31B-it-assistant", "num_speculative_tokens": 4}
+    llm = LLM(model=repo, max_model_len=8192, gpu_memory_utilization=0.92, enforce_eager=not fast, trust_remote_code=True, **kw)
     ready = time.time() - t0; print(f"model ready in {ready:.0f}s", flush=True)
 
     def ask(users, temp):
@@ -67,6 +69,7 @@ def run(repo: str, prompts: list, rules: str) -> dict:
             for i, x in zip(odd, again): res[i] = x
         return res, n, time.time() - t
     first, n1, s1 = ask(prompts, 0.3)
+    if fast: return {"first": first, "second": first, "ready": ready, "tokens": [n1, 0], "secs": [s1, 0]}
     second, n2, s2 = ask([p + "\n\nA first draft of the translation is below. Compare it with the English sentence by sentence. Correct every "
                           "wrong meaning, wrong gender, spelling mistake and unnatural or word-for-word phrase, and give the whole passage "
                           "again in its best form, with the same number marks and nothing else.\n\nDRAFT:\n" + d for p, d in zip(prompts, first)], 0.2)
@@ -94,9 +97,10 @@ def main(key: str, what: str):
                 prompts.append(f"NAMES: {NAMES.get(slug, '')}\n\n" + (f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else "")
                                + "PASSAGE:\n" + "\n\n".join(f"[[{k + 1}]] {ps[k]}" for k in range(i, j)))
                 where.append((slug, int(c), i + 1, j)); i = j
-    repo = MODELS[key]; print(key, repo, len(prompts), "passages", GPU, flush=True)
+    fast = key.endswith("-fast"); repo = MODELS[key.removesuffix("-fast")]; print(key, repo, len(prompts), "passages", GPU, flush=True)
     fetch.remote(repo)
-    r = run.remote(repo, prompts, RULES)
+    if fast: fetch.remote("google/gemma-4-31B-it-assistant")
+    r = run.remote(repo, prompts, RULES, fast)
     out = {"model": repo, "ready": r["ready"], "tokens": r["tokens"], "secs": r["secs"], "books": {}}
     for (slug, c, a, b), x, y in zip(where, r["first"], r["second"]):
         d = out["books"].setdefault(f"{slug}:{c}", {"first": {}, "second": {}})
