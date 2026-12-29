@@ -1,0 +1,30 @@
+name: Compare translation models
+# Translates sample chapters with bigger open models on Modal and keeps the result as a download. Books are not changed.
+on:
+  workflow_dispatch:
+    inputs:
+      key: { description: "g31, g26 or s30", default: "g31" }
+      what: { description: "book:chapter+chapter,book:chapter", default: "metamorphosis:1,pride-and-prejudice:2" }
+      gpu: { description: "Modal GPU type", default: "L40S" }
+permissions: { contents: read }
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      SC_GPU: ${{ inputs.gpu }}
+      K: ${{ inputs.key }}
+      W: ${{ inputs.what }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q modal==1.7.1
+      - run: |
+          set -o pipefail
+          export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
+          modal run pipeline/modal_compare.py --key "$K" --what "$W"
+          echo "=====RESULT====="; gzip -9c "compare/$K.json" | base64 -w 4000; echo "=====END====="
