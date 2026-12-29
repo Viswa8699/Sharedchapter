@@ -1,67 +1,451 @@
 {
  "chapter": 38,
- "paras": 8,
- "suspect_before": 0,
- "fixed": 0,
+ "paras": 62,
+ "suspect_before": 1,
+ "fixed": 1,
  "suspect_after": 0,
- "median_ratio": 1.08,
- "mean_sim": 0.895,
+ "median_ratio": 1.18,
+ "mean_sim": 0.835,
  "paras_detail": {
   "1": {
-   "sim": 0.897,
-   "chrf": 49.9,
-   "ratio": 1.07,
+   "sim": 0.861,
+   "chrf": 61.9,
+   "ratio": 1.14,
    "why": [],
-   "back": "It's autumn in Nice. When I walked into her room one morning, she was sitting on a low chair, crouching, with her feet bound and her face covered with her hands, crying. She was crying and her long, unshaven hair fell to her knees. The sight of the wonderful sea I had just seen, and wanted to tell her about, was still fresh in my mind, and my heart ached."
+   "back": "She would come to my room in the morning to have coffee as before, but we didn't eat together because she said she wasn't hungry; and she only ate coffee, tea, and various small things like oranges and caramel."
   },
   "2": {
-   "sim": 0.82,
-   "chrf": 62.0,
-   "ratio": 1.07,
+   "sim": 0.919,
+   "chrf": 49.2,
+   "ratio": 0.99,
    "why": [],
-   "back": "\"What?\" I asked; she took a hand from her face and told me to go. \"What?\" I asked again, and kissed her hand for the first time during our introduction."
+   "back": "We stopped talking in the evening. I don't know why that was. Since she saw the day in tears, she has called me \"my good sir\" for some reason, sometimes lightly, sometimes casually, sometimes even sarcastically. She seemed before him terrible, heroic, wonderful, and aroused jealousy and enthusiasm, and now barely touched him, and after usually asking me, she stretched out,"
   },
   "3": {
-   "sim": 0.907,
-   "chrf": 67.2,
-   "ratio": 1.15,
+   "sim": 0.784,
+   "chrf": 71.3,
+   "ratio": 1.11,
    "why": [],
-   "back": "\"No, nothing, nothing,\" she said quickly. \"Oh, nothing, nothing. Go.... I am not dressed yet."
+   "back": "\"Yes,'great things were done in olden times ', my good sir.\""
   },
   "4": {
-   "sim": 0.869,
-   "chrf": 55.3,
-   "ratio": 1.06,
+   "sim": 0.836,
+   "chrf": 59.4,
+   "ratio": 1.28,
    "why": [],
-   "back": "I went out. The peace and tranquility that had lasted so long had been poisoned by compassion. I long to fall at her feet, to beg her not to cry alone, and to share her sorrow with me. The monotonous murmur of the sea sounded like a dark prophecy in my ears. I foresaw new tears, new troubles, new losses in the future. \"Why is she crying? What is that? \"she said, remembering her face and her pained look. She was pregnant. She tried to hide her condition from others and herself. At home she was either in loose text or a blouse with very full folds over her chest. Wherever she went, she bound herself very tightly. On two occasions, she fainted when we went out. She never spoke to me about her condition. When I told her I needed to see a doctor, she blushed and didn't say a word."
+   "back": "Sometimes I even went without seeing her for days. I would knock on her door reluctantly and guilt-ridden, but would get no answer; I would knock again - still silence.... I will stand at the door and ask; then the maid will come and say, \"Madame Est Barry.\" Then I walk down the hallways of the hotel, I walk.... The English, full-breasted women, swallow-tailed waiters.... And as I continue to stare at the long striped carpet that stretches along the entire length of the corridor, I get the impression that I am playing a strange, perhaps untrue, role in this woman's life, and it is beyond my power to change the character. I run to my room and lay on my bed, thinking, but unable to come to any conclusion; what is clear to me is that I want to live, and the clearer, the colder, the harder her face becomes, the closer she is to me, and the more intense and painful I feel our relationship. Don't say, \"My good sir,\" don't worry about her mildly indifferent tone, don't worry about anything you like, my treasure, don't leave me alone. I'm scared to be alone."
   },
   "5": {
-   "sim": 0.944,
-   "chrf": 86.3,
-   "ratio": 1.29,
+   "sim": 0.792,
+   "chrf": 57.9,
+   "ratio": 1.28,
    "why": [],
-   "back": "The next time I went to see her, she was already dressed and had her hair done."
+   "back": "Then I go back to the hallway and ask with a shudder.... I had no dinner; I did not notice the evening approaching. Finally, at eleven o'clock, I hear the familiar footsteps, and at the turn near the stairs, Zinaida Fyodorovna appears in the eye."
   },
   "6": {
-   "sim": 0.914,
-   "chrf": 54.0,
-   "ratio": 1.07,
+   "sim": 0.849,
+   "chrf": 37.3,
+   "ratio": 1.28,
    "why": [],
-   "back": "\"Oh, oh,\" I said, and saw that she was ready to cry again. We need to go to the sea and talk."
+   "back": "\"Are you going for a walk?\" she asks as she walks past me. \"Come out and take a deep breath.\" Good night!"
   },
   "7": {
-   "sim": 0.918,
-   "chrf": 53.6,
-   "ratio": 1.08,
+   "sim": 0.689,
+   "chrf": 64.9,
+   "ratio": 1.24,
    "why": [],
-   "back": "\"I cannot speak. Excuse me, now I want to be alone. And, please, Vladimir Ivanitch, if you want to come into my room one more time, you'd better knock on the door."
+   "back": "But will we not meet again today?"
   },
   "8": {
-   "sim": 0.891,
-   "chrf": 58.9,
+   "sim": 0.822,
+   "chrf": 42.7,
+   "ratio": 1.76,
+   "why": [],
+   "back": "\"I think I'm late. But if you want to. \""
+  },
+  "9": {
+   "sim": 0.845,
+   "chrf": 53.1,
+   "ratio": 0.99,
+   "why": [],
+   "back": "\"Tell me, where did you go?\" I follow her into the room."
+  },
+  "10": {
+   "sim": 0.911,
+   "chrf": 70.8,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Where? To Monte Carlo. \"She took ten gold coins from her pocket and said,\" Look, my good sir; I have succeeded. It's gambling. \""
+  },
+  "11": {
+   "sim": 0.838,
+   "chrf": 23.8,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"What! Would you gamble?"
+  },
+  "12": {
+   "sim": 0.776,
+   "chrf": 43.4,
+   "ratio": 1.11,
+   "why": [],
+   "back": "\"Why not? I'll be back tomorrow. \""
+  },
+  "13": {
+   "sim": 0.937,
+   "chrf": 65.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "I imagined her standing near the gaming-table, with a sick, death-fearing face, in her position, tightly bound, in a crowd of cocoons, of old women swarming around gold like flies swarming around honey. I remembered that she had gone to Monte Carlo secretly from me, for some reason."
+  },
+  "14": {
+   "sim": 0.96,
+   "chrf": 79.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"I don't believe you,\" I said one day. \"You're not going to go there.\""
+  },
+  "15": {
+   "sim": 0.772,
+   "chrf": 59.9,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Don't worry about yourself. I won't lose much. \""
+  },
+  "16": {
+   "sim": 0.813,
+   "chrf": 53.3,
+   "ratio": 1.16,
+   "why": [],
+   "back": "\"The question is not what you are missing,\" I said irritably. \"When you were playing there, did it never occur to you that the glitter of gold, these women, the young, the old, the gamblers, the people around - all this was a despicable, disgusting mockery of the labourer's labour, his bloody sweat?\""
+  },
+  "17": {
+   "sim": 0.773,
+   "chrf": 51.3,
+   "ratio": 1.36,
+   "why": [],
+   "back": "\"If one is not playing, what is one to do here?\" she asked. \"The labour of the worker, and his bloody sweat - you may postpone that skill of speech for another time; but now, that you have begun, I continue to speak. I am asking you directly what I should do here, what I should do."
+  },
+  "18": {
+   "sim": 0.739,
+   "chrf": 58.7,
+   "ratio": 1.1,
+   "why": [],
+   "back": "\"What are you going to do?\" I asked, shaking my shoulders. This is a question that cannot be answered immediately."
+  },
+  "19": {
+   "sim": 0.875,
+   "chrf": 50.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Vladimir Ivanidze, please answer me honestly,\" she said. Her face was flushed with anger. \"After I get to the point of asking you this question, I'm not going to ask the usual phrases. I ask you, \"she said, tapping her hand on the table,\" what do I do here? What should I do in general, not just in Nice? \"she asked."
+  },
+  "20": {
+   "sim": 0.826,
+   "chrf": 47.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "I looked out of the window at the sea without speaking. My heart was pounding."
+  },
+  "21": {
+   "sim": 0.916,
+   "chrf": 66.1,
    "ratio": 1.19,
    "why": [],
-   "back": "\"Be so good\" was a strange, unwomanly sound. I went out. My cursed Petersburg mood returned, and all my dreams were shattered like leaves by the heat. I felt alone again, and there was no intimacy between us. I was in no way similar to her, except for the spider web that accidentally hangs on that palm tree and it is torn apart in the wind. I walked into the square where the band was playing, into the casino; there I saw women, more voluptuous and heavily perfumed, each of them looking at me as if to say, \"You are alone; it is all right.\" Then I went up to the terrace and watched the sea for a long time. There is not a single sailing ship on the horizon. On the left bank, in a pink haze, were mountains, gardens, towers and houses, the sun shone on them all, but it was all a foreign, uncaring, incomprehensible problem."
+   "back": "\"Vladimir Ivanitch,\" she said, slowly and breathlessly; she could hardly speak - \"Vladimir Ivanitch, if you do not believe in reason yourself, and do not think of turning to it any longer, why...\" Why did you drag me out of Petersburg? Why did you make promises to me, and why did you inspire such wild hopes? Your beliefs have changed; you have become a different person, and no one is blaming you for that - our beliefs are not always in our control. But... But, Vladimir Ivanitch, in the name of God, why are you not honest? \"she continued slowly, coming up to me. \"I have been dreaming loudly, thinking, and feeling excited about my plans and transforming my life into a new form for so many months, why don't you tell the truth? Why were you silent or encouraging me with your stories and behaving as if you were in complete sympathy with me? Why is to so? Why was it necessary?"
+  },
+  "22": {
+   "sim": 0.794,
+   "chrf": 48.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"It's hard to admit one's bankruptcy,\" I said, turning around but not looking at her. \"Yes, I am not confident; I am tired. I lost my mind... It's hard to be honest - so hard, I held my tongue. God save me that someone has to go through what I went through."
+  },
+  "23": {
+   "sim": 0.809,
+   "chrf": 18.3,
+   "ratio": 0.87,
+   "why": [],
+   "back": "I felt like crying; I stopped talking."
+  },
+  "24": {
+   "sim": 0.918,
+   "chrf": 54.6,
+   "ratio": 1.31,
+   "why": [],
+   "back": "\"Vladimir Ivanitch,\" she said, holding out both hands, \"you know more than I do about how much you have gone through, how much life you have seen; think about it and tell me what to do.\" Teach me! If you cannot go ahead alone and take others with you, show me where to go. I am, after all, a living, feeling, thinking being. Drowning in a wrong position... Playing a ridiculous role... I'm in pain. I do not blame you, nor do I condemn you; I ask you."
+  },
+  "25": {
+   "sim": 0.961,
+   "chrf": 80.9,
+   "ratio": 1.26,
+   "why": [],
+   "back": "Tea was brought."
+  },
+  "26": {
+   "sim": 0.931,
+   "chrf": 63.5,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"Well?\" asked Zinaida Fyodorovna, handing me a glass, \"What do you mean?\""
+  },
+  "27": {
+   "sim": 0.977,
+   "chrf": 85.2,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"There is more light in the world than you can see through your window,\" I replied. \"And there are others besides me, Zinaida Fyodorovna.\""
+  },
+  "28": {
+   "sim": 0.928,
+   "chrf": 78.3,
+   "ratio": 1.45,
+   "why": [],
+   "back": "\"Tell me who they are,\" she said, excitedly. \"That's all I ask of you.\""
+  },
+  "29": {
+   "sim": 0.795,
+   "chrf": 55.8,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"I also want to say,\" I continued, \"that one can use an idea in more ways than one. If one makes a mistake in one opinion and loses faith, he may find another opinion. The world of ideas is huge and cannot be fully utilized."
+  },
+  "30": {
+   "sim": 0.863,
+   "chrf": 47.3,
+   "ratio": 0.92,
+   "why": [],
+   "back": "\"World of ideas!\" she said, looking at me in derision. \"Then we will stop talking. What's the use?"
+  },
+  "31": {
+   "sim": 0.584,
+   "chrf": 60.6,
+   "ratio": 2.25,
+   "why": [],
+   "back": "She blushed."
+  },
+  "32": {
+   "sim": 0.647,
+   "chrf": 54.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"World of thoughts!\" she repeated. She threw away her dinner cloth, and her face revealed anger and contempt. \"All your best ideas, I see, lead to one inevitable, essential step: I want to be your girlfriend. That is what is desired. To be with thoughts without being the lover of an honourable, progressive man is to be without understanding thoughts. One has to start from there... That means that from being your lover, everything else will come automatically."
+  },
+  "33": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.62,
+   "why": [],
+   "back": "\"You are irritated, Zinaida Fyodorovna,\" I said."
+  },
+  "34": {
+   "sim": 0.566,
+   "chrf": 25.3,
+   "ratio": 1.66,
+   "why": [],
+   "back": "\"No, I'm telling you the truth!\" she exclaimed, gasping for breath. I tell you the truth!"
+  },
+  "35": {
+   "sim": 0.698,
+   "chrf": 42.9,
+   "ratio": 1.46,
+   "why": [],
+   "back": "\"Maybe you're right, but you're wrong, and it hurts me to hear that.\"",
+   "old_ta": "\"நீங்கள் உண்மையாக இருக்கலாம், ஆனால் நீங்கள் தவறு செய்கிறீர்கள், அதைக் கேட்பது எனக்கு வேதனையாக இருக்கிறது.\"",
+   "old_sim": 0.166,
+   "old_why": [
+    "meaning"
+   ],
+   "fixed": true
+  },
+  "36": {
+   "sim": 0.856,
+   "chrf": 65.0,
+   "ratio": 1.61,
+   "why": [],
+   "back": "\"Did I make a mistake?\" she laughed. \"Somebody else might say so, but you, my dear sir! I may seem uncivil and cruel to you, but I don't care: do you love me? You love me, don't you?"
+  },
+  "37": {
+   "sim": 1.0,
+   "chrf": 100.0,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I shrugged my shoulders."
+  },
+  "38": {
+   "sim": 0.85,
+   "chrf": 59.6,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"Yes, shake your shoulders!\" she continued sarcastically. \"When you were sick, I heard that you had a cramp, and from then on, these worshipping eyes, these sighs, these instructive conversations about friendship and spiritual connection.... But the point is, why aren't you being real? Why hide what is and talk about what is not? If you had told me at the outset what thoughts led you to drag me away from Petersburg, I would have known. I would have been poisoned then as I thought, and there would have been no more of this boring drama.... But what a use it is to speak!"
+  },
+  "39": {
+   "sim": 0.829,
+   "chrf": 36.8,
+   "ratio": 0.95,
+   "why": [],
+   "back": "She sat down and held out her hand."
+  },
+  "40": {
+   "sim": 0.68,
+   "chrf": 28.7,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"You talk to me like you think my intentions are not right,\" I said angrily."
+  },
+  "41": {
+   "sim": 0.842,
+   "chrf": 67.0,
+   "ratio": 1.3,
+   "why": [],
+   "back": "\"Oh, that's great. What's the use of talking! I don't doubt your thoughts, but I doubt you have no thoughts. If you have any thoughts, I should know them by now. You have nothing but ideas and love. For the present - ideas and love, and for the future - I am your slave. That is in the order of things in life and in novels.... Here you have misused him, \"she said, and she slapped the table with her hand,\" but one cannot agree with him. He has good reasons to hate these ideas."
+  },
+  "42": {
+   "sim": 0.893,
+   "chrf": 71.8,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"He doesn't hate ideas; he's afraid of them,\" I shouted. \"He is a coward and a liar.\""
+  },
+  "43": {
+   "sim": 0.827,
+   "chrf": 72.1,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"Oh, that's great. He is a coward, a liar, and has deceived me. आपको? Excuse my obviousness; who are you? He deceived me and left me to take my chance in Petersburg, and you deceived me and left me here. But he did not mix up the ideas with his deception, and you... \""
+  },
+  "44": {
+   "sim": 0.819,
+   "chrf": 52.8,
+   "ratio": 1.13,
+   "why": [],
+   "back": "\"God, why are you saying this?\" I said, and rushed to her, my hands folded. \"No, Zinaida Fyodorovna, this is emptiness. You must not be so hopeless; listen to me, \"I continued. I held on to a thought that seemed to be fading from my mind. I felt that it could still save us both. \"Ask me. I have had many experiences in my time. My head spins when I think of them. I have realized with my mind, my anguished soul, that man can find no real intervention except in self-sacrificing love for his neighbor. That is what we should strive towards, that is our goal! That is my hope!"
+  },
+  "45": {
+   "sim": 0.876,
+   "chrf": 52.6,
+   "ratio": 1.15,
+   "why": [],
+   "back": "I wanted to continue talking about mercy and forgiveness; but a frown crept into my voice, and I was embarrassed."
+  },
+  "46": {
+   "sim": 0.922,
+   "chrf": 65.0,
+   "ratio": 1.32,
+   "why": [],
+   "back": "\"I want to live!\" I said, honestly. \"Live and let live! I want peace, I want tranquility; I want courage - this sea here - to hold you close. Ah, how I wish I could awaken the same thirst for life in you! You have just spoken of love, but to have you near, to hear your voice, to see the look on your face, is enough for me...! \""
+  },
+  "47": {
+   "sim": 0.567,
+   "chrf": 42.2,
+   "ratio": 0.9,
+   "why": [],
+   "back": "She blushed and quickly said to stop me from speaking:"
+  },
+  "48": {
+   "sim": 0.871,
+   "chrf": 77.2,
+   "ratio": 1.54,
+   "why": [],
+   "back": "\"You love life, and I hate it. So our ways are different."
+  },
+  "49": {
+   "sim": 0.943,
+   "chrf": 60.5,
+   "ratio": 1.21,
+   "why": [],
+   "back": "She poured the tea she needed, but without touching it, went into the bedroom and lay down."
+  },
+  "50": {
+   "sim": 0.832,
+   "chrf": 54.3,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"I think I better end this conversation,\" she said to me from inside. \"I have finished everything, I want nothing... What more can be said?"
+  },
+  "51": {
+   "sim": 0.55,
+   "chrf": 59.1,
+   "ratio": 1.46,
+   "why": [],
+   "back": "No, it's not over!"
+  },
+  "52": {
+   "sim": 0.673,
+   "chrf": 34.3,
+   "ratio": 1.35,
+   "why": [],
+   "back": "\"Oh, okay! I get it! That's enough for me. Enough is enough. \""
+  },
+  "53": {
+   "sim": 0.935,
+   "chrf": 61.4,
+   "ratio": 0.94,
+   "why": [],
+   "back": "I got up, went from one end of the room to the other, and went out into the hallway. I went to her door in the middle of the night and heard her crying."
+  },
+  "54": {
+   "sim": 0.865,
+   "chrf": 54.6,
+   "ratio": 1.11,
+   "why": [],
+   "back": "The next morning the waiter handed me my clothes and said with a smile that the woman number thirteen was in jail. Somehow I dressed and ran to Zinaida Fyodorovna, fainting in fear. In his room were a doctor, a midwife, and an elderly Russian woman from Harkov, Daria Milhailovna. Ether's sword flew away. As I passed the door, I heard a low, pitiful moan from the room where he was lying. It was like being blown away by the wind from Russia. I was Orlov, his antithesis, Polia, Neva, floating ice, then a cloakless taxi, the forecast I had read in the sky on a cold morning and the message \"Nina!\" Nina! \"I thought of the desperate cry."
+  },
+  "55": {
+   "sim": 0.828,
+   "chrf": 23.1,
+   "ratio": 1.63,
+   "why": [],
+   "back": "\"She'll go in,\" the woman said."
+  },
+  "56": {
+   "sim": 0.903,
+   "chrf": 49.9,
+   "ratio": 1.17,
+   "why": [],
+   "back": "I went inside to see Zinaida Fyodorova. I felt like the father of the child. She closed her eyes, looking pale and pale. She wore a white suit. The cap had lace on the edge. She had two different expressions on her face. One - cold, uncaring, insensitive; the other - the childish impotence that the white hat gave her. She didn't hear me come in, maybe heard me, but she didn't notice it. I stood looking at her."
+  },
+  "57": {
+   "sim": 0.832,
+   "chrf": 64.9,
+   "ratio": 0.95,
+   "why": [],
+   "back": "But her face was angled in pain; she opened her eyes and looked at the ceiling, as if wondering what was happening to her. Anger was visible on her face."
+  },
+  "58": {
+   "sim": 0.901,
+   "chrf": 52.9,
+   "ratio": 1.68,
+   "why": [],
+   "back": "\"It's really bad,\" she whispered."
+  },
+  "59": {
+   "sim": 0.949,
+   "chrf": 65.6,
+   "ratio": 1.12,
+   "why": [],
+   "back": "\"Zinaida Fyodorovna.\" I said her name slowly. She looked at me indifferently and closed her eyes. I stood there for a while."
+  },
+  "60": {
+   "sim": 0.856,
+   "chrf": 50.9,
+   "ratio": 1.0,
+   "why": [],
+   "back": "At night Darya Myhailovna told me that the baby girl was born. But she said her mother was in critical condition. Then there was a noise in the hallway. Darya Myhailovna came to me again, and with a dejected face, with her hands folded, said:"
+  },
+  "61": {
+   "sim": 0.927,
+   "chrf": 59.3,
+   "ratio": 1.44,
+   "why": [],
+   "back": "\"Oh, that's terrible! The doctor suspects that she has been poisoned! How badly the Russians are behaving here!"
+  },
+  "62": {
+   "sim": 0.936,
+   "chrf": 89.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "Zinaida Fyodorovna died at twelve o'clock the next day."
   }
  }
 }

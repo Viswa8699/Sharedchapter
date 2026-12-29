@@ -1,279 +1,151 @@
 {
  "chapter": 36,
- "paras": 38,
- "suspect_before": 1,
+ "paras": 20,
+ "suspect_before": 0,
  "fixed": 0,
- "suspect_after": 1,
- "median_ratio": 1.24,
- "mean_sim": 0.831,
+ "suspect_after": 0,
+ "median_ratio": 1.19,
+ "mean_sim": 0.87,
  "paras_detail": {
   "1": {
-   "sim": 0.852,
-   "chrf": 48.8,
-   "ratio": 1.05,
-   "why": [],
-   "back": "When we left the house a little later, the street was dark and deserted. There was heavy snow. A cool breeze blew across his face. Remember that it was the beginning of March; the thaw had begun. For days, the passengers in the rented car drove the car on wheels. Zinaida Fyodorovna was completely paralyzed by the impact of the back-floor, the cold, the midnight darkness, and the goatskin porter she had asked us to leave before. When we got into the car and closed the lid, she started to tell me how grateful she was in a hurry, with her whole body shaking."
-  },
-  "2": {
-   "sim": 0.698,
-   "chrf": 62.3,
-   "ratio": 1.28,
-   "why": [],
-   "back": "\"I do not doubt your good will, but I am ashamed that you suffer,\" she murmured. \"Oh, I understand, I understand... Today when Kruczyn was here, I felt that he was lying and hiding something. All right, so let's just do that. But I am ashamed that you are suffering."
-  },
-  "3": {
-   "sim": 0.921,
-   "chrf": 68.6,
-   "ratio": 1.2,
-   "why": [],
-   "back": "She still had doubts. To finally dispel them, I asked the taxi driver to drive me through Sergievsky Street; I stopped him at Begarsky's door and got out of the taxi and rang the bell. When the porter came to the door, I asked loudly if Georgy Ivanich was at home, as Zinaida Fyodorovna might ask."
-  },
-  "4": {
-   "sim": 0.907,
-   "chrf": 60.8,
-   "ratio": 1.41,
-   "why": [],
-   "back": "\"Yes,\" came the reply, \"he came only half an hour ago. He'll be in bed now. What do you want?"
-  },
-  "5": {
-   "sim": 0.827,
-   "chrf": 64.1,
-   "ratio": 1.03,
-   "why": [],
-   "back": "Zinaida Fyodorovna could not help but stretch her head out."
-  },
-  "6": {
-   "sim": 0.873,
-   "chrf": 62.6,
-   "ratio": 1.34,
-   "why": [],
-   "back": "\"Has Georgi Ivanich stayed here long?\" she asked."
-  },
-  "7": {
-   "sim": 0.858,
-   "chrf": 46.3,
-   "ratio": 0.67,
-   "why": [],
-   "back": "\"Three weeks.\""
-  },
-  "8": {
-   "sim": 0.385,
-   "chrf": 12.3,
-   "ratio": 1.12,
-   "why": [
-    "meaning"
-   ],
-   "back": "Did he not go out?"
-  },
-  "9": {
-   "sim": 0.906,
-   "chrf": 52.0,
-   "ratio": 1.24,
-   "why": [],
-   "back": "\"No,\" Porter replied, looking at me in surprise."
-  },
-  "10": {
-   "sim": 0.926,
-   "chrf": 68.2,
-   "ratio": 1.43,
-   "why": [],
-   "back": "\"Tell him that early tomorrow morning his sister has arrived from Warsaw. I said, \"Goodbye."
-  },
-  "11": {
-   "sim": 0.909,
-   "chrf": 63.8,
-   "ratio": 1.17,
-   "why": [],
-   "back": "And then we continued on our way. The taxi had no top, the snow fell on us in large particles, and the wind penetrated us especially on the Neva. I began to feel that we had been in the carriage for a long time, that we had suffered for ages, that I had been listening to Zinaida Fyodorova's trembling breath for ages. Half-conscious, half-asleep, I looked back on my strange, unrelated life, and for some reason, I remembered a melodrama I had seen once or twice in my childhood, \"The Parisian Beggars.\" As I pushed away that semi-consciousness, I looked out of the closet, and saw the dawn, all the images of the past, all my foggy thoughts, for some reason, coalesced into a clear, overriding thought in me: Everything was irrevocably over for Zinaida Fyodorova and me. It was a firm belief, as if there were a prophecy in the cold blue sky, but a minute later I was thinking of something else and believed differently."
-  },
-  "12": {
-   "sim": 0.824,
-   "chrf": 66.4,
-   "ratio": 1.46,
-   "why": [],
-   "back": "\"What am I now?\" said Zinaida Fyodorovna, her voice choked with cold and humidity. \"Where should I go? What should I do Kruzhin told me to go to a nun's monastery. Oh, I will! I am my dress, my face, my name, my thoughts... I will change everything, everything, and hide myself forever. But they won't take me to a nunnery. I am pregnant. \""
-  },
-  "13": {
-   "sim": 0.919,
-   "chrf": 74.1,
-   "ratio": 1.32,
-   "why": [],
-   "back": "\"Tomorrow we will go abroad together,\" I said."
-  },
-  "14": {
-   "sim": 0.922,
-   "chrf": 76.4,
-   "ratio": 1.09,
-   "why": [],
-   "back": "\"That's not possible. My husband will not give me a passport."
-  },
-  "15": {
-   "sim": 0.994,
-   "chrf": 88.2,
-   "ratio": 1.41,
-   "why": [],
-   "back": "\"I'll take you without a passport.\""
-  },
-  "16": {
-   "sim": 0.845,
-   "chrf": 53.2,
-   "ratio": 1.4,
-   "why": [],
-   "back": "The taxi driver stopped at a dark-painted two-story wooden house. I called on the phone. She took her little light basket from me - the only luggage we had brought - and Zinaida Fyodorovna said with a sarcastic smile:"
-  },
-  "17": {
-   "sim": 0.542,
-   "chrf": 54.5,
-   "ratio": 1.0,
-   "why": [],
-   "back": "\"These are my jewels.\""
-  },
-  "18": {
-   "sim": 0.728,
-   "chrf": 85.0,
-   "ratio": 1.5,
-   "why": [],
-   "back": "But she was so weak that she could not carry these jewels."
-  },
-  "19": {
-   "sim": 0.937,
-   "chrf": 70.5,
-   "ratio": 1.05,
-   "why": [],
-   "back": "It took a long time to open the door. After the third or fourth bell had rung, a light shone in the windows, and the sound of steps, coughing and whispering was heard; and finally the key was pressed into the lock, and a fat peasant woman with a frightened red face appeared at the door. A little behind him stood a slender old woman with short grey hair, with a candle in her hand. Zinaida Fyodorovna ran into the corridor and threw her arms around the old woman's neck."
-  },
-  "20": {
-   "sim": 0.833,
-   "chrf": 40.3,
-   "ratio": 1.11,
-   "why": [],
-   "back": "\"Nina, I was deceived,\" she cried aloud. \"I was horribly, horribly cheated! Nina, Nina!"
-  },
-  "21": {
-   "sim": 0.962,
-   "chrf": 65.1,
-   "ratio": 1.28,
-   "why": [],
-   "back": "I gave the basket to the peasant woman. The door was closed, but I could hear her crying and yelling, \"Nina!\""
-  },
-  "22": {
-   "sim": 0.849,
-   "chrf": 49.5,
-   "ratio": 1.17,
-   "why": [],
-   "back": "I got into the rental car and told the cabbie to drive slowly to Nevsky Road. I had to figure out where to stay for the night."
-  },
-  "23": {
-   "sim": 0.945,
-   "chrf": 64.5,
-   "ratio": 1.07,
-   "why": [],
-   "back": "The next evening, I went to see Zinaida Fyodorova. She was very changed. There was no trace of tears on her pale, very sunken face, and her expression was different. I do not know whether I saw her now in a different environment, far from luxury, or whether our relations were now different, or whether that intense sorrow had already struck her; she did not appear to me as elegant and well-dressed as before. Her figure seemed small; there was a rush and excessive tension about her, as if she were in a hurry, and even her smile did not have the same tenderness. I was wearing an expensive dress that I had bought during the day. She first looked at the dress and the hat in my hand, then turned her impatient, searching gaze as if to examine my face."
-  },
-  "24": {
-   "sim": 0.94,
-   "chrf": 61.4,
+   "sim": 0.932,
+   "chrf": 62.5,
    "ratio": 1.25,
    "why": [],
-   "back": "\"Your transformation seems to me to be a kind of miracle,\" he said. \"I am sorry to have looked at you with such eagerness. You know you are an extraordinary man."
+   "back": "In Venice, I was stricken with pleurisy. Perhaps I caught a cold in the evening when we were taking a ferry from the railway station to the Paur Hotel. I had to lie in bed and stay there for two weeks. Each morning when I was ill, Zinaida Fyodorovna came from her room to have coffee with me, and then read aloud to me the French and Russian books we had bought in Vienna. The books were long familiar to me or of no interest to me, but a sweet, kind voice sounded near me, so that I could briefly know what they all meant - and I was not alone. He would go for a walk, put on his light grey dress, his light straw hat, and come back, warmed by the spring sun, happy; sit by my bed, lean over me, and tell me something about Venice or read me those books - I was happy."
   },
-  "25": {
-   "sim": 0.901,
-   "chrf": 55.2,
-   "ratio": 1.0,
-   "why": [],
-   "back": "I told her again who I was and why I was living in Orlov's house, in more detail and detail than I had the day before. She listened intently, and before I could finish, she said:"
-  },
-  "26": {
-   "sim": 0.863,
-   "chrf": 63.5,
-   "ratio": 1.04,
-   "why": [],
-   "back": "\"Everything is over for me. You know, I couldn't help but write the letter. Here's the answer."
-  },
-  "27": {
-   "sim": 0.823,
-   "chrf": 28.4,
-   "ratio": 0.9,
-   "why": [],
-   "back": "The paper she handed over was handwritten by Orlov:"
-  },
-  "28": {
-   "sim": 0.927,
-   "chrf": 66.1,
-   "ratio": 1.76,
-   "why": [],
-   "back": "\"I am not going to justify myself. But you have to admit that it was not my fault, but yours. I wish you happiness, and I beg you to hurry and forget."
-  },
-  "29": {
-   "sim": 0.62,
-   "chrf": 20.9,
-   "ratio": 1.18,
-   "why": [],
-   "back": "\"Your faithful,"
-  },
-  "30": {
-   "sim": 0.865,
-   "chrf": 55.2,
+  "2": {
+   "sim": 0.887,
+   "chrf": 53.9,
    "ratio": 1.17,
    "why": [],
-   "back": "\"G. Oh."
+   "back": "At night I shivered in the cold, felt sick, and was overwhelmed. But I enjoyed life during the day - and I could think of no better words. The bright sun coming through the open windows, through the door, through the balcony door, the clatter below, the sound of oars, the sound of bells, the long noise of cannons at noon, and the feeling of perfect freedom surprised me; I felt as if I had grown strong, broad wings and God knew where they would take me. How happy it was to have another life so close to mine! I am the servant, the protector, the friend, and the inevitable fellow traveler of a creature! I am young, beautiful, rich, but weak, lonely, and humiliated! Even being sick can be a joy to have if you know that people are eagerly waiting for you to get well. One day I heard my doctor whispering behind the door, and then she came to me with teary eyes. It was a bad sign, but I was relieved and had a wonderful light feeling in my heart."
   },
-  "31": {
-   "sim": 0.647,
-   "chrf": 25.3,
-   "ratio": 1.31,
+  "3": {
+   "sim": 0.894,
+   "chrf": 57.8,
+   "ratio": 1.14,
    "why": [],
-   "back": "\"B. I'm sending the எஸ்.-உங்கள் items."
+   "back": "But finally they let me go to the balcony. The sunshine and the breeze from the sea bathed my sick body. I saw boats that were familiar to me. They were as alive, soft and majestic, and gliding with feminine beauty. I felt all the luxury of this original, fascinating civilization. The sea was choking. Someone was playing a nervous instrument, and two voices were singing. How fun it was! How different it was from that Petersburg night when wet snow fell and hit us hard in the face. One could see the sea if one looked straight across the channel, and the sun shone on the water over a wide expanse towards the horizon, and the sight was enough to hurt the eyes. My soul longed for that beautiful sea, so close to me, for which I gave up my youth. I longed to live - to live - nothing else."
   },
-  "32": {
-   "sim": 0.719,
-   "chrf": 50.5,
-   "ratio": 0.9,
+  "4": {
+   "sim": 0.792,
+   "chrf": 53.1,
+   "ratio": 1.07,
    "why": [],
-   "back": "The boxes and baskets Orlov sent were on the path, and my poor little portmanteau was next to them."
+   "back": "Two weeks later I started walking independently. I loved sitting in the sun, listening to the sailors'talks without understanding them, and watching them for hours at a time in the small house where Desdemona lived. The house was a naive, sad little house, as light as thin lace, as if one hand could take it away. I stood near Canoa's grave for a long time, and I could not take my eyes off the sad lion. Also, in the Doge's Palace, I was always drawn to the corner where the portrait of the grieving Marino Faliro was painted black. \"It is good to be an artist, a poet, a playwright,\" I thought, \"but it is not given to me, how much better it would be if I were engaged in spirituality! How much better it would be if there were a little hope for the peace and quiet that fill my soul!"
   },
-  "33": {
-   "sim": 0.985,
-   "chrf": 80.9,
-   "ratio": 1.4,
+  "5": {
+   "sim": 0.889,
+   "chrf": 60.8,
+   "ratio": 1.19,
    "why": [],
-   "back": "\"So...\" began Zinaida Fyodorovna, but she did not finish it."
+   "back": "In the evening we ate oysters, drank wine, and went out on a boat. I recall our black boat swaying gently in the same spot and the water beneath it shaking a little. Here and there the reflection of the stars and the light of the lamps on the shore were stirring and shaking. On a boat not far from us, people were singing, with lights that were hung with colored lights and reflected in the water. The sounds of qatars, violins, and mandolins, as well as the voices of men and women, were audible in the darkness. Zinaida Fyodorovna, pale, grimacing, almost stern-faced, sat next to me, lips curled and hands clasped. She was thinking about something; she didn't even blink an eye, and she didn't hear me. Her face, her temperament, her fixed, unemotional gaze, her incredibly tragic, terrible, freezing cold memories, the boats, lights, music all around her, \"Jam-mo! Jam-mo! \"with a strong emotional cry - what a difference in life! As she sat there, rock-like, grieving, with her hands clasped tightly, I felt as if we were both characters in \"The Ill-Fated,\" \"The Abandoned,\" or some other novel of similar vintage. We are both: she - the unfortunate one, the abandoned one; I - the faithful, devoted friend, the dreamer, and if you like, a superfluous man, a failure who can do nothing but cough and dream, and perhaps sacrifice myself."
   },
-  "34": {
-   "sim": 0.811,
-   "chrf": 54.7,
-   "ratio": 1.21,
-   "why": [],
-   "back": "We were quiet. She took the sheet and held it before her eyes for a few moments, at which point she had the same arrogant, condescending, proud, and bitter expression on her face that she had at the beginning of our presentation; her eyes welled with tears - not shy, bitter tears, but proud, angry tears."
-  },
-  "35": {
-   "sim": 0.979,
-   "chrf": 69.8,
-   "ratio": 1.12,
-   "why": [],
-   "back": "\"Listen,\" she said, and rising suddenly, she moved to the window, so that I did not see her face. \"I have made up my mind to go abroad with you tomorrow.\""
-  },
-  "36": {
-   "sim": 0.701,
-   "chrf": 44.8,
-   "ratio": 1.95,
-   "why": [],
-   "back": "\"I'm very happy. I am ready to leave today."
-  },
-  "37": {
-   "sim": 0.784,
-   "chrf": 57.6,
-   "ratio": 1.31,
-   "why": [],
-   "back": "\"Accept me as a new player. Have you read Balzac? \"she asked, turning abruptly. \"Have you read it? At the end of his novel Baer Goryeo, the protagonist looks at Paris from the top of a hill and threatens the city: \"Now let us settle our scores,\" he says, and then begins a new life. So the last time I saw Petersburg was outside the train window, I would say,'Now let's settle our scores! '"
-  },
-  "38": {
-   "sim": 0.664,
-   "chrf": 65.3,
+  "6": {
+   "sim": 0.905,
+   "chrf": 44.5,
    "ratio": 1.34,
    "why": [],
-   "back": "Saying this, she laughed at her joke and for some reason, shivered all over her body."
+   "back": "But now, why did anyone need my sacrifices? What do I really have to sacrifice?"
+  },
+  "7": {
+   "sim": 0.856,
+   "chrf": 63.2,
+   "ratio": 1.12,
+   "why": [],
+   "back": "When we came in in the evening, we always had tea in his room and talked. We did not hesitate to touch old, unhealed wounds - on the contrary, for some reason, I felt a positive pleasure in telling him about Orlov's life and in being frank about the relationships that I knew and could not hide from myself."
+  },
+  "8": {
+   "sim": 0.907,
+   "chrf": 49.5,
+   "ratio": 1.4,
+   "why": [],
+   "back": "\"I hated you at times,\" I told her. \"I wondered how you did not see and understand when he was acting capriciously, not respecting you, lying to you, and everything was clear! You kissed his hands, knelt before him, and praised him... \""
+  },
+  "9": {
+   "sim": 0.915,
+   "chrf": 63.5,
+   "ratio": 1.26,
+   "why": [],
+   "back": "\"When I kissed his hands and knelt for him, I loved him...\" she blushed."
+  },
+  "10": {
+   "sim": 0.861,
+   "chrf": 47.9,
+   "ratio": 1.24,
+   "why": [],
+   "back": "\"Could it be that he was so difficult to understand? A beautiful spin! A Sphinx is a Kamer-Junker! I blame you without reason, God save, \"I continued, and I felt that I was rude, that I lacked the tact, the technique, which is necessary when you manipulate the soul of a fellow creature; and before I knew her, in the early days, I had not noticed this defect in myself. \"But how could you not see what he was?\" I said, speaking slowly and still more hesitantly."
+  },
+  "11": {
+   "sim": 0.929,
+   "chrf": 69.5,
+   "ratio": 1.19,
+   "why": [],
+   "back": "\"You say you hate my past, you're right,\" she said with deep emotion. \"You belong to a special class of men who cannot be judged by ordinary standards; your moral requirements are so severe that I understand that you cannot forgive things. I understand you, and although I sometimes say the opposite, it does not mean that I see things differently from you; I speak the same old nonsense, as I have not yet had time to shed my old clothes and prejudices. I too hate my past, I think of it with contempt, Orlo and my love.... What is love? Now that's positively ridiculous, \"she said, going to the window and looking at the canal. \"All this love only dulls the conscience and confounds the mind. The meaning of life is found in only one thing - to struggle. One puts his heel on the despicable head of the snake and crushes it! That is the meaning of life. Only in that or none at all."
+  },
+  "12": {
+   "sim": 0.889,
+   "chrf": 59.4,
+   "ratio": 1.2,
+   "why": [],
+   "back": "I narrated to her my past stories and told her about the wonderful adventures I had. But I didn't say a word about the change in me. She always listened to me with rapt attention and rubbed her hands as if she was sad that she had not yet had the opportunity to experience such adventures, pleasures and horrors, in more interesting places. Then she suddenly became deeply thoughtful and would disappear into herself, and I could see from her face that she was not looking at me."
+  },
+  "13": {
+   "sim": 0.685,
+   "chrf": 45.9,
+   "ratio": 0.76,
+   "why": [],
+   "back": "I closed the windows overlooking the canal and asked if I could close the window."
+  },
+  "14": {
+   "sim": 0.897,
+   "chrf": 56.0,
+   "ratio": 1.29,
+   "why": [],
+   "back": "\"It's okay, I'm not cold,\" she said, laughing boredomily. \"I feel weak. I know, I think I've gotten a lot smarter lately. Now I have unusual, unique ideas. When I think about my past, about my life... People in general, in fact, everything is abstract in my stepmother's image. Rude, brave, soulless, false, decadent, and even a morbid fanatic. My father, weak and feeble-minded, married my mother for her money, and pushed her into consumption; but his second wife, my stepmother, he loved intensely, madly.... What I had to endure! But what is the use of talking! So, as I say, everything is abstract in her image.... I am sad that my stepmother has died. I want to meet her now!"
+  },
+  "15": {
+   "sim": 0.905,
+   "chrf": 75.4,
+   "ratio": 1.0,
+   "why": [],
+   "back": "\"Why?"
+  },
+  "16": {
+   "sim": 0.81,
+   "chrf": 45.8,
+   "ratio": 1.02,
+   "why": [],
+   "back": "\"I don't know,\" she said, shaking her head. \"Good night. You need to get well soon. Once you're healed, we'll start our work... It is time to start. \""
+  },
+  "17": {
+   "sim": 0.987,
+   "chrf": 75.5,
+   "ratio": 1.11,
+   "why": [],
+   "back": "After I said good-night and put my hand on the door handle, she said:"
+  },
+  "18": {
+   "sim": 0.664,
+   "chrf": 69.1,
+   "ratio": 1.14,
+   "why": [],
+   "back": "\"What do you think? Is Polia still there?"
+  },
+  "19": {
+   "sim": 0.908,
+   "chrf": 11.4,
+   "ratio": 1.18,
+   "why": [],
+   "back": "\"Maybe.\""
+  },
+  "20": {
+   "sim": 0.884,
+   "chrf": 57.0,
+   "ratio": 1.23,
+   "why": [],
+   "back": "I went to my room. We spent a whole month. One grey morning, we both stood near my window, watching the clouds moving up from the sea and the darkening channel. We were expecting it to rain every minute. It was as if a thin, narrow drop of rain had covered the sea with a thin cloth. We both felt sad all of a sudden. The same day, we both left for Florence."
   }
  }
 }
