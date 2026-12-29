@@ -6,7 +6,7 @@ were made for the old text, so they are set aside (…-old). Chapter titles stay
 """
 import json, os, re, subprocess, sys
 sys.path.insert(0, "pipeline")
-from gemma_translate import problem
+from gemma_translate import clean, problem
 
 HAND = {"metamorphosis": {1: range(1, 7)}, "alices-adventures-in-wonderland": {1: range(1, 999)}, "pride-and-prejudice": {1: range(1, 999)},
         "science-of-getting-rich": {1: range(1, 999)}, "adventures-of-sherlock-holmes": {1: range(1, 28)}, "the-great-gatsby": {1: range(1, 8)},
@@ -23,11 +23,11 @@ for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
     if slug in WHOLE: print(slug, "written by hand, left alone"); continue
     B, R, new, bad = f"books/{slug}", f"retranslate/{slug}", {}, []
     for f in sorted(x for x in os.listdir(f"{B}/work") if re.fullmatch(r"chapter-\d+\.json", x)):
-        n, en = int(f[8:-5]), [" ".join(s["en"] for s in p) for p in load(f"{B}/work/{f}")["paras"]]
+        n, en = int(f[8:-5]), [clean(" ".join(s["en"] for s in p)) for p in load(f"{B}/work/{f}")["paras"]]
         got = load(f"{R}/{f}")["paras"] if os.path.exists(f"{R}/{f}") else {}
         old = load(f"{B}/llm/{f}"); hand = HAND.get(slug, {}).get(n, ())
-        out = {str(i): old["paras"][str(i)] if i in hand else got.get(str(i), "") for i in range(1, len(en) + 1)}
-        bad += [(n, i, w) for i, e in enumerate(en, 1) if i not in hand and (w := problem(e, out[str(i)]))]
+        out = {str(i): old["paras"][str(i)] if i in hand else clean(got.get(str(i), "")) if en[i - 1] else "" for i in range(1, len(en) + 1)}
+        bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)]))]
         new[f] = dict(old, model="gemma-4-31b-it", complete=True, paras=out)
     miss = sum(w == "empty" for *_, w in bad)
     print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty'][:20]}")

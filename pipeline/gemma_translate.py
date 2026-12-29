@@ -19,6 +19,13 @@ stat = collections.Counter(); lock = threading.Lock(); END = 0.0; pause = 0.0
 class Stop(Exception): pass
 
 
+def clean(t):
+    """Take out printed page numbers [32] and note numbers stuck to the end of a sentence (ability.15)."""
+    t = re.sub(r"\s*\[\d{1,3}\]", "", t)
+    t = re.sub(r"(?<=[^\W\d][.,;:!?])([”’\"']?)\d{1,3}(?=\s|$)", r"\1", t)
+    return re.sub(r"(?<=[^\W\d][.,;:!?][”’\"'])\d{1,3}(?=\s|$)", "", t).strip()
+
+
 def ask(user, system=RULES, temp=0.3, out=8000):
     """One request. Waits and tries again when Google is busy (503) or a limit is reached (429)."""
     global pause
@@ -129,12 +136,12 @@ def main():
         with cf.ThreadPoolExecutor(a.workers) as ex:
             for slug in a.books.split(","):
                 fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
-                ch = {int(f[8:-5]): [" ".join(s["en"] for s in p) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
+                ch = {int(f[8:-5]): [clean(" ".join(s["en"] for s in p)) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
                 L, jobs = names(slug, ch), []
                 for n, ps in ch.items():
                     f = f"retranslate/{slug}/chapter-{n:02d}.json"
                     st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": MODEL, "total": len(ps), "paras": {}, "flags": {}}
-                    left, run, size = [i for i in range(1, len(ps) + 1) if str(i) not in st["paras"]], [], 0
+                    left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and str(i) not in st["paras"]], [], 0
                     for i in left + [None]:
                         if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 3500):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
