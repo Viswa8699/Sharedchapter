@@ -12,7 +12,7 @@ LEVEL = os.environ.get("LEVEL") or "minimal"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1) + """
 - A child speaking to parents says அப்பா, அம்மா. When a pronoun could mean two people, write whose sister, father or mother it is."""
-ODD = re.compile(r"[A-Za-z]{2,}|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
+ODD = re.compile(r"[A-Za-zÀ-ɏ]|//|\[\[|\]\]|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
 HOURS = "one two three four five six seven eight nine ten eleven twelve".split()
 STEM = ["ஒன்ற", "ஒன்றே|ஒன்னே", "இரண்ட", "மூன்ற", "நான்க", "ஐந்த", "ஆற", "ஏழ", "எட்ட", "ஒன்பத", "பத்த", "பதினொன்ற|பதினொர", "பன்னிரண்ட"]
 stat = collections.Counter(); lock = threading.Lock(); END = 0.0; pause = 0.0
@@ -70,6 +70,7 @@ def problem(en, ta):
     if m: return "odd letters " + m.group()
     r = len(ta) / max(len(en), 1)
     if len(en) > 60 and not 0.6 <= r <= 2.6: return f"length {r:.1f}"
+    if len(en) > 150 and not 0.75 <= r <= 2.1: return f"length {r:.1f}"
     if re.search(r"(\S{2,})(\s+\1){3,}", ta): return "loop"
     num = lambda s: collections.Counter(x for x in re.findall(r"\d+", re.sub(r"(?<=\d)[, ](?=\d{3}\b|\d\d,\d{3}\b)", "", s)) if len(x) > 1 or "(" + x + ")" in s)
     lost = num(en) - num(ta)
@@ -88,9 +89,9 @@ def split(t):
     return {int(p[i]): gloss(p[i + 1]).strip() for i in range(1, len(p) - 1, 2)}
 
 
-def names(slug, chapters):
+def names(slug, chapters, turn=0):
     f = f"retranslate/{slug}/names.json"
-    if os.path.exists(f): return json.load(open(f, encoding="utf-8"))
+    if os.path.exists(f) and (L := json.load(open(f, encoding="utf-8"))): return L
     text = " ".join(p for ps in chapters.values() for p in ps)
     c = collections.Counter(re.findall(r"(?<=[a-z,;] )(?:(?:Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|St)\.? )?[A-Z][a-z]+(?: [A-Z][a-z]+)?", text))
     top = [w for w, n in c.most_common(70) if n > 2]
@@ -102,7 +103,10 @@ def names(slug, chapters):
               "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
               "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
               "You know English classics and how Tamil publishers write their names.", 0.1, 3000)
-    L = [l.strip() for l in got.splitlines() if re.fullmatch(r"\s*[A-Za-z][^=]{0,50} = [^A-Za-z=]{2,60}", l)]
+    L = [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][^A-Za-z=|*\n]{1,60})", got, re.M)]
+    if not L and top:   # never go on without a list: names would be spelled differently from page to page
+        print(slug, "no usable name list, answer was:", got[:600], flush=True)
+        if turn < 3: return names(slug, chapters, turn + 1)
     os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(slug, "names:", "; ".join(L)[:1500], flush=True)
     return L
@@ -140,16 +144,18 @@ def main():
     a = argparse.ArgumentParser(); a.add_argument("--books", required=True); a.add_argument("--minutes", type=float, default=30)
     a.add_argument("--workers", type=int, default=6); a = a.parse_args()
     assert KEY, "GEMINI_API_KEY secret is missing or empty"
+    live = set(open("retranslate-fixes/live.txt").read().split())
     t0 = time.time(); END = t0 + a.minutes * 60; chars = 0
     try:
         with cf.ThreadPoolExecutor(a.workers) as ex:
             for slug in (open("retranslate/queue.txt").read().split() if a.books == "all" else a.books.split(",")):
                 fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
+                if slug in live: continue
                 ch = {int(f[8:-5]): [clean(" ".join(s["en"] for s in p)) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
                 def full(n, ps):
                     f = f"retranslate/{slug}/chapter-{n:02d}.json"
                     d = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"paras": {}, "flags": {}}
-                    return all(not p or str(i) in d["paras"] and (str(i) not in d["flags"] or d.get("tries", {}).get(str(i), 0) >= 3)
+                    return all(not p or str(i) in d["paras"] and (str(i) not in d["flags"] or d.get("tries", {}).get(str(i), 0) >= 1)
                                for i, p in enumerate(ps, 1))
                 if all(full(n, ps) for n, ps in ch.items()): continue   # this book is finished
                 L, jobs = names(slug, ch), []
@@ -157,7 +163,7 @@ def main():
                     f = f"retranslate/{slug}/chapter-{n:02d}.json"
                     st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": MODEL, "total": len(ps), "paras": {}, "flags": {}}
                     left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and (str(i) not in st["paras"]
-                            or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 3)], [], 0
+                            or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 1)], [], 0
                     for i in left + [None]:
                         if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 2400):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
