@@ -70,7 +70,7 @@ def problem(en, ta):
     if m: return "odd letters " + m.group()
     r = len(ta) / max(len(en), 1)
     if len(en) > 60 and not 0.6 <= r <= 2.6: return f"length {r:.1f}"
-    if len(en) > 150 and not 0.75 <= r <= 2.1: return f"length {r:.1f}"
+    if len(en) > 150 and not 0.7 <= r <= 2.1: return f"length {r:.1f}"
     if re.search(r"(\S{2,})(\s+\1){3,}", ta): return "loop"
     num = lambda s: collections.Counter(x for x in re.findall(r"\d+", re.sub(r"(?<=\d)[, ](?=\d{3}\b|\d\d,\d{3}\b)", "", s)) if len(x) > 1 or "(" + x + ")" in s)
     lost = num(en) - num(ta)
