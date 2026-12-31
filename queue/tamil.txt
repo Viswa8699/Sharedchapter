@@ -1,7 +1,6 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
 உரிமைப் பெண் | slug=urimai-penn | title=உரிமைப் பெண் | author=பெரியசாமித் தூரன் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
-ஒரு பூர்வ பௌத்தனின் சாட்சியம் | slug=oru-poorva-bouthanin-saatchiyam | title=ஒரு பூர்வ பௌத்தனின் சாட்சியம் | author=பண்டிதர் க. அயோத்திதாசர் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 சான்றோர் தமிழ் | slug=saandror-thamizh | title=சான்றோர் தமிழ் | author=சி. பாலசுப்பிரமணியன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அறிவியல் திருவள்ளுவம் | slug=ariviyal-thiruvalluvam | title=அறிவியல் திருவள்ளுவம் | author=கோவை இளஞ்சேரன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 ஆப்பரேஷனுக்கு அஞ்சவேண்டாம் | slug=operation-anja-vendaam | title=ஆப்பரேஷனுக்கு அஞ்சவேண்டாம் | author=பொ. திருகூடசுந்தரம் | genre=சுய முன்னேற்றம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
