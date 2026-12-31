@@ -7,8 +7,8 @@ when the time or the credit ends.   modal run pipeline/modal_gemma.py --run new1
 import json, os, re, sys, time
 import modal
 
-REPO, HELPER, GPU = "RedHatAI/gemma-4-31B-it-FP8-block", "google/gemma-4-31B-it-assistant", os.environ.get("SC_GPU", "L40S")
-SIZE, BATCH = 3300, 500   # English characters in a passage, passages in a batch
+REPO, HELPER, GPU = "RedHatAI/gemma-4-31B-it-FP8-block", "google/gemma-4-31B-it-assistant", os.environ.get("SC_GPU", "H200")   # the 48 GB of an L40S are too few
+SIZE, BATCH = 3300, 400   # English characters in a passage, passages in a batch
 app = modal.App("sharedchapter-new-books")
 image = (modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.36.0")
          .env({"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"})
@@ -39,7 +39,7 @@ def work(run: str, books: list, hours: float):
         with open(keep, "a", encoding="utf-8") as f: f.writelines(json.dumps(o, ensure_ascii=False) + "\n" for o in items)
         cache.commit(); return items
     from vllm import LLM, SamplingParams
-    llm = LLM(model=REPO, max_model_len=8192, gpu_memory_utilization=0.92, limit_mm_per_prompt={"image": 0}, trust_remote_code=True,
+    llm = LLM(model=REPO, max_model_len=8192, gpu_memory_utilization=0.94, limit_mm_per_prompt={"image": 0}, trust_remote_code=True,
               speculative_config={"model": HELPER, "num_speculative_tokens": 4})
     print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 
