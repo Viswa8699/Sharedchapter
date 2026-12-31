@@ -109,7 +109,7 @@ def names(slug, chapters, turn=0):
               "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
               "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
               "You know English classics and how Tamil publishers write their names.", 0.1, 3000, model=QUICK)
-    L = [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][^A-Za-z=|*\n]{1,60})", got, re.M)]
+    L = [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][\u0B80-\u0BFF\u200c .,()\'’-]{1,60})[ *|]*$", got, re.M)]   # Tamil letters only: a stray foreign letter drops the line
     if not L and top:   # never go on without a list: names would be spelled differently from page to page
         print(slug, "no usable name list, answer was:", got[:600], flush=True)
         if turn < 1: return names(slug, chapters, turn + 1)
