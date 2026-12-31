@@ -36,4 +36,6 @@ jobs:
           for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1
       - if: success() && steps.t.outputs.more == '1' && inputs.books == 'all'
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes="$M" -f workers="$N" -f model="$MODEL"
+        run: |
+          gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes="$M" -f workers="$N" -f model="$MODEL"
+          case "$MODEL" in gemma*) gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes=120 -f workers=6 -f model=gemini-3.1-flash-lite;; esac   # ends at once when its requests of the day are used up

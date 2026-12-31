@@ -9,7 +9,8 @@ import argparse, collections, concurrent.futures as cf, json, os, random, re, th
 KEY = re.sub(r"\s", "", os.environ.get("GEMINI_API_KEY", ""))
 MODEL = os.environ.get("MODEL") or "gemma-4-31b-it"
 QUICK = "gemini-3.1-flash-lite"   # quick and clean; also makes the name lists for Gemma
-SIZE = 9000 if "lite" in MODEL else 2400   # English characters in one request
+LITE = "lite" in MODEL
+SIZE = 20000 if LITE else 2400   # English characters in one request; the quick model has 500 requests a day, so fill each one
 LEVEL = os.environ.get("LEVEL") or "minimal"
 URL = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent"
 RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1) + """
@@ -104,7 +105,7 @@ def names(slug, chapters, turn=0):
     roles = [w for w, n in d.most_common(60) if n > 5 and not re.search(r"\b(of|and|in|was|to|had|is|that|with|on|for|at|from|as|own|other|same|first|last|very|were|which|who|he|she)\b", w)][:25]
     book = json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
     got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top) + "\n\nCommon phrases of the book:\n" + "\n".join(roles)
-              + "\n\nFor every one that names a character or place, write one line: English = Tamil (அவன்), with the pronoun a Tamil author would use for this character "
+              + "\n\nFor every one that names a character or place, write one line of its own, first the name exactly as it stands above in English letters, then =, then the Tamil, like\nGregor = கிரிகோர் (அவன்)\nLondon = லண்டன்\nGo through the whole list, usually 10 to 60 lines, with the pronoun a Tamil author would use for this character "
               "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
               "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
               "You know English classics and how Tamil publishers write their names.", 0.1, 3000, model=QUICK)
@@ -117,13 +118,31 @@ def names(slug, chapters, turn=0):
     return L
 
 
-def passage(slug, n, ids, ps, L, store):
+def joined(slug, items, chapters, L, stores):
+    """One request over several short chapters: number the paragraphs through, then file each under its own chapter."""
+    ps = [chapters[n][i - 1] for n, i in items]
+    tmp = {"paras": {}, "flags": {}}
+    passage(slug, None, list(range(1, len(ps) + 1)), ps, L, tmp, (lambda n, i: " ".join(chapters[n][max(0, i - 5):i - 1])[-1000:])(*items[0]))
+    with lock:
+        for k, (n, i) in enumerate(items, 1):
+            st, k, i = stores[n], str(k), str(i)
+            if k in tmp["paras"]: st["paras"][i] = tmp["paras"][k]
+            if k in tmp["flags"]: st["flags"][i] = tmp["flags"][k]; st.setdefault("tries", {})[i] = st.get("tries", {}).get(i, 0) + 1
+            else: st["flags"].pop(i, None)
+        for n in {n for n, _ in items}: save(slug, n, stores[n])
+
+
+def save(slug, n, store):
+    json.dump(store, open(f"retranslate/{slug}/chapter-{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def passage(slug, n, ids, ps, L, store, before=None):
     near = [l for l in L if any(w in " ".join(ps[i - 1] for i in ids) for w in l.split(" = ")[0].replace(".", "").split() if len(w) > 2)]
     head = ("NAMES (the word in brackets only tells which pronoun and verb ending to use; never write it after the name): " + "; ".join(near) + "\n\n") if near else ""
-    before = " ".join(ps[max(0, ids[0] - 5):ids[0] - 1])[-1000:]
+    if before is None: before = " ".join(ps[max(0, ids[0] - 5):ids[0] - 1])[-1000:]
     ctx = f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else ""
     best, todo = {}, list(ids)
-    for turn in range(4):
+    for turn in range(2 if LITE else 4):   # a second try costs one of the day's requests
         hint = "\n".join(f"[[{i}]] had this mistake: {problem(ps[i - 1], best.get(i, ''))}" for i in todo) if turn else ""
         got = split(ask(head + ctx + (f"An earlier translation was refused. Do not repeat its mistakes:\n{hint}\n\n" if hint else "")
                         + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.08 * turn))
@@ -141,7 +160,7 @@ def passage(slug, n, ids, ps, L, store):
                 store["flags"][str(i)] = why
                 tr = store.setdefault("tries", {}); tr[str(i)] = tr.get(str(i), 0) + 1
             else: store["flags"].pop(str(i), None)
-        json.dump(store, open(f"retranslate/{slug}/chapter-{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        if n is not None: save(slug, n, store)
 
 
 def order():
@@ -169,16 +188,23 @@ def main():
                     return all(not p or str(i) in d["paras"] and (str(i) not in d["flags"] or d.get("tries", {}).get(str(i), 0) >= 1)
                                for i, p in enumerate(ps, 1))
                 if all(full(n, ps) for n, ps in ch.items()): continue   # this book is finished
-                L, jobs = names(slug, ch), []
+                L, jobs, stores, items, big = names(slug, ch), [], {}, [], 0
                 for n, ps in ch.items():
                     f = f"retranslate/{slug}/chapter-{n:02d}.json"
                     st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": MODEL, "total": len(ps), "paras": {}, "flags": {}}
                     left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and (str(i) not in st["paras"]
                             or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 1)], [], 0
+                    if LITE:
+                        stores[n] = st
+                        for i in left:
+                            if items and big + len(ps[i - 1]) > SIZE: jobs.append(ex.submit(joined, slug, items, ch, L, stores)); items, big = [], 0
+                            items.append((n, i)); big += len(ps[i - 1]); chars += len(ps[i - 1])
+                        continue
                     for i in left + [None]:
                         if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > SIZE):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
                         if i: run.append(i); size += len(ps[i - 1]); chars += len(ps[i - 1])
+                if items: jobs.append(ex.submit(joined, slug, items, ch, L, stores))
                 stop = 0
                 for j in jobs:
                     try: j.result()

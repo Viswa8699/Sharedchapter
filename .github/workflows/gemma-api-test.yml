@@ -15,7 +15,11 @@ jobs:
         with:   # only the few files the test needs, not the whole library
           sparse-checkout: |
             pipeline
-            books/metamorphosis/work
-            books/alices-adventures-in-wonderland/work
+            books/white-nights
+            books/peter-and-wendy
+            books/the-great-gatsby
+            books/frankenstein
+            books/sign-of-four
+            books/hound-of-baskervilles
       - run: python3 pipeline/gemma_api_test.py "$MODELS"
         env: { MODELS: "${{ inputs.models }}" }
