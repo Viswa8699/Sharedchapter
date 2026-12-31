@@ -1,7 +1,6 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
 உரிமைப் பெண் | slug=urimai-penn | title=உரிமைப் பெண் | author=பெரியசாமித் தூரன் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
-சட்டமன்றத்தில் சுயாட்சிக் குரல் | slug=sattamandrathil-suyaatchi-kural | title=சட்டமன்றத்தில் சுயாட்சிக் குரல் | author=ம. பொ. சிவஞானம் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தமிழர் ஆடைகள் | slug=thamizhar-aadaigal | title=தமிழர் ஆடைகள் | author=முனைவர் கு. பகவதி | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தமிழர் இனிய வாழ்வு | slug=thamizhar-iniya-vaazhvu | title=தமிழர் இனிய வாழ்வு | author=ஔவை சு. துரைசாமிப் பிள்ளை | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தமிழ் நாடகத் தலைமை ஆசிரியர் 2 | slug=tamil-naadaga-thalaimai-aasiriyar | title=தமிழ் நாடகத் தலைமை ஆசிரியர் | author=அவ்வை தி. க. சண்முகம் | genre=வாழ்க்கை வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
