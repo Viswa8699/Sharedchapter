@@ -1,0 +1,45 @@
+name: New English books on Modal (Gemma)
+# Started by hand. Translates the books in queue/new-english.txt; nothing appears on the website until it is checked and published.
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: "Name of this run (the same name goes on where it stopped)", default: "new1" }
+      hours: { description: "Stop starting new batches after so many GPU hours", default: "2" }
+      limit: { description: "Only the first N books (0 = all)", default: "0" }
+      chapters: { description: "Only the first N chapters (0 = all)", default: "0" }
+permissions: { contents: write }
+concurrency: { group: modal-books, cancel-in-progress: false }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      R: ${{ inputs.run }}
+      H: ${{ inputs.hours }}
+      L: ${{ inputs.limit }}
+      C: ${{ inputs.chapters }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipeline/
+            /queue/
+            /retranslate/
+            /books/*/work/
+            /books/*/book.json
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q modal==1.7.1
+      - run: |
+          export MODAL_TOKEN_ID="$(printf %s "$MODAL_TOKEN_ID" | tr -d '[:space:]')" MODAL_TOKEN_SECRET="$(printf %s "$MODAL_TOKEN_SECRET" | tr -d '[:space:]')"
+          modal run pipeline/modal_gemma.py --run "$R" --hours "$H" --limit "$L" --chapters "$C"
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse retranslate; git commit -qm "New books: translation progress [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1

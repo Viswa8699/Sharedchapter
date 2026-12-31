@@ -95,21 +95,32 @@ def split(t):
     return {int(p[i]): gloss(p[i + 1]).strip() for i in range(1, len(p) - 1, 2)}
 
 
-def names(slug, chapters, turn=0):
-    f = f"retranslate/{slug}/names.json"
-    if os.path.exists(f) and (L := json.load(open(f, encoding="utf-8"))): return L
+NAMER = "You know English classics and how Tamil publishers write their names."
+
+
+def names_question(slug, chapters, book=None):
     text = " ".join(p for ps in chapters.values() for p in ps)
     c = collections.Counter(re.findall(r"(?<=[a-z,;] )(?:(?:Mr|Mrs|Miss|Dr|Sir|Lady|Lord|Captain|St)\.? )?[A-Z][a-z]+(?: [A-Z][a-z]+)?", text))
     top = [w for w, n in c.most_common(70) if n > 2]
     d = collections.Counter(re.findall(r"\b(?:the|The|his|her) ([a-z]+ [a-z]+)\b", text))
     roles = [w for w, n in d.most_common(60) if n > 5 and not re.search(r"\b(of|and|in|was|to|had|is|that|with|on|for|at|from|as|own|other|same|first|last|very|were|which|who|he|she)\b", w)][:25]
-    book = json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
-    got = ask(f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top) + "\n\nCommon phrases of the book:\n" + "\n".join(roles)
+    book = {"title_en": book["title"], "author_en": book["author"]} if book else json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
+    return (f"Book: {book['title_en']} by {book['author_en']}. Words found with a capital letter in the book:\n" + "\n".join(top) + "\n\nCommon phrases of the book:\n" + "\n".join(roles)
               + "\n\nFor every one that names a character or place, write one line of its own, first the name exactly as it stands above in English letters, then =, then the Tamil, like\nGregor = கிரிகோர் (அவன்)\nLondon = லண்டன்\nGo through the whole list, usually 10 to 60 lines, with the pronoun a Tamil author would use for this character "
               "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
-              "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
-              "You know English classics and how Tamil publishers write their names.", 0.1, 3000, model=QUICK)
-    L = [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][\u0B80-\u0BFF\u200c .,()\'’-]{1,60})[ *|]*$", got, re.M)]   # Tamil letters only: a stray foreign letter drops the line
+              "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines."), top
+
+
+def names_answer(got):
+    return [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][\u0B80-\u0BFF\u200c .,()\'’-]{1,60})[ *|]*$", got, re.M)]   # Tamil letters only: a stray foreign letter drops the line
+
+
+def names(slug, chapters, turn=0):
+    f = f"retranslate/{slug}/names.json"
+    if os.path.exists(f) and (L := json.load(open(f, encoding="utf-8"))): return L
+    q, top = names_question(slug, chapters)
+    got = ask(q, NAMER, 0.1, 3000, model=QUICK)
+    L = names_answer(got)
     if not L and top:   # never go on without a list: names would be spelled differently from page to page
         print(slug, "no usable name list, answer was:", got[:600], flush=True)
         if turn < 1: return names(slug, chapters, turn + 1)
