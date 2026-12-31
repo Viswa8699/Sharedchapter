@@ -1,9 +1,18 @@
-"""Is GitHub Models (free, with this workflow's own token) still there, and which limits does it name? One small question; nothing is saved."""
-import json, os, urllib.error, urllib.request
-for m in ("openai/gpt-4.1", "openai/gpt-4.1-mini"):
-    q = urllib.request.Request("https://models.github.ai/inference/chat/completions", headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "content-type": "application/json"},
-        data=json.dumps({"model": m, "messages": [{"role": "user", "content": "Translate into natural Tamil: The rain stopped, and the old man walked slowly home."}]}).encode())
-    try:
-        with urllib.request.urlopen(q, timeout=40) as r: print("RESULT", m, r.status, json.load(r)["choices"][0]["message"]["content"], {k: v for k, v in r.headers.items() if "limit" in k.lower()})
-    except urllib.error.HTTPError as e: print("RESULT", m, e.code, e.read()[:400])
-    except Exception as e: print("RESULT", m, repr(e))
+"""Which models do the free services list right now? Reads their public lists only: no key, no question asked, nothing saved."""
+import json, re, urllib.request
+def get(u):
+    try: return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read().decode(errors="replace")
+    except Exception as e: return f"!! {e!r}"
+t = get("https://integrate.api.nvidia.com/v1/models")
+print("RESULT NVIDIA", t[:200] if t.startswith("!!") else sorted(m["id"] for m in json.loads(t)["data"]))
+t = get("https://openrouter.ai/api/v1/models")
+print("RESULT OPENROUTER", t[:200] if t.startswith("!!") else [(m["id"], m.get("context_length")) for m in json.loads(t)["data"] if m["id"].endswith(":free")])
+for u in ("https://build.nvidia.com/google/gemma-4-31b-it", "https://docs.api.nvidia.com/nim/docs/product", "https://console.groq.com/docs/rate-limits", "https://docs.z.ai/guides/overview/pricing",
+          "https://ollama.com/pricing", "https://developers.cloudflare.com/workers-ai/platform/pricing/", "https://docs.mistral.ai/admin/billing-usage/usage-limits", "https://inference-docs.cerebras.ai/support/rate-limits",
+          "https://docs.sambanova.ai/docs/en/models/rate-limits", "https://docs.cohere.com/docs/rate-limits", "https://lightning.ai/pricing", "https://ai.google.dev/gemini-api/docs/rate-limits"):
+    h = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", get(u))))
+    hits = [h[max(0, m.start() - 130):m.end() + 200] for m in re.finditer(r"(?i)\bfree\b|per day|gemma-4|\bRPD\b|\bTPD\b|phone|evaluation", h)]
+    out, last = [], -1
+    for x in hits:
+        if len(" ".join(out)) < 2600 and not any(x[100:180] in o for o in out): out.append(x)
+    print("RESULT PAGE", u, len(h), " ¦ ".join(out) or h[:300])
