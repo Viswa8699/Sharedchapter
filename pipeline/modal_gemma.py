@@ -80,7 +80,7 @@ def work(run: str, books: list, hours: float):
     for s in range(0, len(jobs), BATCH):
         if time.time() - t0 > hours * 3600: print("time is up", flush=True); break
         part, best, bad = jobs[s:s + BATCH], {}, []
-        for turn in range(3):
+        for turn in range(2):   # what is still wrong after one more try goes to the free Google bot
             asks = [(j, j[2], "") for j in part] if not turn else bad
             for (j, ids, _), a in zip(asks, ask([question(j[0], j[1], ids, j[3], h) for j, ids, h in asks], 0.3 + 0.1 * turn)):
                 got = G.split(a)
