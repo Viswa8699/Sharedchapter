@@ -2,12 +2,12 @@
 book: "bharathidasan-parambarai"
 chapter: 17
 title_en: ""
-title_ta: "—ஆசிரியர்"
+title_ta: "பாலைவனம்"
 source_page: "பாரதிதாசன் பரம்பரை/017"
 part: ""
 ---
 
-# —ஆசிரியர்
+# பாலைவனம்
 
 பாலைவனம்
 

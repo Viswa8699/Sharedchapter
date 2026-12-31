@@ -2,12 +2,12 @@
 book: "thiruvarutpayan"
 chapter: 1
 title_en: ""
-title_ta: "குறள்:1-20"
+title_ta: "குறள் 1–20"
 source_page: "திருவருட்பயன்/குறள்:1-20"
 part: ""
 ---
 
-# குறள்:1-20
+# குறள் 1–20
 
 காப்பு
 

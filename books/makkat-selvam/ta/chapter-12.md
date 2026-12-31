@@ -2,12 +2,12 @@
 book: "makkat-selvam"
 chapter: 12
 title_en: ""
-title_ta: "இயல் கருவில் குழந்தை II"
+title_ta: "கருவில் குழந்தை II"
 source_page: "மக்கட் செல்வம்/கருவில் குழந்தை II"
 part: ""
 ---
 
-# இயல் கருவில் குழந்தை II
+# கருவில் குழந்தை II
 
 அன்பின் செல்வி!
 

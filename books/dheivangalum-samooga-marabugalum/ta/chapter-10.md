@@ -2,12 +2,12 @@
 book: "dheivangalum-samooga-marabugalum"
 chapter: 10
 title_en: ""
-title_ta: "சிறுதெய்வ நெறிகள்."
+title_ta: "சிறுதெய்வ நெறிகள்"
 source_page: "தெய்வங்களும் சமூக மரபுகளும்/010"
 part: ""
 ---
 
-# சிறுதெய்வ நெறிகள்.
+# சிறுதெய்வ நெறிகள்
 
 சிறுதெய்வ நெறிகள்
 

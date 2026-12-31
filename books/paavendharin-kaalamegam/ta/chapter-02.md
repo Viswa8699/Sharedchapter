@@ -2,12 +2,12 @@
 book: "paavendharin-kaalamegam"
 chapter: 2
 title_en: ""
-title_ta: "௨ ‘சிவமயம்"
+title_ta: "பாட்டுகள்"
 source_page: "பாவேந்தரின் காளமேகம்/003"
 part: ""
 ---
 
-# ௨ ‘சிவமயம்
+# பாட்டுகள்
 
 ‘காளமேகம்’
 

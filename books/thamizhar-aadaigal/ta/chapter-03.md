@@ -2,17 +2,82 @@
 book: "thamizhar-aadaigal"
 chapter: 3
 title_en: ""
-title_ta: "Introduction"
-source_page: "தமிழர் ஆடைகள்/003"
+title_ta: "குறுக்க விளக்கம்"
+source_page: "தமிழர் ஆடைகள்/005"
 part: ""
 ---
 
-# Introduction
+# குறுக்க விளக்கம்
 
-The history of costumes is as old as the history of humans, a knowledge of which will be of immense use to the historians of human civilization. The complexities of culture and civilization cannot be unfathomed fully without a deep understanding of the customs and conventions underlying the day-to-day lives of the individuals. These customs and conventions are an organic blend of various things of which the costumes are of cardinal importance. We cannot think of a human being who could not ‘obsess’ himself with his dress, at least a few moments of his every-day routine. That costumes have become deeply embedded in the life of man and consequently in the culture of mankind is too obvious to need further elucidation. A complete understanding of the costumes of a people is not just one of the essential realms of a historian's exploration; it is of unceasing interest to the generality of mankind too, in so far as it unravels before them the nuances of the daily lives of a people at a particular point of time, and also it may both in positive and negative ways influence our ways of dressing. We cannot afford to be the students of human history without having a ‘working’ knowledge of the history of costumes, since, as the Tamil saying goes, without cloths to cover him a man is but half of himself.
+அகம்-அகநானூறு
+அம்பி-அம்பிகாபதிக்கோவை
+ஆசாரக்-ஆசாரக்கோவை
+இன்னா-இன்னா நாற்பது
+ஐங்-ஐங்குறுநூறு
+ஐந். ஐம்-ஐந்திணை ஐம்பது
+கம்ப-கம்பராமாயணம்
+கம்ப. ஆரணிய-கம்பராமாயணம் ஆரணிய காண்டம்
+கம்ப. சுந்தர-கம்பராமாயணம் சுந்தர காண்டம்
+கல்-கல்லாடம்
+கலிங்-கலிங்கத்துப்பரணி
+கலித்-கலித்தொகை
+குறள்-திருக்குறள்
+குறிஞ்சி-குறிஞ்சிப்பாட்டு
+குறுந்-குறுந்தொகை
+சிலப்-சிலப்பதிகாரம்
+சிறு-சிறுபாணாற்றுப்படை
+சிறு. மூலம்-சிறுபஞ்சமூலம்
+சீவக-சீவகசிந்தாமணி
+சீவக. பதி-சீவகசிந்தாமணி பதிகம்
+சூளா-சூளாமணி
+தஞ்சை-தஞ்சைவாணன் கோவை
+திணை.நூற்-திணைமாலை நூற்றைம்பது
+திருமுருகு-திருமுருகாற்றுப்படை
+தேவா-தேவாரம்
+தொல்-தொல்காப்பியம்
+தொல்.பேரா-தொல்காப்பியம் பேராசிரியம்
+தொல்.மெய்ப்-தொல்காப்பியம் மெய்ப்பாட்டியல்
+நந்திக்-நத்திக் கலம்பகம்
+நற்-நற்றிணை
+நாலடி-நாலடியார்
+நாலா.திவ்-நாலாயிர திவ்விய பிரபந்தம்
+நீல-நீலகேசி
 
-And, living is a serious business, tremendously serious and important. All our modes of knowing and being costitute this vital business of mankind. Our ‘being’ is the infrastructure and ‘knowing’ the superstructure of this wonderful edifice of human life. No doubt, these two structures, well-balanced, complete the life on this earth. But there is an elencat of crudeness and primitivity in this ‘building’. It must be polished, given emblishment. An extrinsic ornamentation done with the same seriousness and care must be added to its intrinsic strength and beauty. Such a refinement may not enhance the inner splendour of the structure, but it is never a luxury; it makes the ‘form’ of the building what it ought to be. This external beauty is the clothes. As long as human civilization continues, costumes will be there, organically connected with our modes of living.
-
-Hence a study of the costumes is as important as the study of any other facet of human life. No literature worth the name could ignore it. After all, literature and the other arts are but the off springs of the artist’s passion for life, a fuller life, and his inexhaustible interest in representing it in the artefacts. In fact even a superficial survey of the literatures of the world reveals the astonishing fact that the modes of dressing of the individual literary characters and personalities have a significant bearing not only on their individual lives but on the thematic organization of the literary works also. It is not uncommon to come across a change in the course of events, an unexpected shift in emphasis, a dramatic appeal to the readers, a felt compulsion and immediacy in the evolution and interrelatedness of life portrayed in the works of art due solely to the costume styles which the writer conceives for the people of his artistic world. In the hands of matured artists it is much more than this. The adoptation of a particular kind of dress may give an unmistakable clue to the unfathoming of the very conception of the writer that underlies the overall thematic structure of the work. The garments worn by the characters have been used by many poets as a rich source of creating images and symbols. The inward greatness or littleness of a man could be judged through his outward appearance, the obvious manifestation of which is his dress. It is not for nothing that Shakespeare has given considerable importance to the robes and crowns and jewels and garments in his plays wherein live the universal man and woman. They may give a clue toward unravelling the puzzle behind his overriding concern with kings and nobles and courts. The assignment of garments and ornaments to his characters is not the result of any arbitrary conventions. For Shakespeare, for that matter, for most of the writers of the Classical age crowns and robes, rich costumes and jewels were the fitting outward manifestations of the person's inward majesty. Such costumes of the characters along with their other outward grandeurs may indicate something of the conception of human being by the writer as a supreme being and also they many point toward the artist’s vision of the amplitude and greatness of human life. The modern writer’s preoccupation with the commonplace souls and their unglamourous adventures, and their ultimate conception of human soul as commonplace and its emotions as mean may be reflected among other things by the attire assigned to the characters. Consequently, a comparative study of the costume-pattern of the characters in a literature of one epoch with that of another epoch, of the costumes used by one cultural group with that of another may lead toward the discovery of valuable materials for a historical and sociological study of the peoples of different ages and cultures.
-
-Again, as Dr. Sachidand Sahay puts it, rightly, “Dress is the most eminet form of individual as well as racial self-expression. It is at the same time an excellent embodiment of their sense of beauty...... For individual self expression no human activity affords so much scope to the average man or woman as does dress or personal adornments” (Indian Costume Coiffure and Ornament, Delhi, 1976 p.I.) It is not only that One's way of dressing may, in unmistakable terms, determine one's tastes and temperaments in general and one's aesthetic sense in particular. The more subtle and finer spheres of human life like love and sensuousness are, at least in a limited way, organically connected with one’s self-expression’ through one’s costumes. Or, to put it precisely, one’s manner of dressing may help us to ‘judge’ though not dicisively, one’s whole mode of aesthetic living. Applying the principle of reductive process, we may even go to the extent of saying that this ‘style’ in dressing may have a hearing on one’s material existence too. since one’s wordly living and aesthetic living are not unrelated to one another.
+ஆண். திருப்-ஆண்டாள் திருப்பாவை
+திருப்பாண். அமலன்-திருப்பாணாழ்வார் அமலனாதிபிரான்
+திருமங். சிறிய-திருமங்கை மன்னன் சிறிய திருமடல்
+நம்மா. திருவாய்-நம்மாழ்வார் திருவாய்மொழி
+நாச்சி. திரு-நாச்சியார் திருமொழி
+பெரி. திரு-பெரியாழ்வார் திருமொழி
+பெரிய. திரு-பெரிய திருமொழி
+பெரு. திரு-பெருமாள் திருமொழி
+நெடு-நெடுநல்வாடை
+பட்டின-பட்டினப்பாலை
+பதி-பதிற்றுப்பத்து
+பரி-பரிபாடல்
+பழ. நா-பழமொழி நானூறு
+பெரிய-பெரிய புராணம்
+அமர்-அமர்நீதி நாயனார் புராணம்
+இடங்கழி-இடங்கழி நாயனார் புராணம்
+ஏயர்-ஏயர்கோன் கலிக்காம நாயனார் புராணம்
+ஏனாதி-ஏனாதி நாத நாயனார் புராணம்
+கண்ணப்ப-கண்ணப்ப நாயனார் புராணம்
+கழறிற்-கழறிற்றறிவார் நாயனார் புராணம்
+சாக்கிய-சாக்கிய நாயனார் புராணம்
+சிறுத்-சிறுத்தொண்ட நாயனார் புராணம்
+திருஞான-திருஞானசம்பந்த சுவாமிகள் புராணம்
+திருநாவு-திருநாவுச்கரசு சுவாமிகள் புராணம்
+புகழ்ச்சோழ-புகழ்ச்சோழ நாயனார் புராணம்
+மானக்-மானக் கஞ்சாற நாயனார் புராணம்
+பெரிய. தடுத்-பெரிய புராணம் தடுத்தாட்கொண்ட புராணம்
+வெள்ளானை-வெள்ளானைச் சருக்கம்
+பெருங்-பெருங்கதை
+பெரும்-பெரும்பாணாற்றுப்படை
+பொருநர்-பொருநராற்றுப்படை
+மணி-மணிமேகலை
+மது-மதுரைக்காஞ்சி
+மலை-மலைபடுகடாம்
+மு. கலி-முல்லைக்கலி
+முத்-முத்தொள்ளாயிரம்
+முல்லை-முல்லைப்பாட்டு
+மூவரு-மூவருலா

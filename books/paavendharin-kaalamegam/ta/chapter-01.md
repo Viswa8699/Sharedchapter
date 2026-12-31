@@ -2,12 +2,12 @@
 book: "paavendharin-kaalamegam"
 chapter: 1
 title_en: ""
-title_ta: "௨ ‘சிவமயம்"
+title_ta: "கதைச் சுருக்கம்"
 source_page: "பாவேந்தரின் காளமேகம்/002"
 part: ""
 ---
 
-# ௨ ‘சிவமயம்
+# கதைச் சுருக்கம்
 
 கதைச் சுருக்கம்
 

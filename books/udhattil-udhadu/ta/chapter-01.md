@@ -2,12 +2,12 @@
 book: "udhattil-udhadu"
 chapter: 1
 title_en: ""
-title_ta: "Neyakkoo"
+title_ta: "உதட்டில் உதடு"
 source_page: "உதட்டில் உதடு/001"
 part: ""
 ---
 
-# Neyakkoo
+# உதட்டில் உதடு
 
 உதட்டில் உதடு
 

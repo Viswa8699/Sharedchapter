@@ -2,12 +2,12 @@
 book: "suvarum-sunnaambum"
 chapter: 1
 title_en: ""
-title_ta: "அத்தியாயம் 1"
+title_ta: "எனக்கு நாணம் வந்தது"
 source_page: "சுவரும் சுண்ணாம்பும்/001"
 part: ""
 ---
 
-# அத்தியாயம் 1
+# எனக்கு நாணம் வந்தது
 
 அன்றுதான்
 எனக்கு

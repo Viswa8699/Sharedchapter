@@ -99,6 +99,3 @@ part: ""
 V. A. Dr. : Saiva Siddhanta as 'Expounded in
 
 6.Hudson : An Introduction to the study of
-
-நாங்கள் வெளியிட்டுள்ள
-பாரதியார் நூல்கள்
