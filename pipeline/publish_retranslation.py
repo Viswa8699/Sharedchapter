@@ -12,7 +12,7 @@ HAND = {"metamorphosis": {1: range(1, 7)}, "alices-adventures-in-wonderland": {1
         "science-of-getting-rich": {1: range(1, 999)}, "adventures-of-sherlock-holmes": {1: range(1, 28)}, "the-great-gatsby": {1: range(1, 8)},
         "dracula": {1: range(2, 8)}, "meditations": {1: range(1, 9), 2: range(1, 9)}, "white-nights": {1: [1, 2, 3, *range(5, 11)]}}
 WHOLE = {"self-mastery-coue", "as-a-man-thinketh", "the-prophet"}   # written by hand in full: never replaced
-FIX = "retranslate-fixes"   # <slug>.json: {"all": [[regex, new], ...], "paras": {"3.6": [[old, new], ...]}}; live.txt: books already in place
+FIX = "retranslate-fixes"   # <slug>.json: {"all": [[regex, new], ...], "paras": {"3.6": [[old, new], ...]}, "ok": ["3.6"]} (ok: flagged, read and right); live.txt: books already in place
 load = lambda f: json.load(open(f, encoding="utf-8"))
 
 
@@ -35,10 +35,10 @@ for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
         got = load(f"{R}/{f}")["paras"] if os.path.exists(f"{R}/{f}") else {}
         old = load(f"{B}/llm/{f}"); hand = HAND.get(slug, {}).get(n, ())
         out = {str(i): old["paras"][str(i)] if i in hand else mend(n, i, got.get(str(i), "")) if en[i - 1] else "" for i in range(1, len(en) + 1)}
-        bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)]))]
+        bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)])) and (w == "empty" or f"{n}.{i}" not in fx.get("ok", []))]
         new[f] = dict(old, model=load(f"{R}/{f}").get("model", "gemma-4-31b-it"), complete=True, paras=out)
     miss = sum(w == "empty" for *_, w in bad)
-    print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty'][:20]}")
+    print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty']}")
     if check or bad: continue
     for f, o in new.items(): save(f"{B}/llm/{f}", o)
     for f in ("fixes.json", "replace.txt", "polish.json"):
