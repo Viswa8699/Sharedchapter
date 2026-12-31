@@ -14,15 +14,18 @@ jobs:
           - '"sarvam-30b" 12.5'
           - '"translategemma-12b-it" 9 plain'
           - '"gemma-4-26B-A4B-it" 13'
-          - '"gemma-4-E4B-it" 9'
+          - '"unsloth/gemma-4-E4B-it" 9'
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             pipeline
             books/metamorphosis/work
-      - run: |
-          U=$(curl -s -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/repos/ggml-org/llama.cpp/releases/latest | grep -o 'https://[^"]*bin-ubuntu-x64\.\(tar\.gz\|zip\)' | head -1)
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          U=$(gh api "repos/ggml-org/llama.cpp/releases?per_page=8" --jq '[.[].assets[]|select(.name|test("ubuntu-x64\\.(tar\\.gz|zip)$"))][0].browser_download_url // empty')
+          if [ -z "$U" ]; then gh api "repos/ggml-org/llama.cpp/releases?per_page=1" --jq '.[0].assets[].name'; exit 1; fi
           mkdir /tmp/l && cd /tmp/l && curl -sfL -o a "$U" && (tar xzf a || unzip -q a)
-          echo "LLAMA=$(find /tmp/l -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
+          L=$(find /tmp/l -name 'llama-server' | head -1); [ -n "$L" ] || { find /tmp/l | head -40; exit 1; }
+          "$L" --version; echo "LLAMA=$L" >> "$GITHUB_ENV"
       - run: python3 pipeline/small_ai_test.py ${{ matrix.ai }}
