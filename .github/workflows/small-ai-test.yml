@@ -1,0 +1,28 @@
+name: Test small AIs on a free machine
+# One passage through each small open AI, to compare the Tamil and the speed. Started by hand; nothing is saved.
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        ai:
+          - '"GLM-4.7-Flash" 12.5'
+          - '"sarvam-30b" 12.5'
+          - '"translategemma-12b-it" 9 plain'
+          - '"gemma-4-26B-A4B-it" 13'
+          - '"gemma-4-E4B-it" 9'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pipeline
+            books/metamorphosis/work
+      - run: |
+          U=$(curl -s -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/repos/ggml-org/llama.cpp/releases/latest | grep -o 'https://[^"]*bin-ubuntu-x64\.\(tar\.gz\|zip\)' | head -1)
+          mkdir /tmp/l && cd /tmp/l && curl -sfL -o a "$U" && (tar xzf a || unzip -q a)
+          echo "LLAMA=$(find /tmp/l -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
+      - run: python3 pipeline/small_ai_test.py ${{ matrix.ai }}
