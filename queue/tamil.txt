@@ -1,7 +1,6 @@
 # Tamil books, straight from Tamil Wikisource, top line first. Run tamil.yml with mode=queue to import them all at once.
 # Format: <Wikisource page title> | slug=... | skip=<labels to leave out, separated by ;> | author=... | genre=... | year=... | part=<part label, optional> | about=...
 உரிமைப் பெண் | slug=urimai-penn | title=உரிமைப் பெண் | author=பெரியசாமித் தூரன் | genre=சிறுகதைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
-கம்பன் கவித் திரட்டு 4, 5, 6 | slug=kamban-kavi-thirattu-4-6 | title=கம்பன் கவித் திரட்டு (பாகம் 4, 5, 6) | author=சக்திதாசன் சுப்பிரமணியன் | genre=இலக்கியம் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 தமிழ்த் திருமண முறை | slug=thamizh-thirumana-murai | title=தமிழ்த் திருமண முறை | author=மயிலை சிவமுத்து | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 பறிக்கப்பட்ட மாநில உரிமைகள் | slug=parikkappatta-maanila-urimaigal | title=பறிக்கப்பட்ட மாநில உரிமைகள் | author=விடுதலை இராஜேந்திரன் | genre=கட்டுரைகள் | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
 அகத்தியர் ஆராய்ச்சி | slug=agathiyar-aaraaichi | title=அகத்தியர் ஆராய்ச்சி | author=கா. நமச்சிவாய முதலியார் | genre=வரலாறு | hidden=1 | skip=பதிப்புரை;பதிப்பாளர்;அணிந்துரை;வாழ்த்துரை;உள்ளடக்கம்;பொருளடக்கம்;அட்டவணை;^அட்டை;ஆய்வு முன்னுரை;இணைப்புகள்
