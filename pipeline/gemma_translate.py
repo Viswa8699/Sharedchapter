@@ -26,7 +26,7 @@ class Stop(Exception): pass
 
 def clean(t):
     """Take out printed page numbers [32] and note numbers stuck to the end of a sentence (ability.15)."""
-    t = re.sub(r"\s*\[\d{1,3}\]", "", t)
+    t = re.sub(r"\s*\[(?:Pg |பக்கம் |பக். )?\d{1,3}\]", "", t)
     t = re.sub(r"(?<=[A-Za-zÀ-ÿ\u0B80-\u0BFF]{3}[.,;:!?])([”’\"']?)\d{1,3}(?=\s|$)", r"\1", t)
     return re.sub(r"(?<=[A-Za-zÀ-ÿ\u0B80-\u0BFF]{3}[.,;:!?][”’\"'])\d{1,3}(?=\s|$)", "", t).strip()
 

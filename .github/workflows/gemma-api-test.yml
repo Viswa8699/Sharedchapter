@@ -3,12 +3,12 @@ name: Test the free Gemma API
 on:
   workflow_dispatch:
     inputs: { models: { description: "Model names, comma list" } }
-permissions: { contents: read }
+permissions: { contents: read, models: read }
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GITHUB_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v4
         timeout-minutes: 3
