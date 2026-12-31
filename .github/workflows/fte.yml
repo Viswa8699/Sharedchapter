@@ -1,0 +1,36 @@
+name: Look at FreeTamilEbooks
+# Reads the catalogue of freetamilebooks.com (books and their licences); changes nothing here.
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, time, urllib.request, os
+          H = {"User-Agent": "SharedChapterBot/1.0"}; os.makedirs("out", exist_ok=True)
+          def get(u):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60); return r.status, dict(r.headers), r.read()
+              except urllib.error.HTTPError as e: return e.code, {}, e.read()[:500]
+              except Exception as e: return 0, {}, str(e).encode()
+          B = "https://freetamilebooks.com"
+          s, h, b = get(B + "/robots.txt"); print("robots", s, b.decode("utf-8", "replace")[:800])
+          for n, p in (("home", "/"), ("faq", "/faq/"), ("about", "/about/"), ("types", "/wp-json/wp/v2/types")):
+              s, h, b = get(B + p); print(n, s, len(b)); open(f"out/{n}", "wb").write(b); time.sleep(2)
+          T = {}
+          try: T = json.load(open("out/types"))
+          except Exception as e: print("no types", e)
+          print({k: v.get("rest_base") for k, v in T.items()})
+          for k, v in T.items():
+              if k in ("post", "page") or "book" in k:
+                  for pg in range(1, 40):
+                      s, h, b = get(f"{B}/wp-json/wp/v2/{v['rest_base']}?per_page=50&page={pg}")
+                      if s != 200: print(k, pg, s, b[:150]); break
+                      open(f"out/{k}-{pg:02d}.json", "wb").write(b); time.sleep(2)
+                      if pg >= int(h.get("X-WP-TotalPages", h.get("x-wp-totalpages", 99))): print(k, "pages", pg, h.get("X-WP-Total")); break
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: fte, path: out, retention-days: 3 }
