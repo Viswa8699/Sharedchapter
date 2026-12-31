@@ -57,13 +57,13 @@ def one_release(tag, want, left, dry):
     gone = [n for n in have if n not in want]
     print(f"{tag}: {len(want)} books, {len(have)} files in the release, {len(change)} to upload, {len(waiting)} wait for the next run, {len(gone)} to remove", flush=True)
     if dry: return len(change)
-    for n in gone: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}")
+    for n in gone: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}", ok404=True)
     for n in change:
         p, label = want[n]
         # upload under a temporary name first, so the old file stays downloadable until the new one is ready
         new = gh("-X", "POST", f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name=new-{n}",
                  "-H", "Content-Type: application/epub+zip", "--input", p)
-        if n in have: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}")
+        if n in have: gh("-X", "DELETE", f"repos/{REPO}/releases/assets/{have[n]['id']}", ok404=True)   # 404: an earlier try did delete it, only its answer was lost
         gh("-X", "PATCH", f"repos/{REPO}/releases/assets/{new['id']}", "-f", f"name={n}", "-f", f"label={label}")
         time.sleep(1)
     print(tag, "done")
