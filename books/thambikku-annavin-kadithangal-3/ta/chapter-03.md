@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-3"
 chapter: 3
 title_en: ""
-title_ta: "025"
+title_ta: "அத்தியாயம் 25"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 03, பூம்புகார் பதிப்பகம்/025"
 part: ""
 ---
 
-# 025
+# அத்தியாயம் 25
 
 கடிதம் : 134
 

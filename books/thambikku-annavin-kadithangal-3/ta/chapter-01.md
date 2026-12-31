@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-3"
 chapter: 1
 title_en: ""
-title_ta: "023"
+title_ta: "அத்தியாயம் 23"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 03, பூம்புகார் பதிப்பகம்/023"
 part: ""
 ---
 
-# 023
+# அத்தியாயம் 23
 
 கடிதம் : 132
 

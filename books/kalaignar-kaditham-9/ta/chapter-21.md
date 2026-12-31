@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 21
 title_en: ""
-title_ta: "025"
+title_ta: "ஜனநாயகச் சோலை ஜவகர்!"
 source_page: "கலைஞர் கடிதம் 9/025"
 part: ""
 ---
 
-# 025
-
-ஜனநாயகச் சோலை ஜவகர் !
+# ஜனநாயகச் சோலை ஜவகர்!
 
 உடன்பிறப்பே,
 

@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 2
 title_en: ""
-title_ta: "002"
+title_ta: "அண்ணன் வகுத்த வழி!"
 source_page: "கலைஞர் கடிதம் 9/002"
 part: ""
 ---
 
-# 002
-
-அண்ணன் வகுத்த வழி!
+# அண்ணன் வகுத்த வழி!
 
 உடன்பிறப்பே,
 

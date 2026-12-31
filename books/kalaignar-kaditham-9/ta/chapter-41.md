@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 41
 title_en: ""
-title_ta: "045"
+title_ta: "பஞ்சாப் வாஞ்சிநாதன்!"
 source_page: "கலைஞர் கடிதம் 9/045"
 part: ""
 ---
 
-# 045
-
-பஞ்சாப் வாஞ்சிநாதன் !
+# பஞ்சாப் வாஞ்சிநாதன்!
 
 உடன்பிறப்பே,
 

@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 26
 title_en: ""
-title_ta: "030"
+title_ta: "இந்த உடலின் மதிப்பு!"
 source_page: "கலைஞர் கடிதம் 9/030"
 part: ""
 ---
 
-# 030
-
-இந்த உடலின் மதிப்பு!
+# இந்த உடலின் மதிப்பு!
 
 உடன்பிறப்பே,
 

@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 20
 title_en: ""
-title_ta: "024"
+title_ta: "இருக்குமிடம் தேடி"
 source_page: "கலைஞர் கடிதம் 9/024"
 part: ""
 ---
 
-# 024
-
-இருக்குமிடம் தேடி...
+# இருக்குமிடம் தேடி
 
 உடன்பிறப்பே,
 

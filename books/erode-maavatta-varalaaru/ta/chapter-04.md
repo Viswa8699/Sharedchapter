@@ -2,14 +2,12 @@
 book: "erode-maavatta-varalaaru"
 chapter: 4
 title_en: ""
-title_ta: "004-043"
+title_ta: "தொல்பழங்காலம்"
 source_page: "ஈரோடு மாவட்ட வரலாறு/004-043"
 part: ""
 ---
 
-# 004-043
-
-4. தொல்பழங்காலம்
+# தொல்பழங்காலம்
 
 அ) தொல்லுயிரி எச்சங்கள் (FOSSILS)
 

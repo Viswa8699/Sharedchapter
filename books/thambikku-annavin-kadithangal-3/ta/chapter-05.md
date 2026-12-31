@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-3"
 chapter: 5
 title_en: ""
-title_ta: "027"
+title_ta: "அத்தியாயம் 27"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 03, பூம்புகார் பதிப்பகம்/027"
 part: ""
 ---
 
-# 027
+# அத்தியாயம் 27
 
 கடிதம்: 136
 

@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-3"
 chapter: 2
 title_en: ""
-title_ta: "024"
+title_ta: "அத்தியாயம் 24"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 03, பூம்புகார் பதிப்பகம்/024"
 part: ""
 ---
 
-# 024
+# அத்தியாயம் 24
 
 ‘இந்தியர்’ ஆகின்றனர்!! (1)
 

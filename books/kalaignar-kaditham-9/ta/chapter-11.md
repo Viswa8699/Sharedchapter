@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 11
 title_en: ""
-title_ta: "011"
+title_ta: "“தானாடாவிடினும்...”"
 source_page: "கலைஞர் கடிதம் 9/011"
 part: ""
 ---
 
-# 011
-
-“தானாடாவிடினும்...”
+# “தானாடாவிடினும்...”
 
 உடன்பிறப்பே,
 

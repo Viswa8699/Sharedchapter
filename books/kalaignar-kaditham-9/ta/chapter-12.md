@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 12
 title_en: ""
-title_ta: "012"
+title_ta: "ஒரே வழி – உரிய வழி!"
 source_page: "கலைஞர் கடிதம் 9/012"
 part: ""
 ---
 
-# 012
-
-ஒரே வழி – உரிய வழி!
+# ஒரே வழி – உரிய வழி!
 
 உடன்பிறப்பே,
 

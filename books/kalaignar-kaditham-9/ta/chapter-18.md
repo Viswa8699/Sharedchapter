@@ -2,14 +2,12 @@
 book: "kalaignar-kaditham-9"
 chapter: 18
 title_en: ""
-title_ta: "022"
+title_ta: "ஓய்வுக்கு – ஒரு வேலை!"
 source_page: "கலைஞர் கடிதம் 9/022"
 part: ""
 ---
 
-# 022
-
-ஓய்வுக்கு – ஒரு வேலை !
+# ஓய்வுக்கு – ஒரு வேலை!
 
 உடன்பிறப்பே,
 

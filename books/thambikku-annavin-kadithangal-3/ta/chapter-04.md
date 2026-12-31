@@ -2,12 +2,12 @@
 book: "thambikku-annavin-kadithangal-3"
 chapter: 4
 title_en: ""
-title_ta: "026"
+title_ta: "அத்தியாயம் 26"
 source_page: "தம்பிக்கு அண்ணாவின் கடிதங்கள் 03, பூம்புகார் பதிப்பகம்/026"
 part: ""
 ---
 
-# 026
+# அத்தியாயம் 26
 
 கடிதம் : 135
 
