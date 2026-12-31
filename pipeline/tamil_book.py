@@ -106,6 +106,20 @@ def outline(title, depth=0, seen=None):
     return chs
 
 
+def by_scan(page):
+    got, cont = {}, {}
+    while True:
+        j = api(action="query", generator="allpages", gapprefix=page + "/", gaplimit=50, prop="revisions", rvprop="content", rvslots="main", **cont)
+        for p in (j.get("query") or {}).get("pages", []):
+            txt = p["revisions"][0]["slots"]["main"]["content"] if p.get("revisions") else ""
+            m = re.search(r'\bfrom\s*=\s*"?(\d+)', txt)
+            if m and (int(m[1]) not in got or len(p["title"]) > len(got[int(m[1])])): got[int(m[1])] = p["title"]
+        cont = {k: v for k, v in (j.get("continue") or {}).items()}
+        if not cont: break
+        time.sleep(1)
+    return [(got[k], got[k].split("/", 1)[1], "") for k in sorted(got)]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--list"); ap.add_argument("--page"); ap.add_argument("--slug")
@@ -135,8 +149,11 @@ def main():
         for i, (p, l, part) in enumerate(chs, 1):
             print(f"{i:4d}  [{part}]  {l}  ->  {p}")
         return
-    chs = outline(a.page)
-    if a.extra:
+    if a.extra == "*":   # no usable contents page: every sub-page, in the order of the scanned pages it shows
+        chs = by_scan(a.page)
+    else:
+        chs = outline(a.page)
+    if a.extra and a.extra != "*":
         have = {c[0] for c in chs}
         chs = sorted(chs + [(f"{a.page}/{x}", f"{a.page}/{x}", "") for x in a.extra.split(",") if f"{a.page}/{x}" not in have],
                      key=lambda c: [(0, int(x), "") if x.isdigit() else (1, 0, x) for x in re.split(r"(\d+)", c[0]) if x])   # 2 before 10

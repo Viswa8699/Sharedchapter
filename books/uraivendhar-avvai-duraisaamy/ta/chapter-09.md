@@ -2,12 +2,12 @@
 book: "uraivendhar-avvai-duraisaamy"
 chapter: 9
 title_en: ""
-title_ta: "﻿ நூல்கள்"
+title_ta: "நூல்கள்"
 source_page: "உரைவேந்தர் ஒளவை சு. துரைசாமிபிள்ளை/நூல்கள்"
 part: ""
 ---
 
-# ﻿ நூல்கள்
+# நூல்கள்
 
 ஊர்ப்பெயர் - வரலாற்றாராய்ச்சி (அச்சாகவில்லை)
 

@@ -2,12 +2,12 @@
 book: "kalvettil-oorppeyargal"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "அத்தியாயம் 1"
 source_page: "கல்வெட்டில் ஊர்ப்பெயர்கள்/001"
 part: ""
 ---
 
-# 001 →
+# அத்தியாயம் 1
 
 உலகத் தமிழாராய்ச்சி நிறுவனம் International Institute of Tamil Studies டி. டி. டி. ஐ. அஞ்சல், சென்னை- 600 113
 
