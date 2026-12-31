@@ -2,12 +2,12 @@
 book: "samayam-or-uraiyaadal"
 chapter: 3
 title_en: ""
-title_ta: "சமயம் ஓர் உரையாடல்/002"
+title_ta: "அத்தியாயம் 3"
 source_page: "சமயம் ஓர் உரையாடல்/002"
 part: ""
 ---
 
-# சமயம் ஓர் உரையாடல்/002
+# அத்தியாயம் 3
 
 சுந்தர் காளி:
 

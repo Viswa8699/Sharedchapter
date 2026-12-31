@@ -2,12 +2,12 @@
 book: "thodaadha-vaalibam"
 chapter: 9
 title_en: ""
-title_ta: "தொடாத வாலிபம்/009"
+title_ta: "அத்தியாயம் 9"
 source_page: "தொடாத வாலிபம்/009"
 part: ""
 ---
 
-# தொடாத வாலிபம்/009
+# அத்தியாயம் 9
 
 பஜனையால் துன்பம் தீருமா ?
 

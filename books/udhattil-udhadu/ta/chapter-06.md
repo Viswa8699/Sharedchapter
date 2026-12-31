@@ -2,14 +2,12 @@
 book: "udhattil-udhadu"
 chapter: 6
 title_en: ""
-title_ta: "உதட்டில் உதடு/006"
+title_ta: "சம்மதம்"
 source_page: "உதட்டில் உதடு/006"
 part: ""
 ---
 
-# உதட்டில் உதடு/006
-
-சம்மதம்
+# சம்மதம்
 
 ஆண் :
 நி

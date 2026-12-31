@@ -2,12 +2,12 @@
 book: "samayam-or-uraiyaadal"
 chapter: 9
 title_en: ""
-title_ta: "சமயம் ஓர் உரையாடல்/008"
+title_ta: "அத்தியாயம் 9"
 source_page: "சமயம் ஓர் உரையாடல்/008"
 part: ""
 ---
 
-# சமயம் ஓர் உரையாடல்/008
+# அத்தியாயம் 9
 
 சுந்தர் காளி:
 

@@ -2,12 +2,12 @@
 book: "samayam-or-uraiyaadal"
 chapter: 6
 title_en: ""
-title_ta: "சமயம் ஓர் உரையாடல்/005"
+title_ta: "அத்தியாயம் 6"
 source_page: "சமயம் ஓர் உரையாடல்/005"
 part: ""
 ---
 
-# சமயம் ஓர் உரையாடல்/005
+# அத்தியாயம் 6
 
 சுந்தர் காளி:
 

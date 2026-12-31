@@ -2,14 +2,12 @@
 book: "thodaadha-vaalibam"
 chapter: 11
 title_en: ""
-title_ta: "தொடாத வாலிபம்/011"
+title_ta: "தோல் மயக்கம்"
 source_page: "தொடாத வாலிபம்/011"
 part: ""
 ---
 
-# தொடாத வாலிபம்/011
-
-தோல் மயக்கம்
+# தோல் மயக்கம்
 
 அன்பே!
 

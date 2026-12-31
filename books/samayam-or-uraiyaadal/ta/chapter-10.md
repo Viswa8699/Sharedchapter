@@ -2,12 +2,12 @@
 book: "samayam-or-uraiyaadal"
 chapter: 10
 title_en: ""
-title_ta: "சமயம் ஓர் உரையாடல்/009"
+title_ta: "அத்தியாயம் 10"
 source_page: "சமயம் ஓர் உரையாடல்/009"
 part: ""
 ---
 
-# சமயம் ஓர் உரையாடல்/009
+# அத்தியாயம் 10
 
 தொ. ப.:
 

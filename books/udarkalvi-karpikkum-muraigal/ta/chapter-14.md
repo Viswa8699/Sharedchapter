@@ -9,7 +9,7 @@ part: ""
 
 # புறவெளிப்போட்டிகள் (Extramural Competitions)
 
-﻿14. புற வெளிப் போட்டிகள்
+14. புற வெளிப் போட்டிகள்
 
 (EXTRAMURAL COMPETITIONS)
 

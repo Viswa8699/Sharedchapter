@@ -2,12 +2,12 @@
 book: "easwara"
 chapter: 1
 title_en: ""
-title_ta: "001 →"
+title_ta: "அத்தியாயம் 1"
 source_page: "ஈஸ்வர.../001"
 part: ""
 ---
 
-# 001 →
+# அத்தியாயம் 1
 
 ஈஸ்வர...
 

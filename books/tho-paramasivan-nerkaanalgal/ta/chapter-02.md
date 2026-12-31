@@ -2,14 +2,12 @@
 book: "tho-paramasivan-nerkaanalgal"
 chapter: 2
 title_en: ""
-title_ta: "⁠ முன்னுரை"
+title_ta: "முன்னுரை"
 source_page: "தொ. பரமசிவன் நேர்காணல்கள்/002"
 part: ""
 ---
 
-# ⁠ முன்னுரை
-
-முன்னுரை
+# முன்னுரை
 
 நண்பர்களே வணக்கம்.
 

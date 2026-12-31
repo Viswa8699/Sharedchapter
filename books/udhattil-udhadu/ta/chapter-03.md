@@ -2,14 +2,12 @@
 book: "udhattil-udhadu"
 chapter: 3
 title_en: ""
-title_ta: "உதட்டில் உதடு/003"
+title_ta: "நான்கு வேளை"
 source_page: "உதட்டில் உதடு/003"
 part: ""
 ---
 
-# உதட்டில் உதடு/003
-
-நான்கு வேளை
+# நான்கு வேளை
 
 காலை
 
