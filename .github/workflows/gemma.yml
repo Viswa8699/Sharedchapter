@@ -5,14 +5,15 @@ on:
     inputs:
       books: { description: "Book slugs, comma list, or all (retranslate/queue.txt)", default: "all" }
       minutes: { description: "How long to work", default: "315" }
-      workers: { description: "Requests at the same time", default: "12" }
+      model: { description: "gemma-4-31b-it, or gemini-3.1-flash-lite (quick, daily limit)", default: "gemma-4-31b-it" }
+      workers: { description: "Requests at the same time", default: "20" }
 permissions: { contents: write, actions: write }
-concurrency: { group: gemma, cancel-in-progress: false }
+concurrency: { group: "gemma-${{ inputs.model }}", cancel-in-progress: false }
 jobs:
   go:
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", B: "${{ inputs.books }}", M: "${{ inputs.minutes }}", N: "${{ inputs.workers }}" }
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", B: "${{ inputs.books }}", M: "${{ inputs.minutes }}", N: "${{ inputs.workers }}", MODEL: "${{ inputs.model }}" }
     steps:
       - uses: actions/checkout@v4
         timeout-minutes: 6
@@ -35,4 +36,4 @@ jobs:
           for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1
       - if: success() && steps.t.outputs.more == '1' && inputs.books == 'all'
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes="$M" -f workers="$N"
+        run: gh workflow run gemma.yml -R "$GITHUB_REPOSITORY" --ref main -f books=all -f minutes="$M" -f workers="$N" -f model="$MODEL"

@@ -7,15 +7,17 @@ touched. Finished paragraphs are kept, so a run that stops continues where it wa
 import argparse, collections, concurrent.futures as cf, json, os, random, re, threading, time, urllib.error, urllib.request
 
 KEY = re.sub(r"\s", "", os.environ.get("GEMINI_API_KEY", ""))
-MODEL = "gemma-4-31b-it"
+MODEL = os.environ.get("MODEL") or "gemma-4-31b-it"
+QUICK = "gemini-3.1-flash-lite"   # quick and clean; also makes the name lists for Gemma
+SIZE = 9000 if "lite" in MODEL else 2400   # English characters in one request
 LEVEL = os.environ.get("LEVEL") or "minimal"
-URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+URL = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent"
 RULES = re.search(r'RULES = """(.*?)"""', open("pipeline/modal_compare.py", encoding="utf-8").read(), re.S).group(1) + """
 - A child speaking to parents says அப்பா, அம்மா. When a pronoun could mean two people, write whose sister, father or mother it is."""
 ODD = re.compile(r"[A-Za-zÀ-ɏ]|//|\[\[|\]\]|[\u0400-\u052F\u0590-\u0B7F\u0C00-\u0DFF\u0E00-\u1FFF\u3040-\uD7AF\u4E00-\u9FFF]|\u0BCD[\u0BBE-\u0BCC\u0BD7]")
 HOURS = "one two three four five six seven eight nine ten eleven twelve".split()
 STEM = ["ஒன்ற", "ஒன்றே|ஒன்னே", "இரண்ட", "மூன்ற", "நான்க", "ஐந்த", "ஆற", "ஏழ", "எட்ட", "ஒன்பத", "பத்த", "பதினொன்ற|பதினொர", "பன்னிரண்ட"]
-stat = collections.Counter(); lock = threading.Lock(); END = 0.0; pause = 0.0
+stat = collections.Counter(); lock = threading.Lock(); END = 0.0; pause = 0.0; slot = 0.0
 
 
 class Stop(Exception): pass
@@ -28,17 +30,20 @@ def clean(t):
     return re.sub(r"(?<=[A-Za-zÀ-ÿ\u0B80-\u0BFF]{3}[.,;:!?][”’\"'])\d{1,3}(?=\s|$)", "", t).strip()
 
 
-def ask(user, system=RULES, temp=0.3, out=8000, level=None):
+def ask(user, system=RULES, temp=0.3, out=16000, level=None, model=None):
     """One request. Waits and tries again when Google is busy (503) or a limit is reached (429)."""
-    global pause
-    n = 0
+    global pause, slot
+    model, n = model or MODEL, 0
     while True:
         wait = pause - time.time()
         if time.time() + max(wait, 0) > END: raise Stop
         if wait > 0: time.sleep(wait)
+        if "lite" in model:   # 15 requests a minute are allowed
+            with lock: slot = max(slot + 4.6, time.time()); at = slot
+            time.sleep(max(0, at - time.time()))
         body = {"systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
                 "generationConfig": {"temperature": temp, "maxOutputTokens": out, "topP": 0.85, "thinkingConfig": {"thinkingLevel": level or LEVEL}}}
-        q = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={"x-goog-api-key": KEY, "content-type": "application/json"})
+        q = urllib.request.Request(URL % model, data=json.dumps(body).encode(), headers={"x-goog-api-key": KEY, "content-type": "application/json"})
         t = time.time()
         try:
             r = json.load(urllib.request.urlopen(q, timeout=240))
@@ -102,11 +107,11 @@ def names(slug, chapters, turn=0):
               + "\n\nFor every one that names a character or place, write one line: English = Tamil (அவன்), with the pronoun a Tamil author would use for this character "
               "through the whole book in brackets: அவன், அவள், அவர், அது; none for a place. Spell real names (Hans = ஹான்ஸ்) the usual Tamil way, but TRANSLATE every name that is an ordinary word "
               "or a title, never write English words in Tamil letters: Swallow = தூக்கணாங்குருவி, Happy Prince = மகிழ்ச்சியான இளவரசன், King = அரசர், Town Councillors = நகர சபை உறுப்பினர்கள். From the common phrases take only those that name a person by office or work (chief clerk = தலைமை எழுத்தர் (அவர்)). Leave out all other words. Only the lines.",
-              "You know English classics and how Tamil publishers write their names.", 0.1, 3000)
+              "You know English classics and how Tamil publishers write their names.", 0.1, 3000, model=QUICK)
     L = [f"{a.strip()} = {b.strip()}" for a, b in re.findall(r"^[\s*•|\d.-]*([A-Za-z][\w .'’-]{0,50}?)[*\s]*[=:|–][*\s]*([\u0B80-\u0BFF][^A-Za-z=|*\n]{1,60})", got, re.M)]
     if not L and top:   # never go on without a list: names would be spelled differently from page to page
         print(slug, "no usable name list, answer was:", got[:600], flush=True)
-        if turn < 3: return names(slug, chapters, turn + 1)
+        if turn < 1: return names(slug, chapters, turn + 1)
     os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(slug, "names:", "; ".join(L)[:1500], flush=True)
     return L
@@ -139,6 +144,12 @@ def passage(slug, n, ids, ps, L, store):
         json.dump(store, open(f"retranslate/{slug}/chapter-{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def order():
+    """The quick model takes the well-known books, then the longest; Gemma takes the short ones: never the same book at once."""
+    first, rest = (x.split() for x in open("retranslate/queue.txt").read().split("---"))
+    return first + rest[::-1] if "lite" in MODEL else rest
+
+
 def main():
     global END
     a = argparse.ArgumentParser(); a.add_argument("--books", required=True); a.add_argument("--minutes", type=float, default=30)
@@ -148,7 +159,7 @@ def main():
     t0 = time.time(); END = t0 + a.minutes * 60; chars = 0
     try:
         with cf.ThreadPoolExecutor(a.workers) as ex:
-            for slug in (open("retranslate/queue.txt").read().split() if a.books == "all" else a.books.split(",")):
+            for slug in (order() if a.books == "all" else a.books.split(",")):
                 fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
                 if slug in live: continue
                 ch = {int(f[8:-5]): [clean(" ".join(s["en"] for s in p)) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
@@ -165,7 +176,7 @@ def main():
                     left, run, size = [i for i in range(1, len(ps) + 1) if ps[i - 1] and (str(i) not in st["paras"]
                             or str(i) in st["flags"] and st.setdefault("tries", {}).get(str(i), 0) < 1)], [], 0
                     for i in left + [None]:
-                        if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > 2400):
+                        if run and (i is None or i != run[-1] + 1 or size + len(ps[i - 1]) > SIZE):
                             jobs.append(ex.submit(passage, slug, n, run, ps, L, st)); run, size = [], 0
                         if i: run.append(i); size += len(ps[i - 1]); chars += len(ps[i - 1])
                 stop = 0

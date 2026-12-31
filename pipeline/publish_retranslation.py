@@ -36,7 +36,7 @@ for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
         old = load(f"{B}/llm/{f}"); hand = HAND.get(slug, {}).get(n, ())
         out = {str(i): old["paras"][str(i)] if i in hand else mend(n, i, got.get(str(i), "")) if en[i - 1] else "" for i in range(1, len(en) + 1)}
         bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)]))]
-        new[f] = dict(old, model="gemma-4-31b-it", complete=True, paras=out)
+        new[f] = dict(old, model=load(f"{R}/{f}").get("model", "gemma-4-31b-it"), complete=True, paras=out)
     miss = sum(w == "empty" for *_, w in bad)
     print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty'][:20]}")
     if check or bad: continue
