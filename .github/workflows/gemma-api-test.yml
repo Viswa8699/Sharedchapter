@@ -1,6 +1,8 @@
 name: Test the free Gemma API
 # One small passage through Google's free Gemma API, to see that the key works and which limits apply. Nothing is saved.
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs: { models: { description: "Model names, comma list" } }
 permissions: { contents: read }
 jobs:
   test:
@@ -15,4 +17,5 @@ jobs:
             pipeline
             books/metamorphosis/work
             books/alices-adventures-in-wonderland/work
-      - run: python3 pipeline/gemma_api_test.py
+      - run: python3 pipeline/gemma_api_test.py "$MODELS"
+        env: { MODELS: "${{ inputs.models }}" }
