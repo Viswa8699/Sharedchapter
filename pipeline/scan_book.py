@@ -5,6 +5,7 @@
   python pipeline/scan_book.py --make batch.txt --scans <dir>               books/<slug>/ (hidden) for every line
       batch.txt: <scan name without .json.xz> | slug=… | title=… | author=… | genre=… | year=… | about=… | skip=<regex> | level=<1-4> | from=<page> | to=<page>
                   | add=<page>:<title>;… (a chapter whose heading is missing) | merge=<regex of headings that start nothing> | name=<n>:<title>;…
+                  | heads=<regex: every heading that matches starts a chapter> | per=<so many short scenes to a chapter> | split=<letters: cut longer chapters into parts> | drop=<regex: short lines to leave out> | end=<text: the last chapter stops before it> | start=<text: the first chapter begins after it>
 
 Chapters start where a centred heading stands that the contents page also lists; without a usable contents page, at the headings
 of the largest print that gives a sensible number of chapters. A paragraph cut by the end of a page is joined again."""
@@ -39,7 +40,7 @@ def template(m):
     if name in ("ts", "fs", "left margin", "pline", "letter-spacing", "block center", "center block"): t = pos[-1] if pos else ""
     elif name in ("dtpl", "tlr", "tl"): t = " ".join(pos)
     elif name == "largeinitial" : t = pos[0] if pos else ""
-    else: t = max(pos, key=len) if pos else ""
+    else: pos = [x for x in pos if not re.fullmatch(r"\s*[\d.]+(em|px|%)\s*", x)]; t = max(pos, key=len) if pos else ""
     if name in SIZE: return f"\x01{SIZE[name]}" + t.strip() + "\x02"
     if name in ("center", "c", "centered box"): return "\n\n\x03" + t.strip() + "\x04\n\n"
     if name in ("block center", "center block"): return "\n\n\x05" + t.strip("\n") + "\x06\n\n"
@@ -49,7 +50,7 @@ def template(m):
 
 def page(t):
     """[(kind, size, text)] of one page: kind h = heading, p = prose, v = verse."""
-    t = t.replace("\ufeff", "").replace("\u200b", "").replace("\u200e", "").replace("\u00ad", "").replace("\u200d", "").replace("\r", "")
+    t = t.replace("\ufeff", "").replace("\u200b", "").replace("\u200e", "").replace("\u00ad", "").replace("\u200d", "").replace("\u200c", "").replace("\r", "")
     t = re.sub(r"<noinclude>.*?</noinclude>|<!--.*?-->|<ref[^>/]*>.*?</ref>|<ref[^>]*/>|<references[^>]*>|</?section[^>]*>|__[A-Z]+__|\{\|.*?\|\}|\[\[(?:File|Image|படிமம்|பகுப்பு|Category):[^\]]*\]\]", "", t, flags=re.S)
     t = re.sub(r"<center>(.*?)</center>", lambda m: "\n\n{{c|" + m[1].replace("|", "|") + "}}\n\n", t, flags=re.S | re.I)
     t = re.sub(r"<big>(.*?)</big>", r"{{larger|\1}}", t, flags=re.S); t = re.sub(r"<poem[^>]*>(.*?)</poem>", "\n\n\x05\\1\x06\n\n", t, flags=re.S); t = re.sub(r"<br\s*/?>", "\n", t)
@@ -112,11 +113,12 @@ PRESS = re.compile(r"(நிலையம்|பதிப்பகம்|வெ�
 PART = re.compile(r"^\W*(\d+|[IVXLC]+|ஒன்று|இரண்டு|மூன்று|நான்கு|ஐந்து|ஆறு|ஏழு|எட்டு|ஒன்பது|பத்து|(அத்தியாயம்|அதிகாரம்|பகுதி|பாகம்|காட்சி|அங்கம்|இயல்|காண்டம்)\W*\S{0,8})\W*$")
 
 
-def chapters(d, book="", level=None, a=None, z=None, add=(), merge=None):
-    P = parts(d, a, z); T, last = contents(d); nb = norm(book); how, best = "", None
+def chapters(d, book="", level=None, a=None, z=None, add=(), merge=None, heads=None, drop=None):
+    P = [b for b in parts(d, a, z) if not (drop and len(b[2]) < 110 and re.search(drop, b[2]))]; T, last = contents(d); nb = norm(book); how, best = "", None
     H = [(i, s, t) for i, (k, s, t, n) in enumerate(P) if k == "h"]
     size = lambda starts: [sum(len(P[j][2]) for j in range(x, y)) for x, y in zip(starts, starts[1:] + [len(P)])]
-    if len(T) >= 3 and not level:   # walk through the contents in order; each title is looked for after the one before it
+    if heads is not None: best, how = {i: re.sub(r"\s*[-–—]+\s*(?=\d)", " ", t) for i, s, t in H if heads and re.search(heads, t)}, "heads"
+    if best is None and len(T) >= 3 and not level:   # walk through the contents in order; each title is looked for after the one before it
         cand = [(i, norm(re.sub(r"^\W*[\dIVX]+\W+", "", t))) for i, (k, s, t, n) in enumerate(P) if n > last and (k == "h" or len(t) < 75 and "\n" not in t)]
         at, i0, seen = {}, -1, 0
         for x in T:
@@ -130,13 +132,13 @@ def chapters(d, book="", level=None, a=None, z=None, add=(), merge=None):
             if hit and (not at or True): at[hit[0]] = x; seen += 1; i0 = hit[0]
         cover = sum(size(sorted(at))) / max(1, sum(len(x[2]) for x in P)) if at else 0
         if seen >= .8 * len(T) and cover > .7: best, how = at, f"contents {seen}/{len(T)}"
-    if not best:
+    if best is None:
         tot = sum(len(x[2]) for x in P)
         for lv in ([level] if level else (5, 4, 3, 2, 1)):
             at = {i: t for i, s, t in H if s >= lv and norm(t) != nb and P[i][3] > last}
             n = len([x for x in size(sorted(at)) if x > 400]) if at else 0
             if n >= 3 and (tot / n < 45000 or n >= 12): best, how = at, f"size {lv}"; break
-    if not best: return None, P, T, "no chapters"
+    if not best and not add: return None, P, T, "no chapters"
     num = lambda s: int(m[1]) if (m := re.match(r"\W*(?:(?:அத்தியாயம்|அதிகாரம்|இயல்|காட்சி|கதிர்க்? ?கொத்து|கதை)\W*)?(\d{1,3})(?!\d)", s)) else None
     st = sorted(best)   # a number left out between two numbered headings: its heading was printed in another size
     for x, y in zip([-1] + st, st):
@@ -165,6 +167,29 @@ def chapters(d, book="", level=None, a=None, z=None, add=(), merge=None):
     return [c for c in out if sum(len(b[2]) for b in c[1]) >= 200], P, T, how
 
 
+def group(C, per):
+    """Short scenes of a play, so many to a chapter."""
+    out = []
+    for i in range(0, len(C), per):
+        g = C[i:i + per]; a, b = ((re.findall(r"\d+", x[0]) or [""])[i] for x, i in ((g[0], 0), (g[-1], -1))); word = re.sub(r"\s*\d.*$", "", g[0][0]).rstrip(" .-–:")
+        out.append((f"{word} {a}–{b}" if a and b and a != b else g[0][0], [x for t, body in g for x in [("h", 1, t, 0), *body]]))
+    return out
+
+
+def split(C, size):
+    """A long run without headings is cut into parts of about that many letters, between two paragraphs."""
+    out = []
+    for t, body in C:
+        tot = sum(len(b[2]) for b in body); k = round(tot / size)
+        if k < 2 or tot < 1.5 * size: out.append((t, body)); continue
+        parts, done = [[]], 0
+        for b in body:
+            if done >= tot * len(parts) / k and len(parts) < k and len(b[2]) > 30 and not (parts[-1] and parts[-1][-1][0] == "h"): parts.append([])
+            parts[-1].append(b); done += len(b[2])
+        out += [(f"பகுதி {i}" if len(C) == 1 else f"அத்தியாயம் {m[1]} (பகுதி {i})" if (m := re.fullmatch(r"\W*(\d+)\W*", t)) else f"{t} – {i}", x) for i, x in enumerate(parts, 1)]
+    return out
+
+
 def gaps(d):
     """Pages the scan lacks: where the printed page number runs ahead of the scan's page number. [(scan page, pages lost)]"""
     K = sorted(k for k in d if k); pn = {}
@@ -181,7 +206,7 @@ def gaps(d):
 def text(body):
     o = []
     for k, s, t, _ in body:
-        t = re.sub(r"\s+([,.;:?!])", r"\1", t).strip()
+        t = re.sub(r"[ \t]+([,.;:?!])", r"\1", re.sub(r"(?m)^[ \t]*:+[ \t]*", "", t)).strip()
         if k == "h":
             if s == 0 and re.fullmatch(r"\W*\d+\W*", t): continue   # a page number
             if re.search("[\u0B80-\u0BFF]{2}", t) or re.fullmatch(r"\W*\d+\W*", t): o.append("* * *" if re.fullmatch(r"\W*\d+\W*", t) else t)
@@ -192,8 +217,9 @@ def text(body):
 
 def clean(t):
     t = re.sub(r"\bhw[es]\|([^|\n]*)\|(\S*)", r"\2", t); t = re.sub(r"\b(right|center|larger|smaller|gap|rule)\|", "", t)
+    t = re.sub(r"(?m)^ *\d ?= ?\d+px *$|(?<=\s)\d=\d+px(?=\s|$)", "", t)
     t = re.sub(r"(?m)^[:;*#|  \t]+(?=\S)", lambda m: m[0] if "* *" in m[0] else "", t); t = re.sub(r"[{}|\\]|_{2,}", " ", t)
-    return re.sub(r"[ \t]{2,}", " ", re.sub(r" +([,.;?!])", r"\1", t)).strip()
+    return re.sub(r"[ \t]{2,}", " ", re.sub(r" +([,.;?!])", r"\1", re.sub(r"(?<=\S):{2,3}(?=\S)", " ", t))).strip()
 
 
 END = re.compile(r"^\W*(-*\s*)?(முற்றும்|முற்றிற்று|முற்றுப் ?பெற்றது|சுபம்)\W*$")
@@ -225,10 +251,14 @@ def main():
     for line in open(a.make, encoding="utf-8"):
         if not line.strip() or line[0] == "#": continue
         x = [p.strip() for p in line.split(" | ")]; o = dict(p.split("=", 1) for p in x[1:]); slug = o["slug"]; dr = f"books/{slug}"; d = load(f"{a.scans}/{x[0]}.json.xz")
-        C, P, T, how = chapters(d, o["title"], int(o.get("level", 0)) or None, int(o.get("from", 0)), int(o.get("to", 0)), [(int(x.split(":")[0]), x.split(":", 1)[1]) for x in o.get("add", "").split(";") if x], o.get("merge")); skip = re.compile(o["skip"]) if o.get("skip") else None
+        C, P, T, how = chapters(d, o["title"], int(o.get("level", 0)) or None, int(o.get("from", 0)), int(o.get("to", 0)), [(int(x.split(":")[0]), x.split(":", 1)[1]) for x in o.get("add", "").split(";") if x], o.get("merge"), o.get("heads"), o.get("drop")); skip = re.compile(o["skip"]) if o.get("skip") else None
         C = [c for c in C or [] if not SKIP.match(c[0]) and not (skip and skip.search(c[0]))]
         if not C: print("NO CHAPTERS", slug); continue
-        body = C[-1][1]; i = next((i for i, b in enumerate(body) if o.get("end") and o["end"] in b[2]), None); body, off = (body[:i], body[i:]) if i else trim(body); C[-1] = (C[-1][0], body)
+        
+        if o.get("start"): b0 = C[0][1]; i = next((i for i, b in enumerate(b0) if o["start"] in b[2]), None); C[0] = (C[0][0], b0[i + 1:] if i is not None else b0)
+        body = C[-1][1]; i = next((i for i, b in enumerate(body) if o.get("end") and o["end"] == b[2].strip()), None) or next((i for i, b in enumerate(body) if o.get("end") and o["end"] in b[2]), None); body, off = (body[:i], body[i:]) if i else trim(body); C[-1] = (C[-1][0], body)
+        if o.get("per"): C = group(C, int(o["per"]))
+        if o.get("split"): C = split(C, int(o["split"]))
         os.makedirs(dr + "/ta", exist_ok=True); titles = {}; names = {int(x.split(":")[0]): x.split(":", 1)[1] for x in o.get("name", "").split(";") if x}
         for g in glob.glob(dr + "/ta/*.md"): os.remove(g)
         for n, (t, body) in enumerate(C, 1):

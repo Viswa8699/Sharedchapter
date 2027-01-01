@@ -197,7 +197,8 @@ def skel(t):
         if k: out.append(k)
     return " ".join(out)
 
-AUTH_ROM = {"கல்கி": "Kalki", "பாரதிதாசன்": "Bharathidasan", "சுப்பிரமணிய பாரதியார்": "Bharathiyar",
+AUTH_ROM = {"ஆ. கார்மேகக் கோனார்": "A. Karmega Konar", "இராபர்ட்டு கால்டுவெல்": "Robert Caldwell", "எம். எஸ். நடேச அய்யர்": "M. S. Natesa Iyer", "ஏ. வி. பி. ஆசைத்தம்பி": "A. V. P. Asaithambi", "க. வெள்ளைவாரணனார்": "K. Vellaivarananar", "திருக்குறளார் வீ. முனுசாமி": "V. Munusamy", "ந. சஞ்சீவி": "N. Sanjeevi", "பாரதி அ. சீனிவாசன்": "Bharathi A. Srinivasan", "பாலாசாஹேப் பந்த் பிரதிநிதி": "Balasaheb Pant Pratinidhi", "பி. டி. சீனிவாச அய்யங்கார்": "P. T. Srinivasa Iyengar", "புலியூர்க் கேசிகன்": "Puliyur Kesikan", "மறைமலையடிகள்": "Maraimalai Adigal", "மாக்சிம் கார்க்கி": "Maxim Gorky", "மு. இராகவையங்கார்": "M. Raghava Iyengar", "லியோ டால்ஸ்டாய்": "Leo Tolstoy", "வயலூர் சண்முகம்": "Vayalur Shanmugam",
+            "கல்கி": "Kalki", "பாரதிதாசன்": "Bharathidasan", "சுப்பிரமணிய பாரதியார்": "Bharathiyar",
             "கம்பர்": "Kambar", "இளங்கோவடிகள்": "Ilango Adigal", "திருவள்ளுவர்": "Thiruvalluvar",
             "மாயூரம் வேதநாயகம் பிள்ளை": "Vedanayagam Pillai",
             "அ. க. நவநீதகிருட்டிணன்": "A. K. Navaneethakrishnan", "அ. கி. மூர்த்தி": "A. K. Moorthy", "அ. ச. ஞானசம்பந்தன்": "A. S. Gnanasambandan",
