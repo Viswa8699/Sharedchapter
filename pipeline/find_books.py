@@ -10,7 +10,7 @@ import bz2, collections, csv, glob, io, json, os, re, sys, time, urllib.parse, u
 import xml.etree.ElementTree as ET
 
 UA = "SharedChapterBot/1.0 (https://sharedchapter.org; free Tamil reading)"
-OUT = "queue/found"; os.makedirs(OUT, exist_ok=True)
+OUT = "queue/found"
 WORD = re.compile(r"[\u0B80-\u0BFF]{3,}")
 
 
@@ -93,9 +93,11 @@ def storyweaver():
     return {"meta": d.get("metadata"), "first": d.get("data", [])[:24]}
 
 
-for name, fn in (("gutenberg", gutenberg), ("archive", archive), ("storyweaver", storyweaver), ("madurai", None), ("wikisource", wikisource)):
-    if len(sys.argv) > 1 and name not in sys.argv[1:]: continue
-    try:
-        if fn is None: open(f"{OUT}/madurai.html", "wb").write(get("https://www.projectmadurai.org/pmworks.html").read()); print("madurai ok", flush=True); continue
-        o = fn(); json.dump(o, open(f"{OUT}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True); print(name, len(o), flush=True)
-    except Exception as e: print(name, "FAILED:", type(e).__name__, e, flush=True)
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    for name, fn in (("gutenberg", gutenberg), ("archive", archive), ("storyweaver", storyweaver), ("madurai", None), ("wikisource", wikisource)):
+        if len(sys.argv) > 1 and name not in sys.argv[1:]: continue
+        try:
+            if fn is None: open(f"{OUT}/madurai.html", "wb").write(get("https://www.projectmadurai.org/pmworks.html").read()); print("madurai ok", flush=True); continue
+            o = fn(); json.dump(o, open(f"{OUT}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True); print(name, len(o), flush=True)
+        except Exception as e: print(name, "FAILED:", type(e).__name__, e, flush=True)

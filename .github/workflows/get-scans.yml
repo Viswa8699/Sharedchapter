@@ -1,0 +1,17 @@
+name: Get scanned Tamil books (text only)
+# Started by hand. Puts the books named in queue/scans.txt on the branch "scans" (one commit, replaced each time).
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: get-scans, cancel-in-progress: false }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: "pipeline\nqueue" }
+      - run: python3 pipeline/get_scans.py
+      - run: |
+          mkdir /tmp/b; mv scans /tmp/b/; cd /tmp/b; git init -q -b scans; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scans; git commit -qm "Text of open Tamil books from Wikisource"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" scans
