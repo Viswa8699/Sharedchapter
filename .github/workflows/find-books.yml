@@ -1,0 +1,21 @@
+name: Find Tamil books (lists only)
+# Started by hand. Lists open Tamil books we do not have yet in queue/found/; imports nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "Sources, space separated (empty: all)", default: "" }
+permissions: { contents: write }
+concurrency: { group: find-books, cancel-in-progress: false }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - env: { O: "${{ inputs.only }}" }
+        run: python3 pipeline/find_books.py $O
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue/found; git commit -qm "Lists of open Tamil books [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1
