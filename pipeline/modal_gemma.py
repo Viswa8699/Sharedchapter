@@ -43,18 +43,15 @@ def work(run: str, books: list, hours: float, repair: bool = False, ready: dict 
     llm = LLM(model=REPO, max_model_len=8192, gpu_memory_utilization=0.94, limit_mm_per_prompt={"image": 0}, trust_remote_code=True,
               **({} if repair else {"speculative_config": {"model": HELPER, "num_speculative_tokens": 4}}))
     allowed = None
-    if repair:   # tokens of Tamil letters, digits, signs and the end marks: no other alphabet can slip in
-        from transformers import GenerationConfig
-        tok = llm.get_tokenizer(); e = GenerationConfig.from_pretrained(REPO).eos_token_id
-        good = re.compile(r"[\s\u2581\u0B80-\u0BFF0-9!-/:-@\[-`{-~\u00B0\u00BC-\u00BE\u2010-\u2026\u20B9]+")
-        allowed = sorted({i for w, i in tok.get_vocab().items() if good.fullmatch(w)} | set(e if isinstance(e, list) else [e]) | {tok.eos_token_id})
-        print(len(allowed), "tokens allowed", flush=True)
+    if repair:   # only Tamil letters, digits and signs can be written: no other alphabet can slip in
+        from vllm.sampling_params import StructuredOutputsParams
+        allowed = StructuredOutputsParams(regex="[\n -@\\[\\]\u2010-\u2026\u20B9\u00B0\u00BC-\u00BE\u0B80-\u0BFF]+")
     print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 
     def ask(users, temp, system=G.RULES, most=3400, only=None):
         t = time.time()
         r = llm.chat([[{"role": "system", "content": system}, {"role": "user", "content": u}] for u in users],
-                     SamplingParams(temperature=temp, top_p=0.9, max_tokens=most, allowed_token_ids=only), use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
+                     SamplingParams(temperature=temp, top_p=0.9, max_tokens=most, structured_outputs=only), use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
         n = sum(len(o.outputs[0].token_ids) for o in r)
         print(f"{len(users)} asked, {n} tokens, {time.time() - t:.0f}s, {n / (time.time() - t):.0f} tok/s, {(time.time() - t0) / 60:.1f} min in all", flush=True)
         return [o.outputs[0].text for o in r]
