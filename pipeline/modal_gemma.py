@@ -25,28 +25,36 @@ def fetch():
 
 
 @app.function(image=image, gpu=GPU, volumes={"/cache": cache}, secrets=secrets, timeout=9000)
-def work(run: str, books: list, hours: float):
-    """books: [{slug, title, author, about, titles, chapters: {n: [paragraph, ...]}}] in order of importance. Yields finished pieces."""
+def work(run: str, books: list, hours: float, repair: bool = False, ready: dict = None, metas: list = ()):
+    """books: [{slug, title, author, about, titles, chapters: {n: [paragraph, ...]}}] in order of importance. Yields finished pieces.
+    repair: b["only"] = {n: [paragraph number, ...]} are the ones to do, one by one, and only Tamil letters can be written."""
     t0 = time.time(); os.chdir("/root"); sys.path.insert(0, "/root/pipeline")
     import gemma_translate as G
     keep = f"/cache/new-books/{run}.jsonl"; os.makedirs(os.path.dirname(keep), exist_ok=True)
     old = [json.loads(x) for x in open(keep, encoding="utf-8")] if os.path.exists(keep) else []   # an earlier try of the same run
     yield from old
     have = {(o["slug"], o["n"], i) for o in old if o["kind"] == "paras" for i in o["paras"]}
-    names = {o["slug"]: o["names"] for o in old if o["kind"] == "names"}; metas = {o["slug"] for o in old if o["kind"] == "meta"}
+    names = {**(ready or {}), **{o["slug"]: o["names"] for o in old if o["kind"] == "names"}}; metas = set(metas) | {o["slug"] for o in old if o["kind"] == "meta"}
 
     def out(items):
         with open(keep, "a", encoding="utf-8") as f: f.writelines(json.dumps(o, ensure_ascii=False) + "\n" for o in items)
         cache.commit(); return items
     from vllm import LLM, SamplingParams
     llm = LLM(model=REPO, max_model_len=8192, gpu_memory_utilization=0.94, limit_mm_per_prompt={"image": 0}, trust_remote_code=True,
-              speculative_config={"model": HELPER, "num_speculative_tokens": 4})
+              **({} if repair else {"speculative_config": {"model": HELPER, "num_speculative_tokens": 4}}))
+    allowed = None
+    if repair:   # tokens of Tamil letters, digits, signs and the end marks: no other alphabet can slip in
+        from transformers import GenerationConfig
+        tok = llm.get_tokenizer(); e = GenerationConfig.from_pretrained(REPO).eos_token_id
+        good = re.compile(r"[\s\u2581\u0B80-\u0BFF0-9!-/:-@\[-`{-~\u00B0\u00BC-\u00BE\u2010-\u2026\u20B9]+")
+        allowed = sorted({i for w, i in tok.get_vocab().items() if good.fullmatch(w)} | set(e if isinstance(e, list) else [e]) | {tok.eos_token_id})
+        print(len(allowed), "tokens allowed", flush=True)
     print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 
-    def ask(users, temp, system=G.RULES, most=3400):
+    def ask(users, temp, system=G.RULES, most=3400, only=None):
         t = time.time()
         r = llm.chat([[{"role": "system", "content": system}, {"role": "user", "content": u}] for u in users],
-                     SamplingParams(temperature=temp, top_p=0.9, max_tokens=most), use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
+                     SamplingParams(temperature=temp, top_p=0.9, max_tokens=most, allowed_token_ids=only), use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
         n = sum(len(o.outputs[0].token_ids) for o in r)
         print(f"{len(users)} asked, {n} tokens, {time.time() - t:.0f}s, {n / (time.time() - t):.0f} tok/s, {(time.time() - t0) / 60:.1f} min in all", flush=True)
         return [o.outputs[0].text for o in r]
@@ -73,16 +81,16 @@ def work(run: str, books: list, hours: float):
     for b in books:
         for n, ps in b["chapters"].items():
             run_, size = [], 0
-            for i in [i for i in range(1, len(ps) + 1) if ps[i - 1] and (b["slug"], n, str(i)) not in have] + [None]:
-                if run_ and (i is None or i != run_[-1] + 1 or size + len(ps[i - 1]) > SIZE): jobs.append((b, n, run_, ps)); run_, size = [], 0
+            for i in [i for i in range(1, len(ps) + 1) if ps[i - 1] and (b["slug"], n, str(i)) not in have and ("only" not in b or i in b["only"].get(n, []))] + [None]:
+                if run_ and (i is None or "only" in b or i != run_[-1] + 1 or size + len(ps[i - 1]) > SIZE): jobs.append((b, n, run_, ps)); run_, size = [], 0
                 if i: run_.append(i); size += len(ps[i - 1])
     print(len(jobs), "passages to do", flush=True)
     for s in range(0, len(jobs), BATCH):
         if time.time() - t0 > hours * 3600: print("time is up", flush=True); break
         part, best, bad = jobs[s:s + BATCH], {}, []
-        for turn in range(2):   # what is still wrong after one more try goes to the free Google bot
+        for turn in range(4 if repair else 2):   # what is still wrong after one more try goes to the free Google bot
             asks = [(j, j[2], "") for j in part] if not turn else bad
-            for (j, ids, _), a in zip(asks, ask([question(j[0], j[1], ids, j[3], h) for j, ids, h in asks], 0.3 + 0.1 * turn)):
+            for (j, ids, _), a in zip(asks, ask([question(j[0], j[1], ids, j[3], h) for j, ids, h in asks], 0.3 + 0.1 * turn, only=allowed)):
                 got = G.split(a)
                 for i in ids:
                     k, t = (j[0]["slug"], j[1], i), got.get(i, "")
@@ -106,25 +114,40 @@ def work(run: str, books: list, hours: float):
 
 
 @app.local_entrypoint()
-def main(run: str, hours: float = 2.0, limit: int = 0, chapters: int = 0):
+def main(run: str, hours: float = 2.0, limit: int = 0, chapters: int = 0, repair: bool = False):
     sys.path.insert(0, "pipeline")
-    from gemma_translate import clean
+    from gemma_translate import clean, problem
     books = []
     for slug in [x for x in open("queue/new-english.txt").read().split("\n") if x and x[0] != "#"][:limit or None]:
-        fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))[:chapters or None]
+        fs = sorted((f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f)), key=lambda f: int(f[8:-5]))[:chapters or None]
         W, b = [json.load(open(f"books/{slug}/work/{f}", encoding="utf-8")) for f in fs], json.load(open(f"books/{slug}/book.json", encoding="utf-8"))
         books.append({"slug": slug, "title": b["title_en"], "author": b["author_en"], "about": b.get("about_en", ""), "titles": [w["title_en"] for w in W],
                       "chapters": {str(n): [clean(" ".join(s["en"] for s in p)) for p in w["paras"]] for n, w in enumerate(W, 1)}})
+    ready, metas = {}, []
+    if repair:   # only what is missing or flagged
+        for b in books:
+            d = f"retranslate/{b['slug']}"
+            if not os.path.exists(f"{d}/meta.txt"): continue
+            ready[b["slug"]] = json.load(open(f"{d}/names.json", encoding="utf-8")); metas.append(b["slug"]); b["only"] = {}
+            for n, ps in b["chapters"].items():
+                f = f"{d}/chapter-{int(n):02d}.json"; got = json.load(open(f, encoding="utf-8"))["paras"] if os.path.exists(f) else {}
+                if ids := [i for i, p in enumerate(ps, 1) if p and problem(p, clean(got.get(str(i), "")))]: b["only"][n] = ids
+        print("to repair:", sum(len(x) for b in books for x in b.get("only", {}).values()), flush=True)
     print(len(books), "books,", sum(len(p) for b in books for ps in b["chapters"].values() for p in ps), "English characters", flush=True)
     fetch.remote()
     total = {(b["slug"], n): len(ps) for b in books for n, ps in b["chapters"].items()}
-    for o in work.remote_gen(run, books, hours):
+    for o in work.remote_gen(run, books, hours, repair, ready, metas):
         d = f"retranslate/{o['slug']}"; os.makedirs(d, exist_ok=True)
         if o["kind"] == "names": json.dump(o["names"], open(f"{d}/names.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); continue
         if o["kind"] == "meta": open(f"{d}/meta.txt", "w", encoding="utf-8").write(o["text"].strip() + "\n"); continue
         f = f"{d}/chapter-{int(o['n']):02d}.json"
         st = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {"model": "gemma-4-31b-it", "total": total[(o["slug"], o["n"])], "paras": {}, "flags": {}}
-        st["paras"].update(o["paras"]); st["flags"].update(o["flags"]); json.dump(st, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        en = next(b for b in books if b["slug"] == o["slug"])["chapters"][o["n"]]
+        for i, t in o["paras"].items():
+            if i in o["flags"] and st["paras"].get(i) and not problem(en[int(i) - 1], clean(st["paras"][i])): continue
+            st["paras"][i] = t; st["flags"].pop(i, None)
+            if i in o["flags"]: st["flags"][i] = o["flags"][i]
+        json.dump(st, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for b in books:
         got = [json.load(open(f"retranslate/{b['slug']}/{f}", encoding="utf-8")) for f in os.listdir(f"retranslate/{b['slug']}") if f.startswith("chapter")] if os.path.isdir(f"retranslate/{b['slug']}") else []
         print("RESULT", b["slug"], sum(len(g["paras"]) for g in got), "of", sum(1 for ps in b["chapters"].values() for p in ps if p), "flagged", sum(len(g["flags"]) for g in got), flush=True)

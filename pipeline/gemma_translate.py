@@ -190,7 +190,7 @@ def main():
     try:
         with cf.ThreadPoolExecutor(a.workers) as ex:
             for slug in (order() if a.books == "all" else a.books.split(",")):
-                fs = sorted(f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f))
+                fs = sorted((f for f in os.listdir(f"books/{slug}/work") if re.fullmatch(r"chapter-\d+\.json", f)), key=lambda f: int(f[8:-5]))
                 if slug in live: continue
                 ch = {int(f[8:-5]): [clean(" ".join(s["en"] for s in p)) for p in json.load(open(f"books/{slug}/work/{f}", encoding="utf-8"))["paras"]] for f in fs}
                 def full(n, ps):
