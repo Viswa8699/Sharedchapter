@@ -29,17 +29,20 @@ for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
             if a not in t: print(f"  {slug} {n}.{i}: fix not found: {a}")
             t = t.replace(a, b)
         for a, b in fx["all"]: t = re.sub(a, b, t)
+        t = re.sub(r"([கசடதபறலனரஸ])்\1்(?![\u0B80-\u0BFF])|([கசடதப])்\2்(?=\2)", lambda m: (m[1] or m[2]) + "்", t)   # a doubled letter at the end of a word
+        if not re.search(r"\((?:he|she|it|they|him|her|his)\)", en[i - 1]): t = re.sub(r" ?\((?:அவர்|அவன்|அவள்|அது|அவர்கள்|அவை)\)", "", t)   # notes of the name list
         return clean(t)
     for f in sorted(x for x in os.listdir(f"{B}/work") if re.fullmatch(r"chapter-\d+\.json", x)):
         n, en = int(f[8:-5]), [clean(" ".join(s["en"] for s in p)) for p in load(f"{B}/work/{f}")["paras"]]
         got = load(f"{R}/{f}")["paras"] if os.path.exists(f"{R}/{f}") else {}
-        old = load(f"{B}/llm/{f}"); hand = HAND.get(slug, {}).get(n, ())
+        old = load(f"{B}/llm/{f}") if os.path.exists(f"{B}/llm/{f}") else {"paras": {}}; hand = HAND.get(slug, {}).get(n, ())
         out = {str(i): old["paras"][str(i)] if i in hand else mend(n, i, got.get(str(i), "")) if en[i - 1] else "" for i in range(1, len(en) + 1)}
         bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)])) and (w == "empty" or f"{n}.{i}" not in fx.get("ok", []))]
         new[f] = dict(old, model=load(f"{R}/{f}").get("model", "gemma-4-31b-it"), complete=True, paras=out)
     miss = sum(w == "empty" for *_, w in bad)
     print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty']}")
     if check or bad: continue
+    os.makedirs(f"{B}/llm", exist_ok=True)
     for f, o in new.items(): save(f"{B}/llm/{f}", o)
     for f in ("fixes.json", "replace.txt", "polish.json"):
         if os.path.exists(f"{B}/{f}"): os.replace(f"{B}/{f}", f"{B}/{f.replace('.', '-old.')}")
