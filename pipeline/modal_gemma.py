@@ -9,6 +9,7 @@ import modal
 
 REPO, HELPER, GPU = "RedHatAI/gemma-4-31B-it-FP8-block", "google/gemma-4-31B-it-assistant", os.environ.get("SC_GPU", "H200")   # the 48 GB of an L40S are too few
 SIZE, BATCH = 3300, 400   # English characters in a passage, passages in a batch
+TAMIL_ONLY = "(\\[\\[[0-9]+\\]\\] [ -)+-;=?@\u2010-\u2026\u20B9\u00B0\u00BC-\u00BE\u0B80-\u0BFF]+\n*)+\\[END\\]"
 app = modal.App("sharedchapter-new-books")
 image = (modal.Image.debian_slim(python_version="3.12").pip_install("vllm==0.36.0")
          .env({"HF_HOME": "/cache/hf", "PYTHONUNBUFFERED": "1", "VLLM_WORKER_MULTIPROC_METHOD": "spawn"})
@@ -45,16 +46,17 @@ def work(run: str, books: list, hours: float, repair: bool = False, ready: dict 
     allowed = None
     if repair:   # only Tamil letters, digits and signs can be written: no other alphabet can slip in
         from vllm.sampling_params import StructuredOutputsParams
-        allowed = StructuredOutputsParams(regex="[\n -@\\[\\]\u2010-\u2026\u20B9\u00B0\u00BC-\u00BE\u0B80-\u0BFF]+")
+        # the model's own stop sign is not among the allowed letters, so the pattern must end the answer itself: [END]
+        allowed = StructuredOutputsParams(regex=TAMIL_ONLY)
     print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 
     def ask(users, temp, system=G.RULES, most=3400, only=None):
         t = time.time()
         r = llm.chat([[{"role": "system", "content": system}, {"role": "user", "content": u}] for u in users],
-                     SamplingParams(temperature=temp, top_p=0.9, max_tokens=most, structured_outputs=only), use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
+                     [SamplingParams(temperature=temp, top_p=0.9, max_tokens=min(most, 300 + len(u.split("PASSAGE:")[-1])) if only else most, structured_outputs=only) for u in users], use_tqdm=False, chat_template_kwargs={"enable_thinking": False})
         n = sum(len(o.outputs[0].token_ids) for o in r)
         print(f"{len(users)} asked, {n} tokens, {time.time() - t:.0f}s, {n / (time.time() - t):.0f} tok/s, {(time.time() - t0) / 60:.1f} min in all", flush=True)
-        return [o.outputs[0].text for o in r]
+        return [o.outputs[0].text.split("[END]")[0] for o in r]
 
     todo = [b for b in books if b["slug"] not in names]
     if todo:
@@ -73,7 +75,8 @@ def work(run: str, books: list, hours: float, repair: bool = False, ready: dict 
         before = " ".join(ps[max(0, ids[0] - 5):ids[0] - 1])[-1000:]
         return (f"BOOK: {b['title']} by {b['author']}\n\n"
                 + ("NAMES (the word in brackets only tells which pronoun and verb ending to use; never write it after the name): " + "; ".join(near) + "\n\n" if near else "")
-                + (f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else "") + hint + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in ids))
+                + (f"JUST BEFORE (context only, do not translate): {before}\n\n" if before else "") + hint + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in ids)
+                + ("\n\n(Write [END] directly after the last paragraph of your translation.)" if repair else ""))
     jobs = []
     for b in books:
         for n, ps in b["chapters"].items():
@@ -100,6 +103,9 @@ def work(run: str, books: list, hours: float, repair: bool = False, ready: dict 
                     bad.append((j, ids, f"An earlier translation was refused. Do not repeat its mistakes:\n{h}\n\n"))
             print(f"batch {s // BATCH + 1}, turn {turn + 1}: {sum(len(x[1]) for x in bad)} paragraphs to ask again", flush=True)
             if not bad: break
+            if repair and not s and not turn and sum(len(x[1]) for x in bad) > 0.5 * sum(len(j[2]) for j in part):   # something is wrong: do not burn the credit
+                for x in bad[:6]: print("REFUSED", x[2][-200:], best.get((x[0][0]["slug"], x[0][1], x[1][0]), "")[-200:], flush=True)
+                print("most of the first batch was refused: stopped", flush=True); return
         res = {}
         for j in part:
             for i in j[2]:
