@@ -1,7 +1,7 @@
 ---
 book: "the-moon-pool"
 chapter: 35
-title_en: "“Larry—Farewell!”"
+title_en: "“Larry⁠—Farewell!”"
 title_ta: "\"லாரி—விடைபெறுகிறேன்!\""
 model: ""
 test: false

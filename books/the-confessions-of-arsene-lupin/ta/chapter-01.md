@@ -1,7 +1,7 @@
 ---
 book: "the-confessions-of-arsene-lupin"
 chapter: 1
-title_en: "Two Hundred Thousand Francs Reward! …"
+title_en: "Two Hundred Thousand Francs Reward!⁠ ⁠…"
 title_ta: "இரண்டு லட்சம் பிராங்க் பரிசு!"
 model: ""
 test: false

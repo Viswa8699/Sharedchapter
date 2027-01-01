@@ -1,7 +1,7 @@
 ---
 book: "the-adventures-of-tom-sawyer"
 chapter: 17
-title_en: "First Pipes—“I’ve Lost My Knife”"
+title_en: "First Pipes⁠—“I’ve Lost My Knife”"
 title_ta: "முதல் புகைக்குழாய்; “என் கத்தியைத் தொலைத்துவிட்டேன்”"
 model: ""
 test: false

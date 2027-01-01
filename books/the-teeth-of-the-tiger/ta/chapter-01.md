@@ -1,7 +1,7 @@
 ---
 book: "the-teeth-of-the-tiger"
 chapter: 1
-title_en: "d’Artagnan, Porthos … and Monte Cristo"
+title_en: "d’Artagnan, Porthos⁠ ⁠… and Monte Cristo"
 title_ta: "டார்டான்யன், போர்த்தோஸ்... மான்டே கிறிஸ்டோ"
 model: ""
 test: false

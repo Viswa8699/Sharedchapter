@@ -1,7 +1,7 @@
 ---
 book: "pellucidar"
 chapter: 4
-title_en: "Shooting the Chutes—and After"
+title_en: "Shooting the Chutes⁠—and After"
 title_ta: "சரிவில் ஒரு பாய்ச்சல், அதன்பின்"
 model: ""
 test: false

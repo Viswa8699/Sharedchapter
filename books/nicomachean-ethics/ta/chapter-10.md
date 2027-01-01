@@ -1,7 +1,7 @@
 ---
 book: "nicomachean-ethics"
 chapter: 10
-title_en: "Friendship or Love—Continued"
+title_en: "Friendship or Love⁠—Continued"
 title_ta: "நட்பு: தொடர்ச்சி"
 model: ""
 test: false

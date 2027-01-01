@@ -1,7 +1,7 @@
 ---
 book: "phantom-of-the-opera"
 chapter: 25
-title_en: "“Barrels! … Barrels! … Any Barrels to Sell?”"
+title_en: "“Barrels!⁠ ⁠… Barrels!⁠ ⁠… Any Barrels to Sell?”"
 title_ta: "\"பீப்பாய்கள்! பீப்பாய்கள்! விற்க பீப்பாய்கள் இருக்கிறதா?\""
 model: ""
 test: false

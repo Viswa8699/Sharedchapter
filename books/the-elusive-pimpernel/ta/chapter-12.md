@@ -1,7 +1,7 @@
 ---
 book: "the-elusive-pimpernel"
 chapter: 12
-title_en: "Time—Place—Conditions"
+title_en: "Time⁠—Place⁠—Conditions"
 title_ta: "நேரம், இடம், நிபந்தனைகள்"
 model: ""
 test: false

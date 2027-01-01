@@ -1,7 +1,7 @@
 ---
 book: "the-princess-and-the-goblin"
 chapter: 3
-title_en: "The Princess and—We Shall See Who"
+title_en: "The Princess and⁠—We Shall See Who"
 title_ta: "இளவரசியும், யாரென்று பார்ப்போம்"
 model: ""
 test: false
