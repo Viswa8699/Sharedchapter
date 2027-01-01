@@ -1,7 +1,7 @@
 ---
 book: "the-beetle"
 chapter: 41
-title_en: "The Constable⁠—His Clue⁠—and the Cab"
+title_en: "The Constable—His Clue—and the Cab"
 title_ta: "காவலரும் துப்பும் குதிரை வண்டியும்"
 model: ""
 test: false

@@ -1,7 +1,7 @@
 ---
 book: "the-secret-garden"
 chapter: 20
-title_en: "“I Shall Live Forever⁠—and Ever⁠—and Ever!”"
+title_en: "“I Shall Live Forever—and Ever—and Ever!”"
 title_ta: "\"நான் என்றென்றும் வாழ்வேன்—என்றென்றும் வாழ்வேன்!\""
 model: ""
 test: false

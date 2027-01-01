@@ -1,7 +1,7 @@
 ---
 book: "anne-of-avonlea"
 chapter: 6
-title_en: "All Sorts and Conditions of Men⁠ ⁠… and Women"
+title_en: "All Sorts and Conditions of Men … and Women"
 title_ta: "அனைத்து விதமான ஆண்களும் பெண்களும்"
 model: ""
 test: false

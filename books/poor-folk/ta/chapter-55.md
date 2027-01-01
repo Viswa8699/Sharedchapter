@@ -1,7 +1,7 @@
 ---
 book: "poor-folk"
 chapter: 55
-title_en: "Beloved Barbara⁠—My Jewel, My Priceless One"
+title_en: "Beloved Barbara—My Jewel, My Priceless One"
 title_ta: "கடைசிக் கடிதம்: பார்பராவுக்கு"
 model: ""
 test: false

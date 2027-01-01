@@ -1,7 +1,7 @@
 ---
 book: "the-prince-and-the-pauper"
 chapter: 14
-title_en: "“Le Roi Est Mort⁠—Vive le Roi”"
+title_en: "“Le Roi Est Mort—Vive le Roi”"
 title_ta: "\"லெ ராய் எஸ்ட் மோர்ட்—விவ் லெ ராய்\""
 model: ""
 test: false

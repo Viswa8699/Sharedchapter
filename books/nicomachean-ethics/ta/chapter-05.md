@@ -1,7 +1,7 @@
 ---
 book: "nicomachean-ethics"
 chapter: 5
-title_en: "The Several Moral Virtues and Vices⁠—Continued"
+title_en: "The Several Moral Virtues and Vices—Continued"
 title_ta: "பல்வேறு அறங்களும் தீமைகளும்"
 model: ""
 test: false

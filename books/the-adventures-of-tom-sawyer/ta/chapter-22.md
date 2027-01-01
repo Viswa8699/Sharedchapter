@@ -1,7 +1,7 @@
 ---
 book: "the-adventures-of-tom-sawyer"
 chapter: 22
-title_en: "Eloquence⁠—and the Master’s Guilded Dome"
+title_en: "Eloquence—and the Master’s Guilded Dome"
 title_ta: "பேச்சுத் திறனும் ஆசிரியரின் பொன் வழுக்கையும்"
 model: ""
 test: false

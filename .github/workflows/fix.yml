@@ -1,9 +1,6 @@
 name: Apply fixes
-# Edit books/<slug>/fixes.json, titles.json or replace.txt and push: the chapters are rebuilt and the site redeployed.
-on:
-  push:
-    branches: [main]
-    paths: ["books/*/fixes.json", "books/*/titles.json", "books/*/replace.txt", "pipeline/assemble.py"]
+# Edit books/<slug>/fixes.json, titles.json or replace.txt and start this: the chapters are rebuilt and the site redeployed.
+on:   # started by hand only: on every push it undid corrected chapter titles
   workflow_dispatch:
 permissions:
   contents: write

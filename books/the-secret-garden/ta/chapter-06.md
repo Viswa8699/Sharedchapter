@@ -1,7 +1,7 @@
 ---
 book: "the-secret-garden"
 chapter: 6
-title_en: "“There Was Some One Crying⁠—There Was!”"
+title_en: "“There Was Some One Crying—There Was!”"
 title_ta: "\"யாரோ ஒருவர் அழுது கொண்டிருந்தார் - இருந்தார்!\""
 model: ""
 test: false

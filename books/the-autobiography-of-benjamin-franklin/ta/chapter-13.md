@@ -1,7 +1,7 @@
 ---
 book: "the-autobiography-of-benjamin-franklin"
 chapter: 13
-title_en: "Public Services and Duties (1749⁠–⁠1753)"
+title_en: "Public Services and Duties (1749–1753)"
 title_ta: "பொதுப்பணி மற்றும் கடமைகள் (1749–1753)"
 model: ""
 test: false
