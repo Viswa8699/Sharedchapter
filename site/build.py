@@ -5,6 +5,7 @@ import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extras import SW
 from shelf import epub_tag
+import exams
 _ad = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
 ASSET_V = _hl.md5(b"".join(open(os.path.join(_ad, f), "rb").read() for f in ("style.css", "app.js", "t.js", "me.js", "en.js", "en.json"))).hexdigest()[:8]   # new value whenever CSS/JS change, so phones don't keep an old copy
 
@@ -328,6 +329,7 @@ def build():
 {sbox}
 <div id="cont"></div>{kcard}
 {strip}
+<div class="langs"><a class="mrow" href="{BASE}/tnpsc/"><i class="mi ta">✓</i><span><b>TNPSC குரூப் 4 பொதுத்தமிழ்</b><small>இலவசப் பாடமும் பயிற்சிக் கேள்விகளும்</small></span><em>›</em></a></div>
 {popular}{shelves}{listen}
 <div class="langs"><a class="mrow" href="{BASE}/tamil/"><i class="mi ta">அ</i><span><b>தமிழ் நூல்கள்</b><small>{nta} நூல்கள்</small></span><em>›</em></a><a class="mrow" href="{BASE}/english/"><i class="mi en">A</i><span><b>ஆங்கில நூல்கள்</b><small>தமிழில் மொழிபெயர்த்தவை · {len(books) - nta} நூல்கள்</small></span><em>›</em></a></div>
 <p class="tagline">{len(books)} நூல்கள் · {nch} அத்தியாயங்கள் · முழுவதும் இலவசம் · விளம்பரம் இல்லை</p>"""
@@ -337,6 +339,13 @@ def build():
         "/", shell(main), home_og + '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "Shared Chapter", "alternateName": "Free Tamil Books", "url": SITE_URL + "/", "inLanguage": "ta",
             "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={q}", "query-input": "required name=q"}}, ensure_ascii=False) + "</script>"))
     urls.append("/")
+
+    # exam practice
+    ehtml, el, en_ = exams.render("exams/tnpsc-g4-tamil.txt", REPO + "/issues/new")
+    os.makedirs(os.path.join(OUT, "tnpsc"), exist_ok=True)
+    open(os.path.join(OUT, "tnpsc", "index.html"), "w", encoding="utf-8").write(page("TNPSC குரூப் 4 பொதுத்தமிழ்: இலவசப் பாடமும் பயிற்சிக் கேள்விகளும் | Shared Chapter",
+        f"TNPSC Group 4 General Tamil free practice: {el} பாடங்கள், {en_} கேள்விகள் விடை விளக்கத்துடன். எழுத்து, சந்திப்பிழை, வேர்ச்சொல், எதிர்ச்சொல், திருக்குறள், தமிழ் அறிஞர்கள்.", "/tnpsc/", shell(ehtml, "")))
+    urls.append("/tnpsc/")
 
     # all books
     allb = '<h1>எல்லா நூல்களும்</h1>' + sbox + strip + '<div class="grid">' + "".join(book_card(b, i) for i, b in enumerate(books)) + "</div>"
