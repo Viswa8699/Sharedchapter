@@ -47,6 +47,9 @@ def load(path):
 
 
 def render(path, report):
+    from exam_check import rules
+    bad = rules(path)
+    if bad: raise SystemExit(f"{path}: not published, {bad}")   # a broken question never goes live
     L, K = load(path); nav, secs = "", ""
     for i, x in enumerate(L):
         nav += f'<button data-l="{i}"><span><b>{i + 1}. {e(x["n"])}</b><small>{e(x["d"])}</small></span><em>{len(x["q"])} கேள்வி</em></button>'
