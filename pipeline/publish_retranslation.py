@@ -6,7 +6,7 @@ were made for the old text, so they are set aside (…-old). Chapter titles stay
 """
 import json, os, re, subprocess, sys
 sys.path.insert(0, "pipeline")
-from gemma_translate import clean, problem
+from gemma_translate import clean, problem, slipped
 
 HAND = {"metamorphosis": {1: range(1, 7)}, "alices-adventures-in-wonderland": {1: range(1, 999)}, "pride-and-prejudice": {1: range(1, 999)},
         "science-of-getting-rich": {1: range(1, 999)}, "adventures-of-sherlock-holmes": {1: range(1, 28)}, "the-great-gatsby": {1: range(1, 8)},
@@ -38,6 +38,8 @@ for slug in [a for a in sys.argv[1:] if not a.startswith("--")]:
         old = load(f"{B}/llm/{f}") if os.path.exists(f"{B}/llm/{f}") else {"paras": {}}; hand = HAND.get(slug, {}).get(n, ())
         out = {str(i): old["paras"][str(i)] if i in hand else mend(n, i, got.get(str(i), "")) if en[i - 1] else "" for i in range(1, len(en) + 1)}
         bad += [(n, i, w) for i, e in enumerate(en, 1) if e and i not in hand and (w := problem(e, out[str(i)])) and (w == "empty" or f"{n}.{i}" not in fx.get("ok", []))]
+        d = [] if f"{n}" in fx.get("ok", []) else slipped({i: e for i, e in enumerate(en, 1) if e and i not in hand}, {int(i): t for i, t in out.items() if t and int(i) not in hand})
+        if d: bad.append((n, d[0][0], f"text under the wrong paragraph, {len(d)} doubles"))   # ok: the chapter number alone, when it was read and is right
         new[f] = dict(old, model=load(f"{R}/{f}").get("model", "gemma-4-31b-it"), complete=True, paras=out)
     miss = sum(w == "empty" for *_, w in bad)
     print(f"{slug}: {sum(len(o['paras']) for o in new.values())} paragraphs, {miss} not translated yet, to look at: {[b for b in bad if b[2] != 'empty']}")
