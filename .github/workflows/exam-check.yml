@@ -1,0 +1,27 @@
+name: Check exam questions
+# Solves every exam question again and again without the answer and lists those that need a person's eye. Started by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      file: { description: "File in exams/", default: "tnpsc-g4-tamil.txt" }
+      rounds: { description: "How many times each question is solved", default: "5" }
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", F: "${{ inputs.file }}", N: "${{ inputs.rounds }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /pipeline/
+            /exams/
+            /books/thirukkural/ta/
+      - run: python3 pipeline/exam_check.py --ai "$N" "exams/$F"
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse exams; git commit -qm "Exam check result [skip ci]" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((i*10)); done; exit 1
