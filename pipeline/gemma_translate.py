@@ -89,6 +89,23 @@ def problem(en, ta):
     return ""
 
 
+def doubles(en, ta):
+    """Pairs of near paragraphs with the same Tamil but different English: {number: text} twice. A few are only alike;
+    three or more at the same distance mean the model slipped and filed its text under the wrong numbers."""
+    g = lambda s: {s[i:i + 4] for i in range(len(s) - 3)}
+    near = lambda a, b: len(a & b) / max(1, min(len(a), len(b)))
+    X = [(i, g(ta[i]), g(en[i]), len(ta[i])) for i in sorted(ta) if len(ta[i]) > 50]; out = []
+    for k, x in enumerate(X):
+        for y in X[k + 1:k + 9]:
+            if y[0] - x[0] < 9 and max(x[3], y[3]) < 2.2 * min(x[3], y[3]) and near(x[1], y[1]) > .5 and near(x[2], y[2]) < .4: out.append((x[0], y[0]))
+    return out
+
+
+def slipped(en, ta):
+    d = doubles(en, ta); c = collections.Counter(b - a for a, b in d)
+    return d if c and max(c.values()) >= 3 else []
+
+
 def split(t):
     p = re.split(r"\[\[(\d+)\]\]", t)
     gloss = lambda s: re.sub(r"\s*\((?:[A-Za-z][^()\u0B80-\u0BFF]*|[\u4E00-\u9FFF]+)\)", "", s)   # English or Chinese word added in brackets
@@ -157,6 +174,11 @@ def passage(slug, n, ids, ps, L, store, before=None):
         hint = "\n".join(f"[[{i}]] had this mistake: {problem(ps[i - 1], best.get(i, ''))}" for i in todo) if turn else ""
         got = split(ask(head + ctx + (f"An earlier translation was refused. Do not repeat its mistakes:\n{hint}\n\n" if hint else "")
                         + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in todo), temp=0.3 + 0.08 * turn))
+        if slipped({i: ps[i - 1] for i in todo}, {i: got[i] for i in todo if got.get(i)}):   # text under the wrong numbers: throw the answer away, ask again in two halves
+            with lock: stat["slipped"] += 1
+            if len(todo) > 3:
+                h = len(todo) // 2
+                for part in (todo[:h], todo[h:]): got.update({i: "" for i in part}); got.update(split(ask(head + "PASSAGE:\n" + "\n\n".join(f"[[{i}]] {ps[i - 1]}" for i in part), temp=0.3)))
         for i in todo:
             t = got.get(i, "")
             if t and (i not in best or not problem(ps[i - 1], t)): best[i] = t
